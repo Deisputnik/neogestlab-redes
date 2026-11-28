@@ -105,6 +105,7 @@ La tarea no puede leer workana.com ni ajreparacion.com (ENOTFOUND: fuera de los 
 - 2026-11-22 · Comunidad: sin candidatos nuevos para invitar hoy (el repo no tiene a quién invitar y la API no permite invitar). Si quieres invitar, usa el botón «Invitar» de la página con quienes ya comentan o reaccionan en los reels de esta semana.
 - 2026-11-23 · Comunidad: sin candidatos nuevos para invitar hoy (el repo no tiene a quién invitar y la API no permite invitar). Si quieres invitar, usa el botón «Invitar» de la página con quienes ya comentan o reaccionan en los reels de esta semana.
 - 2026-11-26 · Comunidad: sin candidatos nuevos para invitar hoy (el repo no tiene a quién invitar y la API no permite invitar). Si quieres invitar, usa el botón «Invitar» de la página con quienes ya comentan o reaccionan en los reels de esta semana.
+- 2026-11-28 · Comunidad: sin candidatos nuevos para invitar hoy (el repo no tiene a quién invitar y la API no permite invitar). Si quieres invitar, usa el botón «Invitar» de la página con quienes ya comentan o reaccionan en los reels de esta semana.
 
 - 2026-11-24 · Comunidad: Facebook no deja ocultar comentarios por API (permiso `ages_manage_engagement` no disponible; falta aprobación de App Review de Meta). Lo que haga falta ocultar, hazlo a mano desde la página (menú ⋯ del comentario). Sin urgencia.
 
