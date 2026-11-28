@@ -1,0 +1,115 @@
+{
+  "slug": "jambo_devolucion_paquete_ropa",
+  "set": "salon2",
+  "hora": 18,
+  "moraleja": "Medir bien la ropa evita abrigos para muñecos",
+  "recuerdo": "Como el desastre del coche para la boda del primo.",
+  "titulo_fijo": "CUANDO EL PAQUETE DE ROPA LLEGA DOS TALLAS MENOS",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién usará el abrigo enano que compró Rosa?",
+  "giro": "Rosa compró ropa de niño pensando que era una oferta de adulto.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Humor sobre las compras online de chollos que llegan en miniatura y nadie quiere devolver.",
+  "ambito": "compras",
+  "chiste_base": "Pedir un abrigo baratísimo por internet y que llegue en tamaño infantil sin opción a devolución sencilla.",
+  "resumen": "Rosa recibe un abrigo minúsculo, obliga a Felipe a probárselo, el Pintas intenta venderlo y Neo tramita la devolución gratis.",
+  "coletillas_nuevas": {
+    "jambo": "eso a mí me queda fardón",
+    "rosa": "la talla M es de cobardes",
+    "felipe": "la tela cede con sudor",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Mirad este chollo de abrigo que me llegó!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Coño, Rosa! ¡Eso es para un gato o un niño!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "rie",
+      "t": "¡Madre mía! ¡Si te cubre solo una oreja, mujer!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡La talla eme es de cobardes! La tela cede con uso."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "dormitorio",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "t": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… eso a mí me queda fardón, quillo. Dámelo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡Pone en la etiqueta que es talla tres años!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¿Cómo iba a saber yo que era para bebés?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡La empresaria del año! ¡Que lo resuelva el Neo!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, ese abrigo es ropa infantil. Ya he pedido la recogida y tu reembolso."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Medir bien la ropa evita abrigos para muñecos.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-28T18:20:38Z",
+  "corregido_en_ronda": 1
+}

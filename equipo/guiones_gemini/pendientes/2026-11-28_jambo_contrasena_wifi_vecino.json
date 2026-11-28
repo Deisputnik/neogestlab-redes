@@ -1,0 +1,115 @@
+{
+  "slug": "jambo_contrasena_wifi_vecino",
+  "set": "salon2",
+  "hora": 15,
+  "moraleja": "Compartir el internet de pago evita guerras de patio",
+  "recuerdo": "Como la factura de luz del cultivo en el trastero.",
+  "titulo_fijo": "CUANDO EL VECINO CAMBIA LA CONTRASEÑA DEL WIFI",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Cómo recuperar la señal de wifi antes del partido?",
+  "giro": "El Pintas desenchufó el router del vecino para cargar su patinete.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explotación del meme de robar wifi al vecino y quedarse colgado en mitad de un partido importante.",
+  "ambito": "barrio",
+  "chiste_base": "La familia se indigna porque el vecino ha cambiado la contraseña del wifi que llevaban tres años usando sin permiso.",
+  "resumen": "Rosa pierde la señal del wifi robado, Felipe intenta enganchar un cable pirata y Neo descubre que el Pintas había desenchufado el router.",
+  "coletillas_nuevas": {
+    "jambo": "el cable rojo da gigas",
+    "rosa": "el wifi es de todos",
+    "felipe": "yo de antenas sé un rato",
+    "sindy": "menudos gorrones estáis hechos"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Nos han cortado el wifi del vecino!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Joder, Rosa Melano! ¡El wifi es de todos por ley!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Anda ya! Lleváis tres años robándole la fibra a ese hombre."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "terraza",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "t": "¡Yo de antenas sé un rato! Tiramos un cable pirata."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho… el cable rojo da gigas, tronco. ¿Tenéis un euro?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Deja de pedir suelto y dime si llega señal al salón!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡Si el vecino no ha cambiado la clave de nada!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¿Entonces por qué nos sale sin conexión en pleno partido?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Esto es del Neo, el invento de Neogest Lab. ¡Resolverlo!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, el vecino no tocó el wifi. El Pintas desenchufó el router para cargar su patinete."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Compartir el internet de pago evita guerras de patio.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-28T18:20:38Z",
+  "corregido_en_ronda": 1
+}

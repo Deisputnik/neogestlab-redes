@@ -1,0 +1,115 @@
+{
+  "slug": "jambo_cita_previa_medico",
+  "set": "salon2",
+  "hora": 9,
+  "moraleja": "Usar el sistema oficial ahorra disgustos en la cola",
+  "recuerdo": "Igual que cuando buscabas aquellas recetas de Sindy en internet.",
+  "titulo_fijo": "CUANDO CONSEGUIR CITA PREVIA REQUIERE UN MÁSTER",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién conseguirá médico antes del mes que viene?",
+  "giro": "Rosa no pedía cita médica sino turno para hacerse las uñas.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Situación cotidiana hiperreconocible de la cita previa por internet que se colapsa.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Intentar sacar cita previa en la aplicación de salud a las 8 de la mañana y terminar colapsando el sistema por tocar lo que no es.",
+  "resumen": "Sindy Entes busca cita para la tos, Rosa monopoliza la pantalla, el Pintas ofrece remedios rars y Neo agenda la cita correcta.",
+  "coletillas_nuevas": {
+    "jambo": "pa estar malo hay que valer",
+    "rosa": "a la enfermera la conozco yo",
+    "felipe": "eso se cura con manzanilla",
+    "sindy": "a mí no me marees"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Llevo una hora refrescando la app del médico!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Manda huevos! Eso se cura con manzanilla y un paseo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡A mí no me marees con hierbas que me muero!"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… para estar malo hay que valer. Dame algo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "t": "Rosa, ¿tú qué haces metiendo datos en la pantalla ahora?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "giro": true,
+      "t": "¡Que no pido para la tos! ¡Pido turno de estética!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¿Para hacerte las uñas colapsas el centro de salud entero?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Qué morro tienes, Rosa! ¡Que lo resuelva el Neo!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "Sindy, ya tienes cita con el médico en el ambulatorio para mañana a las diez."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Usar el sistema oficial ahorra disgustos en la cola.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-28T18:21:23Z",
+  "corregido_en_ronda": 2
+}
