@@ -820,3 +820,4 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 2026-11-28 18:21 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 2026-11-28 18:29 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (6 al día, 0 sin render todavía) · nada
 2026-11-28 18:38 UTC · Comunidad (Claude Code) · Instagram sin comentarios pendientes ni DMs con ventana abierta de terceros; 0 leads nuevos; invitaciones de Facebook sin candidatos (línea añadida en pendiente_usuario.md) · nada · nada del dueño
+2026-11-28 22:36 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 0 sin render todavía) · nada
