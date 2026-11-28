@@ -66,6 +66,7 @@ Sin `pre_entrega.py` a 0 ERRORES no se entrega: se arregla primero.
 - Si falta material visual: una línea en `equipo/cola_gemini.md` y sigue con lo que haya.
 - Si mueves un `cuando`: nunca dos piezas en el mismo hueco ni encima de una aprobada; respeta la parrilla del dueño y los 100 min por canal.
 - Línea en el tablón (qué has creado, qué necesita render o evaluación).
+- **Avisos de lo que queda (orden del dueño 28/11/2026, fija):** al cerrar CADA pasada, por cada cosa que quede sin hacer y que le toque a otro rol, escribe en el tablón una línea propia «URGENTE para <rol>: <qué, pieza, hora de salida, dónde está el material>» (Centro: promos y vídeos HyperFrames; Mejora: herramientas; Calidad: reevaluar; Supervisor: mover huecos). Nunca lo dejes solo dentro de la línea de cierre.
 
 ## Límites
 - `pre_entrega.py` sin ERRORES antes de entregar. Nada de logo NL neón. Nada de cierres «comenta X». Nunca la voz del dueño.
