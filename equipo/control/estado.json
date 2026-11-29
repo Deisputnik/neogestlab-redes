@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-11-29 19:47 UTC",
+ "hora_utc": "2026-11-29 20:01 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-11-29T20:01:12Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "539_jambo_clave_wifi"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R6: 4 guiones en pendientes/ pero ya hay 9 episodios Neo con `cuando` futuro (objetivo 5)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 11 min (mínimo 120))"
+  "R6: 1 guiones en pendientes/ pero ya hay 9 episodios Neo con `cuando` futuro (objetivo 5)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 24 min (mínimo 120))"
  ],
  "historial": [
-  {
-   "hora": "2026-11-29T18:34:32Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "542_jambo_derrama_humedad"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-11-29T18:34:32Z",
    "regla": "R6",
@@ -106,6 +107,15 @@
     "547_jambo_menu_semanal_caducado"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-29T20:01:12Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "539_jambo_clave_wifi"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -113,19 +123,19 @@
  "atascos": [
   {
    "pieza": "539_jambo_clave_wifi",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 15.9,
-   "motivo": "gemini: voces incompletas (repetir ['539_4'], sin audio []); se reintenta",
-   "regla": "ESPERA"
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 15.6,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "540_jambo_suscripcion_gimnasio",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 17.7,
+   "horas_para_salir": 17.5,
    "motivo": "gemini: voces incompletas (repetir ['540_4', '540_6'], sin audio []); se reintenta",
    "regla": "ESPERA"
   },
@@ -134,8 +144,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.7,
-   "motivo": "gemini: voces incompletas (repetir ['541_7'], sin audio []); se reintenta",
+   "horas_para_salir": 19.5,
+   "motivo": "gemini: voces incompletas (repetir ['541_3', '541_5', '541_7'], sin audio []); se reintenta",
    "regla": "ESPERA"
   },
   {
@@ -143,7 +153,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.9,
+   "horas_para_salir": 22.6,
    "motivo": "gemini: voces incompletas (repetir ['542_1', '542_2', '542_4', '542_5'], sin audio []); se reintenta",
    "regla": "ESPERA"
   },
@@ -152,7 +162,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.7,
+   "horas_para_salir": 24.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -161,7 +171,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 40.9,
+   "horas_para_salir": 40.6,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
@@ -170,7 +180,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 43.7,
+   "horas_para_salir": 43.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -179,7 +189,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 46.9,
+   "horas_para_salir": 46.6,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -188,7 +198,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.7,
+   "horas_para_salir": 48.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -197,7 +207,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 63.9,
+   "horas_para_salir": 63.6,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   }
@@ -205,73 +215,67 @@
  "piezas": {
   "paradas": 10,
   "por_tipo": {
-   "espera_voz": 9,
-   "rechazada": 1
+   "espera_voz": 8,
+   "rechazada": 1,
+   "sin_render": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
   {
-   "pieza": "539_jambo_clave_wifi",
-   "motivo": "gemini: voces incompletas (repetir ['539_4'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:47:19+00:00",
-   "pasadas": null,
-   "vencida_h": 0
-  },
-  {
    "pieza": "540_jambo_suscripcion_gimnasio",
    "motivo": "gemini: voces incompletas (repetir ['540_4', '540_6'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:47:19+00:00",
+   "desde": "2026-11-29T19:58:06+00:00",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "541_jambo_termostato_invierno",
-   "motivo": "gemini: voces incompletas (repetir ['541_7'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:47:19+00:00",
+   "motivo": "gemini: voces incompletas (repetir ['541_3', '541_5', '541_7'], sin audio []); se reintenta",
+   "desde": "2026-11-29T19:58:06+00:00",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "542_jambo_derrama_humedad",
    "motivo": "gemini: voces incompletas (repetir ['542_1', '542_2', '542_4', '542_5'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:47:19+00:00",
+   "desde": "2026-11-29T19:58:06+00:00",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "543_jambo_suscripciones_fantasma",
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-   "desde": "2026-11-29T19:47:25.420Z",
+   "desde": "2026-11-29T20:00:53.381Z",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "544_jambo_cita_previa_medico",
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-   "desde": "2026-11-29T19:47:26.893Z",
+   "desde": "2026-11-29T20:00:54.708Z",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "545_jambo_contrasena_wifi_vecino",
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-   "desde": "2026-11-29T19:47:28.309Z",
+   "desde": "2026-11-29T20:00:56.027Z",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-   "desde": "2026-11-29T19:47:29.536Z",
+   "desde": "2026-11-29T20:00:57.320Z",
    "pasadas": null,
    "vencida_h": 0
   },
   {
    "pieza": "547_jambo_menu_semanal_caducado",
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-   "desde": "2026-11-29T19:47:30.732Z",
+   "desde": "2026-11-29T20:00:58.553Z",
    "pasadas": null,
    "vencida_h": 0
   }
@@ -282,7 +286,7 @@
  },
  "cola": {
   "neo_futuros": 9,
-  "guiones_pendientes": 4,
+  "guiones_pendientes": 1,
   "montadas": []
  },
  "expiradas": [
@@ -301,7 +305,7 @@
  ],
  "ultima": {
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
-  "R4:ciclo.yml": "2026-11-29T18:07:56Z",
+  "R4:ciclo.yml": "2026-11-29T20:01:12Z",
   "R7:render_episodios.yml": "2026-11-29T19:36:14Z"
  }
 }
