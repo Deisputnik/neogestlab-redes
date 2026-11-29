@@ -1,0 +1,146 @@
+{
+  "slug": "jambo_menu_semanal_caducado",
+  "set": "salon2",
+  "hora": 20,
+  "moraleja": "Mirar la fecha al comprar evita cenar bacterias",
+  "recuerdo": "Como cuando contrataste cuatro plataformas de tele y nadie las veía.",
+  "titulo_fijo": "CUANDO LA NEVERA ES UN EXPERIMENTO BACTERIOLÓGICO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién se comerá el yogur caducado hace tres meses?",
+  "giro": "Felipe pretendía vender la cena caducada al vecino del quinto.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de humor sobre ahorro absurdo y comida caducada en la nevera.",
+  "ambito": "casa",
+  "chiste_base": "Rosa quiere dar de cenar yogures caducados a la familia argumentando que la fecha es solo una recomendación del fabricante.",
+  "resumen": "Rosa intenta colar yogures caducados para cenar, Felipe los defiende, el Pintas pide uno gratis y Neo demuestra que caducaron el año pasado.",
+  "coletillas_nuevas": {
+    "jambo": "si huele a queso, se come",
+    "rosa": "aquí no se tira ni el aire",
+    "felipe": "el estómago fermenta solo",
+    "sindy": "menuda peste a rancio"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe Lotas, hoy cenamos este yogur de fresa!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "v": "¡Felipe Lotas, hoy cenamos este yogur de fresa!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Hostia, Rosa! ¡Eso caducó antes de la pandemia!",
+      "v": "¡Hostia, Rosa! ¡Eso caducó antes de la pandemia!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Manda huevos, Sindy! El estómago lo digiere todo con fe.",
+      "v": "¡Manda huevos, Sindy! El estómago lo digiere todo con fe.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "¡Aquí no se tira ni el aire! Se bate bien.",
+      "v": "¡Aquí no se tira ni el aire! Se bate bien."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡No seas exagerada, mujer! Lo raspas por arriba y sabe a gloria.",
+      "v": "¡No seas exagerada, mujer! Lo raspas por arriba y sabe a gloria.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa… dame dos. Si huele a queso, se come.",
+      "v": "Rosa… dame dos. Si huele a queso, se come."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Bah! Iba a vendérselos al vecino del quinto por dos pavos.",
+      "v": "¡Bah! Iba a vendérselos al vecino del quinto por dos pavos.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Encima de rácano, traficante de yogures! ¡Ni se te ocurra sacarlo!",
+      "v": "¡Encima de rácano, traficante de yogures! ¡Ni se te ocurra sacarlo!",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!",
+      "v": "¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa Melano, ese yogur caducado venció hace catorce meses y ya tiene hongos.",
+      "v": "Rosa Melano, ese yogur caducado venció hace catorce meses y ya tiene hongos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Mirar la fecha al comprar evita cenar bacterias.",
+      "emo": "normal",
+      "v": "Mirar la fecha al comprar evita cenar bacterias.",
+      "p": [
+        "neo"
+      ]
+    }
+  ],
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-28T18:20:38Z"
+}
