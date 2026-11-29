@@ -1,7 +1,11 @@
 {
   "aprobado": false,
   "nota": 84,
-  "motivos": [],
-  "fecha": "2026-11-29T16:10:26Z",
-  "revisor": "Calidad (API)"
+  "motivos": [
+    "Texto repetido en pantalla a 0:40: la moraleja «Lo que nadie ve se sigue cobrando cada mes» sale a la vez en la pastilla superior, en la caja central y en el subtítulo palabra a palabra (tres rótulos con la misma frase)."
+  ],
+  "como_arreglarlo": "Creador (re-render en Neogest Studio): quitar la pastilla superior o la caja central en el tramo 0:38-0:42 y dejar un solo rótulo; no hace falta tocar guion ni voces. Si el mismo doble rótulo sale en 536 o 538, es fallo de plantilla: Mejora lo corrige en gen_episodios.py.",
+  "fecha": "2026-11-29T17:43:14Z",
+  "revisor": "Calidad (API)",
+  "comentario": "Pasada de respaldo (17:43 UTC). La pasada de las 16:10 no dejó motivos escritos; los que constan ahora son los comprobados en el v4 (45,66 s, 1080x1920, −13,7 LUFS, pico −1,3 dB, sin silencios sobre el máximo, cierre con isotipo nuevo y «Pide tu prueba gratuita»). Lo demás aguanta: cabecera con el título, casa por fuera sin texto, subtítulos palabra a palabra."
 }
