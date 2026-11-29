@@ -30,25 +30,38 @@
         "sindy",
         "rosa"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Llevo una hora refrescando la app del médico!"
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
-      "t": "¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!"
+      "t": "¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!",
+      "v": "¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "¡Manda huevos! Eso se cura con manzanilla y un paseo."
+      "t": "¡Manda huevos! Eso se cura con manzanilla y un paseo.",
+      "v": "¡Manda huevos! Eso se cura con manzanilla y un paseo.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
-      "t": "¡A mí no me marees con hierbas que me muero!"
+      "t": "¡A mí no me marees con hierbas que me muero!",
+      "v": "¡A mí no me marees con hierbas que me muero!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -59,13 +72,18 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Illo… para estar malo hay que valer. Dame algo."
+      "t": "Illo… para estar malo hay que valer. Dame algo.",
+      "v": "Illo… para estar malo hay que valer. Dame algo."
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "ironia",
-      "t": "Rosa, ¿tú qué haces metiendo datos en la pantalla ahora?"
+      "t": "Rosa, ¿tú qué haces metiendo datos en la pantalla ahora?",
+      "v": "Rosa, ¿tú qué haces metiendo datos en la pantalla ahora?",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -77,19 +95,28 @@
         "felipe"
       ],
       "giro": true,
-      "t": "¡Que no pido para la tos! ¡Pido turno de estética!"
+      "t": "¡Que no pido para la tos! ¡Pido turno de estética!",
+      "v": "¡Que no pido para la tos! ¡Pido turno de estética!"
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
-      "t": "¿Para hacerte las uñas colapsas el centro de salud entero?"
+      "t": "¿Para hacerte las uñas colapsas el centro de salud entero?",
+      "v": "¿Para hacerte las uñas colapsas el centro de salud entero?",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡Qué morro tienes, Rosa! ¡Que lo resuelva el Neo!"
+      "t": "¡Qué morro tienes, Rosa! ¡Que lo resuelva el Neo!",
+      "v": "¡Qué morro tienes, Rosa! ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -100,16 +127,21 @@
         "sindy"
       ],
       "plano": "primerplano",
-      "t": "Sindy, ya tienes cita con el médico en el ambulatorio para mañana a las diez."
+      "t": "Sindy, ya tienes cita con el médico en el ambulatorio para mañana a las diez.",
+      "v": "Sindy, ya tienes cita con el médico en el ambulatorio para mañana a las diez."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Usar el sistema oficial ahorra disgustos en la cola.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Usar el sistema oficial ahorra disgustos en la cola.",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-28T18:21:23Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-11-28T18:21:23Z"
 }

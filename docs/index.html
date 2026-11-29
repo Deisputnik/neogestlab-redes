@@ -23,14 +23,14 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-11-29 18:54 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-11-29 19:09 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
       <div style="font-size:18px;font-weight:700">ROJO</div>
       <div class="sub">Reserva: ALERTA · aprobadas con vídeo: 0 ·
-      piezas paradas: 6 ·
+      piezas paradas: 8 ·
       sin solución automática: 0</div>
     </div>
   </div>
@@ -38,16 +38,16 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td>539_jambo_clave_wifi</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>16.8</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>540_jambo_suscripcion_gimnasio</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>18.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>541_jambo_termostato_invierno</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>20.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>542_jambo_derrama_humedad</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>23.8</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>543_jambo_suscripciones_fantasma</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>25.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>709_patinete_al_dia_tutorial</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>41.8</td><td>R1</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr>
+    <tr><td>539_jambo_clave_wifi</td><td>rechazada</td><td>Creador</td><td>2</td><td>16.5</td><td>ninguna</td><td>El asset renderizado no corresponde al episodio: en vez de la escena de El Jambo (salón, Rosa/Felipe/Sindy/Jambo/Neo dis</td></tr><tr><td>540_jambo_suscripcion_gimnasio</td><td>rechazada</td><td>Creador</td><td>2</td><td>18.3</td><td>ninguna</td><td>El vídeo entregado NO es el episodio «540_jambo_suscripcion_gimnasio»: en los 7 fotogramas inspeccionados (t=0.3 a 32.75</td></tr><tr><td>541_jambo_termostato_invierno</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>20.3</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>542_jambo_derrama_humedad</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>23.5</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>543_jambo_suscripciones_fantasma</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>25.3</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>709_patinete_al_dia_tutorial</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>41.5</td><td>R1</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>544_jambo_cita_previa_medico</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>44.3</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>545_jambo_contrasena_wifi_vecino</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>47.5</td><td>R7</td><td>pendiente de render del ciclo</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>sin_render: 6</li></ul>
+  <ul><li>rechazada: 2</li><li>sin_render: 6</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>
     <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
-    <tr><td>2026-11-29T18:54:06Z</td><td>R9</td><td>expirar cola/708_patinete_al_dia_promo</td><td>708_patinete_al_dia_promo</td><td>borrada: rechazada por Calidad (nota 70) y su hora pasó hace 6.2 h</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial</td><td>lanzado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R9</td><td>expirar cola/537_jambo_suscripciones_fantasma</td><td>537_jambo_suscripciones_fantasma</td><td>borrada: rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>543_jambo_suscripciones_fantasma</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>542_jambo_derrama_humedad</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>541_jambo_termostato_invierno</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>540_jambo_suscripcion_gimnasio</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>539_jambo_clave_wifi</td><td>montado</td></tr><tr><td>2026-11-29T18:07:56Z</td><td>R4</td><td>lanzar ciclo.yml</td><td>537_jambo_suscripciones_fantasma</td><td>lanzado</td></tr><tr><td>2026-11-29T18:07:56Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial</td><td>lanzado</td></tr>
+    <tr><td>2026-11-29T19:09:23Z</td><td>R6</td><td>montar_episodio.py</td><td>545_jambo_contrasena_wifi_vecino</td><td>montado</td></tr><tr><td>2026-11-29T19:09:23Z</td><td>R6</td><td>montar_episodio.py</td><td>544_jambo_cita_previa_medico</td><td>montado</td></tr><tr><td>2026-11-29T18:54:06Z</td><td>R9</td><td>expirar cola/708_patinete_al_dia_promo</td><td>708_patinete_al_dia_promo</td><td>borrada: rechazada por Calidad (nota 70) y su hora pasó hace 6.2 h</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial</td><td>lanzado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R9</td><td>expirar cola/537_jambo_suscripciones_fantasma</td><td>537_jambo_suscripciones_fantasma</td><td>borrada: rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>543_jambo_suscripciones_fantasma</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>542_jambo_derrama_humedad</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>541_jambo_termostato_invierno</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>540_jambo_suscripcion_gimnasio</td><td>montado</td></tr><tr><td>2026-11-29T18:34:32Z</td><td>R6</td><td>montar_episodio.py</td><td>539_jambo_clave_wifi</td><td>montado</td></tr>
   </table>
 
   <h2>Sin solución automática</h2>
