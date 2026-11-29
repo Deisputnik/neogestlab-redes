@@ -1,0 +1,15 @@
+{
+  "aprobado": false,
+  "nota": 20,
+  "motivos": [
+    "El vídeo inspeccionado (asset 542_jambo_derrama_humedad.mp4) NO corresponde al episodio: los 7 fotogramas muestran una pantalla de 'cámara de vigilancia/found footage' con icono de silueta humana, rótulo 'EVIDENCIA', timestamp REC y ecualizador de audio, sin ningún personaje de El Jambo (Jambo, Neo, Rosa, Felipe, Sindy), sin las estancias del guion (portal, salón) y sin el título fijo 'CUANDO LLEGA LA DERRAMA POR GOTERAS'.",
+    "No aparece la tarjeta de cierre con el logo Neogest Lab 2026 ni 'Enlace en el perfil': no se puede verificar el bloqueo 11 porque el contenido entregado es otro.",
+    "Duración 33 s, fuera del rango 45-70 s del formato vigente de episodio de El Jambo.",
+    "No se puede evaluar apertura en frío, giro de Neo, enseñanza final, recuerdo ni reparto porque el render no contiene la escena del guion.",
+    "LUFS medido -19.68 y pico -4.02 dB, muy alejado de -14 LUFS objetivo; consistente con que es un asset incorrecto/de otro proyecto."
+  ],
+  "como_arreglarlo": "CREADOR/CONTROLADOR: el asset 542_jambo_derrama_humedad.mp4 está mal vinculado o corrupto; parece provenir de otra pieza (estilo found-footage/evidencia) y no del episodio 'derrama por goteras'. Hay que re-renderizar el episodio con montar_episodio.py + render_episodios.yml usando el guion.json correcto (slug 533/542_jambo_derrama_humedad) y volver a subir el asset correcto antes de reevaluar. No es un fallo de texto de post.json: hace falta rehacer o recuperar el vídeo.",
+  "fecha": "2026-11-29T19:11:55Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-11-29T19:10:28+00:00"
+}
