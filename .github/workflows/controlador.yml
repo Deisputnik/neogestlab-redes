@@ -44,7 +44,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Controlador (reglas R1-R5)
+      - name: Controlador (reglas R1-R4)
         run: python3 herramientas/controlador.py
 
       - name: Panel (docs/index.html)
@@ -54,10 +54,7 @@ jobs:
         run: |
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
-          # El controlador solo escribe su estado. Si R4 (relevo.py) tocó cola/ sin commitearlo, se descarta aquí:
-          # el lado de cola/ lo sigue llevando el Ciclo. Así el rebase no choca con cambios sin confirmar.
-          git checkout -- cola 2>/dev/null || true
-          for p in equipo/control docs/index.html equipo/tablon.md equipo/reserva.md; do
+          for p in equipo/control docs/index.html equipo/tablon.md; do
             [ -e "$p" ] && git add -A -- "$p"
           done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
