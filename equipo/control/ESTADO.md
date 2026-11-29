@@ -1,27 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-29 22:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-11-29 22:53 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 539_jambo_clave_wifi | espera_voz | Cuota | 13.5 | ESPERA |
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 15.3 | ESPERA |
-| 541_jambo_termostato_invierno | espera_voz | Cuota | 17.3 | ESPERA |
-| 542_jambo_derrama_humedad | espera_voz | Cuota | 20.5 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 22.3 | ESPERA |
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 38.5 | ninguna |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 41.3 | ESPERA |
-| 545_jambo_contrasena_wifi_vecino | espera_voz | Cuota | 44.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 46.3 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 61.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 63.3 | R7 |
+| 539_jambo_clave_wifi | espera_voz | Cuota | 12.8 | ESPERA |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 14.6 | ESPERA |
+| 541_jambo_termostato_invierno | espera_voz | Cuota | 16.6 | ESPERA |
+| 542_jambo_derrama_humedad | espera_voz | Cuota | 19.8 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 21.6 | ESPERA |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 37.8 | ninguna |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 40.6 | ESPERA |
+| 545_jambo_contrasena_wifi_vecino | espera_voz | Cuota | 43.8 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 45.6 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 60.8 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 62.6 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 64.6 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-29T22:09:21Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-11-29T22:53:07Z · R6 · montar_episodio.py · montado
+- 2026-11-29T22:53:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-11-29T18:34:32Z · R1 · lanzar render_piezas.yml · lanzado
-- 2026-11-29T18:54:06Z · R9 · expirar cola/708_patinete_al_dia_promo · borrada: rechazada por Calidad (nota 70) y su hora pasó hace 6.2 h
 - 2026-11-29T19:09:23Z · R6 · montar_episodio.py · montado
 - 2026-11-29T19:09:23Z · R6 · montar_episodio.py · montado
 - 2026-11-29T19:15:04Z · R6 · montar_episodio.py · montado
@@ -30,6 +30,8 @@
 - 2026-11-29T20:01:12Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-11-29T20:49:45Z · R6 · montar_episodio.py · montado
 - 2026-11-29T22:09:21Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-11-29T22:53:07Z · R6 · montar_episodio.py · montado
+- 2026-11-29T22:53:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-11-29T18:34:32Z · 537_jambo_suscripciones_fantasma · rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h
