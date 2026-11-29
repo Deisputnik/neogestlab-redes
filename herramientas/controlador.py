@@ -12,9 +12,13 @@ TABLA DE REGLAS
 | R3    | tipo sin_render SIN spec.json y sin video_externo                      | ninguna: se registra en sin_solucion_auto (sin avisar al dueño)                | — |
 | R4    | rechazada con salida < 2 h, o sin_render pendiente del ciclo           | lanzar ciclo.yml (aplica relevo.py, masteriza y publica)                        | cooldown 30 min |
 | (R5 retirada: creador_api.yml gasta créditos de API y no arregla huecos de vídeo) | | | |
+| R6    | hay guiones en equipo/guiones_gemini/pendientes/ y < 5 episodios Neo (aprobados o pendientes) en cola/ con `cuando` futuro | ejecutar herramientas/montar_episodio.py EN ESTE MISMO workflow (antes del commit; no lanza nada externo) | cada pasada |
+| R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos)    | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
+| R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
+| R9    | EXPIRACIÓN: pieza rechazada por Calidad con `cuando` pasado hace > 6 h, o con eps.json sin vídeo y `cuando` pasado hace > 12 h | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
 
 ANTIBUCLE: equipo/control/estado.json guarda la hora de la última acción por clave «regla:id» y respeta los cooldowns;
-un mismo workflow se lanza como mucho una vez por pasada; máximo 4 lanzamientos de workflow por pasada.
+un mismo workflow se lanza como mucho una vez por pasada; máximo 6 lanzamientos de workflow por pasada.
 
 MODO: --dry-run (por defecto si falta GH_TOKEN) imprime lo que haría sin ejecutar nada y sin escribir estado.
 SALIDAS (se reescriben en cada pasada): equipo/control/estado.json, equipo/control/ESTADO.md.
@@ -24,6 +28,7 @@ import datetime as dt
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 
@@ -36,8 +41,16 @@ CONTROL = os.path.join(RAIZ, "equipo", "control")
 ESTADO_JSON = os.path.join(CONTROL, "estado.json")
 ESTADO_MD = os.path.join(CONTROL, "ESTADO.md")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
+COLA = os.path.join(RAIZ, "cola")
+PENDIENTES = os.path.join(RAIZ, "equipo", "guiones_gemini", "pendientes")
+MONTAR = os.path.join(RAIZ, "herramientas", "montar_episodio.py")
+OBJETIVO_NEO = 5          # R6: episodios Neo en cola con `cuando` futuro
+MIN_GUIONES = 8           # R8: guiones esperando en pendientes/
+MAX_INTENTOS_RENDER = 3   # tras 3 fallos de render una pieza deja de relanzarse (la expira R9)
+EXPIRA_RECHAZADA_H = 6
+EXPIRA_SIN_RENDER_H = 12
 RESERVA = os.path.join(RAIZ, "equipo", "reserva.md")
-MAX_LANZAMIENTOS = 4
+MAX_LANZAMIENTOS = 6
 ACTIVOS = {"queued", "in_progress", "pending", "waiting", "requested"}
 TXT_ARREGLO_SPEC = "lo renderiza render_piezas.yml (lo lanza el Controlador)"
 TXT_ARREGLO_SIN_SPEC = "sin spec.json: el Creador debe escribir cola/<id>/spec.json"
@@ -158,6 +171,85 @@ def lanzar_workflow(ctx, regla, wf, minutos, piezas, cooldown):
                          "piezas": piezas, "resultado": resultado})
 
 
+def guiones_pendientes():
+    try:
+        return sorted(f for f in os.listdir(PENDIENTES) if f.endswith(".json"))
+    except OSError:
+        return []
+
+
+def piezas_cola():
+    """[(id, post, calidad)] de cola/ (post y calidad como dict, vacío si faltan)."""
+    out = []
+    try:
+        ids = sorted(os.listdir(COLA))
+    except OSError:
+        return out
+    for i in ids:
+        d = os.path.join(COLA, i)
+        if os.path.isdir(d):
+            post, cal = leer_json(os.path.join(d, "post.json"), {}), leer_json(os.path.join(d, "calidad.json"), {})
+            out.append((i, post if isinstance(post, dict) else {}, cal if isinstance(cal, dict) else {}))
+    return out
+
+
+def rechazada(cal):
+    return bool(cal) and cal.get("aprobado") is False
+
+
+def neo_en_cola(ahora):
+    """R6: episodios de El Jambo con `cuando` futuro que no están rechazados por Calidad."""
+    n = 0
+    for i, post, cal in piezas_cola():
+        t = fecha(post.get("cuando"))
+        if "jambo" in i and t and t > ahora and not rechazada(cal):
+            n += 1
+    return n
+
+
+def sin_video_eps():
+    """R7: ids de cola/ con eps.json, sin video_externo y con menos de MAX_INTENTOS_RENDER fallos."""
+    return [i for i, post, _ in piezas_cola()
+            if os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
+            and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER]
+
+
+def expirar(ctx):
+    """R9: borra de cola/ lo que ya no puede salir a su hora y bloquearía (nunca aprobadas ni con visto bueno del dueño)."""
+    out = []
+    for i, post, cal in piezas_cola():
+        t = fecha(post.get("cuando"))
+        if not t or cal.get("aprobado") or cal.get("aprobado_por") or post.get("aprobado_por"):
+            continue
+        horas = (ctx.ahora - t).total_seconds() / 3600
+        motivo = None
+        if rechazada(cal) and horas > EXPIRA_RECHAZADA_H:
+            motivo = f"rechazada por Calidad (nota {cal.get('nota')}) y su hora pasó hace {horas:.1f} h"
+        elif (os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
+              and not isinstance(post.get("renderizado"), str) and horas > EXPIRA_SIN_RENDER_H):
+            motivo = f"episodio sin vídeo renderizado y su hora pasó hace {horas:.1f} h"
+        if motivo:
+            if ctx.real:
+                shutil.rmtree(os.path.join(COLA, i), ignore_errors=True)
+            out.append({"hora": iso(ctx.ahora), "pieza": i, "motivo": motivo, "borrada": ctx.real})
+    return out
+
+
+def montar(ctx, k):
+    """R6: ejecuta montar_episodio.py (determinista, sin red) para llenar la cola; devuelve los ids montados."""
+    cmd = [sys.executable, "-I", MONTAR, "--max", str(k)] + ([] if ctx.real else ["--dry-run"])
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+        sal = (r.stdout or "") + (r.stderr or "")
+    except Exception as e:
+        ctx.notas.append(f"R6 montar_episodio.py falló: {str(e)[:120]}")
+        return []
+    for l in sal.splitlines():
+        if l.startswith(("DESCARTADO", "ERROR", "Traceback")):
+            ctx.notas.append("R6 " + l[:200])
+    return re.findall(r"^(?:MONTADO|\[dry-run\] montaría) (\S+)", sal, flags=re.M)
+
+
 def clasificar(lista):
     """Asigna a cada atasco la regla que le toca (R1, R2, R3, R4 o ninguna)."""
     for a in lista:
@@ -168,7 +260,10 @@ def clasificar(lista):
         h = a.get("horas_para_salir")
         a["regla"] = "ninguna"
         a["spec"] = spec
-        if a["tipo"] == "sin_render" and spec:
+        eps = os.path.exists(os.path.join(d, "eps.json"))
+        if eps and not externo and a["tipo"] in ("sin_render", "render_fallido"):
+            a["regla"] = "R7" if int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER else "ninguna"
+        elif a["tipo"] == "sin_render" and spec:
             a["regla"] = "R1"
         elif a["tipo"] == "sin_nota":
             a["regla"] = "R2"
@@ -187,6 +282,22 @@ def main(argv):
     previo = leer_json(ESTADO_JSON, {})
     ctx = Ctx(real, ahora, previo if isinstance(previo, dict) else {})
 
+    # R9 (expiración) y R6 (montaje) tocan cola/ ANTES del diagnóstico para que lo borrado no se cuente y lo montado sí.
+    expiradas = expirar(ctx)
+    montadas = []
+    pend = guiones_pendientes()
+    neo = neo_en_cola(ahora)
+    if pend and neo < OBJETIVO_NEO:
+        montadas = montar(ctx, OBJETIVO_NEO - neo)
+        for m in montadas:
+            ctx.acciones.append({"hora": iso(ahora), "regla": "R6", "accion": "montar_episodio.py", "piezas": [m],
+                                 "resultado": "montado" if real else "montaría"})
+    elif pend:
+        ctx.notas.append(f"R6: {len(pend)} guiones en pendientes/ pero ya hay {neo} episodios Neo con `cuando` futuro (objetivo {OBJETIVO_NEO})")
+    for x in expiradas:
+        ctx.acciones.append({"hora": iso(ahora), "regla": "R9", "accion": "expirar cola/" + x["pieza"], "piezas": [x["pieza"]],
+                             "resultado": ("borrada: " if real else "borraría: ") + x["motivo"]})
+
     lista = clasificar(atascos.diagnosticar(ahora))
     reserva = reserva_actual()
 
@@ -201,6 +312,15 @@ def main(argv):
         lanzar_workflow(ctx, "R2", "calidad_api.yml", 25, r2, 25)
     if r4:
         lanzar_workflow(ctx, "R4", "ciclo.yml", 20, r4, 30)  # el ciclo masteriza, publica y aplica relevo.py
+
+    # R7: episodios con eps.json sin vídeo; los montados en ESTA pasada aún no están en main (el commit va al final): esperan a la siguiente.
+    r7 = [i for i in sin_video_eps() if i not in montadas]
+    if r7:
+        lanzar_workflow(ctx, "R7", "render_episodios.yml", 20, r7, 20)
+    # R8: guiones para el montaje (Gemini gratis); el montaje de esta pasada ya ha gastado algunos
+    quedan = len(guiones_pendientes()) if real else max(0, len(pend) - len(montadas))
+    if quedan < MIN_GUIONES:
+        lanzar_workflow(ctx, "R8", "guionista_gemini.yml", 120, [f"{quedan} guiones"], 120)
 
     ids_sin_sol = sorted(a["pieza"] for a in sin_sol)
     previo_ids = previo.get("sin_solucion_auto_ids") or [] if isinstance(previo, dict) else []
@@ -229,9 +349,11 @@ def main(argv):
                      "regla": a["regla"]} for a in lista],
         "piezas": {"paradas": len(lista),
                    "por_tipo": {t: sum(1 for a in lista if a["tipo"] == t) for t in sorted({a["tipo"] for a in lista})},
-                   "con_accion_auto": sum(1 for a in lista if a["regla"] in ("R1", "R2", "R4")),
+                   "con_accion_auto": sum(1 for a in lista if a["regla"] in ("R1", "R2", "R4", "R7")),
                    "sin_solucion_auto": len(sin_sol)},
         "reserva": reserva,
+        "cola": {"neo_futuros": neo + len(montadas), "guiones_pendientes": quedan, "montadas": montadas},
+        "expiradas": (((previo.get("expiradas") or []) if isinstance(previo, dict) else []) + expiradas)[-20:],
         "ultima": {**(previo.get("ultima") or {} if isinstance(previo, dict) else {}), **ctx.nuevas_ultima},
     }
 
@@ -270,6 +392,8 @@ def markdown(estado):
     L += [f"- {a['hora']} · {a['regla']} · {a['accion']} · {a['resultado']}" for a in estado["acciones"][:10]] or ["- (ninguna)"]
     L += ["", "## Últimas 10 acciones"]
     L += [f"- {a['hora']} · {a['regla']} · {a['accion']} · {a['resultado']}" for a in estado["historial"]] or ["- (ninguna)"]
+    L += ["", "## Expiradas (R9, últimas 5)"]
+    L += [f"- {x['hora']} · {x['pieza']} · {x['motivo']}" for x in (estado.get("expiradas") or [])[-5:]] or ["- (ninguna)"]
     L += ["", "## Sin solución automática"]
     L += [f"- {s['pieza']} · parada {s['horas_parada']} h" for s in estado["sin_solucion_auto"]] or ["- (ninguna)"]
     return "\n".join(L[:60]) + "\n"

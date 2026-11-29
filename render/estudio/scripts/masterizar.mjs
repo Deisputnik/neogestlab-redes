@@ -1,0 +1,48 @@
+// scripts/masterizar.mjs (lines 1-44 of 44)
+// Máster del estudio (Mejora 16/11/2026): −14 LUFS, pico real ≤ −1 dB y mp4 < 19 MB (tope de upload_app_asset: 20 MB).
+// Uso: node scripts/masterizar.mjs entrada.mp4 salida.mp4   |   import { masterizar } desde render.mjs
+// Fix 18/11/2026: quitado el "aresample=48000" sobrante al final de la cadena -af (el -ar 48000 del
+// comando ya fija la frecuencia de salida; ese filtro repetido hacía fallar el máster en este sandbox
+// y afectó a 7 de 9 piezas de un lote reciente, que hubo que arreglar a mano).
+import { execSync } from "node:child_process";
+import { statSync, renameSync } from "node:fs";
+
+export function ffmpegBin() {
+  for (const c of ["ffmpeg", "/tmp/ffmpeg"]) {
+    try { execSync(`${c} -version`, { stdio: "ignore" }); return c; } catch { /* siguiente */ }
+  }
+  // el sandbox no trae ffmpeg ni apt: binario estático de imageio-ffmpeg
+  execSync(`pip install -q imageio-ffmpeg >/dev/null 2>&1; cp "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /tmp/ffmpeg && chmod +x /tmp/ffmpeg`);
+  return "/tmp/ffmpeg";
+}
+
+function medir(ff, f) {
+  const o = execSync(`${ff} -hide_banner -i ${f} -af ebur128=peak=true -f null - 2>&1 || true`).toString();
+  const i = o.match(/I:\s+(-?[\d.]+) LUFS/g)?.pop()?.match(/-?[\d.]+/)[0];
+  const p = o.match(/Peak:\s+(-?[\d.]+) dBFS/g)?.pop()?.match(/-?[\d.]+/)[0];
+  return { lufs: +i, pico: +p };
+}
+
+export function masterizar(entrada, salida, maxMB = 19) {
+  const ff = ffmpegBin();
+  const d = execSync(`${ff} -hide_banner -i ${entrada} 2>&1 | grep -o 'Duration: [0-9:.]*' | head -1 || true`).toString().trim().split(" ")[1];
+  const dur = d ? d.split(":").reduce((a, v) => a * 60 + +v, 0) : 30;
+  // bitrate de vídeo que deja el fichero bajo maxMB (menos 160 kb/s de audio y 3 % de contenedor)
+  let kbps = Math.min(6000, Math.floor((maxMB * 8192 * 0.97) / dur - 160));
+  let m;
+  for (let intento = 0; intento < 3; intento++) {
+    // loudnorm a −14 LUFS con techo −1,5 dBTP + limitador −1,5 dBFS (margen sobre el −1 dB exigido)
+    execSync(`${ff} -v error -y -i ${entrada} -c:v libx264 -preset veryfast -b:v ${kbps}k -maxrate ${kbps}k -bufsize ${kbps * 2}k -pix_fmt yuv420p -r 30 ` +
+      `-af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=disabled" -c:a aac -b:a 160k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
+    renameSync(`${salida}.tmp.mp4`, salida);
+    m = { ...medir(ff, salida), MB: +(statSync(salida).size / 1048576).toFixed(2) };
+    if (m.MB <= maxMB + 0.5 && m.pico <= -1) break;
+    if (m.MB > maxMB) kbps = Math.floor(kbps * 0.8);
+  }
+  return m;
+}
+
+if (process.argv[1]?.endsWith("masterizar.mjs")) {
+  const [, , i, o] = process.argv;
+  console.log(JSON.stringify(masterizar(i, o)));
+}

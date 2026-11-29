@@ -1,0 +1,650 @@
+// Personajes originales de la serie «El Jambo que sabe» dibujados en vectores (sin imágenes externas).
+// Cada personaje se dibuja con los pies en (x, y) y una altura h. Boca sincronizada con la voz (open 0..1).
+
+import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2.js";
+
+const INK = "#161824";
+
+export const CHARACTERS = {
+  // Ropa de ir por casa (orden del dueño 21/11 madrugada): sin corbata ni traje de oficina,
+  // acorde al set "salón". Rosa en bata/casual, Felipe en camiseta vieja, Sindy en chándal.
+  rosa: { label: "Rosa Melano (jefa, humana)", kind: "human", skin: "#e8b48c", shirt: "#9c4f72", tie: null, hair: "#241418", belly: 0.92 },
+  felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05 },
+  sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
+  neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
+  cliente: { label: "Cliente (humano)", kind: "human", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
+  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
+  bit: { label: "Bit (IA de trucos)", kind: "bot", body: "#caa13a", body2: "#7a5e1a", glow: "#ffe27a", shape: "ball" },
+  // Jambo Reseco (vuelve al reparto 21/11, orden del dueño: tío chungo, de poca confianza, mal hablado).
+  // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): pelo revuelto en greñas,
+  // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
+  // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
+  jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
+};
+export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
+
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+
+function rr(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+function fillStroke(ctx, fill, lw) {
+  ctx.fillStyle = fill;
+  ctx.fill();
+  ctx.lineWidth = lw;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+}
+// parpadeo determinista
+function blinkAmount(t, seed) {
+  const period = 3.1 + (seed % 7) * 0.37;
+  const ph = (t + seed * 0.73) % period;
+  return ph < 0.12 ? 1 - Math.abs(ph - 0.06) / 0.06 : 0;
+}
+
+// ---------- ojos y boca humanos ----------
+function humanEyes(ctx, u, expr, blink, lookX) {
+  const ey = -64 * u;
+  [-1, 1].forEach((s) => {
+    const ex = s * 8 * u;
+    const open = (expr === "cansado" ? 0.45 : expr === "sorprendido" ? 1.3 : expr === "chulo" ? 0.6 : 1) * (1 - blink);
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(ex, ey, 4.6 * u, Math.max(0.4, 5.4 * u * open), 0, 0, Math.PI * 2);
+    fillStroke(ctx, "#ffffff", 1.4 * u);
+    if (open > 0.15) {
+      ctx.beginPath();
+      ctx.arc(ex + lookX * 1.6 * u, ey + 0.6 * u, 2.3 * u * Math.min(1, open + 0.2), 0, Math.PI * 2);
+      ctx.fillStyle = INK;
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(ex + lookX * 1.6 * u + 0.8 * u, ey - 0.4 * u, 0.7 * u, 0, Math.PI * 2);
+      ctx.fillStyle = "#fff";
+      ctx.fill();
+    }
+    ctx.restore();
+    // cejas
+    const tilt = { enfadado: 0.35, triste: -0.3, sorprendido: 0, chulo: s === 1 ? 0.25 : -0.1, cansado: -0.1 }[expr] || 0.05;
+    const by = ey - (expr === "sorprendido" ? 10.5 : 8) * u;
+    ctx.save();
+    ctx.translate(ex, by);
+    ctx.rotate(s * tilt);
+    ctx.lineCap = "round";
+    ctx.lineWidth = 2.4 * u;
+    ctx.strokeStyle = INK;
+    ctx.beginPath();
+    ctx.moveTo(-4.5 * u, 0);
+    ctx.quadraticCurveTo(0, -1.6 * u, 4.5 * u, 0);
+    ctx.stroke();
+    ctx.restore();
+  });
+}
+function humanMouth(ctx, u, expr, open, mustache, gapTeeth) {
+  const my = -50 * u;
+  ctx.save();
+  if (open > 0.06) {
+    const h = (2 + open * 9) * u, w = (7 + open * 2) * u;
+    ctx.beginPath();
+    ctx.ellipse(0, my + h * 0.25, w, h * 0.6, 0, 0, Math.PI * 2);
+    fillStroke(ctx, "#5a1520", 1.4 * u);
+    ctx.save();
+    ctx.clip();
+    ctx.beginPath();
+    ctx.ellipse(0, my + h * 0.75, w * 0.6, h * 0.35, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "#e0606a";
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    if (gapTeeth) {
+      // le faltan todos los dientes salvo 3: solo 3 piezas sueltas con huecos entre ellas
+      [-0.55, 0, 0.55].forEach((p) => ctx.fillRect(w * p - w * 0.11, my - h * 0.4, w * 0.22, h * 0.22));
+    } else {
+      ctx.fillRect(-w * 0.7, my - h * 0.4, w * 1.4, h * 0.22);
+    }
+    ctx.restore();
+  } else {
+    const curve = { feliz: 4, chulo: 2.5, enfadado: -2.5, triste: -3.5, cansado: -1, sorprendido: 0 }[expr] ?? 1;
+    ctx.lineCap = "round";
+    ctx.lineWidth = 2.2 * u;
+    ctx.strokeStyle = INK;
+    ctx.beginPath();
+    if (expr === "sorprendido") { ctx.ellipse(0, my, 2.6 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#5a1520"; ctx.fill(); ctx.stroke(); }
+    else if (expr === "chulo") { ctx.moveTo(-6 * u, my + 1 * u); ctx.quadraticCurveTo(0, my + 2 * u, 6 * u, my - 2 * u); ctx.stroke(); }
+    else { ctx.moveTo(-6 * u, my); ctx.quadraticCurveTo(0, my + curve * u, 6 * u, my); ctx.stroke(); }
+  }
+  if (mustache) {
+    ctx.beginPath();
+    ctx.moveTo(-10 * u, my - 1 * u);
+    ctx.quadraticCurveTo(-5 * u, my - 7 * u, 0, my - 4.5 * u);
+    ctx.quadraticCurveTo(5 * u, my - 7 * u, 10 * u, my - 1 * u);
+    ctx.quadraticCurveTo(5 * u, my - 3.2 * u, 0, my - 2.6 * u);
+    ctx.quadraticCurveTo(-5 * u, my - 3.2 * u, -10 * u, my - 1 * u);
+    fillStroke(ctx, "#2a1c14", 1.2 * u);
+  }
+  ctx.restore();
+}
+
+function drawHuman(ctx, c, u, st) {
+  const { expr, open, blink, t, talking, lookX } = st;
+  const b = c.belly || 1;
+  // brazos (detrás del cuerpo)
+  const wave = talking ? Math.sin(t * 7) * 0.25 + 0.15 : 0;
+  [-1, 1].forEach((s) => {
+    ctx.save();
+    ctx.translate(s * 22 * u * b, -36 * u);
+    ctx.rotate(s * (0.18 + (s === 1 ? wave : 0)));
+    rr(ctx, -5 * u, 0, 10 * u, 30 * u, 5 * u);
+    fillStroke(ctx, c.suit ? "#3a3e4b" : c.shirt, 1.8 * u);
+    ctx.beginPath();
+    ctx.arc(0, 31 * u, 5 * u, 0, Math.PI * 2);
+    fillStroke(ctx, c.skin, 1.6 * u);
+    ctx.restore();
+  });
+  // torso
+  ctx.beginPath();
+  ctx.moveTo(-22 * u * b, 0);
+  ctx.lineTo(-24 * u * b, -26 * u);
+  ctx.quadraticCurveTo(-22 * u, -42 * u, -10 * u, -42 * u);
+  ctx.lineTo(10 * u, -42 * u);
+  ctx.quadraticCurveTo(22 * u, -42 * u, 24 * u * b, -26 * u);
+  ctx.lineTo(22 * u * b, 0);
+  ctx.closePath();
+  fillStroke(ctx, c.suit ? "#3a3e4b" : c.shirt, 2 * u);
+  if (c.suit) {
+    ctx.beginPath();
+    ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -22 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
+    fillStroke(ctx, "#f4f4f4", 1.4 * u);
+  }
+  // corbata (solo si el personaje la lleva; con ropa de ir por casa no hay)
+  if (c.tie) {
+    ctx.beginPath();
+    ctx.moveTo(-3 * u, -41 * u); ctx.lineTo(3 * u, -41 * u); ctx.lineTo(4.5 * u, -18 * u); ctx.lineTo(0, -13 * u); ctx.lineTo(-4.5 * u, -18 * u); ctx.closePath();
+    fillStroke(ctx, c.tie, 1.4 * u);
+  }
+  if (c.scruffy) {
+    // cuello de la camiseta dado de sí
+    ctx.beginPath(); ctx.moveTo(-9 * u, -42 * u); ctx.quadraticCurveTo(0, -30 * u, 9 * u, -42 * u); ctx.closePath();
+    fillStroke(ctx, c.skin, 1.4 * u);
+    // manchas
+    ctx.fillStyle = "rgba(120,96,40,0.55)";
+    [[-10, -22, 5, 3.2], [9, -12, 4, 5], [-3, -8, 3, 2.2]].forEach(([x, y, rx, ry]) => { ctx.beginPath(); ctx.ellipse(x * u, y * u, rx * u, ry * u, 0.4, 0, Math.PI * 2); ctx.fill(); });
+    ctx.fillStyle = "rgba(30,30,30,0.35)";
+    ctx.beginPath(); ctx.ellipse(12 * u, -27 * u, 3.2 * u, 2.2 * u, -0.3, 0, Math.PI * 2); ctx.fill();
+    // roto con la piel asomando
+    ctx.beginPath(); ctx.moveTo(-15 * u, -14 * u); ctx.lineTo(-11 * u, -17 * u); ctx.lineTo(-9 * u, -13 * u); ctx.lineTo(-12 * u, -9 * u); ctx.lineTo(-16 * u, -11 * u); ctx.closePath();
+    fillStroke(ctx, c.skin, 1.1 * u);
+  }
+  // prenda con marca (opcional, solo si el personaje del spec lleva merch: true)
+  if (st.merch) drawMerchChest(ctx, u, c.suit ? "#3a3e4b" : c.shirt, st.flip);
+  // cuello
+  rr(ctx, -6 * u, -48 * u, 12 * u, 8 * u, 3 * u);
+  fillStroke(ctx, c.skin, 1.6 * u);
+  // cabeza
+  ctx.save();
+  ctx.translate(0, talking ? -Math.abs(Math.sin(t * 9)) * open * 1.5 * u : 0);
+  // orejas
+  [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 19 * u, -60 * u, 3.5 * u, 5 * u, 0, 0, Math.PI * 2); fillStroke(ctx, c.skin, 1.6 * u); });
+  ctx.beginPath();
+  ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
+  fillStroke(ctx, c.skin, 2 * u);
+  // pelo
+  ctx.save();
+  ctx.beginPath();
+  ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
+  ctx.clip();
+  ctx.fillStyle = c.hair;
+  if (c.bald) { ctx.fillRect(-20 * u, -66 * u, 6 * u, 14 * u); ctx.fillRect(14 * u, -66 * u, 6 * u, 14 * u); }
+  else {
+    ctx.beginPath();
+    ctx.moveTo(-20 * u, -60 * u);
+    ctx.quadraticCurveTo(-18 * u, -86 * u, 0, -85 * u);
+    ctx.quadraticCurveTo(20 * u, -86 * u, 20 * u, -60 * u);
+    ctx.quadraticCurveTo(12 * u, -76 * u, -2 * u, -72 * u);
+    ctx.quadraticCurveTo(-12 * u, -70 * u, -20 * u, -60 * u);
+    ctx.fill();
+  }
+  ctx.restore();
+  ctx.beginPath();
+  ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
+  ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  // nariz
+  ctx.beginPath();
+  ctx.ellipse(0, -56 * u, 3.2 * u, 2.6 * u, 0, 0, Math.PI * 2);
+  ctx.fillStyle = "rgba(200,110,90,0.55)"; ctx.fill();
+  humanEyes(ctx, u, expr, blink, lookX);
+  if (c.glasses) {
+    ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK;
+    [-1, 1].forEach((s) => { rr(ctx, s * 8 * u - 6 * u, -69 * u, 12 * u, 10 * u, 3 * u); ctx.stroke(); });
+    ctx.beginPath(); ctx.moveTo(-2 * u, -64 * u); ctx.lineTo(2 * u, -64 * u); ctx.stroke();
+  }
+  if (c.scruffy) {
+    // greñas que se salen de la cabeza
+    ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.3 * u; ctx.lineJoin = "round";
+    [[-17, -74, -27, -84, -12, -80], [-9, -81, -13, -95, -2, -83], [1, -83, 4, -97, 9, -82], [10, -80, 22, -92, 16, -76], [17, -72, 29, -76, 19, -66], [-19, -66, -30, -68, -19, -59]].forEach(([x1, y1, x2, y2, x3, y3]) => {
+      ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.lineTo(x3 * u, y3 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    });
+    // mechón caído sobre la frente
+    ctx.beginPath(); ctx.moveTo(-6 * u, -80 * u); ctx.quadraticCurveTo(2 * u, -72 * u, -3 * u, -70 * u); ctx.quadraticCurveTo(-9 * u, -72 * u, -12 * u, -79 * u); ctx.closePath(); ctx.fill();
+    // párpados caídos: tapan la mitad de arriba del ojo siempre (no cuando se sorprende)
+    if (expr !== "sorprendido") {
+      [-1, 1].forEach((s) => {
+        ctx.save();
+        ctx.beginPath(); ctx.ellipse(s * 8 * u, -64 * u, 5.1 * u, 5.9 * u, 0, 0, Math.PI * 2); ctx.clip();
+        ctx.fillStyle = "#a9785a"; ctx.fillRect(s * 8 * u - 6 * u, -71 * u, 12 * u, 7.4 * u);
+        ctx.strokeStyle = INK; ctx.lineWidth = 1.3 * u; ctx.beginPath(); ctx.moveTo(s * 8 * u - 6 * u, -63.6 * u); ctx.lineTo(s * 8 * u + 6 * u, -63.6 * u); ctx.stroke();
+        ctx.restore();
+      });
+    }
+    // ojeras fijas, marcadas
+    ctx.strokeStyle = "rgba(70,40,95,0.75)"; ctx.lineWidth = 1.7 * u;
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58.6 * u, 4.6 * u, 0.25, Math.PI - 0.25); ctx.stroke(); });
+    ctx.fillStyle = "rgba(70,40,95,0.22)";
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 8 * u, -56.6 * u, 4.4 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fill(); });
+    // barba de varios días
+    ctx.fillStyle = "rgba(30,30,30,0.5)";
+    for (let i = 0; i < 26; i++) {
+      const a = Math.PI * (0.08 + 0.84 * ((i * 7) % 26) / 25), r = 12.5 + ((i * 5) % 6);
+      ctx.beginPath(); ctx.arc(Math.cos(a) * r * u * 1.05, (-62 + Math.sin(a) * r * 1.12) * u, 0.62 * u, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  humanMouth(ctx, u, expr, open, c.mustache, c.gapTeeth);
+  if (expr === "enfadado") { ctx.fillStyle = "rgba(220,60,60,0.18)"; ctx.beginPath(); ctx.ellipse(0, -60 * u, 18 * u, 19 * u, 0, 0, Math.PI * 2); ctx.fill(); }
+  if (expr === "cansado") { ctx.strokeStyle = "rgba(90,60,120,0.5)"; ctx.lineWidth = 1.4 * u; [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58 * u, 4 * u, 0.2, Math.PI - 0.2); ctx.stroke(); }); }
+  ctx.restore();
+  if (c.scruffy) {
+    const fx = Math.cos(t * 2.3) * 27 * u + Math.sin(t * 5.1) * 4 * u, fy = -84 * u + Math.sin(t * 3.7) * 9 * u;
+    ctx.fillStyle = "rgba(235,235,245,0.75)";
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(fx + s * 1.5 * u, fy - 1.3 * u, 1.6 * u, 0.9 * u, s * 0.6 + Math.sin(t * 40) * 0.3, 0, Math.PI * 2); ctx.fill(); });
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(fx, fy, 1.5 * u, 1.1 * u, 0, 0, Math.PI * 2); ctx.fill();
+  }
+}
+
+// ---------- IAs (pantalla-cara brillante) ----------
+function botFace(ctx, c, u, st, cx, cy, w, h) {
+  const { expr, open, blink, lookX } = st;
+  rr(ctx, cx - w / 2, cy - h / 2, w, h, h * 0.32);
+  fillStroke(ctx, "#0e1220", 1.8 * u);
+  ctx.save();
+  ctx.shadowColor = c.glow;
+  ctx.shadowBlur = 6 * u;
+  ctx.fillStyle = c.glow;
+  ctx.strokeStyle = c.glow;
+  ctx.lineCap = "round";
+  const ey = cy - h * 0.12;
+  [-1, 1].forEach((s) => {
+    const ex = cx + s * w * 0.22 + lookX * 1.2 * u;
+    if (expr === "feliz" && blink < 0.5) {
+      ctx.lineWidth = 2.6 * u;
+      ctx.beginPath(); ctx.arc(ex, ey + 1.5 * u, 4 * u, Math.PI * 1.1, Math.PI * 1.9); ctx.stroke();
+    } else {
+      const eh = (expr === "sorprendido" ? 7.5 : expr === "cansado" ? 2.5 : expr === "chulo" ? 3.2 : 6) * u * (1 - blink * 0.9);
+      const ew = (expr === "sorprendido" ? 5 : 4) * u;
+      ctx.beginPath(); ctx.ellipse(ex, ey, ew, Math.max(0.6 * u, eh / 2), 0, 0, Math.PI * 2); ctx.fill();
+      if (expr === "enfadado" || c.brows) {
+        ctx.lineWidth = 2.4 * u;
+        ctx.beginPath();
+        const a = expr === "enfadado" || c.brows ? 2.8 : 0;
+        ctx.moveTo(ex - 5 * u, ey - 6 * u - s * a * u * -0.5);
+        ctx.lineTo(ex + 5 * u, ey - 6 * u + s * a * u * -0.5 * -1);
+        ctx.stroke();
+      }
+      if (c.lashes) { ctx.lineWidth = 1.4 * u; ctx.beginPath(); ctx.moveTo(ex + s * 3.5 * u, ey - eh / 2); ctx.lineTo(ex + s * 6 * u, ey - eh / 2 - 2.5 * u); ctx.stroke(); }
+    }
+  });
+  const my = cy + h * 0.22;
+  if (open > 0.06) {
+    ctx.beginPath(); ctx.ellipse(cx, my, (5 + open * 2) * u, (1 + open * 5) * u, 0, 0, Math.PI * 2); ctx.fill();
+  } else {
+    const curve = { feliz: 4, chulo: 2, enfadado: -3, triste: -3.5, cansado: -1 }[expr] ?? 1.5;
+    ctx.lineWidth = 2.4 * u;
+    ctx.beginPath();
+    if (expr === "sorprendido") ctx.ellipse(cx, my, 2.4 * u, 3 * u, 0, 0, Math.PI * 2);
+    else { ctx.moveTo(cx - 6 * u, my); ctx.quadraticCurveTo(cx, my + curve * u, cx + 6 * u, my); }
+    ctx.stroke();
+  }
+  ctx.restore();
+  if (c.blush && expr !== "enfadado") {
+    ctx.fillStyle = "rgba(255,120,150,0.45)";
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(cx + s * w * 0.36, cy + h * 0.12, 3.5 * u, 2 * u, 0, 0, Math.PI * 2); ctx.fill(); });
+  }
+  if (c.glasses) {
+    ctx.lineWidth = 1.8 * u; ctx.strokeStyle = "#e9eef9";
+    [-1, 1].forEach((s) => { rr(ctx, cx + s * w * 0.22 - 6 * u, ey - 5 * u, 12 * u, 10 * u, 2.5 * u); ctx.stroke(); });
+  }
+}
+
+function drawBot(ctx, c, u, st) {
+  const { t, talking, open } = st;
+  const hover = Math.sin(t * 2.2 + (c.shape === "ball" ? 1 : 0)) * 1.8 * u;
+  ctx.save();
+  ctx.translate(0, hover - (talking ? Math.abs(Math.sin(t * 9)) * open * 1.5 * u : 0));
+  // sombra en el suelo
+  ctx.save();
+  ctx.translate(0, -hover);
+  ctx.beginPath(); ctx.ellipse(0, 0, 18 * u, 3 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fill();
+  ctx.restore();
+  const grad = (y0, y1) => { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, c.body); g.addColorStop(1, c.body2); return g; };
+  if (c.shape === "ball") {
+    // brazos
+    [-1, 1].forEach((s) => {
+      ctx.save(); ctx.translate(s * 25 * u, -38 * u); ctx.rotate(s * (0.5 + (talking && s === 1 ? Math.sin(t * 7) * 0.4 : 0)));
+      rr(ctx, -3.5 * u, 0, 7 * u, 20 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
+    });
+    ctx.beginPath(); ctx.arc(0, -40 * u, 30 * u, 0, Math.PI * 2);
+    fillStroke(ctx, grad(-70 * u, -10 * u), 2.2 * u);
+    ctx.beginPath(); ctx.ellipse(-10 * u, -58 * u, 8 * u, 5 * u, -0.5, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.fill();
+    // pies
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 10 * u, -8 * u, 7 * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, c.body2, 1.6 * u); });
+    botFace(ctx, c, u, st, 0, -42 * u, 38 * u, 26 * u);
+    if (c.headband) {
+      ctx.save(); ctx.beginPath(); ctx.arc(0, -40 * u, 30 * u, 0, Math.PI * 2); ctx.clip();
+      ctx.fillStyle = "#d8283a"; ctx.fillRect(-32 * u, -66 * u, 64 * u, 7 * u); ctx.fillStyle = "#fff"; ctx.fillRect(-32 * u, -62.5 * u, 64 * u, 1.4 * u);
+      ctx.restore();
+      ctx.beginPath(); ctx.moveTo(28 * u, -63 * u); ctx.lineTo(38 * u, -70 * u); ctx.lineTo(36 * u, -58 * u); ctx.closePath(); fillStroke(ctx, "#d8283a", 1.2 * u);
+    }
+    if (c.whistle) {
+      ctx.strokeStyle = "#e9e9e9"; ctx.lineWidth = 1.2 * u; ctx.beginPath(); ctx.moveTo(-12 * u, -24 * u); ctx.quadraticCurveTo(0, -14 * u, 12 * u, -24 * u); ctx.stroke();
+      rr(ctx, -4 * u, -19 * u, 8 * u, 5 * u, 2 * u); fillStroke(ctx, "#cfd6e2", 1.2 * u);
+    }
+  } else if (c.shape === "folder") {
+    [-1, 1].forEach((s) => {
+      ctx.save(); ctx.translate(s * 22 * u, -40 * u); ctx.rotate(s * (0.35 + (talking && s === 1 ? Math.sin(t * 7) * 0.35 : 0)));
+      rr(ctx, -3.5 * u, 0, 7 * u, 22 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
+    });
+    // pestaña de carpeta
+    rr(ctx, -24 * u, -84 * u, 20 * u, 10 * u, 3 * u); fillStroke(ctx, c.body2, 1.8 * u);
+    rr(ctx, -24 * u, -78 * u, 48 * u, 70 * u, 6 * u); fillStroke(ctx, grad(-78 * u, -8 * u), 2.2 * u);
+    // folios asomando
+    ctx.save(); rr(ctx, -20 * u, -82 * u, 40 * u, 8 * u, 2 * u); ctx.fillStyle = "#f7f7f2"; ctx.fill(); ctx.restore();
+    ctx.lineWidth = 1.2 * u; ctx.strokeStyle = "rgba(255,255,255,0.35)";
+    for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-16 * u, -26 * u + i * 5 * u); ctx.lineTo(16 * u, -26 * u + i * 5 * u); ctx.stroke(); }
+    [-1, 1].forEach((s) => { rr(ctx, s * 10 * u - 5 * u, -9 * u, 10 * u, 9 * u, 3 * u); fillStroke(ctx, c.body2, 1.6 * u); });
+    botFace(ctx, c, u, st, 0, -54 * u, 38 * u, 26 * u);
+  } else {
+    // cápsula (Jupillo)
+    [-1, 1].forEach((s) => {
+      ctx.save(); ctx.translate(s * 20 * u, -44 * u); ctx.rotate(s * (0.3 + (talking && s === 1 ? Math.sin(t * 7) * 0.4 : 0)));
+      rr(ctx, -3.5 * u, 0, 7 * u, 22 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
+    });
+    rr(ctx, -20 * u, -86 * u, 40 * u, 78 * u, 20 * u);
+    fillStroke(ctx, grad(-86 * u, -8 * u), 2.2 * u);
+    ctx.beginPath(); ctx.ellipse(-9 * u, -74 * u, 6 * u, 3.5 * u, -0.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.3)"; ctx.fill();
+    [-1, 1].forEach((s) => { rr(ctx, s * 9 * u - 5 * u, -10 * u, 10 * u, 10 * u, 4 * u); fillStroke(ctx, c.body2, 1.6 * u); });
+    if (c.antenna) {
+      ctx.lineWidth = 1.8 * u; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(0, -86 * u); ctx.lineTo(0, -96 * u); ctx.stroke();
+      ctx.save(); ctx.shadowColor = c.glow; ctx.shadowBlur = 10 * u;
+      ctx.beginPath(); ctx.arc(0, -98 * u, 3.4 * u, 0, Math.PI * 2); ctx.fillStyle = talking ? c.glow : "#ffd5f0"; ctx.fill(); ctx.restore();
+    }
+    botFace(ctx, c, u, st, 0, -62 * u, 32 * u, 26 * u);
+  }
+  ctx.restore();
+}
+
+/**
+ * Dibuja un personaje. opts: { x, y (pies), h, expr, open, t, talking, flip, seed }
+ */
+export function drawCharacter(ctx, who, o) {
+  const c = CHARACTERS[who];
+  if (!c) return;
+  const u = o.h / 100;
+  const st = {
+    expr: o.expr || "neutral",
+    open: clamp(o.open || 0),
+    blink: blinkAmount(o.t || 0, o.seed || 1),
+    t: o.t || 0,
+    talking: !!o.talking,
+    lookX: o.lookX ?? 0,
+    merch: !!o.merch,
+    flip: !!o.flip,
+  };
+  ctx.save();
+  ctx.translate(o.x, o.y);
+  // respiración / entrada
+  const breathe = 1 + Math.sin((o.t || 0) * 1.8 + (o.seed || 1)) * 0.008;
+  ctx.scale(o.flip ? -breathe : breathe, 1 / breathe);
+  if (o.flip) st.lookX = -st.lookX;
+  ctx.lineJoin = "round";
+  if (c.kind === "human") drawHuman(ctx, c, u, st);
+  else drawBot(ctx, c, u, st);
+  ctx.restore();
+}
+
+// ---------- etiqueta de nombre completo (aparece brevemente al entrar el personaje) ----------
+export const NOMBRES_COMPLETOS = {
+  rosa: "Rosa Melano", felipe: "Felipe Lotas", sindy: "Sindy Entes", neo: "Neo",
+  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco",
+};
+
+export function drawNombreTag(ctx, x, y, who, alpha, S) {
+  if (alpha <= 0) return;
+  const nombre = NOMBRES_COMPLETOS[who] || who;
+  const ficha = CHARACTERS[who] || {};
+  const color = ficha.shirt || ficha.body || "#13305A";
+  ctx.save();
+  ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
+  ctx.font = `800 ${28 * S}px Montserrat, sans-serif`;
+  const w = ctx.measureText(nombre).width + 32 * S;
+  rr(ctx, x - w / 2, y - 20 * S, w, 40 * S, 10 * S);
+  fillStroke(ctx, color, 2 * S);
+  ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  ctx.fillText(nombre, x, y + 1 * S);
+  ctx.restore();
+}
+
+// ---------- decorados ----------
+export const SETS = [["oficina", "Oficina"], ["despacho", "Despacho del jefe"], ["bar", "Bar"], ["calle", "Calle"], ["reunion", "Sala de reuniones"], ["casa", "Fachada de casa (plano exterior, barrio)"], ["salon", "Salón de casa (interior)"], ["cocina", "Cocina de casa (interior)"], ["dormitorio", "Dormitorio de casa (interior)"], ...NEW_SETS];
+
+function windowCity(ctx, x, y, w, h, t, night) {
+  rr(ctx, x, y, w, h, 6);
+  const g = ctx.createLinearGradient(0, y, 0, y + h);
+  g.addColorStop(0, night ? "#1b2340" : "#9fd3f7"); g.addColorStop(1, night ? "#3b2d5c" : "#dff1fb");
+  ctx.fillStyle = g; ctx.fill();
+  ctx.save(); ctx.clip();
+  let bx = x;
+  let i = 0;
+  while (bx < x + w) {
+    const bw = w * (0.12 + ((i * 37) % 10) / 60), bh = h * (0.35 + ((i * 53) % 10) / 22);
+    ctx.fillStyle = night ? "#232a45" : ["#7aa0c4", "#8fb1d1", "#6c90b5"][i % 3];
+    ctx.fillRect(bx, y + h - bh, bw - 4, bh);
+    ctx.fillStyle = night ? "rgba(255,220,120,0.8)" : "rgba(255,255,255,0.5)";
+    for (let wy = y + h - bh + 8; wy < y + h - 6; wy += 14) for (let wx = bx + 5; wx < bx + bw - 10; wx += 12) if (((wx + wy + i) | 0) % 3) ctx.fillRect(wx, wy, 5, 7);
+    bx += bw; i++;
+  }
+  ctx.restore();
+  ctx.lineWidth = 8; ctx.strokeStyle = "#f2efe9"; rr(ctx, x, y, w, h, 6); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(x + w / 2, y); ctx.lineTo(x + w / 2, y + h); ctx.stroke();
+}
+function clock(ctx, x, y, r, t, hour) {
+  ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill(); ctx.lineWidth = r * 0.12; ctx.strokeStyle = INK; ctx.stroke();
+  const hh = (hour ?? 9) + t / 60;
+  const ang = (v, max) => (v / max) * Math.PI * 2 - Math.PI / 2;
+  ctx.lineCap = "round";
+  ctx.lineWidth = r * 0.12; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(ang(hh % 12, 12)) * r * 0.5, y + Math.sin(ang(hh % 12, 12)) * r * 0.5); ctx.stroke();
+  ctx.lineWidth = r * 0.08; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(ang((hh * 60) % 60, 60)) * r * 0.75, y + Math.sin(ang((hh * 60) % 60, 60)) * r * 0.75); ctx.stroke();
+}
+function plant(ctx, x, y, s) {
+  rr(ctx, x - 14 * s, y - 26 * s, 28 * s, 26 * s, 4 * s); fillStroke(ctx, "#c96f4a", 2 * s);
+  ctx.fillStyle = "#3f9d5a";
+  for (let i = 0; i < 7; i++) { ctx.save(); ctx.translate(x, y - 26 * s); ctx.rotate(-1.2 + i * 0.4); ctx.beginPath(); ctx.ellipse(0, -22 * s, 6 * s, 20 * s, 0, 0, Math.PI * 2); ctx.fill(); ctx.lineWidth = 1.6 * s; ctx.strokeStyle = INK; ctx.stroke(); ctx.restore(); }
+}
+
+export function drawSet(ctx, set, W, H, t, opt = {}) {
+  if (drawNewSet(ctx, set, W, H, t, opt)) return; // decorados nuevos (sets2.js); los demás siguen igual
+  const floorY = H * (opt.floor ?? 0.74);
+  const night = !!opt.night;
+  ctx.save();
+  if (set === "casa") {
+    const S = Math.min(W, H) / 1080;
+    const g0 = ctx.createLinearGradient(0, 0, 0, floorY);
+    g0.addColorStop(0, night ? "#1b2340" : "#9fd3f7"); g0.addColorStop(1, night ? "#3a2b58" : "#dff1fb");
+    ctx.fillStyle = g0; ctx.fillRect(0, 0, W, floorY);
+    // fachada desconchada
+    rr(ctx, W * 0.08, H * 0.18, W * 0.84, floorY - H * 0.18, 6);
+    const fg = ctx.createLinearGradient(0, H * 0.18, 0, floorY);
+    fg.addColorStop(0, night ? "#5a5247" : "#d8c9a8"); fg.addColorStop(1, night ? "#3f3a32" : "#bfae88");
+    ctx.fillStyle = fg; ctx.fill();
+    ctx.lineWidth = 6 * S; ctx.strokeStyle = INK; rr(ctx, W * 0.08, H * 0.18, W * 0.84, floorY - H * 0.18, 6); ctx.stroke();
+    // manchas de humedad
+    ctx.fillStyle = "rgba(90,80,60,0.25)";
+    [[0.2, 0.3, 0.07], [0.62, 0.45, 0.09], [0.4, 0.6, 0.05]].forEach(([fx, fy, fr]) => { ctx.beginPath(); ctx.ellipse(W * fx, H * fy, W * fr, H * fr * 0.6, 0.4, 0, Math.PI * 2); ctx.fill(); });
+    // puerta
+    rr(ctx, W * 0.44, floorY - H * 0.26, W * 0.12, H * 0.26, 3); fillStroke(ctx, "#6b4a2f", 3 * S);
+    ctx.fillStyle = "#c9a227"; ctx.beginPath(); ctx.arc(W * 0.53, floorY - H * 0.13, 4 * S, 0, Math.PI * 2); ctx.fill();
+    // ventana con reja
+    rr(ctx, W * 0.18, H * 0.26, W * 0.16, H * 0.14, 3); fillStroke(ctx, night ? "#2a2f3c" : "#a9d6ef", 3 * S);
+    ctx.strokeStyle = "#6b6b6b"; ctx.lineWidth = 3 * S;
+    for (let i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(W * 0.18 + (W * 0.16) * (i / 4), H * 0.26); ctx.lineTo(W * 0.18 + (W * 0.16) * (i / 4), H * 0.4); ctx.stroke(); }
+    // tendedero con ropa
+    ctx.strokeStyle = INK; ctx.lineWidth = 2 * S;
+    ctx.beginPath(); ctx.moveTo(W * 0.62, H * 0.22); ctx.lineTo(W * 0.9, H * 0.3); ctx.stroke();
+    [[0.68, 0.242, "#c0504a"], [0.76, 0.258, "#f2efe9"], [0.84, 0.275, "#3982CF"]].forEach(([fx, fy, col]) => { ctx.fillStyle = col; ctx.fillRect(W * fx - 9 * S, H * fy, 18 * S, 22 * S); });
+    // antena/parabólica en el tejado
+    ctx.strokeStyle = "#8a8a8a"; ctx.lineWidth = 3 * S;
+    ctx.beginPath(); ctx.arc(W * 0.78, H * 0.16, 10 * S, Math.PI, Math.PI * 1.9); ctx.stroke();
+    // acera y bordillo
+    ctx.fillStyle = "#9aa1ad"; ctx.fillRect(0, floorY, W, H - floorY);
+    ctx.fillStyle = "#c8ccd4"; ctx.fillRect(0, floorY, W, H * 0.02);
+    ctx.fillStyle = night ? "#2a2f3c" : "#8a8f98"; ctx.fillRect(0, floorY - H * 0.012, W, H * 0.012);
+  } else if (set === "calle") {
+    const g = ctx.createLinearGradient(0, 0, 0, floorY);
+    g.addColorStop(0, night ? "#141b38" : "#7cc4f2"); g.addColorStop(1, night ? "#3a2b58" : "#cfeafb");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, floorY);
+    windowCity(ctx, -10, H * 0.18, W + 20, floorY - H * 0.18, t, night);
+    ctx.fillStyle = "#9aa1ad"; ctx.fillRect(0, floorY, W, H - floorY);
+    ctx.fillStyle = "#c8ccd4"; ctx.fillRect(0, floorY, W, H * 0.02);
+  } else {
+    const wall = { oficina: ["#e9e2d6", "#d9cfbf"], despacho: ["#2f4a5c", "#243a49"], bar: ["#7a3b2a", "#5b2a1e"], reunion: ["#dfe6ee", "#c9d3df"], salon: ["#e8d9c3", "#d9c3a1"], cocina: ["#d7e3da", "#c3d2c7"], dormitorio: ["#d9c9c3", "#c7ada3"] }[set] || ["#e9e2d6", "#d9cfbf"];
+    const g = ctx.createLinearGradient(0, 0, 0, floorY);
+    g.addColorStop(0, wall[0]); g.addColorStop(1, wall[1]);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, floorY);
+    // zócalo y suelo
+    const fl = { bar: "#3b2418", despacho: "#5a3d2b", salon: "#9c7752", cocina: "#b9b2a4", dormitorio: "#8a6a52" }[set] || "#a98a6a";
+    ctx.fillStyle = fl; ctx.fillRect(0, floorY, W, H - floorY);
+    ctx.fillStyle = "rgba(0,0,0,0.18)"; ctx.fillRect(0, floorY, W, H * 0.012);
+    const S = Math.min(W, H) / 1080;
+    if (set === "oficina" || set === "reunion") {
+      windowCity(ctx, W * 0.08, H * 0.12, W * 0.42, H * 0.3, t, night);
+      clock(ctx, W * 0.78, H * 0.18, 46 * S, t, opt.hour);
+      if (set === "oficina") plant(ctx, W * 0.9, floorY, 2.2 * S);
+      if (set === "reunion") {
+        rr(ctx, W * 0.56, H * 0.1, W * 0.36, H * 0.2, 8); fillStroke(ctx, "#ffffff", 4 * S);
+        ctx.strokeStyle = "#3982CF"; ctx.lineWidth = 6 * S; ctx.beginPath(); ctx.moveTo(W * 0.6, H * 0.26); ctx.lineTo(W * 0.68, H * 0.2); ctx.lineTo(W * 0.76, H * 0.23); ctx.lineTo(W * 0.86, H * 0.14); ctx.stroke();
+      }
+    }
+    if (set === "salon") {
+      // ventana con cortinas y luz de casa (no la ciudad de oficina)
+      rr(ctx, W * 0.1, H * 0.12, W * 0.3, H * 0.3, 6);
+      const wg = ctx.createLinearGradient(0, H * 0.12, 0, H * 0.42);
+      wg.addColorStop(0, night ? "#1b2340" : "#bfe3f7"); wg.addColorStop(1, night ? "#3a2b58" : "#eaf6fd");
+      ctx.fillStyle = wg; ctx.fill();
+      ctx.lineWidth = 4 * S; ctx.strokeStyle = "#f2efe9"; rr(ctx, W * 0.1, H * 0.12, W * 0.3, H * 0.3, 6); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(W * 0.25, H * 0.12); ctx.lineTo(W * 0.25, H * 0.42); ctx.stroke();
+      ctx.fillStyle = "#c0504a";
+      rr(ctx, W * 0.06, H * 0.1, W * 0.06, H * 0.34, 4); ctx.fill();
+      rr(ctx, W * 0.38, H * 0.1, W * 0.06, H * 0.34, 4); ctx.fill();
+      [[0.56, 0.16], [0.68, 0.16]].forEach(([fx, fy]) => { rr(ctx, W * fx, H * fy, W * 0.08, H * 0.1, 3); fillStroke(ctx, "#f3e9cf", 3 * S); });
+      clock(ctx, W * 0.84, H * 0.2, 40 * S, t, opt.hour);
+      ctx.fillStyle = night ? "#5a4636" : "#9c7752";
+      rr(ctx, W * 0.46, H * 0.5, W * 0.46, H * 0.16, 10 * S); ctx.fill();
+      rr(ctx, W * 0.46, H * 0.44, W * 0.46, H * 0.1, 10 * S); ctx.fill();
+    }
+    if (set === "cocina") {
+      // ventana sobre la pica, con vistas a la calle del barrio
+      rr(ctx, W * 0.62, H * 0.1, W * 0.3, H * 0.22, 6);
+      const wg = ctx.createLinearGradient(0, H * 0.1, 0, H * 0.32);
+      wg.addColorStop(0, night ? "#1b2340" : "#bfe3f7"); wg.addColorStop(1, night ? "#3a2b58" : "#eaf6fd");
+      ctx.fillStyle = wg; ctx.fill();
+      ctx.lineWidth = 4 * S; ctx.strokeStyle = "#f2efe9"; rr(ctx, W * 0.62, H * 0.1, W * 0.3, H * 0.22, 6); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(W * 0.77, H * 0.1); ctx.lineTo(W * 0.77, H * 0.32); ctx.stroke();
+      // armarios altos
+      [0.06, 0.3].forEach((fx) => { rr(ctx, W * fx, H * 0.1, W * 0.2, H * 0.24, 6); fillStroke(ctx, "#eef0ea", 3 * S); ctx.strokeStyle = "#c7cabf"; ctx.lineWidth = 2 * S; ctx.beginPath(); ctx.moveTo(W * (fx + 0.1), H * 0.1); ctx.lineTo(W * (fx + 0.1), H * 0.34); ctx.stroke(); });
+      // encimera de madera (contraste claro contra la pared verde-agua)
+      ctx.fillStyle = "#b9894f"; ctx.fillRect(0, H * 0.46, W, H * 0.06);
+      ctx.fillStyle = "rgba(0,0,0,0.18)"; ctx.fillRect(0, H * 0.46, W, H * 0.01);
+      rr(ctx, W * 0.68, H * 0.47, W * 0.16, H * 0.035, 3); fillStroke(ctx, "#9aa6a1", 2 * S);
+      // vitro de 4 fuegos embutida en la propia encimera (no un mueble aparte colgado en la pared)
+      rr(ctx, W * 0.14, H * 0.465, W * 0.26, H * 0.045, 3); fillStroke(ctx, "#2b2f2d", 2 * S);
+      [[0.19, 0.478], [0.25, 0.478], [0.19, 0.497], [0.25, 0.497]].forEach(([fx, fy]) => { ctx.beginPath(); ctx.arc(W * fx, H * fy, 8 * S, 0, Math.PI * 2); ctx.strokeStyle = "#6b6b6b"; ctx.lineWidth = 1.6 * S; ctx.stroke(); });
+      // armarios bajos, debajo de la encimera
+      ctx.fillStyle = "#dfe4de"; ctx.fillRect(0, H * 0.52, W, H * 0.22); ctx.strokeStyle = "#c7cabf"; ctx.lineWidth = 2 * S;
+      [0.33, 0.66].forEach((fx) => { ctx.beginPath(); ctx.moveTo(W * fx, H * 0.52); ctx.lineTo(W * fx, H * 0.74); ctx.stroke(); });
+      clock(ctx, W * 0.9, H * 0.18, 36 * S, t, opt.hour);
+    }
+    if (set === "dormitorio") {
+      // ventana con dos cortinas, a la derecha del cabecero
+      rr(ctx, W * 0.64, H * 0.1, W * 0.22, H * 0.22, 6);
+      const wg = ctx.createLinearGradient(0, H * 0.1, 0, H * 0.32);
+      wg.addColorStop(0, night ? "#1b2340" : "#bfe3f7"); wg.addColorStop(1, night ? "#3a2b58" : "#eaf6fd");
+      ctx.fillStyle = wg; ctx.fill();
+      ctx.lineWidth = 4 * S; ctx.strokeStyle = "#f2efe9"; rr(ctx, W * 0.64, H * 0.1, W * 0.22, H * 0.22, 6); ctx.stroke();
+      ctx.fillStyle = "#c0504a"; rr(ctx, W * 0.6, H * 0.08, W * 0.045, H * 0.26, 4); ctx.fill(); rr(ctx, W * 0.875, H * 0.08, W * 0.045, H * 0.26, 4); ctx.fill();
+      // cama de una pieza: cabecero, colcha y cojines encajados sin huecos entre ellos
+      rr(ctx, W * 0.06, H * 0.14, W * 0.4, H * 0.3, 10 * S); fillStroke(ctx, "#8a5a3a", 3 * S);
+      ctx.fillStyle = night ? "#3a3f52" : "#5f7fa6"; rr(ctx, W * 0.08, H * 0.38, W * 0.36, H * 0.16, 8 * S); fillStroke(ctx, night ? "#272b3a" : "#46618a", 2 * S);
+      ctx.fillStyle = "#f2efe9"; rr(ctx, W * 0.1, H * 0.355, W * 0.13, H * 0.075, 6 * S); fillStroke(ctx, "#d8d2c4", 1.5 * S); rr(ctx, W * 0.25, H * 0.355, W * 0.13, H * 0.075, 6 * S); fillStroke(ctx, "#d8d2c4", 1.5 * S);
+      // mesita y lámpara, pegada al lado de la cama
+      rr(ctx, W * 0.48, H * 0.44, W * 0.1, H * 0.1, 4 * S); fillStroke(ctx, "#6b4a2f", 2 * S);
+      ctx.fillStyle = "#e7b04a"; ctx.beginPath(); ctx.moveTo(W * 0.5, H * 0.34); ctx.lineTo(W * 0.58, H * 0.34); ctx.lineTo(W * 0.56, H * 0.44); ctx.lineTo(W * 0.52, H * 0.44); ctx.closePath(); ctx.fill();
+      // cuadro en la pared, lejos de la ventana y de la cama
+      rr(ctx, W * 0.8, H * 0.42, W * 0.14, H * 0.16, 4); fillStroke(ctx, "#f3e9cf", 3 * S);
+    }
+    if (set === "despacho") {
+      ctx.fillStyle = "#1c2c38";
+      for (let i = 0; i < 3; i++) { rr(ctx, W * (0.06 + i * 0.27), H * 0.1, W * 0.2, H * 0.3, 6); ctx.fill(); }
+      // diplomas
+      for (let i = 0; i < 3; i++) { rr(ctx, W * (0.1 + i * 0.27), H * 0.16, W * 0.12, H * 0.08, 4); fillStroke(ctx, "#f3e9cf", 3 * S); }
+      ctx.fillStyle = "#c9a227"; ctx.font = `800 ${60 * S}px Montserrat, sans-serif`; ctx.textAlign = "center"; ctx.fillText("JEFE", W * 0.5, H * 0.08);
+      clock(ctx, W * 0.86, H * 0.2, 40 * S, t, opt.hour);
+    }
+    if (set === "bar") {
+      for (let r = 0; r < 2; r++) {
+        ctx.fillStyle = "#3b1f14"; ctx.fillRect(W * 0.05, H * (0.22 + r * 0.16), W * 0.9, H * 0.015);
+        for (let i = 0; i < 9; i++) { const bx = W * (0.09 + i * 0.1); const col = ["#2f7d5c", "#8b2e2e", "#c79a2b", "#4a6fa5"][(i + r) % 4]; rr(ctx, bx, H * (0.13 + r * 0.16), W * 0.035, H * 0.09, 6 * S); fillStroke(ctx, col, 2 * S); }
+      }
+      // lámparas
+      for (let i = 0; i < 3; i++) { const lx = W * (0.2 + i * 0.3); ctx.strokeStyle = INK; ctx.lineWidth = 2 * S; ctx.beginPath(); ctx.moveTo(lx, 0); ctx.lineTo(lx, H * 0.06); ctx.stroke(); ctx.beginPath(); ctx.moveTo(lx - 40 * S, H * 0.09); ctx.lineTo(lx + 40 * S, H * 0.09); ctx.lineTo(lx + 18 * S, H * 0.06); ctx.lineTo(lx - 18 * S, H * 0.06); ctx.closePath(); fillStroke(ctx, "#e7b04a", 2 * S); const lg = ctx.createRadialGradient(lx, H * 0.1, 0, lx, H * 0.1, W * 0.25); lg.addColorStop(0, "rgba(255,210,120,0.35)"); lg.addColorStop(1, "rgba(255,210,120,0)"); ctx.fillStyle = lg; ctx.fillRect(lx - W * 0.25, H * 0.09, W * 0.5, H * 0.5); }
+    }
+  }
+  ctx.restore();
+}
+
+// Mostrador / mesa delante de los personajes
+export function drawForeground(ctx, set, W, H) {
+  if (drawNewForeground(ctx, set, W, H)) return;
+  const S = Math.min(W, H) / 1080;
+  const top = H * 0.78;
+  ctx.save();
+  if (set === "calle" || set === "casa" || set === "dormitorio") { ctx.restore(); return; }
+  const col = { bar: ["#6b3a22", "#4a2616"], despacho: ["#4a2f1f", "#2f1d13"], cocina: ["#cfd6d2", "#aeb8b2"] }[set] || ["#8a6a4c", "#6b5038"];
+  const g = ctx.createLinearGradient(0, top, 0, H);
+  g.addColorStop(0, col[0]); g.addColorStop(1, col[1]);
+  ctx.fillStyle = g;
+  ctx.fillRect(0, top, W, H - top);
+  ctx.fillStyle = "rgba(255,255,255,0.12)";
+  ctx.fillRect(0, top, W, 10 * S);
+  ctx.fillStyle = "rgba(0,0,0,0.35)";
+  ctx.fillRect(0, top + 10 * S, W, 6 * S);
+  if (set === "oficina" || set === "despacho" || set === "reunion") {
+    // portátil y taza
+    ctx.save();
+    ctx.translate(W * 0.72, top);
+    rr(ctx, -90 * S, -10 * S, 180 * S, 12 * S, 4 * S); fillStroke(ctx, "#c7ccd6", 2 * S);
+    ctx.beginPath(); ctx.moveTo(-80 * S, -10 * S); ctx.lineTo(-70 * S, -120 * S); ctx.lineTo(70 * S, -120 * S); ctx.lineTo(80 * S, -10 * S); ctx.closePath(); fillStroke(ctx, "#2b2f3a", 2 * S);
+    ctx.restore();
+    ctx.save(); ctx.translate(W * 0.2, top);
+    rr(ctx, -22 * S, -50 * S, 44 * S, 50 * S, 6 * S); fillStroke(ctx, "#ffffff", 2 * S);
+    ctx.restore();
+  }
+  if (set === "bar") {
+    ctx.save(); ctx.translate(W * 0.75, top);
+    rr(ctx, -20 * S, -70 * S, 40 * S, 70 * S, 8 * S); fillStroke(ctx, "rgba(255,200,80,0.85)", 2 * S);
+    ctx.fillStyle = "#fff"; ctx.fillRect(-18 * S, -70 * S, 36 * S, 12 * S);
+    ctx.restore();
+  }
+  ctx.restore();
+}
