@@ -123,5 +123,15 @@
   ],
   "fuente": "gemini",
   "generado": "2026-11-29T19:47:34Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "MEMORIA: Ninguna réplica de los personajes menciona el recuerdo del episodio anterior indicado en la metadata ('Como aquel abrigo enano que nadie pudo devolver').",
+      "REPARTO: No se pronuncia ningún nombre y apellido completo en el diálogo a pesar de que el metadata especifica 'nombre_completo_dicho': 'conchaqueton' (personaje que ni siquiera aparece)."
+    ],
+    "arreglo_sugerido": "Añadir en el diálogo de Felipe o Sindy la referencia al abrigo enano anterior e integrar la mención hablada de un nombre completo (ej. Rosa Melano o Felipe Lotas) en alguna frase.",
+    "fuente": "gemini",
+    "fecha": "2026-11-29T19:50:35.155259Z"
+  }
 }

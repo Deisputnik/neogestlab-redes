@@ -129,5 +129,14 @@
   ],
   "fuente": "gemini",
   "generado": "2026-11-29T19:47:34Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "MEMORIA: ninguna réplica del guion incluye el recuerdo de un episodio anterior (el JSON define 'recuerdo': 'Como la factura de luz que casi nos arruina.', pero ningún personaje pronuncia esa referencia en sus diálogos)."
+    ],
+    "arreglo_sugerido": "Integrar el recuerdo en una réplica de diálogo (por ejemplo, Rosa en la escena 7 o Sindy en la escena 2 diciendo algo como: '¡Como la factura de luz que casi nos arruina el mes pasado!').",
+    "fuente": "gemini",
+    "fecha": "2026-11-29T19:50:06.065462Z"
+  }
 }
