@@ -17,6 +17,22 @@ SALIDA = os.path.join(RAIZ, "equipo", "atascos.md")
 UTC = dt.timezone.utc
 
 
+def _motivos(m):
+    """29/11/2026: «motivos» siempre como lista (un calidad.json antiguo lo guardó como texto y se mostraba letra a letra)."""
+    if not m:
+        return []
+    if isinstance(m, str):
+        t = m.strip()
+        if t.startswith("["):
+            try:
+                m = json.JSONDecoder().raw_decode(t)[0]   # tolera basura detrás del array (p. ej. «], "como_arreglarlo": …»)
+            except ValueError:
+                m = [t]
+        else:
+            m = [t]
+    return [str(x).strip() for x in (m if isinstance(m, (list, tuple)) else [m]) if str(x).strip()]
+
+
 def _j(p):
     try:
         with open(p, encoding="utf-8") as f:
@@ -91,7 +107,7 @@ def diagnosticar(ahora=None):
                         "arreglo": "la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano"})
             continue
         out.append({**base, "tipo": "rechazada", "rol": "Creador", "urgencia": urg, "nota": cal.get("nota"),
-                    "motivo": "; ".join(cal.get("motivos") or [str(cal.get("comentario") or "")])[:260],
+                    "motivo": "; ".join(_motivos(cal.get("motivos")) or [str(cal.get("comentario") or "")])[:260],
                     "arreglo": str(cal.get("como_arreglarlo") or "ver calidad.json")[:260]})
     out.sort(key=lambda x: (-x.get("urgencia", 0), x.get("horas_para_salir") if x.get("horas_para_salir") is not None else 9e9))
     return out

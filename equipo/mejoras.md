@@ -412,3 +412,8 @@ Piezas relanzadas: 316, 329, 403 (render nuevo), 341-348 (vídeo externo recuper
 - **Prueba:** episodio sintético de 4 escenas → las 3 de Neo salen elevenlabs/Johnny con durationAuto, las demás intactas. NO probado: render real con `--final` ni el efecto de la voz sobre `control_audio.py` (whisper): sin acceso al sandbox del estudio en esta sesión cloud. Calidad debe vigilar el primer episodio con Neo-Johnny.
 - **Revertir:** copiar `herramientas/versiones/gen_episodios_2026-11-28.py` sobre `herramientas/estudio/gen_episodios.py` (o usar `NEO_VOZ=gemini`).
 - **Pendiente:** `voces_gemini.py` aún genera audio de Neo con Gemini (se descarta en el spec, gasta cuota gratuita): conviene que deje de pedirlo; no lo he tocado en esta pasada.
+
+## 2026-11-29 · Mejora
+- **Cambio 1 (motivos siempre lista):** `calidad_api.py` (`_lista_motivos` antes de escribir calidad.json) y `atascos.py` (`_motivos` al leer). Causa: el modelo devolvió «motivos» como texto (array JSON serializado con basura detrás) y `"; ".join(str)` lo separaba letra a letra en atascos.md (708). Ahora un str se decodifica con `raw_decode` o pasa a lista de 1 elemento. Prueba: str/JSON/lista/None OK y `atascos.py` ya muestra 708 como frase. Revertir: `herramientas/versiones/calidad_api_2026-11-29.py` y `atascos_2026-11-29.py`.
+- **Cambio 2 (Neo con Johnny, cierre):** `gen_episodios.py` ya lo traía (28/11). Hoy `voces_gemini.py` deja de pedir/cortar audio de Neo a Gemini (gastaba cuota y se descartaba); interruptor común `NEO_VOZ=gemini`. Sin probar con render real `--final` (sin sandbox del estudio en esta sesión). Revertir: `versiones/voces_gemini_2026-11-29.py`.
+- Pendiente (Mejora, tablón URGENTE): versión corta ≤ 25 s para TikTok en `gen_episodios.py`.

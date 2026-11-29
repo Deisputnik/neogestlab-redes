@@ -129,6 +129,11 @@ def fusionar(pedido):
     return {"slug": "lote", "escenas": escenas}
 
 
+# 29/11/2026 (DIRECTIVA §6 punto 2): Neo va con ElevenLabs Johnny (render --final en el estudio); no se le pide audio a Gemini
+# (gastaba cuota gratuita y se descartaba). NEO_VOZ=gemini lo devuelve al comportamiento anterior (mismo interruptor que gen_episodios.py).
+NEO_ELEVEN = os.environ.get("NEO_VOZ", "elevenlabs") == "elevenlabs"
+
+
 def lineas_de(ep, quien):
     return [(i, e) for i, e in enumerate(ep["escenas"]) if e.get("h") == quien and e.get("v")]
 
@@ -162,6 +167,8 @@ def generar(pedido, out):
         n = "lote"; plan = {"slug": ep["slug"], "personajes": {}}
         for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h")):
             if pedido.get("solo") and quien not in pedido["solo"]:
+                continue
+            if quien == "neo" and NEO_ELEVEN:
                 continue
             if not lineas_de(ep, quien):   # 28/11/2026: sin réplicas (p. ej. en una reparación) no se gasta petición
                 continue
@@ -259,6 +266,8 @@ def cortar(pedido, out, modelo_whisper="small"):
     for ep in [fusionar(pedido)]:
         n = "lote"; manifiesto = {}; informe = {}
         for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h") and e.get("v")):
+            if quien == "neo" and NEO_ELEVEN:
+                continue   # su voz sale de ElevenLabs en el render
             wav = f"{out}/{n}_{quien}.wav"; ls = lineas_de(ep, quien)
             nz = _norm_ceceo if quien == "jambo" else _norm   # Jambo cecea: se alinea sin distinguir s/z/c(e,i)
             if not os.path.exists(wav):

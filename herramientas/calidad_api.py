@@ -270,6 +270,25 @@ HERRAMIENTAS = [
 ]
 
 
+def _lista_motivos(m):
+    """29/11/2026: el modelo a veces devuelve «motivos» como TEXTO (un array JSON serializado o un párrafo) en vez de lista; con un
+    str, "; ".join() lo separaba letra a letra (708 en atascos.md). Siempre se guarda y se usa como lista de cadenas."""
+    if m is None or m == "":
+        return []
+    if isinstance(m, str):
+        t = m.strip()
+        if t.startswith("["):
+            try:
+                m = json.JSONDecoder().raw_decode(t)[0]   # tolera basura detrás del array (p. ej. «], "como_arreglarlo": …»)
+            except ValueError:
+                m = [t]
+        else:
+            m = [t]
+    if not isinstance(m, (list, tuple)):
+        m = [m]
+    return [str(x).strip() for x in m if str(x).strip()]
+
+
 def _bloque_contexto(pid, post, cal_anterior, guion, control_audio):
     # 26/11/2026: antes se pasaba un resumen de 12 campos SIN motor_voz/_voz_nota/voces/motor, y el prompt exige comprobar
     # motor_voz: toda promo de app salía rechazada por «falta motor_voz» aunque el campo estuviera (805, 806, 109, 110).
@@ -339,6 +358,7 @@ def evaluar_pieza(cliente, sistema, pid):
                                                "content": "ERROR: aprobado=true exige nota >= 90",
                                                "is_error": True})
                     continue
+                datos["motivos"] = _lista_motivos(datos.get("motivos"))
                 datos["fecha"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 datos["revisor"] = "Calidad (API)"
                 if post.get("renderizado"):
