@@ -32,8 +32,12 @@ import re
 import shutil
 import subprocess
 import sys
+import random
 import tempfile
+import threading
+import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLA = os.path.join(RAIZ, "cola")
@@ -46,8 +50,18 @@ DIRECTIVA = os.path.join(RAIZ, "equipo", "DIRECTIVA_VIGENTE.md")
 MODELO = "claude-sonnet-5"
 RELEASE = "cola"
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
-MAX_PIEZAS = 4          # tope de piezas evaluadas por pasada (coste/tiempo)
+# 29/11/2026 (render paralelo de 8-10 episodios): las piezas de una pasada se evalúan EN PARALELO (mismo prompt, misma nota
+# mínima 90, mismas comprobaciones; solo cambia que van varias a la vez). Cuesta lo mismo por pieza.
+MAX_PIEZAS = int(os.environ.get("CALIDAD_MAX_PIEZAS", "12"))      # tope de piezas evaluadas por pasada
+HILOS = max(1, min(6, int(os.environ.get("CALIDAD_HILOS", "5"))))  # evaluaciones simultáneas (1-6; límites de tasa y CPU del runner)
 MAX_TURNOS = 6          # tope de turnos de tool-use por pieza
+# Presupuesto de tiempo: el job tiene timeout de 15 min y hay que dejar margen para instalar y guardar. Pasado el presupuesto
+# no se EMPIEZA ninguna pieza más (quedan para la siguiente pasada); las ya empezadas pueden seguir hasta el límite duro.
+PRESUPUESTO_S = float(os.environ.get("CALIDAD_PRESUPUESTO_S", str(10 * 60)))
+GRACIA_S = float(os.environ.get("CALIDAD_GRACIA_S", str(150)))    # tras el presupuesto, tiempo máximo para terminar las ya empezadas
+REINTENTOS_API = int(os.environ.get("CALIDAD_REINTENTOS_API", "6"))
+STASH = os.environ.get("CALIDAD_STASH") or os.path.join(os.environ.get("RUNNER_TEMP") or tempfile.gettempdir(), "calidad_stash")
+_CERROJO = threading.Lock()
 
 
 def _leer(ruta):
@@ -81,6 +95,7 @@ def piezas_pendientes():
     """Determinista (sin API): qué carpetas de cola/ están renderizadas y necesitan
     calidad.json nuevo (igual que el punto 1 de 'Qué se revisa en cada pasada' de roles/calidad.md)."""
     pendientes, al_dia, sin_render = [], [], []
+    orden = {}
     if not os.path.isdir(COLA):
         return pendientes, al_dia, sin_render
     for pid in sorted(os.listdir(COLA)):
@@ -105,7 +120,22 @@ def piezas_pendientes():
             al_dia.append(pid)
             continue
         pendientes.append(pid)
+        orden[pid] = _clave_orden(pid, post)
+    pendientes.sort(key=lambda x: orden[x])
     return pendientes, al_dia, sin_render
+
+
+def _clave_orden(pid, post):
+    """Cola de Calidad (29/11/2026): primero lo que YA tiene video_externo (vídeo real subido) y después lo demás; dentro de
+    cada grupo, la hora de salida (`cuando`) más próxima primero; sin `cuando`, al final; empate por nombre."""
+    try:
+        t = datetime.datetime.fromisoformat(str(post.get("cuando")).replace("Z", "+00:00"))
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=datetime.timezone.utc)
+        t = t.timestamp()
+    except Exception:
+        t = float("inf")
+    return (0 if post.get("video_externo") else 1, t, pid)
 
 
 # ---------------------------------------------------------------- vídeo: descarga e inspección
@@ -312,7 +342,54 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio):
     )
 
 
-def evaluar_pieza(cliente, sistema, pid):
+class PresupuestoAgotado(Exception):
+    pass
+
+
+def _es_reintentable(e):
+    estado = getattr(e, "status_code", None)
+    if estado in (408, 409, 429, 500, 502, 503, 504, 529):
+        return True
+    return type(e).__name__ in ("RateLimitError", "InternalServerError", "APIConnectionError", "APITimeoutError", "OverloadedError")
+
+
+def _crear_mensaje(cliente, limite_duro=None, **kw):
+    """messages.create con reintentos y backoff exponencial (con jitter) ante 429/529/5xx y fallos de red, respetando
+    `retry-after` si llega. No reintenta pasado el límite duro de tiempo."""
+    for intento in range(REINTENTOS_API + 1):
+        if limite_duro is not None and time.monotonic() > limite_duro:
+            raise PresupuestoAgotado("presupuesto de tiempo agotado")
+        try:
+            return cliente.messages.create(**kw)
+        except Exception as e:
+            if intento >= REINTENTOS_API or not _es_reintentable(e):
+                raise
+            espera = min(60.0, 2.0 * (2 ** intento)) * (0.75 + random.random() / 2)
+            try:
+                ra = float(getattr(getattr(e, "response", None), "headers", {}).get("retry-after"))
+                espera = max(espera, min(ra, 60.0))
+            except (TypeError, ValueError, AttributeError):
+                pass
+            if limite_duro is not None and time.monotonic() + espera > limite_duro:
+                raise
+            print(f"  API {getattr(e, 'status_code', type(e).__name__)}: reintento {intento + 1}/{REINTENTOS_API} en {espera:.0f}s", flush=True)
+            time.sleep(espera)
+
+
+def _escribir_json_atomico(ruta, datos):
+    tmp = ruta + f".tmp{os.getpid()}_{threading.get_ident()}"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, ruta)
+
+
+def _guardar_en_stash(pid, datos, video):
+    """Copia aparte del calidad.json (y del vídeo evaluado) para reaplicarlo sobre main si el push choca (subcomando `guardar`)."""
+    os.makedirs(os.path.join(STASH, "piezas"), exist_ok=True)
+    _escribir_json_atomico(os.path.join(STASH, "piezas", pid + ".json"), {"calidad": datos, "video_externo": video})
+
+
+def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
     pdir = os.path.join(COLA, pid)
     post = _leer_json(os.path.join(pdir, "post.json")) or {}
     cal_anterior = _leer_json(os.path.join(pdir, "calidad.json"))
@@ -323,8 +400,8 @@ def evaluar_pieza(cliente, sistema, pid):
     resultado = {"pid": pid, "escrito": False, "resumen": ""}
 
     for _ in range(MAX_TURNOS):
-        resp = cliente.messages.create(
-            model=MODELO, max_tokens=2000, system=sistema, tools=HERRAMIENTAS,
+        resp = _crear_mensaje(
+            cliente, limite_duro, model=MODELO, max_tokens=2000, system=sistema, tools=HERRAMIENTAS,
             thinking={"type": "disabled"}, messages=mensajes,
         )
         mensajes.append({"role": "assistant", "content": resp.content})
@@ -366,8 +443,8 @@ def evaluar_pieza(cliente, sistema, pid):
                 datos["revisor"] = "Calidad (API)"
                 if post.get("renderizado"):
                     datos["render"] = post["renderizado"]
-                with open(os.path.join(pdir, "calidad.json"), "w", encoding="utf-8") as f:
-                    json.dump(datos, f, ensure_ascii=False, indent=2)
+                _escribir_json_atomico(os.path.join(pdir, "calidad.json"), datos)   # cada hilo, SU pieza: nunca el mismo fichero
+                _guardar_en_stash(pid, datos, post.get("video_externo"))
                 resultado["escrito"] = True
                 resultado["nota"] = datos.get("nota")
                 resultado["aprobado"] = datos.get("aprobado")
@@ -477,7 +554,94 @@ def _linea_tablon(resultados, sin_render_n, al_dia_n):
             f"Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño")
 
 
+def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, gracia_s=None):
+    """Evalúa `pids` con hasta `hilos` hilos. Devuelve los resultados en el orden de `pids`, SIN las piezas que no llegaron a
+    empezar por falta de tiempo (esas se quedan sin calidad.json y las recoge la siguiente pasada)."""
+    hilos = HILOS if hilos is None else hilos
+    inicio = time.monotonic()
+    corte = inicio + (PRESUPUESTO_S if presupuesto_s is None else presupuesto_s)
+    duro = corte + (GRACIA_S if gracia_s is None else gracia_s)
+
+    def tarea(pid):
+        if time.monotonic() > corte:
+            return None                      # no empezada: queda para la siguiente pasada
+        try:
+            return evaluar_pieza(cliente, sistema, pid, limite_duro=duro)
+        except PresupuestoAgotado:
+            return {"pid": pid, "escrito": False, "resumen": "sin tiempo en esta pasada: se reintenta en la siguiente"}
+        except Exception as e:
+            return {"pid": pid, "escrito": False, "resumen": f"error: {e}"}
+
+    por_pid = {}
+    with ThreadPoolExecutor(max_workers=max(1, hilos)) as pool:
+        futuros = {pool.submit(tarea, pid): pid for pid in pids}
+        for fut in as_completed(futuros):
+            r = fut.result()
+            if r is not None:
+                por_pid[futuros[fut]] = r
+    return [por_pid[p] for p in pids if p in por_pid]
+
+
+def guardar():
+    """Subida a main robusta (como aplicar_claves_render.py): las piezas propias de Calidad (cola/<pid>/calidad.json y una línea
+    del tablón) se reaplican sobre el estado ACTUAL de main tras `git fetch` + `reset --hard origin/main`, con reintentos. Si el
+    vídeo de la pieza cambió en main mientras se evaluaba, ese calidad.json se descarta (valdría para el vídeo viejo)."""
+    def git(*a, check=False):
+        return subprocess.run(["git", *a], cwd=RAIZ, capture_output=True, text=True, check=check)
+
+    piezas = {}
+    d = os.path.join(STASH, "piezas")
+    for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        j = _leer_json(os.path.join(d, n))
+        if j and j.get("calidad"):
+            piezas[n[:-5]] = j
+    linea = _leer(os.path.join(STASH, "tablon.txt"))
+    if not piezas and not linea:
+        print("Calidad (guardar): nada que subir")
+        return 0
+
+    def aplicar():
+        n = 0
+        for pid, j in piezas.items():
+            pdir = os.path.join(COLA, pid)
+            post = _leer_json(os.path.join(pdir, "post.json"))
+            if not post:
+                print(f"guardar: {pid} ya no existe en main: se omite")
+                continue
+            if (post.get("video_externo") or None) != (j.get("video_externo") or None):
+                print(f"guardar: {pid} tiene otro vídeo en main que el evaluado: se omite")
+                continue
+            _escribir_json_atomico(os.path.join(pdir, "calidad.json"), j["calidad"])
+            n += 1
+        if linea:
+            with open(TABLON, "a", encoding="utf-8") as f:
+                f.write(linea if linea.endswith("\n") else linea + "\n")
+        return n
+
+    git("config", "user.name", "expedientes-bot")
+    git("config", "user.email", "expedientes-bot@users.noreply.github.com")
+    for intento in range(1, 7):
+        aplicar()
+        git("add", "equipo/tablon.md", "cola/")
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            print("Sin cambios que commitear")
+            return 0
+        git("commit", "-m", "Calidad (API): pasada automática")
+        p = git("push", "origin", "HEAD:main")
+        if p.returncode == 0:
+            print(f"Calidad (guardar): subido en el intento {intento}")
+            return 0
+        print(f"guardar: push rechazado (intento {intento}): {p.stderr.strip()[-200:]}")
+        git("fetch", "origin", "main")
+        git("reset", "--hard", "origin/main")     # estado actual de main; se reaplican SOLO las claves de Calidad
+        time.sleep(min(20, 2 * intento) + random.random() * 3)
+    print("No se pudo subir el resultado de Calidad tras 6 intentos", file=sys.stderr)
+    return 1
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "guardar":
+        sys.exit(guardar())
     try:
         import anthropic
     except ImportError:
@@ -488,16 +652,14 @@ def main():
         print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
         sys.exit(1)
 
+    shutil.rmtree(STASH, ignore_errors=True)
     pendientes, al_dia, sin_render = piezas_pendientes()
     resultados = []
     if pendientes:
-        cliente = anthropic.Anthropic(api_key=api_key)
-        sistema = _sistema()
-        for pid in pendientes[:MAX_PIEZAS]:
-            try:
-                resultados.append(evaluar_pieza(cliente, sistema, pid))
-            except Exception as e:
-                resultados.append({"pid": pid, "escrito": False, "resumen": f"error: {e}"})
+        cliente = anthropic.Anthropic(api_key=api_key, max_retries=0, timeout=240.0)   # los reintentos los hace _crear_mensaje
+        resultados = evaluar_en_paralelo(cliente, _sistema(), pendientes[:MAX_PIEZAS])
+        if len(pendientes) > len(resultados):
+            print(f"Calidad (API): {len(pendientes) - len(resultados)} piezas quedan para la siguiente pasada")
 
     if not resultados and os.environ.get("CALIDAD_SILENCIOSA"):
         # 21/11/2026: las pasadas horarias que lanza el reloj no ensucian el tablón cuando no hay nada que evaluar
@@ -505,6 +667,9 @@ def main():
         return
     linea = _linea_tablon(resultados, len(sin_render), len(al_dia))
     with open(TABLON, "a", encoding="utf-8") as f:
+        f.write(linea + "\n")
+    os.makedirs(STASH, exist_ok=True)
+    with open(os.path.join(STASH, "tablon.txt"), "w", encoding="utf-8") as f:
         f.write(linea + "\n")
     print(linea)
 
