@@ -175,7 +175,7 @@ def bookend(hook=False, texto=None):
 # vídeo de la intro (sin texto ni voz; la música sigue sonando, así que no cuenta como silencio en el control de audio).
 # Decorados del estudio (src/studio/characters.js y sets2.js). Los cuatro últimos son los NUEVOS del 27/11/2026, con profundidad y un objeto
 # discreto con el logo 2026 (calendario, imán de nevera, folleto del tablón, bolsa de tela); los guiones nuevos usan esos.
-ESTANCIAS = {"salon", "cocina", "dormitorio", "bar", "calle", "salon2", "cocina2", "portal", "terraza"}
+ESTANCIAS = {"salon", "cocina", "dormitorio", "bar", "calle", "salon2", "cocina2", "portal", "terraza", "salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"}
 MAX_CAMBIOS_ESTANCIA = 2
 ENCUADRES_CASA = [
     [{"t": 0.0, "x": 0.39, "y": 0.60, "zoom": 1.38}, {"t": 1.2, "x": 0.5, "y": 0.52, "zoom": 1.0, "move": 1.2}],    # de la puerta a la casa entera

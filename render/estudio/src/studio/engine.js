@@ -1,4 +1,5 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
+import { isSet3d, precargarDecorado3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag } from "./characters";
 import { voiceEnvelope } from "./audio";
@@ -833,6 +834,7 @@ export class Renderer {
     const jobs = [this.cache.load(LOGO_URL, "image")];
     for (const s of this.spec.scenes || []) {
       const bg = s.background;
+      if (bg?.type === "set" && isSet3d(bg.set)) jobs.push(precargarDecorado3d(bg.set, bg.night)); // decorados 3D: esperar a la imagen
       if (bg?.url && (bg.type === "image" || bg.type === "video")) jobs.push(this.cache.load(bg.url, bg.type));
     }
     try { await document.fonts.load(`800 80px ${FONT}`); await document.fonts.load(`600 40px ${FONT}`); } catch { /* fuentes del sistema */ }
