@@ -31,7 +31,8 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe, hoy comemos este guiso congelado del 2020!"
     },
     {
       "e": "gag",
@@ -41,7 +42,8 @@
       "p": [
         "sindy"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¡Rosa Melano, no toques eso, que seguro que tiene vida propia!"
     },
     {
       "e": "gag",
@@ -52,7 +54,8 @@
         "felipe",
         "sindy"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "Tranquila, Sindy, eso sabe a gloria y el frío mata los microbios."
     },
     {
       "e": "gag",
@@ -63,7 +66,8 @@
         "jambo",
         "rosa"
       ],
-      "t": "Chacho… el hielo conserva el alma, pásame algo de pan."
+      "t": "Chacho… el hielo conserva el alma, pásame algo de pan.",
+      "v": "Chacho… el hielo conserva el alma, pásame algo de pan."
     },
     {
       "e": "gag",
@@ -74,7 +78,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "risas": true
+      "risas": true,
+      "v": "¡Aquí se aprovecha todo y el que tenga asco que ayune!"
     },
     {
       "e": "gag",
@@ -85,13 +90,18 @@
         "felipe",
         "rosa"
       ],
-      "t": "¡Hostia! Al calentar no huele a guiso, huele a pescadilla rancia."
+      "t": "¡Hostia! Al calentar no huele a guiso, huele a pescadilla rancia.",
+      "v": "¡Hostia! Al calentar no huele a guiso, huele a pescadilla rancia."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
-      "t": "¡Qué asco tan grande, que lo resuelva Neo antes del vómito!"
+      "t": "¡Qué asco tan grande, que lo resuelva Neo antes del vómito!",
+      "v": "¡Qué asco tan grande, que lo resuelva Neo antes del vómito!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -101,7 +111,8 @@
       "p": [
         "rosa"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Pues en el bote ponía bien claro que eran lentejas caseras!"
     },
     {
       "e": "gag",
@@ -111,7 +122,8 @@
       "p": [
         "felipe"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "Eso lo metió la abuela en el congelador antes de nacer."
     },
     {
       "e": "remate",
@@ -122,17 +134,20 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Rosa, el guiso congelado misterioso del bote es manteca rancia de hace tres años."
+      "t": "Rosa, el guiso congelado misterioso del bote es manteca rancia de hace tres años.",
+      "v": "Rosa, el guiso congelado misterioso del bote es manteca rancia de hace tres años."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Etiquetar la comida evita sorpresas en el plato.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Etiquetar la comida evita sorpresas en el plato.",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-29T19:47:34Z",
   "corregido_en_ronda": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -140,5 +155,7 @@
     "arreglo_sugerido": "El guion cumple con todos los estándares actuales: apertura en frío con conflicto claro, número correcto de golpes y escalada, cambio de estancias (cocina2 a salon2), participación de todos los personajes requeridos con su tono adecuado, mención de nombre completo ('Rosa Melano'), uso de recuerdo previo, el chiste moderno del tupper congelado misterioso está bien adaptado, y el remate de Neo resuelve la promesa sin usar la palabra prohibida.",
     "fuente": "gemini",
     "fecha": "2026-11-29T19:51:46.711611Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-11-29T19:47:34Z"
 }
