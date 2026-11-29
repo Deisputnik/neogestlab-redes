@@ -15,8 +15,19 @@ Ahorro de cuota:
   una petición por personaje distinto (<= 5). Sin cuota para el lote, no se gasta nada y los episodios esperan.
 - Si Neo no tiene ElevenLabs disponible (clave, tope mensual o saldo) no se gasta cuota Gemini en voces que no se podrán usar todavía.
 Nunca tumba el render: sale siempre con código 0.
+
+PERSISTENCIA PARCIAL (29/11/2026, tras el run 46298926844: ningún episodio completo por 7 réplicas de 35 que no pasaban el control):
+- Cada réplica que PASA el control de Calidad (Whisper compara lo oído con el guion) se guarda ya, por episodio, en la release «voces»
+  (asset voces_<id>_parcial.tgz: mp3 + parcial.json con el «sello» de voz+texto de cada réplica). No se regenera nunca mientras el sello no cambie.
+- Cada pasada pide solo lo que FALTA, en tandas: por personaje, como mucho K_REPLICAS réplicas (las de los episodios que salen antes primero)
+  por petición; las que fallan se reintentan en la tanda siguiente en modo estricto («di exactamente el texto, sin añadir ni quitar»).
+- Un episodio solo se completa (cola/<id>/voces/ + caché completa) cuando TODAS sus réplicas pasan; hasta entonces espera (sin edge-tts).
+- Cuota: cada tanda cuesta una petición por personaje con réplicas pendientes; se apunta tanda a tanda en gemini_gasto.json y una pasada no gasta
+  más de PETICIONES_PASADA (el resto del día queda para otras pasadas).
+- Sin cabeza de línea: los episodios cuya hora ya pasó y llevan >= PASADAS_VENCIDA pasadas (y >= VENCIDA_H horas) esperando voz van DETRÁS de los
+  frescos al elegir los MAX_PIEZAS de la pasada (no se borran: el controlador los expira a las 12 h de su hora, R9).
 """
-import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile
+import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile, time
 
 RAIZ = os.getcwd()
 HERR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces_gemini.py")
@@ -25,6 +36,14 @@ SALIDA = "/tmp/voces_cola"
 GASTO = os.environ.get("GEMINI_GASTO_FILE", "equipo/control/gemini_gasto.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
 CUOTA_DIA = 20   # 10 peticiones/día por modelo x 2 modelos (plan gratuito)
+K_REPLICAS = int(os.environ.get("VOCES_REPLICAS_TANDA") or 8)       # réplicas por personaje y petición (≈ 12 frases como mucho)
+MAX_TANDAS = int(os.environ.get("VOCES_MAX_TANDAS") or 4)           # tandas generar+cortar por pasada
+PETICIONES_PASADA = int(os.environ.get("VOCES_PETICIONES_PASADA") or 14)   # tope por pasada: deja cuota para las siguientes del día
+TIEMPO_VOCES_S = float(os.environ.get("TIEMPO_VOCES_MIN") or 15) * 60       # no se empieza una tanda nueva pasado este tiempo
+PASADAS_VENCIDA = int(os.environ.get("VOCES_PASADAS_VENCIDA") or 6)
+VENCIDA_H = float(os.environ.get("VOCES_VENCIDA_H") or 6)
+NEO_ELEVEN = os.environ.get("NEO_VOZ", "elevenlabs") == "elevenlabs"
+T0 = None
 
 
 def ahora():
@@ -54,14 +73,21 @@ def apuntar(peticiones, agotado):
     json.dump(d, open(GASTO, "w", encoding="utf-8"), indent=1); open(GASTO, "a").write("\n")
 
 
-def espera(n, motivo):
-    """Marca el episodio en espera (sin gastar intento de render). Solo reescribe post.json si cambia el motivo."""
+def espera(n, motivo, pasadas=None):
+    """Marca el episodio en espera (sin gastar intento de render). Solo reescribe post.json si cambia el motivo (o el contador de pasadas
+    llega a un hito: 1, 3 y cada 6) para no hacer commits en bucle. _espera_voz_primera = primera vez que esperó (no se pisa)."""
     pj = f"cola/{n}/post.json"
     try:
         post = json.load(open(pj, encoding="utf-8"))
-        if post.get("_espera_voz") == motivo:
+        hito = pasadas is not None and pasadas != post.get("_espera_voz_pasadas") and (pasadas in (1, 3) or pasadas % 6 == 0)
+        if post.get("_espera_voz") == motivo and not hito:
             return
-        post["_espera_voz"] = motivo; post["_espera_voz_desde"] = ahora().isoformat(timespec="seconds")
+        if post.get("_espera_voz") != motivo:
+            post["_espera_voz_desde"] = ahora().isoformat(timespec="seconds")
+        post["_espera_voz"] = motivo
+        post.setdefault("_espera_voz_primera", ahora().isoformat(timespec="seconds"))
+        if pasadas is not None:
+            post["_espera_voz_pasadas"] = pasadas
         json.dump(post, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open(pj, "a").write("\n")
     except Exception as e:
         print(f"voces_para_cola: no se pudo marcar la espera de {n}: {e}")
@@ -85,8 +111,24 @@ def pendientes():
             continue
         if post.get("video_externo") or (not solo and (post.get("_intentos_render") or 0) >= 3):
             continue
-        res.append((str(post.get("cuando") or "9"), n))
-    return [n for _, n in sorted(res)][:maximo]
+        res.append((1 if vencida(post) else 0, str(post.get("cuando") or "9"), n))
+    return [n for _, _, n in sorted(res)][:maximo]
+
+
+def _fecha(s):
+    try:
+        t = datetime.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)
+    except Exception:
+        return None
+
+
+def vencida(post):
+    """Hora de salida ya pasada y varias pasadas / horas esperando voz: va detrás de los frescos (no bloquea la cabeza de la línea)."""
+    cuando, primera = _fecha(post.get("cuando")), _fecha(post.get("_espera_voz_primera"))
+    if not cuando or cuando > ahora() or not post.get("_espera_voz"):
+        return False
+    return int(post.get("_espera_voz_pasadas") or 0) >= PASADAS_VENCIDA or bool(primera and (ahora() - primera).total_seconds() > VENCIDA_H * 3600)
 
 
 def hash_guion(n):
@@ -127,7 +169,7 @@ def cache_subir(n):
 
 def correr(*args):
     p = subprocess.run([sys.executable, HERR, *args], text=True, capture_output=True)
-    print(p.stdout[-1500:], p.stderr[-800:], flush=True)
+    print(p.stdout[-6000:], p.stderr[-800:], flush=True)
     return p.returncode
 
 
@@ -142,11 +184,165 @@ def neo_disponible():
         return True   # sin node o sin red no se bloquea: manda el orquestador
 
 
+# ------------------------------------------------------------------------------------------------ persistencia parcial
+def cargar_ep(n):
+    eps = json.load(open(f"cola/{n}/eps.json", encoding="utf-8"))
+    ep = dict(eps[0] if isinstance(eps, list) else eps)
+    ep["slug"] = n   # el orquestador busca <NNN>_ = n[:3]; voces_gemini.py nombra por slug[:3]
+    return ep
+
+
+def necesarias(ep):
+    """Índices de escena que llevan voz Gemini (Neo va con ElevenLabs)."""
+    return [i for i, e in enumerate(ep["escenas"]) if e.get("h") and e.get("v") and (e["h"] != "neo" or not NEO_ELEVEN)]
+
+
+def sello(e, voces):
+    """Huella de lo que define el audio de una réplica: quién, texto (y texto TTS), emoción, recortes y voz. Si cambia, se regenera."""
+    return hashlib.sha1(json.dumps([e.get("h"), e.get("v"), e.get("voz_tts"), e.get("emo"), e.get("quitar"), voces.get(e.get("h"))],
+                                   ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+
+
+def parcial_vacio():
+    return {"replicas": {}, "intentos": {}, "meta": {"pasadas": 0}}
+
+
+def parcial_bajar(n):
+    """Réplicas ya aprobadas de este episodio (release «voces», voces_<id>_parcial.tgz) -> /tmp/vp/<id>/. Devuelve el dict parcial.json."""
+    d = f"/tmp/vp/{n}"; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+    nombre = f"voces_{n}_parcial.tgz"; tmp = f"/tmp/vpd_{n}"
+    shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+    try:
+        if gh("release", "download", "voces", "-p", nombre, "-D", tmp).returncode or not os.path.exists(f"{tmp}/{nombre}"):
+            return parcial_vacio()
+        with tarfile.open(f"{tmp}/{nombre}") as t:
+            t.extractall(d, filter="data") if sys.version_info >= (3, 12) else t.extractall(d)
+        return {**parcial_vacio(), **json.load(open(f"{d}/parcial.json", encoding="utf-8"))}
+    except Exception as e:
+        print(f"voces_para_cola: parcial de {n} ilegible ({e}); se empieza de cero")
+        shutil.rmtree(d, ignore_errors=True); os.makedirs(d); return parcial_vacio()
+
+
+def parcial_subir(n, data):
+    d = f"/tmp/vp/{n}"; nombre = f"voces_{n}_parcial.tgz"; ruta = f"/tmp/{nombre}"
+    try:
+        json.dump(data, open(f"{d}/parcial.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        with tarfile.open(ruta, "w:gz") as t:
+            for f in os.listdir(d):
+                t.add(f"{d}/{f}", arcname=f)
+        if gh("release", "view", "voces").returncode:
+            gh("release", "create", "voces", "-t", "voces", "-n", "Voces Gemini por episodio y guion (caché; el orquestador las borra al publicar)")
+        r = gh("release", "upload", "voces", ruta, "--clobber")
+        if r.returncode:
+            print(f"voces_para_cola: no se pudo subir el parcial de {n}: {r.stderr[-200:]}")
+    except Exception as e:
+        print(f"voces_para_cola: no se pudo guardar el parcial de {n}: {e}")
+
+
+def parcial_borrar(n):
+    gh("release", "delete-asset", "voces", f"voces_{n}_parcial.tgz", "-y")
+    shutil.rmtree(f"/tmp/vp/{n}", ignore_errors=True)
+
+
+def faltan_de(n, ep, data, voces):
+    """Réplicas (índices de escena) sin audio aprobado vigente (mismo sello)."""
+    return [i for i in necesarias(ep) if (data["replicas"].get(f"{n[:3]}_{i}") or {}).get("sello") != sello(ep["escenas"][i], voces)]
+
+
+def completar(n, ep, data):
+    """Todas las réplicas aprobadas: cola/<id>/voces/ + caché completa; el parcial sobra."""
+    p = n[:3]; dst = f"cola/{n}/voces"; os.makedirs(dst, exist_ok=True); man = {}
+    for k, v in data["replicas"].items():
+        shutil.copy(f"/tmp/vp/{n}/{v['archivo']}", dst)
+        man[k] = {x: y for x, y in v.items() if x not in ("sello", "intentos")}
+    json.dump(man, open(f"{dst}/{p}_voces.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    cache_subir(n)
+    parcial_borrar(n)
+    try:   # ya no espera voz de Gemini: se limpia la marca (si no, episodios_pendientes.py lo retrasaría hasta 55 min); la espera de Neo se respeta
+        pj = f"cola/{n}/post.json"; post = json.load(open(pj, encoding="utf-8"))
+        if str(post.get("_espera_voz") or "").startswith("gemini"):
+            for c in ("_espera_voz", "_espera_voz_desde", "_espera_voz_pasadas", "_espera_voz_primera"):
+                post.pop(c, None)
+            json.dump(post, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open(pj, "a").write("\n")
+    except Exception as e:
+        print(f"voces_para_cola: no se pudo limpiar la espera de {n}: {e}")
+    print(f"voces_para_cola: {n}: voces Gemini COMPLETAS en {dst} ({len(man)} réplicas; guardadas en la caché de voces)", flush=True)
+
+
+def construir_pedido(ids, eps, faltan, base, data, max_quienes=99):
+    """Una tanda: por personaje, hasta K_REPLICAS réplicas pendientes (episodios en orden de prioridad). El resto de réplicas se quedan sin «v»
+    (ni se piden ni se cortan; el índice de escena se conserva). Con poca cuota, solo los max_quienes personajes de los episodios más
+    prioritarios (cada personaje = una petición). Devuelve (pedido, {quien: [réplicas]}, [personajes en reintento estricto])."""
+    cuenta = {}; episodios = []; elegidas = {}; estrictos = set()
+    for n in ids:
+        ep = json.loads(json.dumps(eps[n])); incl = set()
+        for i in faltan[n]:
+            q = ep["escenas"][i]["h"]
+            if q not in cuenta and len(cuenta) >= max_quienes:
+                continue
+            if cuenta.get(q, 0) < K_REPLICAS:
+                cuenta[q] = cuenta.get(q, 0) + 1; incl.add(i); elegidas.setdefault(q, []).append(f"{n[:3]}_{i}")
+                if (data[n]["intentos"].get(f"{n[:3]}_{i}") or 0) >= 1:
+                    estrictos.add(q)
+        for i, e in enumerate(ep["escenas"]):
+            if i not in incl:
+                e.pop("v", None)
+        if incl:
+            episodios.append(ep)
+    return {"modelos": base.get("modelos"), "episodios": episodios, "estricto": sorted(estrictos)}, elegidas, estrictos
+
+
+def tanda(k, pedido, elegidas, ids, eps, data, voces):
+    """generar -> cortar de un pedido parcial. Guarda las réplicas que pasan el control; cuenta intentos de las que no.
+    Devuelve (peticiones gastadas, 429?, réplicas aprobadas)."""
+    out = f"{SALIDA}/t{k}"; shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
+    json.dump(pedido, open(PEDIDO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    correr("generar", PEDIDO, out)
+    try:
+        plan = json.load(open(f"{out}/plan.json", encoding="utf-8")).get("personajes") or {}
+    except Exception:
+        plan = {}
+    hubo_429 = any(isinstance(v, dict) and v.get("http") == 429 for v in plan.values())
+    gastadas = len(plan) if plan else len(elegidas)
+    aprobadas = 0
+    if glob.glob(f"{out}/lote_*.wav"):
+        correr("cortar", PEDIDO, out)
+        try:
+            inf = json.load(open(f"{out}/informe.json", encoding="utf-8"))
+        except Exception:
+            inf = {}
+        malas = {x["replica"]: x for x in inf.get("repetir") or []}
+        for n in ids:
+            p = n[:3]
+            try:
+                man = json.load(open(f"{out}/{p}_voces.json", encoding="utf-8"))
+            except Exception:
+                man = {}
+            for r in [r for rs in elegidas.values() for r in rs if r.startswith(p + "_")]:
+                if r in man and r not in malas and os.path.exists(f"{out}/{man[r]['archivo']}"):
+                    shutil.copy(f"{out}/{man[r]['archivo']}", f"/tmp/vp/{n}/")
+                    data[n]["replicas"][r] = {**man[r], "sello": sello(eps[n]["escenas"][int(r.split("_")[1])], voces)}
+                    aprobadas += 1
+                else:
+                    data[n]["intentos"][r] = (data[n]["intentos"].get(r) or 0) + 1
+                    m = malas.get(r) or {}
+                    print(f"voces_para_cola: {r} ({m.get('quien', '?')}) NO pasa el control (intento {data[n]['intentos'][r]}): "
+                          f"no se oye {m.get('no_se_oye')} · sobra {m.get('sobra')}", flush=True)
+            parcial_subir(n, data[n])   # lo bueno se guarda YA, aunque el job muera después
+    else:
+        for n in ids:
+            for r in [r for rs in elegidas.values() for r in rs if r.startswith(n[:3] + "_")]:
+                data[n]["intentos"][r] = (data[n]["intentos"].get(r) or 0) + 1
+    return gastadas, hubo_429, aprobadas
+
+
 def main():
+    global T0
+    T0 = time.time()
     ids = pendientes()
     if not ids:
         print("voces_para_cola: ningún episodio pendiente sin voces."); return
-    # 1) lo ya generado para este guion no vuelve a gastar cuota
+    # 1) lo ya generado para este guion (caché completa) no vuelve a gastar cuota
     ids = [n for n in ids if not cache_bajar(n)]
     if not ids:
         print("voces_para_cola: todas las voces salieron de la caché (0 peticiones a Gemini)."); return
@@ -157,64 +353,53 @@ def main():
             espera(n, "gemini sin cuota: falta GEMINI_API_KEY")
         return
     base = json.load(open("equipo/voces_gemini/pedido.json", encoding="utf-8"))
-    episodios = []
-    for n in ids:
-        eps = json.load(open(f"cola/{n}/eps.json", encoding="utf-8"))
-        ep = dict(eps[0] if isinstance(eps, list) else eps)
-        ep["slug"] = n   # el orquestador busca <NNN>_ = n[:3]; voces_gemini.py nombra por slug[:3]
-        episodios.append(ep)
-    # 2) cuota diaria: una petición por personaje distinto del lote (Neo va con ElevenLabs)
-    quienes = {e["h"] for ep in episodios for e in ep["escenas"] if e.get("h") and e["h"] != "neo" and e.get("v")}
-    g = gasto_hoy()
-    if g.get("agotado") or g["peticiones"] + len(quienes) > CUOTA_DIA:
-        for n in ids:
-            espera(n, f"gemini sin cuota (hoy {g['peticiones']}/{CUOTA_DIA} peticiones; el lote necesita {len(quienes)}; se reinicia a las 09:00 de Madrid)")
-        return
-    json.dump({"modelos": base.get("modelos"), "episodios": episodios}, open(PEDIDO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    shutil.rmtree(SALIDA, ignore_errors=True); os.makedirs(SALIDA)
-    print("voces_para_cola: generando voces para", ", ".join(ids), "·", len(quienes), "personajes =", len(quienes), "peticiones", flush=True)
-    if correr("preparar", PEDIDO, SALIDA) or correr("generar", PEDIDO, SALIDA) not in (0, 1):
-        print("voces_para_cola: generar falló; se sigue con lo que haya.")
-    # 3) ¿429 por cuota? (el 429 por minuto ya lo reintenta voces_gemini.py)
     try:
-        plan = json.load(open(f"{SALIDA}/plan.json", encoding="utf-8")).get("personajes") or {}
+        voces = json.load(open("equipo/voz_gemini.json", encoding="utf-8")).get("voces") or {}
     except Exception:
-        plan = {}
-    hubo_429 = any(isinstance(v, dict) and v.get("http") == 429 for v in plan.values())
-    gastadas = max(len(plan), 0) if plan else len(quienes)
-    if not glob.glob(f"{SALIDA}/lote_*.wav"):
+        voces = {}
+    voces = {**voces, **(base.get("voces") or {})}
+    shutil.rmtree("/tmp/vp", ignore_errors=True); os.makedirs("/tmp/vp"); shutil.rmtree(SALIDA, ignore_errors=True); os.makedirs(SALIDA)
+    eps = {n: cargar_ep(n) for n in ids}
+    data = {n: parcial_bajar(n) for n in ids}
+    pend0 = {n: len(necesarias(eps[n])) for n in ids}
+    hechos = set(); gastado_pasada = 0; hubo_429 = False; sin_cuota = False
+    for k in range(1, MAX_TANDAS + 1):
+        for n in ids:   # episodios que ya tienen TODAS sus réplicas aprobadas
+            if n not in hechos and not faltan_de(n, eps[n], data[n], voces):
+                completar(n, eps[n], data[n]); hechos.add(n)
+        vivos = [n for n in ids if n not in hechos]
+        faltan = {n: faltan_de(n, eps[n], data[n], voces) for n in vivos}
+        if not vivos:
+            break
+        g = gasto_hoy()
+        libres = min(CUOTA_DIA - g["peticiones"], PETICIONES_PASADA - gastado_pasada)
+        pedido, elegidas, _ = construir_pedido(vivos, eps, faltan, base, data, max(libres, 0))
+        coste = len(elegidas)
+        sin_cuota = bool(g.get("agotado") or hubo_429 or CUOTA_DIA - g["peticiones"] < 1)
+        if sin_cuota or not coste or time.time() - T0 > TIEMPO_VOCES_S:
+            print(f"voces_para_cola: no se lanza la tanda {k} (cuota hoy {g['peticiones']}/{CUOTA_DIA}, esta pasada {gastado_pasada}/{PETICIONES_PASADA}, "
+                  f"coste {coste}, agotado={g.get('agotado')}, 429={hubo_429}, {int(time.time() - T0)} s)", flush=True)
+            break
+        print(f"voces_para_cola: tanda {k}: {sum(len(v) for v in elegidas.values())} réplicas · {coste} peticiones "
+              f"({', '.join(f'{q} {len(v)}' for q, v in elegidas.items())}) · estricto {pedido['estricto']}", flush=True)
+        gastadas, hubo_429, aprobadas = tanda(k, pedido, elegidas, vivos, eps, data, voces)
+        gastado_pasada += gastadas
         apuntar(gastadas, hubo_429)
-        motivo = "gemini sin cuota (429/agotado)" if hubo_429 or not plan else "gemini sin audio (error de la API)"
-        for n in ids:
-            espera(n, motivo)
-        return
-    if correr("cortar", PEDIDO, SALIDA):
-        print("voces_para_cola: cortar dejó réplicas por repetir; reparar...")
-    try:
-        previo = json.load(open(f"{SALIDA}/informe.json", encoding="utf-8"))
-    except Exception:
-        previo = {}
-    extra = len({x.get("quien") for x in previo.get("repetir") or []})   # reparar gasta una petición por personaje afectado
-    if correr("reparar", PEDIDO, SALIDA):
-        print("voces_para_cola: quedan réplicas sin reparar.")
-    apuntar(gastadas + extra, hubo_429)
-    try:
-        inf = json.load(open(f"{SALIDA}/informe.json", encoding="utf-8"))
-    except Exception:
-        inf = {}
-    malas = {x["replica"] for x in inf.get("repetir") or []}
-    sin_audio = {q for q, v in inf.items() if q != "repetir" and (isinstance(v, str) or (isinstance(v, dict) and v.get("error")))}
+        print(f"voces_para_cola: tanda {k}: {aprobadas} réplicas aprobadas, gastadas {gastadas} (pasada {gastado_pasada})", flush=True)
+    for n in ids:   # recuento final
+        if n not in hechos and not faltan_de(n, eps[n], data[n], voces):
+            completar(n, eps[n], data[n]); hechos.add(n)
     for n in ids:
-        p = n[:3]
-        if not os.path.exists(f"{SALIDA}/{p}_voces.json"):
-            espera(n, "gemini sin cuota o sin audio: falta " + p + "_voces.json"); continue
-        if sin_audio or any(m.startswith(p + "_") for m in malas):
-            espera(n, f"gemini: voces incompletas (repetir {sorted(m for m in malas if m.startswith(p + '_'))}, sin audio {sorted(sin_audio)}); se reintenta"); continue
-        dst = f"cola/{n}/voces"; os.makedirs(dst, exist_ok=True)
-        for f in glob.glob(f"{SALIDA}/{p}_[0-9]*.mp3") + [f"{SALIDA}/{p}_voces.json"]:
-            shutil.copy(f, dst)
-        cache_subir(n)
-        print(f"voces_para_cola: {n}: voces Gemini listas en {dst} (guardadas en la caché de voces)")
+        if n in hechos:
+            continue
+        f = faltan_de(n, eps[n], data[n], voces); total = pend0[n]
+        data[n]["meta"]["pasadas"] = int(data[n]["meta"].get("pasadas") or 0) + 1
+        parcial_subir(n, data[n])
+        if sin_cuota:
+            motivo = f"gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan {len(f)} de {total} réplicas del reparto ({total - len(f)} ya guardadas)"
+        else:
+            motivo = f"gemini: faltan {len(f)} de {total} réplicas del reparto ({total - len(f)} ya aprobadas y guardadas; se completa en las próximas pasadas)"
+        espera(n, motivo, data[n]["meta"]["pasadas"])
 
 
 if __name__ == "__main__":

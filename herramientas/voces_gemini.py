@@ -193,7 +193,7 @@ def generar(pedido, out):
             voz = candidatas[0]
             if not voz:
                 plan["personajes"][quien] = {"error": "sin voz diseñada"}; todo_bien = False; continue
-            partes = []
+            partes = []; estricto = quien in set(pedido.get("estricto") or [])
             for k, (i, e) in enumerate(lineas_de(ep, quien)):
                 texto = e.get("voz_tts") or e["v"]; cl = e.get("_claras") or CLARAS_FIJAS
                 if quien == "jambo":   # 27/11/2026: ceceo solo en el texto que va al TTS; «v» (subtítulos, control) queda intacto
@@ -201,7 +201,10 @@ def generar(pedido, out):
                     texto = alargar(texto, cl)
                 for j, f in enumerate(frases(texto)):
                     f = despejar(f, cl)
-                    partes.append({"text": ("<long pause> " if k and j == 0 else "") + f, "speech_metadata": {"style": estilo(quien, e.get("emo"), f, claras_en(f, cl))}})
+                    st = estilo(quien, e.get("emo"), f, claras_en(f, cl))
+                    if estricto:   # 29/11/2026: SOLO en reintentos de réplicas que ya fallaron el control: dice el texto tal cual, palabra por palabra
+                        st += ", read exactly the written text word by word, do not add, skip or change any word, articulate every word"
+                    partes.append({"text": ("<long pause> " if k and j == 0 else "") + f, "speech_metadata": {"style": st}})
             cuerpo = {"contents": [{"role": "user", "parts": partes}],
                       "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voz}}}}
             info = None
@@ -259,10 +262,25 @@ def _palabras(texto):
     return [w for w in texto.split() if _norm(w)]
 
 
-def cortar(pedido, out, modelo_whisper="small"):
+def _kw_whisper(wm):
+    """Mismo contexto que el control final (control_audio.transcribir): SOLO nombres de personaje y de apps (lexico_control.json
+    «contexto_whisper»), nunca el guion. Sin él Whisper oye «Cindy» por «Sindy» y «Concha Quetón» como cualquier cosa (29/11/2026)."""
+    try:
+        import inspect
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import control_audio as ca0
+        ctx = str(ca0.LEXICO.get("contexto_whisper") or "").strip()
+        if not ctx:
+            return {}
+        return {"hotwords": ctx} if "hotwords" in inspect.signature(wm.transcribe).parameters else {"initial_prompt": ctx}
+    except Exception:
+        return {}
+
+
+def cortar(pedido, out, modelo_whisper=None):
     import numpy as np
     from faster_whisper import WhisperModel
-    ff = os.environ.get("FFMPEG", "ffmpeg"); wm = WhisperModel(modelo_whisper, device="cpu", compute_type="int8"); ok = True
+    modelo_whisper = modelo_whisper or os.environ.get("VOCES_WHISPER", "small")
+    ff = os.environ.get("FFMPEG", "ffmpeg"); wm = WhisperModel(modelo_whisper, device="cpu", compute_type="int8"); ok = True; kw_w = _kw_whisper(wm)
     for ep in [fusionar(pedido)]:
         n = "lote"; manifiesto = {}; informe = {}
         for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h") and e.get("v")):
@@ -274,7 +292,7 @@ def cortar(pedido, out, modelo_whisper="small"):
                 informe[quien] = "falta el audio"; ok = False; continue
             raw = subprocess.run([ff, "-v", "error", "-i", wav, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
             x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; total = len(x) / 16000
-            segs, _ = wm.transcribe(x, language="es", word_timestamps=True)
+            segs, _ = wm.transcribe(x, language="es", word_timestamps=True, **kw_w)
             rec = [(w.word, w.start, w.end) for s in segs for w in s.words if _norm(w.word)]
             esp = [(k, w) for k, (_, e) in enumerate(ls) for w in _palabras(e["v"])]
             sm = difflib.SequenceMatcher(None, [nz(w) for _, w in esp], [nz(w) for w, _, _ in rec], autojunk=False)
@@ -288,14 +306,23 @@ def cortar(pedido, out, modelo_whisper="small"):
             for k in range(len(ls)):
                 ts = [v for (kk, _), v in zip(esp, t) if kk == k and v]
                 lim.append((min(a for a, _ in ts), max(b for _, b in ts)) if ts else None)
-            if any(l is None for l in lim):
-                informe[quien]["error"] = "alguna réplica no se ha localizado en el audio"; ok = False; continue
-            cortes = [0.0] + [(lim[k][1] + lim[k + 1][0]) / 2 for k in range(len(ls) - 1)] + [total]
+            # 29/11/2026: una réplica que no aparece en el audio se marca «repetir» y NO tira las demás del personaje (se guardan por separado)
+            loc = [k for k in range(len(ls)) if lim[k] is not None]
+            for k in range(len(ls)):
+                if lim[k] is None:
+                    e = ls[k][1]; ok = False
+                    informe.setdefault("repetir", []).append({"replica": f"{e['_n']}_{e['_i']}", "quien": quien, "frase": e["v"], "no_se_oye": _palabras(e["v"]), "sobra": [],
+                                                             "oido": "", "motivo": "réplica no localizada en el audio"})
+                    print("REPETIR", e["_n"], e["_i"], quien, "no localizada", flush=True)
+            if not loc:
+                informe[quien]["error"] = "ninguna réplica se ha localizado en el audio"; continue
+            cortes = [0.0] + [(lim[loc[j]][1] + lim[loc[j + 1]][0]) / 2 for j in range(len(loc) - 1)] + [total]
             env = np.sqrt(np.convolve(x ** 2, np.ones(320) / 320, mode="same")); umbral = max(env.max() * 0.03, 1e-4)
-            for k, (i, e) in enumerate(ls):
-                a, b = int(cortes[k] * 16000), int(cortes[k + 1] * 16000); activos = np.nonzero(env[a:b] > umbral)[0]
-                ini = max(cortes[k], (a + activos[0]) / 16000 - 0.06) if len(activos) else lim[k][0]
-                fin = min(cortes[k + 1], (a + activos[-1]) / 16000 + 0.12) if len(activos) else lim[k][1]
+            for jj, k in enumerate(loc):
+                i, e = ls[k]
+                a, b = int(cortes[jj] * 16000), int(cortes[jj + 1] * 16000); activos = np.nonzero(env[a:b] > umbral)[0]
+                ini = max(cortes[jj], (a + activos[0]) / 16000 - 0.06) if len(activos) else lim[k][0]
+                fin = min(cortes[jj + 1], (a + activos[-1]) / 16000 + 0.12) if len(activos) else lim[k][1]
                 ini = min(ini, lim[k][0]); fin = max(fin, lim[k][1])
                 pal = [(w, v) for (kk, w), v in zip(esp, t) if kk == k]
                 seg = x[int(ini * 16000):int(fin * 16000)].copy(); quitar = []
@@ -336,7 +363,7 @@ def cortar(pedido, out, modelo_whisper="small"):
                 # tiempos de palabra medidos sobre el mp3 FINAL (segunda pasada de Whisper, solo esa réplica)
                 fin_raw = subprocess.run([ff, "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
                 y = np.frombuffer(fin_raw, np.int16).astype(np.float32) / 32768; real = len(y) / 16000
-                s2, _ = wm.transcribe(y, language="es", word_timestamps=True); r2 = [(w.word, w.start, w.end) for sg in s2 for w in sg.words if _norm(w.word)]
+                s2, _ = wm.transcribe(y, language="es", word_timestamps=True, **kw_w); r2 = [(w.word, w.start, w.end) for sg in s2 for w in sg.words if _norm(w.word)]
                 m2 = difflib.SequenceMatcher(None, [nz(w) for w, _ in pal], [nz(w) for w, _, _ in r2], autojunk=False); tiempos = [None] * len(pal)
                 for a_, b_, size in m2.get_matching_blocks():
                     for d in range(size):
