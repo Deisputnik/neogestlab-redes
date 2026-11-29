@@ -15,6 +15,7 @@ Cuándo: 12:27 y 18:27 (Madrid) por `supervisor_api.yml` (Haiku API, lo lanza `r
 5. Fallos de publicación o de token en registro.log (código 190 de Meta, cuota de YouTube, render fallido).
 
 6. Atascos: el contexto trae `atascos` (de `herramientas/atascos.py`). Avisa en el tablón de cada pieza parada > 12 h o con urgencia 3, con el rol responsable y el arreglo que propone el detector.
+6 bis. Reserva (29/11): lee `equipo/reserva.md` (lo escribe `herramientas/relevo.py`); si dice ALERTA (< 3 aprobadas con vídeo en cola), escribe en el tablón «URGENTE para Creador y Centro: reserva baja (<n>)» con las piezas rechazadas que salen antes.
 7. ElevenLabs (DIRECTIVA §6): lee la última línea «ElevenLabs: <usados>/<limite>» del tablón; el día 7 del mes, si queda más del 15 % sin usar, pídeselo al Centro y al Creador en el tablón.
 
 ## Actúa

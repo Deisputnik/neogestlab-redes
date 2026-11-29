@@ -146,6 +146,12 @@ jobs:
               print("Motores de voz y alineación OK:", motores)
           EOF
 
+      - name: Relevo de huecos (29/11/2026, orden prioritaria del dueño «no más atascos»)
+        if: steps.trabajo.outputs.cola == 'si'
+        env:
+          TZ: Europe/Madrid
+        run: python3 herramientas/relevo.py || echo "relevo no disponible"
+
       - name: Ciclo
         env:
           PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
