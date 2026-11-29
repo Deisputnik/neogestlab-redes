@@ -39,9 +39,11 @@ jobs:
           if ls cola/*/post.json >/dev/null 2>&1; then echo "cola=si" >> "$GITHUB_OUTPUT"; else echo "cola=no" >> "$GITHUB_OUTPUT"; fi
           # Motores de voz (equipo/voz.json "motor" + "respaldo") solo si hay algún reel sin renderizar.
           # Motor vigente: edge-tts (DIRECTIVA §6; Chatterbox, MeloTTS, Kokoro, Pocket y Piper retirados el 28/11/2026).
-          # «pendiente» = reel sin "renderizado" O con "renderizado": false.
+          # «pendiente» = reel con video_externo (o remaster.json) aún sin "renderizado" (descargar y masterizar). El ciclo YA NO
+          # renderiza vídeos nuevos con hacer_reel.py (29/11/2026): los episodios (eps.json) y piezas con spec.json los renderizan
+          # render_episodios.yml y render_piezas.yml.
           python3 - >> "$GITHUB_OUTPUT" <<'EOF'
-          import glob, json, sys
+          import glob, json, os, sys
           pendiente = False
           for f in glob.glob("cola/*/post.json"):
               try:
@@ -50,7 +52,12 @@ jobs:
                   continue
               if p.get("tipo") in ("carrusel", "imagen", "historia") or p.get("renderizado"):
                   continue
-              pendiente = True
+              d = os.path.dirname(f)
+              ext = bool(str(p.get("video_externo") or "").strip())
+              if (os.path.exists(d + "/eps.json") or os.path.exists(d + "/spec.json")) and not ext:
+                  continue   # sin vídeo real: no es del ciclo
+              if ext or os.path.exists(d + "/remaster.json"):
+                  pendiente = True
           aj = json.load(open("equipo/voz.json"))
           principal = str(aj.get("motor", "edge")).lower()
           pend = pendiente
@@ -87,10 +94,7 @@ jobs:
       - name: Playwright (solo si un reel pendiente lleva grabacion.json)
         if: steps.trabajo.outputs.cola == 'si'
         run: |
-          nec=no
-          for f in cola/*/grabacion.json; do
-            [ -f "$f" ] && ! grep -Eq '"renderizado": *"' "$(dirname "$f")/post.json" && nec=si
-          done
+          nec=no   # 29/11/2026: el ciclo ya no graba pantalla (camino hacer_reel.py desactivado); se deja el paso por si se reactiva
           if [ "$nec" = si ]; then
             pip install --quiet playwright
             python3 -m playwright install --with-deps chromium > /dev/null
