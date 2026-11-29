@@ -6,10 +6,9 @@ el propio estudio (render.mjs --final usa el secreto de la app por /api/render-v
 Uso (sandbox de Neogest Studio):
   python3 gen_promos.py promos.json /tmp/pr
   node scripts/render.mjs /tmp/pr/<n>.json /tmp/pr/<n>.mp4 --hoja --final      <- --final es OBLIGATORIO
-render.mjs avisa de los caracteres gastados y se para (código 3) si se pasa del presupuesto mensual (30.000,
-directiva §6). SOLO en ese caso: python3 gen_promos.py promos.json /tmp/pr --voz edge (pip install edge-tts) y
-anota en post.json "motor_voz": "edge" y "_voz_nota": "presupuesto ElevenLabs agotado". En el caso normal,
-post.json lleva "motor_voz": "elevenlabs".
+render.mjs (ELEVEN_TIPO=promos) avisa de los caracteres gastados y se para (código 3) si se pasa del tope de promos (6.500/mes; total 30.000 =
+episodios 23.000 + promos 6.500 + reserva 500, directiva §6) o del saldo real. En ese caso la promo ESPERA (post.json "_espera_voz": "<motivo>"):
+NO se rehace con edge-tts (regla del dueño 29/11/2026: nunca otra voz). En el caso normal, post.json lleva "motor_voz": "elevenlabs".
 promos.json: [{"slug","musica","escenas":[{"q":narr|asis|cli,"v":texto de voz,"bg":{fondo del estudio},
 "textos":[...],"tr":transición,"emo":normal|energia|calma|sorpresa|cercano}]}]. La última escena debe ser
 {"outro": true, "v": "Enlace en el perfil."}.

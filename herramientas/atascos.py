@@ -87,6 +87,12 @@ def diagnosticar(ahora=None):
                             "arreglo": "mirar registro.log (token, cuota) y lanzar ciclo.yml; si no hay hueco, mover «cuando»"})
             continue
         fallo = post.get("_control_audio_fallo") or {}
+        if post.get("_espera_voz") and not post.get("video_externo"):
+            # 29/11/2026: sin cuota de ElevenLabs/Gemini el episodio ESPERA su voz (nunca sale con edge-tts); no es un fallo de render
+            out.append({**base, "tipo": "espera_voz", "rol": "Cuota", "urgencia": min(urg, 1),
+                        "motivo": str(post["_espera_voz"])[:200],
+                        "arreglo": "se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini"})
+            continue
         if post.get("_error_render"):
             out.append({**base, "tipo": "render_fallido", "rol": "Mejora", "urgencia": max(urg, 2),
                         "motivo": str(post["_error_render"]).splitlines()[-1][:200],
