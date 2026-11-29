@@ -417,3 +417,7 @@ Piezas relanzadas: 316, 329, 403 (render nuevo), 341-348 (vídeo externo recuper
 - **Cambio 1 (motivos siempre lista):** `calidad_api.py` (`_lista_motivos` antes de escribir calidad.json) y `atascos.py` (`_motivos` al leer). Causa: el modelo devolvió «motivos» como texto (array JSON serializado con basura detrás) y `"; ".join(str)` lo separaba letra a letra en atascos.md (708). Ahora un str se decodifica con `raw_decode` o pasa a lista de 1 elemento. Prueba: str/JSON/lista/None OK y `atascos.py` ya muestra 708 como frase. Revertir: `herramientas/versiones/calidad_api_2026-11-29.py` y `atascos_2026-11-29.py`.
 - **Cambio 2 (Neo con Johnny, cierre):** `gen_episodios.py` ya lo traía (28/11). Hoy `voces_gemini.py` deja de pedir/cortar audio de Neo a Gemini (gastaba cuota y se descartaba); interruptor común `NEO_VOZ=gemini`. Sin probar con render real `--final` (sin sandbox del estudio en esta sesión). Revertir: `versiones/voces_gemini_2026-11-29.py`.
 - Pendiente (Mejora, tablón URGENTE): versión corta ≤ 25 s para TikTok en `gen_episodios.py`.
+
+## 2026-11-29 (11:13) · Mejora
+- **Cambio 3 (versión corta TikTok):** `gen_episodios.py` genera `<n>_corto.json` (gancho + ≤3 golpes + remate + moraleja si cabe, sin promo ni casa, ≤ 24,5 s estimados). El largo no cambia. Prueba: episodio sintético → 5 escenas, ~23,7 s, Neo con provider elevenlabs. NO probado el render real. Revertir: `herramientas/versiones/gen_episodios_2026-11-29.py`.
+- Los puntos 2 (Neo/Johnny) y 3 (motivos) de la orden de hoy ya estaban hechos en la pasada anterior (ver arriba).

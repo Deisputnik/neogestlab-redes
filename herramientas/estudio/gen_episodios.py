@@ -230,6 +230,7 @@ async def main():
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
         bg0 = bg; estancia = ep["set"]; cambios = 0   # 27/11/2026: una escena puede traer su propio "set" (otra estancia de la casa)
+        tipo = {}   # 29/11/2026: id de escena -> tipo del guion (gancho/gag/remate/cierre), para montar la versión corta de TikTok
         vistos = {}  # dict en vez de set para conservar el orden de aparición (créditos finales)
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
@@ -256,7 +257,7 @@ async def main():
                 for cc in cierre_cast:
                     if cc["who"] not in vistos: cc["intro"] = True; vistos[cc["who"]] = True
                 scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, "characters": cierre_cast, "shot": "general", "voice": voice,
-                               "texts": [{"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "y": 0.12, "sfx": "impacto"}, {"id": uid(), "text": e["t"], "style": "hook", "anim": "pop", "start": 0.5, "y": 0.26}]}); continue
+                               "texts": [{"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "y": 0.12, "sfx": "impacto"}, {"id": uid(), "text": e["t"], "style": "hook", "anim": "pop", "start": 0.5, "y": 0.26}]}); tipo[scenes[-1]["id"]] = "cierre"; continue
             p = e["p"] or [e["h"]]; xs = {}
             if "felipe" in p: xs["felipe"] = 0.3
             for w in p:
@@ -284,7 +285,7 @@ async def main():
             if e.get("sello"): sc["texts"].append({"id": uid(), "text": e["sello"], "style": "badge", "anim": "pop", "start": 0.4, "y": 0.3, "sfx": "impacto"})
             if e.get("risas"):   # 28/11/2026: la risa entra al TERMINAR la réplica (antes al 55 % y tapaba el remate: «el Neo» no se oía en 530/535)
                 sc["texts"].append({"id": uid(), "text": "😂", "style": "badge", "anim": "pop", "start": dur + 0.05, "y": 0.08, "sfx": "risas"}); sc["duration"] = max(sc["duration"], dur + 0.9)
-            scenes.append(sc)
+            scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).
         # 27/11/2026 noche (orden del dueño, datos de Instagram: con la casa al abrir se va el 57-100 % en los primeros segundos;
@@ -300,6 +301,28 @@ async def main():
             scenes.insert(0, bookend(hook=True, texto=titulo))
         # 27/11/2026 (orden del dueño: «quita el final donde salen los nombres de los personajes, para hacer el efecto bucle»): ya NO hay
         # créditos de reparto; los nombres y apellidos se dicen en el diálogo (Guionista, apartado K) y siguen saliendo en la etiqueta de entrada.
+        # 29/11/2026 (orden del dueño, biblia §11.4): versión corta ≤ 25 s para TikTok/YouTube Shorts (`tiktok.video_corto`): gancho con
+        # su titulo_fijo + 2-3 golpes + remate de Neo (+ moraleja si cabe), SIN casa, SIN transiciones de estancia y SIN promo de 3 s. Mismo
+        # guion y mismas voces: se renderiza igual (`render.mjs <n>_corto.json <mp4> --final`). El largo no cambia.
+        import copy
+        LIM_CORTO = float(os.environ.get("CORTO_MAX", "24.5"))
+        gs = [sc for sc in scenes if tipo.get(sc["id"]) == "gancho"][:1]; rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
+        cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre")]
+        if gs and rem:
+            dsc = lambda sc: float(sc.get("duration", 0))
+            base = sum(map(dsc, gs + rem)); elegidas = []
+            for sc in gol:   # hasta 3 golpes, los primeros que quepan (la escalada va de menos a más; el remate cierra)
+                if len(elegidas) < 3 and base + dsc(sc) <= LIM_CORTO: elegidas.append(sc); base += dsc(sc)
+            if cie and base + dsc(cie[0]) <= LIM_CORTO: base += dsc(cie[0])
+            else: cie = []
+            corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
+            for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
+            spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": {**musica_de(n), **(ep.get("musica") or {})}, "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
+                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc}
+            json.dump(spec_c, open(f"{OUT}/{n}_corto.json", "w"), ensure_ascii=False)
+            print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
+        else:
+            print(n, "corto: NO generado (falta gancho o remate en el guion)")
         scenes.append(promo_empresa())   # último plano: la promo (sin casa de cierre desde el 27/11 noche)
         spec = {"version": 1, "format": "9:16", "fps": 30, "music": {**musica_de(n), **(ep.get("musica") or {})}, "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes}
