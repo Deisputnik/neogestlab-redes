@@ -1,0 +1,141 @@
+{
+  "slug": "jambo-alarma-despertador-vecinos",
+  "set": "dormitorio",
+  "hora": 7,
+  "moraleja": "Poner diez alarmas no te despierta antes.",
+  "recuerdo": "Como la noche del disfraz que no dormimos nada.",
+  "titulo_fijo": "CUANDO TU HERMANO PONE OCHO ALARMAS SEGUIDAS",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿De quién es el móvil sonando desde las seis?",
+  "giro": "Felipe no madrugaba para trabajar, sino para pedir cita previa para el fútbol.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "La rabia cotidiana de la alarma que suena cada cinco minutos sin que nadie se levante.",
+  "ambito": "familia",
+  "chiste_base": "Poner alarmas cada cinco minutos diciendo que tienes cosas importantes que hacer y resulta que era para entrar a un sorteo.",
+  "resumen": "Sindy estalla porque suena una alarma sin parar, Felipe culpa al Pintas y Neo revela el plan absurdo de Felipe.",
+  "coletillas_nuevas": {
+    "jambo": "el sueño se respeta",
+    "rosa": "a madrugar se aprende",
+    "felipe": "el que madruga triunfa",
+    "sindy": "apaga ese maldito pito"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Felipe, apaga ese móvil sonando a las 6!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "cansado",
+      "t": "Cinco minutos más, Sindy Entes, el que madruga siempre triunfa.",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "A madrugar se aprende sufriendo, yo ya llevo tres cafés cargados."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… el sueño se respeta, que me meo encima."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Lleva ocho alarmas sonando seguidas y me cago en la leche!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "risas": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "No madrugo por trabajo, es la cola para comprar entradas del partido."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "¡Pedazo de inútil, que lo resuelva Neo antes de que explote!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Nos has despertado a todos al amanecer por un maldito partido!",
+      "p": [
+        "sindy"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "El fútbol es sagrado en esta casa y hay mucha gente online.",
+      "p": [
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Sindy, el móvil sonando desde las seis era por entradas que ya están agotadas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Poner diez alarmas no te despierta antes.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-29T19:47:34Z",
+  "corregido_en_ronda": 2
+}

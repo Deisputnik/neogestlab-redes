@@ -1,0 +1,133 @@
+{
+  "slug": "jambo-bateria-patinete-enchufe",
+  "set": "portal",
+  "hora": 19,
+  "moraleja": "Cargar baterías ajenas sale caro a fin de mes.",
+  "recuerdo": "Como la factura de luz que casi nos arruina.",
+  "titulo_fijo": "CUANDO EL VECINO CARGA EL PATINETE EN EL PORTAL",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién está pagando la luz del patinete enchufado?",
+  "giro": "El patinete no era del Pintas sino de Felipe cargándolo a escondidas.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de conflicto vecinal en el portal con hora y gasto eléctrico compartido.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino cree que roba electricidad comunitaria para su patinete y resulta que está conectado a su propio contador.",
+  "resumen": "Rosa pilla un patinete cargando en el portal, culpa al Pintas, pero Neo demuestra que Felipe lo enchufó a la luz común.",
+  "coletillas_nuevas": {
+    "jambo": "la chispa no se gasta",
+    "rosa": "aquí no se regala nada",
+    "felipe": "los voltios van y vienen",
+    "sindy": "menuda cara de cemento"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, desenchufa ese patinete del portal 3!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila, mujer, los voltios van y vienen sin gastar casi nada.",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Hostia, Felipe Lotas, tienes una cara de duro cemento impresionante!",
+      "p": [
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "risas": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "t": "Illo… la chispa no se gasta, dame dos duros."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡El Pintas nos está robando la luz del portal a todos!",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "giro": true,
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "El Pintas no tiene patinete, ese bicho lo compré yo hoy."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Manda huevos! Que lo resuelva Neo antes de llamar a la policía."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Ese trastarro nos va a costar 100 euros a la comunidad!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, el patinete lo está pagando Felipe directo desde tu contador de luz."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cargar baterías ajenas sale caro a fin de mes.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-29T19:47:34Z",
+  "corregido_en_ronda": 2
+}

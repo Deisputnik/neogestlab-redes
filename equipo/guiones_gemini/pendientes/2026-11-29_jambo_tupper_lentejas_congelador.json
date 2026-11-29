@@ -1,0 +1,137 @@
+{
+  "slug": "jambo-tupper-lentejas-congelador",
+  "set": "cocina2",
+  "hora": 14,
+  "moraleja": "Etiquetar la comida evita sorpresas en el plato.",
+  "recuerdo": "Peor fue cuando cenamos yogures del año pasado.",
+  "titulo_fijo": "CUANDO ABRES UN TUPPER Y NO SABES EL AÑO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿De qué año es el bloque congelado que comerán?",
+  "giro": "El bote que creían de caldo era grasa de freír guardada hace meses.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "El drama del congelador lleno de botes sin nombre que todo el mundo sufre.",
+  "ambito": "casa",
+  "chiste_base": "Descongelar un bote pensando que son lentejas de la abuela y descubrir que era cera depilatoria o manteca vieja.",
+  "resumen": "Rosa quiere dar de comer un bote congelado misterioso, Felipe dice que es jamón, pero Neo desvela que es manteca rancia.",
+  "coletillas_nuevas": {
+    "jambo": "el hielo conserva el alma",
+    "rosa": "aquí se aprovecha el hielo",
+    "felipe": "eso sabe a gloria bendita",
+    "sindy": "eso tiene vida propia"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, hoy comemos este guiso congelado del 2020!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "miedo",
+      "t": "¡Rosa Melano, no toques eso, que seguro que tiene vida propia!",
+      "p": [
+        "sindy"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila, Sindy, eso sabe a gloria y el frío mata los microbios.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "t": "Chacho… el hielo conserva el alma, pásame algo de pan."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Aquí se aprovecha todo y el que tenga asco que ayune!",
+      "p": [
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risas": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡Hostia! Al calentar no huele a guiso, huele a pescadilla rancia."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Qué asco tan grande, que lo resuelva Neo antes del vómito!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Pues en el bote ponía bien claro que eran lentejas caseras!",
+      "p": [
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "cansado",
+      "t": "Eso lo metió la abuela en el congelador antes de nacer.",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, el guiso congelado misterioso del bote es manteca rancia de hace tres años."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Etiquetar la comida evita sorpresas en el plato.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-29T19:47:34Z",
+  "corregido_en_ronda": 2
+}

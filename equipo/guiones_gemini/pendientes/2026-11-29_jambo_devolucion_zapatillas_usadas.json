@@ -1,0 +1,127 @@
+{
+  "slug": "jambo-devolucion-zapatillas-usadas",
+  "set": "terraza",
+  "hora": 17,
+  "moraleja": "Devolver calzado usado nunca cuela en tienda.",
+  "recuerdo": "Como aquel abrigo enano que nadie pudo devolver.",
+  "titulo_fijo": "CUANDO INTENTAS DEVOLVER ZAPATILLAS CON LA SUELA SUCIA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Por qué tienen barro las zapatillas que devolverán hoy?",
+  "giro": "El Pintas las cogió anoche para salir de marcha y las devolvió a la caja.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "La picaresca de devolver ropa o calzado usado que roza la vergüenza ajena.",
+  "ambito": "compras",
+  "chiste_base": "Intentar devolver en tienda unos zapatos diciendo que no se han tocado mientras huelen a discoteca y tienen piedras.",
+  "resumen": "Rosa quiere devolver unas zapatillas por correo, pero tienen barro porque el Pintas se las puso para una fiesta.",
+  "coletillas_nuevas": {
+    "jambo": "el barro sale con saliva",
+    "rosa": "a mí me dan mi dinero",
+    "felipe": "el cuero necesita aire",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡¿Quién ha llenado de barro estas 2 zapatillas?!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Rosa, el cuero necesita aire y se ven impecables de fábrica.",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Felipe, cállate, que huelen a choto desde el pasillo entero!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "t": "Tranquila, jefa… el barro sale con saliva, dame un piti."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡A mí me devuelven mi dinero porque iba a enviarlas hoy!",
+      "p": [
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risas": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Hostia, Rosa! Si el Pintas las llevó puestas anoche de fiesta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Vaya tela marinera, que lo resuelva Neo antes del envío postal!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Están destrozadas y con un tufo a choto que espanta!",
+      "p": [
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, esas zapatillas devolverán cero euros porque tienen barro de fiesta del Pintas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Devolver calzado usado nunca cuela en tienda.",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-29T19:47:34Z",
+  "corregido_en_ronda": 2
+}
