@@ -13,7 +13,7 @@ TABLA DE REGLAS
 | R4    | rechazada con salida < 2 h, o sin_render pendiente del ciclo           | lanzar ciclo.yml (aplica relevo.py, masteriza y publica)                        | cooldown 30 min |
 | (R5 retirada: creador_api.yml gasta créditos de API y no arregla huecos de vídeo) | | | |
 | R6    | hay guiones en equipo/guiones_gemini/pendientes/ y < 5 episodios Neo (aprobados o pendientes) en cola/ con `cuando` futuro | ejecutar herramientas/montar_episodio.py EN ESTE MISMO workflow (antes del commit; no lanza nada externo) | cada pasada |
-| R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow) | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
+| R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow; EXCEPTO las que esperan a Gemini y ya tienen voces completas en la release «voces») | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
 | R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
 | R9    | EXPIRACIÓN: pieza rechazada por Calidad con `cuando` pasado hace > 6 h, o con eps.json sin vídeo y `cuando` pasado hace > 12 h | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
 
@@ -25,6 +25,7 @@ SALIDAS (se reescriben en cada pasada): equipo/control/estado.json, equipo/contr
 equipo/tablon.md solo recibe una línea cuando aparece o cambia el conjunto de sin_solucion_auto.
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -208,12 +209,38 @@ def neo_en_cola(ahora):
     return n
 
 
-def sin_video_eps():
-    """R7: ids de cola/ con eps.json, sin video_externo y con menos de MAX_INTENTOS_RENDER fallos."""
-    return [i for i, post, _ in piezas_cola()
+def voces_completas_release(repo=None, ids=()):
+    """Ids cuyas voces Gemini ya están COMPLETAS en la release «voces» (asset voces_<id>_<sha1 de eps.json[:16]>.tgz, el que sube voces_para_cola.py
+    al completar). Devuelve set vacío si no hay release, gh o red (nunca lanza)."""
+    if not ids:
+        return set()
+    try:
+        r = subprocess.run(["gh", "release", "view", "voces", "-R", repo or os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes"),
+                            "--json", "assets"], capture_output=True, text=True, timeout=60, check=True)
+        nombres = {a["name"] for a in json.loads(r.stdout).get("assets", [])}
+    except Exception:
+        return set()
+    ok = set()
+    for i in ids:
+        try:
+            h = hashlib.sha1(open(os.path.join(COLA, i, "eps.json"), "rb").read()).hexdigest()[:16]
+        except OSError:
+            continue
+        if f"voces_{i}_{h}.tgz" in nombres:
+            ok.add(i)
+    return ok
+
+
+def sin_video_eps(repo=None):
+    """R7: ids de cola/ con eps.json, sin video_externo y con menos de MAX_INTENTOS_RENDER fallos.
+    Las piezas en espera de voz no disparan R7 en bucle, SALVO las que esperan a Gemini y ya tienen sus voces completas en la release «voces»
+    (29/11/2026: listas para renderizar; las que esperan a Neo/ElevenLabs siguen sin lanzarse hasta que cambie el saldo)."""
+    base = [(i, post) for i, post, _ in piezas_cola()
             if os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
-            and not post.get("_espera_voz")   # en espera de cuota de voz: no se dispara R7 en bucle
             and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER]
+    esperan_gemini = [i for i, post in base if post.get("_espera_voz") and str(post["_espera_voz"]).startswith("gemini")]
+    listas = voces_completas_release(repo, esperan_gemini)
+    return [i for i, post in base if not post.get("_espera_voz") or i in listas]
 
 
 def _vencida_h(post, ahora):
@@ -325,7 +352,7 @@ def main(argv):
         lanzar_workflow(ctx, "R4", "ciclo.yml", 20, r4, 30)  # el ciclo masteriza, publica y aplica relevo.py
 
     # R7: episodios con eps.json sin vídeo; los montados en ESTA pasada aún no están en main (el commit va al final): esperan a la siguiente.
-    r7 = [i for i in sin_video_eps() if i not in montadas]
+    r7 = [i for i in sin_video_eps(ctx.repo if ctx.gh and ctx.real else None) if i not in montadas]
     if r7:
         lanzar_workflow(ctx, "R7", "render_episodios.yml", 20, r7, 20)
     # R8: guiones para el montaje (Gemini gratis); el montaje de esta pasada ya ha gastado algunos

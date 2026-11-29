@@ -10,6 +10,11 @@ on:
     - cron: "17 7 * * *"
     # 9:47 de España: historias de las 9:30 (agente de demos, 8/11/2026)
     - cron: "47 8 * * *"
+  # 29/11/2026 (encadenado): en cuanto Calidad termina una pasada, el ciclo publica lo aprobado cuya hora (`cuando`) ya llegó.
+  # El ciclo NO renderiza (solo descarga y masteriza video_externo) y publicar_gh.puede_publicar solo deja salir piezas con Calidad aprobada.
+  workflow_run:
+    workflows: ["Calidad · API directa (piloto créditos API, 18/11/2026)"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       forzar_estadisticas:
@@ -27,6 +32,7 @@ concurrency:
 
 jobs:
   ciclo:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -203,7 +209,8 @@ jobs:
           exit 1
 
       - name: Lanzar Calidad (API) si hay renders nuevos sin nota (26/11/2026, orden del dueño)
-        if: success()
+        # no si nos dispara Calidad (workflow_run): evita el bucle ciclo -> calidad -> ciclo
+        if: ${{ success() && github.event_name != 'workflow_run' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
