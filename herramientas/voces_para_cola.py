@@ -59,6 +59,18 @@ def dia_cuota():
         return (ahora() - datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
 
 
+def reinicio_cuota():
+    """Próxima medianoche de Pacífico (= 09:00 Madrid = 08:00 UTC en invierno, 07:00 UTC en verano), en UTC."""
+    try:
+        from zoneinfo import ZoneInfo
+        pac = ahora().astimezone(ZoneInfo("America/Los_Angeles"))
+        sig = (pac + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+        return sig.astimezone(datetime.timezone.utc)
+    except Exception:
+        h = ahora() - datetime.timedelta(hours=8)
+        return (h + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0) + datetime.timedelta(hours=8)
+
+
 def gasto_hoy():
     try:
         d = json.load(open(GASTO, encoding="utf-8"))
@@ -69,6 +81,8 @@ def gasto_hoy():
 
 def apuntar(peticiones, agotado):
     d = gasto_hoy(); d["peticiones"] += peticiones; d["agotado"] = bool(d.get("agotado") or agotado)
+    if agotado and not d.get("agotado_en"):
+        d["agotado_en"] = ahora().isoformat(timespec="seconds")   # un 429 bloquea todo intento hasta reinicio_cuota() (el contador cambia de día solo)
     os.makedirs(os.path.dirname(GASTO), exist_ok=True)
     json.dump(d, open(GASTO, "w", encoding="utf-8"), indent=1); open(GASTO, "a").write("\n")
 
