@@ -80,7 +80,7 @@ def revisar_26(carpeta, post, guion, e, a):
     jambo = "jambo" in nombre
     mv = str(post.get("motor_voz") or "")
     nota_voz = bool(post.get("_voz_nota"))
-    if jambo and str(post.get("motor") or "") == "neogest-studio":
+    if jambo and str(post.get("motor") or "") in ("neogest-studio", "estudio-actions"):   # estudio-actions = motor actual (render en Actions)
         if mv != "voz_disenada" and not nota_voz:
             e.append("VOZ episodio con motor_voz «%s»: debe ser \"voz_disenada\" (voces Gemini, LEEME «Voces nuevas») o llevar _voz_nota con el fallo/cuota" % (mv or "falta"))
         if "scenes" in guion and "escenas" not in guion:
@@ -103,7 +103,7 @@ def revisar_26(carpeta, post, guion, e, a):
                     a.append("VOZ réplica de Jambo de más de 10 palabras: más riesgo de fallo de dicción")
         if (post.get("musica") or guion.get("musica")) and not re.search(r"m[uú]sica\s*:", post.get("texto", ""), re.I):
             e.append("MÚSICA falta la atribución «Música: …» en el texto del post (rechazo automático de Calidad)")
-    elif (not jambo and (post.get("app") or post.get("app_slug")) and str(post.get("motor") or "") == "neogest-studio"
+    elif (not jambo and (post.get("app") or post.get("app_slug")) and str(post.get("motor") or "") in ("neogest-studio", "estudio-actions")
           and not (isinstance(post.get("renderizado"), str) and post["renderizado"][:10] < "2026-11-24")):   # orden 23/11: renders desde el 24/11
         if mv != "elevenlabs" and not nota_voz:
             e.append("VOZ promo de app con motor_voz «%s»: debe ser \"elevenlabs\" (gen_promos.py + render.mjs --final) o llevar _voz_nota de cuota agotada" % (mv or "falta"))

@@ -13,8 +13,8 @@ Alcance de este piloto v1 (deliberadamente reducido, como hizo Supervisor):
     descarga el vídeo (asset de la release "cola" o video_externo), ffprobe + silencedetect +
     una medida de LUFS/pico + 3 fotogramas, y deja que el modelo (Sonnet, con tool use) decida
     aprobado/rechazado y escriba calidad.json con el mismo formato que usa Calidad hoy.
-  - NO todavía: no lee `hechos_verificados`/`prohibido_afirmar` de Base44 (ese MCP no existe
-    fuera de una sesión de Claude Code): para reels de apps, el modelo solo contrasta con las
+  - NO todavía: no lee `hechos_verificados`/`prohibido_afirmar` de las apps (solo hay
+    una caché en equipo/hechos_verificados.json; todo corre en GitHub Actions): para reels de apps, el modelo solo contrasta con las
     fuentes que el propio post.json ya cita (_fuentes/_comprobado) y, si no puede verificar
     una cifra, dejarlo anotado en vez de aprobar. No relanza `ciclo.yml` ni mueve `cuando`
     (eso lo sigue haciendo Calidad en Claude Code hasta validar varias pasadas sin fallos).
@@ -424,7 +424,7 @@ MARCA_VIGENTE = (
     "de una app (cualquier pieza que NO sea un episodio de El Jambo) renderizada desde el 24/11/2026 debe llevar en post.json "
     "\"motor_voz\": \"elevenlabs\". Si pone \"edge\" u otro motor, es bloqueo, salvo que post.json lleve \"_voz_nota\" diciendo que el "
     "presupuesto de ElevenLabs estaba agotado; como_arreglarlo: «CREADOR: rehacer la voz con ElevenLabs (gen_promos.py + render.mjs "
-    "--final en Neogest Studio; ver herramientas/estudio/LEEME.md)». "
+    "--final con el estudio de Actions (render/estudio); ver herramientas/estudio/LEEME.md)». "
     "VOZ DE EL JAMBO (orden del dueño 23/11 22:57, estándar §voces): los episodios llevan \"motor_voz\": \"voz_disenada\" (voces Gemini por "
     "personaje); edge-tts solo vale si post.json lleva \"_voz_nota\" diciendo que el workflow de voces falló o no quedaba cuota. "
     "Antes de rechazar por un campo de post.json o guion.json, búscalo en el JSON que se te da: si está, no es motivo de rechazo."

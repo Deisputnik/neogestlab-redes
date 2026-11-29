@@ -2,13 +2,10 @@
 """Creador vía API directa de Anthropic (piloto, 18/11/2026) — SOLO la parte mecánica.
 
 El rol CREADOR completo (ver `equipo/roles/creador.md`) escribe guiones, decide episodios y
-dispara renders reales en Neogest Studio a través del MCP de Base44 (`node scripts/render.mjs`,
-`upload_app_asset`, `create_checkpoint`...). Ese MCP solo existe dentro de una sesión de Claude
-Code: no hay forma limpia de llamarlo desde un script suelto con la API de Anthropic sin
-construir una integración HTTP directa contra Base44 (token propio, subida de ficheros,
-despliegue) que nadie ha pedido todavía. Por eso este piloto NO sustituye al Creador entero:
-decisión documentada en equipo/tablon.md (18/11/2026) y en la PR de esta migración. Queda
-pendiente de que el dueño decida si se construye esa integración (fase 2).
+dispara renders reales. Hoy todo corre en GitHub Actions (el estudio vive en render/estudio y
+render_episodios.yml renderiza; ya no se usa Base44 ni su MCP). Este piloto, sin embargo, solo cubre
+la parte mecánica y NO sustituye al Creador entero (redactar guiones y decidir episodios sigue
+siendo del rol en sesión de Claude Code); decisión documentada en equipo/tablon.md (18/11/2026).
 
 Lo que SÍ es mecánico y viable por API directa, y es lo que hace este script:
   - Piezas rechazadas por Calidad SOLO por motivos de texto/metadata del post.json (precio no

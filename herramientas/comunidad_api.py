@@ -8,8 +8,8 @@ gasta límite semanal del plan Max. Esta pieza gasta créditos de la API en su l
 
 Alcance (deliberadamente acotado):
   - SÍ: lee `comunidad/pendientes.json` (ya recogido por `comunidad.py recoger`) y
-    `equipo/hechos_verificados.json` (caché de funciones comprobadas; sustituye al MCP de
-    Base44, que no existe fuera de Claude Code), y escribe `comunidad/respuestas.json` con
+    `equipo/hechos_verificados.json` (caché de funciones comprobadas; la fuente de hechos
+    en Actions, donde no hay acceso a las apps), y escribe `comunidad/respuestas.json` con
     una respuesta o una acción de ocultar/spam por comentario, lista para que
     `comunidad.py responder` las publique.
   - NO: Instagram (sigue en Claude Code, exige Buzzfy y su confirmación del dueño),

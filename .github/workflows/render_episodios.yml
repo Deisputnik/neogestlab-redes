@@ -3,6 +3,7 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 # 29/11/2026 (orden del dueño: todo en GitHub Actions, sin PC ni sesiones de Claude). Renderiza cada cola/<id>/ con eps.json y sin
 # video_externo: gen_episodios.py (spec) -> render/estudio (Chrome + Mediabunny, máster -14 LUFS) -> release «render» -> post.json.
 # Motor: render/estudio/ (copia del motor de Neogest Studio sin Base44). Receta: herramientas/estudio/LEEME.md.
+# Voces del resto del reparto: herramientas/voces_para_cola.py las genera con Gemini (secreto GEMINI_API_KEY) en cola/<id>/voces/ (ignorado por git).
 # Secreto opcional ELEVENLABS_API_KEY (voz de Neo, Johnny): sin él o sin saldo, Neo con edge-tts y anotado en post.json (_voz_nota).
 # Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
 on:
@@ -78,6 +79,18 @@ jobs:
           path: /tmp/neogest-render/eleven-cache
           key: eleven-${{ github.run_id }}
           restore-keys: eleven-
+
+      - name: Voces Gemini del reparto (sin ellas, edge-tts; un fallo no tumba el render)
+        if: steps.hay.outputs.n != '0'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "Sin GEMINI_API_KEY: edge-tts"; exit 0; }
+          pip install -q faster-whisper numpy imageio-ffmpeg
+          export FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          # cola/<id>/voces/ está en .gitignore: los mp3 no se commitean (git add -A -- cola los ignora)
+          python3 herramientas/voces_para_cola.py
 
       - name: Renderizar episodios
         if: steps.hay.outputs.n != '0'
