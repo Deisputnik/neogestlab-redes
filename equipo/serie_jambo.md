@@ -91,6 +91,8 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
 3. **Voces y montaje:** `herramientas/voces_gemini.py` pide las voces; el montaje de episodios y su render corren en GitHub Actions (`herramientas/montar_episodio.py`). Copia tal cual del guion `emo`, `p`, `a`, `plano`, `set` y `titulo_fijo`.
 4. **Control de audio y Calidad** (`herramientas/control_audio.py`, `equipo/estandar_calidad.md`, `calidad_api.yml`): comprueban que se entiende lo que se dice y que el episodio cumple este formato.
 5. **Publicación y borrado:** el ciclo (directiva §2, §3 y §7).
+6. **Producción en paralelo (orden del dueño 29/11/2026):** todo corre en GitHub Actions: voces Gemini en un job con rondas internas, render en matriz (hasta 8 episodios a la vez) y guardado único; Calidad y ciclo encadenados.
+7. **Sin cambios:** reparto con voces Gemini diseñadas (nunca edge-tts), Neo = Johnny, gasto de ElevenLabs inalterado, Calidad ≥ 90, ningún episodio sin vídeo real se publica.
 - Vídeo real de la casa: nunca personas identificables, marcas ni direcciones reconocibles.
 
 ## 11. Adaptación por red (el mismo episodio, empaquetado para cada red)

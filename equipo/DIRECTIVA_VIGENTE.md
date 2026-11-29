@@ -20,9 +20,9 @@ Los cron de Actions llegan con retraso: importa el orden de la cadena, no la hor
 | `guionista_gemini.yml` | Guiones de El Jambo → `equipo/guiones_gemini/pendientes/` | desde `reloj.yml` | Gemini (gratis) |
 | `autocritica_gemini.yml`, `voces_gemini.yml` | Revisa cada borrador (aparta a `revisar/` el que no se entiende); voces de los personajes | tras el guionista / bajo pedido | Gemini |
 | `render_piezas.yml` | Render de promos y reels de datos con `spec.json` | lo lanza el Controlador | HyperFrames + ElevenLabs (voz) |
-| Render de episodios | Montaje y render de episodios en Actions (`herramientas/montar_episodio.py` + `render_episodios.yml`; en construcción el 29/11) | lo lanza el Controlador | HyperFrames, voces Gemini + Neo en ElevenLabs |
-| `calidad_api.yml` | Evalúa cada render (aprobado ≥ 90) | Controlador y `reloj.yml`; al subir un render nuevo | Haiku (créditos API) |
-| `ciclo.yml` | Masteriza y publica en Instagram, YouTube y Facebook (`publicar_gh.py`); relevo de huecos (`relevo.py`); reserva (`equipo/reserva.md`) | `reloj.yml` cada 30 min | ninguno |
+| `render_episodios.yml` | Render de episodios en 3 jobs: `voces` (Gemini con rondas internas + Neo pre-generado) → `render` (matriz, 1 episodio por job, hasta 8 a la vez) → `guardar` (único) | lo lanza el Controlador (R7) y el Reloj | estudio (Chrome + Mediabunny), voces Gemini + Neo en ElevenLabs |
+| `calidad_api.yml` | Evalúa cada render (aprobado ≥ 90) | Controlador y `reloj.yml`; en cuanto termina un render (`workflow_run`) | Haiku (créditos API) |
+| `ciclo.yml` | Masteriza y publica en Instagram, YouTube y Facebook (`publicar_gh.py`); relevo de huecos (`relevo.py`); reserva (`equipo/reserva.md`) | `reloj.yml` cada 30 min y al terminar Calidad (`workflow_run`) | ninguno |
 | `redes_zernio.yml` | TikTok en espejo vía Zernio | `reloj.yml` | ninguno |
 | `comunidad.yml`, `respuestas_chat.yml` | Comentarios de Facebook y YouTube (`comunidad_api.py`); chat de Instagram por reglas | `reloj.yml` | Haiku (créditos API) / ninguno |
 | `creador_api.yml` | Arregla solo textos de piezas rechazadas (no toca vídeo) | si hay rechazadas de texto | Sonnet (créditos API) |
@@ -101,5 +101,21 @@ Detalle por red y bucle de monetización: `equipo/serie_jambo.md` (§6, §11, §
 7. Error 401/403/190 en una red: secreto caducado → una línea en `pendiente_usuario.md` (único aviso permitido).
 8. Fallo técnico repetido en 2 piezas, o un control que bloquea en falso: se arregla en el código, no pieza a pieza.
 
+## Orden del dueño 29/11/2026 — todo trabaja en GitHub, en paralelo
+Reglas cortas y vinculantes (render en paralelo, PR `render-paralelo`):
+- Producir y publicar episodios corre SOLO en GitHub Actions: sin PC ni sesiones de Claude.
+- Se reparte en paralelo para que salgan antes: voces en un solo job con rondas internas de reparación; render en matriz (1 episodio por job, `max-parallel: 8`, deja ≥ 12 jobs libres de los ~20 de la cuenta); guardado único; Calidad y ciclo encadenados con `workflow_run`.
+- Gasto de ElevenLabs inalterado: tope 30.000/mes = 23.000 episodios + 6.500 promos + 500 reserva. Neo solo con Johnny. Caché por hash (voz+ajustes+texto). Neo se paga una vez, en el job `voces`; los jobs de render no pagan ni tocan el contador.
+- El reparto va SIEMPRE con voces Gemini diseñadas, nunca edge-tts: si falta cuota o voz, el episodio espera (`_espera_voz`).
+- Calidad ≥ 90 sin excepciones. El ciclo nunca renderiza. Ningún episodio sin `video_externo` se publica.
+- Ningún agente de Claude entra en la ruta de producción: solo el reloj externo de Haiku lanza workflows y los comentarios de Instagram corren en el PC del dueño de 17 a 20 h.
+
+### Render de episodios en paralelo (29/11/2026)
+- `voces`: `voces_para_cola.py` repite tandas de «reparar» solo de lo que falta (hasta 12 tandas) hasta completar, agotar la cuota Gemini (20/día, 14/pasada, `gemini_gasto.json`) o llegar a 19 min; después `preparar_listos.py` genera a Neo (misma lógica que `render.mjs`, `eleven_neo.mjs`) y publica los ids completos. Sube el artefacto `listos`.
+- `render`: matriz sobre esos ids, `orquestar_episodios.mjs` con `NEO_PREGENERADO=1` (solo caché, no paga). `guardar`: aplica las claves de todos los artefactos sobre main con `aplicar_claves_render.py`.
+- Entre pasadas de reintento de voces el mínimo baja de 25 a 12 min mientras quede cuota Gemini (`episodios_pendientes.py`). R7 también lanza si un episodio en espera de Gemini ya tiene sus voces completas en la release «voces».
+- Tiempo estimado (4 episodios): una pasada sin reintentos ~18 min antes y ~17 min ahora (el ahorro de render, ~4 min, lo compensa el segundo montaje de herramientas); con una ronda de reintento de voces ~57 min antes (18 + 25 de espera + ~14) y ~26 min ahora (rondas dentro del job). Con 8 episodios en una pasada: ~24 min antes, ~18 ahora. Son estimaciones, no medidas.
+
 ## 10. Registro de cambios
+- 29/11/2026 · Render de episodios en paralelo (voces → render matriz → guardar), Calidad y ciclo encadenados por `workflow_run`; gasto de ElevenLabs y calidad sin cambios.
 - 29/11/2026 · Reescritura total: todo en Actions, sin sesiones Claude ni Base44 en producción; versión anterior en el historial de git (commit pendiente de anotar por quien haga el commit).
