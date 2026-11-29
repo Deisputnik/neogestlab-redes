@@ -4,3 +4,4 @@
 - 2026-11-22 19:54 UTC: 2 sin material en ningún sitio del repo (sin tocar, para que el Creador decida retirarlas o rehacerlas): 349h_vecino_taladro_historia, 350h_app_fantasma_historia
 - 2026-11-22 20:48 UTC: 2 sin material en ningún sitio del repo (sin tocar, para que el Creador decida retirarlas o rehacerlas): 349h_vecino_taladro_historia, 350h_app_fantasma_historia
 - 2026-11-29 15:09 UTC: 2 sin material en ningún sitio del repo (sin tocar, para que el Creador decida retirarlas o rehacerlas): 708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial
+- 2026-11-29 17:09 UTC: 2 sin material en ningún sitio del repo (sin tocar, para que el Creador decida retirarlas o rehacerlas): 708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial
