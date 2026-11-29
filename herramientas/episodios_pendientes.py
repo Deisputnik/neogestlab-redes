@@ -4,7 +4,7 @@
 Pendiente = eps.json + post.json, sin video_externo y con < 3 intentos fallidos (o PIEZA indicada).
 Una pieza en espera de voz (`_espera_voz`) solo cuenta si pudo cambiar algo, para no gastar minutos de Actions en bucle:
 - espera de Neo/ElevenLabs («neo...»): solo si `node render/eleven_gasto.mjs puede episodios` dice que ya hay clave y caracteres;
-- espera de Gemini u otra: solo si pasó más de 55 min desde `_espera_voz_desde` (la cuota diaria se reinicia a las 09:00 de Madrid).
+- espera de Gemini u otra: solo si pasó más de 25 min desde `_espera_voz_desde` (la cuota diaria se reinicia a las 09:00 de Madrid).
 Imprime el número; con --ids, los ids.
 """
 import datetime as dt, json, os, subprocess, sys
@@ -35,7 +35,7 @@ for n in sorted(os.listdir("cola")):
         else:
             try:
                 desde = dt.datetime.fromisoformat(p.get("_espera_voz_desde"))
-                if (dt.datetime.now(dt.timezone.utc) - desde).total_seconds() < 55 * 60:
+                if (dt.datetime.now(dt.timezone.utc) - desde).total_seconds() < 25 * 60:
                     continue
             except Exception:
                 pass
