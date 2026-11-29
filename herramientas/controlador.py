@@ -45,7 +45,17 @@ TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 COLA = os.path.join(RAIZ, "cola")
 PENDIENTES = os.path.join(RAIZ, "equipo", "guiones_gemini", "pendientes")
 MONTAR = os.path.join(RAIZ, "herramientas", "montar_episodio.py")
-OBJETIVO_NEO = 5          # R6: episodios Neo en cola con `cuando` futuro
+# R6: episodios Neo en cola con `cuando` futuro. 29/11/2026: 5 -> 10 (orden del dueño: que siempre haya episodios con las voces ya hechas por adelantado).
+# Cálculo con la cuota (medido sobre los 9 episodios de cola/ del 29/11): un episodio lleva ~8,6 réplicas Gemini (rosa 2,4 · felipe 2,8 · sindy 2,2 ·
+# jambo 1,0 · conchaqueton 0,2) y ~134 caracteres de Neo (ElevenLabs). voces_para_cola pide K_REPLICAS=8 réplicas por personaje y petición, así que
+# un lote de 10 episodios (~86 réplicas; rosa 24 -> 3 peticiones, felipe 28 -> 4, sindy 22 -> 3, jambo 10 -> 2, concha 2 -> 1) son ~13 peticiones, que
+# caben en UNA pasada (tope VOCES_PETICIONES_PASADA = 14) y en el día (cuota 20). Con reparación de las réplicas que no pasan el control (~+3) quedan
+# ~16 de 20. En régimen estacionario se publican 5 al día (DIRECTIVA: cadencia 5/día): reponer 5 = ~43 réplicas = ~7-8 peticiones + ~3 de reparación
+# = ~10-11/día de 20 (el 50 %): cabe, y queda margen para un día de 429. ElevenLabs: Neo cuesta 5 x 134 = 670 caracteres/día = 20.100/mes < 23.000
+# (≈ 165 episodios/mes con 23.000): tener 10 en lugar de 5 por delante no gasta más al mes (solo adelanta el pago ~5 episodios = 670 caracteres, 2,9 %
+# del tope), porque los episodios con `cuando` futuro no se expiran (R9 solo expira los de hora pasada). 10 = 2 días de colchón; más de ~13 haría
+# que el lote no cupiera en una pasada de 14 peticiones y mantendría voces pagadas varios días sin salir.
+OBJETIVO_NEO = 10
 MIN_GUIONES = 8           # R8: guiones esperando en pendientes/
 MAX_INTENTOS_RENDER = 3   # tras 3 fallos de render una pieza deja de relanzarse (la expira R9)
 EXPIRA_RECHAZADA_H = 6

@@ -12,7 +12,7 @@ El plan gratuito da 10 peticiones por día y por modelo, así que no se puede pe
 Voces y estilos: equipo/voz_gemini.json. Creado el 23/11/2026 (orden del dueño: voces naturales, distintas, expresivas y gratis).
 27/11/2026 (orden del dueño): Jambo habla con CECEO (s = z) y se le entiende; ver ceceo() más abajo.
 """
-import base64, difflib, json, os, re, struct, subprocess, sys, time, unicodedata, urllib.error, urllib.request
+import base64, concurrent.futures, difflib, json, threading, os, re, struct, subprocess, sys, time, unicodedata, urllib.error, urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(RAIZ, "equipo", "voz_gemini.json"), encoding="utf-8"))
@@ -25,6 +25,24 @@ CARACTER = {"rosa": "bossy, theatrical", "felipe": "smug know-it-all, laid-back"
             "jambo": "real unacted street talk, raw documentary feel, thin nasal cracked worn-out voice, lazy tired drawl trailing off at the end of phrases, half-voiced, weary pestering tone of someone asking a favour, southern Andalusian working-class accent, never theatrical, never sing-song, never cartoonish, still intelligible",
             "cliente": "impatient"}
 RITMO = "fast, lively sitcom pace"
+
+
+class _Ritmo:
+    """Limitador compartido entre hilos: como mucho `n` peticiones de TTS cada `ventana` s (el plan gratuito da 3 por minuto). Las primeras salen
+    de inmediato; las siguientes esperan hueco. Los reintentos por 429/5xx también pasan por aquí."""
+    def __init__(self, n=3, ventana=62.0):
+        self.n, self.ventana, self.t, self.lock = n, ventana, [], threading.Lock()
+
+    def esperar(self):
+        with self.lock:
+            while True:
+                ahora = time.monotonic(); self.t = [x for x in self.t if ahora - x < self.ventana]
+                if len(self.t) < self.n:
+                    self.t.append(ahora); return
+                time.sleep(max(0.2, self.ventana - (ahora - self.t[0])))
+
+
+RITMO_TTS = _Ritmo(int(os.environ.get("VOCES_PETICIONES_MIN") or 3))
 # Orden del dueño 23/11 22:27: «el Jambo tiene que arrastrar más las eses y hablar más lento, tipo yonqui, y un poco de
 # velocidad en el resto de voces». Jambo nunca se acelera; el resto se lleva a unas 3 palabras por segundo.
 # 27/11/2026 (noche, «más estiradas las vocales»): el corte aceleraba a Jambo hasta 1,78x para llegar a 2,2 palabras/s y le aplastaba las vocales;
@@ -165,13 +183,16 @@ def generar(pedido, out):
         return 0
     for ep in [fusionar(pedido)]:
         n = "lote"; plan = {"slug": ep["slug"], "personajes": {}}
-        for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h")):
+        quienes = [q for q in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h"))]
+
+        def una(quien):
+            """Una petición TTS de un personaje (todas sus réplicas). Devuelve None si no toca pedirla, o info (dict) del resultado."""
             if pedido.get("solo") and quien not in pedido["solo"]:
-                continue
+                return None
             if quien == "neo" and NEO_ELEVEN:
-                continue
+                return None
             if not lineas_de(ep, quien):   # 28/11/2026: sin réplicas (p. ej. en una reparación) no se gasta petición
-                continue
+                return None
             candidatas = list((pedido.get("voces") or {}).get(quien) or [])
             d = (pedido.get("disenar") or {}).get(quien)
             if d:   # voz nueva a partir de una descripción (no gasta la cuota de peticiones de voz)
@@ -192,7 +213,7 @@ def generar(pedido, out):
             candidatas = [c for c in candidatas if c] + [CFG["voces"].get(quien)]
             voz = candidatas[0]
             if not voz:
-                plan["personajes"][quien] = {"error": "sin voz diseñada"}; todo_bien = False; continue
+                plan["personajes"][quien] = {"error": "sin voz diseñada"}; return plan["personajes"][quien]
             partes = []; estricto = quien in set(pedido.get("estricto") or [])
             for k, (i, e) in enumerate(lineas_de(ep, quien)):
                 texto = e.get("voz_tts") or e["v"]; cl = e.get("_claras") or CLARAS_FIJAS
@@ -216,6 +237,7 @@ def generar(pedido, out):
                     req = urllib.request.Request(f"{API}/models/{modelo}:generateContent", data=json.dumps(cuerpo).encode(), method="POST",
                                                  headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
                     try:
+                        RITMO_TTS.esperar()
                         with urllib.request.urlopen(req, timeout=240) as r:
                             resp = json.loads(r.read())
                         ps = (((resp.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
@@ -240,8 +262,23 @@ def generar(pedido, out):
                         info = {"modelo": modelo, "error": f"{type(e).__name__}: {e}"[:300]}; break
                 if info and info.get("archivo"):
                     break
-            plan["personajes"][quien] = info; todo_bien = todo_bien and bool(info and info.get("archivo"))
-            print(quien, json.dumps(info, ensure_ascii=False)[:400], flush=True); time.sleep(21)   # 3 peticiones/minuto como mucho
+            info = info or {"error": "sin respuesta"}
+            print(quien, json.dumps(info, ensure_ascii=False)[:400], flush=True)
+            return info
+
+        # 29/11/2026 (acelerar sin gastar más): los personajes se piden A LA VEZ (máx. 5 hilos). El ritmo lo marca RITMO_TTS (3 peticiones/min del
+        # plan gratuito: las 3 primeras salen ya, las demás esperan hueco), el contador de cuota sigue en voces_para_cola (1 petición por personaje de plan['personajes'])
+        # y cada hilo escribe solo su lote_<quien>.wav. Mismo texto, voces y modelos; el resultado se une en el orden de siempre.
+        hilos = max(1, min(int(os.environ.get("VOCES_HILOS_TTS") or 5), len(quienes) or 1))
+        if hilos == 1:
+            res = [una(q) for q in quienes]
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=hilos) as ex:
+                res = list(ex.map(una, quienes))
+        for q, info in zip(quienes, res):
+            if info is None:
+                continue
+            plan["personajes"][q] = info; todo_bien = todo_bien and bool(info.get("archivo"))
         json.dump(plan, open(f"{out}/plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return 0 if todo_bien else 1
 
@@ -276,24 +313,47 @@ def _kw_whisper(wm):
         return {}
 
 
+def _hilos_whisper(n_personajes):
+    """Hilos de corte/verificación a la vez: min(personajes, núcleos, memoria). Memoria: los modelos se comparten entre hilos, cada hilo extra solo
+    añade ~0,5 GB de activaciones/audio; se deja un mínimo de 3 GB para los modelos y el sistema. Env VOCES_HILOS_WHISPER fuerza el valor."""
+    v = os.environ.get("VOCES_HILOS_WHISPER")
+    if v:
+        return max(1, int(v))
+    try:
+        libre = next(int(l.split()[1]) for l in open("/proc/meminfo") if l.startswith("MemAvailable")) / 1048576
+    except Exception:
+        libre = 8.0
+    return max(1, min(n_personajes, os.cpu_count() or 1, int((libre - 3) / 0.5)))
+
+
 def cortar(pedido, out, modelo_whisper=None):
     import numpy as np
     from faster_whisper import WhisperModel
     modelo_whisper = modelo_whisper or os.environ.get("VOCES_WHISPER", "small")
-    ff = os.environ.get("FFMPEG", "ffmpeg"); wm = WhisperModel(modelo_whisper, device="cpu", compute_type="int8"); ok = True; kw_w = _kw_whisper(wm)
+    # 29/11/2026 (acelerar sin cambiar decisiones): los personajes se cortan y verifican A LA VEZ en hilos. faster-whisper/ctranslate2 suelta el GIL
+    # al transcribir y UN solo modelo cargado atiende varios hilos (num_workers; los pesos se comparten, no se duplican: small ~0,5 GB + medium ~1,5 GB
+    # aunque haya 4 hilos). Los cpu_threads se reparten entre los hilos (4 núcleos en ubuntu-latest público). Cada personaje tiene su propio
+    # wav, sus mp3 y su informe; se unen luego en el MISMO orden que en secuencial. VOCES_HILOS_WHISPER=1 = secuencial exacto de antes.
+    ep0 = fusionar(pedido); quienes = [q for q in dict.fromkeys(e["h"] for e in ep0["escenas"] if e.get("h") and e.get("v")) if not (q == "neo" and NEO_ELEVEN)]
+    hilos = _hilos_whisper(len(quienes))
+    kwm = {"device": "cpu", "compute_type": "int8"}
+    if hilos > 1:
+        kwm.update(cpu_threads=max(1, (os.cpu_count() or 4) // hilos), num_workers=hilos)
+    ff = os.environ.get("FFMPEG", "ffmpeg"); wm = WhisperModel(modelo_whisper, **kwm); ok = True; kw_w = _kw_whisper(wm)
     # 29/11/2026: la COMPROBACIÓN (¿dice el guion?) usa el mismo modelo que el control final (control_audio.transcribir, medium); la primera pasada
     # sobre el lote solo sirve para localizar y cortar (small basta y es ~3x más rápido).
     mc = os.environ.get("VOCES_WHISPER_CHECK", os.environ.get("CONTROL_WHISPER", "medium"))
-    wc = wm if mc == modelo_whisper else WhisperModel(mc, device="cpu", compute_type="int8"); kw_c = _kw_whisper(wc)
+    wc = wm if mc == modelo_whisper else WhisperModel(mc, **kwm); kw_c = _kw_whisper(wc)
     for ep in [fusionar(pedido)]:
         n = "lote"; manifiesto = {}; informe = {}
-        for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h") and e.get("v")):
+        def proc(quien):
+            informe = {}; manifiesto = {}; ok = True
             if quien == "neo" and NEO_ELEVEN:
-                continue   # su voz sale de ElevenLabs en el render
+                return None   # su voz sale de ElevenLabs en el render
             wav = f"{out}/{n}_{quien}.wav"; ls = lineas_de(ep, quien)
             nz = _norm_ceceo if quien == "jambo" else _norm   # Jambo cecea: se alinea sin distinguir s/z/c(e,i)
             if not os.path.exists(wav):
-                informe[quien] = "falta el audio"; ok = False; continue
+                informe[quien] = "falta el audio"; ok = False; return informe, manifiesto, ok
             raw = subprocess.run([ff, "-v", "error", "-i", wav, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
             x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; total = len(x) / 16000
             segs, _ = wm.transcribe(x, language="es", word_timestamps=True, **kw_w)
@@ -319,7 +379,7 @@ def cortar(pedido, out, modelo_whisper=None):
                                                              "oido": "", "motivo": "réplica no localizada en el audio"})
                     print("REPETIR", e["_n"], e["_i"], quien, "no localizada", flush=True)
             if not loc:
-                informe[quien]["error"] = "ninguna réplica se ha localizado en el audio"; continue
+                informe[quien]["error"] = "ninguna réplica se ha localizado en el audio"; return informe, manifiesto, ok
             cortes = [0.0] + [(lim[loc[j]][1] + lim[loc[j + 1]][0]) / 2 for j in range(len(loc) - 1)] + [total]
             env = np.sqrt(np.convolve(x ** 2, np.ones(320) / 320, mode="same")); umbral = max(env.max() * 0.03, 1e-4)
             for jj, k in enumerate(loc):
@@ -408,6 +468,24 @@ def cortar(pedido, out, modelo_whisper=None):
                     print("REPETIR", e["_n"], e["_i"], quien, faltan + f_, s_, flush=True)
                 manifiesto.setdefault(e["_n"], {})[f"{e['_n']}_{e['_i']}"] = {"quien": quien, "archivo": os.path.basename(mp3), "duration": round(real, 3), "words": words, "tempo": round(tempo, 3),
                                           "pal_s": round(len(pal) / real, 2), "texto": " ".join(w for w, _ in pal), "oido": " ".join(w.strip() for w, _, _ in r2)}
+            return informe, manifiesto, ok
+
+        if hilos == 1:
+            res = [proc(q) for q in quienes]
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=hilos) as ex:
+                res = list(ex.map(proc, quienes))
+        for r_ in res:   # unión en el orden de personajes de siempre (mismo informe.json y mismos manifiestos que en secuencial)
+            if r_ is None:
+                continue
+            inf_l, man_l, ok_l = r_; ok = ok and ok_l
+            for k_, v_ in inf_l.items():
+                if k_ == "repetir":
+                    informe.setdefault("repetir", []).extend(v_)
+                else:
+                    informe[k_] = v_
+            for nn_, mm_ in man_l.items():
+                manifiesto.setdefault(nn_, {}).update(mm_)
         for nn, mm in manifiesto.items():
             json.dump(mm, open(f"{out}/{nn}_voces.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         json.dump(informe, open(f"{out}/informe.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

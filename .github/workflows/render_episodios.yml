@@ -13,6 +13,9 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 #   render  : matriz (1 episodio por job, max-parallel 8). No paga nada: usa solo la caché de Neo pre-generada (ELEVEN_SOLO_CACHE).
 #   guardar : un solo job (if: always). Aplica las claves de todos los artefactos sobre main, una a una, con los reintentos robustos de siempre.
 # Los episodios con voz incompleta siguen en _espera_voz como antes.
+# 29/11/2026 (más rápido, sin tocar gasto ni calidad): caché del entorno entre ejecuciones (pip, modelos Whisper small/medium en ~/.cache/huggingface, debs de apt
+# de ffmpeg+fuentes, node_modules y dist del motor); las voces Gemini se piden a la vez (3/min del plan gratuito, ver voces_gemini.py) y Whisper corta/verifica los
+# personajes en paralelo (mismas decisiones). Si una caché falla, el paso hace lo de siempre (la caché solo acelera, nunca decide).
 on:
   workflow_dispatch:
     inputs:
@@ -58,10 +61,37 @@ jobs:
         if: steps.hay.outputs.n != '0'
         with: { python-version: "3.12" }
 
+      - name: Caché de pip (faster-whisper, numpy y edge-tts; se renueva al cambiar este workflow)
+        if: steps.hay.outputs.n != '0'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-voces-${{ runner.os }}-${{ hashFiles('.github/workflows/render_episodios.yml') }}
+          restore-keys: pip-voces-${{ runner.os }}-
+
+      - name: Caché de modelos Whisper (small para cortar y medium para verificar, ~2 GB que ya no se bajan en cada pasada)
+        if: steps.hay.outputs.n != '0'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-medium-v1-${{ runner.os }}
+
+      - name: Versión de la imagen del runner (clave de la caché de apt)
+        id: img
+        if: steps.hay.outputs.n != '0'
+        run: echo "v=${ImageVersion:-sin}" >> "$GITHUB_OUTPUT"
+
+      - name: Caché de paquetes apt (ffmpeg)
+        if: steps.hay.outputs.n != '0'
+        uses: actions/cache@v4
+        with:
+          path: /tmp/apt-debs
+          key: apt-ffmpeg-${{ runner.os }}-${{ steps.img.outputs.v }}
+
       - name: Herramientas (ffmpeg, edge-tts para el gen de specs)
         if: steps.hay.outputs.n != '0'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          bash herramientas/instalar_apt.sh ffmpeg
           pip install -q edge-tts
           # las releases se crean aquí, antes de la matriz, para que los jobs en paralelo no compitan por crearlas
           gh release view render -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create render -R "$GITHUB_REPOSITORY" -t render -n "Vídeos renderizados en Actions (se borran al publicar)" || true
@@ -150,6 +180,31 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
 
+      - name: Caché del motor (node_modules + dist de render/estudio; clave por lockfile y por el código del motor)
+        id: motor
+        uses: actions/cache@v4
+        with:
+          path: |
+            render/estudio/node_modules
+            render/estudio/dist
+          key: motor-${{ runner.os }}-${{ hashFiles('render/estudio/package-lock.json', 'render/estudio/package.json', 'render/estudio/vite.config.js', 'render/estudio/index.html', 'render/estudio/src/**', 'render/estudio/public/**') }}
+
+      - name: Caché de pip (edge-tts)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-render-${{ runner.os }}-${{ hashFiles('.github/workflows/render_episodios.yml') }}
+
+      - name: Versión de la imagen del runner (clave de la caché de apt)
+        id: img
+        run: echo "v=${ImageVersion:-sin}" >> "$GITHUB_OUTPUT"
+
+      - name: Caché de paquetes apt (ffmpeg y fuentes)
+        uses: actions/cache@v4
+        with:
+          path: /tmp/apt-debs
+          key: apt-render-${{ runner.os }}-${{ steps.img.outputs.v }}
+
       - name: Chrome del runner
         id: chrome
         run: echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
@@ -162,11 +217,16 @@ jobs:
 
       - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-noto-color-emoji >/dev/null
+          bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
           pip install -q edge-tts
           CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
           echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
-          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+          # con la caché del motor (node_modules + dist) acertada no hay nada que instalar ni compilar; si falta algo, se hace como siempre
+          if [ "${{ steps.motor.outputs.cache-hit }}" = "true" ] && [ -d render/estudio/node_modules/three ] && [ -f render/estudio/dist/index.html ]; then
+            echo "Motor: caché acertada (sin npm ci ni vite build)"
+          else
+            cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+          fi
 
       - name: Voces y frases de Neo de este episodio
         uses: actions/download-artifact@v4
