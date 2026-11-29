@@ -31,7 +31,8 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe! ¡Nos han cortado el internet ahora mismo!"
     },
     {
       "e": "gag",
@@ -41,7 +42,8 @@
         "rosa",
         "felipe"
       ],
-      "t": "Tranquila, Rosa. Eso cae por satélite. Lo sé seguro."
+      "t": "Tranquila, Rosa. Eso cae por satélite. Lo sé seguro.",
+      "v": "Tranquila, Rosa. Eso cae por satélite. Lo sé seguro."
     },
     {
       "e": "gag",
@@ -52,7 +54,8 @@
         "sindy",
         "rosa"
       ],
-      "t": "¡Coño, Rosa! Llevas seis meses chupando del router del tercero."
+      "t": "¡Coño, Rosa! Llevas seis meses chupando del router del tercero.",
+      "v": "¡Coño, Rosa! Llevas seis meses chupando del router del tercero."
     },
     {
       "e": "gag",
@@ -62,7 +65,8 @@
         "sindy",
         "rosa"
       ],
-      "t": "Aquí se respeta el streaming. Felipe prometió señal eterna."
+      "t": "Aquí se respeta el streaming. Felipe prometió señal eterna.",
+      "v": "Aquí se respeta el streaming. Felipe prometió señal eterna."
     },
     {
       "e": "gag",
@@ -73,7 +77,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Illo… al loro con la antena. Fíame dos pavos."
+      "t": "Illo… al loro con la antena. Fíame dos pavos.",
+      "v": "Illo… al loro con la antena. Fíame dos pavos."
     },
     {
       "e": "gag",
@@ -84,7 +89,8 @@
         "felipe",
         "sindy"
       ],
-      "t": "¡Hostia! La red no era del vecino. Es del Pintas."
+      "t": "¡Hostia! La red no era del vecino. Es del Pintas.",
+      "v": "¡Hostia! La red no era del vecino. Es del Pintas."
     },
     {
       "e": "gag",
@@ -95,7 +101,8 @@
         "felipe"
       ],
       "risas": true,
-      "t": "¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo."
+      "t": "¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo.",
+      "v": "¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo."
     },
     {
       "e": "gag",
@@ -105,7 +112,8 @@
         "rosa",
         "felipe"
       ],
-      "t": "¿Y dónde está la antena de ese vagabundo ahora?"
+      "t": "¿Y dónde está la antena de ese vagabundo ahora?",
+      "v": "¿Y dónde está la antena de ese vagabundo ahora?"
     },
     {
       "e": "gag",
@@ -115,7 +123,8 @@
         "felipe",
         "sindy"
       ],
-      "t": "¡Está pegada con chicle al marco de la ventana!"
+      "t": "¡Está pegada con chicle al marco de la ventana!",
+      "v": "¡Está pegada con chicle al marco de la ventana!"
     },
     {
       "e": "remate",
@@ -126,16 +135,21 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Rosa, cortaron el internet al desenchufar Felipe la red para su maquinilla."
+      "t": "Rosa, cortaron el internet al desenchufar Felipe la red para su maquinilla.",
+      "v": "Rosa, cortaron el internet al desenchufar Felipe la red para su maquinilla."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien busca señal gratis acaba desconectado siempre.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien busca señal gratis acaba desconectado siempre.",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-28T09:23:45Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-28T09:23:45Z"
 }

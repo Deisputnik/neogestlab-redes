@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "543_jambo_suscripciones_fantasma",
+    "set": "salon2",
+    "hora": 20,
+    "moraleja": "Lo que nadie ve se sigue cobrando cada mes",
+    "titulo_fijo": "EL CUÑADO QUE PAGA CUATRO PLATAFORMAS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¡Solo pago una plataforma! ¡Yo ahorro mucho!",
+        "t": "¡Solo pago una plataforma! ¡Yo ahorro mucho!",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "a": {
+          "felipe": "presume"
+        },
+        "emo": "chulea"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Mira el móvil, hombre! Salen cuatro cobros distintos. ¡Cuatro!",
+        "t": "¡Mira el móvil, hombre! Salen cuatro cobros distintos. ¡Cuatro!",
+        "p": [
+          "sindy"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "enfado"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¿Cuatro? Pero si yo… solo veo una. La de siempre.",
+        "t": "¿Cuatro? Pero si yo… solo veo una. La de siempre.",
+        "p": [
+          "felipe"
+        ],
+        "a": {
+          "felipe": "desespera"
+        },
+        "emo": "sorpresa"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Yo veo la del vecino. Gratis. Con su clave, colega.",
+        "t": "Yo veo la del vecino. Gratis. Con su clave, colega.",
+        "p": [
+          "jambo"
+        ],
+        "a": {
+          "jambo": "habla"
+        },
+        "emo": "cansado",
+        "set": "terraza"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Aquí nadie toca mis cosas! ¡Esa plataforma es mía! ¡Mi concurso de cocina!",
+        "t": "¡Aquí nadie toca mis cosas! ¡Esa plataforma es mía! ¡Mi concurso de cocina!",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "a": {
+          "rosa": "habla"
+        },
+        "emo": "enfado"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¿Tu concurso? ¡Si no lo has visto ni un día! ¡Llevas dos años pagando!",
+        "t": "¿Tu concurso? ¡Si no lo has visto ni un día! ¡Llevas dos años pagando!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "pregunta",
+        "set": "salon2"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Pero qué cuñado más inútil! ¡Que lo resuelva Neo!",
+        "t": "¡Pero qué cuñado más inútil! ¡Que lo resuelva Neo!",
+        "p": [
+          "felipe"
+        ],
+        "a": {
+          "felipe": "desespera"
+        },
+        "emo": "grita",
+        "risas": true
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Resuelto. Hago la lista de plataformas con su fecha de cobro y aviso antes. Usted decide, Rosa.",
+        "t": "Resuelto. Hago la lista de plataformas con su fecha de cobro y aviso antes. Usted decide, Rosa.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "a": {
+          "neo": "fria"
+        },
+        "emo": "seco",
+        "sello": "PILLADA"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Lo que nadie ve se sigue cobrando cada mes.",
+        "t": "Lo que nadie ve se sigue cobrando cada mes.",
+        "p": [
+          "felipe",
+          "neo"
+        ],
+        "a": {
+          "neo": "habla"
+        },
+        "emo": "normal"
+      }
+    ]
+  }
+]

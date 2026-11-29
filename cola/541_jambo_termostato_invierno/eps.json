@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "541_jambo_termostato_invierno",
+    "set": "salon2",
+    "hora": 21,
+    "moraleja": "Tapar la avería nunca baja la factura.",
+    "titulo_fijo": "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡El termostato marca veinticinco grados! ¡Qué crimen!",
+        "t": "¡El termostato marca veinticinco grados! ¡Qué crimen!",
+        "p": [
+          "rosa",
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "plano": "general"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Rosa, tengo frío. Eso lo arreglamos la semana que viene.",
+        "t": "Rosa, tengo frío. Eso lo arreglamos la semana que viene.",
+        "p": [
+          "rosa",
+          "conchaqueton"
+        ],
+        "emo": "llora"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El mercurio engaña mucho. Con dos batas no gastas un duro.",
+        "t": "El mercurio engaña mucho. Con dos batas no gastas un duro.",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "emo": "chulea"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Illo, Rosa! Concha Quetón tiene carámbanos en las pestañas. ¡Manda huevos!",
+        "t": "¡Illo, Rosa! Concha Quetón tiene carámbanos en las pestañas. ¡Manda huevos!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "set": "cocina2"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Abrígate o te largas. En este piso manda el contador.",
+        "t": "Abrígate o te largas. En este piso manda el contador.",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Illo… el calorcito da vida, tronco. Menuda movida.",
+        "t": "Illo… el calorcito da vida, tronco. Menuda movida.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "set": "terraza"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Hostia! El radiador de la terraza está ardiendo fuera.",
+        "t": "¡Hostia! El radiador de la terraza está ardiendo fuera.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "sorpresa"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡El Piezas saca el tubo pa calentar el patio! ¡Que lo resuelva Neo!",
+        "t": "¡El Piezas saca el tubo pa calentar el patio! ¡Que lo resuelva Neo!",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "enfado",
+        "risas": true
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Rosa, la caldera lleva doce horas calentando la calle porque el Pintas secaba sus playeras con la ventana abierta.",
+        "t": "Rosa, la caldera lleva doce horas calentando la calle porque el Pintas secaba sus playeras con la ventana abierta.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Ahorrar en casa exige cerrar las ventanas.",
+        "t": "Ahorrar en casa exige cerrar las ventanas.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal"
+      }
+    ]
+  }
+]

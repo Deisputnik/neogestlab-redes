@@ -31,7 +31,8 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Cincuenta euros del gimnasio! ¿Quién ha sido?"
     },
     {
       "e": "gag",
@@ -41,7 +42,8 @@
         "rosa",
         "felipe"
       ],
-      "t": "Eso desgrava fijo, Rosa. Ponte las zapatillas y cállate ya."
+      "t": "Eso desgrava fijo, Rosa. Ponte las zapatillas y cállate ya.",
+      "v": "Eso desgrava fijo, Rosa. Ponte las zapatillas y cállate ya."
     },
     {
       "e": "gag",
@@ -52,7 +54,8 @@
         "sindy",
         "rosa"
       ],
-      "t": "¡Joder, Rosa! Aquí el único músculo que usas es la lengua."
+      "t": "¡Joder, Rosa! Aquí el único músculo que usas es la lengua.",
+      "v": "¡Joder, Rosa! Aquí el único músculo que usas es la lengua."
     },
     {
       "e": "gag",
@@ -62,7 +65,8 @@
         "sindy",
         "rosa"
       ],
-      "t": "A mí no me timan. Neo investigará este fraude bancario."
+      "t": "A mí no me timan. Neo investigará este fraude bancario.",
+      "v": "A mí no me timan. Neo investigará este fraude bancario."
     },
     {
       "e": "gag",
@@ -73,7 +77,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Chacho… el menda entrena gratis. Dame un cigarro, quillo."
+      "t": "Chacho… el menda entrena gratis. Dame un cigarro, quillo.",
+      "v": "Chacho… el menda entrena gratis. Dame un cigarro, quillo."
     },
     {
       "e": "gag",
@@ -84,7 +89,8 @@
         "felipe",
         "sindy"
       ],
-      "t": "¡Hostia! El contrato tiene foto de carnet y tu firma."
+      "t": "¡Hostia! El contrato tiene foto de carnet y tu firma.",
+      "v": "¡Hostia! El contrato tiene foto de carnet y tu firma."
     },
     {
       "e": "gag",
@@ -95,7 +101,8 @@
         "felipe"
       ],
       "risas": true,
-      "t": "¡Vaya tela marinera! Salías tú posando con mallas fluorescentes."
+      "t": "¡Vaya tela marinera! Salías tú posando con mallas fluorescentes.",
+      "v": "¡Vaya tela marinera! Salías tú posando con mallas fluorescentes."
     },
     {
       "e": "gag",
@@ -105,7 +112,8 @@
         "rosa",
         "felipe"
       ],
-      "t": "¿Por qué firmé esa cuota sin leer la letra pequeña?"
+      "t": "¿Por qué firmé esa cuota sin leer la letra pequeña?",
+      "v": "¿Por qué firmé esa cuota sin leer la letra pequeña?"
     },
     {
       "e": "gag",
@@ -115,7 +123,8 @@
         "felipe",
         "sindy"
       ],
-      "t": "¡Te regalaban una toalla rosa y caíste como siempre!"
+      "t": "¡Te regalaban una toalla rosa y caíste como siempre!",
+      "v": "¡Te regalaban una toalla rosa y caíste como siempre!"
     },
     {
       "e": "remate",
@@ -126,16 +135,21 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Rosa, autorizaste la cuota del gimnasio para tener toalla gratis y la baja requiere tres meses."
+      "t": "Rosa, autorizaste la cuota del gimnasio para tener toalla gratis y la baja requiere tres meses.",
+      "v": "Rosa, autorizaste la cuota del gimnasio para tener toalla gratis y la baja requiere tres meses."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "El regalo de bienvenida siempre se paga caro.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "El regalo de bienvenida siempre se paga caro.",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-28T09:23:45Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-28T09:23:45Z"
 }
