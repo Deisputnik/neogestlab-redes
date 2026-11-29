@@ -234,7 +234,8 @@ async def main():
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
             if est != estancia and cambios < MAX_CAMBIOS_ESTANCIA:
-                scenes.append(transicion_casa(cambios)); cambios += 1; estancia = est   # plano de la casa por fuera entre estancias, como en las comedias americanas
+                if os.environ.get("CASA_VECTORIAL") != "2": scenes.append(transicion_casa(cambios))   # CASA_VECTORIAL=2: sin plano de casa entre estancias (el set «casa» dibujado sale como puerta suelta; Calidad rechazó 537 v3, 55)
+                cambios += 1; estancia = est   # plano de la casa por fuera entre estancias, como en las comedias americanas
             bg = bg0 if estancia == ep["set"] else {**bg0, "set": estancia}
             accion = e["a"].get(e["h"], "habla") if e.get("a") else "habla"
             path = f"{OUT}/{n}_{i}.mp3"; hecho = PREFAB.get(f"{n}_{i}")
