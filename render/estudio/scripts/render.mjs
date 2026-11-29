@@ -58,10 +58,8 @@ const FINAL = rest.includes("--final");
 const EL = FINAL ? process.env.ELEVENLABS_API_KEY : null;
 // Presupuesto (29/11/2026): tope del TIPO de pieza (ELEVEN_TIPO: episodios = Neo/Johnny 23.000/mes; promos = Martin 6.500/mes) menos lo ya
 // gastado ese mes (equipo/control/eleven_gasto.json), y nunca por encima del saldo real de user_read (límite − 500). ELEVEN_TOPE_EPISODIOS / ELEVEN_TOPE_PROMOS cambian el tope.
-const { disponible, sumar, tope: topeDe } = await import("../../eleven_gasto.mjs");
+const { neoEleven } = await import("./eleven_neo.mjs");
 const TIPO = process.env.ELEVEN_TIPO || "episodios";
-const estadoEL = EL ? await disponible(TIPO, EL) : null;
-const PRESUPUESTO = topeDe(TIPO);
 const HAY_EL = !!EL;
 const motivoEL = (m) => console.log(`ELEVEN_MOTIVO=${m}`);
 // Regla del dueño: las voces NO cambian de motor. Con --final nunca se cae a Piper/edge: sin clave sale con código 6 y el episodio espera.
@@ -75,64 +73,12 @@ if (!HAY_EL) {
   }
   if ((spec.scenes || []).some((s) => s.voice?.text && !s.voice.url)) console.log("Borrador (sin --final): voces con Piper (gratis, no se publica). Para el definitivo con ElevenLabs: --final.");
 }
-const pendEL = (spec.scenes || []).filter((s) => s.voice?.provider === "elevenlabs" && !s.voice.url && s.voice.text);
-if (HAY_EL && pendEL.length) {
-  const { createHash } = await import("node:crypto");
-  const CACHE = process.env.ELEVEN_CACHE || `${PW}/eleven-cache`;
-  mkdirSync(CACHE, { recursive: true });
-  let byName = {};
-  if (EL) {
-    const vr = await fetch("https://api.elevenlabs.io/v1/voices", { headers: { "xi-api-key": EL } }).then((r) => r.json());
-    byName = Object.fromEntries((vr.voices || []).map((v) => [v.name.split(" ")[0].toLowerCase(), v.voice_id]));
-  }
-  const idDe = (v) => byName[String(v.voiceId || "liam").toLowerCase()] || v.voiceId;
-  const ajustes = (v) => ({ text: v.text.replace(/\*/g, ""), model: v.model || "eleven_multilingual_v2", stability: v.stability ?? 0.4, style: v.style ?? 0.35, speed: v.speed ?? 1 });
-  const clave = (v) => createHash("sha1").update(JSON.stringify([idDe(v), ajustes(v)])).digest("hex");
-  const nuevos = pendEL.filter((s) => !existsSync(`${CACHE}/${clave(s.voice)}.json`));
-  const chars = nuevos.reduce((n, s) => n + ajustes(s.voice).text.length, 0);
-  if (estadoEL && chars > estadoEL.disponible) {
-    const m = `presupuesto de ElevenLabs agotado (${TIPO}: faltan ${chars} caracteres, quedan ${estadoEL.disponible}; gastado ${estadoEL.gastado}/${estadoEL.tope} este mes${estadoEL.saldo ? `, saldo real ${estadoEL.saldo.limite - estadoEL.saldo.usados}` : ""})`;
-    motivoEL(m); console.error(`ElevenLabs: ${m}. El vídeo espera con su voz (no se usa otra).`);
-    fin(3);
-  }
-  let gastado = 0;
-  for (const [i, s] of spec.scenes.entries()) {
-    const v = s.voice;
-    if (v?.provider !== "elevenlabs" || v.url || !v.text) continue;
-    const id = idDe(v);
-    const a = ajustes(v);
-    const fc = `${CACHE}/${clave(v)}.json`;
-    let j;
-    if (existsSync(fc)) j = JSON.parse(readFileSync(fc, "utf8"));
-    else {
-      process.stdout.write(`ElevenLabs escena ${i + 1}…\n`);
-      const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps?output_format=mp3_44100_128`, {
-            method: "POST",
-            headers: { "xi-api-key": EL, "Content-Type": "application/json" },
-            body: JSON.stringify({ text: a.text, model_id: a.model, voice_settings: { stability: a.stability, similarity_boost: 0.8, style: a.style, use_speaker_boost: true, speed: a.speed } }),
-          });
-      if (!r.ok) { const t = (await r.text()).slice(0, 200); motivoEL(`ElevenLabs ${r.status}`); console.error(`ElevenLabs ${r.status}: ${t}`); fin(4); }
-      const jr = await r.json();
-      j = { audio_base64: jr.audio_base64, alignment: jr.alignment };
-      writeFileSync(fc, JSON.stringify(j));
-      gastado += a.text.length; sumar(TIPO, a.text.length);   // se apunta nada más pagar, aunque el render falle después
-    }
-    const name = `${Date.now()}-el-${i + 1}.mp3`;
-    writeFileSync(`${ASSETS}/${name}`, Buffer.from(j.audio_base64, "base64"));
-    const al = j.alignment;
-    const words = [];
-    let cur = null;
-    al.characters.forEach((ch, k) => {
-      if (/\s/.test(ch)) { if (cur) { words.push(cur); cur = null; } return; }
-      if (!cur) cur = { w: "", s: al.character_start_times_seconds[k], e: al.character_end_times_seconds[k] };
-      cur.w += ch; cur.e = al.character_end_times_seconds[k];
-    });
-    if (cur) words.push(cur);
-    s.voice = { ...v, url: `http://localhost:${PORT}/_render/assets/${name}`, duration: al.character_end_times_seconds.at(-1) + 0.15, words: words.map((w) => ({ ...w, w: w.w.replace(/[.,;:¡!¿?«»]+/g, "") })), offset: v.offset ?? 0.25 };
-    // la duración de la escena no se conoce hasta tener la voz: con durationAuto la fija el audio
-    if (s.durationAuto) s.duration = Math.round((s.voice.offset + s.voice.duration + (s.pad ?? 0.3)) * 100) / 100;
-  }
-  console.log(`ElevenLabs: ${gastado} caracteres gastados en este render${estadoEL ? ` (${TIPO}: ${estadoEL.gastado} antes en el mes, tope ${PRESUPUESTO})` : ""}.`);
+// 29/11/2026: la generación de Neo (caché, presupuesto, contador) vive en eleven_neo.mjs y la comparte pregenerar_neo.mjs (job «voces» de
+// render_episodios.yml). ELEVEN_SOLO_CACHE=1 (jobs de render en paralelo): solo se usan frases ya pre-generadas; si falta una, sale con 4 sin pagar.
+const SOLO_CACHE = process.env.ELEVEN_SOLO_CACHE === "1";
+if (HAY_EL) {
+  const r = await neoEleven(spec.scenes || [], { EL, TIPO, CACHE: process.env.ELEVEN_CACHE || `${PW}/eleven-cache`, ASSETS, PORT, modo: SOLO_CACHE ? "solocache" : "render" });
+  if (!r.ok) { motivoEL(r.motivo); console.error(`ElevenLabs: ${r.motivo}. El vídeo espera con su voz (no se usa otra).`); fin(r.code); }
 }
 
 const browser = await chromium.launch({ executablePath: CHROME, args: ["--autoplay-policy=no-user-gesture-required", "--no-sandbox"] });

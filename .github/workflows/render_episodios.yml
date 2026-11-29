@@ -7,6 +7,12 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 # Secreto ELEVENLABS_API_KEY (voz de Neo, Johnny). REGLA DEL DUEÑO: las voces no cambian de motor; sin clave, sin saldo o sin cuota de Gemini el
 # episodio ESPERA (post.json -> _espera_voz), nunca sale con edge-tts. Presupuesto de Neo: 23.000 caracteres/mes (contador equipo/control/eleven_gasto.json).
 # Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
+# 29/11/2026 (orden del dueño: que los episodios salgan antes SIN cambiar el gasto ni la calidad): 3 jobs.
+#   voces   : un solo job. Voces Gemini con rondas de reparación DENTRO (voces_para_cola.py) + Neo/ElevenLabs PRE-GENERADO en serie (misma caché, mismo
+#             contador y mismo presupuesto que render.mjs; render/estudio/scripts/eleven_neo.mjs). Sube el artefacto «listos» y da los ids completos.
+#   render  : matriz (1 episodio por job, max-parallel 8). No paga nada: usa solo la caché de Neo pre-generada (ELEVEN_SOLO_CACHE).
+#   guardar : un solo job (if: always). Aplica las claves de todos los artefactos sobre main, una a una, con los reintentos robustos de siempre.
+# Los episodios con voz incompleta siguen en _espera_voz como antes.
 on:
   workflow_dispatch:
     inputs:
@@ -23,14 +29,16 @@ permissions: { contents: write }
 concurrency: { group: render-episodios, cancel-in-progress: false }
 
 jobs:
-  render:
+  voces:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    outputs:
+      n: ${{ steps.hay.outputs.n }}
+      ids: ${{ steps.listos.outputs.ids }}
     env:
       GH_TOKEN: ${{ github.token }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       MAX_PIEZAS: ${{ inputs.max || '4' }}
-      TIEMPO_MAX_MIN: "28"
       PIEZA: ${{ inputs.pieza }}
     steps:
       - uses: actions/checkout@v4
@@ -41,30 +49,23 @@ jobs:
           n=$(python3 herramientas/episodios_pendientes.py)
           echo "Episodios pendientes: $n"
           echo "n=$n" >> "$GITHUB_OUTPUT"
-          echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-node@v4
         if: steps.hay.outputs.n != '0'
-        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+        with: { node-version: 22 }
 
       - uses: actions/setup-python@v5
         if: steps.hay.outputs.n != '0'
         with: { python-version: "3.12" }
 
-      - name: Chrome estable (solo si el runner no lo trae)
-        if: steps.hay.outputs.n != '0' && steps.hay.outputs.chrome == ''
-        id: setup_chrome
-        uses: browser-actions/setup-chrome@v1
-        with: { chrome-version: stable }
-
-      - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
+      - name: Herramientas (ffmpeg, edge-tts para el gen de specs)
         if: steps.hay.outputs.n != '0'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-noto-color-emoji >/dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q edge-tts
-          CH="${{ steps.hay.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
-          echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
-          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+          # las releases se crean aquí, antes de la matriz, para que los jobs en paralelo no compitan por crearlas
+          gh release view render -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create render -R "$GITHUB_REPOSITORY" -t render -n "Vídeos renderizados en Actions (se borran al publicar)" || true
+          gh release view voces -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create voces -R "$GITHUB_REPOSITORY" -t voces -n "Voces Gemini por episodio y guion (caché; el orquestador las borra al publicar)" || true
 
       - name: Caché de frases de ElevenLabs (hash voz+texto; no se vuelve a pagar lo ya generado, ni en reintentos)
         if: steps.hay.outputs.n != '0'
@@ -74,9 +75,10 @@ jobs:
           key: eleven-${{ github.run_id }}
           restore-keys: eleven-
 
-      - name: Voces Gemini del reparto (sin cuota o sin clave el episodio espera; nunca edge-tts)
+      - name: Voces Gemini del reparto (rondas de reparación dentro del job; sin cuota o sin clave el episodio espera; nunca edge-tts)
         if: steps.hay.outputs.n != '0'
         continue-on-error: true
+        timeout-minutes: 28
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -84,36 +86,148 @@ jobs:
             pip install -q faster-whisper numpy imageio-ffmpeg
             export FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           fi
-          # cola/<id>/voces/ está en .gitignore (los mp3 no se commitean); la caché por episodio y guion vive en la release «voces»
+          # cola/<id>/voces/ está en .gitignore (los mp3 no se commitean); la caché por episodio y guion vive en la release «voces».
+          # Repite tandas de «reparar» solo de lo que falta hasta completar, agotar la cuota (20/día, 14/pasada) o llegar a 19 min.
           python3 herramientas/voces_para_cola.py
 
-      - name: Renderizar episodios
+      - name: Neo (ElevenLabs Johnny) pre-generado y episodios listos
+        id: listos
         if: steps.hay.outputs.n != '0'
-        run: node render/orquestar_episodios.mjs "$PIEZA"
+        run: python3 herramientas/preparar_listos.py
 
-      - name: Guardar la caché de ElevenLabs (también si el render falla, porque ya está pagada)
+      - name: Guardar la caché de ElevenLabs (también si algo falla después, porque ya está pagada)
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
         uses: actions/cache/save@v4
         with:
           path: /tmp/neogest-render/eleven-cache
           key: eleven-${{ github.run_id }}
 
-      - name: Guardar post.json y contadores en main
+      - name: Voces y frases de Neo de los episodios listos (artefacto para los renders)
+        if: ${{ !cancelled() && steps.listos.outputs.ids != '' && steps.listos.outputs.ids != '[]' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: listos
+          path: /tmp/listos
+          retention-days: 2
+          if-no-files-found: error
+
+      - name: Claves y contadores de este job (esperas de voz, contador de Gemini y de ElevenLabs)
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        run: python3 herramientas/aplicar_claves_render.py extraer /tmp/claves_voces
+
+      - name: Subir claves del job de voces
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: claves-voces
+          path: /tmp/claves_voces
+          retention-days: 2
+          if-no-files-found: ignore
+
+  render:
+    needs: voces
+    # sin ids listos la matriz no arranca (el job se salta antes de expandirla)
+    if: ${{ needs.voces.outputs.ids != '' && needs.voces.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 8   # el límite de la cuenta (~20 jobs a la vez) se comparte con Calidad, ciclo, controlador, guionista y Zernio: quedan >= 12 libres
+      matrix:
+        id: ${{ fromJSON(needs.voces.outputs.ids) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}   # solo para listar voces (gratis); ELEVEN_SOLO_CACHE impide cualquier gasto
+      NEO_PREGENERADO: "1"
+      TIEMPO_MAX_MIN: "35"
+      MAX_PIEZAS: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: Chrome del runner
+        id: chrome
+        run: echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Chrome estable (solo si el runner no lo trae)
+        if: steps.chrome.outputs.chrome == ''
+        id: setup_chrome
+        uses: browser-actions/setup-chrome@v1
+        with: { chrome-version: stable }
+
+      - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-noto-color-emoji >/dev/null
+          pip install -q edge-tts
+          CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
+          echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
+          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+
+      - name: Voces y frases de Neo de este episodio
+        uses: actions/download-artifact@v4
+        with:
+          name: listos
+          path: /tmp/listos
+
+      - name: Colocar voces y caché de Neo
+        run: |
+          id="${{ matrix.id }}"
+          test -d "/tmp/listos/$id/voces" || { echo "::error::el artefacto «listos» no trae las voces de $id"; exit 1; }
+          mkdir -p "cola/$id/voces" /tmp/neogest-render/eleven-cache
+          cp -r "/tmp/listos/$id/voces/." "cola/$id/voces/"
+          cp -r "/tmp/listos/$id/eleven-cache/." /tmp/neogest-render/eleven-cache/ 2>/dev/null || true
+
+      - name: Renderizar el episodio (sin pagar nada, solo caché de Neo)
+        run: node render/orquestar_episodios.mjs "${{ matrix.id }}"
+
+      - name: Claves de post.json de este episodio
+        if: ${{ !cancelled() }}
+        run: python3 herramientas/aplicar_claves_render.py extraer /tmp/claves_render
+
+      - name: Subir claves
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: claves-${{ matrix.id }}
+          path: /tmp/claves_render
+          retention-days: 2
+          if-no-files-found: ignore
+
+  guardar:
+    needs: [voces, render]
+    if: ${{ always() && needs.voces.outputs.n != '' && needs.voces.outputs.n != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: claves-*
+          path: /tmp/claves
+
+      - name: Guardar post.json y contadores en main (todas las claves, una a una)
         run: |
           git config user.name "render-actions"
           git config user.email "actions@users.noreply.github.com"
-          # 29/11/2026: el render dura 20+ min y otros workflows (ciclo, calidad_api, controlador) tocan los mismos post.json,
-          # así que un rebase de ficheros enteros chocaba siempre. Se guardan aparte SOLO las claves que pone el render y se
-          # reaplican sobre el post.json ACTUAL de main (herramientas/aplicar_claves_render.py); contadores: máximo por clave.
-          python3 herramientas/aplicar_claves_render.py extraer /tmp/claves_render
+          if [ ! -d /tmp/claves ] || [ -z "$(ls -A /tmp/claves)" ]; then echo "Sin artefactos de claves"; exit 0; fi
+          # 29/11/2026: se reaplican sobre el post.json ACTUAL de main las claves de cada artefacto (primero el de voces, luego un render por episodio);
+          # los contadores se mezclan por máximo (solo el job de voces gasta, así que no hay sumas perdidas).
+          orden="/tmp/claves/claves-voces"; for d in /tmp/claves/claves-*; do [ "$d" = /tmp/claves/claves-voces ] || orden="$orden $d"; done
           for i in 1 2 3 4 5 6 7 8; do
             git fetch -q origin main || { sleep $((5 * i)); continue; }
             git reset -q --hard origin/main
-            python3 herramientas/aplicar_claves_render.py aplicar /tmp/claves_render
+            for d in $orden; do [ -d "$d" ] && python3 herramientas/aplicar_claves_render.py aplicar "$d"; done
             git add -A -- cola equipo/control
             if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
-            git commit -q -m "Render de episodios en Actions: vídeos listos (estudio) [skip ci]"
+            git commit -q -m "Render de episodios en Actions: vídeos listos (estudio, en paralelo) [skip ci]"
             git push -q origin HEAD:main && exit 0
             sleep $((5 * i))
           done

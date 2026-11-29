@@ -18,6 +18,9 @@ const MAX = +(process.env.MAX_PIEZAS || 4);
 const TIEMPO_MAX = +(process.env.TIEMPO_MAX_MIN || 28) * 60e3;
 const MAX_INTENTOS = 3;
 const KEY = process.env.ELEVENLABS_API_KEY || '';
+// NEO_PREGENERADO=1 (job `render` en paralelo de render_episodios.yml, 29/11/2026): las frases de Neo ya las pagó el job `voces`; aquí NO se paga ni se toca
+// el contador (render.mjs en modo ELEVEN_SOLO_CACHE) y no se mira el presupuesto (ya se comprobó al pre-generar).
+const PREGEN = process.env.NEO_PREGENERADO === '1';
 const RAIZ = process.cwd();
 const solo = process.argv[2];
 const t0 = Date.now();
@@ -35,7 +38,7 @@ console.log('episodios pendientes de render:', pendientes.join(', ') || 'ninguno
 if (!pendientes.length) process.exit(0);
 
 try { ex('gh', ['release', 'view', 'render', '-R', REPO], { stdio: 'ignore' }); }
-catch { ex('gh', ['release', 'create', 'render', '-R', REPO, '-t', 'render', '-n', 'Vídeos renderizados en Actions (se borran al publicar)']); }
+catch { try { ex('gh', ['release', 'create', 'render', '-R', REPO, '-t', 'render', '-n', 'Vídeos renderizados en Actions (se borran al publicar)']); } catch { /* otro job la creó a la vez */ } }
 
 // Ejecuta un comando y devuelve {code, out}; la salida también va al log.
 function correr(cmd, args, env = {}) {
@@ -49,7 +52,7 @@ const tieneAudio = (f) => ex('ffprobe', ['-v', 'error', '-select_streams', 'a', 
 // Genera el spec y renderiza <spec> -> <mp4>. Devuelve {ok, vozNeo, motivo}. «final» = ElevenLabs para Neo.
 function renderizar(id, w, specNombre, mp4, usarEleven, prefab) {
   const n = id.slice(0, 3);
-  const env = { NEO_VOZ: 'elevenlabs', ELEVEN_TIPO: 'episodios', ...(prefab ? { VOCES_PREFAB: prefab } : {}) };
+  const env = { NEO_VOZ: 'elevenlabs', ELEVEN_TIPO: 'episodios', ...(PREGEN ? { ELEVEN_SOLO_CACHE: '1' } : {}), ...(prefab ? { VOCES_PREFAB: prefab } : {}) };
   const out = `${w}/out`;
   if (!fs.existsSync(`${out}/${specNombre}.json`)) {
     fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
@@ -59,7 +62,7 @@ function renderizar(id, w, specNombre, mp4, usarEleven, prefab) {
   }
   const args = ['render/estudio/scripts/render.mjs', `${out}/${specNombre}.json`, mp4];
   if (usarEleven) args.push('--final');
-  const r = correr('node', args, { ELEVEN_CACHE: process.env.ELEVEN_CACHE || '/tmp/neogest-render/eleven-cache' });
+  const r = correr('node', args, { ...(PREGEN ? { ELEVEN_SOLO_CACHE: '1' } : {}), ELEVEN_CACHE: process.env.ELEVEN_CACHE || '/tmp/neogest-render/eleven-cache' });
   if (r.code === 3 || r.code === 4 || r.code === 6) return { ok: false, eleven: true, motivo: /ELEVEN_MOTIVO=(.*)/.exec(r.out)?.[1]?.trim() || (r.code === 3 ? 'presupuesto de ElevenLabs agotado' : r.code === 6 ? 'sin ELEVENLABS_API_KEY' : 'ElevenLabs devolvió error') };
   if (r.code || !fs.existsSync(mp4)) return { ok: false, motivo: `render.mjs salió con código ${r.code}: ` + r.out.trim().split('\n').slice(-3).join(' | ').slice(0, 300) };
   return { ok: true };
@@ -85,7 +88,7 @@ for (const id of pendientes) {
     // 1) Neo (ElevenLabs Johnny): clave, tope del mes y saldo real
     if (!sinNeo) {
       if (!KEY) sinNeo = 'sin ELEVENLABS_API_KEY';
-      else { const d = await disponible('episodios', KEY); if (d.disponible < 150) sinNeo = `presupuesto de ElevenLabs agotado (episodios: gastado ${d.gastado}/${d.tope} este mes${d.saldo ? `, saldo real ${d.saldo.limite - d.saldo.usados}` : ''})`; }
+      else if (!PREGEN) { const d = await disponible('episodios', KEY); if (d.disponible < 150) sinNeo = `presupuesto de ElevenLabs agotado (episodios: gastado ${d.gastado}/${d.tope} este mes${d.saldo ? `, saldo real ${d.saldo.limite - d.saldo.usados}` : ''})`; }
     }
     if (sinNeo) { esperaVoz(id, `neo sin cuota de ElevenLabs: ${sinNeo}`); esperas++; continue; }
     // 2) voces del reparto (Gemini): sin ellas el episodio espera, nunca edge-tts

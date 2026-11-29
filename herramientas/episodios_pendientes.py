@@ -4,40 +4,68 @@
 Pendiente = eps.json + post.json, sin video_externo y con < 3 intentos fallidos (o PIEZA indicada).
 Una pieza en espera de voz (`_espera_voz`) solo cuenta si pudo cambiar algo, para no gastar minutos de Actions en bucle:
 - espera de Neo/ElevenLabs («neo...»): solo si `node render/eleven_gasto.mjs puede episodios` dice que ya hay clave y caracteres;
-- espera de Gemini u otra: solo si pasó más de 25 min desde `_espera_voz_desde` (la cuota diaria se reinicia a las 09:00 de Madrid).
-Imprime el número; con --ids, los ids.
+- espera de Gemini u otra: solo si pasó el mínimo desde `_espera_voz_desde`: 12 min si AÚN QUEDA cuota Gemini hoy (los reintentos de
+  voces ya van DENTRO del job, voces_para_cola.py), 25 min si la cuota diaria está agotada (se reinicia a las 09:00 de Madrid).
+Imprime el número; con --ids, los ids (orden por hora de salida `cuando`).
 """
 import datetime as dt, json, os, subprocess, sys
 
-ids = []
-neo_ok = None
-solo = os.environ.get("PIEZA", "").strip()
-for n in sorted(os.listdir("cola")):
-    d = f"cola/{n}"
-    if not (os.path.exists(f"{d}/eps.json") and os.path.exists(f"{d}/post.json")):
-        continue
+MIN_CON_CUOTA = 12 * 60
+MIN_SIN_CUOTA = 25 * 60
+
+
+def queda_cuota_gemini():
+    """True si el contador diario (equipo/control/gemini_gasto.json, día de Pacífico) deja al menos una petición."""
     try:
-        p = json.load(open(f"{d}/post.json", encoding="utf-8"))
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import voces_para_cola as v
+        g = v.gasto_hoy()
+        return not g.get("agotado") and g.get("peticiones", 0) < v.CUOTA_DIA
     except Exception:
-        continue
-    if p.get("video_externo") or (solo and n != solo) or (not solo and (p.get("_intentos_render") or 0) >= 3):
-        continue
-    esp = p.get("_espera_voz")
-    if esp and not solo:
-        if str(esp).startswith("neo"):
-            if neo_ok is None:
-                try:
-                    neo_ok = subprocess.run(["node", "render/eleven_gasto.mjs", "puede", "episodios", "300"], capture_output=True, timeout=60).returncode == 0
-                except Exception:
-                    neo_ok = True
-            if not neo_ok:
-                continue
-        else:
-            try:
-                desde = dt.datetime.fromisoformat(p.get("_espera_voz_desde"))
-                if (dt.datetime.now(dt.timezone.utc) - desde).total_seconds() < 25 * 60:
+        return False
+
+
+def pendientes(solo="", ahora=None, neo_puede=None, cuota=None):
+    """Ids pendientes. `neo_puede` y `cuota` (callables) se inyectan en las pruebas."""
+    ahora = ahora or dt.datetime.now(dt.timezone.utc)
+    ids = []
+    neo_ok = None
+    min_gemini = None
+    for n in sorted(os.listdir("cola")):
+        d = f"cola/{n}"
+        if not (os.path.exists(f"{d}/eps.json") and os.path.exists(f"{d}/post.json")):
+            continue
+        try:
+            p = json.load(open(f"{d}/post.json", encoding="utf-8"))
+        except Exception:
+            continue
+        if p.get("video_externo") or (solo and n != solo) or (not solo and (p.get("_intentos_render") or 0) >= 3):
+            continue
+        esp = p.get("_espera_voz")
+        if esp and not solo:
+            if str(esp).startswith("neo"):
+                if neo_ok is None:
+                    try:
+                        neo_ok = neo_puede() if neo_puede else subprocess.run(["node", "render/eleven_gasto.mjs", "puede", "episodios", "300"], capture_output=True, timeout=60).returncode == 0
+                    except Exception:
+                        neo_ok = True
+                if not neo_ok:
                     continue
-            except Exception:
-                pass
-    ids.append(n)
-print("\n".join(ids) if "--ids" in sys.argv else len(ids))
+            else:
+                if min_gemini is None:
+                    min_gemini = MIN_CON_CUOTA if (cuota or queda_cuota_gemini)() else MIN_SIN_CUOTA
+                try:
+                    desde = dt.datetime.fromisoformat(p.get("_espera_voz_desde"))
+                    if desde.tzinfo is None:
+                        desde = desde.replace(tzinfo=dt.timezone.utc)
+                    if (ahora - desde).total_seconds() < min_gemini:
+                        continue
+                except Exception:
+                    pass
+        ids.append((str(p.get("cuando") or "9"), n))
+    return [n for _, n in sorted(ids)]
+
+
+if __name__ == "__main__":
+    ids = pendientes(os.environ.get("PIEZA", "").strip())
+    print("\n".join(ids) if "--ids" in sys.argv else len(ids))
