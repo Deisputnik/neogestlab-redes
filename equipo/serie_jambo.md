@@ -2,6 +2,13 @@
 
 Esta es la única versión vigente. Recoge las órdenes del dueño hasta el 27/11/2026 por la noche y sustituye a todo lo anterior (oficina, jefa y empleados, episodios de 15-25 s, créditos de reparto, voz arrastrada o cantarina de Jambo): eso ya no vale y se ha borrado de aquí para no confundir. El historial está en git. La cadencia de publicación es la de `equipo/DIRECTIVA_VIGENTE.md` §8.
 
+
+## ORDEN 29/11/2026 · Neo todos los días y nunca un hueco vacío (orden prioritaria del dueño)
+- **Hoy 29/11: 5 publicaciones con Neo** (episodios de El Jambo en los que Neo resuelve y remata), como compensación por el día sin publicar: huecos 12:40, 14:30, 16:30, 19:40 y 21:30 (Madrid), separados ≥ 100 min. Si un episodio no está aprobado a tiempo, lo cubre el relevo con la siguiente aprobada; el hueco no se queda vacío.
+- **Neo es la constante de la serie:** sale en TODOS los episodios y el remate de cada uno es suyo (giro + enseñanza). Voz de Neo: Johnny de ElevenLabs en cuanto Mejora lo implante (§6 de la directiva); hasta entonces, la de Gemini con «Neo» en el lexicón de control.
+- **Reserva de episodios:** el equipo mantiene SIEMPRE al menos 3 episodios aprobados con vídeo esperando en cola (medio día de parrilla). El Guionista tiene ya 11 guiones listos; el cuello de botella es el render, por eso el Creador pasa a rendir en tanda (varios episodios por pasada).
+- **Nada de piezas sin `cuando`** ni sin plan B: un episodio sin hora no existe para el ciclo.
+
 ## 1. Qué es la serie
 Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo de las comedias americanas de casa. Una inteligencia artificial, Neo, resuelve los líos de la casa y de la vida diaria. Quien la ve tiene que pensar «eso me pasa a mí» y «anda, para eso sirve la IA».
 
