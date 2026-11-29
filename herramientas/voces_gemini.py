@@ -281,6 +281,10 @@ def cortar(pedido, out, modelo_whisper=None):
     from faster_whisper import WhisperModel
     modelo_whisper = modelo_whisper or os.environ.get("VOCES_WHISPER", "small")
     ff = os.environ.get("FFMPEG", "ffmpeg"); wm = WhisperModel(modelo_whisper, device="cpu", compute_type="int8"); ok = True; kw_w = _kw_whisper(wm)
+    # 29/11/2026: la COMPROBACIÓN (¿dice el guion?) usa el mismo modelo que el control final (control_audio.transcribir, medium); la primera pasada
+    # sobre el lote solo sirve para localizar y cortar (small basta y es ~3x más rápido).
+    mc = os.environ.get("VOCES_WHISPER_CHECK", os.environ.get("CONTROL_WHISPER", "medium"))
+    wc = wm if mc == modelo_whisper else WhisperModel(mc, device="cpu", compute_type="int8"); kw_c = _kw_whisper(wc)
     for ep in [fusionar(pedido)]:
         n = "lote"; manifiesto = {}; informe = {}
         for quien in dict.fromkeys(e["h"] for e in ep["escenas"] if e.get("h") and e.get("v")):
@@ -363,7 +367,7 @@ def cortar(pedido, out, modelo_whisper=None):
                 # tiempos de palabra medidos sobre el mp3 FINAL (segunda pasada de Whisper, solo esa réplica)
                 fin_raw = subprocess.run([ff, "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
                 y = np.frombuffer(fin_raw, np.int16).astype(np.float32) / 32768; real = len(y) / 16000
-                s2, _ = wm.transcribe(y, language="es", word_timestamps=True, **kw_w); r2 = [(w.word, w.start, w.end) for sg in s2 for w in sg.words if _norm(w.word)]
+                s2, _ = wc.transcribe(y, language="es", word_timestamps=True, **kw_c); r2 = [(w.word, w.start, w.end) for sg in s2 for w in sg.words if _norm(w.word)]
                 m2 = difflib.SequenceMatcher(None, [nz(w) for w, _ in pal], [nz(w) for w, _, _ in r2], autojunk=False); tiempos = [None] * len(pal)
                 for a_, b_, size in m2.get_matching_blocks():
                     for d in range(size):
@@ -382,16 +386,20 @@ def cortar(pedido, out, modelo_whisper=None):
                         j += 1
                 words = [{"w": w.strip(".,;:¡!¿?…«»"), "s": round(max(0, s_), 3), "e": round(min(max(en, s_ + 0.05), real), 3)} for (w, _), (s_, en) in zip(pal, tiempos)]
                 oido = " ".join(w.strip() for w, _, _ in r2); oidas = {nz(w) for w, _, _ in r2}
-                faltan = [w for w in claras_en(e["v"], e.get("_claras") or CLARAS_FIJAS) if nz(w) not in oidas]
+                try:   # claras: coincidencia exacta, pero «Sindy»/«Cindy» suenan igual (misma clave fonética, sin distancia)
+                    import control_audio as ca0; fon = ca0._fon
+                except Exception:
+                    fon = lambda w: w
+                oidas_f = {fon(o) for o in oidas}
+                faltan = [w for w in claras_en(e["v"], e.get("_claras") or CLARAS_FIJAS) if nz(w) not in oidas and fon(nz(w)) not in oidas_f]
                 try:   # 28/11/2026: el MISMO comparador que usa Calidad (control_audio.py), réplica a réplica, antes de mezclar
                     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import control_audio as ca_
-                    f_, s_ = ca_.verificar(" ".join(w for w, _ in pal), oido, jambo_txt=" ".join(w for w, _ in pal) if quien == "jambo" else None)
-                    f_, s_ = ca_._quitar_cercanas(f_, s_)
+                    f_, s_ = ca_.verificar_replica(" ".join(w for w, _ in pal), oido, es_jambo=(quien == "jambo"))
                 except Exception as ex_:
                     f_, s_ = [], []; print("aviso: control_audio no disponible:", ex_)
                 s_ = [w for w in s_ if _norm(w) not in INTERJ]
                 try:   # «Handa» por «Manda»: a una letra de una palabra de la réplica = error de Whisper, no de la voz
-                    s_ = [w for w in s_ if not any(ca_._distancia(ca_._clave(_norm(w)), ca_._clave(_norm(x))) <= 1 for x, _ in pal)]
+                    s_ = [w for w in s_ if not any(ca_._distancia(ca_._fon(_norm(w)), ca_._fon(_norm(x))) <= 1 for x, _ in pal)]
                 except Exception:
                     pass   # una interjección suelta de más («¡Ah!», «vale») no es un fallo
                 if faltan or f_ or s_:   # 28/11/2026: no se oye bien -> esta réplica se repite (reparar) antes de mezclar

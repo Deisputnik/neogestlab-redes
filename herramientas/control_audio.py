@@ -148,22 +148,53 @@ def _cec(w):
     return re.sub(r"c(?=[ei])", "s", w).replace("z", "s")
 
 
+def _fon(w):
+    """Clave FONÉTICA española (29/11/2026) de una palabra ya normalizada (minúsculas, sin tildes, a-z0-9): b=v, h muda, ll=y, qu/c(a,o,u)=k,
+    c(e,i)=z=s (seseo/ceceo tolerante), g(e,i)=j, x=ks, letras dobles = una (salvo rr: pero/perro son distintas). Se aplica a AMBOS lados."""
+    w = w.replace("ch", "ĉ"); w = re.sub(r"qu(?=[ei])", "k", w); w = re.sub(r"c(?=[ei])", "s", w); w = w.replace("c", "k").replace("z", "s")
+    w = w.replace("ll", "y").replace("v", "b").replace("h", "").replace("w", "u").replace("x", "ks"); w = re.sub(r"g(?=[ei])", "j", w)
+    w = re.sub(r"([a-qs-z0-9])\1+", r"\1", w)   # dobles letras (todas menos rr)
+    return w.replace("ĉ", "ch")
+
+
+def _es_numero(w):
+    return w in _NUMW or any(c.isdigit() for c in w)
+
+
+def _cerca(a, b, jambo=False):
+    """Una letra de diferencia FONÉTICA entre palabras largas (29/11/2026): Whisper oye «yacuci» por «jacuzzi», «deramas» por «derramas».
+    Solo palabras de >= 6 letras, nunca números, y la última letra tiene que coincidir (así «vecino»/«vecina» o «tarjeta»/«tarjetas» siguen
+    siendo palabra cambiada). Jambo (jerga andaluza que Whisper no transcribe literal: «al oro» por «al loro», «fíjame» por «fíame»):
+    >= 4 letras y sin la regla de la última letra. Una diferencia de dos letras («alorgo», «cigarriquillo» por «cigarro, quillo») NO pasa."""
+    if _es_numero(a) or _es_numero(b):
+        return False
+    fa, fb = _fon(a), _fon(b)
+    if jambo:
+        return max(len(fa), len(fb)) >= 4 and _distancia(fa, fb) <= 1
+    return min(len(fa), len(fb)) >= 6 and fa[-1:] == fb[-1:] and _distancia(fa, fb) <= 1
+
+
 def igual(a, b):
     if a == b: return True
     if a.endswith(("cientas", "cientos")) and b.endswith(("cientas", "cientos")) and a[:-2] == b[:-2]: return True
     ka, kb = _clave(a), _clave(b)
     if ka == kb or any((a in h or ka in h) and (b in h or kb in h) for h in _PREP["grupos"]): return True
-    return bool(_JAMBO) and a in _JAMBO and _cec(ka) == _cec(kb)
+    if not _es_numero(a) and not _es_numero(b) and _fon(a) == _fon(b): return True
+    if bool(_JAMBO) and a in _JAMBO and _cec(ka) == _cec(kb): return True
+    if _cerca(a, b, bool(_JAMBO) and (a in _JAMBO or b in _JAMBO)): return True
+    return False
 
 
 def unir(esp, got):
     """Palabras que Whisper parte o pega («prueba la» = «pruébala», «léelos» = «lee los», «noventa» = «no venta»):
     solo se unen dos palabras si su suma es EXACTAMENTE (en fonética) una palabra del otro texto; nada se inventa."""
     def une(a, b):
-        ks = {_clave(x) for x in b}
+        ks = {_clave(x) for x in b}; kf = {_fon(x) for x in b}
+        def hay(w):   # la suma es una palabra del otro texto (exacta en fonética, o a una letra si es larga: «de»+«ramas» ~ «derramas»)
+            return _clave(w) in ks or _fon(w) in kf or any(_cerca(w, x) for x in b)
         out, i = [], 0
         while i < len(a):
-            if i + 1 < len(a) and _clave(a[i] + a[i + 1]) in ks and not (_clave(a[i]) in ks and _clave(a[i + 1]) in ks):
+            if i + 1 < len(a) and hay(a[i] + a[i + 1]) and not (_clave(a[i]) in ks and _clave(a[i + 1]) in ks):
                 out.append(a[i] + a[i + 1]); i += 2
             else:
                 out.append(a[i]); i += 1
@@ -217,7 +248,8 @@ def transcribir(v, lex=None):
     entrenamiento sobre silencio o música sola; ver HALUCINACIONES_CONOCIDAS)."""
     import inspect
     from faster_whisper import WhisperModel
-    m = WhisperModel("small", device="cpu", compute_type="int8")
+    # 29/11/2026: medium (antes small), igual que la comprobación de voces_gemini.cortar, para que las dos coincidan. CONTROL_WHISPER=small lo revierte.
+    m = WhisperModel(os.environ.get("CONTROL_WHISPER", "medium"), device="cpu", compute_type="int8")
     ctx = str((lex or LEXICO).get("contexto_whisper") or "").strip()
     kw = {}
     if ctx:
@@ -251,6 +283,15 @@ def verificar(guion_txt, texto, lex=None, jambo_txt=None):
         _JAMBO = set()
 
 
+def verificar_replica(guion, oido, es_jambo=False):
+    """Decisión «¿esta réplica dice el guion?» (voces_gemini.cortar y pruebas): (faltan, sobran) que quedan sin pareja. Palabras: comparación
+    fonética (ver _fon/_cerca), números exactos, jerga/alias del léxico; sobrantes a una letra de una palabra del guion = error de Whisper."""
+    f, s = verificar(guion, oido, jambo_txt=guion if es_jambo else None)
+    f, s = _quitar_cercanas(f, s)
+    esp = _tokens(guion)
+    return f, [w for w in s if not any(_distancia(_fon(w), _fon(x)) <= 1 for x in esp)]
+
+
 SIL_PROMO = 1.5          # silencio máximo entre frases en promos de app (DIRECTIVA §5)
 TOLERANCIA_VOZ = 0.03    # fracción de palabras sin pareja cercana que se tolera como aviso
 
@@ -272,7 +313,7 @@ def _quitar_cercanas(faltan, sobran):
     f2, s2 = [], list(sobran)
     for w in faltan:
         lim = 1 if len(w) <= 4 else 2
-        k = next((i for i, x in enumerate(s2) if _distancia(_clave(w), _clave(x)) <= lim), None)
+        k = next((i for i, x in enumerate(s2) if _distancia(_fon(w), _fon(x)) <= lim), None)
         if k is None: f2.append(w)
         else: s2.pop(k)
     return f2, s2
