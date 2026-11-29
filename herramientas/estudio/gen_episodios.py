@@ -257,7 +257,7 @@ async def main():
                 for cc in cierre_cast:
                     if cc["who"] not in vistos: cc["intro"] = True; vistos[cc["who"]] = True
                 scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, "characters": cierre_cast, "shot": "general", "voice": voice,
-                               "texts": [{"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "y": 0.12, "sfx": "impacto"}, {"id": uid(), "text": e["t"], "style": "hook", "anim": "pop", "start": 0.5, "y": 0.26}]}); tipo[scenes[-1]["id"]] = "cierre"; continue
+                               "texts": [{"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "y": 0.12, "sfx": "impacto"}] + ([] if re.sub(r"\W+", " ", e["t"]).strip().lower() == re.sub(r"\W+", " ", ep["moraleja"]).strip().lower() else [{"id": uid(), "text": e["t"], "style": "hook", "anim": "pop", "start": 0.5, "y": 0.26}])}); tipo[scenes[-1]["id"]] = "cierre"; continue  # 29/11: sin caja central si repite la moraleja (rechazo de 537: tres rótulos con la misma frase)
             p = e["p"] or [e["h"]]; xs = {}
             if "felipe" in p: xs["felipe"] = 0.3
             for w in p:
