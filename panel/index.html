@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Neogest Lab · Panel de publicaciones</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--bor:#262b36;--tx:#e8e8ea;--mut:#9aa1ae;--ac:#2ee6d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:14px}
+main{max-width:1100px;margin:0 auto;padding:20px 14px 48px}
+h1{font-size:20px;margin:0}h1 span{color:var(--ac)}
+.sub{color:var(--mut);font-size:12px;margin:2px 0 16px}
+.cont{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.cont div{background:var(--card);border:1px solid var(--bor);border-radius:10px;padding:12px}
+.cont b{display:block;font-size:26px}.cont small{color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
+select,button{background:var(--card);color:var(--tx);border:1px solid var(--bor);border-radius:8px;padding:7px 10px;font:inherit;cursor:pointer}
+button.on{border-color:var(--ac);color:var(--ac)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:22px}
+.cab{color:var(--mut);font-size:11px;text-align:center;padding:2px}
+.dia{background:var(--card);border:1px solid var(--bor);border-radius:8px;min-height:84px;padding:4px;overflow:hidden}
+.dia.hoy{border-color:var(--ac)}.dia.fuera{opacity:.45}
+.dia .n{font-size:11px;color:var(--mut)}
+.ev{display:block;font-size:11px;margin-top:3px;padding:2px 5px;border-radius:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#0f1115;text-decoration:none}
+.e-publicado{background:#4ade80}.e-aprobado{background:#2ee6d6}.e-esperando-voz{background:#fbbf24}.e-en-render{background:#60a5fa}.e-rechazado{background:#f87171}.e-pendiente{background:#c4c8d0}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--bor);vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:12px}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;color:#0f1115}
+a{color:var(--ac)}
+footer{margin-top:28px;color:var(--mut);font-size:12px;text-align:center}
+@media(max-width:640px){.ev{font-size:9px}.dia{min-height:60px}th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1><span>Neogest Lab</span> · Panel de publicaciones</h1>
+<div class="sub" id="gen">Cargando…</div>
+<div class="cont" id="cont"></div>
+<div class="bar">
+ <button id="vS" class="on">Semana</button><button id="vM">Mes</button>
+ <button id="ant">‹</button><strong id="rango"></strong><button id="sig">›</button><button id="hoy">Hoy</button>
+</div>
+<div class="cal" id="cal"></div>
+<div class="bar">
+ <select id="fe"><option value="">Todos los estados</option></select>
+ <select id="fr"><option value="">Todas las redes</option></select>
+ <span id="num" class="sub"></span>
+</div>
+<table><thead><tr><th>Cuándo</th><th>Pieza</th><th>Tipo</th><th>Redes</th><th>Estado</th><th>Calidad</th><th>Enlace</th></tr></thead><tbody id="lista"></tbody></table>
+<footer>By Neogest Lab</footer>
+</main>
+<script>
+(function(){
+"use strict";
+var ESTADOS=["publicado","aprobado","esperando voz","en render","pendiente","rechazado"];
+var COL={"publicado":"#4ade80","aprobado":"#2ee6d6","esperando voz":"#fbbf24","en render":"#60a5fa","rechazado":"#f87171","pendiente":"#c4c8d0"};
+var $=function(i){return document.getElementById(i)};
+var items=[],vista="S",ancla=new Date();
+var TZ="Europe/Madrid";
+function ymd(d){return new Intl.DateTimeFormat("sv-SE",{timeZone:TZ}).format(d)}
+function fecha(it){var s=it.publicado_en||it.cuando;var d=s?new Date(s):null;return d&&!isNaN(d)?d:null}
+function hora(d){return new Intl.DateTimeFormat("es-ES",{timeZone:TZ,day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).format(d)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function slug(s){return s.replace(/ /g,"-")}
+function cargar(){
+ fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
+  items=d.items||[];
+  $("gen").textContent="Actualizado: "+(d.generado?hora(new Date(d.generado)):"—")+" (hora de España)";
+  var redes={};items.forEach(function(i){i.redes.forEach(function(r){redes[r]=1})});
+  ESTADOS.forEach(function(e){var o=el("option",null,e);o.value=e;$("fe").appendChild(o)});
+  Object.keys(redes).sort().forEach(function(r){var o=el("option",null,r);o.value=r;$("fr").appendChild(o)});
+  pintar();
+ }).catch(function(){$("gen").textContent="No se pudo cargar data.json"});
+}
+function filtrados(){var e=$("fe").value,r=$("fr").value;
+ return items.filter(function(i){return(!e||i.estado===e)&&(!r||i.redes.indexOf(r)>=0)})}
+function contadores(){
+ var hoy=ymd(new Date()),pub=0,cola=0,voz=0,rech=0;
+ items.forEach(function(i){var d=fecha(i);
+  if(i.estado==="publicado"&&d&&ymd(d)===hoy)pub++;
+  if(i.estado==="aprobado"||i.estado==="pendiente"||i.estado==="en render")cola++;
+  if(i.estado==="esperando voz")voz++;
+  if(i.estado==="rechazado")rech++;});
+ var c=$("cont");c.textContent="";
+ [["Publicados hoy",pub],["En cola",cola],["Esperando voz",voz],["Rechazados",rech]].forEach(function(p){
+  var d=el("div");d.appendChild(el("b",null,p[1]));d.appendChild(el("small",null,p[0]));c.appendChild(d)});
+}
+function inicio(){var d=new Date(ancla);d.setHours(12,0,0,0);
+ if(vista==="S"){var w=(d.getDay()+6)%7;d.setDate(d.getDate()-w)}
+ else{d.setDate(1);var w2=(d.getDay()+6)%7;d.setDate(d.getDate()-w2)}
+ return d}
+function calendario(){
+ var cal=$("cal");cal.textContent="";
+ ["L","M","X","J","V","S","D"].forEach(function(n){cal.appendChild(el("div","cab",n))});
+ var ini=inicio(),n=vista==="S"?7:42,hoy=ymd(new Date()),mes=ancla.getMonth();
+ var porDia={};filtrados().forEach(function(i){var d=fecha(i);if(d){var k=ymd(d);(porDia[k]=porDia[k]||[]).push(i)}});
+ for(var k=0;k<n;k++){
+  var d=new Date(ini);d.setDate(ini.getDate()+k);var key=ymd(d);
+  var c=el("div","dia"+(key===hoy?" hoy":"")+(vista==="M"&&d.getMonth()!==mes?" fuera":""));
+  c.appendChild(el("div","n",d.getDate()+(d.getDate()===1||k===0?" "+d.toLocaleDateString("es-ES",{month:"short"}):"")));
+  (porDia[key]||[]).sort(function(a,b){return fecha(a)-fecha(b)}).forEach(function(i){
+   var a=el(i.enlaces&&i.enlaces.instagram?"a":"span","ev e-"+slug(i.estado),new Intl.DateTimeFormat("es-ES",{timeZone:TZ,hour:"2-digit",minute:"2-digit"}).format(fecha(i))+" "+i.titulo);
+   a.title=i.titulo+" · "+i.estado;if(a.tagName==="A"){a.href=i.enlaces.instagram;a.target="_blank";a.rel="noopener"}
+   c.appendChild(a)});
+  cal.appendChild(c)}
+ var f=new Date(ini);f.setDate(ini.getDate()+n-1);
+ $("rango").textContent=vista==="S"?ini.toLocaleDateString("es-ES",{day:"numeric",month:"short"})+" – "+f.toLocaleDateString("es-ES",{day:"numeric",month:"short",year:"numeric"}):ancla.toLocaleDateString("es-ES",{month:"long",year:"numeric"});
+}
+function lista(){
+ var t=$("lista");t.textContent="";var xs=filtrados().slice().sort(function(a,b){return(fecha(b)||0)-(fecha(a)||0)});
+ $("num").textContent=xs.length+" piezas";
+ xs.forEach(function(i){var d=fecha(i),tr=el("tr");
+  tr.appendChild(el("td",null,d?hora(d):"—"));
+  tr.appendChild(el("td",null,i.titulo));
+  tr.appendChild(el("td",null,i.tipo));
+  tr.appendChild(el("td",null,i.redes.join(", ")));
+  var td=el("td"),tg=el("span","tag",i.estado);tg.style.background=COL[i.estado]||"#ccc";td.appendChild(tg);tr.appendChild(td);
+  tr.appendChild(el("td",null,i.calidad==null?"—":i.calidad));
+  var te=el("td");Object.keys(i.enlaces||{}).forEach(function(r){var a=el("a",null,r.slice(0,2).toUpperCase());a.href=i.enlaces[r];a.target="_blank";a.rel="noopener";te.appendChild(a);te.appendChild(document.createTextNode(" "))});
+  tr.appendChild(te);t.appendChild(tr)});
+}
+function pintar(){contadores();calendario();lista()}
+function mover(s){if(vista==="S")ancla.setDate(ancla.getDate()+7*s);else ancla.setMonth(ancla.getMonth()+s,1);pintar()}
+$("vS").onclick=function(){vista="S";$("vS").className="on";$("vM").className="";pintar()};
+$("vM").onclick=function(){vista="M";$("vM").className="on";$("vS").className="";pintar()};
+$("ant").onclick=function(){mover(-1)};$("sig").onclick=function(){mover(1)};
+$("hoy").onclick=function(){ancla=new Date();pintar()};
+$("fe").onchange=pintar;$("fr").onchange=pintar;
+cargar();setInterval(function(){location.reload()},30*60*1000);
+})();
+</script>
+</body>
+</html>
