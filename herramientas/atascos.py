@@ -49,6 +49,16 @@ def _fecha(s):
         return None
 
 
+def _arreglo_rechazada(cal, carpeta):
+    """Si la nota de Calidad propone «renderizar en Neogest Studio», se sustituye por la vía de spec.json (29/11/2026)."""
+    txt = str(cal.get("como_arreglarlo") or "ver calidad.json")
+    if "neogest studio" in txt.lower():
+        if os.path.exists(os.path.join(carpeta, "spec.json")):
+            return "lo renderiza render_piezas.yml (lo lanza el Controlador)"
+        return "sin spec.json: el Creador debe escribir cola/<id>/spec.json"
+    return txt[:260]
+
+
 def diagnosticar(ahora=None):
     ahora = ahora or dt.datetime.now(UTC)
     out = []
@@ -93,8 +103,10 @@ def diagnosticar(ahora=None):
             if externo:
                 motivo, rol, arreglo = "esperando al ciclo (descarga del vídeo externo)", "Supervisor", "si pasa de 1 h, lanzar ciclo.yml"
             elif sin_escenas:
-                motivo, rol, arreglo = "episodio del estudio sin vídeo: nadie lo ha renderizado en Neogest Studio", "Creador", \
-                    "renderizar en Neogest Studio (herramientas/estudio/LEEME.md) y poner video_externo + renderizado:false"
+                spec_ok = os.path.exists(os.path.join(d, "spec.json"))
+                motivo, rol = "episodio sin vídeo todavía (sin render)", "Creador" if not spec_ok else "Supervisor"
+                arreglo = ("lo renderiza render_piezas.yml (lo lanza el Controlador)" if spec_ok
+                           else "sin spec.json: el Creador debe escribir cola/<id>/spec.json")
             else:
                 motivo, rol, arreglo = "pendiente de render del ciclo", "Supervisor", "si pasa de 1 h, lanzar ciclo.yml"
             out.append({**base, "tipo": "sin_render", "rol": rol, "urgencia": urg, "motivo": motivo, "arreglo": arreglo})
@@ -108,7 +120,7 @@ def diagnosticar(ahora=None):
             continue
         out.append({**base, "tipo": "rechazada", "rol": "Creador", "urgencia": urg, "nota": cal.get("nota"),
                     "motivo": "; ".join(_motivos(cal.get("motivos")) or [str(cal.get("comentario") or "")])[:260],
-                    "arreglo": str(cal.get("como_arreglarlo") or "ver calidad.json")[:260]})
+                    "arreglo": _arreglo_rechazada(cal, d)})
     out.sort(key=lambda x: (-x.get("urgencia", 0), x.get("horas_para_salir") if x.get("horas_para_salir") is not None else 9e9))
     return out
 

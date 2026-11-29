@@ -93,3 +93,12 @@ jobs:
           if [ "$(hace redes_zernio.yml)" -ge 50 ]; then
             gh workflow run redes_zernio.yml -R "$REPO" --ref main || echo "no se pudo lanzar zernio"
           fi
+
+          # 29/11/2026 (Centro de control): render de las piezas con spec.json (antes solo cron 7,37 que GitHub casi nunca dispara)
+          if [ "$(hace render_piezas.yml)" -ge 25 ]; then
+            gh workflow run render_piezas.yml -R "$REPO" --ref main || echo "no se pudo lanzar render_piezas"
+          fi
+          # 29/11/2026: Controlador de atascos (acciones mecánicas; ver herramientas/controlador.py)
+          if [ "$(hace controlador.yml)" -ge 12 ]; then
+            gh workflow run controlador.yml -R "$REPO" --ref main || echo "no se pudo lanzar controlador"
+          fi
