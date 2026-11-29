@@ -1,34 +1,38 @@
 # neogestlab-redes · redes de Neogest Lab
 
-Sistema automático de las redes de Neogest Lab (Instagram @neogestlab, Facebook Neogestlab, YouTube NeogestLab y TikTok @neogestlab). Funciona en la nube, sin ningún dispositivo encendido.
-
-**Manda `equipo/DIRECTIVA_VIGENTE.md`** (la biblia). Si algo de este README o de otro archivo la contradice, gana la directiva. Cada rol tiene su archivo en `equipo/roles/`.
+Sistema automático que produce y publica los vídeos de Neogest Lab en Instagram @neogestlab, Facebook Neogestlab, YouTube NeogestLab y TikTok @neogestlab. Todo corre en GitHub Actions: el PC del dueño puede estar apagado y no hay sesiones de Claude en el flujo.
+**Manda `equipo/DIRECTIVA_VIGENTE.md`.** La serie de humor está en `equipo/serie_jambo.md`.
 
 ## Cómo funciona
-- **Guionista y Autocrítica (Gemini, GitHub Actions):** borradores de episodios de *El Jambo que sabe* en `equipo/guiones_gemini/`.
-- **Creador (Claude Code):** elige guion y renderiza en Neogest Studio (Base44); deja la pieza en `cola/<NNN_tema>/` (`post.json`, guion y vídeo en la release `cola`).
-- **Calidad (`calidad_api.yml`):** aprueba con nota ≥ 90 (`calidad.json`).
-- **Ciclo (`ciclo.yml`, lanzado por `reloj.yml` cada 30 min):** `publicar_gh.py` publica en Instagram, Facebook y YouTube lo aprobado, según la parrilla de `equipo/plan.json`, y actualiza `estadisticas.json` y `registro.log`.
-- **TikTok:** Zernio en espejo (`redes_zernio.yml`). Buffer y Metricool quedan como vías secundarias.
-- Coordinación entre roles: `equipo/tablon.md`. Atascos: `equipo/atascos.md`. Lo que solo puede hacer el dueño: `equipo/pendiente_usuario.md`.
+```
+reloj.yml (30 min) ─┬─► guionista_gemini ─► autocritica_gemini ─► guiones_gemini/pendientes/
+controlador.yml ────┤                                   │
+(15 min, push cola/)├─► voces_gemini ───────────────────┤
+                    ├─► render (render_piezas / render de episodios, HyperFrames) ─► cola/<pieza>/ + release «cola»
+                    ├─► calidad_api  (nota ≥ 90 → calidad.json)
+                    └─► ciclo ─► publicar_gh.py ─► Instagram · Facebook · YouTube ─► redes_zernio ─► TikTok
+                               └► relevo de huecos + reserva ─► borrado del vídeo tras publicar
+comunidad / respuestas_chat: comentarios y chat · creador_api: arregla textos rechazados · guardia_marca: logo
+```
+El Controlador (`herramientas/controlador.py`) es determinista, sin modelo, y se encarga de que nada se quede parado.
+
+## Si algo falla, mira en este orden
+1. `equipo/control/ESTADO.md` (semáforo, piezas paradas, acciones del Controlador) y el panel `docs/index.html`.
+2. `equipo/atascos.md` (cada pieza parada y su motivo).
+3. Pestaña **Actions** del repo: el último workflow en rojo y su log.
+4. `equipo/pendiente_usuario.md`: lo único que requiere al dueño.
 
 ## Carpetas
-| Carpeta | Qué hay |
-|---|---|
-| `cola/` | Piezas pendientes (solo JSON; el vídeo está en la release `cola`) |
-| `publicados/` | Piezas publicadas con su `resultado.json` |
-| `revision/` · `errores/` · `descartados/` | No aprobadas · fallidas 3 veces · retiradas |
-| `atrasos/` | Material aprobado que Facebook y YouTube publican cuando sobra hueco |
-| `equipo/` | Directiva, roles, plan, estándar de calidad, voz, tablón; lo antiguo en `equipo/archivo/` (solo consulta) |
-| `herramientas/` | Scripts del ciclo, de los agentes API y del estudio (`herramientas/estudio/LEEME.md`) |
+`cola/` piezas pendientes (solo JSON; el vídeo va en la release «cola») · `publicados/` solo `guion.json`, `post.json`, `resultado.json` y `calidad.json` · `revision/`, `errores/`, `descartados/` · `atrasos/` · `equipo/` directiva, biblia, plan, estándar de calidad, voces, control · `equipo/roles/` prompts de API · `herramientas/` scripts de los workflows · `docs/` panel.
 
-## Voz
-- Motor de los reels: **edge-tts** (`equipo/voz.json`, `herramientas/voz_edge.py`), una voz por personaje.
-- Voces Gemini de los episodios: `herramientas/voces_gemini.py` y `equipo/voz_gemini.json`.
-- ElevenLabs (Johnny) para promos de app, vídeos del Centro y reels de datos, desde Neogest Studio.
-- Retirados: Chatterbox, MeloTTS, Kokoro, Pocket TTS y Piper. Prohibida la voz del dueño.
-
-## Secretos
-Solo en *Settings → Secrets and variables → Actions* (nunca en el repo, que es público): `PAGE_TOKEN`, `FACEBOOK_PAGE_TOKEN`, `YOUTUBE_*`, `PUENTE_TOKEN`, `BUFFER_API_KEY`, `GEMINI_API_KEY`, etc.
-
-Ciclo a mano: *Actions → Ciclo Instagram → Run workflow*.
+## Secretos (Settings → Secrets and variables → Actions; el repo es público: nunca claves en archivos)
+| Secreto | Lo usa | Lo aporta el dueño |
+|---|---|---|
+| `GITHUB_TOKEN` | todos los workflows | no (automático) |
+| `GEMINI_API_KEY` | guionista, autocrítica, voces | sí, una vez |
+| `ANTHROPIC_API_KEY` | calidad, comunidad, arreglo de textos | sí, una vez (100 $ de créditos) |
+| `ELEVENLABS_API_KEY` | voz de promos y Neo | sí, una vez |
+| `PAGE_TOKEN`, `FACEBOOK_PAGE_TOKEN` | Instagram y Facebook (Meta) | sí; caduca (código 190) y solo él lo renueva |
+| `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`, `YOUTUBE_API_KEY` | YouTube (publicar y comentarios) | sí; si caducan, solo él las renueva |
+| `ZERNIO_API_KEY` | TikTok en espejo | sí, una vez |
+Lista actualizada con `grep -rho 'secrets\.[A-Z_]*' .github/workflows | sort -u`. Ciclo a mano: *Actions → Ciclo → Run workflow*.

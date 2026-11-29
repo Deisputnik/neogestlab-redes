@@ -18,6 +18,8 @@ on:
       - "Render · piezas con spec.json (HyperFrames, gratis)"
       - "Calidad · API directa (piloto créditos API, 18/11/2026)"
       - "Creador · API directa, piloto texto (18/11/2026)"
+      - "Render · episodios de El Jambo (estudio en Actions, sin Base44)"
+      - "Guionista · El Jambo vía Gemini (API, 17/11/2026)"
     types: [completed]
 
 permissions:
@@ -30,6 +32,9 @@ concurrency:
 
 jobs:
   controlador:
+    # Sin bucles (29/11/2026): este job escribe en cola/ y el trigger push reacciona a cola/**. Sus commits van con GITHUB_TOKEN (que no
+    # dispara workflows de push) y con «[skip ci]»; además, un push hecho por el propio github-actions[bot] se ignora aquí.
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
@@ -44,7 +49,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Controlador (reglas R1-R4)
+      - name: Controlador (reglas R1-R9; R6 monta episodios y R9 borra expiradas en cola/ antes del commit)
         run: python3 herramientas/controlador.py
 
       - name: Panel (docs/index.html)
@@ -54,7 +59,8 @@ jobs:
         run: |
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
-          for p in equipo/control docs/index.html equipo/tablon.md; do
+          # cola/ (montajes de R6 y borrados de R9) y equipo/guiones_gemini/ (guiones procesados o descartados) además del estado y el panel
+          for p in equipo/control docs/index.html equipo/tablon.md cola equipo/guiones_gemini; do
             [ -e "$p" ] && git add -A -- "$p"
           done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
