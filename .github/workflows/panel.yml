@@ -1,0 +1,46 @@
+name: Panel (calendario de publicaciones)
+
+# 29/11/2026: genera panel/data.json con herramientas/generar_panel.py y publica el panel en GitHub Pages
+# como artefacto de Pages. NO commitea nada al repo. Incluye también docs/ para no perder la página actual.
+# REQUISITO: Settings > Pages > Source = «GitHub Actions» (si sigue en «Deploy from a branch», el paso deploy fallará
+# y la página de docs/ seguirá como estaba). Panel en /panel/.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"          # cada hora, minuto 23 (evita la hora en punto)
+  workflow_run:
+    workflows: ["Ciclo Instagram"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: panel-pages
+  cancel-in-progress: true
+
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar data.json
+        run: python3 herramientas/generar_panel.py
+      - name: Montar sitio
+        run: |
+          mkdir -p _site
+          [ -d docs ] && cp -r docs/. _site/ || true
+          mkdir -p _site/panel
+          cp panel/index.html panel/data.json _site/panel/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
