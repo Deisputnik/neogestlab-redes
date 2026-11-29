@@ -7,6 +7,7 @@ Esta es la única versión vigente. Recoge las órdenes del dueño hasta el 27/1
 - **Hoy 29/11: 5 publicaciones con Neo** (episodios de El Jambo en los que Neo resuelve y remata), como compensación por el día sin publicar: huecos 12:40, 14:30, 16:30, 19:40 y 21:30 (Madrid), separados ≥ 100 min. Si un episodio no está aprobado a tiempo, lo cubre el relevo con la siguiente aprobada; el hueco no se queda vacío.
 - **Neo es la constante de la serie:** sale en TODOS los episodios y el remate de cada uno es suyo (giro + enseñanza). Voz de Neo: Johnny de ElevenLabs en cuanto Mejora lo implante (§6 de la directiva); hasta entonces, la de Gemini con «Neo» en el lexicón de control.
 - **Reserva de episodios:** el equipo mantiene SIEMPRE al menos 3 episodios aprobados con vídeo esperando en cola (medio día de parrilla). El Guionista tiene ya 11 guiones listos; el cuello de botella es el render, por eso el Creador pasa a rendir en tanda (varios episodios por pasada).
+- **Render fuera del estudio (orden del dueño 29/11, «a tope, no más atascos»):** el render de episodios deja de depender de una sesión de Claude. El motor del estudio se exporta a `estudio/` del repo y se renderiza en GitHub Actions (`render_episodios.yml`, gratis, en paralelo, varias veces al día). Hasta que esté probado, el Creador sigue renderizando en el estudio; cuando esté activo, el Creador solo elige guion, repara y revisa.
 - **Nada de piezas sin `cuando`** ni sin plan B: un episodio sin hora no existe para el ciclo.
 
 ## 1. Qué es la serie
