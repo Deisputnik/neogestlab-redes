@@ -10,8 +10,8 @@ TABLA DE REGLAS
 | R1    | tipo sin_render y existe cola/<id>/spec.json                           | lanzar render_piezas.yml (si última ejecución ≥ 20 min y ninguna en cola/curso) | cooldown 20 min |
 | R2    | tipo sin_nota (renderizada sin calidad.json vigente)                   | lanzar calidad_api.yml (si última ≥ 25 min y ninguna en cola/curso)            | cooldown 25 min |
 | R3    | tipo sin_render SIN spec.json y sin video_externo                      | ninguna: se registra en sin_solucion_auto (sin avisar al dueño)                | — |
-| R4    | tipo rechazada con horas_para_salir < 2 (o ya pasada)                  | ejecutar herramientas/relevo.py (no lanza ningún workflow)                     | cooldown 30 min |
-| R5    | equipo/reserva.md en ALERTA y sin guionista/creador en curso o lanzados hace < 60 min | lanzar creador_api.yml                                  | cooldown 60 min |
+| R4    | rechazada con salida < 2 h, o sin_render pendiente del ciclo           | lanzar ciclo.yml (aplica relevo.py, masteriza y publica)                        | cooldown 30 min |
+| (R5 retirada: creador_api.yml gasta créditos de API y no arregla huecos de vídeo) | | | |
 
 ANTIBUCLE: equipo/control/estado.json guarda la hora de la última acción por clave «regla:id» y respeta los cooldowns;
 un mismo workflow se lanza como mucho una vez por pasada; máximo 4 lanzamientos de workflow por pasada.
@@ -158,38 +158,6 @@ def lanzar_workflow(ctx, regla, wf, minutos, piezas, cooldown):
                          "piezas": piezas, "resultado": resultado})
 
 
-def ejecutar_relevo(ctx, piezas):
-    clave = "R4:relevo"
-    if ctx.en_cooldown(clave, 30):
-        return
-    if ctx.real:
-        try:
-            r = subprocess.run([sys.executable, os.path.join(RAIZ, "herramientas", "relevo.py")], cwd=RAIZ,
-                               capture_output=True, text=True, timeout=300)
-            resultado = "ejecutado" if r.returncode == 0 else f"error {r.returncode}: {(r.stderr or r.stdout).strip()[-140:]}"
-        except Exception as e:
-            resultado = f"error: {str(e)[:140]}"
-        ctx.nuevas_ultima[clave] = iso(ctx.ahora)
-    else:
-        resultado = "ejecutaría (dry-run)"
-    ctx.acciones.append({"hora": iso(ctx.ahora), "regla": "R4", "accion": "python3 herramientas/relevo.py",
-                         "piezas": piezas, "resultado": resultado})
-
-
-def regla_r5(ctx, reserva):
-    if reserva["estado"] != "ALERTA":
-        return
-    for wf in ("guionista_gemini.yml", "creador_api.yml"):
-        s = estado_wf(ctx, wf)
-        if s is None and ctx.gh:
-            ctx.notas.append(f"R5: no se pudo consultar {wf}; no se lanza")
-            return
-        if s and (s["activa"] or (s["ult_min"] is not None and s["ult_min"] < 60)):
-            ctx.notas.append(f"R5: {wf} en curso o lanzado hace menos de 60 min")
-            return
-    lanzar_workflow(ctx, "R5", "creador_api.yml", 60, ["reserva ALERTA"], 60)
-
-
 def clasificar(lista):
     """Asigna a cada atasco la regla que le toca (R1, R2, R3, R4 o ninguna)."""
     for a in lista:
@@ -204,8 +172,10 @@ def clasificar(lista):
             a["regla"] = "R1"
         elif a["tipo"] == "sin_nota":
             a["regla"] = "R2"
-        elif a["tipo"] == "sin_render" and not spec and not externo:
+        elif a["tipo"] == "sin_render" and not spec and not externo and a.get("rol") == "Creador":
             a["regla"] = "R3"
+        elif a["tipo"] == "sin_render" and a.get("rol") != "Creador":
+            a["regla"] = "R4"  # pendiente de render del ciclo
         elif a["tipo"] == "rechazada" and h is not None and h < 2:
             a["regla"] = "R4"
     return lista
@@ -230,8 +200,7 @@ def main(argv):
     if r2:
         lanzar_workflow(ctx, "R2", "calidad_api.yml", 25, r2, 25)
     if r4:
-        ejecutar_relevo(ctx, r4)
-    regla_r5(ctx, reserva)
+        lanzar_workflow(ctx, "R4", "ciclo.yml", 20, r4, 30)  # el ciclo masteriza, publica y aplica relevo.py
 
     ids_sin_sol = sorted(a["pieza"] for a in sin_sol)
     previo_ids = previo.get("sin_solucion_auto_ids") or [] if isinstance(previo, dict) else []
