@@ -39,7 +39,7 @@ CUOTA_DIA = 20   # 10 peticiones/día por modelo x 2 modelos (plan gratuito)
 K_REPLICAS = int(os.environ.get("VOCES_REPLICAS_TANDA") or 8)       # réplicas por personaje y petición (≈ 12 frases como mucho)
 MAX_TANDAS = int(os.environ.get("VOCES_MAX_TANDAS") or 4)           # tandas generar+cortar por pasada
 PETICIONES_PASADA = int(os.environ.get("VOCES_PETICIONES_PASADA") or 14)   # tope por pasada: deja cuota para las siguientes del día
-TIEMPO_VOCES_S = float(os.environ.get("TIEMPO_VOCES_MIN") or 15) * 60       # no se empieza una tanda nueva pasado este tiempo
+TIEMPO_VOCES_S = float(os.environ.get("TIEMPO_VOCES_MIN") or 19) * 60       # no se empieza una tanda nueva pasado este tiempo
 PASADAS_VENCIDA = int(os.environ.get("VOCES_PASADAS_VENCIDA") or 6)
 VENCIDA_H = float(os.environ.get("VOCES_VENCIDA_H") or 6)
 NEO_ELEVEN = os.environ.get("NEO_VOZ", "elevenlabs") == "elevenlabs"
