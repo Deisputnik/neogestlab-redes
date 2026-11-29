@@ -1,0 +1,15 @@
+{
+  "aprobado": false,
+  "nota": 0,
+  "motivos": [
+    "El asset 543_jambo_suscripciones_fantasma.mp4 no corresponde al guion/post: no aparece ningún personaje de El Jambo (Felipe, Sindy, Rosa, Jambo, Neo), no hay casa, no hay apertura en frío con el titulo_fijo 'EL CUÑADO QUE PAGA CUATRO PLATAFORMAS', no hay diálogo del guion, no hay isotipo 2026 ni tarjeta de cierre de marca.",
+    "El vídeo real es una pantalla tipo cámara de vigilancia/found-footage con overlay 'REC', 'EVIDENCIA', fecha '05/10/2007' y una marca 'PILLADA' sobre una silueta, sin relación visible con el contenido esperado.",
+    "Duración 27 s, muy por debajo de los 45-70 s exigidos para un episodio de El Jambo (formato vigente DIRECTIVA §5).",
+    "LUFS medido -19.7 (lejos de -14 LUFS) y pico -3.48 dB; aunque la máquina suele corregir esto, aquí es sintomático de que es un render/asset incorrecto, no el episodio final.",
+    "No se puede verificar giro, enseñanza final, humor negro, registro de los personajes, recuerdo ni remate de Neo porque ese contenido no está en el vídeo entregado."
+  ],
+  "como_arreglarlo": "CREADOR/CONTROLADOR: parece un error de asset o de publicación de vídeo equivocado (quizás un placeholder de otra pieza o de pruebas, o un mp4 de otra carpeta subido por error al slug 543). Revisar herramientas/montar_episodio.py y el render_episodios.yml: confirmar que el mp4 generado para el guion 537/543_jambo_suscripciones_fantasma es el correcto (el guion indica escenas en salon2/terraza con Felipe, Sindy, Jambo, Rosa y Neo, 9 escenas, remate con sello PILLADA — nótese que el único elemento coincidente es el texto 'PILLADA' en el fotograma t=23s, lo que sugiere contaminación cruzada de overlays entre piezas). Regenerar o resubir el asset correcto correspondiente a este guion.json antes de volver a pasar por Calidad.",
+  "fecha": "2026-11-29T19:15:39Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-11-29T19:14:40+00:00"
+}
