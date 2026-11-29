@@ -1,0 +1,55 @@
+// spec de Neogest Studio -> composición HyperFrames (1080x1920). Uso: node build.mjs spec.json voces_dir salida_dir
+// voces_dir contiene escena_<i>.mp3 (una frase por escena). Duración de cada escena = max(spec, audio + cola).
+import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process';
+const [,, specFile, vocesDir, outDir] = process.argv;
+const spec = JSON.parse(fs.readFileSync(specFile, 'utf8'));
+fs.mkdirSync(path.join(outDir, 'media'), { recursive: true });
+const W = 1080, H = 1920, esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const dur = f => parseFloat(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',f]).toString());
+const fmt = t => esc(t).replace(/\*(.+?)\*/g,'<b>$1</b>');
+let t = 0, html = '', js = '', n = 0;
+spec.scenes.forEach((sc, i) => {
+  const mp3 = path.join(vocesDir, `escena_${i}.mp3`);
+  const hasVoz = fs.existsSync(mp3);
+  const d = Math.max(sc.duration || 2, hasVoz ? dur(mp3) + (sc.voice?.offset ?? 0.08) + (sc.voice?.tail ?? 0.1) : 0);
+  const bg = sc.background || {};
+  const id = `s${i}`;
+  let inner = '';
+  if (bg.type === 'video' && bg.url) {
+    const f = `media/bg_${Buffer.from(bg.url).toString('base64url').slice(-24)}.mp4`;
+    if (!fs.existsSync(path.join(outDir, f))) {
+      const local = path.join(vocesDir, '..', 'fondos', path.basename(bg.url));
+      if (fs.existsSync(local)) fs.copyFileSync(local, path.join(outDir, f));
+    }
+    inner += `<video id="${id}fondo" class="clip bgv" data-start="${t}" data-duration="${d}" data-track-index="${n++}" data-media-start="${bg.trimStart||0}" src="${f}" muted playsinline></video>`;
+    inner += `<div class="clip dim" data-start="${t}" data-duration="${d}" data-track-index="${n++}" style="opacity:${bg.dim ?? 0.3}"></div>`;
+  } else {
+    inner += `<div class="clip grad" data-start="${t}" data-duration="${d}" data-track-index="${n++}"></div>`;
+  }
+  (sc.texts || []).forEach((tx, k) => {
+    const y = Math.round((tx.y ?? 0.4) * H), tid = `${id}t${k}`, st = t + (tx.start || 0);
+    inner += `<div id="${tid}" class="clip tx ${tx.style||'subtitle'}" data-start="${st}" data-duration="${Math.max(0.5, d - (tx.start||0))}" data-track-index="${n++}" style="top:${y}px">${fmt(tx.text)}</div>`;
+    js += `tl.fromTo("#${tid}",{opacity:0,y:30},{opacity:1,y:0,duration:0.25,ease:"power3.out"},${st});`;
+  });
+  (sc.overlays || []).forEach((ov, k) => {
+    const oid = `${id}o${k}`;
+    inner += `<div id="${oid}" class="clip ov" data-start="${t+(ov.start||0)}" data-duration="${Math.max(0.5,d-(ov.start||0))}" data-track-index="${n++}" style="left:${Math.round((ov.x??.5)*W)}px;top:${Math.round((ov.y??.3)*H)}px;font-size:${Math.round((ov.size||.12)*W)}px">${ov.type==='check'?'✅':esc(ov.text||'')}</div>`;
+    js += `tl.fromTo("#${oid}",{scale:0},{scale:1,duration:0.3,ease:"back.out(2)"},${t+(ov.start||0)});`;
+  });
+  if (hasVoz) {
+    fs.copyFileSync(mp3, path.join(outDir, 'media', `v${i}.mp3`));
+    inner += `<audio id="voz${i}" class="clip" data-start="${t+(sc.voice?.offset??0.08)}" data-duration="${dur(mp3)}" data-track-index="${n++}" src="media/v${i}.mp3"></audio>`;
+  }
+  html += inner; t += d;
+});
+if (spec.brand?.watermark !== false) html += `<div class="clip wm" data-start="0" data-duration="${t}" data-track-index="${n++}">By Neogest Lab</div>`;
+const css = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;height:${H}px;overflow:hidden;background:#071226}
+#root{position:relative;width:${W}px;height:${H}px;font-family:Montserrat,Arial,sans-serif}
+.clip{position:absolute}.bgv,.grad,.dim{left:0;top:0;width:100%;height:100%}.bgv{object-fit:cover}.dim{background:#000}
+.grad{background:linear-gradient(160deg,#13305A,#071226 70%,#12B8C8)}
+.tx{left:50px;width:980px;text-align:center;color:#fff;font-weight:800;text-shadow:0 4px 18px #000}
+.tx b{color:#8DC63F}.hook{font-size:84px;line-height:1.1}.subtitle{font-size:50px}.badge{font-size:34px;background:#12B8C8;padding:10px 22px;border-radius:28px;width:auto;left:50%;transform:translateX(-50%)}
+.ov{transform:translate(-50%,-50%)}.wm{right:30px;bottom:40px;color:#fff;opacity:.7;font-size:28px;font-weight:700}`;
+fs.writeFileSync(path.join(outDir,'index.html'),`<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=${W}, height=${H}"><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>${css}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${t}" data-width="${W}" data-height="${H}">${html}</div><script>const tl=gsap.timeline({paused:true});${js}window.__timelines["main"]=tl;tl.seek(0);</script></body></html>`);
+fs.writeFileSync(path.join(outDir,'package.json'),JSON.stringify({name:'pieza',private:true,type:'module'}));
+console.log('duración', t.toFixed(2));
