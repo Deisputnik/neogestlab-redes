@@ -7,5 +7,9 @@
     "Voz: el bloque 'voz' y el guion piden ElevenLabs en todas las escenas, pero el campo 'voz_render' indica que el render final usó edge-tts por falta de clave de ElevenLabs. Aunque hay nota explicativa (admisible por regla), conviene confirmar que la voz final suena a ElevenLabs y no a edge antes de publicar, porque el post.json queda contradictorio entre lo pedido (elevenlabs) y lo renderizado (edge)."
   ],
   "fecha": "2026-11-29T18:53:49Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 78,
+  "caducado": "2026-11-29T19:14:47+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-11-29T19:14:47+00:00"
 }

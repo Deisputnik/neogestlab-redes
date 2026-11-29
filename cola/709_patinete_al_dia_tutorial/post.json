@@ -50,6 +50,9 @@
   },
   "_comprobado": "28/11/2026: voz transcrita con Whisper contra el guion (coincide); sin silencios > 1,5 s; −13,8 LUFS, pico real −2,0 dB; 59,7 s. No nombra ni enseña la cuenta atrás. Solo hechos verificados y nota de la DGT; nada de lo prohibido.",
   "_rehecho": "29/11/2026 Centro: captura nueva de la app (datos de ejemplo) en banda superior; banda inferior libre para subtítulos; spec.json para render_piezas.yml (Actions)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/709_patinete_al_dia_tutorial.mp4",
-  "voz_render": "edge-tts (sin clave de ElevenLabs en esta pasada)"
+  "voz_render": "edge-tts (sin clave de ElevenLabs en esta pasada)",
+  "_master_ciclo": "2026-11-29T19:14:44+00:00: LUFS -18.1 / pico -2.7 -> loudnorm -14 / -1,5",
+  "renderizado": "2026-11-29T19:14:47+00:00",
+  "asset": "709_patinete_al_dia_tutorial.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/709_patinete_al_dia_tutorial.mp4"
 }
