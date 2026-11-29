@@ -116,7 +116,7 @@ for (const id of pendientes) {
     p._duracion_s = Math.round(d * 10) / 10;
     if (corto) p.tiktok = { ...(p.tiktok || {}), video_corto: corto };
     p.motor_voz = 'voz_disenada'; p.voz_neo = 'elevenlabs';
-    delete p._voz_nota; delete p._espera_voz; delete p._espera_voz_desde;
+    delete p._voz_nota; delete p._espera_voz; delete p._espera_voz_desde; delete p._espera_voz_pasadas; delete p._espera_voz_primera;
     delete p._error_render; delete p._intentos_render;
     guardar(pj, p);
     limpiarVoces(id);

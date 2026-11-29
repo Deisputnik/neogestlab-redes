@@ -216,6 +216,12 @@ def sin_video_eps():
             and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER]
 
 
+def _vencida_h(post, ahora):
+    """Horas que lleva pasada la hora de salida (0 si aún no llegó)."""
+    t = fecha(post.get("cuando"))
+    return round(max((ahora - t).total_seconds() / 3600, 0), 1) if t else 0
+
+
 def expirar(ctx):
     """R9: borra de cola/ lo que ya no puede salir a su hora y bloquearía (nunca aprobadas ni con visto bueno del dueño)."""
     out = []
@@ -356,7 +362,10 @@ def main(argv):
                    "por_tipo": {t: sum(1 for a in lista if a["tipo"] == t) for t in sorted({a["tipo"] for a in lista})},
                    "con_accion_auto": sum(1 for a in lista if a["regla"] in ("R1", "R2", "R4", "R7")),
                    "sin_solucion_auto": len(sin_sol)},
-        "espera_voz": [{"pieza": i, "motivo": str(post.get("_espera_voz"))[:160], "desde": post.get("_espera_voz_desde")}
+        # vencida_h > 0: la hora de salida ya pasó y sigue sin voz; voces_para_cola.py la pone detrás de las frescas (no bloquea la cabeza) y R9 la
+        # expira a las EXPIRA_ESPERA_VOZ_H h de su hora; el relevo solo mueve piezas con vídeo, así que una pieza en espera no ocupa huecos
+        "espera_voz": [{"pieza": i, "motivo": str(post.get("_espera_voz"))[:160], "desde": post.get("_espera_voz_desde"),
+                        "pasadas": post.get("_espera_voz_pasadas"), "vencida_h": _vencida_h(post, ctx.ahora)}
                        for i, post, _ in piezas_cola() if post.get("_espera_voz") and not post.get("video_externo")],
         "reserva": reserva,
         "cola": {"neo_futuros": neo + len(montadas), "guiones_pendientes": quedan, "montadas": montadas},
