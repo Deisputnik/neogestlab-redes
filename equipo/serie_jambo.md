@@ -1,21 +1,17 @@
-# Serie «El Jambo que sabe» · biblia v5.3 (27/11/2026)
+# Serie «El Jambo que sabe» · biblia v6 (29/11/2026)
 
-Esta es la única versión vigente. Recoge las órdenes del dueño hasta el 27/11/2026 por la noche y sustituye a todo lo anterior (oficina, jefa y empleados, episodios de 15-25 s, créditos de reparto, voz arrastrada o cantarina de Jambo): eso ya no vale y se ha borrado de aquí para no confundir. El historial está en git. La cadencia de publicación es la de `equipo/DIRECTIVA_VIGENTE.md` §8.
+Única versión vigente. Manda `equipo/DIRECTIVA_VIGENTE.md`; esta biblia es la regla de El Jambo (personajes, formato, tono, reglas por red). El historial está en git.
 
-
-## ORDEN 29/11/2026 · Neo todos los días y nunca un hueco vacío (orden prioritaria del dueño)
-- **Hoy 29/11: 5 publicaciones con Neo** (episodios de El Jambo en los que Neo resuelve y remata), como compensación por el día sin publicar: huecos 12:40, 14:30, 16:30, 19:40 y 21:30 (Madrid), separados ≥ 100 min. Si un episodio no está aprobado a tiempo, lo cubre el relevo con la siguiente aprobada; el hueco no se queda vacío.
-- **Neo es la constante de la serie:** sale en TODOS los episodios y el remate de cada uno es suyo (giro + enseñanza). Voz de Neo: Johnny de ElevenLabs en cuanto Mejora lo implante (§6 de la directiva); hasta entonces, la de Gemini con «Neo» en el lexicón de control.
-- **Reserva de episodios:** el equipo mantiene SIEMPRE al menos 3 episodios aprobados con vídeo esperando en cola (medio día de parrilla). El Guionista tiene ya 11 guiones listos; el cuello de botella es el render, por eso el Creador pasa a rendir en tanda (varios episodios por pasada).
-- **Render fuera del estudio (orden del dueño 29/11, «a tope, no más atascos»):** el render de episodios deja de depender de una sesión de Claude. El motor del estudio vive en el repo PRIVADO `Deisputnik/neogest-studio` (no se publica aquí: es código de la app) y se renderiza en GitHub Actions (`render_episodios.yml`, gratis, en paralelo, varias veces al día). Hasta que esté probado, el Creador sigue renderizando en el estudio; cuando esté activo, el Creador solo elige guion, repara y revisa.
-- **Nada de piezas sin `cuando`** ni sin plan B: un episodio sin hora no existe para el ciclo.
-
-## ORDEN 29/11/2026 · Qué se guarda y qué se borra (orden del dueño; no deroga nada de arriba)
-- **Después de publicar en todas las redes, el vídeo se elimina y no se guarda nada:** episodios de El Jambo, reels de datos y vídeos del Centro. Ni en la release «cola», ni en la Biblioteca de Neogest Studio, ni en git. Se conservan solo el `post.json`, el `calidad.json` y los datos de rendimiento en `publicados/` (texto, no vídeo). Se borra cuando el vídeo ya está en Instagram, Facebook y YouTube (los reintentos de la directiva §7 siguen mandando hasta entonces) y TikTok por Zernio.
-- **Única excepción: las promos de app.** Se guardan solo las de mejor calidad y mejores resultados (nota de Calidad ≥ 90 y rendimiento por encima de la media de promos según el Analista) en la release «promos» del repo, con una línea por promo en `equipo/promos_biblioteca.json` (app, fichero, nota, métricas, veces publicada, última vez). Las que no cumplen se borran como cualquier otro vídeo.
-- **Las promos guardadas se republican:** el hueco de promo de app (13:40) y cualquier hueco libre se pueden cubrir con una promo guardada, la que lleve más tiempo sin salir, con texto y título nuevos, sin repetir la misma en 7 días en el mismo canal. Si una promo guardada rinde peor que la media dos veces seguidas, sale de la biblioteca.
-- **El render ya no gasta Claude:** con el render en GitHub Actions (`render_episodios.yml`, (ACTIVO desde el 29/11 para toda pieza de `cola/` con `spec.json`)) producir y publicar más piezas al día es gratis salvo la voz de ElevenLabs. El Estratega puede subir `parrilla_diaria` de `equipo/plan.json` dentro de los topes reales de cada canal y siempre con Calidad ≥ 90; más cantidad nunca baja la calidad.
-- Compatible con lo anterior: las frases fijas de voz, la música y los clips sin usar se siguen reutilizando (directiva §6); lo que no se reutiliza ni se guarda es el **vídeo final** de episodios, datos y Centro.
+## LO QUE MANDA
+- Una comedia de barrio de 45-70 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
+- Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja».
+- Apertura en frío: fotograma 0 = la escena del lío con `titulo_fijo` (≤ 10 palabras) y la frase más fuerte en los 2 primeros segundos; después 1,6 s de la casa por fuera sin texto; cierre con remate de Neo y promo de 3 s, sin plano de casa.
+- 2 o 3 estancias por episodio (al menos un cambio), grupos y conversaciones distintos; Rosa, Felipe, Sindy, Jambo y Neo aportan algo cada vez.
+- Como mucho 1 guion de cada tanda va de trabajo; el resto, casa y vida cotidiana. Un chiste actual adaptado (`chiste_base`) y un `resumen` que entienda un niño de doce años.
+- Todos hablan vulgar y de barrio; Neo es el único culto y respetuoso. Líneas rojas en el §4.
+- Cadencia: 5 episodios con Neo al día cuando haya reserva; versión corta ≤ 25 s para TikTok (§11.4) y 1 de cada 5 en YouTube. Nota mínima 90.
+- Voces: Gemini por personaje; Neo con ElevenLabs (Johnny); respaldo edge-tts (directiva §6).
+- Todo se produce en GitHub Actions; el vídeo se borra tras publicar (directiva §7).
 
 ## 1. Qué es la serie
 Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo de las comedias americanas de casa. Una inteligencia artificial, Neo, resuelve los líos de la casa y de la vida diaria. Quien la ve tiene que pensar «eso me pasa a mí» y «anda, para eso sirve la IA».
@@ -37,7 +33,7 @@ Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo d
 - **Una sola idea** por episodio. El gancho deja claro quién quiere qué y cuál es el problema; cada golpe es consecuencia del anterior; el remate se pilla a la primera sin conocer la serie.
 - **Final con enseñanza**: el episodio deja una enseñanza clara que sale de lo visto, pero **la palabra «moraleja» no se dice ni se escribe nunca** en el vídeo. El campo del guion se sigue llamando `moraleja` y es una frase de 6-9 palabras que podría decir cualquiera en la barra de un bar.
 - **Prueba del resumen**: el campo `resumen` cuenta el episodio en una frase que entendería un niño de doce años. Si no se puede escribir, el guion está mal.
-- **Antes de escribir se mira qué ha funcionado y por qué**: los vídeos propios que más se vieron y más retuvieron (`estadisticas.json`), las fórmulas virales del Cazador (`equipo/virales_semana.md`) y las noticias de la semana (`equipo/noticias_semana.md` y la búsqueda de Gemini). Cada guion dice en `por_que_funcionara` qué aplica.
+- **Antes de escribir se mira qué ha funcionado y por qué**: los vídeos propios que más se vieron y más retuvieron (`estadisticas.json`), las fórmulas virales (`equipo/virales_semana.md`) y las noticias de la semana (`equipo/noticias_semana.md` y la búsqueda de Gemini). Cada guion dice en `por_que_funcionara` qué aplica.
 
 ## 4. Tono: humor negro de lo cotidiano
 - Frialdad y naturalidad ante lo que da rabia o apuro de verdad; no indignación disfrazada de chiste. La pobreza es el escenario (un barrio humilde), nunca el chiste. Se castiga con ironía a quien manda y se escaquea (Rosa) y a quien sentencia sin saber (Felipe).
@@ -84,25 +80,23 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
 - Marca: logo 2026 (isotipo «N» de circuitos + «NEOGEST LAB»), tipografía Montserrat. Prohibido el logo antiguo «NL neón».
 
 ## 8. Imagen, decorados y sonido
-- **Dibujo**: vector plano tipo avatar de Neogest Studio (cabeza redonda grande, ojos ovalados enormes de contorno negro, torso de color liso); Neo es una cápsula con cara de pantalla brillante. Ropa de ir por casa. Subtítulos palabra a palabra.
-- **Decorados**: con profundidad (fondo lejano por una ventana o puerta, pared con muebles y objetos, primer término que tapa parcialmente) y de barrio humilde. Estancias para los guiones nuevos: `salon2` (salón con pasillo al fondo, ventana al patio y sofá en primer término; calendario de pared con el logo), `cocina2` (cocina con suelo de damero; imán de nevera con el logo), `portal` (portal del bloque con buzones, escalera y la calle al fondo; folleto en el tablón de anuncios), `terraza` (terraza con toldo, barandilla y azoteas; bolsa de tela con el logo), más `dormitorio`, `bar` y `calle`. Los antiguos `salon` y `cocina` solo se usan para guiones ya escritos. La casa por fuera (`casa`) es el plano de apertura, cierre y transiciones. Prenda con marca: en uno de cada tres episodios Felipe lleva la camiseta de «NEOGEST LAB» (lo hace `gen_episodios.py` solo).
+- **Dibujo**: vector plano tipo avatar (cabeza redonda grande, ojos ovalados enormes de contorno negro, torso de color liso); Neo es una cápsula con cara de pantalla brillante. Ropa de ir por casa. Subtítulos palabra a palabra.
+- **Decorados**: con profundidad (fondo lejano por una ventana o puerta, pared con muebles y objetos, primer término que tapa parcialmente) y de barrio humilde. Estancias para los guiones nuevos: `salon2` (salón con pasillo al fondo, ventana al patio y sofá en primer término; calendario de pared con el logo), `cocina2` (cocina con suelo de damero; imán de nevera con el logo), `portal` (portal del bloque con buzones, escalera y la calle al fondo; folleto en el tablón de anuncios), `terraza` (terraza con toldo, barandilla y azoteas; bolsa de tela con el logo), más `dormitorio`, `bar` y `calle`. Los antiguos `salon` y `cocina` solo se usan para guiones ya escritos. La casa por fuera (`casa`) es el plano de apertura, cierre y transiciones. Prenda con marca: en uno de cada tres episodios Felipe lleva la camiseta de «NEOGEST LAB» (lo hace el montaje solo).
 - **Voces**: una voz diseñada por personaje (`equipo/voz_gemini.json`), naturales, distintas y expresivas; la de Jambo es voz real de calle, del sur y con ceceo (bloque `jambo_voz_calle`). Respaldo edge-tts si falla: Rosa es-ES-ElviraNeural −4 Hz; Felipe es-ES-AlvaroNeural −4 % / −2 Hz; Sindy es-ES-XimenaNeural +8 % / +4 Hz; Neo es-ES-AlvaroNeural; Concha es-ES-ElviraNeural −6 % / +2 Hz; Jambo es-ES-AlvaroNeural −18 % / −12 Hz.
-- **Música**: de más calidad y sin repetir pista en episodios seguidos; se oye, pero nunca tapa la voz. Hasta el 27/11 todos los episodios llevaban la misma pista; ahora `gen_episodios.py` rota entre las cuatro pistas de comedia de la biblioteca del estudio (Pixabay, MP3 a 256 kb/s), de forma que dos episodios seguidos nunca comparten música. Pendiente del equipo: ampliar la biblioteca con pistas de comedia mejores (gratis y con licencia apta) y retirar las que suenen pobres.
+- **Música**: de más calidad y sin repetir pista en episodios seguidos; se oye, pero nunca tapa la voz. El montaje rota entre las pistas de comedia de la biblioteca (Pixabay, gratis y con licencia apta), de forma que dos episodios seguidos nunca comparten música.
 
 ## 9. Quién hace qué (flujo)
-1. **Guionista** (`herramientas/guionista_gemini.py`, 09:15 y 15:15): lee esta biblia, la memoria de episodios, los datos propios, los virales y las noticias, y escribe los guiones. Su validador rechaza el guion sin `chiste_base` o `resumen`, sin réplica de alguno de los cinco, sin cambio de estancia, con la palabra «moraleja» o con Neogest Lab nombrada más de una vez.
+1. **Guionista** (`herramientas/guionista_gemini.py`, Gemini, vía `guionista_gemini.yml`): lee esta biblia, la memoria de episodios, los datos propios, los virales y las noticias, y escribe los guiones. Su validador rechaza el guion sin `chiste_base` o `resumen`, sin réplica de alguno de los cinco, sin cambio de estancia, con la palabra «moraleja» o con Neogest Lab nombrada más de una vez.
 2. **Autocrítica** (`herramientas/autocritica_gemini.py`): aparta a `revisar/` el guion que no se entiende o no cumple el patrón, antes de gastar un render.
-3. **Creador** (`equipo/roles/creador.md`, `herramientas/estudio/LEEME.md`): elige guion (priorizando casa y vida cotidiana), pide las voces (`herramientas/voces_gemini.py`), genera el spec con `herramientas/estudio/gen_episodios.py` (sin créditos, con estancias y transición de la casa) y renderiza en Neogest Studio. Copia tal cual del guion `emo`, `p`, `a`, `plano` y `set`. Si escribe él el guion, mismas reglas.
-4. **Control de audio y Calidad** (`herramientas/control_audio.py`, `equipo/estandar_calidad.md`): comprueban que se entiende lo que se dice y que el episodio cumple este formato.
-5. **Publicación**: la del repo (`equipo/DIRECTIVA_VIGENTE.md` §7 y §8).
-- Cambios en el dibujo o en los decorados: `src/studio/characters.js` y `engine.js` de Neogest Studio, siempre con punto de restauración antes y nunca con el builder IA de Base44.
+3. **Voces y montaje:** `herramientas/voces_gemini.py` pide las voces; el montaje de episodios y su render corren en GitHub Actions (`herramientas/montar_episodio.py`). Copia tal cual del guion `emo`, `p`, `a`, `plano`, `set` y `titulo_fijo`.
+4. **Control de audio y Calidad** (`herramientas/control_audio.py`, `equipo/estandar_calidad.md`, `calidad_api.yml`): comprueban que se entiende lo que se dice y que el episodio cumple este formato.
+5. **Publicación y borrado:** el ciclo (directiva §2, §3 y §7).
 - Vídeo real de la casa: nunca personas identificables, marcas ni direcciones reconocibles.
 
 ## 11. Adaptación por red (el mismo episodio, empaquetado para cada red)
 Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) es el mismo para todas; lo que cambia por red es cómo se presenta: título, texto en pantalla, descripción, comentario fijado, lista y orden. Se estudia y se cierra una red cada vez. Hecho: las cuatro redes, YouTube, Instagram, Facebook y TikTok (27/11/2026). Cada red, sus reglas.
-- 2026-11-27 (noche) · §11.1 aprobado por el dueño entero, incluida la prueba de la versión corta de 20-35 s en YouTube (1 de cada 5 episodios).
 
-### 11.1 YouTube Shorts (estudio del 27/11/2026, orden del dueño)
+### 11.1 YouTube Shorts (estudio del 27/11/2026)
 **Lo que dicen nuestros datos** (canal @neogestlab, 60 vídeos, 216 suscriptores, vistas leídas el 27/11):
 - Lo que más funcionó: «Parte 2» de una historia (1,1 K y 1 K), el Short con la coletilla de la serie y emoji en el título (1.061), «La reunión rápida que no lo fue» (901), «¿Quién paga las botellas rotas?» (586) y «Cobrar por respirar: el cuñado lo defiende» (500).
 - Lo que no funcionó: los títulos de anuncio con pregunta sobre un producto («¿Apuntas el stock en una libreta?», «¿Y si tu teléfono se cogiera solo?», «¿Cuántas llamadas pierdes al día?»): 0-4 vistas. Los episodios de barrio recientes con título descriptivo y sin emoji: 32-133 vistas.
@@ -132,11 +126,11 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - «IA», «Neogest», «app» o el nombre de una función en el título;
    - los nombres de los personajes en el título (nadie los conoce todavía), salvo «el cuñado» o «la vecina» como tipo de persona;
    - los títulos de más de 60 caracteres.
-2. **Texto fijo en pantalla**: el título (sin el emoji ni #Shorts) va escrito arriba, en grande y legible, durante todo el vídeo y no solo en el plano de la casa. No puede tapar las caras ni los subtítulos. *Implementado el 27/11 en la primera escena (`titulo_fijo` en `gen_episodios.py`). Tarea de Mejora, prioridad alta: que el texto se quede fijo en TODAS las escenas, no solo en la primera, y hacerlo en el render: campo `titulo_fijo` del episodio en `gen_episodios.py`, que pinte un texto persistente en todas las escenas. *
+2. **Texto fijo en pantalla**: el título (sin el emoji ni #Shorts) va escrito arriba, en grande y legible, durante todo el vídeo y no solo en el plano de la casa (campo `titulo_fijo` del episodio, que el montaje pinta en todas las escenas). No puede tapar las caras ni los subtítulos.
 3. **Ironía en el gancho**: el título promete lo contrario de lo que pasa, o pone en duda algo que el público ya vive. El remate de Neo contesta de verdad a esa promesa.
 4. **Comentarios**:
    - El comentario fijado de YouTube es SIEMPRE una pregunta que se contesta con una cifra o con una experiencia propia («¿A ti cuántos días te pagan? Una cifra.», «¿Quién es el cuñado de tu familia? Etiquétalo.»). Nunca un enlace ni una venta.
-   - Comunidad contesta en la primera hora todos los comentarios de YouTube.
+   - Se contestan en la primera hora todos los comentarios de YouTube (`comunidad.yml`).
 5. **Descripción**:
    - Primera línea: la situación en una frase con el colectivo («Para todos los que alguna vez han…»).
    - Segunda línea: «Más episodios de El Jambo que sabe 👉 lista de la serie».
@@ -147,13 +141,13 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Cuando un episodio continúa otro, el anterior lleva como «vídeo relacionado» el siguiente. Así quien termina uno pasa al otro.
    - Las historias que dan para más se cortan en partes («Parte 1 / Parte 2»): es lo que mejor nos ha funcionado en YouTube.
 7. **Duración (aprobado por el dueño el 27/11/2026)**: el episodio sigue siendo de 45-70 s (§6) en todas las redes. Además, en YouTube se prueba una **versión corta de 20-35 s en 1 de cada 5 episodios**: con la misma apertura en frío del §6, 3 golpes, el remate de Neo y la promo de 3 s. Funciona así:
-   - El Creador marca en `cola/<pieza>/post.json` `"youtube": {"corto": true}`. La versión corta es la misma que se hace para TikTok en todos los episodios (§11.4).
+   - `post.json` lleva `"youtube": {"corto": true}`. La versión corta es la misma que se hace para TikTok en todos los episodios (§11.4).
    - Ese segundo render es el que se sube a YouTube; Instagram, Facebook y TikTok publican el largo.
-   - A los 7 días, Analista compara en `equipo/virales_semana.md` las vistas, los me gusta y los comentarios de los cortos con la media de los largos de la misma semana.
+   - A los 7 días se comparan en `equipo/virales_semana.md` las vistas, los me gusta y los comentarios de los cortos con la media de los largos de la misma semana.
    - Si los cortos ganan dos semanas seguidas, YouTube pasa a publicar solo versiones cortas. Si pierden, se retira la prueba. En los dos casos se anota aquí.
-8. **Medir**: Analista apunta cada semana, por Short de YouTube, las vistas, los me gusta, los comentarios y qué molde de título llevaba, y deja en `equipo/virales_semana.md` qué molde gana. El molde que pierde dos semanas seguidas se retira de esta lista.
+8. **Medir**: cada semana, por Short de YouTube, las vistas, los me gusta, los comentarios y qué molde de título llevaba (`equipo/virales_semana.md`). El molde que pierde dos semanas seguidas se retira de esta lista.
 
-### 11.2 Instagram Reels (estudio del 27/11/2026, orden del dueño)
+### 11.2 Instagram Reels (estudio del 27/11/2026)
 **Lo que dicen nuestros datos** (insights de @neogestlab vía Buzzfy, leídos el 27/11):
 - **Lo que mejor funcionó**:
   - «Parte 2: el cliente que paga a 90 días. La ley dice 60.»: 1.389 vistas, 1.101 cuentas alcanzadas y un 29,5 % de gente que se va en los primeros segundos (en adelante, «salidas»).
@@ -207,10 +201,10 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - 3-5 hashtags: #humor o #humornegro, el del colectivo (#autonomos, #cuñados, #vecinos, #hosteleria…) y #serieeljambo.
 5. **Reel que despega**: si un reel supera el doble de la mediana de vistas de la cuenta, en las 24-48 h siguientes se publica su «Parte 2» o un episodio del mismo tema. Es la regla de las rachas, y aquí ya funcionó con «Parte 2».
 6. **Segunda vida**: «Parte 2: el cliente que paga a 90 días» (1.389 vistas) y «Parte 2: el bar» (710) se rehacen con el reparto vigente y el mismo arranque, como episodios nuevos. El vídeo viejo no se vuelve a subir: lleva el reparto retirado.
-7. **Comentarios**: Comunidad contesta todos en la primera hora y fija el que tenga más gracia. Si nadie comenta en 1 h, el comentario fijado de la cuenta repite la pregunta con un ejemplo propio («Yo empiezo: 120 días»).
-8. **Medir**: Analista apunta cada semana, por reel, las salidas, las veces compartido, los comentarios, qué texto llevaba en el primer fotograma y si era feed o reel de prueba. Lo deja en `equipo/virales_semana.md` con qué texto y qué apertura ganan.
+7. **Comentarios**: se contestan todos en la primera hora y se fija el que tenga más gracia. Si nadie comenta en 1 h, el comentario fijado de la cuenta repite la pregunta con un ejemplo propio («Yo empiezo: 120 días»).
+8. **Medir**: cada semana, por reel, las salidas, las veces compartido, los comentarios y qué texto llevaba en el primer fotograma (`equipo/virales_semana.md`).
 
-### 11.3 Facebook Reels (estudio del 27/11/2026, orden del dueño)
+### 11.3 Facebook Reels (estudio del 27/11/2026)
 **Lo que dicen nuestros datos** (página Neogest Lab, leídos el 27/11):
 - **Últimos 28 días**: 972 visualizaciones en toda la página, 30 interacciones y 49 seguidores.
 - **Por reel**: casi todos los episodios y promos se quedan entre 0 y 6 visualizaciones. Las únicas excepciones son el reel de marca «Nueva imagen, la misma misión» (269) y dos reels con 243.
@@ -232,15 +226,15 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Línea 2: «Compártelo con [quien sea] 😂».
    - Línea 3: la pregunta que se contesta con una cifra o con una experiencia.
    - Sin la palabra «Moraleja» ni el reparto entero. Como mucho 3 hashtags.
-4. **El enlace de la prueba gratuita va en el primer comentario de la página, no en el texto del post.** Así el post se ve como contenido y no como anuncio. Comunidad lo publica nada más salir el reel. Analista compara durante 2 semanas el alcance con enlace en el texto y sin él.
-5. **Comentarios**: Comunidad contesta todos en la primera hora. Una conversación en los comentarios es la señal que más empuja a un reel en Facebook. Además, los que comparte el propio dueño desde su perfil personal (David Marín) cuentan como reparto real: 1 o 2 por semana, los mejores.
+4. **El enlace de la prueba gratuita va en el primer comentario de la página, no en el texto del post.** Así el post se ve como contenido y no como anuncio. Lo publica `facebook.py` nada más salir el reel. Se compara durante 2 semanas el alcance con enlace en el texto y sin él.
+5. **Comentarios**: se contestan todos en la primera hora (`comunidad.yml`). Una conversación en los comentarios es la señal que más empuja a un reel en Facebook. Además, los que comparte el propio dueño desde su perfil personal (David Marín) cuentan como reparto real: 1 o 2 por semana, los mejores.
 6. **Volumen (aprobado por el dueño el 27/11 noche)**: **4 reels al día como mucho en Facebook, en total** (los del ciclo y los atrasos juntos).
    - Está en el código: `MAX_POR_CANAL` de `herramientas/atrasos.py` y el tope de `publicar_en_facebook` en `publicar_gh.py`. Lo que pasa del tope se marca como «omitido» y no se sube.
-   - Durante 2 semanas, Analista compara las visualizaciones medias por reel con las 2 semanas anteriores.
+   - Durante 2 semanas se comparan las visualizaciones medias por reel con las 2 semanas anteriores.
 7. **Reel de marca**: el único formato que ha pasado de 200 visualizaciones en Facebook es el de imagen de marca. Se publica uno al mes, con novedades reales de Neogest Lab, nunca inventadas.
-8. **Medir**: Analista apunta cada semana, por reel de Facebook, las visualizaciones, el tiempo medio, las interacciones, las veces compartido y si llevaba enlace en el texto. Lo deja en `equipo/virales_semana.md`.
+8. **Medir**: cada semana, por reel de Facebook, las visualizaciones, el tiempo medio, las interacciones, las veces compartido y si llevaba enlace en el texto (`equipo/virales_semana.md`).
 
-### 11.4 TikTok (estudio del 27/11/2026, orden del dueño)
+### 11.4 TikTok (estudio del 27/11/2026)
 **Lo que dicen nuestros datos** (@neogestlab vía Zernio: 51 publicaciones desde el 1/11, leídas el 27/11):
 - TikTok ya reparte. Cada vídeo público recibe su primera tanda de unas **150-230 visualizaciones**, pero ninguno pasa de ahí: 0 veces compartido, 0 comentarios y 0-2 me gusta.
 - Lo que decide si pasa a la siguiente tanda es cuánto se ve, y ahí la duración lo explica todo:
@@ -258,7 +252,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
 1. **En TikTok va siempre la versión corta**: 25 s como mucho, mejor entre 15 y 20.
    - Lleva la apertura en frío del §6 con su `titulo_fijo`, 2-3 golpes y el remate de Neo.
    - Sin promo de 3 s al final: la marca va en la marca de agua. Cada segundo de más resta gente que lo ve entero.
-   - El Creador la hace para TODOS los episodios desde el 28/11 (son las mismas voces con menos escenas), la sube como hace con `video_externo` y pone su URL pública en `post.json` → `"tiktok": {"video_corto": "https://…"}`.
+   - Se hace para TODOS los episodios (son las mismas voces con menos escenas) y su URL pública va en `post.json` → `"tiktok": {"video_corto": "https://…"}`.
    - `herramientas/redes_zernio.py` ya la usa sola si existe. Si no existe, TikTok publica la larga como hasta ahora: es la peor opción, pero no se para la publicación.
    - Es la misma versión corta de YouTube (§11.1, punto 7).
 2. **Primera línea del texto = el `titulo_fijo` con las palabras que la gente busca** («autónomo», «cuñado», «factura de la luz», «vecino», «casero»…). En TikTok se busca como en Google y esa línea es lo que lee el buscador. Después:
@@ -268,37 +262,33 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    
    El texto se limpia solo (`texto_tiktok` en `redes_zernio.py`): sin la palabra «Moraleja» ni el reparto entero. Hashtags: los 5 de `equipo/zernio/config.json`.
 3. **Etiqueta de IA**: siempre la oficial de TikTok («Generado por IA») y el aviso en el texto. Ya lo hace la publicación.
-4. **Comentarios**: Comunidad contesta en la primera hora los comentarios de TikTok, con las herramientas de comentarios de Zernio (`comments_list_inbox_comments` / `comments_reply_to_inbox_post`). *Tarea de Mejora: añadir TikTok a `comunidad_api.py`, que hoy solo lleva Facebook y YouTube.*
+4. **Comentarios**: contestar en la primera hora, con las herramientas de comentarios de Zernio. Pendiente: añadir TikTok a `comunidad_api.py`, que hoy solo lleva Facebook y YouTube.
 5. **Promos de apps en TikTok**: también cortas, de 20 s como mucho, con la diferencia de la app en el primer segundo. Las de 31-34 s de ahora se pierden en el segundo 2.
-6. **Medir**: Analista apunta cada semana, por vídeo de TikTok (Zernio, `analytics_get_analytics` con `platform=tiktok`), la duración, el % que lo ve entero, el tiempo medio visto, las veces compartido y si era la versión corta. Lo deja en `equipo/virales_semana.md`. El objetivo es pasar del 7 % que lo ve entero; el vídeo que lo supere pide su «Parte 2» en 24-48 h.
+6. **Medir**: cada semana, por vídeo de TikTok (analítica de Zernio), la duración, el % que lo ve entero, el tiempo medio visto, las veces compartido y si era la versión corta (`equipo/virales_semana.md`). El objetivo es pasar del 7 % que lo ve entero; el vídeo que lo supere pide su «Parte 2» en 24-48 h.
 
 ## 12. Bucle viral y de monetización (orden del dueño 27/11/2026 noche: «hasta que den con la clave de lo que funciona realmente y puede monetizar»)
-Todo el equipo trabaja en un solo bucle, cada semana, hasta encontrar la fórmula que crece **y** trae dinero. Nadie da nada por cierto sin cifras.
+El sistema trabaja en un solo bucle, cada semana, hasta encontrar la fórmula que crece **y** trae dinero. Nadie da nada por cierto sin cifras.
 
-**Cómo se puede ganar dinero hoy** (requisitos leídos el 27/11/2026 en fuentes oficiales o publicadas; el Analista los vuelve a comprobar antes de usarlos):
+**Cómo se puede ganar dinero hoy** (requisitos leídos el 27/11/2026 en fuentes oficiales o publicadas; hay que volver a comprobarlos antes de usarlos):
 - **Negocio propio (la vía real a corto plazo)**: los vídeos llevan a la prueba gratuita de Gestión Integral 7D, a las apps y a webs a medida. La métrica que manda es la de la DIRECTIVA §9: altas en prueba. Hoy el embudo está en 0 € y 0 solicitudes (`equipo/monetizacion.md`).
 - **YouTube (Programa de Partners)**: hoy pide 1.000 suscriptores y 4.000 horas de visualización en 12 meses, o 1.000 suscriptores y 10 millones de visualizaciones de Shorts en 90 días. Desde el 1/2/2027, los nuevos necesitan 8.000 horas o 20 millones de visualizaciones de Shorts. Hay un nivel previo de 500 suscriptores para la financiación de fans. Tenemos 216 suscriptores.
-- **TikTok (Programa de Recompensas para Creadores)**: 10.000 seguidores, 100.000 visualizaciones en los últimos 30 días, y solo cobran los vídeos de 1 minuto o más. Hoy estamos lejos. Cuando la cuenta pase de 5.000 seguidores, el Estratega prueba una versión de más de 1 minuto para TikTok, sin tocar la regla de la versión corta del §11.4 hasta entonces.
+- **TikTok (Programa de Recompensas para Creadores)**: 10.000 seguidores, 100.000 visualizaciones en los últimos 30 días, y solo cobran los vídeos de 1 minuto o más. Hoy estamos lejos. Cuando la cuenta pase de 5.000 seguidores, se prueba una versión de más de 1 minuto para TikTok, sin tocar la regla de la versión corta del §11.4 hasta entonces.
 - **Facebook**: la página vuelve a ser de tipo «Creador» (27/11) para tener las herramientas de monetización. Los requisitos se leen en el panel para creadores antes de dar ninguna cifra.
 
-**El bucle semanal (quién hace qué)**:
-1. **Cazador (lunes)**: además de los virales, busca **vídeos que monetizan** y explica **por qué** ganan dinero. Escribe en `equipo/monetizan.md` (máx. ~120 líneas, lo nuevo arriba) al menos 6 casos por semana, en dos grupos:
-   - a) cuentas de humor o series cortas en español que ya cobran de la plataforma o tienen patrocinios visibles;
-   - b) creadores que venden su propio servicio con vídeos, como apps, IA para negocios o reformas de negocios con IA.
-   
-   De cada caso apunta formato, duración, gancho, frecuencia, cómo lleva al dinero (programa, patrocinio, enlace, oferta, directo) y sus cifras públicas. Después propone **1 fórmula «clonar y mejorar»** que encaje en la biblia: se copia la estructura, nunca el contenido, la voz ni los personajes de nadie.
-2. **Guionista y Creador**: cada semana, al menos 1 de cada 5 episodios aplica la fórmula «clonar y mejorar» de la semana (en `por_que_funcionara` se cita el caso de `monetizan.md`).
-3. **Analista (martes, jueves y domingo)**: mide por red con las reglas del §11 (salidas o % visto entero, compartidos, comentarios, clics con `src`, solicitudes). Un patrón queda **CONFIRMADO** cuando 3 piezas o más que lo usan superan el doble de la mediana de su red. Queda **DESCARTADO** cuando 3 o más se quedan por debajo de la mediana.
-4. **Estratega (lunes)**: lo CONFIRMADO entra en el §11 de esta biblia como regla, sustituyendo a la anterior, y lo DESCARTADO sale. Cada cambio va con su cifra en el registro de cambios. Un experimento nuevo por semana, con su regla de decisión escrita antes de ver el dato.
-5. Cuando una fórmula mueva el embudo (clics con `src` o solicitudes), se le da prioridad sobre la que solo da visualizaciones.
+**El bucle semanal (reglas; las cifras salen de `estadisticas.json` y `equipo/virales_semana.md`)**:
+1. Se estudian vídeos que monetizan y por qué ganan dinero (`equipo/monetizan.md`, máx. ~120 líneas, lo nuevo arriba): de cada caso, formato, duración, gancho, frecuencia, cómo lleva al dinero (programa, patrocinio, enlace, oferta, directo) y sus cifras públicas. Se propone **1 fórmula «clonar y mejorar»** que encaje en la biblia: se copia la estructura, nunca el contenido, la voz ni los personajes de nadie.
+2. Al menos 1 de cada 5 episodios aplica la fórmula de la semana (en `por_que_funcionara` se cita el caso de `monetizan.md`).
+3. Se mide por red con las reglas del §11 (salidas o % visto entero, compartidos, comentarios, clics con `src`, solicitudes). Un patrón queda **CONFIRMADO** cuando 3 piezas o más que lo usan superan el doble de la mediana de su red y **DESCARTADO** cuando 3 o más se quedan por debajo.
+4. Lo CONFIRMADO entra en el §11 de esta biblia como regla, sustituyendo a la anterior, y lo DESCARTADO sale. Un experimento nuevo por semana, con su regla de decisión escrita antes de ver el dato.
+5. Cuando una fórmula mueva el embudo (clics con `src` o solicitudes), tiene prioridad sobre la que solo da visualizaciones.
 
 **Jerarquía de fuentes (para que no haya conflictos de información)**:
 1. Orden del dueño.
 2. `equipo/DIRECTIVA_VIGENTE.md`.
 3. Esta biblia (formato del episodio y reglas por red, §6 y §11).
-4. `equipo/roles/*.md`.
+4. `equipo/roles/*.md` (solo prompts de API).
 
-Todo lo demás (`virales_semana.md`, `monetizan.md`, `tecnicas_virales.md`, `formulas_ganadoras_ia.md`, `modelos_ganadores.md`, `aprendizajes.md`…) son **datos y propuestas, no reglas**: si algo de ahí contradice a los de arriba, manda lo de arriba, y quien lo vea lo corrige en el sitio y lo apunta en el tablón.
+Todo lo demás (`virales_semana.md`, `monetizan.md`, `tecnicas_virales.md`, `formulas_ganadoras_ia.md`, `modelos_ganadores.md`, `aprendizajes.md`…) son **datos y propuestas, no reglas**: si algo de ahí contradice a los de arriba, manda lo de arriba, y se corrige en el sitio.
 
 ## 10. Anexo: cifras verificadas (solo para el episodio de trabajo de cada tanda; confirmar la fuente antes de reutilizar)
 | Cifra | Dato | Fuente leída | Matiz |
@@ -307,14 +297,3 @@ Todo lo demás (`virales_semana.md`, `monetizan.md`, `tecnicas_virales.md`, `for
 | Administración en pymes | El 55 % de las empresas cree que las tareas administrativas le quitan tiempo para lo estratégico | Forbes España 22/04/2026, informe Qonto + IO Investigación | Lo encarga una fintech: decir siempre «según un informe de Qonto». |
 | Plazo legal de pago | 30 días por defecto y, por pacto entre empresas, nunca más de 60 días naturales | BOE, Ley 3/2004 art. 4 | Información general, no asesoramiento legal. |
 | Registro de jornada | Obligatorio para todas las empresas desde el 12/05/2019 | Estatuto de los Trabajadores, art. 34.9, Real Decreto-ley 8/2019 | Información general, no asesoramiento legal. |
-
-## Registro de cambios
-- 2026-11-28 · Orden del dueño: **Neo conserva su voz ElevenLabs Johnny** (`HMCmDsbKeaSZp5LMOYKR`). Fuera de la serie, todo lo de la empresa (promos, ventas, presentaciones) pasa a narrarlo Martin Osborne · Polished and Energetic (`D7dkYvH17OKLgp4SLulf`); a los vídeos ya hechos solo se les cambia el audio. Detalle en DIRECTIVA §6.
-- 2026-11-27 (noche) · §12 nuevo, «Bucle viral y de monetización»: requisitos de cobro de YouTube y TikTok leídos hoy, `equipo/monetizan.md` del Cazador (vídeos que ganan dinero y por qué, más 1 fórmula «clonar y mejorar» por semana), patrones CONFIRMADOS o DESCARTADOS según las cifras del Analista y jerarquía de fuentes.
-- 2026-11-27 (noche) · §11.4 nuevo, TikTok: con los datos de Zernio, los vídeos de 18-19 s se ven enteros un 6,6-6,8 % y los episodios de 64 s un 0-0,5 %. Desde el 28/11, TikTok publica siempre la versión corta (≤ 25 s, sin promo final, `tiktok.video_corto`). La primera línea del texto lleva las palabras de búsqueda y `redes_zernio.py` limpia la palabra «Moraleja» y el reparto. Pendiente para Mejora: comentarios de TikTok en Comunidad.
-- 2026-11-27 (noche) · §11.3 nuevo, Facebook: datos de la página (972 visualizaciones en 28 días, de 0 a 6 por reel) y la política de originalidad de Meta (marzo de 2026). Reglas: una sola subida por vídeo, texto pensado para compartir, enlace en el primer comentario, comentarios en la primera hora, reel de marca mensual. Volumen: 4 al día, aprobado y aplicado.
-- 2026-11-27 (noche) · Orden del dueño: **apertura en frío para todos los episodios**. Se empieza en el lío con `titulo_fijo` en grande, la casa va después sin texto y no hay casa al cierre. §6 reescrito y borrado lo que lo contradecía: el bucle de casa al abrir y cerrar y la prueba con reels de prueba del §11.2. `gen_episodios.py`, el Guionista (campo `titulo_fijo` obligatorio, `bucle_visual` opcional), Calidad y el Creador están alineados.
-- 2026-11-27 (noche) · §11.2 nuevo, Instagram, a partir de los insights propios (los reels que abren en el lío tienen un 22-30 % de salidas; el formato con la casa al abrir, un 57-100 %) y de los virales del nicho (Buzzfy). Prueba con reels de prueba de la apertura en frío en 1 de cada 5 episodios, sin tocar el feed. Fuera la palabra «Moraleja» y el reparto entero del texto del post.
-- 2026-11-27 (noche) · §11 nuevo, «Adaptación por red», empezando por YouTube (orden del dueño: estudiar por qué funcionan los virales del nicho y adaptar cada red). Basado en los datos del canal propio y en los Shorts virales de autónomos y curro (Nachter). Pendiente: Instagram, Facebook y TikTok.
-- 2026-11-27 · biblia v5.3 · órdenes del dueño de ese día, en este orden: (1) la voz de Jambo no se entendía → voz de calle real, del sur y con ceceo, tras pasar por una plana y una cantarina que sonaba impostada; «el Pintas» / «el Piezas»; coletillas nuevas; mejora de planos; (2) el Guionista adapta chistes modernos y los guiones tienen que entenderse; (3) temas de casa y vida cotidiana en vez de oficina; (4) orden final: decorados con profundidad, humor negro cotidiano con gancho y enseñanza sin la palabra «moraleja», identidad y memoria de los personajes, todos aportan, noticias y aprender de lo que funciona, mejor música, fuera los créditos, nombres en el diálogo, Neogest Lab discreta en decorado o ropa y nombrada a veces, estancias con transición de la casa por fuera y más dinamismo; biblia reescrita y limpia de todo lo anterior.
-- Versiones anteriores (v1 a v5.2, del 13/11 al 23/11/2026): en el historial de git de este archivo.
