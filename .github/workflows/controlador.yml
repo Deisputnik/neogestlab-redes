@@ -68,7 +68,7 @@ jobs:
           # Mismo patrón robusto que ciclo.yml: fetch + rebase, 5 intentos y rama de rescate.
           for i in 1 2 3 4 5; do
             git fetch -q origin main || true
-            if git rebase -q origin/main; then
+            if git rebase -q -X theirs origin/main; then   # en rebase «theirs» = lo nuestro: el estado generado manda sobre el de otra pasada
               git push -q origin HEAD:main && exit 0
             else
               git rebase --abort || true
