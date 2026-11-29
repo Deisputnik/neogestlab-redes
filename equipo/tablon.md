@@ -872,3 +872,5 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 - 2026-11-29 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 3 movido(s) a revisar por riesgo de rechazo.
 2026-11-29 20:04 UTC · Calidad (API) · evaluadas 1 piezas: 539_jambo_clave_wifi rechazada (70): control_audio.json marca aprobado:false: la voz de Jambo Reseco no dice su frase completa del guion ('Illo… al loro con la antena. Fíame dos pavos.'); en la transcripción Whisper solo se oye algo como 'Poro con la antena', perdiendo por completo 'Fíame dos pavos' (el gag del gorrón pidiendo fiado, p · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-11-29 22:18 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
+2026-11-29 22:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (2 al día, 9 sin render todavía) · nada
+2026-11-29 22:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (2 al día, 9 sin render todavía) · nada
