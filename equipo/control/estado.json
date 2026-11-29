@@ -1,0 +1,96 @@
+{
+ "hora_utc": "2026-11-29 18:07 UTC",
+ "modo": "real",
+ "semaforo": "ROJO",
+ "acciones": [
+  {
+   "hora": "2026-11-29T18:07:56Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "708_patinete_al_dia_promo",
+    "709_patinete_al_dia_tutorial"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-29T18:07:56Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "537_jambo_suscripciones_fantasma"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [],
+ "historial": [
+  {
+   "hora": "2026-11-29T18:07:56Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "708_patinete_al_dia_promo",
+    "709_patinete_al_dia_tutorial"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-29T18:07:56Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "537_jambo_suscripciones_fantasma"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "sin_solucion_auto": [],
+ "sin_solucion_auto_ids": [],
+ "atascos": [
+  {
+   "pieza": "537_jambo_suscripciones_fantasma",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 3,
+   "horas_para_salir": -10.6,
+   "motivo": "Texto repetido en pantalla a 0:40: la moraleja «Lo que nadie ve se sigue cobrando cada mes» sale a la vez en la pastilla",
+   "regla": "R4"
+  },
+  {
+   "pieza": "708_patinete_al_dia_promo",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -5.5,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  },
+  {
+   "pieza": "709_patinete_al_dia_tutorial",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 42.5,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  }
+ ],
+ "piezas": {
+  "paradas": 3,
+  "por_tipo": {
+   "rechazada": 1,
+   "sin_render": 2
+  },
+  "con_accion_auto": 3,
+  "sin_solucion_auto": 0
+ },
+ "reserva": {
+  "estado": "ALERTA",
+  "aprobadas": 0
+ },
+ "ultima": {
+  "R1:render_piezas.yml": "2026-11-29T18:07:56Z",
+  "R4:ciclo.yml": "2026-11-29T18:07:56Z"
+ }
+}

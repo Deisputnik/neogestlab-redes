@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neogest Lab · Centro de control</title>
+<style>
+  body { margin:0; background:#0f1115; color:#e8e8ea; font-family:Montserrat, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
+  .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#e74c3c; box-shadow:0 0 18px #e74c3c; }
+  .sub { color:#9aa0ad; font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
+  th { color:#9aa0ad; font-weight:600; }
+  .vacio { color:#6b7079; font-style:italic; }
+  ul { margin:0; padding-left:18px; font-size:13px; }
+  .pie { margin-top:28px; color:#6b7079; font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Centro de control · Neogest Lab</h1>
+  <div class="sub">Última pasada: 2026-11-29 18:07 UTC · modo: real</div>
+
+  <div class="sem" style="margin-top:16px">
+    <div class="luz"></div>
+    <div>
+      <div style="font-size:18px;font-weight:700">ROJO</div>
+      <div class="sub">Reserva: ALERTA · aprobadas con vídeo: 0 ·
+      piezas paradas: 3 ·
+      sin solución automática: 0</div>
+    </div>
+  </div>
+
+  <h2>Piezas paradas</h2>
+  <table>
+    <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
+    <tr><td>537_jambo_suscripciones_fantasma</td><td>rechazada</td><td>Creador</td><td>3</td><td>-10.6</td><td>R4</td><td>Texto repetido en pantalla a 0:40: la moraleja «Lo que nadie ve se sigue cobrando cada mes» sale a la vez en la pastilla</td></tr><tr><td>708_patinete_al_dia_promo</td><td>sin_render</td><td>Supervisor</td><td>3</td><td>-5.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>709_patinete_al_dia_tutorial</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>42.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr>
+  </table>
+
+  <h2>Piezas por tipo</h2>
+  <ul><li>rechazada: 1</li><li>sin_render: 2</li></ul>
+
+  <h2>Últimas 10 acciones</h2>
+  <table>
+    <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
+    <tr><td>2026-11-29T18:07:56Z</td><td>R4</td><td>lanzar ciclo.yml</td><td>537_jambo_suscripciones_fantasma</td><td>lanzado</td></tr><tr><td>2026-11-29T18:07:56Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>708_patinete_al_dia_promo, 709_patinete_al_dia_tutorial</td><td>lanzado</td></tr>
+  </table>
+
+  <h2>Sin solución automática</h2>
+  <table>
+    <tr><th>Pieza</th><th>Parada (h)</th><th>Motivo</th></tr>
+    <tr><td colspan="3" class="vacio">(ninguna)</td></tr>
+  </table>
+
+  <div class="pie">Estado detallado: equipo/control/ESTADO.md · Reglas: herramientas/controlador.py</div>
+</main>
+</body>
+</html>
