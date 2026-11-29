@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Bloqueo 11 (isotipo obligatorio en el cierre): los fotogramas finales (44.8s, 47.6s, 48.55s) solo muestran el texto 'By Neogest Lab' sobre fondo degradado, SIN el isotipo 'N' de circuitos del kit 2026 ni el logo completo. No se ve ninguna insignia visual de marca en ningún fotograma capturado (ni al inicio ni al cierre), solo el texto plano. Esto no cumple la referencia oficial 2026 ni su insignia pequeña.",
+    "Discrepancia entre el '_comprobado' de post.json (-13.8 LUFS, pico -2.0 dB) y la medición real del render actual (-18.19 LUFS, pico -2.74 dB): el nivel real está muy por debajo de -14 LUFS, bastante más flojo de lo que el propio post.json certifica. Esto sugiere que el '_comprobado' quedó desactualizado tras el '_rehecho' del 29/11 (nueva captura de app) y no corresponde al vídeo que se está evaluando.",
+    "Voz: el bloque 'voz' y el guion piden ElevenLabs en todas las escenas, pero el campo 'voz_render' indica que el render final usó edge-tts por falta de clave de ElevenLabs. Aunque hay nota explicativa (admisible por regla), conviene confirmar que la voz final suena a ElevenLabs y no a edge antes de publicar, porque el post.json queda contradictorio entre lo pedido (elevenlabs) y lo renderizado (edge)."
+  ],
+  "fecha": "2026-11-29T18:53:49Z",
+  "revisor": "Calidad (API)"
+}
