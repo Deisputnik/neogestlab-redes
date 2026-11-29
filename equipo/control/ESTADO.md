@@ -14,8 +14,7 @@
 | 545_jambo_contrasena_wifi_vecino | sin_render | Supervisor | 47.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-29T19:09:23Z · R6 · montar_episodio.py · montado
-- 2026-11-29T19:09:23Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-11-29T18:34:32Z · R6 · montar_episodio.py · montado

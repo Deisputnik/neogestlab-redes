@@ -2,29 +2,10 @@
  "hora_utc": "2026-11-29 19:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-11-29T19:09:23Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "544_jambo_cita_previa_medico"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-11-29T19:09:23Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "545_jambo_contrasena_wifi_vecino"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6 DESCARTADO 2026-11-28_538_jambo_boda_primo_coche.json: duplicado: ya hay un episodio con el título «CUANDO LA BODA ES EN OTRA PROVINCIA»; duplicado: ya existe un episodio «boda_primo_coche» (cola, pub",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R6: 2 guiones en pendientes/ pero ya hay 5 episodios Neo con `cuando` futuro (objetivo 5)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))"
  ],
@@ -213,10 +194,7 @@
  "cola": {
   "neo_futuros": 5,
   "guiones_pendientes": 2,
-  "montadas": [
-   "544_jambo_cita_previa_medico",
-   "545_jambo_contrasena_wifi_vecino"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
