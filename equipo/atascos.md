@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-29 21:08 UTC · 11 piezas paradas.
+Actualizado: 2026-11-29 22:53 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 1, Cuota 9, Supervisor 1
+Por rol: Creador 1, Cuota 9, Supervisor 2
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -17,3 +17,4 @@ Por rol: Creador 1, Cuota 9, Supervisor 1
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-01T21:30:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 548_jambo_tupper_lentejas_congelador | 2026-12-02T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
