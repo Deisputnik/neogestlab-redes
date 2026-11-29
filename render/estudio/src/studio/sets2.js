@@ -2,6 +2,7 @@
 // Son ADITIVOS: no tocan ningún decorado existente. Cada uno tiene fondo lejano, plano medio con muebles
 // y un primer término que tapa un poco los bordes (nunca la zona central de personajes ni los subtítulos).
 // Cada decorado lleva UN objeto discreto de marca (logo oficial 2026 si está cargado, o texto NEOGEST LAB).
+import { SETS_3D, isSet3d, drawSet3d } from "./decorados3d.js";
 const INK = "#161824";
 const TAU = Math.PI * 2;
 
@@ -10,6 +11,7 @@ export const NEW_SETS = [
   ["cocina2", "Cocina 2 (suelo de damero, nevera y patio de luces)"],
   ["portal", "Portal de escalera (buzones, escalera y calle al fondo)"],
   ["terraza", "Terraza / balcón de piso (toldo, barandilla y azoteas)"],
+  ...SETS_3D, // 29/11/2026: estancias 3D (imagen precargada, ver decorados3d.js)
 ];
 export const isNewSet = (set) => NEW_SETS.some(([id]) => id === set);
 
@@ -439,6 +441,7 @@ function terraza(ctx, W, H, t, o, P) {
 const DRAWERS = { salon2, cocina2, portal, terraza };
 
 export function drawNewSet(ctx, set, W, H, t, opt = {}) {
+  if (isSet3d(set)) return drawSet3d(ctx, set, W, H, opt);
   const fn = DRAWERS[set];
   if (!fn) return false;
   const nf = !!opt.night;
@@ -456,6 +459,7 @@ export function drawNewSet(ctx, set, W, H, t, opt = {}) {
 
 // Primer término: solo en los BORDES (no tapa a los personajes centrales ni los subtítulos).
 export function drawNewForeground(ctx, set, W, H) {
+  if (isSet3d(set)) return true; // decorados 3D: sin primer término (la imagen ya es el fondo completo)
   if (!DRAWERS[set]) return false;
   const S = Math.min(W, H) / 1080;
   const P = mkP(LAST.night);
