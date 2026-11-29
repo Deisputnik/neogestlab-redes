@@ -98,6 +98,10 @@ jobs:
           if [ "$(hace render_piezas.yml)" -ge 25 ]; then
             gh workflow run render_piezas.yml -R "$REPO" --ref main || echo "no se pudo lanzar render_piezas"
           fi
+          # 29/11/2026: render de los episodios de El Jambo con eps.json (estudio en Actions, sin Base44)
+          if [ "$(hace render_episodios.yml)" -ge 25 ]; then
+            gh workflow run render_episodios.yml -R "$REPO" --ref main || echo "no se pudo lanzar render_episodios"
+          fi
           # 29/11/2026: Controlador de atascos (acciones mecánicas; ver herramientas/controlador.py)
           if [ "$(hace controlador.yml)" -ge 12 ]; then
             gh workflow run controlador.yml -R "$REPO" --ref main || echo "no se pudo lanzar controlador"

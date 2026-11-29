@@ -16,9 +16,9 @@ v5.2 (21/11/2026 madrugada, orden del dueño):
   - Ropa de ir por casa para Rosa/Felipe/Sindy (sin corbata ni traje de oficina), acorde al set "salón"
     — ver src/studio/characters.js en el app de Neogest Studio.
   - Lenguaje más paleto y vulgar en los diálogos (biblia y guionista_gemini.py actualizados a la vez).
-Uso (en el sandbox de Neogest Studio, Base44 6af862101565c330cf06389f):
-  pip install edge-tts; python3 gen_episodios.py eps.json /tmp/jb
-  node scripts/render.mjs /tmp/jb/<n>.json /tmp/jb/<n>.mp4 --hoja
+Uso (29/11/2026: en GitHub Actions, sin Base44; lo llama render/orquestar_episodios.mjs desde render_episodios.yml):
+  pip install edge-tts; python3 herramientas/estudio/gen_episodios.py cola/<id>/eps.json /tmp/jb
+  node render/estudio/scripts/render.mjs /tmp/jb/<n>.json /tmp/jb/<n>.mp4 --final   (--final = Neo con ElevenLabs; hace falta ELEVENLABS_API_KEY)
 eps.json: [{"slug","set","hora","moraleja","escenas":[{"e":gancho|gag|remate|cierre,"h":personaje,"v":voz,
 "t":texto,"p":[personajes],"a":{personaje:accion},"emo":emoción de la voz (ver EMO_VOZ),"plano":auto|medio|primerplano|general (opcional),"set":otra estancia para esa escena y las siguientes (opcional),"sello","risas"}], "merch":[personajes con camiseta de marca] (opcional), "musica":{...} (opcional)}]
 Humor negro real (biblia v5, guionista_gemini.py): tono frío, nunca sobre pobreza/enfermedad/muerte reales;
@@ -124,6 +124,8 @@ async def _edge(text, voz, rate, pitch, volume, path):
     return words
 
 async def tts(text, who, path, accion="habla", emo=None):
+    if edge_tts is None:
+        raise RuntimeError("falta edge-tts (pip install edge-tts) y no hay voz ya hecha (VOCES_PREFAB) para la réplica de «%s»" % who)
     voz = VOZ[who][0]
     emo_escena = emo if emo in EMO_VOZ else ACCION_A_EMO.get(accion, "normal")
     frases = _frases(text)

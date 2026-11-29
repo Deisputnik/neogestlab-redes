@@ -1,0 +1,110 @@
+name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
+
+# 29/11/2026 (orden del dueño: todo en GitHub Actions, sin PC ni sesiones de Claude). Renderiza cada cola/<id>/ con eps.json y sin
+# video_externo: gen_episodios.py (spec) -> render/estudio (Chrome + Mediabunny, máster -14 LUFS) -> release «render» -> post.json.
+# Motor: render/estudio/ (copia del motor de Neogest Studio sin Base44). Receta: herramientas/estudio/LEEME.md.
+# Secreto opcional ELEVENLABS_API_KEY (voz de Neo, Johnny): sin él o sin saldo, Neo con edge-tts y anotado en post.json (_voz_nota).
+# Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
+on:
+  workflow_dispatch:
+    inputs:
+      pieza: { description: "Carpeta de cola/ (vacío = todas las pendientes)", required: false, default: "" }
+      max: { description: "Máximo de episodios en esta pasada", required: false, default: "4" }
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_run:
+    workflows: ["Guionista · El Jambo vía Gemini (API, 17/11/2026)"]
+    types: [completed]
+
+permissions: { contents: write }
+
+concurrency: { group: render-episodios, cancel-in-progress: false }
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_PRESUPUESTO: "30000"
+      MAX_PIEZAS: ${{ inputs.max || '4' }}
+      TIEMPO_MAX_MIN: "28"
+      PIEZA: ${{ inputs.pieza }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ¿Hay episodios sin vídeo?
+        id: hay
+        run: |
+          n=0
+          for d in cola/*/; do
+            [ -f "${d}eps.json" ] && [ -f "${d}post.json" ] || continue
+            grep -q '"video_externo": *"http' "${d}post.json" && continue
+            i=$(python3 -c "import json,sys; print(json.load(open('${d}post.json')).get('_intentos_render',0))" 2>/dev/null || echo 0)
+            { [ "$i" -lt 3 ] || [ -n "$PIEZA" ]; } && n=$((n+1))
+          done
+          echo "Episodios pendientes: $n"
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+          echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.hay.outputs.n != '0'
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+
+      - uses: actions/setup-python@v5
+        if: steps.hay.outputs.n != '0'
+        with: { python-version: "3.12" }
+
+      - name: Chrome estable (solo si el runner no lo trae)
+        if: steps.hay.outputs.n != '0' && steps.hay.outputs.chrome == ''
+        id: setup_chrome
+        uses: browser-actions/setup-chrome@v1
+        with: { chrome-version: stable }
+
+      - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
+        if: steps.hay.outputs.n != '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-noto-color-emoji >/dev/null
+          pip install -q edge-tts
+          CH="${{ steps.hay.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
+          echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
+          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+
+      - name: Caché de frases de ElevenLabs (no se vuelve a pagar lo ya generado)
+        if: steps.hay.outputs.n != '0'
+        uses: actions/cache@v4
+        with:
+          path: /tmp/neogest-render/eleven-cache
+          key: eleven-${{ github.run_id }}
+          restore-keys: eleven-
+
+      - name: Renderizar episodios
+        if: steps.hay.outputs.n != '0'
+        run: node render/orquestar_episodios.mjs "$PIEZA"
+
+      - name: Guardar post.json en main
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        run: |
+          git config user.name "render-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- cola
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Render de episodios en Actions: vídeos listos (estudio) [skip ci]"
+          # Mismo patrón robusto que ciclo.yml: fetch + rebase, 5 intentos, rama de rescate.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          RAMA="rescate/render-episodios-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. Los post.json con video_externo están a salvo en la rama ${RAMA}: integrarla a mano (los mp4 ya están en la release «render»)."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate: se volverá a renderizar en la siguiente pasada."
+          fi
+          exit 1
