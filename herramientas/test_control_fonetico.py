@@ -51,5 +51,60 @@ class NegativosQueSigueRechazando(unittest.TestCase):
         self.assertTrue(malo("Tu jacuzzi de plástico.", "Tu yacusanti de plástico."))
 
 
+class Coloquiales(unittest.TestCase):
+    def test_pa_para_caso_real_541_7(self):
+        self.assertFalse(malo("¡El Piezas saca el tubo pa calentar el patio! ¡Que lo resuelva Neo!", "El piezas saca el tubo para calentar el patio. Que lo resuelva Neo."))
+
+    def test_contracciones_en_ambos_sentidos(self):
+        self.assertFalse(malo("Es pa to el mundo.", "Es para todo el mundo."))
+        self.assertFalse(malo("Voy pal súper.", "Voy para el súper."))
+        self.assertFalse(malo("No hay ná de ná.", "No hay nada de nada."))
+        self.assertFalse(malo("Tos los días lo mismo.", "Todos los días lo mismo."))
+        self.assertFalse(malo("Pos vaya.", "Pues vaya."))
+        self.assertFalse(malo("Entós me voy.", "Entonces me voy."))
+        self.assertFalse(malo("Eso es para ti.", "Eso es pa ti."))
+
+    def test_siguen_rechazadas(self):
+        self.assertTrue(malo("Saca el tubo pa calentar el patio.", "Saca el tubo calentar el patio."))           # omitida
+        self.assertTrue(malo("Saca el tubo pa calentar el patio.", "Saca el tubo por calentar el patio."))       # cambiada
+        self.assertTrue(malo("Saca el tubo pa calentar el patio.", "Saca el tubo pero calentar el patio."))      # cambiada
+        self.assertTrue(malo("Saca el tubo pa calentar el patio.", "Saca el tubo pa mañana calentar el patio.")) # añadida
+        self.assertTrue(malo("Voy pal súper.", "Voy al súper."))                                                  # cambiada
+        self.assertTrue(malo("No hay nada.", "No hay nadie."))                                                    # cambiada
+
+
+class PromptJambo(unittest.TestCase):
+    def test_articulacion_sin_mascullar(self):
+        import json
+        os.environ.setdefault("GEMINI_API_KEY", "x")
+        import voces_gemini as vg
+        for emo in (None, "normal", "seco", "cansado", "ironia", "chulea", "susurra", "grita"):
+            st = vg.estilo("jambo", emo, "Dame un cigarro.")
+            self.assertIn("articulate every word", st)
+            for malo_ in ("half-voiced", "worn-out", "cracked", "murmur"):
+                self.assertNotIn(malo_, st)
+        self.assertEqual(vg.TEMPO_MAX["jambo"], 1.0)
+        self.assertEqual(vg.CFG["voces"]["jambo"], "voice_jsbas0g97111")   # misma voz
+
+
+class CuotaPendientes(unittest.TestCase):
+    def test_agotada_no_relanza_y_con_cuota_si(self):
+        import datetime as dt, json, shutil, tempfile, episodios_pendientes as ep
+        d = tempfile.mkdtemp(); cwd = os.getcwd(); os.chdir(d)
+        try:
+            os.makedirs("cola/900_x"); json.dump({}, open("cola/900_x/eps.json", "w"))
+            ahora = dt.datetime.now(dt.timezone.utc)
+            json.dump({"_espera_voz": "gemini: faltan 2", "_espera_voz_desde": (ahora - dt.timedelta(hours=2)).isoformat()}, open("cola/900_x/post.json", "w"))
+            self.assertEqual(ep.pendientes(neo_puede=lambda: True, cuota=lambda: False), [])
+            self.assertEqual(ep.pendientes(neo_puede=lambda: True, cuota=lambda: True), ["900_x"])
+        finally:
+            os.chdir(cwd); shutil.rmtree(d, ignore_errors=True)
+
+    def test_reinicio_es_medianoche_pacifico(self):
+        import voces_para_cola as v
+        r = v.reinicio_cuota()
+        self.assertIn(r.hour, (7, 8)); self.assertEqual((r.minute, r.second), (0, 0))   # 08:00 UTC en invierno, 07:00 en verano
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

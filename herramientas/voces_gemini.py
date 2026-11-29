@@ -22,7 +22,7 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 # la pachorra va en las pausas y la entonación, no en arrastrar las sílabas hasta hacerlas ininteligibles.
 CARACTER = {"rosa": "bossy, theatrical", "felipe": "smug know-it-all, laid-back", "sindy": "cheeky, streetwise, fast",
             "neo": "calm, polite, composed", "conchaqueton": "whiny, wheedling",
-            "jambo": "real unacted street talk, raw documentary feel, thin nasal cracked worn-out voice, lazy tired drawl trailing off at the end of phrases, half-voiced, weary pestering tone of someone asking a favour, southern Andalusian working-class accent, never theatrical, never sing-song, never cartoonish, still intelligible",
+            "jambo": "real unacted street talk, raw documentary feel, thin nasal voice, weary pestering tone of someone asking a favour, southern Andalusian working-class accent, never theatrical, never sing-song, never cartoonish, speaks slowly and clearly, the laziness lives in the pauses and the intonation, not in mumbling, every word fully pronounced, no swallowed syllables, crisp consonants, perfectly intelligible",
             "cliente": "impatient"}
 RITMO = "fast, lively sitcom pace"
 
@@ -50,7 +50,7 @@ RITMO_TTS = _Ritmo(int(os.environ.get("VOCES_PETICIONES_MIN") or 3))
 # 27/11/2026: Jambo sube de 1,6 a 2,2 palabras por segundo para que se entienda (sigue siendo el más lento del reparto).
 LENTOS_QUIEN = {"jambo"}
 PAL_S = {None: 3.0, "jambo": 1.7, "neo": 2.8}       # palabras por segundo a las que se lleva cada réplica si sale más lenta
-TEMPO_MAX = {None: 1.3, "jambo": 1.2}                 # tope de aceleración sin cambiar el tono (atempo)
+TEMPO_MAX = {None: 1.3, "jambo": 1.0}   # 29/11/2026: Jambo nunca se acelera (era 1,2x: aplastaba las sílabas)                 # tope de aceleración sin cambiar el tono (atempo)
 PAUSA_MAX = {None: 0.35, "jambo": 0.55}               # ninguna pausa interna más larga que esto (segundos)
 
 
@@ -93,8 +93,10 @@ def despejar(frase, claras):
     return frase
 
 
-EMO_JAMBO = {"normal": "casual, offhand, half-voiced", "seco": "deadpan, low, final", "cansado": "tired, low, long sigh",
-             "ironia": "dry street sarcasm, slow", "chulea": "cocky, streetwise, taking his time", "susurra": "low conspiratorial murmur"}
+# 29/11/2026: sin «half-voiced»/«murmur»/«low» a secas: empujaban a mascullar (run 46308674049: Whisper oía «Alouro Colantena, Fiamé Dospavo», 9/35 palabras)
+EMO_JAMBO = {"normal": "casual, offhand, unhurried but clearly spoken", "seco": "deadpan, quiet, final, each word clear", "cansado": "tired, long sigh between phrases, words still clear",
+             "ironia": "dry street sarcasm, slow, clearly articulated", "chulea": "cocky, streetwise, taking his time, clear diction", "susurra": "quiet conspiratorial voice, every word still clear"}
+ARTICULA_JAMBO = "articulate every word completely and slowly, each word separated, no run-together words, no swallowed syllables"
 
 
 ALARGUE, ALARGUE_COMA = 2, 0   # letras de la última vocal de cada frase de Jambo y de la vocal anterior a una coma (0 = no)
@@ -135,6 +137,8 @@ def estilo(quien, emo, frase, claras=()):
         partes.append("say " + " and ".join(f"'{w}'" for w in claras) + " slowly, loud and crystal clear, fully articulated, never swallowed")
     elif quien not in LENTOS_QUIEN:
         partes.append(RITMO)
+    if quien == "jambo":   # 29/11/2026: articulación pedida SIEMPRE (primer intento y reintentos), sin cambiar la voz ni el personaje
+        partes.append(ARTICULA_JAMBO)
     return ", ".join(p for p in partes if p)
 
 
@@ -225,6 +229,8 @@ def generar(pedido, out):
                     st = estilo(quien, e.get("emo"), f, claras_en(f, cl))
                     if estricto:   # 29/11/2026: SOLO en reintentos de réplicas que ya fallaron el control: dice el texto tal cual, palabra por palabra
                         st += ", read exactly the written text word by word, do not add, skip or change any word, articulate every word"
+                        if quien == "jambo":
+                            st += ", speak even slower than before, pronounce each syllable of each word distinctly"
                     partes.append({"text": ("<long pause> " if k and j == 0 else "") + f, "speech_metadata": {"style": st}})
             cuerpo = {"contents": [{"role": "user", "parts": partes}],
                       "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voz}}}}
