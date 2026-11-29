@@ -90,6 +90,9 @@ def piezas_pendientes():
             continue
         renderizado = post.get("renderizado")
         tiene_render = bool(renderizado) or bool(post.get("video_externo"))
+        if os.path.exists(os.path.join(pdir, "eps.json")) or os.path.exists(os.path.join(pdir, "spec.json")):
+            # 29/11/2026: El Jambo y las piezas con spec solo tienen vídeo real cuando hay video_externo (o ya se masterizó)
+            tiene_render = bool(post.get("video_externo") or post.get("_video_externo_usado"))
         if not tiene_render:
             sin_render.append(pid)
             continue

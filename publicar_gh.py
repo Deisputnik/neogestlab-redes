@@ -1300,10 +1300,15 @@ def renderizar_pendientes(cfg):
         # remaster.json, ni un guion.json con "escenas" (hacer_reel.py). Antes se gastaban los 3 intentos contra
         # un KeyError/"Falta guion.json" y la pieza acababa en errores/ sin que el motor externo hubiera podido
         # terminarla; ahora se espera sin consumir intentos ni ensuciar el registro.
+        # 29/11/2026 (bug real en producción): el ciclo renderizaba con hacer_reel.py (música Kevin MacLeod, «cámara de
+        # vigilancia», 33 s) episodios de El Jambo (eps.json) y piezas con spec.json, que SOLO renderizan render_episodios.yml
+        # y render_piezas.yml, y les escribía «renderizado»/«asset» falsos. Con el pipeline actual el ciclo ya no renderiza
+        # vídeos nuevos (se desactiva el camino hacer_reel.py): solo descarga y masteriza lo que ya trae video_externo y
+        # remasteriza lo que lleva remaster.json. Una pieza sin vídeo real espera; nunca se publica.
+        if not str(post.get("video_externo") or "").strip() and (os.path.exists(os.path.join(carpeta, "eps.json")) or os.path.exists(os.path.join(carpeta, "spec.json"))):
+            continue   # sin video_externo: lo renderizan render_episodios.yml / render_piezas.yml, nunca el ciclo
         if not str(post.get("video_externo") or "").strip() and not os.path.exists(os.path.join(carpeta, "remaster.json")):
-            g_ext = leer_json(gj, None) if os.path.exists(gj) else None
-            if not os.path.exists(gj) or not (isinstance(g_ext, dict) and g_ext.get("escenas")):
-                continue   # a la espera de que el motor externo (post.json "motor"/guion.json "motor") suba video_externo
+            continue   # sin vídeo externo ni remaster: el ciclo no lo renderiza (camino hacer_reel.py desactivado)
         try:
             renderizar(cfg, carpeta, post)
             hechos += 1
@@ -1529,7 +1534,13 @@ def publicar_reel(cfg, video, post):
 
 
 def puede_publicar(carpeta):
-    """Solo permite publicar con Calidad aprobada y nota mínima, o con aprobación expresa del dueño."""
+    """Solo permite publicar con Calidad aprobada y nota mínima, o con aprobación expresa del dueño.
+    29/11/2026: una pieza con eps.json (El Jambo) o spec.json nunca se publica sin vídeo real (video_externo, o
+    _video_externo_usado una vez masterizado), ni con la aprobación del dueño."""
+    if os.path.exists(os.path.join(carpeta, "eps.json")) or os.path.exists(os.path.join(carpeta, "spec.json")):
+        pj = leer_json(os.path.join(carpeta, "post.json"), {}) or {}
+        if not (str(pj.get("video_externo") or "").strip() or str(pj.get("_video_externo_usado") or "").strip()):
+            return False
     cal = leer_json(os.path.join(carpeta, "calidad.json"))
     if not isinstance(cal, dict):
         return False
