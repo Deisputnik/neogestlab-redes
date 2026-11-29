@@ -13,7 +13,7 @@ TABLA DE REGLAS
 | R4    | rechazada con salida < 2 h, o sin_render pendiente del ciclo           | lanzar ciclo.yml (aplica relevo.py, masteriza y publica)                        | cooldown 30 min |
 | (R5 retirada: creador_api.yml gasta créditos de API y no arregla huecos de vídeo) | | | |
 | R6    | hay guiones en equipo/guiones_gemini/pendientes/ y < 5 episodios Neo (aprobados o pendientes) en cola/ con `cuando` futuro | ejecutar herramientas/montar_episodio.py EN ESTE MISMO workflow (antes del commit; no lanza nada externo) | cada pasada |
-| R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos)    | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
+| R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow) | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
 | R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
 | R9    | EXPIRACIÓN: pieza rechazada por Calidad con `cuando` pasado hace > 6 h, o con eps.json sin vídeo y `cuando` pasado hace > 12 h | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
 
@@ -49,6 +49,7 @@ MIN_GUIONES = 8           # R8: guiones esperando en pendientes/
 MAX_INTENTOS_RENDER = 3   # tras 3 fallos de render una pieza deja de relanzarse (la expira R9)
 EXPIRA_RECHAZADA_H = 6
 EXPIRA_SIN_RENDER_H = 12
+EXPIRA_ESPERA_VOZ_H = 12   # una pieza con `_espera_voz` no se expira hasta pasada su hora + este margen (pasado, la cubre el relevo/ciclo habitual)
 RESERVA = os.path.join(RAIZ, "equipo", "reserva.md")
 MAX_LANZAMIENTOS = 6
 ACTIVOS = {"queued", "in_progress", "pending", "waiting", "requested"}
@@ -211,6 +212,7 @@ def sin_video_eps():
     """R7: ids de cola/ con eps.json, sin video_externo y con menos de MAX_INTENTOS_RENDER fallos."""
     return [i for i, post, _ in piezas_cola()
             if os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
+            and not post.get("_espera_voz")   # en espera de cuota de voz: no se dispara R7 en bucle
             and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER]
 
 
@@ -226,7 +228,8 @@ def expirar(ctx):
         if rechazada(cal) and horas > EXPIRA_RECHAZADA_H:
             motivo = f"rechazada por Calidad (nota {cal.get('nota')}) y su hora pasó hace {horas:.1f} h"
         elif (os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
-              and not isinstance(post.get("renderizado"), str) and horas > EXPIRA_SIN_RENDER_H):
+              and not isinstance(post.get("renderizado"), str)
+              and horas > (EXPIRA_ESPERA_VOZ_H if post.get("_espera_voz") else EXPIRA_SIN_RENDER_H)):
             motivo = f"episodio sin vídeo renderizado y su hora pasó hace {horas:.1f} h"
         if motivo:
             if ctx.real:
@@ -261,7 +264,9 @@ def clasificar(lista):
         a["regla"] = "ninguna"
         a["spec"] = spec
         eps = os.path.exists(os.path.join(d, "eps.json"))
-        if eps and not externo and a["tipo"] in ("sin_render", "render_fallido"):
+        if eps and not externo and a["tipo"] == "espera_voz":
+            a["regla"] = "ESPERA"   # el controlador no actúa: la reevalúa render_episodios.yml cuando cambie la cuota
+        elif eps and not externo and a["tipo"] in ("sin_render", "render_fallido"):
             a["regla"] = "R7" if int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER else "ninguna"
         elif a["tipo"] == "sin_render" and spec:
             a["regla"] = "R1"
@@ -351,6 +356,8 @@ def main(argv):
                    "por_tipo": {t: sum(1 for a in lista if a["tipo"] == t) for t in sorted({a["tipo"] for a in lista})},
                    "con_accion_auto": sum(1 for a in lista if a["regla"] in ("R1", "R2", "R4", "R7")),
                    "sin_solucion_auto": len(sin_sol)},
+        "espera_voz": [{"pieza": i, "motivo": str(post.get("_espera_voz"))[:160], "desde": post.get("_espera_voz_desde")}
+                       for i, post, _ in piezas_cola() if post.get("_espera_voz") and not post.get("video_externo")],
         "reserva": reserva,
         "cola": {"neo_futuros": neo + len(montadas), "guiones_pendientes": quedan, "montadas": montadas},
         "expiradas": (((previo.get("expiradas") or []) if isinstance(previo, dict) else []) + expiradas)[-20:],
@@ -394,6 +401,8 @@ def markdown(estado):
     L += [f"- {a['hora']} · {a['regla']} · {a['accion']} · {a['resultado']}" for a in estado["historial"]] or ["- (ninguna)"]
     L += ["", "## Expiradas (R9, últimas 5)"]
     L += [f"- {x['hora']} · {x['pieza']} · {x['motivo']}" for x in (estado.get("expiradas") or [])[-5:]] or ["- (ninguna)"]
+    L += ["", "## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)"]
+    L += [f"- {x['pieza']} · {x['motivo']} · desde {x.get('desde') or '?'}" for x in (estado.get("espera_voz") or [])[:8]] or ["- (ninguna)"]
     L += ["", "## Sin solución automática"]
     L += [f"- {s['pieza']} · parada {s['horas_parada']} h" for s in estado["sin_solucion_auto"]] or ["- (ninguna)"]
     return "\n".join(L[:60]) + "\n"

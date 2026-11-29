@@ -1,6 +1,7 @@
 name: Render · piezas con spec.json (HyperFrames, gratis)
 # Motor libre (HyperFrames, Apache 2.0) en Actions: sin sesión de Claude y en paralelo al ciclo. Ver render/orquestar.mjs.
-# Secreto opcional ELEVENLABS_API_KEY: sin él la voz cae a edge-tts y queda anotado en post.json (voz_render).
+# Secreto ELEVENLABS_API_KEY (Martin Osborne). Tope mensual de promos 6.500 caracteres (contador equipo/control/eleven_gasto.json) y nunca más que el
+# saldo real. Sin clave o sin saldo la pieza ESPERA (_espera_voz en post.json); no se cambia de voz.
 on:
   workflow_dispatch:
     inputs:
@@ -13,13 +14,21 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_TOPE: "6000" }
+    env: { GH_TOKEN: "${{ github.token }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_TOPE: "6500" }
     steps:
       - uses: actions/checkout@v4
       - name: ¿Hay algo que renderizar?
         id: hay
         run: |
-          n=0; for d in cola/*/; do [ -f "$d/spec.json" ] && ! grep -q '"video_externo": "https' "$d/post.json" && ! grep -q '"renderizado"' "$d/post.json" && n=$((n+1)); done
+          puede=""; n=0
+          for d in cola/*/; do
+            [ -f "$d/spec.json" ] && ! grep -q '"video_externo": "https' "$d/post.json" && ! grep -q '"renderizado"' "$d/post.json" || continue
+            if grep -q '"_espera_voz"' "$d/post.json"; then   # en espera de voz: solo si ya hay clave y caracteres
+              [ -n "$puede" ] || { node render/eleven_gasto.mjs puede promos 300 >/dev/null 2>&1 && puede=si || puede=no; }
+              [ "$puede" = si ] || continue
+            fi
+            n=$((n+1))
+          done
           echo "n=$n" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
         if: steps.hay.outputs.n != '0'
@@ -28,14 +37,27 @@ jobs:
         if: steps.hay.outputs.n != '0'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat >/dev/null
-          pip install -q edge-tts
+          pip install -q edge-tts   # solo para escenas que el spec no asigna a ElevenLabs; Martin/Johnny nunca caen a edge
+      - name: Caché de frases de ElevenLabs de las promos
+        if: steps.hay.outputs.n != '0'
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/neogest-render/eleven-cache-piezas
+          key: eleven-piezas-${{ github.run_id }}
+          restore-keys: eleven-piezas-
       - name: Renderizar
         if: steps.hay.outputs.n != '0'
         run: node render/orquestar.mjs "${{ inputs.pieza }}"
+      - name: Guardar la caché de ElevenLabs
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/neogest-render/eleven-cache-piezas
+          key: eleven-piezas-${{ github.run_id }}
       - name: Guardar post.json
         if: steps.hay.outputs.n != '0'
         run: |
           git config user.name "render-actions"; git config user.email "actions@users.noreply.github.com"
-          git add cola; git diff --cached --quiet && exit 0
+          git add cola; [ -f equipo/control/eleven_gasto.json ] && git add equipo/control/eleven_gasto.json; git diff --cached --quiet && exit 0
           git commit -qm "Render en Actions: vídeos listos (HyperFrames)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -3,10 +3,10 @@
 // Render de vídeos en GitHub Actions (Chrome real sin pantalla). Adaptado de scripts/render.mjs de Neogest Studio SIN Base44:
 // sirve el motor (dist/, ver servidor.mjs) en local, genera las voces ElevenLabs con ELEVENLABS_API_KEY del entorno y masteriza.
 // Uso: node scripts/render.mjs <spec.json> <salida.mp4> [--calidad alta|maxima|media] [--hoja] [--final]
-//  --final: guion definitivo → voces ElevenLabs con ELEVENLABS_API_KEY. Sin clave o sin --final, las escenas con voz sin url usan
-//           Piper en el navegador (respaldo gratis; para episodios es mejor NEO_VOZ=edge en gen_episodios.py y no llegar aquí).
+//  --final: guion definitivo → voces ElevenLabs con ELEVENLABS_API_KEY. Sin --final (borrador), las escenas con voz sin url usan
+//           Piper en el navegador (solo para pruebas). Con --final nunca se cambia de voz: sin clave/saldo sale con 3, 4 o 6 y la pieza espera.
 //  Escribe también <salida>.qc.json (Whisper en el navegador, solo para voces generadas aquí) y, con --hoja, <salida>.jpg.
-// Códigos de salida: 2 sin servidor, 3 presupuesto ElevenLabs agotado, 4 error de ElevenLabs.
+// Códigos de salida: 2 sin servidor, 3 presupuesto ElevenLabs agotado, 4 error de ElevenLabs, 6 sin clave (con --final). Escribe ELEVEN_MOTIVO=<texto> en la salida.
 import { execSync, spawn } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync, mkdirSync, copyFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -56,25 +56,24 @@ for (const s of spec.scenes || []) {
 }
 const FINAL = rest.includes("--final");
 const EL = FINAL ? process.env.ELEVENLABS_API_KEY : null;
-// Saldo del plan directo con la clave (puede fallar si la clave no tiene permiso user_read: entonces solo manda ELEVEN_PRESUPUESTO).
-let estadoEL = null;
-if (EL) {
-  try {
-    const s = await (await fetch("https://api.elevenlabs.io/v1/user/subscription", { headers: { "xi-api-key": EL } })).json();
-    if (s?.character_limit) estadoEL = { configured: true, usados: s.character_count, limite: s.character_limit };
-  } catch { estadoEL = null; }
-}
-// 28/11/2026 (orden del dueño: «hay que gastar los créditos mensuales»): el tope es el límite REAL del plan menos 500 de
-// reserva (antes 30.000 fijos dejaban ~10.000 caracteres pagados sin usar cada mes). ELEVEN_PRESUPUESTO sigue mandando si se pone.
-const PRESUPUESTO = Number(process.env.ELEVEN_PRESUPUESTO || (estadoEL?.limite ? estadoEL.limite - 500 : 30000));
+// Presupuesto (29/11/2026): tope del TIPO de pieza (ELEVEN_TIPO: episodios = Neo/Johnny 23.000/mes; promos = Martin 6.500/mes) menos lo ya
+// gastado ese mes (equipo/control/eleven_gasto.json), y nunca por encima del saldo real de user_read (límite − 500). ELEVEN_TOPE_EPISODIOS / ELEVEN_TOPE_PROMOS cambian el tope.
+const { disponible, sumar, tope: topeDe } = await import("../../eleven_gasto.mjs");
+const TIPO = process.env.ELEVEN_TIPO || "episodios";
+const estadoEL = EL ? await disponible(TIPO, EL) : null;
+const PRESUPUESTO = topeDe(TIPO);
 const HAY_EL = !!EL;
+const motivoEL = (m) => console.log(`ELEVEN_MOTIVO=${m}`);
+// Regla del dueño: las voces NO cambian de motor. Con --final nunca se cae a Piper/edge: sin clave sale con código 6 y el episodio espera.
+if (!HAY_EL && FINAL && (spec.scenes || []).some((s) => s.voice?.provider === "elevenlabs" && !s.voice.url && s.voice.text)) {
+  motivoEL("sin ELEVENLABS_API_KEY"); console.error("ElevenLabs: sin clave; el vídeo espera (no se usa otra voz)."); fin(6);
+}
 if (!HAY_EL) {
   const FEM = /^(laura|jessica|matilda|sarah|alice|lily|bella|river)$/i;
   for (const s of spec.scenes || []) {
     if (s.voice?.provider === "elevenlabs" && !s.voice.url) s.voice = { ...s.voice, provider: "piper", voiceId: FEM.test(s.voice.voiceId || "") ? "es_MX-claude-high" : "es_ES-davefx-medium" };
   }
-  if (FINAL) console.log("AVISO: --final pero ElevenLabs no está disponible (sin ELEVENLABS_API_KEY en el entorno): voces con Piper.");
-  else if ((spec.scenes || []).some((s) => s.voice?.text && !s.voice.url)) console.log("Borrador: voces con Piper (gratis). Para el definitivo con ElevenLabs: --final.");
+  if ((spec.scenes || []).some((s) => s.voice?.text && !s.voice.url)) console.log("Borrador (sin --final): voces con Piper (gratis, no se publica). Para el definitivo con ElevenLabs: --final.");
 }
 const pendEL = (spec.scenes || []).filter((s) => s.voice?.provider === "elevenlabs" && !s.voice.url && s.voice.text);
 if (HAY_EL && pendEL.length) {
@@ -91,8 +90,9 @@ if (HAY_EL && pendEL.length) {
   const clave = (v) => createHash("sha1").update(JSON.stringify([idDe(v), ajustes(v)])).digest("hex");
   const nuevos = pendEL.filter((s) => !existsSync(`${CACHE}/${clave(s.voice)}.json`));
   const chars = nuevos.reduce((n, s) => n + ajustes(s.voice).text.length, 0);
-  if (estadoEL?.usados != null && estadoEL.usados + chars > PRESUPUESTO) {
-    console.error(`ElevenLabs: presupuesto mensual agotado (${estadoEL.usados} usados + ${chars} de este vídeo > ${PRESUPUESTO}). Rehaz la voz con la gratuita (NEO_VOZ=edge en gen_episodios.py).`);
+  if (estadoEL && chars > estadoEL.disponible) {
+    const m = `presupuesto de ElevenLabs agotado (${TIPO}: faltan ${chars} caracteres, quedan ${estadoEL.disponible}; gastado ${estadoEL.gastado}/${estadoEL.tope} este mes${estadoEL.saldo ? `, saldo real ${estadoEL.saldo.limite - estadoEL.saldo.usados}` : ""})`;
+    motivoEL(m); console.error(`ElevenLabs: ${m}. El vídeo espera con su voz (no se usa otra).`);
     fin(3);
   }
   let gastado = 0;
@@ -111,11 +111,11 @@ if (HAY_EL && pendEL.length) {
             headers: { "xi-api-key": EL, "Content-Type": "application/json" },
             body: JSON.stringify({ text: a.text, model_id: a.model, voice_settings: { stability: a.stability, similarity_boost: 0.8, style: a.style, use_speaker_boost: true, speed: a.speed } }),
           });
-      if (!r.ok) { console.error(`ElevenLabs ${r.status}: ${(await r.text()).slice(0, 200)}`); fin(4); }
+      if (!r.ok) { const t = (await r.text()).slice(0, 200); motivoEL(`ElevenLabs ${r.status}`); console.error(`ElevenLabs ${r.status}: ${t}`); fin(4); }
       const jr = await r.json();
       j = { audio_base64: jr.audio_base64, alignment: jr.alignment };
       writeFileSync(fc, JSON.stringify(j));
-      gastado += a.text.length;
+      gastado += a.text.length; sumar(TIPO, a.text.length);   // se apunta nada más pagar, aunque el render falle después
     }
     const name = `${Date.now()}-el-${i + 1}.mp3`;
     writeFileSync(`${ASSETS}/${name}`, Buffer.from(j.audio_base64, "base64"));
@@ -132,7 +132,7 @@ if (HAY_EL && pendEL.length) {
     // la duración de la escena no se conoce hasta tener la voz: con durationAuto la fija el audio
     if (s.durationAuto) s.duration = Math.round((s.voice.offset + s.voice.duration + (s.pad ?? 0.3)) * 100) / 100;
   }
-  console.log(`ElevenLabs: ${gastado} caracteres gastados en este render${estadoEL?.usados != null ? ` (${estadoEL.usados} usados antes en el mes, tope ${PRESUPUESTO})` : ""}.`);
+  console.log(`ElevenLabs: ${gastado} caracteres gastados en este render${estadoEL ? ` (${TIPO}: ${estadoEL.gastado} antes en el mes, tope ${PRESUPUESTO})` : ""}.`);
 }
 
 const browser = await chromium.launch({ executablePath: CHROME, args: ["--autoplay-policy=no-user-gesture-required", "--no-sandbox"] });

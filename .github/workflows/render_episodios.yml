@@ -4,7 +4,8 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 # video_externo: gen_episodios.py (spec) -> render/estudio (Chrome + Mediabunny, máster -14 LUFS) -> release «render» -> post.json.
 # Motor: render/estudio/ (copia del motor de Neogest Studio sin Base44). Receta: herramientas/estudio/LEEME.md.
 # Voces del resto del reparto: herramientas/voces_para_cola.py las genera con Gemini (secreto GEMINI_API_KEY) en cola/<id>/voces/ (ignorado por git).
-# Secreto opcional ELEVENLABS_API_KEY (voz de Neo, Johnny): sin él o sin saldo, Neo con edge-tts y anotado en post.json (_voz_nota).
+# Secreto ELEVENLABS_API_KEY (voz de Neo, Johnny). REGLA DEL DUEÑO: las voces no cambian de motor; sin clave, sin saldo o sin cuota de Gemini el
+# episodio ESPERA (post.json -> _espera_voz), nunca sale con edge-tts. Presupuesto de Neo: 23.000 caracteres/mes (contador equipo/control/eleven_gasto.json).
 # Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
 on:
   workflow_dispatch:
@@ -28,7 +29,6 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      ELEVEN_PRESUPUESTO: "30000"
       MAX_PIEZAS: ${{ inputs.max || '4' }}
       TIEMPO_MAX_MIN: "28"
       PIEZA: ${{ inputs.pieza }}
@@ -38,13 +38,7 @@ jobs:
       - name: ¿Hay episodios sin vídeo?
         id: hay
         run: |
-          n=0
-          for d in cola/*/; do
-            [ -f "${d}eps.json" ] && [ -f "${d}post.json" ] || continue
-            grep -q '"video_externo": *"http' "${d}post.json" && continue
-            i=$(python3 -c "import json,sys; print(json.load(open('${d}post.json')).get('_intentos_render',0))" 2>/dev/null || echo 0)
-            { [ "$i" -lt 3 ] || [ -n "$PIEZA" ]; } && n=$((n+1))
-          done
+          n=$(python3 herramientas/episodios_pendientes.py)
           echo "Episodios pendientes: $n"
           echo "n=$n" >> "$GITHUB_OUTPUT"
           echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
@@ -72,36 +66,45 @@ jobs:
           echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
           cd render/estudio && npm ci --no-audit --no-fund && npx vite build
 
-      - name: Caché de frases de ElevenLabs (no se vuelve a pagar lo ya generado)
+      - name: Caché de frases de ElevenLabs (hash voz+texto; no se vuelve a pagar lo ya generado, ni en reintentos)
         if: steps.hay.outputs.n != '0'
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: /tmp/neogest-render/eleven-cache
           key: eleven-${{ github.run_id }}
           restore-keys: eleven-
 
-      - name: Voces Gemini del reparto (sin ellas, edge-tts; un fallo no tumba el render)
+      - name: Voces Gemini del reparto (sin cuota o sin clave el episodio espera; nunca edge-tts)
         if: steps.hay.outputs.n != '0'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          [ -n "$GEMINI_API_KEY" ] || { echo "Sin GEMINI_API_KEY: edge-tts"; exit 0; }
-          pip install -q faster-whisper numpy imageio-ffmpeg
-          export FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
-          # cola/<id>/voces/ está en .gitignore: los mp3 no se commitean (git add -A -- cola los ignora)
+          if [ -n "$GEMINI_API_KEY" ]; then
+            pip install -q faster-whisper numpy imageio-ffmpeg
+            export FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          fi
+          # cola/<id>/voces/ está en .gitignore (los mp3 no se commitean); la caché por episodio y guion vive en la release «voces»
           python3 herramientas/voces_para_cola.py
 
       - name: Renderizar episodios
         if: steps.hay.outputs.n != '0'
         run: node render/orquestar_episodios.mjs "$PIEZA"
 
-      - name: Guardar post.json en main
+      - name: Guardar la caché de ElevenLabs (también si el render falla, porque ya está pagada)
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/neogest-render/eleven-cache
+          key: eleven-${{ github.run_id }}
+
+      - name: Guardar post.json y contadores en main
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
         run: |
           git config user.name "render-actions"
           git config user.email "actions@users.noreply.github.com"
           git add -A -- cola
+          for f in equipo/control/eleven_gasto.json equipo/control/gemini_gasto.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Render de episodios en Actions: vídeos listos (estudio) [skip ci]"
           # Mismo patrón robusto que ciclo.yml: fetch + rebase, 5 intentos, rama de rescate.

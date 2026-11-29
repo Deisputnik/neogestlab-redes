@@ -1,5 +1,6 @@
 // Renderiza en GitHub Actions las piezas de cola/ que traen spec.json y aún no tienen vídeo (ni video_externo ni renderizado).
-// Voz: ElevenLabs si hay ELEVENLABS_API_KEY (ELEVEN_TOPE = tope de caracteres de esta pasada); si no, edge-tts anotado en post.json.
+// Voz: ElevenLabs (Martin Osborne) con tope mensual de promos 6.500 caracteres (render/eleven_gasto.mjs). Sin clave/saldo la pieza ESPERA
+// (post.json -> _espera_voz, sin edge-tts ni intento fallido); se reintenta cuando cambie el mes, el saldo o la clave.
 // Resultado: mp4 a la release 'render' (pública) y post.json -> video_externo (el ciclo lo descarga, masteriza y Calidad lo revisa).
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync as ex } from 'node:child_process';
 const REPO = process.env.GITHUB_REPOSITORY || 'Deisputnik/neogestlab-redes', MAX = +(process.env.MAX_PIEZAS || 3);
@@ -21,7 +22,14 @@ for (const n of pend) try {
   ex('gh', ['release', 'upload', 'render', mp4, '--clobber', '-R', REPO]);
   const pj = `cola/${n}/post.json`, p = JSON.parse(fs.readFileSync(pj, 'utf8'));
   p.video_externo = `https://github.com/${REPO}/releases/download/render/${n}.mp4`; p.motor = 'hyperframes-actions';
-  const r = JSON.parse(o.trim().split('\n').pop()); p.voz_render = r.eleven_escenas ? `elevenlabs ${r.eleven_caracteres} caracteres` : 'edge-tts (sin clave de ElevenLabs en esta pasada)';
+  const r = JSON.parse(o.trim().split('\n').pop()); p.voz_render = r.eleven_escenas ? `elevenlabs ${r.eleven_caracteres} caracteres` : 'elevenlabs (frases ya generadas, 0 caracteres nuevos)'; delete p._espera_voz; delete p._espera_voz_desde;
   fs.writeFileSync(pj, JSON.stringify(p, null, 2) + '\n'); console.log('OK', n);
-} catch (e) { fallos++; console.error('FALLO', n, String(e).slice(0, 300)); }
+} catch (e) {
+  const m = /ESPERA_VOZ: ([^\n]*)/.exec(`${e.stderr || ''}${e.message || ''}`);
+  if (m) {   // sin cuota o sin clave de ElevenLabs: no es un fallo ni se cambia de voz; la pieza espera
+    const pj = `cola/${n}/post.json`, p = JSON.parse(fs.readFileSync(pj, 'utf8'));
+    if (p._espera_voz !== m[1].slice(0, 300)) { p._espera_voz = m[1].slice(0, 300); p._espera_voz_desde = new Date().toISOString(); fs.writeFileSync(pj, JSON.stringify(p, null, 2) + '\n'); }
+    console.log('ESPERA voz', n, m[1].slice(0, 200));
+  } else { fallos++; console.error('FALLO', n, String(e).slice(0, 300)); }
+}
 process.exit(0);
