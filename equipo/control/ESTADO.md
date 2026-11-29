@@ -18,8 +18,7 @@
 | 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 64.6 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-29T22:53:07Z · R6 · montar_episodio.py · montado
-- 2026-11-29T22:53:07Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-11-29T19:09:23Z · R6 · montar_episodio.py · montado

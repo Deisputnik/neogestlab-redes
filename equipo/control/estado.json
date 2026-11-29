@@ -2,27 +2,10 @@
  "hora_utc": "2026-11-29 22:53 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-11-29T22:53:07Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "549_jambo_robot_aspirador_billete"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-11-29T22:53:07Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "548_jambo_tupper_lentejas_congelador"
-   ],
-   "resultado": "lanzado"
-  }
+ "acciones": [],
+ "notas": [
+  "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
  ],
- "notas": [],
  "historial": [
   {
    "hora": "2026-11-29T19:09:23Z",
@@ -317,9 +300,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 3,
-  "montadas": [
-   "549_jambo_robot_aspirador_billete"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
