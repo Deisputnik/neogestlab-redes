@@ -1,0 +1,79 @@
+name: Controlador (centro de control, 29/11/2026)
+
+# Ejecuta las acciones mecánicas de los atascos (lanzar render, calidad, relevo, creador) sin depender de ninguna sesión de Claude.
+# Determinista: no llama a ningún LLM. Reglas en herramientas/controlador.py; panel en docs/index.html; estado en equipo/control/.
+# Lo lanzan también el Reloj (reloj.yml) y los workflows que mueven la cola (cada vez que terminan).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "cola/**"
+      - "equipo/reserva.md"
+  workflow_run:
+    workflows:
+      - "Ciclo Instagram"
+      - "Render · piezas con spec.json (HyperFrames, gratis)"
+      - "Calidad · API directa (piloto créditos API, 18/11/2026)"
+      - "Creador · API directa, piloto texto (18/11/2026)"
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: controlador
+  cancel-in-progress: false
+
+jobs:
+  controlador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Controlador (reglas R1-R4)
+        run: python3 herramientas/controlador.py
+
+      - name: Panel (docs/index.html)
+        run: python3 herramientas/panel.py
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          for p in equipo/control docs/index.html equipo/tablon.md; do
+            [ -e "$p" ] && git add -A -- "$p"
+          done
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Controlador: estado automático [skip ci]"
+          # Mismo patrón robusto que ciclo.yml: fetch + rebase, 5 intentos y rama de rescate.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          # Último recurso: nada de tirar el estado. Se deja en una rama de rescate y se avisa.
+          RAMA="rescate/controlador-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. El estado del Controlador está a salvo en la rama ${RAMA}."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate. El estado de esta pasada se ha perdido."
+          fi
+          exit 1
