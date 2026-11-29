@@ -1,20 +1,11 @@
 {
- "hora_utc": "2026-11-29 20:49 UTC",
+ "hora_utc": "2026-11-29 21:08 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-11-29T20:49:45Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "548_jambo_tupper_lentejas_congelador"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 72 min (mínimo 120))"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 19 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 92 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -125,8 +116,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 14.8,
-   "motivo": "gemini: voces incompletas (repetir ['539_4'], sin audio []); se reintenta",
+   "horas_para_salir": 14.5,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 9 réplicas del reparto (7 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -134,8 +125,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 16.7,
-   "motivo": "gemini: voces incompletas (repetir ['540_4', '540_6'], sin audio []); se reintenta",
+   "horas_para_salir": 16.4,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -143,8 +134,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.7,
-   "motivo": "gemini: voces incompletas (repetir ['541_3', '541_5', '541_7'], sin audio []); se reintenta",
+   "horas_para_salir": 18.4,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 8 réplicas del reparto (6 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -152,8 +143,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.8,
-   "motivo": "gemini: voces incompletas (repetir ['542_1', '542_2', '542_4', '542_5'], sin audio []); se reintenta",
+   "horas_para_salir": 21.5,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 4 de 9 réplicas del reparto (5 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -161,7 +152,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.7,
+   "horas_para_salir": 23.4,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -170,7 +161,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.8,
+   "horas_para_salir": 39.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
@@ -179,7 +170,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 42.7,
+   "horas_para_salir": 42.4,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -188,7 +179,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 45.8,
+   "horas_para_salir": 45.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -197,7 +188,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 47.7,
+   "horas_para_salir": 47.4,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -206,7 +197,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 62.8,
+   "horas_para_salir": 62.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -215,7 +206,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 64.7,
+   "horas_para_salir": 64.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -233,30 +224,30 @@
  "espera_voz": [
   {
    "pieza": "539_jambo_clave_wifi",
-   "motivo": "gemini: voces incompletas (repetir ['539_4'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:47:19+00:00",
-   "pasadas": null,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 9 réplicas del reparto (7 ya guardadas)",
+   "desde": "2026-11-29T20:56:20+00:00",
+   "pasadas": 1,
    "vencida_h": 0
   },
   {
    "pieza": "540_jambo_suscripcion_gimnasio",
-   "motivo": "gemini: voces incompletas (repetir ['540_4', '540_6'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:58:06+00:00",
-   "pasadas": null,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardadas)",
+   "desde": "2026-11-29T20:56:21+00:00",
+   "pasadas": 1,
    "vencida_h": 0
   },
   {
    "pieza": "541_jambo_termostato_invierno",
-   "motivo": "gemini: voces incompletas (repetir ['541_3', '541_5', '541_7'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:58:06+00:00",
-   "pasadas": null,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 8 réplicas del reparto (6 ya guardadas)",
+   "desde": "2026-11-29T20:56:23+00:00",
+   "pasadas": 1,
    "vencida_h": 0
   },
   {
    "pieza": "542_jambo_derrama_humedad",
-   "motivo": "gemini: voces incompletas (repetir ['542_1', '542_2', '542_4', '542_5'], sin audio []); se reintenta",
-   "desde": "2026-11-29T19:58:06+00:00",
-   "pasadas": null,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 4 de 9 réplicas del reparto (5 ya guardadas)",
+   "desde": "2026-11-29T20:56:24+00:00",
+   "pasadas": 1,
    "vencida_h": 0
   },
   {
@@ -302,9 +293,7 @@
  "cola": {
   "neo_futuros": 9,
   "guiones_pendientes": 0,
-  "montadas": [
-   "548_jambo_tupper_lentejas_congelador"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
