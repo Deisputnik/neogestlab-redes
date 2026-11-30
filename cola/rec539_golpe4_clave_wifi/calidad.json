@@ -1,12 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Recorte de 16,95 s en 1080x1920, dentro del rango 15-25 s exigido. Audio a -14.56 LUFS y pico -1.42 dBFS, sin silencios largos. El primer fotograma ya lleva el título grande del gancho («CUANDO TE CAMBIAN LA CLAVE DEL WIFI»). Los tiempos de recorte.json (ini 20.65/fin 35.24) tienen margen respecto a los t0/t1 de las réplicas (20.9-34.32), por lo que el corte cae en silencio entre frases y no parte ninguna palabra. El golpe de Sindy queda preparado dentro del propio tramo (Jambo con la antena → Felipe descubre lo del Pintas → remate de Sindy), se entiende sin perder la gracia fuera de contexto. Cierra con la tarjeta corta correcta: logo oficial 2026, «By Neogest Lab» y «Episodio completo en el perfil», sin URL en pantalla, coincide con la referencia oficial. El texto del post trae las 3 líneas pedidas, 4 hashtags, la frase fija de prueba gratuita, aviso de IA/ficción y atribución musical sin duplicar, sin «moraleja» ni embudos de «comenta X». Título de YouTube corto con « #Shorts». Vocabulario de barrio y voces de los personajes tal cual el episodio, sin cambios.",
+  "comentario": "Recorte de 16,96 s en 1080x1920, dentro del rango 15-25 s. Audio a -14,1/-14,56 LUFS y pico -1,4/-1,42 dBFS, sin silencios detectados. El primer fotograma ya lleva el título grande del gancho («CUANDO TE CAMBIAN LA CLAVE DEL WIFI»). Comparando recorte.json con las escenas: ini_s=20.65 cae 0,25 s antes del primer t0 (20.9, Jambo) y fin_s=35.24 cae casi 1 s después del último t1 (34.32, remate de Sindy); el corte se hace en el silencio entre réplicas, sin partir ninguna palabra, confirmado también por silencios=[] en el análisis. El golpe de Sindy («Que lo arregle Neo») queda preparado dentro del propio tramo: Jambo con la antena → Felipe descubre lo del Pintas → remate de Sindy; se entiende y mantiene la gracia fuera del episodio completo. Cierra con la tarjeta corta correcta: logo oficial 2026 (N de circuitos + rótulo + lema) igual a la referencia, «By Neogest Lab» y «Episodio completo en el perfil», sin URL en pantalla. El texto del post trae las 3 líneas (golpe, a quién mandarlo, pregunta), 4 hashtags, la frase fija de prueba gratuita, aviso de IA/ficción y atribución musical sin duplicar, sin «moraleja» ni embudo de «comenta X». Título de YouTube corto con « #Shorts». Vocabulario de barrio y voces de los personajes tal cual el episodio, sin cambios respecto al original.",
   "motivos": [],
-  "fecha": "2026-11-30T19:10:21Z",
+  "fecha": "2026-11-30T20:01:07Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-11-30T19:49:58+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-11-30T19:49:58+00:00"
+  "render": "2026-11-30T19:49:58+00:00"
 }

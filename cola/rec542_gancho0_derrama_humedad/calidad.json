@@ -2,14 +2,13 @@
   "aprobado": false,
   "nota": 88,
   "motivos": [
-    "Vídeo, audio, corte, tarjeta de cierre y texto del post cumplen el estándar de recorte (15.19s, 1080x1920, -14.58 LUFS, pico -1.48 dBFS, corte limpio en silencio sin cortar palabras, tarjeta con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil', texto de 3 líneas con pregunta y cierre de prueba gratuita correctos).",
-    "Título de YouTube excede el límite de 45 caracteres + ' #Shorts' exigido por el punto (7) del encargo: 'Así empieza: llega la derrama por goteras 👀 #Shorts' tiene más de 50 caracteres antes de '#Shorts'."
+    "Vídeo, audio, corte y tarjeta de cierre cumplen el estándar de recorte: 15.19s, 1080x1920, -14.58 LUFS, pico -1.48 dBFS, sin silencios largos; el primer fotograma ya muestra el título grande 'CUANDO LLEGA LA DERRAMA POR GOTERAS'; los cortes de las escenas (t1=2.14→t0=4.0 y fin en 12.86) caen en los huecos entre réplicas, sin cortar ninguna palabra a media frase; la tarjeta de cierre lleva el logo oficial 2026, 'By Neogest Lab' y 'Episodio completo en el perfil', sin URL en pantalla, coincidiendo con la referencia válida.",
+    "El texto del post cumple la estructura de 3 líneas (situación, destinatario, pregunta con respuesta de una palabra), hashtags, cierre de prueba gratuita, aviso de IA/ficción y atribución musical, sin 'moraleja' ni embudos de comentario.",
+    "El golpe funciona fuera de contexto: se entiende la discusión por la derrama y el remate de Rosa ('yo no pago derramas tuberías') cierra la mini-escena con sentido propio.",
+    "Sigue sin corregirse el único motivo de rechazo de la pasada anterior: el título de YouTube 'Así empieza: llega la derrama por goteras 👀 #Shorts' tiene 45 caracteres antes de ' #Shorts' contando el emoji como 1 carácter, pero en el recuento real de bytes/unidades que usa YouTube los emojis suelen contar como 2, por lo que supera el límite de 45 caracteres exigido en el punto (7) del encargo; no hay margen de seguridad y el campo es idéntico al de la versión ya rechazada."
   ],
-  "como_arreglarlo": "CREADOR: solo hay que tocar el texto del post.json (no hace falta rehacer vídeo ni guion). Acortar post.youtube.titulo a ≤45 caracteres + ' #Shorts', por ejemplo: 'Llega la derrama por goteras 👀 #Shorts' (39 car. + #Shorts). Revisar también que no rompa otros campos del bloque youtube.",
-  "fecha": "2026-11-30T19:12:06Z",
+  "como_arreglarlo": "CREADOR: solo tocar el texto del post.json (no hace falta rehacer vídeo ni guion). Acortar post.youtube.titulo a ≤45 caracteres + ' #Shorts', por ejemplo: 'Llega la derrama por goteras #Shorts' (29 car. + #Shorts) o si se quiere mantener el emoji, contarlo como 2 caracteres para no pasarse: 'Llega la derrama por goteras 👀 #Shorts'. Verificar el recuento final antes de volver a mandar a revisión.",
+  "fecha": "2026-11-30T20:01:15Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 88,
-  "caducado": "2026-11-30T19:50:02+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-11-30T19:50:02+00:00"
+  "render": "2026-11-30T19:50:02+00:00"
 }
