@@ -106,5 +106,18 @@ class CuotaPendientes(unittest.TestCase):
         self.assertIn(r.hour, (7, 8)); self.assertEqual((r.minute, r.second), (0, 0))   # 08:00 UTC en invierno, 07:00 en verano
 
 
+class ColetillaJambo(unittest.TestCase):
+    """30/11/2026 (biblia v7): coletilla fija de Jambo «Dame algo, por mis hijos» y lo que Whisper puede oír."""
+    def test_variantes_de_whisper_pasan(self):
+        for oido in ("Hilo, dame argo por mi hijos.", "Illo, dame algo pormis hijos.", "Illo, dame algo po mis hijos.", "Illo, dame algo por mis ijos.", "Illo dame algo, por mi hijos"):
+            self.assertFalse(malo("Illo… dame algo, por mis hijos.", oido, jambo=True), oido)
+        self.assertFalse(malo("Chacho… ¿eso es gratis? Dame algo, por mis hijos.", "Chacho, ¿eso es gratis? Dame argo por mis hijos.", jambo=True))
+
+    def test_sigue_rechazando_palabras_cambiadas_u_omitidas(self):
+        self.assertTrue(malo("Illo… dame algo, por mis hijos.", "Illo, dame algo por mis nietos.", jambo=True))
+        self.assertTrue(malo("Illo… dame algo, por mis hijos.", "Illo, dame algo por mis.", jambo=True))
+        self.assertTrue(malo("Illo… dame algo, por mis hijos.", "Illo, dame mucho por mis hijos.", jambo=True))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -57,8 +57,48 @@ def _leer(ruta, limite=None):
     return texto
 
 
+V7_CORTE = "2026-11-30T16:00"   # guiones generados antes de la biblia v7 quedan exentos de los requisitos v7
+V7_CLAVES = ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "coletillas", "origen_revelado")
+_DUROS = "veinte " + "duros"
+
+
+def _es_v7(ep):
+    if any(k in ep for k in V7_CLAVES):
+        return True
+    return str(ep.get("generado") or "") >= V7_CORTE
+
+
+def _comprobaciones_v7(ep):
+    """Comprobaciones mecánicas de la biblia v7 (orden del dueño 30/11/2026). Solo si el guion es v7."""
+    if not _es_v7(ep):
+        return []
+    m = []
+    esc = ep.get("escenas") or []
+    texto = " ".join(str(e.get("t", "")) for e in esc).lower()
+    if not str(ep.get("titulo_capitulo") or "").strip() or len(str(ep.get("titulo_capitulo")).split()) > 6:
+        m.append("V7 CAPITULO: falta titulo_capitulo o pasa de 6 palabras")
+    if not isinstance(ep.get("caso_real"), dict) or not ep["caso_real"].get("caso_id"):
+        m.append("V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md)")
+    pq = ep.get("pregunta_existencial")
+    if not isinstance(pq, dict) or not str(pq.get("texto") or "").strip() or not str(pq.get("respuesta_neo") or "").strip():
+        m.append("V7 PREGUNTA: falta pregunta_existencial con texto y respuesta_neo")
+    if not str(ep.get("avance_siguiente") or "").strip():
+        m.append("V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo)")
+    if _DUROS in texto:
+        m.append("V7 COLETILLA: sigue la coletilla antigua de los duros; la vigente es «Dame algo, por mis hijos»")
+    marcadas = [e for e in esc if e.get("risa") is True]
+    if not 1 <= len(marcadas) <= 3:
+        m.append("V7 RISAS: debe haber entre 1 y 3 escenas con risa:true (hay %d)" % len(marcadas))
+    if any("risas" in e for e in esc):
+        m.append("V7 RISAS: el campo antiguo «risas» no vale; usa risa:true solo en los golpes")
+    sin_pq = [i + 1 for i, e in enumerate(esc) if e.get("e") in ("gag", "remate") and len(str(e.get("por_que_hace_gracia") or "").split()) < 5]
+    if sin_pq:
+        m.append("V7 EXPLICACION: golpes sin por_que_hace_gracia razonado (escenas %s): si no sabes explicar por que hace gracia, no la tiene" % sin_pq)
+    return m
+
+
 def _comprobaciones_mecanicas(ep):
-    motivos = []
+    motivos = list(_comprobaciones_v7(ep))
     motor = str(ep.get("motor", "")).lower()
     if motor in MOTORES_DESCARTADOS:
         motivos.append(
@@ -135,6 +175,12 @@ def _prompt_autocritica(ep):
         "anuncio ni nombrar aplicaciones concretas; (6) el final deja una ensenanza que sale de lo que se ha visto; (7) APERTURA EN FRIO (biblia §6, 27/11): la primera escena es el gancho, "
         "con titulo_fijo de 10 palabras como mucho (la situacion con el colectivo, sin preguntas de producto), y el guion no pide plano de casa "
         "al abrir ni al cerrar ni bucle (motivo 'APERTURA:').\n\n"
+        "CRITERIOS v7 (orden del dueno 30/11/2026; motivo con prefijo 'PRUEBA:'): PRUEBA DE LA EXPLICACION: para cada golpe, "
+        "lee su por_que_hace_gracia y comprueba que es verdad y que de verdad hace gracia a un espectador que no conoce la serie "
+        "(incongruencia, exageracion o giro claro); si la explicacion es vaga ('es gracioso', 'sorprende') o el golpe es solo una "
+        "frase suelta, riesgo_rechazo=true. Tambien: que el caso_real se reconozca como situacion actual, que la pregunta existencial "
+        "salga del tema del episodio y que Neo responda con la frase fija, que las coletillas suenen a cada personaje y que el "
+        "humor negro no nombre sustancias ni toque temas vetados.\n\n"
         "Responde SOLO con un JSON de una linea con esta forma exacta:\n"
         '{"riesgo_rechazo": true/false, "motivos": ["..."], '
         '"arreglo_sugerido": "..."}\n'
