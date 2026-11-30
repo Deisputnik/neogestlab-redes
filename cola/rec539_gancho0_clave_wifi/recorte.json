@@ -1,0 +1,48 @@
+{
+  "episodio": "539_jambo_clave_wifi",
+  "tramo": "gancho",
+  "clave": "539_jambo_clave_wifi:gancho:0",
+  "lo": 0,
+  "hi": 2,
+  "ini_s": 0.0,
+  "fin_s": 15.04,
+  "hook": "",
+  "medidas": {
+    "lufs": -14.1,
+    "pico_dbfs": -1.3,
+    "duracion_s": 17.41,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 15.04
+  },
+  "generado": "2026-11-30T18:10:47+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe! ¡Nos han cortado el internet ahora mismo!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.2
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Tranquila, Rosa. Eso cae por satélite. Lo sé seguro.",
+      "risa": false,
+      "t0": 5.1,
+      "t1": 9.82
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Coño, Rosa! Llevas seis meses chupando del router del tercero.",
+      "risa": false,
+      "t0": 11.28,
+      "t1": 14.76
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "episodio": "541_jambo_termostato_invierno",
+  "tramo": "golpe",
+  "clave": "541_jambo_termostato_invierno:golpe:7",
+  "lo": 5,
+  "hi": 7,
+  "ini_s": 24.73,
+  "fin_s": 41.36,
+  "hook": "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.4,
+    "duracion_s": 18.98,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 16.63
+  },
+  "generado": "2026-11-30T18:10:47+00:00",
+  "escenas": [
+    {
+      "idx": 5,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo… el calorcito da vida, tronco. Menuda movida.",
+      "risa": false,
+      "t0": 24.98,
+      "t1": 32.08
+    },
+    {
+      "idx": 6,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Hostia! El radiador de la terraza está ardiendo fuera.",
+      "risa": false,
+      "t0": 33.26,
+      "t1": 35.94
+    },
+    {
+      "idx": 7,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡El Piezas saca el tubo pa calentar el patio! ¡Que lo resuelva Neo!",
+      "risa": true,
+      "t0": 36.56,
+      "t1": 40.34
+    }
+  ]
+}

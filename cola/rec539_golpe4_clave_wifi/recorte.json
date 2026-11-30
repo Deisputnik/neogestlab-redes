@@ -1,0 +1,48 @@
+{
+  "episodio": "539_jambo_clave_wifi",
+  "tramo": "golpe",
+  "clave": "539_jambo_clave_wifi:golpe:6",
+  "lo": 4,
+  "hi": 6,
+  "ini_s": 20.65,
+  "fin_s": 35.24,
+  "hook": "CUANDO TE CAMBIAN LA CLAVE DEL WIFI",
+  "medidas": {
+    "lufs": -14.1,
+    "pico_dbfs": -1.4,
+    "duracion_s": 16.95,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 14.59
+  },
+  "generado": "2026-11-30T18:10:47+00:00",
+  "escenas": [
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo… al loro con la antena. Fíame dos pavos.",
+      "risa": false,
+      "t0": 20.9,
+      "t1": 25.72
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia! La red no era del vecino. Es del Pintas.",
+      "risa": false,
+      "t0": 26.86,
+      "t1": 29.7
+    },
+    {
+      "idx": 6,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo.",
+      "risa": true,
+      "t0": 30.4,
+      "t1": 34.32
+    }
+  ]
+}

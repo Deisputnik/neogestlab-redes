@@ -1,0 +1,57 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 700,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_disenada",
+  "texto": "El golpe: «¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo.»\nEpisodio completo en el perfil. Mándaselo a ese de tu casa que siempre lo lía.\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-01T17:55:00+01:00",
+  "formula": "Recorte de El Jambo que sabe",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "«Que lo arregle Neo.» 😂 #Shorts",
+    "descripcion": "Recorte del episodio «Cuando te cambian la clave del wifi». Episodio completo en el canal.\nHumor negro de ficción: Rosa se queda sin internet para ver sus series, culpa a Felipe y descubren que el router lo manejaba el Pintas. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "casa",
+      "familia"
+    ]
+  },
+  "facebook": {
+    "texto": "El golpe: «¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo.»\nEpisodio completo en el perfil. Compártelo con ese de tu casa que siempre lo lía 😂\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook",
+    "omitir": true
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec539_golpe4_clave_wifi.mp4",
+    "omitir": true
+  },
+  "recorte": {
+    "episodio": "539_jambo_clave_wifi",
+    "tramo": "golpe",
+    "clave": "539_jambo_clave_wifi:golpe:6",
+    "escenas": [
+      4,
+      6
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec539_golpe4_clave_wifi.mp4",
+  "renderizado": false
+}
