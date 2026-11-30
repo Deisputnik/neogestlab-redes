@@ -1,57 +1,50 @@
 {
- "hora_utc": "2026-11-30 09:08 UTC",
+ "hora_utc": "2026-11-30 09:51 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-11-30T09:08:47Z",
+   "hora": "2026-11-30T09:51:57Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "550_jambo_deberes_mates_ia"
+    "551_jambo_paquete_vecino_misterioso"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "552_jambo_factura_agua_cisterna"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "553_jambo_menu_nevera_vacia"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "545_jambo_contrasena_wifi_vecino"
+   ],
+   "resultado": "lanzado"
   }
  ],
- "notas": [],
+ "notas": [
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 43 min (mínimo 120))"
+ ],
  "historial": [
-  {
-   "hora": "2026-11-29T22:53:07Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "549_jambo_robot_aspirador_billete"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-11-29T22:53:07Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "548_jambo_tupper_lentejas_congelador"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-11-30T00:17:09Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "548_jambo_tupper_lentejas_congelador",
-    "549_jambo_robot_aspirador_billete"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-11-30T00:17:09Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "3 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-11-30T01:21:15Z",
    "regla": "R7",
@@ -108,27 +101,72 @@
     "550_jambo_deberes_mates_ia"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "551_jambo_paquete_vecino_misterioso"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "552_jambo_factura_agua_cisterna"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "553_jambo_menu_nevera_vacia"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-11-30T09:51:57Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "545_jambo_contrasena_wifi_vecino"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "542_jambo_derrama_humedad",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 9.5,
-   "motivo": "Audio sobremodulado: pico real medido +0.38 dBFS (tanto en mi inspección como en control_audio.json pico_dbfs:0.4), muy ",
-   "regla": "ninguna"
-  },
-  {
    "pieza": "540_jambo_suscripcion_gimnasio",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 4.4,
+   "horas_para_salir": 3.6,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
+   "regla": "ESPERA"
+  },
+  {
+   "pieza": "542_jambo_derrama_humedad",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 8.8,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
+   "regla": "ESPERA"
+  },
+  {
+   "pieza": "543_jambo_suscripciones_fantasma",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 10.6,
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -136,8 +174,17 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 27.5,
+   "horas_para_salir": 26.8,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "544_jambo_cita_previa_medico",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 1,
+   "horas_para_salir": 29.6,
+   "motivo": "H5/bloqueo de audio: control_audio.json marca bloqueo real (no es jerga tipo 'illo/pa/tacos'): en la escena de Rosa la v",
    "regla": "ninguna"
   },
   {
@@ -145,7 +192,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 33.5,
+   "horas_para_salir": 32.8,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -154,7 +201,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 35.4,
+   "horas_para_salir": 34.6,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -163,7 +210,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 50.5,
+   "horas_para_salir": 49.8,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -172,7 +219,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.4,
+   "horas_para_salir": 51.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -181,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 54.4,
+   "horas_para_salir": 53.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -190,19 +237,46 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 57.5,
+   "horas_para_salir": 56.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "551_jambo_paquete_vecino_misterioso",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 58.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "552_jambo_factura_agua_cisterna",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 73.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "553_jambo_menu_nevera_vacia",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 75.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 14,
   "por_tipo": {
-   "espera_voz": 3,
+   "espera_voz": 5,
    "rechazada": 2,
-   "sin_render": 4
+   "sin_render": 7
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -210,7 +284,28 @@
    "pieza": "540_jambo_suscripcion_gimnasio",
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardadas)",
    "desde": "2026-11-30T08:58:26+00:00",
-   "pasadas": 11,
+   "pasadas": 12,
+   "vencida_h": 0
+  },
+  {
+   "pieza": "541_jambo_termostato_invierno",
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 8 de 8 réplicas del reparto (0 ya guardadas)",
+   "desde": "2026-11-30T09:51:28+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
+  },
+  {
+   "pieza": "542_jambo_derrama_humedad",
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas)",
+   "desde": "2026-11-30T09:51:28+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
+  },
+  {
+   "pieza": "543_jambo_suscripciones_fantasma",
+   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas)",
+   "desde": "2026-11-30T09:51:29+00:00",
+   "pasadas": 1,
    "vencida_h": 0
   },
   {
@@ -229,14 +324,16 @@
   }
  ],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 0
+  "estado": "OK",
+  "aprobadas": 4
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 10,
+  "guiones_pendientes": 7,
   "montadas": [
-   "550_jambo_deberes_mates_ia"
+   "551_jambo_paquete_vecino_misterioso",
+   "552_jambo_factura_agua_cisterna",
+   "553_jambo_menu_nevera_vacia"
   ]
  },
  "expiradas": [
@@ -255,7 +352,7 @@
  ],
  "ultima": {
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
-  "R4:ciclo.yml": "2026-11-30T08:51:42Z",
+  "R4:ciclo.yml": "2026-11-30T09:51:57Z",
   "R7:render_episodios.yml": "2026-11-30T08:51:42Z",
   "R8:guionista_gemini.yml": "2026-11-30T04:12:23Z",
   "R2:calidad_api.yml": "2026-11-30T08:51:42Z"

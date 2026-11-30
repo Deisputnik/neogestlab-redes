@@ -30,7 +30,8 @@
         "felipe"
       ],
       "plano": "general",
-      "t": "¡Felipe, el recibo del agua viene doblado!"
+      "t": "¡Felipe, el recibo del agua viene doblado!",
+      "v": "¡Felipe, el recibo del agua viene doblado!"
     },
     {
       "e": "gag",
@@ -41,7 +42,8 @@
         "rosa"
       ],
       "plano": "medio",
-      "t": "¡Coño, Rosa! La boya flota por pura presión, aquí nadie gasta tanto."
+      "t": "¡Coño, Rosa! La boya flota por pura presión, aquí nadie gasta tanto.",
+      "v": "¡Coño, Rosa! La boya flota por pura presión, aquí nadie gasta tanto."
     },
     {
       "e": "gag",
@@ -52,7 +54,8 @@
         "rosa"
       ],
       "plano": "medio",
-      "t": "Eso lo arreglamos la semana que viene con un buen parche caliente."
+      "t": "Eso lo arreglamos la semana que viene con un buen parche caliente.",
+      "v": "Eso lo arreglamos la semana que viene con un buen parche caliente."
     },
     {
       "e": "gag",
@@ -63,7 +66,8 @@
         "felipe"
       ],
       "plano": "medio",
-      "t": "¡Aquí el agua se suda, no se tira por el váter alegremente!"
+      "t": "¡Aquí el agua se suda, no se tira por el váter alegremente!",
+      "v": "¡Aquí el agua se suda, no se tira por el váter alegremente!"
     },
     {
       "e": "gag",
@@ -74,7 +78,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Tronco… el goteo tiene su ritmo. Dame diez pelas."
+      "t": "Tronco… el goteo tiene su ritmo. Dame diez pelas.",
+      "v": "Tronco… el goteo tiene su ritmo. Dame diez pelas."
     },
     {
       "e": "gag",
@@ -86,7 +91,8 @@
         "sindy"
       ],
       "plano": "medio",
-      "t": "¡Hostia! No hay tubería rota, es mi nudo de cinta que gotea."
+      "t": "¡Hostia! No hay tubería rota, es mi nudo de cinta que gotea.",
+      "v": "¡Hostia! No hay tubería rota, es mi nudo de cinta que gotea."
     },
     {
       "e": "gag",
@@ -97,7 +103,8 @@
         "felipe"
       ],
       "plano": "medio",
-      "t": "¡Se nos inunda la choza por tu culpa! Concha Quetón, haz algo."
+      "t": "¡Se nos inunda la choza por tu culpa! Concha Quetón, haz algo.",
+      "v": "¡Se nos inunda la choza por tu culpa! Concha Quetón, haz algo."
     },
     {
       "e": "gag",
@@ -108,7 +115,8 @@
         "felipe"
       ],
       "plano": "primerplano",
-      "t": "Con este charco en los pies me va a entrar una pulmonía."
+      "t": "Con este charco en los pies me va a entrar una pulmonía.",
+      "v": "Con este charco en los pies me va a entrar una pulmonía."
     },
     {
       "e": "gag",
@@ -120,7 +128,8 @@
       ],
       "plano": "medio",
       "risas": true,
-      "t": "¡Qué desastre doméstico! Que Neo nos saque de esta ruina ahora mismo."
+      "t": "¡Qué desastre doméstico! Que Neo nos saque de esta ruina ahora mismo.",
+      "v": "¡Qué desastre doméstico! Que Neo nos saque de esta ruina ahora mismo."
     },
     {
       "e": "remate",
@@ -131,16 +140,21 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Rosa, el recibo del agua subió porque Felipe ató la cisterna con cinta rota."
+      "t": "Rosa, el recibo del agua subió porque Felipe ató la cisterna con cinta rota.",
+      "v": "Rosa, el recibo del agua subió porque Felipe ató la cisterna con cinta rota."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Una fuga ignorada siempre llega en factura",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Una fuga ignorada siempre llega en factura",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-29T22:18:25Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-29T22:18:25Z"
 }

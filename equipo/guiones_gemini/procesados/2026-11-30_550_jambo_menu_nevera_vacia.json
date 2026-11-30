@@ -1,0 +1,119 @@
+{
+  "slug": "550_jambo_menu_nevera_vacia",
+  "set": "cocina2",
+  "hora": 21,
+  "moraleja": "Planificar la compra semanal evita cenar pepinillos caducados",
+  "recuerdo": "547 · Rosa intenta colar yogures caducados",
+  "titulo_fijo": "CUANDO SOLO HAY SALSAS EN LA NEVERA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Cómo van a cenar cuatro personas con la nevera vacía?",
+  "giro": "Felipe gastó el dinero del bote en boletos de lotería",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la fórmula viral de situaciones cotidianas de casa con conflicto directo por la cena.",
+  "ambito": "casa",
+  "chiste_base": "Abrir la nevera llena de salsas para buscar cenar -> Neo organiza un menú real con lo que hay.",
+  "resumen": "Rosa quiere cenar pero en la nevera solo hay salsas porque Felipe se gastó el bote y Neo organiza una cena con los ingredientes sueltos.",
+  "coletillas_nuevas": {
+    "jambo": "el ketchup alimenta igual, tronco",
+    "rosa": "aquí cenamos estilo Michelin",
+    "felipe": "eso está fermentado a propósito",
+    "sindy": "eso es veneno puro"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe! ¡Aquí solo hay salsas caducadas!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe"
+      ],
+      "t": "¡Buah, Rosa! ¡Eso es cocina moderna de alta gama internacional!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Felipe, cenar mostaza caducada no es moderno. ¡Es veneno puro!"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… el ketchup alimenta igual, tronco. Dame pan duro."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "giro": true,
+      "t": "¡Es que me gasté todo el bote en boletos del rastro!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Me cago en todo! ¡Felipe, cenarás tus dichosos boletos de lotería!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "¡Menuda ruina de casa! ¡Que lo resuelva Neo ahora mismo!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "llora",
+      "t": "¡Yo solo buscaba la riqueza para toda nuestra hermosa familia!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Te voy a freír esas dichosas papeletas con salsa picante!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, para cenar hay suficiente arroz con latas guardadas para esas cuatro personas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Planificar la compra semanal evita cenar pepinillos caducados",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-30T04:21:23Z",
+  "corregido_en_ronda": 1,
+  "_montado_como": "553_jambo_menu_nevera_vacia",
+  "_montado": "2026-11-30T09:51Z"
+}

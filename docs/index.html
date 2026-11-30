@@ -10,7 +10,7 @@
   h1 { font-size:22px; margin:0 0 4px; }
   h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
   .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
-  .luz { width:44px; height:44px; border-radius:50%; background:#e74c3c; box-shadow:0 0 18px #e74c3c; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#f0a500; box-shadow:0 0 18px #f0a500; }
   .sub { color:#9aa0ad; font-size:13px; }
   table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
@@ -23,14 +23,14 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-11-30 09:08 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-11-30 09:51 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
-      <div style="font-size:18px;font-weight:700">ROJO</div>
-      <div class="sub">Reserva: ALERTA · aprobadas con vídeo: 0 ·
-      piezas paradas: 9 ·
+      <div style="font-size:18px;font-weight:700">ÁMBAR</div>
+      <div class="sub">Reserva: OK · aprobadas con vídeo: 4 ·
+      piezas paradas: 14 ·
       sin solución automática: 0</div>
     </div>
   </div>
@@ -38,16 +38,16 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td>542_jambo_derrama_humedad</td><td>rechazada</td><td>Creador</td><td>2</td><td>9.5</td><td>ninguna</td><td>Audio sobremodulado: pico real medido +0.38 dBFS (tanto en mi inspección como en control_audio.json pico_dbfs:0.4), muy </td></tr><tr><td>540_jambo_suscripcion_gimnasio</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>4.4</td><td>ESPERA</td><td>gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada</td></tr><tr><td>709_patinete_al_dia_tutorial</td><td>rechazada</td><td>Creador</td><td>1</td><td>27.5</td><td>ninguna</td><td>Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65</td></tr><tr><td>545_jambo_contrasena_wifi_vecino</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>33.5</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>546_jambo_devolucion_paquete_ropa</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>35.4</td><td>ESPERA</td><td>gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)</td></tr><tr><td>547_jambo_menu_semanal_caducado</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>50.5</td><td>ESPERA</td><td>gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)</td></tr><tr><td>548_jambo_tupper_lentejas_congelador</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>52.4</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>549_jambo_robot_aspirador_billete</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>54.4</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>550_jambo_deberes_mates_ia</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>57.5</td><td>R7</td><td>pendiente de render del ciclo</td></tr>
+    <tr><td>540_jambo_suscripcion_gimnasio</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>3.6</td><td>ESPERA</td><td>gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada</td></tr><tr><td>542_jambo_derrama_humedad</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>8.8</td><td>ESPERA</td><td>gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada</td></tr><tr><td>543_jambo_suscripciones_fantasma</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>10.6</td><td>ESPERA</td><td>gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardada</td></tr><tr><td>709_patinete_al_dia_tutorial</td><td>rechazada</td><td>Creador</td><td>1</td><td>26.8</td><td>ninguna</td><td>Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65</td></tr><tr><td>544_jambo_cita_previa_medico</td><td>rechazada</td><td>Creador</td><td>1</td><td>29.6</td><td>ninguna</td><td>H5/bloqueo de audio: control_audio.json marca bloqueo real (no es jerga tipo &#x27;illo/pa/tacos&#x27;): en la escena de Rosa la v</td></tr><tr><td>545_jambo_contrasena_wifi_vecino</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>32.8</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>546_jambo_devolucion_paquete_ropa</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>34.6</td><td>ESPERA</td><td>gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)</td></tr><tr><td>547_jambo_menu_semanal_caducado</td><td>espera_voz</td><td>Cuota</td><td>1</td><td>49.8</td><td>ESPERA</td><td>gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)</td></tr><tr><td>548_jambo_tupper_lentejas_congelador</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>51.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>549_jambo_robot_aspirador_billete</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>53.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>550_jambo_deberes_mates_ia</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>56.8</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>551_jambo_paquete_vecino_misterioso</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>58.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>552_jambo_factura_agua_cisterna</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>73.8</td><td>R7</td><td>pendiente de render del ciclo</td></tr><tr><td>553_jambo_menu_nevera_vacia</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>75.6</td><td>R7</td><td>pendiente de render del ciclo</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>espera_voz: 3</li><li>rechazada: 2</li><li>sin_render: 4</li></ul>
+  <ul><li>espera_voz: 5</li><li>rechazada: 2</li><li>sin_render: 7</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>
     <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
-    <tr><td>2026-11-30T09:08:47Z</td><td>R6</td><td>montar_episodio.py</td><td>550_jambo_deberes_mates_ia</td><td>montado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador, 549_jambo_robot_aspirador_billete</td><td>lanzado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R4</td><td>lanzar ciclo.yml</td><td>541_jambo_termostato_invierno, 542_jambo_derrama_humedad</td><td>lanzado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>539_jambo_clave_wifi</td><td>lanzado</td></tr><tr><td>2026-11-30T04:12:23Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>7 guiones</td><td>lanzado</td></tr><tr><td>2026-11-30T01:21:15Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador, 549_jambo_robot_aspirador_billete</td><td>lanzado</td></tr><tr><td>2026-11-30T00:17:09Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>3 guiones</td><td>lanzado</td></tr><tr><td>2026-11-30T00:17:09Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador, 549_jambo_robot_aspirador_billete</td><td>lanzado</td></tr><tr><td>2026-11-29T22:53:07Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador</td><td>lanzado</td></tr><tr><td>2026-11-29T22:53:07Z</td><td>R6</td><td>montar_episodio.py</td><td>549_jambo_robot_aspirador_billete</td><td>montado</td></tr>
+    <tr><td>2026-11-30T09:51:57Z</td><td>R4</td><td>lanzar ciclo.yml</td><td>545_jambo_contrasena_wifi_vecino</td><td>lanzado</td></tr><tr><td>2026-11-30T09:51:57Z</td><td>R6</td><td>montar_episodio.py</td><td>553_jambo_menu_nevera_vacia</td><td>montado</td></tr><tr><td>2026-11-30T09:51:57Z</td><td>R6</td><td>montar_episodio.py</td><td>552_jambo_factura_agua_cisterna</td><td>montado</td></tr><tr><td>2026-11-30T09:51:57Z</td><td>R6</td><td>montar_episodio.py</td><td>551_jambo_paquete_vecino_misterioso</td><td>montado</td></tr><tr><td>2026-11-30T09:08:47Z</td><td>R6</td><td>montar_episodio.py</td><td>550_jambo_deberes_mates_ia</td><td>montado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador, 549_jambo_robot_aspirador_billete</td><td>lanzado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R4</td><td>lanzar ciclo.yml</td><td>541_jambo_termostato_invierno, 542_jambo_derrama_humedad</td><td>lanzado</td></tr><tr><td>2026-11-30T08:51:42Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>539_jambo_clave_wifi</td><td>lanzado</td></tr><tr><td>2026-11-30T04:12:23Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>7 guiones</td><td>lanzado</td></tr><tr><td>2026-11-30T01:21:15Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>548_jambo_tupper_lentejas_congelador, 549_jambo_robot_aspirador_billete</td><td>lanzado</td></tr>
   </table>
 
   <h2>Sin solución automática</h2>

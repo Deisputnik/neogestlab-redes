@@ -30,7 +30,8 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe! ¡Aquí solo hay salsas caducadas!"
     },
     {
       "e": "gag",
@@ -39,7 +40,8 @@
       "p": [
         "felipe"
       ],
-      "t": "¡Buah, Rosa! ¡Eso es cocina moderna de alta gama internacional!"
+      "t": "¡Buah, Rosa! ¡Eso es cocina moderna de alta gama internacional!",
+      "v": "¡Buah, Rosa! ¡Eso es cocina moderna de alta gama internacional!"
     },
     {
       "e": "gag",
@@ -50,7 +52,8 @@
         "sindy",
         "felipe"
       ],
-      "t": "Felipe, cenar mostaza caducada no es moderno. ¡Es veneno puro!"
+      "t": "Felipe, cenar mostaza caducada no es moderno. ¡Es veneno puro!",
+      "v": "Felipe, cenar mostaza caducada no es moderno. ¡Es veneno puro!"
     },
     {
       "e": "gag",
@@ -60,38 +63,59 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Illo… el ketchup alimenta igual, tronco. Dame pan duro."
+      "t": "Illo… el ketchup alimenta igual, tronco. Dame pan duro.",
+      "v": "Illo… el ketchup alimenta igual, tronco. Dame pan duro."
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
       "giro": true,
-      "t": "¡Es que me gasté todo el bote en boletos del rastro!"
+      "t": "¡Es que me gasté todo el bote en boletos del rastro!",
+      "v": "¡Es que me gasté todo el bote en boletos del rastro!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
-      "t": "¡Me cago en todo! ¡Felipe, cenarás tus dichosos boletos de lotería!"
+      "t": "¡Me cago en todo! ¡Felipe, cenarás tus dichosos boletos de lotería!",
+      "v": "¡Me cago en todo! ¡Felipe, cenarás tus dichosos boletos de lotería!",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "seco",
-      "t": "¡Menuda ruina de casa! ¡Que lo resuelva Neo ahora mismo!"
+      "t": "¡Menuda ruina de casa! ¡Que lo resuelva Neo ahora mismo!",
+      "v": "¡Menuda ruina de casa! ¡Que lo resuelva Neo ahora mismo!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "llora",
-      "t": "¡Yo solo buscaba la riqueza para toda nuestra hermosa familia!"
+      "t": "¡Yo solo buscaba la riqueza para toda nuestra hermosa familia!",
+      "v": "¡Yo solo buscaba la riqueza para toda nuestra hermosa familia!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Te voy a freír esas dichosas papeletas con salsa picante!"
+      "t": "¡Te voy a freír esas dichosas papeletas con salsa picante!",
+      "v": "¡Te voy a freír esas dichosas papeletas con salsa picante!",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "remate",
@@ -102,16 +126,21 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Rosa, para cenar hay suficiente arroz con latas guardadas para esas cuatro personas."
+      "t": "Rosa, para cenar hay suficiente arroz con latas guardadas para esas cuatro personas.",
+      "v": "Rosa, para cenar hay suficiente arroz con latas guardadas para esas cuatro personas."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Planificar la compra semanal evita cenar pepinillos caducados",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Planificar la compra semanal evita cenar pepinillos caducados",
+      "p": [
+        "neo"
+      ]
     }
   ],
-  "fuente": "gemini",
-  "generado": "2026-11-30T04:21:23Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-30T04:21:23Z"
 }
