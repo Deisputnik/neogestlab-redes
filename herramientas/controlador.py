@@ -16,6 +16,7 @@ TABLA DE REGLAS
 | R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow; EXCEPTO las que esperan a Gemini y ya tienen voces completas en la release «voces») | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
 | R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
 | R9    | EXPIRACIÓN: pieza rechazada por Calidad con `cuando` pasado hace > 6 h, o con eps.json sin vídeo y `cuando` pasado hace > 12 h | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
+| R10   | ya son las 06:30 UTC (o más tarde) | lanzar aprendizaje.yml (aprendizaje.py + actualidad.py: métricas por red y titulares de la semana; sin coste de API) | cooldown 20 h (una vez al día, a las 06:30 UTC o en la primera pasada posterior) |
 
 ANTIBUCLE: equipo/control/estado.json guarda la hora de la última acción por clave «regla:id» y respeta los cooldowns;
 un mismo workflow se lanza como mucho una vez por pasada; máximo 6 lanzamientos de workflow por pasada.
@@ -63,6 +64,8 @@ EXPIRA_SIN_RENDER_H = 12
 EXPIRA_ESPERA_VOZ_H = 12   # una pieza con `_espera_voz` no se expira hasta pasada su hora + este margen (pasado, la cubre el relevo/ciclo habitual)
 RESERVA = os.path.join(RAIZ, "equipo", "reserva.md")
 MAX_LANZAMIENTOS = 6
+HORA_APRENDIZAJE = (6, 30)   # R10: UTC; desde esa hora se lanza aprendizaje.yml (una vez al día por el cooldown de 20 h)
+COOLDOWN_APRENDIZAJE_MIN = 20 * 60
 ACTIVOS = {"queued", "in_progress", "pending", "waiting", "requested"}
 TXT_ARREGLO_SPEC = "lo renderiza render_piezas.yml (lo lanza el Controlador)"
 TXT_ARREGLO_SIN_SPEC = "sin spec.json: el Creador debe escribir cola/<id>/spec.json"
@@ -181,6 +184,11 @@ def lanzar_workflow(ctx, regla, wf, minutos, piezas, cooldown):
         resultado = "lanzaría" + (f" ({nota})" if nota else "")
     ctx.acciones.append({"hora": iso(ctx.ahora), "regla": regla, "accion": f"lanzar {wf}",
                          "piezas": piezas, "resultado": resultado})
+
+
+def toca_aprendizaje(ahora):
+    """R10: True desde las 06:30 UTC (la primera pasada del controlador después de esa hora; el reloj externo lo llama cada hora)."""
+    return (ahora.hour, ahora.minute) >= HORA_APRENDIZAJE
 
 
 def guiones_pendientes():
@@ -369,6 +377,10 @@ def main(argv):
     quedan = len(guiones_pendientes()) if real else max(0, len(pend) - len(montadas))
     if quedan < MIN_GUIONES:
         lanzar_workflow(ctx, "R8", "guionista_gemini.yml", 120, [f"{quedan} guiones"], 120)
+
+    # R10: aprendizaje + actualidad una vez al día (cooldown 20 h: si ya corrió hoy, ni se lanza ni gasta nada)
+    if toca_aprendizaje(ahora):
+        lanzar_workflow(ctx, "R10", "aprendizaje.yml", COOLDOWN_APRENDIZAJE_MIN, ["aprendizaje diario"], COOLDOWN_APRENDIZAJE_MIN)
 
     ids_sin_sol = sorted(a["pieza"] for a in sin_sol)
     previo_ids = previo.get("sin_solucion_auto_ids") or [] if isinstance(previo, dict) else []
