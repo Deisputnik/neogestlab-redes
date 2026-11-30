@@ -93,12 +93,24 @@ A5. Más de 45 s.
 A6. El post no dice que es «nuestra app». También: app no «activo», GPS Andaluz sin voces grabadas, AjReparacion Gestión original, AJ Sistema DEMO, afirmaciones de salud en MEDICATOR.
 El resto de la puntuación (100 puntos, mínimo 75) se aplica igual, cambiando «modo dibujo» por «demo clara de la app».
 
+## Serie «El Jambo que sabe», biblia v7 (orden del dueño 30/11/2026)
+Se suma a todo lo anterior; no baja ningún criterio técnico (Calidad ≥ 90). Bloqueos propios de cada episodio:
+V1. Sin caso real verificado (caso_id de equipo/casos_reales.md) o con marcas, organismos o nombres propios en voz.
+V2. Sin pregunta existencial final entera en voz con la respuesta de Neo, o con más de 28 palabras / total de voz por encima de 135.
+V3. Golpe sin por_que_hace_gracia razonado (PRUEBA DE LA EXPLICACIÓN: si no se explica en una frase, no vale).
+V4. Risas fuera de las escenas marcadas risa:true, o menos de 1 o más de 3 marcadas. Comprobación: en el mezclado solo hay risa en esas escenas; el spec lleva scene.risa solo en ellas.
+V5. Sin titulo_capitulo (≤6 palabras) o sin capitulo en eps.json, sin comentario fijado o sin avance_siguiente como gancho.
+V6. Coletilla antigua de Jambo en voz; Jambo nombrado en voz; sustancias nombradas; política.
+V7. Sin favorito por espectador (gancho_favorito) o sin humor negro puntual y sin sustancias (1-2 golpes, siempre con ternura de fondo).
+Las risas (1-3): solo tras el golpe más fuerte, el giro y el remate; duración corta; nunca encima de la voz.
+
 ## Reglas de formato
 - 1080x1920, H.264 + AAC, menos de 60 s (trucos: 20-35 s; apps: 25-45 s) (válido también para YouTube Shorts) y menos de 100 MB. Pico de audio por debajo de -1 dBFS; voz claramente por encima de la música.
 - Texto clave entre y=500 e y=1450. Nada importante en los 350 px de abajo ni en los 150 de arriba.
 - Números escritos con letra en la voz.
 
 ## Registro de cambios
+- v11, 30/11/2026: bloques V1-V7 de la serie del Jambo (biblia v7: caso real, pregunta existencial, explicación del golpe, risas marcadas, capítulos, coletillas). No baja ningún criterio.
 - v10, 19/11/2026: bloqueo del logo antiguo NL neón y exigencia del isotipo 2026 en el pie.
 - v9, 15/11/2026 00:55: criterios H1-H6 «parece hecho por humanos» (orden del dueño 15/11 00:39). No baja ningún criterio anterior.
 - v8.1, 11/11/2026 00:00: B7 (primer fotograma) y B8 (interacción: comentario fijado, avance del siguiente, frase de envío); música de Instagram verificada por audio_ig. Orden del dueño.

@@ -36,7 +36,7 @@ HUECOS = ["12:40", "14:30", "16:30", "19:40", "21:30"]
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
-CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas")
+CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
 URL_SOLICITAR = "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src={red}"
 CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
@@ -212,6 +212,7 @@ def recortar(texto, tope):
 def preparar(g):
     """Normaliza las escenas (v = t si falta, p por defecto) y aplica «ajustar». Devuelve (escenas, problemas)."""
     problemas, escenas = [], []
+    hay_risa = any(isinstance(x, dict) and "risa" in x for x in (g.get("escenas") or []))
     for i, e in enumerate(g.get("escenas") or []):
         if not isinstance(e, dict):
             problemas.append(f"escena {i + 1} no es un objeto")
@@ -228,6 +229,9 @@ def preparar(g):
             if r:
                 v = t = r
         e["v"], e["t"] = v, t
+        if hay_risa:   # v7: las risas solo en los golpes marcados con «risa: true»; el campo antiguo «risas» no vale
+            e.pop("risas", None)
+            e["risa"] = e.get("risa") in (True, "true", "True", 1)
         if not (isinstance(e.get("p"), list) and 1 <= len(e["p"]) <= 2):
             e["p"] = [h] if h else []
         escenas.append(e)
@@ -255,7 +259,7 @@ def validar(g, escenas, titulos, slugs, difs):
             pass  # se infiere del golpe marcado, ver construir_guion
         else:
             m.append("falta giro (campo y golpe marcado)")
-    if g.get("set") not in {"salon", "salon2", "cocina", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle"}:
+    if g.get("set") not in {"salon", "salon2", "cocina", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"}:
         m.append(f"set inválido: {g.get('set')!r}")
     if norm(tf).strip() in titulos:
         m.append(f"duplicado: ya hay un episodio con el título «{tf}»")
@@ -267,6 +271,20 @@ def validar(g, escenas, titulos, slugs, difs):
             m.append(f"palabra que la voz dice mal: «{w}» (equipo/voz_palabras_dificiles.json)")
     if re.search(r"\bmoralej", " ".join(e["v"] for e in escenas), re.I):
         m.append("la palabra «moraleja» aparece en una réplica")
+    if g.get("capitulo") is not None or g.get("pregunta_existencial") is not None:   # guion v7
+        pe = g.get("pregunta_existencial")
+        if not isinstance(pe, dict) or not str(pe.get("texto") or "").strip() or not str(pe.get("respuesta_neo") or "").strip():
+            m.append("guion v7 sin pregunta_existencial {texto, respuesta_neo}")
+        else:
+            if palabras(pe["texto"]) > 28 or "¿" not in pe["texto"] or palabras(pe["respuesta_neo"]) > 8:
+                m.append("pregunta_existencial fuera de tope (texto ≤ 28 palabras entre ¿?, respuesta de Neo ≤ 8)")
+            if re.search(r"\bmoralej", pe["texto"] + " " + pe["respuesta_neo"], re.I):
+                m.append("la palabra «moraleja» aparece en la pregunta existencial")
+        if not str(g.get("titulo_capitulo") or "").strip() or len(str(g["titulo_capitulo"]).split()) > 6:
+            m.append("guion v7 sin titulo_capitulo (≤ 6 palabras)")
+        est = duracion_estimada(escenas, pe)
+        if est > 72:
+            m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
     for e in escenas:
         tope = TOPE_PALABRAS.get(e.get("h"), 14)
         if e.get("e") == "remate":
@@ -307,6 +325,22 @@ def pregunta_cifra(g):
     return "¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez."
 
 
+def comentario_fijado(g, q):
+    """v7: pregunta existencial de Sindy + «¿Quién es tu favorito?» (el cebo del comentario fijado)."""
+    pe = g.get("pregunta_existencial")
+    if isinstance(pe, dict) and str(pe.get("texto") or "").strip():
+        return f"{str(pe['texto']).strip()} Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?"
+    return f"{q} Episodio nuevo cada día en @neogestlab"
+
+
+def avance(g, siguiente_titulo):
+    a = str(g.get("avance_siguiente") or "").strip()
+    if a:
+        return a if a.lower().startswith("siguiente") else f"Siguiente: {sin_punto(a)}"
+    return (f"Siguiente: {sin_punto(frase(siguiente_titulo)).lower()}" if siguiente_titulo
+            else "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab")
+
+
 def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
     a = AMBITO.get(g.get("ambito"), AMBITO["casa"])
     quien, tag, emoji, etiquetas = a
@@ -345,9 +379,8 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "formula": "El Jambo que sabe v5.3",
         "_fuentes": [],
         "_comprobado": "Episodio de humor sin cifras verificables; el giro es de ficción.",
-        "comentario_fijado": f"{q} Episodio nuevo cada día en @neogestlab",
-        "avance_siguiente": (f"Siguiente: {sin_punto(frase(siguiente_titulo)).lower()}" if siguiente_titulo
-                             else "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab"),
+        "comentario_fijado": comentario_fijado(g, q),
+        "avance_siguiente": avance(g, siguiente_titulo),
         "youtube": {
             "titulo": titulo_youtube(tf, emoji),
             "descripcion": f"Humor negro de ficción: {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\nWeb: neogestlab.com\nBy Neogest Lab",
@@ -357,9 +390,35 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
             "texto": f"{linea1}\nCompártelo con {con_quien(quien)} 😂\n{q}",
             "comentario": f"{CIERRE} → {URL_SOLICITAR.format(red='facebook')}",
         },
+        **({"capitulo": g["capitulo"]} if isinstance(g.get("capitulo"), int) else {}),
         "renderizado": False,
         "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
     }
+
+
+def duracion_estimada(escenas, pe=None):
+    """Estimación gruesa en segundos (calibrada con 539/541: 104-105 palabras ≈ 54-57 s con casa, promo de 3 s y transiciones): 13 s fijos + 0,42 s por palabra."""
+    n = sum(palabras(e.get("v") or e.get("t")) for e in escenas)
+    if isinstance(pe, dict):
+        n += palabras(pe.get("texto")) + palabras(pe.get("respuesta_neo"))
+    return 13 + 0.42 * n
+
+
+def escenas_pregunta(pe):
+    """Dos escenas finales (tras el cierre, antes de la promo de 3 s): Sindy suelta la pregunta existencial (plano medio, voz Gemini de Sindy) y Neo contesta en seco."""
+    t1, t2 = str(pe["texto"]).strip(), str(pe["respuesta_neo"]).strip()
+    return [{"e": "pregunta", "h": "sindy", "v": t1, "t": t1, "emo": "pregunta", "p": ["sindy", "neo"], "plano": "medio"},
+            {"e": "pregunta", "h": "neo", "v": t2, "t": t2, "emo": "seco", "p": ["neo", "sindy"], "plano": "medio"}]
+
+
+def capitulos_usados():
+    usados = set()
+    for c in ("cola", "publicados", "revision"):
+        for p in glob.glob(os.path.join(RAIZ, c, "*jambo*", "guion.json")):
+            n = (leer(p, {}) or {}).get("capitulo")
+            if isinstance(n, int):
+                usados.add(n)
+    return usados
 
 
 def construir_guion(g, escenas):
@@ -368,7 +427,7 @@ def construir_guion(g, escenas):
     for k in ("fuente", "generado"):   # pre_entrega (B9) lee los campos sin guion bajo: «gemini» sería «marca ajena»
         if k in out:
             out["_" + k] = out.pop(k)
-    out["escenas"] = escenas
+    out["escenas"] = escenas + (escenas_pregunta(out["pregunta_existencial"]) if isinstance(out.get("pregunta_existencial"), dict) and out["pregunta_existencial"].get("texto") else [])
     if not out.get("giro"):
         for e in escenas:
             if e.get("giro"):
@@ -381,7 +440,11 @@ def construir_guion(g, escenas):
 def construir_eps(g, escenas, nombre):
     ep = {"slug": nombre, "set": g["set"], "hora": int(g.get("hora") or 19), "moraleja": str(g["moraleja"]).strip(),
           "titulo_fijo": str(g["titulo_fijo"]).strip(),
-          "escenas": [{k: e[k] for k in CLAVES_ESCENA if k in e and e[k] not in (None, "")} for e in escenas]}
+          "escenas": [{k: e[k] for k in CLAVES_ESCENA if k in e and e[k] not in (None, "")} for e in escenas]}   # `escenas` ya trae las de la pregunta existencial (guion["escenas"])
+    if isinstance(g.get("capitulo"), int):   # 30/11/2026: gen_episodios.py los copia al spec y el motor pinta «CAPÍTULO N» + título junto a la casa por fuera
+        ep["capitulo"] = g["capitulo"]
+        if g.get("titulo_capitulo"):
+            ep["titulo_capitulo"] = str(g["titulo_capitulo"]).strip()
     if isinstance(g.get("merch"), list):
         ep["merch"] = g["merch"]
     if isinstance(g.get("musica"), dict):
@@ -434,6 +497,7 @@ def main(argv):
     cargados = [(f, leer(f)) for f in ficheros]
     montados = 0
     reservados = set()
+    cap_reservados = set()
     for k, (f, g) in enumerate(cargados):
         base = os.path.basename(f)
         if tope is not None and montados >= tope:
@@ -453,9 +517,19 @@ def main(argv):
         carpeta = os.path.join(COLA, nombre)
         cuando = siguiente_hueco(ahora, ocup)
         sig = next((x[1].get("titulo_fijo") for x in cargados[k + 1:] if isinstance(x[1], dict) and x[1].get("titulo_fijo")), None)
+        avisos = []
+        if isinstance(g.get("capitulo"), int):
+            usados = capitulos_usados() | cap_reservados
+            if g["capitulo"] in usados:
+                nuevo = max(usados) + 1
+                avisos.append(f"capítulo {g['capitulo']} ya usado: renumerado como {nuevo}")
+                g = {**g, "capitulo": nuevo}
+            cap_reservados.add(g["capitulo"])
         guion = construir_guion(g, escenas)
         post = construir_post(guion, escenas, n, cuando, sig)
-        avisos = []
+        est = duracion_estimada(guion["escenas"] if guion.get("pregunta_existencial") else escenas, None)
+        if est > 68:
+            avisos.append(f"duración estimada {est:.0f} s: cerca del tope de 70 s; Calidad la medirá en el render")
         if not guion.get("recuerdo"):
             avisos.append("falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir")
         if avisos:

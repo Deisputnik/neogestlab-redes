@@ -179,6 +179,16 @@ def main():
     if "--stats" in sys.argv: stats()
     sys.exit(1 if tot_e else 0)
 
+V7_FIJO = """## Lecciones fijas de la biblia v7 (30/11/2026; esta sección la conserva --stats)
+- Un chiste que no se sabe explicar en una frase (por_que_hace_gracia) no hace gracia: se reescribe o se quita.
+- Las risas solo suenan en las escenas marcadas risa:true (1-3 por episodio, en los golpes mas fuertes); nunca en toda la pieza.
+- Cada episodio parte de un caso real verificado (equipo/casos_reales.md) y se anonimiza: sin marcas, organismos ni nombres propios.
+- La pregunta existencial final sale del tema del episodio, va entera en voz y Neo responde con la frase fija («Sin datos suficientes.» salvo variantes de la lista).
+- Coletilla de Jambo: «Dame algo, por mis hijos». La coletilla antigua de los duros esta retirada.
+- Jambo nunca se nombra en voz; nadie nombra sustancias; sin partidos ni politica.
+- Con pregunta final, cuerpo de 80-112 palabras y 135 en total: mas largo pasa de 60 s."""
+
+
 def stats():
     n = ok = 0; notas = []; motivos = collections.Counter(); ult = []
     for f in sorted(glob.glob(os.path.join(RAIZ, "cola", "*", "calidad.json"))):
@@ -196,6 +206,7 @@ def stats():
          "## Motivos de rechazo más repetidos (los que no están en pre_entrega.py como comprobación automática, hay que añadirlos)"]
     for k, v in motivos.most_common(): L.append("- %s: %d" % (k, v))
     L += ["", "## Rechazadas ahora mismo"] + ["- %s (%s): %s" % u for u in ult]
+    L += ["", V7_FIJO]
     open(os.path.join(RAIZ, "equipo", "lecciones_calidad.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("equipo/lecciones_calidad.md escrito")
 if __name__ == "__main__": main()

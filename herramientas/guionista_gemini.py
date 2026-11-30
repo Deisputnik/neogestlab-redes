@@ -82,10 +82,10 @@ except Exception:
 # Formato vigente (v11): gancho + 5-8 golpes + remate de Neo + cierre, 120-185 palabras de voz, con Jambo en escena y
 # una emoción de voz por réplica ("emo"), que gen_episodios.py convierte en entonación.
 MIN_GAGS, MAX_GAGS = 5, 8
-MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 100, 170   # 26/11: mínimo 105 → 100 al acortar las réplicas   # 170 (antes 185): desde el 23/11 hay 3 s de promo de empresa antes del plano final
+MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 80, 112   # 30/11/2026 (v7): el cuerpo baja de 170 a 112 palabras para que, con la pregunta existencial de Sindy (≈ 4-6 s), el episodio no pase de 70 s (referencia: 105 palabras ≈ 55-57 s en 539/541)
 # Estancias para guiones NUEVOS: los cuatro decorados con profundidad del 27/11/2026 (salon2, cocina2, portal, terraza) y los que no tienen
 # sustituto (dormitorio, bar, calle). «salon» y «cocina» (antiguos) solo siguen valiendo en gen_episodios.py para los guiones ya escritos.
-ESTANCIAS = {"salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle"}
+ESTANCIAS = {"salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"}   # 30/11/2026: decorados 3D activos (PR #56); el render pone día/noche por la hora del episodio
 REPARTO_FIJO = ("rosa", "felipe", "sindy", "jambo", "neo")   # 27/11/2026: todos aportan algo en cada episodio (apartado K)
 AMBITOS = {"casa", "familia", "compras", "salud_y_citas", "dinero_de_casa", "ocio_y_viajes", "barrio", "trabajo"}   # apartado J (27/11/2026)
 ACCIONES = {"habla", "desespera", "delega", "presume", "fria"}   # gen_episodios.py ACCION_A_EMO / EXPR
@@ -131,7 +131,7 @@ def _coletillas_recientes(max_por_carpeta=15, tope=40):
                 rutas.append(ruta)
         for ruta in rutas:
             try:
-                col = json.load(open(ruta, encoding="utf-8")).get("coletillas_nuevas")
+                _g = json.load(open(ruta, encoding="utf-8")); col = _g.get("coletillas") if isinstance(_g.get("coletillas"), dict) else _g.get("coletillas_nuevas")
             except Exception:
                 continue
             if isinstance(col, dict):
@@ -221,10 +221,402 @@ def _noticias():
     return _NOTICIAS_CACHE[0]
 
 
+# ===================================================================================================================
+# BIBLIA v7 (orden del dueño 30/11/2026): capítulos y continuidad, caso real, pregunta existencial de Sindy, coletillas,
+# favorito, prueba de la explicación y risas marcadas. Todo lo anterior sigue vigente.
+# ===================================================================================================================
+CASOS = os.path.join(RAIZ, "equipo", "casos_reales.md")
+PREGUNTAS = os.path.join(RAIZ, "equipo", "preguntas_existenciales.json")
+ARCO = os.path.join(RAIZ, "equipo", "arco_diciembre.md")
+MEMORIA_SERIE = os.path.join(RAIZ, "equipo", "memoria_serie.json")
+GUIONES_DIR = os.path.dirname(PENDIENTES)
+MAX_PALABRAS_PREGUNTA, MAX_PALABRAS_RESPUESTA_NEO, MAX_TOTAL_PALABRAS = 28, 8, 135   # total = voz del episodio + pregunta + respuesta (≈ 70 s)
+PATRON_RESPUESTA_NEO = re.compile(r"(sin datos|datos insuficientes|no hay datos|no dispongo|no tengo datos|no tengo (la )?respuesta|esa no|no la resuelvo|no lo resuelvo|no puedo resolver|no (se )?puede resolver|indeterminad)", re.I)
+PATRON_PREGUNTA_VETADA = re.compile(r"(muert|morir|\bdios\b|religi|iglesia|cristo|jes[uú]s|\bpapa\b|pol[ií]tic|\bpartido\b|gobierno|elecciones|enfermed|c[aá]ncer|suicid|\bnegros?\b|gitan|inmigra|jud[ií]os|musulman)", re.I)
+PATRON_PARTIDOS = re.compile(r"(\b(PSOE|PP|ERC|PNV|CUP)\b|\b(vox|podemos|sumar|junts|bildu|ciudadanos)\b|partido (pol[ií]tico|popular|socialista)|partidos pol[ií]ticos|diputad[oa]s?|elecciones)", re.I)
+PATRON_SUSTANCIAS = re.compile(r"\b(droga|drogas|drogata|drogadicto|yonqui|porro|porros|canuto|coca[ií]na|hero[ií]na|hach[ií]s|marihuana|jeringuillas?|camello|chute|sobredosis)\b", re.I)
+PATRON_VEINTE_DUROS = re.compile(r"veinte\s+dur|durillos|20\s+dur", re.I)
+PATRON_ORGANIZACIONES = re.compile(r"\b(OCU|FACUA|INCIBE|AEPD|DGT|CNMC)\b")
+PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (anterior|pasado|uno|dos|\d+)|como (en|dijo|vimos)|ya sabemos|el que (ha )?visto|si has visto|quien (ha )?visto la serie|toda la serie|en la serie", re.I)
+COLETILLA_JAMBO = "dame algo por mis hijos"
+PERSONAJES_COLETILLA = ("rosa", "felipe", "sindy", "jambo", "neo")
+ORGANOS_ORIGEN_HASTA = 6   # capítulos 1-6: presentación de cada personaje, con `origen_revelado` obligatorio
+
+
+def _norm(s):
+    import unicodedata
+    s = "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if unicodedata.category(c) != "Mn")
+    return " ".join(re.sub(r"[^a-z0-9ñ ]+", " ", s).split())
+
+
+def _guiones_existentes():
+    """Todos los guion de la serie ya escritos (pendientes, usados, procesados, revisar, cola, publicados), como dicts."""
+    rutas = []
+    for sub in ("pendientes", "usados", "procesados", "revisar"):
+        d = os.path.join(GUIONES_DIR, sub)
+        if os.path.isdir(d):
+            rutas += [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith(".json")]
+    for base in (COLA, os.path.join(RAIZ, "publicados")):
+        if os.path.isdir(base):
+            rutas += [os.path.join(base, x, "guion.json") for x in sorted(os.listdir(base)) if "jambo" in x]
+    for r in rutas:
+        try:
+            g = json.load(open(r, encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(g, dict):
+            yield g
+
+
+def _capitulos_usados():
+    return {g["capitulo"] for g in _guiones_existentes() if isinstance(g.get("capitulo"), int) and not isinstance(g.get("capitulo"), bool)}
+
+
+def _siguiente_capitulo():
+    return max(_capitulos_usados() or {0}) + 1
+
+
+def _cargar_preguntas():
+    try:
+        d = json.load(open(PREGUNTAS, encoding="utf-8"))
+        return d if isinstance(d.get("preguntas"), list) else {"preguntas": []}
+    except Exception:
+        return {"preguntas": []}
+
+
+def _preguntas_usadas():
+    """Textos normalizados de preguntas ya usadas: marcadas en el banco y dichas en cualquier guion ya escrito."""
+    usadas = {_norm(p.get("texto")) for p in _cargar_preguntas()["preguntas"] if p.get("usada")}
+    for g in _guiones_existentes():
+        pe = g.get("pregunta_existencial")
+        if isinstance(pe, dict) and pe.get("texto"):
+            usadas.add(_norm(pe["texto"]))
+    return usadas
+
+
+def _preguntas_libres(k=14):
+    """Selección de k preguntas libres para el prompt: una por tema antes de repetir tema; la rotación depende del día."""
+    usadas = _preguntas_usadas()
+    libres = [p for p in _cargar_preguntas()["preguntas"] if not p.get("usada") and _norm(p.get("texto")) not in usadas]
+    semilla = datetime.date.today().toordinal()
+    libres.sort(key=lambda p: (hash_estable(p.get("id", "")) + semilla) % 9973)
+    por_tema, elegidas = {}, []
+    for p in libres:
+        por_tema.setdefault(p.get("tema"), []).append(p)
+    while len(elegidas) < k and any(por_tema.values()):
+        for t in list(por_tema):
+            if por_tema[t] and len(elegidas) < k:
+                elegidas.append(por_tema[t].pop(0))
+    return elegidas
+
+
+def hash_estable(s):
+    return sum((i + 1) * ord(c) for i, c in enumerate(str(s)))
+
+
+def _marcar_pregunta(ep, slug):
+    """Marca la pregunta del guion como usada en el banco (y añade las inventadas). No bloquea si falla."""
+    try:
+        pe = ep.get("pregunta_existencial") or {}
+        d = _cargar_preguntas()
+        n = _norm(pe.get("texto"))
+        hoy = datetime.date.today().isoformat()
+        for p in d["preguntas"]:
+            if p.get("id") == pe.get("id") or _norm(p.get("texto")) == n:
+                p["usada"], p["usada_en"], p["fecha_uso"] = True, slug, hoy
+                break
+        else:
+            nuevo_id = "q%03d" % (len(d["preguntas"]) + 1)
+            d["preguntas"].append({"id": nuevo_id, "tema": str(pe.get("tema") or "libre"), "texto": str(pe.get("texto")).strip(), "usada": True, "usada_en": slug, "fecha_uso": hoy, "inventada": True})
+        full = json.load(open(PREGUNTAS, encoding="utf-8"))
+        full["preguntas"] = d["preguntas"]
+        with open(PREGUNTAS, "w", encoding="utf-8") as f:
+            json.dump(full, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    except Exception as e:
+        print(f"Aviso: no se ha podido marcar la pregunta existencial ({type(e).__name__}: {e})")
+
+
+def _casos_reales():
+    """[(id, bloque de texto)] de equipo/casos_reales.md."""
+    txt = _leer(CASOS)
+    return [(m.group(1), m.group(0).strip()) for m in re.finditer(r"### (cr\d+) ·.*?(?=\n### cr|\Z)", txt, re.S)]
+
+
+def _casos_para_prompt():
+    filas = []
+    for cid, bloque in _casos_reales():
+        bloque = re.sub(r"\n- Fuente:[^\n]*", "", bloque)      # las URL no hacen falta para escribir
+        bloque = re.sub(r"https?://\S+", "", bloque)
+        filas.append(bloque.replace("\n- ", "\n  - "))
+    return "\n".join(filas) or "(sin casos: usa un caso real conocido de la vida diaria en España, anonimizado)"
+
+
+def _arco(n0, n):
+    """Filas del arco (equipo/arco_diciembre.md) para los capítulos n0..n0+n-1."""
+    filas = {}
+    for linea in _leer(ARCO).splitlines():
+        if re.match(r"\|\s*\d+\s*\|", linea):
+            c = [x.strip() for x in linea.strip().strip("|").split("|")]
+            if len(c) >= 7:
+                filas[int(c[0])] = {"capitulo": int(c[0]), "titulo": c[1], "caso": c[2], "pregunta": c[3], "trama": c[4], "origen": c[5], "avance": c[6]}
+    return [filas[i] for i in range(n0, n0 + n) if i in filas]
+
+
+def _arco_para_prompt(n0, n):
+    filas = _arco(n0, n)
+    if not filas:
+        return (f"(el arco de diciembre ya está cumplido o no cubre estos números: sigue con el calendario real del apartado 13.3/15 de la biblia; "
+                f"esta tanda empieza en el capítulo {n0} y los siguientes, numerados seguidos)")
+    return "\n".join(f"- Capítulo {f['capitulo']} «{f['titulo']}» · caso {f['caso']} · pregunta candidata {f['pregunta']} · trama: {f['trama']} · origen que se revela: {f['origen']} · avance: {f['avance']}" for f in filas)
+
+
+def _memoria_serie(max_n=30):
+    try:
+        items = json.load(open(MEMORIA_SERIE, encoding="utf-8")).get("items") or []
+    except Exception:
+        items = []
+    return "\n".join(f"- (cap. {i.get('capitulo')}) {i.get('tipo')}: {i.get('texto')}" for i in items[-max_n:]) or "(todavía sin deudas, rencores ni objetos anotados: sembrad los primeros)"
+
+
+def _resumen_capitulos(max_n=14):
+    filas = sorted(({"c": g["capitulo"], "t": g.get("titulo_capitulo") or g.get("slug"), "r": g.get("resumen"), "a": g.get("avance_siguiente")}
+                    for g in _guiones_existentes() if isinstance(g.get("capitulo"), int)), key=lambda x: x["c"])
+    return "\n".join(f"- Capítulo {f['c']} «{f['t']}»: {f['r']} · avance: {f['a']}" for f in filas[-max_n:])
+
+
+def _actualizar_memoria(ep):
+    try:
+        nuevos = [m for m in (ep.get("memoria_nueva") or []) if isinstance(m, dict) and m.get("texto")]
+        if not nuevos:
+            return
+        try:
+            d = json.load(open(MEMORIA_SERIE, encoding="utf-8"))
+        except Exception:
+            d = {"_nota": "Memoria viva de la serie (deudas, rencores, normas, objetos). La escribe el Guionista con el campo memoria_nueva de cada guion (herramientas/guionista_gemini.py). Máx. 40 más recientes.", "items": []}
+        for m in nuevos[:3]:
+            d["items"].append({"capitulo": ep.get("capitulo"), "tipo": str(m.get("tipo") or "objeto"), "texto": str(m["texto"]).strip()})
+        d["items"] = d["items"][-40:]
+        with open(MEMORIA_SERIE, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    except Exception as e:
+        print(f"Aviso: no se ha podido actualizar la memoria de la serie ({type(e).__name__}: {e})")
+
+
+def _biblia_para_guion():
+    """La biblia sin los estudios por red (§11) ni el bucle de monetización (§12): no hacen falta para escribir y ahorran miles de tokens."""
+    txt = _leer(BIBLIA)
+    return re.sub(r"\n## 1[12]\. .*?(?=\n## \d+\.|\Z)", "\n", txt, flags=re.S)
+
+
+def _coletillas_recientes_por_personaje(max_n=10):
+    """{personaje: {frases normalizadas}} de los últimos guiones (campo coletillas v7 o coletillas_nuevas)."""
+    gs = list(_guiones_existentes())[-max_n:]
+    out = {}
+    for g in gs:
+        col = g.get("coletillas") if isinstance(g.get("coletillas"), dict) else g.get("coletillas_nuevas")
+        if isinstance(col, dict):
+            for q, f in col.items():
+                if isinstance(f, str):
+                    out.setdefault(q, set()).add(_norm(f))
+    return out
+
+
+def _aparece(frase, textos):
+    f = _norm(frase)
+    return bool(f) and any(f in _norm(t) for t in textos)
+
+
+def _palabras(t):
+    return len(re.findall(r"[\wáéíóúüñÁÉÍÓÚÜÑ]+", str(t)))
+
+
+def _validar_v7(ep, escenas, gags, remate):
+    """Comprobaciones de la biblia v7. Devuelve motivos de rechazo."""
+    m = []
+    # --- capítulo, título, avance, origen
+    cap = ep.get("capitulo")
+    if not (isinstance(cap, int) and not isinstance(cap, bool) and cap >= 1):
+        m.append('falta "capitulo" (número entero ≥ 1, el siguiente al último usado: biblia §15)')
+    elif cap in _capitulos_usados():
+        m.append(f"el capítulo {cap} ya está usado por otro guion: usa el número que te toca (biblia §15)")
+    tc = ep.get("titulo_capitulo")
+    if not isinstance(tc, str) or not 1 <= len(tc.split()) <= 6:
+        m.append('falta "titulo_capitulo" (≤ 6 palabras, gracioso, tipo título de sitcom: «Rosa manda aquí»)')
+    av = ep.get("avance_siguiente")
+    if not isinstance(av, str) or not 4 <= _palabras(av) <= 16:
+        m.append('falta "avance_siguiente" (6-14 palabras: el trozo del próximo capítulo que deja con ganas, cliffhanger suave)')
+    if isinstance(cap, int) and 1 <= cap <= ORGANOS_ORIGEN_HASTA and _palabras(ep.get("origen_revelado")) < 4:
+        m.append(f'falta "origen_revelado": el capítulo {cap} presenta a un personaje y suelta un trozo de su origen (equipo/personajes/)')
+    # --- caso real
+    cr = ep.get("caso_real")
+    if not isinstance(cr, dict):
+        m.append('falta "caso_real": {"tipo_fuente", "resumen"} anonimizado (equipo/casos_reales.md)')
+    else:
+        if not 2 <= _palabras(cr.get("tipo_fuente")) <= 14:
+            m.append('caso_real sin "tipo_fuente" (p. ej. «nota de prensa de una asociación de consumidores»)')
+        if not 8 <= _palabras(cr.get("resumen")) <= 35:
+            m.append('caso_real sin "resumen" de una frase (8-35 palabras)')
+        if cr.get("caso_id") and cr["caso_id"] not in {c for c, _ in _casos_reales()}:
+            m.append(f"caso_real.caso_id desconocido: {cr['caso_id']!r}")
+        if PATRON_ORGANIZACIONES.search(f"{cr.get('tipo_fuente')} {cr.get('resumen')}"):
+            m.append("caso_real nombra una organización: va anonimizado («una asociación de consumidores»)")
+    # --- pregunta existencial (Sindy) + respuesta de Neo
+    pe = ep.get("pregunta_existencial")
+    if not isinstance(pe, dict):
+        m.append('falta "pregunta_existencial": {"id", "texto", "respuesta_neo"} (la dice Sindy tras el remate; biblia §14)')
+    else:
+        txt, rsp = str(pe.get("texto") or ""), str(pe.get("respuesta_neo") or "")
+        if not (6 <= _palabras(txt) <= MAX_PALABRAS_PREGUNTA) or "¿" not in txt or "?" not in txt:
+            m.append(f"pregunta_existencial: texto de 6-{MAX_PALABRAS_PREGUNTA} palabras entre ¿? (tiene {_palabras(txt)})")
+        elif PATRON_PREGUNTA_VETADA.search(txt):
+            m.append("pregunta_existencial toca un tema vetado (muerte, religión, política, enfermedad o colectivos)")
+        elif _norm(txt) in _preguntas_usadas():
+            m.append("pregunta_existencial REPETIDA: ya se usó en otro guion o está marcada como usada; elige otra libre")
+        if not rsp or _palabras(rsp) > MAX_PALABRAS_RESPUESTA_NEO or not PATRON_RESPUESTA_NEO.search(rsp):
+            m.append("pregunta_existencial.respuesta_neo: Neo contesta en seco que no la resuelve («Sin datos suficientes.» y variantes, ≤ 8 palabras)")
+    # --- voz total con la pregunta (≤ 70 s)
+    voz = sum(_palabras(e.get("t")) for e in escenas)
+    extra = _palabras((pe or {}).get("texto")) + _palabras((pe or {}).get("respuesta_neo")) if isinstance(pe, dict) else 0
+    if voz + extra > MAX_TOTAL_PALABRAS:
+        m.append(f"{voz + extra} palabras de voz con la pregunta existencial (máx {MAX_TOTAL_PALABRAS} para no pasar de 70 s): recorta golpes")
+    # --- coletillas por personaje
+    col = ep.get("coletillas")
+    por_quien = {q: [str(e.get("t", "")) for e in escenas if e.get("h") == q] for q in PERSONAJES_COLETILLA}
+    if not isinstance(col, dict):
+        m.append('falta "coletillas": una por personaje (rosa, felipe, sindy, jambo, neo) que sale en una réplica suya (biblia §13)')
+    else:
+        recientes = _coletillas_recientes_por_personaje()
+        for q in PERSONAJES_COLETILLA:
+            f = col.get(q)
+            if not isinstance(f, str) or not 2 <= _palabras(f) <= 9:
+                m.append(f'coletillas.{q}: falta o no tiene 2-9 palabras')
+            elif not _aparece(f, por_quien[q]):
+                m.append(f"coletillas.{q} no sale en ninguna réplica de ese personaje: {f!r}")
+            elif q not in ("jambo",) and _norm(f) in recientes.get(q, set()):
+                m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra del banco o inventa una")
+    if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
+        m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
+    # --- favorito
+    gf = ep.get("gancho_favorito")
+    if not isinstance(gf, str) or not 5 <= _palabras(gf) <= 30 or "?" not in gf or re.search(r"\bcomenta\b.*\bte (env[ií]o|mando)", gf, re.I):
+        m.append('falta "gancho_favorito": pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (sin «comenta X y te envío»)')
+    # --- golpes de humor negro y giro sembrado (gracia)
+    gh = ep.get("golpes_humor_negro")
+    buenos = set()
+    if not isinstance(gh, list):
+        m.append('falta "golpes_humor_negro": al menos 2 {"escena", "frase", "por_que_incomoda"}')
+    else:
+        for g in gh:
+            i = g.get("escena") if isinstance(g, dict) else None
+            ok = (isinstance(i, int) and 1 <= i <= len(escenas) and escenas[i - 1].get("e") in ("gag", "remate")
+                  and _norm(g.get("frase")) and _norm(g.get("frase")) in _norm(escenas[i - 1].get("t")) and _palabras(g.get("por_que_incomoda")) >= 5)
+            if ok:
+                buenos.add(i)
+        if len(buenos) < 2:
+            m.append("humor negro flojo: hacen falta al menos 2 golpes distintos en golpes/remate, con la frase tal cual en esa escena y «por_que_incomoda» (lo que queda al quitarle la gracia)")
+    sie = ep.get("siembra")
+    palabra = sie.get("palabra") if isinstance(sie, dict) else None
+    giro_sc = next((e for e in gags if e.get("giro") in (True, "true", "True", 1)), None)
+    if not palabra or not _raices(palabra):
+        m.append('falta "siembra": {"palabra"}: la cosa del gancho o de los dos primeros golpes que vuelve en el golpe del giro')
+    elif giro_sc is not None:
+        antes = " ".join(str(e.get("t", "")) for e in escenas[: min(3, len(escenas))])
+        if not (_raices(palabra) & _raices(antes)) or not (_raices(palabra) & _raices(giro_sc.get("t"))):
+            m.append(f"giro sin sembrar: «{palabra}» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro")
+    # --- prueba de la explicación y risas marcadas
+    for i, e in enumerate(escenas, 1):
+        if e.get("e") not in ("gag", "remate"):
+            continue
+        pq = e.get("por_que_hace_gracia")
+        if not isinstance(pq, str) or _palabras(pq) < 5:
+            m.append(f'escena {i}: falta "por_que_hace_gracia" (1 frase de 5-25 palabras que explica el chiste)')
+        elif _palabras(pq) > 25:
+            m.append(f"escena {i}: el chiste necesita una explicación de {_palabras(pq)} palabras (máx 25): se entiende solo o se cambia")
+        elif PATRON_DEPENDE_DE_LA_SERIE.search(pq):
+            m.append(f"escena {i}: el chiste depende de saber capítulos anteriores o la serie entera: prueba de la explicación (biblia §17)")
+    giro_i = next((i for i, e in enumerate(escenas, 1) if e is giro_sc), None)
+    remate_i = next((i for i, e in enumerate(escenas, 1) if e is remate), None)
+    permitidas = buenos | {x for x in (giro_i, remate_i) if x}
+    risas = [i for i, e in enumerate(escenas, 1) if e.get("risa") in (True, "true", "True", 1)]
+    for e in escenas:
+        e.pop("risas", None)   # el campo antiguo «risas» ya no vale: solo «risa» marcada en el golpe que remata (se normaliza, no tumba)
+    if not 1 <= len(risas) <= 3:
+        m.append(f"{len(risas)} golpes con risa:true (deben ser entre 1 y 3, solo en golpes de gracia marcados)")
+    for i in risas:
+        if escenas[i - 1].get("e") not in ("gag", "remate") or i not in permitidas:
+            m.append(f"escena {i}: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa")
+    # --- líneas rojas de los campos y textos nuevos
+    todo = " ".join([str(e.get("t", "")) for e in escenas] + [str(ep.get(k) or "") for k in ("titulo_capitulo", "avance_siguiente", "gancho_favorito", "resumen", "chiste_base")]
+                    + [json.dumps(ep.get("pregunta_existencial") or {}, ensure_ascii=False), json.dumps(ep.get("caso_real") or {}, ensure_ascii=False)])
+    if PATRON_VEINTE_DUROS.search(todo):
+        m.append("aparece la coletilla antigua de los duros: la coletilla de Jambo es «Dame algo, por mis hijos»")
+    if PATRON_PARTIDOS.search(todo):
+        m.append("nombra un partido político o política de partidos (línea roja §4)")
+    if PATRON_SUSTANCIAS.search(todo):
+        m.append("nombra una sustancia o consumo (línea roja de Jambo: nadie las nombra)")
+    if re.search(r"\bmoralej", todo, re.I):
+        m.append("aparece «moraleja» en un campo nuevo (título, avance, favorito, pregunta…)")
+    if not m:   # coletillas_nuevas se rellena sola desde coletillas (la usa _coletillas_recientes)
+        ep["coletillas_nuevas"] = {q: f for q, f in (col or {}).items() if isinstance(f, str)}
+        mem = ep.get("memoria_nueva")
+        ep["memoria_nueva"] = [x for x in mem if isinstance(x, dict) and x.get("texto")][:3] if isinstance(mem, list) else []
+    return m
+
+
+def _bloque_v7(cap0, n):
+    t = """P) BIBLIA v7 · ORDEN DEL DUEÑO 30/11/2026 (MANDA SOBRE TODO LO ANTERIOR si se contradice; detalle en la biblia §13-§17):
+«Los guiones se pueden mejorar, no son muy graciosos los giros ni las coletillas. Démosles personalidades, que uno adopte las preguntas existenciales sin
+respuesta, que los personajes empaticen con el espectador, capítulos con continuidad, actualidad y casos reales de la vida diaria.»
+P1. CAPÍTULOS Y CONTINUIDAD. Esta tanda empieza en el CAPÍTULO @CAP@ y los guiones llevan números seguidos. Cada guion trae "capitulo" (entero),
+    "titulo_capitulo" (≤ 6 palabras, gracioso, de sitcom) y "avance_siguiente" (6-14 palabras que dejen con ganas del siguiente). Plan del arco de la
+    temporada (síguelo en orden; con fila, usa su caso, su trama, su pregunta candidata y su título como punto de partida y mejóralos):
+@ARCO@
+    Capítulos ya escritos (no los repitas; encadena con ellos y con las «Partes 2»):
+@CAPS@
+    Memoria viva (deudas, rencores, normas, objetos): usa una con un detalle concreto en "recuerdo" y deja hasta 3 nuevas en "memoria_nueva":
+@MEMSERIE@
+    Los capítulos 1-6 PRESENTAN al reparto en orden (1 Rosa, 2 Felipe, 3 Sindy, 4 el Pintas, 5 Concha, 6 Neo y la casa): quien llegue por el 1 tiene que
+    engancharse sin saber nada. Cada uno suelta un trozo de su origen (equipo/personajes/) en una réplica o un flashback de 3-5 s: "origen_revelado".
+P2. CASO REAL. Cada guion adapta UN caso real de la vida diaria en España, anonimizado, en "caso_real" {caso_id, tipo_fuente, resumen}: sin nombres de
+    personas, empresas, organizaciones ni partidos, sin tragedias y sin datos que no estén aquí. La situación real pasa a ser un lío de la casa y Neo lo
+    resuelve con algo que una IA hace de verdad (ordenar, comparar, redactar, resumir, calcular, recordar). Casos disponibles:
+@CASOS@
+P3. PREGUNTA EXISTENCIAL SIN RESPUESTA. TRAS el remate de Neo y la enseñanza, SINDY (la única que dice verdades sin filtro) suelta una pregunta
+    absurda, ligera y con lógica aparente, enlazada con el tema si se puede; Neo contesta en seco que esa no la resuelve («Sin datos suficientes.»,
+    «Esa no la resuelvo.»). Va fuera de "escenas", en "pregunta_existencial" (el montaje añade las dos escenas finales). Elige UNA de las libres (pon su
+    "id") o inventa una nueva del mismo estilo (id vacío); jamás una ya usada; sin muerte, religión, política, enfermedad ni colectivos; ≤ 25 palabras.
+    Preguntas libres:
+@PREGUNTAS@
+P4. PERSONALIDADES Y COLETILLAS (biblia §13). Cada personaje reacciona a su manera ante el mismo problema y solo él diría su réplica. "coletillas": una
+    por personaje (rosa, felipe, sindy, jambo, neo) y SALE TAL CUAL en una réplica suya; usa las del banco de la biblia o inventa otras más graciosas, sin
+    repetir la de episodios recientes. JAMBO: coletilla FIJA «Dame algo, por mis hijos» como remate de sus peticiones (ortografía normal, el ceceo lo pone
+    la voz; el chiste es su morro, nunca su situación; los hijos nunca se ven ni corren riesgo). PROHIBIDA la coletilla antigua de los duros. "gancho_favorito":
+    una pregunta que haga elegir personaje favorito («¿Eres más de Rosa que manda o de Concha que debe?»).
+P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate llevan "por_que_hace_gracia": 1 frase de 5-25 palabras que explica el
+    chiste a quien NO conoce la serie; si necesitas más o necesitas saber de capítulos anteriores, el chiste se reescribe; (b) "golpes_humor_negro": al
+    menos 2 golpes de humor negro REAL (tratar algo importante con frialdad de trámite, aceptar como normal lo injusto), con la frase tal cual y lo que
+    incomoda al quitarle la gracia; sarcasmo blanco no cuenta; (c) giro SEMBRADO: la cosa u objeto de "siembra" sale en el gancho o en los dos primeros
+    golpes y es la que da la vuelta en el golpe del giro; (d) RISAS: solo "risa": true en el golpe del giro, en un golpe de humor negro o en el remate (1 a
+    3 por episodio), nunca en réplicas informativas ni en el gancho; (e) lee cada golpe en voz alta con cara de póker: si al quitarle la gracia solo queda una
+    queja, sube el golpe; si solo lo entiende quien ha visto toda la serie, fuera. Recursos que funcionan: la consecuencia absurda llevada un paso más allá,
+    el literalismo de Neo, la ironía de Sindy que llega dos segundos tarde, Felipe sentenciando lo contrario de lo que pasa, Rosa descontándole algo a alguien.
+P6. LONGITUD: el cuerpo del episodio (todas las escenas) entre @MINV@ y @MAXV@ palabras: golpes de 12 palabras de media y nunca más de 14; con la pregunta y la
+    respuesta de Neo, @TOT@ palabras como máximo (≈ 70 s). Recorta golpes antes que alargar.
+P7. ESTANCIAS 3D: salon3d, cocina3d, dormitorio3d, bano3d y pasillo3d existen; úsalos en al menos uno de cada dos guiones (como "set" inicial o en el cambio de
+    estancia). Día o noche lo decide el render por la hora ("hora")."""
+    t = (t.replace("@CAP@", str(cap0)).replace("@ARCO@", _arco_para_prompt(cap0, n)).replace("@CAPS@", _resumen_capitulos() or "(ninguno todavía: esta tanda abre la temporada)")
+          .replace("@MEMSERIE@", _memoria_serie()).replace("@CASOS@", _casos_para_prompt())
+          .replace("@PREGUNTAS@", "\n".join(f"    - {p['id']} [{p.get('tema')}] {p['texto']}" for p in _preguntas_libres()) or "    (ninguna libre: inventa una nueva)")
+          .replace("@MINV@", str(MIN_PALABRAS_VOZ)).replace("@MAXV@", str(MAX_PALABRAS_VOZ)).replace("@TOT@", str(MAX_TOTAL_PALABRAS)))
+    return t
+
+
 def _prompt(n):
     coletillas = _coletillas_recientes()
     memoria = _memoria(); rendimiento = _rendimiento(); noticias = _noticias(); estancias = ", ".join(sorted(ESTANCIAS))
-    biblia = _leer(BIBLIA)
+    biblia = _biblia_para_guion()
     lecciones = _leer(LECCIONES, lineas=25)
     virales = _leer(VIRALES, lineas=60)
     temas = ", ".join(_temas_recientes()) or "(ninguno todavía)"
@@ -266,6 +658,29 @@ def _prompt(n):
         ],
     }
 
+    cap0 = _siguiente_capitulo()
+    esquema.pop("coletillas_nuevas", None)
+    esquema["set"] += " | salon3d | cocina3d | dormitorio3d | bano3d | pasillo3d (decorados 3D: úsalos al menos en uno de cada dos guiones)"
+    esquema.update({
+        "capitulo": f"entero: el número de capítulo de este guion (esta tanda empieza en el {cap0}, siempre seguidos)",
+        "titulo_capitulo": "≤ 6 palabras, gracioso, tipo título de sitcom (p. ej. «Rosa manda aquí»)",
+        "avance_siguiente": "6-14 palabras: trozo del próximo capítulo que deja con ganas (cliffhanger suave); sin la palabra moraleja",
+        "origen_revelado": "6-20 palabras: el trocito del origen de un personaje que sale en este capítulo (obligatorio en los capítulos 1-6, opcional después; equipo/personajes/)",
+        "caso_real": {"caso_id": "crNN de la lista de casos (opcional si usas uno nuevo)", "tipo_fuente": "p. ej. «nota de prensa de una asociación de consumidores» (sin nombres de organizaciones)", "resumen": "una frase (8-35 palabras) con la situación real, anonimizada y sin datos inventados"},
+        "pregunta_existencial": {"id": "qNNN de las libres, o vacío si inventas una nueva del mismo estilo", "tema": "tema de la pregunta", "texto": "la pregunta, entre ¿?, ≤ 25 palabras, absurda, ligera, lógica en apariencia; la dice Sindy", "respuesta_neo": "«Sin datos suficientes.» o variante, ≤ 8 palabras"},
+        "coletillas": {"rosa": "frase que sale tal cual en una réplica de Rosa", "felipe": "idem Felipe", "sindy": "idem Sindy", "jambo": "Dame algo, por mis hijos", "neo": "idem Neo"},
+        "gancho_favorito": "pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (biblia §13)",
+        "golpes_humor_negro": [{"escena": "número (desde 1) de un golpe o del remate", "frase": "la frase TAL CUAL está en esa escena", "por_que_incomoda": "lo que queda al quitarle la gracia (6-25 palabras)"}, {"escena": "otro golpe distinto", "frase": "...", "por_que_incomoda": "..."}],
+        "siembra": {"palabra": "cosa u objeto del gancho o de los dos primeros golpes que vuelve en el golpe del giro"},
+        "memoria_nueva": [{"tipo": "deuda|rencor|norma|objeto", "texto": "algo que los personajes recordarán en próximos capítulos (0-3)"}],
+    })
+    for e_ in esquema["escenas"]:
+        e_.pop("risas", None)
+        if e_["e"] in ("gag", "remate"):
+            e_["por_que_hace_gracia"] = "1 frase (5-25 palabras) que explica el chiste a quien no conoce la serie"
+        if e_.get("giro"):
+            e_["risa"] = True
+    bloque_v7 = _bloque_v7(cap0, n)
     return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
@@ -573,8 +988,8 @@ G) VOZ DE JAMBO Y COLETILLAS (orden del dueño 27/11/2026: «la voz del jambo no
        guion: habla como alguien real apoyado en un portal. Escríbelo así: frases muy cortas, a medio hacer, que acaban en vocativo o
        coletilla («…, tronco.», «…, colega.», «…, quillo.», «…, ¿sabes?», «…, ¿o qué?») o que empiezan por «Illo,» / «Chacho,»; una pausa
        «…» por réplica; y una o dos palabras de calle: «tronco», «colega», «tío», «illo», «quillo», «chacho», «pa» (para), «na» (nada),
-       «qué mal rollo», «menuda movida», «chungo», «al loro», «el menda», «pasta», «pelas», «duros» (pide «veinte duros» o «mil pelas»
-       y luego lo pasa mal a euros). Sin vocales alargadas ni palabras deformadas: el arrastre lo pone la voz. PROHIBIDA la jerga de
+       «qué mal rollo», «menuda movida», «chungo», «al loro», «el menda», «pasta», «pelas» (pide «mil pelas»
+       y luego lo pasa mal a euros). Su coletilla FIJA es «Dame algo, por mis hijos» (apartado P4). Sin vocales alargadas ni palabras deformadas: el arrastre lo pone la voz. PROHIBIDA la jerga de
        sustancias y de delitos (líneas rojas de Jambo): su argot es de pasota y de pedir, nunca de consumo.
 H) PLANOS (solo lo que el render hace de verdad; cada escena es un plano y dura lo que su réplica): tú controlas el ritmo, quién sale en
    cada plano y, con el campo opcional "plano", el tipo de plano de cada escena:
@@ -588,7 +1003,7 @@ H) PLANOS (solo lo que el render hace de verdad; cada escena es un plano y dura 
    H4. CAMPO "plano" (opcional; "auto" o ausente = el render decide solo): "general" solo para situar en el gancho o en un cambio de sitio;
        "primerplano" en reacciones, golpes de Jambo y remate; "medio" en diálogo de dos. No repitas el mismo plano en más de 2 escenas seguidas.
    H3. CAMPO "a" (opcional): acción de cada personaje en plano, solo uno de habla, desespera, delega, presume, fria (p. ej. "a": {{"felipe":
-       "presume"}}); varía las acciones entre golpes. Las risas ("risas": true) en 1-3 golpes como mucho y "sello" (texto muy corto) solo en el remate.
+       "presume"}}); varía las acciones entre golpes. Las risas se marcan con "risa": true (apartado P5, no con "risas") y "sello" (texto muy corto) solo en el remate.
 
 I) CHISTES MODERNOS Y QUE SE ENTIENDA (orden del dueño 27/11/2026: «el guionista que adapte chistes modernos, no se entiende mucho el
    sentido de los guiones, tienen que mejorar». MANDA sobre cualquier regla anterior que complique la historia):
@@ -692,6 +1107,7 @@ O) ANTES DE ESCRIBIR, MIRA QUÉ HA FUNCIONADO Y POR QUÉ (orden del dueño 27/11
        partidos, empresas ni tragedias reales, y no des ningún dato de la noticia como cierto en el guion.
    O3. En "por_que_funcionara" escribe en una frase qué patrón de O1, de los virales o qué noticia de O2 aplica ese guion.
 
+{bloque_v7}
 Devuelve SOLO un array JSON (sin texto fuera del JSON, sin ``` ) con {n} objetos, cada uno
 con este esquema exacto (valores de ejemplo, escríbelos tú con contenido real distinto en
 cada guion; "h" solo puede ser rosa, felipe, sindy, neo, cliente, conchaqueton o jambo; "e" solo puede ser
@@ -897,6 +1313,7 @@ def _validar(ep):
     if not 8 <= len(str(ep.get("resumen") or "").split()) <= 35:
         motivos.append("falta «resumen»: una frase que cualquiera entienda con quién quiere qué, qué lo impide y cómo acaba (apartado I5)")
     motivos.extend(_validar_retencion(ep, escenas, gags, remate))
+    motivos.extend(_validar_v7(ep, escenas, gags, remate))   # 30/11/2026: biblia v7
     return motivos
 
 
@@ -1030,6 +1447,10 @@ def _prompt_correccion(malos):
         "ni explicar) y lleva exclamación, pregunta, cifra o puntos suspensivos; exactamente UN golpe lleva \"giro\": true, entre el 3.º y el penúltimo; "
         "nunca dos réplicas seguidas del mismo personaje; el remate de Neo repite una palabra del gancho o de la promesa y la responde;\n"
         "- el campo \"titulo_fijo\" va relleno, con 10 palabras como mucho (la situación con el colectivo, sin preguntas de producto);\n"
+        "- biblia v7: conserva y completa los campos capitulo, titulo_capitulo (≤ 6 palabras), avance_siguiente, origen_revelado, caso_real, pregunta_existencial "
+        "(texto ≤ 28 palabras entre ¿?, respuesta_neo ≤ 8 palabras que diga que no la resuelve; no repetida), coletillas (una por personaje que sale TAL CUAL en una "
+        "réplica suya; Jambo: «Dame algo, por mis hijos»; nunca la coletilla antigua de los duros), gancho_favorito, golpes_humor_negro (≥ 2, con la frase tal cual), siembra, "
+        "por_que_hace_gracia en cada golpe y en el remate (5-25 palabras, sin depender de otros capítulos) y «risa»: true en 1-3 golpes de gracia (nunca «risas»);\n"
         "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n\n"
         "Guiones rechazados:\n" + json.dumps(casos, ensure_ascii=False, indent=1)
     )
@@ -1111,6 +1532,8 @@ def main():
         with open(os.path.join(PENDIENTES, nombre), "w", encoding="utf-8") as f:
             json.dump(ep, f, ensure_ascii=False, indent=2)
         guardados.append(nombre)
+        _marcar_pregunta(ep, nombre[:-5])   # v7: la pregunta existencial elegida queda marcada como usada
+        _actualizar_memoria(ep)            # v7: deudas, rencores, normas y objetos nuevos
         return nombre
 
     lote = guiones

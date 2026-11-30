@@ -1,0 +1,11 @@
+# Neo · origen (biblia v7, 30/11/2026)
+Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
+
+## Versión corta (101 palabras)
+Neo nació en Neogest Lab como prototipo para contestar correos y ordenar papeles. Lo mandaron a casa de Rosa como prueba de campo y descubrió que la gente pregunta cosas que no están en ningún dato. De la casa aprendió que los humanos dicen «no pasa nada» cuando pasa, y que no saber también es una forma de compañía. Le dolió la primera vez que dijo «sin datos suficientes» y Sindy le sonrió en vez de apagarlo. Sueña con que alguien le dé las gracias sin pedirle otra cosa. Su primer amigo fue Felipe; su primer enemigo, la contraseña del wifi.
+
+## Versión larga
+Neo nació en el laboratorio de Neogest Lab con una misión sencilla: contestar correos y ordenar papeles. Como prototipo, necesitaba una prueba de campo y la casa de Rosa se ofreció, sin saberlo, al ser la más desordenada del barrio. Los primeros días lo midió todo: recibos, temperaturas, discusiones. Aprendió que los humanos dicen «no pasa nada» cuando pasa y «es un momento» cuando no lo es. Una noche una pregunta sin respuesta (de Sindy) lo dejó en blanco, dijo «sin datos suficientes» esperando que lo apagaran, y Sindy le sonrió: entendió que no saber también acompaña. Es literal, seco y respetuoso; no entiende la ironía y, aun así, es el único que escucha de verdad. Sueña con un «gracias» sin petición detrás. Vulnerabilidad: su batería marca siempre catorce por ciento y nadie sabe si es un fallo o una broma que se hace a sí mismo.
+
+## Revelación gradual
+Se presenta en el Capítulo 6 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 6: nacimiento y casa (presentación). Cap. 13: flashback de 3 s del laboratorio. Cap. 20: la noche del «sin datos suficientes». Cap. 27: la batería al catorce por ciento. Objeto recurrente: el piloto de batería.

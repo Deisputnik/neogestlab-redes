@@ -285,6 +285,8 @@ async def main():
             pl = e.get("plano")
             if pl in PLANOS and (e["h"] is None or e["h"] in [c["who"] for c in cast]): sc["shot"] = pl
             if e.get("sello"): sc["texts"].append({"id": uid(), "text": e["sello"], "style": "badge", "anim": "pop", "start": 0.4, "y": 0.3, "sfx": "impacto"})
+            if e.get("risa") is True: e = {**e, "risas": True}   # 30/11/2026 (v7): `risa:true` marca el golpe que de verdad remata; el motor solo suena en las escenas marcadas
+            if any("risa" in x for x in ep["escenas"]): sc["risa"] = e.get("risa") is True   # con `risa` en alguna escena el motor solo suena en las marcadas (render/estudio engine.js)
             if e.get("risas"):   # 28/11/2026: la risa entra al TERMINAR la réplica (antes al 55 % y tapaba el remate: «el Neo» no se oía en 530/535)
                 sc["texts"].append({"id": uid(), "text": "😂", "style": "badge", "anim": "pop", "start": dur + 0.05, "y": 0.08, "sfx": "risas"}); sc["duration"] = max(sc["duration"], dur + 0.9)
             scenes.append(sc); tipo[sc["id"]] = e["e"]
@@ -327,7 +329,8 @@ async def main():
             print(n, "corto: NO generado (falta gancho o remate en el guion)")
         scenes.append(promo_empresa())   # último plano: la promo (sin casa de cierre desde el 27/11 noche)
         spec = {"version": 1, "format": "9:16", "fps": 30, "music": {**musica_de(n), **(ep.get("musica") or {})}, "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
-                "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes}
+                "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
+                **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas", f"· Neo ElevenLabs: {ELEVEN_CHARS} caracteres (renderizar con --final)" if NEO_ELEVEN else "· Neo con voz de respaldo (NEO_VOZ)")
 
 asyncio.run(main())
