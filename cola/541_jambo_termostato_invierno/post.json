@@ -39,8 +39,11 @@
     "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
   },
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
-  "_espera_voz": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 8 réplicas del reparto (6 ya guardadas)",
-  "_espera_voz_desde": "2026-11-29T20:56:23+00:00",
-  "_espera_voz_pasadas": 6,
-  "_espera_voz_primera": "2026-11-29T20:56:23+00:00"
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/541_jambo_termostato_invierno.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/541_jambo_termostato_invierno_corto.mp4"
+  },
+  "_duracion_s": 56.8,
+  "voz_neo": "elevenlabs",
+  "renderizado": false
 }
