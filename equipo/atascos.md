@@ -1,5 +1,5 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-30 14:14 UTC · 12 piezas paradas.
+Actualizado: 2026-11-30 15:12 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Creador 1, Cuota 5, Supervisor 6
@@ -11,7 +11,7 @@ Por rol: Creador 1, Cuota 5, Supervisor 6
 | sale en < 72 h | 543_jambo_suscripciones_fantasma | 2026-11-30T21:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 544_jambo_cita_previa_medico | 2026-12-01T16:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-01T21:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 548_jambo_tupper_lentejas_congelador | 2026-12-02T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 550_jambo_deberes_mates_ia | 2026-12-02T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
