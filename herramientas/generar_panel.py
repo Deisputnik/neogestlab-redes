@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Genera panel/data.json (cola de publicaciones) para el panel de calendario estático. Solo stdlib.
+"""Genera docs/panel/data.json (cola de publicaciones) para el panel de calendario estático. Solo stdlib.
 No incluye guiones, tokens, claves ni rutas internas: solo id, tipo, título corto, redes, fecha, estado, nota y enlace público."""
 import glob, json, os, re, sys
 from datetime import datetime, timedelta, timezone
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, "panel", "data.json")
+SALIDA = os.path.join(RAIZ, "docs", "panel", "data.json")
 DIAS_HISTORIAL = 30
 SECRETO = re.compile(r"(token|api[_-]?key|secret|bearer|sk-[A-Za-z0-9]{8,}|AIza[0-9A-Za-z_-]{10,}|ghp_[A-Za-z0-9]+)", re.I)
 
@@ -123,7 +123,7 @@ def main():
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     with open(SALIDA, "w", encoding="utf-8") as f:
         f.write(texto + "\n")
-    print(f"panel: {len(items)} piezas -> panel/data.json")
+    print(f"panel: {len(items)} piezas -> docs/panel/data.json")
 
 
 if __name__ == "__main__":

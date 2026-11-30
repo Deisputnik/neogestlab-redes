@@ -1,9 +1,7 @@
 name: Panel (calendario de publicaciones)
 
-# 29/11/2026: genera panel/data.json con herramientas/generar_panel.py y publica el panel en GitHub Pages
-# como artefacto de Pages. NO commitea nada al repo. Incluye también docs/ para no perder la página actual.
-# REQUISITO: Settings > Pages > Source = «GitHub Actions» (si sigue en «Deploy from a branch», el paso deploy fallará
-# y la página de docs/ seguirá como estaba). Panel en /panel/.
+# 30/11/2026: genera docs/panel/data.json con herramientas/generar_panel.py y lo commitea en main; la página de docs/ ya se sirve con el Pages actual
+# (pages-build-deployment), así que NO hace falta cambiar ningún ajuste. Panel en https://deisputnik.github.io/neogestlab-redes/panel/
 on:
   workflow_dispatch:
   schedule:
@@ -13,34 +11,29 @@ on:
     types: [completed]
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: panel-pages
-  cancel-in-progress: true
+  group: panel-datos
+  cancel-in-progress: false
 
 jobs:
   panel:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Generar data.json
-        run: python3 herramientas/generar_panel.py
-      - name: Montar sitio
+      - name: Generar data.json y guardarlo en main
         run: |
-          mkdir -p _site
-          [ -d docs ] && cp -r docs/. _site/ || true
-          mkdir -p _site/panel
-          cp panel/index.html panel/data.json _site/panel/
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
+          git config user.name "panel-actions"
+          git config user.email "actions@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 herramientas/generar_panel.py
+            git add -A -- docs/panel
+            if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+            git commit -q -m "Panel: datos del calendario [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((4 * i))
+          done
+          echo "::warning::No se pudo guardar el panel (se reintenta en la próxima pasada)"
