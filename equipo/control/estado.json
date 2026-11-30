@@ -1,24 +1,28 @@
 {
- "hora_utc": "2026-11-30 19:49 UTC",
+ "hora_utc": "2026-11-30 20:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-11-30T08:51:42Z",
+   "hora": "2026-11-30T20:10:15Z",
    "regla": "R7",
    "accion": "lanzar render_episodios.yml",
    "piezas": [
     "548_jambo_tupper_lentejas_congelador",
-    "549_jambo_robot_aspirador_billete"
+    "549_jambo_robot_aspirador_billete",
+    "550_jambo_deberes_mates_ia",
+    "551_jambo_paquete_vecino_misterioso",
+    "552_jambo_factura_agua_cisterna",
+    "553_jambo_menu_nevera_vacia"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
    "hora": "2026-11-30T09:08:47Z",
    "regla": "R6",
@@ -106,6 +110,20 @@
     "recortes: 0 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-30T20:10:15Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "548_jambo_tupper_lentejas_congelador",
+    "549_jambo_robot_aspirador_billete",
+    "550_jambo_deberes_mates_ia",
+    "551_jambo_paquete_vecino_misterioso",
+    "552_jambo_factura_agua_cisterna",
+    "553_jambo_menu_nevera_vacia"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -116,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.2,
+   "horas_para_salir": 12.8,
    "motivo": "Título de YouTube supera el límite: ««Te montas balneario y culpas a las nubes.» 😂 #Shorts» tiene 56 caracteres en total",
    "regla": "ninguna"
   },
@@ -125,25 +143,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.8,
+   "horas_para_salir": 16.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
   {
    "pieza": "rec542_gancho0_derrama_humedad",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 23.4,
+   "motivo": "Vídeo, audio, corte y tarjeta de cierre cumplen el estándar de recorte: 15.19s, 1080x1920, -14.58 LUFS, pico -1.48 dBFS,",
+   "regla": "ninguna"
   },
   {
    "pieza": "540_jambo_suscripcion_gimnasio",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": -6.3,
+   "horas_para_salir": -6.7,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
    "regla": "ESPERA"
   },
@@ -152,8 +170,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 0.7,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardada",
+   "horas_para_salir": 0.3,
+   "motivo": "gemini: faltan 6 de 7 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
@@ -161,8 +179,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.7,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
+   "horas_para_salir": 19.3,
+   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
@@ -170,8 +188,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.7,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
+   "horas_para_salir": 24.3,
+   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
@@ -179,7 +197,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 36.7,
+   "horas_para_salir": 36.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -188,8 +206,8 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 39.8,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
+   "horas_para_salir": 39.5,
+   "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
@@ -197,7 +215,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.7,
+   "horas_para_salir": 41.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -206,7 +224,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.7,
+   "horas_para_salir": 43.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -215,7 +233,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 46.8,
+   "horas_para_salir": 46.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -224,7 +242,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 48.7,
+   "horas_para_salir": 48.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -233,7 +251,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 63.8,
+   "horas_para_salir": 63.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -242,7 +260,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 65.7,
+   "horas_para_salir": 65.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -251,10 +269,10 @@
   "paradas": 15,
   "por_tipo": {
    "espera_voz": 5,
-   "rechazada": 2,
-   "sin_render": 8
+   "rechazada": 3,
+   "sin_render": 7
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -263,34 +281,34 @@
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardadas)",
    "desde": "2026-11-30T08:58:26+00:00",
    "pasadas": 12,
-   "vencida_h": 6.3
+   "vencida_h": 6.7
   },
   {
    "pieza": "543_jambo_suscripciones_fantasma",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T10:26:15+00:00",
-   "pasadas": 6,
+   "motivo": "gemini: faltan 6 de 7 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-11-30T19:59:08+00:00",
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
    "pieza": "544_jambo_cita_previa_medico",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T10:26:16+00:00",
-   "pasadas": 6,
+   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-11-30T19:59:10+00:00",
+   "pasadas": 11,
    "vencida_h": 0
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T10:26:17+00:00",
-   "pasadas": 6,
+   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-11-30T19:59:12+00:00",
+   "pasadas": 11,
    "vencida_h": 0
   },
   {
    "pieza": "547_jambo_menu_semanal_caducado",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T14:13:26+00:00",
-   "pasadas": 6,
+   "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-11-30T19:59:14+00:00",
+   "pasadas": 7,
    "vencida_h": 0
   }
  ],
@@ -320,7 +338,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
   "R4:ciclo.yml": "2026-11-30T09:51:57Z",
-  "R7:render_episodios.yml": "2026-11-30T10:25:23Z",
+  "R7:render_episodios.yml": "2026-11-30T20:10:15Z",
   "R8:guionista_gemini.yml": "2026-11-30T11:09:33Z",
   "R2:calidad_api.yml": "2026-11-30T08:51:42Z",
   "R10:aprendizaje.yml": "2026-11-30T16:10:25Z",
