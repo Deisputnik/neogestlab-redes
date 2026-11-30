@@ -160,3 +160,6 @@ export function extremidad(s, a, f, largoA, largoB) {
   const a2 = a - f; // el antebrazo se dobla hacia el cuerpo/arriba
   return { ex, ey, hx: ex + s * Math.sin(a2) * largoB, hy: ey + Math.cos(a2) * largoB };
 }
+
+/** Risas (30/11/2026): si ALGUNA escena trae el campo `risa`, solo ríen las que lo tienen a true; sin el campo en ninguna, todo como antes. */
+export const risaSilenciada = (spec, scene) => (spec?.scenes || []).some((s) => s && Object.prototype.hasOwnProperty.call(s, "risa")) && scene?.risa !== true;

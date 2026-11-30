@@ -1,7 +1,7 @@
 // node --test render/estudio/test  (lógica pura: sin Chrome ni Rhubarb)
 import test from "node:test";
 import assert from "node:assert/strict";
-import { normalizaCues, visemaEn, formaBoca, formaDeApertura, parpadeo, hash01, brazo, poseDe, rodilla, extremidad, FORMAS, VISEMAS } from "../src/studio/animacion.js";
+import { normalizaCues, visemaEn, formaBoca, formaDeApertura, parpadeo, hash01, brazo, poseDe, rodilla, extremidad, FORMAS, VISEMAS, risaSilenciada } from "../src/studio/animacion.js";
 import { rutaAudio } from "../scripts/visemas.mjs";
 
 const rh = { mouthCues: [{ start: 0, end: 0.2, value: "X" }, { start: 0.2, end: 0.5, value: "D" }, { start: 0.5, end: 0.7, value: "A" }, { start: 0.7, end: 1.0, value: "Z" }] };
@@ -77,4 +77,11 @@ test("rodilla (IK): pie y cadera respetados, longitudes de hueso conservadas, ro
 test("rutaAudio: URL local → carpeta de assets; inexistente → null", () => {
   assert.equal(rutaAudio(null, "/x"), null);
   assert.equal(rutaAudio("http://localhost:5173/_render/assets/no-existe.mp3", "/tmp"), null);
+});
+test("risaSilenciada: sin campo risa suena todo; con campo solo las marcadas true", () => {
+  const a = { risa: true }, b = { risa: false }, c = {};
+  assert.equal(risaSilenciada({ scenes: [c, c] }, c), false); // episodios antiguos: como antes
+  assert.equal(risaSilenciada({ scenes: [a, b, c] }, a), false);
+  assert.equal(risaSilenciada({ scenes: [a, b, c] }, b), true);
+  assert.equal(risaSilenciada({ scenes: [a, b, c] }, c), true);
 });
