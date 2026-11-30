@@ -13,9 +13,10 @@ Gemini falla o no hay clave, no rompe nada: el Creador sigue pudiendo escribir e
 mismo como hasta ahora.
 
 Variable de entorno: GEMINI_API_KEY (secreto del repo; cuenta darbish, capa gratis de
-Google AI Studio). Uso: python3 herramientas/guionista_gemini.py [n_guiones]
+Google AI Studio) y, opcional, GEMINI_API_KEY_2..10 (rotan al dar 429; herramientas/gemini_claves.py). Uso: python3 herramientas/guionista_gemini.py [n_guiones]
 """
 import datetime
+import io
 import json
 import os
 import re
@@ -23,6 +24,9 @@ import sys
 import time
 import urllib.error
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BIBLIA = os.path.join(RAIZ, "equipo", "serie_jambo.md")
@@ -201,8 +205,7 @@ def _noticias():
     arch = _leer(NOTICIAS, lineas=30)
     if arch.strip():
         partes.append(arch.strip())
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if api_key:
+    if _ROTOR.hay_claves():
         body = {"contents": [{"parts": [{"text": (
                     "Busca noticias de ESPAÑA de los últimos 7 días sobre la vida cotidiana de la gente corriente (precios de la compra, luz, "
                     "alquiler, citas médicas, colegios, transporte, móviles, estafas por mensaje, trámites, inteligencia artificial en casa, "
@@ -211,7 +214,7 @@ def _noticias():
                 "tools": [{"google_search": {}}], "generationConfig": {"temperature": 1.0}}
         for modelo in MODELOS[:2]:
             try:
-                data = _llamar_un_modelo(modelo, api_key, body)
+                data = _llamar_un_modelo_rotando(modelo, body)
                 txt = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]).strip()
                 if txt:
                     partes.append(txt[:1800]); print(f"Noticias buscadas con {modelo} ({len(txt)} caracteres)"); break
@@ -1118,14 +1121,11 @@ remate, cierre):
 
 
 def _llamar_un_modelo(modelo, api_key, body):
-    url = (
-        f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-        f"?key={api_key}"
-    )
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"   # 30/11/2026: la clave va en cabecera, nunca en la URL
     req = urllib.request.Request(
         url,
         data=json.dumps(body).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=150) as resp:   # 27/11/2026: 60 s cortaba a gemini-3.6-flash (timeout) y caía en flash-lite, que escribe guiones cortos. 23/11/2026: con 25 s los modelos buenos no llegaban a contestar 4 guiones
@@ -1133,11 +1133,39 @@ def _llamar_un_modelo(modelo, api_key, body):
 
 
 _ULTIMO_MODELO = []
+_ROTOR = GC.Rotor()   # 30/11/2026: varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10); un 429 o una clave rechazada pasa a la siguiente con el MISMO modelo
+
+
+def _llamar_un_modelo_rotando(modelo, body):
+    """Como _llamar_un_modelo, probando las claves presentes por orden. 429 (cuota) o clave rechazada -> siguiente clave y mismo modelo; si ninguna
+    sirve, relanza el último HTTPError (el llamador lo trata como antes: 429 -> siguiente modelo, clave inválida -> abandona). Otros errores
+    (503, red, 404...) se relanzan tal cual, sin cambiar de clave. El HTTPError conserva su cuerpo (e.read())."""
+    probadas, ultimo = set(), None
+    while True:
+        sig = _ROTOR.siguiente(modelo, probadas)
+        if not sig:
+            if ultimo is not None:
+                raise ultimo
+            raise RuntimeError("GEMINI_API_KEY no está en el entorno")
+        hueco, clave = sig
+        probadas.add(hueco)
+        try:
+            return _llamar_un_modelo(modelo, clave, body)
+        except urllib.error.HTTPError as e:
+            raw = e.read()
+            tipo = GC.clasificar_error(e.code, raw.decode("utf-8", "ignore"))
+            ultimo = urllib.error.HTTPError(e.url, e.code, e.msg, e.hdrs, io.BytesIO(GC.redactar(raw.decode("utf-8", "ignore")).encode("utf-8")))
+            if tipo in ("cuota_dia", "cuota_minuto"):
+                _ROTOR.cuota_agotada(hueco, modelo)
+            elif tipo == "invalida":
+                _ROTOR.invalida(hueco)
+            else:
+                raise ultimo from None
+            print(f"clave {hueco}: HTTP {e.code} ({tipo}) con {modelo}; se prueba la siguiente", flush=True)
 
 
 def _llamar_gemini(prompt):
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
+    if not _ROTOR.hay_claves():
         print("GEMINI_API_KEY no está en el entorno: no se puede pedir guiones a Gemini.")
         return None
     body = {
@@ -1157,7 +1185,7 @@ def _llamar_gemini(prompt):
         # de pasar al siguiente modelo de la lista, en vez de darlo por perdido a la primera.
         for intento in range(2):
             try:
-                data = _llamar_un_modelo(modelo, api_key, body)
+                data = _llamar_un_modelo_rotando(modelo, body)
                 print(f"Modelo usado: {modelo}")
                 _ULTIMO_MODELO[:] = [modelo]
                 break
