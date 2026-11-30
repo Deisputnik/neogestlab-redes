@@ -47,7 +47,28 @@
       "tramo": "gancho",
       "cuando": "2026-12-02T11:30:00+01:00",
       "generado": "2026-11-30T18:10:47+00:00"
+    },
+    "542_jambo_derrama_humedad:remate:9": {
+      "id": "rec542_remate7_derrama_humedad",
+      "lo": 7,
+      "hi": 10,
+      "tramo": "remate",
+      "cuando": "2026-12-02T13:30:00+01:00",
+      "generado": "2026-11-30T20:22:31+00:00"
+    },
+    "539_jambo_clave_wifi:remate:9": {
+      "id": "rec539_remate7_clave_wifi",
+      "lo": 7,
+      "hi": 10,
+      "tramo": "remate",
+      "cuando": "2026-12-02T15:30:00+01:00",
+      "generado": "2026-11-30T20:22:31+00:00"
     }
   },
-  "agotados": {}
+  "agotados": {
+    "541_jambo_termostato_invierno": {
+      "motivo": "sin más tramos que sacar",
+      "fecha": "2026-11-30T20:22:31+00:00"
+    }
+  }
 }
