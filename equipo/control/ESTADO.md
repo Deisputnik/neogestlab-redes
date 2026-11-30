@@ -1,31 +1,30 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 23:24 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-11-30 23:25 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec542_golpe4_derrama_humedad | rechazada | Creador | 9.6 | ninguna |
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 13.3 | ninguna |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 13.2 | ninguna |
 | rec542_gancho0_derrama_humedad | rechazada | Creador | 20.2 | ninguna |
 | 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -9.9 | ESPERA |
 | 543_jambo_suscripciones_fantasma | espera_voz | Cuota | -2.9 | ESPERA |
 | 544_jambo_cita_previa_medico | espera_voz | Cuota | 16.1 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 19.3 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 19.2 | ESPERA |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 21.1 | ESPERA |
 | rec541_gancho0_termostato_invierno | rechazada | Creador | 33.1 | ninguna |
 | rec539_gancho0_clave_wifi | rechazada | Creador | 35.1 | ninguna |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 36.3 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 36.2 | ESPERA |
 | rec542_remate7_derrama_humedad | rechazada | Creador | 37.1 | ninguna |
 | 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 38.1 | ESPERA |
 | 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 40.1 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 43.3 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 43.2 | R7 |
 | 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 45.1 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 60.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 60.2 | R7 |
 | 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 62.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-30T23:24:56Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-11-30T23:24:56Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-11-30T16:10:25Z · R10 · lanzar aprendizaje.yml · lanzado
