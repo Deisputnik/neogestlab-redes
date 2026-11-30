@@ -875,3 +875,4 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 2026-11-29 22:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (2 al día, 9 sin render todavía) · nada
 2026-11-29 22:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (2 al día, 9 sin render todavía) · nada
 2026-11-30 00:22 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
+2026-11-30 04:22 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/

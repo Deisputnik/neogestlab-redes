@@ -1,0 +1,110 @@
+{
+  "slug": "553_jambo_fichar_turno_rotativo",
+  "set": "bar",
+  "hora": 19,
+  "moraleja": "Organizar cuadrantes claros evita problemas entre compañeros de turno",
+  "recuerdo": "529 · ¿Quién va a cubrir gratis la guardia del domingo?",
+  "titulo_fijo": "CUANDO TE TOCA EL TURNO DEL VIERNES",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién cubrirá el turno del bar este viernes?",
+  "giro": "Concha Quetón cambió su turno con el Pintas a cambio de un bocadillo",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Conflicto laboral cotidiano de turnos rotativos en un bar de barrio.",
+  "ambito": "trabajo",
+  "chiste_base": "Nadie quiere trabajar el viernes por la noche -> Neo recalcula la rotación equitativa del mes.",
+  "resumen": "Rosa y Concha se pelean por el turno de noche del viernes hasta que Neo demuestra la rotación justa de horas.",
+  "coletillas_nuevas": {
+    "jambo": "el viernes se descansa, colega",
+    "rosa": "aquí el turno se cumple",
+    "felipe": "el convenio aprueba este cambio",
+    "sindy": "a mí no me encasquetes el turno"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡¿Quién curra un viernes por la noche?!",
+      "p": [
+        "rosa",
+        "conchaqueton"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡Ay, Rosa! ¡Eso lo podemos arreglar la semana que viene!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquilas, chicas. El convenio aprueba este cambio de forma totalmente automática."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "cocina2",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… el viernes se descansa, colega… qué mal rollo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Si Concha le vendió su turno al Pintas por un bocadillo rancio!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Vaya descontrol en la plantilla! ¡Que venga Neo a solucionar esto!"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "susurra",
+      "t": "¡Ese bocadillo de tortilla valía la pena el cambio de noche!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "¡Pues ahora nadie sabe a quién le toca la dichosa guardia!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Aquí cada uno trabaja cuando le da la real gana!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa, el turno del viernes le corresponde a Felipe según la rotación justa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Organizar cuadrantes claros evita problemas entre compañeros de turno",
+      "emo": "normal"
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-30T04:22:16Z",
+  "corregido_en_ronda": 1
+}
