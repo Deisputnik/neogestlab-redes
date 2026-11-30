@@ -310,6 +310,10 @@ export async function mixProject(spec, { onStatus } = {}) {
         return true;
       } catch { return false; }
     };
+    // 30/11/2026: si algún golpe del guion trae el campo `risa` (scene.risa), las risas solo suenan en los que lo tienen a true.
+    // Si ninguna escena trae el campo, se mantiene el comportamiento anterior (episodios ya escritos).
+    const hayRisa = (spec.scenes || []).some((s) => s && Object.prototype.hasOwnProperty.call(s, "risa"));
+    const sinRisa = (item) => hayRisa && item.scene.risa !== true;
     for (const [i, item] of tl.entries()) {
       if (item.scene.kind === "intro") { await sample("riser", item.start, 0.45, 1); await sample("impacto", item.start + 0.45, 0.55, 0); }
       for (const o of item.scene.overlays || []) {
@@ -324,10 +328,11 @@ export async function mixProject(spec, { onStatus } = {}) {
       }
       for (const tx of item.scene.texts || []) {
         const at = item.start + Number(tx.start || 0);
+        if (tx.sfx === "risas" && sinRisa(item)) continue;
         if (typeof tx.sfx === "string") await sample(tx.sfx, at, 0.8);
         else if ((tx.anim || "pop") === "pop" && tx.sfx !== false) { if (!(await sample("pop", at, 0.5, i))) schedulePop(ctx, sfxBus, at); }
       }
-      for (const e of item.scene.sfx || []) await sample(e.type, item.start + Number(e.at || 0), e.volume ?? 0.8, e.variant || 0);
+      for (const e of item.scene.sfx || []) if (!(e.type === "risas" && sinRisa(item))) await sample(e.type, item.start + Number(e.at || 0), e.volume ?? 0.8, e.variant || 0);
     }
   }
   onStatus?.("Mezclando…");

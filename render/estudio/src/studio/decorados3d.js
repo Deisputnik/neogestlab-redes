@@ -1,6 +1,7 @@
 // Decorados 3D (29/11/2026): estancias de la casa renderizadas offline con three.js (scripts/decorados3d.mjs) y guardadas como PNG
 // verticales 1080x1920 en public/decorados3d/ (Vite los copia a dist/decorados3d/). Son ADITIVOS: no tocan ningún decorado existente.
-// Se pintan a pantalla completa como fondo; el primer término (drawForeground) queda vacío para no tapar a los personajes.
+// Se pintan a pantalla completa como fondo (PNG de 1620x2880: el zoom de cámara hasta ~1,8x no pixela); el primer término ya va dentro del PNG.
+// El id del decorado es el `set` de la escena; el _dia/_noche lo elige esNoche3d(background).
 export const SETS_3D = [
   ["salon3d", "Salón 3D (sofá, tele y ventana)"],
   ["cocina3d", "Cocina 3D (damero, nevera y ventana)"],
@@ -9,6 +10,15 @@ export const SETS_3D = [
   ["pasillo3d", "Pasillo 3D (puerta de entrada y consola)"],
 ];
 export const isSet3d = (set) => SETS_3D.some(([id]) => id === set);
+
+// Día o noche del decorado (30/11/2026). Orden: bg.luz explícita ("noche"/"dia", la pone el guion) > hora de salida en Madrid
+// (noche de 20:00 a 06:59) > bg.night (el generador lo activa desde las 21 h). Sin hora ni night: día.
+export const esNoche3d = (bg = {}) => {
+  if (bg.luz === "noche" || bg.luz === "dia") return bg.luz === "noche";
+  const h = Number(bg.hour);
+  if (bg.hour != null && Number.isFinite(h)) return h >= 20 || h < 7 || !!bg.night;
+  return !!bg.night;
+};
 
 const rutaImg = (set, night) => `/decorados3d/${set}_${night ? "noche" : "dia"}.png`;
 const imgs = new Map(); // url -> { img, promesa }

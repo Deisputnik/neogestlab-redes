@@ -1,5 +1,5 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
-import { isSet3d, precargarDecorado3d } from "./decorados3d.js";
+import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag } from "./characters";
 import { voiceEnvelope } from "./audio";
@@ -764,7 +764,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.translate(tx, ty);
     ctx.scale(s, s);
   }
-  drawSet(ctx, bg.set || "oficina", W, H, absT, { night: bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
+  drawSet(ctx, bg.set || "oficina", W, H, absT, { night: isSet3d(bg.set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
   const open = mouthOpen(scene, lt, cache);
   const introChars = [];
   chars.forEach((c, i) => {
@@ -802,6 +802,45 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   }
 }
 
+
+// Título del capítulo (30/11/2026): «CAPÍTULO N» pequeño arriba y debajo el título, SOLO en el plano de la casa por fuera (nunca en el fotograma 0).
+// Fuente: scene.capitulo = {n, titulo} (lo puede poner el generador) o, si no, spec.capitulo + spec.titulo_capitulo aplicados a la primera escena
+// de cabecera (índice ≥ 1, sin personajes, sin voz y ≤ 2,5 s, o con set «casa»). Sin datos no se pinta nada. Entra deslizando y se desvanece.
+function chapterOf(item, spec) {
+  const sc = item.scene;
+  if (item.index < 1) return null;
+  let c = sc.capitulo && typeof sc.capitulo === "object" ? sc.capitulo : null;
+  if (!c && spec?.titulo_capitulo != null && spec?.capitulo != null) {
+    const casa = sc.background?.type === "set" ? sc.background.set === "casa" : sc.background?.type === "video";
+    const esCabecera = casa && !(sc.characters || []).length && !sc.voice && Number(sc.duration) <= 2.5;
+    const primera = (spec.scenes || []).findIndex((s, i) => i >= 1 && s.background && !(s.characters || []).length && !s.voice && Number(s.duration) <= 2.5 && (s.background.type === "video" || s.background.set === "casa"));
+    if (esCabecera && primera === item.index) c = { n: spec.capitulo, titulo: spec.titulo_capitulo };
+  }
+  if (!c || c.titulo == null || String(c.titulo).trim() === "" || c.n == null || c.n === "") return null;
+  return { n: c.n, titulo: String(c.titulo).trim() };
+}
+function drawChapterTitle(ctx, c, lt, dur, W, H) {
+  const pIn = easeOut((lt - 0.12) / 0.35), pOut = clamp((dur - 0.08 - lt) / 0.25);
+  const a = Math.min(pIn, pOut); if (a <= 0) return;
+  const S = Math.min(W, H) / 1080, maxW = W * 0.8;
+  ctx.save();
+  ctx.globalAlpha = a; ctx.translate(0, (1 - pIn) * -28 * S); ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
+  const tSize = Math.round(62 * S); ctx.font = `800 ${tSize}px ${FONT}, sans-serif`;
+  const { lines } = layoutWords(ctx, tokenize(c.titulo), maxW - 60 * S);
+  const lh = tSize * 1.15, kSize = Math.round(30 * S);
+  const bh = kSize * 1.6 + lines.length * lh + 44 * S, bw = Math.min(maxW, Math.max(...lines.map((l) => ctx.measureText(l.map((t) => t.w).join(" ")).width), 300 * S) + 90 * S);
+  const x0 = W / 2 - bw / 2, y0 = H * 0.115;
+  ctx.fillStyle = "rgba(7,18,38,0.62)"; roundRect(ctx, x0, y0, bw, bh, 26 * S); ctx.fill();
+  ctx.strokeStyle = "rgba(18,184,200,0.8)"; ctx.lineWidth = 3 * S; ctx.stroke();
+  ctx.font = `700 ${kSize}px ${FONT}, sans-serif`; ctx.fillStyle = PALETTE.azulClaro;
+  if ("letterSpacing" in ctx) ctx.letterSpacing = `${Math.round(5 * S)}px`;
+  ctx.fillText(`CAPÍTULO ${c.n}`, W / 2, y0 + 22 * S + kSize);
+  if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
+  ctx.font = `800 ${tSize}px ${FONT}, sans-serif`; ctx.fillStyle = "#ffffff"; ctx.lineJoin = "round"; ctx.strokeStyle = "#071226"; ctx.lineWidth = 7 * S;
+  lines.forEach((l, i) => { const t = l.map((w) => w.w).join(" "), y = y0 + 22 * S + kSize * 1.6 + tSize * 0.85 + i * lh; ctx.strokeText(t, W / 2, y); ctx.fillText(t, W / 2, y); });
+  ctx.restore();
+}
+
 function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   const { scene, dur } = item;
   if (scene.kind === "intro") { drawIntro(ctx, lt, dur, W, H, cache); return; }
@@ -809,7 +848,9 @@ function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   else drawBackground(ctx, scene, lt, dur, W, H, cache, absT);
   if (scene.kind === "outro") drawOutro(ctx, scene, lt, W, H, cache);
   drawOverlays(ctx, scene.overlays, lt, W, H);
-  (scene.texts || []).forEach((tx) => drawTextBlock(ctx, tx, lt, dur, W, H));
+  const cap = chapterOf(item, spec); if (cap) drawChapterTitle(ctx, cap, lt, dur, W, H);
+  const hayRisa = (spec.scenes || []).some((s) => s && Object.prototype.hasOwnProperty.call(s, "risa")); // sin risa:true no se pinta ni suena la risa
+  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && hayRisa && scene.risa !== true)) drawTextBlock(ctx, tx, lt, dur, W, H); });
   drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
   drawSubtitles(ctx, scene, lt, W, H, spec.subtitles);
 }
@@ -834,7 +875,7 @@ export class Renderer {
     const jobs = [this.cache.load(LOGO_URL, "image")];
     for (const s of this.spec.scenes || []) {
       const bg = s.background;
-      if (bg?.type === "set" && isSet3d(bg.set)) jobs.push(precargarDecorado3d(bg.set, bg.night)); // decorados 3D: esperar a la imagen
+      if (bg?.type === "set" && isSet3d(bg.set)) jobs.push(precargarDecorado3d(bg.set, esNoche3d(bg))); // decorados 3D: esperar a la imagen
       if (bg?.url && (bg.type === "image" || bg.type === "video")) jobs.push(this.cache.load(bg.url, bg.type));
     }
     try { await document.fonts.load(`800 80px ${FONT}`); await document.fonts.load(`600 40px ${FONT}`); } catch { /* fuentes del sistema */ }
