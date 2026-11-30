@@ -1,0 +1,146 @@
+{
+  "slug": "551_jambo_grupo_whatsapp_vecinos",
+  "set": "salon2",
+  "hora": 16,
+  "moraleja": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
+  "recuerdo": "545 · Rosa pierde la señal del wifi robado",
+  "titulo_fijo": "CUANDO EL GRUPO DEL BARRIO SE LIA",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién cortó la luz del portal para cargar algo?",
+  "giro": "El Pintas desenchufó los fusibles para cargar un patinete en el descansillo",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Usa la dinamica viral del grupo de vecinos malinterpretado y la marca Neogest Lab de pasada.",
+  "ambito": "barrio",
+  "chiste_base": "Cien mensajes en el chat del barrio por un apagón -> Neo resume la causa real en dos segundos.",
+  "resumen": "Los vecinos se pelean en el grupo por la luz del portal hasta que Neo desvela que el Pintas desenchufó todo para cargar su patinete.",
+  "coletillas_nuevas": {
+    "jambo": "el enchufe del portal es libre, quillo",
+    "rosa": "el grupo se respeta",
+    "felipe": "eso es fallo de la distribuidora",
+    "sindy": "menudo circo tenéis montado"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Doscientos mensajes en el grupo del portal, Felipe!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "v": "¡Doscientos mensajes en el grupo del portal, Felipe!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Pff! Seguro que es un fallo grave de la distribuidora eléctrica.",
+      "v": "¡Pff! Seguro que es un fallo grave de la distribuidora eléctrica.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Felipe, el grupo se respeta, pero ahí solo hay insultos de vecinos.",
+      "v": "Felipe, el grupo se respeta, pero ahí solo hay insultos de vecinos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho… el enchufe del portal es libre, quillo… no veas.",
+      "v": "Chacho… el enchufe del portal es libre, quillo… no veas."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡Hostia! ¡Alguien desenchufó los fusibles principales para su beneficio personal!",
+      "v": "¡Hostia! ¡Alguien desenchufó los fusibles principales para su beneficio personal!",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menudo circo tenéis montado! ¡Que venga Neo a dar luz!",
+      "v": "¡Menudo circo tenéis montado! ¡Que venga Neo a dar luz!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Madre mía! ¡Los vecinos van a linchar a quien cortó todo!",
+      "v": "¡Madre mía! ¡Los vecinos van a linchar a quien cortó todo!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Como me quede a oscuras en el portal se liará!",
+      "v": "¡Como me quede a oscuras en el portal se liará!",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "¡Pues ya estamos sin luz por culpa del gracioso de turno!",
+      "v": "¡Pues ya estamos sin luz por culpa del gracioso de turno!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Tranquilos, la luz del portal la cortó el Pintas cargando su patinete eléctrico.",
+      "v": "Tranquilos, la luz del portal la cortó el Pintas cargando su patinete eléctrico."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
+      "emo": "normal",
+      "v": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
+      "p": [
+        "neo"
+      ]
+    }
+  ],
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-11-30T04:21:23Z"
+}
