@@ -192,7 +192,7 @@ jobs:
           # siguiente intento arranca en estado conflictivo y vuelve a fallar) y se espera cada vez más.
           for i in 1 2 3 4 5; do
             git fetch -q origin main || true
-            if git rebase -q origin/main; then
+            if git rebase -q -X theirs origin/main; then
               git push -q origin HEAD:main && exit 0
             else
               git rebase --abort || true
