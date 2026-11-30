@@ -1,7 +1,7 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
-import { formaBoca, formaDeApertura } from "./animacion.js";
+import { formaBoca, formaDeApertura, risaSilenciada } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag } from "./characters";
 import { voiceEnvelope } from "./audio";
 
@@ -326,7 +326,7 @@ function drawSubtitles(ctx, scene, lt, W, H, cfg) {
     : [items];
   const framed = scene.background?.frame && (scene.background.type === "image" || scene.background.type === "video");
   const stage = scene.background?.type === "set";
-  const cy = H * (cfg?.y || (stage ? (H > W ? 0.875 : 0.9) : framed ? (H > W ? 0.84 : 0.9) : (H > W ? 0.7 : 0.82)));
+  const cy = H * (cfg?.y || (stage ? (H > W ? (scene.cuerpo !== false ? CUERPO_SUBS_Y : 0.875) : 0.9) : framed ? (H > W ? 0.84 : 0.9) : (H > W ? 0.7 : 0.82)));
   const active1 = cfg?.activeColor || style.active;
   ctx.globalAlpha = style.groupPop ? groupIn : 1;
   lines.forEach((line, li) => {
@@ -681,7 +681,7 @@ function drawCaptionEmoji(ctx, scene, lt, W, H, cfg) {
   for (const w of group) { const m = EMOJI_WORDS.find(([re]) => re.test(w.w)); if (m) { emoji = m[1]; break; } }
   if (!emoji) return;
   const stage = scene.background?.type === "set";
-  const cy = H * (cfg.y || (stage ? (H > W ? 0.875 : 0.9) : H > W ? 0.7 : 0.82)) - Math.min(W, H) * 0.13;
+  const cy = H * (cfg.y || (stage ? (H > W ? (scene.cuerpo !== false ? CUERPO_SUBS_Y : 0.875) : 0.9) : H > W ? 0.7 : 0.82)) - Math.min(W, H) * 0.13;
   const p = backOut(clamp((t - group[0].s) / 0.25));
   ctx.save();
   ctx.translate(W / 2, cy);
@@ -727,6 +727,9 @@ function drawProgress(ctx, t, total, W, H, cfg) {
   ctx.restore();
 }
 
+// Cuerpo entero: pies en CUERPO_PIES_Y del alto y subtítulos (centro de la caja) en CUERPO_SUBS_Y, justo debajo de los zapatos.
+const CUERPO_PIES_Y = 0.865, CUERPO_SUBS_Y = 0.925;
+
 // Apertura de boca del personaje que habla: envolvente real de la voz o, si no hay, tiempos de palabras.
 function mouthOpen(scene, lt, cache) {
   const v = scene.voice;
@@ -766,14 +769,16 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   // CUERPO ENTERO (30/11/2026): los personajes llevan piernas y brazos; el encuadre ya no recorta los pies. «scene.cuerpo === false» vuelve al
   // plano de busto anterior (zoom 1,25/1,7 con los pies fuera de cuadro).
   const cuerpo = scene.cuerpo !== false;
-  const feetY = H * (vertical ? (cuerpo ? 0.95 : 0.97) : 1.0);
+  const feetY = H * (vertical ? (cuerpo ? CUERPO_PIES_Y : 0.97) : 1.0); // 30/11: pies sobre el suelo del decorado y POR ENCIMA de los subtítulos (CUERPO_SUBS_Y)
   const crowd = chars.length >= 3 ? 0.78 : 1;
-  const ch = H * (vertical ? 0.6 : 0.72) * crowd * (cuerpo ? 1.04 : 1);
+  const ch = H * (vertical ? 0.6 : 0.72) * crowd;
   // plano de cámara
   let shot = scene.shot || "auto";
   if (shot === "auto") shot = chars.length <= 1 ? "medio" : speaker ? (index % 3 === 0 ? "general" : "primerplano") : "general";
-  const zoom = (cuerpo ? { general: 1, medio: 1.1, primerplano: chars.length > 1 ? 1.2 : 1.3 } : { general: 1, medio: 1.25, primerplano: 1.7 })[shot] || 1;
-  const focusX = (speaker ? speaker.x : chars.length ? chars.reduce((a, c) => a + (c.x ?? 0.5), 0) / chars.length : 0.5) * W;
+  const zoom = (cuerpo ? { general: 1, medio: 1.08, primerplano: chars.length > 1 ? 1.15 : 1.3 } : { general: 1, medio: 1.25, primerplano: 1.7 })[shot] || 1;
+  // con dos personajes el plano se centra entre ambos para no cortar al otro por el borde
+  const mediaX = chars.length ? chars.reduce((a, c) => a + (c.x ?? 0.5), 0) / chars.length : 0.5;
+  const focusX = (speaker ? (cuerpo && chars.length > 1 ? mediaX : speaker.x) : mediaX) * W;
   const focusY = feetY - ch * (cuerpo ? 0.5 : zoom > 1.4 ? 0.72 : 0.55);
   const push = 1 + 0.035 * easeInOut(clamp(lt / Math.max(dur, 0.1)));
   const s = zoom * push;
@@ -781,7 +786,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   if (s > 1.001) {
     const tx = clamp(W / 2 - focusX * s, W - W * s, 0);
     let ty = clamp(H * (vertical ? 0.42 : 0.5) - focusY * s, H - H * s, 0);
-    if (cuerpo) ty = Math.min(ty, H * 0.992 - feetY * s); // los pies siempre dentro del cuadro
+    if (cuerpo) ty = Math.min(ty, H * (CUERPO_SUBS_Y - 0.06) - feetY * s); // los pies siempre dentro del cuadro y sobre los subtítulos
     ctx.translate(tx, ty);
     ctx.scale(s, s);
   }
@@ -874,8 +879,8 @@ function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   if (scene.kind === "outro") drawOutro(ctx, scene, lt, W, H, cache);
   drawOverlays(ctx, scene.overlays, lt, W, H);
   const cap = chapterOf(item, spec); if (cap) drawChapterTitle(ctx, cap, lt, dur, W, H);
-  const hayRisa = (spec.scenes || []).some((s) => s && Object.prototype.hasOwnProperty.call(s, "risa")); // sin risa:true no se pinta ni suena la risa
-  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && hayRisa && scene.risa !== true)) drawTextBlock(ctx, tx, lt, dur, W, H); });
+  const sinRisa = risaSilenciada(spec, scene); // sin risa:true no se pinta ni suena la risa
+  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H); });
   drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
   drawSubtitles(ctx, scene, lt, W, H, spec.subtitles);
 }
