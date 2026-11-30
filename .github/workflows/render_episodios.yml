@@ -27,7 +27,7 @@ on:
     workflows: ["Guionista · El Jambo vía Gemini (API, 17/11/2026)"]
     types: [completed]
 
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 
 concurrency: { group: render-episodios, cancel-in-progress: false }
 
@@ -298,3 +298,10 @@ jobs:
             echo "::error::No se pudo actualizar main ni guardar la rama de rescate: se volverá a renderizar en la siguiente pasada."
           fi
           exit 1
+
+      # 30/11/2026: workflow_run NO se dispara cuando este render lo lanzó el reloj con GITHUB_TOKEN (comprobado: 539/541/542 renderizados a las 08:21 UTC y Calidad no arrancó).
+      # workflow_dispatch SÍ está permitido con GITHUB_TOKEN, así que se lanza Calidad explícitamente al terminar de guardar. Calidad la encola (concurrency) y sin nada pendiente sale en ~15 s.
+      - name: Lanzar Calidad sobre lo recién renderizado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run calidad_api.yml -R "$GITHUB_REPOSITORY" -f origen=render-episodios || echo "No se pudo lanzar Calidad (la pasada horaria la cubrirá)"

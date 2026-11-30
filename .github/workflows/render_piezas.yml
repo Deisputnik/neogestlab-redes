@@ -8,7 +8,7 @@ on:
       pieza: { description: "Carpeta de cola/ (vacío = todas las pendientes)", required: false, default: "" }
   schedule:
     - cron: "7,37 * * * *"
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 concurrency: { group: render-piezas, cancel-in-progress: false }
 jobs:
   render:
@@ -73,3 +73,9 @@ jobs:
           RAMA="rescate/render-piezas-${GITHUB_RUN_ID:-$(date -u +%s)}"
           git push -q origin "HEAD:${RAMA}" && echo "::error::No se pudo actualizar main; cambios en ${RAMA}" || echo "::error::No se pudo guardar el render"
           exit 1
+
+      # 30/11/2026: igual que en render_episodios: workflow_run no se dispara si el render lo lanzó el reloj con GITHUB_TOKEN; workflow_dispatch sí.
+      - name: Lanzar Calidad sobre lo recién renderizado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run calidad_api.yml -R "$GITHUB_REPOSITORY" -f origen=render-piezas || echo "No se pudo lanzar Calidad (la pasada horaria la cubrirá)"
