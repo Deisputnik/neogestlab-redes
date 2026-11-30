@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-30 09:54 UTC · 11 piezas paradas.
+Actualizado: 2026-11-30 10:09 UTC · 14 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 1, Creador 2, Cuota 5, Supervisor 3
+Por rol: Creador 3, Cuota 5, Supervisor 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -11,9 +11,12 @@ Por rol: Calidad 1, Creador 2, Cuota 5, Supervisor 3
 | sale en < 72 h | 543_jambo_suscripciones_fantasma | 2026-11-30T21:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 709_patinete_al_dia_tutorial | 2026-12-01T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65s), solo aparece el texto plano 'By Neogest Lab' sobre fondo degradado. No se ve en ningún momento el isotipo 'N' de circuitos del kit 2026  | CREADOR: (1) Re-renderizar con la plantilla de cierre vigente que incluya el isotipo 2026 completo (N de circuitos + rótulo + 'By Neogest Lab' + 'Enlace en el perfil'), igual que en piezas ya aprobadas con esa tarjeta; revisar también que la insignia pequeña a |
 | sale en < 72 h | 544_jambo_cita_previa_medico | 2026-12-01T16:30:00+01:00 | rechazada | Creador | H5/bloqueo de audio: control_audio.json marca bloqueo real (no es jerga tipo 'illo/pa/tacos'): en la escena de Rosa la voz dice algo como 'Sin dientes, aparta' en vez de '¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!' - se pierde la frase completa 'a la | CREADOR: no es solo retocar el texto del post. Hay que regenerar/ajustar el audio (voz_disenada) de las frases de Rosa ('¡Sindy Entes, aparta! ¡A la enfermera la conozco yo!') y de Jambo Reseco ('Illo… para estar malo hay que valer. Dame algo.') porque la pron |
-| sale en < 72 h | 545_jambo_contrasena_wifi_vecino | 2026-12-01T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | 545_jambo_contrasena_wifi_vecino | 2026-12-01T19:40:00+01:00 | rechazada | Creador | Guion que no se entiende (orden del dueño 27/11): la moraleja final dicha por Neo es «Compartir el internet de pago evita guerras de patio», pero toda la trama (dicho explícitamente por Sindy: «lleváis tres años robándole la fibra a ese hombre») es que la fami | GUIONISTA: este es el mismo guion.json de la ronda anterior, no se ha tocado nada de contenido (solo se ha vuelto a renderizar). Hay que editar el guion.json ANTES de volver a renderizar: (a) cambiar la moraleja final a algo coherente con la trama real (p. ej. |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-01T21:30:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 548_jambo_tupper_lentejas_congelador | 2026-12-02T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 550_jambo_deberes_mates_ia | 2026-12-02T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 551_jambo_paquete_vecino_misterioso | 2026-12-02T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| más adelante | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| más adelante | 553_jambo_menu_nevera_vacia | 2026-12-03T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
