@@ -1,24 +1,31 @@
 {
- "hora_utc": "2026-11-30 09:57 UTC",
+ "hora_utc": "2026-11-30 10:25 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 50 min (mínimo 120))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-11-30T01:21:15Z",
+   "hora": "2026-11-30T10:25:23Z",
    "regla": "R7",
    "accion": "lanzar render_episodios.yml",
    "piezas": [
+    "543_jambo_suscripciones_fantasma",
+    "544_jambo_cita_previa_medico",
     "548_jambo_tupper_lentejas_congelador",
-    "549_jambo_robot_aspirador_billete"
+    "549_jambo_robot_aspirador_billete",
+    "550_jambo_deberes_mates_ia",
+    "551_jambo_paquete_vecino_misterioso",
+    "552_jambo_factura_agua_cisterna",
+    "553_jambo_menu_nevera_vacia"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 7 guiones en pendientes/ pero ya hay 13 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 16 min (mínimo 25))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 77 min (mínimo 120))"
+ ],
+ "historial": [
   {
    "hora": "2026-11-30T04:12:23Z",
    "regla": "R8",
@@ -101,36 +108,52 @@
     "545_jambo_contrasena_wifi_vecino"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-30T10:25:23Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "543_jambo_suscripciones_fantasma",
+    "544_jambo_cita_previa_medico",
+    "548_jambo_tupper_lentejas_congelador",
+    "549_jambo_robot_aspirador_billete",
+    "550_jambo_deberes_mates_ia",
+    "551_jambo_paquete_vecino_misterioso",
+    "552_jambo_factura_agua_cisterna",
+    "553_jambo_menu_nevera_vacia"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "542_jambo_derrama_humedad",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 8.2,
+   "motivo": "renderizada hace 1.5 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "543_jambo_suscripciones_fantasma",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 10.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
    "pieza": "540_jambo_suscripcion_gimnasio",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 3.5,
+   "horas_para_salir": 3.1,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "542_jambo_derrama_humedad",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 8.7,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "543_jambo_suscripciones_fantasma",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 10.5,
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardada",
    "regla": "ESPERA"
   },
   {
@@ -138,34 +161,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.2,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
   {
    "pieza": "544_jambo_cita_previa_medico",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 29.5,
-   "motivo": "H5/bloqueo de audio: control_audio.json marca bloqueo real (no es jerga tipo 'illo/pa/tacos'): en la escena de Rosa la v",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "545_jambo_contrasena_wifi_vecino",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 1,
-   "horas_para_salir": 32.7,
-   "motivo": "Guion que no se entiende (orden del dueño 27/11): la moraleja final dicha por Neo es «Compartir el internet de pago evit",
-   "regla": "ninguna"
+   "horas_para_salir": 29.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 34.1,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -174,7 +188,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.7,
+   "horas_para_salir": 49.2,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -183,7 +197,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 51.5,
+   "horas_para_salir": 51.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -192,7 +206,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 53.5,
+   "horas_para_salir": 53.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -201,7 +215,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 56.7,
+   "horas_para_salir": 56.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -210,7 +224,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 58.5,
+   "horas_para_salir": 58.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -219,7 +233,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 73.7,
+   "horas_para_salir": 73.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -228,19 +242,20 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 75.5,
+   "horas_para_salir": 75.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 14,
+  "paradas": 13,
   "por_tipo": {
-   "espera_voz": 5,
-   "rechazada": 3,
-   "sin_render": 6
+   "espera_voz": 3,
+   "rechazada": 1,
+   "sin_nota": 1,
+   "sin_render": 8
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -249,27 +264,6 @@
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardadas)",
    "desde": "2026-11-30T08:58:26+00:00",
    "pasadas": 12,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "541_jambo_termostato_invierno",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 8 de 8 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T09:51:28+00:00",
-   "pasadas": 1,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "542_jambo_derrama_humedad",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T09:51:28+00:00",
-   "pasadas": 1,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "543_jambo_suscripciones_fantasma",
-   "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas)",
-   "desde": "2026-11-30T09:51:29+00:00",
-   "pasadas": 1,
    "vencida_h": 0
   },
   {
@@ -289,10 +283,10 @@
  ],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 2
+  "aprobadas": 1
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 13,
   "guiones_pendientes": 7,
   "montadas": []
  },
@@ -313,7 +307,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
   "R4:ciclo.yml": "2026-11-30T09:51:57Z",
-  "R7:render_episodios.yml": "2026-11-30T08:51:42Z",
+  "R7:render_episodios.yml": "2026-11-30T10:25:23Z",
   "R8:guionista_gemini.yml": "2026-11-30T04:12:23Z",
   "R2:calidad_api.yml": "2026-11-30T08:51:42Z"
  }
