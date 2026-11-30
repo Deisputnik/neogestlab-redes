@@ -2,15 +2,12 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "Guion que no se entiende (orden del dueño 27/11): la moraleja final dicha por Neo es «Compartir el internet de pago evita guerras de patio», pero toda la trama (dicho explícitamente por Sindy: «lleváis tres años robándole la fibra a ese hombre») es que la familia LLEVA AÑOS ROBANDO el wifi del vecino sin pagar ni compartir nada propio; la enseñanza contradice lo narrado en vez de cerrarlo con sentido.",
+    "Guion que no se entiende (orden del dueño 27/11): la moraleja final dicha por Neo es «Compartir el internet de pago evita guerras de patio», pero toda la trama (dicho explícitamente por Sindy: «lleváis tres años robándole la fibra a ese hombre») es que la familia LLEVA AÑOS ROBANDO el wifi del vecino sin pagar ni compartir nada propio; la enseñanza contradice lo narrado en vez de cerrarlo con sentido. Este guion.json es idéntico al ya rechazado en la ronda anterior (corregido_en_ronda:1, sin cambios de contenido); el vídeo se ha vuelto a renderizar sin arreglar el guion.",
     "Plot hole en el giro: el remate dice que «el Pintas desenchufó el router» (del vecino, ya que es ese wifi el que falla), pero no se explica cómo el Pintas accede a una vivienda ajena para desenchufarlo; el giro queda a medias y no se entiende la mecánica de la broma.",
     "El gancho promete resolver 'antes del partido' (amenaza con plazo) pero el remate solo explica la causa de la avería; no se muestra ni se dice que recuperen la señal, dejando la promesa del gancho sin pagar del todo (retención v12, punto 5: el remate debe responder de forma concreta a la pregunta del gancho)."
   ],
-  "como_arreglarlo": "GUIONISTA: ajustar el guion.json antes de volver a renderizar. Dos opciones: (a) cambiar la moraleja final a algo coherente con la trama real (p. ej. algo sobre los líos de robar wifi ajeno, o sobre cuidar lo que no es tuyo), o (b) cambiar la premisa para que SÍ paguen su propio internet y lo compartan con el vecino, haciendo que la moraleja encaje. Además aclarar en una línea de diálogo cómo el Pintas llega al router del vecino (p. ej. que esté en el rellano o en una caja compartida del portal) para que el giro se entienda, y que el remate de Neo confirme que la señal vuelve antes del partido (o que quede claro que no hay solución y ese es el chiste, pero dicho explícitamente). Volver a renderizar tras el ajuste de guion.",
-  "fecha": "2026-11-30T09:03:17Z",
+  "como_arreglarlo": "GUIONISTA: este es el mismo guion.json de la ronda anterior, no se ha tocado nada de contenido (solo se ha vuelto a renderizar). Hay que editar el guion.json ANTES de volver a renderizar: (a) cambiar la moraleja final a algo coherente con la trama real (p. ej. sobre los líos de robar wifi ajeno o sobre cuidar lo que no es tuyo), o (b) cambiar la premisa para que SÍ paguen su propio internet y lo compartan con el vecino, haciendo que la moraleja encaje. Además aclarar en una línea de diálogo cómo el Pintas llega al router del vecino (p. ej. que esté en el rellano o en una caja compartida del portal), y que el remate de Neo confirme explícitamente si la señal vuelve antes del partido o no (y por qué eso es el chiste). Nota técnica aparte: el vídeo en sí (audio, imagen, marca, duración, apertura en frío) está correcto; el bloqueo es solo de guion/contenido.",
+  "fecha": "2026-11-30T09:56:13Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 78,
-  "caducado": "2026-11-30T09:54:48+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-11-30T09:54:48+00:00"
+  "render": "2026-11-30T09:54:48+00:00"
 }
