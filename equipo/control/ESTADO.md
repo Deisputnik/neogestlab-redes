@@ -1,12 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 23:25 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-11-30 23:26 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec542_golpe4_derrama_humedad | rechazada | Creador | 9.6 | ninguna |
 | 709_patinete_al_dia_tutorial | rechazada | Creador | 13.2 | ninguna |
-| rec542_gancho0_derrama_humedad | rechazada | Creador | 20.2 | ninguna |
+| rec542_gancho0_derrama_humedad | rechazada | Creador | 20.1 | ninguna |
 | 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -9.9 | ESPERA |
 | 543_jambo_suscripciones_fantasma | espera_voz | Cuota | -2.9 | ESPERA |
 | 544_jambo_cita_previa_medico | espera_voz | Cuota | 16.1 | ESPERA |
