@@ -442,8 +442,11 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "video_externo": url,
         "renderizado": False,
     }
+    post, cambios = R.corregir_post(post)      # autocorrección determinista (título sin emoji ≤ 45, hashtags, cierre, aviso...)
+    if cambios:
+        log("  %s: texto autocorregido (%s)" % (ident, "; ".join(cambios)[:300]))
     problemas = R.problemas_texto(post)
-    if problemas:
+    if problemas:   # lo que no se puede arreglar solo: la pieza se DESCARTA antes de subir el vídeo y de entrar en cola
         raise RuntimeError("texto del recorte no válido: " + "; ".join(problemas))
     return post
 
