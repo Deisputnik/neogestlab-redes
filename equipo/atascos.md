@@ -1,5 +1,5 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-30 10:36 UTC · 12 piezas paradas.
+Actualizado: 2026-11-30 12:10 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Creador 1, Cuota 5, Supervisor 6
@@ -16,5 +16,5 @@ Por rol: Creador 1, Cuota 5, Supervisor 6
 | sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 550_jambo_deberes_mates_ia | 2026-12-02T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 551_jambo_paquete_vecino_misterioso | 2026-12-02T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| más adelante | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | más adelante | 553_jambo_menu_nevera_vacia | 2026-12-03T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
