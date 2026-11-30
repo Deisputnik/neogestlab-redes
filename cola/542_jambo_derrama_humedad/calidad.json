@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
-  "nota": 92,
-  "comentario": "Apertura en frío correcta (gancho desde fotograma 0 con título ≤10 palabras, sin plano de casa al abrir ni al cerrar). Audio en norma (-14.35 LUFS, pico -0.61 dB, sin silencios). 1080x1920, 54.4s dentro de 45-70s. Logo 2026 correcto en insignia y tarjeta de cierre. Giro sembrado (jacuzzi/bañera de Rosa) y resuelto en remate de Neo; enseñanza final sin decir \"moraleja\". Vocabulario vulgar de barrio coherente en Sindy/Felipe/Rosa/Jambo, Neo culto en el remate. Reparto completo aporta. Post con estructura correcta (situación/destinatario/pregunta con palabra), cierre fijo y hashtags en rango. Voz voz_disenada correcta para la serie.",
-  "motivos": [],
-  "fecha": "2026-11-30T08:52:56Z",
-  "revisor": "Calidad (API)"
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "Audio sobremodulado: pico real medido +0.38 dBFS (tanto en mi inspección como en control_audio.json pico_dbfs:0.4), muy por encima del límite de -1 dB. Es clipping real, no un simple matiz de -1dB: fallo técnico objetivo de mezcla/máster.",
+    "Posible fallo sistémico del motor de masterizado (orden del dueño 21/11: si el pico/isotipo falla igual en varias piezas, es el motor, no cada pieza individual) — avisar como incidencia de pipeline, no solo re-renderizar esta."
+  ],
+  "como_arreglarlo": "No hace falta tocar guion ni vídeo visual ni texto del post (todo lo demás está correcto: apertura en frío, giro, logo 2026, cierre, registro de personajes, estructura del post). Hace falta remasterizar el audio para bajar el pico real por debajo de -1 dBFS (normalizar/limitar la mezcla final) y volver a exportar el asset. Si esto afecta a varias piezas recientes del mismo ciclo, repórtalo como incidencia del motor de masterizado en peticiones_mejora.md (URGENTE) en vez de corregir pieza a pieza.",
+  "fecha": "2026-11-30T08:55:13Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-11-30T08:54:07+00:00"
 }
