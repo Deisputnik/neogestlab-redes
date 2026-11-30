@@ -1280,16 +1280,43 @@ class ControlAudioFallo(Exception):
     pass
 
 
+def _recortes_mod():
+    """herramientas/recortes.py (30/11/2026) o None: un fallo de los recortes nunca debe romper el ciclo de los capítulos."""
+    try:
+        sys.path.insert(0, os.path.join(BASE, "herramientas"))
+        import recortes
+        return recortes
+    except Exception as e:
+        log(f"recortes no disponible ({str(e)[-120:]})")
+        return None
+
+
+def recortes_activos():
+    """Interruptor de los recortes (equipo/control/recortes.json → activo). Sin el módulo o con el fichero roto, apagado: los capítulos no dependen de esto."""
+    r = _recortes_mod()
+    try:
+        return bool(r and r.publicacion_permitida())
+    except Exception:
+        return False
+
+
+def capitulos_primero(piezas):
+    """30/11/2026: en cada pasada se publica antes un capítulo que un recorte (solo sale un reel por pasada); el orden entre capítulos no cambia."""
+    return sorted(piezas, key=lambda x: x[2].get("tipo") == "recorte")
+
+
 def renderizar_pendientes(cfg):
     hechos = 0
     if os.environ.get("OMITIR_RENDER") == "1":   # ciclo.yml: falta el motor de voz o faster-whisper; no se gastan intentos
         log("Render omitido: ciclo.yml avisó de que falta un motor de voz o faster-whisper ")
         return
     limite = MAX_RENDERS
-    for _, carpeta, post in carpetas_cola():
+    for _, carpeta, post in capitulos_primero(carpetas_cola()):   # 30/11/2026: los capítulos se descargan y masterizan antes que los recortes
         if post.get("renderizado") or post.get("tipo") in ("carrusel", "imagen", "historia") or hechos >= limite:
             continue
         nombre = os.path.basename(carpeta)
+        if post.get("tipo") == "recorte" and not recortes_activos():
+            continue   # recortes apagados (equipo/control/recortes.json): ni se descargan ni se masterizan
         bloq = post.get("_control_audio_fallo")
         gj = os.path.join(carpeta, "guion.json")
         if isinstance(bloq, dict) and bloq.get("guion_md5") and os.path.exists(gj) and \
@@ -1718,6 +1745,12 @@ def publicar_en_youtube(video, post, nombre):
     try:
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
         import youtube
+        if post.get("tipo") == "recorte":   # 30/11/2026: un recorte solo sube si después caben los capítulos que faltan hoy (cuota de YouTube ≈ 6 subidas al día)
+            import atrasos
+            hechas, _ = atrasos._publicadas_hoy("youtube")
+            if not _recortes_mod().hay_cupo_recorte(hechas, atrasos.MAX_POR_CANAL["youtube"], _recortes_mod().capitulos_pendientes_hoy(datetime.now(timezone.utc))):
+                log(f"{nombre}: YouTube omitido para el recorte (se deja sitio a los capítulos de hoy)")
+                return {"estado": "omitido", "motivo": "tope diario de YouTube reservado a los capítulos"}
         res = youtube.subir_short(video, post)
         log(f"{nombre}: YouTube {res.get('estado')} {res.get('enlace', '')}")
         return res
@@ -1740,6 +1773,10 @@ def publicar_en_facebook(medio, post, nombre, tipo):
             if hechas >= atrasos.MAX_POR_CANAL["facebook"]:
                 log(f"{nombre}: Facebook omitido, tope diario de {atrasos.MAX_POR_CANAL['facebook']} alcanzado (biblia §11.3)")
                 return {"estado": "omitido", "motivo": "tope diario de Facebook (biblia §11.3)"}
+            if post.get("tipo") == "recorte" and not _recortes_mod().hay_cupo_recorte(
+                    hechas, atrasos.MAX_POR_CANAL["facebook"], _recortes_mod().capitulos_pendientes_hoy(datetime.now(timezone.utc))):
+                log(f"{nombre}: Facebook omitido para el recorte (se deja sitio a los capítulos de hoy)")
+                return {"estado": "omitido", "motivo": "tope diario de Facebook reservado a los capítulos"}
         except Exception as e:
             log(f"{nombre}: no se pudo comprobar el tope de Facebook, se publica igual: {str(e)[-120:]}")
         res = facebook.publicar_reel(medio, post) if tipo == "reel" else facebook.publicar_foto(medio, post)
@@ -1885,9 +1922,11 @@ def reintentar_redes(cfg):
 def publicar_pendientes(cfg):
     ahora = datetime.now(timezone.utc)
     sin_cdn = None  # si las imágenes no son públicas, carruseles e historias esperan sin gastar intentos
-    for cuando, carpeta, post in carpetas_cola():
+    for cuando, carpeta, post in capitulos_primero(carpetas_cola()):
         if cuando > ahora or not (post.get("renderizado") or post.get("tipo") in ("carrusel", "imagen", "historia")):
             continue
+        if post.get("tipo") == "recorte" and not recortes_activos():
+            continue   # interruptor apagado: el recorte espera en cola/ (caduca a las 36 h como cualquier pieza)
         nombre = os.path.basename(carpeta)
         if ahora - cuando > timedelta(hours=36):
             mover(carpeta, ERRORES, {"error": "Caducado: más de 36 h después de su hora"})
@@ -1938,7 +1977,7 @@ def publicar_pendientes(cfg):
             mover(carpeta, PUBLICADOS, res)
             # 23/11/2026: si YouTube o Facebook han fallado, el vídeo se queda en la release para que
             # reintentar_redes() lo vuelva a subir en las pasadas siguientes; se borra cuando ya está en las tres.
-            if not _redes_pendientes(res, post):
+            if post.get("tipo") == "recorte" or not _redes_pendientes(res, post):   # un recorte no se reintenta en YouTube/Facebook (no quita cupo a los capítulos)
                 gh("release", "delete-asset", RELEASE, post["asset"], "-y", check=False)
             log(f"{nombre}: publicado {res.get('enlace')}")
         except SinURLPublica as e:
@@ -1952,6 +1991,8 @@ def publicar_pendientes(cfg):
             log(f"{nombre}: fallo al publicar {intentos}/3: {e}")
             if intentos >= 3:
                 mover(carpeta, ERRORES, {"error": str(e), "intentos": intentos})
+            if post.get("tipo") == "recorte":
+                continue   # un recorte que falla NO corta la pasada: los capítulos que quedan por mirar siguen su camino
         finally:
             shutil.rmtree(trabajo, ignore_errors=True)
         break  # como máximo un reel por pasada

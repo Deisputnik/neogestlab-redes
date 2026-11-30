@@ -98,6 +98,28 @@ def texto_canal(nombre, post, cfg, canal):
     return "\n".join(cuerpo)[:cfg.get("max_caracteres", 2100)]
 
 
+def _recortes_activos():
+    try:
+        import recortes
+        return recortes.publicacion_permitida()
+    except Exception:
+        return False
+
+
+def _recortes_al_final(orden, piezas, estado):
+    """Recortes (tipo «recorte») detrás de los capítulos y como mucho `redes_max_dia.tiktok` al día (recortes.json) contando los ya enviados hoy."""
+    rec = [n for n in orden if piezas[n][0].get("tipo") == "recorte"]
+    if not rec:
+        return orden
+    try:
+        import recortes
+        tope = int(recortes.cargar_config().get("redes_max_dia", {}).get("tiktok", 0))
+        quedan = max(0, tope - recortes.recortes_tiktok_hoy(estado.get("enviados", {}), datetime.now(timezone.utc)))
+    except Exception:
+        quedan = 0
+    return [n for n in orden if n not in rec] + rec[:quedan]
+
+
 def candidatos(cfg, estado):
     hechos, desde = set(estado.get("enviados", {})), cfg["render_desde"]
     excluir, piezas = set(cfg.get("excluir", [])), {}
@@ -106,8 +128,10 @@ def candidatos(cfg, estado):
         post = leer(carpeta + "post.json", {})
         cal = leer(carpeta + "calidad.json", {})
         res = leer(carpeta + "resultado.json", {})
-        if nombre in hechos or nombre in excluir or post.get("tipo") != "reel":
+        if nombre in hechos or nombre in excluir or post.get("tipo") not in ("reel", "recorte"):
             continue
+        if post.get("tipo") == "recorte" and ((post.get("tiktok") or {}).get("omitir") or not _recortes_activos()):
+            continue                                   # 30/11/2026: los recortes de El Jambo solo van a TikTok si su ficha lo permite y el interruptor está activo
         if not cal.get("aprobado") or not res.get("media_id"):
             continue
         if str(post.get("renderizado") or "")[:10] < desde and nombre not in cfg.get("incluir_antiguos", []):
@@ -126,6 +150,7 @@ def candidatos(cfg, estado):
         if cfg.get("recientes_primero") else sorted(piezas)
     orden = [n for n in cfg.get("orden_inicial", []) if n in piezas] + \
             [n for n in resto if n not in cfg.get("orden_inicial", [])]
+    orden = _recortes_al_final(orden, piezas, estado)   # 30/11/2026: los capítulos primero; los recortes van detrás y con tope diario
     jambo = [n for n in orden if es_jambo(n, piezas[n][0])]
     apps = [n for n in orden if not es_jambo(n, piezas[n][0])]
     mezcla = []

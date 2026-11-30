@@ -125,7 +125,10 @@ def ocupados():
     out = []
     for base in ("cola", "publicados"):
         for p in glob.glob(os.path.join(RAIZ, base, "*", "post.json")):
-            t = fecha((leer(p, {}) or {}).get("cuando"))
+            post = leer(p, {}) or {}
+            if post.get("tipo") == "recorte":
+                continue   # 30/11/2026: los recortes se reparten alrededor de los capítulos; nunca desplazan el hueco de un capítulo
+            t = fecha(post.get("cuando"))
             if t:
                 out.append(t)
     return out

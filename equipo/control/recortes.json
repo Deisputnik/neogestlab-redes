@@ -1,0 +1,21 @@
+{
+  "_nota": "Interruptor de los recortes de El Jambo (herramientas/recortes.py). activo=false apaga TODO: no se generan, no se descargan y no se publican (los ya creados se quedan en cola/ sin salir). tope_dia = recortes al día ADEMÁS de los capítulos. fecha_fin = último día para generar recortes nuevos (AAAA-MM-DD). redes_max_dia: YouTube, Facebook y TikTok reciben como mucho esos recortes al día (0 = ninguno); Instagram recibe todos. En publicación, YouTube y Facebook además respetan sus topes dejando sitio a los capítulos que faltan hoy.",
+  "activo": true,
+  "tope_dia": 5,
+  "fecha_fin": "2026-12-07",
+  "separacion_min": 120,
+  "separacion_capitulo_min": 40,
+  "hora_inicio": "09:30",
+  "hora_fin": "21:50",
+  "horizonte_dias": 2,
+  "antelacion_min": 75,
+  "min_horas_tras_capitulo": 3,
+  "desde_render": "2026-11-28",
+  "por_episodio_max": 3,
+  "max_por_ejecucion": 6,
+  "duracion_total_s": [15.0, 25.0],
+  "tarjeta_s": 2.4,
+  "cola_risa_s": 1.3,
+  "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4},
+  "huecos_capitulos": ["12:40", "14:30", "16:30", "19:40", "21:30"]
+}

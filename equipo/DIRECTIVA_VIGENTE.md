@@ -26,6 +26,7 @@ Los cron de Actions llegan con retraso: importa el orden de la cadena, no la hor
 | `redes_zernio.yml` | TikTok en espejo vía Zernio | `reloj.yml` | ninguno |
 | `comunidad.yml`, `respuestas_chat.yml` | Comentarios de Facebook y YouTube (`comunidad_api.py`); chat de Instagram por reglas | `reloj.yml` | Haiku (créditos API) / ninguno |
 | `creador_api.yml` | Arregla solo textos de piezas rechazadas (no toca vídeo) | si hay rechazadas de texto | Sonnet (créditos API) |
+| `render_recortes.yml` | Recortes de 15-25 s de episodios ya publicados (ffmpeg + Whisper local; §9 bis) | lo lanza el Controlador (R11) | 0: sin Gemini, ElevenLabs ni créditos de API |
 | `guardia_marca.yml` | Comprueba el logo oficial 2026 | programado | ninguno |
 
 ## 2. Flujo de una pieza
@@ -116,6 +117,13 @@ Reglas cortas y vinculantes (render en paralelo, PR `render-paralelo`):
 - Entre pasadas de reintento de voces el mínimo baja de 25 a 12 min mientras quede cuota Gemini (`episodios_pendientes.py`). R7 también lanza si un episodio en espera de Gemini ya tiene sus voces completas en la release «voces».
 - Tiempo estimado (4 episodios): una pasada sin reintentos ~18 min antes y ~17 min ahora (el ahorro de render, ~4 min, lo compensa el segundo montaje de herramientas); con una ronda de reintento de voces ~57 min antes (18 + 25 de espera + ~14) y ~26 min ahora (rondas dentro del job). Con 8 episodios en una pasada: ~24 min antes, ~18 ahora. Son estimaciones, no medidas.
 
+## 9 bis. Recortes de El Jambo (30/11/2026, orden del dueño: presencia activa 5-7 días además de los capítulos)
+- **Qué son:** tramos de 15-25 s (vertical 9:16) de episodios ya publicados cuyo mp4 sigue en la release «render»: golpe con `risa: true`, pregunta existencial + respuesta de Neo, gancho o remate de Neo. 2-3 por episodio, sin solaparse ni repetir (registro `equipo/recortes/registro.json` por episodio + tramo). Corte en los silencios entre réplicas (Whisper local sobre la voz; si no alinea con garantías, no se recorta), gancho en pantalla en los primeros segundos, tarjeta corta de marca (logo oficial 2026, «By Neogest Lab», «Episodio completo en el perfil») y máster −14 LUFS / pico ≤ −1 dBFS. **Coste 0:** solo ffmpeg; no se cambia ninguna voz.
+- **Cómo corre:** el Controlador (R11) lanza `render_recortes.yml` cuando quedan pocos recortes en cola; este crea `cola/rec<NNN>_<tramo>_<slug>/` (`post.json` con `tipo: "recorte"`, `video_externo`, `cuando` ya repartido, `recorte.json`). Desde ahí es una pieza más: el ciclo descarga y masteriza, Calidad la evalúa (≥ 90, con su apartado de recortes en `calidad_api.py`) y `publicar_gh.py` la publica en Instagram, YouTube y Facebook; TikTok la espeja `redes_zernio.py` (siempre el propio recorte).
+- **Interruptor y topes:** `equipo/control/recortes.json` → `activo` (false = no se genera, no se descarga, no se evalúa ni se publica), `tope_dia` (por defecto 5, además de los capítulos), `fecha_fin`, `separacion_min` (≥ 2 h entre recortes), `separacion_capitulo_min` (nunca en la hora de un capítulo), `redes_max_dia` (YouTube, Facebook y TikTok; Instagram recibe todos). Franjas de mayor audiencia según `equipo/aprendizaje_semana.md`.
+- **Los capítulos mandan:** en cada pasada del ciclo se miran antes los capítulos; un recorte que falla no corta la pasada ni se reintenta; en YouTube y Facebook un recorte solo sale si después caben los capítulos que faltan hoy dentro del tope del canal; el relevo, el montaje de episodios y el contador de reserva ignoran los recortes. Los ids de recorte no llevan «jambo» (no cuentan como episodios de Neo en R6).
+
 ## 10. Registro de cambios
+- 30/11/2026 · Recortes de El Jambo (§9 bis): `herramientas/recortes.py`, `render_recortes.yml`, regla R11 del Controlador, `equipo/control/recortes.json`. Sin coste de Gemini ni ElevenLabs.
 - 29/11/2026 · Render de episodios en paralelo (voces → render matriz → guardar), Calidad y ciclo encadenados por `workflow_run`; gasto de ElevenLabs y calidad sin cambios.
 - 29/11/2026 · Reescritura total: todo en Actions, sin sesiones Claude ni Base44 en producción; versión anterior en el historial de git (commit pendiente de anotar por quien haga el commit).
