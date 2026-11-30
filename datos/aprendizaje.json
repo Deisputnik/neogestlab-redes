@@ -1,40 +1,41 @@
 {
- "generado": "2026-11-30T15:51:48+00:00",
+ "generado": "2026-11-30T16:11:08+00:00",
  "ventana_dias": 60,
  "min_edad_h": 6,
  "fuentes": {
   "instagram": "ok (29 piezas, estadisticas.json de 2026-11-30T14:14:56+00:00)",
-  "youtube": "omitida (--sin-red)",
-  "facebook": "omitida (--sin-red)",
-  "tiktok": "omitida (--sin-red)"
+  "youtube": "ok Data API (56 vídeos)",
+  "youtube_analytics": "FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay retención ni % visto de YouTube",
+  "facebook": "ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id",
+  "tiktok": "ok Zernio (54 de 59 posts unidos a piezas)"
  },
- "nota_llm": "--sin-llm: solo estadística",
+ "nota_llm": "redactado por gemini-3.5-flash con los números reales",
  "analisis": {
   "instagram": {
-   "n": 26,
-   "vph_medio": 0.81,
-   "vistas_medias": 67.3,
-   "pct_visto_medio": null,
+   "n": 27,
+   "vph_medio": 2.14,
+   "vistas_medias": 73.4,
+   "pct_visto_medio": 31.7,
    "comentarios_medios": 0.0,
    "grupos": [
     {
      "rasgo": "tipo",
      "valor": "promo_o_otro",
      "n": 11,
-     "vph": 0.22,
+     "vph": 0.21,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.27,
+     "relacion_vph": 0.1,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "tipo",
      "valor": "jambo",
-     "n": 15,
-     "vph": 1.24,
-     "pct_visto": null,
+     "n": 16,
+     "vph": 3.46,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.54,
+     "relacion_vph": 1.62,
      "fiabilidad": "N aceptable"
     },
     {
@@ -44,7 +45,7 @@
      "vph": 0.42,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.52,
+     "relacion_vph": 0.2,
      "fiabilidad": "N pequeño (<8)"
     },
     {
@@ -54,37 +55,47 @@
      "vph": 0.4,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.5,
+     "relacion_vph": 0.19,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "protagonista",
      "valor": "rosa",
-     "n": 8,
-     "vph": 1.88,
-     "pct_visto": null,
+     "n": 9,
+     "vph": 5.76,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 2.32,
+     "relacion_vph": 2.69,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "familia",
      "n": 1,
-     "vph": 10.21,
+     "vph": 10.13,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 12.65,
+     "relacion_vph": 4.74,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
      "valor": "ocio_y_viajes",
      "n": 1,
-     "vph": 3.05,
+     "vph": 3.03,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.78,
+     "relacion_vph": 1.42,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "casa",
+     "n": 1,
+     "vph": 36.91,
+     "pct_visto": 31.7,
+     "comentarios": 0.0,
+     "relacion_vph": 17.25,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -94,7 +105,7 @@
      "vph": 0.16,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.2,
+     "relacion_vph": 0.07,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -104,27 +115,27 @@
      "vph": 0.21,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.26,
+     "relacion_vph": 0.1,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "conflicto_en_marcha",
-     "n": 1,
-     "vph": 10.21,
-     "pct_visto": null,
+     "n": 2,
+     "vph": 23.52,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 12.65,
+     "relacion_vph": 10.99,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "amenaza_con_plazo",
      "n": 1,
-     "vph": 3.05,
+     "vph": 3.03,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.78,
+     "relacion_vph": 1.42,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -134,27 +145,27 @@
      "vph": 0.35,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.43,
+     "relacion_vph": 0.16,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "salon2",
-     "n": 1,
-     "vph": 10.21,
-     "pct_visto": null,
+     "n": 2,
+     "vph": 23.52,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 12.65,
+     "relacion_vph": 10.99,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "portal",
      "n": 1,
-     "vph": 3.05,
+     "vph": 3.03,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.78,
+     "relacion_vph": 1.42,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -164,27 +175,27 @@
      "vph": 0.48,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.6,
+     "relacion_vph": 0.22,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "mañana(8-12)",
-     "n": 6,
-     "vph": 0.42,
-     "pct_visto": null,
+     "n": 7,
+     "vph": 5.63,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.52,
+     "relacion_vph": 2.63,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "franja_hora",
      "valor": "noche(18-23)",
      "n": 9,
-     "vph": 1.42,
+     "vph": 1.41,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.76,
+     "relacion_vph": 0.66,
      "fiabilidad": "N aceptable"
     },
     {
@@ -194,50 +205,70 @@
      "vph": 0.62,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.77,
+     "relacion_vph": 0.29,
      "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 6.58,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "felipe",
+     "n": 1,
+     "vph": 36.91,
+     "pct_visto": 31.7,
+     "comentarios": 0.0,
+     "relacion_vph": 17.25,
+     "fiabilidad": "muy poco fiable (N<3)"
     }
    ],
    "ganadores": [
     {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 2,
+     "vph": 23.52,
+     "pct_visto": 31.7,
+     "comentarios": 0.0,
+     "relacion_vph": 10.99,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 2,
+     "vph": 23.52,
+     "pct_visto": 31.7,
+     "comentarios": 0.0,
+     "relacion_vph": 10.99,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 6.58,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
      "rasgo": "protagonista",
      "valor": "rosa",
-     "n": 8,
-     "vph": 1.88,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 2.32,
-     "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "franja_hora",
-     "valor": "noche(18-23)",
      "n": 9,
-     "vph": 1.42,
-     "pct_visto": null,
+     "vph": 5.76,
+     "pct_visto": 31.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.76,
+     "relacion_vph": 2.69,
      "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "tipo",
-     "valor": "jambo",
-     "n": 15,
-     "vph": 1.24,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.54,
-     "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "franja_hora",
-     "valor": "madrugada(0-7)",
-     "n": 3,
-     "vph": 0.62,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.77,
-     "fiabilidad": "N pequeño (<8)"
     }
    ],
    "perdedores": [
@@ -248,7 +279,7 @@
      "vph": 0.16,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.2,
+     "relacion_vph": 0.07,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -258,17 +289,17 @@
      "vph": 0.21,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.26,
+     "relacion_vph": 0.1,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "tipo",
      "valor": "promo_o_otro",
      "n": 11,
-     "vph": 0.22,
+     "vph": 0.21,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.27,
+     "relacion_vph": 0.1,
      "fiabilidad": "N aceptable"
     },
     {
@@ -278,15 +309,30 @@
      "vph": 0.35,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.43,
+     "relacion_vph": 0.16,
      "fiabilidad": "N aceptable"
     }
    ],
    "mejores": [
     {
+     "slug": "539_jambo_clave_wifi",
+     "titulo": "CUANDO TE CAMBIAN LA CLAVE DEL WIFI",
+     "vph": 36.91,
+     "vistas": 232,
+     "pct_visto": 31.7,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "casa",
+      "gancho_tipo": "conflicto_en_marcha",
+      "franja_hora": "mañana(8-12)",
+      "franja_duracion": "45-60s"
+     }
+    },
+    {
      "slug": "536_jambo_disfraz_para_manana",
      "titulo": "CUANDO EL DISFRAZ ES PARA MAÑANA",
-     "vph": 10.21,
+     "vph": 10.13,
      "vistas": 442,
      "pct_visto": null,
      "comentarios": 0,
@@ -300,7 +346,7 @@
     {
      "slug": "538_jambo_boda_primo_coche",
      "titulo": "CUANDO LA BODA ES EN OTRA PROVINCIA",
-     "vph": 3.05,
+     "vph": 3.03,
      "vistas": 146,
      "pct_visto": null,
      "comentarios": 0,
@@ -309,17 +355,6 @@
       "ambito": "ocio_y_viajes",
       "gancho_tipo": "amenaza_con_plazo",
       "franja_hora": "tarde(13-17)"
-     }
-    },
-    {
-     "slug": "802_recepcionista_que_hace",
-     "titulo": "Son las diez de la noche y suena el teléfono.",
-     "vph": 1.14,
-     "vistas": 34,
-     "pct_visto": null,
-     "comentarios": 0,
-     "rasgos": {
-      "franja_hora": "mañana(8-12)"
      }
     }
    ],
@@ -361,13 +396,768 @@
    ]
   },
   "youtube": {
-   "n": 0
+   "n": 54,
+   "vph_medio": 1.13,
+   "vistas_medias": 250.7,
+   "pct_visto_medio": null,
+   "comentarios_medios": 0.04,
+   "grupos": [
+    {
+     "rasgo": "tipo",
+     "valor": "promo_o_otro",
+     "n": 17,
+     "vph": 0.13,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.11,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "jambo",
+     "n": 37,
+     "vph": 1.59,
+     "pct_visto": null,
+     "comentarios": 0.05,
+     "relacion_vph": 1.41,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "felipe",
+     "n": 3,
+     "vph": 1.56,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.38,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "sindy",
+     "n": 2,
+     "vph": 0.1,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.09,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "rosa",
+     "n": 9,
+     "vph": 2.53,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.24,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "familia",
+     "n": 1,
+     "vph": 7.15,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 6.33,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "ocio_y_viajes",
+     "n": 1,
+     "vph": 5.5,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.86,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "casa",
+     "n": 1,
+     "vph": 2.07,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.83,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 2,
+     "vph": 0.73,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "afirmacion_imposible",
+     "n": 2,
+     "vph": 3.71,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.28,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 2,
+     "vph": 4.61,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "amenaza_con_plazo",
+     "n": 1,
+     "vph": 5.5,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.86,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon",
+     "n": 11,
+     "vph": 1.18,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.04,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 2,
+     "vph": 4.61,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "portal",
+     "n": 1,
+     "vph": 5.5,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.86,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "tarde(13-17)",
+     "n": 16,
+     "vph": 1.16,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.03,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "mañana(8-12)",
+     "n": 11,
+     "vph": 0.76,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.67,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "noche(18-23)",
+     "n": 23,
+     "vph": 1.41,
+     "pct_visto": null,
+     "comentarios": 0.09,
+     "relacion_vph": 1.24,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "madrugada(0-7)",
+     "n": 4,
+     "vph": 0.43,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.38,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 6.33,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 5.6,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "felipe",
+     "n": 1,
+     "vph": 2.07,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.83,
+     "fiabilidad": "muy poco fiable (N<3)"
+    }
+   ],
+   "ganadores": [
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 6.33,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 5.6,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 2,
+     "vph": 4.61,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 2,
+     "vph": 4.61,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 4.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "afirmacion_imposible",
+     "n": 2,
+     "vph": 3.71,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.28,
+     "fiabilidad": "muy poco fiable (N<3)"
+    }
+   ],
+   "perdedores": [
+    {
+     "rasgo": "protagonista",
+     "valor": "sindy",
+     "n": 2,
+     "vph": 0.1,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.09,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "promo_o_otro",
+     "n": 17,
+     "vph": 0.13,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.11,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "madrugada(0-7)",
+     "n": 4,
+     "vph": 0.43,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.38,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 2,
+     "vph": 0.73,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    }
+   ],
+   "mejores": [
+    {
+     "slug": "536_jambo_disfraz_para_manana",
+     "titulo": "CUANDO EL DISFRAZ ES PARA MAÑANA",
+     "vph": 7.15,
+     "vistas": 312,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "familia",
+      "gancho_tipo": "conflicto_en_marcha",
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "526_jambo_camarero_inventario_roturas",
+     "titulo": "Rosa quiere descontarle a Felipe tres cajas de cerveza rotas, hasta que Sindy ve quién las",
+     "vph": 6.34,
+     "vistas": 593,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "gancho_tipo": "afirmacion_imposible",
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "538_jambo_boda_primo_coche",
+     "titulo": "CUANDO LA BODA ES EN OTRA PROVINCIA",
+     "vph": 5.5,
+     "vistas": 265,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "ocio_y_viajes",
+      "gancho_tipo": "amenaza_con_plazo",
+      "franja_hora": "tarde(13-17)"
+     }
+    }
+   ],
+   "peores": [
+    {
+     "slug": "406_peluqueria_web_asistente_reel",
+     "titulo": "POV: preguntan el precio de un tinte a las 23:00 y nadie coge el teléfono.",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "338_medicator_diferencial_reel",
+     "titulo": "¿Y si el móvil leyera tus recetas? 📷",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "108_cobrar_facturas_reel",
+     "titulo": "Factura enviada. ¿Y el cobro?",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "mañana(8-12)"
+     }
+    }
+   ]
   },
   "facebook": {
    "n": 0
   },
   "tiktok": {
-   "n": 0
+   "n": 52,
+   "vph_medio": 0.73,
+   "vistas_medias": 57.8,
+   "pct_visto_medio": 3.0,
+   "comentarios_medios": 0.0,
+   "grupos": [
+    {
+     "rasgo": "tipo",
+     "valor": "promo_o_otro",
+     "n": 17,
+     "vph": 0.85,
+     "pct_visto": 1.1,
+     "comentarios": 0.0,
+     "relacion_vph": 1.17,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "jambo",
+     "n": 35,
+     "vph": 0.67,
+     "pct_visto": 4.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.92,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "rosa",
+     "n": 8,
+     "vph": 2.34,
+     "pct_visto": 1.9,
+     "comentarios": 0.0,
+     "relacion_vph": 3.21,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "felipe",
+     "n": 2,
+     "vph": 0.22,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.3,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "sindy",
+     "n": 1,
+     "vph": 0.0,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.0,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "familia",
+     "n": 1,
+     "vph": 1.44,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 1.98,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "ocio_y_viajes",
+     "n": 1,
+     "vph": 4.11,
+     "pct_visto": 2.3,
+     "comentarios": 0.0,
+     "relacion_vph": 5.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "casa",
+     "n": 1,
+     "vph": 9.55,
+     "pct_visto": 12.3,
+     "comentarios": 0.0,
+     "relacion_vph": 13.1,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 2,
+     "vph": 0.78,
+     "pct_visto": 0.2,
+     "comentarios": 0.0,
+     "relacion_vph": 1.07,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "afirmacion_imposible",
+     "n": 2,
+     "vph": 1.04,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 1.43,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 2,
+     "vph": 5.49,
+     "pct_visto": 6.2,
+     "comentarios": 0.0,
+     "relacion_vph": 7.54,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "amenaza_con_plazo",
+     "n": 1,
+     "vph": 4.11,
+     "pct_visto": 2.3,
+     "comentarios": 0.0,
+     "relacion_vph": 5.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon",
+     "n": 8,
+     "vph": 0.51,
+     "pct_visto": 0.1,
+     "comentarios": 0.0,
+     "relacion_vph": 0.7,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 2,
+     "vph": 5.49,
+     "pct_visto": 6.2,
+     "comentarios": 0.0,
+     "relacion_vph": 7.54,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "portal",
+     "n": 1,
+     "vph": 4.11,
+     "pct_visto": 2.3,
+     "comentarios": 0.0,
+     "relacion_vph": 5.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "tarde(13-17)",
+     "n": 16,
+     "vph": 0.72,
+     "pct_visto": 1.4,
+     "comentarios": 0.0,
+     "relacion_vph": 0.98,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "mañana(8-12)",
+     "n": 11,
+     "vph": 1.25,
+     "pct_visto": 1.2,
+     "comentarios": 0.0,
+     "relacion_vph": 1.72,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "noche(18-23)",
+     "n": 24,
+     "vph": 0.5,
+     "pct_visto": 4.8,
+     "comentarios": 0.0,
+     "relacion_vph": 0.68,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "madrugada(0-7)",
+     "n": 1,
+     "vph": 0.74,
+     "pct_visto": 6.6,
+     "comentarios": 0.0,
+     "relacion_vph": 1.02,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 2.78,
+     "pct_visto": 1.1,
+     "comentarios": 0.0,
+     "relacion_vph": 3.81,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "felipe",
+     "n": 1,
+     "vph": 9.55,
+     "pct_visto": 12.3,
+     "comentarios": 0.0,
+     "relacion_vph": 13.1,
+     "fiabilidad": "muy poco fiable (N<3)"
+    }
+   ],
+   "ganadores": [
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 2,
+     "vph": 5.49,
+     "pct_visto": 6.2,
+     "comentarios": 0.0,
+     "relacion_vph": 7.54,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 2,
+     "vph": 5.49,
+     "pct_visto": 6.2,
+     "comentarios": 0.0,
+     "relacion_vph": 7.54,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "Rosa Melano",
+     "n": 2,
+     "vph": 2.78,
+     "pct_visto": 1.1,
+     "comentarios": 0.0,
+     "relacion_vph": 3.81,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "rosa",
+     "n": 8,
+     "vph": 2.34,
+     "pct_visto": 1.9,
+     "comentarios": 0.0,
+     "relacion_vph": 3.21,
+     "fiabilidad": "N aceptable"
+    }
+   ],
+   "perdedores": [
+    {
+     "rasgo": "protagonista",
+     "valor": "felipe",
+     "n": 2,
+     "vph": 0.22,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.3,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "noche(18-23)",
+     "n": 24,
+     "vph": 0.5,
+     "pct_visto": 4.8,
+     "comentarios": 0.0,
+     "relacion_vph": 0.68,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon",
+     "n": 8,
+     "vph": 0.51,
+     "pct_visto": 0.1,
+     "comentarios": 0.0,
+     "relacion_vph": 0.7,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "jambo",
+     "n": 35,
+     "vph": 0.67,
+     "pct_visto": 4.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.92,
+     "fiabilidad": "N aceptable"
+    }
+   ],
+   "mejores": [
+    {
+     "slug": "539_jambo_clave_wifi",
+     "titulo": "CUANDO TE CAMBIAN LA CLAVE DEL WIFI",
+     "vph": 9.55,
+     "vistas": 60,
+     "pct_visto": 12.3,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "casa",
+      "gancho_tipo": "conflicto_en_marcha",
+      "franja_hora": "mañana(8-12)",
+      "franja_duracion": "45-60s"
+     }
+    },
+    {
+     "slug": "801_recepcionista_horario",
+     "titulo": "¿Otra llamada solo para preguntar el horario?",
+     "vph": 4.22,
+     "vistas": 192,
+     "pct_visto": 0,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "538_jambo_boda_primo_coche",
+     "titulo": "CUANDO LA BODA ES EN OTRA PROVINCIA",
+     "vph": 4.11,
+     "vistas": 198,
+     "pct_visto": 2.3,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "ocio_y_viajes",
+      "gancho_tipo": "amenaza_con_plazo",
+      "franja_hora": "tarde(13-17)"
+     }
+    }
+   ],
+   "peores": [
+    {
+     "slug": "703_medicator_corto_reel",
+     "titulo": "¿Se te olvidan las pastillas?",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": 0,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "tarde(13-17)"
+     }
+    },
+    {
+     "slug": "702_factura7d_verifactu_corto_reel",
+     "titulo": "¿Tu programa de facturas cumple Verifactu?",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": 0,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "tarde(13-17)"
+     }
+    },
+    {
+     "slug": "701_gestion_integral_7d_corto_reel",
+     "titulo": "¿Tu cliente te paga a 90 días?",
+     "vph": 0.0,
+     "vistas": 0,
+     "pct_visto": 0,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "mañana(8-12)"
+     }
+    }
+   ]
   }
  },
  "piezas": [
@@ -704,6 +1494,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 7
+    },
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.08,
+     "duracion_s": 25.239,
+     "pct_visto": 14.3,
+     "retencion_curva": null
     }
    }
   },
@@ -743,6 +1554,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 7
+    },
+    "youtube": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.99,
+     "duracion_s": 25.634,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -782,6 +1614,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 7
+    },
+    "youtube": {
+     "vistas": 3,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 34.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 207,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 1.81,
+     "duracion_s": 33.602,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -821,6 +1674,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 6
+    },
+    "youtube": {
+     "vistas": 35,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 34.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 199,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.59,
+     "duracion_s": 33.815,
+     "pct_visto": 0.9,
+     "retencion_curva": null
     }
    }
   },
@@ -1443,7 +2317,19 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 15.66,
+     "duracion_s": 29.164,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "304_jambo_ep4_pago_90",
@@ -1470,7 +2356,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 28.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 27.467,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "305_jambo_ep5_bar",
@@ -1497,7 +2405,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 952,
+     "me_gusta": 3,
+     "comentarios": 2,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 25.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 24.834,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "306_jambo_ep6_devolucion",
@@ -1524,7 +2454,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 938,
+     "me_gusta": 11,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 31.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 30.118,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "307_jambo_ep7_clase",
@@ -1551,7 +2503,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1077,
+     "me_gusta": 10,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 25.167,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "308_jambo_ep8_presupuesto",
@@ -1578,7 +2552,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 80,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 29.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 161,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.3,
+     "duracion_s": 28.524,
+     "pct_visto": 2.9,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "315_ias_oficina_ep19_desayuno",
@@ -1616,6 +2612,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 134
+    },
+    "youtube": {
+     "vistas": 24,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 19.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 232,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 5.42,
+     "duracion_s": 18.74,
+     "pct_visto": 6.8,
+     "retencion_curva": null
     }
    }
   },
@@ -1683,7 +2700,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1038,
+     "me_gusta": 5,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 25.706,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "318_jambo_ep1_parte2_momentito",
@@ -1710,7 +2749,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1098,
+     "me_gusta": 15,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 23.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 22.667,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "319_jambo_ep4_parte2_90_dias",
@@ -1737,7 +2798,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 19.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.67,
+     "duracion_s": 18.926,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "320_jambo_reunion_rapida",
@@ -1764,7 +2847,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 902,
+     "me_gusta": 10,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 25.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 24.567,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "321_jambo_ep6_parte2_devolucion",
@@ -1791,7 +2896,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1141,
+     "me_gusta": 14,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 23.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 1.5,
+     "duracion_s": 22.734,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "322_jambo_ep7_parte2_clase",
@@ -1818,7 +2945,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1058,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 24.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.5,
+     "duracion_s": 23.245,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "323_jambo_peluqueria_9_40",
@@ -1845,7 +2994,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 156,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 22.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 188,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.1,
+     "duracion_s": 21.57,
+     "pct_visto": 2.5,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "324_jambo_restaurante_reserva_12",
@@ -1872,7 +3043,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 231,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 23.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 196,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.43,
+     "duracion_s": 22.679,
+     "pct_visto": 4.7,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "325_jambo_whatsapp_23_47",
@@ -1899,7 +3092,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 206,
+     "me_gusta": 4,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 19.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 191,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 12.92,
+     "duracion_s": 18.926,
+     "pct_visto": 6.6,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "326_jambo_gimnasio_socios",
@@ -1926,7 +3141,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 481,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 19.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 18.833,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "330_jambo_ultimo_correo",
@@ -1953,7 +3190,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1208,
+     "me_gusta": 10,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 25.267,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "331_jambo_vacaciones_agosto",
@@ -1980,7 +3239,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 87,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 28.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.74,
+     "duracion_s": 27.767,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "332_jambo_becario_experiencia",
@@ -2007,7 +3288,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 83,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 30.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 126.52,
+     "duracion_s": 29.079,
+     "pct_visto": 100,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "333_jambo_precio_de_amigo",
@@ -2034,7 +3337,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 30.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 29.975,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "334_jambo_lunes_con_el_bola",
@@ -2061,7 +3386,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 30.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 29.134,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "335_jambo_somos_una_familia",
@@ -2088,7 +3435,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 26.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 25.967,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "338_medicator_diferencial_reel",
@@ -2115,7 +3484,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 37.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 36.332,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "340_jambo_90_dias_parte3",
@@ -2142,7 +3533,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 9,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 27.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 191,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.71,
+     "duracion_s": 26.391,
+     "pct_visto": 1.5,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "349_jambo_vecino_taladro",
@@ -2180,6 +3593,16 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 114
+    },
+    "youtube": {
+     "vistas": 116,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 43.0,
+     "pct_visto": null
     }
    }
   },
@@ -2219,6 +3642,16 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 102
+    },
+    "youtube": {
+     "vistas": 41,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 39.0,
+     "pct_visto": null
     }
    }
   },
@@ -2258,6 +3691,16 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 110
+    },
+    "youtube": {
+     "vistas": 32,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 39.0,
+     "pct_visto": null
     }
    }
   },
@@ -2313,7 +3756,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 42,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 28.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 7.78,
+     "duracion_s": 27.667,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "405_gh_plus_demo_reel",
@@ -2351,6 +3816,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 6
+    },
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 29.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 1,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 7.68,
+     "duracion_s": 28.067,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2390,6 +3876,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 13
+    },
+    "youtube": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 29.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.76,
+     "duracion_s": 28.725,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2429,6 +3936,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 5
+    },
+    "youtube": {
+     "vistas": 52,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 29.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.2,
+     "duracion_s": 28.534,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2468,6 +3996,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 5
+    },
+    "youtube": {
+     "vistas": 14,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 69.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.89,
+     "duracion_s": 68.334,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2507,6 +4056,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 40
+    },
+    "youtube": {
+     "vistas": 500,
+     "me_gusta": 6,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 61.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 1,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 5.61,
+     "duracion_s": 60.823,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2546,6 +4116,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 32
+    },
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 65.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.92,
+     "duracion_s": 64.2,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2585,6 +4176,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 86
+    },
+    "youtube": {
+     "vistas": 8,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 64.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 64,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.05,
+     "duracion_s": 63.9,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2624,6 +4236,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 12
+    },
+    "youtube": {
+     "vistas": 133,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 60.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 185,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.51,
+     "duracion_s": 64.194,
+     "pct_visto": 0.5,
+     "retencion_curva": null
     }
    }
   },
@@ -2663,6 +4296,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 15
+    },
+    "youtube": {
+     "vistas": 51,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 68.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 30.35,
+     "duracion_s": 67.095,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2702,6 +4356,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 6
+    },
+    "youtube": {
+     "vistas": 593,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 64.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 154,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.11,
+     "duracion_s": 63.434,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2741,6 +4416,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 11
+    },
+    "youtube": {
+     "vistas": 82,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 64.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 33,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.25,
+     "duracion_s": 63.596,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2780,6 +4476,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 371
+    },
+    "youtube": {
+     "vistas": 312,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 52.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 63,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.11,
+     "duracion_s": 50.967,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2819,6 +4536,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 131
+    },
+    "youtube": {
+     "vistas": 265,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 52.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 198,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 9.12,
+     "duracion_s": 51.308,
+     "pct_visto": 2.3,
+     "retencion_curva": null
     }
    }
   },
@@ -2858,6 +4596,27 @@
      "duracion_s": 54.2,
      "pct_visto": 31.7,
      "alcance": 207
+    },
+    "youtube": {
+     "vistas": 13,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 55.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 60,
+     "me_gusta": 6,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 8.55,
+     "duracion_s": 22.201,
+     "pct_visto": 12.3,
+     "retencion_curva": null
     }
    }
   },
@@ -2897,6 +4656,27 @@
      "duracion_s": 56.8,
      "pct_visto": 22.8,
      "alcance": 154
+    },
+    "youtube": {
+     "vistas": 29,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 57.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 8,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.54,
+     "duracion_s": 24.501,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -2936,6 +4716,27 @@
      "duracion_s": 54.4,
      "pct_visto": null,
      "alcance": 0
+    },
+    "youtube": {
+     "vistas": 20,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 55.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 20,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 8.21,
+     "duracion_s": 24.101,
+     "pct_visto": 16.7,
+     "retencion_curva": null
     }
    }
   },
@@ -2964,7 +4765,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 30.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.61,
+     "duracion_s": 29.42,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "702_factura7d_verifactu_corto_reel",
@@ -2991,7 +4814,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 24.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 23.49,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "703_medicator_corto_reel",
@@ -3018,7 +4863,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 112,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 20.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 19.778,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "704_gps_andaluz_corto_reel",
@@ -3045,7 +4912,29 @@
     "coletilla": null,
     "nombre_completo_dicho": null
    },
-   "metricas": {}
+   "metricas": {
+    "youtube": {
+     "vistas": 341,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 19.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 12,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 1.86,
+     "duracion_s": 18.114,
+     "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
   },
   {
    "slug": "801_recepcionista_horario",
@@ -3083,6 +4972,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 13
+    },
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 30.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 192,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.18,
+     "duracion_s": 28.951,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -3122,6 +5032,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 25
+    },
+    "youtube": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 27.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 57,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.39,
+     "duracion_s": 26.647,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -3161,6 +5092,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 13
+    },
+    "youtube": {
+     "vistas": 2,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 32.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 196,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.03,
+     "duracion_s": 31.682,
+     "pct_visto": 0.4,
+     "retencion_curva": null
     }
    }
   },
@@ -3200,6 +5152,27 @@
      "duracion_s": null,
      "pct_visto": null,
      "alcance": 4
+    },
+    "youtube": {
+     "vistas": 4,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 28.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 219,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 9.65,
+     "duracion_s": 27.842,
+     "pct_visto": 2.5,
+     "retencion_curva": null
     }
    }
   }
