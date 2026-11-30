@@ -11,8 +11,10 @@ encadena voces_gemini.py preparar -> generar -> cortar -> reparar. Los mp3 y <NN
 Ahorro de cuota:
 - Caché por episodio: release «voces» del repo, asset voces_<id>_<hash del eps.json>.tgz. Si el render falla o se repite, se bajan de ahí y no se
   vuelve a pedir nada a Gemini; solo se regenera si cambia el guion (otro hash). El orquestador borra el asset al publicar el vídeo.
-- Contador diario equipo/control/gemini_gasto.json (día de Pacífico, el de la cuota): 10 peticiones/día por modelo x 2 modelos = 20. Un lote cuesta
-  una petición por personaje distinto (<= 5). Sin cuota para el lote, no se gasta nada y los episodios esperan.
+- Contador diario equipo/control/gemini_gasto.json (día de Pacífico, el de la cuota), POR CLAVE: 10 peticiones/día por modelo x 2 modelos = 20 por clave.
+  Con varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10, herramientas/gemini_claves.py) se rota a la siguiente al agotarse una; el episodio solo
+  espera «sin cuota» cuando TODAS están agotadas o inválidas. Mismo modelo y mismas voces con cualquier clave. Lo escribe voces_gemini.py generar.
+  Un lote cuesta una petición por personaje distinto (<= 5). Sin cuota para el lote, no se gasta nada y los episodios esperan.
 - Si Neo no tiene ElevenLabs disponible (clave, tope mensual o saldo) no se gasta cuota Gemini en voces que no se podrán usar todavía.
 Nunca tumba el render: sale siempre con código 0.
 
@@ -29,13 +31,16 @@ PERSISTENCIA PARCIAL (29/11/2026, tras el run 46298926844: ningún episodio comp
 """
 import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile, time
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gemini_claves as GC   # 30/11/2026: varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
+
 RAIZ = os.getcwd()
 HERR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voces_gemini.py")
 PEDIDO = "/tmp/voces_pedido.json"
 SALIDA = "/tmp/voces_cola"
-GASTO = os.environ.get("GEMINI_GASTO_FILE", "equipo/control/gemini_gasto.json")
+GASTO = GC.GASTO
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
-CUOTA_DIA = 20   # 10 peticiones/día por modelo x 2 modelos (plan gratuito)
+CUOTA_DIA = GC.CUOTA_DIA   # por clave: 10 peticiones/día por modelo x 2 modelos (plan gratuito)
 K_REPLICAS = int(os.environ.get("VOCES_REPLICAS_TANDA") or 8)       # réplicas por personaje y petición (≈ 12 frases como mucho)
 MAX_TANDAS = int(os.environ.get("VOCES_MAX_TANDAS") or 12)          # tandas generar+cortar por pasada (29/11/2026: antes 4; ahora el límite real son PETICIONES_PASADA, la cuota diaria y TIEMPO_VOCES_S)
 PETICIONES_PASADA = int(os.environ.get("VOCES_PETICIONES_PASADA") or 14)   # tope por pasada: deja cuota para las siguientes del día
@@ -52,39 +57,18 @@ def ahora():
 
 def dia_cuota():
     """La cuota diaria de Gemini se reinicia a medianoche de Pacífico (09:00 de Madrid)."""
-    try:
-        from zoneinfo import ZoneInfo
-        return ahora().astimezone(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
-    except Exception:
-        return (ahora() - datetime.timedelta(hours=8)).strftime("%Y-%m-%d")
+    return GC.dia_cuota(ahora())
 
 
 def reinicio_cuota():
     """Próxima medianoche de Pacífico (= 09:00 Madrid = 08:00 UTC en invierno, 07:00 UTC en verano), en UTC."""
-    try:
-        from zoneinfo import ZoneInfo
-        pac = ahora().astimezone(ZoneInfo("America/Los_Angeles"))
-        sig = (pac + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
-        return sig.astimezone(datetime.timezone.utc)
-    except Exception:
-        h = ahora() - datetime.timedelta(hours=8)
-        return (h + datetime.timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0) + datetime.timedelta(hours=8)
+    return GC.reinicio_cuota(ahora())
 
 
 def gasto_hoy():
-    try:
-        d = json.load(open(GASTO, encoding="utf-8"))
-    except Exception:
-        d = {}
-    return d if d.get("fecha") == dia_cuota() else {"fecha": dia_cuota(), "peticiones": 0, "agotado": False}
-
-
-def apuntar(peticiones, agotado):
-    d = gasto_hoy(); d["peticiones"] += peticiones; d["agotado"] = bool(d.get("agotado") or agotado)
-    if agotado and not d.get("agotado_en"):
-        d["agotado_en"] = ahora().isoformat(timespec="seconds")   # un 429 bloquea todo intento hasta reinicio_cuota() (el contador cambia de día solo)
-    os.makedirs(os.path.dirname(GASTO), exist_ok=True)
-    json.dump(d, open(GASTO, "w", encoding="utf-8"), indent=1); open(GASTO, "a").write("\n")
+    """Contador de hoy en el formato antiguo (fecha, peticiones = suma de todas las claves, agotado = ninguna clave puede dar más)."""
+    presentes = GC.leer_claves()
+    return GC.compat(GC.cargar(GASTO, presentes, ahora()), presentes)
 
 
 def espera(n, motivo, pasadas=None):
@@ -313,11 +297,14 @@ def tanda(k, pedido, elegidas, ids, eps, data, voces):
     json.dump(pedido, open(PEDIDO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     correr("generar", PEDIDO, out)
     try:
-        plan = json.load(open(f"{out}/plan.json", encoding="utf-8")).get("personajes") or {}
+        plan_json = json.load(open(f"{out}/plan.json", encoding="utf-8"))
     except Exception:
-        plan = {}
+        plan_json = {}
+    plan = plan_json.get("personajes") or {}
     hubo_429 = any(isinstance(v, dict) and v.get("http") == 429 for v in plan.values())
-    gastadas = len(plan) if plan else len(elegidas)
+    # peticiones realmente gastadas, por clave (plan.json -> claves.usadas: solo números de hueco); sin plan se asume una por personaje pedido
+    usadas = (plan_json.get("claves") or {}).get("usadas")
+    gastadas = sum(usadas.values()) if isinstance(usadas, dict) else len(elegidas)
     aprobadas = 0
     if glob.glob(f"{out}/lote_*.wav"):
         correr("cortar", PEDIDO, out)
@@ -362,10 +349,13 @@ def main():
         print("voces_para_cola: todas las voces salieron de la caché (0 peticiones a Gemini)."); return
     if not neo_disponible():
         print("voces_para_cola: Neo no tiene ElevenLabs disponible ahora; no se gasta cuota Gemini todavía."); return
-    if not os.environ.get("GEMINI_API_KEY"):
+    presentes = GC.leer_claves()
+    if not presentes:
         for n in ids:
             espera(n, "gemini sin cuota: falta GEMINI_API_KEY")
         return
+    GC.sincronizar(GASTO, presentes, ahora())   # anota las claves presentes: una clave recién añadida deja de constar como «nueva»
+    print(f"voces_para_cola: {len(presentes)} clave(s) de Gemini presente(s) (huecos {[h for h, _ in presentes]})", flush=True)
     base = json.load(open("equipo/voces_gemini/pedido.json", encoding="utf-8"))
     try:
         voces = json.load(open("equipo/voz_gemini.json", encoding="utf-8")).get("voces") or {}
@@ -376,7 +366,7 @@ def main():
     eps = {n: cargar_ep(n) for n in ids}
     data = {n: parcial_bajar(n) for n in ids}
     pend0 = {n: len(necesarias(eps[n])) for n in ids}
-    hechos = set(); gastado_pasada = 0; hubo_429 = False; sin_cuota = False
+    hechos = set(); gastado_pasada = 0; hubo_429 = False; sin_cuota = False; todas_malas = False
     for k in range(1, MAX_TANDAS + 1):
         for n in ids:   # episodios que ya tienen TODAS sus réplicas aprobadas
             if n not in hechos and not faltan_de(n, eps[n], data[n], voces):
@@ -385,21 +375,24 @@ def main():
         faltan = {n: faltan_de(n, eps[n], data[n], voces) for n in vivos}
         if not vivos:
             break
-        g = gasto_hoy()
-        libres = min(CUOTA_DIA - g["peticiones"], PETICIONES_PASADA - gastado_pasada)
+        estado = GC.cargar(GASTO, presentes, ahora())   # lo escribe voces_gemini.py generar al terminar cada tanda
+        libres = min(GC.peticiones_libres(estado, presentes), PETICIONES_PASADA * len(presentes) - gastado_pasada)
         pedido, elegidas, _ = construir_pedido(vivos, eps, faltan, base, data, max(libres, 0))
         coste = len(elegidas)
-        sin_cuota = bool(g.get("agotado") or hubo_429 or CUOTA_DIA - g["peticiones"] < 1)
+        sin_cuota = not GC.hay_cuota(estado, presentes)
+        todas_malas = GC.todas_invalidas(estado, presentes)
+        g = GC.compat(estado, presentes)
         if sin_cuota or not coste or time.time() - T0 > TIEMPO_VOCES_S:
-            print(f"voces_para_cola: no se lanza la tanda {k} (cuota hoy {g['peticiones']}/{CUOTA_DIA}, esta pasada {gastado_pasada}/{PETICIONES_PASADA}, "
-                  f"coste {coste}, agotado={g.get('agotado')}, 429={hubo_429}, {int(time.time() - T0)} s)", flush=True)
+            print(f"voces_para_cola: no se lanza la tanda {k} (peticiones hoy {g['peticiones']} con {len(presentes)} clave(s), disponibles {GC.disponibles(estado, presentes)}, "
+                  f"esta pasada {gastado_pasada}/{PETICIONES_PASADA * len(presentes)}, coste {coste}, agotado={g.get('agotado')}, {int(time.time() - T0)} s)", flush=True)
             break
         print(f"voces_para_cola: tanda {k}: {sum(len(v) for v in elegidas.values())} réplicas · {coste} peticiones "
               f"({', '.join(f'{q} {len(v)}' for q, v in elegidas.items())}) · estricto {pedido['estricto']}", flush=True)
         gastadas, hubo_429, aprobadas = tanda(k, pedido, elegidas, vivos, eps, data, voces)
         gastado_pasada += gastadas
-        apuntar(gastadas, hubo_429)
         print(f"voces_para_cola: tanda {k}: {aprobadas} réplicas aprobadas, gastadas {gastadas} (pasada {gastado_pasada})", flush=True)
+    estado = GC.cargar(GASTO, presentes, ahora())   # estado tras la última tanda (generar lo dejó escrito)
+    sin_cuota = not GC.hay_cuota(estado, presentes); todas_malas = GC.todas_invalidas(estado, presentes)
     for n in ids:   # recuento final
         if n not in hechos and not faltan_de(n, eps[n], data[n], voces):
             completar(n, eps[n], data[n]); hechos.add(n)
@@ -409,7 +402,9 @@ def main():
         f = faltan_de(n, eps[n], data[n], voces); total = pend0[n]
         data[n]["meta"]["pasadas"] = int(data[n]["meta"].get("pasadas") or 0) + 1
         parcial_subir(n, data[n])
-        if sin_cuota:
+        if todas_malas:
+            motivo = f"gemini sin clave válida (todas las claves presentes rechazadas hoy; añade o cambia una en los secretos): faltan {len(f)} de {total} réplicas del reparto ({total - len(f)} ya guardadas)"
+        elif sin_cuota:
             motivo = f"gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan {len(f)} de {total} réplicas del reparto ({total - len(f)} ya guardadas)"
         else:
             motivo = f"gemini: faltan {len(f)} de {total} réplicas del reparto ({total - len(f)} ya aprobadas y guardadas; se completa en las próximas pasadas)"

@@ -37,26 +37,43 @@ jobs:
       - name: Comprobar clave de Gemini (27/11/2026)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           SONDEAR: ${{ inputs.sondear }}
         run: |
           python3 - <<'PY'
           import json, os, sys, urllib.request, urllib.error
           sys.path.insert(0, "herramientas")
           from guionista_gemini import MODELOS
-          k = os.environ.get("GEMINI_API_KEY")
-          if not k:
+          import gemini_claves as GC
+          presentes = GC.leer_claves()
+          if not presentes:
               print("::error::GEMINI_API_KEY vacía en los secretos del repo"); sys.exit(1)
-          try:
-              with urllib.request.urlopen(f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000&key={k}", timeout=30) as r:
-                  disp = {m["name"].split("/")[-1] for m in json.load(r).get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])}
-          except urllib.error.HTTPError as e:
-              print(f"::error::Clave de Gemini rechazada: HTTP {e.code} {e.read().decode()[:300]}"); sys.exit(1)
-          print(f"Modelos de la clave (generateContent): {sorted(disp)}")
+          print(f"Claves de Gemini presentes (huecos): {[h for h, _ in presentes]}")
+          disp, k, buenas = set(), None, []
+          for hueco, clave in presentes:   # las claves nunca se imprimen: solo su número de hueco
+              try:
+                  rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000", headers={"x-goog-api-key": clave})
+                  with urllib.request.urlopen(rq, timeout=30) as r:
+                      d = {m["name"].split("/")[-1] for m in json.load(r).get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])}
+                  buenas.append(hueco); disp = disp or d; k = k or clave
+              except urllib.error.HTTPError as e:
+                  print(f"::warning::Clave {hueco} de Gemini rechazada: HTTP {e.code} {GC.redactar(e.read().decode()[:300], presentes)}")
+          if not buenas:
+              print("::error::Ninguna clave de Gemini es válida"); sys.exit(1)
+          print(f"Claves válidas (huecos): {buenas}. Modelos de la primera (generateContent): {sorted(disp)}")
           if os.environ.get("SONDEAR") == "1":
               import time
               for m in ["gemini-pro-latest", "gemini-3.1-pro-preview", "gemini-4-argon", "gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon", "gemini-omni-1.2-flash", "gemini-3-flash-preview"]:
                   body = json.dumps({"contents": [{"parts": [{"text": "Responde solo: OK"}]}]}).encode()
-                  req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={k}", data=body, headers={"Content-Type": "application/json"})
+                  req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=body, headers={"Content-Type": "application/json", "x-goog-api-key": k})
                   try:
                       with urllib.request.urlopen(req, timeout=90) as r: json.load(r); print(f"SONDEO {m}: OK")
                   except urllib.error.HTTPError as e:
@@ -74,6 +91,15 @@ jobs:
         if: inputs.sondear != '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: python3 herramientas/guionista_gemini.py 4
 
       - name: Guardar y subir

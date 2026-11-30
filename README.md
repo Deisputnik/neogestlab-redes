@@ -29,7 +29,7 @@ El Controlador (`herramientas/controlador.py`) es determinista, sin modelo, y se
 | Secreto | Lo usa | Lo aporta el dueño |
 |---|---|---|
 | `GITHUB_TOKEN` | todos los workflows | no (automático) |
-| `GEMINI_API_KEY` | guionista, autocrítica, voces | sí, una vez |
+| `GEMINI_API_KEY` (+ opcionales `GEMINI_API_KEY_2` … `_10`) | guionista, autocrítica, voces | sí; más claves = más cuota diaria (`herramientas/LEEME_claves_gemini.md`) |
 | `ANTHROPIC_API_KEY` | calidad, comunidad, arreglo de textos | sí, una vez (100 $ de créditos) |
 | `ELEVENLABS_API_KEY` | voz de promos y Neo | sí, una vez |
 | `PAGE_TOKEN`, `FACEBOOK_PAGE_TOKEN` | Instagram y Facebook (Meta) | sí; caduca (código 190) y solo él lo renueva |

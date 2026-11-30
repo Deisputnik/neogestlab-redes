@@ -3,7 +3,7 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 # 29/11/2026 (orden del dueño: todo en GitHub Actions, sin PC ni sesiones de Claude). Renderiza cada cola/<id>/ con eps.json y sin
 # video_externo: gen_episodios.py (spec) -> render/estudio (Chrome + Mediabunny, máster -14 LUFS) -> release «render» -> post.json.
 # Motor: render/estudio/ (copia del motor de Neogest Studio sin Base44). Receta: herramientas/estudio/LEEME.md.
-# Voces del resto del reparto: herramientas/voces_para_cola.py las genera con Gemini (secreto GEMINI_API_KEY) en cola/<id>/voces/ (ignorado por git).
+# Voces del resto del reparto: herramientas/voces_para_cola.py las genera con Gemini (secretos GEMINI_API_KEY, GEMINI_API_KEY_2..10; herramientas/gemini_claves.py) en cola/<id>/voces/ (ignorado por git).
 # Secreto ELEVENLABS_API_KEY (voz de Neo, Johnny). REGLA DEL DUEÑO: las voces no cambian de motor; sin clave, sin saldo o sin cuota de Gemini el
 # episodio ESPERA (post.json -> _espera_voz), nunca sale con edge-tts. Presupuesto de Neo: 23.000 caracteres/mes (contador equipo/control/eleven_gasto.json).
 # Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
@@ -48,6 +48,17 @@ jobs:
 
       - name: ¿Hay episodios sin vídeo?
         id: hay
+        env:   # las claves de Gemini solo se leen para saber si queda cuota o hay una clave nueva (nunca se imprimen)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: |
           n=$(python3 herramientas/episodios_pendientes.py)
           echo "Episodios pendientes: $n"
@@ -111,8 +122,17 @@ jobs:
         timeout-minutes: 28
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: |
-          if [ -n "$GEMINI_API_KEY" ]; then
+          if [ -n "$GEMINI_API_KEY$GEMINI_API_KEY_2$GEMINI_API_KEY_3$GEMINI_API_KEY_4$GEMINI_API_KEY_5$GEMINI_API_KEY_6$GEMINI_API_KEY_7$GEMINI_API_KEY_8$GEMINI_API_KEY_9$GEMINI_API_KEY_10" ]; then
             pip install -q faster-whisper numpy imageio-ffmpeg
             export FFMPEG=$(python3 -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           fi

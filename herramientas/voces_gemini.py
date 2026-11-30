@@ -1,7 +1,7 @@
 """Voces de El Jambo con Gemini TTS (plan gratuito): una petición por personaje y episodio.
 
 El plan gratuito da 10 peticiones por día y por modelo, así que no se puede pedir réplica a réplica. Se hace en dos pasos:
-  generar <pedido.json> <salida>   (necesita GEMINI_API_KEY; solo biblioteca estándar)
+  generar <pedido.json> <salida>   (necesita GEMINI_API_KEY y, opcional, GEMINI_API_KEY_2..10; solo biblioteca estándar)
       Por cada personaje manda TODAS sus réplicas de TODOS los episodios del pedido en una sola petición, cada frase con su intención
       (emoción de la escena + carácter del personaje). Guarda lote_<personaje>.wav y plan.json.
   empaquetar <pedido.json> <salida>  voces.tar con los mp3 y los <n>_voces.json, subido a una URL pública temporal (listo.json).
@@ -13,6 +13,9 @@ Voces y estilos: equipo/voz_gemini.json. Creado el 23/11/2026 (orden del dueño:
 27/11/2026 (orden del dueño): Jambo habla con CECEO (s = z) y se le entiende; ver ceceo() más abajo.
 """
 import base64, concurrent.futures, difflib, json, threading, os, re, struct, subprocess, sys, time, unicodedata, urllib.error, urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gemini_claves as GC   # 30/11/2026: varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10); mismas voces y modelos con cualquiera
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(RAIZ, "equipo", "voz_gemini.json"), encoding="utf-8"))
@@ -160,8 +163,57 @@ def lineas_de(ep, quien):
     return [(i, e) for i, e in enumerate(ep["escenas"]) if e.get("h") == quien and e.get("v")]
 
 
+def _pedir(pool, hueco, clave, voz, modelo, cuerpo, n_frases, out, n, quien):
+    """Una petición de TTS con la clave `hueco`. Devuelve info (con «clave»: número de hueco, nunca la clave). Si info trae «rotar», esa clave
+    no sirve (cuota, inválida o no ve la voz) y toca probar la siguiente. Reintenta los 5xx y el límite por minuto como antes."""
+    info = None
+    for intento in range(2):
+        req = urllib.request.Request(f"{API}/models/{modelo}:generateContent", data=json.dumps(cuerpo).encode(), method="POST",
+                                     headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
+        try:
+            RITMO_TTS.esperar()
+            with urllib.request.urlopen(req, timeout=240) as r:
+                resp = json.loads(r.read())
+            ps = (((resp.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
+            datos = [p.get("inlineData") or p.get("inline_data") for p in ps]; datos = [d["data"] for d in datos if d and d.get("data")]
+            pool.gastar(hueco)
+            if not datos:
+                return {"modelo": modelo, "clave": hueco, "error": "respuesta sin audio: " + GC.redactar(json.dumps(resp)[:300], pool.presentes)}
+            pcm = b""
+            for d in datos:
+                raw = base64.b64decode(d); pcm += raw[44:] if raw[:4] == b"RIFF" else raw
+            wav = (b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
+            open(f"{out}/{n}_{quien}.wav", "wb").write(wav)
+            return {"modelo": modelo, "voz": voz, "clave": hueco, "archivo": f"{n}_{quien}.wav", "segundos": round(len(pcm) / 48000, 2), "frases": n_frases}
+        except urllib.error.HTTPError as e:
+            msg = GC.redactar(e.read().decode("utf-8", "replace")[:500], pool.presentes); tipo = GC.clasificar_error(e.code, msg)
+            info = {"modelo": modelo, "voz": voz, "clave": hueco, "http": e.code, "error": msg}
+            if tipo == "temporal" and intento == 0:
+                time.sleep(15); continue
+            if tipo == "cuota_minuto" and intento == 0:
+                # 28/11/2026: el plan gratuito también limita a 3 peticiones por MINUTO; Neo se quedó sin voz por esto
+                time.sleep(65); info = None; continue
+            if tipo in ("cuota_dia", "cuota_minuto"):
+                pool.cuota_agotada(hueco, modelo); info["rotar"] = True
+            elif tipo == "invalida":
+                pool.invalida(hueco); info["rotar"] = True
+            elif tipo == "voz":
+                pool.voz_no_disponible(hueco, voz); info["rotar"] = True
+            elif e.code in (400, 403, 404):
+                info["rotar"] = True   # error de petición que podría ser de esa clave/proyecto: se prueba la siguiente (no cuesta cuota)
+            print(f"clave {hueco}: HTTP {e.code} ({tipo}) con {modelo}", flush=True)
+            return info
+        except Exception as e:
+            return {"modelo": modelo, "clave": hueco, "error": GC.redactar(f"{type(e).__name__}: {e}", pool.presentes)[:300]}
+    return info or {"modelo": modelo, "clave": hueco, "error": "sin respuesta"}
+
+
 def generar(pedido, out):
-    clave = os.environ["GEMINI_API_KEY"]; modelos = pedido.get("modelos") or CFG["modelos"]; todo_bien = True
+    modelos = pedido.get("modelos") or CFG["modelos"]; todo_bien = True
+    pool = GC.Pool(modelos)
+    if not pool.hay_claves():
+        print("generar: sin GEMINI_API_KEY (ni GEMINI_API_KEY_2..10) en el entorno", flush=True); return 1
+    _hueco0, clave = pool.primera()   # diseñar voces no gasta cuota de peticiones: basta una clave
     # "muestras": [{clave, genero, descripcion}] = solo diseñar voces candidatas y guardar la muestra que devuelve el
     # diseño (no gasta la cuota diaria de voz). Con "sin_generar": true no se pide ninguna réplica.
     if pedido.get("muestras"):
@@ -235,45 +287,29 @@ def generar(pedido, out):
             cuerpo = {"contents": [{"role": "user", "parts": partes}],
                       "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": voz}}}}
             info = None
+            # 30/11/2026: las claves rotan DENTRO de cada (voz, modelo): mismo modelo y misma voz con cualquier clave (el timbre no cambia).
+            # Cuota agotada / clave inválida / clave que no ve la voz -> se pasa a la siguiente clave; nunca a otra voz de otro motor.
             for voz, modelo in [(v_, m_) for v_ in dict.fromkeys(candidatas) for m_ in modelos]:
                 cuerpo["generationConfig"]["speechConfig"]["voiceConfig"]["voice"] = voz
-                if info and info.get("http") == 429 and info.get("modelo") == modelo:
-                    continue   # ese modelo ya no tiene cuota hoy: no la gastes con otra voz
-                for intento in range(2):
-                    req = urllib.request.Request(f"{API}/models/{modelo}:generateContent", data=json.dumps(cuerpo).encode(), method="POST",
-                                                 headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
-                    try:
-                        RITMO_TTS.esperar()
-                        with urllib.request.urlopen(req, timeout=240) as r:
-                            resp = json.loads(r.read())
-                        ps = (((resp.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
-                        datos = [p.get("inlineData") or p.get("inline_data") for p in ps]; datos = [d["data"] for d in datos if d and d.get("data")]
-                        if not datos:
-                            info = {"modelo": modelo, "error": "respuesta sin audio: " + json.dumps(resp)[:300]}; break
-                        pcm = b""
-                        for d in datos:
-                            raw = base64.b64decode(d); pcm += raw[44:] if raw[:4] == b"RIFF" else raw
-                        wav = (b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
-                        open(f"{out}/{n}_{quien}.wav", "wb").write(wav)
-                        info = {"modelo": modelo, "voz": voz, "archivo": f"{n}_{quien}.wav", "segundos": round(len(pcm) / 48000, 2), "frases": len(partes)}; break
-                    except urllib.error.HTTPError as e:
-                        msg = e.read().decode("utf-8", "replace")[:500]; info = {"modelo": modelo, "voz": voz, "http": e.code, "error": msg}
-                        if e.code in (500, 503) and intento == 0:
-                            time.sleep(15); continue
-                        if e.code == 429 and intento == 0 and re.search(r"per ?minute", msg, re.I):
-                            # 28/11/2026: el plan gratuito también limita a 3 peticiones por MINUTO; Neo se quedó sin voz por esto
-                            time.sleep(65); info = None; continue
+                probadas = set()
+                while True:
+                    sig = pool.siguiente(voz, modelo, probadas)
+                    if not sig:
                         break
-                    except Exception as e:
-                        info = {"modelo": modelo, "error": f"{type(e).__name__}: {e}"[:300]}; break
+                    probadas.add(sig[0])
+                    info = _pedir(pool, sig[0], sig[1], voz, modelo, cuerpo, len(partes), out, n, quien)
+                    if info.get("archivo") or not info.pop("rotar", False):
+                        break
                 if info and info.get("archivo"):
                     break
+            if info is None and pool.hay_claves() and not GC.hay_cuota(pool.estado, pool.presentes):
+                info = {"http": 429, "error": "todas las claves de Gemini sin cuota hoy"}
             info = info or {"error": "sin respuesta"}
             print(quien, json.dumps(info, ensure_ascii=False)[:400], flush=True)
             return info
 
         # 29/11/2026 (acelerar sin gastar más): los personajes se piden A LA VEZ (máx. 5 hilos). El ritmo lo marca RITMO_TTS (3 peticiones/min del
-        # plan gratuito: las 3 primeras salen ya, las demás esperan hueco), el contador de cuota sigue en voces_para_cola (1 petición por personaje de plan['personajes'])
+        # plan gratuito: las 3 primeras salen ya, las demás esperan hueco), el contador por clave (gemini_gasto.json) lo escribe generar() al terminar (GC.Pool; 1 petición por personaje)
         # y cada hilo escribe solo su lote_<quien>.wav. Mismo texto, voces y modelos; el resultado se une en el orden de siempre.
         hilos = max(1, min(int(os.environ.get("VOCES_HILOS_TTS") or 5), len(quienes) or 1))
         if hilos == 1:
@@ -285,7 +321,9 @@ def generar(pedido, out):
             if info is None:
                 continue
             plan["personajes"][q] = info; todo_bien = todo_bien and bool(info.get("archivo"))
+        plan["claves"] = pool.resumen()   # solo números de hueco, nunca claves
         json.dump(plan, open(f"{out}/plan.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    pool.guardar()   # contador por clave (equipo/control/gemini_gasto.json): único sitio que lo escribe
     return 0 if todo_bien else 1
 
 
