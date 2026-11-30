@@ -1,0 +1,168 @@
+{
+  "slug": "bote-cumpleanos-concha",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Quien guarda el bote nunca pierde la cuenta.",
+  "recuerdo": "Recuerda cuando Rosa acusó al resto por el recibo del gimnasio.",
+  "titulo_fijo": "CUANDO ORGANIZAN UN BOTE PARA UN REGALO",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Dónde ha ido el dinero del bote de Concha?",
+  "giro": "Creían que el regalo era caro, pero Rosa compró una manta de cinco euros.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Usa una situación universal de grupos familiares y de WhatsApp con retención basada en el misterio del dinero desaparecido.",
+  "ambito": "familia",
+  "chiste_base": "Alguien recoge dinero de todos para un regalo de cumpleaños → compra una baratija de oferta y se gasta el bote en sí mismo.",
+  "resumen": "Rosa recoge dinero de toda la familia para regalar algo a Concha, compra una manta barata y Neo revela dónde gastó el resto.",
+  "coletillas_nuevas": {
+    "jambo": "yo regalo buenas vibras, tronco",
+    "rosa": "el detalle es lo que cuenta",
+    "felipe": "el cariño no lleva ticket",
+    "sindy": "las cuentas claras y punto"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Coño, Rosa! ¿Dónde está el dinero del bote?",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general",
+      "a": {
+        "sindy": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡Calla, Sindy Entes! ¡El detalle es lo que cuenta! Ya compré la sorpresa.",
+      "a": {
+        "rosa": "delega"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué frío hace! Tu tarta… eso lo arreglamos la semana que viene.",
+      "a": {
+        "conchaqueton": "desespera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "cocina2",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "general",
+      "t": "Illo… yo regalo buenas vibras, tronco. Suelta veinte duros.",
+      "a": {
+        "jambo": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡Para, el Pintas! ¡El cariño no lleva ticket! Los regalos buenos no pagan impuestos.",
+      "a": {
+        "felipe": "presume"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risas": true,
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Hostia, Rosa! ¡Una manta usada de oferta! ¡Como el recibo del gimnasio!",
+      "a": {
+        "sindy": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "p": [
+        "rosa",
+        "conchaqueton"
+      ],
+      "plano": "medio",
+      "t": "¡Coño, Concha! Si pasas frío, esto te compra otro invierno.",
+      "a": {
+        "rosa": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Manda huevos! ¡Las cuentas claras y punto! ¡Que lo resuelva el Neo!",
+      "a": {
+        "sindy": "habla"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "El bote juntó sesenta euros, Rosa. La manta costó cinco. Cincuenta y cinco fueron a tu peluquería.",
+      "a": {
+        "neo": "habla"
+      },
+      "sello": "Cuentas claras"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "normal",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "t": "Quien guarda el bote nunca pierde la cuenta."
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-30T00:22:24Z"
+}
