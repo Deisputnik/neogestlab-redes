@@ -1,21 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 14:12 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-11-30 15:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 22.5 | ninguna |
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -0.7 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 6.3 | ESPERA |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 25.3 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 30.3 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 45.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 47.3 | R7 |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 49.3 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 52.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 54.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 69.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 71.3 | R7 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 21.5 | ninguna |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -1.7 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 5.3 | ESPERA |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 24.3 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 29.3 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 44.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 46.3 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 48.3 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 51.5 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 53.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 68.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 70.3 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -41,7 +41,7 @@
 - 543_jambo_suscripciones_fantasma · gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas) · desde 2026-11-30T10:26:15+00:00
 - 544_jambo_cita_previa_medico · gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) · desde 2026-11-30T10:26:16+00:00
 - 546_jambo_devolucion_paquete_ropa · gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) · desde 2026-11-30T10:26:17+00:00
-- 547_jambo_menu_semanal_caducado · gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) · desde 2026-11-29T20:00:58.553Z
+- 547_jambo_menu_semanal_caducado · gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) · desde 2026-11-30T14:13:26+00:00
 
 ## Sin solución automática
 - (ninguna)
