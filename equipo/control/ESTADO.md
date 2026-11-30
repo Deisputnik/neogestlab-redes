@@ -1,21 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 15:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-11-30 15:30 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 21.5 | ninguna |
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -1.7 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 5.3 | ESPERA |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 24.3 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 29.3 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 44.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 46.3 | R7 |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 48.3 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 51.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 53.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 68.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 70.3 | R7 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 21.2 | ninguna |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -2.0 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 5.0 | ESPERA |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 24.0 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 29.0 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 44.2 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 46.0 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 48.0 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 51.2 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 53.0 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 68.2 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 70.0 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
