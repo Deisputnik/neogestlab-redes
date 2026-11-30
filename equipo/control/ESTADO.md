@@ -1,24 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 11:09 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-11-30 12:10 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 2.3 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 9.3 | ESPERA |
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 25.5 | ninguna |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 28.3 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 33.3 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 48.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 50.3 | R7 |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 52.3 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 55.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 57.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 72.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 74.3 | R7 |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 1.3 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 8.3 | ESPERA |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 24.5 | ninguna |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 27.3 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 32.3 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 47.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 49.3 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 51.3 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 54.5 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 56.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 71.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 73.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-30T11:09:33Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-11-30T08:51:42Z · R2 · lanzar calidad_api.yml · lanzado
