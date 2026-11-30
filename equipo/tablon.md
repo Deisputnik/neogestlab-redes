@@ -906,3 +906,5 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 2026-11-30 15:13 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (1 al día, 11 sin render todavía) · nada
 2026-11-30 16:10 UTC · Creador (API, piloto texto) · revisadas 1 de 1 piezas rechazadas: 709_patinete_al_dia_tutorial arreglada: Arreglado de texto/metadata: (1) Movida la justificación del motor de voz desde el campo 'voz_render' (que no es el campo estándar) a '_voz_nota', tal como exige el estándar, dejando constancia explícita de que esta pasada se grabó con edge-tts por falta de clave/presupuesto de ElevenLabs, y corregi · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
 2026-11-30 16:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (1 al día, 11 sin render todavía) · nada
+2026-11-30 16:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (1 al día, 11 sin render todavía) · nada
+2026-11-30 16:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (1 al día, 11 sin render todavía) · nada
