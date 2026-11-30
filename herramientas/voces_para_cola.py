@@ -123,7 +123,7 @@ def pendientes():
             post = json.load(open(f"{d}/post.json", encoding="utf-8"))
         except Exception:
             continue
-        if post.get("video_externo") or (not solo and (post.get("_intentos_render") or 0) >= 3):
+        if (post.get("video_externo") or post.get("_video_externo_usado")) or (not solo and (post.get("_intentos_render") or 0) >= 3):
             continue
         res.append((1 if vencida(post) else 0, str(post.get("cuando") or "9"), n))
     return [n for _, _, n in sorted(res)][:maximo]

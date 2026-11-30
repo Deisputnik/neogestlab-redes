@@ -43,7 +43,7 @@ def pendientes(solo="", ahora=None, neo_puede=None, cuota=None):
             p = json.load(open(f"{d}/post.json", encoding="utf-8"))
         except Exception:
             continue
-        if p.get("video_externo") or (solo and n != solo) or (not solo and (p.get("_intentos_render") or 0) >= 3):
+        if (p.get("video_externo") or p.get("_video_externo_usado")) or (solo and n != solo) or (not solo and (p.get("_intentos_render") or 0) >= 3):
             continue
         esp = p.get("_espera_voz")
         if esp and not solo:

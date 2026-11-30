@@ -40,7 +40,7 @@ def candidatos(solo=""):
             p = leer(f"{d}/post.json")
         except Exception:
             continue
-        if p.get("video_externo") or (not solo and (p.get("_intentos_render") or 0) >= 3):
+        if (p.get("video_externo") or p.get("_video_externo_usado")) or (not solo and (p.get("_intentos_render") or 0) >= 3):
             continue
         res.append((str(p.get("cuando") or "9"), n))
     return [n for _, n in sorted(res)]

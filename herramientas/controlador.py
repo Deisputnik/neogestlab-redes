@@ -246,7 +246,7 @@ def sin_video_eps(repo=None):
     Las piezas en espera de voz no disparan R7 en bucle, SALVO las que esperan a Gemini y ya tienen sus voces completas en la release «voces»
     (29/11/2026: listas para renderizar; las que esperan a Neo/ElevenLabs siguen sin lanzarse hasta que cambie el saldo)."""
     base = [(i, post) for i, post, _ in piezas_cola()
-            if os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
+            if os.path.exists(os.path.join(COLA, i, "eps.json")) and not (post.get("video_externo") or post.get("_video_externo_usado"))
             and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER]
     esperan_gemini = [i for i, post in base if post.get("_espera_voz") and str(post["_espera_voz"]).startswith("gemini")]
     listas = voces_completas_release(repo, esperan_gemini)
@@ -270,7 +270,7 @@ def expirar(ctx):
         motivo = None
         if rechazada(cal) and horas > EXPIRA_RECHAZADA_H:
             motivo = f"rechazada por Calidad (nota {cal.get('nota')}) y su hora pasó hace {horas:.1f} h"
-        elif (os.path.exists(os.path.join(COLA, i, "eps.json")) and not post.get("video_externo")
+        elif (os.path.exists(os.path.join(COLA, i, "eps.json")) and not (post.get("video_externo") or post.get("_video_externo_usado"))
               and not isinstance(post.get("renderizado"), str)
               and horas > (EXPIRA_ESPERA_VOZ_H if post.get("_espera_voz") else EXPIRA_SIN_RENDER_H)):
             motivo = f"episodio sin vídeo renderizado y su hora pasó hace {horas:.1f} h"
@@ -302,7 +302,7 @@ def clasificar(lista):
         d = os.path.join(RAIZ, "cola", a["pieza"])
         spec = os.path.exists(os.path.join(d, "spec.json"))
         post = leer_json(os.path.join(d, "post.json"), {})
-        externo = bool(post.get("video_externo")) if isinstance(post, dict) else False
+        externo = bool((post.get("video_externo") or post.get("_video_externo_usado"))) if isinstance(post, dict) else False
         h = a.get("horas_para_salir")
         a["regla"] = "ninguna"
         a["spec"] = spec
@@ -403,7 +403,7 @@ def main(argv):
         # expira a las EXPIRA_ESPERA_VOZ_H h de su hora; el relevo solo mueve piezas con vídeo, así que una pieza en espera no ocupa huecos
         "espera_voz": [{"pieza": i, "motivo": str(post.get("_espera_voz"))[:160], "desde": post.get("_espera_voz_desde"),
                         "pasadas": post.get("_espera_voz_pasadas"), "vencida_h": _vencida_h(post, ctx.ahora)}
-                       for i, post, _ in piezas_cola() if post.get("_espera_voz") and not post.get("video_externo")],
+                       for i, post, _ in piezas_cola() if post.get("_espera_voz") and not (post.get("video_externo") or post.get("_video_externo_usado"))],
         "reserva": reserva,
         "cola": {"neo_futuros": neo + len(montadas), "guiones_pendientes": quedan, "montadas": montadas},
         "expiradas": (((previo.get("expiradas") or []) if isinstance(previo, dict) else []) + expiradas)[-20:],
