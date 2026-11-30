@@ -31,12 +31,14 @@ export function masterizar(entrada, salida, maxMB = 19) {
   let kbps = Math.min(6000, Math.floor((maxMB * 8192 * 0.97) / dur - 160));
   let m;
   for (let intento = 0; intento < 3; intento++) {
-    // loudnorm a −14 LUFS con techo −1,5 dBTP + limitador −1,5 dBFS (margen sobre el −1 dB exigido)
+    // loudnorm a −14 LUFS con techo −1,5 dBTP + limitador −1,5 dBFS (margen sobre el −1 dB exigido).
+    // 30/11/2026: 542 salió con pico +0,4 dBFS (el AAC sobrepasa el limitador) y los reintentos repetían la MISMA cadena. Cada intento baja el techo (−1,5 / −2,5 / −3,5) y sube el bitrate de audio.
+    const techo = [-1.5, -2.5, -3.5][intento], lim = (10 ** (techo / 20)).toFixed(3);
     execSync(`${ff} -v error -y -i ${entrada} -c:v libx264 -preset veryfast -b:v ${kbps}k -maxrate ${kbps}k -bufsize ${kbps * 2}k -pix_fmt yuv420p -r 30 ` +
-      `-af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=disabled" -c:a aac -b:a 160k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
+      `-af "loudnorm=I=-14:TP=${techo}:LRA=11,alimiter=limit=${lim}:attack=2:release=40:level=disabled" -c:a aac -b:a ${192}k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
     renameSync(`${salida}.tmp.mp4`, salida);
     m = { ...medir(ff, salida), MB: +(statSync(salida).size / 1048576).toFixed(2) };
-    if (m.MB <= maxMB + 0.5 && m.pico <= -1) break;
+    if (m.MB <= maxMB + 0.5 && m.pico <= -1.2) break;
     if (m.MB > maxMB) kbps = Math.floor(kbps * 0.8);
   }
   return m;
