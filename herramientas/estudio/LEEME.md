@@ -34,3 +34,11 @@ A mano: `gh workflow run render_episodios.yml -f pieza=<carpeta de cola/>`. En l
 ## Otras herramientas
 - Promos de app y datos: `render_piezas.yml` (HyperFrames, `cola/<id>/spec.json`, `render/orquestar.mjs`). `gen_promos.py` (promos con clips de la Biblioteca de Base44) NO está portado al motor de Actions.
 - Motor del estudio: `render/estudio/` (copia de `src/studio/*` de Neogest Studio sin el SDK de Base44; los clips, música y logo siguen en la CDN pública `media.base44.com`).
+
+## Decorados 3D (30/11/2026)
+- **Cómo se eligen**: el id de la estancia es el `set` de la escena del eps.json (`salon3d`, `cocina3d`, `dormitorio3d`, `bano3d`, `pasillo3d`; `gen_episodios.py` ya los acepta en `ESTANCIAS`). El motor (`render/estudio/src/studio/decorados3d.js`, `esNoche3d`) escoge `_dia` o `_noche`: 1.º `luz:"noche"|"dia"` en el fondo si viene; 2.º la hora de salida en Madrid (`hour`: noche de 20:00 a 06:59); 3.º `night`. Sin nada, día.
+- **Calidad**: PNG de 1620×2880 (1,5×) para que el zoom de cámara (hasta ~1,8×) no pixele; el primer término (puf, zapatillas, cestas, alfombrillas, sombras de contacto, luz de ventana/charcos de lámpara) va horneado en el PNG. Los personajes son busto anclado abajo (pies al 97 % del alto) y no tapan el rótulo «NEOGEST LAB» de cada estancia.
+- **Regenerar**: `cd render/estudio && npm ci && node scripts/decorados3d.mjs [id ...] [--modo dia|noche]` (Chrome + ffmpeg); luego `npx vite build` (render.mjs solo compila si no hay `dist/`).
+- **Añadir otra estancia**: función `E.<id>` en `render/estudio/scripts/decorados3d/escenas.js`, id en `ESTANCIAS` de `decorados3d.mjs` y en `SETS_3D` de `src/studio/decorados3d.js`, regenerar, y añadirla a `ESTANCIAS` de `gen_episodios.py` y `guionista_gemini.py`.
+- **Título de capítulo**: el motor pinta «CAPÍTULO N» + título en el plano de la casa (escena ≥ 1) si el spec trae `capitulo` y `titulo_capitulo` (o `scene.capitulo={n,titulo}`); `gen_episodios.py` debe copiarlos del eps.json al spec.
+- **Risas**: si alguna escena del spec trae `risa`, la risa (sfx `risas`) solo suena/se pinta en las de `risa:true`; sin el campo en ninguna, comportamiento anterior. `gen_episodios.py` debe copiar `risa` del golpe a la escena.

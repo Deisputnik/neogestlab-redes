@@ -6,14 +6,15 @@ import { LineSegments2 } from "three/addons/lines/LineSegments2.js";
 import { LineSegmentsGeometry } from "three/addons/lines/LineSegmentsGeometry.js";
 import { LineMaterial } from "three/addons/lines/LineMaterial.js";
 
-const W = 1080, H = 1920;          // lienzo vertical 9:16 del motor (FORMATS["9:16"])
+const W = 1080, H = 1920;          // lienzo vertical 9:16 del motor (FORMATS["9:16"]); la geometría y la cámara usan estas unidades
+const K = 1.5;                     // factor de resolución: los PNG salen a 1620x2880 para que el zoom de cámara del motor (hasta ~1,8x) no pixele
 const INK = 0x161824;
 const BACK = -2.3, CAM_Z = 2.3, ALTO = 2.5, OJOS = 1.5;
 
 let renderer;
 try {
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-  renderer.setSize(W, H, false);
+  renderer.setSize(W * K, H * K, false);
   renderer.setPixelRatio(1);
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -42,7 +43,7 @@ const texAzulejo = (c1, linea, rx, ry) => ctex(128, 128, (g, w, h) => {
 }, rx, ry);
 
 function mkLinea() {
-  return new LineMaterial({ color: INK, linewidth: 3.4, resolution: new THREE.Vector2(W, H) });
+  return new LineMaterial({ color: INK, linewidth: 3.4 * K, resolution: new THREE.Vector2(W * K, H * K) });
 }
 
 // Constructor de piezas: cada pieza proyecta/recibe sombra y lleva contorno oscuro.
@@ -154,6 +155,36 @@ function lampara(B, x, z, color = 0xfff0c0, modo, y = 2.0) {
   B.cyl(0.3, 0.24, color, x, y, z, { rt: 0.1, em: modo === "noche" ? 0xffd88a : 0x000000, emi: 0.9, ang: 60, cast: false });
 }
 
+
+// ---------- primer término y luz suave (30/11/2026) ----------
+// Mancha de luz sobre el suelo (plano con degradado radial): luz de ventana de día, charcos cálidos bajo las lámparas de noche.
+const texCharco = (rgb) => ctex(128, 128, (g, w, h) => {
+  const r = g.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2);
+  r.addColorStop(0, `rgba(${rgb},1)`); r.addColorStop(1, `rgba(${rgb},0)`); g.fillStyle = r; g.fillRect(0, 0, w, h);
+});
+function charco(B, x, z, w, d, rgb, op, rot = 0) {
+  const me = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshBasicMaterial({ map: texCharco(rgb), transparent: true, opacity: op, depthWrite: false, toneMapped: false, blending: THREE.AdditiveBlending }));
+  me.rotation.set(-Math.PI / 2, 0, rot); me.position.set(x, 0.012, z); B.scene.add(me); return me;
+}
+// Sombra de contacto suave bajo un mueble o objeto del primer término (disco oscuro con degradado).
+function sombra(B, x, z, w, d, op = 0.35) {
+  const t = ctex(128, 128, (g, cw, ch) => { const r = g.createRadialGradient(cw / 2, ch / 2, 0, cw / 2, ch / 2, cw / 2); r.addColorStop(0, "rgba(20,16,30,1)"); r.addColorStop(0.6, "rgba(20,16,30,0.6)"); r.addColorStop(1, "rgba(20,16,30,0)"); g.fillStyle = r; g.fillRect(0, 0, cw, ch); });
+  const me = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshBasicMaterial({ map: t, transparent: true, opacity: op, depthWrite: false, toneMapped: false }));
+  me.rotation.x = -Math.PI / 2; me.position.set(x, 0.011, z); B.scene.add(me); return me;
+}
+// Zapatillas (par de cuñas con contorno).
+function zapatillas(B, x, z, c = 0xd9534f, ry = 0) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry; B.scene.add(g);
+  [-0.07, 0.07].forEach((dx) => { B.box(0.1, 0.05, 0.26, c, dx, 0, 0, { parent: g }); B.box(0.1, 0.07, 0.1, c, dx, 0.05, -0.07, { parent: g }); });
+  sombra(B, x, z, 0.4, 0.4, 0.3);
+}
+// Cesta de ropa (cilindro de mimbre con una camiseta asomando).
+function cesta(B, x, z, c = 0xc99a5b, ropa = 0x4f9db5) {
+  B.cyl(0.2, 0.42, c, x, 0, z, { rt: 0.24, seg: 24 }); B.cyl(0.19, 0.02, 0xa87c43, x, 0.4, z, { rt: 0.23, nl: true });
+  B.box(0.26, 0.1, 0.2, ropa, x - 0.02, 0.42, z, { rot: [0, 0.4, 0.15] }); B.box(0.16, 0.08, 0.2, 0xf0e6d0, x + 0.07, 0.46, z + 0.02, { rot: [0.2, -0.3, 0] });
+  sombra(B, x, z, 0.7, 0.7, 0.35);
+}
+
 // ---------- luces ----------
 function luces(scene, modo, o = {}) {
   const dia = modo === "dia";
@@ -200,6 +231,11 @@ E.salon3d = (B, modo, linea) => {
   B.cyl(0.38, 0.04, 0x8a5a3a, -0.95, 0.38, -0.7); B.cyl(0.03, 0.38, 0x6d4529, -0.95, 0, -0.7, { nl: true }); B.cyl(0.2, 0.04, 0x6d4529, -0.95, 0, -0.7, { nl: true });
   B.cyl(0.07, 0.09, 0xf0e6d0, -0.95, 0.42, -0.7, { rt: 0.06 });
   B.box(2.0, 0.02, 1.35, 0x3b7a96, 0, 0, -1.0, { cast: false });
+  // primer término: puf, zapatillas, mando, luz de ventana (día) o charco de lámpara (noche)
+  B.cyl(0.26, 0.34, 0xe8b64a, -1.35, 0, -0.25, { rt: 0.3, seg: 24 }); sombra(B, -1.35, -0.25, 0.8, 0.8, 0.35);
+  zapatillas(B, 0.7, -0.35, 0xd9534f, 0.5); B.box(0.12, 0.025, 0.05, 0x1a1f2e, -0.9, 0.42, -0.62, { rot: [0, 0.3, 0] });
+  sombra(B, -0.95, -0.7, 0.9, 0.9, 0.3); sombra(B, -0.6, BACK + 0.55, 1.9, 1.2, 0.3);
+  if (!noche) charco(B, -0.55, -0.9, 1.5, 2.6, "255,235,170", 0.32); else { charco(B, 0.0, -1.5, 2.2, 2.2, "255,190,100", 0.4); charco(B, 1.4, BACK + 0.6, 1.0, 1.0, "255,200,120", 0.3); }
   lampara(B, 0.0, -1.7, 0xfff0c0, modo);
   luces(B.scene, modo, { puntos: [[0.0, 1.8, -1.7], [1.4, 1.7, BACK + 0.5]] });
 };
@@ -232,6 +268,11 @@ E.cocina3d = (B, modo, linea) => {
   // frutero y colgante
   B.cyl(0.14, 0.07, 0xd9a05b, -0.55, 0.92, BACK + 0.42, { rt: 0.16 }); [0xd9534f, 0xe8a838, 0x6dbb4a].forEach((c, i) => B.sph(0.06, c, -0.6 + i * 0.07, 1.02 + (i % 2) * 0.03, BACK + 0.42));
   B.cyl(0.012, 0.5, 0x222222, 0.15, 2.0, -0.9, { nl: true, cast: false }); B.sph(0.22, 0xfdf6e0, 0.15, 1.9, -0.9, { em: noche ? 0xffd88a : 0x000000, emi: 0.9, cast: false });
+  // primer término: felpudo, taburete, cubo de basura y luz de ventana / colgante
+  B.box(0.9, 0.02, 0.5, 0xd9534f, -0.5, 0, -0.55, { cast: false }); B.box(0.8, 0.021, 0.04, 0xf3e8cc, -0.5, 0, -0.55, { cast: false, nl: true });
+  B.cyl(0.17, 0.04, 0x8a5a3a, 1.0, 0.45, -0.5, { rt: 0.17 }); [-1, 1].forEach((sx) => [-1, 1].forEach((sz) => B.cyl(0.015, 0.45, 0x6d4529, 1.0 + sx * 0.1, 0, -0.5 + sz * 0.1, { nl: true })));
+  sombra(B, 1.0, -0.5, 0.6, 0.6, 0.35); B.cyl(0.13, 0.4, 0x8f98a6, -1.25, 0, -0.7, { rt: 0.15, seg: 20 }); sombra(B, -1.25, -0.7, 0.5, 0.5, 0.35);
+  if (!noche) charco(B, -0.85, -0.8, 1.2, 2.4, "255,235,170", 0.3); else charco(B, 0.15, -0.9, 2.0, 2.0, "255,190,100", 0.4);
   luces(B.scene, modo, { puntos: [[0.15, 1.8, -0.9], [-0.9, 1.7, BACK + 0.5]] });
 };
 
@@ -257,6 +298,10 @@ E.dormitorio3d = (B, modo, linea) => {
   placa(B, 0.6, 0.3, 1.0, 1.8, BACK + 0.02);
   B.cyl(0.9, 0.02, 0xd98fa0, -0.1, 0, -0.9, { cast: false, seg: 48, nl: true });
   lampara(B, -0.1, -0.8, 0xfff0c0, modo, 2.0);
+  // primer término: zapatillas junto a la cama, cesta de ropa, luz de ventana / charco de la lámpara
+  zapatillas(B, 0.2, -0.45, 0x4f9db5, -0.3); cesta(B, -1.25, -0.75, 0xc99a5b, 0xe8b64a);
+  sombra(B, 0.95, BACK + 1.1, 1.4, 2.3, 0.3);
+  if (!noche) charco(B, 0.0, -0.8, 1.3, 2.6, "255,235,170", 0.32); else { charco(B, 0.18, BACK + 0.5, 1.2, 1.2, "255,190,100", 0.45); charco(B, -0.1, -0.8, 2.0, 2.0, "255,190,100", 0.3); }
   luces(B.scene, modo, { puntos: [[0.18, 1.0, BACK + 0.4], [-0.1, 1.8, -0.8]] });
 };
 
@@ -281,6 +326,12 @@ E.bano3d = (B, modo, linea) => {
   // cuadro de marca, bombilla
   placa(B, 0.5, 0.24, 0.98, 1.85, BACK + 0.02);
   B.cyl(0.012, 0.3, 0x222222, 0.0, 2.2, -0.9, { nl: true, cast: false }); B.sph(0.12, 0xfff6d8, 0.0, 2.15, -0.9, { em: noche ? 0xffe2a0 : 0x000000, emi: 1, cast: false });
+  // primer término: alfombrilla, báscula, cesta de ropa y taburete con toallas
+  B.box(0.8, 0.02, 0.48, 0x69b9c9, -0.2, 0, -0.5, { cast: false }); B.box(0.7, 0.021, 0.04, 0xf2f7f8, -0.2, 0, -0.5, { cast: false, nl: true });
+  B.box(0.3, 0.04, 0.3, 0xf6f9fa, 0.55, 0, -0.45, { rot: [0, 0.4, 0] }); B.box(0.16, 0.012, 0.08, 0x2a2f45, 0.55, 0.04, -0.45, { rot: [0, 0.4, 0], nl: true });
+  cesta(B, 0.95, -0.9, 0xc99a5b, 0xd9534f); B.box(0.3, 0.3, 0.3, 0x8a5a3a, -1.0, 0, -0.65); B.box(0.34, 0.06, 0.24, 0x4f9db5, -1.0, 0.3, -0.65); B.box(0.34, 0.06, 0.24, 0xf0e6d0, -1.0, 0.36, -0.65, { rot: [0, 0.1, 0] });
+  sombra(B, -1.0, -0.65, 0.6, 0.6, 0.35);
+  if (!noche) charco(B, -0.65, -0.9, 1.0, 2.0, "255,240,190", 0.28); else charco(B, 0.0, -0.9, 1.8, 1.8, "255,200,120", 0.4);
   luces(B.scene, modo, { puntos: [[0.0, 2.0, -0.9], [0.4, 1.6, BACK + 0.6]] });
 };
 
@@ -309,6 +360,11 @@ E.pasillo3d = (B, modo, linea) => {
   placa(B, 0.55, 0.26, 0.985, 1.95, -2.2, { ry: -Math.PI / 2 });
   // plafones
   [-0.4, -2.3].forEach((z) => B.cyl(0.2, 0.06, 0xfdf6e0, 0, ALTO - 0.06, z, { em: noche ? 0xffe2a0 : 0xfff6dc, emi: 0.9, cast: false }));
+  // primer término: zapatillas y zapatero junto a la puerta, paragüero, charco de los plafones (noche) o luz del fondo (día)
+  zapatillas(B, -0.45, -0.9, 0xd9534f, 0.2); zapatillas(B, 0.45, -1.3, 0x3f6f8f, -0.3);
+  B.box(0.34, 0.3, 0.55, 0x8a5a3a, 0.75, 0, -0.45); B.box(0.3, 0.02, 0.5, 0x6d4529, 0.75, 0.15, -0.45, { nl: true }); sombra(B, 0.75, -0.45, 0.7, 0.9, 0.3);
+  B.cyl(0.1, 0.5, 0x4a90a4, -0.82, 0, -3.0, { rt: 0.12 }); B.cyl(0.012, 0.7, 0x222222, -0.84, 0.3, -3.0, { rot: [0, 0, 0.1], nl: true });
+  if (!noche) charco(B, 0, -2.2, 1.2, 3.0, "255,240,200", 0.28); else { charco(B, 0, -0.4, 1.6, 1.6, "255,190,100", 0.4); charco(B, 0, -2.3, 1.6, 1.6, "255,190,100", 0.4); }
   luces(B.scene, modo, { puntos: [[0, 2.2, -0.4], [0, 2.2, -2.3]] });
 };
 
