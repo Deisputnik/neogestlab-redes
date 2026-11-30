@@ -1,15 +1,14 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 80,
   "motivos": [
-    "Ritmo roto en mitad del recorte de 16 s: entre t=3.3s y t=5.42s (y visualmente hasta t=7.99s) hay un plano de la casa por fuera, estático y sin texto ni diálogo, que ocupa más de 2 s dentro de un tramo que ya es muy corto (gancho de 15-25 s). En un recorte pensado para 'detener el scroll' en los primeros segundos, este hueco de silencio/plano fijo nada más arrancar el gancho rompe la retención y no aporta remate ni avance de la gracia.",
-    "El tramo deja el conflicto abierto (Rosa indignada por el termostato) sin ningún golpe que lo resuelva o lo remate dentro del propio recorte: el espectador se queda con el planteamiento pero el 'gag' de Felipe sobre el mercurio no cierra la gracia por sí solo fuera de contexto del episodio completo, quedando el chiste a medias.",
-    "El hablante interno de la escena 1 aparece como 'conchaqueton' en recorte.json, un identificador que no coincide con ningún personaje reconocible del reparto citado en la biblia (Rosa, Felipe, Sindy, Jambo, Neo); no se puede verificar que la réplica pertenezca a quien post.json/recorte.json dan por hecho."
+    "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una cuarta parte del tramo) sin texto en pantalla; en un gancho de 15-25 s pensado para retener el scroll, un plano estático tan largo nada más empezar mata la retención. Es el mismo defecto ya señalado en el calidad.json anterior y no se ha corregido.",
+    "Durante ese plano de casa estático suena en audio la réplica de 'conchaqueton' (Rosa, tengo frío / eso lo arreglamos la semana que viene) sin que se vea a quien habla: el espectador no asocia la voz a ningún personaje visible, lo que rompe la claridad del gag.",
+    "El recorte no remata el gancho: termina con el golpe de Felipe sobre el mercurio y las batas, que no resuelve ni da un giro a la queja de Rosa sobre el termostato; fuera del contexto del episodio completo el chiste se queda a medias y el gancho no 'engancha' con un remate reconocible, lo que pesa en contra de la nota mínima de retención exigida a los recortes.",
+    "El hablante 'conchaqueton' de recorte.json sigue sin identificarse con un personaje del reparto citado en la biblia (Rosa, Felipe, Sindy, Jambo, Neo); no se puede verificar a quién pertenece esa réplica."
   ],
-  "fecha": "2026-11-30T19:12:13Z",
+  "como_arreglarlo": "CREADOR: volver a herramientas/recortes.py y elegir un tramo (o recortar los tiempos ini_s/fin_s dentro de la escena 'gancho') que no incluya el plano fijo de casa de más de 2 s en mitad del recorte; si hace falta, mover el corte para que el plano de casa quede fuera del tramo o se solape con texto/gag, y asegurar que el remate final (última réplica antes de la tarjeta) cierra o da un giro reconocible a la queja de Rosa, no un gag suelto. Confirmar además en el guion/eps.json quién es 'conchaqueton' o corregir el identificador del hablante en recorte.json antes de volver a renderizar.",
+  "fecha": "2026-11-30T20:11:40Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-11-30T20:10:37+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-11-30T20:10:37+00:00"
+  "render": "2026-11-30T20:10:37+00:00"
 }
