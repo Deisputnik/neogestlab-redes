@@ -1,24 +1,30 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 18:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-11-30 19:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 18.5 | ninguna |
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -4.7 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 2.3 | ESPERA |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 21.3 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 26.3 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 41.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 43.3 | R7 |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 45.3 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 48.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 50.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 65.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 67.3 | R7 |
+| rec542_golpe4_derrama_humedad | sin_render | Supervisor | 13.8 | R4 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 17.5 | ninguna |
+| rec541_golpe5_termostato_invierno | sin_render | Supervisor | 19.3 | R4 |
+| rec539_golpe4_clave_wifi | sin_render | Supervisor | 21.8 | R4 |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | -5.7 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 1.3 | ESPERA |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 20.3 | ESPERA |
+| rec542_gancho0_derrama_humedad | sin_render | Supervisor | 24.4 | R4 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 25.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | sin_render | Supervisor | 37.3 | R4 |
+| rec539_gancho0_clave_wifi | sin_render | Supervisor | 39.3 | R4 |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 40.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 42.3 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 44.3 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 47.5 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 49.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 64.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 66.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-11-30T18:10:17Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-11-30T08:51:42Z · R7 · lanzar render_episodios.yml · lanzado
