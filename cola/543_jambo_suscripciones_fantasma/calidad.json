@@ -1,12 +1,12 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Apertura en frío correcta (título + lío desde fotograma 0, casa por fuera sin texto a los 13s, sin casa al cierre). 3 estancias con grupos distintos (salón, terraza, cocina), los cinco aportan, giro de Rosa bien sembrado y resuelto por Neo, recuerdo del episodio 522, enseñanza natural sin decir \"moraleja\". Registro vulgar correcto en Felipe/Sindy/Jambo, Neo seco y culto. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre. Audio limpio (-13.88 LUFS, pico -1.44 dB, sin silencios), 1080x1920, 52.4s dentro de formato. Post con estructura de 3 líneas, cierre fijo correcto, hashtags en rango, Facebook con enlace en comentario. Voces voz_disenada + Neo ElevenLabs conforme al estándar.",
-  "motivos": [],
-  "fecha": "2026-11-30T09:03:12Z",
+  "nota": 82,
+  "motivos": [
+    "H5/control_audio: la voz no coincide con el guion en palabras clave del chiste, no en jerga tolerada. 'Cuatro' (repetido, la cifra central del gag de Sindy/Felipe) se pronuncia como 'Cuadro'/'¿Cuadro?' dos veces; y 'Gratis' (línea de Jambo 'Yo veo la del vecino. Gratis.') sale como 'Rafis', ininteligible/irreconocible. No es jerga tipo 'illo/pa' ni un taco que Whisper no transcriba: son palabras estándar del guion mal pronunciadas que cambian el sentido del chiste (el número de plataformas es la premisa del episodio).",
+    "Todo lo demás del episodio está correcto: apertura en frío con título+lío desde fotograma 0, casa a los 13s sin texto, sin casa al cierre; 3 estancias con grupos distintos; los cinco aportan; giro de Rosa bien sembrado y resuelto por Neo; recuerdo del 522; enseñanza natural sin decir 'moraleja'; registro vulgar correcto salvo Neo; marca/isotipo 2026 correctos en insignia y tarjeta; audio técnico correcto (-13.88 LUFS, pico -1.44 dB, sin silencios largos); post con estructura de 3 líneas y cierre fijo correcto."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de las 3 frases afectadas en el estudio de voces (voz_disenada) -- 'Salen cuatro cobros distintos. ¡Cuatro!' (Sindy), '¿Cuatro? Pero si yo… solo veo una.' (Felipe) y 'Yo veo la del vecino. Gratis.' (Jambo) -- hasta que faster-whisper transcriba 'cuatro' y 'gratis' correctamente, y volver a renderizar/montar el episodio con montar_episodio.py + render_episodios.yml. No hace falta tocar guion ni el resto del vídeo.",
+  "fecha": "2026-11-30T09:11:17Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-11-30T09:09:43+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-11-30T09:09:43+00:00"
+  "render": "2026-11-30T09:09:43+00:00"
 }
