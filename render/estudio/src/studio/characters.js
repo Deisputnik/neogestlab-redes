@@ -2,24 +2,25 @@
 // Cada personaje se dibuja con los pies en (x, y) y una altura h. Boca sincronizada con la voz (open 0..1).
 
 import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2.js";
+import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, rodilla, extremidad } from "./animacion.js";
 
 const INK = "#161824";
 
 export const CHARACTERS = {
   // Ropa de ir por casa (orden del dueño 21/11 madrugada): sin corbata ni traje de oficina,
   // acorde al set "salón". Rosa en bata/casual, Felipe en camiseta vieja, Sindy en chándal.
-  rosa: { label: "Rosa Melano (jefa, humana)", kind: "human", skin: "#e8b48c", shirt: "#9c4f72", tie: null, hair: "#241418", belly: 0.92 },
-  felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05 },
-  sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
+  rosa: { label: "Rosa Melano (jefa, humana)", kind: "human", pants: "#3c3a52", shoes: "#2b2230", skin: "#e8b48c", shirt: "#9c4f72", tie: null, hair: "#241418", belly: 0.92 },
+  felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", pants: "#46505e", shoes: "#3a2c22", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05 },
+  sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", pants: "#2f5f86", shoes: "#e9e6e0", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
   neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
-  cliente: { label: "Cliente (humano)", kind: "human", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
-  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
+  cliente: { label: "Cliente (humano)", kind: "human", pants: "#2b2f3b", shoes: "#14151b", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
+  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
   bit: { label: "Bit (IA de trucos)", kind: "bot", body: "#caa13a", body2: "#7a5e1a", glow: "#ffe27a", shape: "ball" },
   // Jambo Reseco (vuelve al reparto 21/11, orden del dueño: tío chungo, de poca confianza, mal hablado).
   // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): pelo revuelto en greñas,
   // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
-  jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
+  jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
 
@@ -41,12 +42,8 @@ function fillStroke(ctx, fill, lw) {
   ctx.strokeStyle = INK;
   ctx.stroke();
 }
-// parpadeo determinista
-function blinkAmount(t, seed) {
-  const period = 3.1 + (seed % 7) * 0.37;
-  const ph = (t + seed * 0.73) % period;
-  return ph < 0.12 ? 1 - Math.abs(ph - 0.06) / 0.06 : 0;
-}
+// parpadeo determinista (franjas con azar fijo por semilla; ver animacion.js)
+const blinkAmount = (t, seed) => parpadeo(t, seed);
 
 // ---------- ojos y boca humanos ----------
 function humanEyes(ctx, u, expr, blink, lookX) {
@@ -85,28 +82,41 @@ function humanEyes(ctx, u, expr, blink, lookX) {
     ctx.restore();
   });
 }
-function humanMouth(ctx, u, expr, open, mustache, gapTeeth) {
+function humanMouth(ctx, u, expr, f, mustache, gapTeeth) {
   const my = -50 * u;
+  const open = f.open;
   ctx.save();
   if (open > 0.06) {
-    const h = (2 + open * 9) * u, w = (7 + open * 2) * u;
+    const h = (2 + open * 9) * u, w = 8.5 * f.wide * u;
     ctx.beginPath();
     ctx.ellipse(0, my + h * 0.25, w, h * 0.6, 0, 0, Math.PI * 2);
     fillStroke(ctx, "#5a1520", 1.4 * u);
     ctx.save();
     ctx.clip();
-    ctx.beginPath();
-    ctx.ellipse(0, my + h * 0.75, w * 0.6, h * 0.35, 0, 0, Math.PI * 2);
-    ctx.fillStyle = "#e0606a";
-    ctx.fill();
-    ctx.fillStyle = "#fff";
-    if (gapTeeth) {
-      // le faltan todos los dientes salvo 3: solo 3 piezas sueltas con huecos entre ellas
-      [-0.55, 0, 0.55].forEach((p) => ctx.fillRect(w * p - w * 0.11, my - h * 0.4, w * 0.22, h * 0.22));
-    } else {
-      ctx.fillRect(-w * 0.7, my - h * 0.4, w * 1.4, h * 0.22);
+    if (f.tongue > 0.05) {
+      ctx.beginPath();
+      ctx.ellipse(0, my + h * (f.tongue >= 0.95 && open < 0.7 ? 0.45 : 0.75), w * 0.6, h * 0.35 * (0.45 + 0.55 * f.tongue), 0, 0, Math.PI * 2);
+      ctx.fillStyle = "#e0606a";
+      ctx.fill();
+    }
+    if (f.teeth > 0.2) {
+      ctx.fillStyle = "#fff";
+      if (gapTeeth) {
+        // le faltan todos los dientes salvo 3: solo 3 piezas sueltas con huecos entre ellas
+        [-0.55, 0, 0.55].forEach((p) => ctx.fillRect(w * p - w * 0.11, my - h * 0.4, w * 0.22, h * 0.22));
+      } else {
+        ctx.fillRect(-w * 0.7, my - h * 0.4, w * 1.4, h * 0.22 * (0.6 + 0.4 * f.teeth));
+      }
+    }
+    if (f.lipBite > 0.5) { // F / V: el labio de abajo sube bajo los dientes de arriba
+      ctx.fillStyle = "#d98074";
+      ctx.fillRect(-w, my + h * 0.2, w * 2, h * 0.7);
     }
     ctx.restore();
+  } else if (f.press > 0.5) {
+    // labios apretados (P, B, M)
+    ctx.lineCap = "round"; ctx.lineWidth = 2.6 * u; ctx.strokeStyle = INK;
+    ctx.beginPath(); ctx.moveTo(-5.5 * u, my + 0.3 * u); ctx.lineTo(5.5 * u, my + 0.3 * u); ctx.stroke();
   } else {
     const curve = { feliz: 4, chulo: 2.5, enfadado: -2.5, triste: -3.5, cansado: -1, sorprendido: 0 }[expr] ?? 1;
     ctx.lineCap = "round";
@@ -129,22 +139,42 @@ function humanMouth(ctx, u, expr, open, mustache, gapTeeth) {
   ctx.restore();
 }
 
-function drawHuman(ctx, c, u, st) {
-  const { expr, open, blink, t, talking, lookX } = st;
-  const b = c.belly || 1;
-  // brazos (detrás del cuerpo)
-  const wave = talking ? Math.sin(t * 7) * 0.25 + 0.15 : 0;
+// brazo de dos tramos (hombro-codo-mano) con la pose de emoción y el gesto al hablar
+function limb(ctx, x0, y0, x1, y1, w, fill, ol) {
+  ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1);
+  ctx.strokeStyle = INK; ctx.lineWidth = w + 2 * ol; ctx.stroke();
+  ctx.strokeStyle = fill; ctx.lineWidth = w; ctx.stroke();
+  ctx.restore();
+}
+function drawArm(ctx, u, st, s, sx, sy, o) {
+  const { a, f } = brazo(st.pose, s, st.t, st.talk, st.energia, st.seed);
+  const L = extremidad(s, a, f, o.A * u, o.B * u);
+  ctx.save(); ctx.translate(sx, sy);
+  limb(ctx, 0, 0, L.ex, L.ey, o.w * u, o.upper, 1.7 * u);
+  limb(ctx, L.ex, L.ey, L.hx, L.hy, o.w2 * u, o.fore, 1.7 * u);
+  ctx.beginPath(); ctx.arc(L.hx, L.hy, o.hand * u, 0, Math.PI * 2); fillStroke(ctx, o.handFill, 1.6 * u);
+  ctx.restore();
+}
+function drawLegs(ctx, c, u, st, hipY, L) {
+  // dos piernas con rodilla (IK): la cadera sube/baja con la respiración y el rebote y los pies se quedan en el suelo
+  const human = c.kind === "human";
+  const pant = human ? c.pants || "#3d4350" : c.body2, shoe = human ? c.shoes || "#222" : c.body, w = (human ? 10 : 6.4) * u;
   [-1, 1].forEach((s) => {
-    ctx.save();
-    ctx.translate(s * 22 * u * b, -36 * u);
-    ctx.rotate(s * (0.18 + (s === 1 ? wave : 0)));
-    rr(ctx, -5 * u, 0, 10 * u, 30 * u, 5 * u);
-    fillStroke(ctx, c.suit ? "#3a3e4b" : c.shirt, 1.8 * u);
-    ctx.beginPath();
-    ctx.arc(0, 31 * u, 5 * u, 0, Math.PI * 2);
-    fillStroke(ctx, c.skin, 1.6 * u);
-    ctx.restore();
+    const hx = s * (human ? 9 : 8) * u, fx = s * (human ? 11 : 10) * u;
+    const k = rodilla(hx, hipY, fx, -3 * u, L * 0.52 * u, L * 0.52 * u, -s);
+    limb(ctx, hx, hipY, k.kx, k.ky, w, pant, 1.8 * u);
+    limb(ctx, k.kx, k.ky, fx, -3 * u, w * 0.95, pant, 1.8 * u);
+    ctx.beginPath(); ctx.ellipse(fx + s * 2.2 * u, -2.2 * u, (human ? 8.2 : 7) * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, shoe, 1.8 * u);
   });
+}
+
+function drawHuman(ctx, c, u, st) {
+  const { expr, blink, t, lookX } = st;
+  const b = c.belly || 1;
+  const manga = c.suit ? "#3a3e4b" : c.shirt;
+  const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit ? manga : c.skin, handFill: c.skin });
+  brazoHum(-1); // brazo lejano, detrás del torso
   // torso
   ctx.beginPath();
   ctx.moveTo(-22 * u * b, 0);
@@ -181,12 +211,14 @@ function drawHuman(ctx, c, u, st) {
   }
   // prenda con marca (opcional, solo si el personaje del spec lleva merch: true)
   if (st.merch) drawMerchChest(ctx, u, c.suit ? "#3a3e4b" : c.shirt, st.flip);
+  brazoHum(1); // brazo cercano, delante del torso
   // cuello
   rr(ctx, -6 * u, -48 * u, 12 * u, 8 * u, 3 * u);
   fillStroke(ctx, c.skin, 1.6 * u);
   // cabeza
   ctx.save();
-  ctx.translate(0, talking ? -Math.abs(Math.sin(t * 9)) * open * 1.5 * u : 0);
+  ctx.translate(0, st.talk ? -Math.abs(Math.sin(t * 9)) * st.forma.open * 1.5 * u : 0);
+  ctx.translate(0, -47 * u); ctx.rotate(st.headRot); ctx.translate(0, 47 * u); // la cabeza se inclina sobre el cuello
   // orejas
   [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 19 * u, -60 * u, 3.5 * u, 5 * u, 0, 0, Math.PI * 2); fillStroke(ctx, c.skin, 1.6 * u); });
   ctx.beginPath();
@@ -252,8 +284,11 @@ function drawHuman(ctx, c, u, st) {
       ctx.beginPath(); ctx.arc(Math.cos(a) * r * u * 1.05, (-62 + Math.sin(a) * r * 1.12) * u, 0.62 * u, 0, Math.PI * 2); ctx.fill();
     }
   }
-  humanMouth(ctx, u, expr, open, c.mustache, c.gapTeeth);
+  humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
   if (expr === "enfadado") { ctx.fillStyle = "rgba(220,60,60,0.18)"; ctx.beginPath(); ctx.ellipse(0, -60 * u, 18 * u, 19 * u, 0, 0, Math.PI * 2); ctx.fill(); }
+  if (expr === "feliz") { ctx.fillStyle = "rgba(255,120,130,0.3)"; [-1, 1].forEach((s2) => { ctx.beginPath(); ctx.ellipse(s2 * 12.5 * u, -54 * u, 4 * u, 2.6 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
+  if (expr === "sorprendido") { ctx.beginPath(); ctx.moveTo(20 * u, -80 * u); ctx.quadraticCurveTo(24 * u, -74 * u, 20 * u, -70 * u); ctx.quadraticCurveTo(16 * u, -74 * u, 20 * u, -80 * u); fillStroke(ctx, "#9fd8f5", 1.1 * u); }
+  if (expr === "triste") { ctx.beginPath(); ctx.ellipse(10 * u, -54 * u + ((t * 9) % 7) * u, 1.4 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#9fd8f5"; ctx.fill(); }
   if (expr === "cansado") { ctx.strokeStyle = "rgba(90,60,120,0.5)"; ctx.lineWidth = 1.4 * u; [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58 * u, 4 * u, 0.2, Math.PI - 0.2); ctx.stroke(); }); }
   ctx.restore();
   if (c.scruffy) {
@@ -266,7 +301,8 @@ function drawHuman(ctx, c, u, st) {
 
 // ---------- IAs (pantalla-cara brillante) ----------
 function botFace(ctx, c, u, st, cx, cy, w, h) {
-  const { expr, open, blink, lookX } = st;
+  const { expr, blink, lookX } = st;
+  const fb = st.forma, open = fb.open;
   rr(ctx, cx - w / 2, cy - h / 2, w, h, h * 0.32);
   fillStroke(ctx, "#0e1220", 1.8 * u);
   ctx.save();
@@ -298,7 +334,9 @@ function botFace(ctx, c, u, st, cx, cy, w, h) {
   });
   const my = cy + h * 0.22;
   if (open > 0.06) {
-    ctx.beginPath(); ctx.ellipse(cx, my, (5 + open * 2) * u, (1 + open * 5) * u, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(cx, my, (5.5 * fb.wide + (open > 0.5 ? 0.4 : 0)) * u, (1 + open * 5) * u, 0, 0, Math.PI * 2); ctx.fill();
+  } else if (fb.press > 0.5) {
+    ctx.lineWidth = 2.8 * u; ctx.beginPath(); ctx.moveTo(cx - 5 * u, my); ctx.lineTo(cx + 5 * u, my); ctx.stroke();
   } else {
     const curve = { feliz: 4, chulo: 2, enfadado: -3, triste: -3.5, cansado: -1 }[expr] ?? 1.5;
     ctx.lineWidth = 2.4 * u;
@@ -318,29 +356,24 @@ function botFace(ctx, c, u, st, cx, cy, w, h) {
   }
 }
 
+// los robots ya no flotan: el cuerpo sube y baja un poco sobre las piernas (la sombra y las piernas las pone drawCharacter)
+const botHover = (c, t, u) => Math.sin(t * 2.2 + (c.shape === "ball" ? 1 : 0)) * 1.2 * u;
 function drawBot(ctx, c, u, st) {
-  const { t, talking, open } = st;
-  const hover = Math.sin(t * 2.2 + (c.shape === "ball" ? 1 : 0)) * 1.8 * u;
+  const { t, talk } = st;
+  const hover = botHover(c, t, u);
+  const brazoBot = (s, sx, sy, A, B, w) => drawArm(ctx, u, st, s, s * sx * u, sy * u, { A, B, w, w2: w * 0.9, hand: w * 0.62, upper: c.body2, fore: c.body2, handFill: c.body });
   ctx.save();
-  ctx.translate(0, hover - (talking ? Math.abs(Math.sin(t * 9)) * open * 1.5 * u : 0));
-  // sombra en el suelo
-  ctx.save();
-  ctx.translate(0, -hover);
-  ctx.beginPath(); ctx.ellipse(0, 0, 18 * u, 3 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fill();
-  ctx.restore();
+  ctx.translate(0, hover - (talk ? Math.abs(Math.sin(t * 9)) * st.forma.open * 1.5 * u : 0));
   const grad = (y0, y1) => { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, c.body); g.addColorStop(1, c.body2); return g; };
   if (c.shape === "ball") {
-    // brazos
-    [-1, 1].forEach((s) => {
-      ctx.save(); ctx.translate(s * 25 * u, -38 * u); ctx.rotate(s * (0.5 + (talking && s === 1 ? Math.sin(t * 7) * 0.4 : 0)));
-      rr(ctx, -3.5 * u, 0, 7 * u, 20 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
-    });
+    brazoBot(-1, 26, -38, 14, 13, 7);
     ctx.beginPath(); ctx.arc(0, -40 * u, 30 * u, 0, Math.PI * 2);
     fillStroke(ctx, grad(-70 * u, -10 * u), 2.2 * u);
     ctx.beginPath(); ctx.ellipse(-10 * u, -58 * u, 8 * u, 5 * u, -0.5, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.fill();
     // pies
     [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 10 * u, -8 * u, 7 * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, c.body2, 1.6 * u); });
     botFace(ctx, c, u, st, 0, -42 * u, 38 * u, 26 * u);
+    brazoBot(1, 26, -38, 14, 13, 7);
     if (c.headband) {
       ctx.save(); ctx.beginPath(); ctx.arc(0, -40 * u, 30 * u, 0, Math.PI * 2); ctx.clip();
       ctx.fillStyle = "#d8283a"; ctx.fillRect(-32 * u, -66 * u, 64 * u, 7 * u); ctx.fillStyle = "#fff"; ctx.fillRect(-32 * u, -62.5 * u, 64 * u, 1.4 * u);
@@ -352,10 +385,7 @@ function drawBot(ctx, c, u, st) {
       rr(ctx, -4 * u, -19 * u, 8 * u, 5 * u, 2 * u); fillStroke(ctx, "#cfd6e2", 1.2 * u);
     }
   } else if (c.shape === "folder") {
-    [-1, 1].forEach((s) => {
-      ctx.save(); ctx.translate(s * 22 * u, -40 * u); ctx.rotate(s * (0.35 + (talking && s === 1 ? Math.sin(t * 7) * 0.35 : 0)));
-      rr(ctx, -3.5 * u, 0, 7 * u, 22 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
-    });
+    brazoBot(-1, 24, -40, 15, 14, 7);
     // pestaña de carpeta
     rr(ctx, -24 * u, -84 * u, 20 * u, 10 * u, 3 * u); fillStroke(ctx, c.body2, 1.8 * u);
     rr(ctx, -24 * u, -78 * u, 48 * u, 70 * u, 6 * u); fillStroke(ctx, grad(-78 * u, -8 * u), 2.2 * u);
@@ -365,12 +395,10 @@ function drawBot(ctx, c, u, st) {
     for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-16 * u, -26 * u + i * 5 * u); ctx.lineTo(16 * u, -26 * u + i * 5 * u); ctx.stroke(); }
     [-1, 1].forEach((s) => { rr(ctx, s * 10 * u - 5 * u, -9 * u, 10 * u, 9 * u, 3 * u); fillStroke(ctx, c.body2, 1.6 * u); });
     botFace(ctx, c, u, st, 0, -54 * u, 38 * u, 26 * u);
+    brazoBot(1, 24, -40, 15, 14, 7);
   } else {
     // cápsula (Jupillo)
-    [-1, 1].forEach((s) => {
-      ctx.save(); ctx.translate(s * 20 * u, -44 * u); ctx.rotate(s * (0.3 + (talking && s === 1 ? Math.sin(t * 7) * 0.4 : 0)));
-      rr(ctx, -3.5 * u, 0, 7 * u, 22 * u, 3.5 * u); fillStroke(ctx, c.body2, 1.6 * u); ctx.restore();
-    });
+    brazoBot(-1, 21, -46, 15, 14, 7);
     rr(ctx, -20 * u, -86 * u, 40 * u, 78 * u, 20 * u);
     fillStroke(ctx, grad(-86 * u, -8 * u), 2.2 * u);
     ctx.beginPath(); ctx.ellipse(-9 * u, -74 * u, 6 * u, 3.5 * u, -0.4, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.3)"; ctx.fill();
@@ -378,39 +406,58 @@ function drawBot(ctx, c, u, st) {
     if (c.antenna) {
       ctx.lineWidth = 1.8 * u; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(0, -86 * u); ctx.lineTo(0, -96 * u); ctx.stroke();
       ctx.save(); ctx.shadowColor = c.glow; ctx.shadowBlur = 10 * u;
-      ctx.beginPath(); ctx.arc(0, -98 * u, 3.4 * u, 0, Math.PI * 2); ctx.fillStyle = talking ? c.glow : "#ffd5f0"; ctx.fill(); ctx.restore();
+      ctx.beginPath(); ctx.arc(0, -98 * u, 3.4 * u, 0, Math.PI * 2); ctx.fillStyle = talk > 0.3 ? c.glow : "#ffd5f0"; ctx.fill(); ctx.restore();
     }
     botFace(ctx, c, u, st, 0, -62 * u, 32 * u, 26 * u);
+    brazoBot(1, 21, -46, 15, 14, 7);
   }
   ctx.restore();
 }
 
 /**
- * Dibuja un personaje. opts: { x, y (pies), h, expr, open, t, talking, flip, seed }
+ * Dibuja un personaje de CUERPO ENTERO (pies en (x, y), altura total h): piernas con rodilla, tronco que respira y se balancea,
+ * brazos de dos tramos que gesticulan al hablar, cabeza que se inclina y postura según la emoción (animacion.js).
+ * opts: { x, y (pies), h, expr, open, forma (visema de Rhubarb ya mezclado, opcional), talk (0..1 suave), t, talking, flip, seed, lookX, merch }
  */
 export function drawCharacter(ctx, who, o) {
   const c = CHARACTERS[who];
   if (!c) return;
-  const u = o.h / 100;
+  const human = c.kind === "human";
+  const K = human ? 0.75 : 0.78, LEG = human ? 36 : 24;   // el diseño de busto se reduce para dejar sitio a las piernas
+  const u = (o.h / 100) * K;
+  const t = o.t || 0, seed = o.seed || 1;
+  const expr = o.expr || "neutral";
+  const pose = poseDe(expr);
+  const open = clamp(o.open || 0);
+  const forma = o.forma || formaDeApertura(open);
+  const talk = o.talk != null ? clamp(o.talk) : (o.talking ? 1 : 0);
+  const bal = balanceo(pose, t, seed);
   const st = {
-    expr: o.expr || "neutral",
-    open: clamp(o.open || 0),
-    blink: blinkAmount(o.t || 0, o.seed || 1),
-    t: o.t || 0,
+    expr, open, forma, talk, pose, seed, t,
+    energia: open,
     talking: !!o.talking,
+    blink: blinkAmount(t, seed),
     lookX: o.lookX ?? 0,
     merch: !!o.merch,
     flip: !!o.flip,
+    // cabeza: postura de la emoción + deriva lenta + asentimiento al hablar (movimiento secundario, va con retraso respecto al tronco)
+    headRot: pose.head + Math.sin(t * 1.3 + seed) * 0.02 + talk * Math.sin(t * 3.3 + seed * 2) * (0.018 + 0.03 * open) - bal.sway * 0.8,
   };
   ctx.save();
   ctx.translate(o.x, o.y);
-  // respiración / entrada
-  const breathe = 1 + Math.sin((o.t || 0) * 1.8 + (o.seed || 1)) * 0.008;
-  ctx.scale(o.flip ? -breathe : breathe, 1 / breathe);
-  if (o.flip) st.lookX = -st.lookX;
+  if (o.flip) { ctx.scale(-1, 1); st.lookX = -st.lookX; }
   ctx.lineJoin = "round";
-  if (c.kind === "human") drawHuman(ctx, c, u, st);
-  else drawBot(ctx, c, u, st);
+  // sombra de contacto en el suelo
+  ctx.beginPath(); ctx.ellipse(0, 0, (human ? 24 : 21) * u, 3.6 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fill();
+  // cadera: baja con la postura (cansado/triste), sube y baja al respirar y rebota si está alegre
+  const hover = human ? 0 : botHover(c, t, u);
+  const hipY = -LEG * u * (1 - pose.drop) + (bal.resp - 0.5) * 0.6 * u + bal.rebote * 1.6 * u * -1;
+  drawLegs(ctx, c, u, st, hipY + hover - (human ? 0 : 3 * u), LEG);
+  ctx.translate(0, hipY);
+  ctx.rotate(pose.lean * 0.9 + bal.sway);                  // el tronco se inclina sobre la cadera
+  const e = 1 + (bal.resp - 0.5) * 0.016 * pose.breath;     // respiración: el torso se estira/encoge un pelín
+  ctx.scale(1, e);
+  if (human) drawHuman(ctx, c, u, st); else drawBot(ctx, c, u, st);
   ctx.restore();
 }
 

@@ -1,6 +1,7 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
+import { formaBoca, formaDeApertura } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag } from "./characters";
 import { voiceEnvelope } from "./audio";
 
@@ -738,6 +739,22 @@ function mouthOpen(scene, lt, cache) {
   return w ? 0.45 + 0.4 * Math.abs(Math.sin(vt * 18)) : 0;
 }
 
+// Sincronía de labios (Rhubarb): voice.visemes = [[ini, fin, "A".."H"|"X"], ...] en segundos desde el inicio del audio.
+// Sin visemas (Rhubarb no disponible o falló) devuelve null y el personaje usa la apertura por envolvente de siempre.
+function mouthForma(scene, lt) {
+  const v = scene.voice;
+  if (!v?.url || !Array.isArray(v.visemes) || !v.visemes.length) return null;
+  const vt = lt - (v.offset ?? 0.25);
+  return formaBoca(v.visemes, vt);
+}
+// 0..1 suave: 1 mientras suena la réplica (rampas de 0,15 s), para que los gestos de brazos entren y salgan sin saltos.
+function talkLevel(scene, lt) {
+  const v = scene.voice;
+  if (!v?.url) return 0;
+  const vt = lt - (v.offset ?? 0.25), d = v.duration || 0;
+  return Math.max(0, Math.min(1, Math.min(vt + 0.05, d + 0.1 - vt) / 0.15));
+}
+
 // Escena con decorado ilustrado, personajes y plano de cámara.
 function drawStage(ctx, item, lt, W, H, cache, absT) {
   const { scene, dur, index } = item;
@@ -746,26 +763,32 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   const speakerId = scene.voice?.speaker || (scene.voice?.url ? chars.find((c) => c.talking !== false)?.who : null);
   const speaker = chars.find((c) => c.who === speakerId);
   const vertical = H > W;
-  const feetY = H * (vertical ? 0.97 : 1.0);
+  // CUERPO ENTERO (30/11/2026): los personajes llevan piernas y brazos; el encuadre ya no recorta los pies. «scene.cuerpo === false» vuelve al
+  // plano de busto anterior (zoom 1,25/1,7 con los pies fuera de cuadro).
+  const cuerpo = scene.cuerpo !== false;
+  const feetY = H * (vertical ? (cuerpo ? 0.95 : 0.97) : 1.0);
   const crowd = chars.length >= 3 ? 0.78 : 1;
-  const ch = H * (vertical ? 0.6 : 0.72) * crowd;
+  const ch = H * (vertical ? 0.6 : 0.72) * crowd * (cuerpo ? 1.04 : 1);
   // plano de cámara
   let shot = scene.shot || "auto";
   if (shot === "auto") shot = chars.length <= 1 ? "medio" : speaker ? (index % 3 === 0 ? "general" : "primerplano") : "general";
-  const zoom = { general: 1, medio: 1.25, primerplano: 1.7 }[shot] || 1;
+  const zoom = (cuerpo ? { general: 1, medio: 1.1, primerplano: chars.length > 1 ? 1.2 : 1.3 } : { general: 1, medio: 1.25, primerplano: 1.7 })[shot] || 1;
   const focusX = (speaker ? speaker.x : chars.length ? chars.reduce((a, c) => a + (c.x ?? 0.5), 0) / chars.length : 0.5) * W;
-  const focusY = feetY - ch * (zoom > 1.4 ? 0.72 : 0.55);
+  const focusY = feetY - ch * (cuerpo ? 0.5 : zoom > 1.4 ? 0.72 : 0.55);
   const push = 1 + 0.035 * easeInOut(clamp(lt / Math.max(dur, 0.1)));
   const s = zoom * push;
   ctx.save();
   if (s > 1.001) {
     const tx = clamp(W / 2 - focusX * s, W - W * s, 0);
-    const ty = clamp(H * (vertical ? 0.42 : 0.5) - focusY * s, H - H * s, 0);
+    let ty = clamp(H * (vertical ? 0.42 : 0.5) - focusY * s, H - H * s, 0);
+    if (cuerpo) ty = Math.min(ty, H * 0.992 - feetY * s); // los pies siempre dentro del cuadro
     ctx.translate(tx, ty);
     ctx.scale(s, s);
   }
   drawSet(ctx, bg.set || "oficina", W, H, absT, { night: isSet3d(bg.set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
   const open = mouthOpen(scene, lt, cache);
+  const forma = mouthForma(scene, lt);
+  const talk = talkLevel(scene, lt);
   const introChars = [];
   chars.forEach((c, i) => {
     const isSpk = c.who === speakerId;
@@ -778,6 +801,8 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
       expr: c.expr || "neutral",
       open: isSpk ? open : 0,
       talking: isSpk && open > 0.05,
+      forma: isSpk ? forma : null,
+      talk: isSpk ? talk : 0,
       t: absT,
       flip: c.flip ?? ((c.x ?? 0.5) > 0.5),
       seed: i + 1,
