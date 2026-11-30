@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-30 20:10 UTC · 16 piezas paradas.
+Actualizado: 2026-11-30 20:21 UTC · 16 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Creador 3, Cuota 5, Supervisor 6
+Por rol: Creador 5, Cuota 5, Supervisor 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -13,8 +13,8 @@ Por rol: Calidad 2, Creador 3, Cuota 5, Supervisor 6
 | sale en < 72 h | 543_jambo_suscripciones_fantasma | 2026-11-30T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 7 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 544_jambo_cita_previa_medico | 2026-12-01T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-01T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | rec541_gancho0_termostato_invierno | 2026-12-02T09:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 72 h | rec539_gancho0_clave_wifi | 2026-12-02T11:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | rec541_gancho0_termostato_invierno | 2026-12-02T09:30:00+01:00 | rechazada | Creador | Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una cuarta parte del tramo) sin texto en pantalla; en un gancho de 15-25 s pensado para retener el scroll, un plano estático tan largo nada más | CREADOR: volver a herramientas/recortes.py y elegir un tramo (o recortar los tiempos ini_s/fin_s dentro de la escena 'gancho') que no incluya el plano fijo de casa de más de 2 s en mitad del recorte; si hace falta, mover el corte para que el plano de casa qued |
+| sale en < 72 h | rec539_gancho0_clave_wifi | 2026-12-02T11:30:00+01:00 | rechazada | Creador | Vídeo y audio correctos: 17.41 s (dentro de 15-25 s), 1080x1920, -14.37 LUFS / pico -1.34 dB, sin silencios largos.; El corte respeta las réplicas completas: arranca con la frase de Rosa desde 0s y cierra tras la frase de Sindy '...chupando del router del terc | ver calidad.json |
 | sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 548_jambo_tupper_lentejas_congelador | 2026-12-02T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
