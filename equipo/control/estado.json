@@ -1,21 +1,23 @@
 {
- "hora_utc": "2026-11-30 01:37 UTC",
+ "hora_utc": "2026-11-30 04:12 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-11-30T04:12:23Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
+  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-11-29T19:15:04Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "547_jambo_menu_semanal_caducado"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-11-29T19:36:14Z",
    "regla": "R7",
@@ -106,6 +108,15 @@
     "549_jambo_robot_aspirador_billete"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-11-30T04:12:23Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -116,7 +127,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 10.0,
+   "horas_para_salir": 7.5,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 9 réplicas del reparto (7 ya guardada",
    "regla": "ESPERA"
   },
@@ -125,7 +136,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 11.9,
+   "horas_para_salir": 9.3,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
    "regla": "ESPERA"
   },
@@ -134,7 +145,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 13.9,
+   "horas_para_salir": 11.3,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 2 de 8 réplicas del reparto (6 ya guardada",
    "regla": "ESPERA"
   },
@@ -143,7 +154,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 17.0,
+   "horas_para_salir": 14.5,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 4 de 9 réplicas del reparto (5 ya guardada",
    "regla": "ESPERA"
   },
@@ -152,7 +163,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.9,
+   "horas_para_salir": 16.3,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -161,7 +172,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 35.0,
+   "horas_para_salir": 32.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
@@ -170,7 +181,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 37.9,
+   "horas_para_salir": 35.3,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -179,7 +190,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 41.0,
+   "horas_para_salir": 38.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -188,7 +199,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 42.9,
+   "horas_para_salir": 40.3,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -197,7 +208,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 58.0,
+   "horas_para_salir": 55.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -206,7 +217,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 59.9,
+   "horas_para_salir": 57.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -215,7 +226,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 61.9,
+   "horas_para_salir": 59.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -322,6 +333,6 @@
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
   "R4:ciclo.yml": "2026-11-29T20:01:12Z",
   "R7:render_episodios.yml": "2026-11-30T01:21:15Z",
-  "R8:guionista_gemini.yml": "2026-11-30T00:17:09Z"
+  "R8:guionista_gemini.yml": "2026-11-30T04:12:23Z"
  }
 }
