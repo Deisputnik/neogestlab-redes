@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "Vídeo, audio, corte, tarjeta de cierre y texto del post cumplen el estándar de recorte (15.19s, 1080x1920, -14.58 LUFS, pico -1.48 dBFS, corte limpio en silencio sin cortar palabras, tarjeta con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil', texto de 3 líneas con pregunta y cierre de prueba gratuita correctos).",
+    "Título de YouTube excede el límite de 45 caracteres + ' #Shorts' exigido por el punto (7) del encargo: 'Así empieza: llega la derrama por goteras 👀 #Shorts' tiene más de 50 caracteres antes de '#Shorts'."
+  ],
+  "como_arreglarlo": "CREADOR: solo hay que tocar el texto del post.json (no hace falta rehacer vídeo ni guion). Acortar post.youtube.titulo a ≤45 caracteres + ' #Shorts', por ejemplo: 'Llega la derrama por goteras 👀 #Shorts' (39 car. + #Shorts). Revisar también que no rompa otros campos del bloque youtube.",
+  "fecha": "2026-11-30T19:12:06Z",
+  "revisor": "Calidad (API)"
+}

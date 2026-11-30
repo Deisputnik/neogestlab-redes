@@ -1,7 +1,11 @@
 {
-  "aprobado": true,
-  "nota": 92,
-  "motivos": [],
-  "fecha": "2026-11-30T19:10:27Z",
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Ritmo roto en mitad del recorte de 16 s: entre t=3.3s y t=5.42s (y visualmente hasta t=7.99s) hay un plano de la casa por fuera, estático y sin texto ni diálogo, que ocupa más de 2 s dentro de un tramo que ya es muy corto (gancho de 15-25 s). En un recorte pensado para 'detener el scroll' en los primeros segundos, este hueco de silencio/plano fijo nada más arrancar el gancho rompe la retención y no aporta remate ni avance de la gracia.",
+    "El tramo deja el conflicto abierto (Rosa indignada por el termostato) sin ningún golpe que lo resuelva o lo remate dentro del propio recorte: el espectador se queda con el planteamiento pero el 'gag' de Felipe sobre el mercurio no cierra la gracia por sí solo fuera de contexto del episodio completo, quedando el chiste a medias.",
+    "El hablante interno de la escena 1 aparece como 'conchaqueton' en recorte.json, un identificador que no coincide con ningún personaje reconocible del reparto citado en la biblia (Rosa, Felipe, Sindy, Jambo, Neo); no se puede verificar que la réplica pertenezca a quien post.json/recorte.json dan por hecho."
+  ],
+  "fecha": "2026-11-30T19:12:13Z",
   "revisor": "Calidad (API)"
 }
