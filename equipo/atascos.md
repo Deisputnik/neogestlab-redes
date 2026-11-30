@@ -1,14 +1,14 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-11-30 12:10 UTC · 12 piezas paradas.
+Actualizado: 2026-11-30 13:11 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Creador 1, Cuota 5, Supervisor 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
+| sale en < 24 h | 709_patinete_al_dia_tutorial | 2026-12-01T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65s), solo aparece el texto plano 'By Neogest Lab' sobre fondo degradado. No se ve en ningún momento el isotipo 'N' de circuitos del kit 2026  | CREADOR: (1) Re-renderizar con la plantilla de cierre vigente que incluya el isotipo 2026 completo (N de circuitos + rótulo + 'By Neogest Lab' + 'Enlace en el perfil'), igual que en piezas ya aprobadas con esa tarjeta; revisar también que la insignia pequeña a |
 | sale en < 72 h | 540_jambo_suscripcion_gimnasio | 2026-11-30T14:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 543_jambo_suscripciones_fantasma | 2026-11-30T21:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 709_patinete_al_dia_tutorial | 2026-12-01T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65s), solo aparece el texto plano 'By Neogest Lab' sobre fondo degradado. No se ve en ningún momento el isotipo 'N' de circuitos del kit 2026  | CREADOR: (1) Re-renderizar con la plantilla de cierre vigente que incluya el isotipo 2026 completo (N de circuitos + rótulo + 'By Neogest Lab' + 'Enlace en el perfil'), igual que en piezas ya aprobadas con esa tarjeta; revisar también que la insignia pequeña a |
 | sale en < 72 h | 544_jambo_cita_previa_medico | 2026-12-01T16:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-01T21:30:00+01:00 | espera_voz | Cuota | gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 547_jambo_menu_semanal_caducado | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
