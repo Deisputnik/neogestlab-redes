@@ -1,0 +1,3207 @@
+{
+ "generado": "2026-11-30T15:51:48+00:00",
+ "ventana_dias": 60,
+ "min_edad_h": 6,
+ "fuentes": {
+  "instagram": "ok (29 piezas, estadisticas.json de 2026-11-30T14:14:56+00:00)",
+  "youtube": "omitida (--sin-red)",
+  "facebook": "omitida (--sin-red)",
+  "tiktok": "omitida (--sin-red)"
+ },
+ "nota_llm": "--sin-llm: solo estadística",
+ "analisis": {
+  "instagram": {
+   "n": 26,
+   "vph_medio": 0.81,
+   "vistas_medias": 67.3,
+   "pct_visto_medio": null,
+   "comentarios_medios": 0.0,
+   "grupos": [
+    {
+     "rasgo": "tipo",
+     "valor": "promo_o_otro",
+     "n": 11,
+     "vph": 0.22,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.27,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "jambo",
+     "n": 15,
+     "vph": 1.24,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.54,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "felipe",
+     "n": 3,
+     "vph": 0.42,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.52,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "sindy",
+     "n": 2,
+     "vph": 0.4,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.5,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "rosa",
+     "n": 8,
+     "vph": 1.88,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.32,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "familia",
+     "n": 1,
+     "vph": 10.21,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 12.65,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "ocio_y_viajes",
+     "n": 1,
+     "vph": 3.05,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.78,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 2,
+     "vph": 0.16,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.2,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "afirmacion_imposible",
+     "n": 2,
+     "vph": 0.21,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.26,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "conflicto_en_marcha",
+     "n": 1,
+     "vph": 10.21,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 12.65,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "amenaza_con_plazo",
+     "n": 1,
+     "vph": 3.05,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.78,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon",
+     "n": 11,
+     "vph": 0.35,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.43,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 1,
+     "vph": 10.21,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 12.65,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "portal",
+     "n": 1,
+     "vph": 3.05,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 3.78,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "tarde(13-17)",
+     "n": 8,
+     "vph": 0.48,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.6,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "mañana(8-12)",
+     "n": 6,
+     "vph": 0.42,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.52,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "noche(18-23)",
+     "n": 9,
+     "vph": 1.42,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.76,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "madrugada(0-7)",
+     "n": 3,
+     "vph": 0.62,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.77,
+     "fiabilidad": "N pequeño (<8)"
+    }
+   ],
+   "ganadores": [
+    {
+     "rasgo": "protagonista",
+     "valor": "rosa",
+     "n": 8,
+     "vph": 1.88,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.32,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "noche(18-23)",
+     "n": 9,
+     "vph": 1.42,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.76,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "jambo",
+     "n": 15,
+     "vph": 1.24,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.54,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "franja_hora",
+     "valor": "madrugada(0-7)",
+     "n": 3,
+     "vph": 0.62,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.77,
+     "fiabilidad": "N pequeño (<8)"
+    }
+   ],
+   "perdedores": [
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 2,
+     "vph": 0.16,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.2,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "afirmacion_imposible",
+     "n": 2,
+     "vph": 0.21,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.26,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "tipo",
+     "valor": "promo_o_otro",
+     "n": 11,
+     "vph": 0.22,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.27,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "salon",
+     "n": 11,
+     "vph": 0.35,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.43,
+     "fiabilidad": "N aceptable"
+    }
+   ],
+   "mejores": [
+    {
+     "slug": "536_jambo_disfraz_para_manana",
+     "titulo": "CUANDO EL DISFRAZ ES PARA MAÑANA",
+     "vph": 10.21,
+     "vistas": 442,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "familia",
+      "gancho_tipo": "conflicto_en_marcha",
+      "franja_hora": "noche(18-23)"
+     }
+    },
+    {
+     "slug": "538_jambo_boda_primo_coche",
+     "titulo": "CUANDO LA BODA ES EN OTRA PROVINCIA",
+     "vph": 3.05,
+     "vistas": 146,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "ambito": "ocio_y_viajes",
+      "gancho_tipo": "amenaza_con_plazo",
+      "franja_hora": "tarde(13-17)"
+     }
+    },
+    {
+     "slug": "802_recepcionista_que_hace",
+     "titulo": "Son las diez de la noche y suena el teléfono.",
+     "vph": 1.14,
+     "vistas": 34,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "mañana(8-12)"
+     }
+    }
+   ],
+   "peores": [
+    {
+     "slug": "517_jambo_concha_cobro",
+     "titulo": "Concha le debe tres meses a Rosa y siempre paga «la semana que viene». Rosa, Felipe, Jambo",
+     "vph": 0.04,
+     "vistas": 6,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "rosa",
+      "franja_hora": "tarde(13-17)"
+     }
+    },
+    {
+     "slug": "408_medicator_pastilla_reel",
+     "titulo": "Mamá: «¿ya me tomé la pastilla?»",
+     "vph": 0.04,
+     "vistas": 7,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "tarde(13-17)"
+     }
+    },
+    {
+     "slug": "405_gh_plus_demo_reel",
+     "titulo": "POV: se te pasó pagar el seguro del coche. ¿Y si la app te lo avisara en rojo?",
+     "vph": 0.04,
+     "vistas": 7,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "franja_hora": "noche(18-23)"
+     }
+    }
+   ]
+  },
+  "youtube": {
+   "n": 0
+  },
+  "facebook": {
+   "n": 0
+  },
+  "tiktok": {
+   "n": 0
+  }
+ },
+ "piezas": [
+  {
+   "slug": "001_baile_1518",
+   "publicado": "2026-11-05T21:46:06",
+   "titulo": "En 1518, una ciudad entera no podía dejar de bailar.",
+   "ids": {
+    "instagram": "17996499894053316",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "013_claude_gratis",
+   "publicado": "2026-11-07T21:04:15+00:00",
+   "titulo": "Cómo usar Claude gratis: 3 cosas que casi nadie usa 👇",
+   "ids": {
+    "instagram": "17980873539135416",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "014_formula_prompt",
+   "publicado": "2026-11-07T21:05:48+00:00",
+   "titulo": "Si ChatGPT te contesta fatal, prueba este prompt de 4 piezas ✍️",
+   "ids": {
+    "instagram": "18114456071177223",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "015_resumir_correo",
+   "publicado": "2026-11-07T20:56:04+00:00",
+   "titulo": "Cómo resumir un correo larguísimo con ChatGPT, Gemini o Claude (gratis) 📩",
+   "ids": {
+    "instagram": "18119170952012543",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "016_filtro_facturas",
+   "publicado": "2026-11-07T21:07:11+00:00",
+   "titulo": "Cómo ordenar Gmail automáticamente con un filtro (gratis, sin IA) 🗂️",
+   "ids": {
+    "instagram": "18015411647992201",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "101_errores_prompt",
+   "publicado": "2026-11-08T14:11:18+00:00",
+   "titulo": "Deja de pedirle así las cosas a la IA.",
+   "ids": {
+    "instagram": "18032685833879685",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "102_formula_prompt",
+   "publicado": "2026-11-09T10:22:47+00:00",
+   "titulo": "Con esta fórmula la IA por fin te entiende.",
+   "ids": {
+    "instagram": "17975553504173968",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 11,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "103_tareas_casa_ia",
+   "publicado": "2026-11-08T17:07:58+00:00",
+   "titulo": "5 tareas pesadas que ChatGPT, Claude o Gemini hacen por ti (prompts incluidos).",
+   "ids": {
+    "instagram": "17892903792456559",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "104_ia_negocio",
+   "publicado": "2026-11-14T16:24:50+00:00",
+   "titulo": "¿Tu negocio aún no usa IA? Empieza por aquí.",
+   "ids": {
+    "instagram": "18340983493303000",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 17,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "105_reformas_presupuestos",
+   "publicado": "2026-11-08T14:12:06+00:00",
+   "titulo": "¿Pasas los presupuestos al Excel por la noche?",
+   "ids": {
+    "instagram": "17915734986471387",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "106_comerciales_ruta",
+   "publicado": "2026-11-08T21:15:57+00:00",
+   "titulo": "¿Improvisas cada día tu ruta de visitas?",
+   "ids": {
+    "instagram": "18009506007004960",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "107_catalogo_stock_reel",
+   "publicado": "2026-11-24T13:12:47+00:00",
+   "titulo": "¿Sigues apuntando el stock a mano?",
+   "ids": {
+    "instagram": "17970110802216546",
+    "youtube": "2OZkBQ0hw_A",
+    "facebook": "1668377601658392"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 14,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 14,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 7.548,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 7
+    }
+   }
+  },
+  {
+   "slug": "108_cobrar_facturas_reel",
+   "publicado": "2026-11-23T11:09:54+00:00",
+   "titulo": "Factura enviada. ¿Y el cobro?",
+   "ids": {
+    "instagram": "17881559895561196",
+    "youtube": "3NQcIqVpjYE",
+    "facebook": "2542169616267443"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 8,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.557,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 7
+    }
+   }
+  },
+  {
+   "slug": "109_gestion7d_stock_voces",
+   "publicado": "2026-11-26T15:27:46+00:00",
+   "titulo": "¿Apuntas el stock en una libreta o en la cabeza?",
+   "ids": {
+    "instagram": "18186668863430938",
+    "youtube": "tsmF9CycwPQ",
+    "facebook": "2981166972222806"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 16,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 13,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 10.892,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 7
+    }
+   }
+  },
+  {
+   "slug": "110_gestion7d_cobro_voces",
+   "publicado": "2026-11-26T14:11:32+00:00",
+   "titulo": "Factura enviada... ¿y el cobro?",
+   "ids": {
+    "instagram": "18123872197973521",
+    "youtube": "4yT2Lf_VkzQ",
+    "facebook": "1696792515183592"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 8,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.877,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 6
+    }
+   }
+  },
+  {
+   "slug": "201_medicator_carrusel",
+   "publicado": "2026-11-08T18:19:43+00:00",
+   "titulo": "¿Ya te tomaste la pastilla o no? 💊",
+   "ids": {
+    "instagram": "18349307488255378",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 19,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "201_medicator_historia1",
+   "publicado": "2026-11-08T17:45:29+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18110402690576073",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "201_medicator_historia2",
+   "publicado": "2026-11-10T14:42:34+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18073161437782141",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "201_medicator_historia3",
+   "publicado": "2026-11-11T17:11:45+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17993834718114561",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "201_medicator_reel",
+   "publicado": "2026-11-09T12:51:45+00:00",
+   "titulo": "Pastillas y citas, con letra grande 💊",
+   "ids": {
+    "instagram": "17865814698695210",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "202_gestion_integral_7d_carrusel",
+   "publicado": "2026-11-11T17:13:45+00:00",
+   "titulo": "¿Tu ruta de visitas sigue en papel? 🚗",
+   "ids": {
+    "instagram": "18355798099217485",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "202_gestion_integral_7d_historia1",
+   "publicado": "2026-11-08T20:34:24+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17958665358274393",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "202_gestion_integral_7d_historia2",
+   "publicado": "2026-11-11T21:02:58+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18020400752949552",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "202_gestion_integral_7d_historia3",
+   "publicado": "2026-11-12T20:41:30+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17955550299069917",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "202_gestion_integral_7d_reel",
+   "publicado": "2026-11-08T17:46:57+00:00",
+   "titulo": "De la ruta del día a la factura cobrada 🚗",
+   "ids": {
+    "instagram": "18230867386335197",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "203_studio_beats_pro_carrusel",
+   "publicado": "2026-11-12T16:26:08+00:00",
+   "titulo": "¿Tienes letras pero no tienes estudio? 🎤",
+   "ids": {
+    "instagram": "18159089551472345",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 17,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "203_studio_beats_pro_historia1",
+   "publicado": "2026-11-09T08:36:09+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18061434770560237",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "203_studio_beats_pro_historia2",
+   "publicado": "2026-11-12T08:37:09+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17873986656648520",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "203_studio_beats_pro_historia3",
+   "publicado": "2026-11-12T14:38:56+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18117178136113555",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "203_studio_beats_pro_reel",
+   "publicado": "2026-11-09T19:52:59+00:00",
+   "titulo": "Tu canción en 4 pasos 🎤",
+   "ids": {
+    "instagram": "17873859903642425",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "204_aj_sistema_taller_historia1",
+   "publicado": "2026-11-09T14:37:20+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18108528002356064",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "205_insultator_carrusel",
+   "publicado": "2026-11-13T16:22:11+00:00",
+   "titulo": "Tu grupo necesita un botón de zasca 😂",
+   "ids": {
+    "instagram": "18100025984407994",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 17,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "205_insultator_historia1",
+   "publicado": "2026-11-09T20:38:20+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18025942106711958",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "205_insultator_historia2",
+   "publicado": "2026-11-13T08:44:20+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "18222544696346057",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "205_insultator_historia3",
+   "publicado": "2026-11-13T14:34:37+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17994913422026165",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "206_aj_reparacion_web_historia1",
+   "publicado": "2026-11-10T08:40:11+00:00",
+   "titulo": "",
+   "ids": {
+    "instagram": "17919895239467278",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "301_jambo_ep1_momentito",
+   "publicado": "2026-11-11T17:43:37+00:00",
+   "titulo": "Cada semana se trabajan 2,5 millones de horas extra sin cobrar en España.",
+   "ids": {
+    "instagram": "18100382501427663",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "303_jambo_ep3_reunion",
+   "publicado": "2026-11-12T20:40:42+00:00",
+   "titulo": "El 55 % de las empresas encuestadas considera que las tareas administrativas restan tiempo",
+   "ids": {
+    "instagram": "17911257984583629",
+    "youtube": null,
+    "facebook": "1644737874059269"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "304_jambo_ep4_pago_90",
+   "publicado": "2026-11-13T17:47:40+00:00",
+   "titulo": "Entre empresas, el plazo máximo de pago pactado es de 60 días naturales.",
+   "ids": {
+    "instagram": "18392929360226586",
+    "youtube": "Aatf1AcyrkE",
+    "facebook": "1851721679290407"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "305_jambo_ep5_bar",
+   "publicado": "2026-11-13T19:48:20+00:00",
+   "titulo": "Contratar a una IA para no contratar a nadie: el sueño de El Jambo.",
+   "ids": {
+    "instagram": "18080505713424441",
+    "youtube": "djSKvAy88DQ",
+    "facebook": "1896304854690906"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "306_jambo_ep6_devolucion",
+   "publicado": "2026-11-14T17:54:32+00:00",
+   "titulo": "El cliente quiere devolverlo sin ticket y El Jambo quiere un impreso.",
+   "ids": {
+    "instagram": "18133108786840654",
+    "youtube": "21vdcuKmgkU",
+    "facebook": "1771962900575423"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "307_jambo_ep7_clase",
+   "publicado": "2026-11-14T19:54:30+00:00",
+   "titulo": "La clase de mañana se prepara a las 23:00 y la prepara otra.",
+   "ids": {
+    "instagram": "18385952788238178",
+    "youtube": "3Zpd2jcYbks",
+    "facebook": "1656587395966579"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "308_jambo_ep8_presupuesto",
+   "publicado": "2026-11-17T14:30:01+00:00",
+   "titulo": "El presupuesto «cerrado» de la reforma salió por el doble. La Jupillo lee la letra pequeña",
+   "ids": {
+    "instagram": "18107739227002507",
+    "youtube": "T_P9UFudir8",
+    "facebook": "1448057086846336"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "315_ias_oficina_ep19_desayuno",
+   "publicado": "2026-11-20T19:53:07+00:00",
+   "titulo": "Por quinta vez, un huésped pregunta la hora del desayuno. La Pelota cambia la respuesta ca",
+   "ids": {
+    "instagram": "18355755817267966",
+    "youtube": "gkhKvyqkcVo",
+    "facebook": "1688270386276849"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 173,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 9.224,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 134
+    }
+   }
+  },
+  {
+   "slug": "316_ias_oficina_ep20_pedido",
+   "publicado": "2026-11-21T19:59:23",
+   "titulo": "El cliente pregunta por su pedido. La Trámites lo tiene «en tramitación»; la Jupillo lo en",
+   "ids": {
+    "instagram": "17968313496225737",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 168,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 8.755,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 135
+    }
+   }
+  },
+  {
+   "slug": "317_jambo_ep5_parte2_bar",
+   "publicado": "2026-11-15T15:44:44+00:00",
+   "titulo": "Parte 2: le diste el bar entero a la IA y el Jambo sigue sin café.",
+   "ids": {
+    "instagram": "18351563068269971",
+    "youtube": "tphNebYxSp0",
+    "facebook": "2184995362377382"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 16,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "318_jambo_ep1_parte2_momentito",
+   "publicado": "2026-11-15T11:45:14+00:00",
+   "titulo": "Parte 2: «solo un momentito»… a las 23:00. La Jupillo lo hace todo; el Jambo se pone pálid",
+   "ids": {
+    "instagram": "18016656134972446",
+    "youtube": "GrJRzUlDYDY",
+    "facebook": "2395197071221323"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "319_jambo_ep4_parte2_90_dias",
+   "publicado": "2026-11-16T11:52:49+00:00",
+   "titulo": "Parte 2: el cliente que paga a 90 días. La ley dice 60. Humor negro de ficción.",
+   "ids": {
+    "instagram": "17918506854521511",
+    "youtube": "tClV8gdz_VY",
+    "facebook": "1841942683798258"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "320_jambo_reunion_rapida",
+   "publicado": "2026-11-17T10:43:35+00:00",
+   "titulo": "La reunión rápida que no lo fue. Un correo de tres líneas lo resolvía. Humor negro de ficc",
+   "ids": {
+    "instagram": "17894207343621912",
+    "youtube": "Om19Vv9KZPM",
+    "facebook": "1173847708315889"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 11,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "321_jambo_ep6_parte2_devolucion",
+   "publicado": "2026-11-16T13:52:50+00:00",
+   "titulo": "Parte 2: el cliente sin ticket vuelve, ahora con la caja y su cuñado.",
+   "ids": {
+    "instagram": "18096925859172256",
+    "youtube": "VyMrSRbuNuA",
+    "facebook": "1452846200360527"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 14,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "322_jambo_ep7_parte2_clase",
+   "publicado": "2026-11-16T20:12:05+00:00",
+   "titulo": "Parte 2: hoy hay examen y el Jambo ni ha corregido el de ayer.",
+   "ids": {
+    "instagram": "17968866116985259",
+    "youtube": "o8rAItgyf_Q",
+    "facebook": "1501694306352745"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "323_jambo_peluqueria_9_40",
+   "publicado": "2026-11-17T17:00:55+00:00",
+   "titulo": "La de las 9 llega a las 9:40. Siempre. La Jupillo ha encontrado el truco. Humor negro de f",
+   "ids": {
+    "instagram": "18025419182930284",
+    "youtube": "swe1-LQD_aA",
+    "facebook": "28538446452501233"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "324_jambo_restaurante_reserva_12",
+   "publicado": "2026-11-18T22:05:37+00:00",
+   "titulo": "Cuando reservan mesa para 12 y no aparece nadie. Felipe, Rosa y Neo, con humor negro de fi",
+   "ids": {
+    "instagram": "17968526751238998",
+    "youtube": "fHjxDi6hJrc",
+    "facebook": "1778852609852330"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 23,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "325_jambo_whatsapp_23_47",
+   "publicado": "2026-11-19T23:16:47+00:00",
+   "titulo": "Las 23:47. «Es una cosita rápida». Presupuesto, factura y devolución… para un chat equivoc",
+   "ids": {
+    "instagram": "18109861703215474",
+    "youtube": "SHkZYIl4ayc",
+    "facebook": "2738332399946163"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 0,
+    "franja_hora": "madrugada(0-7)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "326_jambo_gimnasio_socios",
+   "publicado": "2026-11-19T18:00:22+00:00",
+   "titulo": "300 socios. Vienen 12. Humor negro de ficción.",
+   "ids": {
+    "instagram": "17935679649421736",
+    "youtube": "7NMNjh66ZTI",
+    "facebook": "1450202407223473"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 19,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "330_jambo_ultimo_correo",
+   "publicado": "2026-11-15T14:30:48+00:00",
+   "titulo": "Según mi último correo. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de ficc",
+   "ids": {
+    "instagram": "18095798099667990",
+    "youtube": "ao0TEpTeO2s",
+    "facebook": "1446838497663597"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "331_jambo_vacaciones_agosto",
+   "publicado": "2026-11-15T17:01:32+00:00",
+   "titulo": "Vacaciones en agosto. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de ficció",
+   "ids": {
+    "instagram": "18147955576610780",
+    "youtube": "ay3ZCCykHSM",
+    "facebook": "2490185341758375"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "332_jambo_becario_experiencia",
+   "publicado": "2026-11-15T19:02:29+00:00",
+   "titulo": "Becario con experiencia. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de fic",
+   "ids": {
+    "instagram": "17967147447247693",
+    "youtube": "TD3YjogBek4",
+    "facebook": "1436518741474028"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "333_jambo_precio_de_amigo",
+   "publicado": "2026-11-15T20:51:22+00:00",
+   "titulo": "Precio de amigo. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de ficción.",
+   "ids": {
+    "instagram": "18447781513182472",
+    "youtube": "v3Q4titua2Q",
+    "facebook": "1136830998725286"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "334_jambo_lunes_con_el_bola",
+   "publicado": "2026-11-15T22:03:28+00:00",
+   "titulo": "Lunes con el Bola. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de ficción.",
+   "ids": {
+    "instagram": "18000156819030447",
+    "youtube": "FFnGXOb04-I",
+    "facebook": "1607765197817987"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 23,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "335_jambo_somos_una_familia",
+   "publicado": "2026-11-15T22:33:06+00:00",
+   "titulo": "Aquí somos una familia. La Jupillo lo arregla; el Jambo no tanto. Humor de oficina de ficc",
+   "ids": {
+    "instagram": "18099657041112270",
+    "youtube": "BYqCQmsR9-4",
+    "facebook": "989736590855943"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 23,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "338_medicator_diferencial_reel",
+   "publicado": "2026-11-15T20:02:47+00:00",
+   "titulo": "¿Y si el móvil leyera tus recetas? 📷",
+   "ids": {
+    "instagram": "18232114597326273",
+    "youtube": "nQT3r615jF8",
+    "facebook": "1111823851689383"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "340_jambo_90_dias_parte3",
+   "publicado": "2026-11-19T21:31:15+00:00",
+   "titulo": "Parte 3: el cliente que ahora quiere pagar a 120 días. Humor negro de ficción.",
+   "ids": {
+    "instagram": "18112251407184204",
+    "youtube": "8qkZP54xp28",
+    "facebook": "1104719025888962"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 22,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "349_jambo_vecino_taladro",
+   "publicado": "2026-11-21T23:19:20+00:00",
+   "titulo": "Jambo le pidió el taladro a Felipe hace semanas. Y no ha vuelto. Rosa, Felipe, Sindy, Jamb",
+   "ids": {
+    "instagram": "18138304504675979",
+    "youtube": "9-f5Z1qIEsA",
+    "facebook": "1863562825094713"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "felipe",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 0,
+    "franja_hora": "madrugada(0-7)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 134,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 5.715,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 114
+    }
+   }
+  },
+  {
+   "slug": "350_jambo_app_fantasma",
+   "publicado": "2026-11-21T23:19:59+00:00",
+   "titulo": "Jambo le vende a Sindy una app que \"paga el triple\". Spoiler: ya la conocemos. Rosa, Sindy",
+   "ids": {
+    "instagram": "17991492072109326",
+    "youtube": "MviFlK-AY7A",
+    "facebook": "1002182719607150"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "sindy",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 0,
+    "franja_hora": "madrugada(0-7)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 123,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 1,
+     "guardados": 1,
+     "ver_medio_s": 6.324,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 102
+    }
+   }
+  },
+  {
+   "slug": "352_jambo_perro_ladra",
+   "publicado": "2026-11-21T23:22:13+00:00",
+   "titulo": "El perro de Jambo lleva ladrando desde las seis de la mañana. Otra vez. Rosa, Felipe, Sind",
+   "ids": {
+    "instagram": "18110380265205607",
+    "youtube": "E4oHxwKPigI",
+    "facebook": "29040454105583182"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 0,
+    "franja_hora": "madrugada(0-7)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 130,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 4.923,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 110
+    }
+   }
+  },
+  {
+   "slug": "401_bar_merma_reel",
+   "publicado": "2026-11-12T12:53:09+00:00",
+   "titulo": "Un bar que tira 3 raciones al día a 6 € pierde 540 € al mes (ejemplo).",
+   "ids": {
+    "instagram": "18376524796214067",
+    "youtube": null,
+    "facebook": null
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "402_gasto_hormiga_reel",
+   "publicado": "2026-11-13T12:45:52+00:00",
+   "titulo": "Un café, un bocata y un refresco suman 1.388,40 € al año (ejemplo).",
+   "ids": {
+    "instagram": "18127618118515203",
+    "youtube": "XGVQtH7SwlA",
+    "facebook": "1613113223266743"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "405_gh_plus_demo_reel",
+   "publicado": "2026-11-23T19:09:41+00:00",
+   "titulo": "POV: se te pasó pagar el seguro del coche. ¿Y si la app te lo avisara en rojo?",
+   "ids": {
+    "instagram": "18101570189430338",
+    "youtube": "QRah1G4C1fw",
+    "facebook": "1027185216448020"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 20,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 7,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.083,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 6
+    }
+   }
+  },
+  {
+   "slug": "406_peluqueria_web_asistente_reel",
+   "publicado": "2026-11-22T22:26:06+00:00",
+   "titulo": "POV: preguntan el precio de un tinte a las 23:00 y nadie coge el teléfono.",
+   "ids": {
+    "instagram": "18120732611322928",
+    "youtube": "9g712YErFEo",
+    "facebook": "1946617002988803"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 23,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 21,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 1,
+     "guardados": 0,
+     "ver_medio_s": 7.892,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 13
+    }
+   }
+  },
+  {
+   "slug": "408_medicator_pastilla_reel",
+   "publicado": "2026-11-23T13:13:35+00:00",
+   "titulo": "Mamá: «¿ya me tomé la pastilla?»",
+   "ids": {
+    "instagram": "18036789116676164",
+    "youtube": "wWQyyAz1zVk",
+    "facebook": "2904109043294947"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 14,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 7,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.132,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 5
+    }
+   }
+  },
+  {
+   "slug": "517_jambo_concha_cobro",
+   "publicado": "2026-11-23T16:33:44+00:00",
+   "titulo": "Concha le debe tres meses a Rosa y siempre paga «la semana que viene». Rosa, Felipe, Jambo",
+   "ids": {
+    "instagram": "18090629777293180",
+    "youtube": "2pifsUmCL1k",
+    "facebook": "1094074163684198"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 17,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 6,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 14.569,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 5
+    }
+   }
+  },
+  {
+   "slug": "518_jambo_impuesto_aire",
+   "publicado": "2026-11-23T20:37:12+00:00",
+   "titulo": "Rosa cobra un euro por hora por respirar en su salón. Felipe le da la razón con un dato in",
+   "ids": {
+    "instagram": "18083770364442366",
+    "youtube": "KICroh2qzv4",
+    "facebook": "3097429130601050"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "felipe",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 49,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 25.631,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 40
+    }
+   }
+  },
+  {
+   "slug": "519_jambo_sindy_receta",
+   "publicado": "2026-11-23T08:12:45+00:00",
+   "titulo": "Una aplicación de cocina manda echar pegamento al guiso y Rosa obliga a Sindy a hacerlo. R",
+   "ids": {
+    "instagram": "17878087146594118",
+    "youtube": "mF7dSYBQH4k",
+    "facebook": "1655479565883597"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "sindy",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 38,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 1,
+     "guardados": 0,
+     "ver_medio_s": 6.408,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 32
+    }
+   }
+  },
+  {
+   "slug": "520_jambo_iva_del_iva",
+   "publicado": "2026-11-24T08:10:36+00:00",
+   "titulo": "Rosa cobra el IVA del IVA en su factura. Felipe jura que es legal con un dato inventado. R",
+   "ids": {
+    "instagram": "18288664618289420",
+    "youtube": "MJ5wOk_1_Ng",
+    "facebook": "1148252640923783"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon",
+    "hora_publicacion": 9,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 102,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 16.223,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 86
+    }
+   }
+  },
+  {
+   "slug": "521_jambo_fichar_en_casa",
+   "publicado": "2026-11-25T17:11:17+00:00",
+   "titulo": "Rosa quiere que se fiche con huella hasta para ir al baño. Y Neo le recuerda quién incumpl",
+   "ids": {
+    "instagram": "18151125055491570",
+    "youtube": "7v3RgUku78M",
+    "facebook": "1145673608361166"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": "pregunta_abierta",
+    "escenario": "salon",
+    "hora_publicacion": 18,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 16,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 14.888,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 12
+    }
+   }
+  },
+  {
+   "slug": "522_jambo_factura_luz",
+   "publicado": "2026-11-24T10:10:14+00:00",
+   "titulo": "900 € de luz y un cable que baja al trastero. Él dice que son tomates.",
+   "ids": {
+    "instagram": "18129926860887254",
+    "youtube": "8zuAH0Bj__Q",
+    "facebook": "1459509452960727"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": "pregunta_abierta",
+    "escenario": "salon",
+    "hora_publicacion": 11,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 27,
+     "me_gusta": 4,
+     "comentarios": 0,
+     "compartidos": 2,
+     "guardados": 0,
+     "ver_medio_s": 11.475,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 15
+    }
+   }
+  },
+  {
+   "slug": "526_jambo_camarero_inventario_roturas",
+   "publicado": "2026-11-26T18:42:30+00:00",
+   "titulo": "Rosa quiere descontarle a Felipe tres cajas de cerveza rotas, hasta que Sindy ve quién las",
+   "ids": {
+    "instagram": "18171747814467696",
+    "youtube": "Ydc1T7sMQQ4",
+    "facebook": "2331022447695235"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": null,
+    "gancho_tipo": "afirmacion_imposible",
+    "escenario": "salon",
+    "hora_publicacion": 19,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 10,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 10.34,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 6
+    }
+   }
+  },
+  {
+   "slug": "529_jambo_cuidador_turno_domingo",
+   "publicado": "2026-11-27T12:11:48+00:00",
+   "titulo": "Rosa ficha el domingo por dos personas y exige doce horas seguidas «por empatía con los an",
+   "ids": {
+    "instagram": "18100896161670114",
+    "youtube": "_OseKpHjmYM",
+    "facebook": "27751052201259826"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "felipe",
+    "ambito": null,
+    "gancho_tipo": "afirmacion_imposible",
+    "escenario": "salon",
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 24,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 9.659,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 11
+    }
+   }
+  },
+  {
+   "slug": "536_jambo_disfraz_para_manana",
+   "publicado": "2026-11-28T20:34:04+00:00",
+   "titulo": "CUANDO EL DISFRAZ ES PARA MAÑANA",
+   "ids": {
+    "instagram": "18105152204415986",
+    "youtube": "1Oxk_rA9QPA",
+    "facebook": "1586271589972406"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": "familia",
+    "gancho_tipo": "conflicto_en_marcha",
+    "escenario": "salon2",
+    "hora_publicacion": 21,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": "Rosa Melano"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 442,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 15.662,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 371
+    }
+   }
+  },
+  {
+   "slug": "538_jambo_boda_primo_coche",
+   "publicado": "2026-11-28T15:58:52+00:00",
+   "titulo": "CUANDO LA BODA ES EN OTRA PROVINCIA",
+   "ids": {
+    "instagram": "18135207667833320",
+    "youtube": "7jGxKqowlPk",
+    "facebook": "1824052408643714"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": "ocio_y_viajes",
+    "gancho_tipo": "amenaza_con_plazo",
+    "escenario": "portal",
+    "hora_publicacion": 16,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": "Rosa Melano"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 146,
+     "me_gusta": 6,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 12.361,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 131
+    }
+   }
+  },
+  {
+   "slug": "539_jambo_clave_wifi",
+   "publicado": "2026-11-30T09:53:59+00:00",
+   "titulo": "CUANDO TE CAMBIAN LA CLAVE DEL WIFI",
+   "ids": {
+    "instagram": "18140099152647649",
+    "youtube": "QUNoZwCNt-0",
+    "facebook": "1879018160202555"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": "casa",
+    "gancho_tipo": "conflicto_en_marcha",
+    "escenario": "salon2",
+    "hora_publicacion": 10,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": 54.2,
+    "franja_duracion": "45-60s",
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": true,
+    "nombre_completo_dicho": "felipe"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 232,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 17.166,
+     "duracion_s": 54.2,
+     "pct_visto": 31.7,
+     "alcance": 207
+    }
+   }
+  },
+  {
+   "slug": "541_jambo_termostato_invierno",
+   "publicado": "2026-11-30T11:12:54+00:00",
+   "titulo": "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS",
+   "ids": {
+    "instagram": "18108203807640103",
+    "youtube": "qJRz-I3V3E8",
+    "facebook": "993334526791334"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "rosa",
+    "ambito": "dinero_de_casa",
+    "gancho_tipo": "conflicto_en_marcha",
+    "escenario": "salon2",
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": 56.8,
+    "franja_duracion": "45-60s",
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": true,
+    "nombre_completo_dicho": "conchaqueton"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 174,
+     "me_gusta": 4,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 12.976,
+     "duracion_s": 56.8,
+     "pct_visto": 22.8,
+     "alcance": 154
+    }
+   }
+  },
+  {
+   "slug": "542_jambo_derrama_humedad",
+   "publicado": "2026-11-30T14:14:19+00:00",
+   "titulo": "CUANDO LLEGA LA DERRAMA POR GOTERAS",
+   "ids": {
+    "instagram": "18123557383749267",
+    "youtube": "f6QjTuzrBkY",
+    "facebook": "1029551409428592"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "sindy",
+    "ambito": "barrio",
+    "gancho_tipo": "afirmacion_imposible",
+    "escenario": "portal",
+    "hora_publicacion": 15,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": 54.4,
+    "franja_duracion": "45-60s",
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": true,
+    "nombre_completo_dicho": "sindy"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 54.4,
+     "pct_visto": null,
+     "alcance": 0
+    }
+   }
+  },
+  {
+   "slug": "701_gestion_integral_7d_corto_reel",
+   "publicado": "2026-11-15T11:02:27+00:00",
+   "titulo": "¿Tu cliente te paga a 90 días?",
+   "ids": {
+    "instagram": "18117862073045199",
+    "youtube": "iRk05l4-ENU",
+    "facebook": "858049314067500"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "702_factura7d_verifactu_corto_reel",
+   "publicado": "2026-11-15T12:30:30+00:00",
+   "titulo": "¿Tu programa de facturas cumple Verifactu?",
+   "ids": {
+    "instagram": "18120693568797368",
+    "youtube": "xRIahQVswBQ",
+    "facebook": "29554228817522703"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "703_medicator_corto_reel",
+   "publicado": "2026-11-15T13:47:14+00:00",
+   "titulo": "¿Se te olvidan las pastillas?",
+   "ids": {
+    "instagram": "18135931396778326",
+    "youtube": "OFxmwjrm1dY",
+    "facebook": "1611073030767254"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 14,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "704_gps_andaluz_corto_reel",
+   "publicado": "2026-11-15T15:00:56+00:00",
+   "titulo": "¿Un GPS con indicaciones en andaluz?",
+   "ids": {
+    "instagram": "18131001040641936",
+    "youtube": "VO_mF4uiGbs",
+    "facebook": "3093616507652864"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 16,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {}
+  },
+  {
+   "slug": "801_recepcionista_horario",
+   "publicado": "2026-11-28T18:44:05+00:00",
+   "titulo": "¿Otra llamada solo para preguntar el horario?",
+   "ids": {
+    "instagram": "17912785323560796",
+    "youtube": "arMgbzmnro4",
+    "facebook": "2896325467435656"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 19,
+    "franja_hora": "noche(18-23)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 16,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 7.551,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 13
+    }
+   }
+  },
+  {
+   "slug": "802_recepcionista_que_hace",
+   "publicado": "2026-11-29T10:10:00+00:00",
+   "titulo": "Son las diez de la noche y suena el teléfono.",
+   "ids": {
+    "instagram": "18170341414422354",
+    "youtube": "Ffcb0zDn79k",
+    "facebook": "1492410789661898"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 11,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 34,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 3.579,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 25
+    }
+   }
+  },
+  {
+   "slug": "805_recepcionista_horario_voces",
+   "publicado": "2026-11-26T10:26:06+00:00",
+   "titulo": "¿Te llaman solo para preguntar el horario?",
+   "ids": {
+    "instagram": "18144600763622013",
+    "youtube": "3e9ALDW9AbI",
+    "facebook": "1893112982125674"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 11,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 24,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 1,
+     "guardados": 0,
+     "ver_medio_s": 7.272,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 13
+    }
+   }
+  },
+  {
+   "slug": "806_recepcionista_24h_voces",
+   "publicado": "2026-11-26T12:12:35+00:00",
+   "titulo": "¿Y si tu teléfono no dejara nunca a nadie sin respuesta?",
+   "ids": {
+    "instagram": "18130836997890083",
+    "youtube": "Yuu88nHxI0c",
+    "facebook": "4485323061689909"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 9,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 6.485,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 4
+    }
+   }
+  }
+ ]
+}

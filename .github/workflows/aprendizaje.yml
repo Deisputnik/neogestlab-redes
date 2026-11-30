@@ -1,0 +1,73 @@
+name: Aprendizaje y actualidad (diario, 30/11/2026)
+
+# Orden del dueño 30/11/2026: «saber lo que funciona en cada red y por qué» y traer actualidad a los guiones.
+# 1) herramientas/aprendizaje.py: métricas por pieza y red (Instagram, YouTube, Facebook, TikTok vía Zernio) -> equipo/aprendizaje_semana.md y datos/aprendizaje.json.
+#    El «por qué» lo redacta Gemini texto (gratis, una llamada); si falla, solo estadística. No usa ANTHROPIC_API_KEY.
+# 2) herramientas/actualidad.py: titulares de fuentes gratis (OCU, FACUA, Trends, AEMET, INE…) -> equipo/actualidad_semana.md.
+# Lo lanza el Controlador (regla R10: desde las 06:30 UTC, cooldown 20 h; el reloj externo lo llama cada hora) y el cron de abajo como respaldo.
+# Cada fuente es opcional: un secreto que falte o una red caída no hacen fallar el workflow.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aprendizaje
+  cancel-in-progress: false
+
+jobs:
+  aprendizaje:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Actualidad (titulares de la semana)
+        run: python3 herramientas/actualidad.py || echo "::warning::actualidad.py ha fallado; se conserva el archivo anterior"
+
+      - name: Aprendizaje (métricas por red y rasgos)
+        run: python3 herramientas/aprendizaje.py || echo "::warning::aprendizaje.py ha fallado; se conserva el archivo anterior"
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          for p in equipo/aprendizaje_semana.md equipo/actualidad_semana.md datos/aprendizaje.json; do
+            [ -e "$p" ] && git add -A -- "$p"
+          done
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Aprendizaje y actualidad: pasada diaria [skip ci]"
+          # Mismo patrón robusto que ciclo.yml y controlador.yml: fetch + rebase, 5 intentos y rama de rescate como último recurso.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then   # en rebase «theirs» = lo nuestro: lo generado hoy manda
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          RAMA="rescate/aprendizaje-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. El resultado está a salvo en la rama ${RAMA}."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate."
+          fi
+          exit 1
