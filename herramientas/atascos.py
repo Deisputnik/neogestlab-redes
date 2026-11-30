@@ -87,7 +87,7 @@ def diagnosticar(ahora=None):
                             "arreglo": "mirar registro.log (token, cuota) y lanzar ciclo.yml; si no hay hueco, mover «cuando»"})
             continue
         fallo = post.get("_control_audio_fallo") or {}
-        if post.get("_espera_voz") and not post.get("video_externo"):
+        if post.get("_espera_voz") and not (post.get("video_externo") or post.get("_video_externo_usado")):
             # 29/11/2026: sin cuota de ElevenLabs/Gemini el episodio ESPERA su voz (nunca sale con edge-tts); no es un fallo de render
             out.append({**base, "tipo": "espera_voz", "rol": "Cuota", "urgencia": min(urg, 1),
                         "motivo": str(post["_espera_voz"])[:200],
@@ -104,7 +104,7 @@ def diagnosticar(ahora=None):
                         "arreglo": "reescribir la frase (cifras en letra, nombre propio fuera de la 1.ª palabra) y renderizado:false; si es un falso positivo, Mejora ajusta control_audio.py"})
             continue
         if not r_t:
-            externo = bool(post.get("video_externo"))
+            externo = bool((post.get("video_externo") or post.get("_video_externo_usado")))
             sin_escenas = not guion.get("escenas")
             if externo:
                 motivo, rol, arreglo = "esperando al ciclo (descarga del vídeo externo)", "Supervisor", "si pasa de 1 h, lanzar ciclo.yml"
