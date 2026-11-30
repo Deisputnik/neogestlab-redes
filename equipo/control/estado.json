@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-11-30 09:52 UTC",
+ "hora_utc": "2026-11-30 09:57 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 44 min (mínimo 120))"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 50 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -111,7 +111,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 3.6,
+   "horas_para_salir": 3.5,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 1 de 9 réplicas del reparto (8 ya guardada",
    "regla": "ESPERA"
   },
@@ -120,7 +120,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 8.8,
+   "horas_para_salir": 8.7,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 9 de 9 réplicas del reparto (0 ya guardada",
    "regla": "ESPERA"
   },
@@ -129,7 +129,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 10.6,
+   "horas_para_salir": 10.5,
    "motivo": "gemini sin cuota hoy (429/agotado; se reinicia a las 09:00 de Madrid): faltan 7 de 7 réplicas del reparto (0 ya guardada",
    "regla": "ESPERA"
   },
@@ -138,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.8,
+   "horas_para_salir": 26.7,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
@@ -147,25 +147,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 29.6,
+   "horas_para_salir": 29.5,
    "motivo": "H5/bloqueo de audio: control_audio.json marca bloqueo real (no es jerga tipo 'illo/pa/tacos'): en la escena de Rosa la v",
    "regla": "ninguna"
   },
   {
    "pieza": "545_jambo_contrasena_wifi_vecino",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 32.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 32.7,
+   "motivo": "Guion que no se entiende (orden del dueño 27/11): la moraleja final dicha por Neo es «Compartir el internet de pago evit",
+   "regla": "ninguna"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 34.6,
+   "horas_para_salir": 34.5,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -174,7 +174,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.8,
+   "horas_para_salir": 49.7,
    "motivo": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
    "regla": "ESPERA"
   },
@@ -183,7 +183,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 51.6,
+   "horas_para_salir": 51.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -192,7 +192,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 53.6,
+   "horas_para_salir": 53.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -201,7 +201,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 56.8,
+   "horas_para_salir": 56.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -210,7 +210,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 58.6,
+   "horas_para_salir": 58.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -219,7 +219,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 73.8,
+   "horas_para_salir": 73.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -228,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 75.6,
+   "horas_para_salir": 75.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -237,10 +237,10 @@
   "paradas": 14,
   "por_tipo": {
    "espera_voz": 5,
-   "rechazada": 2,
-   "sin_render": 7
+   "rechazada": 3,
+   "sin_render": 6
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -288,8 +288,8 @@
   }
  ],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 4
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 10,

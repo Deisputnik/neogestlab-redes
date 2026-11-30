@@ -1,23 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-11-30 09:52 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
+Última pasada: 2026-11-30 09:57 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 3.6 | ESPERA |
-| 542_jambo_derrama_humedad | espera_voz | Cuota | 8.8 | ESPERA |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 10.6 | ESPERA |
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 26.8 | ninguna |
-| 544_jambo_cita_previa_medico | rechazada | Creador | 29.6 | ninguna |
-| 545_jambo_contrasena_wifi_vecino | sin_render | Supervisor | 32.8 | R4 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 34.6 | ESPERA |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 49.8 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 51.6 | R7 |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 53.6 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 56.8 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 58.6 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 73.8 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 75.6 | R7 |
+| 540_jambo_suscripcion_gimnasio | espera_voz | Cuota | 3.5 | ESPERA |
+| 542_jambo_derrama_humedad | espera_voz | Cuota | 8.7 | ESPERA |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | 10.5 | ESPERA |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 26.7 | ninguna |
+| 544_jambo_cita_previa_medico | rechazada | Creador | 29.5 | ninguna |
+| 545_jambo_contrasena_wifi_vecino | rechazada | Creador | 32.7 | ninguna |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 34.5 | ESPERA |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 49.7 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | sin_render | Supervisor | 51.5 | R7 |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 53.5 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 56.7 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 58.5 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 73.7 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 75.5 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
