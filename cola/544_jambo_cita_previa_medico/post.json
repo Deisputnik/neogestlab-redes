@@ -40,6 +40,10 @@
   },
   "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
-  "_espera_voz": "gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)",
-  "_espera_voz_desde": "2026-11-29T20:00:54.708Z"
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/544_jambo_cita_previa_medico.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/544_jambo_cita_previa_medico_corto.mp4"
+  },
+  "_duracion_s": 48.9,
+  "voz_neo": "elevenlabs"
 }
