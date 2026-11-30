@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+"""Pruebas de la lógica pura de los recortes (selección de tramos, alineación, calendario, topes, textos, interruptor).
+Uso: python3 -m unittest herramientas/test_recortes.py   (desde la raíz del repo)"""
+import datetime as dt
+import json
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import recortes as R  # noqa: E402
+
+M = R.MADRID
+
+
+def d(y, mo, di, h=0, mi=0):
+    return dt.datetime(y, mo, di, h, mi, tzinfo=M)
+
+
+# escenas reales del capítulo 541 (tiempos medidos con Whisper sobre su mp4 final: 56,8 s)
+ESC541 = [
+    (0, "gancho", 0.0, 3.3, False), (1, "gag", 5.38, 9.38, False), (2, "gag", 10.16, 13.34, False), (3, "gag", 14.94, 19.32, False),
+    (4, "gag", 19.84, 22.7, False), (5, "gag", 24.94, 32.1, False), (6, "gag", 33.26, 35.98, False), (7, "gag", 36.54, 40.36, True),
+    (8, "remate", 41.5, 49.04, False), (9, "cierre", 49.64, 52.52, False)]
+TOTAL541 = 56.8
+
+
+def esc_de(filas):
+    return [{"idx": i, "e": e, "h": "x", "texto": "escena %d" % i, "risa": r, "t0": a, "t1": b} for i, e, a, b, r in filas]
+
+
+CFG = R.cargar_config(os.path.join(tempfile.gettempdir(), "no_existe_recortes.json"))   # valores por defecto
+
+
+class Alineacion(unittest.TestCase):
+    def test_alinea_en_el_mayor_silencio(self):
+        textos = ["El termostato marca veinticinco grados", "Rosa tengo frio", "Eso lo arreglamos la semana que viene"]
+        pal = [("El", 0.0, 0.2), ("termostato", 0.2, 0.7), ("marca", 0.7, 1.0), ("25", 1.0, 1.7), ("grados.", 1.7, 2.4),
+               ("Rosa,", 5.4, 6.0), ("tengo", 6.1, 6.4), ("frío.", 6.4, 7.0),
+               ("Eso", 7.8, 8.0), ("lo", 8.0, 8.2), ("arreglamos", 8.2, 8.9), ("la", 8.9, 9.0), ("semana", 9.0, 9.4), ("que", 9.4, 9.5), ("viene.", 9.5, 9.9)]
+        a = R.alinear_escenas(textos, pal)
+        self.assertEqual([(round(x["t0"], 1), round(x["t1"], 1)) for x in a], [(0.0, 2.4), (5.4, 7.0), (7.8, 9.9)])
+
+    def test_palabra_mal_oida_no_mueve_el_limite(self):
+        textos = ["Hola Rosa buenas tardes", "Illo el calorcito da vida"]
+        pal = [("Hola", 0, .3), ("Rosa", .3, .6), ("buenas", .6, 1.0), ("tardes", 1.0, 1.4),
+               ("Y", 3.0, 3.2), ("yo", 3.2, 3.4), ("el", 3.4, 3.5), ("calorcito", 3.5, 4.0), ("da", 4.0, 4.1), ("vida", 4.1, 4.5)]
+        a = R.alinear_escenas(textos, pal)
+        self.assertAlmostEqual(a[0]["t1"], 1.4)
+        self.assertAlmostEqual(a[1]["t0"], 3.0)      # «Y yo» (mal oído «Illo») queda dentro de la escena 2: no se corta su palabra
+
+    def test_sin_cobertura_no_se_alinea(self):
+        self.assertIsNone(R.alinear_escenas(["uno dos tres cuatro cinco seis"], [("zzz", 0, 1), ("qqq", 1, 2)]))
+        self.assertIsNone(R.alinear_escenas(["a b c", "d e f"], []))
+
+    def test_escena_sin_voz_no_se_alinea(self):
+        self.assertIsNone(R.alinear_escenas(["hola rosa", "adios felipe"], [("hola", 0, .3), ("rosa", .3, .6)]))
+
+
+class Seleccion(unittest.TestCase):
+    def setUp(self):
+        self.esc = esc_de(ESC541)
+
+    def test_puntos_de_corte_caen_en_silencios(self):
+        for lo, hi in ((0, 2), (5, 7), (8, 9), (3, 4)):
+            ini, fin = R.ventana_tiempos(self.esc, lo, hi, TOTAL541, CFG)
+            self.assertLessEqual(ini, self.esc[lo]["t0"])
+            if lo > 0:
+                self.assertGreaterEqual(ini, self.esc[lo - 1]["t1"])      # nunca dentro de la réplica anterior
+            self.assertGreaterEqual(fin, self.esc[hi]["t1"])
+            if hi + 1 < len(self.esc):
+                self.assertLessEqual(fin, self.esc[hi + 1]["t0"])         # nunca dentro de la réplica siguiente
+            self.assertLessEqual(fin, TOTAL541 - R.PROMO_FINAL_S)          # nunca la promo final
+
+    def test_golpe_con_risa_incluye_la_cola_de_la_risa(self):
+        ini, fin = R.ventana_tiempos(self.esc, 7, 7, TOTAL541, CFG)
+        self.assertGreater(fin, self.esc[7]["t1"] + 0.5)
+        self.assertLessEqual(fin, self.esc[8]["t0"] - 0.1)
+
+    def test_duracion_total_entre_15_y_25(self):
+        sel = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
+        self.assertGreaterEqual(len(sel), 2)
+        for s in sel:
+            total = s["dur"] + CFG["tarjeta_s"]
+            self.assertTrue(15.0 <= total <= 25.0, (s, total))
+
+    def test_sin_solape_entre_tramos_del_mismo_episodio(self):
+        sel = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
+        usados = set()
+        for s in sel:
+            rango = set(range(s["lo"], s["hi"] + 1))
+            self.assertFalse(usados & rango)
+            usados |= rango
+        self.assertLessEqual(len(sel), CFG["por_episodio_max"])
+
+    def test_no_repite_tramos_hechos_ni_pisa_escenas_ocupadas(self):
+        base = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
+        hechos = {base[0]["clave"]}
+        otra = R.elegir_tramos(self.esc, TOTAL541, CFG, hechos=hechos, ocupadas=set(range(base[0]["lo"], base[0]["hi"] + 1)), slug="541_x")
+        self.assertNotIn(base[0]["clave"], {s["clave"] for s in otra})
+        for s in otra:
+            self.assertFalse(set(range(s["lo"], s["hi"] + 1)) & set(range(base[0]["lo"], base[0]["hi"] + 1)))
+
+    def test_pregunta_existencial_es_un_tramo(self):
+        filas = [(0, "gancho", 0.0, 3.0, False), (1, "gag", 4.0, 8.0, False), (2, "gag", 9.0, 13.0, True), (3, "remate", 14.0, 20.0, False),
+                 (4, "cierre", 21.0, 23.5, False), (5, "pregunta", 24.5, 29.0, False), (6, "pregunta", 30.0, 32.0, False)]
+        sel = R.elegir_tramos(esc_de(filas), 36.0, CFG, slug="999_x")
+        tramos = {s["tramo"]: s for s in sel}
+        self.assertIn("pregunta", tramos)
+        self.assertEqual(tramos["pregunta"]["hi"], 6)
+
+    def test_episodio_demasiado_corto_no_da_tramos(self):
+        filas = [(0, "gancho", 0.0, 2.0, False), (1, "remate", 3.0, 5.0, False), (2, "cierre", 6.0, 7.0, False)]
+        self.assertEqual(R.elegir_tramos(esc_de(filas), 11.0, CFG, slug="1_x"), [])
+
+    def test_intercalar_no_encadena_el_mismo_episodio(self):
+        self.assertEqual(R.intercalar([["a1", "a2", "a3"], ["b1", "b2"]]), ["a1", "b1", "a2", "b2", "a3"])
+
+    def test_ids_sin_jambo(self):
+        i = R.id_recorte("541_jambo_termostato_invierno", "golpe", 5)
+        self.assertNotIn("jambo", i)
+        self.assertTrue(i.startswith("rec541_golpe5"))
+
+
+class Calendario(unittest.TestCase):
+    CAPS = [d(2026, 12, 1, 12, 40), d(2026, 12, 1, 14, 30), d(2026, 12, 1, 16, 30), d(2026, 12, 1, 19, 40), d(2026, 12, 1, 21, 30)]
+
+    def minutos(self, t):
+        return t.hour * 60 + t.minute
+
+    def test_respeta_separaciones_y_tope(self):
+        hs = R.huecos_del_dia(dt.date(2026, 12, 1), self.CAPS, [], CFG)
+        self.assertGreaterEqual(len(hs), 4)
+        self.assertLessEqual(len(hs), CFG["tope_dia"])
+        for h in hs:
+            for c in self.CAPS:
+                self.assertGreaterEqual(abs(self.minutos(h) - self.minutos(c)), CFG["separacion_capitulo_min"])
+        for a, b in zip(hs, hs[1:]):
+            self.assertGreaterEqual((b - a).total_seconds() / 60, CFG["separacion_min"])
+            self.assertTrue(CFG["hora_inicio"] <= a.strftime("%H:%M") <= CFG["hora_fin"])
+
+    def test_contando_los_ya_existentes_no_pasa_del_tope(self):
+        previos = [d(2026, 12, 1, 10, 0), d(2026, 12, 1, 15, 30)]
+        nuevos = R.huecos_del_dia(dt.date(2026, 12, 1), self.CAPS, previos, CFG)
+        self.assertLessEqual(len(nuevos) + 2, CFG["tope_dia"])
+        for n in nuevos:
+            for p in previos:
+                self.assertGreaterEqual(abs((n - p).total_seconds()) / 60, CFG["separacion_min"])
+
+    def test_prefiere_la_franja_que_mas_rinde(self):
+        pesos = R.pesos_franja("- franja_hora = noche(18-23): N=9, 1.42 vistas/h (1.76× la media), 0.0 comentarios\n- franja_hora = mañana(8-12): N=3, 0.3 vistas/h (0.3× la media)")
+        self.assertEqual(pesos[(18, 23)], 1.76)
+        cfg = dict(CFG, tope_dia=1)
+        h = R.huecos_del_dia(dt.date(2026, 12, 1), [], [], cfg, pesos)[0]
+        self.assertGreaterEqual(h.hour, 18)
+
+    def test_calendario_respeta_antelacion_y_fecha_fin(self):
+        ahora = d(2026, 12, 1, 10, 0).astimezone(dt.timezone.utc)
+        cfg = dict(CFG, fecha_fin="2026-12-02", horizonte_dias=5)
+        cal = R.calendario(ahora, cfg, self.CAPS, [])
+        self.assertTrue(cal)
+        self.assertGreaterEqual(min(c[0] for c in cal), ahora + dt.timedelta(minutes=CFG["antelacion_min"]))
+        self.assertLessEqual(max(c[0] for c in cal).astimezone(M).date(), dt.date(2026, 12, 2))
+        self.assertEqual(cal, sorted(cal, key=lambda x: x[0]))
+
+    def test_dia_sin_capitulos_conocidos_usa_los_huecos_habituales(self):
+        cs = R.capitulos_conocidos(dt.date(2026, 12, 4), [], CFG)
+        horas = {c.strftime("%H:%M") for c in cs}
+        self.assertTrue({"12:40", "14:30", "16:30", "19:40", "21:30"} <= horas)
+
+    def test_nunca_un_recorte_en_la_hora_de_un_capitulo(self):
+        cs = R.capitulos_conocidos(dt.date(2026, 12, 4), [], CFG)
+        for h in R.huecos_del_dia(dt.date(2026, 12, 4), cs, [], CFG):
+            for c in cs:
+                self.assertGreaterEqual(abs((h - c).total_seconds()) / 60, CFG["separacion_capitulo_min"])
+
+    def test_repartir_y_redes(self):
+        self.assertEqual(R.repartir(5, 2), [1, 3])
+        self.assertEqual(R.repartir(4, 0), [])
+        total = {"youtube": 0, "facebook": 0, "tiktok": 0}
+        for k in range(5):
+            r = R.redes_del_hueco(k, 5, CFG)
+            for red in total:
+                total[red] += int(r[red])
+        self.assertEqual(total, {"youtube": 2, "facebook": 2, "tiktok": 4})
+        self.assertEqual(R.redes_del_hueco(0, 5, dict(CFG, redes_max_dia={"youtube": 0, "facebook": 0, "tiktok": 0})), {"youtube": False, "facebook": False, "tiktok": False})
+
+
+class Topes(unittest.TestCase):
+    def test_cupo_de_recortes_deja_sitio_a_los_capitulos(self):
+        self.assertTrue(R.hay_cupo_recorte(1, 4, 1))
+        self.assertFalse(R.hay_cupo_recorte(3, 4, 1))     # quedaría 0 para el capítulo que falta
+        self.assertFalse(R.hay_cupo_recorte(4, 4, 0))
+        self.assertTrue(R.hay_cupo_recorte(0, 6, 5))
+
+    def test_recortes_de_tiktok_hoy(self):
+        ahora = d(2026, 12, 1, 18, 0).astimezone(dt.timezone.utc)
+        env = {"rec541_golpe5_x": {"enviado": "2026-12-01T08:00:00.000Z"}, "rec539_x": {"enviado": "2026-11-30T08:00:00.000Z"},
+               "541_jambo_x": {"enviado": "2026-12-01T08:00:00.000Z"}}
+        self.assertEqual(R.recortes_tiktok_hoy(env, ahora), 1)
+
+
+class Textos(unittest.TestCase):
+    BASE = json.load(open(os.path.join(R.RAIZ, "publicados", "541_jambo_termostato_invierno", "post.json"), encoding="utf-8")) \
+        if os.path.exists(os.path.join(R.RAIZ, "publicados", "541_jambo_termostato_invierno", "post.json")) else {
+            "texto": "Cuando ponen la calefacción a escondidas\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién?\n#economiadomestica #humornegro #serieeljambo\n"
+                     "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://x/solicitar?app=a&src=instagram\n"
+                     "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay",
+            "youtube": {"descripcion": "Humor negro. Pide tu prueba gratuita\nBy Neogest Lab", "etiquetas": ["humornegro"]}, "facebook": {"texto": "x\nCompártelo con alguien 😂", "comentario": "c"}}
+    INFO = {"titulo_fijo": "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS", "promesa": "¿Quién ha encendido la caldera saltándose el racionamiento de Rosa?",
+            "pregunta": "¿Por qué el gato cae siempre de pie?", "ensenanza": "Ahorrar en casa exige cerrar las ventanas.",
+            "cita": "¡El Piezas saca el tubo pa calentar el patio! ¡Que lo resuelva Neo!"}
+
+    def post_de(self, tramo):
+        tx = R.textos_recorte(tramo, self.INFO, self.BASE)
+        return {"texto": tx["texto"], "youtube": tx["youtube"], "facebook": tx["facebook"]}, tx
+
+    def test_textos_validos_y_distintos(self):
+        textos = set()
+        for t in R.PRIORIDAD:
+            post, tx = self.post_de(t)
+            self.assertEqual(R.problemas_texto(post), [], t)
+            textos.add(tx["texto"])
+            self.assertNotIn("oraleja", json.dumps(tx, ensure_ascii=False))
+            self.assertIn("Episodio completo en el perfil", tx["texto"])
+            self.assertIn("src=instagram", tx["texto"])
+        self.assertEqual(len(textos), 4)
+
+    def test_titulo_youtube_45_mas_shorts(self):
+        for t in R.PRIORIDAD:
+            titulo = R.titulo_youtube(t, self.INFO)
+            self.assertTrue(titulo.endswith(" #Shorts"))
+            self.assertLessEqual(len(titulo[:-len(" #Shorts")]), 45)
+        largo = dict(self.INFO, titulo_fijo="CUANDO EL CUÑADO ARREGLA LA CISTERNA CON CINTA AMERICANA Y SALIVA")
+        self.assertLessEqual(len(R.titulo_youtube("golpe", largo)) - 8, 45)
+
+    def test_hook_en_pantalla(self):
+        self.assertEqual(R.hook_en_pantalla("gancho", self.INFO), "")
+        self.assertEqual(R.hook_en_pantalla("golpe", self.INFO), "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS")
+        self.assertTrue(R.hook_en_pantalla("pregunta", self.INFO).endswith("?"))
+
+    def test_detecta_textos_prohibidos(self):
+        post, _ = self.post_de("golpe")
+        post["texto"] += "\nMoraleja: ahorra"
+        self.assertTrue(R.problemas_texto(post))
+
+
+class Interruptor(unittest.TestCase):
+    AHORA = d(2026, 12, 3, 12, 0).astimezone(dt.timezone.utc)
+
+    def test_apagado_no_genera(self):
+        ok, motivo = R.toca_generar(self.AHORA, dict(CFG, activo=False), [])
+        self.assertFalse(ok)
+        self.assertIn("apagado", motivo)
+        self.assertFalse(R.publicacion_permitida(dict(CFG, activo=False)))
+
+    def test_fecha_fin(self):
+        self.assertFalse(R.toca_generar(self.AHORA, dict(CFG, fecha_fin="2026-12-02"), [])[0])
+        self.assertTrue(R.toca_generar(self.AHORA, dict(CFG, fecha_fin="2026-12-03"), [])[0])
+        self.assertTrue(R.dentro_de_fechas(dict(CFG, fecha_fin=None), self.AHORA))
+
+    def test_con_colchon_no_genera(self):
+        cola = [("x%d" % i, {}, self.AHORA + dt.timedelta(hours=3 + i)) for i in range(8)]
+        self.assertFalse(R.toca_generar(self.AHORA, dict(CFG, fecha_fin=None), cola)[0])
+        self.assertTrue(R.toca_generar(self.AHORA, dict(CFG, fecha_fin=None), cola[:2])[0])
+
+    def test_config_rota_deja_valores_por_defecto(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+            f.write("{no es json")
+        self.assertTrue(R.cargar_config(f.name)["activo"])
+        os.unlink(f.name)
+
+    def test_config_del_repo_es_valida(self):
+        cfg = R.cargar_config()
+        self.assertIn(cfg["activo"], (True, False))
+        self.assertGreaterEqual(cfg["tope_dia"], 1)
+        self.assertEqual(cfg["duracion_total_s"], [15.0, 25.0])
+
+
+class Publicador(unittest.TestCase):
+    def test_los_capitulos_se_miran_antes_que_los_recortes(self):
+        sys.path.insert(0, os.path.dirname(R.RAIZ + "/publicar_gh.py"))
+        import publicar_gh as P
+        piezas = [(1, "a", {"tipo": "recorte"}), (2, "b", {"tipo": "reel"}), (3, "c", {"tipo": "recorte"}), (4, "d", {"tipo": "reel"})]
+        self.assertEqual([p[1] for p in P.capitulos_primero(piezas)], ["b", "d", "a", "c"])
+
+
+if __name__ == "__main__":
+    unittest.main()

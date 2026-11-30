@@ -87,6 +87,8 @@ def publicadas_hoy(ahora):
     for f in glob.glob(os.path.join(RAIZ, "publicados", "*", "resultado.json")):
         r = _j(f)
         t = _fecha((r or {}).get("publicado")) if isinstance(r, dict) else None
+        if (_j(os.path.join(os.path.dirname(f), "post.json")) or {}).get("tipo") == "recorte":
+            continue   # 30/11/2026: los recortes no gastan el máximo diario de capítulos ni mueven huecos de la parrilla
         if t and t.astimezone(MADRID).date() == hoy:
             ts.append(t)
     return ts

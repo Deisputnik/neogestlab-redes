@@ -1,0 +1,101 @@
+name: Render · recortes de El Jambo (ffmpeg, sin Gemini ni ElevenLabs)
+
+# 30/11/2026 (orden del dueño: presencia activa en redes 5-7 días ADEMÁS de los capítulos). Saca recortes de 15-25 s (vertical 9:16) de episodios YA
+# publicados cuyo mp4 sigue en la release «render»: Whisper local (gratis) para cortar en los silencios entre réplicas, ffmpeg para el corte, el gancho en
+# pantalla, la tarjeta corta de marca y el máster a −14 LUFS / pico ≤ −1 dBFS. Crea cola/rec<NNN>_<tramo>_<slug>/ (post.json tipo «recorte» con su `cuando`
+# repartido) y anota el tramo en equipo/recortes/registro.json. Desde ahí es una pieza más: ciclo.yml la descarga y masteriza, Calidad la evalúa (≥ 90) y
+# publicar_gh.py la publica; TikTok la espeja redes_zernio.py.
+# Lo lanza el Controlador (R11, herramientas/controlador.py) cuando quedan pocos recortes en cola. Interruptor y topes: equipo/control/recortes.json.
+# Coste: 0 (sin Gemini, sin ElevenLabs, sin créditos de API). Un fallo aquí no toca los capítulos: este workflow solo escribe en cola/rec*/ y equipo/recortes/.
+on:
+  workflow_dispatch:
+    inputs:
+      max: { description: "Máximo de recortes en esta pasada (vacío = el de recortes.json)", required: false, default: "" }
+      simular: { description: "Solo enseñar los huecos y episodios, sin generar nada", type: boolean, default: false }
+
+permissions: { contents: write }
+
+concurrency: { group: render-recortes, cancel-in-progress: false }
+
+jobs:
+  recortes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ¿Toca generar? (interruptor, fecha_fin y recortes en cola)
+        id: toca
+        run: |
+          res=$(python3 - <<'EOF'
+          import sys
+          sys.path.insert(0, "herramientas")
+          import datetime as dt, recortes
+          ok, motivo = recortes.toca_generar(dt.datetime.now(dt.timezone.utc))
+          print(("1" if ok else "0") + "|" + motivo)
+          EOF
+          )
+          echo "n=${res%%|*}" >> "$GITHUB_OUTPUT"
+          echo "::notice::Recortes: ${res#*|}"
+
+      - uses: actions/setup-python@v5
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        with:
+          python-version: "3.11"
+
+      - name: Herramientas (ffmpeg, Pillow, Whisper local)
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        run: |
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          if ! command -v ffmpeg >/dev/null; then
+            ok=no
+            for i in 1 2 3; do
+              if sudo timeout 180 apt-get $APT update -qq && sudo timeout 180 apt-get $APT install -y -qq ffmpeg > /dev/null; then ok=si; break; fi
+              echo "apt intento $i fallido; reintento en 10 s"; sleep 10
+            done
+            [ "$ok" = si ] || { echo "No se pudo instalar ffmpeg"; exit 1; }
+          fi
+          pip install --quiet pillow numpy faster-whisper
+
+      - name: Caché del modelo Whisper
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: recortes-whisper-v1
+          restore-keys: |
+            recortes-whisper-
+            voz-v2-
+
+      - name: Generar recortes
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        run: python3 herramientas/recortes.py generar ${{ inputs.max != '' && format('--max={0}', inputs.max) || '' }} ${{ inputs.simular && '--simular' || '' }}
+
+      - name: Guardar (solo cola/rec*/ y equipo/recortes/)
+        if: ${{ !cancelled() && !inputs.simular && (steps.toca.outputs.n == '1' || inputs.max != '') }}
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add -A -- equipo/recortes
+          for d in cola/rec*/; do [ -d "$d" ] && git add -A -- "$d"; done
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Recortes de El Jambo: piezas nuevas [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          RAMA="rescate/recortes-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. Los recortes están a salvo en la rama ${RAMA}."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate."
+          fi
+          exit 1

@@ -91,6 +91,15 @@ def _fecha_ok(fecha_texto, referencia_texto):
         return False
 
 
+def _recortes_activos():
+    try:
+        sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
+        import recortes
+        return recortes.publicacion_permitida()
+    except Exception:
+        return False
+
+
 def piezas_pendientes():
     """Determinista (sin API): qué carpetas de cola/ están renderizadas y necesitan
     calidad.json nuevo (igual que el punto 1 de 'Qué se revisa en cada pasada' de roles/calidad.md)."""
@@ -103,6 +112,8 @@ def piezas_pendientes():
         post = _leer_json(os.path.join(pdir, "post.json"))
         if not post:
             continue
+        if post.get("tipo") == "recorte" and not _recortes_activos():
+            continue   # recortes apagados (equipo/control/recortes.json): no se evalúan ni gastan créditos de API
         renderizado = post.get("renderizado")
         tiene_render = bool(renderizado) or bool(post.get("video_externo"))
         if os.path.exists(os.path.join(pdir, "eps.json")) or os.path.exists(os.path.join(pdir, "spec.json")):
@@ -322,13 +333,34 @@ def _lista_motivos(m):
     return [str(x).strip() for x in m if str(x).strip()]
 
 
+# 30/11/2026 (recortes de El Jambo, herramientas/recortes.py): un recorte NO es un episodio. Este bloque va en el contexto de las piezas de
+# tipo «recorte» y manda sobre las reglas de episodio (duración 45-70 s, remate, promo final de 3 s...).
+BLOQUE_RECORTE = (
+    "ESTA PIEZA ES UN RECORTE (post.json → tipo «recorte»; recorte.json = tramo elegido), NO UN EPISODIO. Es un tramo de 15-25 s de un episodio "
+    "de El Jambo ya publicado y aprobado, cortado de su vídeo final con ffmpeg (sin voces nuevas). Por tanto NO apliques: duración de 45-70 s, "
+    "apertura en frío con el título fijo del episodio, remate de Neo + enseñanza ni promo de 3 s al final (cierre = tarjeta corta). SÍ exige, y "
+    "rechaza si falla: (1) 15-25 s en total y 1080x1920; (2) audio a −14 LUFS (±1) y pico real ≤ −1 dBFS, sin silencios largos; (3) el primer "
+    "fotograma ya lleva gancho en pantalla (texto grande) o la escena del lío con el título; (4) el vídeo NO empieza ni acaba cortando una palabra a "
+    "media frase (el corte se hizo en el silencio entre réplicas: compara con las escenas y sus tiempos de recorte.json); (5) cierra con la tarjeta corta de marca: logo oficial 2026, «By "
+    "Neogest Lab» y la llamada «Episodio completo en el perfil», sin URL en pantalla; (6) el texto del post (3 líneas + 3-5 hashtags + «Pide tu "
+    "prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música) dice «Episodio completo en el perfil», sin la "
+    "palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (7) título de YouTube ≤ 45 caracteres + « #Shorts»; (8) humor "
+    "negro, vocabulario de barrio y voces de los personajes tal cual salen en el episodio (no se cambian). Un recorte con la gracia o el sentido "
+    "rotos al sacarlo de contexto (golpe sin preparación) es nota < 90. El listón de 90 se mantiene.\n\n"
+)
+
+
 def _bloque_contexto(pid, post, cal_anterior, guion, control_audio):
     # 26/11/2026: antes se pasaba un resumen de 12 campos SIN motor_voz/_voz_nota/voces/motor, y el prompt exige comprobar
     # motor_voz: toda promo de app salía rechazada por «falta motor_voz» aunque el campo estuviera (805, 806, 109, 110).
     # Ahora va el post.json entero (salvo campos de servicio largos), así Calidad ve lo mismo que el Creador entregó.
     resumen_post = {k: v for k, v in post.items() if k not in ("_master_ciclo",)}
+    extra = ""
+    if post.get("tipo") == "recorte":
+        rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
+        extra = BLOQUE_RECORTE + "recorte.json (tramo, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
     return (
-        f"Pieza: {pid}\n\npost.json (resumen):\n```json\n"
+        extra + f"Pieza: {pid}\n\npost.json (resumen):\n```json\n"
         + json.dumps(resumen_post, ensure_ascii=False, indent=1)
         + "\n```\ncalidad.json anterior (si lo había):\n```json\n"
         + json.dumps(cal_anterior, ensure_ascii=False, indent=1)

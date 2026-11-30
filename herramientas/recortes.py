@@ -1,0 +1,728 @@
+#!/usr/bin/env python3
+"""RECORTES de El Jambo que sabe (30/11/2026, orden del dueño: presencia activa en redes 5-7 días ADEMÁS de los capítulos).
+
+Pequeños recortes (15-25 s, vertical 9:16) sacados de episodios YA renderizados y publicados, SIN coste de Gemini ni de ElevenLabs:
+solo ffmpeg (y Whisper local, gratis) sobre el vídeo final masterizado y los datos de escenas (`eps.json`, `guion.json`) del episodio.
+
+Cómo encaja (cambio mínimo; reutiliza el publicador actual):
+  1. `render_recortes.yml` (lo lanza el Controlador, regla R11, o a mano) ejecuta `python3 herramientas/recortes.py generar`:
+     elige episodios publicados con su mp4 todavía en la release «render», alinea sus escenas con la voz (Whisper), elige 2-3 tramos por
+     episodio (golpe con `risa`, pregunta existencial + respuesta de Neo, gancho, remate de Neo), corta en los silencios entre réplicas,
+     añade gancho en pantalla + tarjeta de marca corta («By Neogest Lab» + «Episodio completo en el perfil»), masteriza a −14 LUFS /
+     pico ≤ −1 dBFS, sube el mp4 a la release «render» y crea `cola/rec<NNN>_<tramo>_<slug>/` con `post.json` (tipo «recorte»,
+     `video_externo`, `cuando` ya repartido por el calendario) y `recorte.json` (qué tramo es). Anota el tramo en `equipo/recortes/registro.json`.
+  2. A partir de ahí es una pieza más: el ciclo descarga y masteriza (`video_externo`), Calidad la evalúa (≥ 90; con el apartado de recortes
+     de `calidad_api.py`) y `publicar_gh.py` la publica en su `cuando` en Instagram, YouTube y Facebook; TikTok la espeja `redes_zernio.py`.
+  3. Interruptor: `equipo/control/recortes.json` → `activo` (false = no se genera, no se descarga, no se publica), `tope_dia`, `fecha_fin`...
+
+Aislamiento: un fallo de un recorte nunca frena un capítulo (el ciclo publica primero los capítulos; un recorte que falla no corta la pasada;
+YouTube/Facebook respetan sus topes dejando sitio a los capítulos que aún faltan hoy).
+
+Uso:
+  python3 herramientas/recortes.py generar [--max N] [--simular]    # lo que hace el workflow
+  python3 herramientas/recortes.py muestras <episodio.mp4> <ep_dir> <salida_dir> [--n 2]   # recortes de muestra, sin cola ni release
+  python3 herramientas/recortes.py calendario [--dias 3]            # reparto previsto, sin escribir nada
+  python3 herramientas/recortes.py estado
+"""
+import datetime as dt
+import difflib
+import glob
+import itertools
+import json
+import os
+import re
+import sys
+import unicodedata
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+UTC = dt.timezone.utc
+try:
+    from zoneinfo import ZoneInfo
+    MADRID = ZoneInfo("Europe/Madrid")
+except Exception:  # pragma: no cover
+    MADRID = dt.timezone(dt.timedelta(hours=1))
+
+CONTROL = os.path.join(RAIZ, "equipo", "control", "recortes.json")
+REGISTRO = os.path.join(RAIZ, "equipo", "recortes", "registro.json")
+APRENDIZAJE = os.path.join(RAIZ, "equipo", "aprendizaje_semana.md")
+PLAN = os.path.join(RAIZ, "equipo", "plan.json")
+COLA = os.path.join(RAIZ, "cola")
+PUBLICADOS = os.path.join(RAIZ, "publicados")
+RELEASE_VIDEO = "render"
+REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
+PREFIJO = "rec"                      # los ids de cola/ empiezan por «rec»: nunca contienen «jambo» (el Controlador cuenta así los episodios de Neo, R6)
+PROMO_FINAL_S = 3.1                  # el episodio acaba con una promo de 3 s de empresa: el recorte nunca la incluye
+PRIORIDAD = ("golpe", "pregunta", "gancho", "remate")
+
+CFG_DEFECTO = {
+    "activo": True,
+    "tope_dia": 5,                       # recortes al día, además de los capítulos
+    "fecha_fin": None,                   # AAAA-MM-DD (incluida): pasada esa fecha no se generan más
+    "separacion_min": 120,               # entre recortes
+    "separacion_capitulo_min": 40,       # entre un recorte y cualquier capítulo (el hueco de un capítulo nunca se comparte)
+    "hora_inicio": "09:30",
+    "hora_fin": "21:50",
+    "horizonte_dias": 2,                 # cuántos días por delante se reparten
+    "antelacion_min": 75,                # un recorte nuevo no sale antes de ahora + esto (da tiempo a ciclo y Calidad)
+    "min_horas_tras_capitulo": 3,        # no se recorta un episodio hasta que lleva 3 h publicado
+    "desde_render": "2026-11-28",        # solo episodios con apertura en frío
+    "por_episodio_max": 3,
+    "max_por_ejecucion": 6,
+    "duracion_total_s": [15.0, 25.0],
+    "tarjeta_s": 2.4,
+    "cola_risa_s": 1.3,
+    "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4},   # 0 = esa red no recibe recortes (Instagram siempre)
+    "huecos_capitulos": ["12:40", "14:30", "16:30", "19:40", "21:30"],   # horas (Madrid) a las que monta_episodio.py programa los capítulos
+}
+
+# ---------------------------------------------------------------- E/S y configuración
+
+
+def leer_json(ruta, defecto=None):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return defecto
+
+
+def escribir_json(ruta, datos):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def cargar_config(ruta=None):
+    """Configuración con valores por defecto; un fichero ausente o roto deja los valores por defecto (activo = true)."""
+    cfg = json.loads(json.dumps(CFG_DEFECTO))
+    datos = leer_json(ruta or CONTROL, {})
+    if isinstance(datos, dict):
+        for k, v in datos.items():
+            if k.startswith("_"):
+                continue
+            if isinstance(v, dict) and isinstance(cfg.get(k), dict):
+                cfg[k].update(v)
+            else:
+                cfg[k] = v
+    return cfg
+
+
+def fecha(s):
+    try:
+        t = dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=MADRID)
+    except Exception:
+        return None
+
+
+def publicacion_permitida(cfg=None):
+    """El interruptor del dueño: con `activo` false no se genera, no se descarga y no se publica ningún recorte."""
+    return bool((cfg or cargar_config()).get("activo", True))
+
+
+def dentro_de_fechas(cfg, ahora):
+    """True mientras no haya pasado `fecha_fin` (día incluido, hora de Madrid)."""
+    fin = str(cfg.get("fecha_fin") or "").strip()
+    if not fin:
+        return True
+    try:
+        return ahora.astimezone(MADRID).date() <= dt.date.fromisoformat(fin)
+    except ValueError:
+        return True
+
+
+def es_recorte(post):
+    return isinstance(post, dict) and post.get("tipo") == "recorte"
+
+
+# ---------------------------------------------------------------- alineación de escenas con la voz (pura)
+
+NUMEROS = set("""cero uno una un dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete
+dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve treinta
+cuarenta cincuenta sesenta setenta ochenta noventa cien ciento doscientos trescientos cuatrocientos quinientos seiscientos
+setecientos ochocientos novecientos mil millon millones medio media primero segundo tercero euros""".split())
+
+
+def norm(texto):
+    t = unicodedata.normalize("NFKD", str(texto or "").lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def tokens(texto):
+    return re.findall(r"[a-z0-9]+", norm(texto))
+
+
+def _iguales(a, b):
+    if a == b:
+        return True
+    if a.isdigit() and b in NUMEROS or b.isdigit() and a in NUMEROS:
+        return True
+    if len(a) >= 4 and len(b) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8:
+        return True
+    return False
+
+
+def alinear_escenas(textos, palabras, cobertura_min=0.55):
+    """Asigna a cada escena (texto del guion) su tramo de voz [t0, t1] dentro del vídeo.
+
+    textos:   lista de frases del guion, una por escena, en orden.
+    palabras: [(palabra, inicio_s, fin_s)] de Whisper con marcas por palabra, en orden.
+    Devuelve [{"t0", "t1", "w0", "w1"}] (una por escena) o None si no se puede alinear con garantías (cobertura baja o escena sin voz):
+    en ese caso NO se recorta el episodio (nunca se corta a ciegas una palabra a media frase).
+    El límite entre dos escenas se pone en el MAYOR silencio entre la última palabra reconocida de una y la primera de la siguiente."""
+    W = []
+    for w in palabras:
+        tk = "".join(tokens(w[0]))
+        if tk:
+            W.append((tk, float(w[1]), float(w[2])))
+    S = [(i, tk) for i, t in enumerate(textos) for tk in tokens(t)]
+    if not W or not S or len(textos) == 0:
+        return None
+    n, m = len(S), len(W)
+    GAP, OK, MAL = -1, 3, -2
+    pt = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(1, n + 1):
+        pt[i][0] = i * GAP
+    for j in range(1, m + 1):
+        pt[0][j] = j * GAP
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            d = pt[i - 1][j - 1] + (OK if _iguales(S[i - 1][1], W[j - 1][0]) else MAL)
+            pt[i][j] = max(d, pt[i - 1][j] + GAP, pt[i][j - 1] + GAP)
+    i, j = n, m
+    emparejadas = {}
+    while i > 0 and j > 0:
+        igual = _iguales(S[i - 1][1], W[j - 1][0])
+        if pt[i][j] == pt[i - 1][j - 1] + (OK if igual else MAL):
+            if igual:
+                emparejadas.setdefault(S[i - 1][0], []).append(j - 1)
+            i, j = i - 1, j - 1
+        elif pt[i][j] == pt[i - 1][j] + GAP:
+            i -= 1
+        else:
+            j -= 1
+    if any(e not in emparejadas for e in range(len(textos))):
+        return None
+    if sum(len(v) for v in emparejadas.values()) / float(n) < cobertura_min:
+        return None
+    primera = [min(emparejadas[e]) for e in range(len(textos))]
+    ultima = [max(emparejadas[e]) for e in range(len(textos))]
+    for e in range(1, len(textos)):
+        if primera[e] <= ultima[e - 1]:
+            return None
+    ini, fin = [0] * len(textos), [0] * len(textos)
+    fin[-1] = ultima[-1]
+    for e in range(1, len(textos)):
+        k = max(range(ultima[e - 1], primera[e]), key=lambda k: (W[k + 1][1] - W[k][2], -k))
+        fin[e - 1], ini[e] = k, k + 1
+    return [{"t0": W[ini[e]][1], "t1": W[fin[e]][2], "w0": ini[e], "w1": fin[e]} for e in range(len(textos))]
+
+
+def escenas_con_tiempos(escenas_eps, alineacion):
+    """Une las escenas del eps.json con sus tiempos. Cada escena: idx, e, h, texto, risa, t0, t1."""
+    out = []
+    for i, (e, a) in enumerate(zip(escenas_eps, alineacion)):
+        out.append({"idx": i, "e": str(e.get("e") or ""), "h": str(e.get("h") or ""), "texto": str(e.get("v") or e.get("t") or ""),
+                    "risa": bool(e.get("risa") or e.get("risas")), "t0": a["t0"], "t1": a["t1"]})
+    return out
+
+
+# ---------------------------------------------------------------- selección de tramos (pura)
+
+
+def ventana_tiempos(esc, lo, hi, total_s, cfg):
+    """(inicio, fin) del corte en segundos para las escenas lo..hi: dentro del silencio entre réplicas, nunca sobre una palabra,
+    con la cola de la risa si la última escena es un golpe con risa, y sin entrar en la promo final de 3 s."""
+    a, b = esc[lo], esc[hi]
+    if lo == 0:
+        ini = max(0.0, a["t0"] - 0.25)
+    else:
+        hueco = a["t0"] - esc[lo - 1]["t1"]
+        ini = a["t0"] - min(0.25, max(0.05, 0.6 * hueco))
+    tope = max(b["t1"], total_s - PROMO_FINAL_S - 0.05)
+    if hi + 1 < len(esc):
+        hueco = esc[hi + 1]["t0"] - b["t1"]
+        fin = b["t1"] + min(0.30, max(0.05, 0.6 * hueco))
+        if b["risa"]:
+            fin = b["t1"] + min(float(cfg.get("cola_risa_s", 1.3)), max(0.1, hueco - 0.2))
+    else:
+        fin = b["t1"] + (float(cfg.get("cola_risa_s", 1.3)) if b["risa"] else 0.30)
+    return round(max(0.0, ini), 2), round(min(fin, tope, total_s - PROMO_FINAL_S), 2)
+
+
+def limites_contenido(cfg):
+    lo, hi = cfg["duracion_total_s"]
+    tarjeta = float(cfg["tarjeta_s"])
+    return lo - tarjeta, hi - tarjeta
+
+
+def construir_ventana(esc, lo, hi, usados, total_s, cfg, hacia):
+    """Amplía las escenas ancla lo..hi hasta que el contenido llegue al mínimo, sin superar el máximo ni pisar escenas usadas.
+    hacia: 'despues' (el gancho abre el episodio) o 'antes' (el golpe necesita su preparación). Devuelve dict o None."""
+    cmin, cmax = limites_contenido(cfg)
+    if any(i in usados for i in range(lo, hi + 1)):
+        return None
+    while True:
+        ini, fin = ventana_tiempos(esc, lo, hi, total_s, cfg)
+        d = fin - ini
+        if d > cmax:
+            return None
+        if d >= cmin:
+            return {"lo": lo, "hi": hi, "ini": ini, "fin": fin, "dur": round(d, 2)}
+        opciones = []
+        antes = lo - 1 >= 0 and (lo - 1) not in usados
+        despues = hi + 1 < len(esc) and (hi + 1) not in usados and esc[hi + 1]["e"] != "promo"
+        orden = ("despues", "antes") if hacia == "despues" else ("antes", "despues")
+        for o in orden:
+            if o == "antes" and antes:
+                opciones.append((lo - 1, hi))
+            if o == "despues" and despues:
+                opciones.append((lo, hi + 1))
+        for nlo, nhi in opciones:
+            ini2, fin2 = ventana_tiempos(esc, nlo, nhi, total_s, cfg)
+            if fin2 - ini2 <= cmax:
+                lo, hi = nlo, nhi
+                break
+        else:
+            return None
+
+
+def anclas(esc):
+    """Candidatos de tramo: [(tramo, lo, hi, hacia)]. golpe = escena con risa (o, sin risas marcadas, el último golpe antes del remate);
+    pregunta = pregunta existencial de Sindy + respuesta de Neo; remate = remate y cierre de Neo; gancho = apertura."""
+    out = []
+    pregunta = [e["idx"] for e in esc if e["e"] == "pregunta"]
+    if pregunta:
+        out.append(("pregunta", min(pregunta), max(pregunta), "antes"))
+    rs = [e["idx"] for e in esc if e["risa"] and e["e"] not in ("gancho", "remate", "cierre", "pregunta")]
+    if not rs:
+        gags = [e["idx"] for e in esc if e["e"] == "gag"]
+        rs = gags[-1:]
+    for i in rs:
+        out.append(("golpe", i, i, "antes"))
+    remate = [e["idx"] for e in esc if e["e"] == "remate"]
+    if remate:
+        r = remate[0]
+        out.append(("remate", r, r + 1 if r + 1 < len(esc) and esc[r + 1]["e"] == "cierre" else r, "antes"))
+    if esc and esc[0]["e"] == "gancho":
+        out.append(("gancho", 0, 0, "despues"))
+    return out
+
+
+def elegir_tramos(esc, total_s, cfg, hechos=None, ocupadas=None, slug=""):
+    """Elige hasta `por_episodio_max` tramos sin solaparse entre sí ni con recortes anteriores del episodio (`ocupadas`: índices de
+    escena ya usados) ni repetir uno hecho (`hechos`: claves «slug:tramo:escena»). Prueba todos los órdenes y se queda con el que da más
+    tramos (empate: el de mayor prioridad). Devuelve [{"tramo", "clave", "lo", "hi", "ini", "fin", "dur"}] en orden de prioridad."""
+    hechos = set(hechos or ())
+    cand = [a for a in anclas(esc) if "%s:%s:%d" % (slug, a[0], a[1]) not in hechos]
+    if not cand:
+        return []
+    tope = int(cfg.get("por_episodio_max", 3))
+    mejor, mejor_clave = [], None
+    for orden in itertools.permutations(range(len(cand))):
+        usados = set(ocupadas or ())
+        sel = []
+        for k in orden:
+            tramo, lo, hi, hacia = cand[k]
+            v = construir_ventana(esc, lo, hi, usados, total_s, cfg, hacia)
+            if v is None:
+                continue
+            sel.append({"tramo": tramo, "clave": "%s:%s:%d" % (slug, tramo, lo), "ancla": lo, "pos": k, **v})
+            usados.update(range(v["lo"], v["hi"] + 1))
+            if len(sel) >= tope:
+                break
+        clave = (len(sel), -sum(PRIORIDAD.index(s["tramo"]) for s in sel))
+        if mejor_clave is None or clave > mejor_clave:
+            mejor, mejor_clave = sel, clave
+    mejor.sort(key=lambda s: (PRIORIDAD.index(s["tramo"]), s["lo"]))
+    for s in mejor:
+        s.pop("pos", None)
+    return mejor
+
+
+def intercalar(listas):
+    """Reparte los tramos de varios episodios en rondas (el 1.º de cada episodio, luego el 2.º...) para no encadenar el mismo episodio."""
+    out = []
+    for r in range(max((len(l) for l in listas), default=0)):
+        for l in listas:
+            if r < len(l):
+                out.append(l[r])
+    return out
+
+
+# ---------------------------------------------------------------- calendario (puro)
+
+
+def pesos_franja(texto):
+    """{(hora_ini, hora_fin): multiplicador} a partir de «franja_hora = noche(18-23): N=9, 1.42 vistas/h (1.76× la media)» de
+    equipo/aprendizaje_semana.md. Sin datos: ligera preferencia por la noche (18-23), que es donde mejor rinde la cuenta."""
+    pesos = {}
+    for m in re.finditer(r"franja_hora\s*=\s*\S*?\((\d+)-(\d+)\):[^\n]*?\(([\d.]+)\s*[×x]", texto or ""):
+        a, b, mult = int(m.group(1)), int(m.group(2)), float(m.group(3))
+        if b >= a:
+            pesos[(a, b)] = max(0.2, min(mult, 3.0))
+    return pesos or {(18, 23): 1.3}
+
+
+def _peso(hora_decimal, pesos):
+    for (a, b), w in pesos.items():
+        if a <= hora_decimal < b + 1:
+            return w
+    return 1.0
+
+
+def _minutos(hhmm):
+    h, m = str(hhmm).split(":")
+    return int(h) * 60 + int(m)
+
+
+def huecos_del_dia(dia, capitulos, existentes, cfg, pesos=None, paso_min=5):
+    """Horas de recorte para un día (hora de Madrid): hasta `tope_dia` en total contando `existentes`, cada una a ≥ `separacion_min` de
+    otro recorte y a ≥ `separacion_capitulo_min` de cualquier capítulo (nunca comparte la hora de un capítulo). Voraz por peso de franja
+    y, a igualdad, por distancia al capítulo más cercano. Devuelve solo los NUEVOS, ordenados por hora.
+    dia: datetime.date · capitulos/existentes: datetimes con zona."""
+    pesos = pesos or pesos_franja("")
+    sep, sepc = int(cfg["separacion_min"]), int(cfg["separacion_capitulo_min"])
+    mc = sorted(c.astimezone(MADRID).hour * 60 + c.astimezone(MADRID).minute for c in capitulos if c.astimezone(MADRID).date() == dia)
+    me = sorted(e.astimezone(MADRID).hour * 60 + e.astimezone(MADRID).minute for e in existentes if e.astimezone(MADRID).date() == dia)
+    libres = max(0, int(cfg["tope_dia"]) - len(me))
+    nuevos = []
+    for _ in range(libres):
+        mejor = None
+        for t in range(_minutos(cfg["hora_inicio"]), _minutos(cfg["hora_fin"]) + 1, paso_min):
+            if any(abs(t - x) < sepc for x in mc) or any(abs(t - x) < sep for x in me + nuevos):
+                continue
+            dist = min([abs(t - x) for x in mc] or [600])
+            puntos = (_peso(t / 60.0, pesos), min(dist, 120), -t)
+            if mejor is None or puntos > mejor[0]:
+                mejor = (puntos, t)
+        if mejor is None:
+            break
+        nuevos.append(mejor[1])
+    return [dt.datetime(dia.year, dia.month, dia.day, tzinfo=MADRID) + dt.timedelta(minutes=t) for t in sorted(nuevos)]
+
+
+def parrilla_capitulos(dia, cfg):
+    """Horas de capítulo de un día sin episodios montados todavía: las de `huecos_capitulos` (las que usa montar_episodio.py) y las de la
+    parrilla de equipo/plan.json (donde el relevo adelanta capítulos aprobados). Con las dos, un recorte nunca cae en un hueco de capítulo."""
+    horas = list(cfg.get("huecos_capitulos") or [])
+    par = (leer_json(PLAN, {}) or {}).get("parrilla_diaria") or {}
+    horas += [h.get("hora") for h in par.get("huecos", []) or [] if isinstance(h, dict)]
+    out = []
+    for h in horas:
+        try:
+            hh, mm = str(h).split(":")
+            out.append(dt.datetime(dia.year, dia.month, dia.day, int(hh), int(mm), tzinfo=MADRID))
+        except Exception:
+            continue
+    return out
+
+
+def capitulos_conocidos(dia, reales, cfg):
+    """Capítulos de un día: los reales (publicados ese día y en cola) y, si son menos de 4, también los huecos habituales que falten
+    (un hueco habitual a < 30 min de un capítulo real ya está cubierto por él)."""
+    reales_dia = [c for c in reales if c.astimezone(MADRID).date() == dia]
+    if len(reales_dia) >= 4:
+        return reales_dia
+    extra = [h for h in parrilla_capitulos(dia, cfg) if all(abs((h - c).total_seconds()) >= 30 * 60 for c in reales_dia)]
+    return reales_dia + extra
+
+
+def calendario(ahora, cfg, capitulos_reales, recortes_existentes, pesos=None, dias=None):
+    """Huecos libres para recortes nuevos desde `ahora` hasta `horizonte_dias` (o `dias`) sin pasar de `fecha_fin`.
+    Devuelve [(datetime, indice_en_el_dia, n_huecos_del_dia)] ordenados. Un hueco anterior a ahora + antelacion_min no se ofrece."""
+    dias = int(dias if dias is not None else cfg.get("horizonte_dias", 2))
+    minimo = ahora + dt.timedelta(minutes=int(cfg["antelacion_min"]))
+    fin = str(cfg.get("fecha_fin") or "").strip()
+    limite = dt.date.fromisoformat(fin) if fin else None
+    hoy = ahora.astimezone(MADRID).date()
+    out = []
+    for d in range(dias + 1):
+        dia = hoy + dt.timedelta(days=d)
+        if limite and dia > limite:
+            break
+        todos = huecos_del_dia(dia, capitulos_conocidos(dia, capitulos_reales, cfg), recortes_existentes, cfg, pesos)
+        for k, h in enumerate(todos):
+            if h >= minimo:
+                out.append((h, k, len(todos)))
+    return out
+
+
+def repartir(n, m):
+    """m posiciones repartidas de forma uniforme entre n huecos (0..n-1), p. ej. repartir(5, 2) = [1, 3]."""
+    m = max(0, min(m, n))
+    return sorted({min(n - 1, int((i + 0.5) * n / m)) for i in range(m)}) if m else []
+
+
+def redes_del_hueco(k, n, cfg, ya_asignadas=None):
+    """Redes de un recorte además de Instagram: YouTube, Facebook y TikTok se reparten entre los huecos del día para no saturar.
+    k: posición del hueco en el día (0..n-1) · ya_asignadas: {'youtube': n, ...} ya usadas ese día · devuelve {'youtube': bool, 'facebook': bool, 'tiktok': bool}."""
+    ya = ya_asignadas or {}
+    maxd = cfg.get("redes_max_dia", {})
+    res = {}
+    for orden, red in enumerate(("youtube", "facebook", "tiktok")):
+        tope = max(0, int(maxd.get(red, 0)) - int(ya.get(red, 0)))
+        pos = repartir(n, tope)
+        pos = [(p + orden) % max(n, 1) for p in pos]   # cada red arranca en un hueco distinto
+        res[red] = k in pos
+    return res
+
+
+# ---------------------------------------------------------------- topes por red en tiempo de publicación (puros)
+
+
+def hay_cupo_recorte(publicadas_hoy, tope_canal, capitulos_pendientes_hoy):
+    """Un recorte solo sale en YouTube/Facebook si tras él siguen cabiendo los capítulos que aún faltan hoy en ese canal."""
+    return int(publicadas_hoy) + int(capitulos_pendientes_hoy) < int(tope_canal)
+
+
+def recortes_tiktok_hoy(enviados, ahora):
+    """Cuántos recortes se han mandado a TikTok hoy (según equipo/zernio/estado.json → enviados {nombre: {enviado: ISO}})."""
+    hoy = ahora.astimezone(MADRID).date()
+    n = 0
+    for nombre, v in (enviados or {}).items():
+        t = fecha((v or {}).get("enviado"))
+        if str(nombre).startswith(PREFIJO) and t and t.astimezone(MADRID).date() == hoy:
+            n += 1
+    return n
+
+
+def capitulos_pendientes_hoy(ahora):
+    """Capítulos (tipo reel) de cola/ con hora de salida todavía por llegar hoy (Madrid)."""
+    hoy = ahora.astimezone(MADRID).date()
+    n = 0
+    for f in glob.glob(os.path.join(COLA, "*", "post.json")):
+        p = leer_json(f, {})
+        t = fecha((p or {}).get("cuando"))
+        if isinstance(p, dict) and p.get("tipo", "reel") == "reel" and t and t > ahora and t.astimezone(MADRID).date() == hoy:
+            n += 1
+    return n
+
+
+# ---------------------------------------------------------------- textos (puros)
+
+CIERRE_TEXTO = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+VETADAS = re.compile(r"moraleja|comenta\s+[«\"“]?\w+[»\"”]?\s+y\s+te\s+env", re.I)
+
+
+def _frase(t):
+    t = re.sub(r"\s+", " ", str(t or "")).strip()
+    return t[:1].upper() + t[1:].lower() if t.isupper() else (t[:1].upper() + t[1:] if t else t)
+
+
+def _sin_punto(t):
+    return str(t or "").strip().rstrip(".!¡ ")
+
+
+def _recortar_palabras(t, maximo):
+    t = str(t).strip()
+    if len(t) <= maximo:
+        return t
+    t = t[:maximo]
+    t = t[:t.rindex(" ")] if " " in t[maximo // 2:] else t
+    return t.rstrip(" ,.;:-·«»\"¿¡")
+
+
+def titulo_youtube(tramo, info, maximo=45):
+    """≤ 45 caracteres + « #Shorts» (biblia §11.1); sin «IA», «app», «Neogest» ni «Moraleja». Distinto del título del capítulo."""
+    tf = _sin_punto(_frase(info.get("titulo_fijo") or ""))
+    sin_cuando = re.sub(r"(?i)^cuando\s+", "", tf)
+    sin_cuando = sin_cuando[:1].upper() + sin_cuando[1:]
+    ultima = [x.strip() for x in re.findall(r"[¡¿]?[^.!?¡¿]+[.!?]?", str(info.get("cita") or "")) if len(x.strip()) > 8]
+    cita = ultima[-1] if ultima else ""
+    emoji = {"golpe": "😂", "pregunta": "🤔", "gancho": "👀", "remate": "🧠"}[tramo]
+    candidatos = {
+        "golpe": ["El golpe: %s %s" % (tf.lower(), emoji), "«%s» %s" % (cita, emoji) if cita else "", "%s: el golpe %s" % (sin_cuando, emoji),
+                  "El golpe de la casa de Rosa %s" % emoji],
+        "pregunta": ["La pregunta de Sindy %s" % emoji, "Sindy y su pregunta sin respuesta %s" % emoji],
+        "gancho": ["Así empieza: %s %s" % (tf.lower(), emoji), "Así empieza: %s %s" % (sin_cuando.lower(), emoji), "%s %s" % (sin_cuando, emoji),
+                   "Así empieza el lío en casa de Rosa %s" % emoji],
+        "remate": ["Neo lo resuelve en seco %s" % emoji, "La respuesta de Neo %s" % emoji],
+    }[tramo]
+    for c in candidatos:
+        if c and len(c) <= maximo:
+            return c + " #Shorts"
+    return candidatos[-1][:maximo].rstrip() + " #Shorts"
+
+
+def hook_en_pantalla(tramo, info):
+    """Texto grande de los primeros segundos (cold open del recorte). El gancho no lleva: el episodio ya abre con su título fijo."""
+    titulo = str(info.get("titulo_fijo") or "").strip().upper()
+    if tramo == "gancho":
+        return ""
+    if tramo == "pregunta" and info.get("pregunta"):
+        return _sin_punto(info["pregunta"]).rstrip("?").upper() + "?"
+    if tramo == "remate" and info.get("promesa"):
+        return _sin_punto(info["promesa"]).rstrip("?").upper() + "?"
+    return titulo
+
+
+def lineas_post(texto):
+    """Separa el texto de Instagram de un capítulo en sus partes: {'l2', 'hashtags', 'cierre', 'aviso', 'musica'} (las que existan)."""
+    d = {}
+    for l in str(texto or "").split("\n"):
+        s = l.strip()
+        if not s:
+            continue
+        if s.startswith("Mándaselo"):
+            d["l2"] = s
+        elif s.startswith("#"):
+            d["hashtags"] = s
+        elif s.lower().startswith("pide tu prueba gratuita"):
+            d["cierre"] = s
+        elif s.lower().startswith("humor negro de ficción"):
+            d["aviso"] = s
+        elif s.startswith("Música:"):
+            d["musica"] = s
+    return d
+
+
+def textos_recorte(tramo, info, post_base):
+    """Texto de cada red para un recorte, en español de España, a partir del post del capítulo (cierre, avisos y música idénticos) y de los
+    datos reales del episodio: nada inventado. Devuelve {'texto', 'youtube': {...}, 'facebook': {...}, 'comentario_fijado'}."""
+    tf = _sin_punto(info.get("titulo_fijo") or "")
+    cita = str(info.get("cita") or "").strip()
+    promesa = str(info.get("promesa") or "").strip()
+    pregunta = str(info.get("pregunta") or "").strip()
+    ensenanza = str(info.get("ensenanza") or "").strip()
+    if tramo == "golpe":
+        l1 = "El golpe: «%s»" % cita if cita and len(cita) <= 80 else "El golpe de: %s" % tf.lower()
+        l3 = "¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre."
+    elif tramo == "pregunta":
+        l1 = "La pregunta de Sindy: «%s»" % (pregunta if pregunta.endswith("?") else pregunta + "?") if pregunta else "La pregunta sin respuesta de Sindy"
+        l3 = "¿Tú qué le contestarías? Responde con una palabra."
+    elif tramo == "remate":
+        l1 = "La respuesta de Neo: «%s»" % ensenanza if ensenanza and len(ensenanza) <= 90 else "Así lo resuelve Neo: %s" % tf.lower()
+        l3 = "¿Te ha pasado a ti? Contesta sí o no."
+    else:
+        l1 = "Así empieza: %s" % tf.lower()
+        l3 = (promesa if promesa.endswith("?") else (promesa + "?" if promesa else "¿Quién tiene la culpa?")) + " Contesta con una palabra."
+    partes = lineas_post((post_base or {}).get("texto"))
+    l2 = "Episodio completo en el perfil. " + partes.get("l2", "Mándaselo a quien lo necesite.")
+    lineas = [l1, l2, l3, partes.get("hashtags", "#humornegro #serieeljambo"), partes.get("cierre", CIERRE_TEXTO)]
+    if partes.get("aviso"):
+        lineas.append(partes["aviso"])
+    if partes.get("musica"):
+        lineas += ["", partes["musica"]]
+    base_yt = (post_base or {}).get("youtube") or {}
+    base_fb = (post_base or {}).get("facebook") or {}
+    desc_base = str(base_yt.get("descripcion") or "")
+    desc = "Recorte del episodio «%s». Episodio completo en el canal.\n%s" % (_frase(tf), desc_base)
+    if "By Neogest Lab" not in desc:
+        desc += "\nBy Neogest Lab"
+    fb_l2 = [x for x in str(base_fb.get("texto") or "").split("\n") if x.startswith("Compártelo")]
+    fb = "\n".join([l1, "Episodio completo en el perfil. " + (fb_l2[0] if fb_l2 else "Compártelo con quien lo necesite 😂"), l3])
+    return {
+        "texto": "\n".join(lineas),
+        "youtube": {"titulo": titulo_youtube(tramo, info), "descripcion": desc, "etiquetas": list(base_yt.get("etiquetas") or ["humornegro"])},
+        "facebook": {"texto": fb, "comentario": base_fb.get("comentario") or "%s" % CIERRE_TEXTO},
+        "comentario_fijado": "%s Episodio completo en el perfil de @neogestlab" % l3,
+    }
+
+
+def problemas_texto(post):
+    """Revisión determinista del post de un recorte antes de crear la pieza (lista de problemas; vacía = bien)."""
+    p = []
+    t = str(post.get("texto") or "")
+    if VETADAS.search(t + json.dumps(post.get("youtube") or {}, ensure_ascii=False) + json.dumps(post.get("facebook") or {}, ensure_ascii=False)):
+        p.append("lleva «moraleja» o un cierre de embudo prohibido")
+    if "Episodio completo en el perfil" not in t:
+        p.append("falta «Episodio completo en el perfil»")
+    if CIERRE_TEXTO.lower() not in t.lower():
+        p.append("falta el cierre «Pide tu prueba gratuita…»")
+    tags = re.findall(r"#\w+", t)
+    if not 3 <= len(tags) <= 5:
+        p.append("hashtags fuera de 3-5 (%d)" % len(tags))
+    yt = (post.get("youtube") or {}).get("titulo", "")
+    base = re.sub(r"\s*#shorts\s*$", "", yt, flags=re.I).strip()
+    if not yt or len(base) > 45 or re.search(r"\b(IA|app|Neogest)\b", base, re.I):
+        p.append("título de YouTube no válido (%d caracteres)" % len(base))
+    if len(t.split("\n")[0]) > 140:
+        p.append("primera línea demasiado larga")
+    return p
+
+
+# ---------------------------------------------------------------- registro de lo hecho
+
+
+def cargar_registro():
+    r = leer_json(REGISTRO, {})
+    return r if isinstance(r, dict) and isinstance(r.get("hechos"), dict) else {"hechos": {}}
+
+
+def hechos_y_ocupadas(registro, slug):
+    """(claves hechas, índices de escena ya usados) de un episodio. Se mira el registro y también cola/ y publicados/ por si se perdió."""
+    claves, ocupadas = set(), set()
+    for clave, v in registro.get("hechos", {}).items():
+        if clave.split(":")[0] == slug:
+            claves.add(clave)
+            ocupadas.update(range(int(v.get("lo", 0)), int(v.get("hi", -1)) + 1))
+    for base in (COLA, PUBLICADOS):
+        for f in glob.glob(os.path.join(base, "*", "recorte.json")):
+            r = leer_json(f, {})
+            if isinstance(r, dict) and r.get("episodio") == slug and r.get("clave"):
+                claves.add(r["clave"])
+                ocupadas.update(range(int(r.get("lo", 0)), int(r.get("hi", -1)) + 1))
+    return claves, ocupadas
+
+
+def id_recorte(slug, tramo, lo):
+    """rec541_golpe6_termostato_invierno: sin «jambo» (el Controlador cuenta así los episodios de Neo) y ordenable."""
+    m = re.match(r"(\d+)_(.*)", slug)
+    num, resto = (m.group(1), m.group(2)) if m else ("0", slug)
+    resto = re.sub(r"^jambo_", "", resto)
+    return ("%s%s_%s%d_%s" % (PREFIJO, num, tramo, lo, resto))[:60]
+
+
+# ---------------------------------------------------------------- piezas de recorte en cola (para el Controlador y el calendario)
+
+
+def recortes_en_cola():
+    """[(id, post, cuando)] de recortes en cola/ (aprobados o no)."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(COLA, "*", "post.json"))):
+        p = leer_json(f, {})
+        if es_recorte(p):
+            out.append((os.path.basename(os.path.dirname(f)), p, fecha(p.get("cuando"))))
+    return out
+
+
+def toca_generar(ahora, cfg=None, en_cola=None):
+    """Regla R11 del Controlador: ¿lanzar render_recortes.yml? Sí si el interruptor está activo, no se ha pasado `fecha_fin` y quedan en cola
+    menos recortes futuros no rechazados que un día de `tope_dia` (así siempre hay colchón de ≥ 1 día). Devuelve (bool, motivo)."""
+    cfg = cfg or cargar_config()
+    if not publicacion_permitida(cfg):
+        return False, "interruptor apagado (equipo/control/recortes.json → activo: false)"
+    if not dentro_de_fechas(cfg, ahora):
+        return False, "pasada la fecha_fin (%s)" % cfg.get("fecha_fin")
+    en_cola = recortes_en_cola() if en_cola is None else en_cola
+    futuros = 0
+    for pid, p, t in en_cola:
+        cal = leer_json(os.path.join(COLA, pid, "calidad.json"), {}) or {}
+        rechazado = cal.get("aprobado") is False and not cal.get("caducado")
+        if t and t > ahora and not rechazado:
+            futuros += 1
+    objetivo = int(cfg["tope_dia"]) * int(cfg["horizonte_dias"])
+    if futuros >= max(1, objetivo - int(cfg["tope_dia"]) + 1):
+        return False, "ya hay %d recortes en cola (objetivo %d)" % (futuros, objetivo)
+    return True, "%d recortes en cola de un objetivo de %d" % (futuros, objetivo)
+
+
+def main(argv):
+    cmd = argv[0] if argv else "estado"
+    if cmd == "estado":
+        cfg = cargar_config()
+        ahora = dt.datetime.now(UTC)
+        print(json.dumps(cfg, ensure_ascii=False, indent=1))
+        print("toca generar:", toca_generar(ahora, cfg))
+        print("en cola:", [(i, p.get("cuando")) for i, p, _ in recortes_en_cola()])
+        return 0
+    # el resto de órdenes necesitan ffmpeg/Whisper: viven en recortes_video.py
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import recortes_video
+    return recortes_video.main(argv)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
