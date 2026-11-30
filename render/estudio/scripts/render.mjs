@@ -81,6 +81,12 @@ if (HAY_EL) {
   if (!r.ok) { motivoEL(r.motivo); console.error(`ElevenLabs: ${r.motivo}. El vídeo espera con su voz (no se usa otra).`); fin(r.code); }
 }
 
+// Sincronía de labios (Rhubarb): visemas por réplica con caché por hash del audio; si falla, la boca va por envolvente como antes.
+try {
+  const { anotarVisemas } = await import("./visemas.mjs");
+  anotarVisemas(spec.scenes || [], { assetsDir: ASSETS, cacheDir: process.env.VISEMAS_CACHE || `${PW}/visemas-cache` });
+} catch (e) { console.error("Visemas no aplicados (boca por envolvente):", e.message); }
+
 const browser = await chromium.launch({ executablePath: CHROME, args: ["--autoplay-policy=no-user-gesture-required", "--no-sandbox"] });
 const page = await browser.newPage();
 page.on("pageerror", (e) => console.error("Error en página:", e.message));

@@ -228,6 +228,23 @@ jobs:
             cd render/estudio && npm ci --no-audit --no-fund && npx vite build
           fi
 
+      - name: Caché de Rhubarb Lip Sync (sincronía de labios)
+        id: rhubarb_cache
+        uses: actions/cache@v4
+        with:
+          path: ~/rhubarb
+          key: rhubarb-1.14.0-${{ runner.os }}
+
+      - name: Rhubarb Lip Sync 1.14.0 (gratuito; si no se puede bajar, el render sigue con la boca por envolvente de siempre)
+        continue-on-error: true
+        run: |
+          if [ ! -x "$HOME/rhubarb/rhubarb" ]; then
+            mkdir -p "$HOME/rhubarb" && cd /tmp
+            curl -fsSL --retry 3 -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+            unzip -q -o rhubarb.zip && cp -r Rhubarb-Lip-Sync-1.14.0-Linux/. "$HOME/rhubarb/"
+          fi
+          "$HOME/rhubarb/rhubarb" --version && echo "RHUBARB_BIN=$HOME/rhubarb/rhubarb" >> "$GITHUB_ENV"
+
       - name: Voces y frases de Neo de este episodio
         uses: actions/download-artifact@v4
         with:
