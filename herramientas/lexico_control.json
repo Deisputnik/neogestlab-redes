@@ -1,243 +1,288 @@
 {
-  "_nota": "15/11/2026 (Mejora, orden del dueño). Tabla EDITABLE del control de audio (herramientas/control_audio.py). Se aplica a AMBOS textos (guion y transcripción de Whisper) antes de comparar, así que una entrada solo hace equivalentes esas formas; una palabra distinta, cortada o inventada sigue fallando. Añadir aquí cada confusión nueva y conocida de Whisper con el motor de voz; no hace falta tocar el código. Revertir: borrar la entrada. 24/11/2026: contexto_whisper actualizado al reparto vigente de El Jambo (antes tenía el reparto de oficina retirado el 16/11); 'Neo' se añade como hotword porque Whisper lo confundía con 'Leo' (bloqueo real de 521_jambo_fichar_en_casa).",
-  "contexto_whisper": "Rosa Melano, Felipe Lotas, Sindy Entes, Neo, Concha Quetón, Jambo Reseco, Neogest Lab, IA, Gestión Integral 7D, Factura7D, Gestoría7D, APPCC Fácil, Studio Beats PRO, GPS Andaluz, MEDICATOR, AJ Sistema, Centro de Contenido",
-  "fonetica": {
-    "_nota": "Pronunciación igual en español: b=v, h muda, ll=y. Se compara la forma fonética, no la grafía (hechas/echas, vola/bola, hola/ola).",
-    "b_v": true,
-    "h_muda": true,
-    "ll_y": true
-  },
-  "homofonos": [
-    [
-      "hechas",
-      "echas"
-    ],
-    [
-      "hecha",
-      "echa"
-    ],
-    [
-      "hecho",
-      "echo"
-    ],
-    [
-      "hechos",
-      "echos"
-    ],
-    [
-      "a",
-      "ha"
-    ],
-    [
-      "hay",
-      "ahi",
-      "ay"
-    ],
-    [
-      "vaya",
-      "valla"
-    ],
-    [
-      "hacia",
-      "asia"
-    ],
-    [
-      "tique",
-      "ticket",
-      "tiquet"
-    ],
-    [
-      "uno",
-      "un",
-      "una"
-    ],
-    [
-      "veintiun",
-      "veintiuno",
-      "veintiuna"
-    ],
-    [
-      "tuvo",
-      "tubo"
-    ],
-    [
-      "ola",
-      "hola"
-    ],
-    [
-      "he",
-      "e"
-    ],
-    [
-      "primero",
-      "primer"
-    ],
-    [
-      "tercero",
-      "tercer"
-    ],
-    [
-      "sino",
-      "si no"
-    ],
-    [
-      "tour",
-      "tur"
-    ]
+ "_nota": "15/11/2026 (Mejora, orden del dueño). Tabla EDITABLE del control de audio (herramientas/control_audio.py). Se aplica a AMBOS textos (guion y transcripción de Whisper) antes de comparar, así que una entrada solo hace equivalentes esas formas; una palabra distinta, cortada o inventada sigue fallando. Añadir aquí cada confusión nueva y conocida de Whisper con el motor de voz; no hace falta tocar el código. Revertir: borrar la entrada. 24/11/2026: contexto_whisper actualizado al reparto vigente de El Jambo (antes tenía el reparto de oficina retirado el 16/11); 'Neo' se añade como hotword porque Whisper lo confundía con 'Leo' (bloqueo real de 521_jambo_fichar_en_casa).",
+ "contexto_whisper": "Rosa Melano, Felipe Lotas, Sindy Entes, Neo, Concha Quetón, Jambo Reseco, Neogest Lab, IA, Gestión Integral 7D, Factura7D, Gestoría7D, APPCC Fácil, Studio Beats PRO, GPS Andaluz, MEDICATOR, AJ Sistema, Centro de Contenido",
+ "fonetica": {
+  "_nota": "Pronunciación igual en español: b=v, h muda, ll=y. Se compara la forma fonética, no la grafía (hechas/echas, vola/bola, hola/ola).",
+  "b_v": true,
+  "h_muda": true,
+  "ll_y": true
+ },
+ "homofonos": [
+  [
+   "hechas",
+   "echas"
   ],
-  "alias": {
-    "_nota": "forma que escribe el guion -> formas que Whisper escribe al oír el audio (una o varias palabras). Sin tildes ni mayúsculas. «IA» (I.A., «i a», «ía») ya la unifica el código con una expresión regular.",
-    "sindy": ["cindy", "sindi", "cindi"],
-    "jacuzzi": ["yacusi", "yakusi", "yacuzi", "jacusi", "yacuzzi"],
-    "pavos": ["pa os", "pa vos", "pa bos"],
-    "para": ["pa"],
-    "para el": ["pal"],
-    "nada": ["na"],
-    "todo": ["to"],
-    "toda": ["toa"],
-    "todos": ["tos"],
-    "pues": ["pos"],
-    "entonces": ["entos", "entoces"],
-    "jambo": [
-      "yambo",
-      "hambo",
-      "llambo",
-      "chambo",
-      "shambo",
-      "jambó"
-    ],
-    "jupillo": [
-      "cupillo",
-      "chupillo",
-      "jupilo",
-      "jupiyo",
-      "hupillo",
-      "yupillo",
-      "supillo"
-    ],
-    "pelota": [
-      "te lota",
-      "de lota",
-      "pe lota",
-      "p lota",
-      "pelotá"
-    ],
-    "bola": [
-      "vola",
-      "bolla",
-      "bolá"
-    ],
-    "neogestlab": [
-      "neogest lab",
-      "neo gest lab",
-      "neo jest lab",
-      "neogest la",
-      "neogestla",
-      "neohist lab",
-      "neohist",
-      "neo jest",
-      "neogest labs",
-      "neogestlabs"
-    ],
-    "factura siete d": [
-      "factura 7 d",
-      "factura siete de",
-      "factura 7 de"
-    ],
-    "gestoria siete d": [
-      "gestoria siete de",
-      "gestoria 7 de",
-      "gestoria 7 d"
-    ],
-    "appcc facil": [
-      "app facil",
-      "apcc facil",
-      "a p p c c facil",
-      "app c c facil"
-    ],
-    "team building": [
-      "te han wielding",
-      "tim bilding",
-      "tim building",
-      "team bilding",
-      "tin bilding",
-      "team bildin"
-    ],
-    "gain": [
-      "gan",
-      "gein",
-      "guein"
-    ],
-    "sin leer": [
-      "y leer"
-    ],
-    "tour virtual": [
-      "turvirtual",
-      "tur virtual"
-    ],
-    "pelota haz": [
-      "pelota hace",
-      "te lota hace",
-      "te lota haz"
-    ],
-    "illo": [
-      "y yo",
-      "hillo",
-      "y llo",
-      "iyo",
-      "ijo",
-      "yo yo",
-      "hijo",
-      "hilo"
-    ],
-    "j a m b o": [
-      "jmm o",
-      "j m m o",
-      "jmm",
-      "j m m",
-      "jmb o",
-      "jmb"
-    ]
-  },
-  "jerga": {
-    "_nota": "22/11/2026 (Coordinación, §7 bis): vulgarismos y jerga de barrio del registro de El Jambo (orden del dueño 21-22/11). Whisper no los transcribe de forma estable (illo, pa, mazo...): se quitan de AMBOS textos antes de comparar, así que nunca bloquean por sí solos; el resto de palabras se sigue comparando igual.",
-    "palabras": [
-      "illo",
-      "illa",
-      "mazo",
-      "tronco",
-      "chacho",
-      "quillo",
-      "quilla",
-      "ostia",
-      "hostia",
-      "joder",
-      "jodido",
-      "jodida",
-      "coño",
-      "cojones",
-      "manda",
-      "huevos",
-      "hostias",
-      "ostias",
-      "mierda",
-      "puta",
-      "puto",
-      "cabron",
-      "cabrona",
-      "gilipollas",
-      "pollas",
-      "polla",
-      "chungo",
-      "chunga",
-      "tio",
-      "tia",
-      "nano",
-      "miarma",
-      "payo",
-      "paya",
-      "chaval",
-      "chavala"
-    ]
-  }
+  [
+   "hecha",
+   "echa"
+  ],
+  [
+   "hecho",
+   "echo"
+  ],
+  [
+   "hechos",
+   "echos"
+  ],
+  [
+   "a",
+   "ha"
+  ],
+  [
+   "hay",
+   "ahi",
+   "ay"
+  ],
+  [
+   "vaya",
+   "valla"
+  ],
+  [
+   "hacia",
+   "asia"
+  ],
+  [
+   "tique",
+   "ticket",
+   "tiquet"
+  ],
+  [
+   "uno",
+   "un",
+   "una"
+  ],
+  [
+   "veintiun",
+   "veintiuno",
+   "veintiuna"
+  ],
+  [
+   "tuvo",
+   "tubo"
+  ],
+  [
+   "ola",
+   "hola"
+  ],
+  [
+   "he",
+   "e"
+  ],
+  [
+   "primero",
+   "primer"
+  ],
+  [
+   "tercero",
+   "tercer"
+  ],
+  [
+   "sino",
+   "si no"
+  ],
+  [
+   "tour",
+   "tur"
+  ]
+ ],
+ "alias": {
+  "_nota": "forma que escribe el guion -> formas que Whisper escribe al oír el audio (una o varias palabras). Sin tildes ni mayúsculas. «IA» (I.A., «i a», «ía») ya la unifica el código con una expresión regular.",
+  "sindy": [
+   "cindy",
+   "sindi",
+   "cindi"
+  ],
+  "jacuzzi": [
+   "yacusi",
+   "yakusi",
+   "yacuzi",
+   "jacusi",
+   "yacuzzi"
+  ],
+  "pavos": [
+   "pa os",
+   "pa vos",
+   "pa bos"
+  ],
+  "para": [
+   "pa"
+  ],
+  "para el": [
+   "pal"
+  ],
+  "nada": [
+   "na"
+  ],
+  "todo": [
+   "to"
+  ],
+  "toda": [
+   "toa"
+  ],
+  "todos": [
+   "tos"
+  ],
+  "pues": [
+   "pos"
+  ],
+  "entonces": [
+   "entos",
+   "entoces"
+  ],
+  "jambo": [
+   "yambo",
+   "hambo",
+   "llambo",
+   "chambo",
+   "shambo",
+   "jambó"
+  ],
+  "jupillo": [
+   "cupillo",
+   "chupillo",
+   "jupilo",
+   "jupiyo",
+   "hupillo",
+   "yupillo",
+   "supillo"
+  ],
+  "pelota": [
+   "te lota",
+   "de lota",
+   "pe lota",
+   "p lota",
+   "pelotá"
+  ],
+  "bola": [
+   "vola",
+   "bolla",
+   "bolá"
+  ],
+  "neogestlab": [
+   "neogest lab",
+   "neo gest lab",
+   "neo jest lab",
+   "neogest la",
+   "neogestla",
+   "neohist lab",
+   "neohist",
+   "neo jest",
+   "neogest labs",
+   "neogestlabs"
+  ],
+  "factura siete d": [
+   "factura 7 d",
+   "factura siete de",
+   "factura 7 de"
+  ],
+  "gestoria siete d": [
+   "gestoria siete de",
+   "gestoria 7 de",
+   "gestoria 7 d"
+  ],
+  "appcc facil": [
+   "app facil",
+   "apcc facil",
+   "a p p c c facil",
+   "app c c facil"
+  ],
+  "team building": [
+   "te han wielding",
+   "tim bilding",
+   "tim building",
+   "team bilding",
+   "tin bilding",
+   "team bildin"
+  ],
+  "gain": [
+   "gan",
+   "gein",
+   "guein"
+  ],
+  "sin leer": [
+   "y leer"
+  ],
+  "tour virtual": [
+   "turvirtual",
+   "tur virtual"
+  ],
+  "pelota haz": [
+   "pelota hace",
+   "te lota hace",
+   "te lota haz"
+  ],
+  "illo": [
+   "y yo",
+   "hillo",
+   "y llo",
+   "iyo",
+   "ijo",
+   "yo yo",
+   "hijo",
+   "hilo"
+  ],
+  "j a m b o": [
+   "jmm o",
+   "j m m o",
+   "jmm",
+   "j m m",
+   "jmb o",
+   "jmb"
+  ],
+  "quillo": [
+   "guillo",
+   "gueyo",
+   "guiyo",
+   "killo",
+   "quiyo",
+   "guello",
+   "guey"
+  ],
+  "cigarro quillo": [
+   "cigarroquillo",
+   "cigarro guillo",
+   "cigarro gueyo"
+  ]
+ },
+ "jerga": {
+  "_nota": "22/11/2026 (Coordinación, §7 bis): vulgarismos y jerga de barrio del registro de El Jambo (orden del dueño 21-22/11). Whisper no los transcribe de forma estable (illo, pa, mazo...): se quitan de AMBOS textos antes de comparar, así que nunca bloquean por sí solos; el resto de palabras se sigue comparando igual.",
+  "palabras": [
+   "illo",
+   "illa",
+   "mazo",
+   "tronco",
+   "chacho",
+   "quillo",
+   "quilla",
+   "ostia",
+   "hostia",
+   "joder",
+   "jodido",
+   "jodida",
+   "coño",
+   "cojones",
+   "manda",
+   "huevos",
+   "hostias",
+   "ostias",
+   "mierda",
+   "puta",
+   "puto",
+   "cabron",
+   "cabrona",
+   "gilipollas",
+   "pollas",
+   "polla",
+   "chungo",
+   "chunga",
+   "tio",
+   "tia",
+   "nano",
+   "miarma",
+   "payo",
+   "paya",
+   "chaval",
+   "chavala"
+  ]
+ }
 }
