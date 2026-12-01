@@ -1,24 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 21:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-01 22:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 11.3 | ninguna |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 15.3 | ninguna |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 23.3 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 14.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 16.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 18.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 21.5 | ESPERA |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 38.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 40.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 42.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 45.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 47.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 10.3 | ninguna |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 14.3 | ninguna |
+| rec544_golpe5_cita_previa_medico | sin_render | Supervisor | 18.8 | R4 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 22.3 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 13.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 15.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 17.3 | ESPERA |
+| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 20.5 | ESPERA |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 37.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 39.3 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 41.3 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 44.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 46.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-01T21:09:35Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-01T15:02:52Z · R4 · lanzar ciclo.yml · lanzado
