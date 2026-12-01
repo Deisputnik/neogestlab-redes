@@ -1,22 +1,12 @@
 {
- "hora_utc": "2026-12-01 12:10 UTC",
+ "hora_utc": "2026-12-01 12:13 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-01T12:10:34Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -135,7 +125,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.5,
+   "horas_para_salir": 0.4,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -162,7 +152,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.5,
+   "horas_para_salir": 23.4,
    "motivo": "Bloqueo V2 (biblia v7): el remate de Neo ('Mirar la fecha al comprar evita cenar bacterias') sigue siendo una frase didá",
    "regla": "ninguna"
   },
@@ -171,7 +161,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 6.5,
+   "horas_para_salir": 6.4,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -216,7 +206,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 30.5,
+   "horas_para_salir": 30.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -234,7 +224,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.5,
+   "horas_para_salir": 47.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -261,7 +251,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 54.5,
+   "horas_para_salir": 54.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -288,21 +278,21 @@
    "pieza": "548_jambo_tupper_lentejas_congelador",
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-11-30T21:18:48+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
    "pieza": "549_jambo_robot_aspirador_billete",
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T09:17:21+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:12+00:00",
-   "pasadas": 7,
+   "pasadas": 12,
    "vencida_h": 0
   }
  ],
