@@ -958,3 +958,5 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 2026-12-01 07:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 11 sin render todavía) · nada
 2026-12-01 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 11 sin render todavía) · nada
 2026-12-01 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 11 sin render todavía) · nada
+2026-12-01 07:15 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 11 sin render todavía) · nada
+2026-12-01 07:15 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 11 sin render todavía) · nada
