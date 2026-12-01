@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t=4.45s) no están en recorte.json (ini_s=22.97), y a partir de t=8.9s el subtítulo ya muestra 'PARA HACERTE LAS' (mitad de la réplica 7 de Felipe), sin que se oigan/lean antes las escenas 5 y 6 completas (Felipe preguntando qué hace Rosa, y Rosa explicando que pide 'turno de estética'). El remate final ('¡Qué morro tienes, Rosa! ¡Que lo resuelva el Neo!') no se entiende sin saber que Rosa pedía cita de estética y no por la tos: el chiste queda roto fuera de contexto.",
+    "El montaje no corresponde linealmente a los tiempos de recorte.json: el tramo pedido (22.97-38.4s, 15.43s de contenido) debería arrancar directamente en la escena 5 de Felipe, pero el vídeo dedica los primeros segundos al título y a la casa, y recorta la preparación del gag en vez del golpe."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar el recorte con herramientas/recortes.py asegurando que las 4 escenas completas (5,6,7,8 de recorte.json) se incluyen íntegras y en orden, sin perder la réplica de Rosa ('¡Que no pido para la tos! ¡Pido turno de estética!') que explica el chiste antes del remate de Sindy/Felipe. Si se necesita el título y el plano de casa como gancho, que vayan ANTES de iniciar el corte de audio en el segundo exacto de la escena 5 (t0=23.02 del episodio), no solapados o sustituyendo parte del golpe. Verificar con los tiempos de recorte.json que el corte de audio no empieza ni termina a media frase.",
+  "fecha": "2026-12-01T22:14:04Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-01T22:10:15+00:00"
+}
