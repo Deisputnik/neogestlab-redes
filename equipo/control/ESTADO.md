@@ -1,32 +1,31 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 07:16 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-01 08:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec542_golpe4_derrama_humedad | rechazada | Creador | 1.7 | R4 |
-| 709_patinete_al_dia_tutorial | rechazada | Creador | 5.4 | ninguna |
-| rec542_gancho0_derrama_humedad | rechazada | Creador | 12.3 | ninguna |
-| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | -10.8 | ESPERA |
-| 544_jambo_cita_previa_medico | espera_voz | Cuota | 8.2 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 11.4 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 13.2 | ESPERA |
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 25.2 | ninguna |
-| rec539_gancho0_clave_wifi | rechazada | Creador | 27.2 | ninguna |
-| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 28.4 | ESPERA |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 29.2 | ninguna |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 30.2 | ESPERA |
-| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 32.2 | R7 |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 35.4 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 37.2 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 52.4 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 54.2 | R7 |
+| rec542_golpe4_derrama_humedad | rechazada | Creador | 0.8 | R4 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | 4.5 | ninguna |
+| rec542_gancho0_derrama_humedad | rechazada | Creador | 11.4 | ninguna |
+| 543_jambo_suscripciones_fantasma | espera_voz | Cuota | -11.7 | ESPERA |
+| 544_jambo_cita_previa_medico | espera_voz | Cuota | 7.3 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 10.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 12.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 24.3 | ninguna |
+| rec539_gancho0_clave_wifi | rechazada | Creador | 26.3 | ninguna |
+| 547_jambo_menu_semanal_caducado | espera_voz | Cuota | 27.5 | ESPERA |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 28.3 | ninguna |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 29.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | sin_render | Supervisor | 31.3 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 34.5 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 36.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 51.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 53.3 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-01T08:10:19Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-11-30T21:09:55Z · R6 · montar_episodio.py · montado
 - 2026-11-30T21:09:55Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-11-30T21:41:47Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-11-30T22:01:54Z · R7 · lanzar render_episodios.yml · lanzado
@@ -36,6 +35,7 @@
 - 2026-12-01T06:07:56Z · R9 · expirar cola/540_jambo_suscripcion_gimnasio · borrada: episodio sin vídeo renderizado y su hora pasó hace 16.6 h
 - 2026-12-01T06:07:56Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-01T06:07:56Z · R11 · lanzar render_recortes.yml · lanzado
+- 2026-12-01T08:10:19Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-11-29T18:34:32Z · 537_jambo_suscripciones_fantasma · rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h
