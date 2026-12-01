@@ -1,27 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 13:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-01 14:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | -0.5 | R4 |
-| 544_jambo_cita_previa_medico | rechazada | Creador | 2.3 | ninguna |
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 19.3 | ninguna |
-| 547_jambo_menu_semanal_caducado | rechazada | Creador | 22.5 | ninguna |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 23.3 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 5.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 7.3 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 24.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 26.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 29.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 31.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 46.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 48.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 50.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 53.5 | R7 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | -1.5 | R4 |
+| 544_jambo_cita_previa_medico | rechazada | Creador | 1.3 | R4 |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 18.3 | ninguna |
+| 547_jambo_menu_semanal_caducado | rechazada | Creador | 21.5 | ninguna |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 22.3 | ninguna |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 4.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 6.3 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 23.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 25.3 | ESPERA |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 28.5 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 30.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 45.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 47.3 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 49.3 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 52.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-01T13:10:32Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-01T09:09:11Z · R6 · montar_episodio.py · montado
