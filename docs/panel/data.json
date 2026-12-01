@@ -1,22 +1,6 @@
 {
- "generado": "2026-12-01T07:16:33Z",
+ "generado": "2026-12-01T12:15:33Z",
  "items": [
-  {
-   "id": "543_jambo_suscripciones_fantasma",
-   "tipo": "episodio",
-   "titulo": "El cuñado que paga cuatro plataformas 🛒",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-11-30T21:30:00+01:00",
-   "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
-   "enlaces": {}
-  },
   {
    "id": "544_jambo_cita_previa_medico",
    "tipo": "episodio",
@@ -29,8 +13,8 @@
    ],
    "cuando": "2026-12-01T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "rechazado",
+   "calidad": 79,
    "enlaces": {}
   },
   {
@@ -55,12 +39,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-02T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "rechazado",
+   "calidad": 82,
    "enlaces": {}
   },
   {
@@ -89,7 +74,7 @@
    ],
    "cuando": "2026-12-02T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -169,6 +154,36 @@
    "enlaces": {}
   },
   {
+   "id": "555_jambo_deberes_colegio_ia",
+   "tipo": "episodio",
+   "titulo": "Cuando haces los deberes con traductor 👨‍👩‍👧",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-03T16:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "556_jambo_fichar_turno_rotativo",
+   "tipo": "episodio",
+   "titulo": "Cuando te toca el turno del viernes 💼",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-03T19:40:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
    "id": "709_patinete_al_dia_tutorial",
    "tipo": "promo",
    "titulo": "Tu patinete en regla en 4 pasos",
@@ -186,7 +201,7 @@
   {
    "id": "rec539_gancho0_clave_wifi",
    "tipo": "pieza",
-   "titulo": "Así empieza: te cambian la clave del wifi 👀",
+   "titulo": "Así empieza: te cambian la clave del wifi",
    "redes": [
     "instagram",
     "youtube",
@@ -195,8 +210,8 @@
    ],
    "cuando": "2026-12-02T11:30:00+01:00",
    "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 88,
+   "estado": "aprobado",
+   "calidad": 94,
    "enlaces": {}
   },
   {
@@ -266,7 +281,7 @@
   {
    "id": "rec542_gancho0_derrama_humedad",
    "tipo": "pieza",
-   "titulo": "Así empieza: llega la derrama por goteras 👀",
+   "titulo": "Así empieza: llega la derrama por goteras",
    "redes": [
     "instagram",
     "youtube",
@@ -275,24 +290,8 @@
    ],
    "cuando": "2026-12-01T20:35:00+01:00",
    "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 88,
-   "enlaces": {}
-  },
-  {
-   "id": "rec542_golpe4_derrama_humedad",
-   "tipo": "pieza",
-   "titulo": "«Te montas balneario y culpas a las nubes.» 😂",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-01T10:00:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 82,
+   "estado": "aprobado",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -1895,6 +1894,24 @@
     "instagram": "https://www.instagram.com/reel/DgNE4FOBHbg/",
     "youtube": "https://youtube.com/shorts/Yuu88nHxI0c",
     "facebook": "https://www.facebook.com/reel/4485323061689909"
+   }
+  },
+  {
+   "id": "rec542_golpe4_derrama_humedad",
+   "tipo": "pieza",
+   "titulo": "«Te montas balneario y culpas a las nubes»",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-01T10:00:00+01:00",
+   "publicado_en": "2026-12-01T10:09:35+00:00",
+   "estado": "publicado",
+   "calidad": 93,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgZuxlszgUm/"
    }
   }
  ]
