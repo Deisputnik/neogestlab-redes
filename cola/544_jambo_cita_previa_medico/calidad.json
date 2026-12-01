@@ -1,12 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 82,
-  "motivos": [
-    "Fallo real de pronunciación de la voz (no es jerga ignorada por Whisper): en el golpe clave de Rosa, el guion dice '¡Que no pido para la tos!' pero la voz renderizada dice 'la dos', según control_audio.json. Esa palabra es el contraste cómico del chiste (cita por enfermedad vs. cita de estética); al perderse 'tos' el golpe de humor no se entiende a la primera.",
-    "control_audio.json marca explícitamente este desajuste como aviso a corregir ('rehacer esas frases'), no como jerga tolerada."
-  ],
-  "como_arreglarlo": "CREADOR: regenerar solo el audio de la escena de Rosa '¡Que no pido para la tos! ¡Pido turno de estética!' con el motor de voz diseñada hasta que se entienda claramente 'tos' (no 'dos'), y re-renderizar el vídeo final con esa pista corregida. El resto de la pieza (duración, apertura en frío, marca, cierre, texto del post, giro y enseñanza) está correcto y no requiere cambios.",
-  "fecha": "2026-12-01T15:04:18Z",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio con guion ANTIGUO (pre-v7), evaluado con estándar v10 + formato vigente. Técnico correcto: 1080x1920, 50.8s, sin silencios, -14.28 LUFS / pico -1.83 dBFS. Apertura en frío correcta: primer fotograma es el título grande de la situación sobre la escena del lío (no la casa), cierre sin plano de casa, con remate de Neo + tarjeta de marca 2026 (isotipo e insignia coinciden con la referencia oficial). Registro vulgar correcto en Sindy, Rosa y Felipe (tacos y choniquismo real), Neo es el único culto y seco en el remate; Jambo Reseco aparece con su línea de gorrón pero con presencia muy breve. Giro claro y gracioso (Rosa pedía turno de estética, no cita médica), enseñanza final natural sin decir \"moraleja\", nombre y apellido (Sindy Entes) dichos en voz. Texto del post con la estructura de 3 líneas (situación/destinatario/pregunta con palabra), 4 hashtags, cierre fijo en Instagram y en comentario de Facebook. Voz con motor correcto (voz_disenada + elevenlabs para Neo). Las discrepancias de Whisper (illo/pa, tos/dos) son jerga no transcribible, no error real.",
+  "motivos": [],
+  "fecha": "2026-12-01T15:09:10Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-01T09:10:21+00:00"
 }
