@@ -1,28 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 17:09 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-01 18:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | -4.5 | R4 |
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 15.3 | ninguna |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 19.3 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 18.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 20.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 22.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 25.5 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 27.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 42.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 44.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 46.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 49.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 51.3 | ESPERA |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | -5.5 | R4 |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 14.3 | ninguna |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 18.3 | ninguna |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 17.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 19.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 21.3 | ESPERA |
+| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 24.5 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 26.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 41.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 43.3 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 45.3 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 48.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 50.3 | ESPERA |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-01T18:10:19Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-01T12:10:34Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-01T13:10:32Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-01T15:02:52Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-01T15:02:52Z · R4 · lanzar ciclo.yml · lanzado
@@ -32,6 +31,7 @@
 - 2026-12-01T15:53:50Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-01T15:53:50Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-01T15:53:50Z · R11 · lanzar render_recortes.yml · lanzado
+- 2026-12-01T18:10:19Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-11-29T18:34:32Z · 537_jambo_suscripciones_fantasma · rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h
@@ -53,6 +53,7 @@
 - 546_jambo_devolucion_paquete_ropa · gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-01T08:30:13+00:00
 - 548_jambo_tupper_lentejas_congelador · gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-11-30T21:18:48+00:00
 - 549_jambo_robot_aspirador_billete · gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-01T09:17:21+00:00
+- 550_jambo_deberes_mates_ia · gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-01T17:11:04+00:00
 - 554_jambo_grupo_whatsapp_vecinos · gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-01T08:30:12+00:00
 
 ## Sin solución automática

@@ -1,23 +1,24 @@
 {
- "hora_utc": "2026-12-01 17:09 UTC",
+ "hora_utc": "2026-12-01 18:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-01T18:10:19Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 3 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-01T12:10:34Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-01T13:10:32Z",
    "regla": "R11",
@@ -109,6 +110,15 @@
     "recortes: 4 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-01T18:10:19Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 3 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -119,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.5,
+   "horas_para_salir": -5.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -128,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.3,
+   "horas_para_salir": 14.3,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -137,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.3,
+   "horas_para_salir": 18.3,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -146,7 +156,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.5,
+   "horas_para_salir": 17.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -155,7 +165,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 20.3,
+   "horas_para_salir": 19.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -164,25 +174,25 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.3,
+   "horas_para_salir": 21.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
    "pieza": "550_jambo_deberes_mates_ia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 24.5,
+   "motivo": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
   },
   {
    "pieza": "551_jambo_paquete_vecino_misterioso",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 27.3,
+   "horas_para_salir": 26.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -191,7 +201,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.5,
+   "horas_para_salir": 41.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -200,7 +210,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.3,
+   "horas_para_salir": 43.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -209,7 +219,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 46.3,
+   "horas_para_salir": 45.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -218,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.5,
+   "horas_para_salir": 48.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -227,7 +237,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 51.3,
+   "horas_para_salir": 50.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -235,11 +245,11 @@
  "piezas": {
   "paradas": 13,
   "por_tipo": {
-   "espera_voz": 4,
+   "espera_voz": 5,
    "rechazada": 3,
-   "sin_render": 6
+   "sin_render": 5
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -254,7 +264,7 @@
    "pieza": "548_jambo_tupper_lentejas_congelador",
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-11-30T21:18:48+00:00",
-   "pasadas": 6,
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
@@ -265,10 +275,17 @@
    "vencida_h": 0
   },
   {
+   "pieza": "550_jambo_deberes_mates_ia",
+   "motivo": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-12-01T17:11:04+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
+  },
+  {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:12+00:00",
-   "pasadas": 12,
+   "pasadas": 18,
    "vencida_h": 0
   }
  ],
@@ -389,6 +406,6 @@
   "R8:guionista_gemini.yml": "2026-12-01T06:07:56Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-01T12:10:34Z",
-  "R11:render_recortes.yml": "2026-12-01T15:53:50Z"
+  "R11:render_recortes.yml": "2026-12-01T18:10:19Z"
  }
 }
