@@ -18,7 +18,7 @@
   },
   "motor": "recorte-ffmpeg",
   "motor_voz": "voz_disenada",
-  "texto": "La respuesta de Neo: «La culpa comunitaria casi siempre tiene dueño.»\nEpisodio completo en el perfil. Mándaselo al vecino que ya sabes.\n¿Te ha pasado a ti? Contesta sí o no.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "texto": "La respuesta de Neo: «La culpa comunitaria casi siempre tiene dueño.»\nEpisodio completo en el perfil. Mándaselo al vecino que ya sabes.\n¿Te ha pasado a ti? Contesta sí o no.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-02T13:30:00+01:00",
   "formula": "Recorte de El Jambo que sabe",
   "_fuentes": [],
@@ -51,7 +51,7 @@
       10
     ]
   },
-  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).\n2026-12-01T16:10:35Z Creador (API): Arreglado el único motivo de texto: en el campo \"texto\" (Instagram) quité la flecha y la URL completa con el parámetro de tracking (?app=gestion-integral-7d&src=instagram) que iban pegadas tras la frase de prueba gratuita. Ahora el cierre queda solo como \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\", sin enlace visible (el enlace va en el perfil/bio, no en el copy). No toqué el resto del texto (líneas 1-4, aviso de IA, atribución musical), ni facebook.comentario ni youtube.descripcion, que sí llevan el enlace pero en el sitio permitido (comentario/descripción, no en el cuerpo visible de Instagram) y no fueron señalados como motivo de rechazo. El motivo de vídeo/audio/montaje ya estaba aprobado por Calidad (nota 88 solo bajaba por el texto); no hace falta tocar vídeo ni guion.",
   "renderizado": "2026-11-30T21:10:13+00:00",
   "asset": "rec542_remate7_derrama_humedad.mp4",
   "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec542_remate7_derrama_humedad.mp4"
