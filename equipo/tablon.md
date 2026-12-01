@@ -982,3 +982,5 @@ PENDIENTE DE RENDER (no arreglable por texto):
  · rec541_gancho0_termostato_invierno sin arreglo de texto: Los 4 motivos de rechazo son de vídeo/guion, no de texto o metadata de post.json:
 
 1. Plano fijo de la casa (t≈3.3-7.99s) sin texto en pantalla, más de una cuarta parte del recorte estático: requiere volver a herramientas/recortes.py y elegir otro tramo/recortar ini_s-fin_s dentro de la escena "ganc · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
+2026-12-01 10:13 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
+2026-12-01 10:13 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
