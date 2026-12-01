@@ -1017,3 +1017,15 @@ PENDIENTE DE RENDER (no arreglable por texto):
 2026-12-01 20:17 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 10 sin render todavía) · nada
 2026-12-01 21:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 10 sin render todavía) · nada
 2026-12-01 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 10 sin render todavía) · nada
+2026-12-01 21:19 UTC · Calidad (API) · evaluadas 2 piezas: rec544_golpe5_cita_previa_medico SIN calidad.json nuevo (Reviso los puntos clave:
+
+1. **Duración/resolución**: 17.8 s (dentro de 15-25 s), 1080x1920. ✓
+2. **Audio**: LUFS -14.01, pico -1.6 dBFS. ✓ (dentro de −14±1 y pico ≤ −1 dB). Sin silencios detectados. ✓
+3. **Primer fotograma**: gancho en pantalla "CUANDO CONSEGUIR CITA PREVIA REQUIERE UN MÁSTER" — coincide con `hook` de recorte.json. ✓
+4. **Cortes en silencio, no a media frase**: Aquí hay un problema grave. Las escenas del recorte.json van de t0=23.02 a t1=38.12 del episodio original (idx 5 a 8),) · rec544_gancho0_cita_previa_medico aprobada (91): Recorte técnicamente correcto: 1080x1920, 16.33 s (dentro de 15-25 s), -14.01 LUFS / pico -1.57 dBFS, sin silencios largos. Primer fotograma ya lleva el título-gancho grande. Los cortes de inicio y fin caen en los huecos entre réplicas (recorte.json: contenido hasta 13.94 s, última línea termina en  · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-01 21:19 UTC · Calidad (API) · evaluadas 2 piezas: rec544_golpe5_cita_previa_medico SIN calidad.json nuevo (Reviso los puntos clave:
+
+1. **Duración/resolución**: 17.8 s (dentro de 15-25 s), 1080x1920. ✓
+2. **Audio**: LUFS -14.01, pico -1.6 dBFS. ✓ (dentro de −14±1 y pico ≤ −1 dB). Sin silencios detectados. ✓
+3. **Primer fotograma**: gancho en pantalla "CUANDO CONSEGUIR CITA PREVIA REQUIERE UN MÁSTER" — coincide con `hook` de recorte.json. ✓
+4. **Cortes en silencio, no a media frase**: Aquí hay un problema grave. Las escenas del recorte.json van de t0=23.02 a t1=38.12 del episodio original (idx 5 a 8),) · rec544_gancho0_cita_previa_medico aprobada (91): Recorte técnicamente correcto: 1080x1920, 16.33 s (dentro de 15-25 s), -14.01 LUFS / pico -1.57 dBFS, sin silencios largos. Primer fotograma ya lleva el título-gancho grande. Los cortes de inicio y fin caen en los huecos entre réplicas (recorte.json: contenido hasta 13.94 s, última línea termina en  · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
