@@ -1,41 +1,8 @@
 {
- "hora_utc": "2026-12-01 10:55 UTC",
+ "hora_utc": "2026-12-01 11:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-01T10:55:51Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "709_patinete_al_dia_tutorial"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-01T10:55:51Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "550_jambo_deberes_mates_ia",
-    "551_jambo_paquete_vecino_misterioso",
-    "552_jambo_factura_agua_cisterna",
-    "553_jambo_menu_nevera_vacia",
-    "555_jambo_deberes_colegio_ia",
-    "556_jambo_fichar_turno_rotativo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-01T10:55:51Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 5 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
  ],
@@ -156,7 +123,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.7,
+   "horas_para_salir": 1.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -165,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.6,
+   "horas_para_salir": 4.3,
    "motivo": "V1: _fuentes vacío y _comprobado dice explícitamente 'sin cifras verificables, giro de ficción'; no hay caso_id de equip",
    "regla": "ninguna"
   },
@@ -174,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.6,
+   "horas_para_salir": 21.3,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -183,7 +150,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 7.7,
+   "horas_para_salir": 7.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -192,7 +159,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 9.6,
+   "horas_para_salir": 9.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -201,7 +168,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 24.7,
+   "horas_para_salir": 24.5,
    "motivo": "Bloqueo V2 (biblia v7): el remate de Neo ('Mirar la fecha al comprar evita cenar bacterias') sigue siendo una frase didá",
    "regla": "ninguna"
   },
@@ -210,7 +177,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 25.6,
+   "horas_para_salir": 25.3,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -219,7 +186,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.6,
+   "horas_para_salir": 26.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -228,7 +195,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 28.6,
+   "horas_para_salir": 28.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -237,7 +204,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 31.7,
+   "horas_para_salir": 31.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -246,7 +213,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 33.6,
+   "horas_para_salir": 33.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -255,7 +222,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 48.7,
+   "horas_para_salir": 48.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -264,7 +231,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.6,
+   "horas_para_salir": 50.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -273,7 +240,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.6,
+   "horas_para_salir": 52.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -282,7 +249,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 55.7,
+   "horas_para_salir": 55.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -302,7 +269,7 @@
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:13+00:00",
-   "pasadas": 20,
+   "pasadas": 24,
    "vencida_h": 0
   },
   {
