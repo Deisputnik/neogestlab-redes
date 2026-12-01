@@ -1,22 +1,6 @@
 {
- "generado": "2026-12-01T12:15:33Z",
+ "generado": "2026-12-01T16:00:16Z",
  "items": [
-  {
-   "id": "544_jambo_cita_previa_medico",
-   "tipo": "episodio",
-   "titulo": "Cuando conseguir cita previa requiere un 🩺",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-01T16:30:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 79,
-   "enlaces": {}
-  },
   {
    "id": "546_jambo_devolucion_paquete_ropa",
    "tipo": "episodio",
@@ -26,7 +10,7 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-01T21:30:00+01:00",
+   "cuando": "2026-12-03T21:30:00+01:00",
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
@@ -42,10 +26,10 @@
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-02T12:40:00+01:00",
+   "cuando": "2026-12-01T19:50:00+01:00",
    "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 82,
+   "estado": "aprobado",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -147,7 +131,7 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-01T19:40:00+01:00",
+   "cuando": "2026-12-02T12:40:00+01:00",
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
@@ -260,22 +244,6 @@
    "publicado_en": "",
    "estado": "rechazado",
    "calidad": 80,
-   "enlaces": {}
-  },
-  {
-   "id": "rec541_golpe5_termostato_invierno",
-   "tipo": "pieza",
-   "titulo": "«¡Que lo resuelva Neo!» 😂",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-01T15:30:00+01:00",
-   "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 94,
    "enlaces": {}
   },
   {
@@ -1745,6 +1713,26 @@
    }
   },
   {
+   "id": "544_jambo_cita_previa_medico",
+   "tipo": "episodio",
+   "titulo": "Cuando conseguir cita previa requiere un 🩺",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-01T16:30:00+01:00",
+   "publicado_en": "2026-12-01T15:59:42+00:00",
+   "estado": "publicado",
+   "calidad": 92,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgaWyKyC4wq/",
+    "youtube": "https://youtube.com/shorts/DNOwwood3Wg",
+    "facebook": "https://www.facebook.com/reel/2050622652271765"
+   }
+  },
+  {
    "id": "701_gestion_integral_7d_corto_reel",
    "tipo": "promo",
    "titulo": "¿Tu cliente te paga a 90 días?",
@@ -1897,6 +1885,25 @@
    }
   },
   {
+   "id": "rec541_golpe5_termostato_invierno",
+   "tipo": "pieza",
+   "titulo": "«¡Que lo resuelva Neo!» 😂",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-01T15:30:00+01:00",
+   "publicado_en": "2026-12-01T15:07:22+00:00",
+   "estado": "publicado",
+   "calidad": 94,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgaQ150TK13/",
+    "youtube": "https://youtube.com/shorts/lWwYe356SL4"
+   }
+  },
+  {
    "id": "rec542_golpe4_derrama_humedad",
    "tipo": "pieza",
    "titulo": "«Te montas balneario y culpas a las nubes»",
@@ -1914,5 +1921,59 @@
     "instagram": "https://www.instagram.com/reel/DgZuxlszgUm/"
    }
   }
- ]
+ ],
+ "capacidad_voz": {
+  "disponible": true,
+  "reinicio_utc": "2026-12-02 08:00 UTC",
+  "claves": {
+   "1": {
+    "libres_hoy": 0,
+    "voces_que_no_sirve": 0,
+    "invalida_hoy": false
+   },
+   "2": {
+    "libres_hoy": 0,
+    "voces_que_no_sirve": 3,
+    "invalida_hoy": false
+   },
+   "3": {
+    "libres_hoy": 1,
+    "voces_que_no_sirve": 3,
+    "invalida_hoy": false
+   }
+  },
+  "voces_por_clave": {
+   "conchaqueton": [
+    1
+   ],
+   "felipe": [
+    1
+   ],
+   "jambo": [
+    1
+   ],
+   "rosa": [
+    1,
+    2,
+    3
+   ],
+   "sindy": [
+    1
+   ]
+  },
+  "hoy": {
+   "peticiones_libres": 1,
+   "episodios": 0
+  },
+  "manana": {
+   "peticiones": 60,
+   "episodios": 6
+  },
+  "coste_episodio_tipico": {
+   "rosa": 1.0,
+   "felipe": 1.0,
+   "sindy": 1.0,
+   "jambo": 1.0
+  }
+ }
 }
