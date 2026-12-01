@@ -1,5 +1,5 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-01 20:10 UTC · 12 piezas paradas.
+Actualizado: 2026-12-01 21:18 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Creador 2, Cuota 5, Supervisor 5
@@ -8,11 +8,11 @@ Por rol: Creador 2, Cuota 5, Supervisor 5
 |---|---|---|---|---|---|---|
 | sale en < 24 h | rec541_gancho0_termostato_invierno | 2026-12-02T09:30:00+01:00 | rechazada | Creador | Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una cuarta parte del tramo) sin texto en pantalla; en un gancho de 15-25 s pensado para retener el scroll, un plano estático tan largo nada más | CREADOR: volver a herramientas/recortes.py y elegir un tramo (o recortar los tiempos ini_s/fin_s dentro de la escena 'gancho') que no incluya el plano fijo de casa de más de 2 s en mitad del recorte; si hace falta, mover el corte para que el plano de casa qued |
 | sale en < 24 h | rec542_remate7_derrama_humedad | 2026-12-02T13:30:00+01:00 | rechazada | Creador | Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte limpio en el hueco entre réplicas (no parte palabras), gancho con título desde el fotograma 0, tarjeta de cierre con logo 2026 + 'By Neogest L | CREADOR: en post.json, campo "texto" (Instagram), quitar la flecha y la URL tras la frase de prueba gratuita; dejar solo "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso" (el enlace va en el perfil, no en el texto). No hace falta toc |
+| sale en < 24 h | 551_jambo_paquete_vecino_misterioso | 2026-12-02T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-02T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 548_jambo_tupper_lentejas_congelador | 2026-12-02T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 550_jambo_deberes_mates_ia | 2026-12-02T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 551_jambo_paquete_vecino_misterioso | 2026-12-02T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 553_jambo_menu_nevera_vacia | 2026-12-03T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
