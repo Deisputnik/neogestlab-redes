@@ -1,22 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 15:55 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-01 16:00 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 709_patinete_al_dia_tutorial | rechazada | Creador | -3.3 | R4 |
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 16.6 | ninguna |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 20.6 | ninguna |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 16.5 | ninguna |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 20.5 | ninguna |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 19.7 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 21.6 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 23.6 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 21.5 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 23.5 | ESPERA |
 | 550_jambo_deberes_mates_ia | sin_render | Supervisor | 26.7 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 28.6 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 28.5 | R7 |
 | 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 43.7 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 45.6 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 47.6 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 45.5 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 47.5 | R7 |
 | 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 50.7 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 52.6 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 52.5 | ESPERA |
 
 ## Acciones de esta pasada
 - (ninguna)

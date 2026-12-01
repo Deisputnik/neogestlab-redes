@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-01 15:55 UTC",
+ "hora_utc": "2026-12-01 16:00 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
@@ -126,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.6,
+   "horas_para_salir": 16.5,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -135,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.6,
+   "horas_para_salir": 20.5,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -153,7 +153,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.6,
+   "horas_para_salir": 21.5,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -162,7 +162,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.6,
+   "horas_para_salir": 23.5,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -180,7 +180,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.6,
+   "horas_para_salir": 28.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -198,7 +198,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.6,
+   "horas_para_salir": 45.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -207,7 +207,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.6,
+   "horas_para_salir": 47.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -225,7 +225,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 52.6,
+   "horas_para_salir": 52.5,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
