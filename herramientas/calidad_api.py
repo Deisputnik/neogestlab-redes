@@ -40,6 +40,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import version_guion as vg   # criterio único v7/antiguo (compartido con autocritica_gemini.py)
 COLA = os.path.join(RAIZ, "cola")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 ROL = os.path.join(RAIZ, "equipo", "roles", "calidad.md")
@@ -127,6 +129,10 @@ def piezas_pendientes():
             al_dia.append(pid)  # visto bueno del dueño: no se reevalúa (roles/calidad.md)
             continue
         ref = renderizado if isinstance(renderizado, str) else None
+        if cal and vg.rechazo_v_obsoleto(pid, post, _leer_json(os.path.join(pdir, "guion.json")), cal):
+            pendientes.append(pid)   # 1/12/2026: rechazo por V1-V7 de un guion ANTIGUO (anterior a la biblia v7): ya no vale, se reevalúa
+            orden[pid] = _clave_orden(pid, post)
+            continue
         if cal and cal.get("fecha") and (ref is None or _fecha_ok(cal["fecha"], ref)):
             al_dia.append(pid)
             continue
@@ -350,7 +356,33 @@ BLOQUE_RECORTE = (
 )
 
 
-def _bloque_contexto(pid, post, cal_anterior, guion, control_audio):
+def _es_jambo(pid, post):
+    """Episodio de El Jambo con guion.json (sin él no hay base para decidir la versión: se evalúa como hasta ahora)."""
+    return vg.es_episodio_jambo(pid, post) and os.path.isfile(os.path.join(COLA, pid, "guion.json"))
+
+
+def _bloque_version(pid, post, guion, eps):
+    """1/12/2026: qué versión de guion es la pieza y qué exige por ello. Solo para episodios de El Jambo (no recortes ni promos)."""
+    if not _es_jambo(pid, post):
+        return ""
+    gen = vg.fecha_generado(guion)
+    if vg.es_v7(guion):
+        faltas = vg.comprobaciones_pieza(guion, eps, post)
+        g = guion if isinstance(guion, dict) else {}
+        resumen = {k: g.get(k) for k in ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "avance_siguiente", "gancho_favorito", "coletillas")}
+        resumen["escenas_con_risa_true"] = [i + 1 for i, e in enumerate(g.get("escenas") or []) if e.get("risa") is True]
+        return ("VERSIÓN DEL GUION: v7 (biblia v7; generado %s, desde el corte %s). Los bloqueos V1-V7 de equipo/estandar_calidad.md SON BLOQUEANTES.\n"
+                "Comprobación mecánica determinista (no la discutas): %s\nCampos v7 del guion (completos, el guion de abajo puede ir recortado):\n```json\n%s\n```\n\n") % (
+            gen, vg.V7_CORTE, ("FALTAN → " + " | ".join(faltas) + ". Con esto la pieza NO puede aprobarse (nota ≤ 89)." if faltas else "todo presente."),
+            json.dumps(resumen, ensure_ascii=False, indent=1))
+    return ("VERSIÓN DEL GUION: ANTIGUO (generado %s, anterior al corte v7 %s; sin campos de la biblia v7). Los bloqueos V1-V7 NO SE APLICAN a esta pieza: "
+            "NO la rechaces ni bajes nota por falta de caso_id/_fuentes de caso real, pregunta existencial final, risa:true, capitulo/titulo_capitulo, "
+            "gancho_favorito ni por la coletilla antigua de Jambo. Evalúa con el estándar anterior (v10 + FORMATO VIGENTE): todo lo demás sigue igual de "
+            "estricto (audio pico ≤ −1 dBFS y −14 LUFS, 45-70 s, apertura en frío, marca, humor, voces, texto del post, moraleja prohibida en voz, "
+            "nota mínima 90). No cites V1-V7 ni «biblia v7» en motivos ni en como_arreglarlo.\n\n") % (gen, vg.V7_CORTE)
+
+
+def _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps=None):
     # 26/11/2026: antes se pasaba un resumen de 12 campos SIN motor_voz/_voz_nota/voces/motor, y el prompt exige comprobar
     # motor_voz: toda promo de app salía rechazada por «falta motor_voz» aunque el campo estuviera (805, 806, 109, 110).
     # Ahora va el post.json entero (salvo campos de servicio largos), así Calidad ve lo mismo que el Creador entregó.
@@ -359,6 +391,11 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio):
     if post.get("tipo") == "recorte":
         rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
         extra = BLOQUE_RECORTE + "recorte.json (tramo, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
+    if _es_jambo(pid, post) and not vg.es_v7(guion) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
+        cal_anterior = {**cal_anterior, "motivos": [m for m in cal_anterior["motivos"] if m not in vg.motivos_v(cal_anterior["motivos"])],
+                        "_nota": "motivos V1-V7 retirados: no aplican a un guion antiguo; reevalúa de cero"}
+        cal_anterior.pop("como_arreglarlo", None)
+    extra = _bloque_version(pid, post, guion, eps) + extra
     return (
         extra + f"Pieza: {pid}\n\npost.json (resumen):\n```json\n"
         + json.dumps(resumen_post, ensure_ascii=False, indent=1)
@@ -427,8 +464,12 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
     cal_anterior = _leer_json(os.path.join(pdir, "calidad.json"))
     guion = _leer_json(os.path.join(pdir, "guion.json")) or _leer_json(os.path.join(pdir, "spec.json"))
     control_audio = _leer_json(os.path.join(pdir, "control_audio.json"))
+    eps = _leer_json(os.path.join(pdir, "eps.json"))
+    jambo = _es_jambo(pid, post)
+    faltas = vg.comprobaciones_pieza(guion, eps, post) if jambo else []
+    intentos_version = 0
 
-    mensajes = [{"role": "user", "content": _bloque_contexto(pid, post, cal_anterior, guion, control_audio)}]
+    mensajes = [{"role": "user", "content": _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps)}]
     resultado = {"pid": pid, "escrito": False, "resumen": ""}
 
     for _ in range(MAX_TURNOS):
@@ -471,6 +512,17 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
                                                "is_error": True})
                     continue
                 datos["motivos"] = _lista_motivos(datos.get("motivos"))
+                if jambo:   # 1/12/2026: criterio por versión de guion (herramientas/version_guion.py)
+                    accion, datos, aviso = vg.politica_version(datos, guion, faltas, intentos_version)
+                    if accion == "reintentar":
+                        intentos_version += 1
+                        bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id, "content": aviso, "is_error": True})
+                        continue
+                    if accion == "omitir":
+                        resultado["resumen"] = "no escrito: " + aviso
+                        bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id, "content": "no escrito"})
+                        resultado["omitido"] = True
+                        continue
                 datos["fecha"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 datos["revisor"] = "Calidad (API)"
                 if post.get("renderizado"):
@@ -487,7 +539,7 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
                 bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id,
                                            "content": "ERROR: herramienta desconocida", "is_error": True})
         mensajes.append({"role": "user", "content": bloques_resultado})
-        if resultado["escrito"]:
+        if resultado["escrito"] or resultado.get("omitido"):
             break
     return resultado
 
@@ -515,6 +567,18 @@ FORMATO_VIGENTE = (
 # tarjeta de cierre que 517, 519, 107 y 108, aprobadas con 91-93 (comprobado fotograma a fotograma). Lo que el modelo
 # llamaba «recuadro oscuro NEOGESTLAB antiguo» es el logo oficial 2026. Este bloque y la imagen de referencia
 # (equipo/perfil_kit/logo_neogest_lab_oficial.png, que se adjunta con los fotogramas) fijan qué es válido.
+# 1/12/2026 (PR de Calidad por versión de guion): estandar_calidad.md v11 trae los bloques V1-V7 de la biblia v7, pero SOLO valen para
+# piezas cuyo guion es v7. Los episodios ya escritos con el guion antiguo se evalúan con el estándar v10 (lo que aprobó 539/541/542).
+# El mensaje de cada pieza lleva «VERSIÓN DEL GUION: v7 | ANTIGUO» (herramientas/version_guion.py); aquí va la regla general.
+BLOQUE_VERSION_GUION = (
+    "VERSIÓN DE GUION (manda sobre los bloques V1-V7 de abajo): cada episodio de El Jambo llega con una línea «VERSIÓN DEL GUION: v7» o «VERSIÓN DEL "
+    "GUION: ANTIGUO». Los bloqueos V1-V7 (caso real, pregunta existencial, explicación del golpe, risas marcadas, capítulos, coletilla «Dame algo, por mis "
+    "hijos», favorito) son BLOQUEANTES solo en piezas v7. En piezas ANTIGUAS no se exigen ni bajan nota (el guion se escribió y su voz se grabó antes "
+    "de la biblia v7: rechazarlo desperdicia la cuota de voz), pero TODO lo demás se aplica igual de estricto: audio pico ≤ −1 dBFS y −14 LUFS, 45-70 s, "
+    "apertura en frío, marca y cierre, humor, voces, texto del post, «moraleja» prohibida, nota mínima 90. En piezas v7 la comprobación mecánica del "
+    "mensaje es definitiva."
+)
+
 MARCA_VIGENTE = (
     "MARCA Y CIERRE VIGENTES (manda sobre lo que leas abajo si choca; DIRECTIVA §4 y §5). LOGO OFICIAL 2026 = recuadro oscuro de "
     "esquinas redondeadas con la «N» hecha de pistas de circuito (azul-turquesa con nodos verdes) encima del rótulo «NEOGESTLAB» "
@@ -562,7 +626,7 @@ def _sistema():
         "verificarla, trátala como no verificada (no la aprueba el estándar v9/A3) y dilo en "
         "los motivos, no inventes ni la des por buena. Sé estricto: el mínimo real para publicar "
         "es 90, y si 'suena a IA' el máximo es 89. No relances ciclo.yml ni muevas 'cuando': "
-        "eso lo decide otra pasada.\n\n" + FORMATO_VIGENTE + "\n\n" + MARCA_VIGENTE
+        "eso lo decide otra pasada.\n\n" + FORMATO_VIGENTE + "\n\n" + BLOQUE_VERSION_GUION + "\n\n" + MARCA_VIGENTE
         + "\n\n--- equipo/roles/calidad.md ---\n" + _leer(ROL)
         + "\n\n--- equipo/estandar_calidad.md ---\n" + _leer(ESTANDAR)
         + "\n\n--- equipo/lecciones_calidad.md (motivos de rechazo repetidos) ---\n" + _lecciones_vigentes()

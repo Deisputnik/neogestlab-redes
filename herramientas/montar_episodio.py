@@ -328,6 +328,22 @@ def pregunta_cifra(g):
     return "¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez."
 
 
+def fuentes_caso(g):
+    """v7 (V1): el caso real adaptado queda citado en `_fuentes` (caso_id de equipo/casos_reales.md + tipo de fuente) para que Calidad lo vea."""
+    cr = g.get("caso_real")
+    if isinstance(cr, dict) and cr.get("caso_id"):
+        return [f"caso_real {cr['caso_id']} (equipo/casos_reales.md): {str(cr.get('tipo_fuente') or '').strip()}"]
+    return []
+
+
+def comprobado_caso(g):
+    cr = g.get("caso_real")
+    if isinstance(cr, dict) and cr.get("caso_id"):
+        return (f"Episodio de humor de ficción que adapta el caso real {cr['caso_id']} (equipo/casos_reales.md), anonimizado: "
+                f"{str(cr.get('resumen') or '').strip()} Sin cifras ni datos verificables añadidos; el giro es de ficción.")
+    return "Episodio de humor sin cifras verificables; el giro es de ficción."
+
+
 def comentario_fijado(g, q):
     """v7: pregunta existencial de Sindy + «¿Quién es tu favorito?» (el cebo del comentario fijado)."""
     pe = g.get("pregunta_existencial")
@@ -380,8 +396,8 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "texto": texto,
         "cuando": cuando.isoformat(timespec="seconds"),
         "formula": "El Jambo que sabe v5.3",
-        "_fuentes": [],
-        "_comprobado": "Episodio de humor sin cifras verificables; el giro es de ficción.",
+        "_fuentes": fuentes_caso(g),
+        "_comprobado": comprobado_caso(g),
         "comentario_fijado": comentario_fijado(g, q),
         "avance_siguiente": avance(g, siguiente_titulo),
         "youtube": {
@@ -394,6 +410,8 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
             "comentario": f"{CIERRE} → {URL_SOLICITAR.format(red='facebook')}",
         },
         **({"capitulo": g["capitulo"]} if isinstance(g.get("capitulo"), int) else {}),
+        **({"titulo_capitulo": str(g["titulo_capitulo"]).strip()} if str(g.get("titulo_capitulo") or "").strip() else {}),
+        **({"gancho_favorito": str(g["gancho_favorito"]).strip()} if str(g.get("gancho_favorito") or "").strip() else {}),
         "renderizado": False,
         "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
     }
@@ -541,7 +559,7 @@ def main(argv):
             print(f"[dry-run] montaría {nombre}  cuando={post['cuando']}  ({len(escenas)} escenas, {sum(palabras(e['v']) for e in escenas)} palabras)")
         else:
             escribir(os.path.join(carpeta, "guion.json"), guion)
-            escribir(os.path.join(carpeta, "eps.json"), construir_eps(guion, escenas, nombre))
+            escribir(os.path.join(carpeta, "eps.json"), construir_eps(guion, guion["escenas"], nombre))   # 1/12/2026: con las escenas de la pregunta existencial (antes se pasaban las del guion SIN ellas y el vídeo no la decía)
             escribir(os.path.join(carpeta, "post.json"), post)
             errores, av = pre_entrega(carpeta)
             for l in av:
