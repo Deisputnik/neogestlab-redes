@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-01 07:09 UTC",
+ "hora_utc": "2026-12-01 07:15 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 11 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -121,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.8,
+   "horas_para_salir": 1.7,
    "motivo": "Título de YouTube supera el límite: ««Te montas balneario y culpas a las nubes.» 😂 #Shorts» tiene 56 caracteres en total",
    "regla": "R4"
   },
@@ -130,7 +130,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.5,
+   "horas_para_salir": 5.4,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "ninguna"
   },
@@ -139,7 +139,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 12.4,
+   "horas_para_salir": 12.3,
    "motivo": "Vídeo, audio, corte y tarjeta de cierre cumplen el estándar de recorte: 15.19s, 1080x1920, -14.58 LUFS, pico -1.48 dBFS,",
    "regla": "ninguna"
   },
@@ -148,7 +148,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": -10.7,
+   "horas_para_salir": -10.8,
    "motivo": "gemini: faltan 6 de 7 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -157,7 +157,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 8.3,
+   "horas_para_salir": 8.2,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -166,7 +166,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 11.5,
+   "horas_para_salir": 11.4,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -175,7 +175,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 13.3,
+   "horas_para_salir": 13.2,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -184,7 +184,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
+   "horas_para_salir": 25.2,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -193,7 +193,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 27.3,
+   "horas_para_salir": 27.2,
    "motivo": "Vídeo y audio correctos: 17.41 s (dentro de 15-25 s), 1080x1920, -14.37 LUFS / pico -1.34 dB, sin silencios largos.; El ",
    "regla": "ninguna"
   },
@@ -202,7 +202,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 28.5,
+   "horas_para_salir": 28.4,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -211,7 +211,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 29.3,
+   "horas_para_salir": 29.2,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -220,7 +220,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 30.3,
+   "horas_para_salir": 30.2,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -229,7 +229,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 32.3,
+   "horas_para_salir": 32.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -238,7 +238,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 35.5,
+   "horas_para_salir": 35.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -247,7 +247,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 37.3,
+   "horas_para_salir": 37.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -256,7 +256,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.5,
+   "horas_para_salir": 52.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -265,7 +265,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 54.3,
+   "horas_para_salir": 54.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -286,7 +286,7 @@
    "motivo": "gemini: faltan 6 de 7 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-11-30T19:59:08+00:00",
    "pasadas": 12,
-   "vencida_h": 10.7
+   "vencida_h": 10.8
   },
   {
    "pieza": "544_jambo_cita_previa_medico",
@@ -320,7 +320,7 @@
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-11-30T21:43:54+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   }
  ],
