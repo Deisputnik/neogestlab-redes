@@ -972,3 +972,13 @@ El segundo motivo (el único que sigue vigente) es puramente de vídeo: en el fo
 2026-12-01 09:46 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 10 sin render todavía) · nada
 2026-12-01 09:53 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 10 sin render todavía) · nada
 2026-12-01 09:53 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 10 sin render todavía) · nada
+2026-12-01 10:09 UTC · Creador (API, piloto texto) · revisadas 4 de 5 piezas rechazadas: 544_jambo_cita_previa_medico sin arreglo de texto: Los 7 motivos de rechazo son todos de guion/render, no de metadata de post.json:
+1) Falta caso_id real anonimizado en guion.json (trabajo de guionista sobre casos_reales.md).
+2) Falta el turno de pregunta existencial final + respuesta fija de Neo dicho en voz (hay que añadir diálogo y re-renderizar  · 547_jambo_menu_semanal_caducado sin arreglo de texto: Los 4 motivos de rechazo (nota 82) son todos de guion/render, no de post.json:
+1. Falta la pregunta existencial final + respuesta fija de Neo en el guion (es diálogo del guion, no texto de post).
+2. Falta citar un caso_id real de equipo/casos_reales.md en el guion; post.json ya refleja honestamente  · 709_patinete_al_dia_tutorial arreglada: Arreglado solo metadata de voz: el campo 'voz_render' llevaba mezclada la explicación del motor usado; ahora 'voz_render' indica únicamente el motor real ('edge-tts') y la justificación completa se ha movido al campo '_voz_nota' que exige el estándar.
+
+PENDIENTE DE RENDER (no arreglable por texto):
+ · rec541_gancho0_termostato_invierno sin arreglo de texto: Los 4 motivos de rechazo son de vídeo/guion, no de texto o metadata de post.json:
+
+1. Plano fijo de la casa (t≈3.3-7.99s) sin texto en pantalla, más de una cuarta parte del recorte estático: requiere volver a herramientas/recortes.py y elegir otro tramo/recortar ini_s-fin_s dentro de la escena "ganc · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
