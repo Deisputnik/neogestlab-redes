@@ -1,23 +1,24 @@
 {
- "hora_utc": "2026-12-01 12:15 UTC",
+ "hora_utc": "2026-12-01 13:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-01T13:10:32Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 5 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-01T09:09:11Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "555_jambo_deberes_colegio_ia"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-01T09:09:11Z",
    "regla": "R6",
@@ -115,6 +116,15 @@
     "aprendizaje diario"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-01T13:10:32Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 5 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -124,8 +134,8 @@
    "pieza": "709_patinete_al_dia_tutorial",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.4,
+   "urgencia": 3,
+   "horas_para_salir": -0.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -134,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.2,
+   "horas_para_salir": 2.3,
    "motivo": "V1: _fuentes vacío y _comprobado dice explícitamente 'sin cifras verificables, giro de ficción'; no hay caso_id de equip",
    "regla": "ninguna"
   },
@@ -143,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.2,
+   "horas_para_salir": 19.3,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -152,8 +162,17 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.4,
+   "horas_para_salir": 22.5,
    "motivo": "Bloqueo V2 (biblia v7): el remate de Neo ('Mirar la fecha al comprar evita cenar bacterias') sigue siendo una frase didá",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "rec542_remate7_derrama_humedad",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 23.3,
+   "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
   {
@@ -161,7 +180,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 6.4,
+   "horas_para_salir": 5.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -170,25 +189,16 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 8.2,
+   "horas_para_salir": 7.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
-  },
-  {
-   "pieza": "rec542_remate7_derrama_humedad",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 1,
-   "horas_para_salir": 24.2,
-   "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
-   "regla": "ninguna"
   },
   {
    "pieza": "548_jambo_tupper_lentejas_congelador",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.2,
+   "horas_para_salir": 24.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -197,7 +207,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 27.2,
+   "horas_para_salir": 26.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -206,7 +216,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 30.4,
+   "horas_para_salir": 29.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -215,7 +225,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 32.2,
+   "horas_para_salir": 31.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -224,7 +234,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.4,
+   "horas_para_salir": 46.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -233,7 +243,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.2,
+   "horas_para_salir": 48.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -242,7 +252,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 51.2,
+   "horas_para_salir": 50.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -251,7 +261,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 54.4,
+   "horas_para_salir": 53.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -338,6 +348,6 @@
   "R8:guionista_gemini.yml": "2026-12-01T06:07:56Z",
   "R2:calidad_api.yml": "2026-12-01T09:45:13Z",
   "R10:aprendizaje.yml": "2026-12-01T12:10:34Z",
-  "R11:render_recortes.yml": "2026-12-01T10:55:51Z"
+  "R11:render_recortes.yml": "2026-12-01T13:10:32Z"
  }
 }
