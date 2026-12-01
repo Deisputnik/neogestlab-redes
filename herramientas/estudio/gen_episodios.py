@@ -311,7 +311,7 @@ async def main():
         import copy
         LIM_CORTO = float(os.environ.get("CORTO_MAX", "24.5"))
         gs = [sc for sc in scenes if tipo.get(sc["id"]) == "gancho"][:1]; rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
-        cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre")]
+        cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre", "pregunta")]   # la pregunta existencial (v7) nunca es un «golpe» del corto
         if gs and rem:
             dsc = lambda sc: float(sc.get("duration", 0))
             base = sum(map(dsc, gs + rem)); elegidas = []

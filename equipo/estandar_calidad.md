@@ -103,6 +103,7 @@ V5. Sin titulo_capitulo (≤6 palabras) o sin capitulo en eps.json, sin comentar
 V6. Coletilla antigua de Jambo en voz; Jambo nombrado en voz; sustancias nombradas; política.
 V7. Sin favorito por espectador (gancho_favorito) o sin humor negro puntual y sin sustancias (1-2 golpes, siempre con ternura de fondo).
 Las risas (1-3): solo tras el golpe más fuerte, el giro y el remate; duración corta; nunca encima de la voz.
+**Ámbito de V1-V7 (1/12/2026):** bloqueantes solo en piezas cuyo guion es v7 (campos v7, o `_generado` ≥ 2026-11-30T16:00Z, o fecha desconocida). Las piezas con guion ANTIGUO (generado antes del corte, sin campos v7) se evalúan con el estándar v10: no se rechazan ni bajan nota por V1-V7, pero todo lo demás sigue igual (pico ≤ −1 dBFS, −14 LUFS, 45-70 s, apertura en frío, marca, humor, voces, nota ≥ 90). Criterio en `herramientas/version_guion.py`; Calidad recibe en cada pieza «VERSIÓN DEL GUION: v7 | ANTIGUO» y, en v7, una comprobación mecánica definitiva.
 
 ## Reglas de formato
 - 1080x1920, H.264 + AAC, menos de 60 s (trucos: 20-35 s; apps: 25-45 s) (válido también para YouTube Shorts) y menos de 100 MB. Pico de audio por debajo de -1 dBFS; voz claramente por encima de la música.
@@ -110,6 +111,7 @@ Las risas (1-3): solo tras el golpe más fuerte, el giro y el remate; duración 
 - Números escritos con letra en la voz.
 
 ## Registro de cambios
+- v11.1, 1/12/2026: V1-V7 solo bloquean en piezas v7; las de guion antiguo se evalúan con v10 (no se relaja nada más).
 - v11, 30/11/2026: bloques V1-V7 de la serie del Jambo (biblia v7: caso real, pregunta existencial, explicación del golpe, risas marcadas, capítulos, coletillas). No baja ningún criterio.
 - v10, 19/11/2026: bloqueo del logo antiguo NL neón y exigencia del isotipo 2026 en el pie.
 - v9, 15/11/2026 00:55: criterios H1-H6 «parece hecho por humanos» (orden del dueño 15/11 00:39). No baja ningún criterio anterior.

@@ -57,44 +57,21 @@ def _leer(ruta, limite=None):
     return texto
 
 
-V7_CORTE = "2026-11-30T16:00"   # guiones generados antes de la biblia v7 quedan exentos de los requisitos v7
-V7_CLAVES = ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "coletillas", "origen_revelado")
-_DUROS = "veinte " + "duros"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import version_guion as _vg   # criterio único v7/antiguo y comprobaciones V1-V7 (compartido con calidad_api.py)
+
+V7_CORTE = _vg.V7_CORTE   # guiones generados antes de la biblia v7 quedan exentos de los requisitos v7
+V7_CLAVES = _vg.V7_CLAVES
+_DUROS = _vg.DUROS
 
 
 def _es_v7(ep):
-    if any(k in ep for k in V7_CLAVES):
-        return True
-    return str(ep.get("generado") or "") >= V7_CORTE
+    return _vg.es_v7(ep)
 
 
 def _comprobaciones_v7(ep):
-    """Comprobaciones mecánicas de la biblia v7 (orden del dueño 30/11/2026). Solo si el guion es v7."""
-    if not _es_v7(ep):
-        return []
-    m = []
-    esc = ep.get("escenas") or []
-    texto = " ".join(str(e.get("t", "")) for e in esc).lower()
-    if not str(ep.get("titulo_capitulo") or "").strip() or len(str(ep.get("titulo_capitulo")).split()) > 6:
-        m.append("V7 CAPITULO: falta titulo_capitulo o pasa de 6 palabras")
-    if not isinstance(ep.get("caso_real"), dict) or not ep["caso_real"].get("caso_id"):
-        m.append("V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md)")
-    pq = ep.get("pregunta_existencial")
-    if not isinstance(pq, dict) or not str(pq.get("texto") or "").strip() or not str(pq.get("respuesta_neo") or "").strip():
-        m.append("V7 PREGUNTA: falta pregunta_existencial con texto y respuesta_neo")
-    if not str(ep.get("avance_siguiente") or "").strip():
-        m.append("V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo)")
-    if _DUROS in texto:
-        m.append("V7 COLETILLA: sigue la coletilla antigua de los duros; la vigente es «Dame algo, por mis hijos»")
-    marcadas = [e for e in esc if e.get("risa") is True]
-    if not 1 <= len(marcadas) <= 3:
-        m.append("V7 RISAS: debe haber entre 1 y 3 escenas con risa:true (hay %d)" % len(marcadas))
-    if any("risas" in e for e in esc):
-        m.append("V7 RISAS: el campo antiguo «risas» no vale; usa risa:true solo en los golpes")
-    sin_pq = [i + 1 for i, e in enumerate(esc) if e.get("e") in ("gag", "remate") and len(str(e.get("por_que_hace_gracia") or "").split()) < 5]
-    if sin_pq:
-        m.append("V7 EXPLICACION: golpes sin por_que_hace_gracia razonado (escenas %s): si no sabes explicar por que hace gracia, no la tiene" % sin_pq)
-    return m
+    """Comprobaciones mecánicas de la biblia v7 (orden del dueño 30/11/2026). Solo si el guion es v7 (herramientas/version_guion.py)."""
+    return _vg.comprobaciones_guion(ep)
 
 
 def _comprobaciones_mecanicas(ep):
