@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-01 19:09 UTC",
+ "hora_utc": "2026-12-01 20:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-01T19:09:41Z",
-   "regla": "R9",
-   "accion": "expirar cola/709_patinete_al_dia_tutorial",
-   "piezas": [
-    "709_patinete_al_dia_tutorial"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
@@ -128,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.3,
+   "horas_para_salir": 12.3,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -137,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 17.3,
+   "horas_para_salir": 16.3,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -146,7 +136,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 16.5,
+   "horas_para_salir": 15.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -155,7 +145,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.3,
+   "horas_para_salir": 17.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -164,7 +154,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 20.3,
+   "horas_para_salir": 19.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -173,7 +163,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.5,
+   "horas_para_salir": 22.5,
    "motivo": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -182,7 +172,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
+   "horas_para_salir": 24.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -191,7 +181,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 40.5,
+   "horas_para_salir": 39.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -200,7 +190,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.3,
+   "horas_para_salir": 41.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -209,7 +199,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.3,
+   "horas_para_salir": 43.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -218,7 +208,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.5,
+   "horas_para_salir": 46.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -227,7 +217,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.3,
+   "horas_para_salir": 48.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -268,7 +258,7 @@
    "pieza": "550_jambo_deberes_mates_ia",
    "motivo": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T17:11:04+00:00",
-   "pasadas": 1,
+   "pasadas": 3,
    "vencida_h": 0
   },
   {

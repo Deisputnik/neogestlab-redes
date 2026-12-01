@@ -1,24 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 19:09 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-01 20:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 13.3 | ninguna |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 17.3 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 16.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 18.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 20.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 23.5 | ESPERA |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 25.3 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 40.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 42.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 44.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 47.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 49.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 12.3 | ninguna |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 16.3 | ninguna |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 15.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 17.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 19.3 | ESPERA |
+| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 22.5 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 24.3 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 39.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 41.3 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 43.3 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 46.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 48.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-01T19:09:41Z · R9 · expirar cola/709_patinete_al_dia_tutorial · borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-01T15:02:52Z · R2 · lanzar calidad_api.yml · lanzado
