@@ -865,7 +865,7 @@ Reglas duras (si no las cumples, el episodio se rechaza):
    - es listo a lo pícaro: se sabe las deudas de todo el barrio y las trampas del sistema.
    Orden del dueño 23/11 22:57: su estado NORMAL es de colocado y con sueño (nunca lo dice ni nadie lo
    comenta: se le nota). Habla muy despacio, así que sus réplicas son CORTAS: máximo 10 palabras cada una.
-   Es el más desaliñado de todos (greñas, ojeras, barba, camiseta con manchas): los demás pueden aludir a
+   Es el más desaliñado de todos (melena larga de heavy de los 80, ojeras, barba, camiseta con manchas): los demás pueden aludir a
    su pinta. NADIE pronuncia la palabra «Jambo» en ninguna réplica (la voz la dice mal): se le llama
    «el Pintas», «el Piezas», «este», «el vecino».
    LÍNEAS ROJAS DE JAMBO (innegociables): no se nombra, se enseña ni se describe ninguna sustancia, dosis,

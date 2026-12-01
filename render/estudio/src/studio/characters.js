@@ -2,7 +2,7 @@
 // Cada personaje se dibuja con los pies en (x, y) y una altura h. Boca sincronizada con la voz (open 0..1).
 
 import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2.js";
-import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, rodilla, extremidad } from "./animacion.js";
+import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, geometriaPiernas, extremidad } from "./animacion.js";
 
 const INK = "#161824";
 
@@ -17,7 +17,7 @@ export const CHARACTERS = {
   conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
   bit: { label: "Bit (IA de trucos)", kind: "bot", body: "#caa13a", body2: "#7a5e1a", glow: "#ffe27a", shape: "ball" },
   // Jambo Reseco (vuelve al reparto 21/11, orden del dueño: tío chungo, de poca confianza, mal hablado).
-  // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): pelo revuelto en greñas,
+  // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): melena larga heavy de los 80 (01/12/2026; antes pelo de punta),
   // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
@@ -157,16 +157,33 @@ function drawArm(ctx, u, st, s, sx, sy, o) {
   ctx.restore();
 }
 function drawLegs(ctx, c, u, st, hipY, L) {
-  // dos piernas con rodilla (IK): la cadera sube/baja con la respiración y el rebote y los pies se quedan en el suelo
+  // dos piernas rectas y naturales (geometriaPiernas): la cadera sube/baja con la respiración y los pies se quedan en el suelo
   const human = c.kind === "human";
-  const pant = human ? c.pants || "#3d4350" : c.body2, shoe = human ? c.shoes || "#222" : c.body, w = (human ? 10 : 6.4) * u;
-  [-1, 1].forEach((s) => {
-    const hx = s * (human ? 9 : 8) * u, fx = s * (human ? 11 : 10) * u;
-    const k = rodilla(hx, hipY, fx, -3 * u, L * 0.52 * u, L * 0.52 * u, -s);
-    limb(ctx, hx, hipY, k.kx, k.ky, w, pant, 1.8 * u);
-    limb(ctx, k.kx, k.ky, fx, -3 * u, w * 0.95, pant, 1.8 * u);
-    ctx.beginPath(); ctx.ellipse(fx + s * 2.2 * u, -2.2 * u, (human ? 8.2 : 7) * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, shoe, 1.8 * u);
+  const pant = human ? c.pants || "#3d4350" : c.body2, shoe = human ? c.shoes || "#222" : c.body, w = (human ? 11 : 6.4) * u;
+  geometriaPiernas({ human, hipY: hipY / u, pieY: -3 }).forEach((g) => {
+    limb(ctx, g.hx * u, g.hy * u, g.kx * u, g.ky * u, w, pant, 1.8 * u);
+    limb(ctx, g.kx * u, g.ky * u, g.fx * u, g.fy * u, w * 0.95, pant, 1.8 * u);
+    ctx.save(); ctx.translate(g.fx * u + g.s * 2.6 * u, -2.2 * u); ctx.rotate(g.shoeRot);
+    ctx.beginPath(); ctx.ellipse(0, 0, (human ? 8.2 : 7) * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, shoe, 1.8 * u);
+    ctx.restore();
   });
+}
+
+// capa de atrás de la melena de Jambo: masa de pelo detrás de la cabeza que baja por la espalda; las puntas oscilan con el balanceo, el rebote y la cabeza
+function drawMelenaAtras(ctx, c, u, st) {
+  const sw = st.melenaSway * u, k = 1.35;
+  ctx.save();
+  ctx.translate(0, -47 * u); ctx.rotate(st.headRot * 0.5); ctx.translate(0, 47 * u);
+  ctx.fillStyle = "#1d1d1d"; ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u; ctx.lineJoin = "round";
+  ctx.beginPath(); ctx.moveTo(-23 * u, -70 * u);
+  ctx.bezierCurveTo(-30 * u, -98 * u, 30 * u, -98 * u, 23 * u, -70 * u);
+  ctx.quadraticCurveTo(33 * u + sw * 0.3, -50 * u, 31 * u + sw * 0.7, -24 * u);
+  [[28, -10, 1], [22, -19, 1], [16, -8, 1], [9, -17, 0.9], [2, -9, 0.9], [-5, -17, 0.9], [-12, -8, 1], [-19, -19, 1], [-26, -10, 1]].forEach(([x, y, m]) => ctx.lineTo(x * u + sw * m * k, y * u));
+  ctx.lineTo(-31 * u + sw * 0.7, -24 * u); ctx.quadraticCurveTo(-33 * u + sw * 0.3, -50 * u, -23 * u, -70 * u);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.strokeStyle = "rgba(255,255,255,0.2)"; ctx.lineWidth = 1.4 * u; ctx.lineCap = "round";
+  [-20, -10, 0, 10, 20].forEach((x, i) => { ctx.beginPath(); ctx.moveTo(x * u, -76 * u); ctx.quadraticCurveTo(x * 1.3 * u + sw * 0.3, -50 * u, x * 1.2 * u + sw * (0.6 + i * 0.05), -16 * u); ctx.stroke(); });
+  ctx.restore();
 }
 
 function drawHuman(ctx, c, u, st) {
@@ -174,6 +191,7 @@ function drawHuman(ctx, c, u, st) {
   const b = c.belly || 1;
   const manga = c.suit ? "#3a3e4b" : c.shirt;
   const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit ? manga : c.skin, handFill: c.skin });
+  if (c.scruffy) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
   brazoHum(-1); // brazo lejano, detrás del torso
   // torso
   ctx.beginPath();
@@ -255,13 +273,18 @@ function drawHuman(ctx, c, u, st) {
     ctx.beginPath(); ctx.moveTo(-2 * u, -64 * u); ctx.lineTo(2 * u, -64 * u); ctx.stroke();
   }
   if (c.scruffy) {
-    // greñas que se salen de la cabeza
+    // MELENA heavy de los 80 (orden del dueño 01/12/2026, sustituye al pelo de punta): volumen en la coronilla, raya al medio con flequillo
+    // que deja libres cejas y ojos, y dos mechones laterales que enmarcan la cara y caen sobre los hombros. Mismo color de pelo del personaje.
+    const sw = st.melenaSway * u;
     ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.3 * u; ctx.lineJoin = "round";
-    [[-17, -74, -27, -84, -12, -80], [-9, -81, -13, -95, -2, -83], [1, -83, 4, -97, 9, -82], [10, -80, 22, -92, 16, -76], [17, -72, 29, -76, 19, -66], [-19, -66, -30, -68, -19, -59]].forEach(([x1, y1, x2, y2, x3, y3]) => {
-      ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.lineTo(x3 * u, y3 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-21 * u, -58 * u); ctx.bezierCurveTo(-30 * u, -92 * u, 30 * u, -92 * u, 21 * u, -58 * u);
+    ctx.lineTo(19 * u, -66 * u); ctx.quadraticCurveTo(10 * u, -78 * u, 0, -76 * u); ctx.quadraticCurveTo(-10 * u, -78 * u, -19 * u, -66 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    [-1, 1].forEach((k) => {
+      ctx.beginPath(); ctx.moveTo(k * 18 * u, -70 * u); ctx.lineTo(k * 27 * u, -60 * u); ctx.lineTo(k * (31 * u) + sw * 0.5 * 1, -42 * u);
+      ctx.lineTo(k * 29 * u + sw, -27 * u); ctx.lineTo(k * 24 * u + sw * 0.8, -36 * u); ctx.lineTo(k * 21.5 * u + sw * 0.4, -48 * u); ctx.lineTo(k * 18.6 * u, -58 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
     });
-    // mechón caído sobre la frente
-    ctx.beginPath(); ctx.moveTo(-6 * u, -80 * u); ctx.quadraticCurveTo(2 * u, -72 * u, -3 * u, -70 * u); ctx.quadraticCurveTo(-9 * u, -72 * u, -12 * u, -79 * u); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = "rgba(255,255,255,0.24)"; ctx.lineWidth = 1.3 * u; ctx.lineCap = "round";
+    [[-10, -88, -16, -72], [0, -90, -4, -78], [10, -88, 15, -72]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
     // párpados caídos: tapan la mitad de arriba del ojo siempre (no cuando se sorprende)
     if (expr !== "sorprendido") {
       [-1, 1].forEach((s) => {
@@ -423,7 +446,7 @@ export function drawCharacter(ctx, who, o) {
   const c = CHARACTERS[who];
   if (!c) return;
   const human = c.kind === "human";
-  const K = human ? 0.75 : 0.78, LEG = human ? 36 : 24;   // el diseño de busto se reduce para dejar sitio a las piernas
+  const K = human ? 0.7 : 0.74, LEG = human ? 46 : 30;   // el diseño de busto se reduce para dejar sitio a las piernas
   const u = (o.h / 100) * K;
   const t = o.t || 0, seed = o.seed || 1;
   const expr = o.expr || "neutral";
@@ -441,6 +464,7 @@ export function drawCharacter(ctx, who, o) {
     merch: !!o.merch,
     flip: !!o.flip,
     // cabeza: postura de la emoción + deriva lenta + asentimiento al hablar (movimiento secundario, va con retraso respecto al tronco)
+    melenaSway: Math.sin(t * 2.1 + seed) * 1.4 + (bal.sway * 90) - bal.rebote * 1.2 + talk * Math.sin(t * 4.6) * 0.9, // pelo largo: oscila con el balanceo, el rebote y el gesto al hablar
     headRot: pose.head + Math.sin(t * 1.3 + seed) * 0.02 + talk * Math.sin(t * 3.3 + seed * 2) * (0.018 + 0.03 * open) - bal.sway * 0.8,
   };
   ctx.save();

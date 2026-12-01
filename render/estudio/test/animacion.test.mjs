@@ -1,7 +1,7 @@
 // node --test render/estudio/test  (lógica pura: sin Chrome ni Rhubarb)
 import test from "node:test";
 import assert from "node:assert/strict";
-import { normalizaCues, visemaEn, formaBoca, formaDeApertura, parpadeo, hash01, brazo, poseDe, rodilla, extremidad, FORMAS, VISEMAS, risaSilenciada } from "../src/studio/animacion.js";
+import { normalizaCues, visemaEn, formaBoca, formaDeApertura, parpadeo, hash01, brazo, poseDe, rodilla, extremidad, FORMAS, VISEMAS, risaSilenciada, geometriaPiernas, POSES } from "../src/studio/animacion.js";
 import { rutaAudio } from "../scripts/visemas.mjs";
 
 const rh = { mouthCues: [{ start: 0, end: 0.2, value: "X" }, { start: 0.2, end: 0.5, value: "D" }, { start: 0.5, end: 0.7, value: "A" }, { start: 0.7, end: 1.0, value: "Z" }] };
@@ -84,4 +84,23 @@ test("risaSilenciada: sin campo risa suena todo; con campo solo las marcadas tru
   assert.equal(risaSilenciada({ scenes: [a, b, c] }, a), false);
   assert.equal(risaSilenciada({ scenes: [a, b, c] }, b), true);
   assert.equal(risaSilenciada({ scenes: [a, b, c] }, c), true);
+});
+
+test("piernas: caderas juntas, pies algo más abiertos, rodillas entre cadera y pie (nada de arco en O ni paréntesis), simétricas", () => {
+  for (const human of [true, false]) for (const hipY of [-36, -33, -28, -20]) {
+    const [l, r] = geometriaPiernas({ human, hipY });
+    assert.equal(l.hx, -r.hx); assert.equal(l.kx, -r.kx); assert.equal(l.fx, -r.fx); // simetría
+    const sepC = r.hx - l.hx, sepP = r.fx - l.fx;
+    assert.ok(sepC > 8 && sepC < 15, `caderas ${sepC}`);
+    assert.ok(sepP >= sepC && sepP <= sepC * 1.5, `pies ${sepP} vs caderas ${sepC}`); // apertura ligera
+    for (const g of [l, r]) {
+      assert.ok(Math.abs(g.kx) >= Math.abs(g.hx) && Math.abs(g.kx) <= Math.abs(g.fx) + 1.2, `rodilla ${g.kx}`); // sin abrirse más que el pie
+      const ang = Math.atan2(Math.abs(g.fx - g.hx), g.hy * -1 + g.fy) * 180 / Math.PI;
+      assert.ok(ang < 8, `pierna inclinada ${ang}°`); // casi vertical
+      assert.ok(g.shoeRot * g.s > 0 && Math.abs(g.shoeRot) < 0.3); // zapatos hacia fuera
+    }
+  }
+});
+test("las posturas de emoción no tocan las piernas: la caída de cadera es pequeña", () => {
+  for (const p of Object.values(POSES)) assert.ok(p.drop >= -0.05 && p.drop <= 0.1);
 });
