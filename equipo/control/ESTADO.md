@@ -1,29 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 15:53 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-01 15:55 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 709_patinete_al_dia_tutorial | rechazada | Creador | -3.2 | R4 |
+| 709_patinete_al_dia_tutorial | rechazada | Creador | -3.3 | R4 |
 | rec541_gancho0_termostato_invierno | rechazada | Creador | 16.6 | ninguna |
 | rec542_remate7_derrama_humedad | rechazada | Creador | 20.6 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 19.8 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 19.7 | ESPERA |
 | 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 21.6 | ESPERA |
 | 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 23.6 | ESPERA |
-| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 26.8 | R7 |
+| 550_jambo_deberes_mates_ia | sin_render | Supervisor | 26.7 | R7 |
 | 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 28.6 | R7 |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 43.8 | R7 |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 43.7 | R7 |
 | 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 45.6 | R7 |
 | 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 47.6 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 50.8 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 50.7 | R7 |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 52.6 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-01T15:53:50Z · R12 · reprogramar 554_jambo_grupo_whatsapp_vecinos · movida: 2026-12-01T19:40:00+01:00 -> 2026-12-02T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
-- 2026-12-01T15:53:50Z · R12 · reprogramar 546_jambo_devolucion_paquete_ropa · movida: 2026-12-01T21:30:00+01:00 -> 2026-12-03T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
-- 2026-12-01T15:53:50Z · R4 · lanzar ciclo.yml · lanzado
-- 2026-12-01T15:53:50Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-01T15:53:50Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-01T12:10:34Z · R10 · lanzar aprendizaje.yml · lanzado

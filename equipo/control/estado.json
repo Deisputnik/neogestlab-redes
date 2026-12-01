@@ -1,59 +1,8 @@
 {
- "hora_utc": "2026-12-01 15:53 UTC",
+ "hora_utc": "2026-12-01 15:55 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-01T15:53:50Z",
-   "regla": "R12",
-   "accion": "reprogramar 554_jambo_grupo_whatsapp_vecinos",
-   "piezas": [
-    "554_jambo_grupo_whatsapp_vecinos"
-   ],
-   "resultado": "movida: 2026-12-01T19:40:00+01:00 -> 2026-12-02T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-01T15:53:50Z",
-   "regla": "R12",
-   "accion": "reprogramar 546_jambo_devolucion_paquete_ropa",
-   "piezas": [
-    "546_jambo_devolucion_paquete_ropa"
-   ],
-   "resultado": "movida: 2026-12-01T21:30:00+01:00 -> 2026-12-03T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-01T15:53:50Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "709_patinete_al_dia_tutorial"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-01T15:53:50Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "550_jambo_deberes_mates_ia",
-    "551_jambo_paquete_vecino_misterioso",
-    "552_jambo_factura_agua_cisterna",
-    "553_jambo_menu_nevera_vacia",
-    "555_jambo_deberes_colegio_ia",
-    "556_jambo_fichar_turno_rotativo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-01T15:53:50Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)"
  ],
@@ -168,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.2,
+   "horas_para_salir": -3.3,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -195,7 +144,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.8,
+   "horas_para_salir": 19.7,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -222,7 +171,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 26.8,
+   "horas_para_salir": 26.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -240,7 +189,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.8,
+   "horas_para_salir": 43.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -267,7 +216,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.8,
+   "horas_para_salir": 50.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -296,7 +245,7 @@
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:13+00:00",
-   "pasadas": 24,
+   "pasadas": 30,
    "vencida_h": 0
   },
   {
