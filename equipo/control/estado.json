@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-01 12:13 UTC",
+ "hora_utc": "2026-12-01 12:15 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -134,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.3,
+   "horas_para_salir": 3.2,
    "motivo": "V1: _fuentes vacío y _comprobado dice explícitamente 'sin cifras verificables, giro de ficción'; no hay caso_id de equip",
    "regla": "ninguna"
   },
@@ -143,7 +143,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.3,
+   "horas_para_salir": 20.2,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -170,7 +170,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 8.3,
+   "horas_para_salir": 8.2,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -179,7 +179,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 24.3,
+   "horas_para_salir": 24.2,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -188,7 +188,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
+   "horas_para_salir": 25.2,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -197,7 +197,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 27.3,
+   "horas_para_salir": 27.2,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -215,7 +215,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 32.3,
+   "horas_para_salir": 32.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -233,7 +233,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.3,
+   "horas_para_salir": 49.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -242,7 +242,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 51.3,
+   "horas_para_salir": 51.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },

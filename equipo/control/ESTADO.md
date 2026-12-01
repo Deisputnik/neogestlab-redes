@@ -1,23 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-01 12:13 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-01 12:15 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 709_patinete_al_dia_tutorial | rechazada | Creador | 0.4 | R4 |
-| 544_jambo_cita_previa_medico | rechazada | Creador | 3.3 | ninguna |
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 20.3 | ninguna |
+| 544_jambo_cita_previa_medico | rechazada | Creador | 3.2 | ninguna |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 20.2 | ninguna |
 | 547_jambo_menu_semanal_caducado | rechazada | Creador | 23.4 | ninguna |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 6.4 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 8.3 | ESPERA |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 24.3 | ninguna |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 25.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 27.3 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 8.2 | ESPERA |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 24.2 | ninguna |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 25.2 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 27.2 | ESPERA |
 | 550_jambo_deberes_mates_ia | sin_render | Supervisor | 30.4 | R7 |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 32.3 | R7 |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 32.2 | R7 |
 | 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 47.4 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 49.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 51.3 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 49.2 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 51.2 | R7 |
 | 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 54.4 | R7 |
 
 ## Acciones de esta pasada
