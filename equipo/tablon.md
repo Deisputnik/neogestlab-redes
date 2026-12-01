@@ -1007,3 +1007,4 @@ PENDIENTE DE RENDER (no arreglable por texto):
 
 1) y 3) El plano fijo de la casa (>4s sin texto en pantalla, entre t≈3.3-7.99s) y la falta de remate reconocible del gag son problemas de selección de tramo/tiempos: hay que volver a herramientas/ · rec542_remate7_derrama_humedad arreglada: Arreglado el único motivo de texto: en el campo "texto" (Instagram) quité la flecha y la URL completa con el parámetro de tracking (?app=gestion-integral-7d&src=instagram) que iban pegadas tras la frase de prueba gratuita. Ahora el cierre queda solo como "Pide tu prueba gratuita: sin tarjeta, sin da · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
 2026-12-01 17:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 10 sin render todavía) · nada
+2026-12-01 17:13 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 10 sin render todavía) · nada
