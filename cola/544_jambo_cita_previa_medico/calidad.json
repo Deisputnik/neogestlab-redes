@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Fallo real de pronunciación de la voz (no es jerga ignorada por Whisper): en el golpe clave de Rosa, el guion dice '¡Que no pido para la tos!' pero la voz renderizada dice 'la dos', según control_audio.json. Esa palabra es el contraste cómico del chiste (cita por enfermedad vs. cita de estética); al perderse 'tos' el golpe de humor no se entiende a la primera.",
+    "control_audio.json marca explícitamente este desajuste como aviso a corregir ('rehacer esas frases'), no como jerga tolerada."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de la escena de Rosa '¡Que no pido para la tos! ¡Pido turno de estética!' con el motor de voz diseñada hasta que se entienda claramente 'tos' (no 'dos'), y re-renderizar el vídeo final con esa pista corregida. El resto de la pieza (duración, apertura en frío, marca, cierre, texto del post, giro y enseñanza) está correcto y no requiere cambios.",
+  "fecha": "2026-12-01T15:04:18Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-01T09:10:21+00:00"
+}

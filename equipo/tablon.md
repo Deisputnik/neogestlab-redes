@@ -997,3 +997,4 @@ PENDIENTE DE RENDER (no arreglable por texto):
 2026-12-01 14:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
 2026-12-01 14:14 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
 2026-12-01 14:14 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
+2026-12-01 15:04 UTC · Calidad (API) · evaluadas 2 piezas: 544_jambo_cita_previa_medico rechazada (82): Fallo real de pronunciación de la voz (no es jerga ignorada por Whisper): en el golpe clave de Rosa, el guion dice '¡Que no pido para la tos!' pero la voz renderizada dice 'la dos', según control_audio.json. Esa palabra es el contraste cómico del chiste (cita por enfermedad vs. cita de estética); al · 547_jambo_menu_semanal_caducado aprobada (91):  · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
