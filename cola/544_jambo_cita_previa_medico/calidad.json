@@ -1,0 +1,15 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "V1: no hay caso_id verificado de equipo/casos_reales.md ni en guion.json ni en post.json; el chiste_base no cita fuente real, incumple biblia v7.",
+    "V2: no hay pregunta existencial final dicha entera en voz con la respuesta fija de Neo ('Sin datos suficientes.' o variante); el remate de Neo resuelve la trama (cita médica) pero no hay turno de pregunta existencial/respuesta filosófica de Neo.",
+    "V4: ninguna escena del guion lleva el campo risa:true; no se puede comprobar que las risas (si las hay en el mezclado) estén limitadas a 1-3 escenas marcadas en los golpes fuertes.",
+    "V5: falta titulo_capitulo (<=6 palabras) y el campo capitulo en eps.json; sí están comentario_fijado y avance_siguiente pero faltan los otros dos requisitos del bloque V5.",
+    "V7: falta el campo gancho_favorito (favorito por espectador) en el guion/post.",
+    "La coletilla de Jambo usada ('pa estar malo hay que valer. Dame algo.') no coincide con la coletilla fija vigente ('Dame algo, por mis hijos') registrada en lecciones_calidad.md; no es la antigua prohibida pero tampoco la actual."
+  ],
+  "como_arreglarlo": "GUIONISTA: añadir al guion.json/post.json los campos exigidos por biblia v7: caso_id real de equipo/casos_reales.md (y anonimizarlo), pregunta_existencial final completa en voz con la respuesta fija de Neo, al menos 1 y máximo 3 escenas con risa:true en los golpes más fuertes (giro/remate), titulo_capitulo y capitulo en eps.json, y gancho_favorito. Ajustar la coletilla de Jambo a 'Dame algo, por mis hijos' o la variante vigente. No hace falta tocar el renderizado de imagen/marca/cierre, que ya cumple: solo falta completar metadatos de guion y, si se añade turno de pregunta existencial, volver a renderizar el remate.",
+  "fecha": "2026-12-01T08:34:59Z",
+  "revisor": "Calidad (API)"
+}
