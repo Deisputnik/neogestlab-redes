@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""GUARDIA DE REGRESIÓN DE CALIDAD (1/12/2026). Sin red, sin API, sin créditos.
+
+Motivo: un cambio de estándar de Calidad (v11) rechazó episodios que ya estaban preparados y ninguna prueba lo cazó antes de fusionar.
+Esta guardia toma los episodios de El Jambo MÁS RECIENTES ya publicados con nota ≥ 90 (publicados/<id>/ con calidad.json aprobado) y comprueba,
+de forma mecánica, que el estándar y las comprobaciones actuales NO los habrían bloqueado:
+
+  1. criterio de versión (version_guion.py): V1-V7 solo bloquean en guiones v7; un guion antiguo da `comprobaciones_pieza` vacío, y si el modelo
+     rechazara una pieza antigua por V1-V7, `politica_version` pide reintentar (nunca la deja rechazada); un guion v7 completo no se fuerza;
+  2. contexto que recibe Calidad (calidad_api._bloque_version): «ANTIGUO … NO SE APLICAN» o «v7 … BLOQUEANTES» según la versión;
+  3. comprobaciones previas a Calidad (pre_entrega.py): 0 ERRORES;
+  4. límites mecánicos del formato vigente sobre el guion (los mismos que usa el Guionista): 80-112 palabras de voz, 5-8 golpes, ≥ 8 escenas, gancho
+     primero y remate, título fijo ≤ 10 palabras, Jambo habla, sin la palabra «moraleja» en voz; duración estimada 40-70 s si se conoce;
+  5. el propio estándar (equipo/estandar_calidad.md): sigue declarando el ámbito de V1-V7 (guion antiguo exento), la nota mínima 90 y su versión.
+
+Si un cambio en calidad_api.py, estandar_calidad.md, version_guion.py o autocritica_gemini.py (o en los límites del Guionista) rompe alguna de estas
+comprobaciones sobre un episodio que ya salió bien, la guardia falla ANTES de fusionar. Lo corre pruebas.yml (siempre) y guardia_calidad.yml (cuando
+cambian esos archivos). Uso: python3 herramientas/guardia_calidad.py [--n 3] [--publicados DIR]
+"""
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import version_guion as vg  # noqa: E402
+
+PUBLICADOS = os.path.join(RAIZ, "publicados")
+ESTANDAR = os.path.join(RAIZ, "equipo", "estandar_calidad.md")
+NOTA_MIN = 90
+DURACION_S = (40.0, 70.0)
+
+
+def leer_json(ruta):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
+def muestras(publicados=PUBLICADOS, n=3, nota_min=NOTA_MIN):
+    """Los `n` episodios de El Jambo más recientes (id más alto) publicados con calidad aprobada y nota ≥ nota_min, con guion.json y post.json.
+    Se prefieren los que conservan eps.json (comprobación completa); si no hay suficientes, se completa con los demás. Se descartan recortes y los
+    aprobados solo por visto bueno del dueño (no pasaron por el estándar)."""
+    con, sin = [], []
+    try:
+        ids = sorted(os.listdir(publicados), reverse=True)
+    except OSError:
+        return []
+    for pid in ids:
+        d = os.path.join(publicados, pid)
+        if "jambo" not in pid or not os.path.isdir(d):
+            continue
+        cal, post, guion = (leer_json(os.path.join(d, x)) for x in ("calidad.json", "post.json", "guion.json"))
+        if not (isinstance(cal, dict) and isinstance(post, dict) and isinstance(guion, dict)) or post.get("tipo") == "recorte":
+            continue
+        try:
+            nota = float(cal.get("nota"))
+        except (TypeError, ValueError):
+            continue
+        if cal.get("aprobado") is not True or nota < nota_min or cal.get("aprobado_por"):
+            continue
+        m = {"pid": pid, "dir": d, "cal": cal, "post": post, "guion": guion, "eps": leer_json(os.path.join(d, "eps.json"))}
+        (con if os.path.exists(os.path.join(d, "eps.json")) else sin).append(m)
+    return (con + sin)[:n]
+
+
+def _limites_guion(guion):
+    """Fallos de los límites mecánicos del formato vigente (mismas constantes que el Guionista)."""
+    import guionista_gemini as gg
+    f = []
+    esc = guion.get("escenas") or []
+    voz = sum(len(str(e.get("t", "")).split()) for e in esc)
+    if len(esc) < 8:
+        f.append(f"{len(esc)} escenas (mínimo 8)")
+    if [e.get("e") for e in esc][:1] != ["gancho"]:
+        f.append("la primera escena ya no es el gancho")
+    if not any(e.get("e") == "remate" for e in esc):
+        f.append("sin remate")
+    golpes = sum(1 for e in esc if e.get("e") == "gag")
+    if not gg.MIN_GAGS <= golpes <= gg.MAX_GAGS:
+        f.append(f"{golpes} golpes (límites {gg.MIN_GAGS}-{gg.MAX_GAGS})")
+    if not gg.MIN_PALABRAS_VOZ <= voz <= gg.MAX_PALABRAS_VOZ:
+        f.append(f"{voz} palabras de voz (límites {gg.MIN_PALABRAS_VOZ}-{gg.MAX_PALABRAS_VOZ})")
+    tf = guion.get("titulo_fijo")
+    if not isinstance(tf, str) or not tf.strip() or len(tf.split()) > 10:
+        f.append("titulo_fijo ausente o de más de 10 palabras")
+    if not any(e.get("h") == "jambo" for e in esc):
+        f.append("Jambo no habla")
+    if re.search(r"\bmoralej", " ".join(str(e.get("t", "")) for e in esc), re.I):
+        f.append("la palabra «moraleja» sale en una réplica")
+    return f
+
+
+def _bloque_calidad(m):
+    """Texto que calidad_api.py daría al modelo para esta pieza (carpeta temporal como cola/)."""
+    import calidad_api as ca
+    d = tempfile.mkdtemp()
+    viejo = ca.COLA
+    try:
+        os.makedirs(os.path.join(d, m["pid"]))
+        with open(os.path.join(d, m["pid"], "guion.json"), "w", encoding="utf-8") as f:
+            json.dump(m["guion"], f)
+        ca.COLA = d
+        return ca._bloque_version(m["pid"], m["post"], m["guion"], m["eps"])
+    finally:
+        ca.COLA = viejo
+        shutil.rmtree(d, ignore_errors=True)
+
+
+def comprobar(m):
+    """Lista de fallos (texto) de una muestra; vacía = el estándar actual no la habría bloqueado."""
+    f = []
+    g, post, eps, cal = m["guion"], m["post"], m["eps"], m["cal"]
+    es7 = vg.es_v7(g)
+    # 1. criterio de versión
+    faltas = vg.comprobaciones_pieza(g, eps, post)
+    if faltas:
+        f.append("comprobaciones V1-V7 bloquearían la pieza (%s): %s" % ("guion v7" if es7 else "guion ANTIGUO", " | ".join(faltas)[:300]))
+    aprobado = {"aprobado": True, "nota": cal.get("nota"), "motivos": [], "como_arreglarlo": ""}
+    accion, _, _ = vg.politica_version(aprobado, g, faltas, 0)
+    if accion != "ok":
+        f.append("politica_version no deja pasar el veredicto aprobado de la pieza (acción %s)" % accion)
+    if not es7:
+        rechazo = {"aprobado": False, "nota": 80, "motivos": ["V1 sin caso real verificado", "V2 sin pregunta existencial"], "como_arreglarlo": "añadir V1 y V2"}
+        accion, _, _ = vg.politica_version(rechazo, g, [], 0)
+        if accion not in ("reintentar", "omitir"):
+            f.append("un rechazo V1-V7 sobre un guion antiguo ya no se reintenta (acción %s): bloquearía un episodio preparado" % accion)
+    # 2. lo que lee Calidad
+    t = _bloque_calidad(m)
+    if es7 and "BLOQUEANTES" not in t:
+        f.append("el contexto de Calidad ya no marca V1-V7 como bloqueantes en un guion v7")
+    if not es7 and ("ANTIGUO" not in t or "NO SE APLICAN" not in t):
+        f.append("el contexto de Calidad ya no exime V1-V7 a un guion antiguo")
+    # 3. pre_entrega
+    import pre_entrega
+    try:
+        errores, _avisos = pre_entrega.revisar(m["dir"])
+    except Exception as e:
+        errores = [f"pre_entrega falló: {str(e)[:100]}"]
+    if errores:
+        f.append("pre_entrega da ERRORES: " + " | ".join(str(x) for x in errores)[:300])
+    # 4. límites del formato vigente
+    f += _limites_guion(g)
+    dur, _ = pre_entrega.duracion_s(m["dir"], g) if hasattr(pre_entrega, "duracion_s") else (None, "")
+    if dur is not None and not DURACION_S[0] <= dur <= DURACION_S[1]:
+        f.append(f"duración {dur:.0f} s fuera de {DURACION_S[0]:.0f}-{DURACION_S[1]:.0f} s")
+    return f
+
+
+def comprobar_estandar(ruta=ESTANDAR):
+    """El estándar debe seguir declarando lo que el sistema asume: versión, nota mínima y ámbito (antiguo exento de V1-V7)."""
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            t = f.read()
+    except OSError:
+        return ["no se puede leer equipo/estandar_calidad.md"]
+    f = []
+    if not re.search(r"^Versión \d+", t, re.M):
+        f.append("el estándar no declara su versión («Versión N …» en la cabecera)")
+    if not re.search(r"nota m[ií]nima[^.\n]{0,40}\b90\b", t, re.I):
+        f.append("el estándar ya no dice que la nota mínima es 90")
+    if not (re.search(r"[ÁA]mbito de V1-V7", t) and re.search(r"ANTIGUO", t) and "estándar v10" in t):
+        f.append("el estándar ya no declara el ámbito de V1-V7 (guion ANTIGUO evaluado con v10, sin bloqueos V1-V7)")
+    if "bloqueantes solo en piezas" not in t:
+        f.append("falta la frase «bloqueantes solo en piezas v7» en el ámbito de V1-V7")
+    return f
+
+
+def ejecutar(publicados=PUBLICADOS, n=3, estandar=ESTANDAR):
+    """(muestras, {pid: fallos}, fallos_del_estandar)."""
+    ms = muestras(publicados, n)
+    return ms, {m["pid"]: comprobar(m) for m in ms}, comprobar_estandar(estandar)
+
+
+def main(argv):
+    n = int(argv[argv.index("--n") + 1]) if "--n" in argv else 3
+    pub = argv[argv.index("--publicados") + 1] if "--publicados" in argv else PUBLICADOS
+    ms, por_pieza, estandar = ejecutar(pub, n)
+    if len(ms) < 2:
+        print("GUARDIA: hay menos de 2 episodios publicados con nota ≥ 90 para comparar; no se puede garantizar nada.")
+        return 1
+    mal = 0
+    for m in ms:
+        fallos = por_pieza[m["pid"]]
+        print("%s %s (nota %s, guion %s)" % ("FALLA" if fallos else "ok   ", m["pid"], m["cal"].get("nota"), "v7" if vg.es_v7(m["guion"]) else "antiguo"))
+        for x in fallos:
+            print("   - " + x)
+        mal += bool(fallos)
+    for x in estandar:
+        print("FALLA estándar: " + x)
+    mal += bool(estandar)
+    print("GUARDIA: %s" % ("REGRESIÓN DE CALIDAD: este cambio habría bloqueado episodios que ya salieron bien" if mal else "sin regresión (%d episodios publicados comprobados)" % len(ms)))
+    return 1 if mal else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

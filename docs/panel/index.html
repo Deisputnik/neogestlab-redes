@@ -39,6 +39,7 @@ footer{margin-top:28px;color:var(--mut);font-size:12px;text-align:center}
 <h1><span>Neogest Lab</span> · Panel de publicaciones</h1>
 <div class="sub" id="gen">Cargando…</div>
 <div class="cont" id="cont"></div>
+<div class="sub" id="capvoz"></div>
 <div class="bar">
  <button id="vS" class="on">Semana</button><button id="vM">Mes</button>
  <button id="ant">‹</button><strong id="rango"></strong><button id="sig">›</button><button id="hoy">Hoy</button>
@@ -68,6 +69,8 @@ function slug(s){return s.replace(/ /g,"-")}
 function cargar(){
  fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
   items=d.items||[];
+  var cv=d.capacidad_voz;
+  $("capvoz").textContent=(cv&&cv.disponible)?("Capacidad de voz (Gemini): hoy "+cv.hoy.peticiones_libres+" peticiones libres = "+cv.hoy.episodios+" episodios · mañana "+cv.manana.episodios+" episodios (reinicio "+cv.reinicio_utc+")"):"Capacidad de voz (Gemini): sin datos";
   $("gen").textContent="Actualizado: "+(d.generado?hora(new Date(d.generado)):"—")+" (hora de España)";
   var redes={};items.forEach(function(i){i.redes.forEach(function(r){redes[r]=1})});
   ESTADOS.forEach(function(e){var o=el("option",null,e);o.value=e;$("fe").appendChild(o)});

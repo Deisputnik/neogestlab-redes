@@ -134,18 +134,60 @@ def ocupados():
     return out
 
 
-def siguiente_hueco(ahora, ocup):
-    """Primer hueco de HUECOS (Madrid) a ≥ MARGEN_MIN de «ahora» y a ≥ MIN_ENTRE_PIEZAS de cualquier pieza ya programada."""
+def siguiente_hueco(ahora, ocup, aceptar=None):
+    """Primer hueco de HUECOS (Madrid) a ≥ MARGEN_MIN de «ahora» y a ≥ MIN_ENTRE_PIEZAS de cualquier pieza ya programada.
+    `aceptar(t)` (1/12/2026, capacidad de voz): si se da, el hueco además debe cumplirlo; si ninguno lo cumple en DIAS_VOZ días (p. ej. una voz que
+    ninguna clave puede servir) se usa el primer hueco libre sin la condición, como antes: nunca se queda sin hueco por la cuota."""
     dia = madrid(ahora).date()
-    for _ in range(60):
+    primero = None
+    for n in range(60):
         for h in HUECOS:
             t = madrid_a_utc(dia, h)
             if (t - ahora).total_seconds() < MARGEN_MIN * 60:
                 continue
             if all(abs((t - o).total_seconds()) >= MIN_ENTRE_PIEZAS * 60 for o in ocup):
-                return t
+                if aceptar is None or aceptar(t):
+                    return t
+                if primero is None:
+                    primero = t
+        if aceptar is not None and primero is not None and n >= DIAS_VOZ:
+            return primero
         dia += dt.timedelta(days=1)
+    if primero is not None:
+        return primero
     raise RuntimeError("sin hueco libre en 60 días")
+
+
+DIAS_VOZ = 14
+
+
+def plan_voz(ahora):
+    """PlanVoz con los episodios de cola/ que aún necesitan voz (None si no se puede construir: entonces no se limita nada)."""
+    try:
+        import reprogramar as RP
+        import voz_capacidad as VC
+        cfg = RP.leer_config()
+        piezas = RP.leer_piezas(COLA)
+        claves, voces = VC.cargar_claves(None, ahora), VC.cargar_voces()
+        plan = VC.PlanVoz(ahora, claves, voces, cfg["margen_voz_h"])
+        for p in piezas:
+            t = RP.fecha(p["post"].get("cuando"))
+            if t and RP.en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]):
+                plan.anadir(p["pid"], t, RP.demanda_de(p, voces, claves, set(), cfg))
+        return plan, cfg
+    except Exception as e:
+        print(f"AVISO plan de voz no disponible, huecos sin límite de cuota: {str(e)[:100]}")
+        return None, None
+
+
+def demanda_voz(plan, cfg, escenas):
+    import voz_capacidad as VC
+    ps = []
+    for e in escenas:
+        h = e.get("h")
+        if h and e.get("v") and h != "neo" and h not in ps:
+            ps.append(h)
+    return VC.coste_pieza(ps, None, plan.voces, plan.claves, por_personaje=cfg["coste_por_personaje"])
 
 
 # ---------------------------------------------------------------- numeración y duplicados
@@ -514,6 +556,9 @@ def main(argv):
     nombres = nombres_existentes()
     titulos, slugs, difs = titulos_existentes(), slugs_existentes(), dificiles()
     ocup = ocupados()
+    plan = cfg_voz = None
+    if "--sin-voz" not in argv:
+        plan, cfg_voz = plan_voz(ahora)
     # título del siguiente guion pendiente (para «avance_siguiente»)
     cargados = [(f, leer(f)) for f in ficheros]
     montados = 0
@@ -536,7 +581,10 @@ def main(argv):
         n = siguiente_numero(nombres, reservados)
         nombre = f"{n:03d}_jambo_{slug_base(g['slug'])}"[:64].rstrip("_")
         carpeta = os.path.join(COLA, nombre)
-        cuando = siguiente_hueco(ahora, ocup)
+        dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
+        cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None)
+        if plan is not None:
+            plan.anadir(nombre, cuando, dem)   # los siguientes del mismo lote ya cuentan con este
         sig = next((x[1].get("titulo_fijo") for x in cargados[k + 1:] if isinstance(x[1], dict) and x[1].get("titulo_fijo")), None)
         avisos = []
         if isinstance(g.get("capitulo"), int):

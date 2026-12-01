@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Pruebas del validador v7 (guionista_gemini._validar): un guion bueno y varios malos."""
 import copy, glob, json, os, sys, unittest
+from unittest import mock
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -23,6 +24,25 @@ def con(ep, texto_en_escena, idx=2):
 
 
 class Validador(unittest.TestCase):
+    def setUp(self):
+        # 1/12/2026: los ejemplos son datos PROPIOS de la prueba. Lo que el repo ya ha usado de verdad (capítulo 2 y la pregunta q050 los usa el
+        # pendiente 556; guiones en pendientes/ y procesados/) cambia cada día y no debe romper la prueba: se aísla el estado del repo.
+        # Lo que se prueba aquí es la lógica del validador, no qué capítulos o preguntas quedan libres hoy.
+        for p in (mock.patch.object(gg, "_capitulos_usados", return_value=set()),
+                  mock.patch.object(gg, "_preguntas_usadas", return_value=set()),
+                  mock.patch.object(gg, "_coletillas_recientes_por_personaje", return_value={})):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def test_capitulo_y_pregunta_ya_usados_siguen_rechazandose(self):
+        """El aislamiento no debe esconder la regla: con el capítulo y la pregunta marcados como usados, el validador los rechaza."""
+        ep = cargar()
+        pq = gg._norm(ep["pregunta_existencial"]["texto"])
+        with mock.patch.object(gg, "_capitulos_usados", return_value={ep["capitulo"]}), mock.patch.object(gg, "_preguntas_usadas", return_value={pq}):
+            errs = " ".join(gg._validar(copy.deepcopy(ep)))
+        self.assertIn("ya está usado", errs)
+        self.assertIn("REPETIDA", errs)
+
     def test_hay_tres_ejemplos(self):
         self.assertGreaterEqual(len(EJEMPLOS), 3)
 

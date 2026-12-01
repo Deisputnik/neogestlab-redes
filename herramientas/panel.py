@@ -34,6 +34,16 @@ def filas(items, cols):
     return "".join("<tr>" + "".join(f"<td>{e(i.get(c))}</td>" for c in cols) + "</tr>" for i in items)
 
 
+def capacidad_voz_html(cv):
+    """Líneas del bloque «capacidad de voz» (las mismas que ESTADO.md; voz_capacidad.lineas_md)."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import voz_capacidad
+        return "".join(f"<li>{e(l[2:] if l.startswith('- ') else l)}</li>" for l in voz_capacidad.lineas_md(cv))
+    except Exception:
+        return "<li>(sin datos)</li>"
+
+
 def pagina(d):
     sem = d.get("semaforo") or "SIN DATOS"
     color = COLOR.get(sem, "#7f8c8d")
@@ -80,6 +90,15 @@ def pagina(d):
       sin solución automática: {e((d.get('piezas') or {}).get('sin_solucion_auto', 0))}</div>
     </div>
   </div>
+
+  <h2>Capacidad de voz de Gemini (hoy / mañana)</h2>
+  <ul>{capacidad_voz_html(d.get('capacidad_voz'))}</ul>
+
+  <h2>Reprogramadas (en vez de expirar)</h2>
+  <table>
+    <tr><th>Hora (UTC)</th><th>Pieza</th><th>De</th><th>A</th><th>Motivo</th></tr>
+    {filas((d.get('reprogramadas') or [])[-6:], ['hora', 'pieza', 'de', 'a', 'motivo'])}
+  </table>
 
   <h2>Piezas paradas</h2>
   <table>

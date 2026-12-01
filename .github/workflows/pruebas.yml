@@ -1,0 +1,62 @@
+name: Pruebas
+
+# 1/12/2026 (orden del dueño: «se prepara todo y al día siguiente falla todo»): hasta hoy el único check de un PR era «logo» (guardia_marca.yml) y un test
+# roto en main (test_validador_guion_v7) no lo veía nadie. Este workflow ejecuta TODAS las pruebas del repo en cada PR y en cada push a main que toque
+# código o datos de pruebas:
+#   · Python: todos los herramientas/test_*.py (unittest, sin dependencias: pip no hace falta);
+#   · Node: render/estudio/test/*.test.mjs (node --test; lógica pura, sin Chrome ni npm install);
+#   · la guardia de regresión de calidad (herramientas/guardia_calidad.py; también dentro de test_guardia_calidad.py).
+# Seguridad: permisos mínimos (contents: read) y SIN secretos (ni GITHUB_TOKEN con escritura, ni claves de Gemini, ElevenLabs o Anthropic: las pruebas
+# usan simulaciones y datos del repo). No gasta cuota ni créditos.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    # los commits de los bots (estado, cola, panel) no cambian código: no gastan minutos de Actions en pasadas de pruebas
+    paths:
+      - "herramientas/**"
+      - "render/**"
+      - "equipo/estandar_calidad.md"
+      - "equipo/voz_gemini.json"
+      - "equipo/guiones_gemini/ejemplos_v7/**"
+      - "equipo/control/reprogramar.json"
+      - ".github/workflows/pruebas.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pruebas-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Pruebas de Python (todas las herramientas/test_*.py)
+        run: python3 -m unittest discover -s herramientas -p "test_*.py" -v
+
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Pruebas de Node del estudio (render/estudio/test)
+        run: |
+          shopt -s nullglob
+          ficheros=(render/estudio/test/*.test.mjs)
+          if [ "${#ficheros[@]}" -eq 0 ]; then echo "No hay pruebas de Node"; exit 0; fi
+          node --test "${ficheros[@]}"
