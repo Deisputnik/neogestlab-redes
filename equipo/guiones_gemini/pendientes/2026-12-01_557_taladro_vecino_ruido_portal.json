@@ -1,0 +1,152 @@
+{
+  "slug": "557_taladro_vecino_ruido_portal",
+  "set": "cocina3d",
+  "hora": 10,
+  "moraleja": "Prestar herramientas sin límite garantiza ruido a deshoras.",
+  "recuerdo": "542_jambo_derrama_humedad",
+  "titulo_fijo": "EL VECINO QUE TALADRA A TODAS HORAS",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién está taladrando la pared de la casa?",
+  "giro": "El taladro que retumbaba en el bloque era el de Felipe, prestado al vecino.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Se basa en las molestias por obras de vecinos, una situación cotidiana muy viral.",
+  "ambito": "barrio",
+  "chiste_base": "Te quejas del ruido infernal del taladro del vecino sin saber que usaba tu propia herramienta prestada.",
+  "resumen": "Sindy protesta por las obras del portal y Neo descubre que el vecino taladra usando el taladro prestado por Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡¿Quién demonios utiliza un taladro a las tres?!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Yo no he sido: he supervisado ese estruendo insoportable!",
+      "por_que_hace_gracia": "Rosa culpa inmediatamente al vecino sin tener datos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "pasillo3d",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "t": "Illo, vaya vatios. Dame algo, por mis hijos, para tapones.",
+      "por_que_hace_gracia": "El personaje busca sacar tajada económica en mitad de la vibración."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Con todo el respeto: no! Ese taladro suena brutal.",
+      "por_que_hace_gracia": "Felipe diagnostica la calidad de la broca mientras tiembla el piso."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Con tres dientes veo más que tú con treinta, pedazo sordo.",
+      "por_que_hace_gracia": "Sindy quiere encararse con Felipe por defender la vibración."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Qué horror de pared! Que lo resuelva el aparato de una vez.",
+      "por_que_hace_gracia": "Rosa desespera por la obra inacabable del edificio."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Pues la broca entra en el tabique como mantequilla pura!",
+      "por_que_hace_gracia": "Felipe admira la potencia de la obra sin importarle el desastre."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Queda resuelto. Queda también anotado. Ese taladro de la pared lo prestó Felipe.",
+      "por_que_hace_gracia": "Neo revela que el culpable involuntario del ruido vive dentro de la casa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Prestar herramientas sin límite garantiza ruido a deshoras.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 3,
+  "titulo_capitulo": "Sindy lo dice bajito",
+  "avance_siguiente": "Siguiente: llega el Pintas con un décimo y una promesa",
+  "origen_revelado": "Sindy: los tres dientes",
+  "caso_real": {
+    "caso_id": "cr20",
+    "tipo_fuente": "ordenanza municipal sobre ruidos y convivencia comunitaria",
+    "resumen": "Reclamaciones por ruidos en comunidades de vecinos producidos por obras fuera de horario o uso indebido de maquinaria."
+  },
+  "pregunta_existencial": {
+    "id": "q063",
+    "tema": "barrio",
+    "texto": "¿Si el vecino taladra de nueve a nueve, a qué hora descansa el taladro?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "gancho_favorito": "¿Te atreves a decirle las verdades al vecino a la cara?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "Con tres dientes veo más que tú con treinta, pedazo sordo.",
+      "por_que_incomoda": "Muestra la desesperación de vivir hacinados con ruidos constantes."
+    },
+    {
+      "escena": 8,
+      "frase": "Queda resuelto. Queda también anotado. Ese taladro de la pared lo prestó Felipe.",
+      "por_que_incomoda": "Acepta la traición involuntaria entre compañeros de piso como algo habitual."
+    }
+  ],
+  "siembra": {
+    "palabra": "taladro"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El taladro de Felipe está en el tercero con la broca doblada."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-01T06:11:09Z",
+  "corregido_en_ronda": 2
+}

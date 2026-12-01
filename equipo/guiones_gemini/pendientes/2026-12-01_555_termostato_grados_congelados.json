@@ -1,0 +1,156 @@
+{
+  "slug": "555_termostato_grados_congelados",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Tapar la avería siempre multiplica la factura del gas.",
+  "recuerdo": "541_jambo_termostato_invierno",
+  "titulo_fijo": "CUANDO BAJAN EL TERMOSTATO EN PLENO INVIERNO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué sigue la caldera encendida si hace frío?",
+  "giro": "El termostato estaba roto en la ventana abierta y la caldera no paraba.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón viral de discusiones de casa por el consumo en invierno con el giro de la avería.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Tratas de ahorrar bajando el termostato pero alguien dejó la ventana abierta con el aparato colgado fuera.",
+  "resumen": "Rosa intenta ahorrar gas bajando la temperatura pero la caldera no se apaga porque el aparato está roto en la ventana.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Apaga el termostato ya de la caldera, Felipe!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Eso lo vi yo en un vídeo para ahorrar gas!",
+      "por_que_hace_gracia": "Felipe cree que bajar los grados por la fuerza congela el gasto eléctrico."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "t": "Te lo digo a la cara, que es gratis: congela la cocina.",
+      "por_que_hace_gracia": "El frío absurdo de la cocina exagera la tacañería de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, helado estoy. Dame algo, por mis hijos, para abrigo.",
+      "por_que_hace_gracia": "El personaje aprovecha cualquier desastre doméstico para pedir dinero."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡El termostato está colgado fuera congelando todos los muebles!",
+      "por_que_hace_gracia": "Felipe justifica la congelación como un beneficio citando mal la instalación."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Yo mando, tú lo piensas, pero este frío no hay quien lo soporte.",
+      "por_que_hace_gracia": "Rosa intenta imponer orden en mitad del desastre del frío."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Vaya circo de casa teneis montado con la calefacción encendida.",
+      "por_que_hace_gracia": "Sindy exagera la mala gestión de los gastos del hogar."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el consumo no miente. La caldera no se apaga porque el aparato colgaba en la calle.",
+      "por_que_hace_gracia": "Neo revela la causa ridícula del gasto que Rosa ignoraba por completo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Tapar la avería siempre multiplica la factura del gas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 1,
+  "titulo_capitulo": "Rosa manda aquí",
+  "avance_siguiente": "Siguiente: Felipe jura que lo vio en un vídeo",
+  "origen_revelado": "Rosa: el único yogur del domingo",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "estimación de asociación de consumidores sobre el gas en invierno",
+    "resumen": "La subida de tarifas del gas en invierno provoca facturas desorbitadas cuando hay fallos de lectura o termostatos mal regulados."
+  },
+  "pregunta_existencial": {
+    "id": "q009",
+    "tema": "hogar",
+    "texto": "¿Si la luz de la nevera se apaga al cerrar, quién comprueba que sigue encendida adentro?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato: el consumo no miente."
+  },
+  "gancho_favorito": "¿Eres más de Rosa que manda o de Concha que debe?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Te lo digo a la cara, que es gratis: congela la cocina.",
+      "por_que_incomoda": "Muestra las condiciones precarias de vivienda durante el invierno."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el consumo no miente. La caldera no se apaga porque el aparato colgaba en la calle.",
+      "por_que_incomoda": "Muestra el despilfarro económico inevitable en familias con pocos recursos."
+    }
+  ],
+  "siembra": {
+    "palabra": "termostato"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido tocar el termostato del salón sin permiso de Rosa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato: el consumo no miente."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-01T06:11:09Z",
+  "corregido_en_ronda": 2
+}
