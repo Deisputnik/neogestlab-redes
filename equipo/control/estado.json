@@ -1,10 +1,12 @@
 {
- "hora_utc": "2026-12-01 16:00 UTC",
+ "hora_utc": "2026-12-01 17:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R6: 9 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)"
+  "R6: 9 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
   {
@@ -117,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.3,
+   "horas_para_salir": -4.5,
    "motivo": "Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65",
    "regla": "R4"
   },
@@ -126,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.5,
+   "horas_para_salir": 15.3,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "ninguna"
   },
@@ -135,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.5,
+   "horas_para_salir": 19.3,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -144,7 +146,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.7,
+   "horas_para_salir": 18.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -153,7 +155,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.5,
+   "horas_para_salir": 20.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -162,7 +164,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.5,
+   "horas_para_salir": 22.3,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -171,7 +173,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 25.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -180,7 +182,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.5,
+   "horas_para_salir": 27.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -189,7 +191,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.7,
+   "horas_para_salir": 42.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -198,7 +200,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.5,
+   "horas_para_salir": 44.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -207,7 +209,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.5,
+   "horas_para_salir": 46.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -216,7 +218,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.7,
+   "horas_para_salir": 49.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -225,7 +227,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 52.5,
+   "horas_para_salir": 51.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -272,7 +274,7 @@
  ],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 2
+  "aprobadas": 1
  },
  "cola": {
   "neo_futuros": 11,
