@@ -1,0 +1,15 @@
+{
+  "_nota": "Configuración de herramientas/reprogramar.py (R12 del Controlador y huecos de montar_episodio.py). Cualquier clave que falte usa su valor por defecto del código. activo=false apaga la reprogramación (R9 sigue sin expirar por pasarse de hora: solo por antigüedad, render fallido o rechazo).",
+  "activo": true,
+  "antelacion_min": 120,
+  "margen_min": 180,
+  "antiguedad_max_dias": 4,
+  "min_entre_piezas": 100,
+  "separacion_recorte_min": 40,
+  "tope_dia_canal": 6,
+  "horizonte_rebalanceo_h": 48,
+  "margen_voz_h": 2.0,
+  "coste_por_personaje": 1.0,
+  "busqueda_max_dias": 14,
+  "registro_max": 60
+}

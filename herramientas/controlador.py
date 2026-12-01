@@ -15,7 +15,8 @@ TABLA DE REGLAS
 | R6    | hay guiones en equipo/guiones_gemini/pendientes/ y < 5 episodios Neo (aprobados o pendientes) en cola/ con `cuando` futuro | ejecutar herramientas/montar_episodio.py EN ESTE MISMO workflow (antes del commit; no lanza nada externo) | cada pasada |
 | R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow; EXCEPTO las que esperan a Gemini y ya tienen voces completas en la release «voces») | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
 | R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
-| R9    | EXPIRACIÓN: pieza rechazada por Calidad con `cuando` pasado hace > 6 h, o con eps.json sin vídeo y `cuando` pasado hace > 12 h | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
+| R9    | EXPIRACIÓN (solo motivos reales, 1/12/2026): pieza rechazada por Calidad con `cuando` pasado hace > 6 h; episodio con eps.json sin vídeo y `_intentos_render` ≥ 3 (render fallido para siempre) con `cuando` pasado hace > 12 h; episodio de El Jambo sin vídeo con más de `antiguedad_max_dias` (4, equipo/control/reprogramar.json) desde su primera hora. Un episodio sin vídeo o en espera de voz que NO esté en esos casos ya no se borra: lo mueve R12 | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
+| R12   | REPROGRAMAR (1/12/2026, herramientas/reprogramar.py): episodio de El Jambo sin vídeo (en espera de voz o sin renderizar) con la hora pasada o a < 2 h; o que no cabe en la capacidad de voz real (cuota por clave y voces que sirve cada clave, voz_capacidad.py) dentro de las próximas 48 h | mover `cuando` al siguiente hueco libre (separación con capítulos y recortes, tope por día, orden relativo); anotarlo en post.json, equipo/control/reprogramaciones.json y ESTADO.md | cada pasada, ANTES de R6 |
 | R11   | recortes de El Jambo activos (equipo/control/recortes.json), sin pasar `fecha_fin`, y menos de ~6 recortes futuros en cola/ | lanzar render_recortes.yml (ffmpeg y Whisper local: sin Gemini ni ElevenLabs; corta tramos de episodios YA publicados y crea cola/rec*/ con su `cuando` repartido) | cooldown 120 min |
 | R10   | ya son las 06:30 UTC (o más tarde) | lanzar aprendizaje.yml (aprendizaje.py + actualidad.py: métricas por red y titulares de la semana; sin coste de API) | cooldown 20 h (una vez al día, a las 06:30 UTC o en la primera pasada posterior) |
 
@@ -62,7 +63,7 @@ MIN_GUIONES = 8           # R8: guiones esperando en pendientes/
 MAX_INTENTOS_RENDER = 3   # tras 3 fallos de render una pieza deja de relanzarse (la expira R9)
 EXPIRA_RECHAZADA_H = 6
 EXPIRA_SIN_RENDER_H = 12
-EXPIRA_ESPERA_VOZ_H = 12   # una pieza con `_espera_voz` no se expira hasta pasada su hora + este margen (pasado, la cubre el relevo/ciclo habitual)
+EXPIRA_ESPERA_VOZ_H = 12   # solo para piezas en espera de voz con render fallido para siempre (_intentos_render >= 3); el resto lo reprograma R12
 RESERVA = os.path.join(RAIZ, "equipo", "reserva.md")
 MAX_LANZAMIENTOS = 6
 HORA_APRENDIZAJE = (6, 30)   # R10: UTC; desde esa hora se lanza aprendizaje.yml (una vez al día por el cooldown de 20 h)
@@ -269,25 +270,73 @@ def _vencida_h(post, ahora):
 
 
 def expirar(ctx):
-    """R9: borra de cola/ lo que ya no puede salir a su hora y bloquearía (nunca aprobadas ni con visto bueno del dueño)."""
+    """R9: borra de cola/ lo que ya no puede salir y bloquearía (nunca aprobadas ni con visto bueno del dueño).
+    1/12/2026: un episodio de El Jambo sin vídeo y SIN fallo definitivo de render ya no expira por pasarse de hora: lo reprograma R12
+    (540 y 543 se perdieron con el guion hecho porque esperaban voz). Solo expira por antigüedad (reprogramar.json) o por rechazo/render fallido."""
     out = []
+    try:
+        import reprogramar as RP
+        cfg = RP.leer_config()
+    except Exception as e:
+        RP, cfg = None, None
+        ctx.notas.append(f"R9: reprogramar.py no disponible, se aplica la expiración antigua ({str(e)[:100]})")
     for i, post, cal in piezas_cola():
         t = fecha(post.get("cuando"))
         if not t or cal.get("aprobado") or cal.get("aprobado_por") or post.get("aprobado_por"):
             continue
         horas = (ctx.ahora - t).total_seconds() / 3600
         motivo = None
+        hay_eps = os.path.exists(os.path.join(COLA, i, "eps.json"))
+        sin_video = hay_eps and not (post.get("video_externo") or post.get("_video_externo_usado")) and not isinstance(post.get("renderizado"), str)
         if rechazada(cal) and horas > EXPIRA_RECHAZADA_H:
             motivo = f"rechazada por Calidad (nota {cal.get('nota')}) y su hora pasó hace {horas:.1f} h"
-        elif (os.path.exists(os.path.join(COLA, i, "eps.json")) and not (post.get("video_externo") or post.get("_video_externo_usado"))
-              and not isinstance(post.get("renderizado"), str)
-              and horas > (EXPIRA_ESPERA_VOZ_H if post.get("_espera_voz") else EXPIRA_SIN_RENDER_H)):
+        elif sin_video and RP and cfg.get("activo", True) and RP.es_episodio(i, post, hay_eps) and int(post.get("_intentos_render") or 0) < MAX_INTENTOS_RENDER:
+            antig = RP.expira_por_antiguedad(i, post, cal, hay_eps, ctx.ahora, cfg)
+            if antig:
+                motivo = antig
+        elif sin_video and horas > (EXPIRA_ESPERA_VOZ_H if post.get("_espera_voz") else EXPIRA_SIN_RENDER_H):
             motivo = f"episodio sin vídeo renderizado y su hora pasó hace {horas:.1f} h"
         if motivo:
             if ctx.real:
                 shutil.rmtree(os.path.join(COLA, i), ignore_errors=True)
             out.append({"hora": iso(ctx.ahora), "pieza": i, "motivo": motivo, "borrada": ctx.real})
     return out
+
+
+def reprogramar(ctx):
+    """R12: mueve al siguiente hueco libre los episodios sin vídeo cuya hora pasó o está a punto, y los que no caben en la capacidad de voz.
+    Devuelve (cambios, piezas_leidas, voces_listas). Nunca lanza: un fallo aquí solo deja una nota y las demás reglas siguen."""
+    try:
+        import reprogramar as RP
+        cfg = RP.leer_config()
+        piezas = RP.leer_piezas(COLA)
+        sin_marca = [p["pid"] for p in piezas if RP.en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]) and not p["post"].get("_espera_voz")]
+        listas = voces_completas_release(ctx.repo, sin_marca) if (ctx.gh and ctx.real and sin_marca) else set()
+        cambios = RP.planificar(piezas, ctx.ahora, cfg, voces_listas=listas)
+        hechos = RP.aplicar(cambios, ctx.ahora, COLA, cfg=cfg) if (ctx.real and cambios) else []
+        for c in cambios:
+            ctx.acciones.append({"hora": iso(ctx.ahora), "regla": "R12", "accion": "reprogramar " + c["pieza"], "piezas": [c["pieza"]],
+                                 "resultado": ("movida: " if ctx.real else "movería: ") + f"{RP.iso_madrid(c['de']) if c['de'] else '?'} -> {RP.iso_madrid(c['a'])} · {c['motivo']}"})
+        return cambios, hechos, listas
+    except Exception as e:
+        ctx.notas.append(f"R12 reprogramar falló: {str(e)[:160]}")
+        return [], [], set()
+
+
+def capacidad_voz(ctx, listas):
+    """Capacidad de voz de hoy y de mañana (y qué episodios en cola no caben) para estado.json, ESTADO.md y el panel. Nunca lanza."""
+    try:
+        import reprogramar as RP
+        import voz_capacidad as VC
+        cfg = RP.leer_config()
+        piezas = RP.leer_piezas(COLA)
+        claves, voces = VC.cargar_claves(None, ctx.ahora), VC.cargar_voces()
+        items = [(p["pid"], RP.fecha(p["post"].get("cuando")), RP.demanda_de(p, voces, claves, set(listas), cfg)) for p in piezas
+                 if RP.en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]) and RP.fecha(p["post"].get("cuando"))]
+        return VC.resumen(ctx.ahora, items=items, margen_h=cfg["margen_voz_h"])
+    except Exception as e:
+        ctx.notas.append(f"capacidad de voz no calculada: {str(e)[:120]}")
+        return {"disponible": False, "motivo": "error al calcular"}
 
 
 def montar(ctx, k):
@@ -341,6 +390,7 @@ def main(argv):
 
     # R9 (expiración) y R6 (montaje) tocan cola/ ANTES del diagnóstico para que lo borrado no se cuente y lo montado sí.
     expiradas = expirar(ctx)
+    reprogramadas, reprog_hechos, listas_voz = reprogramar(ctx)   # R12: antes del montaje, para que R6 vea los huecos que ocupan
     montadas = []
     pend = guiones_pendientes()
     neo = neo_en_cola(ahora)
@@ -424,13 +474,15 @@ def main(argv):
                    "con_accion_auto": sum(1 for a in lista if a["regla"] in ("R1", "R2", "R4", "R7")),
                    "sin_solucion_auto": len(sin_sol)},
         # vencida_h > 0: la hora de salida ya pasó y sigue sin voz; voces_para_cola.py la pone detrás de las frescas (no bloquea la cabeza) y R9 la
-        # expira a las EXPIRA_ESPERA_VOZ_H h de su hora; el relevo solo mueve piezas con vídeo, así que una pieza en espera no ocupa huecos
+        # (1/12/2026) R12 la reprograma al siguiente hueco libre en vez de expirarla; el relevo solo mueve piezas con vídeo, así que una pieza en espera no ocupa huecos
         "espera_voz": [{"pieza": i, "motivo": str(post.get("_espera_voz"))[:160], "desde": post.get("_espera_voz_desde"),
                         "pasadas": post.get("_espera_voz_pasadas"), "vencida_h": _vencida_h(post, ctx.ahora)}
                        for i, post, _ in piezas_cola() if post.get("_espera_voz") and not (post.get("video_externo") or post.get("_video_externo_usado"))],
         "reserva": reserva,
         "cola": {"neo_futuros": neo + len(montadas), "guiones_pendientes": quedan, "montadas": montadas},
         "expiradas": (((previo.get("expiradas") or []) if isinstance(previo, dict) else []) + expiradas)[-20:],
+        "reprogramadas": (((previo.get("reprogramadas") or []) if isinstance(previo, dict) else []) + reprog_hechos)[-20:],
+        "capacidad_voz": capacidad_voz(ctx, listas_voz),
         "ultima": {**(previo.get("ultima") or {} if isinstance(previo, dict) else {}), **ctx.nuevas_ultima},
     }
 
@@ -471,11 +523,19 @@ def markdown(estado):
     L += [f"- {a['hora']} · {a['regla']} · {a['accion']} · {a['resultado']}" for a in estado["historial"]] or ["- (ninguna)"]
     L += ["", "## Expiradas (R9, últimas 5)"]
     L += [f"- {x['hora']} · {x['pieza']} · {x['motivo']}" for x in (estado.get("expiradas") or [])[-5:]] or ["- (ninguna)"]
+    L += ["", "## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)"]
+    L += [f"- {x['hora']} · {x['pieza']} · {x['de']} -> {x['a']} · {x['motivo']}" for x in (estado.get("reprogramadas") or [])[-6:]] or ["- (ninguna)"]
+    L += ["", "## Capacidad de voz de Gemini (hoy / mañana)"]
+    try:
+        import voz_capacidad as VC
+        L += VC.lineas_md(estado.get("capacidad_voz"))
+    except Exception:
+        L += ["- (sin datos)"]
     L += ["", "## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)"]
     L += [f"- {x['pieza']} · {x['motivo']} · desde {x.get('desde') or '?'}" for x in (estado.get("espera_voz") or [])[:8]] or ["- (ninguna)"]
     L += ["", "## Sin solución automática"]
     L += [f"- {s['pieza']} · parada {s['horas_parada']} h" for s in estado["sin_solucion_auto"]] or ["- (ninguna)"]
-    return "\n".join(L[:60]) + "\n"
+    return "\n".join(L[:100]) + "\n"
 
 
 if __name__ == "__main__":

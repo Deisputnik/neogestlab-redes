@@ -27,7 +27,7 @@ PERSISTENCIA PARCIAL (29/11/2026, tras el run 46298926844: ningún episodio comp
 - Cuota: cada tanda cuesta una petición por personaje con réplicas pendientes; se apunta tanda a tanda en gemini_gasto.json y una pasada no gasta
   más de PETICIONES_PASADA (el resto del día queda para otras pasadas).
 - Sin cabeza de línea: los episodios cuya hora ya pasó y llevan >= PASADAS_VENCIDA pasadas (y >= VENCIDA_H horas) esperando voz van DETRÁS de los
-  frescos al elegir los MAX_PIEZAS de la pasada (no se borran: el controlador los expira a las 12 h de su hora, R9).
+  frescos al elegir los MAX_PIEZAS de la pasada (no se borran: desde el 1/12/2026 el Controlador los REPROGRAMA al siguiente hueco libre, R12, en vez de expirarlos).
 """
 import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile, time
 

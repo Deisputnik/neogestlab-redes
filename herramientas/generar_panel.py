@@ -100,6 +100,16 @@ def registro(carpeta, publicado):
     }
 
 
+def capacidad_voz(ahora):
+    """Capacidad de voz de Gemini de hoy y de mañana (herramientas/voz_capacidad.py; solo contadores por hueco, sin claves)."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import voz_capacidad
+        return voz_capacidad.resumen(ahora)
+    except Exception as e:
+        return {"disponible": False, "motivo": str(e)[:80]}
+
+
 def main():
     ahora = datetime.now(timezone.utc)
     corte = ahora - timedelta(days=DIAS_HISTORIAL)
@@ -115,7 +125,7 @@ def main():
         except Exception:
             continue
         items.append(it)
-    salida = {"generado": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items}
+    salida = {"generado": ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items, "capacidad_voz": capacidad_voz(ahora)}
     texto = json.dumps(salida, ensure_ascii=False, indent=1)
     if SECRETO.search(re.sub(r'"titulo":.*', "", texto)):
         print("::error::posible secreto en data.json", file=sys.stderr)

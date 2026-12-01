@@ -1,0 +1,45 @@
+name: Guardia de calidad
+
+# 1/12/2026: un cambio de estándar (v11) rechazó episodios ya preparados y nada lo cazó antes de fusionar. Este workflow corre la guardia de regresión
+# (herramientas/guardia_calidad.py) cuando cambia cualquier pieza del estándar o de sus comprobaciones. Compara 3 episodios YA publicados con nota ≥ 90
+# con el estándar y las comprobaciones V1-V7/antiguo del cambio: si alguno quedaría bloqueado, el PR falla. Mecánico: sin API, sin créditos, sin secretos.
+on:
+  pull_request:
+    paths:
+      - "herramientas/calidad_api.py"
+      - "equipo/estandar_calidad.md"
+      - "herramientas/version_guion.py"
+      - "herramientas/autocritica_gemini.py"
+      - "herramientas/guionista_gemini.py"
+      - "herramientas/pre_entrega.py"
+      - "herramientas/guardia_calidad.py"
+      - ".github/workflows/guardia_calidad.yml"
+  push:
+    branches: [main]
+    paths:
+      - "herramientas/calidad_api.py"
+      - "equipo/estandar_calidad.md"
+      - "herramientas/version_guion.py"
+      - "herramientas/autocritica_gemini.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guardia-calidad-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  guardia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Guardia de regresión de calidad (3 episodios publicados con nota ≥ 90)
+        run: python3 herramientas/guardia_calidad.py --n 3
