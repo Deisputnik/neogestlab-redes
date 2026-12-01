@@ -22,6 +22,7 @@ Uso:
   python3 herramientas/recortes.py generar [--max N] [--simular]    # lo que hace el workflow
   python3 herramientas/recortes.py muestras <episodio.mp4> <ep_dir> <salida_dir> [--n 2]   # recortes de muestra, sin cola ni release
   python3 herramientas/recortes.py calendario [--dias 3]            # reparto previsto, sin escribir nada
+  python3 herramientas/recortes.py rescatar [--aplicar]             # corrige el texto de recortes rechazados solo por texto y los deja para reevaluar
   python3 herramientas/recortes.py estado
 """
 import datetime as dt
@@ -515,35 +516,84 @@ def _sin_punto(t):
     return str(t or "").strip().rstrip(".!¡ ")
 
 
+EMOJI = re.compile("[\U0001F000-\U0001FFFF\u2190-\u21FF\u2300-\u23FF\u2460-\u27BF\u2900-\u2BFF\uFE00-\uFE0F\u200D\u20E3]")
+SUFIJO_SHORTS = " #Shorts"
+# palabras que no pueden quedar al final de un título cortado (frase a medias)
+COLGANTES = set("""a al ante bajo con contra de del desde e en entre hacia hasta la las lo los el o para por pero que se según sin sobre tras un una
+unos unas y u ni mi tu su sus mis tus como cuando donde si no más mas muy te me nos le les""".split())
+
+
+def quitar_emoji(t):
+    return re.sub(r"\s+", " ", EMOJI.sub("", str(t or ""))).strip()
+
+
 def _recortar_palabras(t, maximo):
+    """Corta en límite de palabra (nunca a media palabra) y no deja conectores colgando («…de la»)."""
     t = str(t).strip()
-    if len(t) <= maximo:
-        return t
-    t = t[:maximo]
-    t = t[:t.rindex(" ")] if " " in t[maximo // 2:] else t
-    return t.rstrip(" ,.;:-·«»\"¿¡")
+    if len(t) > maximo:
+        t = t[:maximo + 1]
+        t = t[:t.rindex(" ")] if " " in t else t[:maximo]
+    palabras = t.rstrip(" ,.;:-·«»\"¿¡").split()
+    while len(palabras) > 1 and palabras[-1].lower().strip(",.;:") in COLGANTES:
+        palabras.pop()
+    return " ".join(palabras).rstrip(" ,.;:-·«»\"¿¡")
+
+
+def acortar_titulo(t, maximo=45):
+    """Título de YouTube determinista: sin emoji, sin «#Shorts», sin punto final (ni dentro de las comillas), comillas equilibradas, ≤ maximo
+    caracteres (len de Python, sin el sufijo), corte limpio en palabra y sin frase a medias."""
+    t = quitar_emoji(re.sub(r"\s*#shorts\s*$", "", str(t or ""), flags=re.I))
+    t = re.sub(r"[.!¡ ]*([»\"”])?[.!¡ ]*$", lambda m: m.group(1) or "", t)   # «…nubes.» -> «…nubes»
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) > maximo:
+        t = _recortar_palabras(t, maximo)
+        if t.startswith("«") and "»" not in t:
+            t = t[1:]
+    elif t.startswith("«") and "»" not in t:
+        t = t[1:]
+    return t.strip()
+
+
+def titulo_valido(yt, maximo=45):
+    """(ok, motivo) de un título de YouTube de recorte ya compuesto («frase #Shorts»)."""
+    yt = str(yt or "")
+    if not yt.endswith(SUFIJO_SHORTS):
+        return False, "no termina en « #Shorts»"
+    base = yt[:-len(SUFIJO_SHORTS)]
+    if EMOJI.search(yt):
+        return False, "lleva emoji"
+    if not base.strip() or base != base.strip() or "#" in base:
+        return False, "título vacío o con # extra"
+    if len(base) > maximo:
+        return False, "%d caracteres (máx. %d antes de #Shorts)" % (len(base), maximo)
+    if re.search(r"\b(IA|app|Neogest|moraleja)\b", base, re.I):
+        return False, "palabra no permitida (IA, app, Neogest, moraleja)"
+    if base.count("«") != base.count("»"):
+        return False, "comillas sin cerrar"
+    if base.rstrip("»\"”").split()[-1].lower().strip(",.;:") in COLGANTES:
+        return False, "frase a medias"
+    return True, ""
 
 
 def titulo_youtube(tramo, info, maximo=45):
-    """≤ 45 caracteres + « #Shorts» (biblia §11.1); sin «IA», «app», «Neogest» ni «Moraleja». Distinto del título del capítulo."""
+    """≤ 45 caracteres (len de Python) + « #Shorts» (biblia §11.1); SIN emoji; sin «IA», «app», «Neogest» ni «Moraleja». Distinto del título del
+    capítulo. Siempre devuelve un título válido: primero el primer candidato que cabe y, si ninguno, el último acortado en limpio."""
     tf = _sin_punto(_frase(info.get("titulo_fijo") or ""))
     sin_cuando = re.sub(r"(?i)^cuando\s+", "", tf)
     sin_cuando = sin_cuando[:1].upper() + sin_cuando[1:]
     ultima = [x.strip() for x in re.findall(r"[¡¿]?[^.!?¡¿]+[.!?]?", str(info.get("cita") or "")) if len(x.strip()) > 8]
-    cita = ultima[-1] if ultima else ""
-    emoji = {"golpe": "😂", "pregunta": "🤔", "gancho": "👀", "remate": "🧠"}[tramo]
+    cita = _sin_punto(ultima[-1]) if ultima else ""
     candidatos = {
-        "golpe": ["El golpe: %s %s" % (tf.lower(), emoji), "«%s» %s" % (cita, emoji) if cita else "", "%s: el golpe %s" % (sin_cuando, emoji),
-                  "El golpe de la casa de Rosa %s" % emoji],
-        "pregunta": ["La pregunta de Sindy %s" % emoji, "Sindy y su pregunta sin respuesta %s" % emoji],
-        "gancho": ["Así empieza: %s %s" % (tf.lower(), emoji), "Así empieza: %s %s" % (sin_cuando.lower(), emoji), "%s %s" % (sin_cuando, emoji),
-                   "Así empieza el lío en casa de Rosa %s" % emoji],
-        "remate": ["Neo lo resuelve en seco %s" % emoji, "La respuesta de Neo %s" % emoji],
+        "golpe": ["El golpe: %s" % tf.lower(), "«%s»" % cita if cita else "", "%s: el golpe" % sin_cuando, "El golpe de la casa de Rosa"],
+        "pregunta": ["La pregunta de Sindy", "Sindy y su pregunta sin respuesta"],
+        "gancho": ["Así empieza: %s" % tf.lower(), "Así empieza: %s" % sin_cuando.lower(), sin_cuando, "Así empieza el lío en casa de Rosa"],
+        "remate": ["Neo lo resuelve en seco", "La respuesta de Neo"],
     }[tramo]
     for c in candidatos:
-        if c and len(c) <= maximo:
-            return c + " #Shorts"
-    return candidatos[-1][:maximo].rstrip() + " #Shorts"
+        c = acortar_titulo(c, maximo + 999) if c else ""
+        if c and len(c) <= maximo and titulo_valido(c + SUFIJO_SHORTS, maximo)[0]:
+            return c + SUFIJO_SHORTS
+    return acortar_titulo(candidatos[-1], maximo) + SUFIJO_SHORTS
 
 
 def hook_en_pantalla(tramo, info):
@@ -621,25 +671,105 @@ def textos_recorte(tramo, info, post_base):
     }
 
 
+AVISO_TEXTO = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
+HASHTAGS_RELLENO = ["#humornegro", "#serieeljambo", "#eljambo", "#humor"]
+EP_COMPLETO = "Episodio completo en el perfil"
+
+
+def corregir_post(post):
+    """Autocorrección DETERMINISTA del post de un recorte (antes de validar y de crear la pieza). Devuelve (post_nuevo, [cambios]).
+    Arregla lo que Calidad suele rechazar y se puede arreglar sin inventar nada: título de YouTube (sin emoji, ≤ 45 + « #Shorts», corte limpio),
+    hashtags (3-5, sin repetidos), cierre «Pide tu prueba gratuita…», aviso de ficción/IA, «Episodio completo en el perfil» (texto de Instagram,
+    Facebook y descripción de YouTube) y firma «By Neogest Lab». Lo que no se pueda arreglar (moraleja, primera línea larga...) lo caza
+    `problemas_texto`, y entonces la pieza se descarta."""
+    p = json.loads(json.dumps(post))
+    cambios = []
+    yt = p["youtube"] if isinstance(p.get("youtube"), dict) else {}
+    if yt.get("titulo"):
+        nuevo = acortar_titulo(yt["titulo"]) + SUFIJO_SHORTS
+        if nuevo != yt["titulo"]:
+            cambios.append("título de YouTube: %r -> %r" % (yt["titulo"], nuevo))
+            yt["titulo"] = nuevo
+    lineas = [l.rstrip() for l in str(p.get("texto") or "").split("\n")]
+    # hashtags: una sola línea con 3-5 únicos
+    idx = [i for i, l in enumerate(lineas) if l.strip().startswith("#")]
+    tags = []
+    for i in idx:
+        for t in re.findall(r"#\w+", lineas[i]):
+            if t.lower() not in [x.lower() for x in tags]:
+                tags.append(t)
+    ajustados = tags[:5]
+    for r in HASHTAGS_RELLENO:
+        if len(ajustados) >= 3:
+            break
+        if r.lower() not in [x.lower() for x in ajustados]:
+            ajustados.append(r)
+    if ajustados != tags or len(idx) > 1:
+        linea = " ".join(ajustados)
+        if idx:
+            lineas[idx[0]] = linea
+            for i in reversed(idx[1:]):
+                del lineas[i]
+        else:
+            lineas.append(linea)
+        cambios.append("hashtags: %s" % linea)
+    texto = "\n".join(lineas)
+    if EP_COMPLETO not in texto and len(lineas) >= 1 and lineas[0].strip():
+        lineas.insert(1, EP_COMPLETO + ".")
+        cambios.append("añadido «%s»" % EP_COMPLETO)
+        texto = "\n".join(lineas)
+    if CIERRE_TEXTO.lower() not in texto.lower():
+        pos = max([i for i, l in enumerate(lineas) if l.strip().startswith("#")] or [len(lineas) - 1]) + 1
+        lineas.insert(pos, CIERRE_TEXTO)
+        cambios.append("añadido el cierre de prueba gratuita")
+        texto = "\n".join(lineas)
+    if "humor negro de ficción" not in texto.lower():
+        pos = max([i for i, l in enumerate(lineas) if CIERRE_TEXTO.lower() in l.lower()] or [len(lineas) - 1]) + 1
+        lineas.insert(pos, AVISO_TEXTO)
+        cambios.append("añadido el aviso de ficción/IA")
+        texto = "\n".join(lineas)
+    if texto != str(p.get("texto") or ""):
+        p["texto"] = texto
+    fb = p.get("facebook")
+    if isinstance(fb, dict) and fb.get("texto") and not fb.get("omitir") and EP_COMPLETO not in fb["texto"]:
+        fb["texto"] = fb["texto"].rstrip() + "\n" + EP_COMPLETO + "."
+        cambios.append("Facebook: añadido «%s»" % EP_COMPLETO)
+    if yt.get("descripcion") and not yt.get("omitir") and "By Neogest Lab" not in yt["descripcion"]:
+        yt["descripcion"] = yt["descripcion"].rstrip() + "\nBy Neogest Lab"
+        cambios.append("YouTube: añadida la firma «By Neogest Lab»")
+    return p, cambios
+
+
 def problemas_texto(post):
-    """Revisión determinista del post de un recorte antes de crear la pieza (lista de problemas; vacía = bien)."""
+    """Revisión determinista del post de un recorte antes de crear la pieza (lista de problemas; vacía = bien).
+    Misma vara que Calidad (BLOQUE_RECORTE de calidad_api.py, punto 6 y 7)."""
     p = []
     t = str(post.get("texto") or "")
-    if VETADAS.search(t + json.dumps(post.get("youtube") or {}, ensure_ascii=False) + json.dumps(post.get("facebook") or {}, ensure_ascii=False)):
+    yt_d = post.get("youtube") or {}
+    fb_d = post.get("facebook") or {}
+    if VETADAS.search(t + json.dumps(yt_d, ensure_ascii=False) + json.dumps(fb_d, ensure_ascii=False)):
         p.append("lleva «moraleja» o un cierre de embudo prohibido")
-    if "Episodio completo en el perfil" not in t:
+    if EP_COMPLETO not in t:
         p.append("falta «Episodio completo en el perfil»")
     if CIERRE_TEXTO.lower() not in t.lower():
         p.append("falta el cierre «Pide tu prueba gratuita…»")
+    if "humor negro de ficción" not in t.lower():
+        p.append("falta el aviso de ficción/IA")
+    if post.get("musica") and "Música:" not in t:
+        p.append("falta la atribución «Música: …»")
     tags = re.findall(r"#\w+", t)
-    if not 3 <= len(tags) <= 5:
-        p.append("hashtags fuera de 3-5 (%d)" % len(tags))
-    yt = (post.get("youtube") or {}).get("titulo", "")
-    base = re.sub(r"\s*#shorts\s*$", "", yt, flags=re.I).strip()
-    if not yt or len(base) > 45 or re.search(r"\b(IA|app|Neogest)\b", base, re.I):
-        p.append("título de YouTube no válido (%d caracteres)" % len(base))
+    if not 3 <= len(tags) <= 5 or len({x.lower() for x in tags}) != len(tags):
+        p.append("hashtags fuera de 3-5 o repetidos (%d)" % len(tags))
+    yt = yt_d.get("titulo", "")
+    ok, motivo = titulo_valido(yt)
+    if not ok:
+        p.append("título de YouTube no válido: %s [%r]" % (motivo, yt))
     if len(t.split("\n")[0]) > 140:
         p.append("primera línea demasiado larga")
+    if fb_d and not fb_d.get("omitir") and EP_COMPLETO not in str(fb_d.get("texto") or ""):
+        p.append("Facebook: falta «Episodio completo en el perfil»")
+    if yt_d and not yt_d.get("omitir") and "By Neogest Lab" not in str(yt_d.get("descripcion") or ""):
+        p.append("YouTube: falta «By Neogest Lab» en la descripción")
     return p
 
 
@@ -709,6 +839,55 @@ def toca_generar(ahora, cfg=None, en_cola=None):
     return True, "%d recortes en cola de un objetivo de %d" % (futuros, objetivo)
 
 
+# ---------------------------------------------------------------- rescate de piezas rechazadas solo por texto
+
+PIDE_VIDEO = re.compile(r"elegir un tramo|renderizar|re-?render|rehacer|volver a (?:hacer|cortar)|plano fijo|ritmo roto|recortar los tiempos", re.I)
+FALLO_TEXTO = re.compile(r"t[ií]tulo|emoji|hashtag|cierre|aviso|m[uú]sica|texto del post|caracteres", re.I)
+
+
+def rescatable(post, cal, ahora, cfg=None):
+    """(bool, motivo): ¿se puede rescatar esta pieza de recorte corrigiendo solo su post.json y dejando que Calidad la reevalúe?
+    Sí si: es un recorte rechazado (nota < 90, sin visto bueno del dueño), su rechazo es de texto (no pide tocar el vídeo), su `cuando` sigue en
+    el futuro y el texto actual tiene algo que corregir según `corregir_post`/`problemas_texto`."""
+    if not es_recorte(post):
+        return False, "no es un recorte"
+    if not cal or cal.get("aprobado") is not False or int(cal.get("nota") or 0) >= 90 or cal.get("aprobado_por") == "dueño":
+        return False, "no está rechazada por Calidad"
+    t = fecha(post.get("cuando"))
+    if not t or t <= ahora:
+        return False, "su `cuando` ya pasó (el controlador la reprograma o la caduca)"
+    pistas = " ".join(str(x) for x in (cal.get("motivos") or [])) + " " + str(cal.get("como_arreglarlo") or "")
+    arreglo = re.sub(r"(?i)\bno (?:hace falta|es necesario|hay que|necesita)[^.;]*", "", str(cal.get("como_arreglarlo") or ""))   # «no hace falta re-renderizar» no pide vídeo
+    if PIDE_VIDEO.search(arreglo) or not FALLO_TEXTO.search(pistas):
+        return False, "el rechazo toca el vídeo (hay que re-renderizar), no solo el texto"
+    nuevo, cambios = corregir_post(post)
+    if not cambios:
+        return False, "el texto ya cumple: el rechazo no es de texto"
+    if problemas_texto(nuevo):
+        return False, "sigue con problemas sin arreglo automático: " + "; ".join(problemas_texto(nuevo))
+    return True, "; ".join(cambios)
+
+
+def rescatar(aplicar=False, ahora=None):
+    """Recorre cola/rec*: corrige el post.json de las rescatables y borra su calidad.json (así `piezas_pendientes` de calidad_api.py y la regla R2
+    del Controlador la ven «sin nota» y se reevalúa). No toca `cuando`, el vídeo ni los topes (no crea ni mueve ninguna pieza)."""
+    ahora = ahora or dt.datetime.now(UTC)
+    hechos = []
+    for pid, post, _ in recortes_en_cola():
+        ruta = os.path.join(COLA, pid)
+        cal = leer_json(os.path.join(ruta, "calidad.json"), {}) or {}
+        ok, motivo = rescatable(post, cal, ahora)
+        print("%s: %s · %s" % (pid, "RESCATAR" if ok else "no", motivo))
+        if ok and aplicar:
+            nuevo, cambios = corregir_post(post)
+            nuevo["_nota_creador"] = ((nuevo.get("_nota_creador") or "") + "\n" if nuevo.get("_nota_creador") else "") + \
+                "%s Rescate de texto (recortes.py rescatar), calidad previa %s/100: %s" % (ahora.strftime("%Y-%m-%dT%H:%M:%SZ"), cal.get("nota"), "; ".join(cambios))
+            escribir_json(os.path.join(ruta, "post.json"), nuevo)
+            os.remove(os.path.join(ruta, "calidad.json"))
+            hechos.append(pid)
+    return hechos
+
+
 def main(argv):
     cmd = argv[0] if argv else "estado"
     if cmd == "estado":
@@ -717,6 +896,9 @@ def main(argv):
         print(json.dumps(cfg, ensure_ascii=False, indent=1))
         print("toca generar:", toca_generar(ahora, cfg))
         print("en cola:", [(i, p.get("cuando")) for i, p, _ in recortes_en_cola()])
+        return 0
+    if cmd == "rescatar":
+        rescatar(aplicar="--aplicar" in argv)
         return 0
     # el resto de órdenes necesitan ffmpeg/Whisper: viven en recortes_video.py
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

@@ -344,7 +344,7 @@ BLOQUE_RECORTE = (
     "media frase (el corte se hizo en el silencio entre réplicas: compara con las escenas y sus tiempos de recorte.json); (5) cierra con la tarjeta corta de marca: logo oficial 2026, «By "
     "Neogest Lab» y la llamada «Episodio completo en el perfil», sin URL en pantalla; (6) el texto del post (3 líneas + 3-5 hashtags + «Pide tu "
     "prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música) dice «Episodio completo en el perfil», sin la "
-    "palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (7) título de YouTube ≤ 45 caracteres + « #Shorts»; (8) humor "
+    "palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (7) título de YouTube ≤ 45 caracteres antes de « #Shorts» (cuenta cada carácter como 1, sin inventar «unidades de YouTube»; el generador ya lo valida y no lleva emoji; si lleva emoji o pasa de 45 es rechazo solo de texto); (8) humor "
     "negro, vocabulario de barrio y voces de los personajes tal cual salen en el episodio (no se cambian). Un recorte con la gracia o el sentido "
     "rotos al sacarlo de contexto (golpe sin preparación) es nota < 90. El listón de 90 se mantiene.\n\n"
 )

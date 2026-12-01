@@ -235,6 +235,71 @@ class Textos(unittest.TestCase):
         largo = dict(self.INFO, titulo_fijo="CUANDO EL CUÑADO ARREGLA LA CISTERNA CON CINTA AMERICANA Y SALIVA")
         self.assertLessEqual(len(R.titulo_youtube("golpe", largo)) - 8, 45)
 
+    def test_titulo_sin_emoji_y_valido(self):
+        for t in R.PRIORIDAD:
+            titulo = R.titulo_youtube(t, self.INFO)
+            self.assertFalse(R.EMOJI.search(titulo), titulo)
+            self.assertEqual(R.titulo_valido(titulo), (True, ""), titulo)
+
+    def test_titulo_caso_real_rec542(self):
+        """Regresión: «Te montas balneario y culpas a las nubes.» 😂 pasaba el filtro viejo (45 con emoji) y Calidad lo rechazaba."""
+        viejo = "«Te montas balneario y culpas a las nubes.» 😂 #Shorts"
+        self.assertFalse(R.titulo_valido(viejo)[0])
+        post = {"texto": "x", "youtube": {"titulo": viejo}}
+        self.assertTrue(any("título de YouTube" in p for p in R.problemas_texto(post)))
+        nuevo, cambios = R.corregir_post(post)
+        self.assertEqual(nuevo["youtube"]["titulo"], "«Te montas balneario y culpas a las nubes» #Shorts")
+        self.assertTrue(cambios)
+
+    def test_acortar_titulo_limpio(self):
+        t = R.acortar_titulo("Así empieza: el cuñado arregla la cisterna con cinta americana y saliva 😂 #Shorts")
+        self.assertLessEqual(len(t), 45)
+        self.assertNotIn("😂", t)
+        self.assertNotIn("#", t)
+        self.assertNotIn(t.split()[-1].lower(), R.COLGANTES)          # sin «…con»/«…y» colgando
+        self.assertTrue("Así empieza: el cuñado arregla la cisterna con cinta americana y saliva".startswith(t))   # corte en palabra entera
+        self.assertEqual(R.acortar_titulo("Hola mundo de la."), "Hola mundo de la")   # no recorta si cabe
+        self.assertEqual(R.acortar_titulo("a" * 60), "a" * 45)                         # sin espacios: corte duro, nunca vacío
+        self.assertFalse(R.acortar_titulo("«" + "palabra " * 10).startswith("«"))     # sin comillas sin cerrar
+
+    def test_titulo_valido_motivos(self):
+        self.assertFalse(R.titulo_valido("Sin sufijo")[0])
+        self.assertFalse(R.titulo_valido("Con emoji 😂 #Shorts")[0])
+        self.assertFalse(R.titulo_valido("x" * 46 + " #Shorts")[0])
+        self.assertTrue(R.titulo_valido("x" * 45 + " #Shorts")[0])
+        self.assertFalse(R.titulo_valido("Neo y la IA #Shorts")[0])
+        self.assertFalse(R.titulo_valido("La respuesta de #Shorts")[0])      # frase a medias
+
+    def test_corregir_post_autoarregla_y_valida(self):
+        post, _ = self.post_de("golpe")
+        post["texto"] = post["texto"].replace("Pide tu prueba gratuita", "Prueba").replace("#humornegro #serieeljambo", "#a #b #c #d #e #f #g")
+        post["texto"] = "\n".join(l for l in post["texto"].split("\n") if "Humor negro de ficción" not in l)
+        post["youtube"]["titulo"] = "Título larguísimo que no cabe en los cuarenta y cinco caracteres 👀 #Shorts"
+        self.assertTrue(R.problemas_texto(post))
+        nuevo, cambios = R.corregir_post(post)
+        self.assertEqual(R.problemas_texto(nuevo), [], R.problemas_texto(nuevo))
+        self.assertGreaterEqual(len(cambios), 3)
+        self.assertEqual(R.corregir_post(nuevo)[1], [])                  # idempotente
+
+    def test_lo_irreparable_se_descarta(self):
+        post, _ = self.post_de("golpe")
+        post["texto"] += "\nLa moraleja es ahorrar"
+        nuevo, _ = R.corregir_post(post)
+        self.assertTrue(R.problemas_texto(nuevo))                        # construir_post lanza y la pieza no entra en cola
+
+    def test_rescate_solo_de_texto(self):
+        ahora = d(2026, 11, 30, 21, 0)
+        post, _ = self.post_de("golpe")
+        post.update({"tipo": "recorte", "recorte": {}, "cuando": "2026-12-01T10:00:00+01:00"})
+        post["youtube"]["titulo"] = "«Te montas balneario y culpas a las nubes.» 😂 #Shorts"
+        cal = {"aprobado": False, "nota": 82, "motivos": ["Título de YouTube supera el límite"],
+               "como_arreglarlo": "CREADOR: solo tocar el título. No hace falta re-renderizar."}
+        self.assertTrue(R.rescatable(post, cal, ahora)[0])
+        self.assertFalse(R.rescatable(post, dict(cal, como_arreglarlo="elegir un tramo distinto"), ahora)[0])      # pide vídeo
+        self.assertFalse(R.rescatable(post, dict(cal, aprobado=True, nota=93), ahora)[0])
+        self.assertFalse(R.rescatable(post, dict(cal, aprobado_por="dueño"), ahora)[0])
+        self.assertFalse(R.rescatable(dict(post, cuando="2026-11-30T10:00:00+01:00"), cal, ahora)[0])             # `cuando` pasado
+
     def test_hook_en_pantalla(self):
         self.assertEqual(R.hook_en_pantalla("gancho", self.INFO), "")
         self.assertEqual(R.hook_en_pantalla("golpe", self.INFO), "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS")
