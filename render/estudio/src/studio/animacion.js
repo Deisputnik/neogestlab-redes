@@ -163,3 +163,16 @@ export function extremidad(s, a, f, largoA, largoB) {
 
 /** Risas (30/11/2026): si ALGUNA escena trae el campo `risa`, solo ríen las que lo tienen a true; sin el campo en ninguna, todo como antes. */
 export const risaSilenciada = (spec, scene) => (spec?.scenes || []).some((s) => s && Object.prototype.hasOwnProperty.call(s, "risa")) && scene?.risa !== true;
+
+/**
+ * Geometría de las piernas en el plano frontal (unidades u del personaje; hipY = altura de la cadera, negativa sobre el suelo y=0).
+ * Piernas casi verticales: caderas juntas, pies un poco más abiertos que las caderas (apertura simétrica) y rodilla en el punto medio
+ * con un desvío mínimo hacia fuera (nunca arqueadas). Los zapatos giran algo hacia fuera (shoeRot, rad).
+ */
+export function geometriaPiernas({ human = true, hipY = -36, pieY = -3 } = {}) {
+  const hx = human ? 6.3 : 6.6, fx = human ? 8.6 : 8.8;
+  return [-1, 1].map((s) => {
+    const kx = s * (hx + (fx - hx) * 0.5 + 0.5), ky = (hipY + pieY) / 2;
+    return { s, hx: s * hx, hy: hipY, kx, ky, fx: s * fx, fy: pieY, shoeRot: s * 0.16 };
+  });
+}
