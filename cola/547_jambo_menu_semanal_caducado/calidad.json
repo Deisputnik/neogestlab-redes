@@ -2,17 +2,14 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Bloqueo V2 (biblia v7, orden del dueño 30/11): el remate de Neo ('Mirar la fecha al comprar evita cenar bacterias') es una frase didáctica/moraleja, no una pregunta existencial final dicha entera en voz con la respuesta fija de Neo ('Sin datos suficientes.' o variante de la lista). El guion no contiene esa pregunta existencial ni esa respuesta.",
-    "Bloqueo V1: el guion no cita un caso_id de equipo/casos_reales.md ni post.json trae _fuentes (_fuentes: [] y _comprobado dice explícitamente 'sin cifras verificables, el giro es de ficción'); bajo biblia v7 cada episodio debe partir de un caso real verificado y anonimizado.",
-    "V5: no se ve capitulo ni titulo_capitulo en eps.json (no se aporta en el guion.json recibido) aunque sí hay comentario_fijado y avance_siguiente correctos.",
-    "V4: no hay marcas scene.risa en el guion; no se puede comprobar que las risas (si las hubiera en el mezclado) estén limitadas a 1-3 escenas de golpe/giro/remate.",
-    "Técnico: vídeo, logo, LUFS (-13.99) y pico (-1.46 dB) correctos; sin silencios largos; apertura con título en fotograma 0 correcta; tarjeta de cierre con isotipo 2026 correcta (coincide con la referencia oficial)."
+    "Bloqueo V2 (biblia v7): el remate de Neo ('Mirar la fecha al comprar evita cenar bacterias') sigue siendo una frase didáctica/moraleja encubierta, no una pregunta existencial final dicha entera en voz con la respuesta fija de Neo ('Sin datos suficientes.' o variante autorizada de la lista). El guion no contiene esa pregunta ni esa respuesta: no se corrigió respecto al ciclo anterior.",
+    "Bloqueo V1: el guion no cita ningún caso_id de equipo/casos_reales.md y post.json trae '_fuentes': [] con '_comprobado' que dice explícitamente que es ficción sin cifras verificables; bajo biblia v7 cada episodio debe partir de un caso real verificado y anonimizado.",
+    "V5: no se aporta 'capitulo' ni 'titulo_capitulo' (≤6 palabras) en eps.json/guion recibido, aunque sí están correctos comentario_fijado y avance_siguiente.",
+    "V4: el guion no lleva ninguna marca scene.risa; no se puede comprobar que las risas del mezclado (si las hay) estén limitadas a 1-3 escenas de golpe/giro/remate.",
+    "Técnico correcto: 1080x1920, 58.1s dentro de 45-70s, LUFS -13.99, pico -1.46dB, sin silencios largos, apertura en frío con título en fotograma 0, casa por fuera sin texto después, cierre con remate de Neo + tarjeta isotipo 2026 sin casa al final; coincide con referencia oficial de logo."
   ],
-  "como_arreglarlo": "GUION: añadir un caso_id verificado de equipo/casos_reales.md y anonimizarlo bien; sustituir el remate actual por una pregunta existencial completa en voz (derivada del tema del episodio) seguida de la respuesta fija de Neo ('Sin datos suficientes.' o variante autorizada de la lista); añadir capitulo y titulo_capitulo (≤6 palabras) en eps.json; marcar con risa:true solo 1-3 escenas (golpe más fuerte, giro, remate) si el mezclado lleva risas. Tras corregir el guion, volver a montar/renderizar con montar_episodio.py + render_episodios.yml y reenviar a Calidad.",
-  "fecha": "2026-12-01T08:34:58Z",
+  "como_arreglarlo": "GUION: añadir un caso_id verificado de equipo/casos_reales.md y anonimizarlo bien; sustituir el remate final por una pregunta existencial completa en voz (derivada del tema del episodio: la nevera/comida caducada) seguida de la respuesta fija de Neo ('Sin datos suficientes.' o variante autorizada de la lista) en vez de la moraleja actual; añadir 'capitulo' y 'titulo_capitulo' (≤6 palabras) en eps.json; marcar con risa:true solo 1-3 escenas (golpe más fuerte, giro, remate) si el mezclado lleva risas. Tras corregir el guion, volver a montar/renderizar con montar_episodio.py + render_episodios.yml y reenviar a Calidad.",
+  "fecha": "2026-12-01T09:12:08Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-01T09:10:59+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-01T09:10:59+00:00"
+  "render": "2026-12-01T09:10:59+00:00"
 }
