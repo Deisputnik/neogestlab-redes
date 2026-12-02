@@ -1,31 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 14:07 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 15:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | -5.6 | R4 |
-| rec542_remate7_derrama_humedad | rechazada | Creador | -1.6 | R4 |
-| 549_jambo_robot_aspirador_billete | rechazada | Creador | 1.4 | R4 |
-| rec544_golpe5_cita_previa_medico | rechazada | Creador | 2.8 | ninguna |
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 20.4 | ninguna |
-| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 21.5 | ESPERA |
-| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 23.4 | ESPERA |
-| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 25.4 | ESPERA |
-| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 28.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 30.4 | ESPERA |
-| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 45.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 47.4 | ESPERA |
-| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 49.4 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 52.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 54.4 | ESPERA |
+| rec542_remate7_derrama_humedad | rechazada | Creador | -2.7 | R4 |
+| 549_jambo_robot_aspirador_billete | rechazada | Creador | 0.3 | R4 |
+| rec544_golpe5_cita_previa_medico | rechazada | Creador | 1.7 | R4 |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 19.3 | ninguna |
+| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 20.5 | ESPERA |
+| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 22.3 | ESPERA |
+| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 24.3 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 27.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 29.3 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 44.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 46.3 | ESPERA |
+| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 48.3 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 51.5 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 53.3 | ESPERA |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-02T15:10:17Z · R9 · expirar cola/rec541_gancho0_termostato_invierno · borrada: rechazada por Calidad (nota 80) y su hora pasó hace 6.7 h
+- 2026-12-02T15:10:17Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-02T09:01:32Z · R6 · montar_episodio.py · montado
-- 2026-12-02T09:01:32Z · R6 · montar_episodio.py · montado
 - 2026-12-02T09:01:32Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-02T09:01:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-02T10:09:05Z · R12 · reprogramar 558_jambo_cuenta_cena_partes_iguales · movida: 2026-12-02T14:30:00+01:00 -> 2026-12-04T19:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -34,13 +32,15 @@
 - 2026-12-02T11:09:51Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-02T12:09:48Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-02T13:48:53Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-02T15:10:17Z · R9 · expirar cola/rec541_gancho0_termostato_invierno · borrada: rechazada por Calidad (nota 80) y su hora pasó hace 6.7 h
+- 2026-12-02T15:10:17Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
-- 2026-11-29T18:34:32Z · 537_jambo_suscripciones_fantasma · rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h
 - 2026-11-29T18:54:06Z · 708_patinete_al_dia_promo · rechazada por Calidad (nota 70) y su hora pasó hace 6.2 h
 - 2026-12-01T06:07:56Z · 540_jambo_suscripcion_gimnasio · episodio sin vídeo renderizado y su hora pasó hace 16.6 h
 - 2026-12-01T09:09:11Z · 543_jambo_suscripciones_fantasma · episodio sin vídeo renderizado y su hora pasó hace 12.7 h
 - 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
+- 2026-12-02T15:10:17Z · rec541_gancho0_termostato_invierno · rechazada por Calidad (nota 80) y su hora pasó hace 6.7 h
 
 ## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)
 - 2026-12-01T15:53:50Z · 546_jambo_devolucion_paquete_ropa · 2026-12-01T21:30:00+01:00 -> 2026-12-03T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
