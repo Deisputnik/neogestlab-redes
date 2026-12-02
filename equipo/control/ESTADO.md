@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 14:00 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 14:01 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -9,15 +9,15 @@
 | 549_jambo_robot_aspirador_billete | rechazada | Creador | 1.5 | R4 |
 | rec544_golpe5_cita_previa_medico | rechazada | Creador | 2.9 | ninguna |
 | rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 20.5 | ninguna |
-| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 21.7 | ESPERA |
+| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 21.6 | ESPERA |
 | 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 23.5 | ESPERA |
 | 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 25.5 | ESPERA |
-| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 28.7 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 28.6 | ESPERA |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 30.5 | ESPERA |
-| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 45.7 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 45.6 | ESPERA |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 47.5 | ESPERA |
 | 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 49.5 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 52.7 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 52.6 | ESPERA |
 | 559_jambo_wifi_vecino | espera_voz | Cuota | 54.5 | ESPERA |
 
 ## Acciones de esta pasada
