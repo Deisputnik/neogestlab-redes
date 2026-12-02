@@ -1095,3 +1095,5 @@ PENDIENTE DE RENDER (no arreglable por texto):
 2026-12-02 18:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 10 sin render todavía) · nada
 2026-12-02 18:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 10 sin render todavía) · nada
 2026-12-02 18:12 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
+2026-12-02 19:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 10 sin render todavía) · nada
+2026-12-02 19:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 10 sin render todavía) · nada
