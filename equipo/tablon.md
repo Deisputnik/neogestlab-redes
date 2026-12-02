@@ -1065,3 +1065,4 @@ PENDIENTE DE RENDER (no arreglable por texto):
 2026-12-02 11:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
 2026-12-02 11:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
 2026-12-02 11:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 10 sin render todavía) · nada
+2026-12-02 11:17 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 1 guardados, 2 rechazados por el validador (rebajas-falsas-rosa: no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo "set" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación; grupo-vecinos-caos: no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo "set" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación) · pendientes en equipo/guiones_gemini/pendientes/

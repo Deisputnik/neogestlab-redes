@@ -1,0 +1,149 @@
+{
+  "capitulo": 10,
+  "titulo_capitulo": "Se busca décimo",
+  "titulo_fijo": "EL DÉCIMO DE LOTERÍA DESAPARECE",
+  "slug": "decimo-perdido-lavadora",
+  "set": "bano3d",
+  "hora": 19,
+  "moraleja": "Papel firmado vale más que mil promesas.",
+  "recuerdo": "Como lo del regalo de Concha, aquí tampoco cuadran las cuentas.",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Dónde metió la lavadora el décimo premiado?",
+  "giro": "El décimo estaba dentro de la lavadora encendida.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe lotas",
+  "por_que_funcionara": "La lotería compartida es un clásico que genera tensión y empatía inmediata.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un grupo de amigos comparte décimo pero no lo fotocopian → El décimo desaparece.",
+  "resumen": "El grupo busca un décimo de lotería que nadie fotocopió, hasta que Neo descubre que Felipe lo lavó.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¿Dónde metió la lavadora el décimo premiado...?",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Busca bien, mi dinero no sale de aquí!",
+      "por_que_hace_gracia": "Rosa culpa a Felipe con la inercia del pánico financiero."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "t": "Fíate de mí, tengo estudios de oído, tranquilo.",
+      "por_que_hace_gracia": "Felipe presume de unos estudios absurdos para defender su despiste."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Que alguien lo diga: ya lo digo yo, perdido.",
+      "por_que_hace_gracia": "Sindy señala lo evidente antes de que nadie se atreva."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Dame algo, por mis hijos, para comer algo.",
+      "por_que_hace_gracia": "Jambo intenta sacar tajada del desastre económico de sus vecinos."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡El décimo estaba dentro de la lavadora encendida!",
+      "por_que_hace_gracia": "Felipe revela el giro trágico de haber lavado el premio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Has destruido el boleto entero con el detergente!",
+      "por_que_hace_gracia": "Rosa entra en pánico al imaginar su billete destruido."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¡Que la máquina verifique si queda algo de papel!",
+      "por_que_hace_gracia": "Sindy pide confirmación científica de la tragedia recién ocurrida."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Queda resuelto. Queda también anotado. Felipe, la lavadora ha destruido todo el décimo.",
+      "por_que_hace_gracia": "Neo informa con frialdad absoluta de que la lavadora destruyó todo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "normal",
+      "t": "Papel firmado vale más que mil promesas."
+    }
+  ],
+  "avance_siguiente": "Siguiente: es 22 de diciembre y suena el himno",
+  "origen_revelado": "Jambo recuerda cuando Concha le fió un café y nunca se lo pagó.",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "asociación de consumidores",
+    "resumen": "Compartir décimos sin firma ni fotocopia causa disputas legales y pérdidas."
+  },
+  "pregunta_existencial": {
+    "id": "q059",
+    "tema": "suerte",
+    "texto": "¿Si la suerte es ciega, por qué siempre ve las manos vacías?",
+    "respuesta_neo": "No puedo resolver esa duda ahora."
+  },
+  "coletillas": {
+    "rosa": "mi dinero no sale de aquí",
+    "felipe": "fíate de mí, tengo estudios de oído",
+    "sindy": "Que alguien lo diga: ya lo digo yo",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "gancho_favorito": "¿Quién es el despistado que ha perdido tu dinero?",
+  "golpes_humor_negro": [
+    {
+      "escena": 6,
+      "frase": "¡El décimo estaba dentro de la lavadora encendida!",
+      "por_que_incomoda": "La ligereza con la que se destruye un patrimonio compartido."
+    },
+    {
+      "escena": 9,
+      "frase": "Queda resuelto. Queda también anotado. Felipe, la lavadora ha destruido todo el décimo.",
+      "por_que_incomoda": "La anulación de la esperanza económica con un simple dato factual."
+    }
+  ],
+  "siembra": {
+    "palabra": "lavadora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa nunca perdonará a Felipe por el décimo lavado."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "mi dinero no sale de aquí",
+    "felipe": "fíate de mí, tengo estudios de oído",
+    "sindy": "Que alguien lo diga: ya lo digo yo",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-02T11:17:02Z",
+  "corregido_en_ronda": 2
+}
