@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-02 11:21 UTC",
+ "hora_utc": "2026-12-02 11:25 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 12 min (mínimo 20))",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 460 min (mínimo 1200))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 464 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -137,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.6,
+   "horas_para_salir": 5.5,
    "motivo": "El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t",
    "regla": "ninguna"
   },
@@ -155,7 +155,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.3,
+   "horas_para_salir": 24.2,
    "motivo": "gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -182,7 +182,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 31.2,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -200,7 +200,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.3,
+   "horas_para_salir": 48.2,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -227,7 +227,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 55.3,
+   "horas_para_salir": 55.2,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
