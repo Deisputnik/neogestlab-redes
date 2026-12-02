@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-02 11:12 UTC · 15 piezas paradas.
+Actualizado: 2026-12-02 11:27 UTC · 15 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 5, Cuota 8, Supervisor 2
+Por rol: Creador 5, Cuota 10
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -13,8 +13,8 @@ Por rol: Creador 5, Cuota 8, Supervisor 2
 | sale en < 24 h | rec547_golpe5_menu_semanal_caducado | 2026-12-03T11:30:00+01:00 | rechazada | Creador | Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde el fotograma 0, tarjeta de cierre con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil' sin URL): esto NO es motivo de rechaz | CREADOR: reescribir solo el texto del post (no hace falta tocar vídeo ni recorte): línea 1 = situación/gancho (ya vale: 'El golpe: ...'); línea 2 = solo a quién mandárselo (sin mezclar 'Episodio completo en el perfil', que puede ir después del cierre o quitars |
 | sale en < 72 h | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 553_jambo_menu_nevera_vacia | 2026-12-03T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| sale en < 72 h | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-03T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 551_jambo_paquete_vecino_misterioso | 2026-12-04T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-04T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
