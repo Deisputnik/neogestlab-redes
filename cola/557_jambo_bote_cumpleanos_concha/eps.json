@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "557_jambo_bote_cumpleanos_concha",
+    "set": "salon2",
+    "hora": 19,
+    "moraleja": "Quien guarda el bote nunca pierde la cuenta.",
+    "titulo_fijo": "CUANDO ORGANIZAN UN BOTE PARA UN REGALO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¡Coño, Rosa! ¿Dónde está el dinero del bote?",
+        "t": "¡Coño, Rosa! ¿Dónde está el dinero del bote?",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "enfado",
+        "plano": "general"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Calla, Sindy Entes! ¡El detalle es lo que cuenta! Ya compré la sorpresa.",
+        "t": "¡Calla, Sindy Entes! ¡El detalle es lo que cuenta! Ya compré la sorpresa.",
+        "p": [
+          "rosa",
+          "sindy"
+        ],
+        "a": {
+          "rosa": "delega"
+        },
+        "emo": "ironia",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Qué frío hace! Tu tarta… eso lo arreglamos la semana que viene.",
+        "t": "¡Qué frío hace! Tu tarta… eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton",
+          "rosa"
+        ],
+        "a": {
+          "conchaqueton": "desespera"
+        },
+        "emo": "cansado",
+        "plano": "primerplano"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Illo… yo regalo buenas vibras, tronco. Dame algo, por mis hijos.",
+        "t": "Illo… yo regalo buenas vibras, tronco. Dame algo, por mis hijos.",
+        "p": [
+          "jambo",
+          "felipe"
+        ],
+        "a": {
+          "jambo": "habla"
+        },
+        "emo": "susurra",
+        "plano": "general",
+        "set": "cocina2"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Para, el Pintas! ¡El cariño no lleva ticket! Los regalos buenos no pagan impuestos.",
+        "t": "¡Para, el Pintas! ¡El cariño no lleva ticket! Los regalos buenos no pagan impuestos.",
+        "p": [
+          "felipe",
+          "jambo"
+        ],
+        "a": {
+          "felipe": "presume"
+        },
+        "emo": "chulea",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Hostia, Rosa! ¡Una manta usada de oferta! ¡Como el recibo del gimnasio!",
+        "t": "¡Hostia, Rosa! ¡Una manta usada de oferta! ¡Como el recibo del gimnasio!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "sorpresa",
+        "plano": "primerplano",
+        "risas": true
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Coño, Concha! Si pasas frío, esto te compra otro invierno.",
+        "t": "¡Coño, Concha! Si pasas frío, esto te compra otro invierno.",
+        "p": [
+          "rosa",
+          "conchaqueton"
+        ],
+        "a": {
+          "rosa": "habla"
+        },
+        "emo": "ironia",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Manda huevos! ¡Las cuentas claras y punto! ¡Que lo resuelva el Neo!",
+        "t": "¡Manda huevos! ¡Las cuentas claras y punto! ¡Que lo resuelva el Neo!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "grita",
+        "plano": "medio"
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "El bote juntó sesenta euros, Rosa. La manta costó cinco. Cincuenta y cinco fueron a tu peluquería.",
+        "t": "El bote juntó sesenta euros, Rosa. La manta costó cinco. Cincuenta y cinco fueron a tu peluquería.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "a": {
+          "neo": "habla"
+        },
+        "emo": "seco",
+        "plano": "primerplano",
+        "sello": "Cuentas claras"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien guarda el bote nunca pierde la cuenta.",
+        "t": "Quien guarda el bote nunca pierde la cuenta.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "plano": "medio"
+      }
+    ]
+  }
+]
