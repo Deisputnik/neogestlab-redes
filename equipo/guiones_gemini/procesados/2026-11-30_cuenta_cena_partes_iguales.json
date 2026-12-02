@@ -1,0 +1,169 @@
+{
+  "slug": "cuenta-cena-partes-iguales",
+  "set": "bar",
+  "hora": 22,
+  "moraleja": "A partes iguales siempre paga quien menos come.",
+  "recuerdo": "Recuerda cuando Rosa hizo pagar a todos cuatro plataformas de tele.",
+  "titulo_fijo": "CUANDO DICEN DE DIVIDIR LA CUENTA IGUAL",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha pedido lo más caro de la mesa?",
+  "giro": "Creían que el Reseco infló la cuenta, pero Rosa escondía cajas de marisco.",
+  "marca": false,
+  "nombre_completo_dicho": "jambo",
+  "por_que_funcionara": "Explota el conflicto cotidiano de dividir la cuenta del bar, con cifras en pantalla y humor negro seco de barrio.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "En una cena uno insiste en pagar a partes iguales porque casi no cenó → descubren que pidió marisco y se lo llevó para casa.",
+  "resumen": "Llega una cuenta enorme en el bar, Rosa quiere dividirla entre todos por igual y Neo desglosa que casi todo era marisco suyo.",
+  "coletillas_nuevas": {
+    "jambo": "yo solo miraba la carta",
+    "rosa": "entre amigos no se cuenta",
+    "felipe": "las tapas van con la caña",
+    "sindy": "cada uno paga lo suyo"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Hostia, Rosa! ¿Doscientos euros por cuatro tristes tapas?",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general",
+      "a": {
+        "sindy": "desespera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡No seas rata! ¡Entre amigos no se cuenta! Dividimos entre cuatro y listo.",
+      "a": {
+        "rosa": "delega"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "¡Eso! ¡Las tapas van con la caña! Si no pagas, sube el impuesto.",
+      "a": {
+        "felipe": "presume"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "calle",
+      "p": [
+        "jambo"
+      ],
+      "plano": "general",
+      "t": "Illo… yo solo miraba la carta. No tengo pasta.",
+      "a": {
+        "jambo": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡Calla, el Reseco! Igual que las cuatro teles. ¡Cada uno paga lo suyo!",
+      "a": {
+        "sindy": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risas": true,
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Hostia, Rosa! ¡Llevas dos cajas de marisco! ¡Dijiste que solo tomaste agua!",
+      "a": {
+        "felipe": "desespera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Pues claro, coño! El hambre mantiene el tipo en este barrio.",
+      "a": {
+        "rosa": "habla"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué jeta! ¡Que lo resuelva el Neo!",
+      "a": {
+        "sindy": "habla"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "El recibo suma ciento sesenta euros de Rosa. Pidió marisco y copas. Entre los tres pagáis cuarenta.",
+      "a": {
+        "neo": "habla"
+      },
+      "sello": "Cuenta desglosada"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "normal",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "t": "A partes iguales siempre paga quien menos come."
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-30T00:22:24Z",
+  "_montado_como": "558_jambo_cuenta_cena_partes_iguales",
+  "_montado": "2026-12-02T09:01Z"
+}

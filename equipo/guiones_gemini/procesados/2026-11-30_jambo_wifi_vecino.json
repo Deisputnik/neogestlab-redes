@@ -1,0 +1,84 @@
+{
+  "slug": "jambo-wifi-vecino",
+  "set": "portal",
+  "hora": 16,
+  "moraleja": "A robar wifi se aprende siendo listo.",
+  "recuerdo": "Como lo de la clave wifi, pero sin red.",
+  "titulo_fijo": "EL VECINO QUE PIDE EL WIFI",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Por qué el wifi no llega al Pintas?",
+  "giro": "El Pintas cortó el cable para cobrar la reparación.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Conflicto vecinal clásico con un personaje gorrón.",
+  "ambito": "barrio",
+  "chiste_base": "Vecino roba wifi y luego se queja de la velocidad al dueño.",
+  "resumen": "El Pintas exige mejor wifi a Concha Quetón, pero Neo descubre su sabotaje al cable.",
+  "coletillas_nuevas": {
+    "jambo": "al loro con la antena",
+    "rosa": "aquí se respeta el streaming",
+    "felipe": "eso cae por satélite"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "t": "¡Pintas! ¿Por qué el wifi no llega?"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Al loro con la antena, Concha Quetón! Aquí la conexión vuela si pagas lo que debes siempre."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "t": "¡No te quejes! Eso cae por satélite, es pura magia."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Respeta el internet y deja de robar red en este edificio!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Saboteó el cable! Es un caradura que merece un buen castigo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "giro": true,
+      "t": "¡Corté el cable para pedir dinero, tronco! La pela es la pela y no me importa nada."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Sinvergüenza! Que lo arreglen ya o llamo a los técnicos ahora."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Concha, el Pintas cortó el cable, a robar wifi se aprende siendo listo, por qué el wifi."
+    }
+  ],
+  "fuente": "gemini",
+  "generado": "2026-11-30T11:12:39Z",
+  "corregido_en_ronda": 2,
+  "ajustar": [
+    "ANTES DE RENDERIZAR recorta estas frases (el resto del guion pasa el validador):",
+    "escena 2 (jambo), máximo 10 palabras: «¡Al loro con la antena, Concha Quetón! Aquí la conexión vuela si pagas lo que debes siempre.»",
+    "escena 6 (jambo), máximo 10 palabras: «¡Corté el cable para pedir dinero, tronco! La pela es la pela y no me importa nada.»"
+  ],
+  "_montado_como": "559_jambo_wifi_vecino",
+  "_montado": "2026-12-02T09:01Z"
+}
