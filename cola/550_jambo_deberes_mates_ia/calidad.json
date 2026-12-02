@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Cierre moralizante escrito en pantalla (t=58.4s): aparece el rótulo 'Hacer deberes ajenos no aprueba ningún examen' como cartel-sentencia final, calcado del campo moraleja del guion. Aunque la palabra 'moraleja' no se escribe literalmente, el patrón de cartel con la enseñanza resumida al final es exactamente el cierre moralizante que el estándar v9 (H2) prohíbe por sonar a IA/anuncio; la enseñanza debe ir en una réplica natural de diálogo, no en un rótulo tipo sentencia.",
+    "Apertura no cumple la apertura en frío: el fotograma 0 muestra a los personajes quietos en el interior de la casa con el título superpuesto (plano de presentación estático), no la escena del lío en movimiento con algo en juego; tampoco se aprecian los 1,6 s de plano exterior de la casa sin texto inmediatamente después del título."
+  ],
+  "como_arreglarlo": "CREADOR: 1) Quitar el rótulo de texto en pantalla con la frase de cierre ('Hacer deberes ajenos no aprueba ningún examen'); que la enseñanza quede solo en la réplica hablada de Neo, sin cartel escrito. 2) Rehacer el montaje de apertura para que el fotograma 0 muestre acción/conflicto en marcha (el gancho) en vez de los personajes posando quietos, y añadir el plano de 1,6 s de la casa por fuera sin texto justo después del título. No hace falta tocar guion ni voces: es un reajuste de montaje/render (estudio-actions).",
+  "fecha": "2026-12-02T08:22:26Z",
+  "revisor": "Calidad (API)"
+}
