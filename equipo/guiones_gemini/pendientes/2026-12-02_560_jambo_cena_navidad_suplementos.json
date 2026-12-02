@@ -1,0 +1,163 @@
+{
+  "slug": "560_jambo_cena_navidad_suplementos",
+  "set": "salon2",
+  "hora": 21,
+  "moraleja": "Exigir desglose en el menú evita cobros ilegales.",
+  "recuerdo": "Como cuando Rosa quiso dar de comer la manteca congelada.",
+  "titulo_fijo": "CUANDO RECAUDAN PARA LA CENA DE CUMPLEAÑOS Y FALTAN EUROS",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Dónde ha ido a parar el bote del restaurante?",
+  "giro": "El restaurante cobraba un suplemento de tres euros por cada servilleta usada.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Basado en los virales de restaurantes que meten suplementos abusivos por cubierto o servilleta.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Rosa organiza la cena de celebración pero el ticket llega repleto de suplementos inventados por el dueño.",
+  "resumen": "Rosa prepara una cena con menú cerrado pero la cuenta sube por extras y Neo exige el desglose legal.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Faltan cincuenta euros por poner este tenedor!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Con todo el respeto: no.",
+      "por_que_hace_gracia": "Felipe niega con soltura poner más dinero para la cuenta."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "terraza",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Lo digo bajito y lo oye el bloque.",
+      "por_que_hace_gracia": "Sindy suelta el chisme del sablazo del restaurante con su coletilla."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos… Solo comí pan.",
+      "por_que_hace_gracia": "El Pintas se escaquea de pagar la cena entera alegando que solo masticó pan."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "giro": true,
+      "t": "¡Cobran tres pavos por desinfectar cada tenedor! Es una inversión, y la pagas tú.",
+      "por_que_hace_gracia": "Rosa lee un concepto descabellado impreso en la factura.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Pff! Que lo resuelva Neo o friego platos gratis.",
+      "por_que_hace_gracia": "Felipe teme tener que trabajar en la cocina para pagar el pufo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Nos cobra la silla como un piso entero!",
+      "por_que_hace_gracia": "Sindy denuncia lo absurdo del suplemento por cubierto."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Menudo sablazo nos han metido en la factura!",
+      "por_que_hace_gracia": "Rosa explota ante el total inflated del restaurante."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Lo he comprobado dos veces, por si acaso. Sobran suplementos. El bote recupera ochenta euros.",
+      "por_que_hace_gracia": "Neo tumba los cargos inventados usando la normativa del consumidor."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Exigir desglose en el menú evita cobros ilegales.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 7,
+  "titulo_capitulo": "La cena la paga Felipe",
+  "avance_siguiente": "Siguiente: Las compras de Rosa llegan solas con un descuento falso.",
+  "origen_revelado": "Rosa: En la mesa del fondo del bar me sentaba yo cuando el menú valía dos duros.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Cobro ilegal de suplementos no anunciados en menús de celebraciones."
+  },
+  "pregunta_existencial": {
+    "id": "q034",
+    "tema": "dinero",
+    "texto": "¿Si la tienda me hace precio de amigo a mí y a todos, cuántos amigos tiene?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "gancho_favorito": "¿Eres del que pone de más en el bote o del que solo come pan como el Pintas?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Lo digo bajito y lo oye el bloque.",
+      "por_que_incomoda": "Muestra la resignación ante los sablazos comerciales del ocio básico."
+    },
+    {
+      "escena": 5,
+      "frase": "¡Cobran tres pavos por desinfectar cada tenedor! Es una inversión, y la pagas tú.",
+      "por_que_incomoda": "Evidencia cómo los locales se inventan tasas absurdas abusando del cliente."
+    }
+  ],
+  "siembra": {
+    "palabra": "tenedor"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa le guarda rencor al restaurante de la esquina."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-02T09:06:25Z",
+  "corregido_en_ronda": 1
+}
