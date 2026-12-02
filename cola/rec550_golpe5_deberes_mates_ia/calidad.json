@@ -1,11 +1,12 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 83,
   "motivos": [
-    "El texto del post de Instagram incluye la URL completa visible pegada a la frase de cierre (\"Pide tu prueba gratuita... → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\"). El cierre fijo debe ser solo la frase \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\" sin enlace visible en el cuerpo del texto (el enlace va en el perfil, no en el texto de Instagram). Esto no cumple el formato de cierre exigido y se acerca a un embudo explícito en el texto.",
-    "El vídeo, audio y tarjeta de cierre están correctos (19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, gancho en fotograma 0, tarjeta con isotipo 2026 + By Neogest Lab + Episodio completo en el perfil, sin URL en pantalla), por lo que el fallo es solo de texto, no de render."
+    "El texto del post de Instagram sigue sin corregirse desde el rechazo anterior: la frase de cierre fijo va seguida de la URL completa visible (\"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\"). El estándar exige que el cierre fijo en el texto de Instagram sea solo la frase, sin enlace visible (el enlace va en el perfil); esto se acerca a un embudo explícito en el cuerpo del texto y no cumple la estructura de 3 líneas + hashtags + cierre fijo limpio.",
+    "Vídeo, audio, gancho en fotograma 0, corte en silencio entre réplicas y tarjeta de cierre están correctos (19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, isotipo 2026 + By Neogest Lab + 'Episodio completo en el perfil', sin URL en pantalla), por lo que el fallo es únicamente de texto, no de render."
   ],
-  "como_arreglarlo": "CREADOR: editar solo el texto del post de Instagram en post.json para quitar la URL visible tras la frase de cierre; dejar únicamente \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\" (el enlace de /solicitar queda en el perfil o, si se quiere trackear, solo en el comentario fijado o en Facebook como ya se hace correctamente ahí). No hace falta rehacer vídeo ni guion; re-ejecutar creador_api.yml solo para el texto y volver a pasar por Calidad.",
-  "fecha": "2026-12-02T16:10:29Z",
-  "revisor": "Calidad (API)"
+  "como_arreglarlo": "CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible tras la frase de cierre fijo; dejar únicamente \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\" sin flecha ni enlace (el enlace de /solicitar queda en el perfil; en Facebook ya está correctamente solo en el comentario). No hace falta rehacer vídeo ni guion; relanzar creador_api.yml solo para el texto y volver a pasar por Calidad.",
+  "fecha": "2026-12-02T17:10:40Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-02T16:13:35+00:00"
 }
