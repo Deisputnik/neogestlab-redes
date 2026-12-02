@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T08:17:06Z",
+ "generado": "2026-12-02T09:01:32Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -23,12 +23,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
-   "cuando": "2026-12-02T14:30:00+01:00",
+   "cuando": "2026-12-02T10:07:43+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -38,12 +39,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-02T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 91,
    "enlaces": {}
   },
   {
@@ -53,12 +55,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-02T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "rechazado",
+   "calidad": 78,
    "enlaces": {}
   },
   {
@@ -70,9 +73,9 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-02T21:30:00+01:00",
+   "cuando": "2026-12-04T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -87,7 +90,7 @@
    ],
    "cuando": "2026-12-03T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -102,7 +105,7 @@
    ],
    "cuando": "2026-12-03T14:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -146,6 +149,21 @@
     "facebook"
    ],
    "cuando": "2026-12-03T19:40:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "557_jambo_bote_cumpleanos_concha",
+   "tipo": "episodio",
+   "titulo": "Cuando organizan un bote para un regalo 👨‍👩‍👧",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-02T21:30:00+01:00",
    "publicado_en": "",
    "estado": "en render",
    "calidad": null,
@@ -1986,12 +2004,12 @@
   "reinicio_utc": "2026-12-03 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 20,
+    "libres_hoy": 0,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 20,
+    "libres_hoy": 19,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
@@ -2021,8 +2039,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 60,
-   "episodios": 6
+   "peticiones_libres": 39,
+   "episodios": 0
   },
   "manana": {
    "peticiones": 60,
