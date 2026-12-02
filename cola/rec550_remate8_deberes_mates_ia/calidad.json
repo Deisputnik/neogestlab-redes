@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 93,
   "comentario": "Recorte de 15.22 s, 1080x1920, -14.5 LUFS / pico -1.59 dBFS, sin silencios largos. Gancho con título grande desde el fotograma 0. Cortes coinciden con los márgenes de silencio entre réplicas (recorte.json vs ffprobe), sin frases cortadas a media palabra. Tarjeta de cierre correcta: logo 2026, «By Neogest Lab», «Episodio completo en el perfil», sin URL en pantalla. Texto del post con las 3 líneas, hashtags, cierre de prueba gratuita, aviso IA y música, sin «moraleja» ni embudo. Título de YouTube dentro de 45 caracteres antes de «#Shorts». El remate se entiende en contexto (Rosa se queja de Felipe, Neo aclara el lío de las faltas, cierre con la frase de la enseñanza).",
   "motivos": [],
   "fecha": "2026-12-02T16:17:25Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 93,
+  "caducado": "2026-12-02T17:10:21+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-02T17:10:21+00:00"
 }
