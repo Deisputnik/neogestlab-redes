@@ -95,6 +95,30 @@
       "tramo": "gancho",
       "cuando": "2026-12-03T13:30:00+01:00",
       "generado": "2026-12-02T02:13:26+00:00"
+    },
+    "550_jambo_deberes_mates_ia:golpe:7": {
+      "id": "rec550_golpe5_deberes_mates_ia",
+      "lo": 5,
+      "hi": 7,
+      "tramo": "golpe",
+      "cuando": "2026-12-03T15:30:00+01:00",
+      "generado": "2026-12-02T15:15:44+00:00"
+    },
+    "550_jambo_deberes_mates_ia:gancho:0": {
+      "id": "rec550_gancho0_deberes_mates_ia",
+      "lo": 0,
+      "hi": 2,
+      "tramo": "gancho",
+      "cuando": "2026-12-03T18:05:00+01:00",
+      "generado": "2026-12-02T15:15:44+00:00"
+    },
+    "550_jambo_deberes_mates_ia:remate:9": {
+      "id": "rec550_remate8_deberes_mates_ia",
+      "lo": 8,
+      "hi": 10,
+      "tramo": "remate",
+      "cuando": "2026-12-04T09:30:00+01:00",
+      "generado": "2026-12-02T15:15:44+00:00"
     }
   },
   "agotados": {
@@ -117,6 +141,10 @@
     "547_jambo_menu_semanal_caducado": {
       "motivo": "sin más tramos que sacar",
       "fecha": "2026-12-02T04:46:30+00:00"
+    },
+    "548_jambo_tupper_lentejas_congelador": {
+      "motivo": "no se pudieron alinear las escenas con la voz (se omite: no se corta a ciegas)",
+      "fecha": "2026-12-02T15:15:44+00:00"
     }
   }
 }
