@@ -40,8 +40,10 @@
   },
   "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
-  "_espera_voz": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-  "_espera_voz_desde": "2026-12-01T17:11:04+00:00",
-  "_espera_voz_pasadas": 6,
-  "_espera_voz_primera": "2026-12-01T17:11:04+00:00"
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/550_jambo_deberes_mates_ia.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/550_jambo_deberes_mates_ia_corto.mp4"
+  },
+  "_duracion_s": 62.4,
+  "voz_neo": "elevenlabs"
 }
