@@ -1,12 +1,12 @@
 {
   "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio de guion ANTIGUO evaluado con estándar v10 + formato vigente (sin bloques V1-V7). Técnico correcto: 1080x1920, 58.7s, -14.22 LUFS, pico -2.0 dB, sin silencios largos. Apertura en frío correcta (título grande desde el fotograma 0 sobre la escena del lío, sin plano de casa previo). Cierre con tarjeta de marca vigente (logo 2026 correcto, \"By Neogest Lab\", prueba gratuita, sin plano de casa al cierre). Neo es el único culto, resto vulgar de barrio con tacos reales (hostia, coño, manda huevos). Giro de Neo (cupón caducado, no billete) y enseñanza final sin decir \"moraleja\". Nombres completos dichos en diálogo (Felipe Lotas, Rosa Melano). Jambo Reseco presente como gorrón. Texto del post cumple estructura de 3 líneas, cierre fijo y hashtags en rango. Único punto flojo: la camiseta \"NEOGEST LAB / Apps con IA\" de Felipe aparece muy visible y repetida en varias escenas, más cerca de cartel publicitario que de detalle discreto del decorado; resta nota pero no es bloqueo.",
-  "motivos": [],
-  "fecha": "2026-12-02T08:22:25Z",
+  "nota": 88,
+  "motivos": [
+    "Marca Neogest Lab visible y repetida en el decorado en múltiples fotogramas distintos (camiseta de Felipe con 'NEOGEST LAB / Apps con IA', cuadro de pared con el mismo rótulo, calendario con el logo): supera el límite de 'discreta, nombrada/vista como mucho en 1 de cada 3 episodios, sin sonar a anuncio'. Deja de ser detalle de fondo y se convierte en cartel publicitario reiterado a lo largo de todo el episodio.",
+    "Mismo defecto ya señalado en el calidad.json anterior de esta pieza (91, rechazado) sin corregir en el render actual."
+  ],
+  "como_arreglarlo": "CREADOR: re-renderizar el episodio (motor estudio-actions) quitando o reduciendo a una sola aparición breve la marca Neogest Lab en el decorado: elegir UNO solo de los tres soportes (camiseta, cuadro o calendario) y retirar los otros dos, o sustituirlos por decoración neutra sin logo. El resto de la pieza (técnico, apertura en frío, cierre, humor, voces, texto del post) ya cumple el estándar y no requiere cambios.",
+  "fecha": "2026-12-02T09:02:22Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-02T09:01:12+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-02T09:01:12+00:00"
+  "render": "2026-12-02T09:01:12+00:00"
 }
