@@ -1,26 +1,26 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 07:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 08:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 1.3 | R4 |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 5.3 | ninguna |
-| rec544_golpe5_cita_previa_medico | rechazada | Creador | 9.8 | ninguna |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 13.3 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 4.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 6.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 8.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 11.5 | ESPERA |
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 27.3 | ninguna |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 28.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 30.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 32.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 35.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 37.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 0.3 | R4 |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 4.3 | ninguna |
+| rec544_golpe5_cita_previa_medico | rechazada | Creador | 8.8 | ninguna |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 12.3 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 3.5 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 5.3 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 7.3 | ESPERA |
+| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 10.5 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 26.3 | ninguna |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 27.5 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 29.3 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 31.3 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 34.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 36.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-02T07:09:27Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-01T15:53:50Z · R4 · lanzar ciclo.yml · lanzado
@@ -46,8 +46,8 @@
 - 2026-12-01T15:53:50Z · 546_jambo_devolucion_paquete_ropa · 2026-12-01T21:30:00+01:00 -> 2026-12-03T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-02 08:00 UTC): 1 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 0 (no sirve 3 voces), clave 3: 1 (no sirve 3 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-03 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 10 (37.0 peticiones); fuera de capacidad a su hora: ninguno
 
