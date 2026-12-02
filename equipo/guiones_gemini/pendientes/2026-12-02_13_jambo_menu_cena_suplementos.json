@@ -1,0 +1,152 @@
+{
+  "slug": "13_jambo_menu_cena_suplementos",
+  "set": "bar",
+  "hora": 21,
+  "moraleja": "Exigir el menú desglosado evita sorpresas en la cuenta.",
+  "recuerdo": "557 · Rosa organizó el bote de cumpleaños de Concha y guardó el cambio.",
+  "titulo_fijo": "CUANDO LA CENA TIENE EXTRA POR CADA PLATO",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Conseguirán librarse del cobro del suplemento por pedir agua del grifo?",
+  "giro": "El restaurante cobraba diez euros extra argumentando cambio de cubierto cuando era el agua básica.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Explota la indignación popular ante los costes ocultos y suplementos abusivos en menús navideños.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Un restaurante cobra suplemento en el menú cerrado por pedir agua de grifo en vez de vino caro.",
+  "resumen": "Rosa se indigna al ver extras en la factura de la cena y Neo exige la hoja oficial desglosando los cobros ilegales.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Sindy, nos cobran diez euros por cubierto extra!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
+      "por_que_hace_gracia": "Sindy se niega rotundamente a aceptar cobros fantasma sin protestar en el local."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Esto con una charla se arregla. El mantel se cobra.",
+      "por_que_hace_gracia": "Felipe da por válida una mentira absurda sobre tarifas de mantelería en restauración."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "cocina3d",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha la bronca para mangar pan del menú sin intención de pagar nada."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
+      "por_que_hace_gracia": "Se destapa que el cobro abusivo se puso por solicitar algo que por ley debe ser gratuito.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "miedo",
+      "t": "¡Es una inversión, y la pagas tú!",
+      "por_que_hace_gracia": "Rosa le pasa el muerto económico a su cuñado de forma histérica."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Venga, hombre! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Felipe pide auxilio al asistente virtual ante el desastre de la cuenta."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Lo apunto, pero no opino. Los suplementos no informados de cubierto son reclamables hoy.",
+      "por_que_hace_gracia": "Neo zanja el debate citando la normativa de consumo que prohíbe suplementos no indicados."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Exigir el menú desglosado evita sorpresas en la cuenta.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 13,
+  "titulo_capitulo": "Nochebuena con tres mesas",
+  "avance_siguiente": "Siguiente: Nochevieja, doce uvas y la baliza del coche averiado",
+  "origen_revelado": "Rosa guarda una calculadora antigua con las teclas gastadas en el cajón de la cocina.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "informe de organizacion de consumidores",
+    "resumen": "Los restaurantes no pueden cobrar suplementos por servicio o agua del grifo si no constan en la carta."
+  },
+  "pregunta_existencial": {
+    "id": "q037",
+    "tema": "comida",
+    "texto": "¿Si pido el pan y no lo toco, puedo exigir que me descuenten el desgaste visual?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Esto con una charla se arregla.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo apunto, pero no opino."
+  },
+  "gancho_favorito": "¿Eres de los que revisan el ticket línea por línea o de los que pagan con vergüenza?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
+      "por_que_incomoda": "Refleja el desprecio absoluto a pagar por los servicios consumidos en hostelería."
+    },
+    {
+      "escena": 5,
+      "frase": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
+      "por_que_incomoda": "Muestra la picaresca hostelera de cobrar un bien básico obligatorio por ley."
+    }
+  ],
+  "siembra": {
+    "palabra": "cubierto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy recuerda la estafa del suplemento de agua en el restaurante."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Esto con una charla se arregla.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo apunto, pero no opino."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-02T18:12:34Z",
+  "corregido_en_ronda": 1
+}

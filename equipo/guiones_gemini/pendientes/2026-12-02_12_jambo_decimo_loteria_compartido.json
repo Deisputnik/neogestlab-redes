@@ -1,0 +1,152 @@
+{
+  "slug": "12_jambo_decimo_loteria_compartido",
+  "set": "salon2",
+  "hora": 13,
+  "moraleja": "Firmar las participaciones evita perder los premios compartidos.",
+  "recuerdo": "558 · En la cena del bar Rosa quiso dividir la cuenta a partes iguales.",
+  "titulo_fijo": "CUANDO COMPARTES EL DÉCIMO SIN FOTO NI FIRMA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Aparecerá la prueba de quién pagó el décimo premiado?",
+  "giro": "Felipe asegura que el billete se lavó en la lavadora pero Neo revisa la prueba del pago digital.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aprovecha la tensión clásica del décimo de Lotería compartido sin resguardo por escrito.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Felipe dice que ha tocado el reintegro pero no encuentra el décimo que todos dicen haber pagado.",
+  "resumen": "El grupo busca el décimo premiado y Neo demuestra por extractos bancarios quién puso realmente las pelas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Rosa, ha tocado el décimo de lotería!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Manda huevos! Yo mando, tú lo piensas. ¡Enséñame el papel!",
+      "por_que_hace_gracia": "Rosa exige la prueba visual inmediata antes de repartir un dinero que aún no han visto."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Con tres dientes veo más que tú con treinta. No hay nada.",
+      "por_que_hace_gracia": "Sindy se burla de la falta de previsión de Felipe al guardar el décimo de palabra."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas reclama su parte del premio habiendo puesto una cantidad ridícula e inventada."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Fíate de mí, tengo estudios de oído! El décimo acabó lavado.",
+      "por_que_hace_gracia": "El cuñado admite con orgullo absurdo haber metido el décimo premiado en la lavadora.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¿Y los cuartos quién los tiene guardados ahora?",
+      "por_que_hace_gracia": "Sindy desconfía de todos los presentes en la búsqueda."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Joder! ¡Que lo resuelva el Neo antes de perder todo!",
+      "por_que_hace_gracia": "Rosa entra en pánico al ver destruido el papel que valía dinero."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Procedo con calma. La captura bancaria demuestra que el Pintas no pagó el décimo.",
+      "por_que_hace_gracia": "Neo desenmascara el gorroneo del Pintas usando los registros exactos de transferencias."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Firmar las participaciones evita perder los premios compartidos.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 12,
+  "titulo_capitulo": "El Gordo (o casi)",
+  "avance_siguiente": "Siguiente: Nochebuena con tres mesas y suplementos por cubierto",
+  "origen_revelado": "Neo marca siempre un catorce por ciento de batería restante.",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "nota de prensa de una asociacion de consumidores",
+    "resumen": "Compartir un décimo de lotería requiere fotocopia o foto guardada con los datos de cada participante."
+  },
+  "pregunta_existencial": {
+    "id": "q036",
+    "tema": "dinero",
+    "texto": "Si el décimo lavado no se puede cobrar, ¿la lavadora se considera beneficiaria del premio?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "gancho_favorito": "¿Eres de los que guardan el resguardo o de los que lo lavan en los vaqueros?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Fíate de mí, tengo estudios de oído! El décimo acabó lavado.",
+      "por_que_incomoda": "Trata la destrucción de un billete de lotería premiado como un mero despiste sin importancia doméstica."
+    },
+    {
+      "escena": 8,
+      "frase": "Procedo con calma. La captura bancaria demuestra que el Pintas no pagó el décimo.",
+      "por_que_incomoda": "Desnuda la miseria moral del vecino que intenta cobrar sin haber aportado un solo euro."
+    }
+  ],
+  "siembra": {
+    "palabra": "décimo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El décimo deshecho en la lavadora de Felipe."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-02T18:12:34Z",
+  "corregido_en_ronda": 1
+}
