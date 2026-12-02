@@ -1,12 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Recorte de 15.22 s, 1080x1920, -14.5 LUFS / pico -1.59 dBFS, sin silencios largos. Gancho con título grande desde el fotograma 0. Cortes coinciden con los márgenes de silencio entre réplicas (recorte.json vs ffprobe), sin frases cortadas a media palabra. Tarjeta de cierre correcta: logo 2026, «By Neogest Lab», «Episodio completo en el perfil», sin URL en pantalla. Texto del post con las 3 líneas, hashtags, cierre de prueba gratuita, aviso IA y música, sin «moraleja» ni embudo. Título de YouTube dentro de 45 caracteres antes de «#Shorts». El remate se entiende en contexto (Rosa se queja de Felipe, Neo aclara el lío de las faltas, cierre con la frase de la enseñanza).",
+  "comentario": "Recorte de 15.22 s, 1080x1920, -14.5 LUFS / pico -1.59 dBFS, sin silencios largos. Gancho con título grande desde el fotograma 0 (¿LOGRARÁN RESOLVER...?). Cortes (t0=45.94 / t1=58.28 del episodio) coinciden con los márgenes de silencio entre réplicas de recorte.json, sin frases cortadas a media palabra. Tarjeta de cierre correcta: logo 2026 (coincide con la referencia), «By Neogest Lab», «Episodio completo en el perfil», sin URL en pantalla. Texto del post con las 3 líneas (respuesta de Neo / a quién mandarlo / pregunta), 4 hashtags, cierre de prueba gratuita, aviso de IA/ficción y atribución musical, sin «moraleja» ni embudo tipo «comenta X». Título de YouTube «Neo lo resuelve en seco #Shorts» (23 caracteres antes de «#Shorts», sin emoji). El remate se entiende en contexto: Rosa se queja de Felipe, Neo aclara el lío de las faltas dictadas en vez de sumar, y cierra con la frase de la enseñanza sin romper el sentido al sacarlo del episodio.",
   "motivos": [],
-  "fecha": "2026-12-02T16:17:25Z",
+  "fecha": "2026-12-02T17:12:52Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-02T17:10:21+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-02T17:10:21+00:00"
+  "render": "2026-12-02T17:10:21+00:00"
 }
