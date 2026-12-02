@@ -1,24 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 11:25 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-02 11:27 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | -2.9 | R4 |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 1.1 | R4 |
-| 549_jambo_robot_aspirador_billete | rechazada | Creador | 4.1 | ninguna |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | -3.0 | R4 |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 1.0 | R4 |
+| 549_jambo_robot_aspirador_billete | rechazada | Creador | 4.0 | ninguna |
 | rec544_golpe5_cita_previa_medico | rechazada | Creador | 5.5 | ninguna |
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 23.1 | ninguna |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 23.0 | ninguna |
 | 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 24.2 | ESPERA |
-| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 26.1 | ESPERA |
-| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 28.1 | ESPERA |
+| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 26.0 | ESPERA |
+| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 28.0 | ESPERA |
 | 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 31.2 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 33.1 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 33.0 | ESPERA |
 | 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 48.2 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 50.1 | ESPERA |
-| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 52.1 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 50.0 | ESPERA |
+| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 52.0 | ESPERA |
 | 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 55.2 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 57.1 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 57.0 | ESPERA |
 
 ## Acciones de esta pasada
 - (ninguna)

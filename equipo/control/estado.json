@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-02 11:25 UTC",
+ "hora_utc": "2026-12-02 11:27 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 464 min (mínimo 1200))"
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 466 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -110,7 +110,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -2.9,
+   "horas_para_salir": -3.0,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "R4"
   },
@@ -119,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.1,
+   "horas_para_salir": 1.0,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "R4"
   },
@@ -128,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.1,
+   "horas_para_salir": 4.0,
    "motivo": "Marca Neogest Lab visible y repetida en el decorado en múltiples fotogramas distintos (camiseta de Felipe con 'NEOGEST L",
    "regla": "ninguna"
   },
@@ -146,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.1,
+   "horas_para_salir": 23.0,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
    "regla": "ninguna"
   },
@@ -164,7 +164,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.1,
+   "horas_para_salir": 26.0,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -173,7 +173,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 28.1,
+   "horas_para_salir": 28.0,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -191,7 +191,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 33.1,
+   "horas_para_salir": 33.0,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -209,7 +209,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 50.1,
+   "horas_para_salir": 50.0,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -218,7 +218,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 52.1,
+   "horas_para_salir": 52.0,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -236,7 +236,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 57.1,
+   "horas_para_salir": 57.0,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -324,7 +324,7 @@
  ],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 1
+  "aprobadas": 0
  },
  "cola": {
   "neo_futuros": 10,
