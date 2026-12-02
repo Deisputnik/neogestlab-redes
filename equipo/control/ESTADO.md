@@ -1,23 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 08:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 08:16 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | 0.3 | R4 |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 4.3 | ninguna |
-| rec544_golpe5_cita_previa_medico | rechazada | Creador | 8.8 | ninguna |
-| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 12.3 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 3.5 | ESPERA |
-| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 5.3 | ESPERA |
-| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 7.3 | ESPERA |
-| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 10.5 | ESPERA |
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 26.3 | ninguna |
-| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 27.5 | R7 |
-| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 29.3 | R7 |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 31.3 | R7 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 34.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 36.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | 0.2 | R4 |
+| rec542_remate7_derrama_humedad | rechazada | Creador | 4.2 | ninguna |
+| rec544_golpe5_cita_previa_medico | rechazada | Creador | 8.6 | ninguna |
+| 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 12.2 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 3.4 | ESPERA |
+| 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 5.2 | ESPERA |
+| 549_jambo_robot_aspirador_billete | espera_voz | Cuota | 7.2 | ESPERA |
+| 550_jambo_deberes_mates_ia | espera_voz | Cuota | 10.4 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 26.2 | ninguna |
+| 552_jambo_factura_agua_cisterna | sin_render | Supervisor | 27.4 | R7 |
+| 553_jambo_menu_nevera_vacia | sin_render | Supervisor | 29.2 | R7 |
+| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 31.2 | R7 |
+| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 34.4 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 36.2 | ESPERA |
 
 ## Acciones de esta pasada
 - (ninguna)

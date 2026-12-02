@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-02 08:09 UTC",
+ "hora_utc": "2026-12-02 08:16 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 275 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -117,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.3,
+   "horas_para_salir": 0.2,
    "motivo": "Ritmo roto: el recorte dura 16 s y entre t≈3.3s y t≈7.99s hay un plano fijo de la casa por fuera (más de 4 s, más de una",
    "regla": "R4"
   },
@@ -126,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.3,
+   "horas_para_salir": 4.2,
    "motivo": "Vídeo correcto en todo: 18 s (dentro de 15-25 s), 1080x1920, −14.5 LUFS / pico −1.9 dBFS, sin silencios largos, corte li",
    "regla": "ninguna"
   },
@@ -135,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 8.8,
+   "horas_para_salir": 8.6,
    "motivo": "El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t",
    "regla": "ninguna"
   },
@@ -144,7 +145,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 12.3,
+   "horas_para_salir": 12.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -153,7 +154,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 3.5,
+   "horas_para_salir": 3.4,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -162,7 +163,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 5.3,
+   "horas_para_salir": 5.2,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -171,7 +172,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 7.3,
+   "horas_para_salir": 7.2,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -180,7 +181,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 10.5,
+   "horas_para_salir": 10.4,
    "motivo": "gemini: faltan 9 de 9 réplicas del reparto (0 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -189,7 +190,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.3,
+   "horas_para_salir": 26.2,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
    "regla": "ninguna"
   },
@@ -198,7 +199,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 27.5,
+   "horas_para_salir": 27.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -207,7 +208,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 29.3,
+   "horas_para_salir": 29.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -216,7 +217,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 31.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -225,7 +226,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 34.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -234,7 +235,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 36.3,
+   "horas_para_salir": 36.2,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
