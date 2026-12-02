@@ -197,7 +197,9 @@ MUSICA = {"track": "comedia:1", "volume": 0.34, "duck": True, "duckLevel": 0.45}
 # 27/11/2026 (orden del dueño: «mejora la música, de más calidad»): hasta hoy TODOS los episodios llevaban la misma pista (comedia:1).
 # Ahora rota por número de episodio entre las pistas de comedia de la biblioteca del estudio (Pixabay, MP3 a 256 kb/s), así dos episodios
 # seguidos nunca comparten música. "musica" en el episodio sigue mandando si viene.
-PISTAS = ["comedia:1", "comedia:3", "comedia:4", "comedia:2"]
+# 02/12/2026: YouTube (Content ID) reclamó el audio del 550 («Funny Music», Birthday PAPA) y lo bloqueó en todo el mundo. 550 % 4 = 2 → comedia:4,
+# así que esa pista queda fuera de la rotación. Quedan comedia:1-3 (sin reclamaciones conocidas).
+PISTAS = ["comedia:1", "comedia:3", "comedia:2"]
 
 def musica_de(n):
     try:
