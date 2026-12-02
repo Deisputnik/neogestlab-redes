@@ -18,12 +18,12 @@
   },
   "motor": "recorte-ffmpeg",
   "motor_voz": "voz_disenada",
-  "texto": "El golpe: «¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!»\nEpisodio completo en el perfil. Mándaselo a ese de tu casa que siempre lo lía.\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "texto": "El golpe: «¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!»\nMándaselo a ese de tu casa que siempre lo lía.\n¿Cuánto tiempo llevaban caducados los yogures de Rosa?\n#vidadecasa #humornegro #serieeljambo\nEpisodio completo en el perfil.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → enlace en el perfil\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-03T11:30:00+01:00",
   "formula": "Recorte de El Jambo que sabe",
   "_fuentes": [],
   "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
-  "comentario_fijado": "¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "comentario_fijado": "Episodio completo en el perfil de @neogestlab",
   "youtube": {
     "titulo": "«¡Que lo resuelva el Neo» #Shorts",
     "descripcion": "Recorte del episodio «Cuando la nevera es un experimento bacteriológico». Episodio completo en el canal.\nHumor negro de ficción: Rosa intenta colar yogures caducados para cenar, Felipe los defiende, el Pintas pide uno gratis y Neo demuestra que caducaron el año pasado. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
@@ -35,7 +35,7 @@
     "omitir": true
   },
   "facebook": {
-    "texto": "El golpe: «¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!»\nEpisodio completo en el perfil. Compártelo con ese de tu casa que siempre lo lía 😂\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.",
+    "texto": "El golpe: «¡Vaya cueva de piratas! ¡Que lo resuelva el Neo!»\nCompártelo con ese de tu casa que siempre lo lía 😂\n¿Cuánto tiempo llevaban caducados los yogures de Rosa?\nEpisodio completo en el perfil.",
     "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
   },
   "tiktok": {
@@ -50,7 +50,7 @@
       8
     ]
   },
-  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).\n2026-12-02T16:10:27Z Creador (API): Arreglado solo texto/metadata, sin tocar vídeo ni recorte:\n\n1. Línea 3 de Instagram y Facebook: sustituida la pregunta de participación (\"¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre\", embudo tipo encuesta) por una pregunta ligada al golpe que se contesta con una idea concreta (\"¿Cuánto tiempo llevaban caducados los yogures de Rosa?\"), apoyada en el dato que ya figuraba en la descripción de YouTube del propio post (yogures caducados). No invento cifra: no doy un número exacto porque no está verificado en el post, dejo la pregunta abierta a la propia escena del vídeo en vez de inventar un dato.\n2. Línea 2 separada: ahora es solo \"a quién mandárselo\" / \"compártelo con\"; \"Episodio completo en el perfil\" se ha movido fuera de la línea 2, como línea aparte tras los hashtags, igual en Instagram y Facebook.\n3. Comentario fijado: ya no repite la pregunta del post; ahora solo aporta el recordatorio de episodio completo en el perfil.\n4. Texto visible de Instagram: quitada la URL con parámetros de tracking (?app=...&src=...) del cierre; el cierre fijo queda limpio (\"enlace en el perfil\"), conforme a la regla de no mostrar la URL en pantalla/texto de Instagram. En Facebook el enlace con tracking se mantiene SOLO en el campo \"comentario\" (primer comentario), que es donde corresponde según la directiva, no en el texto del post.\n5. YouTube y tiktok no tocados (no estaban entre los motivos).\n\nPendiente de vídeo: nada, los motivos eran todos de texto/metadata; el vídeo y audio ya estaban marcados como correctos por Calidad.",
   "renderizado": "2026-12-02T04:39:07+00:00",
   "asset": "rec547_golpe5_menu_semanal_caducado.mp4",
   "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec547_golpe5_menu_semanal_caducado.mp4"
