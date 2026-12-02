@@ -1,0 +1,56 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_disenada",
+  "texto": "Así empieza: cuando la nevera es un experimento bacteriológico\nEpisodio completo en el perfil. Mándaselo a ese de tu casa que siempre lo lía.\n¿Quién se comerá el yogur caducado hace tres meses? Contesta con una palabra.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-03T13:30:00+01:00",
+  "formula": "Recorte de El Jambo que sabe",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién se comerá el yogur caducado hace tres meses? Contesta con una palabra. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "La nevera es un experimento bacteriológico #Shorts",
+    "descripcion": "Recorte del episodio «Cuando la nevera es un experimento bacteriológico». Episodio completo en el canal.\nHumor negro de ficción: Rosa intenta colar yogures caducados para cenar, Felipe los defiende, el Pintas pide uno gratis y Neo demuestra que caducaron el año pasado. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "casa",
+      "familia"
+    ]
+  },
+  "facebook": {
+    "texto": "Así empieza: cuando la nevera es un experimento bacteriológico\nEpisodio completo en el perfil. Compártelo con ese de tu casa que siempre lo lía 😂\n¿Quién se comerá el yogur caducado hace tres meses? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook",
+    "omitir": true
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec547_gancho0_menu_semanal_caducado.mp4"
+  },
+  "recorte": {
+    "episodio": "547_jambo_menu_semanal_caducado",
+    "tramo": "gancho",
+    "clave": "547_jambo_menu_semanal_caducado:gancho:0",
+    "escenas": [
+      0,
+      2
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec547_gancho0_menu_semanal_caducado.mp4",
+  "renderizado": false
+}

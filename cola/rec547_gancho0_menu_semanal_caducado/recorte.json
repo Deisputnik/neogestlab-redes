@@ -1,0 +1,48 @@
+{
+  "episodio": "547_jambo_menu_semanal_caducado",
+  "tramo": "gancho",
+  "clave": "547_jambo_menu_semanal_caducado:gancho:0",
+  "lo": 0,
+  "hi": 2,
+  "ini_s": 0.0,
+  "fin_s": 13.68,
+  "hook": "",
+  "medidas": {
+    "lufs": -14.1,
+    "pico_dbfs": -1.5,
+    "duracion_s": 16.01,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 13.68
+  },
+  "generado": "2026-12-02T02:13:26+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe Lotas, hoy cenamos este yogur de fresa!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.02
+    },
+    {
+      "idx": 1,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Hostia, Rosa! ¡Eso caducó antes de la pandemia!",
+      "risa": false,
+      "t0": 4.78,
+      "t1": 7.72
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Manda huevos, Sindy! El estómago lo digiere todo con fe.",
+      "risa": false,
+      "t0": 8.56,
+      "t1": 13.38
+    }
+  ]
+}
