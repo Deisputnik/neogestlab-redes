@@ -85,6 +85,7 @@ Detalle por red y bucle de monetización: `equipo/serie_jambo.md` (§6, §11, §
 - **Pronunciación:** «Aj» = «Ajota» de corrido; «Excel» = «Éxcel». Cifras en letra, sin palabras en inglés ni «IA» en la voz, nunca un nombre propio como primera palabra (whisper falla).
 - **Voz limpia, sin eco ni reverb:** una frase por archivo, silenceremove −45 dB, 48 kHz, highpass 70 Hz, compresor 2,5:1; música a 0,6 con ducking; máster −14 LUFS, pico real −1 dB.
 - **Música** en primer plano, sin tapar la voz: Kevin MacLeod («Música: "<título>" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0») o biblioteca Pixabay; nada de licencia dudosa. No repetir pista en episodios seguidos.
+- **PISTA PROHIBIDA (orden del dueño 02/12/2026):** la pista `comedia:4` de la biblioteca del estudio (`887b8e76b_musica-comedia-4.mp3`, YouTube la detecta como «Funny Music» de Birthday PAPA) está prohibida en TODAS las redes y formatos: Content ID bloqueó en todo el mundo el 550 en YouTube. Ningún episodio, recorte ni promo puede llevarla, ni por rotación ni por el campo `musica`. Si YouTube reclama otra pista, se añade a `PISTAS_PROHIBIDAS` (`herramientas/estudio/gen_episodios.py`) y a esta lista el mismo día.
 - PROHIBIDA la voz del dueño y sus clones. Retirados Chatterbox, MeloTTS, Kokoro, Pocket TTS y Piper.
 
 ## 7. Retención y borrado

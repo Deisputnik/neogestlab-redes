@@ -197,13 +197,28 @@ MUSICA = {"track": "comedia:1", "volume": 0.34, "duck": True, "duckLevel": 0.45}
 # 27/11/2026 (orden del dueño: «mejora la música, de más calidad»): hasta hoy TODOS los episodios llevaban la misma pista (comedia:1).
 # Ahora rota por número de episodio entre las pistas de comedia de la biblioteca del estudio (Pixabay, MP3 a 256 kb/s), así dos episodios
 # seguidos nunca comparten música. "musica" en el episodio sigue mandando si viene.
-PISTAS = ["comedia:1", "comedia:3", "comedia:4", "comedia:2"]
+# 02/12/2026: YouTube (Content ID) reclamó el audio del 550 («Funny Music», Birthday PAPA) y lo bloqueó en todo el mundo. 550 % 4 = 2 → comedia:4,
+# así que esa pista queda fuera de la rotación. Quedan comedia:1-3 (sin reclamaciones conocidas).
+PISTAS = ["comedia:1", "comedia:3", "comedia:2"]
+
+# PISTAS PROHIBIDAS (reclamación de Content ID en YouTube, 02/12/2026): nunca se usan, ni por rotación ni por "musica" del episodio.
+PISTAS_PROHIBIDAS = {"comedia:4"}
 
 def musica_de(n):
     try:
-        return {**MUSICA, "track": PISTAS[int(n) % len(PISTAS)]}
+        m = {**MUSICA, "track": PISTAS[int(n) % len(PISTAS)]}
     except ValueError:
-        return dict(MUSICA)
+        m = dict(MUSICA)
+    return m
+
+def musica_final(n, ep):
+    """Música de rotación + la que pida el episodio, salvo que sea una pista prohibida (entonces manda la de rotación)."""
+    base = musica_de(n)
+    pedida = ep.get("musica") or {}
+    m = {**base, **pedida}
+    if m.get("track") in PISTAS_PROHIBIDAS:
+        m["track"] = base["track"]
+    return m
 
 def promo_empresa():
     # 3 s de promo de la empresa y sus aplicaciones entre los créditos y el plano final de la casa (orden del dueño
@@ -321,14 +336,14 @@ async def main():
             else: cie = []
             corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
             for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
-            spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": {**musica_de(n), **(ep.get("musica") or {})}, "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
+            spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                       "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc}
             json.dump(spec_c, open(f"{OUT}/{n}_corto.json", "w"), ensure_ascii=False)
             print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
         else:
             print(n, "corto: NO generado (falta gancho o remate en el guion)")
         scenes.append(promo_empresa())   # último plano: la promo (sin casa de cierre desde el 27/11 noche)
-        spec = {"version": 1, "format": "9:16", "fps": 30, "music": {**musica_de(n), **(ep.get("musica") or {})}, "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
+        spec = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
                 **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas", f"· Neo ElevenLabs: {ELEVEN_CHARS} caracteres (renderizar con --final)" if NEO_ELEVEN else "· Neo con voz de respaldo (NEO_VOZ)")
