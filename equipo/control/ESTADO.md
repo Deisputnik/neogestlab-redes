@@ -1,27 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 12:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 13:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec541_gancho0_termostato_invierno | rechazada | Creador | -3.7 | R4 |
-| rec542_remate7_derrama_humedad | rechazada | Creador | 0.3 | R4 |
-| 549_jambo_robot_aspirador_billete | rechazada | Creador | 3.3 | ninguna |
-| rec544_golpe5_cita_previa_medico | rechazada | Creador | 4.8 | ninguna |
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 22.3 | ninguna |
-| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 23.5 | ESPERA |
-| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 25.3 | ESPERA |
-| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 27.3 | ESPERA |
-| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 30.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 32.3 | ESPERA |
-| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 47.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 49.3 | ESPERA |
-| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 51.3 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 54.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 56.3 | ESPERA |
+| rec541_gancho0_termostato_invierno | rechazada | Creador | -4.7 | R4 |
+| rec542_remate7_derrama_humedad | rechazada | Creador | -0.7 | R4 |
+| 549_jambo_robot_aspirador_billete | rechazada | Creador | 2.3 | ninguna |
+| rec544_golpe5_cita_previa_medico | rechazada | Creador | 3.8 | ninguna |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 21.3 | ninguna |
+| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 22.5 | ESPERA |
+| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 24.3 | ESPERA |
+| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 26.3 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 29.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 31.3 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 46.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 48.3 | ESPERA |
+| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 50.3 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 53.5 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 55.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-02T12:09:48Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-02T09:01:32Z · R12 · reprogramar 557_jambo_bote_cumpleanos_concha · movida: 2026-12-02T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
