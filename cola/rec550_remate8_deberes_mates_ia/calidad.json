@@ -1,11 +1,8 @@
 {
-  "aprobado": false,
-  "nota": 84,
-  "motivos": [
-    "El vídeo cumple todo lo técnico del recorte: 15.22 s, 1080x1920, -14.5 LUFS, pico -1.59 dBFS, sin silencios largos, gancho en el fotograma 0, cortes en silencio entre réplicas (no cortan palabras), tarjeta de cierre correcta (logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil', sin URL en pantalla) y el golpe se entiende y hace gracia fuera de contexto.",
-    "El texto del post de Instagram (post.texto, se publica porque compartir_en_feed=true y no lleva 'omitir') termina con la frase fija 'Pide tu prueba gratuita...' pero le sigue pegada una URL completa con parámetros de tracking (https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram). En Instagram el enlace no va en el texto del post (biblia §11.2-11.3: el enlace se gestiona por 'enlace en el perfil'); esa URL visible en el pie no corresponde al formato vigente y descoloca el cierre fijo."
-  ],
-  "como_arreglarlo": "CREADOR: en post.json, quitar la URL tras la frase 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' del campo texto (Instagram); dejar la frase sola, sin enlace visible, igual que ya hace correctamente el bloque facebook (donde el enlace va en comentario, no en texto). No hace falta tocar vídeo ni audio, solo el texto del post.",
-  "fecha": "2026-12-02T16:10:32Z",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Recorte de 15.22 s, 1080x1920, -14.5 LUFS / pico -1.59 dBFS, sin silencios largos. Gancho con título grande desde el fotograma 0. Cortes coinciden con los márgenes de silencio entre réplicas (recorte.json vs ffprobe), sin frases cortadas a media palabra. Tarjeta de cierre correcta: logo 2026, «By Neogest Lab», «Episodio completo en el perfil», sin URL en pantalla. Texto del post con las 3 líneas, hashtags, cierre de prueba gratuita, aviso IA y música, sin «moraleja» ni embudo. Título de YouTube dentro de 45 caracteres antes de «#Shorts». El remate se entiende en contexto (Rosa se queja de Felipe, Neo aclara el lío de las faltas, cierre con la frase de la enseñanza).",
+  "motivos": [],
+  "fecha": "2026-12-02T16:17:25Z",
   "revisor": "Calidad (API)"
 }
