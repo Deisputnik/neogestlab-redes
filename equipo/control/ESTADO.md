@@ -1,12 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-02 06:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-02 06:11 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec541_gancho0_termostato_invierno | rechazada | Creador | 2.3 | ninguna |
 | rec542_remate7_derrama_humedad | rechazada | Creador | 6.3 | ninguna |
-| rec544_golpe5_cita_previa_medico | rechazada | Creador | 10.8 | ninguna |
+| rec544_golpe5_cita_previa_medico | rechazada | Creador | 10.7 | ninguna |
 | 551_jambo_paquete_vecino_misterioso | sin_render | Supervisor | 14.3 | R7 |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 5.5 | ESPERA |
 | 548_jambo_tupper_lentejas_congelador | espera_voz | Cuota | 7.3 | ESPERA |

@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-02 06:09 UTC",
+ "hora_utc": "2026-12-02 06:11 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -134,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 10.8,
+   "horas_para_salir": 10.7,
    "motivo": "El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t",
    "regla": "ninguna"
   },
