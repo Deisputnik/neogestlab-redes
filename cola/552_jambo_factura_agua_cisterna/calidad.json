@@ -1,12 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio de guion ANTIGUO evaluado con estándar v10 + FORMATO VIGENTE (sin bloqueos V1-V7, que no aplican a esta versión). Vídeo 1080x1920, 60.6 s, -14.19 LUFS, pico -1.46 dB, sin silencios largos detectados. Apertura en frío correcta: fotograma 0.3s con el título fijo \"CUANDO EL CUÑADO ARREGLA LA CISTERNA\" sobre la escena del lío, sin plano de casa al abrir ni al cerrar. Cierre: remate de Neo con la enseñanza en pantalla (sin la palabra \"moraleja\") seguido de tarjeta de marca (logo 2026 completo: N de circuitos, NEOGESTLAB, lema, By Neogest Lab, prueba gratuita), coincide con la referencia oficial. Insignia superior derecha correcta en todos los fotogramas. Registro cumplido: Felipe y Rosa muy vulgares (\"¡Coño, Rosa!\", \"aquí el agua se suda\"), Conchaquetón como gorrón (\"Dame diez pelas\"), Neo único culto en el remate. Hay giro claro (la fuga era el apaño de cinta de Felipe, no una tubería rota) y nombre completo dicho en diálogo (\"Concha Quetón\"). motor_voz voz_disenada y voz_neo elevenlabs, correctos. control_audio.json marca discrepancias ('coño'→mal transcrito, 'ah' añadido) que son jerga/tacos e interjecciones que Whisper no transcribe bien: no se consideran error de voz según el criterio vigente. Texto del post con las 3 líneas requeridas (situación/destinatario/pregunta con respuesta de una palabra), 3 hashtags, cierre fijo de prueba gratuita presente, sin embudo prohibido; Facebook con el enlace en comentario aparte, correcto.",
+  "comentario": "Episodio de guion ANTIGUO evaluado con estándar v10 + FORMATO VIGENTE (bloqueos V1-V7 no aplican a esta versión). Vídeo 1080x1920, 60.6 s, -14.19 LUFS, pico -1.46 dB, sin silencios largos. Apertura en frío correcta: fotograma 0.3s muestra directamente la escena del lío con el título fijo \"CUANDO EL CUÑADO ARREGLA LA CISTERNA\", sin plano de casa al abrir; cierre con remate de Neo y tarjeta de marca, sin casa al final. Marca: insignia superior derecha y tarjeta de cierre coinciden con el logo oficial 2026 de referencia (N de circuitos, NEOGESTLAB, lema, By Neogest Lab, prueba gratuita); sin logo NL neón. Registro cumplido: Felipe y Rosa muy vulgares (\"¡Coño, Rosa!\", tacos), Conchaquetón como gorrón (\"Dame diez pelas\"), Neo único culto en el remate. Giro claro (la fuga era el apaño de cinta de Felipe, no una tubería rota) y nombre completo dicho en diálogo (\"Concha Quetón\"). Enseñanza final sin la palabra \"moraleja\" ni en voz ni en pantalla. motor_voz voz_disenada y voz_neo elevenlabs, correctos. Discrepancias de control_audio.json (interjecciones y tacos mal transcritos por Whisper: \"coño\", \"ah\", \"mio\", \"ni\", \"lo\") son jerga que Whisper no transcribe bien, no error de voz según criterio vigente. Texto del post con 3 líneas correctas (situación/destinatario/pregunta de una palabra), 3 hashtags, cierre fijo de prueba gratuita, sin embudo prohibido; Facebook con enlace en comentario aparte. Sin motivos de rechazo.",
   "motivos": [],
-  "fecha": "2026-12-03T08:22:34Z",
+  "fecha": "2026-12-03T09:14:47Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-03T09:12:53+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-03T09:12:53+00:00"
+  "render": "2026-12-03T09:12:53+00:00"
 }
