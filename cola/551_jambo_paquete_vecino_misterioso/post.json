@@ -19,7 +19,7 @@
   "motor": "estudio-actions",
   "motor_voz": "voz_disenada",
   "texto": "Cuando te dejan el paquete del vecino\nMándaselo al vecino que ya sabes.\n¿Qué contiene la misteriosa caja abandonada en el descansillo? Contesta con una palabra.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
-  "cuando": "2026-12-04T12:40:00+01:00",
+  "cuando": "2026-12-03T13:39:55+01:00",
   "formula": "El Jambo que sabe v5.3",
   "_fuentes": [],
   "_comprobado": "Episodio de humor sin cifras verificables; el giro es de ficción.",
@@ -38,7 +38,7 @@
     "texto": "Cuando te dejan el paquete del vecino\nCompártelo con el vecino que ya sabes 😂\n¿Qué contiene la misteriosa caja abandonada en el descansillo? Contesta con una palabra.",
     "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
   },
-  "renderizado": false,
+  "renderizado": "2026-12-03T10:43:31+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_cuando_original": "2026-12-02T21:30:00+01:00",
   "_reprogramado": {
@@ -47,10 +47,13 @@
     "de": "2026-12-02T21:30:00+01:00",
     "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/551_jambo_paquete_vecino_misterioso.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/551_jambo_paquete_vecino_misterioso_corto.mp4"
   },
   "_duracion_s": 53.6,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2026-12-04T12:40:00+01:00",
+  "relevo_hueco": "08:30",
+  "asset": "551_jambo_paquete_vecino_misterioso.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/551_jambo_paquete_vecino_misterioso.mp4"
 }
