@@ -1,51 +1,23 @@
 {
- "hora_utc": "2026-12-03 12:53 UTC",
+ "hora_utc": "2026-12-03 12:56 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-03T12:53:10Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-03T12:56:39Z",
+   "regla": "R12",
+   "accion": "reprogramar 565_jambo_decimo_gordo_compartido_lavadora",
    "piezas": [
     "565_jambo_decimo_gordo_compartido_lavadora"
    ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-03T12:53:10Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-03T12:53:10Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
+   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-03T10:09:15Z",
-   "regla": "R12",
-   "accion": "reprogramar 546_jambo_devolucion_paquete_ropa",
-   "piezas": [
-    "546_jambo_devolucion_paquete_ropa"
-   ],
-   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-05T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
   {
    "hora": "2026-12-03T10:41:47Z",
    "regla": "R4",
@@ -131,6 +103,15 @@
     "recortes: 2 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T12:56:39Z",
+   "regla": "R12",
+   "accion": "reprogramar 565_jambo_decimo_gordo_compartido_lavadora",
+   "piezas": [
+    "565_jambo_decimo_gordo_compartido_lavadora"
+   ],
+   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
   }
  ],
  "sin_solucion_auto": [],
@@ -150,7 +131,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.2,
+   "horas_para_salir": -0.3,
    "motivo": "Audio: la locución generada no coincide con el guion en dos frases clave, y no es jerga tipo 'illo/pa' que Whisper ignor",
    "regla": "R4"
   },
@@ -177,25 +158,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.8,
+   "horas_para_salir": 5.7,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 7.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.8,
+   "horas_para_salir": 22.7,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -209,11 +181,20 @@
    "regla": "ESPERA"
   },
   {
+   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 26.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
    "pieza": "558_jambo_cuenta_cena_partes_iguales",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.8,
+   "horas_para_salir": 29.7,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -231,7 +212,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 46.8,
+   "horas_para_salir": 46.7,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -258,7 +239,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 53.8,
+   "horas_para_salir": 53.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -294,21 +275,21 @@
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:12+00:00",
-   "pasadas": 30,
+   "pasadas": 36,
    "vencida_h": 0
   },
   {
    "pieza": "558_jambo_cuenta_cena_partes_iguales",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-02T10:11:40+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
    "pieza": "559_jambo_wifi_vecino",
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-02T10:11:42+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
@@ -322,7 +303,7 @@
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-03T11:10:56+00:00",
-   "pasadas": 1,
+   "pasadas": 3,
    "vencida_h": 0
   }
  ],
@@ -333,9 +314,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 6,
-  "montadas": [
-   "565_jambo_decimo_gordo_compartido_lavadora"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -456,6 +435,13 @@
    "de": "2026-12-03T21:30:00+01:00",
    "a": "2026-12-04T12:40:00+01:00",
    "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-03T12:56:39Z",
+   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
+   "de": "2026-12-03T21:30:00+01:00",
+   "a": "2026-12-04T16:30:00+01:00",
+   "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   }
  ],
  "capacidad_voz": {
@@ -514,9 +500,7 @@
   "pendientes": {
    "episodios_con_voz_pendiente": 10,
    "peticiones_pendientes": 35.0,
-   "fuera_de_capacidad": [
-    "565_jambo_decimo_gordo_compartido_lavadora"
-   ]
+   "fuera_de_capacidad": []
   }
  },
  "ultima": {
