@@ -1,12 +1,12 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 09:11 UTC · 12 piezas paradas.
+Actualizado: 2026-12-03 09:13 UTC · 14 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Creador 2, Cuota 6, Supervisor 2
+Por rol: Calidad 2, Creador 2, Cuota 6, Supervisor 4
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| sale en < 24 h | 552_jambo_factura_agua_cisterna | 2026-12-03T10:17:09+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 24 h | 552_jambo_factura_agua_cisterna | 2026-12-03T10:19:55+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 24 h | rec547_golpe5_menu_semanal_caducado | 2026-12-03T11:30:00+01:00 | rechazada | Creador | Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde el fotograma 0, tarjeta de cierre con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil' sin URL): esto NO es motivo de rechaz | CREADOR: reescribir solo el texto del post (no hace falta tocar vídeo ni recorte): línea 1 = situación/gancho (ya vale: 'El golpe: ...'); línea 2 = solo a quién mandárselo (sin mezclar 'Episodio completo en el perfil', que puede ir después del cierre o quitars |
 | sale en < 24 h | 553_jambo_menu_nevera_vacia | 2026-12-03T14:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 24 h | rec550_golpe5_deberes_mates_ia | 2026-12-03T15:30:00+01:00 | rechazada | Creador | El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos; gancho con título grande desde el fotograma 0; el corte coincide con los tiempos de recorte.json (28.62-44.02s) sin cortar palabras a medi | CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible que sigue a la frase de cierre. Dejar únicamente: 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' (sin flecha ni enlace). El enlace de /s |
@@ -18,3 +18,5 @@ Por rol: Calidad 2, Creador 2, Cuota 6, Supervisor 2
 | sale en < 72 h | 557_jambo_bote_cumpleanos_concha | 2026-12-04T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 558_jambo_cuenta_cena_partes_iguales | 2026-12-04T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-04T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| sale en < 72 h | 560_jambo_paquete_firmado_portal | 2026-12-05T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
