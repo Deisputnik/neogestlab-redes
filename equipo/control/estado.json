@@ -1,41 +1,32 @@
 {
- "hora_utc": "2026-12-03 10:46 UTC",
+ "hora_utc": "2026-12-03 11:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-03T10:46:42Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-03T11:09:21Z",
+   "regla": "R12",
+   "accion": "reprogramar 564_jambo_taladro_vecino_ruido_portal",
    "piezas": [
     "564_jambo_taladro_vecino_ruido_portal"
    ],
-   "resultado": "montado"
+   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-03T11:09:21Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 98 min (mínimo 120))"
+  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-03T08:09:23Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-03T09:08:59Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "560_jambo_paquete_firmado_portal"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-03T09:08:59Z",
    "regla": "R6",
@@ -110,6 +101,24 @@
     "564_jambo_taladro_vecino_ruido_portal"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-03T11:09:21Z",
+   "regla": "R12",
+   "accion": "reprogramar 564_jambo_taladro_vecino_ruido_portal",
+   "piezas": [
+    "564_jambo_taladro_vecino_ruido_portal"
+   ],
+   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-03T11:09:21Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -120,25 +129,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.3,
+   "horas_para_salir": -0.7,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
    "regla": "R4"
   },
   {
    "pieza": "551_jambo_paquete_vecino_misterioso",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.9,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 1.5,
+   "motivo": "Audio: la locución generada no coincide con el guion en dos frases clave, y no es jerga tipo 'illo/pa' que Whisper ignor",
+   "regla": "R4"
   },
   {
    "pieza": "rec550_golpe5_deberes_mates_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.7,
+   "horas_para_salir": 3.3,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "ninguna"
   },
@@ -147,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.7,
+   "horas_para_salir": 4.3,
    "motivo": "",
    "regla": "ninguna"
   },
@@ -156,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.9,
+   "horas_para_salir": 7.5,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "ninguna"
   },
@@ -164,8 +173,8 @@
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "tipo": "sin_render",
    "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 9.7,
+   "urgencia": 1,
+   "horas_para_salir": 24.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -174,25 +183,16 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
-  },
-  {
-   "pieza": "557_jambo_bote_cumpleanos_concha",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 28.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "558_jambo_cuenta_cena_partes_iguales",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.9,
+   "horas_para_salir": 31.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -201,7 +201,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 33.7,
+   "horas_para_salir": 33.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -210,7 +210,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.9,
+   "horas_para_salir": 48.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -219,7 +219,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.7,
+   "horas_para_salir": 50.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -228,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.7,
+   "horas_para_salir": 52.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -237,7 +237,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 55.9,
+   "horas_para_salir": 55.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -246,20 +246,19 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 57.7,
+   "horas_para_salir": 57.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
  ],
  "piezas": {
-  "paradas": 15,
+  "paradas": 14,
   "por_tipo": {
    "espera_voz": 5,
-   "rechazada": 4,
-   "sin_nota": 2,
+   "rechazada": 5,
    "sin_render": 4
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -306,9 +305,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 7,
-  "montadas": [
-   "564_jambo_taladro_vecino_ruido_portal"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -422,6 +419,13 @@
    "de": "2026-12-03T21:30:00+01:00",
    "a": "2026-12-05T21:30:00+01:00",
    "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-03T11:09:21Z",
+   "pieza": "564_jambo_taladro_vecino_ruido_portal",
+   "de": "2026-12-03T21:30:00+01:00",
+   "a": "2026-12-04T12:40:00+01:00",
+   "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   }
  ],
  "capacidad_voz": {
@@ -480,16 +484,14 @@
   "pendientes": {
    "episodios_con_voz_pendiente": 9,
    "peticiones_pendientes": 31.0,
-   "fuera_de_capacidad": [
-    "564_jambo_taladro_vecino_ruido_portal"
-   ]
+   "fuera_de_capacidad": []
   }
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
   "R4:ciclo.yml": "2026-12-03T10:41:47Z",
   "R7:render_episodios.yml": "2026-12-03T10:41:47Z",
-  "R8:guionista_gemini.yml": "2026-12-02T11:09:51Z",
+  "R8:guionista_gemini.yml": "2026-12-03T11:09:21Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-03T07:09:14Z",
   "R11:render_recortes.yml": "2026-12-03T10:41:47Z"
