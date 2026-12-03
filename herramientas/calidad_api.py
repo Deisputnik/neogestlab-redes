@@ -552,7 +552,7 @@ FORMATO_VIGENTE = (
     "(slug con 'jambo', guion con set 'salon') son sitcom de barrio de 45-70 s. Los límites de 20, 25, 30 o 35 s de las órdenes "
     "del 13/11 y 15/11 y el Jambo de oficina de 15-25 s están DERROGADOS: nunca rechaces un episodio de 45-70 s por duración, "
     "y las lecciones antiguas de 502-515 que citan 20 s no valen. Desde el 27/11 noche hay APERTURA EN FRÍO: el vídeo empieza en el lío (escena del gancho con un título grande ≤ 10 palabras "
-    "desde el fotograma 0), luego 1,6 s de la casa por fuera sin texto, y termina con el remate de Neo y la promo de 3 s, SIN plano de "
+    "desde el fotograma 0), luego el primer golpe y a continuación 1,6 s de la casa por fuera con el título del capítulo (desde el 04/12/2026; los episodios anteriores la llevan justo tras el gancho y también valen), y termina con el remate de Neo y la promo de 3 s, SIN plano de "
     "casa al cierre. Rechaza el episodio producido desde el 28/11 que abra con la casa o con un texto que no sea la situación; lo "
     "renderizado antes con casa al abrir y cerrar no se rechaza por eso. Evalúa además (orden del dueño 22/11): "
     "todos hablan con vocabulario vulgar/choni de barrio y tacos comunes; Neo es el ÚNICO culto y habla con respeto; los demás MUY mal hablados y muy vulgares (no un taco suelto), Felipe Lotas como cuñado enterado y Jambo Reseco como gorrón caradura (orden del dueño 22/11 noche); humor negro "
