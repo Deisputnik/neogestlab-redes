@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Shorts» (máximo 45). Es el único fallo mecánico claro.",
+    "El golpe final del gancho (Concha diciendo «tu tarta… eso lo arreglamos la semana que viene») queda poco inteligible sin ver el resto del episodio: no se entiende qué pasó con el dinero del bote ni por qué tiene gracia la frase de Concha fuera de contexto. Al ser un gancho que remite al perfil esto es tolerable como intriga, pero resta claridad y hace que la pieza no llegue a un 90 sólido."
+  ],
+  "como_arreglarlo": "Solo hace falta tocar texto (lo hace creador_api.yml): acortar el título de YouTube a ≤45 caracteres antes de « #Shorts», p. ej. «Organizan un bote para un regalo» (33) o «Así empieza: el bote para un regalo» (36). El vídeo (1080x1920, 16.83s, -14.57 LUFS, pico -1.35 dBFS, gancho en fotograma 0, cortes en silencio entre réplicas, tarjeta de cierre con isotipo 2026 correcto) no requiere rehacerse.",
+  "fecha": "2026-12-03T18:41:01Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-03T18:09:59+00:00"
+}

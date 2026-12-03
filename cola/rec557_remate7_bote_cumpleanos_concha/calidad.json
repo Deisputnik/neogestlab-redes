@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 84,
+  "motivos": [
+    "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.59 LUFS / pico -1.5 dBFS, sin silencios largos, gancho en pantalla desde el fotograma 0, cortes en silencio entre réplicas (no parte palabras), tarjeta de cierre correcta (logo oficial 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil', sin URL).",
+    "Texto del post de Instagram pega una URL larga con parámetros de tracking (?app=gestion-integral-7d&src=instagram) justo después de la frase fija de prueba gratuita, convirtiendo el pie en un enlace de campaña visible en vez de remitir al perfil/bio; no sigue el formato limpio de 3 líneas + hashtags + cierre fijo + avisos que exige la biblia §11/B6.",
+    "El texto mezcla además una pregunta de producto ('¿Te ha pasado a ti? Contesta sí o no.') con una frase de envío en la misma línea 2, cuando el formato pide línea 2 = a quién mandárselo y línea 3 = pregunta que se contesta con una cifra, por separado y más claras."
+  ],
+  "como_arreglarlo": "CREADOR: solo hay que tocar post.json (texto de Instagram), no el vídeo. Quitar la URL completa con parámetros de tracking del cuerpo del texto y dejar la frase fija tal cual: «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» (el enlace va en el perfil/bio, no como URL pegada en el pie). Separar bien las 3 líneas: 1) situación/colectivo, 2) a quién mandárselo, 3) pregunta que se responde con una cifra o palabra sencilla, dejando los avisos de IA/música y hashtags después, sin mezclar la pregunta y la frase de envío en la misma línea.",
+  "fecha": "2026-12-03T18:41:03Z",
+  "revisor": "Calidad (API)"
+}
