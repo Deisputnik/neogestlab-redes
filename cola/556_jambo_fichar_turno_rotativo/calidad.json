@@ -1,0 +1,13 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un solo taco ni usan vocabulario vulgar/choni en todo el guion; hablan igual de 'correcto' que Neo, que debe ser el único culto. No es que falte un taco suelto: es ausencia total de vulgaridad en los 4 personajes.",
+    "Sin humor negro real: el giro (Concha vendió su turno por un bocadillo rancio) es anécdota costumbrista, no un golpe de frialdad/humor negro como exige el formato.",
+    "Diálogos que suenan a IA / de folleto: 'El convenio aprueba este cambio de forma totalmente automática' y frases similares no las diría nadie de un bar de barrio; suena a redactado por máquina, lo que limita la nota máxima a 89.",
+    "Jambo Reseco apenas aparece (una sola línea breve) y no se comporta como gorrón caradura, solo se queja del turno; no cumple el perfil exigido por la orden del 22/11 noche."
+  ],
+  "como_arreglarlo": "CREADOR: reescribir el guion (texto de las escenas, no el vídeo) metiendo tacos y jerga choni reales en las réplicas de Rosa, Concha, Felipe y Sindy (dejando a Neo como único hablante culto), sustituir las frases de 'folleto' (ej. 'el convenio aprueba este cambio de forma totalmente automática') por algo que diría alguien en un bar, añadir un golpe de humor negro frío real, y dar a Jambo Reseco una línea de gorrón caradura con más peso. Después re-renderizar con render_episodios.yml y volver a pasar por calidad.",
+  "fecha": "2026-12-03T08:22:39Z",
+  "revisor": "Calidad (API)"
+}
