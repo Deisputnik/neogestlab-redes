@@ -1,11 +1,8 @@
 {
-  "aprobado": false,
-  "nota": 84,
-  "motivos": [
-    "El recorte inserta un plano de la casa por fuera (~t=4.4s a 8.4s, unos 2s) entre la escena 0 (Rosa) y la escena 1 (Felipe) del tramo de gancho. En un recorte de solo 15,3s de contenido (regla: 15-25s, directo al grano, sin apertura en frío completa), casi 2s de plano de transición sin diálogo ni gancho es tiempo muerto que rompe el ritmo y resta urgencia justo después del primer golpe (rechazo de ritmo muerto, bloqueo B5/estándar v8 aplicado a este formato corto).",
-    "El propio recorte.json declara escenas 0 y 2 (gancho+remate), pero el vídeo renderizado incluye un plano adicional de casa que no figura como escena de diálogo del tramo: no es coherente con lo que el generador dice haber recortado."
-  ],
-  "como_arreglarlo": "CREADOR: regenerar el recorte con herramientas/recortes.py ajustando el corte para que no incluya el inserto de casa entre la escena 0 y la escena 1 (o recortar ese segmento con ffmpeg antes de concatenar), de forma que el tramo de gancho vaya directo del golpe de Rosa a la respuesta de Felipe sin plano muerto en medio. Mantener los mismos audios/voces (no se regraba nada). El resto (audio, marca, cierre, texto del post, título YouTube) está correcto y no hace falta tocarlo.",
-  "fecha": "2026-12-03T16:10:01Z",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Recorte de 17.68s (1080x1920) del episodio 553 cumple todos los puntos exigidos para recortes: gancho con título grande desde el fotograma 0 (\"CUANDO SOLO HAY SALSAS EN LA NEVERA\"), audio a -14.52 LUFS / pico -1.39 dBFS sin silencios largos, corte limpio entre réplicas (empieza en t0=0.0 de Rosa y termina justo tras el remate de Sindy en t1=15.0, sin cortar palabras), tarjeta de cierre correcta con logo oficial 2026, \"By Neogest Lab\" y \"Episodio completo en el perfil\" sin URL en pantalla. El texto del post sigue la estructura de 3 líneas + hashtags + cierre de prueba gratuita + aviso de IA, sin \"moraleja\" ni embudos prohibidos. Título de YouTube (42 caracteres antes de \" #Shorts\") dentro del límite y sin emoji. El chiste de Sindy (humor negro sobre comida caducada) se sostiene solo, con gancho-remate claro incluso fuera del episodio completo.",
+  "motivos": [],
+  "fecha": "2026-12-03T16:11:10Z",
   "revisor": "Calidad (API)"
 }
