@@ -1,30 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 13:56 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 14:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -3.4 | R4 |
-| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -1.3 | R4 |
-| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 0.6 | R4 |
-| 555_jambo_deberes_colegio_ia | rechazada | Creador | 1.6 | R4 |
-| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 4.7 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 21.7 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 23.6 | ESPERA |
-| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 25.6 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 28.7 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 30.6 | ESPERA |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 45.7 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 47.6 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 49.6 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 52.7 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 54.6 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -3.7 | R4 |
+| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -1.5 | R4 |
+| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 0.3 | R4 |
+| 555_jambo_deberes_colegio_ia | rechazada | Creador | 1.3 | R4 |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 4.5 | ninguna |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 21.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 23.3 | ESPERA |
+| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 25.3 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 28.5 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 30.3 | ESPERA |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 45.5 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 47.3 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 49.3 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 52.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 54.3 | ESPERA |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-03T14:09:28Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-03T10:41:47Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T10:46:42Z · R6 · montar_episodio.py · montado
 - 2026-12-03T11:09:21Z · R12 · reprogramar 564_jambo_taladro_vecino_ruido_portal · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 - 2026-12-03T11:09:21Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -34,6 +33,7 @@
 - 2026-12-03T12:56:39Z · R12 · reprogramar 565_jambo_decimo_gordo_compartido_lavadora · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 - 2026-12-03T13:21:44Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-03T13:54:03Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-03T14:09:28Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
