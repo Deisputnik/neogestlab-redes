@@ -1,26 +1,25 @@
 {
- "hora_utc": "2026-12-03 19:09 UTC",
+ "hora_utc": "2026-12-03 20:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-03T20:09:18Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 4 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-03T13:54:03Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec547_golpe5_menu_semanal_caducado",
-    "551_jambo_paquete_vecino_misterioso",
-    "rec550_golpe5_deberes_mates_ia",
-    "555_jambo_deberes_colegio_ia"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-03T14:09:28Z",
    "regla": "R8",
@@ -108,6 +107,15 @@
     "563_jambo_sms_paquete_falso_euro"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T20:09:18Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 4 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.7,
+   "horas_para_salir": -5.7,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "R4"
   },
@@ -127,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.7,
+   "horas_para_salir": -4.7,
    "motivo": "",
    "regla": "R4"
   },
@@ -136,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.5,
+   "horas_para_salir": -1.5,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "R4"
   },
@@ -145,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.5,
+   "horas_para_salir": 0.5,
    "motivo": "El texto del post de Instagram pega la URL completa con parámetros de tracking (https://centro-de-contenido-apps-2f0a3cd",
    "regla": "R4"
   },
@@ -154,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 17.3,
+   "horas_para_salir": 16.3,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "ninguna"
   },
@@ -163,7 +171,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 16.5,
+   "horas_para_salir": 15.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -172,7 +180,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.3,
+   "horas_para_salir": 17.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -181,7 +189,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 20.3,
+   "horas_para_salir": 19.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -190,7 +198,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.5,
+   "horas_para_salir": 22.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -199,7 +207,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
+   "horas_para_salir": 24.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -208,7 +216,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 37.3,
+   "horas_para_salir": 36.3,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
@@ -217,7 +225,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.3,
+   "horas_para_salir": 38.3,
    "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
    "regla": "ninguna"
   },
@@ -226,7 +234,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 40.5,
+   "horas_para_salir": 39.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -235,7 +243,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.3,
+   "horas_para_salir": 41.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -244,7 +252,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.3,
+   "horas_para_salir": 43.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -253,7 +261,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.5,
+   "horas_para_salir": 46.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -262,7 +270,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.3,
+   "horas_para_salir": 48.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -317,7 +325,7 @@
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-03T11:10:56+00:00",
-   "pasadas": 6,
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
@@ -543,6 +551,6 @@
   "R8:guionista_gemini.yml": "2026-12-03T17:10:03Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-03T07:09:14Z",
-  "R11:render_recortes.yml": "2026-12-03T17:10:03Z"
+  "R11:render_recortes.yml": "2026-12-03T20:09:18Z"
  }
 }
