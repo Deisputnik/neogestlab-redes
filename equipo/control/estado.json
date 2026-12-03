@@ -1,34 +1,33 @@
 {
- "hora_utc": "2026-12-03 16:32 UTC",
+ "hora_utc": "2026-12-03 17:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 83 min (mínimo 120))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-03T12:53:10Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
+   "hora": "2026-12-03T17:10:03Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro"
+    "6 guiones"
    ],
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-03T12:53:10Z",
+   "hora": "2026-12-03T17:10:03Z",
    "regla": "R11",
    "accion": "lanzar render_recortes.yml",
    "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 10"
+    "recortes: 4 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-03T12:56:39Z",
    "regla": "R12",
@@ -111,6 +110,24 @@
     "rec547_golpe5_menu_semanal_caducado"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h"
+  },
+  {
+   "hora": "2026-12-03T17:10:03Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "6 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T17:10:03Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 4 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -121,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.9,
+   "horas_para_salir": -4.5,
    "motivo": "Audio: la locución generada no coincide con el guion en dos frases clave, y no es jerga tipo 'illo/pa' que Whisper ignor",
    "regla": "R4"
   },
@@ -130,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -2.0,
+   "horas_para_salir": -2.7,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "R4"
   },
@@ -139,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.0,
+   "horas_para_salir": -1.7,
    "motivo": "",
    "regla": "R4"
   },
@@ -148,34 +165,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.1,
+   "horas_para_salir": 1.5,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "rec552_golpe6_factura_agua_cisterna",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.0,
+   "horas_para_salir": 19.3,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "rec553_gancho0_menu_nevera_vacia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 22.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.1,
+   "horas_para_salir": 18.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -184,7 +192,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.0,
+   "horas_para_salir": 20.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -193,25 +201,16 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.0,
+   "horas_para_salir": 22.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
-  },
-  {
-   "pieza": "rec552_gancho0_factura_agua_cisterna",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 24.4,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "558_jambo_cuenta_cena_partes_iguales",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.1,
+   "horas_para_salir": 25.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -220,7 +219,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 28.0,
+   "horas_para_salir": 27.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -229,7 +228,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 43.1,
+   "horas_para_salir": 42.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -238,7 +237,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.0,
+   "horas_para_salir": 44.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -247,7 +246,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.0,
+   "horas_para_salir": 46.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -256,7 +255,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.1,
+   "horas_para_salir": 49.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -265,20 +264,19 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 52.0,
+   "horas_para_salir": 51.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
  ],
  "piezas": {
-  "paradas": 17,
+  "paradas": 15,
   "por_tipo": {
    "espera_voz": 7,
    "rechazada": 5,
-   "sin_nota": 2,
    "sin_render": 3
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -538,9 +536,9 @@
   "R1:render_piezas.yml": "2026-11-29T18:34:32Z",
   "R4:ciclo.yml": "2026-12-03T16:29:14Z",
   "R7:render_episodios.yml": "2026-12-03T16:29:14Z",
-  "R8:guionista_gemini.yml": "2026-12-03T14:09:28Z",
+  "R8:guionista_gemini.yml": "2026-12-03T17:10:03Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-03T07:09:14Z",
-  "R11:render_recortes.yml": "2026-12-03T15:09:51Z"
+  "R11:render_recortes.yml": "2026-12-03T17:10:03Z"
  }
 }
