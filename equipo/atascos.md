@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 13:10 UTC · 15 piezas paradas.
+Actualizado: 2026-12-03 13:54 UTC · 15 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 5, Cuota 6, Supervisor 4
+Por rol: Creador 5, Cuota 7, Supervisor 3
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Por rol: Creador 5, Cuota 6, Supervisor 4
 | sale en < 24 h | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | rechazada | Creador | Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan vocabulario vulgar/choni en ninguna réplica del guion; hablan tan 'correcto' como Neo, que debe ser el único culto. No es un taco suelto que | ver calidad.json |
 | sale en < 72 h | 564_jambo_taladro_vecino_ruido_portal | 2026-12-04T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-04T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 565_jambo_decimo_gordo_compartido_lavadora | 2026-12-04T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 565_jambo_decimo_gordo_compartido_lavadora | 2026-12-04T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 558_jambo_cuenta_cena_partes_iguales | 2026-12-04T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-04T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 560_jambo_paquete_firmado_portal | 2026-12-05T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
