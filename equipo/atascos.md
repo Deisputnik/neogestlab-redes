@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 21:10 UTC · 17 piezas paradas.
+Actualizado: 2026-12-03 22:09 UTC · 16 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 7, Cuota 7, Supervisor 3
+Por rol: Creador 6, Cuota 7, Supervisor 3
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | rec550_golpe5_deberes_mates_ia | 2026-12-03T15:30:00+01:00 | rechazada | Creador | El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos; gancho con título grande desde el fotograma 0; el corte coincide con los tiempos de recorte.json (28.62-44.02s) sin cortar palabras a medi | CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible que sigue a la frase de cierre. Dejar únicamente: 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' (sin flecha ni enlace). El enlace de /s |
 | URGENTE (hora pasada) | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | rechazada | Creador |  | ver calidad.json |
 | URGENTE (hora pasada) | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | rechazada | Creador | Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan vocabulario vulgar/choni en ninguna réplica del guion; hablan tan 'correcto' como Neo, que debe ser el único culto. No es un taco suelto que | ver calidad.json |
 | URGENTE (hora pasada) | rec557_golpe3_bote_cumpleanos_concha | 2026-12-03T21:40:00+01:00 | rechazada | Creador | El texto del post de Instagram pega la URL completa con parámetros de tracking (https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=...&src=instagram) justo después del cierre fijo «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin | CREADOR: editar solo el texto del post (campo post.json→texto) para quitar la URL pegada tras el cierre de prueba gratuita en Instagram: dejar «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» sin enlace visible (el enlace va en bio/ |
