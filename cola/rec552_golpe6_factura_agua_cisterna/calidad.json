@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracteres antes de « #Shorts», por encima del límite de 45 que exige el generador.",
+    "Todo lo demás del recorte cumple: 15.58 s (dentro de 15-25 s), 1080x1920, -14.4 LUFS / pico -1.48 dBFS sin silencios largos, gancho con título grande desde el fotograma 0, corte limpio en el silencio entre réplicas (no corta palabras a media frase, hay margen de ~0.25s al entrar y ~0.66s al salir respecto a las escenas 6 y 8), tarjeta de cierre correcta (logo 2026, 'By Neogest Lab', 'Episodio completo en el perfil', sin URL en pantalla), texto del post con las 3 líneas, hashtags, cierre fijo de prueba gratuita y aviso de IA, sin 'moraleja', y el golpe de Rosa conserva sentido con el hook del cuñado y la cisterna que lo prepara."
+  ],
+  "como_arreglarlo": "CREADOR: acortar el título de YouTube para que queden ≤45 caracteres antes de \" #Shorts\" (por ejemplo quitar las comillas angulares o recortar la frase, p.ej. \"Que Neo nos saque de esta ruina ahora mismo\" sin «» = 44 caracteres, válido). No hace falta rehacer vídeo ni guion, solo el campo youtube.titulo en post.json.",
+  "fecha": "2026-12-03T16:12:17Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-03T16:09:33+00:00"
+}
