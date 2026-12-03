@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 00:32 UTC · 13 piezas paradas.
+Actualizado: 2026-12-03 06:09 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 3, Cuota 10
+Por rol: Creador 2, Cuota 10
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | rec544_golpe5_cita_previa_medico | 2026-12-02T17:55:00+01:00 | rechazada | Creador | El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t=4.45s) no están en recorte.json (ini_s=22.97), y a partir de t=8.9s el subtítulo ya muestra 'PARA HACERTE LAS' (mitad de la réplica 7 de Fe | CREADOR: regenerar el recorte con herramientas/recortes.py asegurando que las 4 escenas completas (5,6,7,8 de recorte.json) se incluyen íntegras y en orden, sin perder la réplica de Rosa ('¡Que no pido para la tos! ¡Pido turno de estética!') que explica el chi |
 | sale en < 24 h | rec547_golpe5_menu_semanal_caducado | 2026-12-03T11:30:00+01:00 | rechazada | Creador | Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde el fotograma 0, tarjeta de cierre con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil' sin URL): esto NO es motivo de rechaz | CREADOR: reescribir solo el texto del post (no hace falta tocar vídeo ni recorte): línea 1 = situación/gancho (ya vale: 'El golpe: ...'); línea 2 = solo a quién mandárselo (sin mezclar 'Episodio completo en el perfil', que puede ir después del cierre o quitars |
 | sale en < 24 h | rec550_golpe5_deberes_mates_ia | 2026-12-03T15:30:00+01:00 | rechazada | Creador | El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos; gancho con título grande desde el fotograma 0; el corte coincide con los tiempos de recorte.json (28.62-44.02s) sin cortar palabras a medi | CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible que sigue a la frase de cierre. Dejar únicamente: 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' (sin flecha ni enlace). El enlace de /s |
 | sale en < 72 h | 552_jambo_factura_agua_cisterna | 2026-12-03T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
