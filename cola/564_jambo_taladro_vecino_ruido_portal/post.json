@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "El vecino que taladra a todas horas\nMándaselo al vecino que ya sabes.\n¿Quién está taladrando la pared de la casa? Contesta con una palabra.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-03T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr20 (equipo/casos_reales.md): ordenanza municipal sobre ruidos y convivencia comunitaria"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr20 (equipo/casos_reales.md), anonimizado: Reclamaciones por ruidos en comunidades de vecinos producidos por obras fuera de horario o uso indebido de maquinaria. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "¿Si el vecino taladra de nueve a nueve, a qué hora descansa el taladro? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: llega el Pintas con un décimo y una promesa",
+  "youtube": {
+    "titulo": "El vecino que taladra a todas horas 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Sindy protesta por las obras del portal y Neo descubre que el vecino taladra usando el taladro prestado por Felipe. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "El vecino que taladra a todas horas\nCompártelo con el vecino que ya sabes 😂\n¿Quién está taladrando la pared de la casa? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 3,
+  "titulo_capitulo": "Sindy lo dice bajito",
+  "gancho_favorito": "¿Te atreves a decirle las verdades al vecino a la cara?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}
