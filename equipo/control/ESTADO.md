@@ -1,29 +1,28 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 10:09 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-03 10:41 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 0.3 | R4 |
-| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 4.3 | ninguna |
-| 555_jambo_deberes_colegio_ia | sin_render | Supervisor | 5.3 | R4 |
-| 556_jambo_fichar_turno_rotativo | sin_render | Supervisor | 8.5 | R4 |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 27.3 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 32.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 34.3 | ESPERA |
-| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 49.5 | R7 |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 51.3 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 53.3 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 56.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 58.3 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -0.2 | R4 |
+| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 3.8 | ninguna |
+| 555_jambo_deberes_colegio_ia | rechazada | Creador | 4.8 | ninguna |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 8.0 | ninguna |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 26.8 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 32.0 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 33.8 | ESPERA |
+| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 49.0 | R7 |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 50.8 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 52.8 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 56.0 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 57.8 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T10:09:15Z · R12 · reprogramar 546_jambo_devolucion_paquete_ropa · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-05T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
+- 2026-12-03T10:41:47Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-03T10:41:47Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T10:41:47Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-03T00:32:42Z · R9 · expirar cola/rec544_golpe5_cita_previa_medico · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 7.6 h
-- 2026-12-03T00:32:42Z · R11 · lanzar render_recortes.yml · lanzado
-- 2026-12-03T06:09:10Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T07:09:14Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-03T08:09:23Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T09:08:59Z · R6 · montar_episodio.py · montado
@@ -31,6 +30,9 @@
 - 2026-12-03T09:14:04Z · R6 · montar_episodio.py · montado
 - 2026-12-03T09:14:04Z · R6 · montar_episodio.py · montado
 - 2026-12-03T10:09:15Z · R12 · reprogramar 546_jambo_devolucion_paquete_ropa · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-05T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
+- 2026-12-03T10:41:47Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-03T10:41:47Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T10:41:47Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
@@ -48,8 +50,8 @@
 - 2026-12-03T10:09:15Z · 546_jambo_devolucion_paquete_ropa · 2026-12-03T21:30:00+01:00 -> 2026-12-05T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-04 08:00 UTC): 29 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 12 (no sirve 3 voces), clave 3: 17 (no sirve 3 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-04 08:00 UTC): 17 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 0, clave 2: 4 (no sirve 4 voces), clave 3: 13 (no sirve 4 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 8 (27.0 peticiones); fuera de capacidad a su hora: ninguno
 
