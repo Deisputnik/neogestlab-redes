@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T09:14:04Z",
+ "generado": "2026-12-03T10:46:44Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -10,7 +10,7 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-03T21:30:00+01:00",
+   "cuando": "2026-12-05T21:30:00+01:00",
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
@@ -23,28 +23,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
-   ],
-   "cuando": "2026-12-04T12:40:00+01:00",
-   "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
-   "enlaces": {}
-  },
-  {
-   "id": "552_jambo_factura_agua_cisterna",
-   "tipo": "episodio",
-   "titulo": "Cuando el cuñado arregla la cisterna 💸",
-   "redes": [
-    "instagram",
-    "youtube",
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-03T10:19:55+01:00",
+   "cuando": "2026-12-03T13:39:55+01:00",
    "publicado_en": "",
    "estado": "pendiente",
-   "calidad": 92,
+   "calidad": 91,
    "enlaces": {}
   },
   {
@@ -57,9 +42,9 @@
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-03T14:30:00+01:00",
+   "cuando": "2026-12-03T11:59:55+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "calidad": 93,
    "enlaces": {}
   },
@@ -91,7 +76,7 @@
    "cuando": "2026-12-03T16:30:00+01:00",
    "publicado_en": "",
    "estado": "rechazado",
-   "calidad": 78,
+   "calidad": 79,
    "enlaces": {}
   },
   {
@@ -117,12 +102,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-04T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -166,7 +152,7 @@
    ],
    "cuando": "2026-12-05T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -180,6 +166,36 @@
     "facebook"
    ],
    "cuando": "2026-12-05T14:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "562_jambo_termostato_grados_congelados",
+   "tipo": "episodio",
+   "titulo": "Cuando bajan el termostato en pleno invierno 💸",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-05T16:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "563_jambo_sms_paquete_falso_euro",
+   "tipo": "episodio",
+   "titulo": "Cuando te piden un euro por un paquete 🛒",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-05T19:40:00+01:00",
    "publicado_en": "",
    "estado": "en render",
    "calidad": null,
@@ -1780,6 +1796,26 @@
    }
   },
   {
+   "id": "552_jambo_factura_agua_cisterna",
+   "tipo": "episodio",
+   "titulo": "Cuando el cuñado arregla la cisterna 💸",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-03T10:19:55+01:00",
+   "publicado_en": "2026-12-03T10:10:48+00:00",
+   "estado": "publicado",
+   "calidad": 92,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dge4frOuYpI/",
+    "youtube": "https://youtube.com/shorts/ReJ2GW25fYQ",
+    "facebook": "https://www.facebook.com/reel/1693862452394624"
+   }
+  },
+  {
    "id": "701_gestion_integral_7d_corto_reel",
    "tipo": "promo",
    "titulo": "¿Tu cliente te paga a 90 días?",
@@ -2068,18 +2104,18 @@
   "reinicio_utc": "2026-12-04 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 10,
+    "libres_hoy": 0,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 20,
-    "voces_que_no_sirve": 0,
+    "libres_hoy": 3,
+    "voces_que_no_sirve": 4,
     "invalida_hoy": false
    },
    "3": {
-    "libres_hoy": 20,
-    "voces_que_no_sirve": 0,
+    "libres_hoy": 13,
+    "voces_que_no_sirve": 4,
     "invalida_hoy": false
    }
   },
@@ -2103,8 +2139,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 50,
-   "episodios": 3
+   "peticiones_libres": 16,
+   "episodios": 0
   },
   "manana": {
    "peticiones": 60,
