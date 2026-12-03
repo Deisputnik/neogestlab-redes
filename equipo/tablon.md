@@ -1154,3 +1154,4 @@ PENDIENTE DE RENDER (no arreglable por texto):
 
 2026-12-03 15:09 UTC · Comunidad (API) · redactadas 1 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-03 15:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 10 sin render todavía) · nada
 2026-12-03 15:11 UTC · Guionista Gemini · no se ha podido pedir guiones (ver log del workflow) · el Creador escribe el suyo como hasta ahora
+2026-12-03 15:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 10 sin render todavía) · nada
