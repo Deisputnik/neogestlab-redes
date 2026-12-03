@@ -1,0 +1,48 @@
+{
+  "episodio": "553_jambo_menu_nevera_vacia",
+  "tramo": "gancho",
+  "clave": "553_jambo_menu_nevera_vacia:gancho:0",
+  "lo": 0,
+  "hi": 2,
+  "ini_s": 0.0,
+  "fin_s": 15.3,
+  "hook": "",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.4,
+    "duracion_s": 17.68,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 15.3
+  },
+  "generado": "2026-12-03T15:10:59+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe! ¡Aquí solo hay salsas caducadas!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.56
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Buah, Rosa! ¡Eso es cocina moderna de alta gama internacional!",
+      "risa": false,
+      "t0": 4.52,
+      "t1": 8.44
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Felipe, cenar mostaza caducada no es moderno. ¡Es veneno puro!",
+      "risa": false,
+      "t0": 10.1,
+      "t1": 15.0
+    }
+  ]
+}

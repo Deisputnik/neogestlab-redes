@@ -1,0 +1,56 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 700,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_disenada",
+  "texto": "El golpe: «¡Te voy a freír esas dichosas papeletas con salsa picante!»\nEpisodio completo en el perfil. Mándaselo a ese de tu casa que siempre lo lía.\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-04T11:30:00+01:00",
+  "formula": "Recorte de El Jambo que sabe",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "El golpe: cuando solo hay salsas en la nevera #Shorts",
+    "descripcion": "Recorte del episodio «Cuando solo hay salsas en la nevera». Episodio completo en el canal.\nHumor negro de ficción: Rosa quiere cenar pero en la nevera solo hay salsas porque Felipe se gastó el bote y Neo organiza una cena con los ingredientes sueltos. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "casa",
+      "familia"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "El golpe: «¡Te voy a freír esas dichosas papeletas con salsa picante!»\nEpisodio completo en el perfil. Compártelo con ese de tu casa que siempre lo lía 😂\n¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec553_golpe5_menu_nevera_vacia.mp4"
+  },
+  "recorte": {
+    "episodio": "553_jambo_menu_nevera_vacia",
+    "tramo": "golpe",
+    "clave": "553_jambo_menu_nevera_vacia:golpe:8",
+    "escenas": [
+      5,
+      8
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec553_golpe5_menu_nevera_vacia.mp4",
+  "renderizado": false
+}

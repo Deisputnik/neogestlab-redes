@@ -1,0 +1,48 @@
+{
+  "episodio": "552_jambo_factura_agua_cisterna",
+  "tramo": "gancho",
+  "clave": "552_jambo_factura_agua_cisterna:gancho:0",
+  "lo": 0,
+  "hi": 2,
+  "ini_s": 0.0,
+  "fin_s": 13.4,
+  "hook": "",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.4,
+    "duracion_s": 15.73,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 13.4
+  },
+  "generado": "2026-12-03T15:10:59+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe, el recibo del agua viene doblado!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.66
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Coño, Rosa! La boya flota por pura presión, aquí nadie gasta tanto.",
+      "risa": false,
+      "t0": 4.7,
+      "t1": 8.76
+    },
+    {
+      "idx": 2,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "Eso lo arreglamos la semana que viene con un buen parche caliente.",
+      "risa": false,
+      "t0": 9.38,
+      "t1": 13.1
+    }
+  ]
+}
