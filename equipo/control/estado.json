@@ -1,29 +1,11 @@
 {
- "hora_utc": "2026-12-03 11:09 UTC",
+ "hora_utc": "2026-12-03 12:09 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-03T11:09:21Z",
-   "regla": "R12",
-   "accion": "reprogramar 564_jambo_taladro_vecino_ruido_portal",
-   "piezas": [
-    "564_jambo_taladro_vecino_ruido_portal"
-   ],
-   "resultado": "movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-03T11:09:21Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "7 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "ROJO",
+ "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
@@ -129,7 +111,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.7,
+   "horas_para_salir": -1.7,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
    "regla": "R4"
   },
@@ -138,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.5,
+   "horas_para_salir": 0.5,
    "motivo": "Audio: la locución generada no coincide con el guion en dos frases clave, y no es jerga tipo 'illo/pa' que Whisper ignor",
    "regla": "R4"
   },
@@ -147,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.3,
+   "horas_para_salir": 2.3,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "ninguna"
   },
@@ -156,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.3,
+   "horas_para_salir": 3.3,
    "motivo": "",
    "regla": "ninguna"
   },
@@ -165,25 +147,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.5,
+   "horas_para_salir": 6.5,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "ninguna"
   },
   {
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 23.5,
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.3,
+   "horas_para_salir": 25.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -192,7 +174,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.5,
+   "horas_para_salir": 30.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -201,7 +183,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 33.3,
+   "horas_para_salir": 32.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -210,7 +192,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.5,
+   "horas_para_salir": 47.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -219,7 +201,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.3,
+   "horas_para_salir": 49.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -228,7 +210,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.3,
+   "horas_para_salir": 51.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -237,7 +219,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 55.5,
+   "horas_para_salir": 54.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -246,7 +228,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 57.3,
+   "horas_para_salir": 56.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -254,11 +236,11 @@
  "piezas": {
   "paradas": 14,
   "por_tipo": {
-   "espera_voz": 5,
+   "espera_voz": 6,
    "rechazada": 5,
-   "sin_render": 4
+   "sin_render": 3
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -296,11 +278,18 @@
    "desde": "2026-12-03T10:44:04+00:00",
    "pasadas": 1,
    "vencida_h": 0
+  },
+  {
+   "pieza": "564_jambo_taladro_vecino_ruido_portal",
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-12-03T11:10:56+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
   }
  ],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 3
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 10,
@@ -438,7 +427,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 3,
+    "libres_hoy": 2,
     "voces_que_no_sirve": 4,
     "invalida_hoy": false
    },
@@ -468,7 +457,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 16,
+   "peticiones_libres": 15,
    "episodios": 0
   },
   "manana": {
