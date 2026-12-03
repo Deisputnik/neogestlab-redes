@@ -1126,3 +1126,4 @@ PENDIENTE DE RENDER (no arreglable por texto):
  · rec547_golpe5_menu_semanal_caducado arreglada: Revisado tras el rechazo (nota 83): todos los motivos eran de texto/metadata y ya estaban corregidos en el post.json que recibí (ver _nota_creador del 2026-12-02T16:10:27Z), probablemente evaluados antes de que ese arreglo se propagara. Confirmo explícitamente cada punto:
 
 1. Línea 3 de Instagram/Fa · rec550_golpe5_deberes_mates_ia arreglada: Arreglado: en el texto de Instagram (campo `texto`) quité la URL visible con parámetros de tracking que seguía a la frase de cierre («→ https://centro-de-contenido-apps.../solicitar?app=gestion-integral-7d&src=instagram»). Ahora el cierre queda solo como «Pide tu prueba gratuita: sin tarjeta, sin da · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
+2026-12-03 10:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 8 sin render todavía) · nada
