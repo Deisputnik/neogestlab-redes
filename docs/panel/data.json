@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:46:44Z",
+ "generado": "2026-12-03T12:56:36Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -28,24 +28,8 @@
    ],
    "cuando": "2026-12-03T13:39:55+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 91,
-   "enlaces": {}
-  },
-  {
-   "id": "553_jambo_menu_nevera_vacia",
-   "tipo": "episodio",
-   "titulo": "Cuando solo hay salsas en la nevera 🏠",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-03T11:59:55+01:00",
-   "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 93,
+   "estado": "rechazado",
+   "calidad": 88,
    "enlaces": {}
   },
   {
@@ -93,22 +77,6 @@
    "publicado_en": "",
    "estado": "rechazado",
    "calidad": 78,
-   "enlaces": {}
-  },
-  {
-   "id": "557_jambo_bote_cumpleanos_concha",
-   "tipo": "episodio",
-   "titulo": "Cuando organizan un bote para un regalo 👨‍👩‍👧",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-04T16:30:00+01:00",
-   "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -202,19 +170,33 @@
    "enlaces": {}
   },
   {
-   "id": "rec547_gancho0_menu_semanal_caducado",
-   "tipo": "pieza",
-   "titulo": "La nevera es un experimento bacteriológico",
+   "id": "564_jambo_taladro_vecino_ruido_portal",
+   "tipo": "episodio",
+   "titulo": "El vecino que taladra a todas horas 🏘️",
    "redes": [
     "instagram",
     "youtube",
-    "facebook",
-    "tiktok"
+    "facebook"
    ],
-   "cuando": "2026-12-03T13:30:00+01:00",
+   "cuando": "2026-12-04T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 94,
+   "estado": "esperando voz",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "565_jambo_decimo_gordo_compartido_lavadora",
+   "tipo": "episodio",
+   "titulo": "Cuando compartes el décimo sin papeles 💸",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-03T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
    "enlaces": {}
   },
   {
@@ -1816,6 +1798,46 @@
    }
   },
   {
+   "id": "553_jambo_menu_nevera_vacia",
+   "tipo": "episodio",
+   "titulo": "Cuando solo hay salsas en la nevera 🏠",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-03T11:59:55+01:00",
+   "publicado_en": "2026-12-03T11:10:47+00:00",
+   "estado": "publicado",
+   "calidad": 93,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dge_XI-hsKH/",
+    "youtube": "https://youtube.com/shorts/fBFwSLfkOFo",
+    "facebook": "https://www.facebook.com/reel/1535502855089043"
+   }
+  },
+  {
+   "id": "557_jambo_bote_cumpleanos_concha",
+   "tipo": "episodio",
+   "titulo": "Cuando organizan un bote para un regalo 👨‍👩‍👧",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-03T13:39:55+01:00",
+   "publicado_en": "2026-12-03T12:55:34+00:00",
+   "estado": "publicado",
+   "calidad": 93,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgfLVnyhjt0/",
+    "youtube": "https://youtube.com/shorts/bfm_zwZpqFo",
+    "facebook": "https://www.facebook.com/reel/1473750134942922"
+   }
+  },
+  {
    "id": "701_gestion_integral_7d_corto_reel",
    "tipo": "promo",
    "titulo": "¿Tu cliente te paga a 90 días?",
@@ -2097,6 +2119,25 @@
    "enlaces": {
     "instagram": "https://www.instagram.com/reel/DgexhI2pHjp/"
    }
+  },
+  {
+   "id": "rec547_gancho0_menu_semanal_caducado",
+   "tipo": "pieza",
+   "titulo": "La nevera es un experimento bacteriológico",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-03T13:30:00+01:00",
+   "publicado_en": "2026-12-03T12:56:17+00:00",
+   "estado": "publicado",
+   "calidad": 94,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgfLct1t7AE/",
+    "youtube": "https://youtube.com/shorts/UVsYHsi4u68"
+   }
   }
  ],
  "capacidad_voz": {
@@ -2109,7 +2150,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 3,
+    "libres_hoy": 2,
     "voces_que_no_sirve": 4,
     "invalida_hoy": false
    },
@@ -2139,7 +2180,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 16,
+   "peticiones_libres": 15,
    "episodios": 0
   },
   "manana": {
