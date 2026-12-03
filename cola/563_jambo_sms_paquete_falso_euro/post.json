@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando te piden un euro por un paquete\nMándaselo a quien siempre firma sin leer.\n¿Quién le pide un euro a Felipe por su paquete? Contesta con una palabra.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-05T19:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr13 (equipo/casos_reales.md): aviso de la oficina de seguridad del internauta"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr13 (equipo/casos_reales.md), anonimizado: Mensajes SMS fraudulentos que suplantan a correos pidiendo un pago simbólico de un euro para robar datos bancarios. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "¿Si el paquete llega y no hay nadie en casa, ha llegado de verdad o solo lo ha intentado? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: Sindy tiene una verdad que no cabe en el portal",
+  "youtube": {
+    "titulo": "Cuando te piden un euro por un paquete 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: Felipe recibe un SMS falso exigiendo un euro por un paquete y Neo demuestra que cayó en una estafa por su propio pedido. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando te piden un euro por un paquete\nCompártelo con quien siempre firma sin leer 😂\n¿Quién le pide un euro a Felipe por su paquete? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 2,
+  "titulo_capitulo": "Felipe lo vio en un vídeo",
+  "gancho_favorito": "¿Quién es el cuñado de tu familia que cae en todos los enlaces?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

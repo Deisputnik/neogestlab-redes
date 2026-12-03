@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando bajan el termostato en pleno invierno\nMándaselo a quien lleva las cuentas de tu casa.\n¿Por qué sigue la caldera encendida si hace frío? Contesta con una palabra.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-05T16:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr06 (equipo/casos_reales.md): estimación de asociación de consumidores sobre el gas en invierno"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr06 (equipo/casos_reales.md), anonimizado: La subida de tarifas del gas en invierno provoca facturas desorbitadas cuando hay fallos de lectura o termostatos mal regulados. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "¿Si la luz de la nevera se apaga al cerrar, quién comprueba que sigue encendida adentro? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: Felipe jura que lo vio en un vídeo",
+  "youtube": {
+    "titulo": "Cuando bajan el termostato en pleno invierno 💸 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa intenta ahorrar gas bajando la temperatura pero la caldera no se apaga porque el aparato está roto en la ventana. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando bajan el termostato en pleno invierno\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Por qué sigue la caldera encendida si hace frío? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 1,
+  "titulo_capitulo": "Rosa manda aquí",
+  "gancho_favorito": "¿Eres más de Rosa que manda o de Concha que debe?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

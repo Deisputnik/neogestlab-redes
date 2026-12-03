@@ -1,0 +1,158 @@
+{
+  "slug": "556_sms_paquete_falso_euro",
+  "set": "salon2",
+  "hora": 12,
+  "moraleja": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
+  "recuerdo": "551_jambo_paquete_vecino_misterioso",
+  "titulo_fijo": "CUANDO TE PIDEN UN EURO POR UN PAQUETE",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién le pide un euro a Felipe por su paquete?",
+  "giro": "Felipe no esperaba ningún envío: se autorregaló unos calzoncillos y pagó a un estafador.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Usa la estafa del SMS de paquetería que sufre todo el mundo diariamente.",
+  "ambito": "compras",
+  "chiste_base": "Pagas un euro por SMS para desbloquear un paquete misterioso que resulta ser una estafa obvia.",
+  "resumen": "Felipe recibe un SMS falso exigiendo un euro por un paquete y Neo demuestra que cayó en una estafa por su propio pedido.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Tengo diez minutos para reclamar este paquete urgente!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Es una inversión, y la pagas tú, pedazo de listo!",
+      "por_que_hace_gracia": "Rosa amenaza con el desahucio por un micro-gasto no autorizado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Yo es que no sé callarme: te van a desplumar entero.",
+      "por_que_hace_gracia": "Sindy anuncia el error inminente de Felipe como un espectáculo público."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, dame algo, por mis hijos, y te guardo todo.",
+      "por_que_hace_gracia": "El personaje se ofrece como custodio financiero cuando ni tiene cuenta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Fíate de mí, tengo estudios de oído y reclamo mi paquete!",
+      "por_que_hace_gracia": "Felipe presume de conocimientos internacionales mientras le roban la tarjeta."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menudo fantasma! Que intervenga la inteligencia artificial ahora mismo.",
+      "por_que_hace_gracia": "Sindy frena la vacilada de Felipe llamando a la IA."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Como perdamos un euro más, duermes esta noche en la calle.",
+      "por_que_hace_gracia": "Rosa reacciona con violencia ante el mínimo riesgo económico."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
+      "por_que_hace_gracia": "Neo expone con frialdad el auto-engaño ridículo de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 2,
+  "titulo_capitulo": "Felipe lo vio en un vídeo",
+  "avance_siguiente": "Siguiente: Sindy tiene una verdad que no cabe en el portal",
+  "origen_revelado": "Felipe: la copa abollada del concurso",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "aviso de la oficina de seguridad del internauta",
+    "resumen": "Mensajes SMS fraudulentos que suplantan a correos pidiendo un pago simbólico de un euro para robar datos bancarios."
+  },
+  "pregunta_existencial": {
+    "id": "q050",
+    "tema": "transporte",
+    "texto": "¿Si el paquete llega y no hay nadie en casa, ha llegado de verdad o solo lo ha intentado?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Yo es que no sé callarme.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "gancho_favorito": "¿Quién es el cuñado de tu familia que cae en todos los enlaces?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Es una inversión, y la pagas tú, pedazo de listo!",
+      "por_que_incomoda": "Equipara un error de un euro en internet con perder la vivienda."
+    },
+    {
+      "escena": 8,
+      "frase": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
+      "por_que_incomoda": "Reta la capacidad mental del personaje ante timos evidentes."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe debe la tarjeta del banco bloqueada por el SMS."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Yo es que no sé callarme.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-01T06:11:09Z",
+  "corregido_en_ronda": 2,
+  "_montado_como": "563_jambo_sms_paquete_falso_euro",
+  "_montado": "2026-12-03T09:14Z"
+}
