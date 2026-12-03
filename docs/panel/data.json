@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T21:47:14Z",
+ "generado": "2026-12-03T09:14:04Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -14,22 +14,6 @@
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
-   "enlaces": {}
-  },
-  {
-   "id": "549_jambo_robot_aspirador_billete",
-   "tipo": "episodio",
-   "titulo": "Cuando tu madre pone la aspiradora al 🏠",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-02T16:30:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 88,
    "enlaces": {}
   },
   {
@@ -54,12 +38,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
-   "cuando": "2026-12-03T12:40:00+01:00",
+   "cuando": "2026-12-03T10:19:55+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -69,12 +54,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-03T14:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -99,12 +85,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-03T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "rechazado",
+   "calidad": 78,
    "enlaces": {}
   },
   {
@@ -114,12 +101,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-03T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "rechazado",
+   "calidad": 78,
    "enlaces": {}
   },
   {
@@ -168,35 +156,33 @@
    "enlaces": {}
   },
   {
-   "id": "rec544_gancho0_cita_previa_medico",
-   "tipo": "pieza",
-   "titulo": "Conseguir cita previa requiere un máster",
+   "id": "560_jambo_paquete_firmado_portal",
+   "tipo": "episodio",
+   "titulo": "Cuando el repartidor deja tu paquete al 🏘️",
    "redes": [
     "instagram",
     "youtube",
-    "facebook",
-    "tiktok"
+    "facebook"
    ],
-   "cuando": "2026-12-03T09:30:00+01:00",
+   "cuando": "2026-12-05T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 91,
+   "estado": "en render",
+   "calidad": null,
    "enlaces": {}
   },
   {
-   "id": "rec544_golpe5_cita_previa_medico",
-   "tipo": "pieza",
-   "titulo": "«¡Que lo resuelva el Neo»",
+   "id": "561_jambo_ropa_tenida_lavadora",
+   "tipo": "episodio",
+   "titulo": "Cuando te tiñen toda la ropa blanca 🏠",
    "redes": [
     "instagram",
     "youtube",
-    "facebook",
-    "tiktok"
+    "facebook"
    ],
-   "cuando": "2026-12-02T17:55:00+01:00",
+   "cuando": "2026-12-05T14:30:00+01:00",
    "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 78,
+   "estado": "en render",
+   "calidad": null,
    "enlaces": {}
   },
   {
@@ -2057,25 +2043,43 @@
    "enlaces": {
     "instagram": "https://www.instagram.com/reel/DgZuxlszgUm/"
    }
+  },
+  {
+   "id": "rec544_gancho0_cita_previa_medico",
+   "tipo": "pieza",
+   "titulo": "Conseguir cita previa requiere un máster",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-03T09:30:00+01:00",
+   "publicado_en": "2026-12-03T09:09:38+00:00",
+   "estado": "publicado",
+   "calidad": 91,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgexhI2pHjp/"
+   }
   }
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-03 08:00 UTC",
+  "reinicio_utc": "2026-12-04 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 0,
+    "libres_hoy": 10,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 16,
-    "voces_que_no_sirve": 4,
+    "libres_hoy": 20,
+    "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "3": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 4,
+    "voces_que_no_sirve": 0,
     "invalida_hoy": false
    }
   },
@@ -2099,8 +2103,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 36,
-   "episodios": 0
+   "peticiones_libres": 50,
+   "episodios": 3
   },
   "manana": {
    "peticiones": 60,
