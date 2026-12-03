@@ -1,32 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 21:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 22:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 555_jambo_deberes_colegio_ia | rechazada | Creador | -5.7 | R4 |
-| 556_jambo_fichar_turno_rotativo | rechazada | Creador | -2.5 | R4 |
-| rec557_golpe3_bote_cumpleanos_concha | rechazada | Creador | -0.5 | R4 |
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 15.3 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 14.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 16.3 | ESPERA |
-| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 18.3 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 21.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 23.3 | ESPERA |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 35.3 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 37.3 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 38.5 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 40.3 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 42.3 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 45.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 47.3 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | -3.5 | R4 |
+| rec557_golpe3_bote_cumpleanos_concha | rechazada | Creador | -1.5 | R4 |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 14.3 | ninguna |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 13.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 15.3 | ESPERA |
+| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 17.3 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 20.5 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 22.3 | ESPERA |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 34.3 | ninguna |
+| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 36.3 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 37.5 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 39.3 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 41.3 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 44.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 46.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T21:09:16Z · R9 · expirar cola/rec550_golpe5_deberes_mates_ia · borrada: rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h
-- 2026-12-03T21:09:16Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-03T22:09:12Z · R9 · expirar cola/555_jambo_deberes_colegio_ia · borrada: rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h
 
 ## Últimas 10 acciones
-- 2026-12-03T16:29:14Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-03T16:29:14Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-03T16:30:03Z · R9 · expirar cola/rec547_golpe5_menu_semanal_caducado · borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
 - 2026-12-03T17:10:03Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -36,13 +33,14 @@
 - 2026-12-03T20:09:18Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T21:09:16Z · R9 · expirar cola/rec550_golpe5_deberes_mates_ia · borrada: rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h
 - 2026-12-03T21:09:16Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-03T22:09:12Z · R9 · expirar cola/555_jambo_deberes_colegio_ia · borrada: rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h
 
 ## Expiradas (R9, últimas 5)
-- 2026-12-02T22:09:43Z · 549_jambo_robot_aspirador_billete · rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
 - 2026-12-03T00:32:42Z · rec544_golpe5_cita_previa_medico · rechazada por Calidad (nota 78) y su hora pasó hace 7.6 h
 - 2026-12-03T16:30:03Z · rec547_golpe5_menu_semanal_caducado · rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
 - 2026-12-03T18:41:22Z · 551_jambo_paquete_vecino_misterioso · rechazada por Calidad (nota 88) y su hora pasó hace 6.0 h
 - 2026-12-03T21:09:16Z · rec550_golpe5_deberes_mates_ia · rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h
+- 2026-12-03T22:09:12Z · 555_jambo_deberes_colegio_ia · rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h
 
 ## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)
 - 2026-12-02T09:01:32Z · 557_jambo_bote_cumpleanos_concha · 2026-12-02T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
