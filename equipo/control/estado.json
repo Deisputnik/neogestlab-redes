@@ -2,24 +2,11 @@
  "hora_utc": "2026-12-03 13:54 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-03T13:54:03Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec547_golpe5_menu_semanal_caducado",
-    "551_jambo_paquete_vecino_misterioso",
-    "rec550_golpe5_deberes_mates_ia",
-    "555_jambo_deberes_colegio_ia"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 105 min (mínimo 120))"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 106 min (mínimo 120))"
  ],
  "historial": [
   {

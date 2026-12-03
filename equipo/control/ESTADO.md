@@ -21,7 +21,7 @@
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 54.6 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T13:54:03Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-03T10:41:47Z · R11 · lanzar render_recortes.yml · lanzado
