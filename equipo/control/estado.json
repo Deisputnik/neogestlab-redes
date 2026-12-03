@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-03 06:09 UTC",
+ "hora_utc": "2026-12-03 07:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-03T06:09:10Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
+   "hora": "2026-12-03T07:09:14Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
    "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
+    "aprendizaje diario"
    ],
    "resultado": "lanzado"
   }
@@ -17,17 +17,6 @@
   "R6: 12 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-02T13:48:53Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec541_gancho0_termostato_invierno",
-    "rec542_remate7_derrama_humedad",
-    "549_jambo_robot_aspirador_billete"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-02T15:10:17Z",
    "regla": "R9",
@@ -108,6 +97,15 @@
     "recortes: 4 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T07:09:14Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.3,
+   "horas_para_salir": 3.3,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
    "regla": "ninguna"
   },
@@ -127,7 +125,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 8.3,
+   "horas_para_salir": 7.3,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "ninguna"
   },
@@ -136,7 +134,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 5.5,
+   "horas_para_salir": 4.5,
    "motivo": "gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -145,7 +143,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 7.3,
+   "horas_para_salir": 6.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -154,7 +152,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 9.3,
+   "horas_para_salir": 8.3,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -163,7 +161,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 12.5,
+   "horas_para_salir": 11.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -172,7 +170,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 14.3,
+   "horas_para_salir": 13.3,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -181,7 +179,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.5,
+   "horas_para_salir": 28.5,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -190,7 +188,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 30.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -199,7 +197,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 33.3,
+   "horas_para_salir": 32.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -208,7 +206,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 36.5,
+   "horas_para_salir": 35.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -217,7 +215,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 38.3,
+   "horas_para_salir": 37.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -250,14 +248,14 @@
    "pieza": "552_jambo_factura_agua_cisterna",
    "motivo": "gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-02T08:40:37+00:00",
-   "pasadas": 12,
+   "pasadas": 18,
    "vencida_h": 0
   },
   {
    "pieza": "553_jambo_menu_nevera_vacia",
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-02T08:40:39+00:00",
-   "pasadas": 12,
+   "pasadas": 18,
    "vencida_h": 0
   },
   {
@@ -484,7 +482,7 @@
   "R7:render_episodios.yml": "2026-12-02T09:01:32Z",
   "R8:guionista_gemini.yml": "2026-12-02T11:09:51Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
-  "R10:aprendizaje.yml": "2026-12-01T12:10:34Z",
+  "R10:aprendizaje.yml": "2026-12-03T07:09:14Z",
   "R11:render_recortes.yml": "2026-12-03T06:09:10Z"
  }
 }
