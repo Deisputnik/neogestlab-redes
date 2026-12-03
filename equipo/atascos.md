@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 17:10 UTC · 15 piezas paradas.
+Actualizado: 2026-12-03 18:09 UTC · 18 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 5, Cuota 7, Supervisor 3
+Por rol: Calidad 2, Creador 5, Cuota 7, Supervisor 4
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -10,12 +10,15 @@ Por rol: Creador 5, Cuota 7, Supervisor 3
 | URGENTE (hora pasada) | rec550_golpe5_deberes_mates_ia | 2026-12-03T15:30:00+01:00 | rechazada | Creador | El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos; gancho con título grande desde el fotograma 0; el corte coincide con los tiempos de recorte.json (28.62-44.02s) sin cortar palabras a medi | CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible que sigue a la frase de cierre. Dejar únicamente: 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' (sin flecha ni enlace). El enlace de /s |
 | URGENTE (hora pasada) | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | rechazada | Creador |  | ver calidad.json |
 | sale en < 24 h | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | rechazada | Creador | Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan vocabulario vulgar/choni en ninguna réplica del guion; hablan tan 'correcto' como Neo, que debe ser el único culto. No es un taco suelto que | ver calidad.json |
+| sale en < 24 h | rec557_golpe3_bote_cumpleanos_concha | 2026-12-03T21:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 24 h | rec552_golpe6_factura_agua_cisterna | 2026-12-04T13:30:00+01:00 | rechazada | Creador | Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracteres antes de « #Shorts», por encima del límite de 45 que exige el generador.; Todo lo demás del recorte cumple: 15.58 s (dentro de 15-25 s),  | CREADOR: acortar el título de YouTube para que queden ≤45 caracteres antes de " #Shorts" (por ejemplo quitar las comillas angulares o recortar la frase, p.ej. "Que Neo nos saque de esta ruina ahora mismo" sin «» = 44 caracteres, válido). No hace falta rehacer  |
 | sale en < 72 h | 564_jambo_taladro_vecino_ruido_portal | 2026-12-04T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-04T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 565_jambo_decimo_gordo_compartido_lavadora | 2026-12-04T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 558_jambo_cuenta_cena_partes_iguales | 2026-12-04T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-04T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| sale en < 72 h | rec557_gancho0_bote_cumpleanos_concha | 2026-12-05T09:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | rec557_remate7_bote_cumpleanos_concha | 2026-12-05T11:30:00+01:00 | sin_render | Supervisor | esperando al ciclo (descarga del vídeo externo) | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 560_jambo_paquete_firmado_portal | 2026-12-05T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 562_jambo_termostato_grados_congelados | 2026-12-05T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
