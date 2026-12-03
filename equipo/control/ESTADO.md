@@ -1,23 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 13:54 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 13:56 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -3.4 | R4 |
-| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -1.2 | R4 |
+| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -1.3 | R4 |
 | rec550_golpe5_deberes_mates_ia | rechazada | Creador | 0.6 | R4 |
 | 555_jambo_deberes_colegio_ia | rechazada | Creador | 1.6 | R4 |
-| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 4.8 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 21.8 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 4.7 | ninguna |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 21.7 | ESPERA |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 23.6 | ESPERA |
 | 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 25.6 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 28.8 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 28.7 | ESPERA |
 | 559_jambo_wifi_vecino | espera_voz | Cuota | 30.6 | ESPERA |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 45.8 | ESPERA |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 45.7 | ESPERA |
 | 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 47.6 | R7 |
 | 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 49.6 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 52.8 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 52.7 | R7 |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 54.6 | ESPERA |
 
 ## Acciones de esta pasada
