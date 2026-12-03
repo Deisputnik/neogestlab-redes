@@ -1,46 +1,23 @@
 {
- "hora_utc": "2026-12-03 16:29 UTC",
+ "hora_utc": "2026-12-03 16:30 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-03T16:29:14Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
+   "hora": "2026-12-03T16:30:03Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec547_golpe5_menu_semanal_caducado",
    "piezas": [
-    "rec547_golpe5_menu_semanal_caducado",
-    "551_jambo_paquete_vecino_misterioso",
-    "rec550_golpe5_deberes_mates_ia",
-    "555_jambo_deberes_colegio_ia"
+    "rec547_golpe5_menu_semanal_caducado"
    ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-03T16:29:14Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro"
-   ],
-   "resultado": "lanzado"
+   "resultado": "borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h"
   }
  ],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 80 min (mínimo 120))"
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 81 min (mínimo 120))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-03T12:53:10Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "565_jambo_decimo_gordo_compartido_lavadora"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-03T12:53:10Z",
    "regla": "R7",
@@ -134,20 +111,20 @@
     "563_jambo_sms_paquete_falso_euro"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T16:30:03Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec547_golpe5_menu_semanal_caducado",
+   "piezas": [
+    "rec547_golpe5_menu_semanal_caducado"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
-  {
-   "pieza": "rec547_golpe5_menu_semanal_caducado",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -6.0,
-   "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
-   "regla": "R4"
-  },
   {
    "pieza": "551_jambo_paquete_vecino_misterioso",
    "tipo": "rechazada",
@@ -285,13 +262,13 @@
   }
  ],
  "piezas": {
-  "paradas": 16,
+  "paradas": 15,
   "por_tipo": {
    "espera_voz": 7,
-   "rechazada": 6,
+   "rechazada": 5,
    "sin_render": 3
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -407,6 +384,12 @@
    "hora": "2026-12-03T00:32:42Z",
    "pieza": "rec544_golpe5_cita_previa_medico",
    "motivo": "rechazada por Calidad (nota 78) y su hora pasó hace 7.6 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-03T16:30:03Z",
+   "pieza": "rec547_golpe5_menu_semanal_caducado",
+   "motivo": "rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h",
    "borrada": true
   }
  ],

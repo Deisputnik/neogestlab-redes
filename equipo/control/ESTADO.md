@@ -1,10 +1,9 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 16:29 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 16:30 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -6.0 | R4 |
 | 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -3.8 | R4 |
 | rec550_golpe5_deberes_mates_ia | rechazada | Creador | -2.0 | R4 |
 | 555_jambo_deberes_colegio_ia | rechazada | Creador | -1.0 | R4 |
@@ -22,11 +21,9 @@
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 52.0 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T16:29:14Z · R4 · lanzar ciclo.yml · lanzado
-- 2026-12-03T16:29:14Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T16:30:03Z · R9 · expirar cola/rec547_golpe5_menu_semanal_caducado · borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
 
 ## Últimas 10 acciones
-- 2026-12-03T12:53:10Z · R6 · montar_episodio.py · montado
 - 2026-12-03T12:53:10Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-03T12:53:10Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T12:56:39Z · R12 · reprogramar 565_jambo_decimo_gordo_compartido_lavadora · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -36,13 +33,14 @@
 - 2026-12-03T15:09:51Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T16:29:14Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-03T16:29:14Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T16:30:03Z · R9 · expirar cola/rec547_golpe5_menu_semanal_caducado · borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
 
 ## Expiradas (R9, últimas 5)
-- 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
 - 2026-12-02T15:10:17Z · rec541_gancho0_termostato_invierno · rechazada por Calidad (nota 80) y su hora pasó hace 6.7 h
 - 2026-12-02T19:09:41Z · rec542_remate7_derrama_humedad · rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
 - 2026-12-02T22:09:43Z · 549_jambo_robot_aspirador_billete · rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
 - 2026-12-03T00:32:42Z · rec544_golpe5_cita_previa_medico · rechazada por Calidad (nota 78) y su hora pasó hace 7.6 h
+- 2026-12-03T16:30:03Z · rec547_golpe5_menu_semanal_caducado · rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
 
 ## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)
 - 2026-12-02T09:01:32Z · 557_jambo_bote_cumpleanos_concha · 2026-12-02T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
