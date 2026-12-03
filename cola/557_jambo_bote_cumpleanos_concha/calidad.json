@@ -1,12 +1,11 @@
 {
   "aprobado": false,
-  "nota": 84,
-  "motivos": [
-    "El cierre dice y escribe en pantalla (t≈53.8s) la frase 'Quien guarda el bote nunca pierde la cuenta.', que es literalmente el contenido del campo interno moraleja del guion.json. Aunque la palabra 'moraleja' no aparece, es un refrán de cierre moralizante explícito (enseñanza final dicha como sentencia genérica), que es justo lo que la regla prohíbe en espíritu: suena a cierre de fábula/anuncio, no a algo que diría un personaje del barrio.",
-    "Ese mismo remate hace que la pieza 'suene a IA' (cierre moralizante tipo refrán, H2), lo que limita el máximo a 89 aunque el resto esté bien resuelto."
-  ],
-  "como_arreglarlo": "CREADOR: quitar o reescribir la frase final 'Quien guarda el bote nunca pierde la cuenta' tanto de la voz como del subtítulo en pantalla (t≈53.8s). Sustituirla por una réplica natural de un personaje (p.ej. que Neo o Jambo suelten algo seco y concreto sobre el caso, no un refrán genérico tipo moraleja) y volver a renderizar ese tramo final con montar_episodio.py / render_episodios.yml. El resto de la pieza (formato, apertura en frío, marca, audio, voces, texto del post) está correcto y no hace falta tocarlo.",
-  "fecha": "2026-12-03T10:45:16Z",
+  "nota": 92,
+  "motivos": [],
+  "fecha": "2026-12-03T09:25:44Z",
   "revisor": "Calidad (API)",
-  "render": "2026-12-03T10:44:07+00:00"
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2026-12-03T10:46:21+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-03T10:46:21+00:00"
 }
