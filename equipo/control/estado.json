@@ -1,21 +1,12 @@
 {
- "hora_utc": "2026-12-03 16:30 UTC",
+ "hora_utc": "2026-12-03 16:32 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-03T16:30:03Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec547_golpe5_menu_semanal_caducado",
-   "piezas": [
-    "rec547_golpe5_menu_semanal_caducado"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 81 min (mínimo 120))"
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 83 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -130,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.8,
+   "horas_para_salir": -3.9,
    "motivo": "Audio: la locución generada no coincide con el guion en dos frases clave, y no es jerga tipo 'illo/pa' que Whisper ignor",
    "regla": "R4"
   },
@@ -157,7 +148,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.2,
+   "horas_para_salir": 2.1,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "ninguna"
   },
@@ -171,11 +162,20 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "rec553_gancho0_menu_nevera_vacia",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 22.0,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "564_jambo_taladro_vecino_ruido_portal",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.2,
+   "horas_para_salir": 19.1,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -198,11 +198,20 @@
    "regla": "ESPERA"
   },
   {
+   "pieza": "rec552_gancho0_factura_agua_cisterna",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 24.4,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "558_jambo_cuenta_cena_partes_iguales",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.2,
+   "horas_para_salir": 26.1,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -220,7 +229,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 43.2,
+   "horas_para_salir": 43.1,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -247,7 +256,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.2,
+   "horas_para_salir": 50.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -262,13 +271,14 @@
   }
  ],
  "piezas": {
-  "paradas": 15,
+  "paradas": 17,
   "por_tipo": {
    "espera_voz": 7,
    "rechazada": 5,
+   "sin_nota": 2,
    "sin_render": 3
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [

@@ -1,27 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 16:30 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 16:32 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -3.8 | R4 |
+| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -3.9 | R4 |
 | rec550_golpe5_deberes_mates_ia | rechazada | Creador | -2.0 | R4 |
 | 555_jambo_deberes_colegio_ia | rechazada | Creador | -1.0 | R4 |
-| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 2.2 | ninguna |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 2.1 | ninguna |
 | rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 20.0 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 19.2 | ESPERA |
+| rec553_gancho0_menu_nevera_vacia | sin_nota | Calidad | 22.0 | R2 |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 19.1 | ESPERA |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 21.0 | ESPERA |
 | 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 23.0 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 26.2 | ESPERA |
+| rec552_gancho0_factura_agua_cisterna | sin_nota | Calidad | 24.4 | R2 |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 26.1 | ESPERA |
 | 559_jambo_wifi_vecino | espera_voz | Cuota | 28.0 | ESPERA |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 43.2 | ESPERA |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 43.1 | ESPERA |
 | 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 45.0 | R7 |
 | 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 47.0 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 50.2 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 50.1 | R7 |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 52.0 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T16:30:03Z · R9 · expirar cola/rec547_golpe5_menu_semanal_caducado · borrada: rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-03T12:53:10Z · R7 · lanzar render_episodios.yml · lanzado
