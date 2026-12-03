@@ -1,27 +1,26 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 07:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 08:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 3.3 | ninguna |
-| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 7.3 | ninguna |
-| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 4.5 | ESPERA |
-| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 6.3 | ESPERA |
-| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 8.3 | ESPERA |
-| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 11.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 13.3 | ESPERA |
-| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 28.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 30.3 | ESPERA |
-| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 32.3 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 35.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 37.3 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | 2.3 | ninguna |
+| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 6.3 | ninguna |
+| 552_jambo_factura_agua_cisterna | espera_voz | Cuota | 3.5 | ESPERA |
+| 553_jambo_menu_nevera_vacia | espera_voz | Cuota | 5.3 | ESPERA |
+| 555_jambo_deberes_colegio_ia | espera_voz | Cuota | 7.3 | ESPERA |
+| 556_jambo_fichar_turno_rotativo | espera_voz | Cuota | 10.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 12.3 | ESPERA |
+| 551_jambo_paquete_vecino_misterioso | espera_voz | Cuota | 27.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 29.3 | ESPERA |
+| 557_jambo_bote_cumpleanos_concha | espera_voz | Cuota | 31.3 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 34.5 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 36.3 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T07:09:14Z · R10 · lanzar aprendizaje.yml · lanzado
+- 2026-12-03T08:09:23Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-02T15:10:17Z · R9 · expirar cola/rec541_gancho0_termostato_invierno · borrada: rechazada por Calidad (nota 80) y su hora pasó hace 6.7 h
 - 2026-12-02T15:10:17Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-02T18:10:03Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-02T19:09:41Z · R9 · expirar cola/rec542_remate7_derrama_humedad · borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
@@ -31,6 +30,7 @@
 - 2026-12-03T00:32:42Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T06:09:10Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T07:09:14Z · R10 · lanzar aprendizaje.yml · lanzado
+- 2026-12-03T08:09:23Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
@@ -48,8 +48,8 @@
 - 2026-12-02T10:09:05Z · 559_jambo_wifi_vecino · 2026-12-02T21:30:00+01:00 -> 2026-12-04T21:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-03 08:00 UTC): 36 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 16 (no sirve 4 voces), clave 3: 20 (no sirve 4 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-04 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 4 voces), clave 3: 20 (no sirve 4 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 10 (33.0 peticiones); fuera de capacidad a su hora: ninguno
 
