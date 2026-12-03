@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "561_jambo_ropa_tenida_lavadora",
+    "set": "cocina2",
+    "hora": 11,
+    "moraleja": "Cuando te cambian el color, revisa el recibo.",
+    "titulo_fijo": "CUANDO TE TIÑEN TODA LA ROPA BLANCA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!",
+        "t": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "a": {
+          "felipe": "desespera"
+        },
+        "emo": "sorpresa",
+        "plano": "general"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!",
+        "t": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "enfado",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora.",
+        "t": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora.",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "a": {
+          "rosa": "delega"
+        },
+        "emo": "ironia",
+        "plano": "general",
+        "set": "salon2"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Illo… el rosa, qué clase. Dame algo, por mis hijos.",
+        "t": "Illo… el rosa, qué clase. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "a": {
+          "jambo": "habla"
+        },
+        "emo": "cansado",
+        "plano": "primerplano"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!",
+        "t": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "a": {
+          "felipe": "presume"
+        },
+        "emo": "chulea",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!",
+        "t": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "a": {
+          "sindy": "habla"
+        },
+        "emo": "grita",
+        "plano": "primerplano",
+        "risas": true
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Pues claro, hostia! La tristeza de casa pedía algo de color.",
+        "t": "¡Pues claro, hostia! La tristeza de casa pedía algo de color.",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "a": {
+          "rosa": "habla"
+        },
+        "emo": "ironia",
+        "plano": "medio"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!",
+        "t": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "a": {
+          "felipe": "desespera"
+        },
+        "emo": "enfado",
+        "plano": "medio"
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas.",
+        "t": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "a": {
+          "neo": "habla"
+        },
+        "emo": "seco",
+        "plano": "primerplano",
+        "sello": "Tinte detectado"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Cuando te cambian el color, revisa el recibo.",
+        "t": "Cuando te cambian el color, revisa el recibo.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "plano": "medio"
+      }
+    ]
+  }
+]

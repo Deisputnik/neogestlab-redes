@@ -1,0 +1,177 @@
+{
+  "slug": "ropa-tenida-lavadora",
+  "set": "cocina2",
+  "hora": 11,
+  "moraleja": "Cuando te cambian el color, revisa el recibo.",
+  "recuerdo": "Recuerda cuando Rosa obligó a Felipe a probarse el abrigo minúsculo.",
+  "titulo_fijo": "CUANDO TE TIÑEN TODA LA ROPA BLANCA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha teñido toda la ropa blanca de rosa?",
+  "giro": "Creían que fue un descuido, pero Rosa compró tinte rojo adrede.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el formato de situación doméstica reconocible al instante con apertura en frío y giro inesperado de la jefa de casa.",
+  "ambito": "casa",
+  "chiste_base": "Culpan a la lavadora y al agua de teñir toda la ropa de rosa → la responsable compró el tinte adrede para no separar coladas.",
+  "resumen": "Toda la ropa blanca sale rosa de la lavadora, todos se echan la culpa y Neo descubre que Rosa compró tinte para lavar menos.",
+  "coletillas_nuevas": {
+    "jambo": "el rosa da mucha clase",
+    "rosa": "el buen gusto no entiende",
+    "felipe": "eso destiñe por el agua",
+    "sindy": "menuda cara más dura"
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general",
+      "a": {
+        "felipe": "desespera"
+      },
+      "v": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "a": {
+        "sindy": "habla"
+      },
+      "v": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "plano": "general",
+      "t": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora.",
+      "a": {
+        "rosa": "delega"
+      },
+      "v": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… el rosa, qué clase. Dame algo, por mis hijos.",
+      "a": {
+        "jambo": "habla"
+      },
+      "v": "Illo… el rosa, qué clase. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!",
+      "a": {
+        "felipe": "presume"
+      },
+      "v": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "risas": true,
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!",
+      "a": {
+        "sindy": "habla"
+      },
+      "v": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Pues claro, hostia! La tristeza de casa pedía algo de color.",
+      "a": {
+        "rosa": "habla"
+      },
+      "v": "¡Pues claro, hostia! La tristeza de casa pedía algo de color."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!",
+      "a": {
+        "felipe": "desespera"
+      },
+      "v": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas.",
+      "a": {
+        "neo": "habla"
+      },
+      "sello": "Tinte detectado",
+      "v": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "normal",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "t": "Cuando te cambian el color, revisa el recibo.",
+      "v": "Cuando te cambian el color, revisa el recibo."
+    }
+  ],
+  "_fuente": "gemini",
+  "_generado": "2026-11-30T00:22:24Z"
+}

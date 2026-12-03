@@ -1,40 +1,31 @@
 {
- "hora_utc": "2026-12-03 08:09 UTC",
+ "hora_utc": "2026-12-03 09:08 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-03T08:09:23Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
+   "hora": "2026-12-03T09:08:59Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
    "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
+    "560_jambo_paquete_firmado_portal"
    ],
-   "resultado": "lanzado"
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-03T09:08:59Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "561_jambo_ropa_tenida_lavadora"
+   ],
+   "resultado": "montado"
   }
  ],
  "notas": [
-  "R6: 12 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-02T15:10:17Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-02T18:10:03Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-02T19:09:41Z",
    "regla": "R9",
@@ -106,6 +97,24 @@
     "recortes: 4 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-03T09:08:59Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "560_jambo_paquete_firmado_portal"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-03T09:08:59Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "561_jambo_ropa_tenida_lavadora"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -116,61 +125,43 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.3,
+   "horas_para_salir": 1.4,
    "motivo": "Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "rec550_golpe5_deberes_mates_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 6.3,
+   "horas_para_salir": 5.4,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "ninguna"
   },
   {
-   "pieza": "552_jambo_factura_agua_cisterna",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 3.5,
-   "motivo": "gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "553_jambo_menu_nevera_vacia",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 5.3,
-   "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
    "pieza": "555_jambo_deberes_colegio_ia",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 7.3,
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 6.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "556_jambo_fichar_turno_rotativo",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 10.5,
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 9.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 12.3,
+   "horas_para_salir": 11.4,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -179,7 +170,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 27.5,
+   "horas_para_salir": 26.5,
    "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -188,7 +179,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.3,
+   "horas_para_salir": 28.4,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -197,7 +188,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 30.4,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -206,7 +197,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 33.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -215,18 +206,37 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 36.3,
+   "horas_para_salir": 35.4,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "560_jambo_paquete_firmado_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 50.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "561_jambo_ropa_tenida_lavadora",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 52.4,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
   "paradas": 12,
   "por_tipo": {
-   "espera_voz": 10,
-   "rechazada": 2
+   "espera_voz": 6,
+   "rechazada": 2,
+   "sin_render": 4
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -245,38 +255,10 @@
    "vencida_h": 0
   },
   {
-   "pieza": "552_jambo_factura_agua_cisterna",
-   "motivo": "gemini: faltan 3 de 9 réplicas del reparto (6 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-02T08:40:37+00:00",
-   "pasadas": 18,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "553_jambo_menu_nevera_vacia",
-   "motivo": "gemini: faltan 2 de 9 réplicas del reparto (7 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-02T08:40:39+00:00",
-   "pasadas": 18,
-   "vencida_h": 0
-  },
-  {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-01T08:30:12+00:00",
    "pasadas": 30,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "555_jambo_deberes_colegio_ia",
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-02T11:11:45+00:00",
-   "pasadas": 12,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "556_jambo_fichar_turno_rotativo",
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-02T11:11:47+00:00",
-   "pasadas": 12,
    "vencida_h": 0
   },
   {
@@ -307,8 +289,11 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 12,
-  "montadas": []
+  "guiones_pendientes": 10,
+  "montadas": [
+   "560_jambo_paquete_firmado_portal",
+   "561_jambo_ropa_tenida_lavadora"
+  ]
  },
  "expiradas": [
   {
@@ -422,18 +407,18 @@
   "reinicio_utc": "2026-12-04 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 20,
+    "libres_hoy": 10,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 4,
+    "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "3": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 4,
+    "voces_que_no_sirve": 0,
     "invalida_hoy": false
    }
   },
@@ -457,8 +442,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 60,
-   "episodios": 6
+   "peticiones_libres": 50,
+   "episodios": 3
   },
   "manana": {
    "peticiones": 60,
@@ -471,8 +456,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 10,
-   "peticiones_pendientes": 33.0,
+   "episodios_con_voz_pendiente": 8,
+   "peticiones_pendientes": 27.0,
    "fuera_de_capacidad": []
   }
  },
