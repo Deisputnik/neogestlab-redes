@@ -1,30 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 13:21 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 13:54 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -2.9 | R4 |
-| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -0.7 | R4 |
-| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 1.1 | R4 |
-| 555_jambo_deberes_colegio_ia | rechazada | Creador | 2.1 | ninguna |
-| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 5.3 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 22.3 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 24.1 | ESPERA |
-| 565_jambo_decimo_gordo_compartido_lavadora | sin_render | Supervisor | 26.1 | R7 |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 29.3 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 31.1 | ESPERA |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 46.3 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 48.1 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 50.1 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 53.3 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 55.1 | ESPERA |
+| rec547_golpe5_menu_semanal_caducado | rechazada | Creador | -3.4 | R4 |
+| 551_jambo_paquete_vecino_misterioso | rechazada | Creador | -1.2 | R4 |
+| rec550_golpe5_deberes_mates_ia | rechazada | Creador | 0.6 | R4 |
+| 555_jambo_deberes_colegio_ia | rechazada | Creador | 1.6 | R4 |
+| 556_jambo_fichar_turno_rotativo | rechazada | Creador | 4.8 | ninguna |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 21.8 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 23.6 | ESPERA |
+| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 25.6 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 28.8 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 30.6 | ESPERA |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 45.8 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 47.6 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 49.6 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 52.8 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 54.6 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T13:21:44Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T13:54:03Z · R4 · lanzar ciclo.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-03T10:41:47Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-03T10:41:47Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T10:46:42Z · R6 · montar_episodio.py · montado
 - 2026-12-03T11:09:21Z · R12 · reprogramar 564_jambo_taladro_vecino_ruido_portal · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -34,6 +33,7 @@
 - 2026-12-03T12:53:10Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-03T12:56:39Z · R12 · reprogramar 565_jambo_decimo_gordo_compartido_lavadora · movida: 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 - 2026-12-03T13:21:44Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-03T13:54:03Z · R4 · lanzar ciclo.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-01T19:09:41Z · 709_patinete_al_dia_tutorial · rechazada por Calidad (nota 82) y su hora pasó hace 6.5 h
@@ -51,8 +51,8 @@
 - 2026-12-03T12:56:39Z · 565_jambo_decimo_gordo_compartido_lavadora · 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-04 08:00 UTC): 15 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 2 (no sirve 4 voces), clave 3: 13 (no sirve 4 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-04 08:00 UTC): 14 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 0, clave 2: 1 (no sirve 4 voces), clave 3: 13 (no sirve 4 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 10 (35.0 peticiones); fuera de capacidad a su hora: ninguno
 
@@ -63,6 +63,7 @@
 - 559_jambo_wifi_vecino · gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-02T10:11:42+00:00
 - 560_jambo_paquete_firmado_portal · gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-03T10:44:04+00:00
 - 564_jambo_taladro_vecino_ruido_portal · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-03T11:10:56+00:00
+- 565_jambo_decimo_gordo_compartido_lavadora · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-03T13:23:46+00:00
 
 ## Sin solución automática
 - (ninguna)
