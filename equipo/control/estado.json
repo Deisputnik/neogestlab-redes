@@ -1,32 +1,12 @@
 {
- "hora_utc": "2026-12-03 18:41 UTC",
+ "hora_utc": "2026-12-03 18:42 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-03T18:41:22Z",
-   "regla": "R9",
-   "accion": "expirar cola/551_jambo_paquete_vecino_misterioso",
-   "piezas": [
-    "551_jambo_paquete_vecino_misterioso"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.0 h"
-  },
-  {
-   "hora": "2026-12-03T18:41:22Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 15 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -234,12 +214,12 @@
   },
   {
    "pieza": "rec557_remate7_bote_cumpleanos_concha",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 39.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "560_jambo_paquete_firmado_portal",
@@ -292,7 +272,8 @@
   "por_tipo": {
    "espera_voz": 7,
    "rechazada": 6,
-   "sin_render": 4
+   "sin_nota": 1,
+   "sin_render": 3
   },
   "con_accion_auto": 7,
   "sin_solucion_auto": 0

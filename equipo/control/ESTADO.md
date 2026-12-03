@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-03 18:41 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-03 18:42 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -15,7 +15,7 @@
 | 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 24.0 | ESPERA |
 | 559_jambo_wifi_vecino | espera_voz | Cuota | 25.8 | ESPERA |
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 37.8 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | sin_render | Supervisor | 39.8 | R4 |
+| rec557_remate7_bote_cumpleanos_concha | sin_nota | Calidad | 39.8 | R2 |
 | 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 41.0 | ESPERA |
 | 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 42.8 | R7 |
 | 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 44.8 | R7 |
@@ -23,8 +23,7 @@
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 49.8 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-03T18:41:22Z · R9 · expirar cola/551_jambo_paquete_vecino_misterioso · borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.0 h
-- 2026-12-03T18:41:22Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-03T13:54:03Z · R4 · lanzar ciclo.yml · lanzado
