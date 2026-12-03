@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-02 20:09 UTC · 14 piezas paradas.
+Actualizado: 2026-12-03 00:32 UTC · 13 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 4, Cuota 10
+Por rol: Creador 3, Cuota 10
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | 549_jambo_robot_aspirador_billete | 2026-12-02T16:30:00+01:00 | rechazada | Creador | Marca Neogest Lab visible y repetida en el decorado en múltiples fotogramas distintos (camiseta de Felipe con 'NEOGEST LAB / Apps con IA', cuadro de pared con el mismo rótulo, calendario con el logo): supera el límite de 'discreta, nombrada/vista como mucho en | CREADOR: re-renderizar el episodio (motor estudio-actions) quitando o reduciendo a una sola aparición breve la marca Neogest Lab en el decorado: elegir UNO solo de los tres soportes (camiseta, cuadro o calendario) y retirar los otros dos, o sustituirlos por de |
 | URGENTE (hora pasada) | rec544_golpe5_cita_previa_medico | 2026-12-02T17:55:00+01:00 | rechazada | Creador | El golpe pierde su preparación: los 6-8 s iniciales del vídeo entregado (título a t=0.3s + plano de la casa de noche a t=4.45s) no están en recorte.json (ini_s=22.97), y a partir de t=8.9s el subtítulo ya muestra 'PARA HACERTE LAS' (mitad de la réplica 7 de Fe | CREADOR: regenerar el recorte con herramientas/recortes.py asegurando que las 4 escenas completas (5,6,7,8 de recorte.json) se incluyen íntegras y en orden, sin perder la réplica de Rosa ('¡Que no pido para la tos! ¡Pido turno de estética!') que explica el chi |
 | sale en < 24 h | rec547_golpe5_menu_semanal_caducado | 2026-12-03T11:30:00+01:00 | rechazada | Creador | Vídeo y audio correctos (1080x1920, 21.89 s, -14.3 LUFS, pico -1.52 dBFS, sin silencios largos, gancho en pantalla desde el fotograma 0, tarjeta de cierre con logo 2026 + 'By Neogest Lab' + 'Episodio completo en el perfil' sin URL): esto NO es motivo de rechaz | CREADOR: reescribir solo el texto del post (no hace falta tocar vídeo ni recorte): línea 1 = situación/gancho (ya vale: 'El golpe: ...'); línea 2 = solo a quién mandárselo (sin mezclar 'Episodio completo en el perfil', que puede ir después del cierre o quitars |
 | sale en < 24 h | rec550_golpe5_deberes_mates_ia | 2026-12-03T15:30:00+01:00 | rechazada | Creador | El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos; gancho con título grande desde el fotograma 0; el corte coincide con los tiempos de recorte.json (28.62-44.02s) sin cortar palabras a medi | CREADOR: editar solo el texto del post de Instagram en post.json para eliminar la URL visible que sigue a la frase de cierre. Dejar únicamente: 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso' (sin flecha ni enlace). El enlace de /s |
