@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-03 18:42 UTC",
+ "hora_utc": "2026-12-03 19:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 15 min (mínimo 25))",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
   {
@@ -118,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.2,
+   "horas_para_salir": -4.7,
    "motivo": "El vídeo, audio y tarjeta de cierre son correctos: 19.28s, 1080x1920, -14.39 LUFS, pico -1.39 dBFS, sin silencios largos",
    "regla": "R4"
   },
@@ -127,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.2,
+   "horas_para_salir": -3.7,
    "motivo": "",
    "regla": "R4"
   },
@@ -136,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.0,
+   "horas_para_salir": -0.5,
    "motivo": "Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan ",
    "regla": "R4"
   },
@@ -145,16 +145,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.0,
+   "horas_para_salir": 1.5,
    "motivo": "El texto del post de Instagram pega la URL completa con parámetros de tracking (https://centro-de-contenido-apps-2f0a3cd",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "rec552_golpe6_factura_agua_cisterna",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 17.8,
+   "horas_para_salir": 17.3,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "ninguna"
   },
@@ -163,7 +163,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 17.0,
+   "horas_para_salir": 16.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -172,7 +172,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.8,
+   "horas_para_salir": 18.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -181,7 +181,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 20.8,
+   "horas_para_salir": 20.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -190,7 +190,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.0,
+   "horas_para_salir": 23.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -199,7 +199,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.8,
+   "horas_para_salir": 25.3,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -208,25 +208,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 37.8,
+   "horas_para_salir": 37.3,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
   {
    "pieza": "rec557_remate7_bote_cumpleanos_concha",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.8,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 39.3,
+   "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
+   "regla": "ninguna"
   },
   {
    "pieza": "560_jambo_paquete_firmado_portal",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 41.0,
+   "horas_para_salir": 40.5,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -235,7 +235,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.8,
+   "horas_para_salir": 42.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -244,7 +244,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.8,
+   "horas_para_salir": 44.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -253,7 +253,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 48.0,
+   "horas_para_salir": 47.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -262,7 +262,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.8,
+   "horas_para_salir": 49.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -271,8 +271,7 @@
   "paradas": 17,
   "por_tipo": {
    "espera_voz": 7,
-   "rechazada": 6,
-   "sin_nota": 1,
+   "rechazada": 7,
    "sin_render": 3
   },
   "con_accion_auto": 7,
