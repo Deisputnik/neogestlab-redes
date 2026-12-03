@@ -1,9 +1,9 @@
 {
   "aprobado": true,
-  "nota": 93,
-  "comentario": "Recorte de 15.73 s, 1080x1920, -14.46 LUFS / pico -1.43 dBFS, sin silencios largos. Primer fotograma ya lleva el gancho en pantalla (\"CUANDO EL CUÑADO ARREGLA LA CISTERNA\") con la voz de Rosa arrancando en t0=0. El corte no parte ninguna réplica: la última frase de Concha Quetón termina en t1=13.1s, antes de entrar en la tarjeta de cierre. Tarjeta corta correcta: logo oficial 2026 (coincide con la referencia), \"By Neogest Lab\" y \"Episodio completo en el perfil\", sin URL en pantalla. Texto del post con las 3 líneas (situación+colectivo / destinatario / pregunta-cifra), hashtags, cierre de prueba gratuita, aviso de IA y música, sin \"moraleja\" ni embudo de comentarios, y repite \"Episodio completo en el perfil\". Título de YouTube: 44 caracteres antes de \" #Shorts\", sin emoji. El golpe (factura disparatada) y el remate (parche improvisado de Concha Quetón) conservan gracia y contexto suficiente pese al recorte. Voces y vocabulario de barrio tal cual el episodio original.",
+  "nota": 94,
+  "comentario": "Recorte «gancho» de 15.73 s, 1080x1920, -14.46 LUFS / pico -1.43 dBFS, sin silencios largos. Primer fotograma ya lleva el título grande \"CUANDO EL CUÑADO ARREGLA LA CISTERNA\" con voz de Rosa arrancando en t0=0. El corte no parte ninguna réplica: según recorte.json la escena 0 cierra en t1=2.66, la 1 abre en t0=4.7 (silencio entre réplicas) y la 2 cierra en t1=13.1, justo antes de la tarjeta de cierre (13.4 s de contenido + tarjeta). Cierra con tarjeta corta correcta: logo oficial 2026 (coincide con la referencia), \"By Neogest Lab\" y \"Episodio completo en el perfil\", sin URL en pantalla. Texto del post con las 3 líneas exigidas (situación+colectivo / destinatario / pregunta-cifra), 4 hashtags, cierre de prueba gratuita, aviso de IA/ficción y atribución musical, sin \"moraleja\" ni embudo de comentarios, y menciona \"Episodio completo en el perfil\". Título de YouTube: 44 caracteres antes de \" #Shorts\", sin emoji. Al ser un recorte tipo \"gancho\" (no remate), es correcto que quede en suspenso la resolución de la factura disparatada; el golpe cómico de Concha Quetón (\"parche caliente\") mantiene su absurdo y gracia pese al recorte, apoyado en el CTA al episodio completo. Voces y vocabulario de barrio tal cual el episodio original, sin cambios.",
   "motivos": [],
-  "fecha": "2026-12-03T16:32:47Z",
+  "fecha": "2026-12-03T16:35:05Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-03T16:30:34+00:00"
 }
