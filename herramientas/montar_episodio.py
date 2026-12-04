@@ -170,10 +170,21 @@ def plan_voz(ahora):
         piezas = RP.leer_piezas(COLA)
         claves, voces = VC.cargar_claves(None, ahora), VC.cargar_voces()
         plan = VC.PlanVoz(ahora, claves, voces, cfg["margen_voz_h"])
+        prev = RP.reparto_previsto(piezas, ahora)
+        plan.eleven_libres = None
+        try:   # capítulos nuevos que aún caben con ElevenLabs tras los ya previstos (saldo estimado; el real lo frena la API)
+            import reparto_eleven as RE
+            if RE.activo(ahora=ahora):
+                e = RE.estado_ciclo(ahora)
+                gastado = sum(RE.coste_capitulo((p["eps"][0] if isinstance(p["eps"], list) else p["eps"]), RE.config()) for p in piezas
+                              if prev.get(p["pid"]) == "eleven" and p.get("eps") and p["post"].get("_reparto_voz") != "eleven")
+                plan.eleven_libres = max(0, e["restante"] - gastado) // RE.CARACTERES_CAPITULO
+        except Exception:
+            plan.eleven_libres = None
         for p in piezas:
             t = RP.fecha(p["post"].get("cuando"))
             if t and RP.en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]):
-                plan.anadir(p["pid"], t, RP.demanda_de(p, voces, claves, set(), cfg))
+                plan.anadir(p["pid"], t, RP.demanda_de(p, voces, claves, set(), cfg, prev))
         return plan, cfg
     except Exception as e:
         print(f"AVISO plan de voz no disponible, huecos sin límite de cuota: {str(e)[:100]}")
@@ -187,7 +198,11 @@ def demanda_voz(plan, cfg, escenas):
         h = e.get("h")
         if h and e.get("v") and h != "neo" and h not in ps:
             ps.append(h)
-    return VC.coste_pieza(ps, None, plan.voces, plan.claves, por_personaje=cfg["coste_por_personaje"])
+    reparto = None
+    if getattr(plan, "eleven_libres", None):   # 04/12/2026: un capítulo nuevo que cabe en el saldo de ElevenLabs no gasta cuota de Gemini
+        plan.eleven_libres -= 1
+        reparto = "eleven"
+    return VC.coste_pieza(ps, None, plan.voces, plan.claves, por_personaje=cfg["coste_por_personaje"], reparto=reparto)
 
 
 # ---------------------------------------------------------------- numeración y duplicados

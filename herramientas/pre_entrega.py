@@ -81,8 +81,8 @@ def revisar_26(carpeta, post, guion, e, a):
     mv = str(post.get("motor_voz") or "")
     nota_voz = bool(post.get("_voz_nota"))
     if jambo and str(post.get("motor") or "") in ("neogest-studio", "estudio-actions"):   # estudio-actions = motor actual (render en Actions)
-        if mv != "voz_disenada" and not nota_voz:
-            e.append("VOZ episodio con motor_voz «%s»: debe ser \"voz_disenada\" (voces Gemini, LEEME «Voces nuevas») o llevar _voz_nota con el fallo/cuota" % (mv or "falta"))
+        if mv not in ("voz_disenada", "voz_eleven") and not nota_voz:   # voz_eleven: reparto entero de ElevenLabs (04/12/2026, herramientas/reparto_eleven.py)
+            e.append("VOZ episodio con motor_voz «%s»: debe ser \"voz_disenada\" (voces Gemini) o \"voz_eleven\" (reparto de ElevenLabs vigente, LEEME «Voces nuevas») o llevar _voz_nota con el fallo/cuota" % (mv or "falta"))
         if "scenes" in guion and "escenas" not in guion:
             e.append("GUION guion.json es el spec de render (scenes/format): guarda el guion del episodio (escenas, moraleja, giro, recuerdo)")
         if not guion.get("giro"):

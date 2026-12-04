@@ -331,7 +331,8 @@ def capacidad_voz(ctx, listas):
         cfg = RP.leer_config()
         piezas = RP.leer_piezas(COLA)
         claves, voces = VC.cargar_claves(None, ctx.ahora), VC.cargar_voces()
-        items = [(p["pid"], RP.fecha(p["post"].get("cuando")), RP.demanda_de(p, voces, claves, set(listas), cfg)) for p in piezas
+        prev = RP.reparto_previsto(piezas, ctx.ahora)
+        items = [(p["pid"], RP.fecha(p["post"].get("cuando")), RP.demanda_de(p, voces, claves, set(listas), cfg, prev)) for p in piezas
                  if RP.en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]) and RP.fecha(p["post"].get("cuando"))]
         return VC.resumen(ctx.ahora, items=items, margen_h=cfg["margen_voz_h"])
     except Exception as e:

@@ -46,8 +46,27 @@ def hay_clave_nueva():
         return False
 
 
-def pendientes(solo="", ahora=None, neo_puede=None, cuota=None, nueva=None):
-    """Ids pendientes. `neo_puede`, `cuota` y `nueva` (callables) se inyectan en las pruebas."""
+def eleven_reparto_posible(post, eleven_puede=None):
+    """04/12/2026 (reparto de ElevenLabs): una pieza que espera cuota de Gemini SIN réplicas de Gemini guardadas se reintenta aunque Gemini esté agotado
+    si el reparto de ElevenLabs está activo, no está fijada a Gemini y hay saldo para un capítulo (`eleven_puede`, inyectable en las pruebas)."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import re
+        import reparto_eleven as RE
+        if post.get("_reparto_voz") == "gemini" or not RE.activo():
+            return False
+        m = re.search(r"\((\d+) ya (?:aprobadas|guardadas)", str(post.get("_espera_voz") or ""))
+        if m and int(m.group(1)) > 0:
+            return False
+        if eleven_puede is not None:
+            return bool(eleven_puede())
+        return subprocess.run(["node", "render/eleven_gasto.mjs", "puede", "episodios", str(RE.CARACTERES_CAPITULO)], capture_output=True, timeout=60).returncode == 0
+    except Exception:
+        return False
+
+
+def pendientes(solo="", ahora=None, neo_puede=None, cuota=None, nueva=None, eleven_puede=None):
+    """Ids pendientes. `neo_puede`, `cuota`, `nueva` y `eleven_puede` (callables) se inyectan en las pruebas."""
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
     ids = []
     neo_ok = None
@@ -72,6 +91,8 @@ def pendientes(solo="", ahora=None, neo_puede=None, cuota=None, nueva=None):
                         neo_ok = True
                 if not neo_ok:
                     continue
+            elif eleven_reparto_posible(p, eleven_puede):
+                pass   # ElevenLabs puede con el capítulo entero: se reintenta ya (voces_para_cola.py decide el reparto)
             else:
                 if min_gemini is None:
                     min_gemini = (0 if (nueva or hay_clave_nueva)() else MIN_CON_CUOTA) if (cuota or queda_cuota_gemini)() else None

@@ -59,6 +59,33 @@ def voces_completas(n):
     return (not faltan), f"faltan las réplicas {faltan}" if faltan else ""
 
 
+def reparto_de(n):
+    """«eleven» si voces_para_cola.py decidió el reparto de ElevenLabs para este capítulo (post.json `_reparto_voz`) y sigue vigente; si no, «gemini»."""
+    try:
+        post = leer(f"cola/{n}/post.json")
+    except Exception:
+        return "gemini"
+    if post.get("_reparto_voz") != "eleven" or os.path.isdir(f"cola/{n}/voces"):
+        return "gemini"
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import reparto_eleven as RE
+        return "eleven" if RE.activo() else "gemini"
+    except Exception:
+        return "gemini"
+
+
+def volver_a_gemini(n, motivo):
+    """ElevenLabs no pudo pagar el capítulo entero (todo o nada: no se gastó ni un carácter de él): pasa a Gemini entero. El motivo queda en post.json."""
+    pj = f"cola/{n}/post.json"
+    p = leer(pj)
+    p["_reparto_voz"] = "gemini"; p["_reparto_voz_motivo"] = f"ElevenLabs sin saldo al pre-generar ({motivo}): respaldo Gemini"[:200]
+    for c in ("_espera_voz", "_espera_voz_desde"):
+        p.pop(c, None)
+    guardar(pj, p)
+    print(f"preparar_listos: {n}: pasa a Gemini entero ({motivo})", flush=True)
+
+
 def espera_neo(n, motivo):
     pj = f"cola/{n}/post.json"
     p = leer(pj)
@@ -79,7 +106,8 @@ def preparar(solo="", maximo=4):
     for n in candidatos(solo):
         if len(listos) >= maximo:
             break
-        ok, why = voces_completas(n)
+        rep = reparto_de(n)
+        ok, why = (True, "") if rep == "eleven" else voces_completas(n)
         if not ok:
             print(f"preparar_listos: {n} no está listo: {why}", flush=True)
             continue
@@ -90,9 +118,13 @@ def preparar(solo="", maximo=4):
         out = f"/tmp/pre/{n}/out"
         shutil.rmtree(f"/tmp/pre/{n}", ignore_errors=True)
         os.makedirs(out)
-        for f in os.listdir(f"cola/{n}/voces"):
-            shutil.copy(f"cola/{n}/voces/{f}", f"{out}/{f}")
-        env = {**os.environ, "NEO_VOZ": "elevenlabs", "ELEVEN_TIPO": "episodios", "VOCES_PREFAB": f"{out}/{n3}_voces.json"}
+        env = {**os.environ, "NEO_VOZ": "elevenlabs", "ELEVEN_TIPO": "episodios"}
+        if rep == "eleven":   # reparto entero con ElevenLabs: sin voces de Gemini ni VOCES_PREFAB
+            env["REPARTO_VOZ"] = "eleven"
+        else:
+            for f in os.listdir(f"cola/{n}/voces"):
+                shutil.copy(f"cola/{n}/voces/{f}", f"{out}/{f}")
+            env["VOCES_PREFAB"] = f"{out}/{n3}_voces.json"
         g = subprocess.run([sys.executable, GEN, f"cola/{n}/eps.json", out], env=env, text=True, capture_output=True)
         if g.returncode:
             print(f"preparar_listos: {n}: gen_episodios.py falló: {(g.stdout + g.stderr)[-300:]}", flush=True)
@@ -100,6 +132,11 @@ def preparar(solo="", maximo=4):
         specs = [f"{out}/{n3}.json"] + ([f"{out}/{n3}_corto.json"] if os.path.exists(f"{out}/{n3}_corto.json") else [])
         r = subprocess.run(["node", PREGEN, f"{DEST}/{n}/eleven-cache", *specs], env={**env, "ELEVEN_CACHE": CACHE}, text=True, capture_output=True)
         print((r.stdout or "")[-1500:], (r.stderr or "")[-500:], flush=True)
+        if rep == "eleven" and r.returncode == 3:   # sin saldo para el capítulo entero: nada pagado, el capítulo se hace con Gemini
+            m = re.search(r"ELEVEN_MOTIVO=(.*)", r.stdout or "")
+            shutil.rmtree(f"{DEST}/{n}", ignore_errors=True)
+            volver_a_gemini(n, (m.group(1).strip() if m else "presupuesto agotado")[:120])
+            continue
         if r.returncode in (3, 4, 6):
             m = re.search(r"ELEVEN_MOTIVO=(.*)", r.stdout or "")
             sin_neo = (m.group(1).strip() if m else {3: "presupuesto de ElevenLabs agotado", 6: "sin ELEVENLABS_API_KEY"}.get(r.returncode, "ElevenLabs devolvió error"))
@@ -111,7 +148,12 @@ def preparar(solo="", maximo=4):
             shutil.rmtree(f"{DEST}/{n}", ignore_errors=True)
             continue
         os.makedirs(f"{DEST}/{n}/eleven-cache", exist_ok=True)
-        shutil.copytree(f"cola/{n}/voces", f"{DEST}/{n}/voces")
+        if rep == "eleven":   # marcador: el artefacto «listos» no conserva carpetas vacías y el render comprueba que exista voces/
+            os.makedirs(f"{DEST}/{n}/voces", exist_ok=True)
+            open(f"{DEST}/{n}/voces/reparto_eleven.txt", "w").write("eleven\n")
+        else:
+            shutil.copytree(f"cola/{n}/voces", f"{DEST}/{n}/voces")
+        open(f"{DEST}/{n}/reparto.txt", "w").write(rep + "\n")
         listos.append(n)
     json.dump(listos, open(f"{DEST}/listos.json", "w"))
     return listos
