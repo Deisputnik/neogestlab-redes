@@ -43,7 +43,7 @@
   "capitulo": 4,
   "titulo_capitulo": "El Pintas pasa por aquí",
   "gancho_favorito": "¿Quién es el espabilado de tu grupo que siempre pide adelanto?",
-  "renderizado": false,
+  "renderizado": "2026-12-04T08:26:08+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_cuando_original": "2026-12-03T21:30:00+01:00",
   "_reprogramado": {
@@ -52,10 +52,11 @@
     "de": "2026-12-03T21:30:00+01:00",
     "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/565_jambo_decimo_gordo_compartido_lavadora.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/565_jambo_decimo_gordo_compartido_lavadora_corto.mp4"
   },
   "_duracion_s": 58.7,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "565_jambo_decimo_gordo_compartido_lavadora.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/565_jambo_decimo_gordo_compartido_lavadora.mp4"
 }

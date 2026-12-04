@@ -19,7 +19,7 @@
   "motor": "estudio-actions",
   "motor_voz": "voz_disenada",
   "texto": "El vecino que taladra a todas horas\nMándaselo al vecino que ya sabes.\n¿Quién está taladrando la pared de la casa? Contesta con una palabra.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
-  "cuando": "2026-12-04T12:40:00+01:00",
+  "cuando": "2026-12-04T09:32:27+01:00",
   "formula": "El Jambo que sabe v5.3",
   "_fuentes": [
     "caso_real cr20 (equipo/casos_reales.md): ordenanza municipal sobre ruidos y convivencia comunitaria"
@@ -43,7 +43,7 @@
   "capitulo": 3,
   "titulo_capitulo": "Sindy lo dice bajito",
   "gancho_favorito": "¿Te atreves a decirle las verdades al vecino a la cara?",
-  "renderizado": false,
+  "renderizado": "2026-12-04T08:25:23+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_cuando_original": "2026-12-03T21:30:00+01:00",
   "_reprogramado": {
@@ -52,10 +52,13 @@
     "de": "2026-12-03T21:30:00+01:00",
     "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/564_jambo_taladro_vecino_ruido_portal.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/564_jambo_taladro_vecino_ruido_portal_corto.mp4"
   },
   "_duracion_s": 54,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2026-12-04T12:40:00+01:00",
+  "relevo_hueco": "08:30",
+  "asset": "564_jambo_taladro_vecino_ruido_portal.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/564_jambo_taladro_vecino_ruido_portal.mp4"
 }
