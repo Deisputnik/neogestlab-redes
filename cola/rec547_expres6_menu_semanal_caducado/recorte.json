@@ -1,0 +1,80 @@
+{
+  "episodio": "547_jambo_menu_semanal_caducado",
+  "tramo": "expres",
+  "clave": "547_jambo_menu_semanal_caducado:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 54.04,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 6,
+  "escenas_idx": [
+    0,
+    6,
+    9,
+    10
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      3.24
+    ],
+    [
+      32.24,
+      35.98
+    ],
+    [
+      44.78,
+      54.04
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -13.5,
+    "pico_dbfs": -1.7,
+    "duracion_s": 17.76,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 16.233
+  },
+  "generado": "2026-12-04T16:07:28+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe Lotas, hoy cenamos este yogur de fresa!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.02
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Bah! Iba a vendérselos al vecino del quinto por dos pavos.",
+      "risa": false,
+      "t0": 32.32,
+      "t1": 35.76
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Rosa Melano, ese yogur caducado venció hace catorce meses y ya tiene hongos.",
+      "risa": false,
+      "t0": 44.86,
+      "t1": 50.26
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Mirar la fecha al comprar evita cenar bacterias.",
+      "risa": false,
+      "t0": 50.98,
+      "t1": 53.82
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "episodio": "558_jambo_cuenta_cena_partes_iguales",
+  "tramo": "expres",
+  "clave": "558_jambo_cuenta_cena_partes_iguales:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 53.04,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 5,
+  "escenas_idx": [
+    0,
+    5,
+    8,
+    9
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      4.04
+    ],
+    [
+      29.02,
+      35.3
+    ],
+    [
+      42.58,
+      53.04
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -2.0,
+    "duracion_s": 22.3,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 20.767
+  },
+  "generado": "2026-12-04T16:07:28+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Hostia, Rosa! ¿Doscientos euros por cuatro tristes tapas?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.82
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia, Rosa! ¡Llevas dos cajas de marisco! ¡Dijiste que solo tomaste agua!",
+      "risa": true,
+      "t0": 29.1,
+      "t1": 34.0
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "El recibo suma ciento sesenta euros de Rosa. Pidió marisco y copas. Entre los tres pagáis cuarenta.",
+      "risa": false,
+      "t0": 42.66,
+      "t1": 49.28
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "A partes iguales siempre paga quien menos come.",
+      "risa": false,
+      "t0": 50.2,
+      "t1": 52.82
+    }
+  ]
+}

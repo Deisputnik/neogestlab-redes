@@ -1,0 +1,76 @@
+{
+  "episodio": "553_jambo_menu_nevera_vacia",
+  "tramo": "expres",
+  "clave": "553_jambo_menu_nevera_vacia:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 54.62,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 8,
+  "escenas_idx": [
+    0,
+    8,
+    9,
+    10
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      2.78
+    ],
+    [
+      41.2,
+      54.62
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -13.6,
+    "pico_dbfs": -1.7,
+    "duracion_s": 17.78,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 16.2
+  },
+  "generado": "2026-12-04T16:07:28+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe! ¡Aquí solo hay salsas caducadas!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.56
+    },
+    {
+      "idx": 8,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Te voy a freír esas dichosas papeletas con salsa picante!",
+      "risa": false,
+      "t0": 41.28,
+      "t1": 44.32
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Rosa, para cenar hay suficiente arroz con latas guardadas para esas cuatro personas.",
+      "risa": false,
+      "t0": 45.08,
+      "t1": 49.84
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Planificar la compra semanal evita cenar pepinillos caducados",
+      "risa": false,
+      "t0": 50.8,
+      "t1": 54.4
+    }
+  ]
+}

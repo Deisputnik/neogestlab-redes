@@ -1,0 +1,80 @@
+{
+  "episodio": "565_jambo_decimo_gordo_compartido_lavadora",
+  "tramo": "expres",
+  "clave": "565_jambo_decimo_gordo_compartido_lavadora:expres:0",
+  "lo": 0,
+  "hi": 8,
+  "ini_s": 0.0,
+  "fin_s": 48.36,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 4,
+  "escenas_idx": [
+    0,
+    4,
+    7,
+    8
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      6.9
+    ],
+    [
+      27.74,
+      31.26
+    ],
+    [
+      38.9,
+      48.36
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.6,
+    "duracion_s": 21.43,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 19.9
+  },
+  "generado": "2026-12-04T16:07:28+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "jambo",
+      "e": "gancho",
+      "texto": "¡Tenemos el décimo del Gordo de tres millones!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 6.68
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Guardé ese décimo en el bolsillo del pantalón sucio!",
+      "risa": true,
+      "t0": 27.82,
+      "t1": 30.46
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Procedo con calma. El décimo del Gordo terminó destruido dentro de la lavadora.",
+      "risa": false,
+      "t0": 38.98,
+      "t1": 44.0
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Firmar participaciones evita perder premios en la lavadora.",
+      "risa": false,
+      "t0": 45.32,
+      "t1": 48.14
+    }
+  ]
+}

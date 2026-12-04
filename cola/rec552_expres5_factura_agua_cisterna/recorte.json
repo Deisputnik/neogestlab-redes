@@ -1,0 +1,80 @@
+{
+  "episodio": "552_jambo_factura_agua_cisterna",
+  "tramo": "expres",
+  "clave": "552_jambo_factura_agua_cisterna:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 56.58,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 5,
+  "escenas_idx": [
+    0,
+    5,
+    9,
+    10
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      2.88
+    ],
+    [
+      30.26,
+      34.1
+    ],
+    [
+      47.94,
+      56.58
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -13.4,
+    "pico_dbfs": -1.7,
+    "duracion_s": 16.86,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 15.333
+  },
+  "generado": "2026-12-04T16:07:28+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe, el recibo del agua viene doblado!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.66
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia! No hay tubería rota, es mi nudo de cinta que gotea.",
+      "risa": false,
+      "t0": 30.34,
+      "t1": 33.88
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Rosa, el recibo del agua subió porque Felipe ató la cisterna con cinta rota.",
+      "risa": false,
+      "t0": 48.02,
+      "t1": 53.14
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Una fuga ignorada siempre llega en factura",
+      "risa": false,
+      "t0": 53.14,
+      "t1": 56.36
+    }
+  ]
+}
