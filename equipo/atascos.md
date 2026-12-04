@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-04 17:29 UTC · 20 piezas paradas.
+Actualizado: 2026-12-04 17:50 UTC · 19 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Creador 8, Cuota 4, Supervisor 6
+Por rol: Calidad 1, Creador 5, Cuota 4, Supervisor 9
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -17,12 +17,11 @@ Por rol: Calidad 2, Creador 8, Cuota 4, Supervisor 6
 | sale en < 72 h | 563_jambo_sms_paquete_falso_euro | 2026-12-05T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-05T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-06T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 711_patinete_al_dia_demo | 2026-12-06T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio) persiste: en todos los fotogramas inspeccionados (t=0.3, 8.4, 16.8, 25.2, 29.6, 32.4, 33.35s), incluida la tarjeta de cierre, solo aparece el texto 'By Neogest Lab' en la esquina inferior derecha, sin el isotipo 'N' de circuito | CREADOR: añadir el isotipo 2026 'N' de circuitos (equipo/perfil_kit/logo_neogest_lab_oficial.png) en la esquina de marca de todos los planos y, sobre todo, sustituir/editar la tarjeta final (escena de 3s, t≈30.5-33.6s) para que incluya el isotipo junto a (o en |
+| sale en < 72 h | 711_patinete_al_dia_demo | 2026-12-06T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-06T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | rec553_expres8_menu_nevera_vacia | 2026-12-06T15:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 568_jambo_menu_cena_suplementos | 2026-12-06T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | rec552_expres5_factura_agua_cisterna | 2026-12-06T18:05:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 569_jambo_baliza_v16_coche | 2026-12-06T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | rec547_expres6_menu_semanal_caducado | 2026-12-06T21:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 570_jambo_whatsapp_comunidad_trastos | 2026-12-07T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| más adelante | 714_gestion_integral_7d_catalogo_pdf_ia | 2026-12-08T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados -ni en el cuerpo del vídeo ni en la tarjeta de cierre (t=23.3s, 26.1s, 27.08s)- aparece el isotipo 'N' de circuitos del kit 2026, ni como insignia pequeña en los planos ni como parte | CREADOR: añadir el isotipo 'N' de circuitos del kit 2026 (equipo/perfil_kit/logo_neogest_lab_oficial.png) como insignia pequeña arriba a la derecha durante todo el vídeo (o al menos en los planos con texto de marca) y, sobre todo, en la tarjeta final junto a ' |
-| más adelante | 715_factura7d_verifactu_retencion_a_ojo | 2026-12-09T13:40:00+01:00 | rechazada | Creador | Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados (t=0.3, 6.53, 13.07, 19.6, 22.13, 24.93, 25.88) aparece el isotipo 2026 «N» de circuitos, ni como insignia ni en la tarjeta de cierre. Solo se ve el texto «By Neogest Lab» en pequeño | CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o con el rótulo NEOGESTLAB) en la tarjeta final de 3s junto al texto «By Neogest Lab» y «Enlace en el perfil», usando el asset de equipo/perfil_kit/logo_neogest_lab_oficial.png o el isotipo solo. Revisar t |
+| más adelante | 714_gestion_integral_7d_catalogo_pdf_ia | 2026-12-08T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
+| más adelante | 715_factura7d_verifactu_retencion_a_ojo | 2026-12-09T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
