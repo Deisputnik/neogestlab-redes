@@ -1,29 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 17:08 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-04 17:27 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -4.6 | R4 |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -3.8 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 15.4 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | sin_nota | Calidad | 21.4 | R2 |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 23.9 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 18.5 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 20.4 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 22.4 | ESPERA |
-| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 25.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 27.4 | R7 |
-| rec558_expres5_cuenta_cena_partes_iguales | sin_render | Supervisor | 39.4 | R4 |
-| rec565_expres4_decimo_gordo_compartido_lavadora | sin_render | Supervisor | 41.4 | R4 |
-| 559_jambo_wifi_vecino | sin_render | Supervisor | 42.5 | R7 |
-| 711_patinete_al_dia_demo | rechazada | Creador | 43.5 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 44.4 | R7 |
-| rec553_expres8_menu_nevera_vacia | sin_render | Supervisor | 45.4 | R4 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 46.4 | R7 |
-| rec552_expres5_factura_agua_cisterna | sin_render | Supervisor | 47.9 | R4 |
-| 569_jambo_baliza_v16_coche | sin_render | Supervisor | 49.5 | R7 |
-| rec547_expres6_menu_semanal_caducado | sin_render | Supervisor | 51.5 | R4 |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -5.0 | R4 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -4.1 | R4 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 15.0 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 21.0 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 23.6 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 18.2 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 20.0 | ESPERA |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 22.0 | ESPERA |
+| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 25.2 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 27.0 | R7 |
+| 559_jambo_wifi_vecino | sin_render | Supervisor | 42.2 | R7 |
+| 711_patinete_al_dia_demo | rechazada | Creador | 43.2 | ninguna |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 44.0 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 46.0 | R7 |
+| 569_jambo_baliza_v16_coche | sin_render | Supervisor | 49.2 | R7 |
+| 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 70.0 | R7 |
+| 714_gestion_integral_7d_catalogo_pdf_ia | rechazada | Creador | 91.2 | ninguna |
+| 715_factura7d_verifactu_retencion_a_ojo | rechazada | Creador | 115.2 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)

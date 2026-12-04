@@ -1,14 +1,13 @@
 {
- "hora_utc": "2026-12-04 17:08 UTC",
+ "hora_utc": "2026-12-04 17:27 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R6: 13 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: ya hay 8 recortes en cola (objetivo 10)"
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R11: ya hay 7 recortes en cola (objetivo 10)"
  ],
  "historial": [
   {
@@ -125,7 +124,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.6,
+   "horas_para_salir": -5.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las tres escenas incluidas (6 Sindy, 7 Concha Quetón, 8 Rosa",
    "regla": "R4"
   },
@@ -134,7 +133,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.8,
+   "horas_para_salir": -4.1,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -143,25 +142,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.4,
+   "horas_para_salir": 15.0,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
   },
   {
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.4,
-   "motivo": "renderizada hace 3.5 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 21.0,
+   "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
+   "regla": "ninguna"
   },
   {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.9,
+   "horas_para_salir": 23.6,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
   },
@@ -170,7 +169,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.5,
+   "horas_para_salir": 18.2,
    "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -179,7 +178,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 20.4,
+   "horas_para_salir": 20.0,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -188,7 +187,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.4,
+   "horas_para_salir": 22.0,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -197,7 +196,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.5,
+   "horas_para_salir": 25.2,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -206,34 +205,16 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 27.4,
+   "horas_para_salir": 27.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "rec558_expres5_cuenta_cena_partes_iguales",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 39.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "rec565_expres4_decimo_gordo_compartido_lavadora",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 41.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "559_jambo_wifi_vecino",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.5,
+   "horas_para_salir": 42.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -242,7 +223,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 43.5,
+   "horas_para_salir": 43.2,
    "motivo": "Bloqueo 11 (isotipo obligatorio) persiste: en todos los fotogramas inspeccionados (t=0.3, 8.4, 16.8, 25.2, 29.6, 32.4, 3",
    "regla": "ninguna"
   },
@@ -251,92 +232,64 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.4,
+   "horas_para_salir": 44.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "rec553_expres8_menu_nevera_vacia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 45.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "568_jambo_menu_cena_suplementos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 46.4,
+   "horas_para_salir": 46.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "rec552_expres5_factura_agua_cisterna",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 47.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "569_jambo_baliza_v16_coche",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.5,
+   "horas_para_salir": 49.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "rec547_expres6_menu_semanal_caducado",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 51.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "570_jambo_whatsapp_comunidad_trastos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 70.4,
+   "horas_para_salir": 70.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
   {
    "pieza": "714_gestion_integral_7d_catalogo_pdf_ia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 91.5,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 91.2,
+   "motivo": "Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados -ni en el cuerpo del vídeo ni en la tarjet",
+   "regla": "ninguna"
   },
   {
    "pieza": "715_factura7d_verifactu_retencion_a_ojo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 115.5,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 115.2,
+   "motivo": "Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados (t=0.3, 6.53, 13.07, 19.6, 22.13, 24.93, 2",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 23,
+  "paradas": 18,
   "por_tipo": {
    "espera_voz": 4,
-   "rechazada": 5,
-   "sin_nota": 3,
-   "sin_render": 11
+   "rechazada": 8,
+   "sin_render": 6
   },
-  "con_accion_auto": 16,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -344,7 +297,7 @@
    "pieza": "560_jambo_paquete_firmado_portal",
    "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T14:35:47+00:00",
-   "pasadas": 10,
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
