@@ -1,27 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 18:36 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-04 19:09 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -5.3 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.9 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.9 | ninguna |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 22.5 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 17.1 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 18.9 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 20.9 | ESPERA |
-| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 24.1 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 25.9 | R7 |
-| 559_jambo_wifi_vecino | sin_render | Supervisor | 41.1 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.9 | R7 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.9 | R7 |
-| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 48.1 | ESPERA |
-| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 49.9 | R7 |
-| 570_jambo_whatsapp_comunidad_trastos | sin_nota | Calidad | 68.9 | R2 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -5.8 | R4 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.3 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.3 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 21.9 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 16.5 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 18.3 | ESPERA |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 20.3 | ESPERA |
+| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 23.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 25.3 | R7 |
+| 559_jambo_wifi_vecino | sin_render | Supervisor | 40.5 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.3 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.3 | R7 |
+| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 47.5 | ESPERA |
+| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 49.3 | R7 |
+| 570_jambo_whatsapp_comunidad_trastos | sin_nota | Calidad | 68.3 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-04T18:36:15Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T16:05:29Z · R1 · lanzar render_piezas.yml · lanzado
@@ -54,8 +54,8 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 32 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 0, clave 2: 12 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: apagado (hasta 2027-01-04) · saldo estimado 19906 de 39756 créditos (partida+repo; el real lo da la API) · 9.22 días al ciclo siguiente · caben ≈ 28 capítulos enteros (≈ 3.1 al día)
-- Episodios en cola con voz pendiente: 10 (42.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 19906 de 39756 créditos (partida+repo; el real lo da la API) · 9.2 días al ciclo siguiente · caben ≈ 28 capítulos enteros (≈ 3.1 al día)
+- Episodios en cola con voz pendiente: 5 (20.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - 560_jambo_paquete_firmado_portal · gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:47+00:00
