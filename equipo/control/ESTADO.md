@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 17:28 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-04 17:29 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -5.0 | R4 |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -4.1 | R4 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -4.2 | R4 |
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 15.0 | ninguna |
 | rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 21.0 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 23.6 | ninguna |
