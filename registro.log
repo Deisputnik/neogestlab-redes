@@ -393,3 +393,9 @@
 2026-12-04 20:44  Control de audio: OK; duración 58.4 s
 2026-12-04 20:44  563_jambo_sms_paquete_falso_euro: control de audio del vídeo externo: aprobado=True LUFS=-14.4 pico=-1.3
 2026-12-04 20:44  563_jambo_sms_paquete_falso_euro: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-04 21:10  Control de audio: FALLA voz distinta del guion: faltan ['eme', 'eme'], sobran ['m', 'm'] (rehacer esas frases); duración 53.4 s
+2026-12-04 21:10  546_jambo_devolucion_paquete_ropa: control de audio del vídeo externo: aprobado=False LUFS=-14.1 pico=-1.4
+2026-12-04 21:10  546_jambo_devolucion_paquete_ropa: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-04 21:11  Control de audio: FALLA silencio de 0.64 s entre 12.7 y 13.4 s (máximo 0.6 s); duración 55.1 s; avisos: ["voz distinta del guion: faltan ['concha', 'queton', 'mis', 'hijos'], sobran ['con', 'chaqueton', 'fijo', 'mi'] (rehacer esas frases)"]
+2026-12-04 21:11  559_jambo_wifi_vecino: control de audio del vídeo externo: aprobado=False LUFS=-14.6 pico=-1.3
+2026-12-04 21:11  559_jambo_wifi_vecino: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
