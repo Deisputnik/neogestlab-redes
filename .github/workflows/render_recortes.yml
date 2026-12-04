@@ -1,5 +1,7 @@
 name: Render · recortes de El Jambo (ffmpeg, sin Gemini ni ElevenLabs)
 
+# 04/12/2026: cada recorte es la VERSIÓN EXPRÉS del episodio (gancho + golpe del giro + remate de Neo [+ enseñanza si cabe]; acaba en el remate; sin casa,
+# sin pregunta existencial y sin promo; uno por episodio). Ya no se generan «Así empieza: …» ni tramos sueltos. Detalle: herramientas/recortes.py.
 # 30/11/2026 (orden del dueño: presencia activa en redes 5-7 días ADEMÁS de los capítulos). Saca recortes de 15-25 s (vertical 9:16) de episodios YA
 # publicados cuyo mp4 sigue en la release «render»: Whisper local (gratis) para cortar en los silencios entre réplicas, ffmpeg para el corte, el gancho en
 # pantalla, la tarjeta corta de marca y el máster a −14 LUFS / pico ≤ −1 dBFS. Crea cola/rec<NNN>_<tramo>_<slug>/ (post.json tipo «recorte» con su `cuando`
