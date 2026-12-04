@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero NO cumple. La primera frase, '¡Esta mesa se parte en dos bandos!', es un anuncio/queja en voz de Rosa, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final (manual_humor §2.1 y §4). Describe la situación en vez de abrir una incógnita concreta: no hay cifra, no hay '¿quién?', no hay plazo. El código de politica_risa topa la nota en 89 por esto aunque haya risas válidas.",
+    "Las risas sí están presentes en el guion (ver risas_detectadas) pero el gancho falla, y según el estándar V8 eso topa la nota en 89 aunque haya dos risas claras con mecanismo.",
+    "Pico de audio real medido en -2.07 dBFS: por debajo del -1 dBFS exigido; se deja constancia aunque lo corrige la máquina según el criterio de calidad.md y no es motivo de rechazo por sí solo."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera línea del gancho (escena 'gancho', voz de Rosa) para que sea una pregunta de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que el remate de Neo conteste al final (p.ej. algo del tipo '¿Quién empezó esto y por qué sitio?' o ligarlo a un coste/plazo de la cena). No hace falta tocar el resto del guion, que ya tiene golpes con mecanismo válido (Felipe, Sindy, el Pintas) ni recortar nada del caso real/pregunta existencial/coletillas, que cumplen. Tras el cambio de esa línea, volver a montar y renderizar (herramientas/montar_episodio.py + render_episodios.yml) y reevaluar.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Esta mesa se parte en dos bandos!', Rosa) es un anuncio/queja de la situación, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No hay cifra, no hay '¿quién?', no hay plazo: describe el lío en vez de abrir una incógnita concreta que el remate de Neo resuelva."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Yo no tengo bando. Yo soy de los que tienen razón.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe se declara neutral y en la misma frase se coloca en el bando de los que siempre aciertan."
+    },
+    {
+      "frase": "Los dos decís lo mismo: «Esto antes no pasaba».",
+      "mecanismo": "Verdad que nadie quería oír: los dos bandos enfrentados repiten exactamente la misma queja sin darse cuenta."
+    },
+    {
+      "frase": "Ceno en los dos bandos. Dame algo, por mis hijos.",
+      "mecanismo": "El que saca tajada del desastre: el Pintas es el único que no toma partido porque está ocupado comiendo gratis de los dos lados."
+    }
+  ],
+  "fecha": "2026-12-04T21:16:19Z",
+  "revisor": "Calidad (API)"
+}
