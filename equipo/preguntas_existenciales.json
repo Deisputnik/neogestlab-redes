@@ -127,9 +127,9 @@
       "id": "q016",
       "tema": "hogar",
       "texto": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "piso_turistico_tercero",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q017",
@@ -183,9 +183,9 @@
       "id": "q023",
       "tema": "tecnologia",
       "texto": "Si una inteligencia artificial lo ha leído todo, ¿también se salta los términos y condiciones como yo?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "neo_quita_trabajo",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q024",
@@ -199,9 +199,9 @@
       "id": "q025",
       "tema": "tecnologia",
       "texto": "Si bostezar es contagioso, ¿se puede contagiar por mensaje?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "mama_movil_roto",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q026",
@@ -287,9 +287,9 @@
       "id": "q036",
       "tema": "dinero",
       "texto": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "decimo_de_palabra",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q037",
@@ -335,9 +335,9 @@
       "id": "q042",
       "tema": "tiempo",
       "texto": "Si los minutos pasan igual para todos, ¿por qué en la cola del médico duran el triple?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "cita_previa_revendida",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q043",
@@ -423,9 +423,9 @@
       "id": "q053",
       "tema": "navidad",
       "texto": "Si el amigo invisible es secreto, ¿por qué siempre sé quién me ha tocado por el regalo?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "amigo_invisible_tope",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q054",
@@ -439,9 +439,9 @@
       "id": "q055",
       "tema": "compras",
       "texto": "Si lo rebajado cuesta la mitad, ¿cuál de las dos mitades me han vendido?",
-      "usada": false,
-      "usada_en": null,
-      "fecha_uso": null
+      "usada": true,
+      "usada_en": "rebajas_precio_de_antes",
+      "fecha_uso": "2026-12-04"
     },
     {
       "id": "q056",
@@ -571,6 +571,15 @@
       "texto": "Si un piso de treinta metros es «acogedor», ¿cuántos metros tiene uno «íntimo»?",
       "usada": true,
       "usada_en": "anuncio_piso_acogedor",
+      "fecha_uso": "2026-12-04",
+      "inventada": true
+    },
+    {
+      "id": "q072",
+      "tema": "tecnologia",
+      "texto": "Si un mensaje pone «reenviado muchas veces», ¿quién fue el primero, que no tenía a quién creer?",
+      "usada": true,
+      "usada_en": "bulo_reenviado_familia",
       "fecha_uso": "2026-12-04",
       "inventada": true
     }
