@@ -1,15 +1,15 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 78,
   "motivos": [
-    "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero NO cumple. La primera frase, '¡Esta mesa se parte en dos bandos!', es un anuncio/queja en voz de Rosa, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final (manual_humor §2.1 y §4). Describe la situación en vez de abrir una incógnita concreta: no hay cifra, no hay '¿quién?', no hay plazo. El código de politica_risa topa la nota en 89 por esto aunque haya risas válidas.",
-    "Las risas sí están presentes en el guion (ver risas_detectadas) pero el gancho falla, y según el estándar V8 eso topa la nota en 89 aunque haya dos risas claras con mecanismo.",
-    "Pico de audio real medido en -2.07 dBFS: por debajo del -1 dBFS exigido; se deja constancia aunque lo corrige la máquina según el criterio de calidad.md y no es motivo de rechazo por sí solo."
+    "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. La primera frase, '¡Esta mesa se parte en dos bandos!' (Rosa), es un anuncio de la situación, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final (manual_humor §2.1 y §4). No hay cifra, no hay '¿quién?', no hay plazo. Esto topa la nota en 89 aunque las risas sean válidas (politica_risa).",
+    "Bloqueo de voz real (no es jerga tipo illo/pa): control_audio.json marca 'voz distinta del guion: faltan [nochebuena], sobran [se, noche, buena]'. La pregunta existencial final se pronuncia mal ('Si noche buena es la noche buena' en vez de 'Si Nochebuena es la noche buena'), justo en la frase obligatoria V2 que debe ir entera y clara en voz. Se confirma en la transcripción de Whisper, no es un falso positivo de jerga.",
+    "Pico de audio real medido en -2.07 dBFS: por debajo del -1 dBFS exigido; se deja constancia aunque lo corrige la máquina y no es motivo de rechazo por sí solo."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera línea del gancho (escena 'gancho', voz de Rosa) para que sea una pregunta de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que el remate de Neo conteste al final (p.ej. algo del tipo '¿Quién empezó esto y por qué sitio?' o ligarlo a un coste/plazo de la cena). No hace falta tocar el resto del guion, que ya tiene golpes con mecanismo válido (Felipe, Sindy, el Pintas) ni recortar nada del caso real/pregunta existencial/coletillas, que cumplen. Tras el cambio de esa línea, volver a montar y renderizar (herramientas/montar_episodio.py + render_episodios.yml) y reevaluar.",
+  "como_arreglarlo": "GUIONISTA/CREADOR: (1) reescribir solo la primera línea del gancho (escena 'gancho', voz de Rosa) para que sea una pregunta de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que el remate de Neo conteste al final (p.ej. ligarla a quién paga la cena, quién empezó o un plazo concreto de la Navidad), en vez de anunciar 'se parte en dos bandos'. (2) Regrabar/corregir la locución de la pregunta existencial final para que diga exactamente 'Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?' sin partir ni duplicar la palabra 'Nochebuena' (actualmente se oye 'Si noche buena es la noche buena'). No hace falta tocar el resto del guion (golpes de Felipe, Sindy y el Pintas ya tienen mecanismo válido; caso real, coletillas y escenas con risa cumplen). Tras ambos cambios, volver a montar y renderizar (herramientas/montar_episodio.py + render_episodios.yml) y reevaluar.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Esta mesa se parte en dos bandos!', Rosa) es un anuncio/queja de la situación, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No hay cifra, no hay '¿quién?', no hay plazo: describe el lío en vez de abrir una incógnita concreta que el remate de Neo resuelva."
+    "por_que": "La primera frase ('¡Esta mesa se parte en dos bandos!', Rosa) sigue siendo un anuncio/queja de la situación, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. Describe el lío en vez de abrir una incógnita concreta que el remate de Neo resuelva."
   },
   "risas_detectadas": [
     {
@@ -25,10 +25,7 @@
       "mecanismo": "El que saca tajada del desastre: el Pintas es el único que no toma partido porque está ocupado comiendo gratis de los dos lados."
     }
   ],
-  "fecha": "2026-12-04T21:16:19Z",
+  "fecha": "2026-12-04T22:16:38Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-04T22:14:28+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T22:14:28+00:00"
+  "render": "2026-12-04T22:14:28+00:00"
 }
