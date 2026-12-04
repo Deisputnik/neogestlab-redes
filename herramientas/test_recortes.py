@@ -459,3 +459,38 @@ class Publicador(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSinVoces(unittest.TestCase):
+    def _cfg(self, estado):
+        import tempfile
+        d = tempfile.mkdtemp()
+        ruta = os.path.join(d, "estado.json")
+        with open(ruta, "w") as f:
+            json.dump(estado, f)
+        # control propio de la prueba (no el equipo/control/recortes.json real: un cambio de topes del dueño no debe poner las pruebas en rojo)
+        control = os.path.join(d, "recortes.json")
+        with open(control, "w") as f:
+            json.dump({"tope_dia": 2, "por_episodio_max": 1, "redes_max_dia": {"youtube": 1, "facebook": 1, "tiktok": 2},
+                       "sin_voces": {"_nota": "x", "tope_dia": 5, "por_episodio_max": 3, "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4}}}, f)
+        return R.cargar_config(control, ruta)
+
+    def test_con_voces_usa_topes_normales(self):
+        c = self._cfg({"semaforo": "VERDE", "reserva": {"aprobadas": 3}})
+        self.assertEqual((c["tope_dia"], c["por_episodio_max"]), (2, 1))
+        self.assertEqual(c["redes_max_dia"]["tiktok"], 2)
+
+    def test_estado_ausente_o_roto_cuenta_como_con_voces(self):
+        self.assertFalse(R.sin_voces(os.path.join(tempfile.gettempdir(), "no_existe_estado.json")))
+        self.assertEqual(self._cfg({"semaforo": None, "reserva": "roto"})["tope_dia"], 2)
+
+    def test_la_config_del_repo_trae_el_modo_sin_voces(self):
+        sv = R.leer_json(R.CONTROL, {}).get("sin_voces")
+        self.assertIsInstance(sv, dict)
+        self.assertGreaterEqual(int(sv["tope_dia"]), 1)
+
+    def test_sin_voces_sube_los_topes(self):
+        for e in ({"semaforo": "ROJO", "reserva": {"aprobadas": 2}}, {"semaforo": "AMARILLO", "reserva": {"aprobadas": 0}}):
+            c = self._cfg(e)
+            self.assertEqual((c["tope_dia"], c["por_episodio_max"]), (5, 3))
+            self.assertEqual(c["redes_max_dia"]["tiktok"], 4)

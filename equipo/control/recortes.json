@@ -1,7 +1,9 @@
 {
-  "_nota": "Interruptor de los recortes de El Jambo (herramientas/recortes.py). Desde el 04/12/2026 cada recorte es la versión exprés del episodio (gancho + golpe del giro + remate, acaba en el remate): duracion_total_s = mínimo y máximo de la pieza entera (TikTok y Calidad piden ≤ 25 s; el código admite hasta 30), tarjeta_s = cierre de marca mínimo, por_episodio_max = recortes en total por episodio contando los antiguos. activo=false apaga TODO: no se generan, no se descargan y no se publican (los ya creados se quedan en cola/ sin salir). tope_dia = recortes al día ADEMÁS de los capítulos. fecha_fin = último día para generar recortes nuevos (AAAA-MM-DD). redes_max_dia: YouTube, Facebook y TikTok reciben como mucho esos recortes al día (0 = ninguno); Instagram recibe todos. En publicación, YouTube y Facebook además respetan sus topes dejando sitio a los capítulos que faltan hoy.",
+  "_nota": "Interruptor de los recortes de El Jambo (herramientas/recortes.py). activo=false apaga TODO: no se generan, no se descargan y no se publican (los ya creados se quedan en cola/ sin salir). tope_dia = recortes al día ADEMÁS de los capítulos. fecha_fin = último día para generar recortes nuevos (AAAA-MM-DD). redes_max_dia: YouTube, Facebook y TikTok reciben como mucho esos recortes al día (0 = ninguno); Instagram recibe todos. En publicación, YouTube y Facebook además respetan sus topes dejando sitio a los capítulos que faltan hoy.",
+  "_cambio_2026_12_04": "tope_dia 5->2, por_episodio_max 3->1 y redes_max_dia youtube 2->1, facebook 2->1, tiktok 4->2 (datos en equipo/retencion_baseline_2026-12-03.md). Para deshacerlo: tope_dia 5, por_episodio_max 3, redes_max_dia youtube 2 / facebook 2 / tiktok 4.",
+  "_expres_2026_12_04": "Cada recorte es la versión exprés del episodio (gancho + golpe del giro + remate; acaba en el remate): duracion_total_s = mínimo y máximo de la pieza entera (TikTok y Calidad piden ≤ 25 s; el código admite hasta 30); tarjeta_s 2.4->1.6 = cierre de marca mínimo; por_episodio_max cuenta TODOS los recortes del episodio, también los antiguos (uno exprés por episodio como mucho).",
   "activo": true,
-  "tope_dia": 5,
+  "tope_dia": 2,
   "fecha_fin": "2026-12-07",
   "separacion_min": 120,
   "separacion_capitulo_min": 40,
@@ -11,11 +13,34 @@
   "antelacion_min": 75,
   "min_horas_tras_capitulo": 3,
   "desde_render": "2026-11-28",
-  "por_episodio_max": 3,
+  "por_episodio_max": 1,
   "max_por_ejecucion": 6,
-  "duracion_total_s": [15.0, 25.0],
+  "duracion_total_s": [
+    15.0,
+    25.0
+  ],
   "tarjeta_s": 1.6,
   "cola_risa_s": 1.3,
-  "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4},
-  "huecos_capitulos": ["12:40", "14:30", "16:30", "19:40", "21:30"]
+  "redes_max_dia": {
+    "youtube": 1,
+    "facebook": 1,
+    "tiktok": 2
+  },
+  "huecos_capitulos": [
+    "12:40",
+    "14:30",
+    "16:30",
+    "19:40",
+    "21:30"
+  ],
+  "sin_voces": {
+    "_nota": "Se aplica solo si el semáforo es ROJO o hay 0 aprobadas en reserva (estado.json): sin capítulos nuevos, los cortes rellenan la parrilla.",
+    "tope_dia": 5,
+    "por_episodio_max": 3,
+    "redes_max_dia": {
+      "youtube": 2,
+      "facebook": 2,
+      "tiktok": 4
+    }
+  }
 }

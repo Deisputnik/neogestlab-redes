@@ -1,0 +1,139 @@
+{
+  "slug": "21_jambo_whatsapp_comunidad_trastos",
+  "set": "portal",
+  "hora": 18,
+  "moraleja": "Quien acusa a los vecinos, suele guardar la culpa.",
+  "recuerdo": "Como la gotera del portal, todos gritan y nadie paga.",
+  "titulo_fijo": "EL GRUPO DE VECINOS ARDE POR UN SILLÓN",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿De quién es el sillón abandonado en el portal?",
+  "giro": "El sillón tirado en el portal era en realidad de la propia Rosa.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Explota la crispación en grupos de WhatsApp de vecinos, muy viral por identificable.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino denuncia furioso en WhatsApp un mueble viejo en la entrada → el mueble resultaba ser suyo.",
+  "resumen": "Rosa monta un drama por un sillón abandonado en el portal y Neo demuestra que fue ella quien mandó tirarlo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Felipe Lotas garantiza que la ley permite tirar muebles si tienen carcoma.",
+      "por_que_hace_gracia": "Felipe inventa una ley absurda sobre muebles para quedar de enterado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Manda huevos! El grupo arde y el sillón huele a tigre muerto.",
+      "por_que_hace_gracia": "Sindy describe el peste del sillón con su lenguaje directo y vulgar."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Pa' mi cuarto... dame algo por mis hijos, illo.",
+      "por_que_hace_gracia": "El Pintas quiere quedarse un trasto sucio pidiendo dinero a cambio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
+      "por_que_hace_gracia": "Rosa reconoce su propio mueble tras haber insultado al dueño en el grupo.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "rie",
+      "t": "¡La jefa tira su basura y culpa al bloque! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy se ríe en su cara tras pillar la hipocresía de Rosa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
+      "por_que_hace_gracia": "Neo expone con frialdad que la causante del caos en el chat fue Rosa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien acusa a los vecinos, suele guardar la culpa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 21,
+  "titulo_capitulo": "Chat de vecinos en llamas",
+  "avance_siguiente": "Siguiente: la factura de la luz sube por un invitado que no se va jamás",
+  "origen_revelado": "Felipe confiesa que una vez tiró la tele vieja por la ventana creyendo que era reciclaje.",
+  "caso_real": {
+    "caso_id": "cr14",
+    "tipo_fuente": "informe sobre conflictos comunitarios en redes de mensajería",
+    "resumen": "Acusaciones anónimas en grupos de vecinos por trastos abandonados en zonas comunes."
+  },
+  "pregunta_existencial": {
+    "id": "q001",
+    "tema": "lenguaje",
+    "texto": "¿Por qué «separado» se escribe todo junto y «todo junto» se escribe separado?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres del bando de Rosa que protesta o del Pintas que se queda el sillón?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Manda huevos! El grupo arde y el sillón huele a tigre muerto.",
+      "por_que_incomoda": "Refleja la suciedad y abandono habitual en bloques de pisos humildes."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
+      "por_que_incomoda": "Muestra cómo la gente prefiere liar a todo el vecindario antes que admitir un fallo propio."
+    }
+  ],
+  "siembra": {
+    "palabra": "sillón"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Los vecinos guardan rencor a Rosa por la bronca del sillón en WhatsApp."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T14:20:19Z"
+}
