@@ -1,12 +1,13 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio 566 (v7, cap. 11 \"Regalo invisible, deuda visible\") cumple formato vigente: 1080x1920, 47s (45-70s OK), -14.04 LUFS, pico -1.42 dB, sin silencios largos. Apertura en frío correcta: primer fotograma es la escena del lío con título \"CUANDO COMPRAS ONLINE Y SE PASA EL PLAZO\" (6 palabras). Cierre sin plano de casa: remate de Neo (\"Rosa Melano, el plazo legal de catorce días venció ayer... Sin datos suficientes\") seguido de tarjeta de marca 3s con logo 2026 completo (coincide con la referencia oficial), \"By Neogest Lab\" y el cierre \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\". Bloqueos V1-V7 verificados: caso real cr10 anonimizado sin marcas/nombres reales; pregunta existencial completa con respuesta fija de Neo; cada gag con por_que_hace_gracia razonado; una sola escena marcada con risa (índice 5, giro de Felipe), dentro del rango 1-3; titulo_capitulo, capitulo, comentario_fijado y avance_siguiente presentes; coletilla de Jambo correcta (\"Dame algo, por mis hijos\"), Jambo no nombrado en voz, sin sustancias ni política; gancho_favorito presente. Registro de habla: Felipe y Sindy vulgares/choni, Neo culto y seco. Texto del post con la estructura de 3 líneas (situación, destinatario, pregunta con respuesta en una palabra), cierre fijo correcto, 3 hashtags, sin \"moraleja\" ni embudo. Motor de voz voz_disenada + voz_neo elevenlabs, conforme a la orden vigente.",
-  "motivos": [],
-  "fecha": "2026-12-04T08:49:15Z",
+  "nota": 83,
+  "motivos": [
+    "Comprobación mecánica de audio (control_audio.json, definitiva en piezas v7) da aprobado:false: la voz de Rosa dice 'la chaqueta del bebedo' en lugar de 'del pedido' (palabra ininteligible/distinta, no es jerga tipo illo/pa), confirmado en pantalla (subtítulo 'FELIPE ME COBRAN' en t=0.3s coincide con el arranque del gag roto).",
+    "Falta pronunciar 'Esa prenda' antes de 'apesta a perfume barato': la voz dice solo 'Apesta perjume barato', perdiendo el sujeto de la frase y parte de la claridad del gag (confirmado en el subtítulo 'A PERFUME BARATO' en t=23.5s).",
+    "Resto de la pieza correcto: 1080x1920, 47s, -14.04 LUFS, pico -1.42 dB, sin silencios largos, apertura en frío con título de 6 palabras, cierre sin plano de casa, tarjeta de marca 2026 conforme a la referencia oficial, bloqueos V1-V7 cumplidos (caso real cr10 anonimizado, pregunta existencial completa, por_que_hace_gracia en cada gag, 1 sola escena con risa, capítulo/comentario fijado/avance_siguiente presentes, coletilla correcta, sin nombrar a Jambo ni sustancias ni política), registro de habla correcto, texto del post con estructura de 3 líneas y cierre fijo, motor_voz voz_disenada + voz_neo elevenlabs."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de las dos frases de Rosa afectadas (escena 'gancho': '¡Felipe, me cobran la chaqueta del pedido!' y escena de Sindy '¡Esa prenda apesta a perfume barato!') con el motor de voz diseñada y remontar el episodio con montar_episodio.py; no hace falta tocar guion ni el resto del vídeo, solo re-renderizar tras corregir el audio para que faster-whisper coincida con el guion (control_audio.json debe salir aprobado:true).",
+  "fecha": "2026-12-04T09:00:42Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-04T08:52:42+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T08:52:42+00:00"
+  "render": "2026-12-04T08:52:42+00:00"
 }
