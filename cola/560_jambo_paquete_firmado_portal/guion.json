@@ -2,190 +2,134 @@
   "slug": "paquete-firmado-portal",
   "set": "portal",
   "hora": 17,
-  "moraleja": "Si firmas paquetes ajenos, pagas la fiesta.",
+  "moraleja": "Quien firma por ti, estrena por ti.",
   "recuerdo": "Recuerda cuando el Pintas cortó internet en el bloque.",
-  "titulo_fijo": "CUANDO EL REPARTIDOR DEJA TU PAQUETE AL VECINO",
+  "titulo_fijo": "CUANDO PONE ENTREGADO Y TÚ NO TIENES NADA",
   "bucle_visual": "",
-  "gancho_tipo": "amenaza_con_plazo",
-  "promesa": "¿Quién tiene el paquete que dieron por entregado?",
-  "giro": "Creían que el Pintas robó el paquete, pero era un cobro que firmó Felipe.",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién ha firmado el paquete de Sindy?",
+  "giro": "Creían que era un servicio oficial y el recibo es una servilleta del bar.",
   "marca": true,
   "nombre_completo_dicho": "felipe",
-  "por_que_funcionara": "Combina conflicto de vecinos en el portal, muy reenviable según los virales, con la etiqueta de apertura en frío.",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
   "ambito": "barrio",
-  "chiste_base": "El repartidor da por entregado un paquete y el vecino pide dinero por devolverlo → al abrirlo resulta ser un pago contra reembolso que firmó el cuñado.",
-  "resumen": "Desaparece un paquete marcado como entregado en el portal, todos culpan al vecino y Neo descubre que Rosa lo pidió a nombre de Felipe.",
-  "coletillas_nuevas": {
-    "jambo": "el portal es tierra libre",
-    "rosa": "lo que llega aquí es mío",
-    "felipe": "yo firmo sin mirar nunca",
-    "sindy": "al que roba le cae"
-  },
+  "chiste_base": "La aplicación dice que tu paquete está entregado, tú no lo tienes y el vecino se ha montado un negocio firmando por todos.",
+  "resumen": "El paquete de Sindy figura como entregado y lo ha firmado el Pintas, que cobra por guardar paquetes; Neo descubre que el de hoy lo lleva puesto.",
+  "coletillas_nuevas": {},
   "escenas": [
     {
       "e": "gancho",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡Hostia! ¡Pone paquete entregado y no está!",
+      "t": "¡Pone «entregado»! ¿Quién ha firmado?",
       "p": [
         "sindy",
         "jambo"
       ],
       "plano": "general",
-      "a": {
-        "sindy": "desespera"
-      },
-      "v": "¡Hostia! ¡Pone paquete entregado y no está!"
+      "v": "¡Pone «entregado»! ¿Quién ha firmado?"
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
+      "emo": "chulea",
+      "t": "Firmo yo, colega. Soy el punto de recogida del barrio.",
+      "v": "Firmo yo, colega. Soy el punto de recogida del barrio.",
       "p": [
         "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "Chacho… el portal es tierra libre. Suelta mil pelas, colega.",
-      "a": {
-        "jambo": "habla"
-      },
-      "v": "Chacho… el portal es tierra libre. Suelta mil pelas, colega."
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
+      "t": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
+      "v": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
       "p": [
-        "sindy",
-        "jambo"
-      ],
-      "plano": "medio",
-      "t": "¡Qué jeta, el Pintas! Como cuando cortaste internet. ¡Al que roba le cae!",
-      "a": {
-        "sindy": "habla"
-      },
-      "v": "¡Qué jeta, el Pintas! Como cuando cortaste internet. ¡Al que roba le cae!"
+        "sindy"
+      ]
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "ironia",
-      "set": "salon2",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Guardar son dos euros. Dame algo, por mis hijos.",
+      "plano": "primerplano",
+      "v": "Guardar son dos euros. Dame algo, por mis hijos.",
       "p": [
-        "rosa",
-        "felipe"
-      ],
-      "plano": "general",
-      "t": "¡Tranquilo, Felipe Lotas! ¡Lo que llega aquí es mío! Aquí nadie reclama nada.",
-      "a": {
-        "rosa": "delega"
-      },
-      "v": "¡Tranquilo, Felipe Lotas! ¡Lo que llega aquí es mío! Aquí nadie reclama nada."
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
+      "t": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo.",
+      "set": "salon2",
       "p": [
         "felipe",
         "rosa"
       ],
-      "plano": "medio",
-      "t": "¡Pues claro! ¡Yo firmo sin mirar nunca! Las cajas sin dueño caducan legalmente.",
-      "a": {
-        "felipe": "presume"
-      },
-      "v": "¡Pues claro! ¡Yo firmo sin mirar nunca! Las cajas sin dueño caducan legalmente."
-    },
-    {
-      "e": "gag",
-      "h": "sindy",
-      "emo": "sorpresa",
-      "giro": true,
-      "risas": true,
-      "p": [
-        "sindy",
-        "felipe"
-      ],
-      "plano": "primerplano",
-      "t": "¡Flipas, Felipe! ¡El paquete viene contra reembolso y firmaste tú!",
-      "a": {
-        "sindy": "habla"
-      },
-      "v": "¡Flipas, Felipe! ¡El paquete viene contra reembolso y firmaste tú!"
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "miedo",
-      "p": [
-        "felipe"
-      ],
-      "plano": "primerplano",
-      "t": "¿Cien euros? ¡Hostia!",
-      "a": {
-        "felipe": "desespera"
-      },
-      "v": "¿Cien euros? ¡Hostia!"
+      "v": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo."
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
+      "t": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "giro": true,
+      "v": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
       "p": [
-        "rosa",
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¿Y mi paquete de hoy? Era un abrigo.",
+      "v": "¿Y mi paquete de hoy? Era un abrigo.",
+      "p": [
         "felipe"
-      ],
-      "plano": "medio",
-      "t": "¡Mala suerte, Felipe! Total, ya te embargan igual cada mes.",
-      "a": {
-        "rosa": "habla"
-      },
-      "v": "¡Mala suerte, Felipe! Total, ya te embargan igual cada mes."
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
+      "t": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!",
       "p": [
         "sindy",
-        "rosa"
+        "felipe"
       ],
-      "plano": "medio",
-      "t": "¡Qué jeta! ¡Que lo resuelva el Neo, ese invento de Neogest Lab!",
-      "a": {
-        "sindy": "habla"
-      },
-      "v": "¡Qué jeta! ¡Que lo resuelva el Neo, ese invento de Neogest Lab!"
+      "v": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!"
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
+      "t": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
       "p": [
         "neo",
-        "rosa"
+        "felipe"
       ],
       "plano": "primerplano",
-      "t": "El Pintas guarda la caja vacía. Las sábanas las sacó Rosa. Y cargó el paquete a Felipe.",
-      "a": {
-        "neo": "habla"
-      },
-      "sello": "Cargo localizado",
-      "v": "El Pintas guarda la caja vacía. Las sábanas las sacó Rosa. Y cargó el paquete a Felipe."
+      "sello": "Abrigo localizado",
+      "v": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto."
     },
     {
       "e": "cierre",
       "h": "neo",
-      "emo": "normal",
+      "emo": "seco",
+      "t": "Quien firma por ti, estrena por ti.",
       "p": [
         "neo"
       ],
       "plano": "medio",
-      "t": "Si firmas paquetes ajenos, pagas la fiesta.",
-      "v": "Si firmas paquetes ajenos, pagas la fiesta."
+      "v": "Quien firma por ti, estrena por ti."
     }
   ],
   "_fuente": "gemini",
-  "_generado": "2026-11-30T00:22:24Z"
+  "_generado": "2026-11-30T00:22:24Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
 }

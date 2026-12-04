@@ -3,26 +3,26 @@
     "slug": "554_jambo_grupo_whatsapp_vecinos",
     "set": "salon2",
     "hora": 16,
-    "moraleja": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
-    "titulo_fijo": "CUANDO EL GRUPO DEL BARRIO SE LIA",
+    "moraleja": "El que más protesta suele tener el interruptor.",
+    "titulo_fijo": "CUANDO EL GRUPO DE VECINOS ARDE DE NOCHE",
     "escenas": [
       {
         "e": "gancho",
-        "h": "rosa",
-        "v": "¡Doscientos mensajes en el grupo del portal, Felipe!",
-        "t": "¡Doscientos mensajes en el grupo del portal, Felipe!",
+        "h": "sindy",
+        "v": "¡Doscientos mensajes! ¿Quién ha cortado la luz?",
+        "t": "¡Doscientos mensajes! ¿Quién ha cortado la luz?",
         "p": [
-          "rosa",
+          "sindy",
           "felipe"
         ],
-        "emo": "sorpresa",
+        "emo": "grita",
         "plano": "general"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Pff! Seguro que es un fallo grave de la distribuidora eléctrica.",
-        "t": "¡Pff! Seguro que es un fallo grave de la distribuidora eléctrica.",
+        "v": "Yo solo leo el último mensaje. Con eso ya opino de todo.",
+        "t": "Yo solo leo el último mensaje. Con eso ya opino de todo.",
         "p": [
           "felipe"
         ],
@@ -31,97 +31,93 @@
       {
         "e": "gag",
         "h": "sindy",
-        "v": "Felipe, el grupo se respeta, pero ahí solo hay insultos de vecinos.",
-        "t": "Felipe, el grupo se respeta, pero ahí solo hay insultos de vecinos.",
+        "v": "Ciento noventa son la del segundo dando los buenos días.",
+        "t": "Ciento noventa son la del segundo dando los buenos días.",
         "p": [
-          "sindy",
-          "rosa"
+          "sindy"
         ],
-        "emo": "ironia",
-        "set": "portal"
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Yo he puesto cuarenta quejas anónimas. Con mi foto, pero anónimas.",
+        "t": "Yo he puesto cuarenta quejas anónimas. Con mi foto, pero anónimas.",
+        "p": [
+          "rosa",
+          "sindy"
+        ],
+        "emo": "chulea"
       },
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Chacho… el enchufe del portal es libre, quillo… no veas.",
-        "t": "Chacho… el enchufe del portal es libre, quillo… no veas.",
+        "v": "Yo solo enchufo, tronco. Dame algo, por mis hijos.",
+        "t": "Yo solo enchufo, tronco. Dame algo, por mis hijos.",
         "p": [
-          "jambo"
+          "jambo",
+          "felipe"
         ],
-        "emo": "susurra",
-        "plano": "primerplano"
-      },
-      {
-        "e": "gag",
-        "h": "rosa",
-        "v": "¡Hostia! ¡Alguien desenchufó los fusibles principales para su beneficio personal!",
-        "t": "¡Hostia! ¡Alguien desenchufó los fusibles principales para su beneficio personal!",
-        "p": [
-          "rosa"
-        ],
-        "emo": "grita"
-      },
-      {
-        "e": "gag",
-        "h": "sindy",
-        "v": "¡Menudo circo tenéis montado! ¡Que venga Neo a dar luz!",
-        "t": "¡Menudo circo tenéis montado! ¡Que venga Neo a dar luz!",
-        "p": [
-          "sindy"
-        ],
-        "emo": "grita"
+        "emo": "cansado",
+        "plano": "primerplano",
+        "set": "portal"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Madre mía! ¡Los vecinos van a linchar a quien cortó todo!",
-        "t": "¡Madre mía! ¡Los vecinos van a linchar a quien cortó todo!",
+        "v": "¡Hostia! El enchufe tiene candado. Y la llave la lleva Rosa Melano.",
+        "t": "¡Hostia! El enchufe tiene candado. Y la llave la lleva Rosa Melano.",
         "p": [
           "felipe"
         ],
-        "emo": "miedo"
+        "emo": "sorpresa"
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Como me quede a oscuras en el portal se liará!",
-        "t": "¡Como me quede a oscuras en el portal se liará!",
+        "v": "La luz del portal es de todos. O sea, mía.",
+        "t": "La luz del portal es de todos. O sea, mía.",
         "p": [
-          "rosa"
+          "rosa",
+          "felipe"
         ],
-        "emo": "enfado"
+        "emo": "enfado",
+        "set": "salon2"
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡Pues ya estamos sin luz por culpa del gracioso de turno!",
-        "t": "¡Pues ya estamos sin luz por culpa del gracioso de turno!",
+        "v": "¡Y encima se queja! ¡Que lo resuelva el Neo!",
+        "t": "¡Y encima se queja! ¡Que lo resuelva el Neo!",
         "p": [
-          "sindy"
+          "sindy",
+          "rosa"
         ],
-        "emo": "seco"
+        "emo": "grita"
       },
       {
         "e": "remate",
         "h": "neo",
-        "v": "Tranquilos, la luz del portal la cortó el Pintas cargando su patinete eléctrico.",
-        "t": "Tranquilos, la luz del portal la cortó el Pintas cargando su patinete eléctrico.",
+        "v": "Dato: Rosa cortó la luz a las diez. A las diez y cinco escribió: «¿Quién ha sido? Qué vergüenza».",
+        "t": "Dato: Rosa cortó la luz a las diez. A las diez y cinco escribió: «¿Quién ha sido? Qué vergüenza».",
         "p": [
           "neo",
           "rosa"
         ],
         "emo": "seco",
-        "plano": "primerplano"
+        "plano": "primerplano",
+        "sello": "Culpable: la admin"
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
-        "t": "Filtrar los mensajes del barrio ahorra discusiones absurdas",
+        "v": "El que más protesta suele tener el interruptor.",
+        "t": "El que más protesta suele tener el interruptor.",
         "p": [
           "neo"
         ],
-        "emo": "normal"
+        "emo": "seco",
+        "plano": "medio"
       }
     ]
   }

@@ -2,53 +2,65 @@
   "slug": "14_jambo_baliza_v16_coche",
   "set": "terraza",
   "hora": 11,
-  "moraleja": "Consultar la norma oficial evita bulos y sustos caros.",
+  "moraleja": "Quien te mete miedo, algo te quiere vender.",
   "recuerdo": "559 · El Pintas saboteó el cable de red para pedir wifi a Concha.",
-  "titulo_fijo": "CUANDO TE ASUSTAN CON MULTAS FALSAS DE TRÁFICO",
+  "titulo_fijo": "CUANDO TU CUÑADO SE SABE TODAS LAS MULTAS",
   "bucle_visual": "",
   "gancho_tipo": "afirmacion_imposible",
-  "promesa": "¿Arruinará a la familia la supuesta multa de la baliza?",
-  "giro": "Felipe creía que la multa era de miles pero solo son ochenta euros.",
+  "promesa": "¿De verdad son tres mil euros de multa?",
+  "giro": "Creían que Felipe avisaba por su bien y resulta que vende las balizas.",
   "marca": false,
-  "nombre_completo_dicho": "jambo",
-  "por_que_funcionara": "Aprovecha la confusión generalizada con las nuevas normativas de tráfico y la baliza V16 obligatoria.",
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
   "ambito": "ocio_y_viajes",
-  "chiste_base": "Felipe inventa una multa gigante de la DGT por no llevar la baliza obligatoria y cunde el pánico.",
-  "resumen": "Felipe asusta a la casa con una multa imaginaria de la baliza y Neo confirma la cuantía real sin pérdida de puntos.",
+  "chiste_base": "El cuñado asusta a todos con una multa enorme que ha visto en un vídeo, y resulta que es él quien vende el aparato.",
+  "resumen": "Felipe asusta a la casa con una multa de tres mil euros por no llevar baliza y Neo descubre que compró cuarenta balizas para venderlas.",
   "escenas": [
     {
       "e": "gancho",
       "h": "felipe",
-      "emo": "sorpresa",
-      "t": "¡Rosa, la multa por la baliza es monstruosa!",
+      "emo": "grita",
+      "t": "¡Tres mil euros de multa sin baliza!",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "general",
-      "v": "¡Rosa, la multa por la baliza es monstruosa!",
-      "risa": false
+      "risa": false,
+      "v": "¡Tres mil euros de multa sin baliza!"
     },
     {
       "e": "gag",
       "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Hostia! El frío es una actitud, pero esta baliza nos arruina.",
-      "por_que_hace_gracia": "Rosa escala el pánico al extremo absurdo de perder la economía familiar por la luz.",
-      "v": "¡Hostia! El frío es una actitud, pero esta baliza nos arruina.",
-      "risa": false,
+      "emo": "miedo",
+      "t": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
+      "por_que_hace_gracia": "Rosa calcula que lo más rentable es vender el coche con Felipe incluido.",
+      "risa": true,
+      "v": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
       "p": [
         "rosa"
       ]
     },
     {
       "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Y cárcel. Lo vi en un vídeo de un primo casi abogado.",
+      "por_que_hace_gracia": "Su fuente es un vídeo de un primo que no llegó a ser abogado.",
+      "risa": false,
+      "v": "Y cárcel. Lo vi en un vídeo de un primo casi abogado.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
       "h": "sindy",
       "emo": "ironia",
-      "t": "Verdad como un templo, sin techo. Felipe inventa leyes absurdas.",
-      "por_que_hace_gracia": "Sindy desenmascara la manía del cuñado de esparcir bulos entre los vecinos.",
-      "v": "Verdad como un templo, sin techo. Felipe inventa leyes absurdas.",
+      "t": "Tu primo es casi abogado como yo soy casi dentista.",
+      "por_que_hace_gracia": "Sindy, que no tiene casi dientes, mide el título del primo con su boca.",
       "risa": false,
+      "v": "Tu primo es casi abogado como yo soy casi dentista.",
       "p": [
         "sindy"
       ]
@@ -57,77 +69,83 @@
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
+      "t": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.",
       "set": "pasillo3d",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Illo, dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas revende una luz estropeada procedente del rastro por unas cuantas pesetas.",
-      "v": "Illo, dame algo, por mis hijos.",
-      "risa": false
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "chulea",
-      "giro": true,
-      "t": "¡Esto me lo dijo un primo! La baliza cuesta tres mil euros.",
-      "por_que_hace_gracia": "Felipe cita como fuente irrefutable a un familiar con una cifra disparatada.",
-      "risa": true,
-      "v": "¡Esto me lo dijo un primo! La baliza cuesta tres mil euros.",
-      "p": [
-        "felipe"
-      ]
+      "por_que_hace_gracia": "Justo cuando cunde el pánico aparece el vecino con cuarenta balizas para vender.",
+      "risa": false,
+      "v": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
       "h": "sindy",
-      "emo": "pregunta",
-      "t": "¿Y si la ponemos en el techo parpadeando gratis?",
-      "por_que_hace_gracia": "Sindy propone una chapuza casera para evitar la compra de la baliza.",
-      "v": "¿Y si la ponemos en el techo parpadeando gratis?",
-      "risa": false,
+      "emo": "sorpresa",
+      "t": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
       "p": [
-        "sindy"
-      ]
+        "sindy",
+        "jambo"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "El que daba la alarma es el dueño del género que se vende con la alarma.",
+      "risa": true,
+      "v": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas."
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "grita",
-      "t": "¡Manda huevos! ¡Que lo resuelva el Neo ya!",
-      "por_que_hace_gracia": "Rosa clama a la IA para detener la discusión catastrofista en medio del pasillo.",
-      "v": "¡Manda huevos! ¡Que lo resuelva el Neo ya!",
-      "risa": false,
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "Es prevención. Sin susto, ¿quién me las compra?",
+      "set": "terraza",
       "p": [
+        "felipe",
         "rosa"
-      ]
+      ],
+      "por_que_hace_gracia": "Felipe confiesa sin darse cuenta que el miedo era su campaña de ventas.",
+      "risa": false,
+      "v": "Es prevención. Sin susto, ¿quién me las compra?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Dicho en claro, el gran negocio de Felipe es engañar a los suyos con una linterna.",
+      "risa": false,
+      "v": "¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!"
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
+      "t": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
       "p": [
         "neo",
-        "rosa"
+        "felipe"
       ],
       "plano": "primerplano",
-      "t": "Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.",
-      "por_que_hace_gracia": "Neo desmonta el bulo del cuñado dando el dato frío y oficial emitido por la DGT.",
-      "v": "Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.",
-      "risa": false
+      "sello": "Bulo desmontado",
+      "por_que_hace_gracia": "El gran negocio del miedo ha tenido una sola clienta: su madre.",
+      "risa": true,
+      "v": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre."
     },
     {
       "e": "cierre",
       "h": "neo",
-      "t": "Consultar la norma oficial evita bulos y sustos caros.",
-      "emo": "normal",
-      "v": "Consultar la norma oficial evita bulos y sustos caros.",
-      "risa": false,
+      "emo": "seco",
+      "t": "Quien te mete miedo, algo te quiere vender.",
       "p": [
         "neo"
-      ]
+      ],
+      "plano": "medio",
+      "v": "Quien te mete miedo, algo te quiere vender.",
+      "risa": false
     },
     {
       "e": "pregunta",
@@ -155,7 +173,7 @@
     }
   ],
   "capitulo": 14,
-  "titulo_capitulo": "Doce uvas y una baliza",
+  "titulo_capitulo": "Casi abogado",
   "avance_siguiente": "Siguiente: enero trae rebajas, devoluciones y la cuesta de fin de mes",
   "origen_revelado": "Felipe llama a su madre a escondidas y cuelga en cuanto escucha su voz.",
   "caso_real": {
@@ -170,23 +188,19 @@
     "respuesta_neo": "Sin datos suficientes."
   },
   "coletillas": {
-    "rosa": "El frío es una actitud.",
-    "felipe": "Esto me lo dijo un primo.",
-    "sindy": "Verdad como un templo, sin techo.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Dato verificado sin duda."
+    "jambo": "Dame algo, por mis hijos"
   },
   "gancho_favorito": "¿Eres de los que se creen los audios de pánico o de los que miran la ley oficial?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "¡Hostia! El frío es una actitud, pero esta baliza nos arruina.",
-      "por_que_incomoda": "La naturalidad con la que asumen que una sanción de tráfico les puede dejar en la ruina total."
+      "frase": "Por ese dinero vendo el coche y a ti dentro.",
+      "por_que_incomoda": "Ante una deuda, lo primero que sobra en casa es el cuñado."
     },
     {
-      "escena": 8,
-      "frase": "Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.",
-      "por_que_incomoda": "La frialdad del dato reglamentario que contrasta con la psicosis colectiva creada por un bulo."
+      "escena": 7,
+      "frase": "Sin susto, ¿quién me las compra?",
+      "por_que_incomoda": "Hay un negocio entero que consiste en asustar a la gente para venderle algo."
     }
   ],
   "siembra": {
@@ -198,14 +212,9 @@
       "texto": "La baliza inservible comprada por el Pintas."
     }
   ],
-  "coletillas_nuevas": {
-    "rosa": "El frío es una actitud.",
-    "felipe": "Esto me lo dijo un primo.",
-    "sindy": "Verdad como un templo, sin techo.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Dato verificado sin duda."
-  },
+  "coletillas_nuevas": {},
   "corregido_en_ronda": 1,
   "_fuente": "gemini",
-  "_generado": "2026-12-02T18:12:34Z"
+  "_generado": "2026-12-02T18:12:34Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
 }

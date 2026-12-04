@@ -3,169 +3,117 @@
     "slug": "560_jambo_paquete_firmado_portal",
     "set": "portal",
     "hora": 17,
-    "moraleja": "Si firmas paquetes ajenos, pagas la fiesta.",
-    "titulo_fijo": "CUANDO EL REPARTIDOR DEJA TU PAQUETE AL VECINO",
+    "moraleja": "Quien firma por ti, estrena por ti.",
+    "titulo_fijo": "CUANDO PONE ENTREGADO Y TÚ NO TIENES NADA",
     "escenas": [
       {
         "e": "gancho",
         "h": "sindy",
-        "v": "¡Hostia! ¡Pone paquete entregado y no está!",
-        "t": "¡Hostia! ¡Pone paquete entregado y no está!",
+        "v": "¡Pone «entregado»! ¿Quién ha firmado?",
+        "t": "¡Pone «entregado»! ¿Quién ha firmado?",
         "p": [
           "sindy",
           "jambo"
         ],
-        "a": {
-          "sindy": "desespera"
-        },
         "emo": "grita",
         "plano": "general"
       },
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Chacho… el portal es tierra libre. Suelta mil pelas, colega.",
-        "t": "Chacho… el portal es tierra libre. Suelta mil pelas, colega.",
+        "v": "Firmo yo, colega. Soy el punto de recogida del barrio.",
+        "t": "Firmo yo, colega. Soy el punto de recogida del barrio.",
         "p": [
           "jambo"
         ],
-        "a": {
-          "jambo": "habla"
-        },
-        "emo": "susurra",
-        "plano": "primerplano"
+        "emo": "chulea"
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡Qué jeta, el Pintas! Como cuando cortaste internet. ¡Al que roba le cae!",
-        "t": "¡Qué jeta, el Pintas! Como cuando cortaste internet. ¡Al que roba le cae!",
+        "v": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
+        "t": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
         "p": [
-          "sindy",
-          "jambo"
+          "sindy"
         ],
-        "a": {
-          "sindy": "habla"
-        },
-        "emo": "enfado",
-        "plano": "medio"
+        "emo": "enfado"
       },
       {
         "e": "gag",
-        "h": "rosa",
-        "v": "¡Tranquilo, Felipe Lotas! ¡Lo que llega aquí es mío! Aquí nadie reclama nada.",
-        "t": "¡Tranquilo, Felipe Lotas! ¡Lo que llega aquí es mío! Aquí nadie reclama nada.",
+        "h": "jambo",
+        "v": "Guardar son dos euros. Dame algo, por mis hijos.",
+        "t": "Guardar son dos euros. Dame algo, por mis hijos.",
         "p": [
-          "rosa",
-          "felipe"
+          "jambo"
         ],
-        "a": {
-          "rosa": "delega"
-        },
-        "emo": "ironia",
-        "plano": "general",
-        "set": "salon2"
+        "emo": "cansado",
+        "plano": "primerplano"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Pues claro! ¡Yo firmo sin mirar nunca! Las cajas sin dueño caducan legalmente.",
-        "t": "¡Pues claro! ¡Yo firmo sin mirar nunca! Las cajas sin dueño caducan legalmente.",
+        "v": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo.",
+        "t": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo.",
         "p": [
           "felipe",
           "rosa"
         ],
-        "a": {
-          "felipe": "presume"
-        },
         "emo": "chulea",
-        "plano": "medio"
-      },
-      {
-        "e": "gag",
-        "h": "sindy",
-        "v": "¡Flipas, Felipe! ¡El paquete viene contra reembolso y firmaste tú!",
-        "t": "¡Flipas, Felipe! ¡El paquete viene contra reembolso y firmaste tú!",
-        "p": [
-          "sindy",
-          "felipe"
-        ],
-        "a": {
-          "sindy": "habla"
-        },
-        "emo": "sorpresa",
-        "plano": "primerplano",
-        "risas": true
-      },
-      {
-        "e": "gag",
-        "h": "felipe",
-        "v": "¿Cien euros? ¡Hostia!",
-        "t": "¿Cien euros? ¡Hostia!",
-        "p": [
-          "felipe"
-        ],
-        "a": {
-          "felipe": "desespera"
-        },
-        "emo": "miedo",
-        "plano": "primerplano"
+        "set": "salon2"
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Mala suerte, Felipe! Total, ya te embargan igual cada mes.",
-        "t": "¡Mala suerte, Felipe! Total, ya te embargan igual cada mes.",
+        "v": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+        "t": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
         "p": [
-          "rosa",
+          "rosa"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¿Y mi paquete de hoy? Era un abrigo.",
+        "t": "¿Y mi paquete de hoy? Era un abrigo.",
+        "p": [
           "felipe"
         ],
-        "a": {
-          "rosa": "habla"
-        },
-        "emo": "ironia",
-        "plano": "medio"
+        "emo": "miedo"
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡Qué jeta! ¡Que lo resuelva el Neo, ese invento de Neogest Lab!",
-        "t": "¡Qué jeta! ¡Que lo resuelva el Neo, ese invento de Neogest Lab!",
+        "v": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!",
+        "t": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!",
         "p": [
           "sindy",
-          "rosa"
+          "felipe"
         ],
-        "a": {
-          "sindy": "habla"
-        },
-        "emo": "grita",
-        "plano": "medio"
+        "emo": "grita"
       },
       {
         "e": "remate",
         "h": "neo",
-        "v": "El Pintas guarda la caja vacía. Las sábanas las sacó Rosa. Y cargó el paquete a Felipe.",
-        "t": "El Pintas guarda la caja vacía. Las sábanas las sacó Rosa. Y cargó el paquete a Felipe.",
+        "v": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
+        "t": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
         "p": [
           "neo",
-          "rosa"
+          "felipe"
         ],
-        "a": {
-          "neo": "habla"
-        },
         "emo": "seco",
         "plano": "primerplano",
-        "sello": "Cargo localizado"
+        "sello": "Abrigo localizado"
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Si firmas paquetes ajenos, pagas la fiesta.",
-        "t": "Si firmas paquetes ajenos, pagas la fiesta.",
+        "v": "Quien firma por ti, estrena por ti.",
+        "t": "Quien firma por ti, estrena por ti.",
         "p": [
           "neo"
         ],
-        "emo": "normal",
+        "emo": "seco",
         "plano": "medio"
       }
     ]

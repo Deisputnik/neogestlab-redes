@@ -2,132 +2,149 @@
   "slug": "13_jambo_menu_cena_suplementos",
   "set": "bar",
   "hora": 21,
-  "moraleja": "Exigir el menú desglosado evita sorpresas en la cuenta.",
+  "moraleja": "Quien organiza la cena nunca paga la suya.",
   "recuerdo": "557 · Rosa organizó el bote de cumpleaños de Concha y guardó el cambio.",
-  "titulo_fijo": "CUANDO LA CENA TIENE EXTRA POR CADA PLATO",
+  "titulo_fijo": "CUANDO EL MENÚ CERRADO VIENE CON SORPRESAS",
   "bucle_visual": "",
-  "gancho_tipo": "pregunta_abierta",
-  "promesa": "¿Conseguirán librarse del cobro del suplemento por pedir agua del grifo?",
-  "giro": "El restaurante cobraba diez euros extra argumentando cambio de cubierto cuando era el agua básica.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué la cena de veinte euros cuesta sesenta?",
+  "giro": "Creían que el bar inflaba la cuenta y un suplemento era la cena gratis de Rosa.",
   "marca": false,
   "nombre_completo_dicho": "sindy",
-  "por_que_funcionara": "Explota la indignación popular ante los costes ocultos y suplementos abusivos en menús navideños.",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
   "ambito": "ocio_y_viajes",
-  "chiste_base": "Un restaurante cobra suplemento en el menú cerrado por pedir agua de grifo en vez de vino caro.",
-  "resumen": "Rosa se indigna al ver extras en la factura de la cena y Neo exige la hoja oficial desglosando los cobros ilegales.",
+  "chiste_base": "El menú cerrado de veinte euros acaba en sesenta por suplementos de pan, silla y mantel, y la organizadora cena gratis.",
+  "resumen": "La cena de menú cerrado sale al triple por los suplementos y Neo descubre que uno de ellos es la cena gratis de Rosa, que la organizó.",
   "escenas": [
     {
       "e": "gancho",
-      "h": "rosa",
-      "emo": "sorpresa",
-      "t": "¡Sindy, nos cobran diez euros por cubierto extra!",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Sesenta euros! ¡El menú era de veinte!",
       "p": [
-        "rosa",
-        "sindy"
+        "sindy",
+        "rosa"
       ],
       "plano": "general",
-      "v": "¡Sindy, nos cobran diez euros por cubierto extra!",
-      "risa": false
+      "risa": false,
+      "v": "¡Sesenta euros! ¡El menú era de veinte!"
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "enfado",
-      "t": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
-      "por_que_hace_gracia": "Sindy se niega rotundamente a aceptar cobros fantasma sin protestar en el local.",
-      "v": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Son suplementos, Sindy Entes. Pan, silla y mantel. Lo fino se paga.",
+      "por_que_hace_gracia": "Rosa defiende que cobren hasta por sentarse como si fuera un lujo.",
       "risa": false,
+      "v": "Son suplementos, Sindy Entes. Pan, silla y mantel. Lo fino se paga.",
       "p": [
-        "sindy"
+        "rosa"
       ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "Esto con una charla se arregla. El mantel se cobra.",
-      "por_que_hace_gracia": "Felipe da por válida una mentira absurda sobre tarifas de mantelería en restauración.",
-      "v": "Esto con una charla se arregla. El mantel se cobra.",
+      "t": "En los sitios buenos cobran hasta el aire. Eso es categoría.",
+      "por_que_hace_gracia": "Para Felipe que te cobren de más demuestra que el sitio es bueno.",
       "risa": false,
+      "v": "En los sitios buenos cobran hasta el aire. Eso es categoría.",
       "p": [
         "felipe"
       ]
     },
     {
       "e": "gag",
-      "h": "jambo",
-      "emo": "cansado",
-      "set": "cocina3d",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "Illo, dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha la bronca para mangar pan del menú sin intención de pagar nada.",
-      "v": "Illo, dame algo, por mis hijos.",
-      "risa": false
-    },
-    {
-      "e": "gag",
       "h": "sindy",
-      "emo": "grita",
-      "giro": true,
-      "t": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
-      "por_que_hace_gracia": "Se destapa que el cobro abusivo se puso por solicitar algo que por ley debe ser gratuito.",
+      "emo": "ironia",
+      "t": "Pues que me cobren el pan por diente. Pago tres.",
+      "por_que_hace_gracia": "Le faltan casi todos los dientes y propone pagar el pan en proporción.",
       "risa": true,
-      "v": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
+      "v": "Pues que me cobren el pan por diente. Pago tres.",
       "p": [
         "sindy"
       ]
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "miedo",
-      "t": "¡Es una inversión, y la pagas tú!",
-      "por_que_hace_gracia": "Rosa le pasa el muerto económico a su cuñado de forma histérica.",
-      "v": "¡Es una inversión, y la pagas tú!",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Ceno de lo que sobra. Dame algo, por mis hijos.",
+      "set": "cocina3d",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El gorrón tiene resuelto el menú: cena de los platos de los demás.",
       "risa": false,
+      "v": "Ceno de lo que sobra. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
+      "set": "bar",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "El suplemento más caro de la cuenta era la cena de quien montó la cena.",
+      "risa": true,
+      "v": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
+      "por_que_hace_gracia": "Rosa convierte cenar de gorra en un trabajo que hay que pagarle.",
+      "risa": false,
+      "v": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
       "p": [
         "rosa"
       ]
     },
     {
       "e": "gag",
-      "h": "felipe",
-      "emo": "enfado",
-      "t": "¡Venga, hombre! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Felipe pide auxilio al asistente virtual ante el desastre de la cuenta.",
-      "v": "¡Venga, hombre! ¡Que lo resuelva Neo!",
-      "risa": false,
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Que lo resuelva el Neo, que esta nos cobra hasta el brindis!",
       "p": [
-        "felipe"
-      ]
+        "sindy",
+        "rosa"
+      ],
+      "por_que_hace_gracia": "Con Rosa organizando, lo siguiente que se paga es brindar.",
+      "risa": false,
+      "v": "¡Que lo resuelva el Neo, que esta nos cobra hasta el brindis!"
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
+      "t": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte.",
       "p": [
         "neo",
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Lo apunto, pero no opino. Los suplementos no informados de cubierto son reclamables hoy.",
-      "por_que_hace_gracia": "Neo zanja el debate citando la normativa de consumo que prohíbe suplementos no indicados.",
-      "v": "Lo apunto, pero no opino. Los suplementos no informados de cubierto son reclamables hoy.",
-      "risa": false
+      "sello": "Cuenta corregida",
+      "por_que_hace_gracia": "Neo mete a Rosa en la lista de suplementos ilegales, junto al pan y la silla.",
+      "risa": true,
+      "v": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte."
     },
     {
       "e": "cierre",
       "h": "neo",
-      "t": "Exigir el menú desglosado evita sorpresas en la cuenta.",
-      "emo": "normal",
-      "v": "Exigir el menú desglosado evita sorpresas en la cuenta.",
-      "risa": false,
+      "emo": "seco",
+      "t": "Quien organiza la cena nunca paga la suya.",
       "p": [
         "neo"
-      ]
+      ],
+      "plano": "medio",
+      "v": "Quien organiza la cena nunca paga la suya.",
+      "risa": false
     },
     {
       "e": "pregunta",
@@ -155,7 +172,7 @@
     }
   ],
   "capitulo": 13,
-  "titulo_capitulo": "Nochebuena con tres mesas",
+  "titulo_capitulo": "Suplemento de silla",
   "avance_siguiente": "Siguiente: Nochevieja, doce uvas y la baliza del coche averiado",
   "origen_revelado": "Rosa guarda una calculadora antigua con las teclas gastadas en el cajón de la cocina.",
   "caso_real": {
@@ -170,27 +187,23 @@
     "respuesta_neo": "Sin datos suficientes."
   },
   "coletillas": {
-    "rosa": "Es una inversión, y la pagas tú.",
-    "felipe": "Esto con una charla se arregla.",
-    "sindy": "Te lo digo a la cara, que es gratis.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Lo apunto, pero no opino."
+    "jambo": "Dame algo, por mis hijos"
   },
   "gancho_favorito": "¿Eres de los que revisan el ticket línea por línea o de los que pagan con vergüenza?",
   "golpes_humor_negro": [
     {
-      "escena": 2,
-      "frase": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
-      "por_que_incomoda": "Refleja el desprecio absoluto a pagar por los servicios consumidos en hostelería."
+      "escena": 4,
+      "frase": "Pues que me cobren el pan por diente. Pago tres.",
+      "por_que_incomoda": "La pobreza se le ve en la boca y ella la usa de moneda."
     },
     {
       "escena": 5,
-      "frase": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
-      "por_que_incomoda": "Muestra la picaresca hostelera de cobrar un bien básico obligatorio por ley."
+      "frase": "Ceno de lo que sobra.",
+      "por_que_incomoda": "Hay quien cena de las sobras de los demás y lo cuenta como un plan."
     }
   ],
   "siembra": {
-    "palabra": "cubierto"
+    "palabra": "suplementos"
   },
   "memoria_nueva": [
     {
@@ -198,14 +211,9 @@
       "texto": "Sindy recuerda la estafa del suplemento de agua en el restaurante."
     }
   ],
-  "coletillas_nuevas": {
-    "rosa": "Es una inversión, y la pagas tú.",
-    "felipe": "Esto con una charla se arregla.",
-    "sindy": "Te lo digo a la cara, que es gratis.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Lo apunto, pero no opino."
-  },
+  "coletillas_nuevas": {},
   "corregido_en_ronda": 1,
   "_fuente": "gemini",
-  "_generado": "2026-12-02T18:12:34Z"
+  "_generado": "2026-12-02T18:12:34Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
 }

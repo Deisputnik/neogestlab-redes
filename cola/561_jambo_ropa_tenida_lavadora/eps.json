@@ -3,155 +3,108 @@
     "slug": "561_jambo_ropa_tenida_lavadora",
     "set": "cocina2",
     "hora": 11,
-    "moraleja": "Cuando te cambian el color, revisa el recibo.",
-    "titulo_fijo": "CUANDO TE TIÑEN TODA LA ROPA BLANCA",
+    "moraleja": "Deja una llave y tendrás un inquilino.",
+    "titulo_fijo": "CUANDO TODA LA ROPA BLANCA SALE ROSA",
     "escenas": [
       {
         "e": "gancho",
         "h": "felipe",
-        "v": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!",
-        "t": "¡Hostia, Sindy! ¡Nuestra ropa blanca salió rosa!",
+        "v": "¡Mi camisa blanca! ¡Ahora es rosa!",
+        "t": "¡Mi camisa blanca! ¡Ahora es rosa!",
         "p": [
           "felipe",
           "sindy"
         ],
-        "a": {
-          "felipe": "desespera"
-        },
-        "emo": "sorpresa",
+        "emo": "grita",
         "plano": "general"
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!",
-        "t": "¡Joder, Felipe! Esto es cosa de Rosa Melano. ¡Menuda cara más dura!",
+        "v": "Te queda bien. Pareces un flamenco con hipoteca.",
+        "t": "Te queda bien. Pareces un flamenco con hipoteca.",
         "p": [
-          "sindy",
+          "sindy"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Es el agua, que trae hierro. Lo vi en un vídeo.",
+        "t": "Es el agua, que trae hierro. Lo vi en un vídeo.",
+        "p": [
           "felipe"
         ],
-        "a": {
-          "sindy": "habla"
-        },
-        "emo": "enfado",
-        "plano": "medio"
+        "emo": "chulea"
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora.",
-        "t": "¡Venga ya! ¡El buen gusto no entiende! Yo ni toqué esa lavadora.",
+        "v": "Yo no he sido: he supervisado. Y el rosa alegra una casa triste.",
+        "t": "Yo no he sido: he supervisado. Y el rosa alegra una casa triste.",
         "p": [
           "rosa",
-          "jambo"
+          "felipe"
         ],
-        "a": {
-          "rosa": "delega"
-        },
-        "emo": "ironia",
-        "plano": "general",
+        "emo": "chulea",
         "set": "salon2"
       },
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Illo… el rosa, qué clase. Dame algo, por mis hijos.",
-        "t": "Illo… el rosa, qué clase. Dame algo, por mis hijos.",
+        "v": "Mi chándal rojo, niquelado. Dame algo, por mis hijos.",
+        "t": "Mi chándal rojo, niquelado. Dame algo, por mis hijos.",
         "p": [
-          "jambo"
+          "jambo",
+          "rosa"
         ],
-        "a": {
-          "jambo": "habla"
-        },
         "emo": "cansado",
         "plano": "primerplano"
       },
       {
         "e": "gag",
-        "h": "felipe",
-        "v": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!",
-        "t": "¡Para, el Pintas! Eso destiñe por el agua. ¡Como aquel abrigo minúsculo!",
-        "p": [
-          "felipe",
-          "rosa"
-        ],
-        "a": {
-          "felipe": "presume"
-        },
-        "emo": "chulea",
-        "plano": "medio"
-      },
-      {
-        "e": "gag",
-        "h": "sindy",
-        "v": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!",
-        "t": "¡Mentira, Rosa! ¡Tu ropa está seca! ¡Tú has teñido esto adrede!",
-        "p": [
-          "sindy",
-          "rosa"
-        ],
-        "a": {
-          "sindy": "habla"
-        },
-        "emo": "grita",
-        "plano": "primerplano",
-        "risas": true
-      },
-      {
-        "e": "gag",
         "h": "rosa",
-        "v": "¡Pues claro, hostia! La tristeza de casa pedía algo de color.",
-        "t": "¡Pues claro, hostia! La tristeza de casa pedía algo de color.",
+        "v": "¿Lavas en mi lavadora? ¡Cuatro euros el programa, palabra de Rosa Melano!",
+        "t": "¿Lavas en mi lavadora? ¡Cuatro euros el programa, palabra de Rosa Melano!",
         "p": [
-          "rosa",
-          "felipe"
+          "rosa"
         ],
-        "a": {
-          "rosa": "habla"
-        },
-        "emo": "ironia",
-        "plano": "medio"
+        "emo": "grita"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!",
-        "t": "¡Manda huevos! ¿Y mis camisas? ¡Que lo resuelva el Neo!",
+        "v": "¡Mañana tengo una boda! ¡Que lo resuelva el Neo!",
+        "t": "¡Mañana tengo una boda! ¡Que lo resuelva el Neo!",
         "p": [
           "felipe",
-          "sindy"
+          "rosa"
         ],
-        "a": {
-          "felipe": "desespera"
-        },
-        "emo": "enfado",
-        "plano": "medio"
+        "emo": "miedo"
       },
       {
         "e": "remate",
         "h": "neo",
-        "v": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas.",
-        "t": "El recibo confirma que Rosa compró tinte ayer. Tiñó la ropa blanca para no separar coladas.",
+        "v": "Dato: treinta lavadoras del Pintas este mes. Entra con la llave que Felipe le dejó «por si acaso».",
+        "t": "Dato: treinta lavadoras del Pintas este mes. Entra con la llave que Felipe le dejó «por si acaso».",
         "p": [
           "neo",
-          "rosa"
+          "felipe"
         ],
-        "a": {
-          "neo": "habla"
-        },
         "emo": "seco",
         "plano": "primerplano",
-        "sello": "Tinte detectado"
+        "sello": "Treinta lavadoras"
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Cuando te cambian el color, revisa el recibo.",
-        "t": "Cuando te cambian el color, revisa el recibo.",
+        "v": "Deja una llave y tendrás un inquilino.",
+        "t": "Deja una llave y tendrás un inquilino.",
         "p": [
           "neo"
         ],
-        "emo": "normal",
+        "emo": "seco",
         "plano": "medio"
       }
     ]

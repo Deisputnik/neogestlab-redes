@@ -1,10 +1,11 @@
-# Serie «El Jambo que sabe» · biblia v7 (30/11/2026)
+# Serie «El Jambo que sabe» · biblia v8 (04/12/2026)
 
-Única versión vigente. La v7 (orden del dueño 30/11/2026) añade personalidades profundas y orígenes (§13), la pregunta existencial de Sindy (§14), capítulos y continuidad (§15), casos reales (§16) y la prueba de la explicación y las risas marcadas (§17). Manda `equipo/DIRECTIVA_VIGENTE.md`; esta biblia es la regla de El Jambo (personajes, formato, tono, reglas por red). El historial está en git.
+Única versión vigente. **La v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche») añade el §18 (oficio de comedia, segundo cero, actualidad con humor inteligente) y el manual `equipo/manual_humor.md`, que manda en cómo se escribe cada chiste; cambia las coletillas (§5 y §13) y precisa la línea roja de política (§4).** La v7 (orden del dueño 30/11/2026) añade personalidades profundas y orígenes (§13), la pregunta existencial de Sindy (§14), capítulos y continuidad (§15), casos reales (§16) y la prueba de la explicación y las risas marcadas (§17). Manda `equipo/DIRECTIVA_VIGENTE.md`; esta biblia es la regla de El Jambo (personajes, formato, tono, reglas por red). El historial está en git.
 
 ## LO QUE MANDA
 - Una comedia de barrio de 45-70 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
-- Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja».
+- **Primero la risa (v8):** cada episodio se escribe con la fórmula de `equipo/manual_humor.md` (§18): acusación o misterio en el segundo cero, un solo juego cómico, golpes con mecanismo, giro que cambia el culpable y remate de Neo con dato en tres tiempos. Un guion que cumple todas las casillas y no tiene chistes se rechaza.
+- Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja» y es un refrán de bar con mala leche, nunca un consejo de folleto.
 - Apertura en frío: fotograma 0 = la escena del lío con `titulo_fijo` (≤ 10 palabras) y la frase más fuerte en los 2 primeros segundos; después 1,6 s de la casa por fuera sin texto; cierre con remate de Neo y promo de 3 s, sin plano de casa.
 - 2 o 3 estancias por episodio (al menos un cambio), grupos y conversaciones distintos; Rosa, Felipe, Sindy, Jambo y Neo aportan algo cada vez.
 - Como mucho 1 guion de cada tanda va de trabajo; el resto, casa y vida cotidiana. Un chiste actual adaptado (`chiste_base`) y un `resumen` que entienda un niño de doce años.
@@ -40,7 +41,7 @@ Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo d
 - Prueba de cada golpe: si al quitarle la gracia queda una frase que incomoda de verdad, es humor negro; si solo queda una queja normal, es sarcasmo blanco y hay que subirlo. Al menos un golpe por episodio es del primer tipo.
 - Ejemplo de sarcasmo blanco (no basta): «Ya puestos, tráete también a mi suegra, que así hacemos piña.» Ejemplos de humor negro real, llevados a casa: tratar algo importante con frialdad de trámite («Mamá, el sábado me caso. ¿Quién friega ese día, o lo cuento como falta?»), aceptar como normal lo injusto («Tranquila, que aquí el frío nos iguala a todos») o nombrarlo en seco.
 - Registro: castellano de barrio, vulgar y muy mal hablado (tacos comunes del español de España entre exclamaciones), con réplicas más listas de lo que su forma de hablar haría esperar. Neo es el único culto y habla siempre con respeto. Se llaman por su nombre entre ellos.
-- **Líneas rojas (no cambian)**: nada contra personas ni colectivos reales; nada de suicidio, autolesión, enfermedades o muertes reales ni víctimas; sin política de partidos; sin marcas ni aplicaciones de terceros; sin consejos médicos, legales o financieros.
+- **Líneas rojas**: nada contra personas ni colectivos reales; nada de suicidio, autolesión, enfermedades o muertes reales ni víctimas; sin marcas ni aplicaciones de terceros; sin consejos médicos, legales o financieros. **Política (precisado el 04/12/2026 por orden del dueño):** sigue vetada la política de partidos (siglas, cargos, personas, consignas, pedir el voto); la **sátira social de actualidad sí entra** (la vivienda, la crispación, los extremos y los bulos, los precios) cuando apunta a actitudes y negocios (el que especula, el que vive de enfadar, el que culpa siempre al que tiene menos) y el golpe vale para quien vota una cosa y para quien vota la contraria (§18.3).
 
 ## 5. Personajes
 Si una réplica la podría decir otro personaje sin que se note, está mal escrita.
@@ -57,7 +58,7 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
 - **Todos aportan**: Rosa, Felipe, Sindy, Jambo y Neo tienen al menos una réplica en cada episodio, y cada una empuja la historia con lo que solo ese personaje haría (Rosa manda, Felipe la lía sentenciando, Sindy lo destapa, Jambo saca tajada, Neo lo resuelve).
 - **Memoria**: se acuerdan de lo que les pasó en episodios anteriores (deudas, rencores, normas de Rosa, meteduras de pata de Felipe) y lo sacan con un detalle concreto. El Guionista recibe la lista de lo ocurrido y no inventa pasados que no estén en ella; el campo `recuerdo` dice cuál usa.
 - **Nombres y apellidos**: no hay créditos, así que se dicen en el diálogo. En cada episodio alguien llama a otro por su nombre y apellido una vez, con naturalidad (una bronca, pasar lista, con sorna), y se va rotando a quién le toca (`nombre_completo_dicho`). El nombre nunca es la primera palabra de una frase. Además, cada personaje muestra su nombre y apellido en una etiqueta la primera vez que aparece.
-- **Coletillas**: cada personaje tiene las suyas (banco del §13) y en cada episodio usa una en una réplica (`coletillas`), sin repetir la de los últimos episodios; las fijas son las de Jambo y Concha.
+- **Coletillas (v8)**: solo cuando SON el chiste de la réplica. Como mucho la del Pintas y dos más por episodio (`coletillas` apunta las usadas); meter una por personaje para cumplir está prohibido, porque dejaba los guiones sin gracia. La del Pintas («Dame algo, por mis hijos») es fija y va siempre detrás de una petición que sale del lío de ese episodio, nunca sola. El banco del §13 es una despensa, no una obligación.
 - *Bit* (la esfera dorada) no pertenece a esta serie: vive en los vídeos de trucos de aplicaciones.
 
 ## 6. El patrón fijo de cada episodio
@@ -87,7 +88,7 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
 - **Música**: de más calidad y sin repetir pista en episodios seguidos; se oye, pero nunca tapa la voz. El montaje rota entre las pistas de comedia de la biblioteca (Pixabay, gratis y con licencia apta), de forma que dos episodios seguidos nunca comparten música.
 
 ## 9. Quién hace qué (flujo)
-1. **Guionista** (`herramientas/guionista_gemini.py`, Gemini, vía `guionista_gemini.yml`): lee esta biblia, la memoria de episodios, los datos propios, los virales y las noticias, y escribe los guiones. Su validador (v7) rechaza además el guion sin `capitulo`, `titulo_capitulo`, `caso_real`, `pregunta_existencial` (o repetida), `coletillas`, `gancho_favorito`, `por_que_hace_gracia` en cada golpe, con menos de dos golpes de humor negro, giro sin sembrar o risas mal marcadas; y rechaza el guion sin `chiste_base` o `resumen`, sin réplica de alguno de los cinco, sin cambio de estancia, con la palabra «moraleja» o con Neogest Lab nombrada más de una vez.
+1. **Guionista** (`herramientas/guionista_gemini.py`, Gemini, vía `guionista_gemini.yml`): lee esta biblia, el manual de humor (va entero al final del prompt, apartado Q), la memoria de episodios, los virales y las noticias, y escribe los guiones. Su validador (v8) rechaza al Pintas diciendo solo la coletilla, la réplica que es solo «Que lo resuelva el Neo», el remate de Neo que empieza con una muletilla, la enseñanza de folleto («… evita/asegura/garantiza …») y más de tres coletillas; y, como en la v7, el guion sin `capitulo`, `titulo_capitulo`, `caso_real`, `pregunta_existencial` (o repetida), `coletillas`, `gancho_favorito`, `por_que_hace_gracia` en cada golpe, con menos de dos golpes de humor negro, giro sin sembrar o risas mal marcadas; y rechaza el guion sin `chiste_base` o `resumen`, sin réplica de alguno de los cinco, sin cambio de estancia, con la palabra «moraleja» o con Neogest Lab nombrada más de una vez.
 2. **Autocrítica** (`herramientas/autocritica_gemini.py`): aparta a `revisar/` el guion que no se entiende o no cumple el patrón, antes de gastar un render.
 3. **Voces y montaje:** `herramientas/voces_gemini.py` pide las voces; el montaje de episodios y su render corren en GitHub Actions (`herramientas/montar_episodio.py`). Copia tal cual del guion `emo`, `p`, `a`, `plano`, `set` y `titulo_fijo`.
 4. **Control de audio y Calidad** (`herramientas/control_audio.py`, `equipo/estandar_calidad.md`, `calidad_api.yml`): comprueban que se entiende lo que se dice y que el episodio cumple este formato.
@@ -314,7 +315,7 @@ Objetivo: que el espectador QUIERA a los personajes y cada uno tenga un favorito
 | Espectador que se identifica | la madre agobiada que lleva toda la casa | el cuñado (y quien lo sufre) | la amiga que dice lo que todos piensan | el que paga a noventa días, o a «la semana que viene» | el que siempre pide un favor, o el amigo al que se lo piden | el que lo apunta todo en una hoja de cálculo |
 | Gancho de favorito | «¿Eres de los que mandan o de los que se escaquean?» | «¿Quién es el cuñado de tu familia?» | «¿Te atreves a decirlo a la cara?» | «¿Cuántos días tardas tú en pagar?» | «¿Quién es el Pintas de tu grupo?» | «¿A quién le dirías que lo resuelva?» |
 
-**Coletillas (≥ 3 propias NUEVAS por personaje y banco rotativo).** Cada episodio usa UNA por personaje en una réplica y la apunta en `coletillas`; no se repite la de los últimos episodios. El banco se puede ampliar con otras igual de buenas (`coletillas` aceptadas = cualquiera que salga en la réplica, pero no la reciente).
+**Coletillas (banco; uso según el §5 v8: solo si son el chiste, máximo la del Pintas y dos más por episodio).** No se repite la de los últimos episodios. El banco se puede ampliar con otras igual de buenas (`coletillas` aceptadas = cualquiera que salga en la réplica, pero no la reciente).
 - **Rosa**: «Yo no he sido: he supervisado.» · «Es una inversión, y la pagas tú.» · «El frío es una actitud.» · Banco: «Eso se descuenta de la paga.» · «Yo mando, tú lo piensas.» · «Mi dinero no sale de aquí.» · «Apúntalo en tu cuenta.»
 - **Felipe**: «Eso lo vi yo en un vídeo.» · «De buena tinta, que me lo dijo un primo.» · «Con todo el respeto: no.» · Banco: «Fíate de mí, tengo estudios de oído.» · «Yo ya lo sabía, pero llegué tarde.» · «Esto con una charla se arregla.» · «Lo digo por experiencia ajena.»
 - **Sindy**: «Te lo digo a la cara, que es gratis.» · «Lo digo bajito y lo oye el bloque.» · «Con tres dientes veo más que tú con treinta.» · Banco: «Verdad como un templo, sin techo.» · «Yo es que no sé callarme: me sale el repuesto.» · «Que alguien lo diga: ya lo digo yo.»
@@ -344,3 +345,34 @@ Cada réplica debe poder decirla solo ese personaje; un chiste que funciona igua
 - Cada golpe (gag y remate) lleva `por_que_hace_gracia`: 1 frase de 5-25 palabras que explica el chiste a alguien que no conoce la serie. Si el chiste necesita más, o necesita saber de capítulos anteriores, se reescribe o se quita. Se lee cada golpe en voz alta: si al quitarle la gracia solo queda una queja, se sube; si solo lo entiende quien ha visto toda la serie, fuera.
 - Humor negro: al menos 2 golpes (`golpes_humor_negro`: escena, frase y `por_que_incomoda`), con el giro sembrado (`siembra`: palabra o cosa que aparece en el gancho o en los dos primeros golpes y vuelve en el golpe del giro).
 - Risas: solo en los golpes que el guion marca con `risa: true` (1 a 3 por episodio, en golpes de gracia, nunca tras réplicas informativas ni en el gancho). El montaje las convierte en `risas`; Calidad comprueba que cada risa cae en un golpe marcado.
+
+## 18. Oficio de comedia, segundo cero y actualidad (v8, orden del dueño 04/12/2026)
+Órdenes literales: «mejora los guiones… no me parecen graciosos ni con enganche, estudia vídeos del mismo nicho de humor virales y copiamos y mejoramos» · «humor negro, que impacte, que tenga retención en el segundo cero» · «entiende qué retiene y por qué… y aplícalo en la biblia, guiones, etc.» · «no te fijes en los nuestros, ya que no son un buen ejemplo» · «incide en humor de temas actuales, la vivienda, la bipolaridad social, el auge de la ultraderecha, etc., pero todo desde el humor inteligente».
+
+### 18.1 Diagnóstico
+Los guiones cumplían una lista (cinco coletillas, frase de la serie, enseñanza, pregunta final) en 112 palabras y no quedaba sitio para un chiste. Calidad puntuaba la lista: un episodio sin un solo golpe de gracia sacó un 94. El detalle del estudio (qué tienen los vídeos de humor que se comparten y con qué datos) está en `equipo/manual_humor.md` §1.
+
+### 18.2 La fórmula (resumen; el texto que manda es el manual §2)
+1. Segundo cero: acusación o misterio con dinero, culpa o plazo, en 4-7 palabras («¡Sesenta euros! ¡El menú era de veinte!»). Nunca una queja suelta ni un saludo.
+2. Un solo juego cómico por episodio; cada golpe lo sube.
+3. Cada golpe es un chiste con mecanismo (lógica absurda defendida en serio, desvergüenza con nombre de estrategia, verdad que nadie quería oír, el que saca tajada, literalidad, regla de tres, comparación imposible, eufemismo traducido, recuperación) y la palabra que hace reír va al final.
+4. Dos golpes de humor negro: frialdad de trámite ante algo que duele de verdad. Se ríe de quien abusa y de quien sentencia sin saber, jamás de quien lo sufre.
+5. El giro cambia el culpable o de qué iba la pelea.
+6. El remate de Neo es un dato en tres tiempos que deja a alguien en evidencia; prohibido el remate que informa o aconseja.
+7. La enseñanza es un refrán de bar de 6-9 palabras que se mandaría por mensaje.
+8. Prueba de la risa antes de gastar voz (manual §4).
+
+### 18.3 Actualidad con humor inteligente
+Temas que entran: vivienda y alquiler, la mesa partida en dos, los bulos y el señor que grita en vídeos, precios y facturas, estafas por mensaje. Se apunta a actitudes y negocios, nunca a siglas ni personas (§4). Casos reales nuevos: cr25 (habitaciones y alquiler), cr26 (cenas de Navidad y crispación), cr27 (redes, enfado y negocio).
+
+### 18.4 Qué se cambió el 04/12/2026
+- `equipo/manual_humor.md` (nuevo): estudio, fórmula, actualidad, prueba de la risa, ejemplos de antes y después, y cómo se mide.
+- `herramientas/guionista_gemini.py`: el manual va al final del prompt (apartado Q, manda en cómo se escribe cada réplica); coletillas opcionales (máximo tres); cuatro rechazos nuevos del validador (§9.1).
+- Reescritos con la fórmula los 9 episodios de la cola que aún no tenían vídeo (546, 554, 559, 560, 561, 562, 563, 568, 569); los que ya estaban renderizados (566, 567) no se tocaron.
+- Borradores: los 10 que había en `pendientes/` pasaron a `descartados/` (sin chistes y con temas repetidos) y entraron 5 nuevos de actualidad: cap. 15 «Estudio exterior con vistas» (la terraza en alquiler), 16 «La mesa partida» (la cena en dos bandos), 17 «Socio del mes» (el gimnasio), 18 «El señor que grita» (el cuñado que «se ha informado» en vídeos) y 19 «Acogedor y luminoso» (el anuncio del piso).
+- Los tres ejemplos de `equipo/guiones_gemini/ejemplos_v7/` (los usan las pruebas) son ahora guiones v8.
+- Medición: tiempo medio visto y compartidos por cada 100 «me gusta» de los episodios v8 frente a los anteriores; si a los 10 episodios no mejora, se cambia la hipótesis y se apunta en el manual §6.
+
+### 18.5 Imagen, risas y Calidad (04/12/2026)
+Pendiente de anotar al cerrar las ramas `estudio-v8-2026-12-04` (risas de público, decorados, expresiones, segundo cero del render) y `calidad-risa-2026-12-04` (Calidad y Autocrítica puntúan la risa).
+

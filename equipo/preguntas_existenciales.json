@@ -1,551 +1,578 @@
 {
- "_nota": "Banco de preguntas existenciales sin respuesta (orden del dueño 30/11/2026). Las dice SIEMPRE Sindy Entes tras el remate de Neo; Neo contesta en seco que no la resuelve. MECANISMO: el Guionista (herramientas/guionista_gemini.py) reparte una selección de preguntas con usada:false en cada prompt; Gemini elige una por guion (campo pregunta_existencial.id) o, si ninguna encaja, inventa una nueva del mismo estilo; el validador la rechaza si ya se usó (aquí o en cualquier guion de pendientes/usados/procesados/cola/publicados). Al guardar el guion, el Guionista la marca usada:true con usada_en y fecha_uso (y añade al final las inventadas). Reglas: absurda, ligera, lógica en apariencia, ≤ 25 palabras, sin muerte, religión, política ni colectivos; nunca repetir. Para volver a ofrecer una pregunta, poner usada:false a mano.",
- "preguntas": [
-  {
-   "id": "q001",
-   "tema": "lenguaje",
-   "texto": "¿Por qué «separado» se escribe todo junto y «todo junto» se escribe separado?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q002",
-   "tema": "animales",
-   "texto": "Si un gato cae siempre de pie y una tostada con mantequilla cae siempre boca abajo, ¿qué pasa si atas la tostada a la espalda del gato?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q003",
-   "tema": "cuerpo",
-   "texto": "¿Hasta dónde se lavan la cara los calvos?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q004",
-   "tema": "historia",
-   "texto": "¿Por qué los Picapiedra celebraban la Navidad si vivían en la prehistoria?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null,
-   "texto_original_dueno": "¿Por qué los picapiedra festejaban la Navidad si vivían antes de Cristo?",
-   "nota": "El texto original del dueño nombra a Cristo (religión, línea roja §4): se usa esta variante sin esa referencia."
-  },
-  {
-   "id": "q005",
-   "tema": "lenguaje",
-   "texto": "¿Por qué «abreviatura» es una palabra tan larga?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q006",
-   "tema": "lenguaje",
-   "texto": "Si un monosílabo tiene una sola sílaba, ¿por qué «monosílabo» tiene cinco?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q007",
-   "tema": "lenguaje",
-   "texto": "Si el silencio se rompe al decir «silencio», ¿cómo se pide silencio sin romperlo?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q008",
-   "tema": "lenguaje",
-   "texto": "Si «ahora voy» significa dentro de media hora, ¿cuánto tarda «ahora mismo»?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q009",
-   "tema": "hogar",
-   "texto": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q010",
-   "tema": "hogar",
-   "texto": "Si la luz de la nevera se apaga al cerrar la puerta, ¿quién comprueba que sigue funcionando?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q011",
-   "tema": "hogar",
-   "texto": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q012",
-   "tema": "hogar",
-   "texto": "¿Por qué en un sofá de tres plazas siempre se sientan dos y el tercer sitio es del mando?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q013",
-   "tema": "hogar",
-   "texto": "¿Por qué el plato del microondas quema más que la comida?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q014",
-   "tema": "hogar",
-   "texto": "Si la oscuridad es solo falta de luz, ¿cuánta luz falta para que haya poca oscuridad?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q015",
-   "tema": "hogar",
-   "texto": "Si el reloj parado acierta dos veces al día, ¿es mejor que el que va mal siempre?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q016",
-   "tema": "hogar",
-   "texto": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q017",
-   "tema": "hogar",
-   "texto": "Si la escalera huele a sopa a las dos, ¿la sopa sube o baja?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q018",
-   "tema": "hogar",
-   "texto": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q019",
-   "tema": "tecnologia",
-   "texto": "Si el wifi llega a todas partes, ¿por qué se pierde justo en el baño?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q020",
-   "tema": "tecnologia",
-   "texto": "Si el móvil llega al cien por cien, ¿por qué no puede llegar al ciento diez?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q021",
-   "tema": "tecnologia",
-   "texto": "Si borro un archivo de la papelera, ¿dónde está la papelera de la papelera?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q022",
-   "tema": "tecnologia",
-   "texto": "Si «cargando» tarda más que cargar de verdad, ¿qué está haciendo mientras tanto?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q023",
-   "tema": "tecnologia",
-   "texto": "Si una inteligencia artificial lo ha leído todo, ¿también se salta los términos y condiciones como yo?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q024",
-   "tema": "tecnologia",
-   "texto": "¿Por qué el wifi del vecino siempre va mejor que el mío si es el mismo aire?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q025",
-   "tema": "tecnologia",
-   "texto": "Si bostezar es contagioso, ¿se puede contagiar por mensaje?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q026",
-   "tema": "tecnologia",
-   "texto": "Si el GPS recalcula y recalcula, ¿en algún momento acepta que me gustan los atajos?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q027",
-   "tema": "comida",
-   "texto": "Si el descafeinado no tiene cafeína, ¿por qué me da pereza igual?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q028",
-   "tema": "comida",
-   "texto": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q029",
-   "tema": "comida",
-   "texto": "Si una tortilla de patata lleva cebolla y otra no, ¿son primas o enemigas?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q030",
-   "tema": "comida",
-   "texto": "Si un huevo duro se llama duro, ¿cómo se llama el que se queda blando por dentro de los nervios?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q031",
-   "tema": "comida",
-   "texto": "Si abro la nevera y no hay nada, ¿por qué vuelvo a abrirla a los cinco minutos esperando otra cosa?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q032",
-   "tema": "comida",
-   "texto": "Si las lentejas se recalientan mejor al día siguiente, ¿están más buenas o solo más resignadas?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q033",
-   "tema": "dinero",
-   "texto": "Si el dinero no da la felicidad, ¿por qué nos la quita cuando se va a fin de mes?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q034",
-   "tema": "dinero",
-   "texto": "Si la tienda me hace precio de amigo a mí y a todos, ¿cuántos amigos tiene?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q035",
-   "tema": "dinero",
-   "texto": "Si el cajero se queda con mi tarjeta, ¿me debe una cena?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q036",
-   "tema": "dinero",
-   "texto": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q037",
-   "tema": "dinero",
-   "texto": "Si la cuenta sale justa, ¿por qué siempre sobran dos euros y nadie los quiere poner?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q038",
-   "tema": "dinero",
-   "texto": "Si el recibo de la luz tiene tres tramos y yo uso uno, ¿los otros dos los pago de adorno?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q039",
-   "tema": "tiempo",
-   "texto": "Si mañana siempre se convierte en hoy, ¿cuándo toca por fin el mañana?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q040",
-   "tema": "tiempo",
-   "texto": "Si el domingo por la tarde dura tres horas, ¿por qué el lunes por la mañana dura una semana?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q041",
-   "tema": "tiempo",
-   "texto": "¿A qué hora se hace tarde para llegar pronto?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q042",
-   "tema": "tiempo",
-   "texto": "Si los minutos pasan igual para todos, ¿por qué en la cola del médico duran el triple?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q043",
-   "tema": "animales",
-   "texto": "Si un perro se persigue la cola, ¿quién gana cuando la alcanza?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q044",
-   "tema": "animales",
-   "texto": "¿Por qué nadie ha visto nunca una paloma bebé en la plaza?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q045",
-   "tema": "animales",
-   "texto": "Si los patos no se mojan, ¿para qué se bañan?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q046",
-   "tema": "animales",
-   "texto": "Si llueve y el pez ya está en el agua, ¿alguien le ha avisado de que se está mojando más?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q047",
-   "tema": "transporte",
-   "texto": "Si llevo cinco minutos esperando el autobús y llega, ¿ha llegado tarde o yo temprano?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q048",
-   "tema": "transporte",
-   "texto": "Si el semáforo en ámbar significa «acelera» para todos, ¿quién decidió que significaba «frena»?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q049",
-   "tema": "transporte",
-   "texto": "Si Papá Noel llega a todas las casas en una noche, ¿por qué el repartidor tarda tres días?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q050",
-   "tema": "transporte",
-   "texto": "Si el paquete llega y no hay nadie en casa, ¿ha llegado de verdad o solo lo ha intentado?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q051",
-   "tema": "navidad",
-   "texto": "Si en Nochevieja comemos doce uvas para el año que viene, ¿qué comemos para que este no se acabe?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q052",
-   "tema": "navidad",
-   "texto": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q053",
-   "tema": "navidad",
-   "texto": "Si el amigo invisible es secreto, ¿por qué siempre sé quién me ha tocado por el regalo?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q054",
-   "tema": "navidad",
-   "texto": "Si el turrón duro se ablanda con los años, ¿el blando se endurece con la edad?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q055",
-   "tema": "compras",
-   "texto": "Si lo rebajado cuesta la mitad, ¿cuál de las dos mitades me han vendido?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q056",
-   "tema": "compras",
-   "texto": "Si «últimas unidades» lleva tres meses en el escaparate, ¿cuántas hay de las penúltimas?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q057",
-   "tema": "compras",
-   "texto": "Si la talla única es para todos, ¿por qué no me vale a mí?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q058",
-   "tema": "compras",
-   "texto": "Si compro un seguro por si se rompe, ¿qué es lo primero que se rompe?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q059",
-   "tema": "compras",
-   "texto": "Si la tienda cierra a las ocho, ¿a las ocho en punto estoy dentro o fuera?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q060",
-   "tema": "trabajo",
-   "texto": "Si la reunión pudo ser un correo, ¿el correo pudo ser un silencio?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q061",
-   "tema": "trabajo",
-   "texto": "Si «luego lo vemos» es un sí, un no y un quizá, ¿cuál es el verdadero?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q062",
-   "tema": "trabajo",
-   "texto": "Si dos personas dicen «te llamo luego», ¿quién llama primero?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q063",
-   "tema": "barrio",
-   "texto": "Si el vecino taladra de nueve a nueve, ¿a qué hora descansa el taladro?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q064",
-   "tema": "barrio",
-   "texto": "Si el buzón siempre está lleno de publicidad, ¿quién le escribe al cartero?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q065",
-   "tema": "barrio",
-   "texto": "Si la comunidad aprueba algo por mayoría, ¿dónde se pone la minoría en el portal?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q066",
-   "tema": "ropa",
-   "texto": "Si el jersey de lana pica, ¿por qué se llama jersey y no cactus?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q067",
-   "tema": "ropa",
-   "texto": "Si me pica la espalda donde no llego, ¿es un mensaje del universo o de la etiqueta?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  },
-  {
-   "id": "q068",
-   "tema": "ropa",
-   "texto": "Si los calcetines se pierden de uno en uno, ¿quién los casa cuando aparecen?",
-   "usada": false,
-   "usada_en": null,
-   "fecha_uso": null
-  }
- ]
+  "_nota": "Banco de preguntas existenciales sin respuesta (orden del dueño 30/11/2026). Las dice SIEMPRE Sindy Entes tras el remate de Neo; Neo contesta en seco que no la resuelve. MECANISMO: el Guionista (herramientas/guionista_gemini.py) reparte una selección de preguntas con usada:false en cada prompt; Gemini elige una por guion (campo pregunta_existencial.id) o, si ninguna encaja, inventa una nueva del mismo estilo; el validador la rechaza si ya se usó (aquí o en cualquier guion de pendientes/usados/procesados/cola/publicados). Al guardar el guion, el Guionista la marca usada:true con usada_en y fecha_uso (y añade al final las inventadas). Reglas: absurda, ligera, lógica en apariencia, ≤ 25 palabras, sin muerte, religión, política ni colectivos; nunca repetir. Para volver a ofrecer una pregunta, poner usada:false a mano.",
+  "preguntas": [
+    {
+      "id": "q001",
+      "tema": "lenguaje",
+      "texto": "¿Por qué «separado» se escribe todo junto y «todo junto» se escribe separado?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q002",
+      "tema": "animales",
+      "texto": "Si un gato cae siempre de pie y una tostada con mantequilla cae siempre boca abajo, ¿qué pasa si atas la tostada a la espalda del gato?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q003",
+      "tema": "cuerpo",
+      "texto": "¿Hasta dónde se lavan la cara los calvos?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q004",
+      "tema": "historia",
+      "texto": "¿Por qué los Picapiedra celebraban la Navidad si vivían en la prehistoria?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null,
+      "texto_original_dueno": "¿Por qué los picapiedra festejaban la Navidad si vivían antes de Cristo?",
+      "nota": "El texto original del dueño nombra a Cristo (religión, línea roja §4): se usa esta variante sin esa referencia."
+    },
+    {
+      "id": "q005",
+      "tema": "lenguaje",
+      "texto": "¿Por qué «abreviatura» es una palabra tan larga?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q006",
+      "tema": "lenguaje",
+      "texto": "Si un monosílabo tiene una sola sílaba, ¿por qué «monosílabo» tiene cinco?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q007",
+      "tema": "lenguaje",
+      "texto": "Si el silencio se rompe al decir «silencio», ¿cómo se pide silencio sin romperlo?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q008",
+      "tema": "lenguaje",
+      "texto": "Si «ahora voy» significa dentro de media hora, ¿cuánto tarda «ahora mismo»?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q009",
+      "tema": "hogar",
+      "texto": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
+      "usada": true,
+      "usada_en": "562_jambo_termostato_grados_congelados",
+      "fecha_uso": "2026-12-04"
+    },
+    {
+      "id": "q010",
+      "tema": "hogar",
+      "texto": "Si la luz de la nevera se apaga al cerrar la puerta, ¿quién comprueba que sigue funcionando?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q011",
+      "tema": "hogar",
+      "texto": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q012",
+      "tema": "hogar",
+      "texto": "¿Por qué en un sofá de tres plazas siempre se sientan dos y el tercer sitio es del mando?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q013",
+      "tema": "hogar",
+      "texto": "¿Por qué el plato del microondas quema más que la comida?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q014",
+      "tema": "hogar",
+      "texto": "Si la oscuridad es solo falta de luz, ¿cuánta luz falta para que haya poca oscuridad?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q015",
+      "tema": "hogar",
+      "texto": "Si el reloj parado acierta dos veces al día, ¿es mejor que el que va mal siempre?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q016",
+      "tema": "hogar",
+      "texto": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q017",
+      "tema": "hogar",
+      "texto": "Si la escalera huele a sopa a las dos, ¿la sopa sube o baja?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q018",
+      "tema": "hogar",
+      "texto": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q019",
+      "tema": "tecnologia",
+      "texto": "Si el wifi llega a todas partes, ¿por qué se pierde justo en el baño?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q020",
+      "tema": "tecnologia",
+      "texto": "Si el móvil llega al cien por cien, ¿por qué no puede llegar al ciento diez?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q021",
+      "tema": "tecnologia",
+      "texto": "Si borro un archivo de la papelera, ¿dónde está la papelera de la papelera?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q022",
+      "tema": "tecnologia",
+      "texto": "Si «cargando» tarda más que cargar de verdad, ¿qué está haciendo mientras tanto?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q023",
+      "tema": "tecnologia",
+      "texto": "Si una inteligencia artificial lo ha leído todo, ¿también se salta los términos y condiciones como yo?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q024",
+      "tema": "tecnologia",
+      "texto": "¿Por qué el wifi del vecino siempre va mejor que el mío si es el mismo aire?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q025",
+      "tema": "tecnologia",
+      "texto": "Si bostezar es contagioso, ¿se puede contagiar por mensaje?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q026",
+      "tema": "tecnologia",
+      "texto": "Si el GPS recalcula y recalcula, ¿en algún momento acepta que me gustan los atajos?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q027",
+      "tema": "comida",
+      "texto": "Si el descafeinado no tiene cafeína, ¿por qué me da pereza igual?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q028",
+      "tema": "comida",
+      "texto": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q029",
+      "tema": "comida",
+      "texto": "Si una tortilla de patata lleva cebolla y otra no, ¿son primas o enemigas?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q030",
+      "tema": "comida",
+      "texto": "Si un huevo duro se llama duro, ¿cómo se llama el que se queda blando por dentro de los nervios?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q031",
+      "tema": "comida",
+      "texto": "Si abro la nevera y no hay nada, ¿por qué vuelvo a abrirla a los cinco minutos esperando otra cosa?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q032",
+      "tema": "comida",
+      "texto": "Si las lentejas se recalientan mejor al día siguiente, ¿están más buenas o solo más resignadas?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q033",
+      "tema": "dinero",
+      "texto": "Si el dinero no da la felicidad, ¿por qué nos la quita cuando se va a fin de mes?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q034",
+      "tema": "dinero",
+      "texto": "Si la tienda me hace precio de amigo a mí y a todos, ¿cuántos amigos tiene?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q035",
+      "tema": "dinero",
+      "texto": "Si el cajero se queda con mi tarjeta, ¿me debe una cena?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q036",
+      "tema": "dinero",
+      "texto": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q037",
+      "tema": "dinero",
+      "texto": "Si la cuenta sale justa, ¿por qué siempre sobran dos euros y nadie los quiere poner?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q038",
+      "tema": "dinero",
+      "texto": "Si el recibo de la luz tiene tres tramos y yo uso uno, ¿los otros dos los pago de adorno?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q039",
+      "tema": "tiempo",
+      "texto": "Si mañana siempre se convierte en hoy, ¿cuándo toca por fin el mañana?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q040",
+      "tema": "tiempo",
+      "texto": "Si el domingo por la tarde dura tres horas, ¿por qué el lunes por la mañana dura una semana?",
+      "usada": true,
+      "usada_en": "gimnasio_socio_del_mes",
+      "fecha_uso": "2026-12-04"
+    },
+    {
+      "id": "q041",
+      "tema": "tiempo",
+      "texto": "¿A qué hora se hace tarde para llegar pronto?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q042",
+      "tema": "tiempo",
+      "texto": "Si los minutos pasan igual para todos, ¿por qué en la cola del médico duran el triple?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q043",
+      "tema": "animales",
+      "texto": "Si un perro se persigue la cola, ¿quién gana cuando la alcanza?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q044",
+      "tema": "animales",
+      "texto": "¿Por qué nadie ha visto nunca una paloma bebé en la plaza?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q045",
+      "tema": "animales",
+      "texto": "Si los patos no se mojan, ¿para qué se bañan?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q046",
+      "tema": "animales",
+      "texto": "Si llueve y el pez ya está en el agua, ¿alguien le ha avisado de que se está mojando más?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q047",
+      "tema": "transporte",
+      "texto": "Si llevo cinco minutos esperando el autobús y llega, ¿ha llegado tarde o yo temprano?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q048",
+      "tema": "transporte",
+      "texto": "Si el semáforo en ámbar significa «acelera» para todos, ¿quién decidió que significaba «frena»?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q049",
+      "tema": "transporte",
+      "texto": "Si Papá Noel llega a todas las casas en una noche, ¿por qué el repartidor tarda tres días?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q050",
+      "tema": "transporte",
+      "texto": "Si el paquete llega y no hay nadie en casa, ¿ha llegado de verdad o solo lo ha intentado?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q051",
+      "tema": "navidad",
+      "texto": "Si en Nochevieja comemos doce uvas para el año que viene, ¿qué comemos para que este no se acabe?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q052",
+      "tema": "navidad",
+      "texto": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
+      "usada": true,
+      "usada_en": "cena_dos_bandos",
+      "fecha_uso": "2026-12-04"
+    },
+    {
+      "id": "q053",
+      "tema": "navidad",
+      "texto": "Si el amigo invisible es secreto, ¿por qué siempre sé quién me ha tocado por el regalo?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q054",
+      "tema": "navidad",
+      "texto": "Si el turrón duro se ablanda con los años, ¿el blando se endurece con la edad?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q055",
+      "tema": "compras",
+      "texto": "Si lo rebajado cuesta la mitad, ¿cuál de las dos mitades me han vendido?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q056",
+      "tema": "compras",
+      "texto": "Si «últimas unidades» lleva tres meses en el escaparate, ¿cuántas hay de las penúltimas?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q057",
+      "tema": "compras",
+      "texto": "Si la talla única es para todos, ¿por qué no me vale a mí?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q058",
+      "tema": "compras",
+      "texto": "Si compro un seguro por si se rompe, ¿qué es lo primero que se rompe?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q059",
+      "tema": "compras",
+      "texto": "Si la tienda cierra a las ocho, ¿a las ocho en punto estoy dentro o fuera?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q060",
+      "tema": "trabajo",
+      "texto": "Si la reunión pudo ser un correo, ¿el correo pudo ser un silencio?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q061",
+      "tema": "trabajo",
+      "texto": "Si «luego lo vemos» es un sí, un no y un quizá, ¿cuál es el verdadero?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q062",
+      "tema": "trabajo",
+      "texto": "Si dos personas dicen «te llamo luego», ¿quién llama primero?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q063",
+      "tema": "barrio",
+      "texto": "Si el vecino taladra de nueve a nueve, ¿a qué hora descansa el taladro?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q064",
+      "tema": "barrio",
+      "texto": "Si el buzón siempre está lleno de publicidad, ¿quién le escribe al cartero?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q065",
+      "tema": "barrio",
+      "texto": "Si la comunidad aprueba algo por mayoría, ¿dónde se pone la minoría en el portal?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q066",
+      "tema": "ropa",
+      "texto": "Si el jersey de lana pica, ¿por qué se llama jersey y no cactus?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q067",
+      "tema": "ropa",
+      "texto": "Si me pica la espalda donde no llego, ¿es un mensaje del universo o de la etiqueta?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q068",
+      "tema": "ropa",
+      "texto": "Si los calcetines se pierden de uno en uno, ¿quién los casa cuando aparecen?",
+      "usada": false,
+      "usada_en": null,
+      "fecha_uso": null
+    },
+    {
+      "id": "q069",
+      "tema": "vivienda",
+      "texto": "Si el alquiler sube cada año y el sueldo no, ¿en qué año pago por entrar a mi casa?",
+      "usada": true,
+      "usada_en": "terraza_en_alquiler",
+      "fecha_uso": "2026-12-04",
+      "inventada": true
+    },
+    {
+      "id": "q070",
+      "tema": "sociedad",
+      "texto": "Si todos los que gritan tienen razón, ¿quién gana cuando gritan dos a la vez?",
+      "usada": true,
+      "usada_en": "senor_enfadado_videos",
+      "fecha_uso": "2026-12-04",
+      "inventada": true
+    },
+    {
+      "id": "q071",
+      "tema": "vivienda",
+      "texto": "Si un piso de treinta metros es «acogedor», ¿cuántos metros tiene uno «íntimo»?",
+      "usada": true,
+      "usada_en": "anuncio_piso_acogedor",
+      "fecha_uso": "2026-12-04",
+      "inventada": true
+    }
+  ]
 }
