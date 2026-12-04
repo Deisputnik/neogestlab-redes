@@ -120,12 +120,20 @@ V7. Sin favorito por espectador (gancho_favorito) o sin humor negro puntual y si
 Las risas (1-3): solo tras el golpe más fuerte, el giro y el remate; duración corta; nunca encima de la voz.
 **Ámbito de V1-V7 (1/12/2026):** bloqueantes solo en piezas cuyo guion es v7 (campos v7, o `_generado` ≥ 2026-11-30T16:00Z, o fecha desconocida). Las piezas con guion ANTIGUO (generado antes del corte, sin campos v7) se evalúan con el estándar v10: no se rechazan ni bajan nota por V1-V7, pero todo lo demás sigue igual (pico ≤ −1 dBFS, −14 LUFS, 45-70 s, apertura en frío, marca, humor, voces, nota ≥ 90). Criterio en `herramientas/version_guion.py`; Calidad recibe en cada pieza «VERSIÓN DEL GUION: v7 | ANTIGUO» y, en v7, una comprobación mecánica definitiva.
 
+## Recortes de El Jambo: versión exprés (04/12/2026; piezas con `tipo: "recorte"`)
+Un recorte no es un episodio: no se le aplican la duración de 45-70 s, la casa por fuera, la pregunta existencial, la promo de 3 s ni los bloques V1-V8. Desde el 04/12/2026 (orden del dueño: «que impacte, que tenga retención en el segundo cero») es la versión exprés de un episodio ya publicado y aprobado: 15-25 s, varios tramos de su vídeo final unidos con un fundido de audio de 40 ms, en el orden gancho (con el título fijo en pantalla desde el fotograma 0) → golpe del giro → remate de Neo (→ enseñanza solo si cabe). Ya no existe el recorte «Así empieza».
+- El salto de imagen y de escena entre tramos es lo esperado: no es fallo de montaje ni de ritmo.
+- Se exige: 15-25 s y 1080x1920; −14 LUFS (±1) y pico ≤ −1 dBFS; ningún corte a media palabra (ni al principio, ni al final, ni en las uniones); que la pieza se valga sola y acabe en el remate; tarjeta corta de marca con el logo 2026 y «By Neogest Lab», sin URL; texto del post con el cierre de la prueba gratuita, aviso de IA y música, sin «moraleja» ni «comenta X»; título de YouTube ≤ 45 caracteres + « #Shorts».
+- «Episodio completo en el perfil» es opcional en la tarjeta y en el texto: ni que esté ni que falte es motivo de rechazo.
+- Un recorte cuyo remate no se entiende sin el resto del episodio no llega a 90. Un recorte antiguo de un solo tramo que siga en cola no se rechaza por ser de un tramo.
+
 ## Reglas de formato
 - 1080x1920, H.264 + AAC, menos de 60 s (trucos: 20-35 s; apps: 25-45 s) (válido también para YouTube Shorts) y menos de 100 MB. Pico de audio por debajo de -1 dBFS; voz claramente por encima de la música.
 - Texto clave entre y=500 e y=1450. Nada importante en los 350 px de abajo ni en los 150 de arriba.
 - Números escritos con letra en la voz.
 
 ## Registro de cambios
+- v12.1, 04/12/2026: apartado de recortes exprés (varios tramos con salto, se valen solos y acaban en el remate; «Episodio completo en el perfil» pasa a opcional).
 - v12, 04/12/2026: bloque V8 «Risa y enganche» de El Jambo (orden del dueño: «no me parecen graciosos ni con enganche»): peso de 50 puntos entre risa y gancho, tope de 89 sin dos risas claras o sin gancho en el segundo cero (bloqueante solo en guiones generados desde el 04/12/2026 14:00 UTC; en los anteriores solo baja nota), coletillas solo si son el chiste (obligatoria solo la del Pintas), recuerdo y nombre y apellido dejan de ser exigibles, y V6 acotado a política de partidos (la sátira social de actualidad se permite).
 - v11.1, 1/12/2026: V1-V7 solo bloquean en piezas v7; las de guion antiguo se evalúan con v10 (no se relaja nada más).
 - v11, 30/11/2026: bloques V1-V7 de la serie del Jambo (biblia v7: caso real, pregunta existencial, explicación del golpe, risas marcadas, capítulos, coletillas). No baja ningún criterio.

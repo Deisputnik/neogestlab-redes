@@ -449,18 +449,28 @@ def _lista_motivos(m):
 
 # 30/11/2026 (recortes de El Jambo, herramientas/recortes.py): un recorte NO es un episodio. Este bloque va en el contexto de las piezas de
 # tipo «recorte» y manda sobre las reglas de episodio (duración 45-70 s, remate, promo final de 3 s...).
+# 04/12/2026 (PR 77, recortes exprés): el recorte ya no es UN tramo «Así empieza» sino la versión exprés (gancho → golpe del giro → remate de
+# Neo) hecha con varios tramos unidos; el salto entre escenas es lo esperado y «Episodio completo en el perfil» pasa a opcional.
 BLOQUE_RECORTE = (
-    "ESTA PIEZA ES UN RECORTE (post.json → tipo «recorte»; recorte.json = tramo elegido), NO UN EPISODIO. Es un tramo de 15-25 s de un episodio "
-    "de El Jambo ya publicado y aprobado, cortado de su vídeo final con ffmpeg (sin voces nuevas). Por tanto NO apliques: duración de 45-70 s, "
-    "apertura en frío con el título fijo del episodio, remate de Neo + enseñanza ni promo de 3 s al final (cierre = tarjeta corta). SÍ exige, y "
-    "rechaza si falla: (1) 15-25 s en total y 1080x1920; (2) audio a −14 LUFS (±1) y pico real ≤ −1 dBFS, sin silencios largos; (3) el primer "
-    "fotograma ya lleva gancho en pantalla (texto grande) o la escena del lío con el título; (4) el vídeo NO empieza ni acaba cortando una palabra a "
-    "media frase (el corte se hizo en el silencio entre réplicas: compara con las escenas y sus tiempos de recorte.json); (5) cierra con la tarjeta corta de marca: logo oficial 2026, «By "
-    "Neogest Lab» y la llamada «Episodio completo en el perfil», sin URL en pantalla; (6) el texto del post (3 líneas + 3-5 hashtags + «Pide tu "
-    "prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música) dice «Episodio completo en el perfil», sin la "
-    "palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (7) título de YouTube ≤ 45 caracteres antes de « #Shorts» (cuenta cada carácter como 1, sin inventar «unidades de YouTube»; el generador ya lo valida y no lleva emoji; si lleva emoji o pasa de 45 es rechazo solo de texto); (8) humor "
-    "negro, vocabulario de barrio y voces de los personajes tal cual salen en el episodio (no se cambian). Un recorte con la gracia o el sentido "
-    "rotos al sacarlo de contexto (golpe sin preparación) es nota < 90. El listón de 90 se mantiene.\n\n"
+    "ESTA PIEZA ES UN RECORTE (post.json → tipo «recorte»; recorte.json = tramos elegidos), NO UN EPISODIO. Desde el 04/12/2026 es la VERSIÓN EXPRÉS "
+    "de un episodio de El Jambo ya publicado y aprobado: 15-25 s, montada con ffmpeg (sin voces nuevas) con VARIOS TRAMOS de su vídeo final, en este "
+    "orden: gancho (la primera frase, con el título fijo del episodio en pantalla desde el fotograma 0) → el golpe del giro → remate de Neo (→ la "
+    "enseñanza solo si cabe), unidos con un fundido de audio de 40 ms. El SALTO de imagen y de escena entre tramos es LO ESPERADO: no es un fallo de "
+    "montaje, de ritmo ni de continuidad, y que falten los golpes intermedios no es motivo de rechazo. No lleva plano de la casa, pregunta existencial "
+    "ni promo, y ya no lleva el rótulo «Así empieza». Por tanto NO apliques: duración de 45-70 s, casa por fuera tras el gancho, pregunta existencial, "
+    "promo de 3 s al final ni los bloques V1-V8 de episodio (cierre = tarjeta corta). SÍ exige, y rechaza si falla: (1) 15-25 s en total y 1080x1920; "
+    "(2) audio a −14 LUFS (±1) y pico real ≤ −1 dBFS, sin silencios largos; (3) el primer fotograma es la escena del gancho con el título fijo ya "
+    "entero en pantalla (no hace falta ningún otro texto añadido); (4) ni el principio, ni el final, ni ninguna unión entre tramos cortan una palabra a "
+    "media frase (los cortes van en el silencio entre réplicas: compara con `segmentos` y con las escenas y tiempos de recorte.json); (5) la pieza SE "
+    "VALE SOLA: quien no ha visto el episodio entiende el lío con lo que oye y el vídeo ACABA EN EL REMATE de Neo (o en la enseñanza), no en un "
+    "«continuará» ni en un principio sin final; (6) cierra con la tarjeta corta de marca: logo oficial 2026 y «By Neogest Lab», sin URL en pantalla. "
+    "La frase «Episodio completo en el perfil» es OPCIONAL en la tarjeta y en el texto del post: ni que esté ni que falte es motivo de rechazo; (7) el "
+    "texto del post (3 líneas + 3-5 hashtags + «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música) va "
+    "sin la palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (8) título de YouTube ≤ 45 caracteres antes de « #Shorts» (cuenta "
+    "cada carácter como 1, sin inventar «unidades de YouTube»; el generador ya lo valida y no lleva emoji; si lleva emoji o pasa de 45 es rechazo solo "
+    "de texto); (9) humor negro, vocabulario de barrio y voces de los personajes tal cual salen en el episodio (no se cambian). Un recorte cuyo remate "
+    "no se entiende sin el resto del episodio es nota < 90. Un recorte antiguo de UN solo tramo (generado antes del 04/12/2026) que siga en cola se "
+    "evalúa con estas mismas reglas: que sea un solo tramo no es motivo de rechazo. El listón de 90 se mantiene.\n\n"
 )
 
 
@@ -515,7 +525,7 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps=None):
     extra = ""
     if post.get("tipo") == "recorte":
         rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
-        extra = BLOQUE_RECORTE + "recorte.json (tramo, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
+        extra = BLOQUE_RECORTE + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
     if _es_jambo(pid, post) and not vg.es_v7(guion) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
         cal_anterior = {**cal_anterior, "motivos": [m for m in cal_anterior["motivos"] if m not in vg.motivos_v(cal_anterior["motivos"])],
                         "_nota": "motivos V1-V7 retirados: no aplican a un guion antiguo; reevalúa de cero"}

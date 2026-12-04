@@ -332,5 +332,37 @@ class Estandar(unittest.TestCase):
         self.assertEqual(G.comprobar_estandar(), [])
 
 
+class RecorteExpres(unittest.TestCase):
+    """04/12/2026 (PR 77): el recorte es la versión exprés (gancho → golpe del giro → remate), con varios tramos unidos."""
+
+    def test_bloque_de_recorte_acepta_la_version_expres(self):
+        b = ca.BLOQUE_RECORTE
+        for trozo in ("VERSIÓN EXPRÉS", "VARIOS TRAMOS", "LO ESPERADO", "ACABA EN EL REMATE", "SE VALE SOLA", "15-25 s", "40 ms", "`segmentos`", "listón de 90"):
+            self.assertIn(trozo, b)
+        self.assertRegex(b, r"«Episodio completo en el perfil» es OPCIONAL")
+        self.assertNotIn("la llamada «Episodio completo en el perfil»", b)     # ya no se exige en la tarjeta
+        self.assertNotIn("dice «Episodio completo en el perfil»", b)           # ni en el texto del post
+        self.assertNotIn("Es un tramo de 15-25 s", b)
+
+    def test_contexto_de_un_recorte_lleva_el_bloque_y_no_el_de_episodio(self):
+        d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d, ignore_errors=True)
+        viejo = ca.COLA; ca.COLA = d; self.addCleanup(setattr, ca, "COLA", viejo)
+        pid = "rec541_expres7_termostato_invierno"
+        os.makedirs(os.path.join(d, pid))
+        with open(os.path.join(d, pid, "recorte.json"), "w", encoding="utf-8") as f:
+            json.dump({"tramo": "expres", "segmentos": [[0.0, 3.1], [20.4, 26.0], [41.2, 49.9]]}, f)
+        t = ca._bloque_contexto(pid, {"tipo": "recorte"}, None, None, None)
+        self.assertIn("VERSIÓN EXPRÉS", t); self.assertIn("20.4", t)
+        self.assertNotIn("RISA Y ENGANCHE (bloque V8", t); self.assertNotIn("VERSIÓN DEL GUION", t)
+
+    def test_estandar_describe_el_recorte_expres(self):
+        with open(ca.ESTANDAR, encoding="utf-8") as f:
+            t = f.read()
+        i = t.index("## Recortes de El Jambo: versión exprés")
+        bloque = t[i:t.index("## Reglas de formato")]
+        for trozo in ("varios tramos", "gancho", "golpe del giro", "remate de Neo", "lo esperado", "es opcional", "acabe en el remate"):
+            self.assertIn(trozo, bloque)
+
+
 if __name__ == "__main__":
     unittest.main()
