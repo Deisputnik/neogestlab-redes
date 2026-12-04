@@ -183,6 +183,11 @@ ENCUADRES_CASA = [
     [{"t": 0.0, "x": 0.5, "y": 0.5, "zoom": 1.0}, {"t": 1.2, "x": 0.5, "y": 0.46, "zoom": 1.2, "move": 1.2}],      # empuje suave al centro
 ]
 
+def _es_plano_casa(sc):
+    """Plano de la casa por fuera: sin voz ni personajes y con el vídeo de la intro o el set «casa» (misma regla que chapterOf en engine.js)."""
+    bg = sc.get("background") or {}
+    return (not sc.get("voice")) and (not sc.get("characters")) and (bg.get("type") == "video" or bg.get("set") == "casa")
+
 def transicion_casa(k):
     # 28/11/2026: CASA_VECTORIAL=1 usa el set dibujado «casa» en los planos entre estancias (Calidad rechazó 537 por un plano
     # que parecía fotorrealista a mitad de episodio). Sin la variable, igual que antes (vídeo de la intro).
@@ -315,7 +320,12 @@ async def main():
             scenes[0]["transition"] = "none"
             if titulo:
                 scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18})
-            scenes.insert(1, bookend())
+            # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
+            # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
+            # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
+            pos = 2 if len(scenes) > 2 else 1
+            if not any(_es_plano_casa(s) for s in scenes[1:pos]):
+                scenes.insert(pos, bookend())
         else:
             scenes.insert(0, bookend(hook=True, texto=titulo))
         # 27/11/2026 (orden del dueño: «quita el final donde salen los nombres de los personajes, para hacer el efecto bucle»): ya NO hay

@@ -6,7 +6,7 @@
 - Una comedia de barrio de 45-70 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
 - **Primero la risa (v8):** cada episodio se escribe con la fórmula de `equipo/manual_humor.md` (§18): acusación o misterio en el segundo cero, un solo juego cómico, golpes con mecanismo, giro que cambia el culpable y remate de Neo con dato en tres tiempos. Un guion que cumple todas las casillas y no tiene chistes se rechaza.
 - Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja» y es un refrán de bar con mala leche, nunca un consejo de folleto.
-- Apertura en frío: fotograma 0 = la escena del lío con `titulo_fijo` (≤ 10 palabras) y la frase más fuerte en los 2 primeros segundos; después 1,6 s de la casa por fuera sin texto; cierre con remate de Neo y promo de 3 s, sin plano de casa.
+- Apertura en frío: fotograma 0 = la escena del lío con `titulo_fijo` (≤ 10 palabras) y la frase más fuerte en los 2 primeros segundos; después el primer golpe y 1,6 s de la casa por fuera con el título del capítulo (desde el 04/12/2026; antes iba justo tras el gancho); cierre con remate de Neo y promo de 3 s, sin plano de casa.
 - 2 o 3 estancias por episodio (al menos un cambio), grupos y conversaciones distintos; Rosa, Felipe, Sindy, Jambo y Neo aportan algo cada vez.
 - Como mucho 1 guion de cada tanda va de trabajo; el resto, casa y vida cotidiana. Un chiste actual adaptado (`chiste_base`) y un `resumen` que entienda un niño de doce años.
 - Todos hablan vulgar y de barrio; Neo es el único culto y respetuoso. Líneas rojas en el §4.
@@ -66,7 +66,7 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
    - El primer fotograma es la escena del gancho, en mitad del lío.
    - Encima va el título fijo (`titulo_fijo`): la situación con el colectivo que se reconoce («CUANDO TU JEFA FICHA POR DOS»), en grande y con 10 palabras como mucho.
    - La frase más fuerte del conflicto se oye en los 2 primeros segundos.
-   - Justo después van 1,6 s de la casa por fuera, **sin texto**, como cabecera de comedia americana. La pone el render solo.
+   - Tras el primer golpe (desde el 04/12/2026; antes iba justo después del gancho y el tiempo visto se hundía a los ~6 s) van 1,6 s de la casa por fuera con el título del capítulo, como cabecera de comedia americana. La pone el render solo.
 2. **Gancho** en mitad del lío: quién quiere qué y qué hay en juego, reconocible en el primer segundo. Abre una pregunta (`promesa`) que solo se responde en el remate.
 3. **Escalada** de 5 a 8 golpes, cada uno peor y consecuencia del anterior, con un giro sembrado a mitad (`giro`).
 4. **Estancias**: la acción pasa por 2 o 3 estancias de la casa o del barrio; siempre hay al menos un cambio y como mucho dos (campo `set` en la escena donde se cambia). **No están todos juntos todo el capítulo**: en cada estancia hay un grupo distinto, de dos o tres, con su conversación, y lo que se dice en una no lo saben en la otra. Cada cambio hace avanzar la historia.
@@ -199,6 +199,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Línea 1: la situación con el colectivo, la misma idea que el texto en pantalla.
    - Línea 2: a quién mandárselo.
    - Línea 3: la pregunta para comentar, que se contesta con una cifra o con una palabra.
+   - Línea 4 (desde el 04/12/2026): «Siguiente: …» (campo `avance_siguiente`) y «Sigue @neogestlab para no perdértelo»: la petición de seguir.
    - Después, la prueba gratuita y los avisos de IA y ficción.
    - Nunca la palabra «Moraleja» (tampoco en el texto del post, igual que en el vídeo, §3).
    - Nunca el reparto entero («Rosa, Felipe, Sindy, Jambo…»): nadie lo conoce y le quita sitio al gancho.
