@@ -5,7 +5,7 @@
   "app": "Factura7D Verifactu",
   "app_slug": "factura7d-verifactu",
   "publico": "Autónomos y pymes",
-  "motor": "hyperframes",
+  "motor": "hyperframes-actions",
   "portada_ms": 0,
   "_fuentes": [
     "Factura7D Verifactu NO tiene ficha en equipo/hechos_verificados.json (figura en «sin_ficha_o_pendiente_de_verificar»): esta promo solo repite lo ya publicado y comprobado en publicados/702_factura7d_verifactu_corto_reel (publicada 15/11/2026; _comprobado 14/11/2026: importe + retención de IRPF + total a pagar, QR y leyenda Verifactu, verificar que cada factura va encadenada a la anterior; plan gratis de 2 facturas al mes).",
@@ -41,5 +41,7 @@
   },
   "facebook": {
     "texto": "La factura, bien. La retención, a ojo.\nCompártelo con ese autónomo que calcula la retención con el móvil 😂\n¿La retención la calculas tú o te la calcula el programa? Dilo con una palabra.\nVoz generada por IA.\n#verifactu #autonomos #facturacion"
-  }
+  },
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/715_factura7d_verifactu_retencion_a_ojo.mp4",
+  "voz_render": "elevenlabs 383 caracteres"
 }
