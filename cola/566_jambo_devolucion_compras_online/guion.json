@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe, me cobran la chaqueta del pedido!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "enfado",
       "t": "¡Joder! Rosa Melano, ese abrigo lleva la etiqueta quitada.",
-      "por_que_hace_gracia": "Felipe descubre que Rosa pretende devolver una prenda usada tras quitarle las etiquetas."
+      "por_que_hace_gracia": "Felipe descubre que Rosa pretende devolver una prenda usada tras quitarle las etiquetas.",
+      "v": "¡Joder! Rosa Melano, ese abrigo lleva la etiqueta quitada.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "sindy"
       ],
       "t": "Te lo digo a la cara, que es gratis. Usaste ropa dos semanas.",
-      "por_que_hace_gracia": "Sindy expone la hipocresía de Rosa al querer devolver ropa vestida a diario."
+      "por_que_hace_gracia": "Sindy expone la hipocresía de Rosa al querer devolver ropa vestida a diario.",
+      "v": "Te lo digo a la cara, que es gratis. Usaste ropa dos semanas.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Illo, dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece vender una etiqueta usada de dudosa procedencia para tapar el fraude."
+      "por_que_hace_gracia": "El Pintas ofrece vender una etiqueta usada de dudosa procedencia para tapar el fraude.",
+      "v": "Illo, dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,21 +75,35 @@
       "giro": true,
       "t": "¡Eso lo vi yo en un vídeo! Devolver esa chaqueta tarda meses.",
       "por_que_hace_gracia": "El cuñado sentencia un plazo legal falso inventado para justificar el despiste.",
-      "risa": true
+      "risa": true,
+      "v": "¡Eso lo vi yo en un vídeo! Devolver esa chaqueta tarda meses.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Esa prenda apesta a perfume barato!",
-      "por_que_hace_gracia": "Sindy señala el tufo incriminatorio del abrigo devuelto."
+      "por_que_hace_gracia": "Sindy señala el tufo incriminatorio del abrigo devuelto.",
+      "v": "¡Esa prenda apesta a perfume barato!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "miedo",
       "t": "¡Coño! Yo no he sido: he supervisado.",
-      "por_que_hace_gracia": "Rosa se escuda tras su coletilla habitual para escurrir el bulto de la compra desastrosa."
+      "por_que_hace_gracia": "Rosa se escuda tras su coletilla habitual para escurrir el bulto de la compra desastrosa.",
+      "v": "¡Coño! Yo no he sido: he supervisado.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "remate",
@@ -90,13 +115,44 @@
       ],
       "plano": "primerplano",
       "t": "Rosa Melano, el plazo legal de catorce días venció ayer a medianoche. Queda resuelto. Queda también anotado.",
-      "por_que_hace_gracia": "Neo tumba el mito legal con frialdad y le recuerda a Rosa que el abrigo ya es suyo."
+      "por_que_hace_gracia": "Neo tumba el mito legal con frialdad y le recuerda a Rosa que el abrigo ya es suyo.",
+      "v": "Rosa Melano, el plazo legal de catorce días venció ayer a medianoche. Queda resuelto. Queda también anotado.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Devolver a tiempo evita pagar la moda ajena.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Devolver a tiempo evita pagar la moda ajena.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar?",
+      "t": "¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 11,
@@ -150,7 +206,7 @@
     "jambo": "Dame algo, por mis hijos",
     "neo": "Queda resuelto. Queda también anotado."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-02T18:12:34Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-12-02T18:12:34Z"
 }

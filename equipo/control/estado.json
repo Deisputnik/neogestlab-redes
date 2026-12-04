@@ -1,50 +1,41 @@
 {
- "hora_utc": "2026-12-04 08:08 UTC",
+ "hora_utc": "2026-12-04 08:26 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-04T08:08:54Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R12",
+   "accion": "reprogramar 559_jambo_wifi_vecino",
    "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
+    "559_jambo_wifi_vecino"
    ],
-   "resultado": "lanzado"
+   "resultado": "movida: 2026-12-04T21:30:00+01:00 -> 2026-12-06T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "566_jambo_devolucion_compras_online"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "567_jambo_decimo_loteria_compartido"
+   ],
+   "resultado": "montado"
   }
  ],
  "notas": [
-  "R6: 10 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 18 min (mínimo 20))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-03T21:09:16Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec550_golpe5_deberes_mates_ia",
-   "piezas": [
-    "rec550_golpe5_deberes_mates_ia"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h"
-  },
-  {
-   "hora": "2026-12-03T21:09:16Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "6 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-03T22:09:12Z",
-   "regla": "R9",
-   "accion": "expirar cola/555_jambo_deberes_colegio_ia",
-   "piezas": [
-    "555_jambo_deberes_colegio_ia"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h"
-  },
   {
    "hora": "2026-12-04T01:29:06Z",
    "regla": "R9",
@@ -107,63 +98,90 @@
     "recortes: 4 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R12",
+   "accion": "reprogramar 559_jambo_wifi_vecino",
+   "piezas": [
+    "559_jambo_wifi_vecino"
+   ],
+   "resultado": "movida: 2026-12-04T21:30:00+01:00 -> 2026-12-06T12:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "566_jambo_devolucion_compras_online"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "567_jambo_decimo_loteria_compartido"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "564_jambo_taladro_vecino_ruido_portal",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 0.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "566_jambo_devolucion_compras_online",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 3.2,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
    "pieza": "rec552_golpe6_factura_agua_cisterna",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.4,
+   "horas_para_salir": 4.1,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "ninguna"
   },
   {
-   "pieza": "564_jambo_taladro_vecino_ruido_portal",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 3.5,
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
+   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 7.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "567_jambo_decimo_loteria_compartido",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 12.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 5.4,
+   "horas_para_salir": 5.1,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 7.4,
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "558_jambo_cuenta_cena_partes_iguales",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 10.5,
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "559_jambo_wifi_vecino",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 12.4,
-   "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
@@ -171,7 +189,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 24.4,
+   "horas_para_salir": 24.1,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
@@ -180,7 +198,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.4,
+   "horas_para_salir": 26.1,
    "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
    "regla": "ninguna"
   },
@@ -189,7 +207,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 27.5,
+   "horas_para_salir": 27.2,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -198,7 +216,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 29.4,
+   "horas_para_salir": 29.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -207,7 +225,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 31.4,
+   "horas_para_salir": 31.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -216,7 +234,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 34.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -225,19 +243,29 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 36.4,
+   "horas_para_salir": 36.1,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
+  },
+  {
+   "pieza": "559_jambo_wifi_vecino",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 51.2,
+   "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 14,
   "por_tipo": {
-   "espera_voz": 7,
+   "espera_voz": 4,
    "rechazada": 3,
-   "sin_render": 3
+   "sin_nota": 2,
+   "sin_render": 5
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -256,13 +284,6 @@
    "vencida_h": 0
   },
   {
-   "pieza": "558_jambo_cuenta_cena_partes_iguales",
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-02T10:11:40+00:00",
-   "pasadas": 18,
-   "vencida_h": 0
-  },
-  {
    "pieza": "559_jambo_wifi_vecino",
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-02T10:11:42+00:00",
@@ -275,30 +296,19 @@
    "desde": "2026-12-03T10:44:04+00:00",
    "pasadas": 1,
    "vencida_h": 0
-  },
-  {
-   "pieza": "564_jambo_taladro_vecino_ruido_portal",
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-03T11:10:56+00:00",
-   "pasadas": 18,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "565_jambo_decimo_gordo_compartido_lavadora",
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-03T13:23:46+00:00",
-   "pasadas": 12,
-   "vencida_h": 0
   }
  ],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 0
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 10,
-  "montadas": []
+  "guiones_pendientes": 8,
+  "montadas": [
+   "566_jambo_devolucion_compras_online",
+   "567_jambo_decimo_loteria_compartido"
+  ]
  },
  "expiradas": [
   {
@@ -462,6 +472,13 @@
    "de": "2026-12-03T21:30:00+01:00",
    "a": "2026-12-04T16:30:00+01:00",
    "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
+  },
+  {
+   "hora": "2026-12-04T08:26:29Z",
+   "pieza": "559_jambo_wifi_vecino",
+   "de": "2026-12-04T21:30:00+01:00",
+   "a": "2026-12-06T12:40:00+01:00",
+   "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   }
  ],
  "capacidad_voz": {
@@ -469,18 +486,18 @@
   "reinicio_utc": "2026-12-05 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 20,
+    "libres_hoy": 4,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 4,
+    "voces_que_no_sirve": 1,
     "invalida_hoy": false
    },
    "3": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 4,
+    "voces_que_no_sirve": 1,
     "invalida_hoy": false
    }
   },
@@ -504,8 +521,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 60,
-   "episodios": 6
+   "peticiones_libres": 44,
+   "episodios": 1
   },
   "manana": {
    "peticiones": 60,
@@ -518,9 +535,11 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 10,
-   "peticiones_pendientes": 35.0,
-   "fuera_de_capacidad": []
+   "episodios_con_voz_pendiente": 9,
+   "peticiones_pendientes": 31.0,
+   "fuera_de_capacidad": [
+    "567_jambo_decimo_loteria_compartido"
+   ]
   }
  },
  "ultima": {

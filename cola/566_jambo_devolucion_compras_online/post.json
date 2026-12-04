@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando compras online y se pasa el plazo\nMándaselo a quien siempre firma sin leer.\n¿Conseguirá Rosa devolver la chaqueta usada dentro del plazo legal? Contesta con una palabra.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-04T12:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr10 (equipo/casos_reales.md): nota de prensa de una asociacion de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr10 (equipo/casos_reales.md), anonimizado: Devolver una compra online tiene catorce días naturales de derecho de desistimiento sin coste. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: ¿quién cobra el Gordo de la lotería compartida?",
+  "youtube": {
+    "titulo": "Cuando compras online y se pasa el plazo 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa intenta devolver un abrigo tras usarlo dos semanas y Neo demuestra que el plazo de catorce días venció ayer. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando compras online y se pasa el plazo\nCompártelo con quien siempre firma sin leer 😂\n¿Conseguirá Rosa devolver la chaqueta usada dentro del plazo legal? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 11,
+  "titulo_capitulo": "Regalo invisible, deuda visible",
+  "gancho_favorito": "¿Eres de los que devuelven la ropa usada o de los que pagan la novatada?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

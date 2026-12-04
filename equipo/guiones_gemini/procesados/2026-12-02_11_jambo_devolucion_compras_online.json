@@ -1,0 +1,158 @@
+{
+  "slug": "11_jambo_devolucion_compras_online",
+  "set": "salon3d",
+  "hora": 18,
+  "moraleja": "Devolver a tiempo evita pagar la moda ajena.",
+  "recuerdo": "546 · Rosa recibió un abrigo minúsculo que tuvo que regalar.",
+  "titulo_fijo": "CUANDO COMPRAS ONLINE Y SE PASA EL PLAZO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Conseguirá Rosa devolver la chaqueta usada dentro del plazo legal?",
+  "giro": "Felipe asegura que el plazo dura meses si protestas pero la ley fija catorce días estricto.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón de compras online y plazo de desistimiento con el conflicto cómico de usar la ropa antes de devolverla.",
+  "ambito": "compras",
+  "chiste_base": "Rosa usa una chaqueta catorce días diciendo que la devolverá hasta que se le vence el plazo legal.",
+  "resumen": "Rosa intenta devolver un abrigo tras usarlo dos semanas y Neo demuestra que el plazo de catorce días venció ayer.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe, me cobran la chaqueta del pedido!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Joder! Rosa Melano, ese abrigo lleva la etiqueta quitada.",
+      "por_que_hace_gracia": "Felipe descubre que Rosa pretende devolver una prenda usada tras quitarle las etiquetas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "Te lo digo a la cara, que es gratis. Usaste ropa dos semanas.",
+      "por_que_hace_gracia": "Sindy expone la hipocresía de Rosa al querer devolver ropa vestida a diario."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece vender una etiqueta usada de dudosa procedencia para tapar el fraude."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Eso lo vi yo en un vídeo! Devolver esa chaqueta tarda meses.",
+      "por_que_hace_gracia": "El cuñado sentencia un plazo legal falso inventado para justificar el despiste.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Esa prenda apesta a perfume barato!",
+      "por_que_hace_gracia": "Sindy señala el tufo incriminatorio del abrigo devuelto."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "miedo",
+      "t": "¡Coño! Yo no he sido: he supervisado.",
+      "por_que_hace_gracia": "Rosa se escuda tras su coletilla habitual para escurrir el bulto de la compra desastrosa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Rosa Melano, el plazo legal de catorce días venció ayer a medianoche. Queda resuelto. Queda también anotado.",
+      "por_que_hace_gracia": "Neo tumba el mito legal con frialdad y le recuerda a Rosa que el abrigo ya es suyo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Devolver a tiempo evita pagar la moda ajena.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 11,
+  "titulo_capitulo": "Regalo invisible, deuda visible",
+  "avance_siguiente": "Siguiente: ¿quién cobra el Gordo de la lotería compartida?",
+  "origen_revelado": "Rosa esconde sus cuentas con el móvil debajo de la manta.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota de prensa de una asociacion de consumidores",
+    "resumen": "Devolver una compra online tiene catorce días naturales de derecho de desistimiento sin coste."
+  },
+  "pregunta_existencial": {
+    "id": "q059",
+    "tema": "compras",
+    "texto": "¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "gancho_favorito": "¿Eres de los que devuelven la ropa usada o de los que pagan la novatada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Te lo digo a la cara, que es gratis. Usaste ropa dos semanas.",
+      "por_que_incomoda": "Normaliza vestir ropa nueva durante semanas con la intención fría de colársela a la tienda."
+    },
+    {
+      "escena": 8,
+      "frase": "Rosa Melano, el plazo legal de catorce días venció ayer a medianoche. Queda resuelto. Queda también anotado.",
+      "por_que_incomoda": "La frialdad del vencimiento inexorable del plazo administrativo deja a la familia con la deuda asumida."
+    }
+  ],
+  "siembra": {
+    "palabra": "chaqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe el abrigo usado que se le pasó de plazo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Queda resuelto. Queda también anotado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-02T18:12:34Z",
+  "corregido_en_ronda": 1,
+  "_montado_como": "566_jambo_devolucion_compras_online",
+  "_montado": "2026-12-04T08:26Z"
+}
