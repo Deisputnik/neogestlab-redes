@@ -5,7 +5,7 @@
   "app": "Gestión Integral 7D",
   "app_slug": "gestion-integral-7d",
   "publico": "Autónomos y pymes de cualquier sector",
-  "motor": "hyperframes",
+  "motor": "hyperframes-actions",
   "portada_ms": 0,
   "_fuentes": [
     "equipo/hechos_verificados.json → apps.gestion-integral-7d (hechos_verificados y prohibido_afirmar), leído el 4/12/2026. Función usada: «Presupuesto → pedido → albarán numerado (descuenta stock) → factura con IVA por línea».",
@@ -41,5 +41,7 @@
   },
   "facebook": {
     "texto": "Domingo por la noche. Tú, haciendo facturas.\nCompártelo con ese autónomo que escribe lo mismo cuatro veces 😂\n¿Cuántas veces escribes lo mismo hasta llegar a la factura? Dilo con un número.\nVoz generada por IA.\n#autonomos #pymes #facturacion"
-  }
+  },
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/713_gestion_integral_7d_domingo_facturas.mp4",
+  "voz_render": "elevenlabs 422 caracteres"
 }

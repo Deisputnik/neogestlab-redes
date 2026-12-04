@@ -5,7 +5,7 @@
   "app": "Gestión Integral 7D",
   "app_slug": "gestion-integral-7d",
   "publico": "Autónomos y pymes de cualquier sector",
-  "motor": "hyperframes",
+  "motor": "hyperframes-actions",
   "portada_ms": 0,
   "_fuentes": [
     "equipo/hechos_verificados.json → apps.gestion-integral-7d (hechos_verificados y prohibido_afirmar), leído el 4/12/2026. Función usada: «Importar catálogo desde Excel, CSV, PDF o imagen con extracción por IA».",
@@ -41,5 +41,7 @@
   },
   "facebook": {
     "texto": "El catálogo nuevo llegó en PDF. Otra vez.\nCompártelo con ese autónomo que copia el catálogo a mano 😂\n¿Cuántos productos tienes en tu catálogo? Dilo con un número.\nVoz generada por IA.\n#autonomos #pymes #presupuestos"
-  }
+  },
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/714_gestion_integral_7d_catalogo_pdf_ia.mp4",
+  "voz_render": "elevenlabs 317 caracteres"
 }

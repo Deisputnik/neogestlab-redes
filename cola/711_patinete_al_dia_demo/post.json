@@ -5,7 +5,7 @@
   "app": "Patinete al Día",
   "app_slug": "patinete-al-dia",
   "publico": "Propietarios de patinete eléctrico (VMP)",
-  "motor": "hyperframes",
+  "motor": "hyperframes-actions",
   "portada_ms": 0,
   "_fuentes": [
     "Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6), Producto slug patinete-al-dia: hechos_verificados y prohibido_afirmar consultados por MCP el 4/12/2026.",
@@ -41,5 +41,7 @@
   },
   "facebook": {
     "texto": "¿Tu patinete eléctrico está en regla?\nCompártelo con quien tenga patinete.\n¿Cuántos de los 4 pasos tienes hechos? Dilo con un número.\nPatinete al Día (gratis, sin cuenta): checklist de 4 pasos, ficha del patinete y «Mis vencimientos». No es una app oficial ni de la DGT.\nVoz generada por IA."
-  }
+  },
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/711_patinete_al_dia_demo.mp4",
+  "voz_render": "elevenlabs 496 caracteres"
 }
