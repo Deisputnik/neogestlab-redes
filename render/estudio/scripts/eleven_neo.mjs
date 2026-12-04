@@ -1,4 +1,4 @@
-// Voz de Neo (ElevenLabs) para los specs del estudio: caché por hash voz+ajustes+texto, presupuesto mensual y contador (render/eleven_gasto.mjs).
+// Voz de Neo (ElevenLabs) para los specs del estudio: caché por hash voz+ajustes+texto, presupuesto del ciclo de facturación y contador (render/eleven_gasto.mjs).
 // Lo comparten render.mjs (render de un spec) y pregenerar_neo.mjs (job «voces» de render_episodios.yml, 29/11/2026): UNA sola lógica de gasto.
 // neoEleven(scenes, {EL, TIPO, CACHE, ASSETS, PORT, modo}) -> {ok:true, gastado, claves} | {ok:false, code, motivo}
 //   modo «render»     : genera lo que falte (paga), escribe los mp3 en ASSETS y completa s.voice (url, duración, palabras). Comportamiento de siempre.
@@ -23,7 +23,7 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
   if (modo === "solocache" && nuevos.length) return { ok: false, code: 4, motivo: `faltan ${nuevos.length} frases de Neo sin pre-generar en la caché (el render en paralelo no paga ElevenLabs)` };
   const chars = nuevos.reduce((n, s) => n + ajustes(s.voice).text.length, 0);
   if (estadoEL && chars > estadoEL.disponible) {
-    return { ok: false, code: 3, motivo: `presupuesto de ElevenLabs agotado (${TIPO}: faltan ${chars} caracteres, quedan ${estadoEL.disponible}; gastado ${estadoEL.gastado}/${estadoEL.tope} este mes${estadoEL.saldo ? `, saldo real ${estadoEL.saldo.limite - estadoEL.saldo.usados}` : ""})` };
+    return { ok: false, code: 3, motivo: `presupuesto de ElevenLabs agotado (${TIPO}: faltan ${chars} caracteres, quedan ${estadoEL.disponible}; saldo del ciclo ${estadoEL.restante} de ${estadoEL.tope}, fuente ${estadoEL.fuente})` };
   }
   let gastado = 0;
   const claves = [];

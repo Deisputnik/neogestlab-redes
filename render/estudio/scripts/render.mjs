@@ -56,8 +56,8 @@ for (const s of spec.scenes || []) {
 }
 const FINAL = rest.includes("--final");
 const EL = FINAL ? process.env.ELEVENLABS_API_KEY : null;
-// Presupuesto (29/11/2026): tope del TIPO de pieza (ELEVEN_TIPO: episodios = Neo/Johnny 23.000/mes; promos = Martin 6.500/mes) menos lo ya
-// gastado ese mes (equipo/control/eleven_gasto.json), y nunca por encima del saldo real de user_read (límite − 500). ELEVEN_TOPE_EPISODIOS / ELEVEN_TOPE_PROMOS cambian el tope.
+// Presupuesto (04/12/2026, orden del dueño: gastar los créditos del ciclo del 14 al 14): saldo real del ciclo (API user_read, o equipo/control/eleven_ciclo.json de respaldo)
+// sin reserva final; ELEVEN_TIPO = episodios (Neo/Johnny, prioridad 1) o promos (Martin, 2). Detalle en render/eleven_gasto.mjs. ELEVEN_TOPE_<TIPO> pone un tope manual opcional.
 const { neoEleven } = await import("./eleven_neo.mjs");
 const TIPO = process.env.ELEVEN_TIPO || "episodios";
 const HAY_EL = !!EL;

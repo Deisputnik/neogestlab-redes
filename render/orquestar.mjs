@@ -1,5 +1,5 @@
 // Renderiza en GitHub Actions las piezas de cola/ que traen spec.json y aún no tienen vídeo (ni video_externo ni renderizado).
-// Voz: ElevenLabs (Martin Osborne) con tope mensual de promos 6.500 caracteres (render/eleven_gasto.mjs). Sin clave/saldo la pieza ESPERA
+// Voz: ElevenLabs (Martin Osborne) con el saldo del ciclo de facturación menos la reserva de Neo (render/eleven_gasto.mjs). Sin clave/saldo la pieza ESPERA
 // (post.json -> _espera_voz, sin edge-tts ni intento fallido); se reintenta cuando cambie el mes, el saldo o la clave.
 // Resultado: mp4 a la release 'render' (pública) y post.json -> video_externo (el ciclo lo descarga, masteriza y Calidad lo revisa).
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync as ex } from 'node:child_process';

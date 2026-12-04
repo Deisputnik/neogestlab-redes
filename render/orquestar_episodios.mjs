@@ -3,8 +3,8 @@
 // con máster -14 LUFS) + subida del mp4 a la release «render» + post.json -> video_externo (el ciclo lo descarga, remasteriza y publica).
 // Uso: node render/orquestar_episodios.mjs [carpeta de cola/]    (sin argumento: todas las pendientes, hasta MAX_PIEZAS)
 // Entorno: ELEVENLABS_API_KEY (voz de Neo, Johnny), MAX_PIEZAS (por pasada, 4), TIEMPO_MAX_MIN (no se empieza otra pieza pasado este tiempo, 28),
-//   CASA_VECTORIAL (opcional), GITHUB_REPOSITORY, GH_TOKEN, CHROME_PATH. Presupuesto de Neo: 23.000 caracteres/mes (render/eleven_gasto.mjs,
-//   contador equipo/control/eleven_gasto.json) y nunca por encima del saldo real de ElevenLabs menos 500.
+//   CASA_VECTORIAL (opcional), GITHUB_REPOSITORY, GH_TOKEN, CHROME_PATH. Presupuesto de Neo: prioridad 1 sobre el saldo del ciclo de ElevenLabs (render/eleven_gasto.mjs,
+//   ciclo equipo/control/eleven_ciclo.json, contador eleven_gasto.json) y nunca por encima del saldo real.
 // REGLA DEL DUEÑO (29/11/2026): las voces NO cambian de motor. Neo = ElevenLabs Johnny; Rosa, Felipe, Sindy, Jambo y Conchaquetón = voces Gemini
 // (cola/<id>/voces/<NNN>_voces.json + los <NNN>_<i>.mp3 de voces_para_cola.py). edge-tts NO es respaldo: si falta cuota de ElevenLabs o de Gemini,
 // el episodio ESPERA (post.json -> _espera_voz + _espera_voz_desde), no cuenta como intento fallido y la pasada sigue con el siguiente.
@@ -88,7 +88,7 @@ for (const id of pendientes) {
     // 1) Neo (ElevenLabs Johnny): clave, tope del mes y saldo real
     if (!sinNeo) {
       if (!KEY) sinNeo = 'sin ELEVENLABS_API_KEY';
-      else if (!PREGEN) { const d = await disponible('episodios', KEY); if (d.disponible < 150) sinNeo = `presupuesto de ElevenLabs agotado (episodios: gastado ${d.gastado}/${d.tope} este mes${d.saldo ? `, saldo real ${d.saldo.limite - d.saldo.usados}` : ''})`; }
+      else if (!PREGEN) { const d = await disponible('episodios', KEY); if (d.disponible < 150) sinNeo = `presupuesto de ElevenLabs agotado (episodios: quedan ${d.restante} de ${d.tope} en el ciclo del ${d.ciclo}, fuente ${d.fuente})`; }
     }
     if (sinNeo) { esperaVoz(id, `neo sin cuota de ElevenLabs: ${sinNeo}`); esperas++; continue; }
     // 2) voces del reparto (Gemini): sin ellas el episodio espera, nunca edge-tts

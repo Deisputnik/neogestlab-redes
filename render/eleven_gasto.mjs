@@ -1,49 +1,105 @@
-// Contador mensual de caracteres de ElevenLabs por tipo (episodios = Neo/Johnny, promos = Martin Osborne) y saldo real.
-// Reparto (dueño, 29/11/2026): tope 30.000 caracteres/mes = episodios 23.000 + promos/datos 6.500 + reserva 500.
-// Fichero: equipo/control/eleven_gasto.json {"mes":"AAAA-MM","episodios":N,"promos":N}; lo actualizan render.mjs y voz.mjs y lo commitea el workflow.
-// CLI: node render/eleven_gasto.mjs puede <episodios|promos> [minimo]  -> JSON; código 0 si hay clave y quedan >= minimo caracteres (def. 300).
+// Presupuesto de ElevenLabs por CICLO DE FACTURACIÓN (no por mes natural) y saldo real.
+// Orden del dueño (04/12/2026, noche): «Créditos utilizados 17.458 / 39.756. Se renueva el 14 de diciembre. Vamos a gastarlos hasta el día 14, no tiene que
+// quedar un solo crédito». Regla que NO cambia: nunca se compra saldo ni se sube de plan.
+// Fuente de verdad del saldo: la API de ElevenLabs (GET /v1/user/subscription: character_count / character_limit / next_character_count_reset_unix) cuando la
+// clave tiene permiso user_read. Respaldo (sin API): equipo/control/eleven_ciclo.json (dia_renovacion, total_plan, partida = lo gastado en la cuenta a una fecha)
+// + lo que cuenta el repo desde entonces en equipo/control/eleven_gasto.json {"ciclo":"AAAA-MM-DD","episodios":N,"promos":N,"respaldo":N,"audicion":N}.
+// Sin reserva al final del ciclo y sin topes fijos por tipo. Prioridad: 1 episodios (Neo, Johnny) · 2 promos y demos (Martin) · 3 respaldo de personajes y audiciones.
+// La prioridad se hace con reservas que se encogen hasta cero al acercarse la renovación: las promos solo gastan lo que sobra tras reservar lo que Neo
+// necesitará hasta el día de renovación, y el respaldo lo que sobra tras reservar Neo y promos. Nunca se pasa del saldo real del ciclo.
+// CLI: node render/eleven_gasto.mjs puede <episodios|promos|respaldo|audicion> [minimo]  -> JSON; código 0 si hay clave y quedan >= minimo caracteres (def. 300).
+//      node render/eleven_gasto.mjs estado   -> JSON con ciclo, saldo (API o estimado) y días que faltan.
+//      node render/eleven_gasto.mjs sumar <tipo> <n>   -> apunta n caracteres gastados fuera de los scripts de render (audición).
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-export const TOPES = { episodios: 23000, promos: 6500 };
-export const RESERVA = 500;
-export const FICHERO = process.env.ELEVEN_GASTO_FILE || fileURLToPath(new URL('../equipo/control/eleven_gasto.json', import.meta.url));
-const mesActual = () => new Date().toISOString().slice(0, 7);
+export const TIPOS = ['episodios', 'promos', 'respaldo', 'audicion'];
+const RAIZ = (f) => fileURLToPath(new URL('../equipo/control/' + f, import.meta.url));
+export const FICHERO = process.env.ELEVEN_GASTO_FILE || RAIZ('eleven_gasto.json');
+export const FICHERO_CICLO = process.env.ELEVEN_CICLO_FILE || RAIZ('eleven_ciclo.json');
+const POR_DEFECTO = { dia_renovacion: 14, total_plan: 39756, reparto: { episodios_por_dia: 900, promos_por_dia: 300 }, partida: null };
+const DIA = 86400000;
 
-export function tope(tipo) {
-  const e = Number(process.env[`ELEVEN_TOPE_${tipo.toUpperCase()}`] || (tipo === 'promos' ? process.env.ELEVEN_TOPE : '') || 0);
-  return e > 0 ? e : TOPES[tipo];
+export function config() {
+  let c = {};
+  try { c = JSON.parse(fs.readFileSync(FICHERO_CICLO, 'utf8')); } catch { /* sin fichero: valores por defecto */ }
+  return { ...POR_DEFECTO, ...c, reparto: { ...POR_DEFECTO.reparto, ...(c.reparto || {}) } };
 }
-export function leer() {
+// Inicio (AAAA-MM-DD, UTC) del ciclo en el que cae `ahora`: el último día de renovación ya pasado.
+export function inicioCiclo(ahora = new Date(), dia = config().dia_renovacion) {
+  let a = ahora.getUTCFullYear(), m = ahora.getUTCMonth();
+  if (ahora.getUTCDate() < dia) { m -= 1; if (m < 0) { m = 11; a -= 1; } }
+  return new Date(Date.UTC(a, m, dia)).toISOString().slice(0, 10);
+}
+export function finCiclo(inicio) { const d = new Date(inicio + 'T00:00:00Z'); return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate())); }
+export function diasRestantes(ahora = new Date(), reinicioMs = null) {
+  const fin = reinicioMs || finCiclo(inicioCiclo(ahora)).getTime();
+  return Math.max(0, (fin - ahora.getTime()) / DIA);
+}
+// Reserva (caracteres) que un tipo debe dejar a los de mayor prioridad hasta la renovación.
+export function reserva(tipo, dias, rep = config().reparto) {
+  const neo = rep.episodios_por_dia * dias, promos = rep.promos_por_dia * dias;
+  if (tipo === 'promos') return Math.round(neo);
+  if (tipo === 'respaldo' || tipo === 'audicion') return Math.round(neo + promos);
+  return 0;
+}
+export function tope(tipo) {   // tope manual opcional (ELEVEN_TOPE_<TIPO>), p. ej. para pruebas; sin él no hay tope fijo
+  const e = Number(process.env[`ELEVEN_TOPE_${tipo.toUpperCase()}`] || 0);
+  return e > 0 ? e : null;
+}
+export function leer(ahora = new Date()) {
+  const ciclo = inicioCiclo(ahora);
   let d = {};
-  try { d = JSON.parse(fs.readFileSync(FICHERO, 'utf8')); } catch { /* sin fichero: mes vacío */ }
-  return d.mes === mesActual() ? { mes: d.mes, episodios: d.episodios || 0, promos: d.promos || 0 } : { mes: mesActual(), episodios: 0, promos: 0 };
+  try { d = JSON.parse(fs.readFileSync(FICHERO, 'utf8')); } catch { /* sin fichero: ciclo vacío */ }
+  const base = { ciclo, episodios: 0, promos: 0, respaldo: 0, audicion: 0 };
+  return d.ciclo === ciclo ? { ...base, ...Object.fromEntries(TIPOS.map((t) => [t, d[t] || 0])) } : base;
 }
 export function sumar(tipo, n) {
+  if (!TIPOS.includes(tipo)) throw new Error('tipo de gasto desconocido: ' + tipo);
   const d = leer(); d[tipo] += n;
   fs.mkdirSync(FICHERO.replace(/[^/]*$/, ''), { recursive: true });
   fs.writeFileSync(FICHERO, JSON.stringify(d, null, 1) + '\n');
   return d;
 }
-// Saldo real del plan (null si la clave no tiene permiso user_read o falla la red).
+// Gasto estimado en la cuenta SIN API: lo gastado a la fecha de partida (si es de este ciclo) + lo contado por el repo desde entonces.
+export function estimado(ahora = new Date()) {
+  const c = config(), g = leer(ahora), p = c.partida;
+  const base = p && p.ciclo === g.ciclo ? Number(p.gastado_en_cuenta) || 0 : 0;
+  return base + TIPOS.reduce((n, t) => n + g[t], 0);
+}
+// Saldo real del plan (null si la clave no tiene permiso user_read o falla la red). `ultimoError` dice por qué.
+export let ultimoError = null;
 export async function saldo(clave) {
-  if (!clave) return null;
+  ultimoError = null;
+  if (!clave) { ultimoError = 'sin clave'; return null; }
   try {
     const r = await fetch('https://api.elevenlabs.io/v1/user/subscription', { headers: { 'xi-api-key': clave } });
     const s = await r.json();
-    if (s?.character_limit) return { usados: s.character_count, limite: s.character_limit };
-  } catch { /* sin saldo conocido */ }
+    if (s?.character_limit) return { usados: s.character_count, limite: s.character_limit, reinicio_ms: s.next_character_count_reset_unix ? s.next_character_count_reset_unix * 1000 : null };
+    ultimoError = `HTTP ${r.status} ${JSON.stringify(s).slice(0, 160)}`;
+  } catch (e) { ultimoError = String(e).slice(0, 160); }
   return null;
 }
-// Caracteres disponibles ahora para un tipo: mínimo entre lo que queda del tope del tipo y (límite real − reserva − usados).
-export async function disponible(tipo, clave) {
-  const gastado = leer()[tipo], t = tope(tipo), s = await saldo(clave);
-  const porTipo = t - gastado, real = s ? s.limite - RESERVA - s.usados : Infinity;
-  return { disponible: Math.max(0, Math.min(porTipo, real)), tipo, gastado, tope: t, saldo: s };
+// Caracteres disponibles ahora para un tipo: saldo real del ciclo (o estimado) menos la reserva de los tipos de mayor prioridad (se encoge a 0 al llegar la renovación).
+export async function disponible(tipo, clave, ahora = new Date()) {
+  const gastado = leer(ahora)[tipo], s = await saldo(clave), c = config();
+  const usados = s ? s.usados : estimado(ahora), limite = s ? s.limite : c.total_plan;
+  const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = reserva(tipo, dias, c.reparto);
+  let disp = Math.max(0, restante - res);
+  const t = tope(tipo); if (t) disp = Math.min(disp, Math.max(0, t - gastado));
+  return { disponible: disp, tipo, gastado, tope: limite, restante, reserva: res, dias_restantes: Math.round(dias * 100) / 100, ciclo: leer(ahora).ciclo, fuente: s ? 'api' : 'estimado', saldo: s ? { usados: s.usados, limite: s.limite } : null };
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url) && process.argv[2] === 'puede') {
-  const clave = process.env.ELEVENLABS_API_KEY || '', min = Number(process.argv[4] || 300);
-  const d = clave ? await disponible(process.argv[3] || 'episodios', clave) : { disponible: 0, motivo: 'sin ELEVENLABS_API_KEY' };
-  console.log(JSON.stringify(d)); process.exit(d.disponible >= min ? 0 : 1);
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const clave = process.env.ELEVENLABS_API_KEY || '', [, , cmd, a, b] = process.argv;
+  if (cmd === 'puede') {
+    const min = Number(b || 300);
+    const d = clave ? await disponible(a || 'episodios', clave) : { disponible: 0, motivo: 'sin ELEVENLABS_API_KEY' };
+    console.log(JSON.stringify(d)); process.exit(d.disponible >= min ? 0 : 1);
+  } else if (cmd === 'estado') {
+    const d = await disponible('episodios', clave);
+    console.log(JSON.stringify({ ...d, config: config(), gastado_repo: leer(), error_api: ultimoError }, null, 1));
+  } else if (cmd === 'sumar') {
+    console.log(JSON.stringify(sumar(a, Number(b))));
+  }
 }

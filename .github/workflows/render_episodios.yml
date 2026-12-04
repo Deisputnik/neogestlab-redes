@@ -5,7 +5,7 @@ name: Render · episodios de El Jambo (estudio en Actions, sin Base44)
 # Motor: render/estudio/ (copia del motor de Neogest Studio sin Base44). Receta: herramientas/estudio/LEEME.md.
 # Voces del resto del reparto: herramientas/voces_para_cola.py las genera con Gemini (secretos GEMINI_API_KEY, GEMINI_API_KEY_2..10; herramientas/gemini_claves.py) en cola/<id>/voces/ (ignorado por git).
 # Secreto ELEVENLABS_API_KEY (voz de Neo, Johnny). REGLA DEL DUEÑO: las voces no cambian de motor; sin clave, sin saldo o sin cuota de Gemini el
-# episodio ESPERA (post.json -> _espera_voz), nunca sale con edge-tts. Presupuesto de Neo: 23.000 caracteres/mes (contador equipo/control/eleven_gasto.json).
+# episodio ESPERA (post.json -> _espera_voz), nunca sale con edge-tts. Presupuesto de Neo: prioridad 1 sobre el saldo del ciclo de ElevenLabs (equipo/control/eleven_ciclo.json y eleven_gasto.json).
 # Lo lanza el Controlador (R7, herramientas/controlador.py) y el Reloj; el cron propio es respaldo.
 # 29/11/2026 (orden del dueño: que los episodios salgan antes SIN cambiar el gasto ni la calidad): 3 jobs.
 #   voces   : un solo job. Voces Gemini con rondas de reparación DENTRO (voces_para_cola.py) + Neo/ElevenLabs PRE-GENERADO en serie (misma caché, mismo
