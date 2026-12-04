@@ -34,13 +34,13 @@ class AudicionElevenTest(unittest.TestCase):
 
     def test_elegir_tres_por_personaje_sin_repetir(self):
         f = []
-        for i in range(6):
+        for i in range(10):
             f.append(v(f"m{i}", f"Hombre{i}", "male", "middle_aged", "castilian", desc="raspy confident"))
             f.append(v(f"f{i}", f"Mujer{i}", "female", "middle_aged", "castilian", desc="bossy raspy sassy"))
         f.append(v("x", "Latino", "male", "middle_aged", "mexican", locale="es-MX", desc="raspy"))
         sel = A.elegir(f)
         ids = [x[1]["id"] for l in sel.values() for x in l]
-        self.assertEqual(set(sel), {"rosa", "felipe", "sindy", "jambo"})
+        self.assertEqual(set(sel), {"rosa", "felipe", "sindy", "concha", "jambo"})
         self.assertTrue(all(len(l) == 3 for l in sel.values()))
         self.assertEqual(len(ids), len(set(ids)))
         self.assertNotIn("x", ids)
@@ -58,9 +58,9 @@ class AudicionElevenTest(unittest.TestCase):
 
     def test_replicas_existen_en_los_guiones(self):
         import json
-        for carpeta, pj in [("562_jambo_termostato_grados_congelados", "rosa"), ("562_jambo_termostato_grados_congelados", "felipe"), ("562_jambo_termostato_grados_congelados", "sindy"), ("569_jambo_baliza_v16_coche", "jambo")]:
-            ruta = os.path.join(os.path.dirname(HERR), "cola", carpeta, "guion.json")
-            if not os.path.exists(ruta):
+        for carpeta, pj in [("562_jambo_termostato_grados_congelados", "rosa"), ("562_jambo_termostato_grados_congelados", "felipe"), ("562_jambo_termostato_grados_congelados", "sindy"), ("569_jambo_baliza_v16_coche", "jambo"), ("552_jambo_factura_agua_cisterna", "concha")]:
+            ruta = next((r for r in (os.path.join(os.path.dirname(HERR), d, carpeta, "guion.json") for d in ("cola", "publicados")) if os.path.exists(r)), "")
+            if not ruta:
                 self.skipTest("el guion ya se publicó y salió de cola/")
             self.assertIn(A.REPLICAS[pj]["texto"], [e["v"] for e in json.load(open(ruta, encoding="utf-8"))["escenas"]])
 

@@ -1,10 +1,10 @@
-# Audición de voces de ElevenLabs (respaldo de personajes) · 04/12/2026
+# Audición de voces de ElevenLabs (reparto principal del mes) · 04/12/2026
 
-Orden del dueño (04/12/2026, noche): gastar los créditos de ElevenLabs del ciclo (se renuevan el 14 de diciembre, «no tiene que quedar un solo crédito») sin comprar saldo ni subir de plan. **Esto es solo una audición: el respaldo NO está activo en los episodios.** Rosa, Felipe, Sindy y el Pintas siguen con sus voces de Gemini (`equipo/voz_gemini.json`) y Neo con Johnny. Ningún capítulo sale con voces nuevas sin que el dueño las oiga y elija antes.
+Órdenes del dueño (04/12/2026, noche): primero, gastar los créditos del ciclo hasta el día 14; después, con el plan subido a **121.000 créditos al mes** (clonación profesional, audio a 192 kbps): «pasamos todo a Eleven de momento durante un mes». ElevenLabs pasa a ser la voz PRINCIPAL de todo el reparto hasta el **04/01/2027 (revisable)** y Gemini queda de reserva. Se mantiene «no se compra saldo extra»: los créditos adicionales de pago por uso no se usan jamás. **Esto es solo la audición: el reparto nuevo NO está activo en los episodios.** Rosa, Felipe, Sindy, Concha y el Pintas siguen con sus voces de Gemini (`equipo/voz_gemini.json`) y Neo con Johnny hasta que el dueño oiga los mp3 y elija. Ningún capítulo sale con voces nuevas sin que las oiga antes.
 
-Cómo se generó: workflow manual `audicion_eleven.yml` → `herramientas/audicion_eleven.py` (lista voces de la cuenta y de la biblioteca compartida de ElevenLabs, se queda con español de España, puntúa cada ficha frente a la descripción del personaje en `equipo/serie_jambo.md` §5 y `equipo/voz_gemini.json`, y genera con cada candidata la misma réplica real de los guiones 562/569; el Pintas con el mismo ceceo y alargue que ya hace el repo, solo en el texto del TTS). Los mp3 están en la release `audicion-eleven`. Coste previsto ≈ 800-1.000 créditos (tope duro 1.500), apuntados en `equipo/control/eleven_gasto.json` (tipo `audicion`).
+Cómo se generó: workflow manual `audicion_eleven.yml` → `herramientas/audicion_eleven.py` (lista voces de la cuenta y de la biblioteca compartida de ElevenLabs, se queda con voces cuyo PROPIO acento es de España —peninsular, castellano o andaluz—, puntúa cada ficha frente a la descripción del personaje en `equipo/serie_jambo.md` §5 y `equipo/voz_gemini.json`, y genera con cada candidata la misma réplica real de los guiones 562/569/552; el Pintas con el mismo ceceo y alargue que ya hace el repo, solo en el texto del TTS). mp3 a 192 kbps si la API lo permite con este plan (la tabla dice el formato real). Los mp3 están en la release `audicion-eleven`. Coste ≈ 1.000 créditos (tope duro 1.500), apuntados en `equipo/control/eleven_gasto.json` (tipo `audicion`). La primera ejecución (12 muestras, 807 créditos) coló voces de acento no español y se repitió con el filtro corregido.
 
-Para elegir: el dueño oye los mp3 y dice, por ejemplo, «Rosa la 2, Felipe la 1…»; si ninguna convence se repite la audición con otras candidatas (cada ronda ≈ 800-1.000 créditos).
+Para elegir: el dueño oye los mp3 y dice, por ejemplo, «Rosa la 2, Felipe la 1…»; si ninguna convence se repite la audición con otras candidatas (cada ronda ≈ 1.000 créditos).
 
 ## Tabla de la audición
 
@@ -35,26 +35,20 @@ Generada el 04/12/2026 17:57 UTC · caracteres gastados: 807 · saldo del ciclo 
 Voces vistas: 25 en la cuenta, 1157 en la biblioteca, 949 de español de España. Las candidatas de la biblioteca se han AÑADIDO a la cuenta (no gasta créditos) con el nombre `audicion-<personaje>-<voz>`; las que el dueño no elija se pueden quitar desde «Mis voces».
 <!-- /TABLA -->
 
-## Diseño del respaldo ElevenLabs (NO implementado; para cuando el dueño elija las voces)
+## Diseño del cambio: ElevenLabs como voz principal un mes (NO implementado; se activa solo cuando el dueño elija voces)
 
 **Reglas**
-1. **Un capítulo va entero con un reparto**: o entero con el de Gemini o entero con el de ElevenLabs. Nunca mezclado dentro del mismo capítulo (las voces de Rosa, Felipe, Sindy y el Pintas no se alternan entre motores). **Neo siempre es Johnny**, en los dos repartos.
-2. **Gemini manda**: ElevenLabs solo se usa para los capítulos que Gemini no pueda cubrir ese día (cuota de voz agotada: `_espera_voz` por cuota; hoy ≈ 6 capítulos al día, `voz_capacidad.py`). Un capítulo ya generado con Gemini no se rehace con ElevenLabs.
-3. **Elección por capítulo, al renderizar**: en `herramientas/voces_para_cola.py`, si Gemini responde «sin cuota» para ese capítulo y `node render/eleven_gasto.mjs puede respaldo <coste>` da 0, el capítulo pasa a `motor_voz: "voz_eleven"` (todas sus réplicas, menos Neo, con ElevenLabs); en otro caso espera como hasta ahora. La decisión se guarda en `post.json` (`motor_voz`) y no cambia en reintentos.
-4. **Caché por hash**, igual que Neo: `eleven_<voz>_<sha1(voz+ajustes+texto)>.mp3` con `actions/cache` (clave `eleven-respaldo-…`), una réplica = un archivo; ni los reintentos ni la versión corta de TikTok gastan dos veces. El gasto se apunta en `eleven_gasto.json` tipo `respaldo`.
-5. **Presupuesto**: prioridad 3 (tras Neo y promos); solo gasta lo que sobre sobre el saldo real de la API (`render/eleven_gasto.mjs`, tipo `respaldo`, con la reserva de Neo y promos que se encoge a 0 el 13/12). Sin saldo, el capítulo espera con su motivo; no cambia a edge-tts ni a otra voz.
-6. **Texto**: las réplicas de ElevenLabs van con el mismo texto que Gemini (guion en ortografía normal); el Pintas con ceceo y alargue solo en el texto del TTS; sin la emoción `emo` como estilo (ElevenLabs no la recibe como Gemini): se cuida con `stability`/`style` (0,4 / 0,35, los de Neo) y signos de puntuación.
-7. **Activación**: un único interruptor en `equipo/voz_gemini.json` (`respaldo_eleven.activo`, por defecto `false`) y las 4 voces elegidas por el dueño (`respaldo_eleven.voces`). Hasta que el dueño lo apruebe, no existe ningún camino que use estas voces.
-8. **Calidad y control de audio**: pasan por los mismos controles (Whisper, silencios, LUFS) que el reparto de Gemini; un capítulo rechazado por voz se rehace con el mismo reparto, nunca mezclando.
+1. **Un capítulo va entero con un solo reparto**: o entero con ElevenLabs o entero con Gemini; nunca mezclado dentro del mismo capítulo. **Neo siempre es Johnny**, en los dos repartos.
+2. **ElevenLabs manda hasta el 04/01/2027 (revisable)**; **Gemini es la reserva**: un capítulo pasa a Gemini entero solo si ElevenLabs no puede (saldo del plan agotado, 401/429, error de voz). Nunca edge-tts ni otra voz: si ninguno puede, el capítulo espera (`_espera_voz`).
+3. **Elección por capítulo, al generar las voces** (`herramientas/voces_para_cola.py`): si `voz_gemini.json` → `eleven_principal.activo` es `true` y `node render/eleven_gasto.mjs puede episodios <coste del capítulo>` da 0 (éxito), el capítulo usa `motor_voz: "voz_eleven"` (todas las réplicas salvo Neo con las voces elegidas por el dueño en `eleven_principal.voces`); en otro caso, el reparto de Gemini como hasta ahora. La decisión se guarda en `post.json` y no cambia en los reintentos.
+4. **Caché por hash**, igual que Neo: `eleven_<voz>_<sha1(voz+ajustes+texto)>.mp3` con `actions/cache`; una réplica = un archivo; los reintentos y la versión corta no gastan dos veces. Gasto en `eleven_gasto.json` (tipo `episodios`, prioridad 1: el reparto completo cuenta como episodio).
+5. **Presupuesto**: la fuente de verdad es el saldo de la API (suscripción); aún no se conoce la fecha de renovación ni el saldo tras el cambio de plan. Freno duro al llegar al saldo del plan: los créditos adicionales de pago por uso no se tocan. Orden de prioridad: 1 capítulos enteros (incluye Neo), 2 promos y demos (Martin), 3 audiciones.
+6. **Texto**: mismo texto que Gemini (ortografía normal); el Pintas con ceceo y alargue solo en el texto del TTS; ElevenLabs no recibe `emo` como estilo: se cuida con `stability`/`style` (0,4 / 0,35, los de Neo) y puntuación. Salida mp3 a 192 kbps si el plan lo admite (con respaldo a 128).
+7. **Activación**: un único interruptor `eleven_principal.activo` (por defecto `false`) y las voces elegidas por el dueño. Hasta entonces no existe ningún camino que use las voces de esta audición. Si el dueño no elige, no se activa.
+8. **Calidad y control de audio**: los mismos controles (Whisper, silencios, LUFS) que con Gemini; un capítulo rechazado por voz se rehace con el mismo reparto, nunca mezclando. Pasado el mes (04/01/2027) se revisa: volver a Gemini o renovar la orden.
 
-**Cuántos capítulos extra al día para dejar el saldo a cero el 13/12 por la noche** (estimaciones; se recalcula cada día con el saldo real de la API)
-
-- Saldo a 04/12 ~19:00 (Madrid): 39.756 − 17.458 = **22.298** créditos. Renovación el 14/12: quedan ≈ 9,2 días hasta el 13/12 23:59.
-- Neo en los capítulos de Gemini: ≈ 138 caracteres por capítulo × 6 al día ≈ 830/día → ≈ 7.600 hasta el 13/12.
-- Promos y demos (Martin): previsión de `eleven_ciclo.json` 300/día → ≈ 2.800.
-- Audición: ≈ 800-1.000 (el valor real queda en la tabla de arriba).
-- **Sobrante para respaldo** ≈ 22.298 − 7.600 − 2.800 − 1.000 ≈ **10.900** créditos.
-- Coste de un capítulo ENTERO con ElevenLabs ≈ 700 caracteres (capítulo 569: 697 caracteres de réplicas, de los que ≈170 son de Neo; la media de Neo es ≈ 138, el resto del reparto ≈ 520-560).
-- **Capítulos extra** = sobrante / 700 ≈ 15-16 hasta el 13/12 → **≈ 1,7 al día**, es decir, 2 al día los primeros días y el resto el último día según el saldo.
-- Fórmula diaria (para el cálculo automático): `extra_hoy = floor((saldo_real − 138·6·días_restantes − promos_por_dia·días_restantes) / (700 · días_restantes))`, con mínimo 0; el último día (`días_restantes ≤ 1`) se gasta todo lo que quede en capítulos enteros de ElevenLabs.
-- **No comprobado**: que la cadena (Guionista → montaje → render → Calidad → publicación) pueda producir 1-2 capítulos más al día sin saturarse, y que los capítulos extra tengan hueco de publicación sin pisar la frecuencia acordada de la serie. Si no cabe, el sobrante se queda sin gastar antes que forzar la publicación.
+**Capacidad estimada (a falta de saldo y fecha reales; se recalcula con la API)**
+- Un capítulo entero con ElevenLabs ≈ 700 caracteres (capítulo 569: 697; Neo ≈ 138-170 y el resto del reparto ≈ 520-560).
+- Plan de 121.000 al mes: restando promos y demos (≈ 300/día ≈ 9.000/mes) y audiciones (≈ 1.000 cada una) quedan ≈ 110.000 → **≈ 155 capítulos al mes ≈ 5 al día** si se gasta el plan entero.
+- Si el saldo que devuelve la API tras el cambio de plan es menor que 121.000 (parte del mes ya consumida o plan que arranca en otra fecha), la capacidad es `(saldo − reserva promos) / 700` repartida entre los días hasta `next_character_count_reset_unix`.
+- **No comprobado**: que la cadena (Guionista → montaje → render → Calidad → publicación) y el ritmo acordado de la serie admitan 5 capítulos al día; si no caben, el sobrante se queda sin gastar antes que forzar la publicación.

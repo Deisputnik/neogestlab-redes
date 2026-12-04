@@ -1,16 +1,17 @@
 {
- "_nota": "Ciclo de facturación de ElevenLabs de Neogest Lab (orden del dueño 04/12/2026). Lo lee render/eleven_gasto.mjs. La fuente de verdad del saldo es la API de ElevenLabs cuando la clave tiene permiso user_read; este fichero es el respaldo. Nunca se compra saldo ni se sube de plan.",
+ "_nota": "Ciclo de ElevenLabs de Neogest Lab. Lo lee render/eleven_gasto.mjs. 04/12/2026 (noche): el dueño sube el plan a 121.000 créditos al mes y pasa todo a ElevenLabs un mes (hasta el 04/01/2027, revisable). Aún no se conoce la fecha de renovación ni el saldo tras el cambio: la fuente de verdad es la API de suscripción (user_read). Sin API y sin 'partida' el saldo es desconocido y no se gasta. Nunca se usan créditos adicionales de pago por uso ni se compra saldo extra: freno duro al llegar al saldo del plan.",
  "dia_renovacion": 14,
- "total_plan": 39756,
- "partida": {
-  "ciclo": "2026-11-14",
-  "fecha": "2026-12-04T19:00:00+01:00",
-  "gastado_en_cuenta": 17458,
-  "fuente": "captura del dueño: «Créditos utilizados 17.458 / 39.756», se renueva el 14 de diciembre"
+ "dia_renovacion_nota": "Provisional (renovación del plan anterior). Con el plan nuevo manda next_character_count_reset_unix de la API; este día solo agrupa el contador de respaldo.",
+ "total_plan": 121000,
+ "plan_anterior": {
+  "total": 39756,
+  "gastado_a_las_1900_del_04_12_2026": 17458,
+  "renovacion": "14/12/2026"
  },
+ "partida": null,
  "reparto": {
-  "_nota": "Previsión diaria usada solo para dar prioridad (1 episodios, 2 promos, 3 respaldo y audiciones); las reservas se encogen a 0 al llegar la renovación, así que el último día se gasta todo el saldo.",
-  "episodios_por_dia": 900,
+  "_nota": "Previsión diaria solo para dar prioridad (1 episodios enteros con reparto ElevenLabs ≈ 6 al día × ≈ 700 caracteres, 2 promos, 3 audiciones); las reservas se encogen a 0 al llegar la renovación.",
+  "episodios_por_dia": 4200,
   "promos_por_dia": 300
  }
 }

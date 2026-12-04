@@ -56,7 +56,29 @@ test("estimado: partida de este ciclo + lo contado por el repo; la partida de ot
   fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ ciclo: c, episodios: 100, promos: 50, audicion: 1000 }));
   assert.equal(G.estimado(hoy), (c === "2026-11-14" ? 17458 : 0) + 1150);
   ciclo({ ...REAL, partida: { ciclo: "1999-01-14", gastado_en_cuenta: 99999 } });
-  assert.equal(G.estimado(hoy), 1150);
+  assert.equal(G.estimado(hoy), null);
+  ciclo({ ...REAL, partida: null });
+  assert.equal(G.estimado(hoy), null);   // plan nuevo sin partida: saldo desconocido
+});
+
+test("sin API y sin partida el saldo es desconocido y no se gasta nada", async () => {
+  ciclo({ ...REAL, total_plan: 121000, partida: null });
+  const antes = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error("sin red"); };
+  try {
+    const x = await G.disponible("episodios", "clave", d("2026-12-05T10:00:00Z"));
+    assert.equal(x.disponible, 0); assert.equal(x.fuente, "desconocido");
+  } finally { globalThis.fetch = antes; }
+});
+
+test("plan de 121.000: manda el saldo de la API y nunca se pasa del plan (sin créditos de pago por uso)", async () => {
+  ciclo({ ...REAL, total_plan: 121000, partida: null });
+  const antes = globalThis.fetch;
+  globalThis.fetch = async () => ({ status: 200, json: async () => ({ character_count: 120500, character_limit: 121000, allowed_to_extend_character_limit: true, next_character_count_reset_unix: Math.floor(Date.parse("2027-01-04T00:00:00Z") / 1000) }) });
+  try {
+    const x = await G.disponible("episodios", "clave", d("2026-12-20T00:00:00Z"));
+    assert.equal(x.fuente, "api"); assert.equal(x.disponible, 500);
+  } finally { globalThis.fetch = antes; }
 });
 
 test("disponible sin API (estimado): saldo del ciclo menos reserva, sin reserva final de 500", async () => {

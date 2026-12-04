@@ -1,4 +1,8 @@
 // Presupuesto de ElevenLabs por CICLO DE FACTURACIÓN (no por mes natural) y saldo real.
+// CAMBIO DE PLAN (04/12/2026, noche): el dueño sube a 121.000 créditos al mes («pasamos todo a Eleven de momento durante un mes», hasta el 04/01/2027, revisable).
+// Aún no se sabe la fecha de renovación ni el saldo tras el cambio: la ÚNICA fuente de verdad es la API (suscripción). Sin API y sin partida válida el saldo es
+// DESCONOCIDO y no se gasta nada (disponible 0). Freno duro: nunca se pasa del saldo del plan (character_limit − character_count); los créditos adicionales de pago
+// por uso NO se usan jamás. Antes del cambio: 39.756 por ciclo, renovación el 14/12, 17.458 gastados a las 19:00 del 04/12.
 // Orden del dueño (04/12/2026, noche): «Créditos utilizados 17.458 / 39.756. Se renueva el 14 de diciembre. Vamos a gastarlos hasta el día 14, no tiene que
 // quedar un solo crédito». Regla que NO cambia: nunca se compra saldo ni se sube de plan.
 // Fuente de verdad del saldo: la API de ElevenLabs (GET /v1/user/subscription: character_count / character_limit / next_character_count_reset_unix) cuando la
@@ -17,7 +21,7 @@ export const TIPOS = ['episodios', 'promos', 'respaldo', 'audicion'];
 const RAIZ = (f) => fileURLToPath(new URL('../equipo/control/' + f, import.meta.url));
 export const FICHERO = process.env.ELEVEN_GASTO_FILE || RAIZ('eleven_gasto.json');
 export const FICHERO_CICLO = process.env.ELEVEN_CICLO_FILE || RAIZ('eleven_ciclo.json');
-const POR_DEFECTO = { dia_renovacion: 14, total_plan: 39756, reparto: { episodios_por_dia: 900, promos_por_dia: 300 }, partida: null };
+const POR_DEFECTO = { dia_renovacion: 14, total_plan: 121000, reparto: { episodios_por_dia: 4200, promos_por_dia: 300 }, partida: null };
 const DIA = 86400000;
 
 export function config() {
@@ -62,10 +66,11 @@ export function sumar(tipo, n) {
   return d;
 }
 // Gasto estimado en la cuenta SIN API: lo gastado a la fecha de partida (si es de este ciclo) + lo contado por el repo desde entonces.
+// null = desconocido (sin partida de este ciclo no se puede estimar y NO se gasta).
 export function estimado(ahora = new Date()) {
   const c = config(), g = leer(ahora), p = c.partida;
-  const base = p && p.ciclo === g.ciclo ? Number(p.gastado_en_cuenta) || 0 : 0;
-  return base + TIPOS.reduce((n, t) => n + g[t], 0);
+  if (!p || p.ciclo !== g.ciclo) return null;
+  return (Number(p.gastado_en_cuenta) || 0) + TIPOS.reduce((n, t) => n + g[t], 0);
 }
 // Saldo real del plan (null si la clave no tiene permiso user_read o falla la red). `ultimoError` dice por qué.
 export let ultimoError = null;
@@ -83,7 +88,8 @@ export async function saldo(clave) {
 // Caracteres disponibles ahora para un tipo: saldo real del ciclo (o estimado) menos la reserva de los tipos de mayor prioridad (se encoge a 0 al llegar la renovación).
 export async function disponible(tipo, clave, ahora = new Date()) {
   const gastado = leer(ahora)[tipo], s = await saldo(clave), c = config();
-  const usados = s ? s.usados : estimado(ahora), limite = s ? s.limite : c.total_plan;
+  const est = s ? null : estimado(ahora), usados = s ? s.usados : est, limite = s ? s.limite : c.total_plan;
+  if (usados === null) return { disponible: 0, tipo, gastado, tope: limite, restante: 0, reserva: 0, dias_restantes: null, ciclo: leer(ahora).ciclo, fuente: 'desconocido', saldo: null };
   const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = reserva(tipo, dias, c.reparto);
   let disp = Math.max(0, restante - res);
   const t = tope(tipo); if (t) disp = Math.min(disp, Math.max(0, t - gastado));

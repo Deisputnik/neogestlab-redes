@@ -4,7 +4,7 @@
 SOLO AUDICIÓN: no activa nada en los episodios. Rosa, Felipe, Sindy y el Pintas siguen con sus voces de Gemini hasta que el dueño elija de oído.
   1. Lista las voces de la cuenta (/v1/voices) y de la biblioteca compartida (/v1/shared-voices) y se queda con las de español de España.
   2. Elige 3 candidatas por personaje (rosa, felipe, sindy, jambo) puntuando su ficha frente a la descripción de equipo/serie_jambo.md §5 y equipo/voz_gemini.json.
-  3. Genera con cada candidata LA MISMA réplica de prueba del personaje (réplicas reales de cola/562 y cola/569). Para el Pintas se aplica el mismo
+  3. (05/12/2026: también Concha) Genera con cada candidata LA MISMA réplica de prueba del personaje (réplicas reales de cola/562 y cola/569). Para el Pintas se aplica el mismo
      tratamiento de texto que el repo (ceceo y alargue de voces_gemini.py, solo en el texto del TTS).
   4. Escribe los mp3 (rosa_1_<voz>.mp3 …) y audicion.json en la carpeta de salida; el workflow los sube a la release «audicion-eleven».
   5. Apunta el gasto en el contador (render/eleven_gasto.mjs sumar audicion N). Tope duro: 1.500 caracteres.
@@ -24,6 +24,7 @@ REPLICAS = {
     "rosa": {"texto": "No me consta ningún radiador. Y si existe, es una herencia recibida.", "fuente": "cola/562_jambo_termostato_grados_congelados (Rosa, enfado)"},
     "felipe": {"texto": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.", "fuente": "cola/562_jambo_termostato_grados_congelados (Felipe, chulea)"},
     "sindy": {"texto": "Yo ya no tirito, Felipe: vibro. Me llaman al móvil y ni lo noto.", "fuente": "cola/562_jambo_termostato_grados_congelados (Sindy, ironía)"},
+    "concha": {"texto": "Eso lo arreglamos la semana que viene con un buen parche caliente.", "fuente": "publicados/552_jambo_factura_agua_cisterna (Concha, cansado)"},
     "jambo": {"texto": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.", "fuente": "cola/569_jambo_baliza_v16_coche (el Pintas, susurra)"},
 }
 # Perfil buscado (serie_jambo.md §5, voz_gemini.json y las órdenes del dueño): género, edades y palabras que puntúan o penalizan en la ficha de la voz.
@@ -34,6 +35,8 @@ PERFIL = {
                "contra": ["meditation", "asmr", "sleep", "whisper", "child", "relax", "deep calm", "gentle"]},
     "sindy": {"genero": "female", "edades": ["young", "middle_aged"], "pro": ["raspy", "sassy", "street", "casual", "energetic", "cheeky", "edgy", "direct", "attitude", "callejera", "gravelly", "streetwise", "rough", "gritty", "strong"],
               "contra": ["meditation", "asmr", "sleep", "whisper", "child", "soft", "calm", "gentle", "elegant", "polished"]},
+    "concha": {"genero": "female", "edades": ["old", "middle_aged"], "pro": ["whiny", "nasal", "weak", "raspy", "old", "grandmother", "tired", "weary", "complaining", "anxious", "nervous", "trembling", "wheedling", "cracked", "thin", "worn"],
+               "contra": ["meditation", "asmr", "child", "energetic", "cheerful", "polished", "professional", "announcer", "narrator", "commanding"]},
     "jambo": {"genero": "male", "edades": ["middle_aged", "old"], "pro": ["raspy", "gravelly", "hoarse", "street", "casual", "tired", "weary", "rough", "gritty", "low", "nasal", "andaluz", "andalusian", "calle", "worn", "husky"],
               "contra": ["meditation", "asmr", "polished", "narrator", "news", "announcer", "child", "energetic", "cheerful", "elegant", "professional"]},
 }
@@ -100,7 +103,7 @@ def puntua(personaje, f):
 def elegir(fichas, n=3):
     """3 candidatas por personaje, sin repetir voz entre personajes. Devuelve {personaje: [(puntuacion, ficha), ...]}."""
     usadas, salida = set(), {}
-    for pj in ("jambo", "rosa", "sindy", "felipe"):   # el más difícil primero (el Pintas costó cuatro rondas)
+    for pj in ("jambo", "rosa", "concha", "sindy", "felipe"):   # el más difícil primero (el Pintas costó cuatro rondas)
         pun = sorted(((puntua(pj, f), f) for f in fichas if f["id"] and f["id"] not in usadas and es_de_espana(f)), key=lambda x: (x[0] is None, -(x[0] or 0), x[1]["nombre"]))
         elegidas = [(s, f) for s, f in pun if s is not None][:n]
         for _, f in elegidas:
@@ -124,7 +127,7 @@ def voces_biblioteca(clave):
         for gen in ("female", "male"):
             for pag in (0, 1, 2):
                 consultas.append({"page_size": 100, "language": "es", "accent": acc, "gender": gen, "page": pag})
-    for gen, bus in [("male", "raspy"), ("female", "raspy"), ("female", "sassy"), ("male", "confident"), ("female", "authoritative"), ("male", "street"), ("female", "street")]:
+    for gen, bus in [("male", "raspy"), ("female", "raspy"), ("female", "sassy"), ("male", "confident"), ("female", "authoritative"), ("male", "street"), ("female", "street"), ("female", "nasal"), ("female", "whiny")]:
         consultas.append({"page_size": 100, "language": "es", "accent": "peninsular", "gender": gen, "search": bus})
     for gen in ("female", "male"):
         consultas.append({"page_size": 100, "language": "es", "locale": "es-ES", "gender": gen})
@@ -142,6 +145,18 @@ def anadir_a_cuenta(clave, f, personaje):
     """Una voz de la biblioteca hay que añadirla a la cuenta para poder usarla (no gasta créditos). Devuelve el voice_id utilizable o lanza."""
     r = pedir("POST", f"/v1/voices/add/{f['dueno_publico']}/{f['id']}", clave, {"new_name": f"audicion-{personaje}-{f['nombre']}"[:60]})
     return r.get("voice_id") or f["id"]
+
+
+def sintetizar(clave, vid, texto):
+    """Plan nuevo (04/12/2026): mp3 a 192 kbps si la API lo admite con este plan; si no (400/402/403/422 por output_format), 128 kbps. Devuelve (audio, formato)."""
+    for fmt in ("mp3_44100_192", "mp3_44100_128"):
+        try:
+            return pedir("POST", f"/v1/text-to-speech/{vid}", clave, {"text": texto, "model_id": MODELO, "voice_settings": AJUSTES}, params={"output_format": fmt}, binario=True, tiempo=180), fmt
+        except urllib.error.HTTPError as e:
+            cuerpo = e.read().decode("utf-8", "replace")
+            if fmt == "mp3_44100_192" and e.code in (400, 402, 403, 422) and "output_format" in cuerpo.lower() + str(e.url).lower():
+                print("192 kbps no disponible con este plan, se usa 128:", cuerpo[:160]); continue
+            raise RuntimeError(f"HTTP {e.code} {cuerpo[:300]}")
 
 
 def slug(t):
@@ -208,14 +223,14 @@ def main():
             try:
                 if f["origen"] == "biblioteca":
                     vid = anadir_a_cuenta(clave, f, pj)
-                audio = pedir("POST", f"/v1/text-to-speech/{vid}", clave, {"text": texto, "model_id": MODELO, "voice_settings": AJUSTES}, params={"output_format": "mp3_44100_128"}, binario=True, tiempo=180)
+                audio, calidad = sintetizar(clave, vid, texto)
             except Exception as ex:
                 informe["avisos"].append(f"{pj}: {f['nombre']} ({f['id']}) descartada: {error_http(ex)}"); print("DESCARTADA", pj, f["nombre"], error_http(ex)); continue
             n += 1; gastado += len(texto)
             nombre = f"{pj}_{n}_{slug(f['nombre'])}.mp3"
             open(os.path.join(salida, nombre), "wb").write(audio)
             informe["muestras"].append({"personaje": pj, "n": n, "fichero": nombre, "voz": f["nombre"], "voice_id": vid, "origen": f["origen"], "acento": f["acento"], "edad": f["edad"], "genero": f["genero"], "puntos": s,
-                                        "ficha": f["texto"][:160], "caracteres": len(texto), "texto_pedido": texto, "texto_guion": REPLICAS[pj]["texto"], "fuente": REPLICAS[pj]["fuente"]})
+                                        "ficha": f["texto"][:160], "formato": calidad, "caracteres": len(texto), "texto_pedido": texto, "texto_guion": REPLICAS[pj]["texto"], "fuente": REPLICAS[pj]["fuente"]})
             print("OK", nombre, vid, len(texto), "caracteres")
         if n < 3:
             informe["avisos"].append(f"{pj}: solo se generaron {n} muestras")
@@ -228,8 +243,8 @@ def main():
     except Exception:
         pass
     json.dump(informe, open(os.path.join(salida, "audicion.json"), "w"), ensure_ascii=False, indent=1)
-    if len(informe["muestras"]) < 12:
-        print(f"AVISO: {len(informe['muestras'])} muestras de 12"); sys.exit(0 if informe["muestras"] else 1)
+    if len(informe["muestras"]) < 15:
+        print(f"AVISO: {len(informe['muestras'])} muestras de 15"); sys.exit(0 if informe["muestras"] else 1)
 
 
 if __name__ == "__main__":

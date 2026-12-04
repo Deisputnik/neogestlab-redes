@@ -5,7 +5,7 @@ import json, os, re, sys, time, urllib.request, datetime
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MD = os.path.join(RAIZ, "equipo", "control", "audicion_eleven.md")
-NOMBRES = {"rosa": "Rosa", "felipe": "Felipe", "sindy": "Sindy", "jambo": "Jambo (el Pintas)"}
+NOMBRES = {"rosa": "Rosa", "felipe": "Felipe", "sindy": "Sindy", "concha": "Concha", "jambo": "Jambo (el Pintas)"}
 
 
 def enlace_ok(url, intentos=4):
@@ -23,11 +23,11 @@ def enlace_ok(url, intentos=4):
 
 def tabla(inf, repo, comprobar=True):
     base = f"https://github.com/{repo}/releases/download/audicion-eleven/"
-    f = ["| Personaje | Candidata | Enlace directo al mp3 | ID de voz | Origen · acento · edad | ¿Enlace responde? |", "|---|---|---|---|---|---|"]
+    f = ["| Personaje | Candidata | Enlace directo al mp3 | ID de voz | Origen · acento · edad · formato | ¿Enlace responde? |", "|---|---|---|---|---|---|"]
     for m in sorted(inf["muestras"], key=lambda x: (list(NOMBRES).index(x["personaje"]), x["n"])):
         url = base + m["fichero"]
         ok = ("sí" if enlace_ok(url) else "NO") if comprobar else "sin comprobar"
-        f.append(f"| {NOMBRES[m['personaje']]} | {m['n']} · {m['voz']} | {url} | `{m['voice_id']}` | {m['origen']} · {m['acento'] or '?'} · {m['edad'] or '?'} | {ok} |")
+        f.append(f"| {NOMBRES[m['personaje']]} | {m['n']} · {m['voz']} | {url} | `{m['voice_id']}` | {m['origen']} · {m['acento'] or '?'} · {m['edad'] or '?'} · {m.get('formato', '?')} | {ok} |")
     s = inf.get("saldo_inicial") or {}; fin = inf.get("saldo_final") or {}
     f += ["", "Réplicas de prueba (la misma para las tres candidatas de cada personaje; texto exacto enviado al TTS entre comillas):", ""]
     for pj, nom in NOMBRES.items():
