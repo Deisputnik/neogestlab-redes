@@ -1,13 +1,14 @@
 {
- "hora_utc": "2026-12-04 14:20 UTC",
+ "hora_utc": "2026-12-04 14:25 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 10 min (mínimo 25))",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 12 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))"
+  "R6: 14 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 16 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 15 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 16 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -113,8 +114,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 3,
-   "horas_para_salir": -1.8,
-   "motivo": "renderizada hace 22.2 h sin calidad.json vigente",
+   "horas_para_salir": -1.9,
+   "motivo": "renderizada hace 22.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -122,7 +123,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.0,
+   "horas_para_salir": -1.1,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -131,8 +132,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.2,
-   "motivo": "renderizada hace 20.2 h sin calidad.json vigente",
+   "horas_para_salir": 18.1,
+   "motivo": "renderizada hace 20.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -140,8 +141,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 20.2,
-   "motivo": "renderizada hace 19.6 h sin calidad.json vigente",
+   "horas_para_salir": 20.1,
+   "motivo": "renderizada hace 19.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -149,7 +150,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 21.3,
+   "horas_para_salir": 21.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -158,7 +159,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 23.2,
+   "horas_para_salir": 23.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -167,7 +168,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 24.2,
+   "horas_para_salir": 24.1,
    "motivo": "Golpe sacado de contexto: el recorte arranca con Felipe diciendo «¡Con todo el respeto: no!» sin que se vea ni se lea qu",
    "regla": "ninguna"
   },
@@ -176,7 +177,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 25.2,
+   "horas_para_salir": 25.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -194,7 +195,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.3,
+   "horas_para_salir": 28.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -203,7 +204,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 30.2,
+   "horas_para_salir": 30.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -212,16 +213,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.3,
+   "horas_para_salir": 45.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
+  },
+  {
+   "pieza": "711_patinete_al_dia_demo",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 46.2,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.2,
+   "horas_para_salir": 47.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -230,7 +240,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.2,
+   "horas_para_salir": 49.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -239,19 +249,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 52.3,
+   "horas_para_salir": 52.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 15,
+  "paradas": 16,
   "por_tipo": {
    "rechazada": 3,
    "sin_nota": 3,
-   "sin_render": 9
+   "sin_render": 10
   },
-  "con_accion_auto": 13,
+  "con_accion_auto": 14,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -261,7 +271,7 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 5,
+  "guiones_pendientes": 14,
   "montadas": []
  },
  "expiradas": [
