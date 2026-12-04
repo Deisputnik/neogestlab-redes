@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-04 19:10 UTC · 15 piezas paradas.
+Actualizado: 2026-12-04 19:27 UTC · 14 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 1, Creador 4, Cuota 5, Supervisor 5
+Por rol: Creador 4, Cuota 5, Supervisor 5
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -20,4 +20,3 @@ Por rol: Calidad 1, Creador 4, Cuota 5, Supervisor 5
 | sale en < 72 h | 568_jambo_menu_cena_suplementos | 2026-12-06T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 569_jambo_baliza_v16_coche | 2026-12-06T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 571_jambo_terraza_en_alquiler | 2026-12-06T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 570_jambo_whatsapp_comunidad_trastos | 2026-12-07T16:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.6 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
