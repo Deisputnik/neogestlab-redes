@@ -9,7 +9,30 @@ Para elegir: el dueño oye los mp3 y dice, por ejemplo, «Rosa la 2, Felipe la 1
 ## Tabla de la audición
 
 <!-- TABLA -->
-(pendiente de lanzar `audicion_eleven.yml`)
+| Personaje | Candidata | Enlace directo al mp3 | ID de voz | Origen · acento · edad | ¿Enlace responde? |
+|---|---|---|---|---|---|
+| Rosa | 1 · Emma - Fierce, Intense & Eloquent | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/rosa_1_emma-fierce-intense-eloquent.mp3 | `tbfu7H6JPPlpF9clW89V` | biblioteca · latin american · middle_aged | sí |
+| Rosa | 2 · Kaisa - Strong and authoritative | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/rosa_2_kaisa-strong-and-authoritative.mp3 | `2Yg0KQ858zsEJOsoPmT2` | biblioteca · standard · middle_aged | sí |
+| Rosa | 3 · Sekar - Sassy and Dramatic | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/rosa_3_sekar-sassy-and-dramatic.mp3 | `33CcLXrtC3da6JgG9rLB` | biblioteca · standard · middle_aged | sí |
+| Felipe | 1 · David - Andalus Accent | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/felipe_1_david-andalus-accent.mp3 | `LG5CpCuzWTE7pUsAnHo2` | biblioteca · peninsular · young | sí |
+| Felipe | 2 · Pepe Joker - Spain Spanish | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/felipe_2_pepe-joker-spain-spanish.mp3 | `VS8EG6AwAt596OVil44L` | biblioteca · peninsular · middle_aged | sí |
+| Felipe | 3 · Charlie - Deep, Confident, Energetic | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/felipe_3_charlie-deep-confident-energet.mp3 | `IKne3meq5aSn9XLyUdCD` | cuenta · australian · young | sí |
+| Sindy | 1 · Corinna Core - Grounding & Honest | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/sindy_1_corinna-core-grounding-honest.mp3 | `gVOibprogMfmHVVyo5r6` | biblioteca · standard · middle_aged | sí |
+| Sindy | 2 · Elowen - Elf | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/sindy_2_elowen-elf.mp3 | `3bMMFnv44fDwVPsFtKwZ` | biblioteca · british · young | sí |
+| Sindy | 3 · Jade - Edgy and Nonchalant | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/sindy_3_jade-edgy-and-nonchalant.mp3 | `FCYF8vBfwu11whOhvb94` | biblioteca · american · middle_aged | sí |
+| Jambo (el Pintas) | 1 · Gaspar - Raspy, Grumpy Spanish Man | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/jambo_1_gaspar-raspy-grumpy-spanish-ma.mp3 | `nMvZRihyU408YNgNXHuX` | biblioteca · peninsular · old | sí |
+| Jambo (el Pintas) | 2 · Helmut - Clear, Warm and Powerful | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/jambo_2_helmut-clear-warm-and-powerful.mp3 | `sAGvECw4aXyojkGBisG4` | biblioteca · andalusian · middle_aged | sí |
+| Jambo (el Pintas) | 3 · Marcos Peralta - Andalusian Spanish | https://github.com/Deisputnik/neogestlab-redes/releases/download/audicion-eleven/jambo_3_marcos-peralta-andalusian-span.mp3 | `dncccyXjHgbGwM56DeeS` | biblioteca · andalusian · middle_aged | sí |
+
+Réplicas de prueba (la misma para las tres candidatas de cada personaje; texto exacto enviado al TTS entre comillas):
+
+- **Rosa** · cola/562_jambo_termostato_grados_congelados (Rosa, enfado) · «No me consta ningún radiador. Y si existe, es una herencia recibida.»
+- **Felipe** · cola/562_jambo_termostato_grados_congelados (Felipe, chulea) · «Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.»
+- **Sindy** · cola/562_jambo_termostato_grados_congelados (Sindy, ironía) · «Yo ya no tirito, Felipe: vibro. Me llaman al móvil y ni lo noto.»
+- **Jambo (el Pintas)** · cola/569_jambo_baliza_v16_coche (el Pintas, susurra) · «Vendo balizaz, colegaa. Cuarenta tengoo. Dame algo, por miz hijooz.» (ceceo y alargue solo en el texto del TTS; el guion dice «Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.»)
+
+Generada el 04/12/2026 17:57 UTC · caracteres gastados: 807 · saldo del ciclo antes: 22298 (api) · después: 22190 (api).
+Voces vistas: 25 en la cuenta, 1157 en la biblioteca, 949 de español de España. Las candidatas de la biblioteca se han AÑADIDO a la cuenta (no gasta créditos) con el nombre `audicion-<personaje>-<voz>`; las que el dueño no elija se pueden quitar desde «Mis voces».
 <!-- /TABLA -->
 
 ## Diseño del respaldo ElevenLabs (NO implementado; para cuando el dueño elija las voces)
