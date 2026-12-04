@@ -1,22 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 09:05 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 10:08 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 3.4 | ninguna |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | 4.2 | ninguna |
-| 567_jambo_decimo_loteria_compartido | sin_nota | Calidad | 11.4 | R2 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 23.4 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 25.4 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 26.6 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 28.4 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 30.4 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 33.6 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 35.4 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 50.6 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 52.4 | ESPERA |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 54.4 | R7 |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 2.4 | ninguna |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | 3.2 | ninguna |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 22.4 | ninguna |
+| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 24.4 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 25.5 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 27.4 | ESPERA |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 29.4 | ESPERA |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 32.5 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 34.4 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 49.5 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 51.4 | ESPERA |
+| 568_jambo_menu_cena_suplementos | espera_voz | Cuota | 53.4 | ESPERA |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -49,8 +48,8 @@
 - 2026-12-04T08:59:56Z · 568_jambo_menu_cena_suplementos · 2026-12-04T16:30:00+01:00 -> 2026-12-06T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 38 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 18 (no sirve 1 voces), clave 3: 20 (no sirve 1 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 37 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 0, clave 2: 17 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 8 (24.0 peticiones); fuera de capacidad a su hora: ninguno
 
@@ -59,6 +58,9 @@
 - 554_jambo_grupo_whatsapp_vecinos · gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-01T08:30:12+00:00
 - 559_jambo_wifi_vecino · gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-02T10:11:42+00:00
 - 560_jambo_paquete_firmado_portal · gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T08:43:13+00:00
+- 561_jambo_ropa_tenida_lavadora · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T09:04:27+00:00
+- 562_jambo_termostato_grados_congelados · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T09:04:29+00:00
+- 568_jambo_menu_cena_suplementos · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T09:04:24+00:00
 
 ## Sin solución automática
 - (ninguna)
