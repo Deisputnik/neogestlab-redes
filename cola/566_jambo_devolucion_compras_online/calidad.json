@@ -1,12 +1,12 @@
 {
   "aprobado": false,
-  "nota": 83,
-  "motivos": [
-    "Voz ininteligible en dos frases clave del guion (control_audio.json marca bloqueo real, no jerga): (1) el gancho de Rosa '¡Me cobran la chaqueta del pedido!' se pronuncia como 'del bebedo', irreconocible y sin sentido; esto rompe la comprensión del conflicto inicial. (2) El gag de Sindy '¡Esa prenda apesta a perfume barato!' se pronuncia como 'Plaza vista, pero fume barato', ininteligible y sin relación con el chiste escrito (el tufo incriminatorio del abrigo usado). No son casos de 'illo/pa/tacos que Whisper no transcribe': son palabras centrales del gancho y de un golpe de humor que han salido mal dichas/renderizadas.",
-    "Esto corresponde al bloqueo de 'voz ininteligible' del estándar y a H5 (v9): 'faster-whisper no coincide con el guion, palabras mal pronunciadas'. El resto del episodio (formato 1080x1920/47s, -14.04 LUFS, pico -1.42 dB, apertura en frío con titulo_fijo, cierre sin plano de casa, marca/isotipo 2026 correcto, V1-V7 completos, texto del post con estructura de 3 líneas y cierre fijo) está correcto y no se vuelve a objetar."
-  ],
-  "como_arreglarlo": "CREADOR: regenerar solo el audio de las dos frases afectadas (gancho de Rosa en la escena 1 y el gag de Sindy 'Esa prenda apesta a perfume barato' en la escena 6) con voz_disenada, y volver a renderizar/montar el episodio con herramientas/montar_episodio.py para sustituir esos clips de voz; no hace falta tocar el guion ni el resto del vídeo. Verificar después con control_audio.py que la transcripción coincide antes de reenviar a Calidad.",
-  "fecha": "2026-12-04T08:52:04Z",
+  "nota": 93,
+  "comentario": "Episodio 566 (v7, cap. 11 \"Regalo invisible, deuda visible\") cumple formato vigente: 1080x1920, 47s (45-70s OK), -14.04 LUFS, pico -1.42 dB, sin silencios largos. Apertura en frío correcta: primer fotograma es la escena del lío con título \"CUANDO COMPRAS ONLINE Y SE PASA EL PLAZO\" (6 palabras). Cierre sin plano de casa: remate de Neo (\"Rosa Melano, el plazo legal de catorce días venció ayer... Sin datos suficientes\") seguido de tarjeta de marca 3s con logo 2026 completo (coincide con la referencia oficial), \"By Neogest Lab\" y el cierre \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\". Bloqueos V1-V7 verificados: caso real cr10 anonimizado sin marcas/nombres reales; pregunta existencial completa con respuesta fija de Neo; cada gag con por_que_hace_gracia razonado; una sola escena marcada con risa (índice 5, giro de Felipe), dentro del rango 1-3; titulo_capitulo, capitulo, comentario_fijado y avance_siguiente presentes; coletilla de Jambo correcta (\"Dame algo, por mis hijos\"), Jambo no nombrado en voz, sin sustancias ni política; gancho_favorito presente. Registro de habla: Felipe y Sindy vulgares/choni, Neo culto y seco. Texto del post con la estructura de 3 líneas (situación, destinatario, pregunta con respuesta en una palabra), cierre fijo correcto, 3 hashtags, sin \"moraleja\" ni embudo. Motor de voz voz_disenada + voz_neo elevenlabs, conforme a la orden vigente.",
+  "motivos": [],
+  "fecha": "2026-12-04T08:49:15Z",
   "revisor": "Calidad (API)",
-  "render": "2026-12-04T08:49:56+00:00"
+  "aprobado_anterior": true,
+  "nota_anterior": 93,
+  "caducado": "2026-12-04T08:52:42+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-04T08:52:42+00:00"
 }
