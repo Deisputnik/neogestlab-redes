@@ -1,0 +1,13 @@
+{
+  "aprobado": false,
+  "nota": 70,
+  "motivos": [
+    "La pieza no acaba en el remate de Neo ni en la enseñanza: el rango de recorte.escenas [3,6] son cuatro gags (Felipe, Sindy, Rosa, Felipe) y el vídeo corta directo a la tarjeta de marca justo después de que Felipe diga 'la broca entra en el tabique como mantequilla pura'. Incumple la regla explícita: 'el vídeo ACABA EN EL REMATE de Neo (o en la enseñanza), no en un continuará ni en un principio sin final'.",
+    "La pieza no se vale sola: quien no ha visto el episodio no entiende qué se está discutiendo (no se explica el conflicto del taladro ni quién tiene razón) y no hay ningún dato o golpe que cierre el chiste; se queda en mitad del lío sin resolución.",
+    "El propio post.json._nota_creador ya señala este mismo problema (golpe sacado de contexto) y dice que falta re-renderizar moviendo el rango de recorte.escenas para incluir contexto previo y, sobre todo, el remate; confirma que la pieza sigue pendiente de vídeo."
+  ],
+  "como_arreglarlo": "CREADOR/edición de vídeo (no arreglable solo con texto): hay que volver a generar recorte.json y el mp4 con herramientas/recortes.py eligiendo un rango de escenas que SÍ incluya el remate de Neo (y la enseñanza si cabe) del episodio 564, siguiendo el orden gancho → golpe del giro → remate de Neo. El tramo actual (escenas 3-6, todas gags sin Neo) no cierra la pieza. Revisar también que la escena elegida como gancho tenga sentido con la que se use de golpe/giro para que el lío se entienda sin ver el episodio completo.",
+  "fecha": "2026-12-04T17:09:51Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-04T13:38:13+00:00"
+}

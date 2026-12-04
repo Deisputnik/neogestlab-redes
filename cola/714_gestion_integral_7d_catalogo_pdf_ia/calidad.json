@@ -1,12 +1,12 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Promo de app \"Gestión Integral 7D\" con gancho de dolor cumpliendo el estándar v8 (B1-B6): gancho de 8 palabras, concreto, legible desde el fotograma 0 y oído en el primer segundo (\"El catálogo nuevo llegó en PDF. Otra vez.\"), sin vender ni nombrar la app. Estructura ANTES (copiar catálogo a mano, \"como un monje copista\") / DESPUÉS (importación con IA desde Excel, CSV, PDF o imagen) / beneficio concreto (presupuesto en la misma visita, respaldado por la pieza 701 ya publicada). Función citada en hechos_verificados.json de la app. Frase de envío (\"Mándaselo a ese autónomo...\") y comentario fijado con pregunta de cifra cumplen B3. Técnica: 1080x1920, 27.3 s (dentro de 25-45 s), -14.78 LUFS y pico -1.09 dB correctos, silencios de 0.73 s y 0.53 s por debajo del máximo de 1.5 s para promos. Voz ElevenLabs como exige la orden del 23/11 para apps. Cierre con el logo oficial 2026 completo, \"By Neogest Lab\" y \"Enlace en el perfil\", sin URL en pantalla, coincide con la referencia válida. Texto del post con las 3 líneas exigidas (situación, destinatario, pregunta con cifra), cierre fijo de prueba gratuita, aviso de voz IA y 5 hashtags. No suena a anuncio ni a IA: lenguaje natural, sin muletillas prohibidas, recurso humorístico propio (\"monje copista\").",
-  "motivos": [],
-  "fecha": "2026-12-04T14:38:40Z",
+  "nota": 82,
+  "motivos": [
+    "Bloqueo 11 (isotipo obligatorio): en ningún fotograma inspeccionado (t=0.3s, 6.83s, 13.67s, 20.5s, y los de cierre t=23.33s, 26.13s, 27.08s) aparece el isotipo «N» de circuitos del kit 2026, ni como insignia pequeña arriba a la derecha en los planos del cuerpo ni como tarjeta de cierre. Solo hay texto plano «By Neogest Lab» en la esquina inferior derecha, sin el logo gráfico. Comparado con la referencia oficial (logo_neogest_lab_oficial.png), la pieza no lleva ni el isotipo solo ni el conjunto completo (N + rótulo + lema): no cumple ninguna de las dos formas válidas.",
+    "Mismo motivo de rechazo ya registrado en la pieza 709 (lecciones_calidad.md): falta el isotipo en todos los fotogramas, incluidos los de cierre."
+  ],
+  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o con el rótulo NEOGESTLAB + lema) como insignia pequeña arriba a la derecha en todos los planos y en la tarjeta de cierre final, usando el asset equipo/perfil_kit/logo_neogest_lab_oficial.png en el render (build.mjs / plantilla de marca). No hace falta tocar guion, voz ni texto del post: el resto de la pieza (gancho, estructura ANTES/DESPUÉS, función verificada, audio, texto del post) ya cumple el estándar.",
+  "fecha": "2026-12-04T17:09:53Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-04T16:10:07+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T16:10:07+00:00"
+  "render": "2026-12-04T16:10:07+00:00"
 }
