@@ -1,47 +1,8 @@
 {
- "hora_utc": "2026-12-04 14:32 UTC",
+ "hora_utc": "2026-12-04 14:33 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-04T14:32:53Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "711_patinete_al_dia_demo",
-    "713_gestion_integral_7d_domingo_facturas",
-    "714_gestion_integral_7d_catalogo_pdf_ia",
-    "715_factura7d_verifactu_retencion_a_ojo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-04T14:32:53Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "566_jambo_devolucion_compras_online"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-04T14:32:53Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "546_jambo_devolucion_paquete_ropa",
-    "554_jambo_grupo_whatsapp_vecinos",
-    "559_jambo_wifi_vecino",
-    "560_jambo_paquete_firmado_portal",
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro",
-    "568_jambo_menu_cena_suplementos",
-    "569_jambo_baliza_v16_coche"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 14 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R2 calidad_api.yml: no se lanza (la última se lanzó hace 22 min (mínimo 25))"
@@ -160,7 +121,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 3,
-   "horas_para_salir": -2.0,
+   "horas_para_salir": -2.1,
    "motivo": "renderizada hace 22.4 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -178,7 +139,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.0,
+   "horas_para_salir": 17.9,
    "motivo": "renderizada hace 20.4 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -187,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 20.0,
-   "motivo": "renderizada hace 19.8 h sin calidad.json vigente",
+   "horas_para_salir": 19.9,
+   "motivo": "renderizada hace 19.9 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -205,7 +166,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 23.0,
+   "horas_para_salir": 22.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -214,7 +175,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 24.0,
+   "horas_para_salir": 23.9,
    "motivo": "Golpe sacado de contexto: el recorte arranca con Felipe diciendo «¡Con todo el respeto: no!» sin que se vea ni se lea qu",
    "regla": "ninguna"
   },
@@ -223,7 +184,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 25.0,
+   "horas_para_salir": 24.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -250,7 +211,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 30.0,
+   "horas_para_salir": 29.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -277,7 +238,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.0,
+   "horas_para_salir": 46.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -286,7 +247,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.0,
+   "horas_para_salir": 48.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
