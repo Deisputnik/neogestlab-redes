@@ -1,34 +1,14 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Técnica correcta (1080x1920, 53.4s, -14.24 LUFS, pico -1.44dB, sin silencios largos). Apertura en frío con título en el fotograma 0, casa por fuera tras el primer golpe, cierre con remate de Neo y tarjeta de marca sin plano de casa. Marca (insignia N de circuitos y tarjeta de cierre) coincide con el logo oficial 2026. Voces en voz_eleven, válido. Texto del post cumple estructura de 3 líneas, cierre de prueba gratuita, hashtags y sin moraleja ni embudo. Guion anterior al corte v7/v8: no se exige caso real, pregunta existencial ni risas marcadas; V8 solo resta por gancho algo flojo y remate de Neo correcto que sí deja a Rosa en evidencia con dato en tres tiempos (4€ reembolso vs 9€ envío).",
+  "comentario": "Técnica correcta: 1080x1920, 53.4s, -14.24 LUFS, pico -1.44dB, sin silencios largos. Apertura en frío con título en el fotograma 0 (CUANDO EL CHOLLO DE INTERNET LLEGA EN TALLA BEBÉ), casa por fuera tras el primer golpe (t≈13s, cumple el orden vigente de apertura en frío), cierre con remate de Neo seguido de tarjeta de marca, sin plano de casa al final. Marca: insignia N de circuitos presente en todos los fotogramas y tarjeta de cierre coincide con el logo oficial 2026 de referencia (recuadro oscuro, N de circuitos, NEOGESTLAB, lema, By Neogest Lab, Enlace en el perfil / botones de prueba gratuita). Voces en voz_eleven, válido según orden del 23/11. El bloqueo de control_audio.json ('faltan eme, sobran M') es Whisper transcribiendo la letra 'M' dicha en voz como el carácter 'm': no es un error real de pronunciación ni de contenido, la transcripción completa coincide en sentido con el guion; se trata igual que la jerga que Whisper no entiende. Texto del post cumple la estructura de 3 líneas (situación con colectivo / a quién mandarlo / pregunta que se contesta con una palabra), cierre de prueba gratuita, 3 hashtags, sin 'moraleja' ni embudo prohibido. Guion anterior al corte v7/v8 (generado 28/11): no se exige caso real, pregunta existencial, risas marcadas ni coletillas por personaje; V8 solo resta nota. Hay al menos cuatro golpes con mecanismo claro (lógica absurda de Felipe, comparación imposible de Sindy, giro de revelación literal, remate de Neo en tres tiempos con dato que deja a Rosa en evidencia), y el gancho, aunque es más alarde que pregunta con dinero/culpa/plazo, genera curiosidad suficiente; se resta solo un punto por ello, sin bajar de 90.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Un abrigo de plumas por cuatro euros!') es una presunción/alarde, no una acusación con dinero/culpa/plazo que plantee una pregunta clara que solo se resuelva al final; genera cierta curiosidad por el precio bajo pero no es el gancho de 4-7 palabras con tensión que pide el manual. Al ser guion anterior al corte v8, esto solo resta nota, no bloquea."
+    "por_que": "La primera frase ('¡Un abrigo de plumas por cuatro euros!') es un alarde/presunción de Rosa, no una acusación o misterio con dinero/culpa/plazo en 4-7 palabras que plantee una pregunta que solo se resuelve al final; genera algo de curiosidad por el precio bajo pero no cumple estrictamente la fórmula del gancho del manual v8. Al ser guion anterior al corte v8 esto solo resta nota (no bloquea), y aquí se descuenta mínimamente porque el resto de la pieza compensa con remate y golpes sólidos."
   },
-  "risas_detectadas": [
-    {
-      "frase": "Yo de tallas entiendo: eso es una eme. De muñeco, pero eme.",
-      "mecanismo": "lógica absurda defendida en serio (Felipe aplica criterio de experto a un disparate)"
-    },
-    {
-      "frase": "Eso no es un abrigo: es una manopla con cremallera.",
-      "mecanismo": "comparación imposible / literalidad exagerada"
-    },
-    {
-      "frase": "¡Hostia! La etiqueta: «Abrigo para perro pequeño». ¡Con capucha para las orejas!",
-      "mecanismo": "giro cómico por revelación literal inesperada"
-    },
-    {
-      "frase": "Dato: Rosa eligió la talla por el precio. Reembolso: cuatro euros. El envío de vuelta cuesta nueve.",
-      "mecanismo": "remate de Neo con dato en tres tiempos que deja a Rosa en evidencia"
-    }
-  ],
   "motivos": [],
-  "fecha": "2026-12-04T19:54:08Z",
+  "risas_detectadas": [],
+  "fecha": "2026-12-04T20:13:11Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-04T20:10:33+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T20:10:33+00:00"
+  "render": "2026-12-04T20:10:33+00:00"
 }
