@@ -183,6 +183,10 @@ ENCUADRES_CASA = [
     [{"t": 0.0, "x": 0.5, "y": 0.5, "zoom": 1.0}, {"t": 1.2, "x": 0.5, "y": 0.46, "zoom": 1.2, "move": 1.2}],      # empuje suave al centro
 ]
 
+# Cara dibujada según la emoción del guion (solo si la escena no trae acción `a` para ese personaje). Neo no cambia: siempre impasible.
+EMO_CARA = {"grita": "enfadado", "enfado": "enfadado", "sorpresa": "sorprendido", "miedo": "sorprendido", "chulea": "chulo", "ironia": "chulo", "cansado": "cansado", "llora": "triste", "rie": "feliz"}
+EMO_CARA_OYE = {"grita": "sorprendido", "enfado": "sorprendido", "sorpresa": "sorprendido", "miedo": "sorprendido", "chulea": "cansado", "ironia": "cansado", "llora": "sorprendido"}
+
 def _es_plano_casa(sc):
     """Plano de la casa por fuera: sin voz ni personajes y con el vídeo de la intro o el set «casa» (misma regla que chapterOf en engine.js)."""
     bg = sc.get("background") or {}
@@ -287,6 +291,10 @@ async def main():
             cast = []
             for w in p[:2]:
                 ex = EXPR.get((e.get("a") or {}).get(w, "habla"), "neutral")
+                # 04/12/2026 (orden del dueño: «dibujos más graciosos»): los guiones nuevos no traen `a` y todo el reparto salía con cara
+                # neutra. Sin acción propia, la cara sale de la emoción de la escena: la de quien habla y la reacción de quien escucha.
+                if ex == "neutral" and not (e.get("a") or {}).get(w):
+                    ex = "neutral" if w == "neo" else (EMO_CARA if w == e["h"] else EMO_CARA_OYE).get(str(e.get("emo") or "").lower(), "neutral")
                 if e["e"] == "remate": ex = "chulo" if w == e["h"] else "sorprendido"
                 entry = {"who": w, "x": xs[w], "expr": ex}
                 if w in merch: entry["merch"] = True   # 27/11/2026: camiseta con «NEOGEST LAB» (opcional; el estudio la dibuja solo en humanos)
@@ -306,9 +314,16 @@ async def main():
             if pl in PLANOS and (e["h"] is None or e["h"] in [c["who"] for c in cast]): sc["shot"] = pl
             if e.get("sello"): sc["texts"].append({"id": uid(), "text": e["sello"], "style": "badge", "anim": "pop", "start": 0.4, "y": 0.3, "sfx": "impacto"})
             if e.get("risa") is True: e = {**e, "risas": True}   # 30/11/2026 (v7): `risa:true` marca el golpe que de verdad remata; el motor solo suena en las escenas marcadas
+            sc["golpe"] = e["e"]   # 04/12/2026: tipo de golpe → intensidad de la risa (remate > giro > resto) y reacción dibujada
+            if e.get("emo"): sc["emo"] = str(e["emo"]).lower()   # la emoción del guion gobierna la reacción exagerada (animacion.js reaccion)
             if any("risa" in x for x in ep["escenas"]): sc["risa"] = e.get("risa") is True   # con `risa` en alguna escena el motor solo suena en las marcadas (render/estudio engine.js)
             if e.get("risas"):   # 28/11/2026: la risa entra al TERMINAR la réplica (antes al 55 % y tapaba el remate: «el Neo» no se oía en 530/535)
-                sc["texts"].append({"id": uid(), "text": "😂", "style": "badge", "anim": "pop", "start": dur + 0.05, "y": 0.08, "sfx": "risas"}); sc["duration"] = max(sc["duration"], dur + 0.9)
+                sc["texts"].append({"id": uid(), "text": "😂", "style": "badge", "anim": "pop", "start": dur + 0.05, "y": 0.08, "sfx": "risas"})
+                # 04/12/2026: la risa necesita sitio para sonar a público (entra 150-300 ms tras la última palabra y se apaga al llegar la voz siguiente):
+                # antes 0,9 s para todo; ahora más cuanto más fuerte es el golpe. En las escenas de Neo (durationAuto) el hueco va en `pad`.
+                cola_risa = {"remate": 1.7, "giro": 1.4}.get(e["e"], 1.25)
+                sc["duration"] = max(sc["duration"], dur + cola_risa)
+                if sc.get("durationAuto"): sc["pad"] = max(sc.get("pad", 0.3), cola_risa)
             scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).
@@ -319,7 +334,7 @@ async def main():
         if scenes:
             scenes[0]["transition"] = "none"
             if titulo:
-                scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18})
+                scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18, "inmediato": True})   # inmediato: legible ya en el fotograma 0 (segundo cero)
             # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
             # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.

@@ -1,8 +1,8 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
-import { formaBoca, formaDeApertura, risaSilenciada } from "./animacion.js";
-import { drawCharacter, drawSet, drawForeground, drawNombreTag } from "./characters";
+import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
+import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion } from "./characters";
 import { voiceEnvelope } from "./audio";
 
 export const FORMATS = { "9:16": [1080, 1920], "16:9": [1920, 1080], "1:1": [1080, 1080] };
@@ -211,7 +211,7 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
   if (lt < start || lt > end) return;
   const local = lt - start;
   const inDur = 0.45;
-  const pIn = clamp(local / inDur);
+  const pIn = clamp(local / inDur + (item.inmediato ? 0.5 : 0)); // inmediato (04/12/2026): el título del gancho ya se lee en el fotograma 0
   const pOut = clamp((end - lt) / 0.25);
   const base = Math.min(W, H);
   const size = Math.round(base * st.size * (item.scale || 1) * (W > H ? 0.9 : 1));
@@ -795,14 +795,21 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   const forma = mouthForma(scene, lt);
   const talk = talkLevel(scene, lt);
   const introChars = [];
+  const txRisa = scene.risa === true || !Object.prototype.hasOwnProperty.call(scene, "risa") ? (scene.texts || []).find((x) => x.sfx === "risas") : null;
+  const tRisa = txRisa ? Number(txRisa.start || 0) : null;   // instante en que entra la risa: desde ahí, mirada a cámara
   chars.forEach((c, i) => {
     const isSpk = c.who === speakerId;
     const enter = c.enter === false ? 1 : backOut(clamp(lt / 0.45));
     const look = isSpk ? (chars.length > 1 ? Math.sign((chars.find((o) => o.who !== c.who)?.x ?? 0.5) - (c.x ?? 0.5)) * 0.6 : 0) : speaker ? Math.sign(speaker.x - (c.x ?? 0.5)) : 0;
+    // 04/12/2026: reacción exagerada en los golpes (animacion.js reaccion): aditiva y gobernada por emo/golpe/risa del guion
+    const cx0 = (c.x ?? 0.5) * W, cy0 = feetY + (index === 0 || c.enter ? (1 - enter) * ch * (index === 0 && !c.enter ? 0.2 : 0.6) : 0), chh = ch * (c.scale || 1);
+    const R = reaccion({ emo: scene.emo, golpe: scene.golpe, risa: scene.risa === true, expr: c.expr, habla: isSpk, hayHablante: !!speaker, lt, t: absT, tRisa, vozIni: scene.voice?.offset ?? 0.25, seed: i + 1 });
+    ctx.save();
+    if (R.sx !== 1 || R.sy !== 1 || R.dx || R.dy) { ctx.translate(cx0 + R.dx * chh, cy0 + R.dy * chh); ctx.scale(R.sx, R.sy); ctx.translate(-cx0, -cy0); }
     drawCharacter(ctx, c.who, {
-      x: (c.x ?? 0.5) * W,
-      y: feetY + (index === 0 || c.enter ? (1 - enter) * ch * 0.6 : 0),
-      h: ch * (c.scale || 1),
+      x: cx0,
+      y: cy0,
+      h: chh,
       expr: c.expr || "neutral",
       open: isSpk ? open : 0,
       talking: isSpk && open > 0.05,
@@ -811,9 +818,11 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
       t: absT,
       flip: c.flip ?? ((c.x ?? 0.5) > 0.5),
       seed: i + 1,
-      lookX: look,
+      lookX: look * (1 - R.cam),
       merch: c.merch,
     });
+    drawReaccion(ctx, c.who, { x: cx0, y: cy0, h: chh, flip: c.flip ?? ((c.x ?? 0.5) > 0.5), t: absT, gota: R.gota, ira: R.ira, susto: R.susto });
+    ctx.restore();
     if (c.intro) introChars.push(c);
   });
   drawForeground(ctx, bg.set || "oficina", W, H);

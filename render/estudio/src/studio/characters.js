@@ -485,6 +485,42 @@ export function drawCharacter(ctx, who, o) {
   ctx.restore();
 }
 
+// ---------- marcas de reacción sobre el personaje (04/12/2026): gota de sudor, vena de enfado y rayas de susto ----------
+// Se pintan ENCIMA del personaje ya dibujado (no cambian su diseño). Solo humanos: Neo sigue impasible, que es su gracia.
+export function drawReaccion(ctx, who, o) {
+  const c = CHARACTERS[who];
+  if (!c || c.kind !== "human" || !(o.gota > 0 || o.ira > 0 || o.susto > 0)) return;
+  const h = o.h, lado = o.flip ? -1 : 1, t = o.t || 0;
+  const cx = o.x, cy = o.y - h * 0.755, R = h * 0.145;      // centro y radio aproximados de la cabeza
+  ctx.save();
+  ctx.lineJoin = "round"; ctx.lineCap = "round";
+  if (o.gota > 0) {                                           // gota de sudor: resbala por la sien del lado contrario a la mirada
+    const g = Math.min(1, o.gota), gx = cx - lado * R * 1.02, gy = cy - R * 0.55 + g * R * 0.9, r = h * 0.03;
+    ctx.globalAlpha = Math.min(1, g * 8);
+    ctx.beginPath(); ctx.moveTo(gx, gy - r * 1.9); ctx.bezierCurveTo(gx + r * 1.25, gy - r * 0.2, gx + r, gy + r, gx, gy + r); ctx.bezierCurveTo(gx - r, gy + r, gx - r * 1.25, gy - r * 0.2, gx, gy - r * 1.9); ctx.closePath();
+    ctx.fillStyle = "#8fd3ff"; ctx.fill(); ctx.lineWidth = h * 0.006; ctx.strokeStyle = "#1c3550"; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(gx - r * 0.3, gy + r * 0.15, r * 0.22, r * 0.4, 0.3, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.fill();
+  }
+  if (o.ira > 0) {                                            // vena de enfado (marca de cómic) que late
+    const k = o.ira * (1 + 0.14 * Math.sin(t * 16)), r = h * 0.042 * k, vx = cx + lado * R * 0.95, vy = cy - R * 1.0;
+    ctx.globalAlpha = Math.min(1, o.ira);
+    ctx.strokeStyle = "#1a0606"; ctx.lineWidth = h * 0.022 * k;
+    const trazo = () => { for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2 + 0.25; ctx.beginPath(); ctx.arc(vx + Math.cos(a) * r * 1.3, vy + Math.sin(a) * r * 1.3, r, a + Math.PI * 0.72, a + Math.PI * 1.28); ctx.stroke(); } };
+    trazo(); ctx.strokeStyle = "#ff2d2d"; ctx.lineWidth = h * 0.012 * k; trazo();
+  }
+  if (o.susto > 0) {                                          // rayas de susto que saltan sobre la cabeza
+    ctx.globalAlpha = Math.min(1, o.susto);
+    const sal = 1 + 0.25 * (1 - Math.min(1, o.susto));
+    for (let i = -1; i <= 1; i++) {
+      const a = -Math.PI / 2 + i * 0.5, r0 = R * 1.28 * sal, r1 = R * (i ? 1.6 : 1.75) * sal;
+      const x0 = cx + Math.cos(a) * r0, y0 = cy + Math.sin(a) * r0, x1 = cx + Math.cos(a) * r1, y1 = cy + Math.sin(a) * r1;
+      ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.strokeStyle = "#141414"; ctx.lineWidth = h * 0.024; ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.strokeStyle = "#ffe14a"; ctx.lineWidth = h * 0.012; ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
 // ---------- etiqueta de nombre completo (aparece brevemente al entrar el personaje) ----------
 export const NOMBRES_COMPLETOS = {
   rosa: "Rosa Melano", felipe: "Felipe Lotas", sindy: "Sindy Entes", neo: "Neo",

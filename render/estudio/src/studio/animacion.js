@@ -176,3 +176,86 @@ export function geometriaPiernas({ human = true, hipY = -36, pieY = -3 } = {}) {
     return { s, hx: s * hx, hy: hipY, kx, ky, fx: s * fx, fy: pieY, shoeRot: s * 0.16 };
   });
 }
+
+/**
+ * Risas de público (04/12/2026, orden del dueño: «más risas reales y no impostadas»). Lógica pura, determinista por episodio y escena.
+ * Solo hay UNA grabación de risas (library.js SFX.risas): la variedad sale de «tomas» virtuales (tramo distinto de la grabación +
+ * ligera variación de velocidad/tono) y de una segunda capa desfasada, como un público de verdad en el que nadie ríe igual dos veces.
+ *  - toma: nunca la misma dos veces seguidas (prev = toma de la risa anterior).
+ *  - intensidad según el golpe: remate > giro > golpe (volumen, duración y nº de capas).
+ *  - entrada 150-300 ms DESPUÉS de la última palabra (finVoz), con ataque suave (la risa crece, no salta).
+ *  - si la voz siguiente (sigVoz) llega antes de que acabe, baja a un 15 % justo antes y se apaga del todo 0,45 s después.
+ *  - siempre por debajo de la voz: remate −5 dB, giro −7,5 dB y golpe −10 dB respecto a la voz medida de esa escena.
+ */
+// [inicio como fracción de la grabación, velocidad]. La grabación (3,97 s) trae 0,2 s de silencio y sube hasta ~0,9 s: todas las tomas
+// arrancan ya dentro de la carcajada (0,22-1,25 s) para que la risa se oiga justo cuando toca y no medio segundo tarde.
+export const TOMAS_RISA = [[0.055, 1], [0.155, 0.94], [0.25, 1.06], [0.105, 0.9], [0.315, 1.1], [0.2, 1.03]];
+// db = cuántos dB por DEBAJO de la voz de esa escena suena la risa (audio.js mide la voz y la risa y ajusta); g = ganancia de respaldo si no se puede medir.
+export const INTENSIDAD_RISA = { remate: { db: -5, g: 0.16, largo: 2.6, capas: 2 }, giro: { db: -7.5, g: 0.12, largo: 1.9, capas: 2 }, golpe: { db: -10, g: 0.09, largo: 1.3, capas: 1 } };
+export function semillaRisa(txt) { let h = 2166136261; for (const ch of String(txt)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) / 4294967296; }
+export function planRisa({ semilla = "", tipo = "golpe", finVoz = 0, sigVoz = Infinity, durBuf = 4, prev = -1, total = Infinity } = {}) {
+  const r = (k) => semillaRisa(semilla + "|" + k);
+  const I = INTENSIDAD_RISA[tipo] || INTENSIDAD_RISA.golpe;
+  let toma = Math.floor(r("toma") * TOMAS_RISA.length) % TOMAS_RISA.length;
+  if (toma === prev) toma = (toma + 1 + Math.floor(r("otra") * (TOMAS_RISA.length - 1))) % TOMAS_RISA.length;
+  const at = finVoz + 0.15 + r("entrada") * 0.15;                                  // 150-300 ms tras la última palabra
+  const g = I.g * (0.9 + r("vol") * 0.2);
+  const capas = [];
+  for (let k = 0; k < I.capas; k++) {
+    const [f, v] = TOMAS_RISA[(toma + k * 2) % TOMAS_RISA.length];
+    const rate = v * (0.985 + r("rate" + k) * 0.03);
+    const offset = Math.max(0, Math.min(f * durBuf, durBuf - 0.6));
+    capas.push({ offset, rate, g: k ? g * 0.5 : g, retraso: k ? 0.05 + r("ret" + k) * 0.07 : 0, pan: k ? (r("pan" + k) < 0.5 ? -0.35 : 0.35) : (r("pan0") - 0.5) * 0.3 });
+  }
+  const disponible = Math.max(0.5, (durBuf - capas[0].offset) / capas[0].rate);
+  const fin = Math.min(at + Math.min(I.largo, disponible), total);
+  const ataque = tipo === "remate" ? 0.05 : 0.11;
+  // envolvente [tiempo absoluto, nivel 0..1]; la cola siempre funde a 0
+  const env = [[at, 0], [at + ataque, 1]];
+  if (sigVoz > at && sigVoz < fin) {                                               // ducking: la voz siguiente manda
+    const bajada = Math.max(at + ataque, sigVoz - 0.12);
+    env.push([bajada, 1], [Math.max(bajada + 0.02, sigVoz - 0.01), 0.15], [Math.min(fin, sigVoz + 0.45), 0]);
+  } else {
+    const cola = Math.min(0.7, (fin - at) * 0.45);
+    env.push([Math.max(at + ataque, fin - cola), 1], [fin, 0]);
+  }
+  return { toma, at, fin: env[env.length - 1][0], g, db: I.db + (r("vol") - 0.5) * 1.5, capas, env };
+}
+
+/**
+ * Reacciones exageradas en los golpes (04/12/2026, orden del dueño: «dibujos más graciosos»). ADITIVO: solo transforma y añade
+ * marcas encima del personaje ya dibujado; sin los campos del guion (emo, golpe, risa) devuelve la reacción nula y todo sale como antes.
+ *  - quien GRITA o se enfada: «squash» de anticipación + estirón al arrancar la frase, temblor breve y vena de enfado.
+ *  - SORPRESA (o quien escucha un grito): saltito y rayas de susto sobre la cabeza.
+ *  - quien susurra/ruega/miente, o escucha el remate: gota de sudor que resbala por la sien.
+ *  - tras el golpe con risa (tRisa = cuando entra la risa): mirada a cámara de todos (cam 0..1) y gota en quien escucha.
+ * Devuelve { sx, sy, dx, dy, cam, gota, ira, susto } (dx/dy en fracción de la altura del personaje; gota/ira/susto 0..1).
+ */
+const EMO_GRITO = new Set(["grita", "enfado", "enfadado", "indignada", "indignado", "bronca"]);
+const EMO_SUSTO = new Set(["sorpresa", "susto", "asustado", "asustada", "panico", "pánico"]);
+const EMO_SUDOR = new Set(["susurra", "ruega", "nervioso", "nerviosa", "miente", "excusa", "duda", "verguenza", "vergüenza"]);
+export const REACCION_NULA = Object.freeze({ sx: 1, sy: 1, dx: 0, dy: 0, cam: 0, gota: 0, ira: 0, susto: 0 });
+export function reaccion({ emo = "", golpe = "", risa = false, expr = "neutral", habla = false, hayHablante = false, lt = 0, t = 0, tRisa = null, vozIni = 0.25, seed = 1 } = {}) {
+  const c01 = (x) => Math.min(1, Math.max(0, x));
+  const r = { ...REACCION_NULA };
+  const k = lt - vozIni;                                     // segundos desde que arranca la frase
+  const grito = EMO_GRITO.has(emo), sustoEmo = EMO_SUSTO.has(emo), sudor = EMO_SUDOR.has(emo);
+  if (habla && grito && k > 0) {
+    if (k < 0.42) { const w = k / 0.42; const o = Math.sin(2 * Math.PI * w) * (1 - 0.45 * w); r.sy = 1 - 0.085 * o; r.sx = 1 + 0.06 * o; }
+    if (k < 0.9) r.dx = Math.sin(t * 46 + seed) * 0.0045 * (1 - k / 0.9);
+    r.ira = c01(k / 0.12) * c01((2.2 - k) / 0.4);
+  }
+  const seAsusta = (habla && sustoEmo) || (!habla && hayHablante && (grito || (expr === "sorprendido" && golpe !== "remate")));
+  if (seAsusta) {
+    const j = lt - (habla ? vozIni : vozIni + 0.18);         // quien escucha reacciona con un pelín de retraso
+    if (j > 0 && j < 0.36) r.dy = -0.035 * Math.sin(Math.PI * j / 0.36);
+    r.susto = c01(j / 0.08) * c01((1.1 - j) / 0.3);
+  }
+  if (habla && sudor && k > 0.2) r.gota = c01((k - 0.2) / 2.2) || 0.01;
+  if (tRisa != null && lt > tRisa) {
+    r.cam = c01((lt - tRisa - 0.1) / 0.18);                  // mirada a cámara tras el golpe
+    if (!habla && hayHablante) r.gota = Math.max(r.gota, c01((lt - tRisa) / 1.6) || 0.01);
+  }
+  if (!habla && hayHablante && golpe === "remate" && k > 0.6) r.gota = Math.max(r.gota, c01((k - 0.6) / 2.4) || 0.01);
+  return r;
+}
