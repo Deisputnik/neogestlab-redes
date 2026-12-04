@@ -1,0 +1,156 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "¿Sigues pasando *presupuestos a limpio* por la noche?",
+          "style": "hook",
+          "y": 0.32
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Sigues pasando a limpio presupuestos y facturas por la noche?"
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "*Orden de trabajo*",
+          "style": "hook",
+          "y": 0.26
+        },
+        {
+          "text": "Cliente · teléfono · equipo · avería · fecha prevista",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "En Neogest Taller abres una orden de trabajo con el cliente, el equipo, la avería y la fecha prevista."
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "Recibido → Presupuestado → Aprobado → En reparación → *Listo para recoger* → Entregado",
+          "style": "subtitle",
+          "y": 0.36
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "La orden pasa por sus estados, de recibido a entregado, y la encuentras por cliente, equipo o número."
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "*Presupuesto*",
+          "style": "hook",
+          "y": 0.26
+        },
+        {
+          "text": "Mano de obra y materiales, con IVA · se imprime o se guarda en PDF",
+          "style": "subtitle",
+          "y": 0.44,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "El presupuesto lleva mano de obra y materiales con su IVA, y lo imprimes o lo guardas en PDF."
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "*Factura* desde la orden",
+          "style": "hook",
+          "y": 0.26
+        },
+        {
+          "text": "Numeración correlativa · pendientes de cobro en el panel",
+          "style": "subtitle",
+          "y": 0.44,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "La factura sale de la misma orden, con numeración correlativa, y el panel suma lo pendiente de cobro."
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "*WhatsApp* con el mensaje ya escrito",
+          "style": "hook",
+          "y": 0.28
+        },
+        {
+          "text": "Tú solo pulsas enviar",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 0.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "check",
+          "x": 0.5,
+          "y": 0.68,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y para avisar al cliente, se abre WhatsApp con el mensaje ya escrito: tú solo pulsas enviar."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Neogest Taller",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Pide tu *prueba gratuita*: sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.45,
+          "start": 0.2
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.66,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso."
+      }
+    }
+  ]
+}

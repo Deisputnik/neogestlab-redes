@@ -1,0 +1,43 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Neogest Taller",
+  "app_slug": "neogest-taller",
+  "publico": "Talleres pequeños de reparación y autónomos que llevan las órdenes en papel",
+  "motor": "hyperframes",
+  "portada_ms": 0,
+  "_pendiente": "ENCARGO, NO EN COLA. Antes de mover esta carpeta a cola/: (1) probar el recorrido completo de la app con una cuenta de pruebas (la ficha del Centro dice que el inicio de sesión y el recorrido orden → presupuesto → factura → impresión aún no se han probado de extremo a extremo), (2) grabar la captura con datos ficticios y poner los fondos de vídeo en spec.json (ahora es solo texto sobre degradado: Calidad pide ver la app en pantalla), (3) comprobar que /solicitar acepta el slug neogest-taller, (4) fijar `cuando`.",
+  "_fuentes": [
+    "Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6), Producto slug neogest-taller: hechos_verificados y prohibido_afirmar consultados por MCP el 4/12/2026.",
+    "Código de la app (Base44 6b11f24b09248d4f5a943bd2) consultado por MCP el 4/12/2026: src/lib/taller.js (estados recibido…entregado, totales con IVA 21 % por defecto, enlace wa.me con el mensaje del estado), src/components/WhatsAppBoton.jsx (abre el enlace; no envía solo), entidades Orden, Cliente y ConfiguracionTaller.",
+    "Orden del dueño 4/12/2026: demo para cada app que no la tenga."
+  ],
+  "monetizacion": {
+    "objetivo": "clic_enlace",
+    "oferta": "prueba gratuita de Neogest Taller en /solicitar",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace → alta"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "texto": "¿Sigues pasando a limpio presupuestos y facturas por la noche?\nNeogest Taller (versión beta): abres la orden de trabajo, la pasas por sus estados hasta la entrega, preparas el presupuesto con mano de obra y materiales, emites la factura desde la misma orden y avisas al cliente por WhatsApp con el mensaje ya escrito (tú pulsas enviar).\nMándaselo a quien tenga un taller.\n¿Cómo llevas hoy las órdenes: papel, Excel o programa?\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=neogest-taller&src=instagram\nVoz generada por IA.\n#neogesttaller #taller #gestiondetaller #autonomos",
+  "gancho": "¿Sigues pasando a limpio presupuestos y facturas por la noche?",
+  "titulo_fijo": "¿Presupuestos a limpio por la noche?",
+  "formato": "Demo/presentación de app (orden del dueño 4/12/2026): problema → orden → estados → presupuesto → factura → aviso por WhatsApp → cierre",
+  "comentario_fijado": "¿Cómo llevas hoy las órdenes del taller: papel, Excel o programa?",
+  "youtube": {
+    "titulo": "¿Presupuestos del taller de noche? 🔧 #Shorts",
+    "descripcion": "Neogest Taller (beta): órdenes de trabajo con estados, presupuesto con mano de obra y materiales, factura desde la orden y aviso al cliente por WhatsApp con el mensaje ya escrito. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=neogest-taller&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#taller",
+      "#gestiondetaller",
+      "#autonomos"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Sigues pasando a limpio presupuestos y facturas por la noche?\nNeogest Taller (beta): orden de trabajo, presupuesto, factura y aviso por WhatsApp en un solo sitio.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=neogest-taller&src=facebook\nVoz generada por IA."
+  }
+}
