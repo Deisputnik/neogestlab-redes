@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T08:53:49Z",
+ "generado": "2026-12-04T09:05:00Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -43,8 +43,8 @@
    ],
    "cuando": "2026-12-04T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 92,
+   "estado": "aprobado",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -88,7 +88,7 @@
    ],
    "cuando": "2026-12-05T14:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -103,7 +103,7 @@
    ],
    "cuando": "2026-12-05T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -132,7 +132,7 @@
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-04T11:12:27+01:00",
+   "cuando": "2026-12-04T12:52:27+01:00",
    "publicado_en": "",
    "estado": "aprobado",
    "calidad": 93,
@@ -150,8 +150,8 @@
    ],
    "cuando": "2026-12-04T14:20:00+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 93,
+   "estado": "rechazado",
+   "calidad": 82,
    "enlaces": {}
   },
   {
@@ -166,8 +166,23 @@
    ],
    "cuando": "2026-12-04T21:30:00+01:00",
    "publicado_en": "",
-   "estado": "aprobado",
+   "estado": "pendiente",
    "calidad": 93,
+   "enlaces": {}
+  },
+  {
+   "id": "568_jambo_menu_cena_suplementos",
+   "tipo": "episodio",
+   "titulo": "Cuando la cena tiene extra por cada plato 🚗",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-06T16:30:00+01:00",
+   "publicado_en": "",
+   "estado": "esperando voz",
+   "calidad": null,
    "enlaces": {}
   },
   {
@@ -2210,13 +2225,13 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 18,
-    "voces_que_no_sirve": 1,
+    "libres_hoy": 17,
+    "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
    "3": {
     "libres_hoy": 20,
-    "voces_que_no_sirve": 1,
+    "voces_que_no_sirve": 3,
     "invalida_hoy": false
    }
   },
@@ -2240,7 +2255,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 38,
+   "peticiones_libres": 37,
    "episodios": 0
   },
   "manana": {
