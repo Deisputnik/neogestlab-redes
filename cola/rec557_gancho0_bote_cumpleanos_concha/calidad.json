@@ -1,0 +1,14 @@
+{
+  "aprobado": false,
+  "nota": 58,
+  "motivos": [
+    "El recorte no incluye el remate de Neo ni el golpe del giro: solo contiene el tramo «gancho» (Sindy pregunta por el dinero del bote, Rosa dice que ya compró el regalo, Concha/Conchaquetón dice «tu tarta... eso lo arreglamos la semana que viene»). El vídeo pasa directo del gag a la tarjeta de cierre, sin que Neo aparezca ni resuelva nada.",
+    "Incumple el requisito 5 (bloqueante): la pieza NO se vale sola ni acaba en el remate. Termina en una frase abierta tipo «continuará» («eso lo arreglamos la semana que viene»), que es justo lo que el formato exprés prohíbe explícitamente.",
+    "El propio _nota_creador reconoce el problema («el golpe final... resulta poco inteligible sin contexto») y lo minimiza como si fuera solo cuestión de montaje menor, pero el estándar es taxativo: un recorte cuyo remate no se entiende sin el resto del episodio no llega a 90; aquí directamente no hay remate.",
+    "El texto del post (Instagram y Facebook) sigue usando la plantilla derogada «Así empieza: cuando organizan un bote para un regalo», que ya no corresponde al formato de recorte exprés vigente desde el 04/12/2026 (ya no existe el recorte «Así empieza»)."
+  ],
+  "como_arreglarlo": "CREADOR/montaje de recortes.py: regenerar este recorte añadiendo los tramos que faltan según recorte.json/eps.json del episodio 557 — el golpe del giro y el remate de Neo (donde se dice dónde fue realmente el dinero del bote), unidos con el fundido de 40 ms, de forma que el vídeo acabe en el remate (o en la enseñanza si cabe) y no en la frase de Concha sobre la tarta. Además, actualizar el texto del post e Instagram/Facebook quitando la plantilla «Así empieza:» derogada y usando la línea 1 = situación con colectivo, línea 2 = a quién mandárselo, línea 3 = pregunta que se contesta con una cifra/palabra, conforme al formato vigente de recorte exprés. No hace falta tocar el título de YouTube, que ya está corregido (33 caracteres, dentro del límite de 45).",
+  "fecha": "2026-12-04T14:36:40Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-03T18:09:59+00:00"
+}

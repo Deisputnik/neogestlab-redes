@@ -1,0 +1,13 @@
+{
+  "aprobado": false,
+  "nota": 70,
+  "motivos": [
+    "El recorte no incluye el remate de Neo: las escenas elegidas (6-8) terminan con Rosa pidiendo '¡Que Neo nos saque de esta ruina ahora mismo!', que es el golpe que INVOCA a Neo, no su respuesta con el dato. El vídeo corta de ese golpe directo a la tarjeta de cierre (t=11.69s a t=14.38s), dejando la pieza sin remate y sin enseñanza.",
+    "Incumple el requisito (5) de la versión exprés: la pieza debe acabar en el remate de Neo (o la enseñanza) para valerse sola; tal como está, es un 'continuará' encubierto: quien no ha visto el episodio no sabe qué descubre Neo ni qué pasó realmente con la cisterna/factura.",
+    "Aunque técnicamente el audio y la resolución cumplen (LUFS -14.4, pico -1.48 dBFS, 1080x1920, 15.58 s), el contenido no cumple la función mínima de un recorte: dejar un cierre satisfactorio."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar recorte.json eligiendo un tramo de 'golpe' o 'remate' que SÍ incluya la réplica de Neo con el dato (el remate real, el que deja a alguien en evidencia), y volver a renderizar con herramientas/recortes.py. El tramo debe terminar en el remate de Neo o en la enseñanza, no en la petición de que Neo intervenga. Revisar las escenas completas del episodio 552 para localizar el remate de Neo y ajustar 'escenas' en post.json.recorte antes de re-renderizar.",
+  "fecha": "2026-12-04T14:36:38Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-03T16:09:33+00:00"
+}
