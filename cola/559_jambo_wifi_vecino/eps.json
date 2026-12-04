@@ -3,76 +3,104 @@
     "slug": "559_jambo_wifi_vecino",
     "set": "portal",
     "hora": 16,
-    "moraleja": "A robar wifi se aprende siendo listo.",
-    "titulo_fijo": "EL VECINO QUE PIDE EL WIFI",
+    "moraleja": "Lo que das gratis, otro lo cobra.",
+    "titulo_fijo": "CUANDO EL VECINO TE PIDE LA CLAVE DEL WIFI",
     "escenas": [
       {
         "e": "gancho",
         "h": "conchaqueton",
-        "v": "¡Pintas! ¿Por qué el wifi no llega?",
-        "t": "¡Pintas! ¿Por qué el wifi no llega?",
+        "v": "Rosa, ¿cuál es la clave del wifi?",
+        "t": "Rosa, ¿cuál es la clave del wifi?",
         "p": [
-          "conchaqueton"
+          "conchaqueton",
+          "rosa"
         ],
-        "emo": "sorpresa"
-      },
-      {
-        "e": "gag",
-        "h": "jambo",
-        "v": "¡Al loro con la antena, Concha Quetón!",
-        "t": "¡Al loro con la antena, Concha Quetón!",
-        "p": [
-          "jambo"
-        ],
-        "emo": "chulea"
-      },
-      {
-        "e": "gag",
-        "h": "felipe",
-        "v": "¡No te quejes! Eso cae por satélite, es pura magia.",
-        "t": "¡No te quejes! Eso cae por satélite, es pura magia.",
-        "p": [
-          "felipe"
-        ],
-        "emo": "chulea",
-        "set": "salon2"
+        "emo": "pregunta",
+        "plano": "general"
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Respeta el internet y deja de robar red en este edificio!",
-        "t": "¡Respeta el internet y deja de robar red en este edificio!",
+        "v": "Paga el tuyo.",
+        "t": "Paga el tuyo.",
         "p": [
           "rosa"
         ],
-        "emo": "ironia"
+        "emo": "seco"
       },
       {
         "e": "gag",
-        "h": "sindy",
-        "v": "¡Saboteó el cable! Es un caradura que merece un buen castigo.",
-        "t": "¡Saboteó el cable! Es un caradura que merece un buen castigo.",
+        "h": "conchaqueton",
+        "v": "Mujer, qué borde. Eso lo arreglamos la semana que viene.",
+        "t": "Mujer, qué borde. Eso lo arreglamos la semana que viene.",
         "p": [
-          "sindy"
-        ],
-        "emo": "enfado"
-      },
-      {
-        "e": "gag",
-        "h": "jambo",
-        "v": "¡Corté el cable para pedir dinero, tronco!",
-        "t": "¡Corté el cable para pedir dinero, tronco!",
-        "p": [
-          "jambo"
+          "conchaqueton"
         ],
         "emo": "cansado"
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Sinvergüenza! Que lo arreglen ya o llamo a los técnicos ahora.",
-        "t": "¡Sinvergüenza! Que lo arreglen ya o llamo a los técnicos ahora.",
+        "v": "Que esa es la clave, Concha Quetón. «Paga el tuyo», todo junto.",
+        "t": "Que esa es la clave, Concha Quetón. «Paga el tuyo», todo junto.",
         "p": [
+          "rosa",
+          "conchaqueton"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El wifi va por el aire. Si cierras la ventana, no se escapa.",
+        "t": "El wifi va por el aire. Si cierras la ventana, no se escapa.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "set": "salon2"
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Claro. Y si abres la nevera, se enfría la conexión.",
+        "t": "Claro. Y si abres la nevera, se enfría la conexión.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "La clave la vendo yo. Dame algo, por mis hijos.",
+        "t": "La clave la vendo yo. Dame algo, por mis hijos.",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "set": "portal"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Mi clave! ¿A quién se la has vendido?",
+        "t": "¡Mi clave! ¿A quién se la has vendido?",
+        "p": [
+          "rosa"
+        ],
+        "emo": "grita"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Con razón va lento! ¡Que lo resuelva el Neo!",
+        "t": "¡Con razón va lento! ¡Que lo resuelva el Neo!",
+        "p": [
+          "felipe",
           "rosa"
         ],
         "emo": "grita"
@@ -80,12 +108,26 @@
       {
         "e": "remate",
         "h": "neo",
-        "v": "Concha, el Pintas cortó el cable, a robar wifi se aprende siendo listo, por qué el wifi.",
-        "t": "Concha, el Pintas cortó el cable, a robar wifi se aprende siendo listo, por qué el wifi.",
+        "v": "Dato: hay veintitrés aparatos en vuestro wifi. Dos son vuestros. Clave nueva: «Paga, Pintas», todo junto.",
+        "t": "Dato: hay veintitrés aparatos en vuestro wifi. Dos son vuestros. Clave nueva: «Paga, Pintas», todo junto.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "sello": "Veintitrés conectados"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Lo que das gratis, otro lo cobra.",
+        "t": "Lo que das gratis, otro lo cobra.",
         "p": [
           "neo"
         ],
-        "emo": "seco"
+        "emo": "seco",
+        "plano": "medio"
       }
     ]
   }

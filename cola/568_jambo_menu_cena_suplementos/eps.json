@@ -3,38 +3,38 @@
     "slug": "568_jambo_menu_cena_suplementos",
     "set": "bar",
     "hora": 21,
-    "moraleja": "Exigir el menú desglosado evita sorpresas en la cuenta.",
-    "titulo_fijo": "CUANDO LA CENA TIENE EXTRA POR CADA PLATO",
+    "moraleja": "Quien organiza la cena nunca paga la suya.",
+    "titulo_fijo": "CUANDO EL MENÚ CERRADO VIENE CON SORPRESAS",
     "escenas": [
       {
         "e": "gancho",
-        "h": "rosa",
-        "v": "¡Sindy, nos cobran diez euros por cubierto extra!",
-        "t": "¡Sindy, nos cobran diez euros por cubierto extra!",
+        "h": "sindy",
+        "v": "¡Sesenta euros! ¡El menú era de veinte!",
+        "t": "¡Sesenta euros! ¡El menú era de veinte!",
         "p": [
-          "rosa",
-          "sindy"
+          "sindy",
+          "rosa"
         ],
-        "emo": "sorpresa",
+        "emo": "grita",
         "plano": "general",
         "risa": false
       },
       {
         "e": "gag",
-        "h": "sindy",
-        "v": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
-        "t": "Te lo digo a la cara, que es gratis. Sindy no paga nada.",
+        "h": "rosa",
+        "v": "Son suplementos, Sindy Entes. Pan, silla y mantel. Lo fino se paga.",
+        "t": "Son suplementos, Sindy Entes. Pan, silla y mantel. Lo fino se paga.",
         "p": [
-          "sindy"
+          "rosa"
         ],
-        "emo": "enfado",
+        "emo": "ironia",
         "risa": false
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "Esto con una charla se arregla. El mantel se cobra.",
-        "t": "Esto con una charla se arregla. El mantel se cobra.",
+        "v": "En los sitios buenos cobran hasta el aire. Eso es categoría.",
+        "t": "En los sitios buenos cobran hasta el aire. Eso es categoría.",
         "p": [
           "felipe"
         ],
@@ -43,9 +43,20 @@
       },
       {
         "e": "gag",
+        "h": "sindy",
+        "v": "Pues que me cobren el pan por diente. Pago tres.",
+        "t": "Pues que me cobren el pan por diente. Pago tres.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "gag",
         "h": "jambo",
-        "v": "Illo, dame algo, por mis hijos.",
-        "t": "Illo, dame algo, por mis hijos.",
+        "v": "Ceno de lo que sobra. Dame algo, por mis hijos.",
+        "t": "Ceno de lo que sobra. Dame algo, por mis hijos.",
         "p": [
           "jambo"
         ],
@@ -56,59 +67,64 @@
       },
       {
         "e": "gag",
-        "h": "sindy",
-        "v": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
-        "t": "¡Hostia! El extra de cubierto era por pedir agua del grifo.",
+        "h": "felipe",
+        "v": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
+        "t": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
         "p": [
-          "sindy"
+          "felipe",
+          "rosa"
         ],
-        "emo": "grita",
+        "emo": "sorpresa",
+        "set": "bar",
         "risa": true
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Es una inversión, y la pagas tú!",
-        "t": "¡Es una inversión, y la pagas tú!",
+        "v": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
+        "t": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
         "p": [
           "rosa"
         ],
-        "emo": "miedo",
+        "emo": "chulea",
         "risa": false
       },
       {
         "e": "gag",
-        "h": "felipe",
-        "v": "¡Venga, hombre! ¡Que lo resuelva Neo!",
-        "t": "¡Venga, hombre! ¡Que lo resuelva Neo!",
+        "h": "sindy",
+        "v": "¡Que lo resuelva el Neo, que esta nos cobra hasta el brindis!",
+        "t": "¡Que lo resuelva el Neo, que esta nos cobra hasta el brindis!",
         "p": [
-          "felipe"
+          "sindy",
+          "rosa"
         ],
-        "emo": "enfado",
+        "emo": "grita",
         "risa": false
       },
       {
         "e": "remate",
         "h": "neo",
-        "v": "Lo apunto, pero no opino. Los suplementos no informados de cubierto son reclamables hoy.",
-        "t": "Lo apunto, pero no opino. Los suplementos no informados de cubierto son reclamables hoy.",
+        "v": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte.",
+        "t": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte.",
         "p": [
           "neo",
           "rosa"
         ],
         "emo": "seco",
         "plano": "primerplano",
-        "risa": false
+        "sello": "Cuenta corregida",
+        "risa": true
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Exigir el menú desglosado evita sorpresas en la cuenta.",
-        "t": "Exigir el menú desglosado evita sorpresas en la cuenta.",
+        "v": "Quien organiza la cena nunca paga la suya.",
+        "t": "Quien organiza la cena nunca paga la suya.",
         "p": [
           "neo"
         ],
-        "emo": "normal",
+        "emo": "seco",
+        "plano": "medio",
         "risa": false
       },
       {
@@ -137,6 +153,6 @@
       }
     ],
     "capitulo": 13,
-    "titulo_capitulo": "Nochebuena con tres mesas"
+    "titulo_capitulo": "Suplemento de silla"
   }
 ]

@@ -1,0 +1,156 @@
+{
+  "slug": "gimnasio_socio_del_mes",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:30:00Z",
+  "set": "cocina2",
+  "hora": 10,
+  "ambito": "salud_y_citas",
+  "capitulo": 17,
+  "titulo_capitulo": "Socio del mes",
+  "titulo_fijo": "CUANDO PAGAS EL GIMNASIO Y NO VAS",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién usa el gimnasio que paga Felipe?",
+  "giro": "Creían que nadie usaba el carné y el Pintas va a diario con él.",
+  "moraleja": "Pagar el gimnasio no cuenta como ir.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "El Pintas se colaba en casa para usar el agua caliente",
+  "por_que_funcionara": "Lo de pagar el gimnasio sin ir le pasa a todo el mundo: se manda a alguien concreto. Remate con cifras en tres tiempos.",
+  "chiste_base": "Pagar el gimnasio todos los meses sin pisarlo, y que el único que amortiza tu cuota sea otro.",
+  "resumen": "Felipe lleva tres años pagando un gimnasio al que ha ido dos veces, y Neo descubre que el Pintas entra a diario con su carné y es socio del mes.",
+  "avance_siguiente": "Siguiente: Felipe ha «despertado» viendo vídeos de un señor que grita",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "aviso de una asociación de consumidores",
+    "resumen": "Los gimnasios imponen permanencias y bajas difíciles, y mucha gente sigue pagando cuotas de un servicio que no usa."
+  },
+  "pregunta_existencial": {
+    "id": "q040",
+    "tema": "tiempo",
+    "texto": "Si el domingo por la tarde dura tres horas, ¿por qué el lunes por la mañana dura una semana?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "carné"
+  },
+  "gancho_favorito": "¿Eres de los que pagan el gimnasio o de los que van con el carné de otro?",
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El carné del gimnasio de Felipe lo usa el Pintas, que es socio del mes con su foto."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Ni que fuera de piel de socio.",
+      "por_que_incomoda": "El negocio del gimnasio vive de la gente que paga y no aparece."
+    },
+    {
+      "escena": 5,
+      "frase": "Ese paga por no ir. Yo no voy gratis.",
+      "por_que_incomoda": "Hay quien tira el dinero cada mes mientras otros no llegan a fin de mes."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Tres años pagando gimnasio! ¿Cuántas veces has ido?",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Dos. Una a por el carné y otra a por la mochila de regalo.",
+      "por_que_hace_gracia": "En tres años solo ha ido a recoger cosas, y lo dice con orgullo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Mil cuatrocientos euros esa mochila, Felipe Lotas. Ni que fuera de piel de socio.",
+      "por_que_hace_gracia": "Rosa hace la cuenta: la mochila de regalo le ha salido a precio de lujo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo pago y el cuerpo lo nota. Es placebo: lo vi en un vídeo.",
+      "por_que_hace_gracia": "Felipe sostiene que pagar la cuota ya pone en forma.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Ese paga por no ir. Yo no voy gratis. ¿Quién es la lista?",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "por_que_hace_gracia": "Sindy consigue el mismo resultado que Felipe sin gastar un euro.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Con su carné entro yo. Dame algo, por mis hijos.",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "giro": true,
+      "por_que_hace_gracia": "La cuota de Felipe sí se amortiza: la usa el vecino todos los días.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Por eso el Pintas huele a vestuario! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "De repente cuadra por qué el más desaliñado del barrio huele a gel de gimnasio.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: en tres años, Felipe fue dos veces. El Pintas, mil. Es socio del mes, con tu foto.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Socio del mes",
+      "por_que_hace_gracia": "El socio ejemplar del gimnasio es el gorrón, y en el cuadro de honor sale la cara de Felipe.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Pagar el gimnasio no cuenta como ir.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}

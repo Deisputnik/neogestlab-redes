@@ -3,113 +3,130 @@
     "slug": "563_jambo_sms_paquete_falso_euro",
     "set": "salon2",
     "hora": 12,
-    "moraleja": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
-    "titulo_fijo": "CUANDO TE PIDEN UN EURO POR UN PAQUETE",
+    "moraleja": "El que paga sin pedir compra para otro.",
+    "titulo_fijo": "CUANDO TU CUÑADO PAGA UN EURO POR MENSAJE",
     "escenas": [
       {
         "e": "gancho",
         "h": "felipe",
-        "v": "¡Tengo diez minutos para reclamar este paquete urgente!",
-        "t": "¡Tengo diez minutos para reclamar este paquete urgente!",
+        "v": "¡Un euro y me traen un paquete!",
+        "t": "¡Un euro y me traen un paquete!",
         "p": [
           "felipe",
           "rosa"
         ],
-        "emo": "grita",
+        "emo": "chulea",
         "plano": "general",
         "risa": false
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Es una inversión, y la pagas tú, pedazo de listo!",
-        "t": "¡Es una inversión, y la pagas tú, pedazo de listo!",
+        "v": "¿Qué paquete? Tú no pides nada desde la comunión.",
+        "t": "¿Qué paquete? Tú no pides nada desde la comunión.",
         "p": [
           "rosa"
         ],
-        "emo": "enfado",
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+        "t": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
         "risa": false
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "Yo es que no sé callarme: te van a desplumar entero.",
-        "t": "Yo es que no sé callarme: te van a desplumar entero.",
+        "v": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
+        "t": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
         "p": [
           "sindy",
           "jambo"
         ],
         "emo": "ironia",
         "set": "portal",
-        "risa": false
+        "risa": true
       },
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Illo, dame algo, por mis hijos, y te guardo todo.",
-        "t": "Illo, dame algo, por mis hijos, y te guardo todo.",
+        "v": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
+        "t": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
         "p": [
-          "jambo"
+          "jambo",
+          "sindy"
         ],
-        "emo": "cansado",
+        "emo": "susurra",
         "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!",
+        "t": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "emo": "grita",
+        "set": "salon2",
         "risa": false
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Fíate de mí, tengo estudios de oído y reclamo mi paquete!",
-        "t": "¡Fíate de mí, tengo estudios de oído y reclamo mi paquete!",
+        "v": "Es de confianza: me pidió perdón por adelantado.",
+        "t": "Es de confianza: me pidió perdón por adelantado.",
         "p": [
           "felipe"
         ],
         "emo": "chulea",
-        "risa": true
+        "risa": false
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡Menudo fantasma! Que intervenga la inteligencia artificial ahora mismo.",
-        "t": "¡Menudo fantasma! Que intervenga la inteligencia artificial ahora mismo.",
+        "v": "¡Que lo resuelva el Neo, antes de que le regale la casa!",
+        "t": "¡Que lo resuelva el Neo, antes de que le regale la casa!",
         "p": [
-          "sindy"
+          "sindy",
+          "felipe"
         ],
         "emo": "grita",
         "risa": false
       },
       {
-        "e": "gag",
-        "h": "rosa",
-        "v": "Como perdamos un euro más, duermes esta noche en la calle.",
-        "t": "Como perdamos un euro más, duermes esta noche en la calle.",
-        "p": [
-          "rosa"
-        ],
-        "emo": "enfado",
-        "risa": false
-      },
-      {
         "e": "remate",
         "h": "neo",
-        "v": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
-        "t": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
+        "v": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
+        "t": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
         "p": [
           "neo",
           "felipe"
         ],
         "emo": "seco",
         "plano": "primerplano",
-        "risa": false
+        "sello": "Paquete localizado",
+        "risa": true
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
-        "t": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
+        "v": "El que paga sin pedir compra para otro.",
+        "t": "El que paga sin pedir compra para otro.",
         "p": [
           "neo"
         ],
-        "emo": "normal",
+        "emo": "seco",
+        "plano": "medio",
         "risa": false
       },
       {
@@ -138,6 +155,6 @@
       }
     ],
     "capitulo": 2,
-    "titulo_capitulo": "Felipe lo vio en un vídeo"
+    "titulo_capitulo": "El paquete sorpresa"
   }
 ]

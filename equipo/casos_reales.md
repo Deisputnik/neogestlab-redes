@@ -99,3 +99,18 @@ Campos: situación · fuente · ámbito · protagonista · Neo (lo que una IA ha
 - Situación: las rebajas bajan los precios, no los derechos; el precio anterior debe haber sido el habitual al menos un mes; en tienda física solo se devuelve lo defectuoso y el reembolso puede ser un vale.
 - Fuente: OCU, nota de prensa 05/01/2026, https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/rebajas050126
 - Ámbito: compras · Protagonista: Concha y Rosa · Neo: guarda el precio de antes y avisa del vale · Giro: el vale caduca antes que el abrigo se abrigue · Pregunta: q055
+### cr25 · Alquiler: la habitación como nueva normalidad
+- Situación: alquilar una habitación en piso compartido costó de media 430 euros al mes en el primer trimestre de 2026 (un 2 % más que un año antes) y la oferta de habitaciones creció un 22 %; el piso entero se aleja y compartir deja de ser algo de estudiantes.
+- Fuente: informe de idealista (13/04/2026), https://www.idealista.com/news/node/892181 ; euronews (21/09/2026), https://es.euronews.com/2026/09/21/alquiler-habitaciones-crece-espana-impulsado-por-los-altos-precios-de-los-pisos-enteros
+- Ámbito: dinero_de_casa · Protagonista: Rosa (alquila la terraza, el cuarto de las escobas) · Neo: compara el precio del anuncio con la media y traduce los adjetivos del anuncio a metros · Giro: hay cola de gente con nómina para ver el balcón · Pregunta: inventada de vivienda
+- Regla: la cifra se dice «de media»; nunca portales, ciudades ni caseros con nombre. Sátira de quien especula, jamás de quien busca casa.
+### cr26 · Cenas de Navidad y crispación
+- Situación: según un estudio sobre polarización presentado en diciembre de 2025, el 20 % de la gente vivió una discusión «fuerte» de política en las cenas de Navidad, el 14 % rompió una amistad o relación familiar por ese motivo en un año y el 60 % prefiere evitar el tema con su entorno.
+- Fuente: Newtral (16/12/2025), https://www.newtral.es/espanoles-discusiones-politicas-polarizacion/20251216/ (Atlas de la Polarización 2025, More in Common)
+- Ámbito: familia · Protagonista: Rosa y Felipe (cada uno en un bando) · Neo: reconstruye la conversación y encuentra por qué empezó de verdad · Giro: nadie recuerda el motivo; fue por el sitio junto al radiador · Pregunta: q052
+- Regla: nunca siglas, partidos, cargos ni personas; los dos bandos dicen lo mismo y quedan igual de mal. Sin porcentajes en voz.
+### cr27 · Redes, enfado y negocio
+- Situación: en el mismo estudio, la gente señala a los medios y a las redes sociales entre lo que más alimenta la crispación; el familiar que «se ha informado» con vídeos de alguien que grita es ya un personaje reconocible de cualquier grupo de mensajes.
+- Fuente: Newtral (16/12/2025), https://www.newtral.es/espanoles-discusiones-politicas-polarizacion/20251216/
+- Ámbito: familia · Protagonista: Felipe (ha «despertado») · Neo: cuenta los vídeos vistos y de qué vive quien los hace · Giro: el señor que grita vende un curso · Pregunta: inventada
+- Regla: el golpe va contra quien vive de enfadar y contra culpar siempre al que tiene menos; no se nombra ninguna ideología, canal ni persona.
