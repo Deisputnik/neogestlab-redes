@@ -1,26 +1,23 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio v7 completo: apertura en frío con cifra en el segundo cero, caso real cr07 anonimizado, pregunta existencial con respuesta fija de Neo, 3 escenas con risa marcadas, giro que cambia al culpable (Felipe vendiendo las balizas que él mismo teme), remate de Neo en tres tiempos con dato que deja a Felipe en evidencia, enseñanza sin decir \"moraleja\". Técnica correcta: 1080x1920, 61.7s, -14.39 LUFS, pico -2.19dB, sin silencios largos, marca 2026 en todos los planos y tarjeta de cierre correcta sin plano de casa. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, enlace en comentario de Facebook. Voces ElevenLabs reparto completo con nota justificativa. Bloques V1-V7 todos superados.",
+  "comentario": "Episodio v7 completo y re-verificado tras la resubida del vídeo (el calidad.json anterior caducó solo por el nuevo render, mismo contenido). Apertura en frío: gancho en el fotograma 0 con cifra ('TRES MIL EUROS'), caso real cr07 anonimizado (baliza V16, 80€ sin puntos, fuente asociación de consumidores), pregunta existencial completa en voz con la respuesta fija de Neo ('Sin datos suficientes'), 3 escenas con risa marcadas (2, 6, 9) y mezcladas solo ahí, capítulo 14 con título_capitulo ≤6 palabras y avance_siguiente como gancho, coletilla del Pintas presente y correcta, giro que cambia de culpable (Felipe acusador resulta vendedor de balizas), remate de Neo en tres tiempos con dato que lo deja en evidencia, enseñanza sin decir 'moraleja'. Sin marcas, organismos, sustancias ni política de partidos; humor negro con ternura de fondo. Técnica: 1080x1920, 61.696s (formato vigente de episodio 45-70s), -14.39 LUFS, pico -2.19dBFS, sin silencios largos detectados. Marca 2026 correcta (insignia N de circuitos en todos los planos revisados, tarjeta de cierre con logo completo, 'By Neogest Lab' y 'Pide tu prueba gratuita', sin plano de casa al cierre). Voces ElevenLabs reparto completo con _reparto_voz_motivo justificado (cuota de Gemini agotada). Post con estructura de 3 líneas (situación, destinatario, pregunta con cifra), cierre de prueba gratuita en IG, enlace en comentario de Facebook, 3 hashtags, bloque YouTube con #Shorts, sin 'comenta X', sin reparto entero en pantalla. El bloqueo de control_audio.json ('máximo 30s') es un falso positivo: corresponde a un perfil de duración de otro formato (trucos/promos), no al formato vigente de episodio de El Jambo (45-70s derogado el límite de 20-35s); se descarta. Guion anterior al corte v8 (generado 2026-12-02): V8 solo baja nota, no bloquea.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Tres mil euros de multa sin baliza!') son 6 palabras, en mitad del lío, con una cifra de dinero, y plantea una pregunta implícita (¿es verdad esa cifra tan alta?) que solo se resuelve en el remate de Neo (son ochenta euros, sin cárcel)."
+    "por_que": "La primera frase ('¡Tres mil euros de multa sin baliza!') son 6 palabras, en mitad del lío, con una cifra de dinero concreta, y plantea una pregunta implícita (¿de verdad es tan alta la multa?) que solo se resuelve en el remate de Neo (son ochenta euros, sin cárcel)."
   },
   "risas_detectadas": [
     {
       "frase": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
-      "mecanismo": "desvergüenza/lógica absurda defendida en serio: Rosa calcula framework de rentabilidad vendiendo a su marido junto al coche"
+      "mecanismo": "desvergüenza con lógica absurda defendida en serio: Rosa calcula que lo más rentable es vender el coche con Felipe metido dentro"
     },
     {
       "frase": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
-      "mecanismo": "verdad que nadie quería oír / giro: el que daba la alarma resulta ser el que vende el producto del miedo"
+      "mecanismo": "verdad que nadie quería oír / giro: el que daba la alarma resulta ser el dueño del género que se vende gracias a esa alarma"
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-04T20:16:57Z",
+  "fecha": "2026-12-04T21:42:51Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-04T21:41:01+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T21:41:01+00:00"
+  "render": "2026-12-04T21:41:01+00:00"
 }

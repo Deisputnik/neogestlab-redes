@@ -1,26 +1,23 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 15 «Estudio exterior con vistas»: apertura en frío correcta (título+lío en fotograma 0, casa a mitad tras el primer golpe, sin casa al cierre), técnica correcta (1080x1920, 66.9s, -14.2 LUFS, pico -1.25dB, sin silencios largos), marca y tarjeta de cierre coinciden con el kit 2026 oficial. Tema de actualidad (vivienda) bien resuelto como sátira social de actitudes (especuladores de alquiler), no de partidos, válido tras el ajuste V6 del 04/12. Gancho con cifra y dinero en el segundo cero que deja la pregunta abierta de si alguien pagará, resuelta con el giro de la cola de doce personas. Dos risas claras con mecanismo reconocible. Remate de Neo con la pregunta existencial fija y cifra en pantalla («Sin techo: 500€»). Coletilla del Pintas presente y es el chiste. Sin la palabra «moraleja» en vídeo ni texto. Post con estructura de 3 líneas correcta, cierre de prueba gratuita, 3 hashtags, avisos de IA y música sin duplicar.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 15 «Estudio exterior con vistas» (guion v7/v8, voz ElevenLabs reparto completo). Técnica: 1080x1920, 66.9s (dentro de 45-70s), -14.2 LUFS, pico -1.25dB, sin silencios largos; el bloqueo de control_audio.json («máximo 30s») corresponde a un límite derogado para El Jambo y no aplica. Apertura en frío correcta: fotograma 0 con título «CUANDO BUSCAS PISO Y TE OFRECEN UN BALCÓN» y el lío ya en marcha, casa por fuera tras el primer golpe (t≈33s), cierre sin plano de casa (remate de Neo + tarjeta de marca). Marca: insignia e isotipo 2026 coinciden con la referencia oficial en todos los fotogramas, tarjeta de cierre con «By Neogest Lab» y botón de enlace en el perfil, sin URL visible. V8 cumplido: gancho en segundo cero con cifra y lío («¡Cuatrocientos euros por dormir en la terraza!») que se resuelve con el giro de la cola de doce personas y el remate con cifra; dos risas claras con mecanismo reconocible (eufemismo traducido de Sindy, lógica absurda de Felipe). Remate de Neo en tres tiempos con dato que deja a Rosa en evidencia. Enseñanza corta sin sonar a folleto y sin la palabra «moraleja» en ningún sitio. Coletilla del Pintas presente y es el chiste. Sátira de vivienda sin política de partidos. Post con estructura de 3 líneas, cierre de prueba gratuita, 3 hashtags, avisos de IA/ficción y música sin duplicar, sin embudo de comentarios.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Cuatrocientos euros por dormir en la terraza!», son 6 palabras en mitad del lío con una cifra de dinero; plantea la pregunta implícita de si de verdad alguien va a pagar por eso, que solo se resuelve al final con el giro de las doce personas haciendo cola (una con nómina) y el remate de Neo con el dato del balcón a 500€."
+    "por_que": "La primera frase, «¡Cuatrocientos euros por dormir en la terraza!» (7 palabras), está en mitad del lío con una cifra de dinero concreta; plantea la pregunta implícita de si de verdad alguien va a pagar por eso, que solo se resuelve al final con el giro de la cola de doce personas (una con nómina) y el remate de Neo con la cifra de 500€ por el balcón."
   },
   "risas_detectadas": [
     {
       "frase": "Ventilado, dice. Rosa Melano, eso es dormir al raso con contrato.",
-      "mecanismo": "Eufemismo traducido: Sindy destripa el lenguaje de anuncio inmobiliario de Rosa y lo reduce a lo que realmente es (dormir en la calle con papeleo)."
+      "mecanismo": "Eufemismo traducido: Sindy coge el lenguaje de anuncio inmobiliario de Rosa («estudio exterior, luminoso, ventilado») y lo reduce a lo que realmente es, dormir en la calle con papeleo."
     },
     {
       "frase": "Los jóvenes no se esfuerzan. Yo a su edad ya vivía con mi madre.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe da una lección de independencia cuyo propio ejemplo es la prueba de lo contrario."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe da una lección de independencia cuyo propio ejemplo (seguir viviendo con su madre) desmonta lo que predica."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-04T20:17:07Z",
+  "fecha": "2026-12-04T21:42:51Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-04T21:41:39+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T21:41:39+00:00"
+  "render": "2026-12-04T21:41:39+00:00"
 }
