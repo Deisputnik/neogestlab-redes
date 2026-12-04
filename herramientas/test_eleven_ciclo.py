@@ -11,9 +11,12 @@ class CicloElevenTest(unittest.TestCase):
     def test_fichero_de_ciclo_valido(self):
         c = json.load(open(os.path.join(RAIZ, "equipo", "control", "eleven_ciclo.json"), encoding="utf-8"))
         self.assertEqual(c["dia_renovacion"], 14)
-        self.assertEqual(c["total_plan"], 121000)   # plan nuevo (04/12/2026); la API manda sobre este valor
-        self.assertIsNone(c["partida"])             # sin partida: saldo desconocido hasta leer la API
-        self.assertEqual(c["plan_anterior"]["total"], 39756)
+        ac, nu = c["ciclos"]["2026-11-14"], c["ciclos"]["2026-12-14"]
+        self.assertEqual(ac["total_plan"], 39756)
+        self.assertEqual(ac["partida"]["gastado_en_cuenta"], 17458)
+        self.assertLess(ac["partida"]["gastado_en_cuenta"], ac["total_plan"])
+        self.assertEqual(nu["total_plan"], 121000)   # plan nuevo desde el 14/12/2026
+        self.assertIsNone(nu["partida"])             # sin partida: saldo desconocido hasta leer la API
         self.assertGreater(c["reparto"]["episodios_por_dia"], 0)
 
     def test_contador_de_gasto_por_ciclo(self):
