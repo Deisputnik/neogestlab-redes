@@ -7,8 +7,14 @@ fs.mkdirSync(path.join(outDir, 'media'), { recursive: true });
 const W = 1080, H = 1920, esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const dur = f => parseFloat(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',f]).toString());
 const fmt = t => esc(t).replace(/\*(.+?)\*/g,'<b>$1</b>');
-let t = 0, html = '', js = '', n = 0;
+// 04/12/2026 (Calidad, bloqueo 11): TODA pieza lleva el isotipo 2026 («N» de circuitos) del kit: insignia arriba a la derecha todo el vídeo y, en la
+// tarjeta de cierre (última escena), isotipo + «By Neogest Lab». Asset oficial de herramientas/recursos (el mismo que usa hacer_reel.py); nunca el NL antiguo.
+const ISO = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'herramientas', 'recursos', 'nl2026-isotipo-negativo.png');
+if (!fs.existsSync(ISO)) throw new Error('Falta el isotipo 2026: ' + ISO);
+fs.copyFileSync(ISO, path.join(outDir, 'media', 'isotipo.png'));
+let t = 0, tCierre = 0, html = '', js = '', n = 0;
 spec.scenes.forEach((sc, i) => {
+  tCierre = t;
   const mp3 = path.join(vocesDir, `escena_${i}.mp3`);
   const hasVoz = fs.existsSync(mp3);
   const d = Math.max(sc.duration || 2, hasVoz ? dur(mp3) + (sc.voice?.offset ?? 0.08) + (sc.voice?.tail ?? 0.1) : 0);
@@ -43,13 +49,16 @@ spec.scenes.forEach((sc, i) => {
   }
   html += inner; t += d;
 });
-if (spec.brand?.watermark !== false) html += `<div class="clip wm" data-start="0" data-duration="${t}" data-track-index="${n++}">By Neogest Lab</div>`;
+if (spec.brand?.watermark !== false) html += `<div class="clip wm" data-start="0" data-duration="${tCierre}" data-track-index="${n++}">By Neogest Lab</div>`;
+html += `<img class="clip iso" src="media/isotipo.png" alt="" data-start="0" data-duration="${t}" data-track-index="${n++}">`;
+html += `<div class="clip cierre" data-start="${tCierre}" data-duration="${t - tCierre}" data-track-index="${n++}"><img src="media/isotipo.png" alt=""><span>By Neogest Lab</span></div>`;
 const css = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;height:${H}px;overflow:hidden;background:#071226}
 #root{position:relative;width:${W}px;height:${H}px;font-family:Montserrat,Arial,sans-serif}
 .clip{position:absolute}.bgv,.grad,.dim{left:0;top:0;width:100%;height:100%}.bgv{object-fit:cover}.dim{background:#000}
 .grad{background:linear-gradient(160deg,#13305A,#071226 70%,#12B8C8)}
 .tx{left:50px;width:980px;text-align:center;color:#fff;font-weight:800;text-shadow:0 4px 18px #000}
 .tx b{color:#8DC63F}.hook{font-size:84px;line-height:1.1}.subtitle{font-size:50px}.badge{font-size:34px;background:#12B8C8;padding:10px 22px;border-radius:28px;width:auto;left:50%;transform:translateX(-50%)}
+.iso{right:40px;top:80px;width:120px;height:107px}.cierre{left:0;width:100%;top:1500px;display:flex;align-items:center;justify-content:center;gap:28px;color:#fff;font-size:46px;font-weight:800;text-shadow:0 4px 18px #000}.cierre img{width:220px;height:196px}
 .ov{transform:translate(-50%,-50%)}.wm{right:30px;bottom:40px;color:#fff;opacity:.7;font-size:28px;font-weight:700}`;
 fs.writeFileSync(path.join(outDir,'index.html'),`<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=${W}, height=${H}"><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>${css}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${t}" data-width="${W}" data-height="${H}">${html}</div><script>const tl=gsap.timeline({paused:true});${js}window.__timelines["main"]=tl;tl.seek(0);</script></body></html>`);
 fs.writeFileSync(path.join(outDir,'package.json'),JSON.stringify({name:'pieza',private:true,type:'module'}));

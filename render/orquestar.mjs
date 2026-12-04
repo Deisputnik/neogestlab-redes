@@ -14,7 +14,7 @@ for (const n of pend) try {
   const w = `/tmp/r_${n}`; fs.rmSync(w, { recursive: true, force: true }); fs.mkdirSync(`${w}/voces`, { recursive: true }); fs.mkdirSync(`${w}/fondos`);
   const spec = JSON.parse(fs.readFileSync(`cola/${n}/spec.json`, 'utf8'));
   for (const u of new Set(spec.scenes.map(s => s.background?.url).filter(Boolean))) ex('curl', ['-sfL', '--retry', '3', '-o', `${w}/fondos/${path.basename(u)}`, u]);
-  const o = ex('node', [`${here}/voz.mjs`, `cola/${n}/spec.json`, `${w}/voces`], { encoding: 'utf8', env: process.env }); console.log(o);
+  const o = ex('node', [`${here}/voz.mjs`, `cola/${n}/spec.json`, `${w}/voces`], { encoding: 'utf8', env: JSON.parse(fs.readFileSync(`cola/${n}/post.json`, 'utf8'))._rerender_isotipo ? { ...process.env, ELEVEN_SOLO_CACHE: '1' } : process.env }); console.log(o);
   ex('node', [`${here}/build.mjs`, `cola/${n}/spec.json`, `${w}/voces`, `${w}/out`], { stdio: 'inherit' });
   const mp4 = `${w}/${n}.mp4`;
   ex('npx', ['--yes', 'hyperframes@0.9.106', 'render', '-o', mp4], { cwd: `${w}/out`, stdio: 'inherit' });
@@ -22,7 +22,7 @@ for (const n of pend) try {
   ex('gh', ['release', 'upload', 'render', mp4, '--clobber', '-R', REPO]);
   const pj = `cola/${n}/post.json`, p = JSON.parse(fs.readFileSync(pj, 'utf8'));
   p.video_externo = `https://github.com/${REPO}/releases/download/render/${n}.mp4`; p.motor = 'hyperframes-actions';
-  const r = JSON.parse(o.trim().split('\n').pop()); p.voz_render = r.eleven_escenas ? `elevenlabs ${r.eleven_caracteres} caracteres` : 'elevenlabs (frases ya generadas, 0 caracteres nuevos)'; delete p._espera_voz; delete p._espera_voz_desde;
+  const r = JSON.parse(o.trim().split('\n').pop()); p.voz_render = r.eleven_escenas ? `elevenlabs ${r.eleven_caracteres} caracteres` : 'elevenlabs (frases ya generadas, 0 caracteres nuevos)'; delete p._espera_voz; delete p._espera_voz_desde; delete p._rerender_isotipo;
   fs.writeFileSync(pj, JSON.stringify(p, null, 2) + '\n'); console.log('OK', n);
 } catch (e) {
   const m = /ESPERA_VOZ: ([^\n]*)/.exec(`${e.stderr || ''}${e.message || ''}`);

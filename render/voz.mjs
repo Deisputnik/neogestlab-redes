@@ -13,6 +13,8 @@ const hash = (v) => crypto.createHash('sha1').update(v.voiceId + '\n' + v.text).
 // 1) todo lo que no esté ya en caché y requiera ElevenLabs cabe en el presupuesto, o la pieza espera ANTES de gastar nada
 const nuevos = spec.scenes.map((s) => s.voice).filter((v) => v?.text && v.provider === 'elevenlabs' && !fs.existsSync(path.join(dir, `eleven_${v.voiceId}_${hash(v)}.mp3`)) && !fs.existsSync(path.join(CACHE, `eleven_${v.voiceId}_${hash(v)}.mp3`)));
 const chars = nuevos.reduce((n, v) => n + v.text.length, 0);
+// 04/12/2026: re-render solo de imagen (post.json -> _rerender_isotipo): si falta alguna frase en la caché NO se gasta ElevenLabs; la pieza espera hasta que alguien quite la marca.
+if (nuevos.length && process.env.ELEVEN_SOLO_CACHE === '1') espera(`re-render solo de imagen: faltan ${chars} caracteres en la caché de ElevenLabs y no se gastan (quitar _rerender_isotipo del post.json para permitirlo)`);
 if (nuevos.length) {
   if (!key) espera('sin ELEVENLABS_API_KEY');
   const d = await disponible('promos', key);
