@@ -1,26 +1,26 @@
 {
   "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio con apertura en frío correcta (título del lío desde el fotograma 0), técnica limpia (49.9s, -14.72 LUFS, pico -1.44dB, sin silencios), marca 2026 correcta en insignia y cierre, bloqueos V1-V7 cumplidos (caso real cr14, pregunta existencial con respuesta fija, por_que_hace_gracia en cada gag, 1 sola escena con risa:true, titulo_capitulo/capitulo/comentario_fijado/avance_siguiente presentes, sin coletilla antigua ni Jambo nombrado ni política de partidos) y el giro (Rosa descubre que el sillón denunciado era suyo) sostiene las dos risas exigidas por V8 más el remate de Neo en tres tiempos. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos y sin embudo prohibido.",
+  "nota": 88,
+  "motivos": [
+    "control_audio.json marca bloqueo de voz distinta del guion: en la réplica del Pintas el guion dice «Pa' mi cuarto... dame algo por mis hijos, illo.» y la voz grabada dice «Pa' mi cuarto, dame algo por mis hijos y lo...» (faltan 'por'/'que' del tramo final, sobran 'y', 'lo', 'porque'); no es jerga de las que Whisper ignora (illo/pa/tacos), es una frase distinta de la que se aprobó, justo en la coletilla obligatoria del Pintas.",
+    "Por ese defecto de locución la pieza no llega al listón técnico pese a que el resto del episodio (apertura en frío, caso real cr14, pregunta existencial, bloqueos V1-V7, marca 2026 en insignia y cierre, LUFS -14.72/pico -1.44dB, 49.9s, sin silencios) está correcto y V8 se cumple (gancho en el segundo cero y dos risas con mecanismo: Rosa reconociendo su propio sillón tras acusar al bloque, y el remate de Neo en tres tiempos)."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de la escena del Pintas («Pa' mi cuarto... dame algo por mis hijos, illo.») con el motor de voz vigente (voz_eleven, reparto ElevenLabs) para que coincida literalmente con el guion, remontar esa escena en el episodio y volver a pasar control_audio.py antes de reenviar a Calidad. El resto del vídeo no hace falta tocarlo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!') arranca en mitad del lío social (el chat de vecinos ardiendo) y plantea la pregunta de quién es el culpable del sillón, que solo se resuelve con el remate de Neo revelando que es de la propia Rosa."
+    "por_que": "La primera frase («¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!») arranca en mitad del lío del chat de vecinos y plantea quién es el culpable del sillón, pregunta que solo se resuelve con el remate de Neo revelando que el sillón es de la propia Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
-      "mecanismo": "Verdad que nadie quería oír / recuperación: Rosa, tras acusar a todo el bloque e insultar en el grupo, descubre en voz alta que el mueble denunciado es el suyo propio."
+      "mecanismo": "Verdad que nadie quería oír / recuperación: Rosa, tras acusar a todo el bloque e insultar en el grupo de vecinos, descubre en voz alta que el mueble denunciado es suyo."
     },
     {
       "frase": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
-      "mecanismo": "Remate con dato exacto en tres tiempos que deja a Rosa en evidencia tras montar el drama que acusaba a los vecinos."
+      "mecanismo": "Remate con dato exacto en tres tiempos que deja a Rosa en evidencia tras montar el drama con el que acusaba a los vecinos."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-04T18:34:03Z",
+  "fecha": "2026-12-04T19:10:21Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-04T18:35:53+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T18:35:53+00:00"
+  "render": "2026-12-04T18:35:53+00:00"
 }
