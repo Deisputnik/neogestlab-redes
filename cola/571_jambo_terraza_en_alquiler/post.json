@@ -43,17 +43,18 @@
   "capitulo": 15,
   "titulo_capitulo": "Estudio exterior con vistas",
   "gancho_favorito": "¿Eres más de Rosa, que alquila hasta el balcón, o de Sindy, que lo dice a la cara?",
-  "renderizado": false,
+  "renderizado": "2026-12-04T21:41:39+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "duración estimada 69 s: cerca del tope de 70 s; Calidad la medirá en el render"
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 744 caracteres)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/571_jambo_terraza_en_alquiler.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/571_jambo_terraza_en_alquiler_corto.mp4"
   },
   "_duracion_s": 66.9,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "571_jambo_terraza_en_alquiler.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/571_jambo_terraza_en_alquiler.mp4"
 }
