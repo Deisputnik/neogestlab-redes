@@ -1,13 +1,13 @@
 {
   "aprobado": false,
-  "nota": 83,
+  "nota": 82,
   "motivos": [
-    "Comprobación mecánica de audio (control_audio.json, definitiva en piezas v7) da aprobado:false: la voz de Rosa dice 'la chaqueta del bebedo' en lugar de 'del pedido' (palabra ininteligible/distinta, no es jerga tipo illo/pa), confirmado en pantalla (subtítulo 'FELIPE ME COBRAN' en t=0.3s coincide con el arranque del gag roto).",
-    "Falta pronunciar 'Esa prenda' antes de 'apesta a perfume barato': la voz dice solo 'Apesta perjume barato', perdiendo el sujeto de la frase y parte de la claridad del gag (confirmado en el subtítulo 'A PERFUME BARATO' en t=23.5s).",
-    "Resto de la pieza correcto: 1080x1920, 47s, -14.04 LUFS, pico -1.42 dB, sin silencios largos, apertura en frío con título de 6 palabras, cierre sin plano de casa, tarjeta de marca 2026 conforme a la referencia oficial, bloqueos V1-V7 cumplidos (caso real cr10 anonimizado, pregunta existencial completa, por_que_hace_gracia en cada gag, 1 sola escena con risa, capítulo/comentario fijado/avance_siguiente presentes, coletilla correcta, sin nombrar a Jambo ni sustancias ni política), registro de habla correcto, texto del post con estructura de 3 líneas y cierre fijo, motor_voz voz_disenada + voz_neo elevenlabs."
+    "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la chaqueta del bebedo' en vez de 'del pedido' (confirmado visualmente en el subtítulo del fotograma t=0.3s: 'FELIPE ME COBRAN'); es una palabra sin sentido, no jerga tipo illo/pa que no se transcribe.",
+    "Falta también el fragmento 'esa prenda... a' en el golpe de Sindy sobre el perfume: la voz/subtítulo dice 'A PERFUME BARATO' en vez de 'Esa prenda apesta a perfume barato' (confirmado en fotograma t=23.5s), lo que deja el remate de ese gag incompleto y menos claro.",
+    "Estos son errores reales de generación/pronunciación de voz, no discrepancias de criterio: el propio control_audio.json del ciclo marca aprobado:false por este motivo."
   ],
-  "como_arreglarlo": "CREADOR: regenerar solo el audio de las dos frases de Rosa afectadas (escena 'gancho': '¡Felipe, me cobran la chaqueta del pedido!' y escena de Sindy '¡Esa prenda apesta a perfume barato!') con el motor de voz diseñada y remontar el episodio con montar_episodio.py; no hace falta tocar guion ni el resto del vídeo, solo re-renderizar tras corregir el audio para que faster-whisper coincida con el guion (control_audio.json debe salir aprobado:true).",
-  "fecha": "2026-12-04T09:00:42Z",
+  "como_arreglarlo": "CREADOR: regenerar solo esas dos frases de voz (gancho de Rosa 'Felipe, me cobran la chaqueta del pedido' y el golpe de Sindy 'Esa prenda apesta a perfume barato') con el motor voz_disenada, y volver a montar/renderizar el episodio con herramientas/montar_episodio.py + render_episodios.yml para que el audio coincida con el guion (control_audio.py debe dar aprobado:true). El resto de la pieza (formato, apertura en frío, cierre, bloqueos V1-V7, texto del post) ya cumple y no hace falta tocarlo.",
+  "fecha": "2026-12-04T09:01:56Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-04T08:52:42+00:00"
 }
