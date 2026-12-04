@@ -1,33 +1,10 @@
 {
- "hora_utc": "2026-12-04 08:59 UTC",
+ "hora_utc": "2026-12-04 09:02 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-04T08:59:56Z",
-   "regla": "R12",
-   "accion": "reprogramar 568_jambo_menu_cena_suplementos",
-   "piezas": [
-    "568_jambo_menu_cena_suplementos"
-   ],
-   "resultado": "movida: 2026-12-04T16:30:00+01:00 -> 2026-12-06T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-04T08:59:56Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro",
-    "568_jambo_menu_cena_suplementos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 11 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R6: 11 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)"
  ],
  "historial": [
   {
@@ -139,21 +116,12 @@
   },
   {
    "pieza": "566_jambo_devolucion_compras_online",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
    "horas_para_salir": 4.3,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "558_jambo_cuenta_cena_partes_iguales",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 9.7,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
+   "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
+   "regla": "ninguna"
   },
   {
    "pieza": "rec557_gancho0_bote_cumpleanos_concha",
@@ -178,7 +146,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.6,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -205,7 +173,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 33.7,
+   "horas_para_salir": 33.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -223,7 +191,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 50.7,
+   "horas_para_salir": 50.6,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -247,14 +215,13 @@
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 12,
   "por_tipo": {
    "espera_voz": 4,
-   "rechazada": 3,
-   "sin_nota": 2,
+   "rechazada": 4,
    "sin_render": 4
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -292,7 +259,7 @@
   "aprobadas": 5
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 11,
   "guiones_pendientes": 11,
   "montadas": []
  },
