@@ -44,6 +44,7 @@ except Exception:  # pragma: no cover
     MADRID = dt.timezone(dt.timedelta(hours=1))
 
 CONTROL = os.path.join(RAIZ, "equipo", "control", "recortes.json")
+ESTADO_JSON = os.path.join(RAIZ, "equipo", "control", "estado.json")
 REGISTRO = os.path.join(RAIZ, "equipo", "recortes", "registro.json")
 APRENDIZAJE = os.path.join(RAIZ, "equipo", "aprendizaje_semana.md")
 PLAN = os.path.join(RAIZ, "equipo", "plan.json")
@@ -94,7 +95,7 @@ def escribir_json(ruta, datos):
         f.write("\n")
 
 
-def cargar_config(ruta=None):
+def cargar_config(ruta=None, ruta_estado=None):
     """Configuración con valores por defecto; un fichero ausente o roto deja los valores por defecto (activo = true)."""
     cfg = json.loads(json.dumps(CFG_DEFECTO))
     datos = leer_json(ruta or CONTROL, {})
@@ -106,7 +107,25 @@ def cargar_config(ruta=None):
                 cfg[k].update(v)
             else:
                 cfg[k] = v
+    # 04/12/2026 (orden del dueño: «publica cortes cuando estemos sin voces»): sin capítulos nuevos que publicar, los recortes rellenan la
+    # parrilla con los topes de `sin_voces`. «Sin voces» = semáforo ROJO o 0 aprobadas en reserva (equipo/control/estado.json).
+    sv = cfg.get("sin_voces")
+    if isinstance(sv, dict) and sin_voces(ruta_estado):
+        for k, v in sv.items():
+            if isinstance(v, dict) and isinstance(cfg.get(k), dict):
+                cfg[k].update(v)
+            elif not k.startswith("_"):
+                cfg[k] = v
     return cfg
+
+
+def sin_voces(ruta=None):
+    """True si el Controlador marca ROJO o la reserva aprobada está vacía. Un estado ausente o roto cuenta como «con voces»."""
+    e = leer_json(ruta or ESTADO_JSON, {}) or {}
+    try:
+        return str(e.get("semaforo", "")).upper() == "ROJO" or int((e.get("reserva") or {}).get("aprobadas", 1)) <= 0
+    except Exception:
+        return False
 
 
 def fecha(s):

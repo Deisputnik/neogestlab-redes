@@ -10,7 +10,9 @@ de forma mecánica, que el estándar y las comprobaciones actuales NO los habrí
   2. contexto que recibe Calidad (calidad_api._bloque_version): «ANTIGUO … NO SE APLICAN» o «v7 … BLOQUEANTES» según la versión;
   3. comprobaciones previas a Calidad (pre_entrega.py): 0 ERRORES;
   4. límites mecánicos del formato vigente sobre el guion (los mismos que usa el Guionista): 80-112 palabras de voz, 5-8 golpes, ≥ 8 escenas, gancho
-     primero y remate, título fijo ≤ 10 palabras, Jambo habla, sin la palabra «moraleja» en voz; duración estimada 40-70 s si se conoce;
+     primero y remate, título fijo ≤ 10 palabras, Jambo habla, sin la palabra «moraleja» en voz; duración estimada 40-70 s si se conoce.
+     El tope de 112 palabras nació con la biblia v7 (30/11/2026; antes era 170): solo se exige a los guiones v7. Un guion ANTIGUO (mismo criterio
+     que V1-V7: version_guion.es_v7) ya publicado no se puede reescribir, así que se mide con el tope con el que se escribió (170);
   5. el propio estándar (equipo/estandar_calidad.md): sigue declarando el ámbito de V1-V7 (guion antiguo exento), la nota mínima 90 y su versión.
 
 Si un cambio en calidad_api.py, estandar_calidad.md, version_guion.py o autocritica_gemini.py (o en los límites del Guionista) rompe alguna de estas
@@ -32,6 +34,10 @@ PUBLICADOS = os.path.join(RAIZ, "publicados")
 ESTANDAR = os.path.join(RAIZ, "equipo", "estandar_calidad.md")
 NOTA_MIN = 90
 DURACION_S = (40.0, 70.0)
+# 04/12/2026: tope de palabras de voz con el que se escribieron los guiones ANTIGUOS (anteriores a la biblia v7). El 30/11/2026 el Guionista bajó
+# MAX_PALABRAS_VOZ de 170 a 112 para los guiones v7; aplicar 112 a episodios antiguos ya publicados (550, 552, 557: 115-121 palabras, nota 92-93)
+# daba «regresión» en cualquier PR según qué tres episodios fueran los últimos publicados. Lo publicado no se puede cambiar: se mide con su regla.
+MAX_PALABRAS_VOZ_ANTIGUO = 170
 
 
 def leer_json(ruta):
@@ -69,9 +75,13 @@ def muestras(publicados=PUBLICADOS, n=3, nota_min=NOTA_MIN):
     return (con + sin)[:n]
 
 
-def _limites_guion(guion):
-    """Fallos de los límites mecánicos del formato vigente (mismas constantes que el Guionista)."""
+def _limites_guion(guion, es7=None):
+    """Fallos de los límites mecánicos del formato vigente (mismas constantes que el Guionista). El tope de palabras de voz es el del Guionista
+    en los guiones v7 y MAX_PALABRAS_VOZ_ANTIGUO en los antiguos (ver la cabecera, punto 4); el mínimo y lo demás, igual para todos."""
     import guionista_gemini as gg
+    if es7 is None:
+        es7 = vg.es_v7(guion)
+    max_voz = gg.MAX_PALABRAS_VOZ if es7 else max(gg.MAX_PALABRAS_VOZ, MAX_PALABRAS_VOZ_ANTIGUO)
     f = []
     esc = guion.get("escenas") or []
     voz = sum(len(str(e.get("t", "")).split()) for e in esc)
@@ -84,8 +94,8 @@ def _limites_guion(guion):
     golpes = sum(1 for e in esc if e.get("e") == "gag")
     if not gg.MIN_GAGS <= golpes <= gg.MAX_GAGS:
         f.append(f"{golpes} golpes (límites {gg.MIN_GAGS}-{gg.MAX_GAGS})")
-    if not gg.MIN_PALABRAS_VOZ <= voz <= gg.MAX_PALABRAS_VOZ:
-        f.append(f"{voz} palabras de voz (límites {gg.MIN_PALABRAS_VOZ}-{gg.MAX_PALABRAS_VOZ})")
+    if not gg.MIN_PALABRAS_VOZ <= voz <= max_voz:
+        f.append(f"{voz} palabras de voz (límites {gg.MIN_PALABRAS_VOZ}-{max_voz}{'' if es7 else ', guion antiguo'})")
     tf = guion.get("titulo_fijo")
     if not isinstance(tf, str) or not tf.strip() or len(tf.split()) > 10:
         f.append("titulo_fijo ausente o de más de 10 palabras")
@@ -145,7 +155,7 @@ def comprobar(m):
     if errores:
         f.append("pre_entrega da ERRORES: " + " | ".join(str(x) for x in errores)[:300])
     # 4. límites del formato vigente
-    f += _limites_guion(g)
+    f += _limites_guion(g, es7)
     dur, _ = pre_entrega.duracion_s(m["dir"], g) if hasattr(pre_entrega, "duracion_s") else (None, "")
     if dur is not None and not DURACION_S[0] <= dur <= DURACION_S[1]:
         f.append(f"duración {dur:.0f} s fuera de {DURACION_S[0]:.0f}-{DURACION_S[1]:.0f} s")
