@@ -1,21 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 09:02 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-04 09:05 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 3.5 | ninguna |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | 4.3 | ninguna |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 23.5 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 25.5 | ninguna |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 3.4 | ninguna |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | 4.2 | ninguna |
+| 567_jambo_decimo_loteria_compartido | sin_nota | Calidad | 11.4 | R2 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 23.4 | ninguna |
+| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 25.4 | ninguna |
 | 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 26.6 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 28.5 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 30.5 | R7 |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 28.4 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 30.4 | R7 |
 | 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 33.6 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 35.5 | ESPERA |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 35.4 | ESPERA |
 | 559_jambo_wifi_vecino | espera_voz | Cuota | 50.6 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 52.5 | ESPERA |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 54.5 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 52.4 | ESPERA |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 54.4 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
