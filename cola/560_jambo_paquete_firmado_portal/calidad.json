@@ -1,17 +1,23 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio de guion ANTIGUO (anterior al corte v7/v8), evaluado con el estándar v10 + formato vigente: cumple todo lo técnico (1080x1920, 48.8s, -13.9 LUFS, pico -1.19 dB, sin silencios largos), apertura en frío correcta (título \"CUANDO PONE ENTREGADO Y TÚ NO TIENES NADA\" ya en el fotograma 0, sobre la escena del lío), cierre con remate de Neo + tarjeta de marca sin plano de casa, insignia y tarjeta de cierre coinciden con el logo oficial 2026. Voces ElevenLabs completas (voz_eleven), válido. Registro vulgar de barrio correcto en Jambo/Sindy/Felipe/Rosa, Neo culto y seco. Giro claro (el recibo oficial es una servilleta de bar), remate de Neo con dato en tres tiempos que deja a Felipe en evidencia, enseñanza breve y con mala leche (\"Quien firma por ti, estrena por ti\"), sin la palabra moraleja. Texto del post cumple estructura (situación/destinatario/pregunta con cifra), cierre fijo de prueba gratuita, hashtags correctos, bloque youtube con #Shorts. Hay al menos dos-tres risas con mecanismo identificable y el gancho plantea una pregunta que se resuelve en el remate, por lo que V8 (que aquí solo puede bajar nota, no bloquear) no penaliza.",
-  "motivos": [],
-  "risas_detectadas": [],
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Guion ANTIGUO (generado 2026-11-30T00:22:24Z, anterior al corte v7/v8): evaluado con v10 + formato vigente, sin exigir V1-V7. Técnica correcta: 1080x1920, 48.8s, -13.9 LUFS, pico -1.19 dBFS, sin silencios largos, control_audio.json sin bloqueos (solo avisos de jerga/variantes fonéticas sin relevancia). Apertura en frío: fotograma 0 ya muestra la escena del lío con el título fijo \"CUANDO PONE ENTREGADO Y TÚ NO TIENES NADA\" en texto grande. Cierre con remate de Neo + tarjeta de marca oficial 2026 (logo, \"By Neogest Lab\", \"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso\"), sin plano de casa, coincide con el logo de referencia. Insignia superior correcta en todos los fotogramas. Voces ElevenLabs completas (voz_eleven), válido según orden del 23/11. Registro vulgar de barrio correcto en Jambo/Sindy/Felipe/Rosa; Neo culto y seco. Giro claro (el \"recibo oficial\" es una servilleta de bar con \"gracias, primo\"), remate de Neo con dato en tres tiempos que deja a Felipe en evidencia (cuarenta paquetes firmados, treinta y nueve devueltos, el de hoy puesto), enseñanza breve con mala leche (\"Quien firma por ti, estrena por ti\"), sin la palabra \"moraleja\". Texto del post cumple estructura (situación/destinatario/pregunta con palabra), cierre fijo de prueba gratuita, hashtags correctos, bloque youtube con #Shorts, comentario fijado y avance del siguiente presentes. Risa y enganche (V8, solo baja nota en esta pieza por ser guion antiguo): el gancho \"¡Pone «entregado»! ¿Quién ha firmado?\" plantea una pregunta en mitad del lío que solo se resuelve en el remate (cumple); hay al menos dos golpes con mecanismo reconocible (la servilleta de bar como verdad que nadie quería oír/desenmascaramiento, y el remate de Neo en tres tiempos con cifra exacta que deja a Felipe en ridículo), por lo que no hay penalización de nota por este bloque.",
+  "risas_detectadas": [
+    {
+      "frase": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "mecanismo": "Verdad que nadie quería oír / desenmascaramiento: Rosa destapa que el supuesto servicio oficial de Felipe es una estafa de bar, con el detalle literal de la servilleta que remata el chiste."
+    },
+    {
+      "frase": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos: Neo da datos crecientes que terminan en el golpe final (el abrigo robado puesto), dejando al Pintas en evidencia sin opinar."
+    }
+  ],
   "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": ""
+    "cumple": true,
+    "por_que": "La primera frase, «¡Pone «entregado»! ¿Quién ha firmado?», son 6 palabras en mitad del lío (el paquete desaparecido) con una pregunta concreta de culpabilidad que solo se contesta en el remate de Neo; no es queja ni saludo."
   },
-  "fecha": "2026-12-04T19:34:07Z",
+  "motivos": [],
+  "fecha": "2026-12-04T19:46:17Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-04T19:35:53+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T19:35:53+00:00"
+  "render": "2026-12-04T19:35:53+00:00"
 }

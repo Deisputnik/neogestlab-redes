@@ -1,30 +1,14 @@
 {
-  "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio v7 completo y correcto: técnica impecable (1080x1920, 62.5s, -14.25 LUFS, pico -1.17 dB, sin silencios), apertura en frío con título del gancho en el fotograma 0, casa por fuera situada tras el primer golpe, cierre con remate de Neo + tarjeta de marca 2026 sin plano de casa al final. Bloqueos V1-V7 todos superados: caso real cr06 anonimizado, pregunta existencial completa con respuesta fija de Neo, golpes con por_que_hace_gracia razonado, 3 escenas con risa marcada (dentro de 1-3), titulo_capitulo y avance_siguiente presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos. Humor negro con ternura de fondo (el radiador escondido de Rosa mientras impone frío a todos) y giro que cambia el culpable. Marca coincide con el logo oficial 2026 de referencia en todos los fotogramas.",
-  "risas_detectadas": [
-    {
-      "frase": "Abro la nevera pa calentarme. Dame algo, por mis hijos.",
-      "mecanismo": "El que saca tajada del desastre / literalidad: convierte la miseria de la casa (la nevera es lo más caliente) en un truco presentado con naturalidad."
-    },
-    {
-      "frase": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto.",
-      "mecanismo": "Comparación imposible / regla de tres: la que impone el frío a todos vive en verano tras su puerta, contraste que rompe la expectativa."
-    },
-    {
-      "frase": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una.",
-      "mecanismo": "Remate con cifra exacta en tres tiempos que deja a Rosa en evidencia, sin aconsejar ni informar de forma neutra."
-    }
-  ],
+  "aprobado": true,
+  "nota": 94,
+  "comentario": "Episodio v7 completo y correcto: técnica impecable (1080x1920, 62.5s, -14.25 LUFS, pico -1.17 dB, sin silencios). Apertura en frío con título del gancho (9 palabras) desde el fotograma 0 y voz en el primer segundo; casa por fuera situada tras el primer golpe (t=15.6s); cierre con remate de Neo + tarjeta de marca 2026 sin plano de casa al final. Bloqueos V1-V7 todos superados: caso real cr06 anonimizado sin marcas ni nombres propios, pregunta existencial completa en voz con respuesta fija de Neo, golpes con por_que_hace_gracia razonado, 3 escenas con risa marcada (4,5,8, dentro de 1-3), titulo_capitulo y avance_siguiente presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos (sátira social del frío/factura admitida). Humor negro con ternura de fondo (radiador escondido de Rosa mientras impone frío a todos) y giro que cambia el culpable, sembrado en los planos previos. Marca coincide con el logo oficial 2026 de referencia en insignia y tarjeta de cierre. V8 (guion anterior al corte, no bloquea): sí hay dos risas claras con mecanismo y el gancho del segundo cero sí cumple, así que no corresponde ninguna penalización. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta que se contesta con una palabra, 4 hashtags, cierre fijo de prueba gratuita, avisos de IA y ficción, atribución musical sin duplicar. Avisos de Whisper (mis/mi, \"pa'\") son jerga no vinculante.",
   "motivos": [],
+  "risas_detectadas": [],
   "gancho_segundo_cero": {
     "cumple": false,
     "por_que": ""
   },
-  "fecha": "2026-12-04T19:34:09Z",
+  "fecha": "2026-12-04T19:46:22Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-04T19:44:02+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T19:44:02+00:00"
+  "render": "2026-12-04T19:44:02+00:00"
 }

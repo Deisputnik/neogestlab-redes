@@ -1,7 +1,11 @@
 {
   "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio antiguo (guion previo al corte v7/v8, voz ya grabada en ElevenLabs). Técnica correcta: 1080x1920, 47s dentro de 45-70s, -13.99 LUFS, pico -1.4dBFS, sin silencios largos. Apertura en frío correcta: primer fotograma ya en el lío (camisa teñida) con título grande legible. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin plano de casa al cierre, cierre con 'By Neogest Lab' y prueba gratuita. Hay al menos un chiste con mecanismo claro ('Pareces un flamenco con hipoteca', comparación imposible) y el remate de Neo deja a Felipe en evidencia con dato en tres tiempos (la llave que dejó 'por si acaso'). Enseñanza final es refrán de bar correcto, sin decir 'moraleja'. Texto del post cumple las tres líneas exigidas, hashtags, cierre de prueba gratuita y aviso de IA/ficción.",
+  "nota": 88,
+  "motivos": [
+    "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' la voz generada (ElevenLabs) no pronuncia 'niquelado' de forma inteligible; Whisper transcribe 'ni que la doo'. No es un caso de 'illo/pa/tacos' que el control deba ignorar: es la palabra clave que cierra ese golpe cómico (comparación/remate sobre el chándal rojo) y queda ininteligible, por lo que ese golpe se pierde para el espectador.",
+    "Con ese golpe roto, el episodio se queda con menos chistes que realmente funcionan (persisten los dos detectados: la comparación del flamenco con hipoteca y la desvergüenza de Rosa), lo que también pesa en el bloque V8 aunque aquí solo reste nota por ser guion anterior al corte."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el clip de voz del Pintas para la línea 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' con ElevenLabs (voz_eleven, reparto vigente de equipo/voz_gemini.json) asegurando que se oiga claramente 'niquelado', y re-renderizar el tramo correspondiente del vídeo (estudio-actions) sin tocar el resto del episodio, que ya cumple técnica, marca y formato.",
   "risas_detectadas": [
     {
       "frase": "Te queda bien. Pareces un flamenco con hipoteca.",
@@ -14,13 +18,9 @@
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Mi camisa blanca! ¡Ahora es rosa!') anuncia el problema a gritos en vez de plantear una pregunta oculta que solo se responda al final; es un grito de sorpresa, no una acusación con dinero, culpa o plazo. Al ser guion anterior al corte v8 esto solo resta nota (no bloquea) y no baja la pieza de 90."
+    "por_que": "La primera frase ('¡Mi camisa blanca! ¡Ahora es rosa!') anuncia el problema a gritos en vez de plantear una pregunta oculta que solo se responda al final; es un grito de sorpresa, no una acusación con dinero, culpa o plazo. Guion anterior al corte v8: esto solo resta nota, no bloquea por sí solo."
   },
-  "motivos": [],
-  "fecha": "2026-12-04T19:34:05Z",
+  "fecha": "2026-12-04T19:46:15Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-04T19:36:33+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T19:36:33+00:00"
+  "render": "2026-12-04T19:36:33+00:00"
 }
