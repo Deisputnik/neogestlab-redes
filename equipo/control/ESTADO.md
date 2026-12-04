@@ -1,25 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 08:46 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 08:49 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 566_jambo_devolucion_compras_online | sin_render | Supervisor | 2.9 | R4 |
 | rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 3.7 | ninguna |
-| 567_jambo_decimo_loteria_compartido | sin_render | Supervisor | 11.7 | R4 |
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 23.7 | ninguna |
 | rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 25.7 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 26.9 | ESPERA |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 26.8 | ESPERA |
 | 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 28.7 | R7 |
 | 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 30.7 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 33.9 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 33.8 | R7 |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 35.7 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 50.9 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 50.8 | ESPERA |
 | 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 52.7 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-04T08:46:44Z · R12 · reprogramar 554_jambo_grupo_whatsapp_vecinos · movida: 2026-12-04T14:30:00+01:00 -> 2026-12-06T14:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
-- 2026-12-04T08:46:44Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T01:29:06Z · R11 · lanzar render_recortes.yml · lanzado
