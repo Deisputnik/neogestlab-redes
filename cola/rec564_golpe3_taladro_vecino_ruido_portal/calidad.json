@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Golpe sacado de contexto: el recorte arranca con Felipe diciendo «¡Con todo el respeto: no!» sin que se vea ni se lea qué le piden o qué está pasando (el taladro prestado, quién lo pide); el remate «la broca entra en el tabique como mantequilla» tampoco se entiende sin saber que hablan del taladro del vecino. El espectador capta el tono vulgar pero no el chiste concreto: la gracia queda rota al sacarlo de contexto (según el propio criterio del encargo, esto es nota <90).",
+    "Título de YouTube: «El golpe: el vecino que taladra a todas horas» mide 47 caracteres antes de « #Shorts», por encima del límite de 45 (fallo solo de texto)."
+  ],
+  "como_arreglarlo": "Dos arreglos independientes: (1) CREADOR ajusta el recorte.json a un tramo que incluya la pregunta/orden previa de Rosa o Sindy que provoca el «no» de Felipe (mover lo=2 o incluir la réplica anterior), y re-renderiza el mp4 con recortes.py para que el golpe se entienda sin ver el episodio completo. (2) CREADOR acorta el título de YouTube a ≤45 caracteres antes de « #Shorts» (p. ej. «El golpe: el vecino que taladra a todas horas» → «El vecino que taladra a todas horas» = 35 caracteres), solo texto, no requiere nuevo render de vídeo.",
+  "fecha": "2026-12-04T13:41:48Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-04T13:38:13+00:00"
+}
