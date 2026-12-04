@@ -24,6 +24,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ESTANDAR = os.path.join(RAIZ, "equipo", "estandar_calidad.md")
 LECCIONES = os.path.join(RAIZ, "equipo", "lecciones_calidad.md")
 BIBLIA = os.path.join(RAIZ, "equipo", "serie_jambo.md")
+MANUAL_HUMOR = os.path.join(RAIZ, "equipo", "manual_humor.md")   # 04/12/2026 (v8): criterio de risa y enganche; va ENTERO en el prompt
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 PENDIENTES = os.path.join(RAIZ, "equipo", "guiones_gemini", "pendientes")
 REVISAR = os.path.join(RAIZ, "equipo", "guiones_gemini", "revisar")
@@ -69,13 +70,50 @@ def _es_v7(ep):
     return _vg.es_v7(ep)
 
 
+# --- v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): prueba de la risa (equipo/manual_humor.md §4) ANTES de gastar
+# voz y render. El corte de fecha y es_v8 son los de calidad_api.py (mismo mecanismo `generado`/`_generado` que el corte v7).
+import calidad_api as _ca
+
+V8_CORTE = _ca.V8_CORTE
+MIN_GOLPES_CON_MECANISMO = 4
+_RELLENO = ("que lo resuelva el neo", "dame algo por mis hijos", "illo dame algo por mis hijos")
+_FOLLETO = re.compile(
+    r"^\s*[¡«\"]?\s*\w+(ar|er|ir)\b.{0,60}\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|previenen|ayuda a|permite|protege)\b",
+    re.IGNORECASE,
+)
+
+
+def _es_v8(ep):
+    return _ca.es_v8(ep)
+
+
+def _comprobaciones_risa(ep):
+    """Parte de la prueba de la risa que se comprueba sin leer (sin API). Solo en guiones v8 (generados desde V8_CORTE): los anteriores se
+    escribieron con la fórmula antigua (coletillas obligatorias) y los juzga el modelo con el criterio RISA del prompt."""
+    if not _es_v8(ep):
+        return []
+    m = []
+    for i, esc in enumerate(ep.get("escenas") or []):
+        if _vg._norm(esc.get("t")) in _RELLENO:
+            m.append("RISA: la réplica de la escena %d es solo una coletilla o solo «Que lo resuelva el Neo» (%r): tiene que ir pegada a un golpe"
+                     % (i + 1, str(esc.get("t"))[:60]))
+    ens = str(ep.get("moraleja") or "")
+    if _FOLLETO.search(ens):
+        m.append("RISA: la enseñanza suena a folleto (%r): escríbela como refrán de bar con mala leche, de 6 a 9 palabras" % ens[:80])
+    cols = ep.get("coletillas")
+    usadas = [v for v in cols.values() if str(v or "").strip()] if isinstance(cols, dict) else []
+    if len(usadas) > 3:
+        m.append("RISA: más de tres coletillas (%d): como mucho la del Pintas y dos más, y solo si son el chiste" % len(usadas))
+    return m
+
+
 def _comprobaciones_v7(ep):
     """Comprobaciones mecánicas de la biblia v7 (orden del dueño 30/11/2026). Solo si el guion es v7 (herramientas/version_guion.py)."""
     return _vg.comprobaciones_guion(ep)
 
 
 def _comprobaciones_mecanicas(ep):
-    motivos = list(_comprobaciones_v7(ep))
+    motivos = list(_comprobaciones_v7(ep)) + _comprobaciones_risa(ep)
     motor = str(ep.get("motor", "")).lower()
     if motor in MOTORES_DESCARTADOS:
         motivos.append(
@@ -126,7 +164,10 @@ def _llamar_gemini(prompt, api_key):
 
 
 def _prompt_autocritica(ep):
-    estandar = _leer(ESTANDAR, 6000)
+    estandar = _leer(ESTANDAR, 9000)   # 04/12/2026: el bloque V8 «Risa y enganche» va el primero; 9000 para que siga cabiendo el formato vigente (v11)
+    manual = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md: aplica el bloque V8 del estandar)"
+    version = ("v8 (generado desde %s): escrito ya con el manual de humor" % V8_CORTE) if _es_v8(ep) else (
+        "anterior al corte v8 (%s): escrito con la formula antigua; la prueba de la risa se le aplica igual porque aun no ha gastado voz ni render" % V8_CORTE)
     lecciones = _leer(LECCIONES, 6000)
     biblia = _leer(BIBLIA, 12000)   # 27/11/2026: la biblia v5.3 es corta y limpia; se lee hasta el patrón fijo (apartados 1-6)
     guion = json.dumps(ep, ensure_ascii=False, indent=2)
@@ -135,18 +176,39 @@ def _prompt_autocritica(ep):
         "esta serie, pero ahora revisas un GUION ANTES de renderizarlo, "
         "para evitar gastar un render caro en algo que luego rechazarias.\n\n"
         "ESTANDAR DE CALIDAD:\n" + estandar + "\n\n"
-        "LECCIONES DE RECHAZOS ANTERIORES:\n" + lecciones + "\n\n"
+        "LECCIONES DE RECHAZOS ANTERIORES:\n" + lecciones + "\n\n" + _ca.LECCIONES_V8 + "\n\n"
         "BIBLIA DE LA SERIE:\n" + biblia + "\n\n"
+        "MANUAL DE HUMOR v8 (orden del dueno 04/12/2026: 'no me parecen graciosos ni con enganche'; MANDA sobre el estandar, las lecciones y la "
+        "biblia en COMO se escribe el chiste; las lineas rojas de la biblia no cambian):\n" + manual + "\n\n"
         "GUION A REVISAR (JSON):\n" + guion + "\n\n"
+        "VERSION DEL GUION: " + version + ".\n\n"
+        "CRITERIO RISA (orden del dueno 04/12/2026; es el PRIMERO y el que mas pesa; motivo con prefijo 'RISA:'): Calidad aprobo con un 94 un episodio sin "
+        "un solo chiste porque cumplia una lista de casillas. Cumplir campos y coletillas NO es hacer gracia. Aplica la PRUEBA DE LA RISA del punto 4 del "
+        "manual y la formula del punto 2. riesgo_rechazo=true si falla CUALQUIERA de estas: (R1) el gancho (primera escena) no plantea una pregunta "
+        "abierta que solo se contesta al final (una queja suelta, un saludo o un anuncio de lo que pasa no valen; debe ser acusacion o misterio con "
+        "dinero, culpa o plazo, en 4-7 palabras); (R2) menos de CUATRO golpes tienen un mecanismo reconocible de la lista del punto 2.3 del manual (logica "
+        "absurda defendida en serio, desverguenza con nombre de estrategia, verdad que nadie queria oir, el que saca tajada, literalidad y cifra exacta, "
+        "regla de tres, comparacion imposible, eufemismo traducido, recuperacion); una frase enfadada, un taco o una exclamacion no son un golpe; (R3) "
+        "alguna replica es SOLO una coletilla o SOLO 'Que lo resuelva el Neo'; (R4) el remate de Neo informa o aconseja en vez de dejar a alguien en "
+        "evidencia con un dato; (R5) la ensenanza suena a folleto ('Consultar/Guardar/Firmar X evita/asegura Y') y no a refran de bar con mala leche; (R6) "
+        "leido en voz alta con cara seria no hay DOS sitios donde se escape una sonrisa. Para que no apruebes por inercia, devuelve en "
+        "'golpes_con_mecanismo' SOLO las replicas literales que de verdad son un golpe, cada una con su mecanismo (lista vacia si no hay ninguna: no "
+        "rellenes por cumplir; el codigo las cuenta), y en 'gancho_pregunta_abierta' true o false. Ejemplo de guion que DEBE rechazarse (se aprobo con 94): "
+        "Felipe: 'Rosa, ha tocado el decimo de loteria!' / Rosa: 'Manda huevos! Yo mando, tu lo piensas. Ensename el papel!' / el Pintas: 'Illo, dame algo, "
+        "por mis hijos.' / Neo: 'Procedo con calma. La captura bancaria demuestra que el Pintas no pago el decimo.' / ensenanza: 'Firmar las "
+        "participaciones evita perder los premios compartidos.' (cero golpes con mecanismo, replica que es solo coletilla, remate que informa, ensenanza de "
+        "folleto). arreglo_sugerido dice que juego comico unico usar y que golpes reescribir, al nivel de los ejemplos DESPUES del punto 5 del manual.\n\n"
         "CRITERIO NUEVO (orden del dueno 27/11/2026: 'no se entiende mucho el sentido de los guiones, tienen que mejorar; "
         "que adapte chistes modernos'): lee el guion UNA sola vez como un espectador que no conoce la serie. "
         "riesgo_rechazo=true tambien si (a) no puedes resumir en una frase quien quiere que, que lo impide y como acaba; "
         "(b) el remate no se entiende a la primera o no sale de lo visto; (c) hay mas de una idea o golpes sueltos que no "
         "son consecuencia del anterior; (d) el chiste es rancio o no se reconoce ningun chiste o situacion de humor actual. "
         "En ese caso el motivo empieza por 'NO SE ENTIENDE:' o 'CHISTE:' y arreglo_sugerido dice que simplificar.\n\n"
-        "CRITERIOS DE LA ORDEN FINAL DEL 27/11/2026 (riesgo_rechazo=true si falla alguno; el motivo empieza por 'REPARTO:', "
-        "'MEMORIA:', 'ESTANCIAS:' o 'MARCA:'): (1) Rosa, Felipe, Sindy, Jambo y Neo tienen replica y cada una solo la "
-        "podria decir ese personaje; (2) alguna replica recuerda con un detalle algo de un episodio anterior; (3) la accion pasa por "
+        "CRITERIOS DE LA ORDEN FINAL DEL 27/11/2026 (riesgo_rechazo=true si falla alguno, SALVO el (2), que desde el 04/12/2026 NO es bloqueante; el "
+        "motivo empieza por 'REPARTO:', 'ESTANCIAS:' o 'MARCA:'): (1) Rosa, Felipe, Sindy, Jambo y Neo tienen replica y cada una solo la "
+        "podria decir ese personaje; (2) NO BLOQUEANTE (04/12/2026: eran casillas que quitaban sitio al chiste): que alguna replica recuerde algo de un "
+        "episodio anterior y que se diga el nombre y apellido de un personaje se VALORAN, pero NUNCA pongas riesgo_rechazo=true ni un motivo 'MEMORIA:' "
+        "porque falten; (3) la accion pasa por "
         "2 o 3 estancias (campo set de escena) con grupos y conversaciones distintos, no todos juntos todo el rato; (4) la palabra "
         "'moraleja' no aparece en ninguna replica ni texto; (5) Neogest Lab, si se nombra, es una sola vez, de pasada y sin sonar a "
         "anuncio ni nombrar aplicaciones concretas; (6) el final deja una ensenanza que sale de lo que se ha visto; (7) APERTURA EN FRIO (biblia §6, 27/11): la primera escena es el gancho, "
@@ -156,11 +218,16 @@ def _prompt_autocritica(ep):
         "lee su por_que_hace_gracia y comprueba que es verdad y que de verdad hace gracia a un espectador que no conoce la serie "
         "(incongruencia, exageracion o giro claro); si la explicacion es vaga ('es gracioso', 'sorprende') o el golpe es solo una "
         "frase suelta, riesgo_rechazo=true. Tambien: que el caso_real se reconozca como situacion actual, que la pregunta existencial "
-        "salga del tema del episodio y que Neo responda con la frase fija, que las coletillas suenen a cada personaje y que el "
-        "humor negro no nombre sustancias ni toque temas vetados.\n\n"
+        "salga del tema del episodio y que Neo responda con la frase fija, y que el "
+        "humor negro no nombre sustancias ni toque temas vetados. COLETILLAS (desde el 04/12/2026 ya no son una por personaje): no exijas que cada personaje diga la "
+        "suya ni marques riesgo por 'falta la coletilla de X'; la UNICA obligatoria es la del Pintas ('Dame algo, por mis hijos', en su voz y detras de "
+        "una peticion que sale del lio); ademas, como mucho dos mas, y solo si SON el chiste; una coletilla de relleno o mas de tres es motivo 'RISA:'. POLITICA (ajuste del 04/12/2026): lo vetado es la politica "
+        "de partidos (siglas, partidos, cargos, personas reales, consignas); la satira social de actualidad (vivienda, crispacion, bulos, extremos como "
+        "actitud) esta permitida si apunta a actitudes y negocios y el golpe vale para quien vota una cosa y para quien vota la contraria: no la marques "
+        "como tema vetado.\n\n"
         "Responde SOLO con un JSON de una linea con esta forma exacta:\n"
         '{"riesgo_rechazo": true/false, "motivos": ["..."], '
-        '"arreglo_sugerido": "..."}\n'
+        '"arreglo_sugerido": "...", "golpes_con_mecanismo": [{"frase": "...", "mecanismo": "..."}], "gancho_pregunta_abierta": true/false}\n'
         "riesgo_rechazo=true solo si de verdad crees que Calidad lo "
         "rechazaria tal cual esta. Si esta bien, riesgo_rechazo=false y "
         "motivos=[]."
@@ -179,6 +246,23 @@ def _parsear_veredicto(texto):
         return None
 
 
+def _risa_del_veredicto(veredicto):
+    """Prueba de la risa contada por el código sobre lo que devuelve el modelo: (motivos 'RISA:' añadidos, resumen para guardar).
+    Si el modelo no devuelve los campos nuevos no se añade nada (manda su riesgo_rechazo)."""
+    motivos, resumen = [], {}
+    if "golpes_con_mecanismo" in veredicto:
+        golpes = _ca.lista_risas(veredicto.get("golpes_con_mecanismo"))
+        resumen["golpes_con_mecanismo"] = golpes
+        if len(golpes) < MIN_GOLPES_CON_MECANISMO:
+            motivos.append("RISA: solo %d golpe(s) con mecanismo reconocible (mínimo %d): el guion no hace gracia" % (len(golpes), MIN_GOLPES_CON_MECANISMO))
+    if "gancho_pregunta_abierta" in veredicto:
+        abierto = veredicto.get("gancho_pregunta_abierta") is True
+        resumen["gancho_pregunta_abierta"] = abierto
+        if not abierto:
+            motivos.append("RISA: el gancho no plantea una pregunta abierta que solo se conteste al final")
+    return motivos, resumen
+
+
 def procesar_uno(ruta, api_key):
     with open(ruta, encoding="utf-8") as f:
         ep = json.load(f)
@@ -195,15 +279,21 @@ def procesar_uno(ruta, api_key):
         )
 
     riesgo = bool(motivos)
+    risa = None
     if veredicto:
         riesgo = riesgo or bool(veredicto.get("riesgo_rechazo"))
         motivos.extend(veredicto.get("motivos") or [])
+        risa_motivos, risa = _risa_del_veredicto(veredicto)
+        if risa_motivos:
+            riesgo = True
+            motivos.extend(risa_motivos)
 
     ep["_autocritica_calidad"] = {
         "riesgo_rechazo": riesgo,
         "motivos": motivos,
         "arreglo_sugerido": (veredicto or {}).get("arreglo_sugerido", ""),
         "fuente": "gemini" if veredicto else "mecanica",
+        **({"risa": risa} if risa else {}),
         "fecha": datetime.datetime.utcnow().isoformat() + "Z",
     }
 
