@@ -1,0 +1,145 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.5,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 0,
+        "dim": 0.45
+      },
+      "texts": [
+        {
+          "text": "¿Tu patinete está *en regla*?",
+          "style": "hook",
+          "y": 0.36
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Tu patinete eléctrico está en regla?"
+      }
+    },
+    {
+      "duration": 4,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 1.5,
+        "dim": 0.45
+      },
+      "texts": [
+        {
+          "text": "Sin certificado: solo hasta el *22 de enero de 2027*",
+          "style": "subtitle",
+          "y": 0.42
+        },
+        {
+          "text": "Fuente: DGT, nota del 27-1-2026",
+          "style": "badge",
+          "y": 0.86,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Según la DGT, los patinetes sin certificado solo pueden circular hasta el veintidós de enero de dos mil veintisiete."
+      }
+    },
+    {
+      "duration": 6,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 8,
+        "dim": 0.2
+      },
+      "texts": [
+        {
+          "text": "*4 pasos*: certificado, registro, etiqueta y seguro",
+          "style": "subtitle",
+          "y": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Patinete al Día te lo resume en cuatro pasos: certificado, registro en la DGT, etiqueta y seguro. Marcas cada uno y ves lo que te falta."
+      }
+    },
+    {
+      "duration": 5,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 24,
+        "dim": 0.2
+      },
+      "texts": [
+        {
+          "text": "Ficha: los *días que le quedan* al seguro",
+          "style": "subtitle",
+          "y": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "En la ficha apuntas el fin del seguro y la app te cuenta los días que le quedan."
+      }
+    },
+    {
+      "duration": 5,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 30.5,
+        "dim": 0.2
+      },
+      "texts": [
+        {
+          "text": "*Mis vencimientos*: todo lo que caduca, ordenado",
+          "style": "subtitle",
+          "y": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y en Mis vencimientos añades lo que caduca, ordenado y con los días que faltan."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Patinete al Día",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "*Gratis* · no pide cuenta",
+          "style": "subtitle",
+          "y": 0.47,
+          "start": 0.2
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.6,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Es gratis y no pide cuenta. Enlace en el perfil."
+      }
+    }
+  ]
+}
