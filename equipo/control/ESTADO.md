@@ -1,11 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 17:58 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-04 17:59 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -5.5 | R4 |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -4.6 | R4 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -4.7 | R4 |
+| 711_patinete_al_dia_demo | sin_nota | Calidad | 0.7 | R2 |
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 14.5 | ninguna |
 | rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 20.5 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 23.1 | ninguna |
@@ -18,6 +19,7 @@
 | 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 43.5 | R7 |
 | 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 45.5 | R7 |
 | 569_jambo_baliza_v16_coche | sin_render | Supervisor | 48.7 | R7 |
+| 713_gestion_integral_7d_domingo_facturas | sin_nota | Calidad | 66.7 | R2 |
 | 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 69.5 | R7 |
 | 715_factura7d_verifactu_retencion_a_ojo | sin_render | Supervisor | 114.7 | R1 |
 

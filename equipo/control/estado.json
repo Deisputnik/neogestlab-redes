@@ -1,10 +1,11 @@
 {
- "hora_utc": "2026-12-04 17:58 UTC",
+ "hora_utc": "2026-12-04 17:59 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 19 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: ya hay 7 recortes en cola (objetivo 10)"
  ],
  "historial": [
@@ -136,9 +137,18 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.6,
+   "horas_para_salir": -4.7,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
+  },
+  {
+   "pieza": "711_patinete_al_dia_demo",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 0.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec557_gancho0_bote_cumpleanos_concha",
@@ -249,6 +259,15 @@
    "regla": "R7"
   },
   {
+   "pieza": "713_gestion_integral_7d_domingo_facturas",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 66.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "570_jambo_whatsapp_comunidad_trastos",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -268,13 +287,14 @@
   }
  ],
  "piezas": {
-  "paradas": 16,
+  "paradas": 18,
   "por_tipo": {
    "espera_voz": 4,
    "rechazada": 5,
+   "sin_nota": 2,
    "sin_render": 7
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 11,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -308,8 +328,8 @@
   }
  ],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 0
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 10,
