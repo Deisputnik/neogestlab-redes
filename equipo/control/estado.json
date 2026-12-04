@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-04 19:27 UTC",
+ "hora_utc": "2026-12-04 19:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 18 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 7 min (mínimo 20))",
   "R11: ya hay 7 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -125,6 +126,24 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "560_jambo_paquete_firmado_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 16.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "561_jambo_ropa_tenida_lavadora",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 18.0,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -132,6 +151,15 @@
    "horas_para_salir": 19.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "562_jambo_termostato_grados_congelados",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 20.0,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
@@ -143,58 +171,31 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "560_jambo_paquete_firmado_portal",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 16.2,
-   "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
+   "pieza": "563_jambo_sms_paquete_falso_euro",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 23.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
-   "pieza": "561_jambo_ropa_tenida_lavadora",
+   "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 18.0,
-   "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "562_jambo_termostato_grados_congelados",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 20.0,
+   "horas_para_salir": 25.0,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
-   "pieza": "563_jambo_sms_paquete_falso_euro",
+   "pieza": "559_jambo_wifi_vecino",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.2,
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "546_jambo_devolucion_paquete_ropa",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 25.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "559_jambo_wifi_vecino",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
    "horas_para_salir": 40.2,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
@@ -236,40 +237,26 @@
  "piezas": {
   "paradas": 13,
   "por_tipo": {
-   "espera_voz": 5,
+   "espera_voz": 3,
    "rechazada": 3,
-   "sin_render": 5
+   "sin_render": 7
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
   {
-   "pieza": "560_jambo_paquete_firmado_portal",
-   "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T14:35:47+00:00",
-   "pasadas": 12,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "561_jambo_ropa_tenida_lavadora",
-   "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T14:35:48+00:00",
-   "pasadas": 12,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "562_jambo_termostato_grados_congelados",
+   "pieza": "546_jambo_devolucion_paquete_ropa",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T14:35:50+00:00",
-   "pasadas": 12,
+   "desde": "2026-12-04T19:26:08+00:00",
+   "pasadas": 33,
    "vencida_h": 0
   },
   {
-   "pieza": "563_jambo_sms_paquete_falso_euro",
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T14:35:52+00:00",
-   "pasadas": 6,
+   "pieza": "559_jambo_wifi_vecino",
+   "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-12-04T19:26:10+00:00",
+   "pasadas": 7,
    "vencida_h": 0
   },
   {
@@ -510,12 +497,12 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 12,
+    "libres_hoy": 11,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
    "3": {
-    "libres_hoy": 20,
+    "libres_hoy": 19,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    }
@@ -540,7 +527,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 32,
+   "peticiones_libres": 30,
    "episodios": 0
   },
   "manana": {

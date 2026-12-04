@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 19:27 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 19:30 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.0 | ninguna |
+| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 16.2 | R4 |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 18.0 | R4 |
 | rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.0 | ninguna |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 20.0 | R4 |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 21.6 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 16.2 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 18.0 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 20.0 | ESPERA |
-| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 23.2 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 25.0 | R7 |
-| 559_jambo_wifi_vecino | sin_render | Supervisor | 40.2 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 23.2 | R4 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 25.0 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 40.2 | ESPERA |
 | 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.0 | R7 |
 | 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.0 | R7 |
 | 569_jambo_baliza_v16_coche | espera_voz | Cuota | 47.2 | ESPERA |
@@ -49,17 +49,15 @@
 - 2026-12-04T16:17:27Z · 570_jambo_whatsapp_comunidad_trastos · 2026-12-04T21:30:00+01:00 -> 2026-12-07T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 32 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 12 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 30 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 0, clave 2: 11 (no sirve 3 voces), clave 3: 19 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 19906 de 39756 créditos (partida+repo; el real lo da la API) · 9.19 días al ciclo siguiente · caben ≈ 28 capítulos enteros (≈ 3.1 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 17494 de 39756 créditos (partida+repo; el real lo da la API) · 9.19 días al ciclo siguiente · caben ≈ 24 capítulos enteros (≈ 2.7 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
-- 560_jambo_paquete_firmado_portal · gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:47+00:00
-- 561_jambo_ropa_tenida_lavadora · gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:48+00:00
-- 562_jambo_termostato_grados_congelados · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:50+00:00
-- 563_jambo_sms_paquete_falso_euro · gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:52+00:00
+- 546_jambo_devolucion_paquete_ropa · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T19:26:08+00:00
+- 559_jambo_wifi_vecino · gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T19:26:10+00:00
 - 569_jambo_baliza_v16_coche · gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T18:26:08+00:00
 
 ## Sin solución automática
