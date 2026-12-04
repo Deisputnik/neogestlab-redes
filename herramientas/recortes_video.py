@@ -117,7 +117,7 @@ def _logo_de_la_promo(fotograma):
 
 
 def tarjeta_png(ruta, fotograma_promo=None):
-    """Tarjeta de cierre CORTA: logo oficial 2026, «By Neogest Lab» y la llamada a ver el episodio completo en el perfil (sin URL en pantalla).
+    """Tarjeta de cierre MÍNIMA (1,6 s por defecto: el recorte acaba en el remate): logo oficial 2026, «By Neogest Lab» y la llamada a ver el episodio completo en el perfil (sin URL en pantalla).
     El logo se toma de la promo final del episodio (nítido y exacto); si no se puede, del kit del repo."""
     from PIL import Image, ImageChops, ImageDraw, ImageFilter
     img = Image.new("RGB", (W, H), FONDO)
@@ -218,23 +218,50 @@ def masterizar_audio(raw, salida, tp=-1.5):
     return salida
 
 
+def tramos_de(v, fps=30):
+    """[(ini, fin)] de los tramos a pegar, ajustados a fotograma entero (así audio y vídeo de cada tramo miden lo mismo y no se desincronizan)."""
+    segs = v.get("segmentos") or [[v["ini"], v["fin"]]]
+    return [(round(round(float(a) * fps) / fps, 4), round(round(float(b) * fps) / fps, 4)) for a, b in segs]
+
+
+def filtros_union(segs, tarjeta_s, t0_promo, apertura_s=0.3):
+    """(filtro_audio, filtro_video, contenido_s) para pegar los tramos `segs` del episodio y la tarjeta final. Función pura (se prueba sin ffmpeg).
+    Audio: cada tramo entra y sale con un fundido corto (R.FUNDIDO_UNION_S a cada lado de una unión: sin chasquido ni palabra cortada en seco);
+    el primero entra en 20 ms y el último sale en 0,22 s hacia la música de la tarjeta (cola de la promo del episodio).
+    Vídeo: cortes secos; si el primer tramo empieza en el fotograma 0 del episodio, se salta el fundido de entrada del título fijo
+    (`apertura_s`) repitiendo el primer fotograma con el título ya entero: título en pantalla desde el fotograma 0."""
+    fa, fv, n = [], [], len(segs)
+    u = R.FUNDIDO_UNION_S
+    for k, (a, b) in enumerate(segs):
+        d = b - a
+        ent = 0.02 if k == 0 else u
+        sal = 0.22 if k == n - 1 else u
+        fa.append("[0:a]atrim=start=%.4f:end=%.4f,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=%.2f,afade=t=out:st=%.4f:d=%.2f[a%d]"
+                  % (a, b, ent, max(0.0, d - sal), sal, k))
+        vs = max(a, apertura_s) if k == 0 and a < apertura_s else a
+        pad = vs - a
+        fv.append("[0:v]trim=start=%.4f:end=%.4f,setpts=PTS-STARTPTS,fps=30,scale=%d:%d,setsar=1,format=yuv420p%s[v%d]"
+                  % (vs, b, W, H, (",tpad=start_duration=%.4f:start_mode=clone" % pad) if pad > 0.005 else "", k))
+    fa.append("[0:a]atrim=start=%.3f:end=%.3f,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.12,afade=t=out:st=%.3f:d=%.2f[ac]"
+              % (t0_promo, t0_promo + tarjeta_s, max(0.0, tarjeta_s - 0.55), min(0.55, tarjeta_s)))
+    fa.append("%s[ac]concat=n=%d:v=0:a=1[a]" % ("".join("[a%d]" % k for k in range(n)), n + 1))
+    fv.append("%sconcat=n=%d:v=1:a=0[vc]" % ("".join("[v%d]" % k for k in range(n)), n) if n > 1 else "[v0]null[vc]")
+    return ";".join(fa), fv, round(sum(b - a for a, b in segs), 3)
+
+
 def renderizar_recorte(src, v, hook, salida, cfg, tmp):
-    """Corta [v.ini, v.fin] del episodio, pone el gancho en pantalla, añade la tarjeta de marca y masteriza el audio. Devuelve las medidas."""
+    """Pega los tramos de `v` (versión exprés: gancho + golpe + remate…; o un solo tramo [v.ini, v.fin]), añade la tarjeta de marca mínima y
+    masteriza el audio. `hook`: texto extra en pantalla (la versión exprés no lleva: el gancho ya trae el título fijo). Devuelve las medidas."""
     total = duracion(src)
     tarjeta_s = float(cfg["tarjeta_s"])
-    ini, fin = float(v["ini"]), float(v["fin"])
-    vs = max(ini, 0.3) if v["tramo"] == "gancho" else ini      # el título fijo del episodio entra con un fundido en los primeros 0,2 s
-    pad = round(vs - ini, 3)
-    dur = round(fin - ini, 3)
+    segs = tramos_de(v)
     ultimo = os.path.join(tmp, "promo.png")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", "%.2f" % max(0.0, total - 0.4), "-i", src, "-frames:v", "1", ultimo])
     card = tarjeta_png(os.path.join(tmp, "tarjeta.png"), ultimo)
     hook_s = 2.8
-    # --- audio: voz y música del corte + cola de música de la promo del episodio como fondo de la tarjeta
+    # --- audio: voz y música de los tramos + cola de música de la promo del episodio como fondo de la tarjeta
     t0 = max(0.0, total - R.PROMO_FINAL_S + 0.15)
-    fa = ("[0:a]atrim=start=%.3f:end=%.3f,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.02,afade=t=out:st=%.3f:d=0.22[a1];"
-          "[0:a]atrim=start=%.3f:end=%.3f,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.12,afade=t=out:st=%.3f:d=0.55[a2];"
-          "[a1][a2]concat=n=2:v=0:a=1[a]") % (ini, fin, max(0.0, dur - 0.22), t0, t0 + tarjeta_s, tarjeta_s - 0.55)
+    fa, fv, dur = filtros_union(segs, tarjeta_s, t0)
     raw = os.path.join(tmp, "audio_raw.wav")
     ejecutar(["ffmpeg", "-hide_banner", "-y", "-i", src, "-filter_complex", fa, "-map", "[a]", "-ar", "48000", "-ac", "2", raw])
     maestro = os.path.join(tmp, "audio_maestro.wav")
@@ -242,8 +269,7 @@ def renderizar_recorte(src, v, hook, salida, cfg, tmp):
     for tp in (-1.5, -2.0, -2.5):
         masterizar_audio(raw, maestro, tp)
         # --- vídeo
-        vf = ["[0:v]trim=start=%.3f:end=%.3f,setpts=PTS-STARTPTS,fps=30,scale=%d:%d,setsar=1,format=yuv420p%s[vc]"
-              % (vs, fin, W, H, (",tpad=start_duration=%.3f:start_mode=clone" % pad) if pad > 0.005 else "")]
+        vf = list(fv)
         entradas = ["-i", src, "-loop", "1", "-framerate", "30", "-t", "%.2f" % tarjeta_s, "-i", card]
         base = "[vc]"
         if hook:
@@ -252,7 +278,7 @@ def renderizar_recorte(src, v, hook, salida, cfg, tmp):
             vf.append("[2:v]format=rgba,fade=t=out:st=%.2f:d=0.35:alpha=1[hk]" % (hook_s - 0.35))
             vf.append("[vc][hk]overlay=0:0:eof_action=pass,format=yuv420p[vh]")
             base = "[vh]"
-        vf.append("[1:v]format=yuv420p,setsar=1,fade=t=in:st=0:d=0.22[cd]")
+        vf.append("[1:v]format=yuv420p,setsar=1,fade=t=in:st=0:d=0.15[cd]")
         vf.append("%s[cd]concat=n=2:v=1:a=0[v]" % base)
         cmd = ["ffmpeg", "-hide_banner", "-y"] + entradas + ["-i", maestro, "-filter_complex", ";".join(vf),
                "-map", "[v]", "-map", "%d:a" % (3 if hook else 2), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -278,6 +304,12 @@ def info_episodio(carpeta):
     guion = R.leer_json(os.path.join(carpeta, "guion.json"), {}) or {}
     post = R.leer_json(os.path.join(carpeta, "post.json"), {}) or {}
     pe = guion.get("pregunta_existencial") if isinstance(guion.get("pregunta_existencial"), dict) else {}
+    # el golpe del giro (`giro: true` en la escena, manual de humor v8): si eps.json no lo trae, se toma de guion.json por el texto de la réplica
+    giros = {R.norm(g.get("v") or g.get("t") or "") for g in (guion.get("escenas") or []) if isinstance(g, dict) and g.get("giro") is True}
+    giros.discard("")
+    for e in ep["escenas"]:
+        if isinstance(e, dict) and not e.get("giro") and R.norm(e.get("v") or e.get("t") or "") in giros:
+            e["giro"] = True
     return {"ep": ep, "guion": guion, "post": post, "titulo_fijo": ep.get("titulo_fijo") or guion.get("titulo_fijo") or "",
             "promesa": guion.get("promesa") or "", "pregunta": pe.get("texto") or ""}
 
@@ -307,7 +339,7 @@ def info_tramo(info, esc, tr):
         d["pregunta"] = pre[0]["texto"]
     cierre = [e for e in esc if e["e"] == "cierre"]
     d["ensenanza"] = cierre[0]["texto"] if cierre else ""
-    d["cita"] = esc[tr.get("ancla", tr["lo"])]["texto"] if tr["tramo"] == "golpe" else ""
+    d["cita"] = esc[tr.get("ancla", tr["lo"])]["texto"]
     return d
 
 
@@ -422,7 +454,7 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "prueba_no_seguidores": False,
         "formato": base.get("formato", "Serie El Jambo"),
         "publico": base.get("publico", "barrio"),
-        "portada_ms": 500 if tr["tramo"] == "gancho" else 700,
+        "portada_ms": 500,                 # el gancho con el título fijo ya entero
         "monetizacion": base.get("monetizacion") or {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)",
                                                      "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
         "musica": base.get("musica"),
@@ -430,14 +462,14 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "motor_voz": base.get("motor_voz", "voz_disenada"),
         "texto": tx["texto"],
         "cuando": cuando.isoformat(timespec="seconds"),
-        "formula": "Recorte de El Jambo que sabe",
+        "formula": "Versión exprés de El Jambo que sabe (gancho + golpe del giro + remate)",
         "_fuentes": [],
         "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
         "comentario_fijado": tx["comentario_fijado"],
         "youtube": yt,
         "facebook": fb,
         "tiktok": {"video_corto": url, **({} if redes.get("tiktok") else {"omitir": True})},
-        "recorte": {"episodio": slug, "tramo": tr["tramo"], "clave": tr["clave"], "escenas": [tr["lo"], tr["hi"]]},
+        "recorte": {"episodio": slug, "tramo": tr["tramo"], "clave": tr["clave"], "escenas": list(tr.get("escenas") or [tr["lo"], tr["hi"]])},
         "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
         "video_externo": url,
         "renderizado": False,
@@ -469,7 +501,7 @@ def generar(max_n, simular):
     if n_obj <= 0:
         return 0
     agotados = registro.setdefault("agotados", {})
-    fuentes = [f for f in listar_fuentes(cfg, ahora) if f[0] not in agotados]
+    fuentes = [f for f in listar_fuentes(cfg, ahora) if not R.agotado_vigente(agotados.get(f[0]))]
     log("Episodios con vídeo disponible y tramos por sacar: %s" % ", ".join(f[0] for f in fuentes))
     if simular:
         for h, k, n in huecos[:n_obj]:
@@ -493,17 +525,17 @@ def generar(max_n, simular):
                     agotados[slug] = {"motivo": str(e)[:160], "fecha": ahora.isoformat(timespec="seconds")}   # no se reintenta cada vez
                 continue
             if not tramos:
-                agotados[slug] = {"motivo": "sin más tramos que sacar", "fecha": ahora.isoformat(timespec="seconds")}
+                agotados[slug] = {"motivo": R.MOTIVO_SIN_EXPRES, "fecha": ahora.isoformat(timespec="seconds")}
                 os.remove(video)
                 continue
-            log("  %s: %d tramos posibles (%s)" % (slug, len(tramos), ", ".join("%s %.1f-%.1f s" % (t["tramo"], t["ini"], t["fin"]) for t in tramos)))
+            log("  %s: versión exprés de %.1f s (escenas %s, tramos %s)" % (slug, tramos[0]["dur"], tramos[0]["escenas"], tramos[0]["segmentos"]))
             fuentes_ok[slug] = (carpeta, video, info, esc)
             candidatos.append([(slug, t) for t in tramos])
         elegidos = R.intercalar(candidatos)[:n_obj]
         hechos = 0
         for (slug, tr), (hora, k, n) in zip(elegidos, huecos):
             carpeta, video, info, esc = fuentes_ok[slug]
-            ident = R.id_recorte(slug, tr["tramo"], tr["lo"])
+            ident = R.id_recorte(slug, tr["tramo"], tr.get("ancla", tr["lo"]))
             try:
                 destino = os.path.join(R.COLA, ident)
                 if os.path.exists(destino):
@@ -524,9 +556,12 @@ def generar(max_n, simular):
                 R.escribir_json(os.path.join(destino, "post.json"), post)
                 R.escribir_json(os.path.join(destino, "recorte.json"), {
                     "episodio": slug, "tramo": tr["tramo"], "clave": tr["clave"], "lo": tr["lo"], "hi": tr["hi"], "ini_s": tr["ini"], "fin_s": tr["fin"],
+                    "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+                    "golpe": tr.get("ancla"), "escenas_idx": tr.get("escenas"), "segmentos_s": tr.get("segmentos"),
+                    "union": "cortes en el silencio entre réplicas; fundido de audio de %d ms a cada lado de cada unión" % round(R.FUNDIDO_UNION_S * 1000),
                     "hook": R.hook_en_pantalla(tr["tramo"], ti), "medidas": medidas, "generado": ahora.isoformat(timespec="seconds"),
                     "escenas": [{"idx": e["idx"], "h": e["h"], "e": e["e"], "texto": e["texto"], "risa": e["risa"], "t0": round(e["t0"], 2), "t1": round(e["t1"], 2)}
-                                for e in esc[tr["lo"]:tr["hi"] + 1]]})
+                                for e in (esc[i] for i in (tr.get("escenas") or range(tr["lo"], tr["hi"] + 1)))]})
                 registro["hechos"][tr["clave"]] = {"id": ident, "lo": tr["lo"], "hi": tr["hi"], "tramo": tr["tramo"], "cuando": post["cuando"],
                                                    "generado": ahora.isoformat(timespec="seconds")}
                 R.escribir_json(R.REGISTRO, registro)
@@ -562,14 +597,14 @@ def muestras(video, carpeta_ep, salida, n):
     log("Alineación + selección: %.1f s · tramos posibles: %s" % (time.time() - t0, [(t["tramo"], t["ini"], t["fin"], t["dur"]) for t in tramos]))
     informe = {"episodio": slug, "escenas": [{k: (round(v, 2) if isinstance(v, float) else v) for k, v in e.items()} for e in esc], "tramos": tramos, "recortes": []}
     for tr in tramos[:n]:
-        ident = R.id_recorte(slug, tr["tramo"], tr["lo"])
+        ident = R.id_recorte(slug, tr["tramo"], tr.get("ancla", tr["lo"]))
         ti = info_tramo(info, esc, tr)
         out = os.path.join(salida, ident + ".mp4")
         t1 = time.time()
         m = renderizar_recorte(video, tr, R.hook_en_pantalla(tr["tramo"], ti), out, cfg, tempfile.mkdtemp(prefix="rec_m_"))
         m["proceso_s"] = round(time.time() - t1, 1)
         tx = R.textos_recorte(tr["tramo"], ti, info["post"])
-        informe["recortes"].append({"id": ident, "tramo": tr["tramo"], "escenas": [tr["lo"], tr["hi"]], "ini_s": tr["ini"], "fin_s": tr["fin"], "medidas": m,
+        informe["recortes"].append({"id": ident, "tramo": tr["tramo"], "escenas": tr.get("escenas") or [tr["lo"], tr["hi"]], "segmentos_s": tr.get("segmentos"), "medidas": m,
                                     "texto_instagram": tx["texto"], "titulo_youtube": tx["youtube"]["titulo"], "texto_facebook": tx["facebook"]["texto"]})
         log("%s: %.1f s · LUFS %s · pico %s dBFS · %s s de proceso" % (ident, m["duracion_s"], m["lufs"], m["pico_dbfs"], m["proceso_s"]))
     R.escribir_json(os.path.join(salida, "informe_%s.json" % slug), informe)

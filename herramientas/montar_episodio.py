@@ -402,6 +402,12 @@ def avance(g, siguiente_titulo):
             else "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab")
 
 
+def linea_sigue(g, siguiente_titulo):
+    """04/12/2026: petición de seguir (Playbook: «Follow for…» 1,12× frente a «comenta» 1,00×; el 98 % del alcance es de no seguidores)."""
+    a = sin_punto(avance(g, siguiente_titulo))
+    return a + "." if "@neogestlab" in a else f"{a}. Sigue @neogestlab para no perdértelo."
+
+
 def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
     a = AMBITO.get(g.get("ambito"), AMBITO["casa"])
     quien, tag, emoji, etiquetas = a
@@ -412,6 +418,7 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         linea1,
         f"Mándaselo {quien}.",
         q,
+        linea_sigue(g, siguiente_titulo),
         f"{tag} #humornegro #serieeljambo",
         f"{CIERRE} → {URL_SOLICITAR.format(red='instagram')}",
         AVISO_IA,

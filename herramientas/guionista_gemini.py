@@ -33,6 +33,7 @@ BIBLIA = os.path.join(RAIZ, "equipo", "serie_jambo.md")
 LECCIONES = os.path.join(RAIZ, "equipo", "lecciones_calidad.md")
 VIRALES = os.path.join(RAIZ, "equipo", "virales_semana.md")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
+MANUAL_HUMOR = os.path.join(RAIZ, "equipo", "manual_humor.md")   # 04/12/2026 (v8): oficio de comedia; va entero en el prompt
 NOTICIAS = os.path.join(RAIZ, "equipo", "noticias_semana.md")   # lo mantiene el Cazador (27/11/2026); opcional
 ESTADISTICAS = os.path.join(RAIZ, "estadisticas.json")
 COLA = os.path.join(RAIZ, "cola")
@@ -242,6 +243,11 @@ PATRON_VEINTE_DUROS = re.compile(r"veinte\s+dur|durillos|20\s+dur", re.I)
 PATRON_ORGANIZACIONES = re.compile(r"\b(OCU|FACUA|INCIBE|AEPD|DGT|CNMC)\b")
 PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (anterior|pasado|uno|dos|\d+)|como (en|dijo|vimos)|ya sabemos|el que (ha )?visto|si has visto|quien (ha )?visto la serie|toda la serie|en la serie", re.I)
 COLETILLA_JAMBO = "dame algo por mis hijos"
+# v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): la lista de casillas dejaba el guion sin un solo chiste.
+MAX_COLETILLAS = 3   # como mucho la del Pintas y dos más, y solo si SON el chiste (manual_humor.md §2.8)
+PATRON_FOLLETO = re.compile(r"\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|ahorra disgustos|es fundamental|es importante)\b", re.I)
+PATRON_RELLENO_NEO = re.compile(r"^\W*(dato (comprobado|verificado)|base de datos|procedo con calma|lo he comprobado|queda resuelto|lo apunto,? pero)", re.I)
+PATRON_SOLO_RESUELVA = re.compile(r"^\W*(que lo (resuelva|arregle)|que venga|que intervenga)\b[^.!?]*[.!?]*\W*$", re.I)
 PERSONAJES_COLETILLA = ("rosa", "felipe", "sindy", "jambo", "neo")
 ORGANOS_ORIGEN_HASTA = 6   # capítulos 1-6: presentación de cada personaje, con `origen_revelado` obligatorio
 
@@ -487,20 +493,34 @@ def _validar_v7(ep, escenas, gags, remate):
     # --- coletillas por personaje
     col = ep.get("coletillas")
     por_quien = {q: [str(e.get("t", "")) for e in escenas if e.get("h") == q] for q in PERSONAJES_COLETILLA}
-    if not isinstance(col, dict):
-        m.append('falta "coletillas": una por personaje (rosa, felipe, sindy, jambo, neo) que sale en una réplica suya (biblia §13)')
+    if not isinstance(col, dict) or not col:
+        m.append('falta "coletillas": {"jambo": "Dame algo, por mis hijos"} y, como mucho, dos más que SEAN el chiste de su réplica (manual_humor.md §2.8)')
     else:
         recientes = _coletillas_recientes_por_personaje()
-        for q in PERSONAJES_COLETILLA:
-            f = col.get(q)
-            if not isinstance(f, str) or not 2 <= _palabras(f) <= 9:
-                m.append(f'coletillas.{q}: falta o no tiene 2-9 palabras')
-            elif not _aparece(f, por_quien[q]):
+        if len(col) > MAX_COLETILLAS:
+            m.append(f"{len(col)} coletillas: como mucho {MAX_COLETILLAS} por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno")
+        for q, f in col.items():
+            if q not in PERSONAJES_VALIDOS:
+                m.append(f"coletillas.{q}: personaje desconocido")
+            elif not isinstance(f, str) or not 2 <= _palabras(f) <= 9:
+                m.append(f'coletillas.{q}: no tiene 2-9 palabras')
+            elif not _aparece(f, [str(e.get("t", "")) for e in escenas if e.get("h") == q]):
                 m.append(f"coletillas.{q} no sale en ninguna réplica de ese personaje: {f!r}")
-            elif q not in ("jambo",) and _norm(f) in recientes.get(q, set()):
-                m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra del banco o inventa una")
+            elif q not in ("jambo", "conchaqueton") and _norm(f) in recientes.get(q, set()):
+                m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra o ninguna")
     if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
         m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
+    # --- v8: prueba de la risa, la parte que se puede comprobar sin leer (manual_humor.md §4)
+    for i, e in enumerate(escenas, 1):
+        t_ = str(e.get("t", ""))
+        if e.get("h") == "jambo" and COLETILLA_JAMBO in _norm(t_) and _palabras(t_) - 5 < 3:
+            m.append(f"escena {i}: el Pintas solo dice la coletilla; va detrás de una petición o una frase que salga del lío de ESTE episodio (≥ 3 palabras más)")
+        if e.get("e") == "gag" and PATRON_SOLO_RESUELVA.match(t_) and _palabras(t_) <= 7:
+            m.append(f"escena {i}: la réplica es solo «Que lo resuelva el Neo»; va pegada a un golpe, nunca sola")
+    if remate is not None and PATRON_RELLENO_NEO.match(str(remate.get("t", ""))):
+        m.append("el remate de Neo empieza con una muletilla de relleno: como mucho «Dato:» y directo al dato que deja a alguien en evidencia")
+    if PATRON_FOLLETO.search(str(ep.get("moraleja") or "")):
+        m.append("la enseñanza suena a folleto («… evita/asegura/garantiza …»): escríbela como refrán de bar con mala leche (manual_humor.md §2.7)")
     # --- favorito
     gf = ep.get("gancho_favorito")
     if not isinstance(gf, str) or not 5 <= _palabras(gf) <= 30 or "?" not in gf or re.search(r"\bcomenta\b.*\bte (env[ií]o|mando)", gf, re.I):
@@ -592,10 +612,11 @@ P3. PREGUNTA EXISTENCIAL SIN RESPUESTA. TRAS el remate de Neo y la enseñanza, S
     "id") o inventa una nueva del mismo estilo (id vacío); jamás una ya usada; sin muerte, religión, política, enfermedad ni colectivos; ≤ 25 palabras.
     Preguntas libres:
 @PREGUNTAS@
-P4. PERSONALIDADES Y COLETILLAS (biblia §13). Cada personaje reacciona a su manera ante el mismo problema y solo él diría su réplica. "coletillas": una
-    por personaje (rosa, felipe, sindy, jambo, neo) y SALE TAL CUAL en una réplica suya; usa las del banco de la biblia o inventa otras más graciosas, sin
-    repetir la de episodios recientes. JAMBO: coletilla FIJA «Dame algo, por mis hijos» como remate de sus peticiones (ortografía normal, el ceceo lo pone
-    la voz; el chiste es su morro, nunca su situación; los hijos nunca se ven ni corren riesgo). PROHIBIDA la coletilla antigua de los duros. "gancho_favorito":
+P4. PERSONALIDADES Y COLETILLAS (biblia §13, v8). Cada personaje reacciona a su manera ante el mismo problema y solo él diría su réplica. COLETILLAS:
+    solo si SON el chiste de esa réplica; como mucho la del Pintas y dos más por episodio. En "coletillas" apunta las que uses (personaje: frase tal cual).
+    Meter una coletilla por personaje para cumplir es lo que dejaba los guiones sin gracia: PROHIBIDO. JAMBO: coletilla FIJA «Dame algo, por mis hijos»,
+    SIEMPRE detrás de una petición o de una frase que salga del lío de ese episodio (nunca sola), en ortografía normal; el chiste es su morro, nunca su
+    situación; los hijos nunca se ven ni corren riesgo. PROHIBIDA la coletilla antigua de los duros. "gancho_favorito":
     una pregunta que haga elegir personaje favorito («¿Eres más de Rosa que manda o de Concha que debe?»).
 P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate llevan "por_que_hace_gracia": 1 frase de 5-25 palabras que explica el
     chiste a quien NO conoce la serie; si necesitas más o necesitas saber de capítulos anteriores, el chiste se reescribe; (b) "golpes_humor_negro": al
@@ -671,7 +692,7 @@ def _prompt(n):
         "origen_revelado": "6-20 palabras: el trocito del origen de un personaje que sale en este capítulo (obligatorio en los capítulos 1-6, opcional después; equipo/personajes/)",
         "caso_real": {"caso_id": "crNN de la lista de casos (opcional si usas uno nuevo)", "tipo_fuente": "p. ej. «nota de prensa de una asociación de consumidores» (sin nombres de organizaciones)", "resumen": "una frase (8-35 palabras) con la situación real, anonimizada y sin datos inventados"},
         "pregunta_existencial": {"id": "qNNN de las libres, o vacío si inventas una nueva del mismo estilo", "tema": "tema de la pregunta", "texto": "la pregunta, entre ¿?, ≤ 25 palabras, absurda, ligera, lógica en apariencia; la dice Sindy", "respuesta_neo": "«Sin datos suficientes.» o variante, ≤ 8 palabras"},
-        "coletillas": {"rosa": "frase que sale tal cual en una réplica de Rosa", "felipe": "idem Felipe", "sindy": "idem Sindy", "jambo": "Dame algo, por mis hijos", "neo": "idem Neo"},
+        "coletillas": {"jambo": "Dame algo, por mis hijos", "(opcional, máx. dos más) rosa|felipe|sindy|neo|conchaqueton": "solo si la coletilla ES el chiste de esa réplica; sale tal cual"},
         "gancho_favorito": "pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (biblia §13)",
         "golpes_humor_negro": [{"escena": "número (desde 1) de un golpe o del remate", "frase": "la frase TAL CUAL está en esa escena", "por_que_incomoda": "lo que queda al quitarle la gracia (6-25 palabras)"}, {"escena": "otro golpe distinto", "frase": "...", "por_que_incomoda": "..."}],
         "siembra": {"palabra": "cosa u objeto del gancho o de los dos primeros golpes que vuelve en el golpe del giro"},
@@ -684,6 +705,7 @@ def _prompt(n):
         if e_.get("giro"):
             e_["risa"] = True
     bloque_v7 = _bloque_v7(cap0, n)
+    manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
     return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
@@ -1111,6 +1133,12 @@ O) ANTES DE ESCRIBIR, MIRA QUÉ HA FUNCIONADO Y POR QUÉ (orden del dueño 27/11
    O3. En "por_que_funcionara" escribe en una frase qué patrón de O1, de los virales o qué noticia de O2 aplica ese guion.
 
 {bloque_v7}
+
+Q) OFICIO DE COMEDIA v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche»). MANDA SOBRE TODO LO ANTERIOR en CÓMO se escribe
+cada réplica: si una regla de arriba te obliga a meter una frase que no es un chiste (una coletilla por cumplir, una queja, un consejo), gana este
+manual. Antes de dar un guion por bueno pásale la «prueba de la risa» del punto 4. Escribe al nivel de los ejemplos «DESPUÉS» del punto 5, no los copies:
+{manual_humor}
+
 Devuelve SOLO un array JSON (sin texto fuera del JSON, sin ``` ) con {n} objetos, cada uno
 con este esquema exacto (valores de ejemplo, escríbelos tú con contenido real distinto en
 cada guion; "h" solo puede ser rosa, felipe, sindy, neo, cliente, conchaqueton o jambo; "e" solo puede ser

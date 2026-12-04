@@ -1,0 +1,169 @@
+{
+  "slug": "cena_dos_bandos",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:30:00Z",
+  "set": "salon3d",
+  "hora": 21,
+  "ambito": "familia",
+  "capitulo": 16,
+  "titulo_capitulo": "La mesa partida",
+  "titulo_fijo": "CUANDO EN LA CENA DE NAVIDAD SALE EL TEMA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué discute de verdad esta familia?",
+  "giro": "Creían que discutían por ideas y nadie recuerda por qué empezaron.",
+  "moraleja": "El enemigo no cena contigo; tu cuñado, sí.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Rosa cenó gratis con el «suplemento organizadora» de la cena de menú cerrado",
+  "por_que_funcionara": "Situación que vive media España en Navidad; cada golpe es una frase que se manda al grupo de la familia; nadie queda de bueno.",
+  "chiste_base": "La cena de Navidad en la que sale «el tema», la mesa se parte en dos y nadie sabe ya por qué se pelea.",
+  "resumen": "La cena se parte en dos bandos que no se pasan ni el pan, hasta que Neo recuerda que todo empezó por un sitio junto al radiador.",
+  "avance_siguiente": "Siguiente: Felipe paga un gimnasio al que va otro",
+  "caso_real": {
+    "caso_id": "cr26",
+    "tipo_fuente": "estudio de una organización sobre la polarización",
+    "resumen": "Una de cada cinco personas vivió una discusión fuerte de política en las cenas de Navidad y muchas han roto relaciones por ello."
+  },
+  "pregunta_existencial": {
+    "id": "q052",
+    "tema": "navidad",
+    "texto": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "bandos"
+  },
+  "gancho_favorito": "¿Quién es en tu casa el que «solo es de los que tienen razón»?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "En Nochebuena la mesa se partió en dos bandos por el sitio junto al radiador."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 6,
+      "frase": "¿Por qué hay dos bandos? Yo solo sé que no cedo.",
+      "por_que_incomoda": "Hay familias que dejan de hablarse sin recordar siquiera el motivo."
+    },
+    {
+      "escena": 7,
+      "frase": "Lo importante es que ellos empezaron.",
+      "por_que_incomoda": "Importa más quién tiene la culpa que arreglar la pelea."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Esta mesa se parte en dos bandos!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo no tengo bando. Yo soy de los que tienen razón.",
+      "por_que_hace_gracia": "Felipe se cree neutral y en la misma frase se pone en el bando de los que aciertan.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Los dos decís lo mismo: «Esto antes no pasaba».",
+      "por_que_hace_gracia": "Los dos bandos enfrentados repiten exactamente la misma queja.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "A los de ese lado no se les pasa el pan.",
+      "por_que_hace_gracia": "La gran guerra de ideas se queda en no pasarse el pan.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Ceno en los dos bandos. Dame algo, por mis hijos.",
+      "set": "cocina3d",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El único que se lleva bien con todos es el que viene a cenar gratis dos veces.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Un momento. ¿Por qué hay dos bandos? Yo solo sé que no cedo.",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "En mitad de la pelea descubre que no sabe por qué pelea, y aun así no piensa parar.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Da igual por qué, Felipe Lotas. Lo importante es que ellos empezaron.",
+      "por_que_hace_gracia": "A Rosa no le importa el motivo, solo dejar claro que la culpa es del otro lado.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Que lo resuelva el Neo, antes de que partan el turrón!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "por_que_hace_gracia": "Ya han partido la mesa y el pan: lo siguiente es el turrón.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: la discusión empezó hace dos horas. Tema: quién se sienta junto al radiador. Lo demás lo trajisteis del móvil.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Motivo: el radiador",
+      "por_que_hace_gracia": "La pelea de ideas era por un sitio calentito; el resto venía puesto de casa, en el teléfono.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "El enemigo no cena contigo; tu cuñado, sí.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}
