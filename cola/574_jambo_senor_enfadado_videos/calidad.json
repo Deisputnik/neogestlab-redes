@@ -2,13 +2,13 @@
   "aprobado": false,
   "nota": 87,
   "motivos": [
-    "Gancho del segundo cero no cumple: la primera frase (\"¡Nos engañan a todos! ¡He despertado!\") es una afirmación/grito de postura, no una pregunta concreta de dinero, culpa o plazo que solo se responda al final (manual_humor §2.1 y V8-R1). Es el mismo patrón de 'anunciar lo que pasa' que el manual pone como ejemplo de lo que NO vale.",
-    "Al no cumplir el gancho en el segundo cero (V8-R1), el estándar v12 fija el tope de nota en 89 aunque el resto de la pieza esté correcta (guion generado 2026-12-04T14:30Z, dentro del ámbito bloqueante de V8)."
+    "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la misma del render anterior ya rechazado. Es una proclama/afirmación de postura, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. Anuncia el tema en vez de dejar una incógnita, igual que el ejemplo expresamente vetado en manual_humor §1 ('¡Ha tocado el décimo!').",
+    "Al no cumplir el gancho en el segundo cero (V8-R1), el estándar v12 fija el tope de nota en 89 aunque el resto del episodio (audio, duración, marca, cierre, risas) esté correcto, por ser guion generado 2026-12-04T14:30Z, dentro del ámbito bloqueante de V8."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', Felipe) para que en 4-7 palabras plantee una pregunta o una acusación concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo (p.ej. algo del tipo '¿Cuánto cobra el que te hace gritar?' o similar ligado al giro del curso de pago), en vez de la afirmación genérica '¡Nos engañan a todos! ¡He despertado!'. El resto del episodio (golpes, giro, remate, marca, audio, duración) no necesita cambios; solo hace falta re-renderizar tras tocar esa línea.",
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', Felipe) para que en 4-7 palabras plantee una pregunta o acusación concreta con dinero, culpa o plazo, ligada al giro (el señor que vende el curso de pago), en vez de la afirmación genérica '¡Nos engañan a todos! ¡He despertado!'. Ejemplo de dirección: algo del tipo '¿Cuánto cobra el que te hace gritar?' o '¿A quién le debes ya doce plazos?'. El resto del episodio (golpes con mecanismo, giro, remate de Neo, audio a -14 LUFS/-1.3dB pico, 62.5s, marca, cierre) está correcto y no necesita cambios; solo hace falta re-renderizar tras tocar esa línea del gancho.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Nos engañan a todos! ¡He despertado!') es una proclama/afirmación de postura, no una pregunta que quede abierta y se resuelva solo al final con dinero, culpa o plazo. Anuncia el tema en vez de dejar una incógnita concreta; el manual_humor pone justo este tipo de frase ('¡Ha tocado el décimo!') como ejemplo de lo que NO es gancho."
+    "por_que": "La primera frase ('¡Nos engañan a todos! ¡He despertado!') es una proclama/afirmación de postura, no una pregunta que quede abierta y se resuelva solo al final con dinero, culpa o plazo. Anuncia el tema en vez de dejar una incógnita concreta; es el mismo tipo de frase que el manual pone como ejemplo de lo que NO es gancho ('¡Ha tocado el décimo!'). No ha cambiado respecto al render anterior ya rechazado por el mismo motivo."
   },
   "risas_detectadas": [
     {
@@ -22,12 +22,13 @@
     {
       "frase": "Depende del vídeo. Pero siempre es alguien que tiene menos que yo.",
       "mecanismo": "Verdad que nadie quería oír: Felipe reconoce sin darse cuenta que el discurso de enfado siempre señala hacia abajo."
+    },
+    {
+      "frase": "«Hazte rico enfadando a tu cuñado». Ya lo he comprado. A plazos.",
+      "mecanismo": "El que saca tajada del desastre / desvergüenza: Felipe compra el propio producto que lo tiene enfadado, literalidad y cifra exacta del remate posterior (doce plazos)."
     }
   ],
-  "fecha": "2026-12-04T21:16:06Z",
+  "fecha": "2026-12-04T23:29:22Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 87,
-  "caducado": "2026-12-04T23:28:22+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T23:28:22+00:00"
+  "render": "2026-12-04T23:28:22+00:00"
 }
