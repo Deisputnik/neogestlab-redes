@@ -1,0 +1,156 @@
+{
+  "slug": "17_dinero_recibo_luz_estafa",
+  "set": "cocina3d",
+  "hora": 22,
+  "moraleja": "Revisar lecturas estimadas evita pagar por casas vacías.",
+  "recuerdo": "Como cuando bajamos el termostato y casi se congela la casa.",
+  "titulo_fijo": "CUANDO LLEGA LA FACTURA DE LA LUZ ESTIMADA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién dejó enchufado el aparato que disparó la luz?",
+  "giro": "La lectura era una estimación sobre un consumo inventado del año pasado.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "La polémica de las facturas estimadas de luz es un problema diario en los hogares.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una factura de luz altísima causa acusaciones internas hasta descubrir que la compañía se la inventó.",
+  "resumen": "Rosa acusa a todos por la factura de la luz hasta que Neo prueba que fue una estimación errónea.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Rosa Melano no paga esta factura de luz!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso lo vi yo en un vídeo: la luz estimada es trampa.",
+      "por_que_hace_gracia": "Felipe cree entender de finanzas por tutoriales de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Mi dinero no sale de aquí para pagar a ladrones.",
+      "por_que_hace_gracia": "Rosa cierra el monedero tajantemente ante el cobro abusivo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "pasillo3d",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Verdad como un templo, sin techo: nos cobran por aire.",
+      "por_que_hace_gracia": "Sindy denuncia con sarcasmo la precariedad del hogar frente a los recibos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos, y puenteo la luz.",
+      "por_que_hace_gracia": "Jambo propone enganches ilegales como remedio a las facturas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Coño! Pone lectura estimada en esta factura del demonio.",
+      "por_que_hace_gracia": "El susto financiero era un cálculo inventado que nadie comprobó.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menudo morro! Que lo resuelva el Neo ahora mismo.",
+      "por_que_hace_gracia": "Sindy exige que la entidad digital responda al cobro injusto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato comprobado: la factura de luz estimada ya ha sido corregida legalmente.",
+      "por_que_hace_gracia": "Neo tumba el cobro desorbitado rectificando los datos fotográficos del contador."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Revisar lecturas estimadas evita pagar por casas vacías.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 17,
+  "titulo_capitulo": "Luz estimada, clavel seguro",
+  "avance_siguiente": "Siguiente: el ticket de las rebajas que terminó en la basura del patio.",
+  "origen_revelado": "Rosa guarda las facturas de la luz desde 1998 en una caja de galletas.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Las lecturas estimadas de luz generan atrasos e importes inflados cobrados por error."
+  },
+  "pregunta_existencial": {
+    "id": "q010",
+    "tema": "hogar",
+    "texto": "¿Si la luz de la nevera se apaga al cerrar la puerta, quién comprueba que sigue funcionando?",
+    "respuesta_neo": "No dispongo de datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Mi dinero no sale de aquí.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Verdad como un templo, sin techo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "gancho_favorito": "¿Eres de los que miran el recibo de la luz al detalle o de los que pagan rezando?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Verdad como un templo, sin techo: nos cobran por aire.",
+      "por_que_incomoda": "Muestra la indefensión de quien vive sin recursos ante suministros básicos."
+    },
+    {
+      "escena": 5,
+      "frase": "Dame algo, por mis hijos, y puenteo la luz.",
+      "por_que_incomoda": "Plantea el fraude eléctrico peligroso como única vía de supervivencia."
+    }
+  ],
+  "siembra": {
+    "palabra": "estimada"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila quién deja la luz del pasillo encendida más de dos minutos."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Mi dinero no sale de aquí.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "Verdad como un templo, sin techo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T01:36:13Z",
+  "corregido_en_ronda": 1
+}

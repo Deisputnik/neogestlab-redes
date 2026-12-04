@@ -1,0 +1,156 @@
+{
+  "slug": "16_compras_suscripcion_gimnasio",
+  "set": "cocina2",
+  "hora": 10,
+  "moraleja": "Pagar gimnasio sin ir solo adelgaza la cuenta bancaria.",
+  "recuerdo": "Como cuando el Pintas se coló para usar el agua caliente.",
+  "titulo_fijo": "CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO EN ENERO",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué siguen cobrando la cuota a Felipe sin ir?",
+  "giro": "Felipe contrató la permanencia de tres años por un termo de regalo.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Toca la frustración universal de las permanencias del gimnasio tras año nuevo.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Alguien intenta cancelar el gimnasio y descubre que firmó una permanencia eterna por un regalo ridículo.",
+  "resumen": "Felipe quiere darse de baja del gimnasio y Neo descubre la trampa en la letra pequeña.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Otra cuota del gimnasio cobrada a Felipe Lotas!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Fíate de mí, tengo estudios de oído: expira hoy.",
+      "por_que_hace_gracia": "Felipe presume de conocimientos legales inexistentes sobre contratos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Yo no he sido: he supervisado guardar la mochila roja.",
+      "por_que_hace_gracia": "Rosa se exime de la culpa del contrato alegando que solo miraba el regalo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "susurra",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Lo digo bajito y lo oye el bloque: esto es estafa.",
+      "por_que_hace_gracia": "Sindy califica la permanencia comercial como un delito del barrio."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos, y rompo el contrato.",
+      "por_que_hace_gracia": "Jambo se ofrece a resolver desacuerdos mercantiles por la fuerza a cambio de monedas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡Firmé tres años al coger la mochila roja!",
+      "por_que_hace_gracia": "El regalo amarró a Felipe a un contrato leonino sin darse cuenta.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Qué vergüenza de contrato! Que lo resuelva el Neo ya.",
+      "por_que_hace_gracia": "Sindy pierde la paciencia y delega la gestión legal en la tecnología."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato comprobado: se anula la cuota del gimnasio por cláusula abusiva.",
+      "por_que_hace_gracia": "Neo cancela el contrato usando la normativa fría de consumo a favor del hogar."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Pagar gimnasio sin ir solo adelgaza la cuenta bancaria.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 16,
+  "titulo_capitulo": "Permanencia de hierro",
+  "avance_siguiente": "Siguiente: el recibo de la luz nocturna que nadie admite haber gastado.",
+  "origen_revelado": "Felipe lleva pagando el gimnasio desde 2019 sin haber cruzado la puerta jamás.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Los gimnasios imponen clausulas de permanencia complejas y cobros difíciles de cancelar."
+  },
+  "pregunta_existencial": {
+    "id": "q040",
+    "tema": "tiempo",
+    "texto": "¿Si el domingo por la tarde dura tres horas, por qué el lunes por la mañana dura una semana?",
+    "respuesta_neo": "No dispongo de datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "gancho_favorito": "¿Eres de los que se apuntan al gimnasio para la foto o de los que logran darse de baja?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Lo digo bajito y lo oye el bloque: esto es estafa.",
+      "por_que_incomoda": "Normaliza que las empresas engañen sistemáticamente a los vecinos vulnerables."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Hostia! ¡Firmé tres años al coger la mochila roja!",
+      "por_que_incomoda": "Muestra la facilidad con la que la gente humilde cae en trampas de deuda por chucherías."
+    }
+  ],
+  "siembra": {
+    "palabra": "mochila"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe la cuota del gimnasio cancelada a la cuenta común."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo no he sido: he supervisado.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T01:36:13Z",
+  "corregido_en_ronda": 1
+}

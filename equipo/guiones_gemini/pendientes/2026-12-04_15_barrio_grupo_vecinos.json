@@ -1,0 +1,156 @@
+{
+  "slug": "15_barrio_grupo_vecinos",
+  "set": "salon3d",
+  "hora": 20,
+  "moraleja": "En grupo de vecinos callar a tiempo ahorra derramas.",
+  "recuerdo": "Como la bronca del wifi que cortó el Pintas el mes pasado.",
+  "titulo_fijo": "CUANDO EL GRUPO DE VECINOS DA MÁS MIEDO QUE HACIENDA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha bloqueado a todo el bloque en el grupo?",
+  "giro": "El bot del chat lo activó el teléfono del portal por error.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Aplica el patrón viral de grupos de vecinos molestos que todos sufren en WhatsApp.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino echa a todos del grupo de WhatsApp por discutir y resulta que fue un automatismo.",
+  "resumen": "Rosa se enfada por ser bloqueada en el chat del bloque y Neo demuestra que fue un fallo del teléfono del portal.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Nos han expulsado a todos del grupo, Felipe!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Esto me lo dijo un primo: falló el portero.",
+      "por_que_hace_gracia": "Felipe justifica el fallo técnico invocando la falsa sabiduría de un familiar."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Yo mando, tú lo piensas. ¡Es indignante!",
+      "por_que_hace_gracia": "Rosa intenta imponer su autoridad ausente en medio del caos del grupo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Te lo digo a la cara, que es gratis: no pagaremos.",
+      "por_que_hace_gracia": "Sindy aprovecha la expulsión para librarse preventivamente de cualquier pago."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos, y hablo yo.",
+      "por_que_hace_gracia": "Jambo intenta cobrar por intermediar en el conflicto de la comunidad."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Oye! El bot expulsó al tocar el portero automático.",
+      "por_que_hace_gracia": "El supuesto castigo vecinal era solo un cruce de cables en la entrada.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Madre mía! Que lo resuelva el Neo ahora mismo.",
+      "por_que_hace_gracia": "Sindy exige soluciones tecnológicas inmediatas ante el absurdo fallo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato comprobado: se ha restaurado el grupo tras el fallo del portero del bloque.",
+      "por_que_hace_gracia": "Neo reabre la comunidad digital cerrando la disputa con precisión analítica."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "En grupo de vecinos callar a tiempo ahorra derramas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 15,
+  "titulo_capitulo": "Silencio en el grupo",
+  "avance_siguiente": "Siguiente: la baja del gimnasio que requiere tres firmas y un milagro.",
+  "origen_revelado": "Rosa llevaba tres años siendo administradora del chat sin haber pagado una derrama.",
+  "caso_real": {
+    "caso_id": "cr14",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Meter vecinos en un grupo de mensajería sin control provoca disputas y bloqueos indebidos."
+  },
+  "pregunta_existencial": {
+    "id": "q064",
+    "tema": "barrio",
+    "texto": "¿Si el buzón siempre está lleno de publicidad, quién le escribe al cartero?",
+    "respuesta_neo": "No dispongo de datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Esto me lo dijo un primo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "gancho_favorito": "¿Eres de los que mandan en el chat o de los que se salen al primer audio?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Te lo digo a la cara, que es gratis: no pagaremos.",
+      "por_que_incomoda": "Asume el impago de deudas comunitarias como un orgullo personal."
+    },
+    {
+      "escena": 5,
+      "frase": "Dame algo, por mis hijos, y hablo yo.",
+      "por_que_incomoda": "Mercantiliza la penuria familiar para pedir limosna ante cualquier problema."
+    }
+  ],
+  "siembra": {
+    "palabra": "portero"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Queda prohibido mandar audios de más de diez segundos en el grupo del bloque."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Esto me lo dijo un primo.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato comprobado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T01:36:13Z",
+  "corregido_en_ronda": 1
+}

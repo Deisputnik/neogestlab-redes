@@ -1,0 +1,156 @@
+{
+  "slug": "18_compras_devolucion_ticket",
+  "set": "dormitorio3d",
+  "hora": 18,
+  "moraleja": "Guardar fotos del ticket salva cambios fuera de plazo.",
+  "recuerdo": "Como cuando perdimos el décimo de lotería en la lavadora.",
+  "titulo_fijo": "CUANDO PIERDES EL TICKET DE LA COMPRA EN REBAJAS",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Dónde se escondió el ticket para devolver la cazadora rota?",
+  "giro": "El ticket estaba fotografiado en el móvil de Felipe tapado por un meme.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "La pesadilla de perder el ticket en devoluciones de rebajas es un clásico de consumo.",
+  "ambito": "compras",
+  "chiste_base": "No encuentran el ticket de compra y descubren que fue fotografiado por casualidad en una foto absurda.",
+  "resumen": "Concha quiere descambiar una cazadora sin ticket y Neo lo rescata de las fotos del móvil.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡No me aceptan la devolución sin ticket!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Con todo el respeto: no te des una foto sin papel.",
+      "por_que_hace_gracia": "Felipe pontifica sobre normas comerciales sin tener ni idea de leyes."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Es una inversión, y la pagas tú, pedazo de rata.",
+      "por_que_hace_gracia": "Rosa aprovecha cualquier extravío para exigir dinero ajeno."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Con tres dientes veo más que tú con treinta, espabila.",
+      "por_que_hace_gracia": "Sindy insulta la torpeza visual del resto para buscar el recibo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos, y busco la factura.",
+      "por_que_hace_gracia": "Jambo busca cobrar cualquier tarea doméstica mínima."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Espera! Hice foto al ticket al escanear la cazadora.",
+      "por_que_hace_gracia": "Un descuido de Felipe capturó la prueba de compra por pura casualidad.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Ay, mi madre! Que lo resuelva el Neo ahora.",
+      "por_que_hace_gracia": "Concha pasa del drama al alivio confiando la gestión en Neo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Lo he comprobado dos veces, por si acaso: el ticket digital autoriza la devolución.",
+      "por_que_hace_gracia": "Neo valida la foto accidental para obligar al establecimiento a la devolución."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Guardar fotos del ticket salva cambios fuera de plazo.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 18,
+  "titulo_capitulo": "El ticket perdido",
+  "avance_siguiente": "Siguiente: la derrama por la canaleta del patio que nadie quiere pagar.",
+  "origen_revelado": "Concha lleva la misma cazadora desde 1994 y sigue pidiendo la garantía.",
+  "caso_real": {
+    "caso_id": "cr11",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "La foto o comprobante bancario del ticket sirve para ejercer la garantía de tres años."
+  },
+  "pregunta_existencial": {
+    "id": "q055",
+    "tema": "compras",
+    "texto": "¿Si lo rebajado cuesta la mitad, cuál de las dos mitades me han vendido?",
+    "respuesta_neo": "No dispongo de datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "gancho_favorito": "¿Eres de los que guardan los tickets en carpetas o de los que los pierden al salir?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Con tres dientes veo más que tú con treinta, espabila.",
+      "por_que_incomoda": "Se burla cruelmente del deterioro físico y dental ligado a la vejez humilde."
+    },
+    {
+      "escena": 5,
+      "frase": "Dame algo, por mis hijos, y busco la factura.",
+      "por_que_incomoda": "Muestra la desesperación de quien exige retribución por cualquier ayuda insignificante."
+    }
+  ],
+  "siembra": {
+    "palabra": "foto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La cazadora defectuosa de Concha queda registrada con foto en el sistema de Neo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Con todo el respeto: no.",
+    "sindy": "Con tres dientes veo más que tú con treinta.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T01:36:13Z",
+  "corregido_en_ronda": 1
+}
