@@ -23,6 +23,7 @@ Uso: python3 herramientas/creador_api.py
 import datetime
 import json
 import os
+import re
 import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -57,6 +58,37 @@ def _leer_json(ruta):
         return json.load(open(ruta, encoding="utf-8"))
     except Exception:
         return None
+
+
+# 04/12/2026: el arreglo de texto no servía de nada. Calidad (calidad_api.piezas_pendientes) solo reevalúa una pieza si su calidad.json es
+# anterior a `renderizado`, y este script no puede tocar `renderizado`: la pieza arreglada se quedaba «rechazada» con el veredicto viejo hasta
+# expirar (rec552_golpe6 y rec557_gancho0: arregladas a las 10:08 UTC del 04/12 y sin reevaluar). Regla: un rechazo ANTERIOR al último arreglo de
+# texto del Creador (API) ya no describe la pieza; se borra ese calidad.json (queda en el historial de git) y Calidad la evalúa en su siguiente
+# pasada como pieza sin nota. Tope de MAX_REEVALUACIONES arreglos por pieza para no gastar créditos en un bucle arreglo-rechazo.
+PATRON_ARREGLO = re.compile(r"^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z) Creador \(API\):", re.M)
+MAX_REEVALUACIONES = 2
+
+
+def invalidar_veredictos_obsoletos(cola=None):
+    """Borra el calidad.json rechazado de las piezas cuyo último arreglo de texto del Creador (API) es posterior a ese veredicto.
+    Nunca toca aprobadas ni vistos buenos del dueño. Devuelve la lista de piezas que Calidad debe reevaluar."""
+    cola = cola or COLA
+    hechas = []
+    if not os.path.isdir(cola):
+        return hechas
+    for pid in sorted(os.listdir(cola)):
+        ruta = os.path.join(cola, pid, "calidad.json")
+        cal = _leer_json(ruta)
+        post = _leer_json(os.path.join(cola, pid, "post.json"))
+        if not isinstance(cal, dict) or not isinstance(post, dict) or cal.get("aprobado") or cal.get("aprobado_por"):
+            continue
+        arreglos = PATRON_ARREGLO.findall(str(post.get("_nota_creador") or ""))
+        if not arreglos or len(arreglos) > MAX_REEVALUACIONES:
+            continue
+        if str(cal.get("fecha") or "") < max(arreglos):
+            os.remove(ruta)
+            hechas.append(pid)
+    return hechas
 
 
 def piezas_rechazadas_por_texto():
@@ -225,6 +257,7 @@ def main():
         print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
         sys.exit(1)
 
+    reevaluar = invalidar_veredictos_obsoletos()   # arregladas en una pasada anterior: no se vuelven a mandar al modelo
     candidatas = piezas_rechazadas_por_texto()
     resultados = []
     if candidatas:
@@ -236,6 +269,9 @@ def main():
             except Exception as e:
                 resultados.append({"pid": cand["pid"], "escrito": False, "nota": f"error: {e}"})
 
+    reevaluar += invalidar_veredictos_obsoletos()   # las arregladas en esta pasada
+    if reevaluar:
+        print("Veredicto anterior al arreglo, borrado para que Calidad reevalúe: " + ", ".join(reevaluar))
     linea = _linea_tablon(resultados, len(candidatas))
     with open(TABLON, "a", encoding="utf-8") as f:
         f.write(linea + "\n")
