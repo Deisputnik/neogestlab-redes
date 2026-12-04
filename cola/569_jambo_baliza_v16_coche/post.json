@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando tu cuñado se sabe todas las multas\nMándaselo a quien organiza los planes del grupo.\n¿De verdad son tres mil euros de multa? Contesta con una palabra.\n#planes #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-06T19:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -52,10 +52,12 @@
     "de": "2026-12-04T16:30:00+01:00",
     "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
   },
-  "_reparto_voz": "gemini",
-  "_reparto_voz_motivo": "2 réplicas de Gemini ya aprobadas y guardadas: se termina el capítulo con Gemini (nunca mezclado)",
-  "_espera_voz": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-  "_espera_voz_desde": "2026-12-04T18:26:08+00:00",
-  "_espera_voz_pasadas": 2,
-  "_espera_voz_primera": "2026-12-04T18:26:08+00:00"
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "esperaba cuota de Gemini: pasa ENTERO a ElevenLabs para gastar el ciclo (≈ 701 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/569_jambo_baliza_v16_coche.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/569_jambo_baliza_v16_coche_corto.mp4"
+  },
+  "_duracion_s": 61.7,
+  "voz_neo": "elevenlabs"
 }
