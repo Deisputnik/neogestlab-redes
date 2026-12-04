@@ -1,19 +1,15 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio de guion ANTIGUO (pre-corte v7/v8, voz ya grabada en ElevenLabs reparto completo). Técnica correcta: 1080x1920, 53s, -14.22 LUFS, pico -1.4dB, sin silencios largos. Apertura en frío con título fijo \"CUANDO EL GRUPO DE VECINOS ARDE DE NOCHE\" desde el fotograma 0. Marca correcta en todos los fotogramas (insignia e isotipo 2026) y tarjeta de cierre vigente con \"By Neogest Lab\" y el cierre de prueba gratuita, sin plano de casa al cierre. Gancho del segundo cero cumple (pregunta con cifra que se resuelve en el remate). Hay dos risas reales con mecanismo claro, remate de Neo en tres tiempos que deja a Rosa en evidencia, enseñanza tipo refrán sin la palabra prohibida. Texto del post cumple la estructura de 3 líneas, hashtags correctos y cierre fijo de prueba gratuita; sin embudo de comentarios.",
+  "comentario": "Episodio de guion ANTIGUO (pre-corte v7/v8, voz ya grabada en ElevenLabs reparto completo). Técnica correcta: 1080x1920, 53s, -14.22 LUFS, pico -1.4dB, sin silencios largos. Apertura en frío con título fijo \"CUANDO EL GRUPO DE VECINOS ARDE DE NOCHE\" desde el fotograma 0 sobre la escena del lío. Marca correcta en todos los fotogramas (insignia N de circuitos) y tarjeta de cierre vigente coincidente con el logo oficial 2026, con \"By Neogest Lab\" y el cierre de prueba gratuita, sin plano de casa al cierre. Gancho del segundo cero cumple (cifra + pregunta de culpa resuelta en el remate). Hay al menos dos risas con mecanismo reconocible (la falsa anónima \"con mi foto, pero anónimas\"; el remate de Neo en tres tiempos que deja a Rosa en evidencia como la hipócrita del grupo). Enseñanza tipo refrán de bar sin la palabra prohibida. Texto del post cumple estructura de 3 líneas, hashtags, cierre fijo de prueba gratuita en Instagram y enlace en comentario de Facebook; sin embudo de comentarios. El aviso de control_audio sobre \"diez y cinco\" vs \"15\" es una variación de pronunciación de cifra hablada, no un error de inteligibilidad ni de contenido.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Doscientos mensajes! ¿Quién ha cortado la luz?», son 7 palabras en mitad del lío, con una cifra concreta y una pregunta de culpa que solo se contesta en el remate de Neo (Rosa fue quien cortó la luz)."
+    "por_que": "La primera frase, «¡Doscientos mensajes! ¿Quién ha cortado la luz?», son 7 palabras en mitad del lío, con una cifra concreta y una pregunta de culpa que solo se contesta en el remate de Neo (fue Rosa quien cortó la luz)."
   },
   "risas_detectadas": [
     {
-      "frase": "Yo solo leo el último mensaje. Con eso ya opino de todo.",
-      "mecanismo": "verdad que nadie quería oír: retrata un comportamiento real de los grupos de WhatsApp de vecinos que todo el mundo reconoce"
-    },
-    {
       "frase": "Yo he puesto cuarenta quejas anónimas. Con mi foto, pero anónimas.",
-      "mecanismo": "desvergüenza con lógica absurda defendida en serio: la contradicción de ser anónima 'con foto' remata la frase"
+      "mecanismo": "desvergüenza con lógica absurda defendida en serio: la contradicción de ser anónima 'con mi foto' remata la frase"
     },
     {
       "frase": "Dato: Rosa cortó la luz a las diez. A las diez y cinco escribió: «¿Quién ha sido? Qué vergüenza».",
@@ -21,10 +17,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-04T20:16:56Z",
+  "fecha": "2026-12-04T21:12:49Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-04T21:10:29+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T21:10:29+00:00"
+  "render": "2026-12-04T21:10:29+00:00"
 }

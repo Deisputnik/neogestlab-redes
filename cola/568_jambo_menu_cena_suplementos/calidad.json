@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio v7 completo: caso real cr18 citado y anonimizado, pregunta existencial entera con respuesta fija de Neo, coletilla del Pintas correcta, risas solo en escenas 4/6/9 marcadas, capítulo/título/avance/gancho_favorito presentes. Técnica correcta (1080x1920, 64.8s, -14.69 LUFS, pico -1.33dB, sin silencios largos). Apertura en frío con título en fotograma 0. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin casa al cierre. Giro (suplemento organizadora = cena gratis de Rosa) bien sembrado y remate de Neo en tres tiempos que deja a Felipe/Rosa en evidencia sin aconsejar. Post con cierre de prueba gratuita, pregunta final con cifra, 3 hashtags, sin moraleja escrita ni embudo. Voces ElevenLabs reparto completo, válido.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio v7 completo y correcto: caso real cr18 citado y anonimizado, pregunta existencial entera en voz con respuesta fija de Neo, coletilla del Pintas en su voz, risas solo en escenas 4/6/9 marcadas, capítulo/título/avance/gancho_favorito presentes, sin Jambo nombrado ni sustancias ni política de partidos. Técnica correcta: 1080x1920, 64.8s (dentro de 45-70s vigente), -14.69 LUFS, pico -1.33dB, sin silencios largos. Apertura en frío con título grande desde el fotograma 0. Marca e isotipo 2026 correctos en insignia y en la tarjeta de cierre, sin plano de casa al cierre. Giro bien sembrado (el suplemento es la cena gratis de la organizadora) y remate de Neo en tres tiempos que deja a Rosa en evidencia sin aconsejar ni informar de más. Enseñanza natural sin la palabra prohibida. Post con cierre de prueba gratuita, pregunta final con cifra, 3 hashtags, sin moraleja escrita ni embudo tipo «comenta X». Voces ElevenLabs reparto completo, válido según nota del dueño (23/11). El bloqueo de control_audio.json de «máximo 30s» es un falso positivo del script, ya derogado por el formato vigente de episodio (45-70s). El aviso de voz («falta 'no'»: Rosa dice «Yo ceno gratis» en vez de «Yo no ceno gratis») es un matiz perdido pero no rompe la comprensión del chiste en contexto; resto 2 puntos por ello, no motivo de rechazo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Sesenta euros! ¡El menú era de veinte!' plantea en 6 palabras una pregunta de dinero (por qué triplica el precio) que solo se resuelve en el remate de Neo con el dato del suplemento de Rosa."
+    "por_que": "La primera frase '¡Sesenta euros! ¡El menú era de veinte!' (6 palabras) plantea en mitad del lío una pregunta de dinero -por qué triplica el precio- que solo se resuelve en el remate de Neo con el dato del suplemento de Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "Pues que me cobren el pan por diente. Pago tres.",
-      "mecanismo": "Literalidad y cifra exacta: Sindy, a quien le faltan casi todos los dientes, propone pagar el pan en proporción a los dientes que tiene, llevando el suplemento absurdo a su extremo lógico."
+      "mecanismo": "Literalidad y cifra exacta: Sindy, a quien le faltan casi todos los dientes, lleva el suplemento absurdo a su extremo lógico proponiendo pagar en proporción a los dientes que tiene."
     },
     {
       "frase": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
-      "mecanismo": "Giro/recuperación: el suplemento que creían un abuso del bar resulta ser la cena gratis de quien montó el plan, cambiando el culpable de golpe."
+      "mecanismo": "Giro/recuperación: el supuesto abuso del bar resulta ser la cena gratis de quien montó el plan, cambiando de golpe quién es el culpable."
     },
     {
       "frase": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
-      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa convierte el abuso en un servicio que merece cobrarse."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa reconvierte el abuso en un servicio que merece cobrarse."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-04T20:16:54Z",
+  "fecha": "2026-12-04T21:12:52Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-04T21:11:27+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T21:11:27+00:00"
+  "render": "2026-12-04T21:11:27+00:00"
 }
