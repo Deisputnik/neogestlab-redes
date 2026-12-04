@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-04 23:26 UTC",
+ "hora_utc": "2026-12-04 23:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-04T23:26:42Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "574_jambo_senor_enfadado_videos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 15 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 7 recortes en cola (objetivo 4)"
@@ -123,7 +113,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 9.1,
+   "horas_para_salir": 9.0,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
   },
@@ -132,7 +122,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 14.1,
+   "horas_para_salir": 14.0,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "ninguna"
   },
@@ -141,7 +131,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.1,
+   "horas_para_salir": 15.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -165,21 +155,20 @@
   },
   {
    "pieza": "574_jambo_senor_enfadado_videos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 0,
    "horas_para_salir": 84.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
   "paradas": 6,
   "por_tipo": {
-   "rechazada": 5,
-   "sin_render": 1
+   "rechazada": 6
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

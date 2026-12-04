@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 23:26 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-04 23:30 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 9.1 | ninguna |
-| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 14.1 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 15.1 | ninguna |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 9.0 | ninguna |
+| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 14.0 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 15.0 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 17.6 | ninguna |
 | 572_jambo_cena_dos_bandos | rechazada | Creador | 67.2 | ninguna |
-| 574_jambo_senor_enfadado_videos | sin_render | Supervisor | 84.2 | R4 |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 84.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-04T23:26:42Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T18:26:39Z · R1 · lanzar render_piezas.yml · lanzado
