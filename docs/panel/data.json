@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T21:38:57Z",
+ "generado": "2026-12-04T08:26:39Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -32,50 +32,19 @@
    "enlaces": {}
   },
   {
-   "id": "555_jambo_deberes_colegio_ia",
-   "tipo": "episodio",
-   "titulo": "Cuando haces los deberes con traductor 👨‍👩‍👧",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-03T16:30:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 79,
-   "enlaces": {}
-  },
-  {
-   "id": "556_jambo_fichar_turno_rotativo",
-   "tipo": "episodio",
-   "titulo": "Cuando te toca el turno del viernes 💼",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-03T19:40:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 78,
-   "enlaces": {}
-  },
-  {
    "id": "558_jambo_cuenta_cena_partes_iguales",
    "tipo": "episodio",
    "titulo": "Cuando dicen de dividir la cuenta igual 💸",
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-04T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -87,7 +56,7 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-04T21:30:00+01:00",
+   "cuando": "2026-12-06T12:40:00+01:00",
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
@@ -160,12 +129,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
-   "cuando": "2026-12-04T12:40:00+01:00",
+   "cuando": "2026-12-04T09:32:27+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -175,11 +145,42 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-04T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
+   "estado": "pendiente",
+   "calidad": 93,
+   "enlaces": {}
+  },
+  {
+   "id": "566_jambo_devolucion_compras_online",
+   "tipo": "episodio",
+   "titulo": "Cuando compras online y se pasa el plazo 🛒",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-04T12:40:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "567_jambo_decimo_loteria_compartido",
+   "tipo": "episodio",
+   "titulo": "Cuando compartes el décimo sin foto ni firma 💸",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-04T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
    "calidad": null,
    "enlaces": {}
   },
@@ -277,22 +278,6 @@
    "publicado_en": "",
    "estado": "rechazado",
    "calidad": 88,
-   "enlaces": {}
-  },
-  {
-   "id": "rec557_golpe3_bote_cumpleanos_concha",
-   "tipo": "pieza",
-   "titulo": "«¡Como el recibo del gimnasio»",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-03T21:40:00+01:00",
-   "publicado_en": "",
-   "estado": "rechazado",
-   "calidad": 84,
    "enlaces": {}
   },
   {
@@ -2209,21 +2194,21 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-04 08:00 UTC",
+  "reinicio_utc": "2026-12-05 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 0,
+    "libres_hoy": 4,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 1,
-    "voces_que_no_sirve": 4,
+    "libres_hoy": 20,
+    "voces_que_no_sirve": 1,
     "invalida_hoy": false
    },
    "3": {
-    "libres_hoy": 13,
-    "voces_que_no_sirve": 4,
+    "libres_hoy": 20,
+    "voces_que_no_sirve": 1,
     "invalida_hoy": false
    }
   },
@@ -2247,8 +2232,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 14,
-   "episodios": 0
+   "peticiones_libres": 44,
+   "episodios": 1
   },
   "manana": {
    "peticiones": 60,
