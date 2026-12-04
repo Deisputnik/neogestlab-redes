@@ -114,3 +114,33 @@ Campos: situación · fuente · ámbito · protagonista · Neo (lo que una IA ha
 - Fuente: Newtral (16/12/2025), https://www.newtral.es/espanoles-discusiones-politicas-polarizacion/20251216/
 - Ámbito: familia · Protagonista: Felipe (ha «despertado») · Neo: cuenta los vídeos vistos y de qué vive quien los hace · Giro: el señor que grita vende un curso · Pregunta: inventada
 - Regla: el golpe va contra quien vive de enfadar y contra culpar siempre al que tiene menos; no se nombra ninguna ideología, canal ni persona.
+### cr28 · El mensaje del embargo
+- Situación: circula un mensaje de texto que dice «hemos solicitado al juzgado el embargo sobre sus ingresos y patrimonio» y da un teléfono. Maldita lo tiene en su buloteca como caso abierto (18/11/2026), categoría «timo», aún sin investigar.
+- Fuente: https://maldita.es/buloteca/claim/sms-de-linkfin-que-avisa-de-una-solicitud-al-juzgado-para-embargarte-los-ingresos-y-el-patrimonio
+- Ámbito: dinero_de_casa · Protagonista: Felipe (recibe el mensaje) y Rosa (la que de verdad retiene) · Neo: distingue el mensaje falso de lo que Rosa quita cada mes · Giro: quien embarga en casa es Rosa
+- Regla: no se nombra ningún remitente ni empresa; el mensaje de la ficción es «un mensaje».
+### cr29 · La ayuda de trescientos euros para comida
+- Situación: circula un mensaje con un documento que suplanta a un organismo público y anuncia una ayuda alimentaria de 300 euros al mes durante tres meses. Caso abierto en la buloteca de Maldita (14/05/2026); un centro social municipal avisó de que el documento es falso.
+- Fuente: https://maldita.es/buloteca/claim/whatsapp-de-la-seguridad-social-para-solicitar-una-ayuda-alimentaria-durante-tres-meses ; https://vivirediciones.es/?p=1086696
+- Ámbito: compras · Protagonista: Felipe (da la clave) · Neo: comprueba que la ayuda no existe · Giro: la «ayuda» no daba trescientos, se ha llevado trescientos
+- Regla: sin nombrar organismos. La pobreza es el escenario, nunca el chiste.
+### cr30 · Diez mil al mes sin trabajar
+- Situación: circula un vídeo atribuido a una televisión en el que un cargo público parece confirmar que todo el mundo recibirá hasta diez mil euros más al mes. Caso abierto en la buloteca de Maldita (08/06/2026), sin verificar.
+- Fuente: https://maldita.es/buloteca/claim/yolanda-diaz-confirma-que-todos-los-trabajadores-y-pensionistas-recibiran-hasta-10000-euros-mas-al-mes
+- Ámbito: trabajo · Protagonista: Felipe · Neo: el único ingreso pasivo es el del estafador · Giro: el señor de los diez mil no existe; el dinero de Felipe, sí
+- Regla: en la serie NUNCA se nombra a la persona ni el cargo ni la cadena: es «un vídeo». El pago previo de doscientos cincuenta es de la ficción.
+### cr31 · Compartir piso a los cuarenta
+- Situación: el alquiler de habitaciones crece porque el piso entero no se puede pagar; compartir deja de ser cosa de estudiantes.
+- Fuente: euronews (21/09/2026), https://es.euronews.com/2026/09/21/alquiler-habitaciones-crece-espana-impulsado-por-los-altos-precios-de-los-pisos-enteros (mismo estudio que cr25)
+- Ámbito: casa · Protagonista: Rosa (alquila el pasillo) y Felipe (el inquilino) · Neo: descubre a nombre de quién está el piso · Giro: Felipe paga por el pasillo de su propia casa
+- Regla: se ríe de quien cobra, jamás de quien comparte.
+### cr32 · Ciento quince euros por hijo
+- Situación: circula un vídeo que anuncia «115 euros al mes si tienes hijos»; la cifra es la del complemento de ayuda para la infancia solo para menores de tres años (80,50 de tres a seis y 57,50 de seis a dieciocho) y tiene requisitos de ingresos. Caso en la buloteca de Maldita.
+- Fuente: https://maldita.es/buloteca/claim/te-dan-una-ayuda-de-115-euros-al-mes-si-tienes-hijos-nacidos-entre-2008-y-2026 ; https://inclusion.gob.es/web/inclusion/que-es-el-capi
+- Ámbito: familia · Protagonista: Rosa (quiere cobrar por Felipe) y el Pintas («por mis hijos») · Neo: lee la letra pequeña · Giro: los hijos del Pintas tienen cuarenta años
+- Regla: la ayuda existe; el chiste es la letra pequeña y quien quiere colarse, no quien la necesita.
+### cr33 · Cuatro mil euros para los pensionistas
+- Situación: circula un mensaje que dice que se ha aprobado un pago de 4.000 euros a los pensionistas «pero hay que solicitarlo». Caso abierto en la buloteca de Maldita, sin confirmar.
+- Fuente: https://maldita.es/buloteca/claim/la-seguridad-social-aprueba-un-pago-de-4000-sin-coeficientes-reductores-a-los-pensionistas
+- Ámbito: dinero_de_casa · Protagonista: Felipe (se lo tramita a su madre) y Rosa (ya lo ha gastado) · Neo: el dinero venía de un número desconocido · Giro: los cuatro mil no existen y Rosa ya los había gastado
+- Regla: el caso real está sin verificar, así que en voz solo se habla del mensaje de la ficción («venían de un número desconocido»), no se afirma nada del caso real. Los mayores nunca son el chiste: lo es quien les cierra la ventanilla.

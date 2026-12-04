@@ -1,0 +1,174 @@
+{
+  "slug": "inquilino_del_pasillo",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v9",
+  "generado": "2026-12-04T15:30:00Z",
+  "set": "salon2",
+  "hora": 22,
+  "ambito": "casa",
+  "capitulo": 31,
+  "titulo_capitulo": "El inquilino del pasillo",
+  "titulo_fijo": "CUANDO COMPARTES PISO A LOS CUARENTA Y TANTOS",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién paga por dormir en el pasillo?",
+  "giro": "Creían que Rosa había metido a un extraño y el inquilino es Felipe.",
+  "moraleja": "Antes se heredaba un piso; ahora, un pasillo.",
+  "nombre_completo_dicho": "rosa",
+  "recuerdo": "Rosa cobraba alquiler a Felipe por dormir en el pasillo de su propio piso",
+  "por_que_funcionara": "Compartir piso pasados los cuarenta ya no es de estudiantes; quien lo vive se reconoce en el «joven profesional de cuarenta y siete».",
+  "chiste_base": "Rosa alquila el pasillo a un «joven profesional» de cuarenta y siete años que resulta ser de la casa.",
+  "resumen": "Sindy descubre que alguien paga por dormir en el pasillo, Felipe lo defiende como experiencia y Neo revela que el inquilino es él.",
+  "avance_siguiente": "Siguiente: ciento quince euros por hijo",
+  "caso_real": {
+    "caso_id": "cr31",
+    "tipo_fuente": "noticia de un medio europeo con datos de un portal de vivienda",
+    "resumen": "El alquiler de habitaciones crece porque el piso entero se ha puesto imposible: cada vez más gente busca o alquila una habitación."
+  },
+  "pregunta_existencial": {
+    "id": "q076",
+    "tema": "casa",
+    "texto": "Si en un piso compartido nadie es el dueño, ¿de quién es el yogur que lleva un mes en la nevera?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "siembra": {
+    "palabra": "pasillo"
+  },
+  "gancho_favorito": "¿Con cuántos años dejaste de compartir piso? ¿O sigues?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe pagaba cuatrocientos euros a Rosa por el pasillo de un piso que está a su nombre."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Un joven profesional. Cuarenta y siete años",
+      "por_que_incomoda": "Se sigue llamando joven a quien no puede pagarse una casa a los cuarenta y siete."
+    },
+    {
+      "escena": 4,
+      "frase": "Lo otro se llama sueldo",
+      "por_que_incomoda": "Compartir no es una moda: es lo que da de sí la nómina."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¿Quién duerme en el pasillo por cuatrocientos?",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Un joven profesional. Cuarenta y siete años. Con nómina.",
+      "por_que_hace_gracia": "Regla de tres del anuncio de piso: joven, cuarenta y siete y con nómina.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Compartir a los cuarenta es una experiencia. Está estudiado.",
+      "por_que_hace_gracia": "Felipe repite el eufemismo de moda sin saber que habla de él.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Experiencia es elegirlo. Lo otro se llama sueldo.",
+      "por_que_hace_gracia": "Sindy traduce el eufemismo en seis palabras.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "El pasillo tiene luz natural: cuando abres la nevera.",
+      "por_que_hace_gracia": "Eufemismo de anuncio traducido por la propia casera.",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Alquilo medio felpudo, colega. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Si el pasillo se alquila, el felpudo también tiene mercado.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño! El inquilino del pasillo es Felipe. ¡Le cobras por su casa, Rosa Melano!",
+      "por_que_hace_gracia": "El extraño del pasillo vivía ya en la casa y pagaba sin saberlo.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "He creado una comisión: la presido yo. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La pillada se investiga a sí misma, como manda el manual.",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: compartir piso crece. Felipe paga cuatrocientos por el pasillo. El piso está a su nombre.",
+      "por_que_hace_gracia": "Felipe es casero e inquilino a la vez y pierde en los dos papeles.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Titular: Felipe",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Antes se heredaba un piso; ahora, un pasillo.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}

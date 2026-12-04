@@ -1,0 +1,174 @@
+{
+  "slug": "fin_de_mes_dia_doce",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v9",
+  "generado": "2026-12-04T15:30:00Z",
+  "set": "cocina2",
+  "hora": 20,
+  "ambito": "compras",
+  "capitulo": 29,
+  "titulo_capitulo": "Fin de mes, día doce",
+  "titulo_fijo": "CUANDO EL MES SE ACABA EL DÍA DOCE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿De dónde salen los trescientos euros de ayuda?",
+  "giro": "Creían que la ayuda daba trescientos euros y se los ha llevado.",
+  "moraleja": "Con dos sueldos ya no se vive: se aguanta.",
+  "nombre_completo_dicho": "rosa",
+  "recuerdo": "Felipe dio la clave del banco a un mensaje que prometía una ayuda",
+  "por_que_funcionara": "Llegar al día doce sin dinero con dos sueldos es media España; el mensaje de la ayuda falsa lo ha recibido la otra media.",
+  "chiste_base": "Una casa con dos sueldos que raciona el aceite y se agarra a una ayuda que llega por mensaje.",
+  "resumen": "Rosa anuncia que el mes se acaba el día doce, Felipe confía en una ayuda que le llegó por mensaje y Neo descubre que dio la clave dos veces.",
+  "avance_siguiente": "Siguiente: diez mil al mes sin trabajar",
+  "caso_real": {
+    "caso_id": "cr29",
+    "tipo_fuente": "archivo de bulos de un verificador",
+    "resumen": "Circula un mensaje que se hace pasar por un organismo público y promete una ayuda para comida de trescientos euros al mes durante tres meses; hay avisos de que el documento es falso."
+  },
+  "pregunta_existencial": {
+    "id": "q074",
+    "tema": "dinero",
+    "texto": "Si el mes tiene treinta días y el sueldo dura doce, ¿a quién le pertenecen los otros dieciocho?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "siembra": {
+    "palabra": "ayuda"
+  },
+  "gancho_favorito": "¿Qué día se acaba el mes en tu casa?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe dio la clave del banco dos veces a un mensaje falso, por educación."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "sin pedirte catorce papeles",
+      "por_que_incomoda": "La ayuda de verdad se reconoce porque cuesta semanas de papeleo conseguirla."
+    },
+    {
+      "escena": 5,
+      "frase": "el aceite se sirve con cuentagotas",
+      "por_que_incomoda": "Medir el aceite ya no es un chiste en muchas cocinas."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Día doce y ya es fin de mes!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila. Nos dan trescientos euros de ayuda. Está estudiado.",
+      "por_que_hace_gracia": "Felipe arregla el mes con un dinero que solo existe en su móvil.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¿Quién te da una ayuda sin pedirte catorce papeles?",
+      "por_que_hace_gracia": "Sindy sabe que lo oficial se distingue por la cola y los papeles.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Un mensaje. Solo pedía la cuenta, la clave y prisa.",
+      "por_que_hace_gracia": "Regla de tres: dos datos y la prisa, que es la que delata el timo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "Mientras tanto, el aceite se sirve con cuentagotas. Es una herencia recibida.",
+      "por_que_hace_gracia": "Rosa raciona el aceite gota a gota y culpa al pasado con la frase de manual de quien nunca tiene la culpa.",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Compro huevos a plazos, colega. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El vecino financia la docena como quien financia un coche.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño, Rosa Melano! La ayuda no daba trescientos: se ha llevado trescientos.",
+      "por_que_hace_gracia": "La ayuda ha funcionado al revés: ha salido el dinero en vez de entrar.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso está sacado de contexto. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe se defiende de un robo con una frase de portavoz.",
+      "set": "cocina2",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: la ayuda no existe. El mensaje pidió la clave. Felipe la dio dos veces: por educación.",
+      "por_que_hace_gracia": "Felipe es tan correcto que repite la clave al ladrón por si no la ha oído.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Clave dada: dos veces",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Con dos sueldos ya no se vive: se aguanta.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}
