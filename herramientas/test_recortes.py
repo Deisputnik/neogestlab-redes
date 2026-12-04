@@ -78,37 +78,90 @@ class Seleccion(unittest.TestCase):
         self.assertGreater(fin, self.esc[7]["t1"] + 0.5)
         self.assertLessEqual(fin, self.esc[8]["t0"] - 0.1)
 
-    def test_duracion_total_entre_15_y_25(self):
-        sel = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
-        self.assertGreaterEqual(len(sel), 2)
-        for s in sel:
-            total = s["dur"] + CFG["tarjeta_s"]
-            self.assertTrue(15.0 <= total <= 25.0, (s, total))
+    # ---- versión exprés (04/12/2026): gancho + golpe del giro + remate (+ enseñanza si cabe), acaba en el remate
+    FILAS7 = [(0, "gancho", 0.0, 3.0, False), (1, "gag", 5.0, 8.0, False), (2, "gag", 9.0, 13.0, True), (3, "remate", 14.0, 20.0, False),
+              (4, "cierre", 21.0, 23.5, False), (5, "pregunta", 24.5, 29.0, False), (6, "pregunta", 30.0, 32.0, False)]
 
-    def test_sin_solape_entre_tramos_del_mismo_episodio(self):
+    def test_expres_es_gancho_golpe_remate_y_ensenanza(self):
         sel = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
-        usados = set()
-        for s in sel:
-            rango = set(range(s["lo"], s["hi"] + 1))
-            self.assertFalse(usados & rango)
-            usados |= rango
-        self.assertLessEqual(len(sel), CFG["por_episodio_max"])
+        self.assertEqual(len(sel), 1)
+        s = sel[0]
+        self.assertEqual(s["tramo"], "expres")
+        self.assertEqual(s["escenas"][0], 0)                               # abre con el gancho (título fijo desde el fotograma 0)
+        self.assertEqual(s["ancla"], 7)                                    # el golpe con risa (guion antiguo, sin `giro`)
+        self.assertEqual(s["escenas"][-2:], [8, 9])                        # remate de Neo + enseñanza: cabe
+        self.assertEqual(self.esc[s["escenas"][-1]]["e"], "cierre")
+        total = s["dur"] + CFG["tarjeta_s"]
+        self.assertTrue(15.0 <= total <= 25.0, (s, total))
+        self.assertAlmostEqual(s["dur"], sum(b - a for a, b in s["segmentos"]), places=2)
 
-    def test_no_repite_tramos_hechos_ni_pisa_escenas_ocupadas(self):
+    def test_expres_prefiere_la_escena_marcada_como_giro(self):
+        esc = esc_de(ESC541)
+        for e in esc:
+            e["giro"] = e["idx"] == 4
+        s = R.elegir_tramos(esc, TOTAL541, CFG, slug="541_x")[0]
+        self.assertEqual(s["ancla"], 4)
+        self.assertIn(4, s["escenas"])
+        self.assertNotIn(7, s["escenas"])
+
+    def test_expres_sin_casa_sin_pregunta_y_sin_promo(self):
+        esc = esc_de(self.FILAS7)
+        s = R.elegir_tramos(esc, 36.0, CFG, slug="999_x")[0]
+        self.assertFalse([i for i in s["escenas"] if esc[i]["e"] in ("pregunta", "promo")])
+        ini, fin = s["segmentos"][0]
+        self.assertEqual(ini, 0.0)
+        self.assertLessEqual(fin, esc[0]["t1"] + 0.25)                     # el gancho va solo: no entra el plano de la casa que le sigue
+        self.assertGreater(len(s["segmentos"]), 1)
+        self.assertLessEqual(s["segmentos"][-1][1], esc[5]["t0"])          # acaba antes de la pregunta existencial
+        self.assertLessEqual(s["fin"], 36.0 - R.PROMO_FINAL_S)
+
+    def test_expres_cortes_en_silencio_y_escenas_seguidas_sin_corte(self):
+        esc = esc_de(self.FILAS7)
+        s = R.elegir_tramos(esc, 36.0, CFG, slug="999_x")[0]
+        self.assertEqual(s["escenas"], [0, 2, 3, 4])
+        self.assertEqual(len(s["segmentos"]), 2)                           # golpe + remate + enseñanza son seguidas: un solo tramo
+        for ini, fin in s["segmentos"]:
+            for e in esc:                                                  # ningún corte cae dentro de una réplica
+                self.assertFalse(e["t0"] < ini < e["t1"], (ini, e))
+                self.assertFalse(e["t0"] < fin < e["t1"], (fin, e))
+        self.assertGreaterEqual(s["segmentos"][1][0], esc[1]["t1"])
+        self.assertGreaterEqual(esc[2]["t0"] - s["segmentos"][1][0], 0.0)
+        self.assertLessEqual(esc[2]["t0"] - s["segmentos"][1][0], 0.08 + 1e-6)   # entra pegado a la réplica: no arrastra el plano anterior
+
+    def test_expres_no_corta_sin_silencio_suficiente(self):
+        filas = list(self.FILAS7)
+        filas[1] = (1, "gag", 5.0, 8.97, False)                            # 30 ms entre el golpe anterior y el golpe con risa
+        esc = esc_de(filas)
+        self.assertIsNone(R.ventana_expres(esc, 2, 2, 36.0, CFG))
+        sel = R.elegir_tramos(esc, 36.0, CFG, slug="999_x")
+        self.assertTrue(sel)
+        self.assertNotEqual(sel[0]["segmentos"][1][0], 8.95)
+        self.assertIn(1, sel[0]["escenas"])                                # entra por la escena anterior, donde sí hay silencio
+
+    def test_expres_quita_la_ensenanza_si_no_cabe(self):
+        filas = [(0, "gancho", 0.0, 4.0, False), (1, "gag", 6.0, 11.0, False), (2, "gag", 12.0, 17.0, True), (3, "remate", 19.0, 28.0, False),
+                 (4, "cierre", 29.0, 33.0, False)]
+        esc = esc_de(filas)
+        s = R.elegir_tramos(esc, 40.0, CFG, slug="998_x")[0]
+        self.assertEqual(s["escenas"][-1], 3)                              # acaba en el remate
+        self.assertLessEqual(s["dur"] + CFG["tarjeta_s"], 25.0)
+
+    def test_expres_una_por_episodio_y_tope_por_episodio(self):
         base = R.elegir_tramos(self.esc, TOTAL541, CFG, slug="541_x")
-        hechos = {base[0]["clave"]}
-        otra = R.elegir_tramos(self.esc, TOTAL541, CFG, hechos=hechos, ocupadas=set(range(base[0]["lo"], base[0]["hi"] + 1)), slug="541_x")
-        self.assertNotIn(base[0]["clave"], {s["clave"] for s in otra})
-        for s in otra:
-            self.assertFalse(set(range(s["lo"], s["hi"] + 1)) & set(range(base[0]["lo"], base[0]["hi"] + 1)))
+        self.assertEqual(R.elegir_tramos(self.esc, TOTAL541, CFG, hechos={base[0]["clave"]}, slug="541_x"), [])
+        viejos = {"541_x:golpe:7", "541_x:gancho:0"}                       # con 2 recortes antiguos aún cabe la versión exprés (máx. 3)
+        self.assertEqual(len(R.elegir_tramos(self.esc, TOTAL541, CFG, hechos=viejos, slug="541_x")), 1)
+        self.assertEqual(R.elegir_tramos(self.esc, TOTAL541, CFG, hechos=viejos | {"541_x:remate:8"}, slug="541_x"), [])
 
-    def test_pregunta_existencial_es_un_tramo(self):
-        filas = [(0, "gancho", 0.0, 3.0, False), (1, "gag", 4.0, 8.0, False), (2, "gag", 9.0, 13.0, True), (3, "remate", 14.0, 20.0, False),
-                 (4, "cierre", 21.0, 23.5, False), (5, "pregunta", 24.5, 29.0, False), (6, "pregunta", 30.0, 32.0, False)]
-        sel = R.elegir_tramos(esc_de(filas), 36.0, CFG, slug="999_x")
-        tramos = {s["tramo"]: s for s in sel}
-        self.assertIn("pregunta", tramos)
-        self.assertEqual(tramos["pregunta"]["hi"], 6)
+    def test_agotados_antiguos_se_vuelven_a_mirar_una_vez(self):
+        self.assertFalse(R.agotado_vigente(None))
+        self.assertFalse(R.agotado_vigente({"motivo": "sin más tramos que sacar"}))
+        self.assertTrue(R.agotado_vigente({"motivo": R.MOTIVO_SIN_EXPRES}))
+        self.assertTrue(R.agotado_vigente({"motivo": "no se pudieron alinear las escenas con la voz"}))
+
+    def test_sin_gancho_o_sin_remate_no_hay_expres(self):
+        self.assertEqual(R.elegir_tramos(esc_de(ESC541[1:]), TOTAL541, CFG, slug="1_x"), [])
+        self.assertEqual(R.elegir_tramos(esc_de(ESC541[:8]), TOTAL541, CFG, slug="1_x"), [])
 
     def test_episodio_demasiado_corto_no_da_tramos(self):
         filas = [(0, "gancho", 0.0, 2.0, False), (1, "remate", 3.0, 5.0, False), (2, "cierre", 6.0, 7.0, False)]
@@ -118,9 +171,9 @@ class Seleccion(unittest.TestCase):
         self.assertEqual(R.intercalar([["a1", "a2", "a3"], ["b1", "b2"]]), ["a1", "b1", "a2", "b2", "a3"])
 
     def test_ids_sin_jambo(self):
-        i = R.id_recorte("541_jambo_termostato_invierno", "golpe", 5)
+        i = R.id_recorte("541_jambo_termostato_invierno", "expres", 7)
         self.assertNotIn("jambo", i)
-        self.assertTrue(i.startswith("rec541_golpe5"))
+        self.assertTrue(i.startswith("rec541_expres7"))
 
 
 class Calendario(unittest.TestCase):
@@ -225,7 +278,32 @@ class Textos(unittest.TestCase):
             self.assertNotIn("oraleja", json.dumps(tx, ensure_ascii=False))
             self.assertIn("Episodio completo en el perfil", tx["texto"])
             self.assertIn("src=instagram", tx["texto"])
-        self.assertEqual(len(textos), 4)
+        self.assertEqual(len(textos), 1)
+
+    def test_el_texto_se_vale_solo(self):
+        """1.ª línea = título fijo; 2.ª = «Mándaselo a …» del ámbito; «Episodio completo en el perfil» ya no es el reclamo; sin «Así empieza»."""
+        post, tx = self.post_de("expres")
+        lineas = tx["texto"].split("\n")
+        self.assertEqual(lineas[0], "Cuando ponen la calefacción a escondidas")
+        self.assertTrue(lineas[1].startswith("Mándaselo a "), lineas[1])
+        self.assertNotIn("Episodio completo", lineas[0] + lineas[1])
+        self.assertTrue(lineas[2].startswith("¿"))
+        todo = json.dumps(tx, ensure_ascii=False)
+        for vetado in ("Así empieza", "El golpe", "La respuesta de Neo", "La pregunta de Sindy"):
+            self.assertNotIn(vetado, todo)
+        fb = tx["facebook"]["texto"].split("\n")
+        self.assertEqual(fb[0], lineas[0])
+        self.assertNotIn("Episodio completo", fb[1])
+        self.assertEqual(R.titulo_youtube("expres", self.INFO), "Cuando ponen la calefacción a escondidas #Shorts")
+
+    def test_corregir_post_no_pone_el_episodio_completo_de_reclamo(self):
+        post, _ = self.post_de("expres")
+        post["texto"] = post["texto"].replace(" Episodio completo en el perfil.", "")
+        nuevo, cambios = R.corregir_post(post)
+        lineas = nuevo["texto"].split("\n")
+        self.assertTrue(lineas[1].startswith("Mándaselo"))
+        self.assertIn("Episodio completo en el perfil", nuevo["texto"])
+        self.assertTrue(cambios)
 
     def test_titulo_youtube_45_mas_shorts(self):
         for t in R.PRIORIDAD:
@@ -301,14 +379,42 @@ class Textos(unittest.TestCase):
         self.assertFalse(R.rescatable(dict(post, cuando="2026-11-30T10:00:00+01:00"), cal, ahora)[0])             # `cuando` pasado
 
     def test_hook_en_pantalla(self):
-        self.assertEqual(R.hook_en_pantalla("gancho", self.INFO), "")
-        self.assertEqual(R.hook_en_pantalla("golpe", self.INFO), "CUANDO PONEN LA CALEFACCIÓN A ESCONDIDAS")
-        self.assertTrue(R.hook_en_pantalla("pregunta", self.INFO).endswith("?"))
+        self.assertEqual(R.hook_en_pantalla("expres", self.INFO), "")     # el gancho ya trae el título fijo del episodio desde el fotograma 0
 
     def test_detecta_textos_prohibidos(self):
         post, _ = self.post_de("golpe")
         post["texto"] += "\nMoraleja: ahorra"
         self.assertTrue(R.problemas_texto(post))
+
+
+class Union(unittest.TestCase):
+    """Pegado de los tramos (filtros de ffmpeg, sin ejecutar ffmpeg)."""
+
+    def test_tramos_a_fotograma_entero(self):
+        import recortes_video as V
+        segs = V.tramos_de({"segmentos": [[0.0, 3.22], [8.92, 23.72]]})
+        for a, b in segs:
+            self.assertAlmostEqual(a * 30, round(a * 30), places=2)
+            self.assertAlmostEqual(b * 30, round(b * 30), places=2)
+        self.assertEqual(V.tramos_de({"ini": 1.0, "fin": 2.0}), [(1.0, 2.0)])   # un solo tramo (formato antiguo)
+
+    def test_fundidos_cortos_en_cada_union_y_titulo_desde_el_fotograma_0(self):
+        import recortes_video as V
+        segs = [(0.0, 3.2), (9.0, 14.0), (20.0, 27.0)]
+        fa, fv, dur = V.filtros_union(segs, 1.6, 50.0)
+        self.assertAlmostEqual(dur, 15.2)
+        self.assertTrue(0.03 <= R.FUNDIDO_UNION_S <= 0.06)
+        partes = fa.split(";")
+        self.assertEqual(len(partes), 5)                                   # 3 tramos + música de la tarjeta + concat
+        self.assertIn("afade=t=out:st=3.1600:d=0.04", partes[0])           # sale del gancho con fundido de 40 ms
+        self.assertIn("afade=t=in:st=0:d=0.04", partes[1])                 # entra en el golpe con fundido de 40 ms
+        self.assertIn("afade=t=out:st=4.9600:d=0.04", partes[1])
+        self.assertIn("afade=t=in:st=0:d=0.04", partes[2])
+        self.assertIn("concat=n=4:v=0:a=1[a]", partes[4])
+        self.assertIn("trim=start=0.3000:end=3.2000", fv[0])               # salta el fundido de entrada del título…
+        self.assertIn("tpad=start_duration=0.3000:start_mode=clone", fv[0])   # …repitiendo el fotograma con el título entero
+        self.assertNotIn("tpad", fv[1])
+        self.assertIn("concat=n=3:v=1:a=0[vc]", fv[-1])
 
 
 class Interruptor(unittest.TestCase):
