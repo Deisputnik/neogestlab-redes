@@ -73,9 +73,12 @@ class Real(unittest.TestCase):
 
     def test_sabotaje_corte_v7_adelantado_se_detecta(self):
         """Si alguien adelanta el corte v7 y las piezas antiguas pasan a «v7», la guardia lo ve."""
+        # 04/12/2026: antes miraba «los últimos publicados» y dejó de valer cuando todos pasaron a ser v7 (564, 565, 567): se usa una
+        # muestra antigua (real o fabricada), igual que en test_sabotaje_politica_que_rechaza_antiguos_se_detecta.
+        m = _muestra_antigua()
+        self.assertEqual(G.comprobar(m), [], "la muestra antigua debe pasar con el corte real")
         with mock.patch.object(vg, "V7_CORTE", "2026-11-01T00:00:00Z"):
-            _, por_pieza, _ = G.ejecutar()
-        self.assertTrue(any(f for f in por_pieza.values()))
+            self.assertTrue(G.comprobar(m))
 
     def test_sabotaje_limite_de_palabras_se_detecta(self):
         """Bajar el tope de palabras del Guionista bloquea los guiones v7 publicados (los antiguos se miden con su tope de entonces)."""

@@ -1,0 +1,174 @@
+{
+  "slug": "cuatro_mil_para_la_madre",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v9",
+  "generado": "2026-12-04T15:30:00Z",
+  "set": "salon2",
+  "hora": 12,
+  "ambito": "dinero_de_casa",
+  "capitulo": 33,
+  "titulo_capitulo": "La ventanilla",
+  "titulo_fijo": "CUANDO EL BANCO DEL BARRIO YA ES UNA APLICACIÓN",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Dónde se cobran los cuatro mil euros?",
+  "giro": "El pago a la madre de Felipe no existe y Rosa ya lo había gastado.",
+  "moraleja": "Te cierran la ventanilla y lo llaman modernizar.",
+  "nombre_completo_dicho": "sindy",
+  "recuerdo": "Rosa se gastó cuatro mil euros de un pago a pensionistas que no existía",
+  "por_que_funcionara": "Todo el mundo tiene un mayor al que el banco ha mandado a una aplicación, y un mensaje de pagos a pensionistas en el grupo de la familia.",
+  "chiste_base": "Para cobrar un pago que no existe hay que ir a una oficina que tampoco existe.",
+  "resumen": "Felipe quiere cobrar un pago para su madre que vio en un mensaje, la oficina del barrio ya no está y Neo confirma que el pago tampoco.",
+  "avance_siguiente": "Siguiente: nuevo lío en casa",
+  "caso_real": {
+    "caso_id": "cr33",
+    "tipo_fuente": "archivo de bulos de un verificador",
+    "resumen": "Circula un mensaje que anuncia un pago de cuatro mil euros a los pensionistas que habría que solicitar; un verificador lo tiene como caso abierto, sin confirmar."
+  },
+  "pregunta_existencial": {
+    "id": "q078",
+    "tema": "tecnologia",
+    "texto": "Si para todo hay una aplicación, ¿cuál es la aplicación para hablar con una persona?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "siembra": {
+    "palabra": "madre"
+  },
+  "gancho_favorito": "¿A quién de tu familia le haces tú los trámites del banco?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa se gastó por adelantado cuatro mil euros de la madre de Felipe que nunca existieron."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "La oficina del barrio ahora es un piso turístico",
+      "por_que_incomoda": "El barrio pierde a la vez la ventanilla y los vecinos."
+    },
+    {
+      "escena": 3,
+      "frase": "Ochenta años y le piden huella, clave y selfi",
+      "por_que_incomoda": "A quien más le cuesta la pantalla es a quien se le exige para cobrar lo suyo."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Cuatro mil euros para mi madre! ¿Dónde?",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "En la aplicación. La oficina del barrio ahora es un piso turístico.",
+      "por_que_hace_gracia": "Rosa da el parte con voz de ventanilla: hasta el banco se ha ido del barrio.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Ochenta años y le piden huella, clave y selfi.",
+      "por_que_hace_gracia": "Regla de tres: lo que el banco exige a quien solo quería una ventanilla.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo se lo tramito. Ya le pedí la clave. Está estudiado.",
+      "por_que_hace_gracia": "El gestor de confianza de la madre es el que cae en todos los timos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "De los cuatro mil, la casa retiene tres mil. Por gestión.",
+      "por_que_hace_gracia": "Rosa cobra comisión de un trámite que no ha hecho nadie.",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Hago de nieto, quillo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Si faltan ventanillas, el vecino alquila nietos que sepan de pantallas.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "Los cuatro mil de tu madre no existen. Y Rosa ya los ha gastado.",
+      "por_que_hace_gracia": "Rosa se ha gastado un dinero ajeno que además era mentira.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Dimitir no, pero lo siento muchísimo, Sindy Entes. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La disculpa de manual de quien no piensa devolver nada.",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: los cuatro mil venían de un número desconocido. La oficina cerró. Ventanilla abierta, una: la de Rosa.",
+      "por_que_hace_gracia": "La única ventanilla que sigue atendiendo en el barrio es la que cobra.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Ventanilla abierta: la de Rosa",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Te cierran la ventanilla y lo llaman modernizar.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}

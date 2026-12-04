@@ -85,3 +85,13 @@ Otro DESPUÉS (actualidad, la crispación):
 - Lo que manda: tiempo medio visto y compartidos por cada 100 «me gusta» de los episodios escritos con este manual frente a los anteriores (`estadisticas.json`, `equipo/aprendizaje_semana.md`).
 - Si a los 10 episodios el tiempo medio visto no sube, se cambia la hipótesis (la siguiente: versión de 20-30 s que acaba en el remate de Neo) y se apunta aquí.
 - El Cazador añade cada lunes al punto 1 los mecanismos nuevos que encuentre, con su dato.
+
+## 7. Más crudo (orden del dueño 04/12/2026, tarde)
+Tras leer los guiones v8: «no me terminan de gustar, al leerlos no me produce gracia, pero han mejorado y se pueden mejorar; que coja coletillas de personajes famosos, que mientan como políticos, que roben como Hacienda, dale más actualidad, busca en noticias recientes, en bulos; hay que dar mensaje social, la gente se tiene que identificar con ellos; más crudos y realistas, todo desde la ironía, sin ofender».
+1. **Más crudo y real.** El lío es un problema social que duele hoy a gente normal: no llegar a fin de mes con dos sueldos, compartir piso a los cuarenta, el contrato de una semana, la oficina del banco que cierra. El que lo ve tiene que pensar «esto soy yo». Ironía seca, con voz de trámite: «Con dos sueldos ya no se vive: se aguanta.»
+2. **Mienten como políticos.** Al que pillan (Rosa, Felipe) contesta como en una rueda de prensa, con frases de manual que no son de nadie: «No me consta.» «Asumo la responsabilidad, pero la culpa es de otro.» «Es una herencia recibida.» «He creado una comisión: la presido yo.» «Eso está sacado de contexto.» «Dimitir no, pero lo siento muchísimo.» Nunca siglas, cargos ni personas.
+3. **Roban como Hacienda.** Rosa lleva la casa como una agencia tributaria: retención sobre el bocadillo, recargo de nocturnidad, embargo de la paga, «te sale a devolver: en junio». Con cifras y tono de ventanilla.
+4. **Coletillas «de famoso» sin copiar a nadie.** Se copia el mecanismo (corta, rítmica, para repetir en el bar), nunca la frase literal de una serie, un anuncio o una persona real. Las propias que ya existen: Rosa «No me consta.», Felipe «Está estudiado.», Sindy «Lo digo yo, que cobro menos.»
+5. **Actualidad y bulos.** Cada guion parte de un bulo que circula o de una noticia social de la semana, con su caso en `equipo/casos_reales.md` (cr28-cr33 son el modelo). Si el caso real está sin verificar, en voz solo se habla del mensaje de la ficción.
+6. **Mensaje social.** Lo lleva la enseñanza final y apunta arriba (al que abusa, especula o miente), nunca al que lo sufre: «Te cierran la ventanilla y lo llaman modernizar.» «Antes se heredaba un piso; ahora, un pasillo.»
+

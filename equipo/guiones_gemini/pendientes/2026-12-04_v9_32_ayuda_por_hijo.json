@@ -1,0 +1,174 @@
+{
+  "slug": "ayuda_por_hijo",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v9",
+  "generado": "2026-12-04T15:30:00Z",
+  "set": "salon2",
+  "hora": 18,
+  "ambito": "familia",
+  "capitulo": 32,
+  "titulo_capitulo": "Por mis hijos",
+  "titulo_fijo": "CUANDO LA AYUDA VIENE CON LETRA PEQUEÑA",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién cobra los ciento quince euros por hijo?",
+  "giro": "Los hijos que Rosa quería alquilar tienen cuarenta años y siguen en casa.",
+  "moraleja": "La ayuda grande siempre viene en letra pequeña.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Rosa quiso alquilar los hijos del Pintas para cobrar una ayuda",
+  "por_que_funcionara": "El vídeo de «te dan tanto al mes por hijo» lo ha visto todo padre; y el hijo de cuarenta que sigue en casa es el drama de la vivienda en una frase.",
+  "chiste_base": "Rosa quiere cobrar una ayuda por hijo sin hijos y busca hijos de alquiler.",
+  "resumen": "Rosa ve un vídeo sobre una ayuda por hijo, intenta contar a Felipe y alquilar los del Pintas, y Neo lee la letra pequeña.",
+  "avance_siguiente": "Siguiente: cuatro mil euros para la madre de Felipe",
+  "caso_real": {
+    "caso_id": "cr32",
+    "tipo_fuente": "archivo de bulos de un verificador",
+    "resumen": "Circula un vídeo que promete ciento quince euros al mes por hijo, cuando esa cifra del complemento de infancia es solo para menores de tres años y baja para el resto."
+  },
+  "pregunta_existencial": {
+    "id": "q077",
+    "tema": "familia",
+    "texto": "Si los hijos son el futuro y el futuro nunca llega, ¿cuándo se van de casa?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "siembra": {
+    "palabra": "hijos"
+  },
+  "gancho_favorito": "¿A qué edad te fuiste de casa de tus padres? ¿O estás en ello?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa ofreció al Pintas quince euros de los ciento quince por alquilarle los hijos."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 6,
+      "frase": "de ciento quince, te quedan quince",
+      "por_que_incomoda": "Entre lo que se anuncia y lo que llega siempre hay alguien que retiene."
+    },
+    {
+      "escena": 7,
+      "frase": "tienen cuarenta años. Y siguen en su casa",
+      "por_que_incomoda": "Irse de casa de los padres se ha vuelto un lujo a cualquier edad."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Ciento quince euros al mes por hijo!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Tú no tienes hijos, Rosa. Tienes a Felipe.",
+      "por_que_hace_gracia": "Sindy le recuerda el único menor a cargo que hay en la casa.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Felipe computa. Come como tres hijos y rinde como ninguno.",
+      "por_que_hace_gracia": "Rosa lo declara como hijo con criterio de inspectora.",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo cuento como hijo a cargo. Está estudiado.",
+      "por_que_hace_gracia": "Felipe defiende con orgullo que es una carga.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Alquilo los míos, colega. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Por una vez los hijos del Pintas tienen precio de mercado.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "Te los alquilo. Con retención: de ciento quince, te quedan quince.",
+      "por_que_hace_gracia": "Rosa aplica a la ayuda la retención de una agencia tributaria con hambre.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño! Los hijos del Pintas tienen cuarenta años. Y siguen en su casa.",
+      "por_que_hace_gracia": "Los niños de la coletilla resultan ser dos señores sin piso.",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "sindy",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Eso está sacado de contexto, Felipe Lotas. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Rosa niega la edad de unos hijos ajenos con frase de portavoz.",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: ciento quince es solo hasta tres años. Los del Pintas suman ochenta. Felipe, cuarenta y nueve.",
+      "por_que_hace_gracia": "La letra pequeña deja fuera a todos los «hijos» que Rosa quería declarar.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Letra pequeña: hasta tres años",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "La ayuda grande siempre viene en letra pequeña.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}
