@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 04/12/2026: para lanzar la Autocrítica al terminar (último paso)
 
 concurrency:
   group: guionista-gemini
@@ -116,3 +117,13 @@ jobs:
             git push origin main && break
             git pull --rebase --autostash origin main
           done
+
+      # 04/12/2026: la Autocrítica (eslabón 2: aparta a revisar/ el borrador que no se entiende) escucha el evento `workflow_run` del Guionista,
+      # pero GitHub no crea ese evento cuando al Guionista lo lanza otro workflow con GITHUB_TOKEN (Reloj o Controlador, actor github-actions[bot]):
+      # no corría desde el 29/11/2026. `workflow_dispatch` sí está permitido con GITHUB_TOKEN, así que se lanza desde aquí. Si al Guionista lo
+      # lanza una persona, el `workflow_run` de autocritica_gemini.yml sigue funcionando y este paso no hace nada (no se duplica).
+      - name: Lanzar la Autocrítica (cuando el Guionista lo lanzó otro workflow)
+        if: ${{ github.triggering_actor == 'github-actions[bot]' && github.event.inputs.sondear != '1' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run autocritica_gemini.yml --ref main || echo "::warning::no se pudo lanzar autocritica_gemini.yml"
