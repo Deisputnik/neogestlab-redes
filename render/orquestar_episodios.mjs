@@ -21,6 +21,9 @@ const KEY = process.env.ELEVENLABS_API_KEY || '';
 // NEO_PREGENERADO=1 (job `render` en paralelo de render_episodios.yml, 29/11/2026): las frases de Neo ya las pagó el job `voces`; aquí NO se paga ni se toca
 // el contador (render.mjs en modo ELEVEN_SOLO_CACHE) y no se mira el presupuesto (ya se comprobó al pre-generar).
 const PREGEN = process.env.NEO_PREGENERADO === '1';
+// 04/12/2026 (reparto de ElevenLabs como voz principal): «eleven» = todo el reparto con ElevenLabs (herramientas/reparto_eleven.py). Lo fija voces_para_cola.py en
+// post.json (`_reparto_voz`); en el job de render en paralelo llega por REPARTO_VOZ (artefacto «listos»/<id>/reparto.txt), porque post.json de main aún no lo trae.
+let REPARTO = 'gemini';
 const RAIZ = process.cwd();
 const solo = process.argv[2];
 const t0 = Date.now();
@@ -52,7 +55,7 @@ const tieneAudio = (f) => ex('ffprobe', ['-v', 'error', '-select_streams', 'a', 
 // Genera el spec y renderiza <spec> -> <mp4>. Devuelve {ok, vozNeo, motivo}. «final» = ElevenLabs para Neo.
 function renderizar(id, w, specNombre, mp4, usarEleven, prefab) {
   const n = id.slice(0, 3);
-  const env = { NEO_VOZ: 'elevenlabs', ELEVEN_TIPO: 'episodios', ...(PREGEN ? { ELEVEN_SOLO_CACHE: '1' } : {}), ...(prefab ? { VOCES_PREFAB: prefab } : {}) };
+  const env = { NEO_VOZ: 'elevenlabs', ELEVEN_TIPO: 'episodios', ...(REPARTO === 'eleven' ? { REPARTO_VOZ: 'eleven' } : {}), ...(PREGEN ? { ELEVEN_SOLO_CACHE: '1' } : {}), ...(prefab ? { VOCES_PREFAB: prefab } : {}) };
   const out = `${w}/out`;
   if (!fs.existsSync(`${out}/${specNombre}.json`)) {
     fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
@@ -91,14 +94,15 @@ for (const id of pendientes) {
       else if (!PREGEN) { const d = await disponible('episodios', KEY); if (d.disponible < 150) sinNeo = `presupuesto de ElevenLabs agotado (episodios: quedan ${d.restante} de ${d.tope} en el ciclo del ${d.ciclo}, fuente ${d.fuente})`; }
     }
     if (sinNeo) { esperaVoz(id, `neo sin cuota de ElevenLabs: ${sinNeo}`); esperas++; continue; }
-    // 2) voces del reparto (Gemini): sin ellas el episodio espera, nunca edge-tts
-    if (!fs.existsSync(`cola/${id}/voces/${n}_voces.json`)) { esperaVoz(id, 'gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)'); esperas++; continue; }
+    REPARTO = process.env.REPARTO_VOZ === 'eleven' || (!process.env.REPARTO_VOZ && post._reparto_voz === 'eleven' && !fs.existsSync(`cola/${id}/voces/${n}_voces.json`)) ? 'eleven' : 'gemini';
+    // 2) voces del reparto (Gemini): sin ellas el episodio espera, nunca edge-tts. Con el reparto de ElevenLabs no hay voces de Gemini: todo va por la caché/pago de ElevenLabs.
+    if (REPARTO === 'gemini' && !fs.existsSync(`cola/${id}/voces/${n}_voces.json`)) { esperaVoz(id, 'gemini sin voces del reparto (sin cuota o sin clave; se reintenta en la siguiente pasada)'); esperas++; continue; }
     // las voces deben cubrir TODAS las réplicas que no son de Neo (si no, gen_episodios.py caería a edge-tts): si faltan, se borran y se regeneran
-    const vj = leer(`cola/${id}/voces/${n}_voces.json`);
+    const vj = REPARTO === 'eleven' ? {} : leer(`cola/${id}/voces/${n}_voces.json`);
     const eps0 = leer(`cola/${id}/eps.json`); const ep0 = Array.isArray(eps0) ? eps0[0] : eps0;
-    const faltan = (ep0.escenas || []).map((e, i) => [e, i]).filter(([e, i]) => e.h && e.h !== 'neo' && e.v && !vj[`${n}_${i}`]).map(([, i]) => i);
+    const faltan = REPARTO === 'eleven' ? [] : (ep0.escenas || []).map((e, i) => [e, i]).filter(([e, i]) => e.h && e.h !== 'neo' && e.v && !vj[`${n}_${i}`]).map(([, i]) => i);
     if (faltan.length) { fs.rmSync(`cola/${id}/voces`, { recursive: true, force: true }); limpiarVoces(id); esperaVoz(id, `voces Gemini incompletas (faltan las réplicas ${faltan.join(',')}); se regeneran`); esperas++; continue; }
-    const prefabF = `${w}/out/${n}_voces.json`;
+    const prefabF = REPARTO === 'eleven' ? '' : `${w}/out/${n}_voces.json`;
     const r = renderizar(id, w, n, mp4, true, prefabF);
     if (!r.ok && r.eleven) { sinNeo = r.motivo; esperaVoz(id, `neo sin cuota de ElevenLabs: ${r.motivo}`); esperas++; continue; }
     if (!r.ok) throw new Error(r.motivo);
@@ -118,7 +122,8 @@ for (const id of pendientes) {
     p.renderizado = false; p.motor = 'estudio-actions';
     p._duracion_s = Math.round(d * 10) / 10;
     if (corto) p.tiktok = { ...(p.tiktok || {}), video_corto: corto };
-    p.motor_voz = 'voz_disenada'; p.voz_neo = 'elevenlabs';
+    p.motor_voz = REPARTO === 'eleven' ? 'voz_eleven' : 'voz_disenada'; p.voz_neo = 'elevenlabs';
+    if (REPARTO === 'eleven') { p._reparto_voz = 'eleven'; delete p._voz_nota; }
     delete p._voz_nota; delete p._espera_voz; delete p._espera_voz_desde; delete p._espera_voz_pasadas; delete p._espera_voz_primera;
     delete p._error_render; delete p._intentos_render;
     guardar(pj, p);

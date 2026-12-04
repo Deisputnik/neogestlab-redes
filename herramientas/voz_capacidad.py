@@ -116,13 +116,14 @@ def personajes_de(eps):
     return vistos
 
 
-def coste_pieza(personajes, espera_voz, voces, claves, listas=False, tiene_video=False, por_personaje=COSTE_POR_PERSONAJE):
+def coste_pieza(personajes, espera_voz, voces, claves, listas=False, tiene_video=False, por_personaje=COSTE_POR_PERSONAJE, reparto=None):
     """{personaje: peticiones} que aún necesita un episodio.
     - con vídeo, o con las voces completas en la release «voces» (`listas`): nada;
     - esperando a Neo/ElevenLabs («neo...»): las voces de Gemini ya están hechas: nada;
     - esperando Gemini con «faltan X de N réplicas»: como mucho X personajes (los más restrictivos primero, por prudencia);
+    - con el reparto de ElevenLabs (`reparto == "eleven"`, 04/12/2026, herramientas/reparto_eleven.py): nada de Gemini (lo limita el saldo de ElevenLabs);
     - en cualquier otro caso: un personaje = `por_personaje` peticiones."""
-    if tiene_video or listas:
+    if tiene_video or listas or reparto == "eleven":
         return {}
     espera = str(espera_voz or "")
     if espera.startswith("neo"):
@@ -259,6 +260,11 @@ def lineas_md(res):
         f"clave {h}: {c['libres_hoy']}" + (" (inválida)" if c["invalida_hoy"] else "") + (f" (no sirve {c['voces_que_no_sirve']} voces)" if c["voces_que_no_sirve"] else "")
         for h, c in res["claves"].items()))
     L.append("- Voces que sirve cada clave: " + "; ".join(f"{p} → {','.join(map(str, hs)) or 'ninguna'}" for p, hs in res["voces_por_clave"].items()))
+    try:
+        import reparto_eleven as RE
+        L += RE.lineas_md(RE.resumen())
+    except Exception:
+        pass
     p = res.get("pendientes")
     if p:
         L.append(f"- Episodios en cola con voz pendiente: {p['episodios_con_voz_pendiente']} ({p['peticiones_pendientes']} peticiones); "

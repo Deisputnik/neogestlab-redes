@@ -49,6 +49,7 @@ PASADAS_VENCIDA = int(os.environ.get("VOCES_PASADAS_VENCIDA") or 6)
 VENCIDA_H = float(os.environ.get("VOCES_VENCIDA_H") or 6)
 NEO_ELEVEN = os.environ.get("NEO_VOZ", "elevenlabs") == "elevenlabs"
 T0 = None
+ELEVEN_PUEDE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "render", "eleven_gasto.mjs")
 
 
 def ahora():
@@ -180,6 +181,72 @@ def neo_disponible():
         return r.returncode == 0
     except Exception:
         return True   # sin node o sin red no se bloquea: manda el orquestador
+
+
+# ------------------------------------------------------------------------------------------------ reparto de ElevenLabs (04/12/2026)
+def eleven_puede(minimo):
+    """¿Quedan al menos `minimo` caracteres en el saldo real del ciclo (tipo «episodios», sin reserva)? Mismo comando que neo_disponible()."""
+    if not os.environ.get("ELEVENLABS_API_KEY"):
+        return False
+    try:
+        r = subprocess.run(["node", ELEVEN_PUEDE, "puede", "episodios", str(int(minimo))], text=True, capture_output=True, timeout=60)
+        print(f"voces_para_cola: ElevenLabs puede({int(minimo)}): {r.stdout.strip()[:300]}", flush=True)
+        return r.returncode == 0
+    except Exception:
+        return False
+
+
+def fijar_reparto(n, reparto, motivo):
+    """Guarda en post.json el reparto del capítulo (no cambia en los reintentos) y lo deja en el log."""
+    pj = f"cola/{n}/post.json"
+    try:
+        post = json.load(open(pj, encoding="utf-8"))
+        if post.get("_reparto_voz") == reparto and post.get("_reparto_voz_motivo") == motivo:
+            return
+        post["_reparto_voz"] = reparto; post["_reparto_voz_motivo"] = motivo[:200]
+        if reparto == "eleven":   # ya no espera a Gemini: se limpia la marca de espera de Gemini (la de Neo/ElevenLabs la maneja preparar_listos.py)
+            if str(post.get("_espera_voz") or "").startswith("gemini"):
+                for c in ("_espera_voz", "_espera_voz_desde", "_espera_voz_pasadas", "_espera_voz_primera"):
+                    post.pop(c, None)
+        json.dump(post, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open(pj, "a").write("\n")
+    except Exception as e:
+        print(f"voces_para_cola: no se pudo fijar el reparto de {n}: {e}")
+    print(f"voces_para_cola: REPARTO {n}: {reparto} · {motivo}", flush=True)
+
+
+def repartir(ids):
+    """Decide Gemini o ElevenLabs para cada capítulo pendiente (herramientas/reparto_eleven.py). Devuelve los ids que SIGUEN en Gemini.
+    Los de ElevenLabs no gastan cuota de Gemini: su voz la genera preparar_listos.py (caché por hash, freno de saldo, todo o nada)."""
+    import reparto_eleven as RE
+    c = RE.config(); activa = RE.activo(c)
+    print(f"voces_para_cola: reparto de ElevenLabs {'ACTIVO' if activa else 'apagado'} (hasta {c.get('hasta')})", flush=True)
+    comprometido = 0   # caracteres ya prometidos a capítulos decididos en esta pasada (aún no pagados)
+    gemini = []
+    for n in ids:
+        try:
+            post = json.load(open(f"cola/{n}/post.json", encoding="utf-8"))
+            ep = cargar_ep(n)
+        except Exception:
+            gemini.append(n); continue
+        fijado = post.get("_reparto_voz")
+        voces_listas = os.path.isdir(f"cola/{n}/voces") or cache_bajar(n)
+        parcial = 0
+        if not voces_listas and fijado != "eleven" and activa:
+            parcial = len(parcial_bajar(n)["replicas"])
+        def puede(coste):
+            return eleven_puede(comprometido + coste)
+        rep, motivo, fijar = RE.decidir(post, ep, activa, voces_gemini=voces_listas, replicas_gemini=parcial, puede=puede, c=c)
+        if rep == "eleven":
+            if fijar:
+                comprometido += RE.coste_capitulo(ep, c)
+                fijar_reparto(n, "eleven", motivo)
+            continue
+        if fijar:
+            fijar_reparto(n, "gemini", motivo)
+        elif fijado == "eleven":   # estaba fijado y ya no vale (interruptor apagado): se vuelve a Gemini
+            fijar_reparto(n, "gemini", motivo)
+        gemini.append(n)
+    return gemini
 
 
 # ------------------------------------------------------------------------------------------------ persistencia parcial
@@ -343,8 +410,10 @@ def main():
     ids = pendientes()
     if not ids:
         print("voces_para_cola: ningún episodio pendiente sin voces."); return
+    # 0) reparto de ElevenLabs (04/12/2026): los capítulos que van con ElevenLabs salen de aquí; también restaura la caché completa de los de Gemini
+    ids = repartir(ids)
     # 1) lo ya generado para este guion (caché completa) no vuelve a gastar cuota
-    ids = [n for n in ids if not cache_bajar(n)]
+    ids = [n for n in ids if not os.path.isdir(f"cola/{n}/voces") and not cache_bajar(n)]
     if not ids:
         print("voces_para_cola: todas las voces salieron de la caché (0 peticiones a Gemini)."); return
     if not neo_disponible():

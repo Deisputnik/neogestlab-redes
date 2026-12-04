@@ -105,5 +105,33 @@
   "b_barrio_sur": "voice_xnnl9tocgb79",
   "c_nasal": "voice_j0owswua6qxb"
  },
- "gps_andaluz": "23/11 22:59, el dueño: la voz de Jambo (B2, voice_rfaaj38z5daa) se podrá usar más adelante en GPS Andaluz. Sin fecha; no hacer nada hasta que lo pida."
+ "gps_andaluz": "23/11 22:59, el dueño: la voz de Jambo (B2, voice_rfaaj38z5daa) se podrá usar más adelante en GPS Andaluz. Sin fecha; no hacer nada hasta que lo pida.",
+ "eleven_principal": {
+  "_nota": "INTERRUPTOR DEL REPARTO DE ELEVENLABS (orden del dueño 04/12/2026, noche: «pasamos todo a Eleven de momento durante un mes»; «las voces elígelas tú en función de viralidad»). Con activo=true y antes de `hasta`, cada capítulo NUEVO se hace ENTERO con estas voces (herramientas/reparto_eleven.py); un capítulo con réplicas de Gemini ya aprobadas y guardadas se termina con Gemini; sin saldo de ElevenLabs la cadena vuelve sola a Gemini. Neo sigue con Johnny y las promos con Martin. Voces elegidas por ficha y descripción, NADIE LAS HA OÍDO (el dueño delegó la elección). Detalle y diseño: equipo/control/audicion_eleven.md.",
+  "activo": false,
+  "hasta": "2027-01-04",
+  "voces": {
+   "rosa": {
+    "id": "CAUZuxZlJAKTgeXNvW7T",
+    "nombre": "Engracia - Sassy and Theatrical"
+   },
+   "felipe": {
+    "id": "9ZO1spxvhrxOOrY16KSJ",
+    "nombre": "Anselmo - Blustery and Comic"
+   },
+   "sindy": {
+    "id": "lK0ONLTrmcFYJ2Of0rej",
+    "nombre": "Candela - Cheeky and Sparkling"
+   },
+   "jambo": {
+    "id": "dncccyXjHgbGwM56DeeS",
+    "nombre": "Marcos Peralta - Andalusian Spanish (el Pintas)"
+   },
+   "conchaqueton": {
+    "id": "M9RTtrzRACmbUzsEMq8p",
+    "nombre": "Granny - Cartoonish Old Lady"
+   }
+  },
+  "caracteres_capitulo_estimado": 700
+ }
 }

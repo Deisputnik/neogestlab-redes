@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""REPARTO DE ELEVENLABS COMO VOZ PRINCIPAL DE LOS EPISODIOS (orden del dueño 04/12/2026, noche: «pasamos todo a Eleven de momento durante un mes»).
+
+Lógica pura (sin red): la comparten `voces_para_cola.py` (decide el reparto de cada capítulo), `preparar_listos.py`, `gen_episodios.py` (construye la voz de
+cada escena), `episodios_pendientes.py` y la capacidad de voz (`voz_capacidad.py`, `reprogramar.py`). El gasto, la caché por hash y el freno de saldo NO están
+aquí: los hace `render/estudio/scripts/eleven_neo.mjs` + `render/eleven_gasto.mjs` (los mismos que ya usa Neo, tipo de gasto «episodios»).
+
+Reglas (diseño de equipo/control/audicion_eleven.md):
+- Un capítulo va ENTERO con un solo reparto, `_reparto_voz` en post.json: «eleven» o «gemini». Neo es siempre Johnny, en los dos.
+- Interruptor: equipo/voz_gemini.json -> eleven_principal.activo (y `hasta`). Apagado, nada cambia respecto a Gemini.
+- Un capítulo con réplicas de Gemini ya aprobadas y guardadas (parcial o caché completa) se termina con Gemini: no se mezcla.
+- Un capítulo nuevo va con ElevenLabs si hay interruptor, todos sus personajes tienen voz elegida y el saldo real del ciclo cubre el capítulo entero
+  (todo o nada: eleven_neo.mjs no paga nada si no cabe el capítulo). Si no, Gemini. Una vez fijado, la decisión no cambia en los reintentos
+  (salvo que ElevenLabs diga «sin saldo» al pre-generar: entonces pasa a Gemini entero, porque no se ha pagado ninguna réplica).
+- Ritmo y emoción: ElevenLabs no recibe `emo` como estilo hablado; se traduce a `stability`, `style` y `speed` (tabla POR_EMO, valores prudentes).
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+
+HERR = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.dirname(HERR)
+sys.path.insert(0, HERR)
+CONFIG = os.environ.get("REPARTO_ELEVEN_CONFIG") or os.path.join(RAIZ, "equipo", "voz_gemini.json")
+CICLO = os.environ.get("ELEVEN_CICLO_FILE") or os.path.join(RAIZ, "equipo", "control", "eleven_ciclo.json")
+GASTO = os.environ.get("ELEVEN_GASTO_FILE") or os.path.join(RAIZ, "equipo", "control", "eleven_gasto.json")
+UTC = dt.timezone.utc
+PERSONAJES = ("rosa", "felipe", "sindy", "jambo", "conchaqueton")
+NEO_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny: solo Neo
+MODELO = "eleven_multilingual_v2"
+CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)
+DIA_RENOVACION = 14
+
+# Ajustes de voz por emoción del guion (campo `emo` de cada escena). Base = los de Neo en el repo (stability 0,4, style 0,35, speed 1,0).
+# Criterio (documentado, prudente: nada de extremos, que con eleven_multilingual_v2 deforman la dicción):
+#   stability baja (0,30-0,35) = más variación y emoción en gritos/enfado/miedo; alta (0,55-0,60) = voz plana y contenida en seco/cansado/susurro/ironía.
+#   style sube (0,45-0,55) en las emociones fuertes y baja (0,15-0,25) en las contenidas. speed (rango admitido por la API 0,7-1,2): 1,05-1,08 en
+#   gritos y miedo, 0,90-0,95 en cansado/susurro/ironía/llanto; el resto 1,0.
+POR_EMO = {
+    "normal":   {"stability": 0.45, "style": 0.30, "speed": 1.00},
+    "grita":    {"stability": 0.30, "style": 0.55, "speed": 1.08},
+    "enfado":   {"stability": 0.30, "style": 0.50, "speed": 1.06},
+    "sorpresa": {"stability": 0.33, "style": 0.45, "speed": 1.05},
+    "ironia":   {"stability": 0.50, "style": 0.30, "speed": 0.95},
+    "chulea":   {"stability": 0.42, "style": 0.40, "speed": 1.00},
+    "cansado":  {"stability": 0.55, "style": 0.25, "speed": 0.90},
+    "susurra":  {"stability": 0.55, "style": 0.20, "speed": 0.92},
+    "miedo":    {"stability": 0.30, "style": 0.45, "speed": 1.08},
+    "llora":    {"stability": 0.30, "style": 0.50, "speed": 0.95},
+    "rie":      {"stability": 0.30, "style": 0.45, "speed": 1.03},
+    "seco":     {"stability": 0.60, "style": 0.15, "speed": 0.97},
+    "pregunta": {"stability": 0.42, "style": 0.35, "speed": 1.00},
+}
+# El Pintas habla despacio y no se acelera nunca (regla de Gemini, DIRECTIVA §6); Concha, algo más pausada.
+FACTOR_VELOCIDAD = {"jambo": 0.92, "conchaqueton": 0.95}
+TOPE_VELOCIDAD = {"jambo": 1.0}
+VELOCIDAD_API = (0.7, 1.2)
+
+
+def leer_json(ruta, por_defecto=None):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return por_defecto
+
+
+def config(ruta=None):
+    """Bloque eleven_principal de voz_gemini.json ({} si falta)."""
+    d = leer_json(ruta or CONFIG, {}) or {}
+    c = d.get("eleven_principal") if isinstance(d, dict) else None
+    return c if isinstance(c, dict) else {}
+
+
+def _fecha_hasta(c):
+    try:
+        return dt.datetime.fromisoformat(str(c.get("hasta")) + "T23:59:59+01:00")
+    except Exception:
+        return None
+
+
+def activo(c=None, ahora=None, forzar=None):
+    """¿Reparto de ElevenLabs en vigor? interruptor `activo` y fecha `hasta` (revisable). `forzar` (o ELEVEN_PRINCIPAL_FORZAR=1) lo da por activo,
+    solo para la prueba real de un capítulo (workflow con `pieza`); no cambia el fichero."""
+    c = config() if c is None else c
+    if forzar is None:
+        forzar = os.environ.get("ELEVEN_PRINCIPAL_FORZAR") == "1"
+    if not c.get("voces"):
+        return False
+    if forzar:
+        return True
+    if c.get("activo") is not True:
+        return False
+    hasta = _fecha_hasta(c)
+    return hasta is None or (ahora or dt.datetime.now(UTC)) <= hasta
+
+
+def ajustes_voz(quien, emo):
+    """{stability, style, speed} de una réplica según la emoción del guion y el personaje (valores de POR_EMO, velocidad dentro del rango de la API)."""
+    a = dict(POR_EMO.get(str(emo or "normal").lower(), POR_EMO["normal"]))
+    v = a["speed"] * FACTOR_VELOCIDAD.get(quien, 1.0)
+    v = min(v, TOPE_VELOCIDAD.get(quien, VELOCIDAD_API[1]))
+    a["speed"] = round(min(max(v, VELOCIDAD_API[0]), VELOCIDAD_API[1]), 2)
+    return a
+
+
+def claras_de(ep):
+    import voces_gemini as VG   # mismas palabras «claras» (nombres, moraleja) que protegen del ceceo y el alargue en la ruta de Gemini
+    return VG.claras_de(ep)
+
+
+def texto_tts(quien, escena, claras):
+    """Texto que va al TTS: el del guion (`voz_tts` si lo trae) con las mismas protecciones que la ruta de Gemini. El Pintas: ceceo y alargue SOLO aquí
+    (el texto del guion, los subtítulos y el control de audio no cambian). El tope de 10 palabras por réplica del Pintas es regla del guion (pre_entrega.py)."""
+    import voces_gemini as VG
+    texto = str(escena.get("voz_tts") or escena["v"]).replace("*", "")
+    if quien == "jambo":
+        texto = VG.alargar(VG.ceceo(texto, claras), claras)
+    return " ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto
+
+
+def voz_de(quien, c=None):
+    c = config() if c is None else c
+    v = (c.get("voces") or {}).get(quien)
+    return v.get("id") if isinstance(v, dict) else v
+
+
+def voice_spec(quien, escena, c, claras):
+    """Bloque `voice` de una escena del spec para `quien` (ElevenLabs, igual que el de Neo: render/estudio/scripts/eleven_neo.mjs lo genera con caché por hash).
+    `display` = texto del guion para los subtítulos (el TTS del Pintas lleva ceceo)."""
+    a = ajustes_voz(quien, escena.get("emo"))
+    return {"text": texto_tts(quien, escena, claras), "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
+            "model": MODELO, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
+
+
+def lineas(ep):
+    return [e for e in (ep.get("escenas") or []) if e.get("h") and e.get("v")]
+
+
+def cubiertos(ep, c=None):
+    """True si todos los que hablan (menos Neo, Johnny) tienen voz de ElevenLabs elegida."""
+    c = config() if c is None else c
+    return all(e["h"] == "neo" or voz_de(e["h"], c) for e in lineas(ep))
+
+
+def coste_capitulo(ep, c=None):
+    """Caracteres que cuesta el capítulo entero (todas las réplicas, Neo incluido) con el texto real del TTS. La versión corta repite frases: va a caché."""
+    c = config() if c is None else c
+    cl = claras_de(ep)
+    return sum(len(texto_tts(e["h"], e, cl)) for e in lineas(ep))
+
+
+def decidir(post, ep, activa, *, voces_gemini=False, replicas_gemini=0, puede=None, c=None):
+    """(reparto, motivo, fijar). `voces_gemini`: voces completas de Gemini ya hechas (caché o carpeta); `replicas_gemini`: réplicas aprobadas y guardadas;
+    `puede(coste)`: ¿cabe el capítulo en el saldo real? `fijar`=True: se guarda en post.json y no cambia."""
+    fijado = post.get("_reparto_voz")
+    if fijado == "eleven" and not activa:
+        fijado = None   # interruptor apagado o fecha pasada y aún sin vídeo: se vuelve a decidir (Gemini)
+    if fijado in ("eleven", "gemini"):
+        return fijado, post.get("_reparto_voz_motivo") or "ya decidido", False
+    if voces_gemini:
+        return "gemini", "voces de Gemini ya completas para este guion", True
+    if replicas_gemini > 0:
+        return "gemini", f"{replicas_gemini} réplicas de Gemini ya aprobadas y guardadas: se termina el capítulo con Gemini (nunca mezclado)", True
+    if not activa:
+        return "gemini", "reparto de ElevenLabs no activo", False
+    c = config() if c is None else c
+    if not cubiertos(ep, c):
+        return "gemini", "algún personaje del capítulo no tiene voz de ElevenLabs", False
+    coste = coste_capitulo(ep, c)
+    if puede is not None and not puede(coste):
+        return "gemini", f"ElevenLabs sin saldo para el capítulo entero (≈ {coste} caracteres): respaldo Gemini", False
+    return "eleven", f"reparto de ElevenLabs (capítulo entero, ≈ {coste} caracteres)", True
+
+
+# ---------------------------------------------------------------------------------------------------- saldo estimado (sin red; solo para planificar)
+def inicio_ciclo(ahora, dia=DIA_RENOVACION):
+    a, m = ahora.year, ahora.month
+    if ahora.day < dia:
+        m -= 1
+        if m < 1:
+            m, a = 12, a - 1
+    return f"{a:04d}-{m:02d}-{dia:02d}"
+
+
+def estado_ciclo(ahora=None, ciclo=None, gasto=None):
+    """{ciclo, total, usados, restante, dias, fuente}: el mismo respaldo que render/eleven_gasto.mjs (partida + gasto del repo) y, en un ciclo nuevo sin
+    partida, la suposición de que empieza en 0. SOLO planificación: el gasto real lo frena la API de ElevenLabs."""
+    ahora = ahora or dt.datetime.now(UTC)
+    cic = ciclo if ciclo is not None else (leer_json(CICLO, {}) or {})
+    dia = int(cic.get("dia_renovacion") or DIA_RENOVACION)
+    ini = inicio_ciclo(ahora, dia)
+    e = (cic.get("ciclos") or {}).get(ini) or {}
+    total = int(e.get("total_plan") or cic.get("total_plan") or 39756)
+    g = gasto if gasto is not None else (leer_json(GASTO, {}) or {})
+    gastado_repo = sum(int(g.get(k) or 0) for k in ("episodios", "promos", "respaldo", "audicion")) if g.get("ciclo") == ini else 0
+    p = e.get("partida")
+    if p and p.get("ciclo") == ini:
+        usados, fuente = int(p.get("gastado_en_cuenta") or 0) + gastado_repo, "partida+repo"
+    else:
+        usados, fuente = gastado_repo, "repo (ciclo nuevo, se supone que empieza en 0)"
+    y, m, d = (int(x) for x in ini.split("-"))
+    fin = dt.datetime(y + (m // 12), (m % 12) + 1, d, tzinfo=UTC)
+    dias = max(0.0, (fin - ahora).total_seconds() / 86400)
+    return {"ciclo": ini, "total": total, "usados": usados, "restante": max(0, total - usados), "dias": round(dias, 2), "fuente": fuente}
+
+
+def capitulos_posibles(estado, caracteres=CARACTERES_CAPITULO):
+    return int(estado["restante"] // max(1, caracteres))
+
+
+def previsto(piezas, ahora=None, activa=None, c=None, estado=None):
+    """{pid: «eleven»|«gemini»} previsto para los episodios en cola (para la capacidad de voz y la programación; la decisión real la toma voces_para_cola.py
+    con el saldo de la API). Los fijados se respetan; los sin decidir, por hora de salida, van con ElevenLabs mientras el saldo estimado cubra el capítulo.
+    `piezas` = [{pid, post, eps}] ya filtradas por «episodio sin vídeo»."""
+    ahora = ahora or dt.datetime.now(UTC)
+    c = config() if c is None else c
+    activa = activo(c, ahora) if activa is None else activa
+    estado = estado or estado_ciclo(ahora)
+    libre = estado["restante"]
+    out = {}
+    def clave(p):
+        return (str(p["post"].get("cuando") or "9"), p["pid"])
+    for p in sorted(piezas, key=clave):
+        post, eps = p["post"], p.get("eps")
+        ep = (eps[0] if isinstance(eps, list) and eps else eps) if eps else None
+        fij = post.get("_reparto_voz")
+        if fij == "eleven" and activa:
+            out[p["pid"]] = "eleven"; continue
+        if fij == "gemini" or not activa or not isinstance(ep, dict):
+            out[p["pid"]] = "gemini"; continue
+        m = re.search(r"\((\d+) ya (?:aprobadas|guardadas)", str(post.get("_espera_voz") or ""))
+        if (m and int(m.group(1)) > 0) or not cubiertos(ep, c):
+            out[p["pid"]] = "gemini"; continue
+        coste = coste_capitulo(ep, c)
+        if libre >= coste:
+            libre -= coste; out[p["pid"]] = "eleven"
+        else:
+            out[p["pid"]] = "gemini"
+    return out
+
+
+def resumen(ahora=None, c=None, estado=None, caracteres=CARACTERES_CAPITULO):
+    """Para ESTADO.md y el panel: interruptor, saldo estimado y capítulos que caben por día hasta la renovación."""
+    ahora = ahora or dt.datetime.now(UTC)
+    c = config() if c is None else c
+    e = estado or estado_ciclo(ahora)
+    dias = max(e["dias"], 1.0)
+    return {"activo": activo(c, ahora), "hasta": c.get("hasta"), "restante_estimado": e["restante"], "total": e["total"], "dias": e["dias"],
+            "capitulos_posibles": capitulos_posibles(e, caracteres), "capitulos_por_dia": round(e["restante"] / dias / caracteres, 1), "fuente": e["fuente"]}
+
+
+def lineas_md(r):
+    return [f"- Reparto de ElevenLabs: {'ACTIVO' if r['activo'] else 'apagado'} (hasta {r.get('hasta') or '?'}) · saldo estimado {r['restante_estimado']} de {r['total']} créditos "
+            f"({r['fuente']}; el real lo da la API) · {r['dias']} días al ciclo siguiente · caben ≈ {r['capitulos_posibles']} capítulos enteros "
+            f"(≈ {r['capitulos_por_dia']} al día)"]
+
+
+if __name__ == "__main__":
+    print(json.dumps({"config_activo": activo(), **resumen()}, ensure_ascii=False, indent=1))

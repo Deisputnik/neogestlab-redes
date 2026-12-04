@@ -21,6 +21,7 @@ on:
     inputs:
       pieza: { description: "Carpeta de cola/ (vacío = todas las pendientes)", required: false, default: "" }
       max: { description: "Máximo de episodios en esta pasada", required: false, default: "4" }
+      forzar_eleven: { description: "1 = PRUEBA del reparto de ElevenLabs con la pieza indicada aunque eleven_principal.activo esté en false (solo vale con «pieza»; no cambia el fichero)", required: false, default: "" }
   schedule:
     - cron: "11,41 * * * *"
   workflow_run:
@@ -43,6 +44,7 @@ jobs:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       MAX_PIEZAS: ${{ inputs.max || '4' }}
       PIEZA: ${{ inputs.pieza }}
+      ELEVEN_PRINCIPAL_FORZAR: ${{ inputs.pieza != '' && inputs.forzar_eleven == '1' && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -278,6 +280,9 @@ jobs:
           mkdir -p "cola/$id/voces" /tmp/neogest-render/eleven-cache
           cp -r "/tmp/listos/$id/voces/." "cola/$id/voces/"
           cp -r "/tmp/listos/$id/eleven-cache/." /tmp/neogest-render/eleven-cache/ 2>/dev/null || true
+          # reparto de este capítulo (preparar_listos.py): «eleven» (todo con ElevenLabs) o «gemini»; entero con uno solo, nunca mezclado
+          echo "REPARTO_VOZ=$(cat "/tmp/listos/$id/reparto.txt" 2>/dev/null || echo gemini)" >> "$GITHUB_ENV"
+          [ "$(cat "/tmp/listos/$id/reparto.txt" 2>/dev/null)" = eleven ] && rm -f "cola/$id/voces/reparto_eleven.txt" || true
 
       - name: Renderizar el episodio (sin pagar nada, solo caché de Neo)
         run: node render/orquestar_episodios.mjs "${{ matrix.id }}"

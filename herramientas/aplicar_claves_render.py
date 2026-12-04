@@ -14,7 +14,7 @@ import glob, json, os, shutil, subprocess, sys
 
 # Claves que escriben render/orquestar_episodios.mjs, render/orquestar.mjs y herramientas/voces_para_cola.py en post.json.
 CLAVES = ["video_externo", "motor", "tiktok", "_duracion_s", "motor_voz", "voz_neo", "voz_render", "_voz_nota",
-          "_espera_voz", "_espera_voz_desde", "_espera_voz_pasadas", "_espera_voz_primera", "_intentos_render", "_error_render", "renderizado"]
+          "_reparto_voz", "_reparto_voz_motivo", "_espera_voz", "_espera_voz_desde", "_espera_voz_pasadas", "_espera_voz_primera", "_intentos_render", "_error_render", "renderizado"]
 FICHEROS_VIEJOS = ["calidad.json", "control_audio.json"]   # los borra el render al subir un vídeo nuevo
 CONTADORES = ["equipo/control/eleven_gasto.json", "equipo/control/gemini_gasto.json"]
 

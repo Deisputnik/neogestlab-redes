@@ -779,7 +779,8 @@ MARCA_VIGENTE = (
     "presupuesto de ElevenLabs estaba agotado; como_arreglarlo: «CREADOR: rehacer la voz con ElevenLabs (gen_promos.py + render.mjs "
     "--final con el estudio de Actions (render/estudio); ver herramientas/estudio/LEEME.md)». "
     "VOZ DE EL JAMBO (orden del dueño 23/11 22:57, estándar §voces): los episodios llevan \"motor_voz\": \"voz_disenada\" (voces Gemini por "
-    "personaje); edge-tts solo vale si post.json lleva \"_voz_nota\" diciendo que el workflow de voces falló o no quedaba cuota. "
+    "personaje) o, desde el 04/12/2026, \"voz_eleven\" (reparto entero de ElevenLabs: Rosa, Felipe, Sindy, Concha y el Pintas con las voces vigentes de equipo/voz_gemini.json eleven_principal, Neo con Johnny; "
+    "un capítulo va ENTERO con un solo reparto). Ambos valen: NO rechaces por llevar voces distintas de las de Gemini ni por \"voz_eleven\"; edge-tts solo vale si post.json lleva \"_voz_nota\" diciendo que el workflow de voces falló o no quedaba cuota. "
     "Antes de rechazar por un campo de post.json o guion.json, búscalo en el JSON que se te da: si está, no es motivo de rechazo."
 )
 

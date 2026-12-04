@@ -37,6 +37,13 @@ except ImportError:   # con voces ya hechas (VOCES_PREFAB) no hace falta edge-tt
 NEO_VOICE_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny (desde el 28/11/2026 SOLO Neo; el narrador de promos es Martin Osborne en gen_promos.py ELEVEN["narr"])
 NEO_ELEVEN = os.environ.get("NEO_VOZ", "elevenlabs") == "elevenlabs"; ELEVEN_CHARS = 0
 PREFAB = json.load(open(os.environ["VOCES_PREFAB"], encoding="utf-8")) if os.environ.get("VOCES_PREFAB") else {}
+# 04/12/2026 (orden del dueño: «pasamos todo a Eleven durante un mes»): REPARTO_VOZ=eleven -> TODO el reparto (no solo Neo) con ElevenLabs, voces de
+# equipo/voz_gemini.json -> eleven_principal (herramientas/reparto_eleven.py). El capítulo va entero con un solo reparto: nunca se mezcla con VOCES_PREFAB.
+REPARTO_ELEVEN = os.environ.get("REPARTO_VOZ") == "eleven"
+if REPARTO_ELEVEN:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    import reparto_eleven as RE
+    RE_CFG = RE.config()
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
@@ -267,7 +274,15 @@ async def main():
             accion = e["a"].get(e["h"], "habla") if e.get("a") else "habla"
             path = f"{OUT}/{n}_{i}.mp3"; hecho = PREFAB.get(f"{n}_{i}")
             neo_eleven = e["h"] == "neo" and NEO_ELEVEN   # 28/11/2026 (DIRECTIVA §6 punto 2): Neo SIEMPRE con ElevenLabs Johnny
-            if neo_eleven:
+            reparto_el = REPARTO_ELEVEN and e["h"] != "neo" and RE.voz_de(e["h"], RE_CFG) is not None
+            if REPARTO_ELEVEN and e["h"] != "neo" and not reparto_el:
+                raise SystemExit("reparto ElevenLabs: «%s» no tiene voz elegida (el capítulo no se mezcla con otro motor)" % e["h"])
+            if reparto_el:
+                # Sin audio local: eleven_neo.mjs (pregenerar_neo.mjs / render.mjs --final) genera la voz con caché por hash y pone la duración real (durationAuto).
+                neo_eleven = True   # mismo tratamiento de duración que Neo
+                if "_claras" not in ep: ep["_claras"] = RE.claras_de(ep)
+                voice = RE.voice_spec(e["h"], e, RE_CFG, ep["_claras"]); txt = voice["text"]; dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
+            elif neo_eleven:
                 # Sin audio local: render.mjs --final genera la voz con el secreto de la app y pone la duración real (durationAuto).
                 txt = e["v"].replace("*", ""); dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
                 voice = {"text": e["v"], "provider": "elevenlabs", "voiceId": NEO_VOICE_ID, "model": "eleven_multilingual_v2",

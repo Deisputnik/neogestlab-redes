@@ -162,10 +162,23 @@ def ocupacion(piezas, publicados=PUBLICADOS):
     return occ
 
 
-def demanda_de(p, voces, claves, voces_listas, cfg):
+def demanda_de(p, voces, claves, voces_listas, cfg, prev=None):
+    """`prev` = {pid: «eleven»|«gemini»} (reparto_eleven.previsto): lo que va con ElevenLabs no gasta cuota de Gemini."""
     return VC.coste_pieza(VC.personajes_de(p["eps"]), p["post"].get("_espera_voz"), voces, claves,
                           listas=p["pid"] in voces_listas, tiene_video=tiene_video(p["post"]),
-                          por_personaje=cfg["coste_por_personaje"])
+                          por_personaje=cfg["coste_por_personaje"], reparto=(prev or {}).get(p["pid"]))
+
+
+def reparto_previsto(piezas, ahora):
+    """{pid: «eleven»|«gemini»} previsto para los episodios en cola de voz ({} si el reparto de ElevenLabs no está activo o falla: se calcula todo con Gemini)."""
+    try:
+        import reparto_eleven as RE
+        if not RE.activo(ahora=ahora):
+            return {}
+        pend = [p for p in piezas if en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"])]
+        return RE.previsto(pend, ahora)
+    except Exception:
+        return {}
 
 
 # ---------------------------------------------------------------------------------------------------- huecos
@@ -224,7 +237,8 @@ def planificar(piezas, ahora, cfg=None, claves=None, voces=None, voces_listas=()
     occ = dict(ocupacion(piezas) if occ is None else occ)
     pend = [p for p in piezas if en_cola_de_voz(p["pid"], p["post"], p["cal"], p["hay_eps"]) and fecha(p["post"].get("cuando"))]
     plan = VC.PlanVoz(ahora, claves, voces, cfg["margen_voz_h"])
-    dem = {p["pid"]: demanda_de(p, voces, claves, set(voces_listas), cfg) for p in pend}
+    prev = reparto_previsto(piezas, ahora)
+    dem = {p["pid"]: demanda_de(p, voces, claves, set(voces_listas), cfg, prev) for p in pend}
     for p in pend:
         plan.anadir(p["pid"], fecha(p["post"]["cuando"]), dem[p["pid"]])
     cambios, movidas = [], {}

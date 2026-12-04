@@ -8,6 +8,23 @@
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 
+// 04/12/2026 (reparto de ElevenLabs como voz principal): el TTS del Pintas lleva ceceo y alargue («ezo ez colegaa»); los subtítulos deben mostrar el guion.
+// Si la voz trae `display` (texto del guion) y trae las mismas palabras que la alineación, se muestra el guion; si no coinciden, se deja la alineación.
+export function palabrasConDisplay(words, display) {
+  const orig = String(display || "").split(/\s+/).filter(Boolean);
+  if (!orig.length || orig.length !== words.length) return words;
+  return words.map((w, i) => ({ ...w, w: orig[i] }));
+}
+// mp3 a 192 kbps si el plan lo admite (plan de 121.000 desde el 14/12/2026); si la API lo rechaza, 128 kbps. Se recuerda para el resto del proceso.
+let FORMATO = "mp3_44100_192";
+async function pedirTts(id, cuerpo, EL) {
+  for (;;) {
+    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps?output_format=${FORMATO}`, { method: "POST", headers: { "xi-api-key": EL, "Content-Type": "application/json" }, body: cuerpo });
+    if (!r.ok && FORMATO === "mp3_44100_192" && [400, 402, 403, 422].includes(r.status) && /output_format|192|tier|plan|subscription/i.test(await r.clone().text())) { FORMATO = "mp3_44100_128"; continue; }
+    return r;
+  }
+}
+
 export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS, PORT, modo = "render" }) {
   const { disponible, sumar, tope: topeDe } = await import("../../eleven_gasto.mjs");
   const pendEL = scenes.filter((s) => s.voice?.provider === "elevenlabs" && !s.voice.url && s.voice.text);
@@ -36,11 +53,7 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
     if (existsSync(fc)) j = JSON.parse(readFileSync(fc, "utf8"));
     else {
       process.stdout.write(`ElevenLabs escena ${i + 1}…\n`);
-      const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps?output_format=mp3_44100_128`, {
-        method: "POST",
-        headers: { "xi-api-key": EL, "Content-Type": "application/json" },
-        body: JSON.stringify({ text: a.text, model_id: a.model, voice_settings: { stability: a.stability, similarity_boost: 0.8, style: a.style, use_speaker_boost: true, speed: a.speed } }),
-      });
+      const r = await pedirTts(id, JSON.stringify({ text: a.text, model_id: a.model, voice_settings: { stability: a.stability, similarity_boost: 0.8, style: a.style, use_speaker_boost: true, speed: a.speed } }), EL);
       if (!r.ok) { const t = (await r.text()).slice(0, 200); console.error(`ElevenLabs ${r.status}: ${t}`); return { ok: false, code: 4, motivo: `ElevenLabs ${r.status}` }; }
       const jr = await r.json();
       j = { audio_base64: jr.audio_base64, alignment: jr.alignment };
@@ -59,7 +72,7 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
       cur.w += ch; cur.e = al.character_end_times_seconds[k];
     });
     if (cur) words.push(cur);
-    s.voice = { ...v, url: `http://localhost:${PORT}/_render/assets/${name}`, duration: al.character_end_times_seconds.at(-1) + 0.15, words: words.map((w) => ({ ...w, w: w.w.replace(/[.,;:¡!¿?«»]+/g, "") })), offset: v.offset ?? 0.25 };
+    s.voice = { ...v, url: `http://localhost:${PORT}/_render/assets/${name}`, duration: al.character_end_times_seconds.at(-1) + 0.15, words: palabrasConDisplay(words.map((w) => ({ ...w, w: w.w.replace(/[.,;:¡!¿?«»]+/g, "") })), String(v.display || "").replace(/[.,;:¡!¿?«»]+/g, "")), offset: v.offset ?? 0.25 };
     // la duración de la escena no se conoce hasta tener la voz: con durationAuto la fija el audio
     if (s.durationAuto) s.duration = Math.round((s.voice.offset + s.voice.duration + (s.pad ?? 0.3)) * 100) / 100;
   }

@@ -2,8 +2,8 @@
  "_nota": "Ciclo de ElevenLabs de Neogest Lab (lo lee render/eleven_gasto.mjs). Total, partida y reparto son POR CICLO (clave = día de inicio). Ciclo actual: 39.756 créditos, 17.458 gastados a 04/12/2026 ~19:00, y se gastan ENTEROS antes del 14/12 (ya están pagados). Desde la renovación del 14/12/2026 el plan es de 121.000 al mes (orden del dueño: ElevenLabs principal durante un mes cuando elija voces). La fuente de verdad del saldo es la API de suscripción (user_read); sin API y sin partida del ciclo el saldo es desconocido y no se gasta. Nunca se compra saldo ni se usan créditos adicionales de pago por uso: al llegar a 0 las piezas esperan y el dueño renueva por su cuenta.",
  "dia_renovacion": 14,
  "reparto": {
-  "_nota": "Previsión diaria solo para dar prioridad (1 episodios, 2 promos, 3 audiciones); las reservas se encogen a 0 al llegar la renovación.",
-  "episodios_por_dia": 900,
+  "_nota": "04/12/2026: con el reparto de ElevenLabs como voz principal un capítulo cuesta ≈ 700 caracteres y se hacen ≈ 2,7 al día hasta el 14/12 (≈ 1.900/día); antes 900 (solo Neo). Las promos solo gastan lo que sobra tras reservar esto.",
+  "episodios_por_dia": 1900,
   "promos_por_dia": 300
  },
  "ciclos": {
