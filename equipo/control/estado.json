@@ -1,44 +1,8 @@
 {
- "hora_utc": "2026-12-04 17:49 UTC",
+ "hora_utc": "2026-12-04 17:56 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-04T17:49:48Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "711_patinete_al_dia_demo",
-    "714_gestion_integral_7d_catalogo_pdf_ia",
-    "715_factura7d_verifactu_retencion_a_ojo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-04T17:49:48Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec552_golpe6_factura_agua_cisterna",
-    "566_jambo_devolucion_compras_online"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-04T17:49:48Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "546_jambo_devolucion_paquete_ropa",
-    "554_jambo_grupo_whatsapp_vecinos",
-    "559_jambo_wifi_vecino",
-    "568_jambo_menu_cena_suplementos",
-    "569_jambo_baliza_v16_coche",
-    "570_jambo_whatsapp_comunidad_trastos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 19 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 7 recortes en cola (objetivo 10)"
@@ -163,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.3,
+   "horas_para_salir": -5.4,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las tres escenas incluidas (6 Sindy, 7 Concha Quetón, 8 Rosa",
    "regla": "R4"
   },
@@ -172,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.5,
+   "horas_para_salir": -4.6,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -181,7 +145,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 14.7,
+   "horas_para_salir": 14.6,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
   },
@@ -190,7 +154,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.7,
+   "horas_para_salir": 20.6,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -199,7 +163,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.3,
+   "horas_para_salir": 23.1,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
   },
@@ -208,7 +172,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 17.8,
+   "horas_para_salir": 17.7,
    "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -217,7 +181,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.7,
+   "horas_para_salir": 19.6,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -226,7 +190,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.7,
+   "horas_para_salir": 21.6,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -235,7 +199,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.8,
+   "horas_para_salir": 24.7,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -244,7 +208,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -253,25 +217,16 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.8,
+   "horas_para_salir": 41.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "711_patinete_al_dia_demo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 42.8,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
   },
   {
    "pieza": "554_jambo_grupo_whatsapp_vecinos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.7,
+   "horas_para_salir": 43.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -280,7 +235,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.7,
+   "horas_para_salir": 45.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -289,7 +244,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 48.8,
+   "horas_para_salir": 48.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -298,37 +253,28 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 69.7,
+   "horas_para_salir": 69.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "714_gestion_integral_7d_catalogo_pdf_ia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 90.8,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
   },
   {
    "pieza": "715_factura7d_verifactu_retencion_a_ojo",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 114.8,
+   "horas_para_salir": 114.7,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 18,
+  "paradas": 16,
   "por_tipo": {
    "espera_voz": 4,
    "rechazada": 5,
-   "sin_render": 9
+   "sin_render": 7
   },
-  "con_accion_auto": 11,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -343,14 +289,14 @@
    "pieza": "561_jambo_ropa_tenida_lavadora",
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T14:35:48+00:00",
-   "pasadas": 8,
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
    "pieza": "562_jambo_termostato_grados_congelados",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T14:35:50+00:00",
-   "pasadas": 8,
+   "pasadas": 12,
    "vencida_h": 0
   },
   {
@@ -363,7 +309,7 @@
  ],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 1
+  "aprobadas": 0
  },
  "cola": {
   "neo_futuros": 10,
