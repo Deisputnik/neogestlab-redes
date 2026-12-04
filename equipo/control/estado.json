@@ -1,31 +1,11 @@
 {
- "hora_utc": "2026-12-04 13:09 UTC",
+ "hora_utc": "2026-12-04 13:37 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-04T13:09:11Z",
-   "regla": "R12",
-   "accion": "reprogramar 569_jambo_baliza_v16_coche",
-   "piezas": [
-    "569_jambo_baliza_v16_coche"
-   ],
-   "resultado": "movida: 2026-12-04T16:30:00+01:00 -> 2026-12-06T19:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-04T13:09:11Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 10 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
   {
@@ -131,7 +111,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.7,
+   "horas_para_salir": -1.1,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "R4"
   },
@@ -139,8 +119,8 @@
    "pieza": "566_jambo_devolucion_compras_online",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.2,
+   "urgencia": 3,
+   "horas_para_salir": -0.3,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -149,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.3,
+   "horas_para_salir": 18.9,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
@@ -158,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.3,
+   "horas_para_salir": 20.9,
    "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
    "regla": "ninguna"
   },
@@ -167,7 +147,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.5,
+   "horas_para_salir": 22.0,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -176,34 +156,61 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.3,
+   "horas_para_salir": 23.9,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 24.9,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "562_jambo_termostato_grados_congelados",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 26.3,
+   "horas_para_salir": 25.9,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 27.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "563_jambo_sms_paquete_falso_euro",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.5,
+   "horas_para_salir": 29.0,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "rec564_gancho0_taladro_vecino_ruido_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 30.0,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 30.9,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -212,7 +219,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 46.5,
+   "horas_para_salir": 46.0,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -221,7 +228,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.3,
+   "horas_para_salir": 47.9,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -230,28 +237,28 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 50.3,
+   "horas_para_salir": 49.9,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
    "pieza": "569_jambo_baliza_v16_coche",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 53.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 53.0,
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 16,
   "por_tipo": {
-   "espera_voz": 8,
+   "espera_voz": 9,
    "rechazada": 4,
-   "sin_render": 1
+   "sin_render": 3
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -310,11 +317,18 @@
    "desde": "2026-12-04T09:04:24+00:00",
    "pasadas": 1,
    "vencida_h": 0
+  },
+  {
+   "pieza": "569_jambo_baliza_v16_coche",
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-12-04T13:10:58+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
   }
  ],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 2
+  "aprobadas": 1
  },
  "cola": {
   "neo_futuros": 10,
@@ -523,7 +537,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 16,
+    "libres_hoy": 15,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
@@ -553,7 +567,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 36,
+   "peticiones_libres": 35,
    "episodios": 0
   },
   "manana": {

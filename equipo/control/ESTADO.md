@@ -1,26 +1,28 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 13:09 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-04 13:37 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -0.7 | R4 |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | 0.2 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 19.3 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 21.3 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 22.5 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 24.3 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 26.3 | ESPERA |
-| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 29.5 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 31.3 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 46.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 48.3 | ESPERA |
-| 568_jambo_menu_cena_suplementos | espera_voz | Cuota | 50.3 | ESPERA |
-| 569_jambo_baliza_v16_coche | sin_render | Supervisor | 53.5 | R7 |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -1.1 | R4 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -0.3 | R4 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 18.9 | ninguna |
+| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 20.9 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 22.0 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 23.9 | ESPERA |
+| rec564_golpe3_taladro_vecino_ruido_portal | sin_render | Supervisor | 24.9 | R4 |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 25.9 | ESPERA |
+| rec564_pregunta7_taladro_vecino_ruido_portal | sin_render | Supervisor | 27.5 | R4 |
+| 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 29.0 | ESPERA |
+| rec564_gancho0_taladro_vecino_ruido_portal | sin_render | Supervisor | 30.0 | R4 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 30.9 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 46.0 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 47.9 | ESPERA |
+| 568_jambo_menu_cena_suplementos | espera_voz | Cuota | 49.9 | ESPERA |
+| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 53.0 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-04T13:09:11Z · R12 · reprogramar 569_jambo_baliza_v16_coche · movida: 2026-12-04T16:30:00+01:00 -> 2026-12-06T19:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
-- 2026-12-04T13:09:11Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T08:46:44Z · R12 · reprogramar 554_jambo_grupo_whatsapp_vecinos · movida: 2026-12-04T14:30:00+01:00 -> 2026-12-06T14:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -50,8 +52,8 @@
 - 2026-12-04T13:09:11Z · 569_jambo_baliza_v16_coche · 2026-12-04T16:30:00+01:00 -> 2026-12-06T19:40:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 36 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 16 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 35 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 0, clave 2: 15 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Episodios en cola con voz pendiente: 9 (28.0 peticiones); fuera de capacidad a su hora: ninguno
 
