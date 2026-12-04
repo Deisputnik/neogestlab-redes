@@ -43,17 +43,18 @@
   "capitulo": 17,
   "titulo_capitulo": "Socio del mes",
   "gancho_favorito": "¿Eres de los que pagan el gimnasio o de los que van con el carné de otro?",
-  "renderizado": false,
+  "renderizado": "2026-12-04T22:15:04+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "duración estimada 68 s: cerca del tope de 70 s; Calidad la medirá en el render"
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 659 caracteres)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/573_jambo_gimnasio_socio_del_mes.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/573_jambo_gimnasio_socio_del_mes_corto.mp4"
   },
   "_duracion_s": 59.1,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "573_jambo_gimnasio_socio_del_mes.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/573_jambo_gimnasio_socio_del_mes.mp4"
 }
