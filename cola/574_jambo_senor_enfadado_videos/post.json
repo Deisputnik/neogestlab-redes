@@ -43,14 +43,15 @@
   "capitulo": 18,
   "titulo_capitulo": "El señor que grita",
   "gancho_favorito": "¿Quién es en tu familia el que «se informa» con vídeos de un señor enfadado?",
-  "renderizado": false,
+  "renderizado": "2026-12-04T23:28:22+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 701 caracteres)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/574_jambo_senor_enfadado_videos.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/574_jambo_senor_enfadado_videos_corto.mp4"
   },
   "_duracion_s": 62.5,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "574_jambo_senor_enfadado_videos.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/574_jambo_senor_enfadado_videos.mp4"
 }
