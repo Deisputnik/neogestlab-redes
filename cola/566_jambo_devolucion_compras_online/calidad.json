@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "V2 (bloqueante en piezas v7): la respuesta de Neo 'Sin datos suficientes' sí suena en el cierre (t≈43s), pero la pregunta existencial completa ('¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar?') no aparece dicha en voz en ninguna escena del guion proporcionado ni se oye/lee en los fotogramas inspeccionados (t=35.25s y t=43s solo muestran la moraleja de cierre y la respuesta de Neo). El campo 'pregunta_existencial' solo figura en los metadatos del guion y en el comentario_fijado del post, no como diálogo del vídeo. V2 exige que la pregunta vaya ENTERA en voz seguida de la respuesta de Neo.",
+    "El guion de 'escenas' que se entrega no incluye ninguna réplica con la pregunta existencial; falta una escena intermedia (p.ej. de Rosa, Sindy o Felipe) que la formule antes del remate de Neo."
+  ],
+  "como_arreglarlo": "CREADOR/GUIONISTA: añadir al guion (eps.json/spec de escenas) una réplica explícita, justo antes o en el remate de Neo, donde un personaje formule en voz la pregunta_existencial completa ('¿Si devuelvo algo que compré con descuento, me devuelven el dinero o las ganas de comprar?', 16 palabras, dentro del límite de 28) y que Neo responda inmediatamente con 'Sin datos suficientes.' (o variante fija de la lista). Ajustar el total de palabras de voz para no superar 135. Después, rerenderizar el episodio con render_episodios.yml (motor estudio-actions) y volver a pasar control_audio.py/whisper para confirmar que la pregunta y la respuesta quedan ambas en el audio final. Una vez corregido esto, el resto de la pieza (técnico, apertura en frío, marca, cierre, voces, registro vulgar/culto, risas, caso real, coletillas) ya cumple y no haría falta tocarlo.",
+  "fecha": "2026-12-04T08:47:57Z",
+  "revisor": "Calidad (API)"
+}

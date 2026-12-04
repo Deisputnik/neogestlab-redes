@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 70,
+  "motivos": [
+    "V2 (bloqueante en guion v7): no hay evidencia de que la pregunta existencial completa (q036: 'Si el décimo lavado no se puede cobrar, ¿la lavadora se considera beneficiaria del premio?') se diga ENTERA EN VOZ con la respuesta de Neo ('Sin datos suficientes.'). El guion.json de escenas termina en la escena 'cierre' con la moraleja hablada por Neo ('Firmar las participaciones evita perder los premios compartidos.') y no incluye ninguna escena de pregunta existencial. En los fotogramas de cierre del vídeo (t=45.7s) solo se lee en pantalla 'SIN DATOS SUFICIENTES', pero no hay constancia de que la pregunta se haya pronunciado íntegra antes de esa respuesta: la pregunta solo aparece en el comentario_fijado del post (texto), que no sustituye la exigencia de que vaya en voz dentro del vídeo (V2).",
+    "V5: no se ha podido verificar en los fotogramas inspeccionados que titulo_capitulo ('El Gordo (o casi)') aparezca en pantalla o se diga en voz dentro del propio vídeo (eps.json no incluido en la pieza para contrastar); solo lo veo en los metadatos del guion.",
+    "Pico real medido -2.09 dBFS: por debajo del límite -1 dBFS exigido (más margen, no es un fallo de exceso, se deja constancia aunque no es motivo de rechazo por sí solo)."
+  ],
+  "fecha": "2026-12-04T08:47:57Z",
+  "revisor": "Calidad (API)"
+}
