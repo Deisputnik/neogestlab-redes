@@ -1,25 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 07:08 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-04 07:16 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 5.4 | ninguna |
-| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 4.5 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 6.4 | ESPERA |
-| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 8.4 | ESPERA |
-| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 11.5 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 13.4 | ESPERA |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 25.4 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 27.4 | ninguna |
-| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 28.5 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 30.4 | R7 |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 32.4 | R7 |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 35.5 | R7 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 37.4 | ESPERA |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | 5.2 | ninguna |
+| 564_jambo_taladro_vecino_ruido_portal | espera_voz | Cuota | 4.4 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 6.2 | ESPERA |
+| 565_jambo_decimo_gordo_compartido_lavadora | espera_voz | Cuota | 8.2 | ESPERA |
+| 558_jambo_cuenta_cena_partes_iguales | espera_voz | Cuota | 11.4 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 13.2 | ESPERA |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 25.2 | ninguna |
+| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 27.2 | ninguna |
+| 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 28.4 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 30.2 | R7 |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 32.2 | R7 |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 35.4 | R7 |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 37.2 | ESPERA |
 
 ## Acciones de esta pasada
-- 2026-12-04T07:08:24Z · R10 · lanzar aprendizaje.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-03T20:09:18Z · R11 · lanzar render_recortes.yml · lanzado
