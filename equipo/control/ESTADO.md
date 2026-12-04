@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 21:39 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-04 22:12 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 10.8 | ninguna |
-| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 15.8 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 16.8 | ninguna |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 19.4 | ninguna |
-| 572_jambo_cena_dos_bandos | sin_render | Supervisor | 69.0 | R4 |
-| 574_jambo_senor_enfadado_videos | sin_render | Supervisor | 86.0 | R4 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 10.3 | ninguna |
+| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 15.3 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 16.3 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 18.9 | ninguna |
+| 572_jambo_cena_dos_bandos | sin_render | Supervisor | 68.5 | R4 |
+| 574_jambo_senor_enfadado_videos | sin_render | Supervisor | 85.5 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -45,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 28 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 0, clave 2: 10 (no sirve 3 voces), clave 3: 18 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 11763 de 39756 créditos (partida+repo; el real lo da la API) · 9.1 días al ciclo siguiente · caben ≈ 16 capítulos enteros (≈ 1.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 11763 de 39756 créditos (partida+repo; el real lo da la API) · 9.07 días al ciclo siguiente · caben ≈ 16 capítulos enteros (≈ 1.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
