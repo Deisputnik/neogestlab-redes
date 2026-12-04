@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-03 22:09 UTC · 16 piezas paradas.
+Actualizado: 2026-12-04 01:29 UTC · 15 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 6, Cuota 7, Supervisor 3
+Por rol: Creador 5, Cuota 7, Supervisor 3
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | 555_jambo_deberes_colegio_ia | 2026-12-03T16:30:00+01:00 | rechazada | Creador |  | ver calidad.json |
 | URGENTE (hora pasada) | 556_jambo_fichar_turno_rotativo | 2026-12-03T19:40:00+01:00 | rechazada | Creador | Registro de personajes incumplido (orden del dueño 22/11): ni Rosa, ni Concha, ni Felipe ni Sindy dicen un taco ni usan vocabulario vulgar/choni en ninguna réplica del guion; hablan tan 'correcto' como Neo, que debe ser el único culto. No es un taco suelto que | ver calidad.json |
 | URGENTE (hora pasada) | rec557_golpe3_bote_cumpleanos_concha | 2026-12-03T21:40:00+01:00 | rechazada | Creador | El texto del post de Instagram pega la URL completa con parámetros de tracking (https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=...&src=instagram) justo después del cierre fijo «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin | CREADOR: editar solo el texto del post (campo post.json→texto) para quitar la URL pegada tras el cierre de prueba gratuita en Instagram: dejar «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» sin enlace visible (el enlace va en bio/ |
 | sale en < 24 h | rec552_golpe6_factura_agua_cisterna | 2026-12-04T13:30:00+01:00 | rechazada | Creador | Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracteres antes de « #Shorts», por encima del límite de 45 que exige el generador.; Todo lo demás del recorte cumple: 15.58 s (dentro de 15-25 s),  | CREADOR: acortar el título de YouTube para que queden ≤45 caracteres antes de " #Shorts" (por ejemplo quitar las comillas angulares o recortar la frase, p.ej. "Que Neo nos saque de esta ruina ahora mismo" sin «» = 44 caracteres, válido). No hace falta rehacer  |
