@@ -1,28 +1,28 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 18:26 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-04 18:27 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -5.9 | R4 |
+| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -6.0 | R4 |
 | 566_jambo_devolucion_compras_online | rechazada | Creador | -5.1 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 14.1 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 20.1 | ninguna |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 14.0 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 20.0 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 22.6 | ninguna |
 | 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 17.2 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 19.1 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 21.1 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 19.0 | ESPERA |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 21.0 | ESPERA |
 | 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 24.2 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 26.1 | R7 |
+| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 26.0 | R7 |
 | 559_jambo_wifi_vecino | sin_render | Supervisor | 41.2 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 43.1 | R7 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 45.1 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 43.0 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 45.0 | R7 |
 | 569_jambo_baliza_v16_coche | espera_voz | Cuota | 48.2 | ESPERA |
-| 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 69.1 | R7 |
+| 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 69.0 | R7 |
 | 715_factura7d_verifactu_retencion_a_ojo | sin_render | Supervisor | 114.2 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-04T18:26:39Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T14:32:53Z · R7 · lanzar render_episodios.yml · lanzado

@@ -1,23 +1,13 @@
 {
- "hora_utc": "2026-12-04 18:26 UTC",
+ "hora_utc": "2026-12-04 18:27 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-04T18:26:39Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "715_factura7d_verifactu_retencion_a_ojo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 19 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 18 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R11: ya hay 7 recortes en cola (objetivo 4)"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: ya hay 7 recortes en cola (objetivo 10)"
  ],
  "historial": [
   {
@@ -139,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.9,
+   "horas_para_salir": -6.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las tres escenas incluidas (6 Sindy, 7 Concha Quetón, 8 Rosa",
    "regla": "R4"
   },
@@ -157,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 14.1,
+   "horas_para_salir": 14.0,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
   },
@@ -166,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.1,
+   "horas_para_salir": 20.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -193,7 +183,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 19.1,
+   "horas_para_salir": 19.0,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -202,7 +192,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 21.1,
+   "horas_para_salir": 21.0,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -220,7 +210,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 26.1,
+   "horas_para_salir": 26.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -238,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.1,
+   "horas_para_salir": 43.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -247,7 +237,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 45.1,
+   "horas_para_salir": 45.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -265,7 +255,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 69.1,
+   "horas_para_salir": 69.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -275,7 +265,7 @@
    "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 114.2,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   }
  ],
