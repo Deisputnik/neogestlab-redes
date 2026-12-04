@@ -442,9 +442,8 @@ const DRAWERS = { salon2, cocina2, portal, terraza };
 
 // ---------- luz ambiente coherente con la hora + textura (04/12/2026, orden del dueño: «escenarios más realistas») ----------
 // Pasada ADITIVA encima del decorado ya dibujado (no cambia su diseño ni mueve objetos): sombra de rincón (pared-suelo y techo),
-// temperatura y dirección de la luz según `hour` y, en el salón, el sol de la ventana en el suelo.
+// y temperatura y dirección de la luz según `hour`. El sol de la ventana en el suelo ya lo pinta cada decorado (sunShaft): aquí no se duplica.
 // (Sin grano de pared: no se midió su coste en tasa de bits y el máster tiene tope de tamaño; queda pendiente.)
-const VENTANA = { salon2: [0.6, 0.8] };                       // tramo del suelo bajo la ventana (fracción del ancho) donde cae el sol
 export function luzAmbiente(ctx, set, W, H, o) {
   const { floorY, night, hour } = o;
   const interior = set !== "terraza";
@@ -460,20 +459,8 @@ export function luzAmbiente(ctx, set, W, H, o) {
   const k = Math.max(-1, Math.min(1, (hour - 13.5) / 6.5));    // −1 primera hora de la mañana … 0 mediodía … +1 atardecer
   if (!night) {
     const rasante = Math.abs(k);
-    const v = VENTANA[set];
-    if (v && hour >= 8 && hour <= 20) {                        // sol de la ventana sobre el suelo: más largo y cálido cuanto más rasante
-      const largo = H * (0.07 + 0.09 * rasante), caida = -W * (0.1 + 0.16 * k);
-      const x0 = W * v[0], x1 = W * v[1], y0 = floorY + H * 0.012, y1 = y0 + largo;
-      const g = ctx.createLinearGradient(0, y0, 0, y1);
-      const col = k > 0.35 ? "255,190,110" : "255,244,205";
-      g.addColorStop(0, `rgba(${col},0.34)`); g.addColorStop(1, `rgba(${col},0.1)`);
-      ctx.fillStyle = g;
-      const mx = (x0 + x1) / 2, hueco = (x1 - x0) * 0.03;      // dos hojas de ventana: el travesaño deja su sombra en medio
-      poly(ctx, [[x0, y0], [mx - hueco, y0], [mx - hueco * 1.5 + caida * 1.15, y1], [x0 + caida * 1.3, y1]]); ctx.fill();
-      poly(ctx, [[mx + hueco, y0], [x1, y0], [x1 + caida, y1], [mx + hueco * 1.5 + caida * 1.15, y1]]); ctx.fill();
-    }
     // temperatura de color: por la mañana luz clara, al mediodía neutra, por la tarde anaranjada; el lado opuesto queda en penumbra fría
-    const lado = v ? W : (k <= 0 ? 0 : W);
+    const lado = k <= 0 ? 0 : W;
     const g = ctx.createLinearGradient(lado, H * 0.1, W - lado, H * 0.9);
     const col = k > 0.35 ? "255,160,80" : k < -0.35 ? "255,238,196" : "255,250,236";
     g.addColorStop(0, `rgba(${col},${0.18 + 0.2 * rasante})`); g.addColorStop(0.55, `rgba(${col},0)`); g.addColorStop(1, `rgba(28,24,64,${0.1 + 0.14 * rasante})`);
