@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Técnico correcto: 1080x1920, 48.8s, -13.9 LUFS, pico -1.19 dB, sin silencios largos. Apertura en frío cumple: fotograma 0 ya es la escena del lío con título grande (8 palabras) legible desde el inicio. Cierre correcto: remate de Neo en tres tiempos que deja a Felipe en evidencia (pagaba por un 'servicio' que era una estafa del Pintas, y encima lleva puesto el abrigo que debía recibir) seguido de tarjeta de marca con el logo 2026 oficial, 'By Neogest Lab' y 'Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso', sin plano de casa al cierre. Enseñanza final de 6 palabras ('Quien firma por ti, estrena por ti') sin decir 'moraleja'. Registro de barrio correcto, Neo como único culto, coletilla del Pintas ('Dame algo, por mis hijos') bien colocada tras su petición. Texto del post cumple estructura (situación/destinatario/pregunta con cifra o palabra), cierre fijo de prueba gratuita, música atribuida, hashtags en rango, sin embudo prohibido. Guion ANTIGUO (generado 30/11, antes del corte v7 y v8): no se exige caso_id, pregunta existencial, risa:true ni se bloquea por V8; solo se valora a la baja si falla la risa, y aquí sí hay mecanismos reconocibles (desvergüenza de Rosa delatando a Felipe con el apodo completo, la literalidad del remate de Neo, el giro de la servilleta/abrigo puesto), por lo que no aplico penalización.",
+  "risas_detectadas": [
+    {
+      "frase": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "mecanismo": "verdad que nadie quería oír / desvergüenza expuesta: Rosa destapa la estafa del Pintas con un detalle literal (la servilleta con dedicatoria) que es a la vez prueba y humillación"
+    },
+    {
+      "frase": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
+      "mecanismo": "literalidad y cifra exacta rematada con un giro final: la progresión de cifras desemboca en que el 'paquete perdido' es el abrigo que el propio Pintas lleva puesto delante de la víctima"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Pone entregado! ¿Quién ha firmado?') plantea en mitad del lío una pregunta concreta (quién firmó, dónde está el paquete) que solo se resuelve con el remate de Neo; no es saludo ni queja suelta, aunque es más una pregunta de intriga doméstica que de dinero/culpa/plazo explícito."
+  },
+  "motivos": [],
+  "fecha": "2026-12-04T19:32:32Z",
+  "revisor": "Calidad (API)"
+}

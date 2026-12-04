@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio v7 completo: técnica correcta (1080x1920, 58.4s, -14.52 LUFS, pico -1.25dB, sin silencios), apertura en frío con título en el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre, cierre sin plano de casa. Cumple mecánica v7: caso real cr13 anonimizado, pregunta existencial completa con respuesta fija de Neo, 3 escenas de risa marcadas con mecanismo explicado, titulo_capitulo y avance_siguiente presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, YouTube con #Shorts. El giro (el estafador es el vecino Jambo) está bien sembrado y el remate de Neo deja a Felipe en evidencia con datos en tres tiempos.",
+  "risas_detectadas": [
+    {
+      "frase": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
+      "mecanismo": "verdad que nadie quería oír: Sindy resume con crudeza que Felipe es el timado perfecto"
+    },
+    {
+      "frase": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
+      "mecanismo": "desvergüenza con petición pegada al giro: el propio estafador es el vecino y encima pide tajada"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Un euro y me traen un paquete!') anuncia el hecho con alegría en vez de plantear una pregunta de dinero, culpa o plazo que solo se resuelva al final; es más explicación que gancho. Guion anterior al corte v8 (generado 2026-12-01), así que esto solo resta nota, no bloquea."
+  },
+  "motivos": [],
+  "fecha": "2026-12-04T19:32:36Z",
+  "revisor": "Calidad (API)"
+}

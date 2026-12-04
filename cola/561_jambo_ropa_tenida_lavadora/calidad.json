@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio antiguo (guion previo al corte v7/v8, voz ya grabada): 47s, 1080x1920, -13.99 LUFS, pico -1.4 dB, sin silencios largos. Apertura en frío correcta (título grande desde fotograma 0, grito inmediato, sin casa al abrir ni al cerrar). Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, con \"By Neogest Lab\" y botón de perfil, sin URL en pantalla. Voz ElevenLabs (voz_eleven) válida. Remate de Neo deja a Felipe en evidencia con dato en tres tiempos y recoge la llave sembrada antes (giro: el Pintas usa la llave de Felipe). Enseñanza corta con mala leche, sin la palabra prohibida. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta que se contesta con una palabra, 3 hashtags, cierre de prueba gratuita en Instagram y en comentario de Facebook, YouTube con #Shorts.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Mi camisa blanca! ¡Ahora es rosa!') anuncia el problema en vez de plantear una pregunta de dinero/culpa/plazo que solo se conteste al final; es un grito descriptivo, no una acusación o misterio concreto. Al ser guion anterior al corte v8 esto solo resta nota, no bloquea."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Te queda bien. Pareces un flamenco con hipoteca.",
+      "mecanismo": "Comparación imposible (manual §2.3)"
+    },
+    {
+      "frase": "¿Lavas aquí? Cuatro euros el programa y recargo de nocturnidad, firmado Rosa Melano.",
+      "mecanismo": "Desvergüenza con nombre de estrategia / Rosa como Hacienda (manual §2.3 y §7.3)"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-04T19:32:33Z",
+  "revisor": "Calidad (API)"
+}
