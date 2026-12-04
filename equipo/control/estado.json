@@ -1,32 +1,25 @@
 {
- "hora_utc": "2026-12-04 18:29 UTC",
+ "hora_utc": "2026-12-04 18:31 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-04T18:31:24Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec552_golpe6_factura_agua_cisterna",
+   "piezas": [
+    "rec552_golpe6_factura_agua_cisterna"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h"
+  }
+ ],
  "notas": [
   "R6: 19 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: ya hay 7 recortes en cola (objetivo 10)"
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R11: ya hay 7 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-04T14:32:53Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "546_jambo_devolucion_paquete_ropa",
-    "554_jambo_grupo_whatsapp_vecinos",
-    "559_jambo_wifi_vecino",
-    "560_jambo_paquete_firmado_portal",
-    "561_jambo_ropa_tenida_lavadora",
-    "562_jambo_termostato_grados_congelados",
-    "563_jambo_sms_paquete_falso_euro",
-    "568_jambo_menu_cena_suplementos",
-    "569_jambo_baliza_v16_coche"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-04T16:05:29Z",
    "regla": "R6",
@@ -119,20 +112,20 @@
     "715_factura7d_verifactu_retencion_a_ojo"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-04T18:31:24Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec552_golpe6_factura_agua_cisterna",
+   "piezas": [
+    "rec552_golpe6_factura_agua_cisterna"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
-  {
-   "pieza": "rec552_golpe6_factura_agua_cisterna",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -6.0,
-   "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las tres escenas incluidas (6 Sindy, 7 Concha Quetón, 8 Rosa",
-   "regla": "R4"
-  },
   {
    "pieza": "566_jambo_devolucion_compras_online",
    "tipo": "rechazada",
@@ -174,7 +167,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 17.2,
+   "horas_para_salir": 17.1,
    "motivo": "gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -201,7 +194,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 24.2,
+   "horas_para_salir": 24.1,
    "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -219,7 +212,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.2,
+   "horas_para_salir": 41.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -246,7 +239,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 48.2,
+   "horas_para_salir": 48.1,
    "motivo": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -256,18 +249,18 @@
    "rol": "Supervisor",
    "urgencia": 1,
    "horas_para_salir": 69.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 15,
+  "paradas": 14,
   "por_tipo": {
    "espera_voz": 5,
-   "rechazada": 5,
+   "rechazada": 4,
    "sin_render": 5
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -405,6 +398,12 @@
    "hora": "2026-12-04T06:08:28Z",
    "pieza": "rec557_golpe3_bote_cumpleanos_concha",
    "motivo": "rechazada por Calidad (nota 84) y su hora pasó hace 9.5 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-04T18:31:24Z",
+   "pieza": "rec552_golpe6_factura_agua_cisterna",
+   "motivo": "rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h",
    "borrada": true
   }
  ],
@@ -569,8 +568,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 10,
-   "peticiones_pendientes": 42.0,
+   "episodios_con_voz_pendiente": 9,
+   "peticiones_pendientes": 38.0,
    "fuera_de_capacidad": []
   }
  },
