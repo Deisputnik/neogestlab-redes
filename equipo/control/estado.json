@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-04 19:30 UTC",
+ "hora_utc": "2026-12-04 19:34 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 18 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 7 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
   "R11: ya hay 7 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -121,70 +120,34 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.0,
+   "horas_para_salir": 12.9,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "560_jambo_paquete_firmado_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 16.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "561_jambo_ropa_tenida_lavadora",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 18.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.0,
+   "horas_para_salir": 18.9,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "562_jambo_termostato_grados_congelados",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 20.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.6,
+   "horas_para_salir": 21.5,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "563_jambo_sms_paquete_falso_euro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 23.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.0,
+   "horas_para_salir": 24.9,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -193,7 +156,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 40.2,
+   "horas_para_salir": 40.1,
    "motivo": "gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -202,7 +165,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.0,
+   "horas_para_salir": 41.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -211,7 +174,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.0,
+   "horas_para_salir": 43.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -220,7 +183,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 47.2,
+   "horas_para_salir": 47.1,
    "motivo": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -229,19 +192,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.0,
+   "horas_para_salir": 48.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 9,
   "por_tipo": {
    "espera_voz": 3,
    "rechazada": 3,
-   "sin_render": 7
+   "sin_render": 3
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [

@@ -1,22 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 19:30 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 19:34 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.0 | ninguna |
-| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 16.2 | R4 |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 18.0 | R4 |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.0 | ninguna |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 20.0 | R4 |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 21.6 | ninguna |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 23.2 | R4 |
-| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 25.0 | ESPERA |
-| 559_jambo_wifi_vecino | espera_voz | Cuota | 40.2 | ESPERA |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.0 | R7 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.0 | R7 |
-| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 47.2 | ESPERA |
-| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 49.0 | R7 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 12.9 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 18.9 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 21.5 | ninguna |
+| 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 24.9 | ESPERA |
+| 559_jambo_wifi_vecino | espera_voz | Cuota | 40.1 | ESPERA |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 41.9 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 43.9 | R7 |
+| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 47.1 | ESPERA |
+| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 48.9 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -52,7 +48,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 30 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 0, clave 2: 11 (no sirve 3 voces), clave 3: 19 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 17494 de 39756 créditos (partida+repo; el real lo da la API) · 9.19 días al ciclo siguiente · caben ≈ 24 capítulos enteros (≈ 2.7 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 17494 de 39756 créditos (partida+repo; el real lo da la API) · 9.18 días al ciclo siguiente · caben ≈ 24 capítulos enteros (≈ 2.7 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
