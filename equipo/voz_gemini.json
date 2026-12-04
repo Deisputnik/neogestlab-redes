@@ -108,7 +108,7 @@
  "gps_andaluz": "23/11 22:59, el dueño: la voz de Jambo (B2, voice_rfaaj38z5daa) se podrá usar más adelante en GPS Andaluz. Sin fecha; no hacer nada hasta que lo pida.",
  "eleven_principal": {
   "_nota": "INTERRUPTOR DEL REPARTO DE ELEVENLABS (orden del dueño 04/12/2026, noche: «pasamos todo a Eleven de momento durante un mes»; «las voces elígelas tú en función de viralidad»). Con activo=true y antes de `hasta`, cada capítulo NUEVO se hace ENTERO con estas voces (herramientas/reparto_eleven.py); un capítulo con réplicas de Gemini ya aprobadas y guardadas se termina con Gemini; sin saldo de ElevenLabs la cadena vuelve sola a Gemini. Neo sigue con Johnny y las promos con Martin. Voces elegidas por ficha y descripción, NADIE LAS HA OÍDO (el dueño delegó la elección). Detalle y diseño: equipo/control/audicion_eleven.md.",
-  "activo": false,
+  "activo": true,
   "hasta": "2027-01-04",
   "voces": {
    "rosa": {

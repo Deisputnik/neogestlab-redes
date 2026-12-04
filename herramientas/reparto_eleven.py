@@ -69,7 +69,7 @@ def leer_json(ruta, por_defecto=None):
 
 def config(ruta=None):
     """Bloque eleven_principal de voz_gemini.json ({} si falta)."""
-    d = leer_json(ruta or CONFIG, {}) or {}
+    d = leer_json(ruta or os.environ.get("REPARTO_ELEVEN_CONFIG") or CONFIG, {}) or {}
     c = d.get("eleven_principal") if isinstance(d, dict) else None
     return c if isinstance(c, dict) else {}
 

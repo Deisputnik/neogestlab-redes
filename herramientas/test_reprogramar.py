@@ -157,6 +157,9 @@ class Capacidad(unittest.TestCase):
 
 class Planificar(unittest.TestCase):
     def setUp(self):
+        # estas pruebas miden la cuota de Gemini: sin el reparto de ElevenLabs (04/12/2026), que el fichero real tiene activo
+        os.environ["REPARTO_ELEVEN_CONFIG"] = "/no/existe.json"
+        self.addCleanup(os.environ.pop, "REPARTO_ELEVEN_CONFIG", None)
         self.r = Repo()
         self.addCleanup(self.r.cerrar)
         self.cfg = RP.leer_config(os.path.join(self.r.dir, "no_existe.json"))
