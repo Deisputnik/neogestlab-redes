@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-04 20:11 UTC · 13 piezas paradas.
+Actualizado: 2026-12-04 21:11 UTC · 9 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Creador 4, Cuota 3, Supervisor 4
+Por rol: Calidad 2, Creador 4, Supervisor 3
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -10,12 +10,8 @@ Por rol: Calidad 2, Creador 4, Cuota 3, Supervisor 4
 | sale en < 24 h | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | rechazada | Creador | Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' la voz generada (ElevenLabs) no pronuncia 'niquelado' de forma inteligible; Whisper transcribe 'ni que la doo'.  | CREADOR: regenerar solo el clip de voz del Pintas para la línea 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' con ElevenLabs (voz_eleven, reparto vigente de equipo/voz_gemini.json) asegurando que se oiga claramente 'niquelado', y re-renderizar el tra |
 | sale en < 24 h | rec564_golpe3_taladro_vecino_ruido_portal | 2026-12-05T15:30:00+01:00 | rechazada | Creador | El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe, todas réplicas intermedias del episodio; el vídeo corta de golpe a la tarjeta de marca tras 'la broca entra en el tabique como mantequilla | Esto NO se arregla con texto: hace falta volver a generar el recorte en vídeo. CREADOR/pipeline: ajustar recorte.json → recorte.escenas para que el tramo 'golpe' incluya la réplica que da contexto al 'no' de Felipe (la pregunta o petición previa de Rosa/Sindy  |
 | sale en < 24 h | rec564_pregunta7_taladro_vecino_ruido_portal | 2026-12-05T18:05:00+01:00 | rechazada | Creador | El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a esa réplica: primero suenan el remate y el cierre de Neo sobre un caso distinto y ya resuelto del episodio ("ese taladro de la pared lo pres | ver calidad.json |
-| sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-05T21:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-06T12:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-06T14:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 568_jambo_menu_cena_suplementos | 2026-12-06T16:30:00+01:00 | espera_voz | Cuota | gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 569_jambo_baliza_v16_coche | 2026-12-06T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
-| sale en < 72 h | 571_jambo_terraza_en_alquiler | 2026-12-06T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-06T14:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | 568_jambo_menu_cena_suplementos | 2026-12-06T16:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 572_jambo_cena_dos_bandos | 2026-12-07T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| más adelante | 573_jambo_gimnasio_socio_del_mes | 2026-12-07T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 573_jambo_gimnasio_socio_del_mes | 2026-12-07T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | más adelante | 574_jambo_senor_enfadado_videos | 2026-12-08T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
