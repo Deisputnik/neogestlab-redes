@@ -1,0 +1,215 @@
+{
+  "slug": "terraza_en_alquiler",
+  "bucle_visual": "",
+  "marca": false,
+  "set": "terraza",
+  "hora": 18,
+  "ambito": "dinero_de_casa",
+  "capitulo": 15,
+  "titulo_capitulo": "Estudio exterior con vistas",
+  "titulo_fijo": "CUANDO BUSCAS PISO Y TE OFRECEN UN BALCÓN",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Alguien va a pagar por dormir en la terraza?",
+  "giro": "Creían que nadie picaría y ya hay doce personas haciendo cola.",
+  "moraleja": "Si hay cola para un balcón, falla algo.",
+  "nombre_completo_dicho": "rosa",
+  "recuerdo": "Rosa tiene el termostato de todos en quince grados y un radiador escondido",
+  "por_que_funcionara": "Actualidad que todo el mundo sufre (el alquiler), acusación con cifra en el segundo cero y regla de tres en el remate.",
+  "chiste_base": "Los anuncios de alquiler que venden un balcón como estudio exterior, llevados un paso más allá dentro de casa.",
+  "resumen": "Rosa pone la terraza en alquiler como «estudio exterior» por más de lo que cuesta una habitación, y resulta que ya hay cola para verla.",
+  "avance_siguiente": "Siguiente: la cena de Nochebuena se parte en dos bandos",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "informe de precios de un portal inmobiliario",
+    "resumen": "Alquilar una habitación en piso compartido cuesta de media unos cuatrocientos treinta euros al mes y la oferta de habitaciones no para de crecer."
+  },
+  "pregunta_existencial": {
+    "id": "q069",
+    "tema": "vivienda",
+    "texto": "Si el alquiler sube cada año y el sueldo no, ¿en qué año pago por entrar a mi casa?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "terraza"
+  },
+  "gancho_favorito": "¿Eres más de Rosa, que alquila hasta el balcón, o de Sindy, que lo dice a la cara?",
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa alquila la terraza como «estudio exterior» por quinientos euros."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "eso es dormir al raso con contrato",
+      "por_que_incomoda": "Hay gente pagando un alquiler por algo que es casi dormir en la calle."
+    },
+    {
+      "escena": 6,
+      "frase": "Doce personas por la terraza. Una trae nómina.",
+      "por_que_incomoda": "Tener trabajo ya no garantiza poder pagar un techo."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Cuatrocientos euros por dormir en la terraza!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general",
+      "risa": false,
+      "v": "¡Cuatrocientos euros por dormir en la terraza!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Es un estudio exterior. Luminoso, ventilado y con vistas al tendedero.",
+      "por_que_hace_gracia": "Rosa describe un balcón con el lenguaje de los anuncios de pisos.",
+      "risa": false,
+      "v": "Es un estudio exterior. Luminoso, ventilado y con vistas al tendedero.",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Ventilado, dice. Rosa Melano, eso es dormir al raso con contrato.",
+      "por_que_hace_gracia": "Sindy traduce el anuncio: lo único que añade Rosa a dormir en la calle es un contrato.",
+      "risa": true,
+      "v": "Ventilado, dice. Rosa Melano, eso es dormir al raso con contrato.",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Los jóvenes no se esfuerzan. Yo a su edad ya vivía con mi madre.",
+      "por_que_hace_gracia": "Felipe da lecciones de independencia y su ejemplo es no haberse ido de casa.",
+      "risa": false,
+      "v": "Los jóvenes no se esfuerzan. Yo a su edad ya vivía con mi madre.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Yo alquilo el rellano, colega. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Si se alquila un balcón, el vecino se apunta al negocio con el rellano.",
+      "risa": false,
+      "v": "Yo alquilo el rellano, colega. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Hay cola en el portal! Doce personas por la terraza. Una trae nómina.",
+      "giro": true,
+      "por_que_hace_gracia": "Lo absurdo no es el anuncio de Rosa: es que hay gente con trabajo que lo necesita.",
+      "risa": true,
+      "v": "¡Hay cola en el portal! Doce personas por la terraza. Una trae nómina.",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Pues a quinientos. Y el que gane me riega las plantas.",
+      "set": "terraza",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Al ver la cola, Rosa sube el precio y añade tareas al inquilino.",
+      "risa": false,
+      "v": "Pues a quinientos. Y el que gane me riega las plantas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Es el mercado! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe lo explica todo con una frase que ha oído y no sabe qué significa.",
+      "risa": false,
+      "v": "¡Es el mercado! ¡Que lo resuelva el Neo!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: una habitación media cuesta cuatrocientos treinta euros. La terraza de Rosa, quinientos. Sin techo, sin puerta, sin vergüenza.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Sin techo: 500 €",
+      "por_que_hace_gracia": "Neo enumera lo que le falta a la terraza y lo tercero que falta es de Rosa.",
+      "risa": true,
+      "v": "Dato: una habitación media cuesta cuatrocientos treinta euros. La terraza de Rosa, quinientos. Sin techo, sin puerta, sin vergüenza."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Si hay cola para un balcón, falla algo.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "v": "Si hay cola para un balcón, falla algo.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si el alquiler sube cada año y el sueldo no, ¿en qué año pago por entrar a mi casa?",
+      "t": "Si el alquiler sube cada año y el sueldo no, ¿en qué año pago por entrar a mi casa?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_fuente": "sesion_claude_v8",
+  "_generado": "2026-12-04T14:30:00Z"
+}

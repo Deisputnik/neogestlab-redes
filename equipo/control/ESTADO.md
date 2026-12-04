@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 18:34 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 18:36 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -5.2 | R4 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -5.3 | R4 |
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.9 | ninguna |
 | rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.9 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 22.5 | ninguna |
@@ -17,12 +17,13 @@
 | 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.9 | R7 |
 | 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.9 | R7 |
 | 569_jambo_baliza_v16_coche | espera_voz | Cuota | 48.1 | ESPERA |
+| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 49.9 | R7 |
+| 570_jambo_whatsapp_comunidad_trastos | sin_nota | Calidad | 68.9 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-04T18:36:15Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-04T16:05:29Z · R6 · montar_episodio.py · montado
 - 2026-12-04T16:05:29Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-04T16:05:29Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-04T16:05:29Z · R11 · lanzar render_recortes.yml · lanzado
@@ -32,6 +33,7 @@
 - 2026-12-04T17:49:48Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-04T18:26:39Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-04T18:31:24Z · R9 · expirar cola/rec552_golpe6_factura_agua_cisterna · borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h
+- 2026-12-04T18:36:15Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-03T21:09:16Z · rec550_golpe5_deberes_mates_ia · rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h
@@ -52,8 +54,8 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 32 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 0, clave 2: 12 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: apagado (hasta 2027-01-04) · saldo estimado 19906 de 39756 créditos (partida+repo; el real lo da la API) · 9.23 días al ciclo siguiente · caben ≈ 28 capítulos enteros (≈ 3.1 al día)
-- Episodios en cola con voz pendiente: 9 (38.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: apagado (hasta 2027-01-04) · saldo estimado 19906 de 39756 créditos (partida+repo; el real lo da la API) · 9.22 días al ciclo siguiente · caben ≈ 28 capítulos enteros (≈ 3.1 al día)
+- Episodios en cola con voz pendiente: 10 (42.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - 560_jambo_paquete_firmado_portal · gemini: faltan 7 de 8 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T14:35:47+00:00

@@ -1,24 +1,25 @@
 {
- "hora_utc": "2026-12-04 18:34 UTC",
+ "hora_utc": "2026-12-04 18:36 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 19 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 7 min (mínimo 20))",
-  "R11: ya hay 7 recortes en cola (objetivo 4)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-04T16:05:29Z",
+   "hora": "2026-12-04T18:36:15Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "570_jambo_whatsapp_comunidad_trastos"
+    "571_jambo_terraza_en_alquiler"
    ],
    "resultado": "montado"
-  },
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 5 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))",
+  "R11: ya hay 7 recortes en cola (objetivo 4)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-04T16:05:29Z",
    "regla": "R1",
@@ -111,6 +112,15 @@
     "rec552_golpe6_factura_agua_cisterna"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h"
+  },
+  {
+   "hora": "2026-12-04T18:36:15Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "571_jambo_terraza_en_alquiler"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -121,7 +131,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.2,
+   "horas_para_salir": -5.3,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -232,16 +242,35 @@
    "horas_para_salir": 48.1,
    "motivo": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "571_jambo_terraza_en_alquiler",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 49.9,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "570_jambo_whatsapp_comunidad_trastos",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 68.9,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 15,
   "por_tipo": {
    "espera_voz": 5,
    "rechazada": 4,
-   "sin_render": 4
+   "sin_nota": 1,
+   "sin_render": 5
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -283,12 +312,14 @@
  ],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 3
+  "aprobadas": 5
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 19,
-  "montadas": []
+  "guiones_pendientes": 18,
+  "montadas": [
+   "571_jambo_terraza_en_alquiler"
+  ]
  },
  "expiradas": [
   {
@@ -549,8 +580,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 9,
-   "peticiones_pendientes": 38.0,
+   "episodios_con_voz_pendiente": 10,
+   "peticiones_pendientes": 42.0,
    "fuera_de_capacidad": []
   }
  },
