@@ -1,0 +1,45 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Gestión Integral 7D",
+  "app_slug": "gestion-integral-7d",
+  "publico": "Autónomos y pymes de cualquier sector",
+  "motor": "hyperframes",
+  "portada_ms": 0,
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.gestion-integral-7d (hechos_verificados y prohibido_afirmar), leído el 4/12/2026. Función usada: «Presupuesto → pedido → albarán numerado (descuenta stock) → factura con IVA por línea».",
+    "publicados/701_gestion_integral_7d_corto_reel (publicada 15/11/2026): «lo conviertes en pedido con un clic… emites la factura con las mismas líneas»: respalda «lo escribes una vez».",
+    "Orden del dueño 4/12/2026: «crea vídeos, demos… que impacte, retención en el segundo cero… no perder los créditos de eleven». Gancho según equipo/manual_humor.md §1-§2 (primera frase ≤ 8 palabras, concreta, sin saludar ni vender)."
+  ],
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Prueba gratuita de Gestión Integral 7D (sin tarjeta, sin datos bancarios y sin compromiso)",
+    "paso_embudo": "alcance → visita al perfil → solicitud de prueba gratuita (/solicitar)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 422,
+  "_datos_demo": "Sin capturas de la app: texto animado sobre el fondo de marca (degradado de build.mjs) con la firma «By Neogest Lab». No se muestra ningún dato de cliente, real ni ficticio.",
+  "texto": "Domingo por la noche. Tú, haciendo facturas.\nMándaselo a ese autónomo que copia el presupuesto en el pedido, el pedido en el albarán y el albarán en la factura.\n¿Cuántas veces escribes lo mismo hasta llegar a la factura? Dilo con un número.\nEn Gestión Integral 7D lo escribes una vez: el presupuesto pasa a pedido, el pedido a albarán numerado y el albarán a factura, con el IVA por línea.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nVoz generada por IA.\n#autonomos #pymes #facturacion #presupuestos #NeogestLab",
+  "cuando": "2026-12-07T13:40:00+01:00",
+  "gancho": "Domingo por la noche. Tú, haciendo facturas.",
+  "titulo_fijo": "Domingo por la noche. Tú, haciendo facturas.",
+  "formato": "Promo de app con gancho de dolor (orden del dueño 4/12/2026): dolor (escribir lo mismo cuatro veces) → una función (presupuesto → pedido → albarán → factura) → cierre de prueba gratuita. Texto animado sobre el fondo de marca, sin captura de la app.",
+  "comentario_fijado": "¿Cuántas veces escribes lo mismo hasta llegar a la factura? Dilo con un número.",
+  "youtube": {
+    "titulo": "Autónomo: domingo noche y facturas 🧾 #Shorts",
+    "descripcion": "Gestión Integral 7D: el presupuesto pasa a pedido, el pedido a albarán numerado y el albarán a factura, con el IVA por línea. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#autonomos",
+      "#pymes",
+      "#facturacion"
+    ]
+  },
+  "facebook": {
+    "texto": "Domingo por la noche. Tú, haciendo facturas.\nCompártelo con ese autónomo que escribe lo mismo cuatro veces 😂\n¿Cuántas veces escribes lo mismo hasta llegar a la factura? Dilo con un número.\nVoz generada por IA.\n#autonomos #pymes #facturacion"
+  }
+}

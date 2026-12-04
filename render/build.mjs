@@ -29,7 +29,8 @@ spec.scenes.forEach((sc, i) => {
   (sc.texts || []).forEach((tx, k) => {
     const y = Math.round((tx.y ?? 0.4) * H), tid = `${id}t${k}`, st = t + (tx.start || 0);
     inner += `<div id="${tid}" class="clip tx ${tx.style||'subtitle'}" data-start="${st}" data-duration="${Math.max(0.5, d - (tx.start||0))}" data-track-index="${n++}" style="top:${y}px">${fmt(tx.text)}</div>`;
-    js += `tl.fromTo("#${tid}",{opacity:0,y:30},{opacity:1,y:0,duration:0.25,ease:"power3.out"},${st});`;
+    // 04/12/2026 (orden del dueño: retención en el segundo cero): el texto que arranca en t=0 ya está en pantalla en el fotograma 0, sin fundido de entrada.
+    if (st > 0) js += `tl.fromTo("#${tid}",{opacity:0,y:30},{opacity:1,y:0,duration:0.25,ease:"power3.out"},${st});`;
   });
   (sc.overlays || []).forEach((ov, k) => {
     const oid = `${id}o${k}`;

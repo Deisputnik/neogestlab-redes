@@ -1,0 +1,129 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.5,
+      "texts": [
+        {
+          "text": "Domingo por la noche. Tú, *haciendo facturas*.",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Domingo por la noche. Tú, haciendo facturas."
+      }
+    },
+    {
+      "duration": 5,
+      "texts": [
+        {
+          "text": "Presupuesto: escrito",
+          "style": "subtitle",
+          "y": 0.3
+        },
+        {
+          "text": "Pedido: escrito otra vez",
+          "style": "subtitle",
+          "y": 0.4,
+          "start": 1.8
+        },
+        {
+          "text": "Albarán: escrito otra vez",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 3.2
+        },
+        {
+          "text": "Factura: *por cuarta vez*",
+          "style": "subtitle",
+          "y": 0.62,
+          "start": 4.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "El presupuesto ya lo escribiste. El pedido, también. El albarán, también. Y ahora toca copiarlo todo por cuarta vez."
+      }
+    },
+    {
+      "duration": 7,
+      "texts": [
+        {
+          "text": "Gestión Integral 7D",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Lo escribes *una vez*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Presupuesto → pedido → albarán numerado → *factura*",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 2.2
+        },
+        {
+          "text": "Con el *IVA por línea*",
+          "style": "subtitle",
+          "y": 0.66,
+          "start": 6.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "En Gestión Integral Siete D lo escribes una vez: el presupuesto pasa a pedido, el pedido a albarán numerado y el albarán a factura, con el IVA por línea."
+      }
+    },
+    {
+      "duration": 2,
+      "texts": [
+        {
+          "text": "Y el domingo vuelve a ser *domingo*",
+          "style": "hook",
+          "y": 0.36
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y el domingo vuelve a ser domingo."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Gestión Integral 7D",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Pide tu *prueba gratuita*: sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.42,
+          "start": 0.2
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.68,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso."
+      }
+    }
+  ]
+}

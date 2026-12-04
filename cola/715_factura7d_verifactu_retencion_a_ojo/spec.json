@@ -1,0 +1,123 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.5,
+      "texts": [
+        {
+          "text": "La factura, bien. La retención, *a ojo*.",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "La factura, bien. La retención, a ojo."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Calculadora del móvil",
+          "style": "subtitle",
+          "y": 0.38
+        },
+        {
+          "text": "y *un poco de fe*",
+          "style": "hook",
+          "y": 0.48,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con la calculadora del móvil y un poco de fe."
+      }
+    },
+    {
+      "duration": 6,
+      "texts": [
+        {
+          "text": "Factura7D Verifactu",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Escribes el *importe*",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "Eliges la *retención de IRPF*",
+          "style": "subtitle",
+          "y": 0.42,
+          "start": 2.0
+        },
+        {
+          "text": "El *total a pagar* sale solo",
+          "style": "hook",
+          "y": 0.54,
+          "start": 4.0
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "En Factura Siete D escribes el importe, eliges la retención de IRPF y el total a pagar sale solo."
+      }
+    },
+    {
+      "duration": 7,
+      "texts": [
+        {
+          "text": "Cada factura, con su *QR tributario* y la leyenda *Verifactu*",
+          "style": "subtitle",
+          "y": 0.34
+        },
+        {
+          "text": "Con un toque: *encadenada a la anterior*",
+          "style": "subtitle",
+          "y": 0.54,
+          "start": 4.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Cada factura sale con su código QR tributario y la leyenda Verifactu, y con un toque compruebas que va encadenada a la anterior."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Factura7D Verifactu",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "*Pruébala gratis*: 2 facturas al mes, sin permanencia",
+          "style": "subtitle",
+          "y": 0.44,
+          "start": 0.2
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.66,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pruébala gratis: dos facturas al mes, sin permanencia. Enlace en el perfil."
+      }
+    }
+  ]
+}

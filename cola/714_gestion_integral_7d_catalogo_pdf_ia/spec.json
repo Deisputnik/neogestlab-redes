@@ -1,0 +1,123 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.5,
+      "texts": [
+        {
+          "text": "El catálogo nuevo llegó en PDF. *Otra vez.*",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "El catálogo nuevo llegó en PDF. Otra vez."
+      }
+    },
+    {
+      "duration": 4.5,
+      "texts": [
+        {
+          "text": "Productos y precios, *a mano*",
+          "style": "subtitle",
+          "y": 0.36
+        },
+        {
+          "text": "Uno a uno",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 2.2
+        },
+        {
+          "text": "Como un *monje copista*",
+          "style": "hook",
+          "y": 0.56,
+          "start": 3.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y tú, copiando productos y precios a mano, uno a uno, como un monje copista."
+      }
+    },
+    {
+      "duration": 7,
+      "texts": [
+        {
+          "text": "Gestión Integral 7D",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Importa el catálogo desde *Excel, CSV, PDF o una imagen*",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "La *IA* extrae los datos",
+          "style": "hook",
+          "y": 0.52,
+          "start": 4.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Gestión Integral Siete D importa tu catálogo desde Excel, CSV, PDF o una imagen, y la inteligencia artificial extrae los datos por ti."
+      }
+    },
+    {
+      "duration": 3.5,
+      "texts": [
+        {
+          "text": "Con el catálogo dentro:",
+          "style": "subtitle",
+          "y": 0.36
+        },
+        {
+          "text": "el *presupuesto*, en la misma visita",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y con el catálogo dentro, haces el presupuesto en la misma visita."
+      }
+    },
+    {
+      "duration": 3,
+      "texts": [
+        {
+          "text": "Gestión Integral 7D",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Pide tu *prueba gratuita*: sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.42,
+          "start": 0.2
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.68,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso."
+      }
+    }
+  ]
+}
