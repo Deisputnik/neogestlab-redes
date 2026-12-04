@@ -33,10 +33,10 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "Lo vi en un vídeo: el frío conserva. Mira los pingüinos, ni una arruga.",
-      "por_que_hace_gracia": "Felipe defiende pasar frío con una prueba científica absurda: los pingüinos no tienen arrugas.",
+      "t": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.",
+      "por_que_hace_gracia": "Felipe vende pasar frío por no poder pagar como si fuera un secreto de salud.",
       "risa": false,
-      "v": "Lo vi en un vídeo: el frío conserva. Mira los pingüinos, ni una arruga.",
+      "v": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.",
       "p": [
         "felipe"
       ]
@@ -85,15 +85,15 @@
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "t": "Ese radiador es de empresa. Vosotros sois gastos; yo soy la inversión.",
+      "t": "No me consta ningún radiador. Y si existe, es una herencia recibida.",
       "set": "salon3d",
       "p": [
         "rosa",
         "sindy"
       ],
-      "por_que_hace_gracia": "Rosa justifica su privilegio hablando de su familia como de una hoja de cuentas.",
+      "por_que_hace_gracia": "Pillada con el radiador, Rosa responde igual que un cargo en rueda de prensa: ni lo sabe ni es culpa suya.",
       "risa": false,
-      "v": "Ese radiador es de empresa. Vosotros sois gastos; yo soy la inversión."
+      "v": "No me consta ningún radiador. Y si existe, es una herencia recibida."
     },
     {
       "e": "gag",
@@ -176,19 +176,19 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en un vídeo"
+    "rosa": "No me consta"
   },
   "gancho_favorito": "¿Eres más de Rosa que manda o de Concha que debe?",
   "golpes_humor_negro": [
     {
+      "escena": 2,
+      "frase": "Por eso los pobres duramos tanto.",
+      "por_que_incomoda": "Pasar frío en casa por no poder pagar la calefacción se cuenta como si fuera una ventaja."
+    },
+    {
       "escena": 4,
       "frase": "Abro la nevera pa calentarme.",
       "por_que_incomoda": "En esa casa hace más frío fuera de la nevera que dentro."
-    },
-    {
-      "escena": 6,
-      "frase": "Vosotros sois gastos; yo soy la inversión.",
-      "por_que_incomoda": "Trata a su propia familia como un gasto que se puede recortar."
     }
   ],
   "siembra": {
