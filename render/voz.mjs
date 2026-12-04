@@ -1,6 +1,6 @@
 // Voz por escena. Uso: node voz.mjs spec.json voces_dir
-// ElevenLabs (voiceId del spec; promos y datos = Martin Osborne). Presupuesto: tope de promos del mes (6.500, render/eleven_gasto.mjs) menos lo gastado,
-// y nunca por encima del saldo real. Regla del dueño: la voz NO cambia de motor. Sin clave, sin saldo o con error de ElevenLabs la pieza ESPERA:
+// ElevenLabs (voiceId del spec; promos y datos = Martin Osborne). Presupuesto (04/12/2026): lo que queda del CICLO de facturación menos lo que Neo necesitará hasta la
+// renovación (render/eleven_gasto.mjs; sin tope fijo de promos) y nunca por encima del saldo real. Regla del dueño: la voz NO cambia de motor. Sin clave, sin saldo o con error de ElevenLabs la pieza ESPERA:
 // se sale con «ESPERA_VOZ: <motivo>» y orquestar.mjs la marca con _espera_voz (sin edge-tts). Las frases ya pagadas se reutilizan por hash (voz+texto).
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
 import { disponible, sumar } from './eleven_gasto.mjs';
@@ -18,7 +18,7 @@ if (nuevos.length && process.env.ELEVEN_SOLO_CACHE === '1') espera(`re-render so
 if (nuevos.length) {
   if (!key) espera('sin ELEVENLABS_API_KEY');
   const d = await disponible('promos', key);
-  if (chars > d.disponible) espera(`presupuesto de ElevenLabs agotado (promos: faltan ${chars}, quedan ${d.disponible}; gastado ${d.gastado}/${d.tope} este mes)`);
+  if (chars > d.disponible) espera(`presupuesto de ElevenLabs agotado (promos: faltan ${chars}, quedan ${d.disponible}; saldo del ciclo ${d.restante} de ${d.tope}, reserva para Neo ${d.reserva}, fuente ${d.fuente})`);
 }
 for (const [i, sc] of spec.scenes.entries()) {
   const v = sc.voice; if (!v?.text) continue;

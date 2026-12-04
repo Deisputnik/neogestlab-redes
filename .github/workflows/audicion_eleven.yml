@@ -1,0 +1,65 @@
+name: Audición de voces ElevenLabs (respaldo de personajes)
+
+# 04/12/2026 (orden del dueño: gastar el saldo del ciclo de ElevenLabs hasta el día 14 sin comprar nada). SOLO AUDICIÓN, manual: no activa el respaldo en los
+# episodios y no publica nada. Genera 3 candidatas por personaje (rosa, felipe, sindy, jambo) con la misma réplica de prueba, sube los 12 mp3 a la release
+# «audicion-eleven», escribe la tabla en equipo/control/audicion_eleven.md y apunta el gasto (≈1.000 créditos, tope duro 1.500) en eleven_gasto.json.
+# Secreto: ELEVENLABS_API_KEY. Detalle y diseño del respaldo: equipo/control/audicion_eleven.md.
+on:
+  workflow_dispatch:
+
+permissions: { contents: write }
+concurrency: { group: audicion-eleven, cancel-in-progress: false }
+
+jobs:
+  audicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: "${{ github.token }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Saldo del ciclo (API de ElevenLabs)
+        run: |
+          [ -n "$ELEVENLABS_API_KEY" ] || { echo "::error::Falta el secreto ELEVENLABS_API_KEY"; exit 1; }
+          node render/eleven_gasto.mjs estado | tee /tmp/estado.json
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json; e = json.load(open('/tmp/estado.json'))
+          print(f"Saldo del ciclo {e['ciclo']}: **{e['restante']}** créditos (fuente: {e['fuente']}; API: {e['saldo']}; error API: {e['error_api']}); días hasta la renovación: {e['dias_restantes']}")
+          PY
+      - name: Elegir voces y generar las 12 muestras
+        run: python3 herramientas/audicion_eleven.py /tmp/audicion
+      - name: Subir los mp3 a la release «audicion-eleven»
+        run: |
+          gh release view audicion-eleven >/dev/null 2>&1 || gh release create audicion-eleven -t "audicion-eleven" -n "Audición de voces de ElevenLabs (respaldo de personajes, 04/12/2026). No se publica en redes."
+          # una audición nueva sustituye a la anterior: se borran los mp3 viejos
+          for a in $(gh release view audicion-eleven --json assets --jq '.assets[].name'); do gh release delete-asset audicion-eleven "$a" -y; done
+          gh release upload audicion-eleven /tmp/audicion/*.mp3 /tmp/audicion/audicion.json --clobber
+      - name: Escribir la tabla y comprobar los enlaces
+        run: |
+          python3 herramientas/audicion_eleven_md.py /tmp/audicion/audicion.json "${GITHUB_REPOSITORY}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Guardar tabla y contador en main
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "audicion-eleven"; git config user.email "actions@users.noreply.github.com"
+          cp equipo/control/audicion_eleven.md /tmp/audicion_eleven.md; cp equipo/control/eleven_gasto.json /tmp/eleven_gasto.json
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main || { sleep $((5 * i)); continue; }
+            git reset -q --hard origin/main
+            cp /tmp/audicion_eleven.md equipo/control/audicion_eleven.md
+            python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, 'herramientas')
+          import aplicar_claves_render as A
+          nuevo = json.load(open('/tmp/eleven_gasto.json')); actual = json.load(open('equipo/control/eleven_gasto.json'))
+          json.dump(A.mezclar_contador(actual, nuevo), open('equipo/control/eleven_gasto.json', 'w'), indent=1); open('equipo/control/eleven_gasto.json', 'a').write('\n')
+          PY
+            git add equipo/control/audicion_eleven.md equipo/control/eleven_gasto.json
+            if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+            git commit -qm "Audición de voces de ElevenLabs: tabla y gasto [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((5 * i))
+          done
+          echo "::error::No se pudo actualizar main con la tabla y el contador"; exit 1
