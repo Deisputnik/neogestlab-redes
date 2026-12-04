@@ -2,14 +2,10 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Bloqueo 11 (isotipo obligatorio): en los fotogramas de cierre (t=32.33s y t=33.28s) solo aparece el texto 'By Neogest Lab' sin el isotipo 'N' de circuitos del kit 2026. Tampoco aparece el isotipo en el resto de fotogramas inspeccionados (solo texto 'By Neogest Lab' en la esquina). El estándar exige que el cierre lleve el isotipo nuevo, no solo el texto; el mismo motivo ya rechazó la pieza 709_patinete_al_dia_tutorial, así que se aplica con coherencia.",
-    "La tarjeta final (tipo texto plano con degradado) no es la plantilla de cierre vigente con el logo 2026 completo ni lleva el isotipo: solo 'Patinete al Día', 'Gratis · no pide cuenta' y 'Enlace en el perfil'."
+    "Bloqueo 11 (isotipo obligatorio) persiste: en todos los fotogramas inspeccionados (t=0.3, 8.4, 16.8, 25.2, 29.6, 32.4, 33.35s), incluida la tarjeta de cierre, solo aparece el texto 'By Neogest Lab' en la esquina inferior derecha, sin el isotipo 'N' de circuitos del kit 2026. La tarjeta de cierre (t≈30.5-33.6s) sigue siendo texto plano con degradado ('Patinete al Día' / 'Gratis · no pide cuenta' / 'Enlace en el perfil') sin el logo 2026 ni el isotipo, igual que en la revisión anterior de esta misma pieza (nota 82) y que en 709_patinete_al_dia_tutorial. El 'como_arreglarlo' del calidad.json previo no se ha aplicado en este render."
   ],
-  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o junto al rótulo NEOGESTLAB) en la esquina superior de todos los planos y, sobre todo, en la tarjeta de cierre (t≈30-33.5s), que ahora mismo solo lleva texto 'By Neogest Lab' sin el isotipo. Usar el kit de equipo/perfil_kit/logo_neogest_lab_oficial.png como referencia y regenerar esa escena final del guion.json con el watermark/isotipo visible; no hace falta rehacer la voz ni el resto del vídeo.",
-  "fecha": "2026-12-04T14:38:40Z",
+  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 'N' de circuitos (equipo/perfil_kit/logo_neogest_lab_oficial.png) en la esquina de marca de todos los planos y, sobre todo, sustituir/editar la tarjeta final (escena de 3s, t≈30.5-33.6s) para que incluya el isotipo junto a (o en vez de) solo el texto 'By Neogest Lab'. No hace falta rehacer la voz (ya en ElevenLabs, 33.6s totales correctos) ni el resto de escenas: basta con regenerar/editar la escena de cierre del guion.json añadiendo el watermark/isotipo y, si se quiere, mantener 'Patinete al Día', 'Gratis · no pide cuenta' y 'Enlace en el perfil' como están.",
+  "fecha": "2026-12-04T16:22:15Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-04T16:05:02+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-04T16:05:02+00:00"
+  "render": "2026-12-04T16:05:02+00:00"
 }
