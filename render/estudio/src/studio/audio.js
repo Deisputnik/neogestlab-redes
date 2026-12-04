@@ -1,7 +1,7 @@
 // Audio de Neogest Studio: música original generada, efectos y mezcla final con ducking.
 import { timeline, totalDuration, TRANSITION } from "./engine";
 import { SFX, musicUrl } from "./library";
-import { risaSilenciada } from "./animacion.js";
+import { risaSilenciada, planRisa } from "./animacion.js";
 
 export const SR = 48000;
 const bufferCache = new Map();
@@ -223,6 +223,16 @@ function schedulePop(ctx, dest, t) {
 }
 
 // ---------- mezcla final ----------
+// Nivel eficaz de un tramo de audio contando solo lo que suena (sin los silencios): sirve para colocar la risa por debajo de la voz.
+function rmsActivo(buf, a = 0, b = Infinity) {
+  const d = buf.getChannelData(0), i0 = Math.max(0, Math.floor(a * buf.sampleRate)), i1 = Math.min(d.length, Math.floor(b * buf.sampleRate));
+  let s = 0, n = 0;
+  for (let i = i0; i < i1; i += 3) { const x = d[i]; if (x > 0.004 || x < -0.004) { s += x * x; n++; } }
+  return n ? Math.sqrt(s / n) : 0;
+}
+// Calibración medida en el máster (04/12/2026): la cadena de voz (compresor con ganancia de compensación + presencia) sube la voz frente al bus de efectos.
+const CAL_RISA = 1;
+
 export async function mixProject(spec, { onStatus } = {}) {
   const tl = timeline(spec);
   const total = totalDuration(spec);
@@ -251,7 +261,7 @@ export async function mixProject(spec, { onStatus } = {}) {
     src.connect(g).connect(voiceBus);
     const at = item.start + (v.offset ?? 0.25);
     src.start(at);
-    voiceSpans.push([at, at + buf.duration]);
+    voiceSpans.push([at, at + buf.duration, rmsActivo(buf) * (v.volume ?? 1)]);
   }
   // audio propio de los vídeos de fondo (clips de Flow/Veo traen sonido ambiente y efectos)
   for (const item of tl) {
@@ -314,6 +324,40 @@ export async function mixProject(spec, { onStatus } = {}) {
     // 30/11/2026: si algún golpe del guion trae el campo `risa` (scene.risa), las risas solo suenan en los que lo tienen a true.
     // Si ninguna escena trae el campo, se mantiene el comportamiento anterior (episodios ya escritos).
     const sinRisa = (item) => risaSilenciada(spec, item.scene);
+    // 04/12/2026 (orden del dueño: «más risas reales y no impostadas»): cada risa es una toma distinta (planRisa, animacion.js), con
+    // intensidad según el golpe, entrada 150-300 ms tras la última palabra, cola fundida y agachada bajo la voz siguiente.
+    let tomaPrev = -1;
+    const risa = async (item, i, atPedido, volPedido = 1) => {
+      try {
+        const buf = await decodeUrl(SFX.risas[0]);
+        const dentro = voiceSpans.filter(([a]) => a >= item.start - 0.01 && a < item.start + item.dur);
+        const finVoz = dentro.length ? Math.max(...dentro.map(([, b]) => b)) : atPedido - 0.2;
+        const niveles = (dentro.length ? dentro : voiceSpans).map((v) => v[2]).filter((x) => x > 0).sort((x, y) => x - y);
+        const vozRms = niveles.length ? niveles[Math.floor(niveles.length / 2)] : 0;
+        const sigVoz = Math.min(Infinity, ...voiceSpans.filter(([a]) => a > finVoz + 0.05).map(([a]) => a));
+        const tipo = item.scene.golpe || (item.scene.shot === "primerplano" && item.scene.transition === "flash" ? "remate" : "golpe");
+        const p = planRisa({ semilla: `${spec.id || spec.title || spec.name || ""}#${i}`, tipo, finVoz, sigVoz, durBuf: buf.duration, prev: tomaPrev, total });
+        tomaPrev = p.toma;
+        const env = ctx.createGain();
+        env.gain.setValueAtTime(0.0001, 0);
+        for (const [t, n] of p.env) env.gain.linearRampToValueAtTime(Math.max(0.0001, n), Math.max(0, t));
+        const hp = ctx.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 140;          // sin retumbe: suena a sala, no a lata
+        const lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = tipo === "remate" ? 9000 : 6500; // el público está detrás, no en el micro
+        env.connect(hp).connect(lp).connect(sfxBus);
+        for (const c of p.capas) {
+          const s = ctx.createBufferSource(); s.buffer = buf; s.playbackRate.value = c.rate;
+          // volumen: p.db por debajo de la voz medida de la escena (si no hay voz medible, la ganancia fija de respaldo)
+          const risaRms = rmsActivo(buf, c.offset, c.offset + (p.fin - p.at) * c.rate);
+          const medida = vozRms > 0 && risaRms > 0 ? CAL_RISA * vozRms * Math.pow(10, p.db / 20) / risaRms / (sfxBus.gain.value || 0.6) : p.g;
+          const g = ctx.createGain(); g.gain.value = Math.min(0.7, Math.max(0.02, medida)) * (c.g / p.g) * volPedido;
+          const pan = ctx.createStereoPanner(); pan.pan.value = c.pan;
+          s.connect(g).connect(pan).connect(env);
+          s.start(Math.max(0, p.at + c.retraso), c.offset);
+          s.stop(p.fin + 0.05);
+        }
+        return true;
+      } catch { return false; }
+    };
     for (const [i, item] of tl.entries()) {
       let risaSonada = false;
       if (item.scene.kind === "intro") { await sample("riser", item.start, 0.45, 1); await sample("impacto", item.start + 0.45, 0.55, 0); }
@@ -331,10 +375,11 @@ export async function mixProject(spec, { onStatus } = {}) {
         const at = item.start + Number(tx.start || 0);
         if (tx.sfx === "risas" && (sinRisa(item) || risaSonada)) continue; // una sola risa por escena (texto y scene.sfx a la vez sonaban dobles)
         if (tx.sfx === "risas") risaSonada = true;
+        if (tx.sfx === "risas") { if (!(await risa(item, i, at))) await sample("risas", at, 0.5); continue; }
         if (typeof tx.sfx === "string") await sample(tx.sfx, at, 0.8);
         else if ((tx.anim || "pop") === "pop" && tx.sfx !== false) { if (!(await sample("pop", at, 0.5, i))) schedulePop(ctx, sfxBus, at); }
       }
-      for (const e of item.scene.sfx || []) if (!(e.type === "risas" && (sinRisa(item) || risaSonada))) { if (e.type === "risas") risaSonada = true; await sample(e.type, item.start + Number(e.at || 0), e.volume ?? 0.8, e.variant || 0); }
+      for (const e of item.scene.sfx || []) if (!(e.type === "risas" && (sinRisa(item) || risaSonada))) { if (e.type === "risas") { risaSonada = true; if (await risa(item, i, item.start + Number(e.at || 0), Math.min(1, (e.volume ?? 0.8) / 0.8))) continue; } await sample(e.type, item.start + Number(e.at || 0), e.volume ?? 0.8, e.variant || 0); }
     }
   }
   onStatus?.("Mezclando…");
