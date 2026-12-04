@@ -2,11 +2,11 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Bloqueo 11 (isotipo obligatorio): en ningún fotograma inspeccionado (t=0.3s, 6.83s, 13.67s, 20.5s, y los de cierre t=23.33s, 26.13s, 27.08s) aparece el isotipo «N» de circuitos del kit 2026, ni como insignia pequeña arriba a la derecha en los planos del cuerpo ni como tarjeta de cierre. Solo hay texto plano «By Neogest Lab» en la esquina inferior derecha, sin el logo gráfico. Comparado con la referencia oficial (logo_neogest_lab_oficial.png), la pieza no lleva ni el isotipo solo ni el conjunto completo (N + rótulo + lema): no cumple ninguna de las dos formas válidas.",
-    "Mismo motivo de rechazo ya registrado en la pieza 709 (lecciones_calidad.md): falta el isotipo en todos los fotogramas, incluidos los de cierre."
+    "Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados -ni en el cuerpo del vídeo ni en la tarjeta de cierre (t=23.3s, 26.1s, 27.08s)- aparece el isotipo 'N' de circuitos del kit 2026, ni como insignia pequeña en los planos ni como parte de la tarjeta final. Solo se ve el texto 'By Neogest Lab' en letra pequeña abajo a la derecha, sin ningún elemento gráfico de marca. El estándar exige el logo 2026 completo (recuadro con la N de circuitos + rótulo + lema) o al menos el isotipo solo, y la tarjeta de cierre vigente lleva 'By Neogest Lab' Y 'Enlace en el perfil' JUNTO al logo 2026, no en su lugar. Esta pieza repite exactamente el mismo fallo que la 709 (ya registrado en lecciones_calidad.md).",
+    "El resto de la pieza (técnica, gancho, estructura ANTES/DESPUÉS, texto del post, voz ElevenLabs) cumple el estándar v8/v9, pero el bloqueo de marca impide la aprobación."
   ],
-  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o con el rótulo NEOGESTLAB + lema) como insignia pequeña arriba a la derecha en todos los planos y en la tarjeta de cierre final, usando el asset equipo/perfil_kit/logo_neogest_lab_oficial.png en el render (build.mjs / plantilla de marca). No hace falta tocar guion, voz ni texto del post: el resto de la pieza (gancho, estructura ANTES/DESPUÉS, función verificada, audio, texto del post) ya cumple el estándar.",
-  "fecha": "2026-12-04T17:09:53Z",
+  "como_arreglarlo": "CREADOR: añadir el isotipo 'N' de circuitos del kit 2026 (equipo/perfil_kit/logo_neogest_lab_oficial.png) como insignia pequeña arriba a la derecha durante todo el vídeo (o al menos en los planos con texto de marca) y, sobre todo, en la tarjeta final junto a 'By Neogest Lab' y 'Enlace en el perfil'. Revisar build.mjs/el estudio de render para que el degradado de marca no sustituya al isotipo gráfico. Volver a renderizar y reinspeccionar.",
+  "fecha": "2026-12-04T17:11:35Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-04T16:10:07+00:00"
 }

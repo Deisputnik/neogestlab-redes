@@ -1,13 +1,14 @@
 {
   "aprobado": false,
-  "nota": 70,
+  "nota": 72,
   "motivos": [
-    "La pieza no acaba en el remate de Neo ni en la enseñanza: el rango de recorte.escenas [3,6] son cuatro gags (Felipe, Sindy, Rosa, Felipe) y el vídeo corta directo a la tarjeta de marca justo después de que Felipe diga 'la broca entra en el tabique como mantequilla pura'. Incumple la regla explícita: 'el vídeo ACABA EN EL REMATE de Neo (o en la enseñanza), no en un continuará ni en un principio sin final'.",
-    "La pieza no se vale sola: quien no ha visto el episodio no entiende qué se está discutiendo (no se explica el conflicto del taladro ni quién tiene razón) y no hay ningún dato o golpe que cierre el chiste; se queda en mitad del lío sin resolución.",
-    "El propio post.json._nota_creador ya señala este mismo problema (golpe sacado de contexto) y dice que falta re-renderizar moviendo el rango de recorte.escenas para incluir contexto previo y, sobre todo, el remate; confirma que la pieza sigue pendiente de vídeo."
+    "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe, todas réplicas intermedias del episodio; el vídeo corta de golpe a la tarjeta de marca tras 'la broca entra en el tabique como mantequilla pura' (Felipe), sin resolución. Incumple el requisito (5): la pieza debe valerse sola y terminar en el remate.",
+    "El golpe de arranque está sacado de contexto: 'Con todo el respeto: no! Ese taladro suena brutal' responde a una pregunta/petición que no está en el recorte, por lo que quien no vio el episodio no entiende qué se está negando ni el lío (incumple (5), 'se vale sola').",
+    "El propio post.json trae una nota del Creador (_nota_creador) admitiendo el mismo defecto de contenido y diciendo explícitamente que hace falta mover recorte.escenas y volver a renderizar el mp4 con herramientas/recortes.py; el vídeo inspeccionado es el mismo render sin corregir.",
+    "Sin mecanismo de risa ni cierre reconocible dentro del propio recorte: lo que queda es una sucesión de quejas (Sindy insulta, Rosa se queja, Felipe presume) sin remate que deje a nadie en evidencia, por lo que tampoco engancha ni hace gracia de forma autónoma."
   ],
-  "como_arreglarlo": "CREADOR/edición de vídeo (no arreglable solo con texto): hay que volver a generar recorte.json y el mp4 con herramientas/recortes.py eligiendo un rango de escenas que SÍ incluya el remate de Neo (y la enseñanza si cabe) del episodio 564, siguiendo el orden gancho → golpe del giro → remate de Neo. El tramo actual (escenas 3-6, todas gags sin Neo) no cierra la pieza. Revisar también que la escena elegida como gancho tenga sentido con la que se use de golpe/giro para que el lío se entienda sin ver el episodio completo.",
-  "fecha": "2026-12-04T17:09:51Z",
+  "como_arreglarlo": "Esto NO se arregla con texto: hace falta volver a generar el recorte en vídeo. CREADOR/pipeline: ajustar recorte.json → recorte.escenas para que el tramo 'golpe' incluya la réplica que da contexto al 'no' de Felipe (la pregunta o petición previa de Rosa/Sindy que lo provoca) y, sobre todo, extender o cambiar el tramo final para que el recorte termine en la escena del remate de Neo (o en la enseñanza) y no en un golpe intermedio de Felipe. Después volver a ejecutar herramientas/recortes.py (ffmpeg) sobre el vídeo ya publicado del episodio 564 para regenerar rec564_golpe3_taladro_vecino_ruido_portal.mp4, y volver a pasar por control_audio y por esta revisión de calidad.",
+  "fecha": "2026-12-04T17:11:42Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-04T13:38:13+00:00"
 }

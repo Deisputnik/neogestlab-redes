@@ -1,9 +1,12 @@
 {
-  "aprobado": true,
-  "nota": 92,
-  "comentario": "Promo de Factura7D Verifactu correcta: 1080x1920, 26 s (dentro de 25-45 s), -15 LUFS / pico -0.96 dBFS, silencios máx. 0.53 s (bien por debajo del límite de 1.5 s de A1). Voz ElevenLabs (Martin Osborne) declarada en post.json y guion.json, cumple la orden del 23/11. Gancho \"La factura, bien. La retención, a ojo.\" es legible desde el fotograma 0, se oye en el primer segundo, contrasta dos situaciones y es concreto (≤8 palabras). Las dos funciones mostradas (importe+retención IRPF+total; QR tributario, leyenda Verifactu y verificación de encadenado) están respaldadas por la fuente citada (702_factura7d_verifactu_corto_reel, _comprobado 14/11/2026), no son afirmaciones nuevas sin verificar. El cierre \"Pruébala gratis: 2 facturas al mes, sin permanencia\" coincide con el cierre propio de Factura7D de la DIRECTIVA §3/§5. Sin datos de cliente reales ni ficticios en pantalla (fondo de marca animado, sin capturas). Isotipo \"By Neogest Lab\" visible en todos los fotogramas y coincide con el logo oficial 2026 de referencia; cierre sin URL, con \"Enlace en el perfil\". Texto del post con estructura correcta (situación, destinatario, pregunta de una palabra, cierre de prueba gratuita, aviso de voz IA, 5 hashtags en IG y 3 en FB/YT), sin embudos de \"comenta X\". No suena a anuncio ni a IA (sin muletillas prohibidas).",
-  "motivos": [],
-  "fecha": "2026-12-04T17:09:57Z",
+  "aprobado": false,
+  "nota": 70,
+  "motivos": [
+    "Bloqueo 11 (isotipo obligatorio): en ninguno de los fotogramas inspeccionados (t=0.3, 6.53, 13.07, 19.6, 22.13, 24.93, 25.88) aparece el isotipo 2026 «N» de circuitos, ni como insignia ni en la tarjeta de cierre. Solo se ve el texto «By Neogest Lab» en pequeño en la esquina inferior derecha, sin el isotipo gráfico que exige el estándar (comparado con la imagen de referencia del logo oficial). El cierre (t=22-26s) muestra el nombre de la app, el cierre de prueba gratuita y «Enlace en el perfil», pero no hay tarjeta con el logo/isotipo 2026.",
+    "El post es coherente con fuentes citadas (reutiliza hechos ya comprobados en el post 702) y el cierre de prueba gratuita es correcto; esto no se cuestiona."
+  ],
+  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o con el rótulo NEOGESTLAB) en la tarjeta final de 3s junto al texto «By Neogest Lab» y «Enlace en el perfil», usando el asset de equipo/perfil_kit/logo_neogest_lab_oficial.png o el isotipo solo. Revisar también que la insignia pequeña arriba a la derecha (si se usa en otras piezas) esté presente a lo largo del vídeo. Volver a renderizar con render.mjs --final incluyendo la marca y reenviar a control de calidad.",
+  "fecha": "2026-12-04T17:11:34Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-04T16:10:11+00:00"
 }
