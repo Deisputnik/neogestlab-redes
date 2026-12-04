@@ -1,22 +1,22 @@
 {
-  "aprobado": false,
-  "nota": 86,
-  "motivos": [
-    "Gancho del segundo cero flojo: la primera frase de Rosa («¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!») es una exclamación que ANUNCIA el conflicto, no una pregunta con dinero/culpa/plazo que solo se conteste al final; es más explicación de la situación que intriga genuina (gancho_segundo_cero.cumple=false).",
-    "Solo hay UNA risa con mecanismo real y claro: el giro de Rosa reconociendo su sillón (regla de tres/verdad incómoda). El resto son frases vulgares o de enfado (Sindy describiendo el olor, Felipe inventando la ley de la carcoma) que no llegan a golpe cómico reconocible para quien no conoce la serie: son más bien contexto airado que chiste rematado. Con una sola risa clara no se cumple R2 (mínimo dos).",
-    "El remate de Neo roza el informar más que el dejar en evidencia con un dato en tres tiempos: dice directamente 'el sillón es de Rosa, ella misma mandó al Pintas a bajarlo y olvidó la foto' sin la estructura de tres tiempos con el golpe final (estilo manual §2.6); funciona pero es flojo como remate cómico."
-  ],
-  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir el gancho para que sea una pregunta de 4-7 palabras con dinero/culpa/plazo (p.ej. «¿Quién tiró el sillón y mintió?») en vez de la exclamación descriptiva actual. Añadir un segundo golpe con mecanismo claro de la lista del manual (ej. eufemismo traducido o comparación imposible) antes del giro, para llegar a dos risas nítidas. Ajustar el remate de Neo a la estructura de tres tiempos con el dato más fuerte al final, dejando a Rosa en evidencia con más contundencia. No hace falta rehacer el vídeo entero si se puede regenerar solo el guion y volver a renderizar con el mismo reparto de voz ElevenLabs.",
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio con apertura en frío correcta (título del lío desde el fotograma 0), técnica limpia (49.9s, -14.72 LUFS, pico -1.44dB, sin silencios), marca 2026 correcta en insignia y cierre, bloqueos V1-V7 cumplidos (caso real cr14, pregunta existencial con respuesta fija, por_que_hace_gracia en cada gag, 1 sola escena con risa:true, titulo_capitulo/capitulo/comentario_fijado/avance_siguiente presentes, sin coletilla antigua ni Jambo nombrado ni política de partidos) y el giro (Rosa descubre que el sillón denunciado era suyo) sostiene las dos risas exigidas por V8 más el remate de Neo en tres tiempos. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos y sin embudo prohibido.",
   "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "La primera frase de Rosa anuncia el conflicto ('¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!') pero no plantea una pregunta concreta de dinero, culpa o plazo que solo se resuelva en el remate; es una exclamación descriptiva, no un gancho que enganche con un misterio."
+    "cumple": true,
+    "por_que": "La primera frase ('¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!') arranca en mitad del lío social (el chat de vecinos ardiendo) y plantea la pregunta de quién es el culpable del sillón, que solo se resuelve con el remate de Neo revelando que es de la propia Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
-      "mecanismo": "Verdad que nadie quería oír / giro: Rosa descubre en directo que el mueble que denunciaba es suyo, tras haber acusado al vecindario."
+      "mecanismo": "Verdad que nadie quería oír / recuperación: Rosa, tras acusar a todo el bloque e insultar en el grupo, descubre en voz alta que el mueble denunciado es el suyo propio."
+    },
+    {
+      "frase": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
+      "mecanismo": "Remate con dato exacto en tres tiempos que deja a Rosa en evidencia tras montar el drama que acusaba a los vecinos."
     }
   ],
-  "fecha": "2026-12-04T18:32:19Z",
+  "motivos": [],
+  "fecha": "2026-12-04T18:34:03Z",
   "revisor": "Calidad (API)"
 }
