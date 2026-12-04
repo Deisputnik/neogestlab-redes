@@ -347,7 +347,8 @@ export async function mixProject(spec, { onStatus } = {}) {
         for (const c of p.capas) {
           const s = ctx.createBufferSource(); s.buffer = buf; s.playbackRate.value = c.rate;
           // volumen: p.db por debajo de la voz medida de la escena (si no hay voz medible, la ganancia fija de respaldo)
-          const risaRms = rmsActivo(buf, c.offset, c.offset + (p.fin - p.at) * c.rate);
+          // se mide el arranque de la toma (0,7 s: lo que siempre se oye antes de que la voz siguiente la agache) para que todas las tomas entren igual de fuertes
+          const risaRms = rmsActivo(buf, c.offset, c.offset + 0.7 * c.rate);
           const medida = vozRms > 0 && risaRms > 0 ? CAL_RISA * vozRms * Math.pow(10, p.db / 20) / risaRms / (sfxBus.gain.value || 0.6) : p.g;
           const g = ctx.createGain(); g.gain.value = Math.min(0.7, Math.max(0.02, medida)) * (c.g / p.g) * volPedido;
           const pan = ctx.createStereoPanner(); pan.pan.value = c.pan;
