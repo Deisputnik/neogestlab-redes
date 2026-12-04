@@ -152,17 +152,28 @@ def coste_capitulo(ep, c=None):
     return sum(len(texto_tts(e["h"], e, cl)) for e in lineas(ep))
 
 
+def espera_gemini(post):
+    """True si la pieza espera cuota/voz de Gemini (marca `_espera_voz` que empieza por «gemini»)."""
+    return str(post.get("_espera_voz") or "").startswith("gemini")
+
+
 def decidir(post, ep, activa, *, voces_gemini=False, replicas_gemini=0, puede=None, c=None):
     """(reparto, motivo, fijar). `voces_gemini`: voces completas de Gemini ya hechas (caché o carpeta); `replicas_gemini`: réplicas aprobadas y guardadas;
     `puede(coste)`: ¿cabe el capítulo en el saldo real? `fijar`=True: se guarda en post.json y no cambia."""
     fijado = post.get("_reparto_voz")
+    # 04/12/2026 (noche, orden del dueño: «elimina el cuello de botella», los créditos del ciclo se gastan enteros antes del 14/12): un capítulo que ESPERA
+    # cuota de Gemini sin tener las voces de Gemini completas se rehace entero con ElevenLabs en cuanto el saldo cubre el capítulo entero. Las réplicas
+    # parciales de Gemini se descartan (son gratis; los créditos del ciclo caducan). Nunca se mezclan dos repartos dentro de un capítulo.
+    reconvertir = bool(activa and not voces_gemini and espera_gemini(post))
     if fijado == "eleven" and not activa:
         fijado = None   # interruptor apagado o fecha pasada y aún sin vídeo: se vuelve a decidir (Gemini)
+    if fijado == "gemini" and reconvertir:
+        fijado = None   # estaba en Gemini pero espera cuota: se reevalúa con el saldo de ElevenLabs
     if fijado in ("eleven", "gemini"):
         return fijado, post.get("_reparto_voz_motivo") or "ya decidido", False
     if voces_gemini:
         return "gemini", "voces de Gemini ya completas para este guion", True
-    if replicas_gemini > 0:
+    if replicas_gemini > 0 and not reconvertir:
         return "gemini", f"{replicas_gemini} réplicas de Gemini ya aprobadas y guardadas: se termina el capítulo con Gemini (nunca mezclado)", True
     if not activa:
         return "gemini", "reparto de ElevenLabs no activo", False
@@ -172,6 +183,8 @@ def decidir(post, ep, activa, *, voces_gemini=False, replicas_gemini=0, puede=No
     coste = coste_capitulo(ep, c)
     if puede is not None and not puede(coste):
         return "gemini", f"ElevenLabs sin saldo para el capítulo entero (≈ {coste} caracteres): respaldo Gemini", False
+    if reconvertir:
+        return "eleven", f"esperaba cuota de Gemini: pasa ENTERO a ElevenLabs para gastar el ciclo (≈ {coste} caracteres)", True
     return "eleven", f"reparto de ElevenLabs (capítulo entero, ≈ {coste} caracteres)", True
 
 
@@ -227,12 +240,13 @@ def previsto(piezas, ahora=None, activa=None, c=None, estado=None):
         post, eps = p["post"], p.get("eps")
         ep = (eps[0] if isinstance(eps, list) and eps else eps) if eps else None
         fij = post.get("_reparto_voz")
+        reconv = bool(activa and espera_gemini(post))   # espera cuota de Gemini: pasa entero a ElevenLabs si el saldo alcanza
         if fij == "eleven" and activa:
             out[p["pid"]] = "eleven"; continue
-        if fij == "gemini" or not activa or not isinstance(ep, dict):
+        if (fij == "gemini" and not reconv) or not activa or not isinstance(ep, dict):
             out[p["pid"]] = "gemini"; continue
         m = re.search(r"\((\d+) ya (?:aprobadas|guardadas)", str(post.get("_espera_voz") or ""))
-        if (m and int(m.group(1)) > 0) or not cubiertos(ep, c):
+        if (m and int(m.group(1)) > 0 and not reconv) or not cubiertos(ep, c):
             out[p["pid"]] = "gemini"; continue
         coste = coste_capitulo(ep, c)
         if libre >= coste:

@@ -77,6 +77,15 @@ class Decision(unittest.TestCase):
         self.assertEqual(self.d(replicas_gemini=3)[::2], ("gemini", True))
         self.assertEqual(self.d(voces_gemini=True)[::2], ("gemini", True))
 
+    def test_espera_de_cuota_de_gemini_pasa_entero_a_eleven(self):
+        espera = {"_reparto_voz": "gemini", "_espera_voz": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas)"}
+        self.assertEqual(self.d(espera, replicas_gemini=2)[::2], ("eleven", True))
+        self.assertEqual(self.d({"_espera_voz": "gemini sin cuota"}, replicas_gemini=3)[::2], ("eleven", True))
+        # con las voces de Gemini ya completas, o sin saldo, o apagado: sigue en Gemini
+        self.assertEqual(self.d(espera, voces_gemini=True)[0], "gemini")
+        self.assertEqual(self.d(espera, replicas_gemini=2, puede=lambda c: False)[0], "gemini")
+        self.assertEqual(self.d(espera, activa=False, replicas_gemini=2)[0], "gemini")
+
     def test_apagado_o_sin_saldo_vuelve_a_gemini_sin_fijar(self):
         self.assertEqual(self.d(activa=False)[::2], ("gemini", False))
         self.assertEqual(self.d(puede=lambda c: False)[::2], ("gemini", False))
@@ -125,8 +134,9 @@ class PendientesEspera(unittest.TestCase):
         os.environ["ELEVEN_PRINCIPAL_FORZAR"] = "1"
         try:
             self.assertTrue(EP.eleven_reparto_posible({"_espera_voz": "gemini sin cuota hoy: faltan 5 de 5 réplicas del reparto (0 ya guardadas)"}, lambda: True))
-            self.assertFalse(EP.eleven_reparto_posible({"_espera_voz": "gemini: faltan 2 de 5 réplicas del reparto (3 ya aprobadas y guardadas)"}, lambda: True))
-            self.assertFalse(EP.eleven_reparto_posible({"_reparto_voz": "gemini", "_espera_voz": "gemini x"}, lambda: True))
+            self.assertTrue(EP.eleven_reparto_posible({"_espera_voz": "gemini: faltan 2 de 5 réplicas del reparto (3 ya aprobadas y guardadas)"}, lambda: True))
+            self.assertTrue(EP.eleven_reparto_posible({"_reparto_voz": "gemini", "_espera_voz": "gemini x"}, lambda: True))
+            self.assertFalse(EP.eleven_reparto_posible({"_espera_voz": "neo sin saldo"}, lambda: True))
             self.assertFalse(EP.eleven_reparto_posible({"_espera_voz": "gemini x"}, lambda: False))
         finally:
             del os.environ["ELEVEN_PRINCIPAL_FORZAR"]
