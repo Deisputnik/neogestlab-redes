@@ -1,10 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 19:34 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 19:36 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 12.9 | ninguna |
+| 560_jambo_paquete_firmado_portal | sin_nota | Calidad | 16.1 | R2 |
+| 561_jambo_ropa_tenida_lavadora | sin_nota | Calidad | 17.9 | R2 |
 | rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 18.9 | ninguna |
 | rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 21.5 | ninguna |
 | 546_jambo_devolucion_paquete_ropa | espera_voz | Cuota | 24.9 | ESPERA |
@@ -13,12 +15,12 @@
 | 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 43.9 | R7 |
 | 569_jambo_baliza_v16_coche | espera_voz | Cuota | 47.1 | ESPERA |
 | 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 48.9 | R7 |
+| 572_jambo_cena_dos_bandos | sin_render | Supervisor | 71.1 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-04T19:36:50Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-04T16:05:29Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-04T16:05:29Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-04T16:17:27Z · R12 · reprogramar 570_jambo_whatsapp_comunidad_trastos · movida: 2026-12-04T21:30:00+01:00 -> 2026-12-07T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 - 2026-12-04T17:49:48Z · R1 · lanzar render_piezas.yml · lanzado
@@ -28,6 +30,7 @@
 - 2026-12-04T18:31:24Z · R9 · expirar cola/rec552_golpe6_factura_agua_cisterna · borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h
 - 2026-12-04T18:36:15Z · R6 · montar_episodio.py · montado
 - 2026-12-04T19:27:10Z · R9 · expirar cola/566_jambo_devolucion_compras_online · borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h
+- 2026-12-04T19:36:50Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-03T22:09:12Z · 555_jambo_deberes_colegio_ia · rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h

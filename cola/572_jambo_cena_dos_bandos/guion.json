@@ -2,8 +2,6 @@
   "slug": "cena_dos_bandos",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v8",
-  "generado": "2026-12-04T14:30:00Z",
   "set": "salon3d",
   "hora": 21,
   "ambito": "familia",
@@ -67,7 +65,8 @@
         "felipe"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¡Esta mesa se parte en dos bandos!"
     },
     {
       "e": "gag",
@@ -75,7 +74,11 @@
       "emo": "chulea",
       "t": "Yo no tengo bando. Yo soy de los que tienen razón.",
       "por_que_hace_gracia": "Felipe se cree neutral y en la misma frase se pone en el bando de los que aciertan.",
-      "risa": false
+      "risa": false,
+      "v": "Yo no tengo bando. Yo soy de los que tienen razón.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -83,7 +86,11 @@
       "emo": "ironia",
       "t": "Los dos decís lo mismo: «Esto antes no pasaba».",
       "por_que_hace_gracia": "Los dos bandos enfrentados repiten exactamente la misma queja.",
-      "risa": false
+      "risa": false,
+      "v": "Los dos decís lo mismo: «Esto antes no pasaba».",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -91,7 +98,11 @@
       "emo": "enfado",
       "t": "A los de ese lado no se les pasa el pan.",
       "por_que_hace_gracia": "La gran guerra de ideas se queda en no pasarse el pan.",
-      "risa": false
+      "risa": false,
+      "v": "A los de ese lado no se les pasa el pan.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -105,7 +116,8 @@
       ],
       "plano": "primerplano",
       "por_que_hace_gracia": "El único que se lleva bien con todos es el que viene a cenar gratis dos veces.",
-      "risa": false
+      "risa": false,
+      "v": "Ceno en los dos bandos. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -119,7 +131,8 @@
       ],
       "giro": true,
       "por_que_hace_gracia": "En mitad de la pelea descubre que no sabe por qué pelea, y aun así no piensa parar.",
-      "risa": true
+      "risa": true,
+      "v": "Un momento. ¿Por qué hay dos bandos? Yo solo sé que no cedo."
     },
     {
       "e": "gag",
@@ -127,7 +140,11 @@
       "emo": "chulea",
       "t": "Da igual por qué, Felipe Lotas. Lo importante es que ellos empezaron.",
       "por_que_hace_gracia": "A Rosa no le importa el motivo, solo dejar claro que la culpa es del otro lado.",
-      "risa": true
+      "risa": true,
+      "v": "Da igual por qué, Felipe Lotas. Lo importante es que ellos empezaron.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -139,7 +156,8 @@
         "rosa"
       ],
       "por_que_hace_gracia": "Ya han partido la mesa y el pan: lo siguiente es el turrón.",
-      "risa": false
+      "risa": false,
+      "v": "¡Que lo resuelva el Neo, antes de que partan el turrón!"
     },
     {
       "e": "remate",
@@ -153,7 +171,8 @@
       "plano": "primerplano",
       "sello": "Motivo: el radiador",
       "por_que_hace_gracia": "La pelea de ideas era por un sitio calentito; el resto venía puesto de casa, en el teléfono.",
-      "risa": true
+      "risa": true,
+      "v": "Dato: la discusión empezó hace dos horas. Tema: quién se sienta junto al radiador. Lo demás lo trajisteis del móvil."
     },
     {
       "e": "cierre",
@@ -163,7 +182,35 @@
       "p": [
         "neo"
       ],
+      "plano": "medio",
+      "v": "El enemigo no cena contigo; tu cuñado, sí.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
+      "t": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_fuente": "sesion_claude_v8",
+  "_generado": "2026-12-04T14:30:00Z"
 }
