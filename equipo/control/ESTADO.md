@@ -1,26 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 18:31 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-04 18:34 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 566_jambo_devolucion_compras_online | rechazada | Creador | -5.2 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 14.0 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 20.0 | ninguna |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 22.6 | ninguna |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 13.9 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 19.9 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 22.5 | ninguna |
 | 560_jambo_paquete_firmado_portal | espera_voz | Cuota | 17.1 | ESPERA |
-| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 19.0 | ESPERA |
-| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 21.0 | ESPERA |
+| 561_jambo_ropa_tenida_lavadora | espera_voz | Cuota | 18.9 | ESPERA |
+| 562_jambo_termostato_grados_congelados | espera_voz | Cuota | 20.9 | ESPERA |
 | 563_jambo_sms_paquete_falso_euro | espera_voz | Cuota | 24.1 | ESPERA |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 26.0 | R7 |
+| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 25.9 | R7 |
 | 559_jambo_wifi_vecino | sin_render | Supervisor | 41.1 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 43.0 | R7 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 45.0 | R7 |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 42.9 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 44.9 | R7 |
 | 569_jambo_baliza_v16_coche | espera_voz | Cuota | 48.1 | ESPERA |
-| 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 69.0 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-04T18:31:24Z · R9 · expirar cola/rec552_golpe6_factura_agua_cisterna · borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T16:05:29Z · R6 · montar_episodio.py · montado
