@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando pasas frío en casa y la factura sube\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién gasta tanto con quince grados en casa? Contesta con una palabra.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-05T16:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -45,10 +45,12 @@
   "gancho_favorito": "¿Eres más de Rosa que manda o de Concha que debe?",
   "renderizado": false,
   "_nota_creador": "Guion reescrito el 04/12/2026 con el manual de humor v8 (equipo/manual_humor.md); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
-  "_espera_voz": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-  "_espera_voz_desde": "2026-12-04T14:35:50+00:00",
-  "_espera_voz_pasadas": 12,
-  "_espera_voz_primera": "2026-12-04T14:35:50+00:00",
-  "_reparto_voz": "gemini",
-  "_reparto_voz_motivo": "2 réplicas de Gemini ya aprobadas y guardadas: se termina el capítulo con Gemini (nunca mezclado)"
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "esperaba cuota de Gemini: pasa ENTERO a ElevenLabs para gastar el ciclo (≈ 705 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/562_jambo_termostato_grados_congelados.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/562_jambo_termostato_grados_congelados_corto.mp4"
+  },
+  "_duracion_s": 62.5,
+  "voz_neo": "elevenlabs"
 }
