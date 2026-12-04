@@ -1,9 +1,7 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-04 19:35 UTC · aprobadas con vídeo en cola: 7 · estado: OK
+Actualizado: 2026-12-04 19:43 UTC · aprobadas con vídeo en cola: 5 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
-- 560_jambo_paquete_firmado_portal · sale 2026-12-05 12:40
-- 561_jambo_ropa_tenida_lavadora · sale 2026-12-05 14:30
 - 562_jambo_termostato_grados_congelados · sale 2026-12-05 16:30
 - 563_jambo_sms_paquete_falso_euro · sale 2026-12-05 19:40
 - 713_gestion_integral_7d_domingo_facturas · sale 2026-12-07 13:40

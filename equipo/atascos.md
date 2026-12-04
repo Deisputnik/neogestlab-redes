@@ -1,19 +1,22 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-04 19:36 UTC · 11 piezas paradas.
+Actualizado: 2026-12-04 19:44 UTC · 14 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Creador 3, Cuota 3, Supervisor 3
+Por rol: Calidad 4, Creador 3, Cuota 3, Supervisor 4
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
 | sale en < 24 h | rec557_gancho0_bote_cumpleanos_concha | 2026-12-05T09:30:00+01:00 | rechazada | Creador | La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada de Concha ('eso lo arreglamos la semana que viene') y salta directo a la tarjeta de cierre. No aparece Neo en ningún momento del recorte.; L | CREADOR/GUION: regenerar el recorte seleccionando los tramos correctos del episodio 557 ya publicado: gancho (escena de Sindy preguntando por el dinero del bote) → golpe del giro (donde se descubre qué compró Rosa de verdad) → remate de Neo (el dato que revela |
-| sale en < 24 h | 560_jambo_paquete_firmado_portal | 2026-12-05T12:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 24 h | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 24 h | 560_jambo_paquete_firmado_portal | 2026-12-05T12:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.2 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 24 h | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.1 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 24 h | rec564_golpe3_taladro_vecino_ruido_portal | 2026-12-05T15:30:00+01:00 | rechazada | Creador | El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe, todas réplicas intermedias del episodio; el vídeo corta de golpe a la tarjeta de marca tras 'la broca entra en el tabique como mantequilla | Esto NO se arregla con texto: hace falta volver a generar el recorte en vídeo. CREADOR/pipeline: ajustar recorte.json → recorte.escenas para que el tramo 'golpe' incluya la réplica que da contexto al 'no' de Felipe (la pregunta o petición previa de Rosa/Sindy  |
+| sale en < 24 h | 562_jambo_termostato_grados_congelados | 2026-12-05T16:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 24 h | rec564_pregunta7_taladro_vecino_ruido_portal | 2026-12-05T18:05:00+01:00 | rechazada | Creador | El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a esa réplica: primero suenan el remate y el cierre de Neo sobre un caso distinto y ya resuelto del episodio ("ese taladro de la pared lo pres | ver calidad.json |
+| sale en < 24 h | 563_jambo_sms_paquete_falso_euro | 2026-12-05T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 546_jambo_devolucion_paquete_ropa | 2026-12-05T21:30:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 559_jambo_wifi_vecino | 2026-12-06T12:40:00+01:00 | espera_voz | Cuota | gemini: faltan 6 de 9 réplicas del reparto (3 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 554_jambo_grupo_whatsapp_vecinos | 2026-12-06T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 568_jambo_menu_cena_suplementos | 2026-12-06T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 569_jambo_baliza_v16_coche | 2026-12-06T19:40:00+01:00 | espera_voz | Cuota | gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 571_jambo_terraza_en_alquiler | 2026-12-06T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 572_jambo_cena_dos_bandos | 2026-12-07T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
