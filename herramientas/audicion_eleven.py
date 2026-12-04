@@ -38,6 +38,7 @@ PERFIL = {
               "contra": ["meditation", "asmr", "polished", "narrator", "news", "announcer", "child", "energetic", "cheerful", "elegant", "professional"]},
 }
 ESPANA = {"castilian", "castellano", "spain", "spanish (spain)", "peninsular", "european spanish", "andalusian", "andaluz", "castilian spanish", "spanish from spain", "madrid", "catalan spanish"}
+RARAS = ["elf", "fantasy", "robot", "monster", "demon", "wizard", "anime", "alien", "ghost"]   # voces de fantasía: no son gente de barrio
 ANDALUZ = {"andalusian", "andaluz", "andalusi"}
 LATAM = ("mexic", "argentin", "colombi", "chile", "venezuel", "peru", "latin", "cuban", "puerto", "uruguay", "bolivi", "ecuador", "paragu", "dominican", "central american", "south american", "caribbean", "rioplatense", "us ", "american")
 
@@ -72,17 +73,14 @@ def ficha(v, origen):
 
 
 def es_de_espana(f):
-    """True si la ficha dice español de España (acento castellano/andaluz o locale es-ES); False si dice un acento latinoamericano o no es español."""
-    acentos = {f["acento"]} | {a for _, a, _ in f["verificados"]}
-    locales = {f["locale"]} | {l for _, _, l in f["verificados"]}
-    idiomas = {f["idioma"]} | {i for i, _, _ in f["verificados"]}
-    if not any(i.startswith("es") or i.startswith("spanish") for i in idiomas | {l[:2] for l in locales if l}) and "spanish" not in f["texto"] and "espanol" not in f["texto"]:
+    """True solo si la propia voz tiene acento de España (peninsular, castellano, andaluz) o, sin acento declarado, locale es-ES. El acento de la VOZ manda:
+    una voz «latin american», «british» o «standard» que solo está «verificada» en es-ES habla español con acento ajeno y no vale (1.ª audición, 04/12/2026)."""
+    if not (f["idioma"].startswith("es") or f["idioma"].startswith("spanish") or f["locale"].startswith("es")
+            or any(i.startswith("es") for i, _, _ in f["verificados"]) or "spanish" in f["texto"] or "espanol" in f["texto"]):
         return False
-    if any(a in ESPANA for a in acentos if a) or "es-es" in locales or any(("castilian" in a or "spain" in a or "andalus" in a) for a in acentos if a):
-        return True
-    if any(any(m in a for m in LATAM) for a in acentos if a):
-        return False
-    return False   # español sin acento declarado: no se asume España (se prefiere no arriesgar un acento latino)
+    if f["acento"]:
+        return f["acento"] in ESPANA or "castilian" in f["acento"] or "andalus" in f["acento"] or "peninsular" in f["acento"]
+    return f["locale"] == "es-es"
 
 
 def puntua(personaje, f):
@@ -91,7 +89,7 @@ def puntua(personaje, f):
         return None
     s = 3 if f["genero"] == p["genero"] else 0
     s += 2 if f["edad"] in p["edades"] else 0
-    s += sum(1 for k in p["pro"] if k in f["texto"]) - 2 * sum(1 for k in p["contra"] if k in f["texto"])
+    s += sum(1 for k in p["pro"] if k in f["texto"]) - 2 * sum(1 for k in p["contra"] + RARAS if k in f["texto"])
     if personaje == "jambo" and (f["acento"] in ANDALUZ or any(a in ANDALUZ for _, a, _ in f["verificados"])):
         s += 4
     s += 2 if f["uso"] in ("characters_animation", "characters", "character") else 1 if f["uso"] in ("conversational", "social_media", "entertainment_tv") else 0
@@ -122,13 +120,14 @@ def voces_biblioteca(clave):
     """Consultas a /v1/shared-voices con español y varias combinaciones por personaje; se juntan sin duplicar. Los fallos de una consulta no tiran el resto."""
     vistas, salida = set(), []
     consultas = []
-    for gen, edad, bus in [("female", "middle_aged", ""), ("female", "old", ""), ("female", "young", ""), ("male", "middle_aged", ""), ("male", "young", ""), ("male", "old", ""),
-                           ("male", "", "andaluz"), ("male", "", "raspy"), ("female", "", "raspy"), ("female", "", "sassy"), ("male", "", "confident"), ("female", "", "authoritative")]:
-        for extra in ({"accent": "castilian"}, {"locale": "es-ES"}, {}):
-            q = {"page_size": 100, "language": "es", "gender": gen, **extra}
-            if edad: q["age"] = edad
-            if bus: q["search"] = bus
-            consultas.append(q)
+    for acc in ("peninsular", "andalusian"):   # acentos de España tal como los etiqueta la biblioteca (el acento de la voz manda, ver es_de_espana)
+        for gen in ("female", "male"):
+            for pag in (0, 1, 2):
+                consultas.append({"page_size": 100, "language": "es", "accent": acc, "gender": gen, "page": pag})
+    for gen, bus in [("male", "raspy"), ("female", "raspy"), ("female", "sassy"), ("male", "confident"), ("female", "authoritative"), ("male", "street"), ("female", "street")]:
+        consultas.append({"page_size": 100, "language": "es", "accent": "peninsular", "gender": gen, "search": bus})
+    for gen in ("female", "male"):
+        consultas.append({"page_size": 100, "language": "es", "locale": "es-ES", "gender": gen})
     for q in consultas:
         try:
             for v in pedir("GET", "/v1/shared-voices", clave, params=q).get("voices", []):
