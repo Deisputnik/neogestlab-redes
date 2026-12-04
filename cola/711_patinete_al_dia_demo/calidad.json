@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Bloqueo 11 (isotipo obligatorio): en los fotogramas de cierre (t=32.33s y t=33.28s) solo aparece el texto 'By Neogest Lab' sin el isotipo 'N' de circuitos del kit 2026. Tampoco aparece el isotipo en el resto de fotogramas inspeccionados (solo texto 'By Neogest Lab' en la esquina). El estándar exige que el cierre lleve el isotipo nuevo, no solo el texto; el mismo motivo ya rechazó la pieza 709_patinete_al_dia_tutorial, así que se aplica con coherencia.",
+    "La tarjeta final (tipo texto plano con degradado) no es la plantilla de cierre vigente con el logo 2026 completo ni lleva el isotipo: solo 'Patinete al Día', 'Gratis · no pide cuenta' y 'Enlace en el perfil'."
+  ],
+  "como_arreglarlo": "CREADOR: añadir el isotipo 2026 «N» de circuitos (solo o junto al rótulo NEOGESTLAB) en la esquina superior de todos los planos y, sobre todo, en la tarjeta de cierre (t≈30-33.5s), que ahora mismo solo lleva texto 'By Neogest Lab' sin el isotipo. Usar el kit de equipo/perfil_kit/logo_neogest_lab_oficial.png como referencia y regenerar esa escena final del guion.json con el watermark/isotipo visible; no hace falta rehacer la voz ni el resto del vídeo.",
+  "fecha": "2026-12-04T14:38:40Z",
+  "revisor": "Calidad (API)"
+}

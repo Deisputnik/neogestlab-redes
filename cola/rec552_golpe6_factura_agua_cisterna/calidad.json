@@ -1,13 +1,13 @@
 {
   "aprobado": false,
-  "nota": 70,
+  "nota": 72,
   "motivos": [
-    "El recorte no incluye el remate de Neo: las escenas elegidas (6-8) terminan con Rosa pidiendo '¡Que Neo nos saque de esta ruina ahora mismo!', que es el golpe que INVOCA a Neo, no su respuesta con el dato. El vídeo corta de ese golpe directo a la tarjeta de cierre (t=11.69s a t=14.38s), dejando la pieza sin remate y sin enseñanza.",
-    "Incumple el requisito (5) de la versión exprés: la pieza debe acabar en el remate de Neo (o la enseñanza) para valerse sola; tal como está, es un 'continuará' encubierto: quien no ha visto el episodio no sabe qué descubre Neo ni qué pasó realmente con la cisterna/factura.",
-    "Aunque técnicamente el audio y la resolución cumplen (LUFS -14.4, pico -1.48 dBFS, 1080x1920, 15.58 s), el contenido no cumple la función mínima de un recorte: dejar un cierre satisfactorio."
+    "El recorte NO acaba en el remate de Neo ni en la enseñanza: las tres escenas incluidas (6 Sindy, 7 Concha Quetón, 8 Rosa) son todas gags de los personajes pidiendo ayuda («Que Neo nos saque de esta ruina ahora mismo»), pero el remate de Neo con el dato que resuelve el lío no está en el vídeo. Es justo el patrón prohibido: una pieza que queda en 'a ver si Neo lo arregla' sin respuesta, como un continuará encubierto.",
+    "La pieza no se vale sola: quien no ha visto el episodio no entiende el lío concreto (agua, cisterna, cuñado) porque las réplicas incluidas son quejas genéricas de 'desastre doméstico' y 'charco', sin que se mencione la cisterna ni la factura del agua que anuncia el título fijo en pantalla.",
+    "recorte.json marca clave '...golpe:8' y tramo 'golpe', pero el contenido real llega hasta la escena 8 que es la petición a Neo, no el remate de Neo; falta el tramo de remate que el propio formato exige como cierre narrativo."
   ],
-  "como_arreglarlo": "CREADOR: regenerar recorte.json eligiendo un tramo de 'golpe' o 'remate' que SÍ incluya la réplica de Neo con el dato (el remate real, el que deja a alguien en evidencia), y volver a renderizar con herramientas/recortes.py. El tramo debe terminar en el remate de Neo o en la enseñanza, no en la petición de que Neo intervenga. Revisar las escenas completas del episodio 552 para localizar el remate de Neo y ajustar 'escenas' en post.json.recorte antes de re-renderizar.",
-  "fecha": "2026-12-04T14:36:38Z",
+  "como_arreglarlo": "CREADOR: regenerar el recorte con herramientas/recortes.py añadiendo el tramo del remate real de Neo (la réplica de Neo con el dato que deja en evidencia a Felipe/quien sea, tal como aparece en el vídeo final del episodio 552), de modo que la secuencia sea gancho → golpe del giro → remate de Neo, y el vídeo termine ahí (o en la enseñanza si cabe en 15-25 s). No tocar audio ni marca, que ya cumplen.",
+  "fecha": "2026-12-04T14:38:41Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-03T16:09:33+00:00"
 }
