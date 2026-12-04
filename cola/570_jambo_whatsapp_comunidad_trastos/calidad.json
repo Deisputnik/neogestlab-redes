@@ -1,0 +1,22 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Gancho del segundo cero flojo: la primera frase de Rosa («¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!») es una exclamación que ANUNCIA el conflicto, no una pregunta con dinero/culpa/plazo que solo se conteste al final; es más explicación de la situación que intriga genuina (gancho_segundo_cero.cumple=false).",
+    "Solo hay UNA risa con mecanismo real y claro: el giro de Rosa reconociendo su sillón (regla de tres/verdad incómoda). El resto son frases vulgares o de enfado (Sindy describiendo el olor, Felipe inventando la ley de la carcoma) que no llegan a golpe cómico reconocible para quien no conoce la serie: son más bien contexto airado que chiste rematado. Con una sola risa clara no se cumple R2 (mínimo dos).",
+    "El remate de Neo roza el informar más que el dejar en evidencia con un dato en tres tiempos: dice directamente 'el sillón es de Rosa, ella misma mandó al Pintas a bajarlo y olvidó la foto' sin la estructura de tres tiempos con el golpe final (estilo manual §2.6); funciona pero es flojo como remate cómico."
+  ],
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir el gancho para que sea una pregunta de 4-7 palabras con dinero/culpa/plazo (p.ej. «¿Quién tiró el sillón y mintió?») en vez de la exclamación descriptiva actual. Añadir un segundo golpe con mecanismo claro de la lista del manual (ej. eufemismo traducido o comparación imposible) antes del giro, para llegar a dos risas nítidas. Ajustar el remate de Neo a la estructura de tres tiempos con el dato más fuerte al final, dejando a Rosa en evidencia con más contundencia. No hace falta rehacer el vídeo entero si se puede regenerar solo el guion y volver a renderizar con el mismo reparto de voz ElevenLabs.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase de Rosa anuncia el conflicto ('¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!') pero no plantea una pregunta concreta de dinero, culpa o plazo que solo se resuelva en el remate; es una exclamación descriptiva, no un gancho que enganche con un misterio."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
+      "mecanismo": "Verdad que nadie quería oír / giro: Rosa descubre en directo que el mueble que denunciaba es suyo, tras haber acusado al vecindario."
+    }
+  ],
+  "fecha": "2026-12-04T18:32:19Z",
+  "revisor": "Calidad (API)"
+}
