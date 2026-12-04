@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T19:27:42Z",
+ "generado": "2026-12-04T19:36:49Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -12,7 +12,7 @@
    ],
    "cuando": "2026-12-05T21:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -42,7 +42,7 @@
    ],
    "cuando": "2026-12-06T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
+   "estado": "esperando voz",
    "calidad": null,
    "enlaces": {}
   },
@@ -53,12 +53,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-05T12:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -68,12 +69,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-05T14:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 91,
    "enlaces": {}
   },
   {
@@ -83,12 +85,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-05T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -98,12 +101,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2026-12-05T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "esperando voz",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -2452,12 +2456,12 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 12,
+    "libres_hoy": 11,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
    "3": {
-    "libres_hoy": 20,
+    "libres_hoy": 19,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    }
@@ -2482,7 +2486,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 32,
+   "peticiones_libres": 30,
    "episodios": 0
   },
   "manana": {
