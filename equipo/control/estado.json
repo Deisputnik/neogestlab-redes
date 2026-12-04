@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-04 10:08 UTC",
+ "hora_utc": "2026-12-04 11:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 11 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-04T08:08:54Z",
+   "hora": "2026-12-04T11:08:38Z",
    "regla": "R11",
    "accion": "lanzar render_recortes.yml",
    "piezas": [
-    "recortes: 4 recortes en cola de un objetivo de 10"
+    "recortes: 2 recortes en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 11 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-04T08:26:29Z",
    "regla": "R12",
@@ -101,6 +102,15 @@
     "568_jambo_menu_cena_suplementos"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-04T11:08:38Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 2 recortes en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,16 +121,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.4,
+   "horas_para_salir": 1.4,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "566_jambo_devolucion_compras_online",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.2,
+   "horas_para_salir": 2.2,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "ninguna"
   },
@@ -129,7 +139,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 22.4,
+   "horas_para_salir": 21.4,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
@@ -137,8 +147,8 @@
    "pieza": "rec557_remate7_bote_cumpleanos_concha",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 1,
-   "horas_para_salir": 24.4,
+   "urgencia": 2,
+   "horas_para_salir": 23.4,
    "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
    "regla": "ninguna"
   },
@@ -147,7 +157,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.5,
+   "horas_para_salir": 24.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -156,7 +166,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 27.4,
+   "horas_para_salir": 26.4,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -165,25 +175,25 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.4,
+   "horas_para_salir": 28.4,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
    "pieza": "563_jambo_sms_paquete_falso_euro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 32.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 31.5,
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "regla": "ESPERA"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 34.4,
+   "horas_para_salir": 33.4,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -192,7 +202,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.5,
+   "horas_para_salir": 48.5,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -201,7 +211,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 51.4,
+   "horas_para_salir": 50.4,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -210,7 +220,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 53.4,
+   "horas_para_salir": 52.4,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
@@ -218,9 +228,8 @@
  "piezas": {
   "paradas": 12,
   "por_tipo": {
-   "espera_voz": 7,
-   "rechazada": 4,
-   "sin_render": 1
+   "espera_voz": 8,
+   "rechazada": 4
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
@@ -269,6 +278,13 @@
    "vencida_h": 0
   },
   {
+   "pieza": "563_jambo_sms_paquete_falso_euro",
+   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
+   "desde": "2026-12-04T10:09:55+00:00",
+   "pasadas": 1,
+   "vencida_h": 0
+  },
+  {
    "pieza": "568_jambo_menu_cena_suplementos",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T09:04:24+00:00",
@@ -281,7 +297,7 @@
   "aprobadas": 3
  },
  "cola": {
-  "neo_futuros": 11,
+  "neo_futuros": 10,
   "guiones_pendientes": 11,
   "montadas": []
  },
@@ -480,7 +496,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 17,
+    "libres_hoy": 16,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
@@ -510,7 +526,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 37,
+   "peticiones_libres": 36,
    "episodios": 0
   },
   "manana": {
@@ -536,6 +552,6 @@
   "R8:guionista_gemini.yml": "2026-12-04T08:53:49Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-04T07:08:24Z",
-  "R11:render_recortes.yml": "2026-12-04T08:08:54Z"
+  "R11:render_recortes.yml": "2026-12-04T11:08:38Z"
  }
 }
