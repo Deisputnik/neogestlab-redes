@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T08:26:39Z",
+ "generado": "2026-12-04T08:53:49Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -25,7 +25,7 @@
     "youtube",
     "facebook"
    ],
-   "cuando": "2026-12-04T14:30:00+01:00",
+   "cuando": "2026-12-06T14:30:00+01:00",
    "publicado_en": "",
    "estado": "esperando voz",
    "calidad": null,
@@ -43,7 +43,7 @@
    ],
    "cuando": "2026-12-04T19:40:00+01:00",
    "publicado_en": "",
-   "estado": "aprobado",
+   "estado": "pendiente",
    "calidad": 92,
    "enlaces": {}
   },
@@ -123,22 +123,6 @@
    "enlaces": {}
   },
   {
-   "id": "564_jambo_taladro_vecino_ruido_portal",
-   "tipo": "episodio",
-   "titulo": "El vecino que taladra a todas horas 🏘️",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-04T09:32:27+01:00",
-   "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 93,
-   "enlaces": {}
-  },
-  {
    "id": "565_jambo_decimo_gordo_compartido_lavadora",
    "tipo": "episodio",
    "titulo": "Cuando compartes el décimo sin papeles 💸",
@@ -148,9 +132,9 @@
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-04T16:30:00+01:00",
+   "cuando": "2026-12-04T11:12:27+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "calidad": 93,
    "enlaces": {}
   },
@@ -161,12 +145,13 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
-   "cuando": "2026-12-04T12:40:00+01:00",
+   "cuando": "2026-12-04T14:20:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
-   "calidad": null,
+   "estado": "pendiente",
+   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -176,25 +161,10 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
-   ],
-   "cuando": "2026-12-04T21:30:00+01:00",
-   "publicado_en": "",
-   "estado": "en render",
-   "calidad": null,
-   "enlaces": {}
-  },
-  {
-   "id": "rec550_remate8_deberes_mates_ia",
-   "tipo": "pieza",
-   "titulo": "Neo lo resuelve en seco",
-   "redes": [
-    "instagram",
-    "youtube",
     "facebook",
     "tiktok"
    ],
-   "cuando": "2026-12-04T09:30:00+01:00",
+   "cuando": "2026-12-04T21:30:00+01:00",
    "publicado_en": "",
    "estado": "aprobado",
    "calidad": 93,
@@ -1871,6 +1841,26 @@
    }
   },
   {
+   "id": "564_jambo_taladro_vecino_ruido_portal",
+   "tipo": "episodio",
+   "titulo": "El vecino que taladra a todas horas 🏘️",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-04T09:32:27+01:00",
+   "publicado_en": "2026-12-04T08:49:04+00:00",
+   "estado": "publicado",
+   "calidad": 94,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DghT5EJzt5e/",
+    "youtube": "https://youtube.com/shorts/ewKEslo58KQ",
+    "facebook": "https://www.facebook.com/reel/2623233894822591"
+   }
+  },
+  {
    "id": "701_gestion_integral_7d_corto_reel",
    "tipo": "promo",
    "titulo": "¿Tu cliente te paga a 90 días?",
@@ -2190,6 +2180,24 @@
     "instagram": "https://www.instagram.com/reel/DgfokLIhm0L/",
     "youtube": "https://youtube.com/shorts/U2a2nWvjlEg"
    }
+  },
+  {
+   "id": "rec550_remate8_deberes_mates_ia",
+   "tipo": "pieza",
+   "titulo": "Neo lo resuelve en seco",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-04T09:30:00+01:00",
+   "publicado_en": "2026-12-04T08:50:57+00:00",
+   "estado": "publicado",
+   "calidad": 93,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DghUKm_OnY6/"
+   }
   }
  ],
  "capacidad_voz": {
@@ -2197,12 +2205,12 @@
   "reinicio_utc": "2026-12-05 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 4,
+    "libres_hoy": 0,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 20,
+    "libres_hoy": 18,
     "voces_que_no_sirve": 1,
     "invalida_hoy": false
    },
@@ -2232,8 +2240,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 44,
-   "episodios": 1
+   "peticiones_libres": 38,
+   "episodios": 0
   },
   "manana": {
    "peticiones": 60,
