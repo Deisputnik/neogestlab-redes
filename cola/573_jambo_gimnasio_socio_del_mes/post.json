@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando pagas el gimnasio y no vas\nMándaselo a quien siempre llega tarde a la cita.\n¿Quién usa el gimnasio que paga Felipe? Contesta con una palabra.\nSiguiente: Felipe ha «despertado» viendo vídeos de un señor que grita. Sigue @neogestlab para no perdértelo.\n#citamedica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-07T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -47,5 +47,13 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "duración estimada 68 s: cerca del tope de 70 s; Calidad la medirá en el render"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 659 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/573_jambo_gimnasio_socio_del_mes.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/573_jambo_gimnasio_socio_del_mes_corto.mp4"
+  },
+  "_duracion_s": 59.1,
+  "voz_neo": "elevenlabs"
 }
