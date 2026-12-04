@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 19:27 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
+Última pasada: 2026-12-04 19:27 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -19,7 +19,7 @@
 | 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 49.0 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-04T19:27:10Z · R9 · expirar cola/566_jambo_devolucion_compras_online · borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T16:05:29Z · R7 · lanzar render_episodios.yml · lanzado

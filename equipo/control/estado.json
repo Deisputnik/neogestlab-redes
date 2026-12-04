@@ -2,17 +2,7 @@
  "hora_utc": "2026-12-04 19:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-04T19:27:10Z",
-   "regla": "R9",
-   "accion": "expirar cola/566_jambo_devolucion_compras_online",
-   "piezas": [
-    "566_jambo_devolucion_compras_online"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 18 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
@@ -292,7 +282,7 @@
  ],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 4
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 11,
