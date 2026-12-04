@@ -33,3 +33,6 @@ Comparar tiempo medio visto y salto de los episodios con casa tras el primer gol
 
 ## Cuello de botella (ESTADO.md, 3/12 22:09 UTC)
 Semáforo rojo, 0 aprobadas en reserva, 7 episodios esperando voz y 3 sin renderizar. Cuota de voz de Gemini: hoy 0 episodios, mañana 6 (las voces diseñadas solo las sirve la clave 1). Calidad rechazó con 78-88 puntos 5 piezas el 3/12, 3 de ellas recortes.
+
+## Modo «sin voces» (orden del dueño, 4/12/2026)
+«Publica cortes cuando estemos sin voces»: `recortes.json` → `sin_voces` sube los topes a 5 al día, 3 por episodio y YouTube 2 / Facebook 2 / TikTok 4 solo mientras el semáforo de `estado.json` sea ROJO o la reserva aprobada sea 0; con capítulos disponibles vuelven los topes bajos (2 / 1 / 1-1-2). Lo aplica `cargar_config` en `herramientas/recortes.py` (función `sin_voces`), con pruebas en `test_recortes.py`.

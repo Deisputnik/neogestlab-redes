@@ -353,3 +353,23 @@ class Publicador(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSinVoces(unittest.TestCase):
+    def _cfg(self, estado):
+        import tempfile
+        d = tempfile.mkdtemp()
+        ruta = os.path.join(d, "estado.json")
+        with open(ruta, "w") as f:
+            json.dump(estado, f)
+        return R.cargar_config(R.CONTROL, ruta)
+
+    def test_con_voces_usa_topes_normales(self):
+        c = self._cfg({"semaforo": "VERDE", "reserva": {"aprobadas": 3}})
+        self.assertEqual((c["tope_dia"], c["por_episodio_max"]), (2, 1))
+
+    def test_sin_voces_sube_los_topes(self):
+        for e in ({"semaforo": "ROJO", "reserva": {"aprobadas": 2}}, {"semaforo": "AMARILLO", "reserva": {"aprobadas": 0}}):
+            c = self._cfg(e)
+            self.assertEqual((c["tope_dia"], c["por_episodio_max"]), (5, 3))
+            self.assertEqual(c["redes_max_dia"]["tiktok"], 4)

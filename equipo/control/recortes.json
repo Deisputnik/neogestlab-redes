@@ -31,5 +31,15 @@
     "16:30",
     "19:40",
     "21:30"
-  ]
+  ],
+  "sin_voces": {
+    "_nota": "Se aplica solo si el semáforo es ROJO o hay 0 aprobadas en reserva (estado.json): sin capítulos nuevos, los cortes rellenan la parrilla.",
+    "tope_dia": 5,
+    "por_episodio_max": 3,
+    "redes_max_dia": {
+      "youtube": 2,
+      "facebook": 2,
+      "tiktok": 4
+    }
+  }
 }
