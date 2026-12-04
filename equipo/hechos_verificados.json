@@ -1,7 +1,7 @@
 {
   "_fuente": "Centro de Contenido Apps (Base44, appId 6ae5244d4e2b32702f0a3cd6), entidad Producto. Compilado el 20/11/2026 a partir de equipo/catalogo_apps.md (8/11), equipo/novedades_apps.md (11/11) y equipo/funciones_vistosas.md (12/11), ya verificados por el Creador/Mejora contra Base44. Lo que NO esté aquí no se afirma.",
   "_mantenimiento": "Mejora y Centro añaden o actualizan una app en cada pasada que verifique algo nuevo en pantalla o en código confirmado; nunca borran una app sin anotar el motivo. Comunidad (API, FB/YouTube) y Creador (API) leen este archivo en vez del MCP de Base44, que no existe fuera de Claude Code.",
-  "_actualizado": "2026-11-20",
+  "_actualizado": "2026-12-04",
   "apps": {
     "gestion-integral-7d": {
       "nombre": "Gestión Integral 7D",
@@ -169,6 +169,26 @@
       "prohibido_afirmar": [],
       "cta": null,
       "nota": "NO PROMOCIONAR hasta que esté abierta al público."
+    },
+    "patinete-al-dia": {
+      "nombre": "Patinete al Día",
+      "url": "https://patinete-al-dia-5f6b9504.base44.app",
+      "estado": "activo",
+      "publico": "Propietarios de patinete eléctrico (VMP)",
+      "hechos_verificados": ["Cuenta atrás de días hasta el 22-1-2027; pasada esa fecha muestra los días para el próximo vencimiento", "Checklist de 4 pasos con casilla y barra de progreso: certificado, registro en la DGT, etiqueta identificativa y seguro obligatorio", "Ficha del patinete (marca y modelo, número de serie, fecha de compra y fin del seguro); con la fecha del seguro muestra los días que le quedan", "«Mis vencimientos»: el usuario añade lo que caduca con nombre y fecha; la app muestra los días que faltan, ordenados y con color según urgencia", "Los datos se guardan solo en el navegador del dispositivo: sin cuentas, sin servidor", "DGT (nota de prensa del 27-1-2026): los VMP sin certificado de circulación pueden seguir circulando hasta el 22 de enero de 2027 y, a partir de esa fecha, no podrán circular"],
+      "prohibido_afirmar": ["que es una app oficial o de la DGT, o que da asesoría legal", "que envía avisos por correo o notificaciones", "que registra el patinete en la DGT o gestiona el trámite", "que guarda los datos en la nube o los sincroniza entre dispositivos", "cifras de propietarios o afectados", "fecha de inicio del registro, plazo de inscripción o multa por no registrarse", "que está en Google Play"],
+      "cta": "app gratis (sin cierre de prueba de pago)",
+      "_verificado": "ficha Producto del Centro y código de la app por MCP, 4/12/2026"
+    },
+    "neogest-taller": {
+      "nombre": "Neogest Taller",
+      "url": "https://neogest-taller-5a943bd2.base44.app",
+      "estado": "beta",
+      "publico": "Talleres pequeños de reparación y autónomos",
+      "hechos_verificados": ["Cada orden de trabajo guarda cliente, teléfono, equipo, avería, fecha prevista y estado (recibido, presupuestado, aprobado, en reparación, listo para recoger, entregado)", "Las órdenes se pueden buscar por cliente, equipo o número y filtrar por estado", "El presupuesto lleva líneas de mano de obra y materiales con IVA configurable (21 % por defecto) y se imprime o se guarda como PDF desde el navegador", "La factura se emite desde la orden con numeración correlativa y se puede marcar como pagada; el panel suma las facturas pendientes de cobro", "El botón de WhatsApp abre WhatsApp con el mensaje del estado ya escrito para el cliente; el taller pulsa enviar", "Cada taller solo ve sus propios clientes, órdenes y ajustes"],
+      "prohibido_afirmar": ["Verifactu o factura electrónica obligatoria: son facturas simples", "que los avisos por WhatsApp se envían solos", "que está probada por talleres reales o que tiene clientes: es una beta", "cualquier precio: no hay precio fijado"],
+      "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso",
+      "_verificado": "ficha Producto del Centro y código de la app (src/lib/taller.js, WhatsAppBoton.jsx) por MCP, 4/12/2026; recorrido completo sin probar de extremo a extremo"
     }
   },
   "sin_ficha_o_pendiente_de_verificar": [

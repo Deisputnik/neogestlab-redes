@@ -104,3 +104,54 @@ test("piernas: caderas juntas, pies algo más abiertos, rodillas entre cadera y 
 test("las posturas de emoción no tocan las piernas: la caída de cadera es pequeña", () => {
   for (const p of Object.values(POSES)) assert.ok(p.drop >= -0.05 && p.drop <= 0.1);
 });
+
+// ---- 04/12/2026: risas de público con tomas distintas y reacciones exageradas ----
+import { planRisa, TOMAS_RISA, INTENSIDAD_RISA, reaccion, REACCION_NULA } from "../src/studio/animacion.js";
+
+test("planRisa: entra 150-300 ms tras la última palabra y es determinista", () => {
+  for (let i = 0; i < 40; i++) {
+    const a = planRisa({ semilla: "567#" + i, tipo: "remate", finVoz: 10, durBuf: 3.97 });
+    assert.ok(a.at >= 10.15 - 1e-9 && a.at <= 10.3 + 1e-9, `entrada ${a.at}`);
+    assert.deepEqual(a, planRisa({ semilla: "567#" + i, tipo: "remate", finVoz: 10, durBuf: 3.97 }));
+    assert.equal(a.env[0][1], 0); assert.equal(a.env.at(-1)[1], 0);            // empieza y acaba en silencio (cola fundida)
+    for (let k = 1; k < a.env.length; k++) assert.ok(a.env[k][0] >= a.env[k - 1][0]);
+  }
+});
+
+test("planRisa: nunca la misma toma dos veces seguidas y hay variedad", () => {
+  let prev = -1; const vistas = new Set();
+  for (let i = 0; i < 60; i++) { const p = planRisa({ semilla: "ep#" + i, finVoz: i * 5, durBuf: 3.97, prev }); assert.notEqual(p.toma, prev); prev = p.toma; vistas.add(p.toma); }
+  assert.ok(vistas.size >= 4);
+  assert.ok(TOMAS_RISA.every(([f, v]) => f * 3.97 >= 0.2 && f * 3.97 <= 1.3 && v >= 0.88 && v <= 1.12));
+});
+
+test("planRisa: remate > giro > golpe en volumen y duración, y siempre por debajo de la voz", () => {
+  const m = (tipo) => { let g = 0, d = 0; for (let i = 0; i < 30; i++) { const p = planRisa({ semilla: "x" + i, tipo, finVoz: 3, durBuf: 3.97 }); g += p.g; d += p.fin - p.at; } return [g / 30, d / 30]; };
+  const [gr, dr] = m("remate"), [gg, dg] = m("giro"), [go, dgo] = m("golpe"), [gx] = m("gag");
+  assert.ok(gr > gg && gg > go && dr > dg && dg > dgo);
+  assert.ok(Math.abs(gx - go) < 0.03);                                          // tipo desconocido (gag) = golpe
+  assert.ok(Object.values(INTENSIDAD_RISA).every((x) => x.g * 1.1 < 0.7));
+});
+
+test("planRisa: la voz siguiente manda (ducking) y la risa no sigue más de 0,45 s bajo ella", () => {
+  const p = planRisa({ semilla: "d", tipo: "remate", finVoz: 10, sigVoz: 10.9, durBuf: 3.97 });
+  const nivelEn = (t) => { for (let k = 1; k < p.env.length; k++) { const [t0, n0] = p.env[k - 1], [t1, n1] = p.env[k]; if (t >= t0 && t <= t1) return t1 === t0 ? n1 : n0 + (n1 - n0) * (t - t0) / (t1 - t0); } return 0; };
+  assert.ok(nivelEn(10.9) <= 0.16);
+  assert.ok(p.fin <= 10.9 + 0.45 + 1e-9);
+  assert.ok(nivelEn(10.5) > 0.9);                                              // antes de la voz, a pleno nivel
+});
+
+test("reaccion: sin campos del guion no cambia nada; grito, susto, sudor y mirada a cámara", () => {
+  assert.deepEqual(reaccion({ lt: 1, habla: true }), { ...REACCION_NULA });
+  const g = reaccion({ emo: "grita", habla: true, hayHablante: true, lt: 0.25 + 0.105, t: 1 });
+  assert.ok(g.sy < 0.95 && g.sx > 1.03 && g.ira > 0);                          // squash de anticipación
+  const g2 = reaccion({ emo: "grita", habla: true, hayHablante: true, lt: 0.25 + 0.315, t: 1 });
+  assert.ok(g2.sy > 1.03);                                                     // y estirón
+  assert.equal(reaccion({ emo: "grita", habla: true, lt: 3, t: 1 }).sy, 1);    // breve: luego vuelve a su sitio
+  const o = reaccion({ emo: "grita", habla: false, hayHablante: true, lt: 0.6, t: 1 });
+  assert.ok(o.susto > 0 && o.dy < 0 && o.ira === 0);                           // quien escucha da un respingo
+  assert.ok(reaccion({ emo: "susurra", habla: true, lt: 1.5 }).gota > 0);
+  const c = reaccion({ emo: "chulea", risa: true, habla: true, hayHablante: true, lt: 4, tRisa: 3.5 });
+  assert.equal(c.cam, 1);
+  assert.equal(reaccion({ emo: "chulea", risa: true, habla: true, lt: 3, tRisa: 3.5 }).cam, 0);
+});

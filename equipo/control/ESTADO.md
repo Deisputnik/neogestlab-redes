@@ -1,27 +1,28 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 14:13 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-04 14:25 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec552_golpe6_factura_agua_cisterna | rechazada | Creador | -1.7 | R4 |
-| 566_jambo_devolucion_compras_online | rechazada | Creador | -0.9 | R4 |
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 18.3 | ninguna |
-| rec557_remate7_bote_cumpleanos_concha | rechazada | Creador | 20.3 | ninguna |
-| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 21.4 | R7 |
-| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 23.3 | R7 |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 24.3 | ninguna |
-| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 25.3 | R7 |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 26.9 | ninguna |
-| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 28.4 | R7 |
-| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 30.3 | R7 |
-| 559_jambo_wifi_vecino | sin_render | Supervisor | 45.4 | R7 |
-| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 47.3 | R7 |
-| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 49.3 | R7 |
-| 569_jambo_baliza_v16_coche | sin_render | Supervisor | 52.4 | R7 |
+| rec552_golpe6_factura_agua_cisterna | sin_nota | Calidad | -1.9 | R2 |
+| 566_jambo_devolucion_compras_online | rechazada | Creador | -1.1 | R4 |
+| rec557_gancho0_bote_cumpleanos_concha | sin_nota | Calidad | 18.1 | R2 |
+| rec557_remate7_bote_cumpleanos_concha | sin_nota | Calidad | 20.1 | R2 |
+| 560_jambo_paquete_firmado_portal | sin_render | Supervisor | 21.2 | R7 |
+| 561_jambo_ropa_tenida_lavadora | sin_render | Supervisor | 23.1 | R7 |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 24.1 | ninguna |
+| 562_jambo_termostato_grados_congelados | sin_render | Supervisor | 25.1 | R7 |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 26.7 | ninguna |
+| 563_jambo_sms_paquete_falso_euro | sin_render | Supervisor | 28.2 | R7 |
+| 546_jambo_devolucion_paquete_ropa | sin_render | Supervisor | 30.1 | R7 |
+| 559_jambo_wifi_vecino | sin_render | Supervisor | 45.2 | R7 |
+| 711_patinete_al_dia_demo | sin_render | Supervisor | 46.2 | R1 |
+| 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 47.1 | R7 |
+| 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 49.1 | R7 |
+| 569_jambo_baliza_v16_coche | sin_render | Supervisor | 52.2 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-04T14:13:52Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T08:46:44Z · R4 · lanzar ciclo.yml · lanzado

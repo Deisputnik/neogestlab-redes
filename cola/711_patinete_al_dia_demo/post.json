@@ -1,0 +1,45 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Patinete al Día",
+  "app_slug": "patinete-al-dia",
+  "publico": "Propietarios de patinete eléctrico (VMP)",
+  "motor": "hyperframes",
+  "portada_ms": 0,
+  "_fuentes": [
+    "Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6), Producto slug patinete-al-dia: hechos_verificados y prohibido_afirmar consultados por MCP el 4/12/2026.",
+    "Código de la app (Base44 6b0a9e2e51d6903e5f6b9504, src/routes/index.jsx) consultado por MCP el 4/12/2026: FECHA_LIMITE 2027-01-22, datos en localStorage, sección «Mis vencimientos».",
+    "Nota de prensa de la DGT del 27-1-2026 (https://www.dgt.es/comunicacion/notas-de-prensa/20260127-trafico-pone-en-marcha-registro-vehiculos-personales-ligeros/index.html), citada en la ficha: los VMP sin certificado pueden circular hasta el 22-1-2027 y desde esa fecha no podrán.",
+    "Orden del dueño 4/12/2026: demo para cada app que no la tenga, sin perder los créditos de ElevenLabs."
+  ],
+  "monetizacion": {
+    "objetivo": "clic_enlace",
+    "oferta": "Patinete al Día gratis (captación)",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_datos_demo": "Fondo: render/fondos/patinete_captura.mp4, grabado en la app publicada con datos ficticios (modelo «Patinete de ejemplo (demo)», serie «SERIE-EJEMPLO-0000»). La cabecera de la captura muestra los días que faltaban el día de la grabación; la voz no dice ninguna cifra de días.",
+  "texto": "¿Tu patinete eléctrico está en regla?\nSegún la DGT, los patinetes sin certificado solo pueden circular hasta el 22 de enero de 2027. Patinete al Día te lo resume en 4 pasos (certificado, registro en la DGT, etiqueta y seguro), guarda la ficha de tu patinete con los días que le quedan al seguro y ordena en «Mis vencimientos» todo lo que caduca.\nGratis, sin cuenta y con los datos solo en tu móvil. No es una app oficial ni de la DGT.\nMándaselo a quien tenga patinete.\n¿Cuántos de los 4 pasos tienes hechos? Dilo con un número.\nApp gratis: enlace en el perfil → https://patinete-al-dia-5f6b9504.base44.app\nVoz generada por IA. Datos de ejemplo.\n#patineteelectrico #DGT #VMP #NeogestLab",
+  "cuando": "2026-12-06T13:40:00+01:00",
+  "gancho": "¿Tu patinete eléctrico está en regla?",
+  "titulo_fijo": "¿Tu patinete está en regla?",
+  "formato": "Demo/presentación de app gratuita (orden del dueño 4/12/2026): cuenta atrás y checklist → ficha → Mis vencimientos, sobre la captura real de la app; cierre «gratis» (sin cierre de prueba de pago)",
+  "comentario_fijado": "¿Cuántos de los 4 pasos tienes hechos? Dilo con un número. App gratis: enlace en el perfil.",
+  "youtube": {
+    "titulo": "¿Tu patinete está en regla? 🛴 #Shorts",
+    "descripcion": "Patinete al Día (gratis, sin cuenta): checklist de 4 pasos para el patinete eléctrico (certificado, registro en la DGT, etiqueta y seguro), ficha con los días que le quedan al seguro y «Mis vencimientos». No es una app oficial ni de la DGT. App: https://patinete-al-dia-5f6b9504.base44.app · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#patineteelectrico",
+      "#DGT",
+      "#VMP"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Tu patinete eléctrico está en regla?\nCompártelo con quien tenga patinete.\n¿Cuántos de los 4 pasos tienes hechos? Dilo con un número.\nPatinete al Día (gratis, sin cuenta): checklist de 4 pasos, ficha del patinete y «Mis vencimientos». No es una app oficial ni de la DGT.\nVoz generada por IA."
+  }
+}

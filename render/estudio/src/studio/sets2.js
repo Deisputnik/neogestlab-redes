@@ -440,6 +440,39 @@ function terraza(ctx, W, H, t, o, P) {
 
 const DRAWERS = { salon2, cocina2, portal, terraza };
 
+// ---------- luz ambiente coherente con la hora + textura (04/12/2026, orden del dueño: «escenarios más realistas») ----------
+// Pasada ADITIVA encima del decorado ya dibujado (no cambia su diseño ni mueve objetos): sombra de rincón (pared-suelo y techo),
+// y temperatura y dirección de la luz según `hour`. El sol de la ventana en el suelo ya lo pinta cada decorado (sunShaft): aquí no se duplica.
+// (Sin grano de pared: no se midió su coste en tasa de bits y el máster tiene tope de tamaño; queda pendiente.)
+export function luzAmbiente(ctx, set, W, H, o) {
+  const { floorY, night, hour } = o;
+  const interior = set !== "terraza";
+  ctx.save();
+  if (interior) {                                              // sombra de rincón: da volumen a la habitación
+    let g = ctx.createLinearGradient(0, floorY - H * 0.035, 0, floorY + H * 0.05);
+    g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(0.42, "rgba(20,12,6,0.24)"); g.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, floorY - H * 0.035, W, H * 0.085);
+    g = ctx.createLinearGradient(0, 0, 0, H * 0.16);
+    g.addColorStop(0, "rgba(20,12,6,0.26)"); g.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H * 0.16);
+  }
+  const k = Math.max(-1, Math.min(1, (hour - 13.5) / 6.5));    // −1 primera hora de la mañana … 0 mediodía … +1 atardecer
+  if (!night) {
+    const rasante = Math.abs(k);
+    // temperatura de color: por la mañana luz clara, al mediodía neutra, por la tarde anaranjada; el lado opuesto queda en penumbra fría
+    const lado = k <= 0 ? 0 : W;
+    const g = ctx.createLinearGradient(lado, H * 0.1, W - lado, H * 0.9);
+    const col = k > 0.35 ? "255,160,80" : k < -0.35 ? "255,238,196" : "255,250,236";
+    g.addColorStop(0, `rgba(${col},${0.18 + 0.2 * rasante})`); g.addColorStop(0.55, `rgba(${col},0)`); g.addColorStop(1, `rgba(28,24,64,${0.1 + 0.14 * rasante})`);
+    ctx.globalCompositeOperation = "soft-light"; ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = "source-over";
+  } else if (interior) {                                       // noche: charco cálido de la lámpara y penumbra azulada alrededor
+    const g = ctx.createRadialGradient(W * 0.5, H * 0.28, W * 0.05, W * 0.5, H * 0.42, W * 0.95);
+    g.addColorStop(0, "rgba(255,196,110,0.2)"); g.addColorStop(0.45, "rgba(255,180,90,0.05)"); g.addColorStop(1, "rgba(6,8,30,0.3)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  ctx.restore();
+}
+
 export function drawNewSet(ctx, set, W, H, t, opt = {}) {
   if (isSet3d(set)) return drawSet3d(ctx, set, W, H, opt);
   const fn = DRAWERS[set];
@@ -449,6 +482,7 @@ export function drawNewSet(ctx, set, W, H, t, opt = {}) {
   LAST = { night: nf, hour: o.hour, logo: o.logo };
   ctx.save();
   fn(ctx, W, H, t, o, mkP(nf));
+  luzAmbiente(ctx, set, W, H, o);
   // viñeta suave en los bordes: refuerza la sensación de profundidad sin tapar nada
   const vg = ctx.createRadialGradient(W / 2, H * 0.42, Math.min(W, H) * 0.35, W / 2, H * 0.42, Math.max(W, H) * 0.75);
   vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, nf ? "rgba(0,0,10,0.34)" : "rgba(30,20,10,0.24)");

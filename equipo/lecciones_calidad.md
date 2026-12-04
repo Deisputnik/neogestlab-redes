@@ -16,3 +16,12 @@ Piezas con calidad.json: 1 · aprobadas: 0 (0 %) · nota media: 82.0
 - Coletilla de Jambo: «Dame algo, por mis hijos». La coletilla antigua de los duros esta retirada.
 - Jambo nunca se nombra en voz; nadie nombra sustancias; sin partidos ni politica.
 - Con pregunta final, cuerpo de 80-112 palabras y 135 en total: mas largo pasa de 60 s.
+
+## Lecciones fijas del manual de humor v8 (04/12/2026; mandan sobre las de la biblia v7 si chocan; copia de LECCIONES_V8 de herramientas/calidad_api.py, que es la que llega siempre a los prompts aunque --stats regenere este archivo)
+- Cumplir la lista de campos no es hacer gracia: sin dos risas claras con mecanismo y sin gancho en el segundo cero no hay 90.
+- Una réplica que es solo una coletilla o solo «¡Que lo resuelva el Neo!» es relleno: se reescribe.
+- Las coletillas ya no son una por personaje: obligatoria solo «Dame algo, por mis hijos» del Pintas; como mucho dos más, y solo si son el chiste.
+- El recuerdo de un episodio anterior y el nombre y apellido dichos se valoran, pero no se exigen ni son motivo de rechazo.
+- El remate de Neo deja a alguien en evidencia con un dato, en tres tiempos; si solo informa o aconseja, no vale.
+- La enseñanza es un refrán de bar con mala leche (6-9 palabras); «Consultar/Guardar/Firmar X evita/asegura Y» es folleto.
+- «Sin partidos ni política» quiere decir política de partidos (siglas, cargos, personas, consignas); la sátira social de actualidad sí vale.
