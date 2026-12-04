@@ -17,7 +17,9 @@
 | 559_jambo_wifi_vecino | sin_render | Supervisor | 42.2 | R7 |
 | 711_patinete_al_dia_demo | rechazada | Creador | 43.2 | ninguna |
 | 554_jambo_grupo_whatsapp_vecinos | sin_render | Supervisor | 44.0 | R7 |
+| rec553_expres8_menu_nevera_vacia | sin_nota | Calidad | 45.0 | R2 |
 | 568_jambo_menu_cena_suplementos | sin_render | Supervisor | 46.0 | R7 |
+| rec552_expres5_factura_agua_cisterna | sin_nota | Calidad | 47.6 | R2 |
 | 569_jambo_baliza_v16_coche | sin_render | Supervisor | 49.2 | R7 |
 | 570_jambo_whatsapp_comunidad_trastos | sin_render | Supervisor | 70.0 | R7 |
 | 714_gestion_integral_7d_catalogo_pdf_ia | rechazada | Creador | 91.2 | ninguna |

@@ -5,8 +5,9 @@
  "acciones": [],
  "notas": [
   "R6: 13 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: ya hay 7 recortes en cola (objetivo 10)"
  ],
  "historial": [
@@ -237,6 +238,15 @@
    "regla": "R7"
   },
   {
+   "pieza": "rec553_expres8_menu_nevera_vacia",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 45.0,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "568_jambo_menu_cena_suplementos",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -244,6 +254,15 @@
    "horas_para_salir": 46.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
+  },
+  {
+   "pieza": "rec552_expres5_factura_agua_cisterna",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 47.6,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "569_jambo_baliza_v16_coche",
@@ -283,13 +302,14 @@
   }
  ],
  "piezas": {
-  "paradas": 18,
+  "paradas": 20,
   "por_tipo": {
    "espera_voz": 4,
    "rechazada": 8,
+   "sin_nota": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 10,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
