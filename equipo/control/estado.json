@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-04 13:37 UTC",
+ "hora_utc": "2026-12-04 14:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
@@ -111,7 +111,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.1,
+   "horas_para_salir": -1.7,
    "motivo": "Título de YouTube «Que Neo nos saque de esta ruina ahora mismo» (con las comillas angulares incluidas) tiene 46 caracter",
    "regla": "R4"
   },
@@ -120,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.3,
+   "horas_para_salir": -0.8,
    "motivo": "Bloqueo H5 / voz con errores: control_audio.json (whisper vs guion) no aprueba: en el gancho la voz dice 'me cobran la c",
    "regla": "R4"
   },
@@ -129,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.9,
+   "horas_para_salir": 18.3,
    "motivo": "Título de YouTube supera el límite: «Así empieza: organizan un bote para un regalo» mide 47 caracteres antes de « #Short",
    "regla": "ninguna"
   },
@@ -138,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.9,
+   "horas_para_salir": 20.3,
    "motivo": "Vídeo correcto: 1080x1920, 17.86 s (dentro de 15-25 s), -14.0/-14.59 LUFS y pico -1.5 dBFS (dentro de tolerancia), sin s",
    "regla": "ninguna"
   },
@@ -147,7 +147,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 22.0,
+   "horas_para_salir": 21.5,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -156,61 +156,52 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 23.9,
+   "horas_para_salir": 23.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 24.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 24.3,
+   "motivo": "Golpe sacado de contexto: el recorte arranca con Felipe diciendo «¡Con todo el respeto: no!» sin que se vea ni se lea qu",
+   "regla": "ninguna"
   },
   {
    "pieza": "562_jambo_termostato_grados_congelados",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 25.9,
+   "horas_para_salir": 25.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
   {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 27.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 26.9,
+   "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
+   "regla": "ninguna"
   },
   {
    "pieza": "563_jambo_sms_paquete_falso_euro",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 29.0,
+   "horas_para_salir": 28.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
-  },
-  {
-   "pieza": "rec564_gancho0_taladro_vecino_ruido_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 30.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 30.9,
+   "horas_para_salir": 30.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -219,7 +210,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 46.0,
+   "horas_para_salir": 45.5,
    "motivo": "gemini: faltan 5 de 7 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -228,7 +219,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 47.9,
+   "horas_para_salir": 47.3,
    "motivo": "gemini: faltan 1 de 9 réplicas del reparto (8 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -237,7 +228,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 49.9,
+   "horas_para_salir": 49.3,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   },
@@ -246,19 +237,18 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 53.0,
+   "horas_para_salir": 52.5,
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "regla": "ESPERA"
   }
  ],
  "piezas": {
-  "paradas": 16,
+  "paradas": 15,
   "por_tipo": {
    "espera_voz": 9,
-   "rechazada": 4,
-   "sin_render": 3
+   "rechazada": 6
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -294,14 +284,14 @@
    "pieza": "561_jambo_ropa_tenida_lavadora",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T09:04:27+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
    "pieza": "562_jambo_termostato_grados_congelados",
    "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
    "desde": "2026-12-04T09:04:29+00:00",
-   "pasadas": 3,
+   "pasadas": 6,
    "vencida_h": 0
   },
   {
