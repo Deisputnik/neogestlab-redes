@@ -19,6 +19,50 @@ import guionista_gemini as gg
 import version_guion as vg
 
 
+def _muestra_antigua():
+    """Un episodio publicado con guion ANTIGUO. 04/12/2026: la prueba cogía «el más reciente» y dejó de valer cuando el más reciente pasó a ser v7
+    (565). Si ya no queda ninguno antiguo en publicados/, se fabrica quitando los campos v7 al más reciente y fechándolo antes del corte."""
+    ms = G.muestras(n=40)
+    for m in ms:
+        if not vg.es_v7(m["guion"]):
+            return m
+    m = dict(ms[0])
+    m["guion"] = {k: v for k, v in m["guion"].items() if k not in vg.V7_CLAVES and k != "generado"}
+    m["guion"]["_generado"] = "2026-11-29T10:00:00Z"
+    return m
+
+
+def _guion(palabras, v7):
+    """Guion mínimo válido (gancho + 6 golpes + remate + cierre) con `palabras` de voz en total, v7 o antiguo según la fecha de generación."""
+    esc = [{"e": "gancho", "h": "rosa", "t": "a"}] + [{"e": "gag", "h": "jambo", "t": "a"} for _ in range(6)] + [{"e": "remate", "h": "neo", "t": "a"}]
+    esc.append({"e": "cierre", "h": "neo", "t": " ".join(["a"] * (palabras - len(esc)))})
+    return {"titulo_fijo": "CUANDO TU CUÑADO ARREGLA LA LAVADORA", "escenas": esc, "_generado": "2026-12-02T10:00:00Z" if v7 else "2026-11-29T10:00:00Z"}
+
+
+class TopePalabras(unittest.TestCase):
+    """El tope de 112 palabras es de la biblia v7: un guion antiguo ya publicado se mide con el tope con el que se escribió (170)."""
+
+    def test_antiguo_de_121_palabras_no_es_regresion(self):
+        g = _guion(121, v7=False)
+        self.assertFalse(vg.es_v7(g))
+        self.assertEqual(G._limites_guion(g), [])
+
+    def test_antiguo_por_encima_de_su_tope_si_falla(self):
+        self.assertTrue(any("palabras de voz" in x for x in G._limites_guion(_guion(G.MAX_PALABRAS_VOZ_ANTIGUO + 1, v7=False))))
+
+    def test_v7_de_117_palabras_sigue_fallando(self):
+        g = _guion(117, v7=True)
+        self.assertTrue(vg.es_v7(g))
+        self.assertTrue(any("117 palabras de voz" in x for x in G._limites_guion(g)))
+
+    def test_v7_en_el_tope_pasa(self):
+        self.assertEqual(G._limites_guion(_guion(gg.MAX_PALABRAS_VOZ, v7=True)), [])
+
+    def test_muy_corto_falla_en_los_dos(self):
+        for v7 in (True, False):
+            self.assertTrue(any("palabras de voz" in x for x in G._limites_guion(_guion(gg.MIN_PALABRAS_VOZ - 1, v7=v7))))
+
+
 class Real(unittest.TestCase):
     def test_los_episodios_publicados_con_nota_90_no_se_habrian_bloqueado(self):
         ms, por_pieza, estandar = G.ejecutar()
@@ -34,9 +78,12 @@ class Real(unittest.TestCase):
         self.assertTrue(any(f for f in por_pieza.values()))
 
     def test_sabotaje_limite_de_palabras_se_detecta(self):
+        """Bajar el tope de palabras del Guionista bloquea los guiones v7 publicados (los antiguos se miden con su tope de entonces)."""
         with mock.patch.object(gg, "MAX_PALABRAS_VOZ", 90):
-            _, por_pieza, _ = G.ejecutar()
-        self.assertTrue(all(any("palabras de voz" in x for x in f) for f in por_pieza.values()))
+            ms, por_pieza, _ = G.ejecutar(n=40)
+        v7 = [m["pid"] for m in ms if vg.es_v7(m["guion"])]
+        self.assertTrue(v7, "no hay ningún episodio v7 publicado con nota ≥ 90 para comprobar el tope de palabras")
+        self.assertTrue(all(any("palabras de voz" in x for x in por_pieza[p]) for p in v7))
 
     def test_sabotaje_politica_que_rechaza_antiguos_se_detecta(self):
         original = vg.politica_version
@@ -44,7 +91,7 @@ class Real(unittest.TestCase):
         def mala(datos, guion, faltas, intentos):
             return "ok", dict(datos), ""   # el rechazo V1-V7 de una pieza antigua ya no se reintenta
         with mock.patch.object(vg, "politica_version", mala):
-            m = G.muestras(n=1)[0]
+            m = _muestra_antigua()
             f = G.comprobar(m)
         self.assertTrue(any("ya no se reintenta" in x for x in f))
         self.assertIs(vg.politica_version, original)

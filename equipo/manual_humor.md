@@ -1,0 +1,87 @@
+# Manual de humor de «El Jambo que sabe» (v8, 04/12/2026)
+
+Orden del dueño (04/12/2026): «no me parecen graciosos ni con enganche… estudia vídeos del mismo nicho de humor virales y copiamos y mejoramos… humor negro, que impacte, retención en el segundo cero… humor de temas actuales (la vivienda, la bipolaridad social, el auge de los extremos), todo desde el humor inteligente».
+
+Este manual lo lee el Guionista en cada tanda (`herramientas/guionista_gemini.py` lo mete entero en el prompt) y la Autocrítica antes de gastar un render. Si choca con una regla de forma anterior, **manda este manual en cómo se escribe el chiste**; las líneas rojas de la biblia §4 no cambian.
+
+## 1. Qué se estudió y qué salió (04/12/2026)
+Fuentes: biblioteca de reels de Buzzfy (5 búsquedas, español, sketch y humor, 90-365 días, ordenadas por vistas), Playbook de Reels Virales 2026 de Buzzfy (531.037 creadores, cada uno comparado consigo mismo) y guías de escritura de comedia. Límite honesto: se han leído fichas (primera frase, rótulo, resumen, duración, vistas, compartidos), no se han visto los vídeos fotograma a fotograma.
+
+| Lo que tienen los que se comparten | Dato |
+|---|---|
+| UNA sola idea reconocible, dicha en el rótulo con su destinatario | «La única isla a la que podemos ir mis amigas y yo con esta economía»: 751 mil vistas, 40 mil compartidos (5,3 %) en 9 s |
+| Cortos y con el remate al final | De los 10 vídeos de humor en español con más compartidos de la muestra, 9 duran entre 6 y 33 s |
+| Respuesta seca que deja callado al otro, con coletazo («desde entonces baja por las escaleras») | Anécdotas de vecinos y ascensor en una línea de texto: 55-70 mil vistas |
+| Lógica absurda defendida en serio | «Sujeta el router para que no se escape el internet», «no mires la olla, que le da vergüenza»: es Felipe |
+| Literalidad | «Mi novia me pidió espacio: le di 128 gigas»: es Neo |
+| Primera frase de 4 palabras o menos, concreta y que deja una pregunta abierta | Playbook: saludar resta un 17 %; 25 palabras o más, un 11 % |
+| Abrir por el pico en comedia | Playbook: +7,2 puntos de gente que se queda |
+| Lo que se manda es «esto eres tú» | Playbook: 1 compartido por cada 8 «me gusta» en los que rompen, 1 por cada 55 en los normales |
+
+Lo que NO se comparte: quejas sin giro, explicaciones, finales que aconsejan, vídeos de 60 s o más (0,08-0,3 % de compartidos por vista en el estudio del Cazador del 23/11, `equipo/virales_semana.md`).
+
+Por qué fallaban los nuestros: 112 palabras repartidas en once casillas obligatorias (cinco coletillas, frase de la serie, enseñanza de folleto, pregunta final). Cumplían la lista y no tenían ni un chiste. Calidad puntuaba la lista, no la risa.
+
+## 2. La fórmula (se aplica entera en cada episodio)
+1. **Segundo cero = acusación o misterio con dinero, culpa o plazo.** Cuatro a siete palabras, en mitad del lío, con cifra o con «¿quién?». «¡Quince grados y la factura sube! ¿Quién?» Nunca una queja suelta («¡Qué frío hace!») ni un saludo.
+2. **Un solo juego cómico.** Antes de escribir, completa: «¿Y si [alguien de la casa] hiciera [algo reconocible] llevado un paso más allá?». Cada golpe sube ESE juego; no se abren temas nuevos.
+3. **Cada golpe es un chiste con mecanismo.** Planteamiento corto y la palabra que hace reír AL FINAL de la frase. Mecanismos que valen (uno por golpe, se apunta en `por_que_hace_gracia`):
+   - *Lógica absurda defendida en serio* (Felipe): «Los jóvenes no se esfuerzan. Yo a su edad ya vivía con mi madre.»
+   - *Desvergüenza con nombre de estrategia* (Rosa): «Yo no ceno gratis: yo gestiono. Y gestionar da hambre.»
+   - *Verdad que nadie quería oír* (Sindy): «Tu primo es casi abogado como yo soy casi dentista.»
+   - *El que saca tajada del desastre* (el Pintas): «Ceno en los dos bandos. Dame algo, por mis hijos.»
+   - *Literalidad y cifra exacta* (Neo).
+   - *Regla de tres*: dos normales y la tercera rompe. «Sin techo, sin puerta, sin vergüenza.»
+   - *Comparación imposible*: «Pareces un flamenco con hipoteca.»
+   - *Eufemismo traducido*: «"Acogedor" es que abres la nevera sentado en el váter.»
+   - *Recuperación* (callback): algo dicho al principio vuelve en el remate con otro sentido.
+4. **Humor negro = frialdad de trámite ante algo que duele de verdad** (no llegar a fin de mes, el frío, el alquiler, que te engañen). Dos golpes por episodio. Se ríe de quien abusa, de quien sentencia sin saber y del sistema; jamás de quien lo sufre.
+5. **Giro = cambia el culpable o cambia de qué iba la pelea**, con una cosa sembrada en los tres primeros planos.
+6. **Remate de Neo = dato que deja en evidencia, en tres tiempos, con el golpe al final.** «El bote juntó sesenta euros. La manta costó cinco. Cincuenta y cinco fueron a tu peluquería.» Prohibido el remate que solo informa o aconseja («ya tienes cita», «la factura ha sido corregida»). Neo no gasta palabras en muletillas: como mucho «Dato:».
+7. **La enseñanza es un refrán de bar con mala leche**, de 6 a 9 palabras, que alguien mandaría por mensaje: «Quien te mete miedo, algo te quiere vender.» Prohibido el folleto: «Consultar la norma evita sustos», «Guardar los tickets asegura…».
+8. **Coletillas: solo si SON el chiste.** Como mucho dos por episodio además de la del Pintas. La del Pintas («Dame algo, por mis hijos») va siempre detrás de una petición que sale del lío de ese episodio.
+9. **«Que lo resuelva el Neo»** se dice pegado a un golpe, nunca como frase de relleno sola.
+
+## 3. Actualidad con humor inteligente
+- Temas: la vivienda (alquiler, habitaciones, anuncios de piso), la crispación (la mesa partida en dos, discutir sin saber por qué), los extremos y los bulos (el señor que grita en un vídeo y vende un curso), los precios, la factura, las estafas por mensaje.
+- Se apunta a **actitudes y negocios** (el que especula, el que vive de enfadar, el que culpa siempre al que tiene menos), nunca a siglas, partidos, cargos ni personas reales. El golpe tiene que valer para quien vota una cosa y para quien vota la contraria; si solo se ríe media mesa, se reescribe. La cuenta vende aplicaciones a negocios de todo tipo: la sátira es social, no de partido.
+- Cifras: solo las del caso real (`equipo/casos_reales.md`) y dichas como «de media».
+
+## 4. Prueba de la risa (Guionista y Autocrítica, antes de gastar voz)
+Un guion se rechaza si:
+- el gancho no plantea una pregunta que solo se contesta al final;
+- menos de cuatro golpes tienen un mecanismo de la lista del punto 3 (una frase enfadada no es un golpe);
+- una réplica es solo una coletilla o solo «¡Que lo resuelva el Neo!»;
+- el remate de Neo informa o aconseja en vez de dejar a alguien en evidencia;
+- la enseñanza suena a folleto;
+- al leerlo en voz alta con cara seria no hay dos sitios donde se escape una sonrisa.
+
+## 5. Antes y después (mismo tema, mismas reglas)
+ANTES (aprobado con un 94 y sin un solo chiste):
+- Felipe: «¡Rosa, la multa por la baliza es monstruosa!» · Rosa: «¡Hostia! El frío es una actitud, pero esta baliza nos arruina.» · el Pintas: «Illo, dame algo, por mis hijos.» · Neo: «Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.» · «Consultar la norma oficial evita bulos y sustos caros.»
+
+DESPUÉS:
+- Felipe: «¡Tres mil euros de multa sin baliza!»
+- Rosa: «¿Tres mil? Por ese dinero vendo el coche y a ti dentro.»
+- Felipe: «Y cárcel. Lo vi en un vídeo de un primo casi abogado.»
+- Sindy: «Tu primo es casi abogado como yo soy casi dentista.»
+- El Pintas: «Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.»
+- Sindy: «¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.»
+- Felipe: «Es prevención. Sin susto, ¿quién me las compra?»
+- Sindy: «¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!»
+- Neo: «Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.»
+- Enseñanza: «Quien te mete miedo, algo te quiere vender.»
+
+Otro DESPUÉS (actualidad, la crispación):
+- Rosa: «¡Esta mesa se parte en dos bandos!»
+- Felipe: «Yo no tengo bando. Yo soy de los que tienen razón.»
+- Sindy: «Los dos decís lo mismo: "Esto antes no pasaba".»
+- El Pintas: «Ceno en los dos bandos. Dame algo, por mis hijos.»
+- Felipe: «Un momento. ¿Por qué hay dos bandos? Yo solo sé que no cedo.»
+- Neo: «Dato: la discusión empezó hace dos horas. Tema: quién se sienta junto al radiador. Lo demás lo trajisteis del móvil.»
+- Enseñanza: «El enemigo no cena contigo; tu cuñado, sí.»
+
+## 6. Cómo se mide (no hay fórmula eterna: se comprueba cada semana)
+- Lo que manda: tiempo medio visto y compartidos por cada 100 «me gusta» de los episodios escritos con este manual frente a los anteriores (`estadisticas.json`, `equipo/aprendizaje_semana.md`).
+- Si a los 10 episodios el tiempo medio visto no sube, se cambia la hipótesis (la siguiente: versión de 20-30 s que acaba en el remate de Neo) y se apunta aquí.
+- El Cazador añade cada lunes al punto 1 los mecanismos nuevos que encuentre, con su dato.

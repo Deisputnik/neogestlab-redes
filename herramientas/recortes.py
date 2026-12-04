@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
 """RECORTES de El Jambo que sabe (30/11/2026, orden del dueño: presencia activa en redes 5-7 días ADEMÁS de los capítulos).
 
-Pequeños recortes (15-25 s, vertical 9:16) sacados de episodios YA renderizados y publicados, SIN coste de Gemini ni de ElevenLabs:
-solo ffmpeg (y Whisper local, gratis) sobre el vídeo final masterizado y los datos de escenas (`eps.json`, `guion.json`) del episodio.
+Desde el 04/12/2026 (orden del dueño: «que impacte, que tenga retención en el segundo cero») cada recorte es una VERSIÓN EXPRÉS autosuficiente
+del episodio (15-25 s por defecto, vertical 9:16) que ACABA EN EL REMATE: gancho (primera frase, con su título fijo en pantalla desde el
+fotograma 0) → el golpe del giro → remate de Neo → la enseñanza solo si cabe. Sin plano de la casa, sin pregunta existencial y sin promo;
+cierre = tarjeta de marca mínima. Ya no se generan los «Así empieza: …» (principio sin final: 0,24-0,5 veces lo normal y 4,6-7,5 s vistos en
+Instagram) ni los tramos sueltos «El golpe»/«La pregunta»/«La respuesta de Neo». Motivo: equipo/manual_humor.md §1 (lo que se comparte dura
+6-33 s, tiene UNA idea y acaba en el remate). Uno por episodio. SIN coste de Gemini ni de ElevenLabs: solo ffmpeg (y Whisper local, gratis)
+sobre el vídeo final masterizado y los datos de escenas (`eps.json`, `guion.json`) del episodio.
 
 Cómo encaja (cambio mínimo; reutiliza el publicador actual):
   1. `render_recortes.yml` (lo lanza el Controlador, regla R11, o a mano) ejecuta `python3 herramientas/recortes.py generar`:
-     elige episodios publicados con su mp4 todavía en la release «render», alinea sus escenas con la voz (Whisper), elige 2-3 tramos por
-     episodio (golpe con `risa`, pregunta existencial + respuesta de Neo, gancho, remate de Neo), corta en los silencios entre réplicas,
-     añade gancho en pantalla + tarjeta de marca corta («By Neogest Lab» + «Episodio completo en el perfil»), masteriza a −14 LUFS /
+     elige episodios publicados con su mp4 todavía en la release «render», alinea sus escenas con la voz (Whisper), monta la versión exprés
+     (gancho + golpe del giro + remate [+ enseñanza]) cortando en los silencios entre réplicas y uniendo los tramos con fundidos de audio de
+     40 ms, añade la tarjeta de marca mínima («By Neogest Lab» + «Episodio completo en el perfil»), masteriza a −14 LUFS /
      pico ≤ −1 dBFS, sube el mp4 a la release «render» y crea `cola/rec<NNN>_<tramo>_<slug>/` con `post.json` (tipo «recorte»,
      `video_externo`, `cuando` ya repartido por el calendario) y `recorte.json` (qué tramo es). Anota el tramo en `equipo/recortes/registro.json`.
   2. A partir de ahí es una pieza más: el ciclo descarga y masteriza (`video_externo`), Calidad la evalúa (≥ 90; con el apartado de recortes
@@ -28,7 +33,6 @@ Uso:
 import datetime as dt
 import difflib
 import glob
-import itertools
 import json
 import os
 import re
@@ -44,6 +48,7 @@ except Exception:  # pragma: no cover
     MADRID = dt.timezone(dt.timedelta(hours=1))
 
 CONTROL = os.path.join(RAIZ, "equipo", "control", "recortes.json")
+ESTADO_JSON = os.path.join(RAIZ, "equipo", "control", "estado.json")
 REGISTRO = os.path.join(RAIZ, "equipo", "recortes", "registro.json")
 APRENDIZAJE = os.path.join(RAIZ, "equipo", "aprendizaje_semana.md")
 PLAN = os.path.join(RAIZ, "equipo", "plan.json")
@@ -53,7 +58,10 @@ RELEASE_VIDEO = "render"
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
 PREFIJO = "rec"                      # los ids de cola/ empiezan por «rec»: nunca contienen «jambo» (el Controlador cuenta así los episodios de Neo, R6)
 PROMO_FINAL_S = 3.1                  # el episodio acaba con una promo de 3 s de empresa: el recorte nunca la incluye
-PRIORIDAD = ("golpe", "pregunta", "gancho", "remate")
+EXPRES = "expres"                    # único tipo de recorte que se genera desde el 04/12/2026
+PRIORIDAD = (EXPRES,)
+HUECO_MIN_S = 0.10                   # silencio mínimo entre réplicas para cortar ahí sin comerse una palabra
+FUNDIDO_UNION_S = 0.04               # fundido de audio a cada lado de una unión entre tramos (30-60 ms: sin chasquidos)
 
 CFG_DEFECTO = {
     "activo": True,
@@ -70,7 +78,7 @@ CFG_DEFECTO = {
     "por_episodio_max": 3,
     "max_por_ejecucion": 6,
     "duracion_total_s": [15.0, 25.0],
-    "tarjeta_s": 2.4,
+    "tarjeta_s": 1.6,                    # cierre de marca mínimo: el recorte acaba en el remate
     "cola_risa_s": 1.3,
     "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4},   # 0 = esa red no recibe recortes (Instagram siempre)
     "huecos_capitulos": ["12:40", "14:30", "16:30", "19:40", "21:30"],   # horas (Madrid) a las que monta_episodio.py programa los capítulos
@@ -94,7 +102,7 @@ def escribir_json(ruta, datos):
         f.write("\n")
 
 
-def cargar_config(ruta=None):
+def cargar_config(ruta=None, ruta_estado=None):
     """Configuración con valores por defecto; un fichero ausente o roto deja los valores por defecto (activo = true)."""
     cfg = json.loads(json.dumps(CFG_DEFECTO))
     datos = leer_json(ruta or CONTROL, {})
@@ -106,7 +114,25 @@ def cargar_config(ruta=None):
                 cfg[k].update(v)
             else:
                 cfg[k] = v
+    # 04/12/2026 (orden del dueño: «publica cortes cuando estemos sin voces»): sin capítulos nuevos que publicar, los recortes rellenan la
+    # parrilla con los topes de `sin_voces`. «Sin voces» = semáforo ROJO o 0 aprobadas en reserva (equipo/control/estado.json).
+    sv = cfg.get("sin_voces")
+    if isinstance(sv, dict) and sin_voces(ruta_estado):
+        for k, v in sv.items():
+            if isinstance(v, dict) and isinstance(cfg.get(k), dict):
+                cfg[k].update(v)
+            elif not k.startswith("_"):
+                cfg[k] = v
     return cfg
+
+
+def sin_voces(ruta=None):
+    """True si el Controlador marca ROJO o la reserva aprobada está vacía. Un estado ausente o roto cuenta como «con voces»."""
+    e = leer_json(ruta or ESTADO_JSON, {}) or {}
+    try:
+        return str(e.get("semaforo", "")).upper() == "ROJO" or int((e.get("reserva") or {}).get("aprobadas", 1)) <= 0
+    except Exception:
+        return False
 
 
 def fecha(s):
@@ -221,11 +247,11 @@ def alinear_escenas(textos, palabras, cobertura_min=0.55):
 
 
 def escenas_con_tiempos(escenas_eps, alineacion):
-    """Une las escenas del eps.json con sus tiempos. Cada escena: idx, e, h, texto, risa, t0, t1."""
+    """Une las escenas del eps.json con sus tiempos. Cada escena: idx, e, h, texto, risa, giro, t0, t1."""
     out = []
     for i, (e, a) in enumerate(zip(escenas_eps, alineacion)):
         out.append({"idx": i, "e": str(e.get("e") or ""), "h": str(e.get("h") or ""), "texto": str(e.get("v") or e.get("t") or ""),
-                    "risa": bool(e.get("risa") or e.get("risas")), "t0": a["t0"], "t1": a["t1"]})
+                    "risa": bool(e.get("risa") or e.get("risas")), "giro": bool(e.get("giro")), "t0": a["t0"], "t1": a["t1"]})
     return out
 
 
@@ -252,94 +278,96 @@ def ventana_tiempos(esc, lo, hi, total_s, cfg):
     return round(max(0.0, ini), 2), round(min(fin, tope, total_s - PROMO_FINAL_S), 2)
 
 
-def limites_contenido(cfg):
-    lo, hi = cfg["duracion_total_s"]
-    tarjeta = float(cfg["tarjeta_s"])
-    return lo - tarjeta, hi - tarjeta
-
-
-def construir_ventana(esc, lo, hi, usados, total_s, cfg, hacia):
-    """Amplía las escenas ancla lo..hi hasta que el contenido llegue al mínimo, sin superar el máximo ni pisar escenas usadas.
-    hacia: 'despues' (el gancho abre el episodio) o 'antes' (el golpe necesita su preparación). Devuelve dict o None."""
-    cmin, cmax = limites_contenido(cfg)
-    if any(i in usados for i in range(lo, hi + 1)):
+def ventana_expres(esc, lo, hi, total_s, cfg):
+    """(inicio, fin) de un tramo de la versión exprés (escenas lo..hi seguidas) o None si no hay silencio suficiente para cortar limpio.
+    Como los tramos se pegan con salto, el corte va MUY pegado a la réplica: entra ≤ 0,08 s antes de la primera palabra (no arrastra el plano
+    anterior) y sale ≤ 0,22 s después de la última (cada escena dura su voz + 0,35 s: nunca entra el plano siguiente; tras el gancho viene
+    la casa por fuera, que así queda fuera). Con risa, incluye su cola. Nunca toca la réplica vecina ni la promo final."""
+    a, b = esc[lo], esc[hi]
+    if lo == 0:
+        ini = 0.0
+    else:
+        hueco = a["t0"] - esc[lo - 1]["t1"]
+        if hueco < HUECO_MIN_S:
+            return None
+        ini = a["t0"] - min(0.08, 0.4 * hueco)
+    if hi + 1 < len(esc):
+        hueco = esc[hi + 1]["t0"] - b["t1"]
+        if hueco < HUECO_MIN_S:
+            return None
+        fin = b["t1"] + min(0.22, 0.5 * hueco)
+        if b["risa"]:
+            fin = b["t1"] + min(float(cfg.get("cola_risa_s", 1.3)), max(0.5 * hueco, hueco - 0.2))
+    else:
+        fin = b["t1"] + (float(cfg.get("cola_risa_s", 1.3)) if b["risa"] else 0.22)
+    fin = min(fin, total_s - PROMO_FINAL_S)
+    if fin < b["t1"]:
         return None
-    while True:
-        ini, fin = ventana_tiempos(esc, lo, hi, total_s, cfg)
-        d = fin - ini
-        if d > cmax:
-            return None
-        if d >= cmin:
-            return {"lo": lo, "hi": hi, "ini": ini, "fin": fin, "dur": round(d, 2)}
-        opciones = []
-        antes = lo - 1 >= 0 and (lo - 1) not in usados
-        despues = hi + 1 < len(esc) and (hi + 1) not in usados and esc[hi + 1]["e"] != "promo"
-        orden = ("despues", "antes") if hacia == "despues" else ("antes", "despues")
-        for o in orden:
-            if o == "antes" and antes:
-                opciones.append((lo - 1, hi))
-            if o == "despues" and despues:
-                opciones.append((lo, hi + 1))
-        for nlo, nhi in opciones:
-            ini2, fin2 = ventana_tiempos(esc, nlo, nhi, total_s, cfg)
-            if fin2 - ini2 <= cmax:
-                lo, hi = nlo, nhi
-                break
+    return round(max(0.0, ini), 2), round(fin, 2)
+
+
+def segmentos_expres(esc, indices, total_s, cfg):
+    """Tramos [(lo, hi, ini, fin)] de las escenas `indices` (ordenadas): las escenas seguidas van en un solo tramo sin corte, salvo el
+    gancho (escena 0), que siempre va solo porque detrás lleva el plano de la casa. None si algún corte no cae en silencio."""
+    grupos = []
+    for i in indices:
+        if grupos and i == grupos[-1][1] + 1 and grupos[-1][0] != 0:
+            grupos[-1][1] = i
         else:
-            return None
-
-
-def anclas(esc):
-    """Candidatos de tramo: [(tramo, lo, hi, hacia)]. golpe = escena con risa (o, sin risas marcadas, el último golpe antes del remate);
-    pregunta = pregunta existencial de Sindy + respuesta de Neo; remate = remate y cierre de Neo; gancho = apertura."""
+            grupos.append([i, i])
     out = []
-    pregunta = [e["idx"] for e in esc if e["e"] == "pregunta"]
-    if pregunta:
-        out.append(("pregunta", min(pregunta), max(pregunta), "antes"))
-    rs = [e["idx"] for e in esc if e["risa"] and e["e"] not in ("gancho", "remate", "cierre", "pregunta")]
-    if not rs:
-        gags = [e["idx"] for e in esc if e["e"] == "gag"]
-        rs = gags[-1:]
-    for i in rs:
-        out.append(("golpe", i, i, "antes"))
-    remate = [e["idx"] for e in esc if e["e"] == "remate"]
-    if remate:
-        r = remate[0]
-        out.append(("remate", r, r + 1 if r + 1 < len(esc) and esc[r + 1]["e"] == "cierre" else r, "antes"))
-    if esc and esc[0]["e"] == "gancho":
-        out.append(("gancho", 0, 0, "despues"))
+    for lo, hi in grupos:
+        v = ventana_expres(esc, lo, hi, total_s, cfg)
+        if v is None:
+            return None
+        out.append((lo, hi, v[0], v[1]))
     return out
 
 
+def candidatos_golpe(esc, remate):
+    """Índices de la escena-golpe de la versión exprés, por preferencia: la marcada `giro: true` (guiones del manual de humor v8); en guiones
+    antiguos, los golpes con `risa` (el más cercano al remate primero) y después el resto de golpes, del último al primero."""
+    medio = [e for e in esc if 0 < e["idx"] < remate and e["e"] not in ("gancho", "remate", "cierre", "pregunta", "promo")]
+    orden = [e["idx"] for e in medio if e.get("giro")]
+    orden += [e["idx"] for e in reversed(medio) if e["risa"]]
+    orden += [e["idx"] for e in reversed(medio)]
+    return list(dict.fromkeys(orden))
+
+
 def elegir_tramos(esc, total_s, cfg, hechos=None, ocupadas=None, slug=""):
-    """Elige hasta `por_episodio_max` tramos sin solaparse entre sí ni con recortes anteriores del episodio (`ocupadas`: índices de
-    escena ya usados) ni repetir uno hecho (`hechos`: claves «slug:tramo:escena»). Prueba todos los órdenes y se queda con el que da más
-    tramos (empate: el de mayor prioridad). Devuelve [{"tramo", "clave", "lo", "hi", "ini", "fin", "dur"}] en orden de prioridad."""
+    """La versión exprés del episodio: [] o [un tramo]. Estructura: gancho (escena 0) → golpe del giro → remate de Neo → enseñanza (solo si
+    cabe). Duración total (contenido + tarjeta) dentro de `duracion_total_s`: si con la enseñanza se pasa, se quita; si se queda corta, el golpe
+    lleva su preparación (hasta 2 escenas antes); si aun así no cabe, se prueba el siguiente golpe candidato.
+    No se repite (`hechos`: claves «slug:tramo:escena» ya hechas) y un episodio que ya tiene `por_episodio_max` recortes no da más. `ocupadas`
+    se ignora: la versión exprés reutiliza a propósito el gancho y el remate.
+    Devuelve [{"tramo", "clave", "ancla", "lo", "hi", "escenas", "segmentos", "ini", "fin", "dur"}]."""
     hechos = set(hechos or ())
-    cand = [a for a in anclas(esc) if "%s:%s:%d" % (slug, a[0], a[1]) not in hechos]
-    if not cand:
+    clave = "%s:%s:0" % (slug, EXPRES)
+    if clave in hechos or len(hechos) >= int(cfg.get("por_episodio_max", 3)):
         return []
-    tope = int(cfg.get("por_episodio_max", 3))
-    mejor, mejor_clave = [], None
-    for orden in itertools.permutations(range(len(cand))):
-        usados = set(ocupadas or ())
-        sel = []
-        for k in orden:
-            tramo, lo, hi, hacia = cand[k]
-            v = construir_ventana(esc, lo, hi, usados, total_s, cfg, hacia)
-            if v is None:
-                continue
-            sel.append({"tramo": tramo, "clave": "%s:%s:%d" % (slug, tramo, lo), "ancla": lo, "pos": k, **v})
-            usados.update(range(v["lo"], v["hi"] + 1))
-            if len(sel) >= tope:
-                break
-        clave = (len(sel), -sum(PRIORIDAD.index(s["tramo"]) for s in sel))
-        if mejor_clave is None or clave > mejor_clave:
-            mejor, mejor_clave = sel, clave
-    mejor.sort(key=lambda s: (PRIORIDAD.index(s["tramo"]), s["lo"]))
-    for s in mejor:
-        s.pop("pos", None)
-    return mejor
+    remates = [e["idx"] for e in esc if e["e"] == "remate"]
+    if not esc or esc[0]["e"] != "gancho" or not remates:
+        return []
+    r = remates[0]
+    cierre = r + 1 if r + 1 < len(esc) and esc[r + 1]["e"] == "cierre" else None
+    dmin, dmax = (float(x) for x in cfg["duracion_total_s"])
+    tarjeta = float(cfg["tarjeta_s"])
+    for g in candidatos_golpe(esc, r):
+        for con_cierre in ((True, False) if cierre is not None else (False,)):
+            for prep in (0, 1, 2):
+                if g - prep < 1:
+                    break
+                indices = [0] + list(range(g - prep, g + 1)) + [r] + ([cierre] if con_cierre else [])
+                segs = segmentos_expres(esc, indices, total_s, cfg)
+                if segs is None:
+                    continue
+                dur = round(sum(fin - ini for _, _, ini, fin in segs), 2)
+                if dur + tarjeta > dmax:
+                    break
+                if dur + tarjeta >= dmin:
+                    return [{"tramo": EXPRES, "clave": clave, "ancla": g, "lo": 0, "hi": indices[-1], "escenas": indices,
+                             "segmentos": [[ini, fin] for _, _, ini, fin in segs], "ini": segs[0][2], "fin": segs[-1][3], "dur": dur}]
+    return []
 
 
 def intercalar(listas):
@@ -576,36 +604,23 @@ def titulo_valido(yt, maximo=45):
 
 
 def titulo_youtube(tramo, info, maximo=45):
-    """≤ 45 caracteres (len de Python) + « #Shorts» (biblia §11.1); SIN emoji; sin «IA», «app», «Neogest» ni «Moraleja». Distinto del título del
-    capítulo. Siempre devuelve un título válido: primero el primer candidato que cabe y, si ninguno, el último acortado en limpio."""
+    """≤ 45 caracteres (len de Python) + « #Shorts» (biblia §11.1); SIN emoji; sin «IA», «app», «Neogest» ni «Moraleja». La versión exprés se
+    titula con el título fijo del episodio (la idea única de la pieza). Siempre devuelve un título válido: el primer candidato que cabe y,
+    si ninguno, el último acortado en limpio."""
     tf = _sin_punto(_frase(info.get("titulo_fijo") or ""))
     sin_cuando = re.sub(r"(?i)^cuando\s+", "", tf)
     sin_cuando = sin_cuando[:1].upper() + sin_cuando[1:]
-    ultima = [x.strip() for x in re.findall(r"[¡¿]?[^.!?¡¿]+[.!?]?", str(info.get("cita") or "")) if len(x.strip()) > 8]
-    cita = _sin_punto(ultima[-1]) if ultima else ""
-    candidatos = {
-        "golpe": ["El golpe: %s" % tf.lower(), "«%s»" % cita if cita else "", "%s: el golpe" % sin_cuando, "El golpe de la casa de Rosa"],
-        "pregunta": ["La pregunta de Sindy", "Sindy y su pregunta sin respuesta"],
-        "gancho": ["Así empieza: %s" % tf.lower(), "Así empieza: %s" % sin_cuando.lower(), sin_cuando, "Así empieza el lío en casa de Rosa"],
-        "remate": ["Neo lo resuelve en seco", "La respuesta de Neo"],
-    }[tramo]
-    for c in candidatos:
+    for c in [tf, sin_cuando, "El lío de hoy en casa de Rosa"]:
         c = acortar_titulo(c, maximo + 999) if c else ""
         if c and len(c) <= maximo and titulo_valido(c + SUFIJO_SHORTS, maximo)[0]:
             return c + SUFIJO_SHORTS
-    return acortar_titulo(candidatos[-1], maximo) + SUFIJO_SHORTS
+    return acortar_titulo("El lío de hoy en casa de Rosa", maximo) + SUFIJO_SHORTS
 
 
 def hook_en_pantalla(tramo, info):
-    """Texto grande de los primeros segundos (cold open del recorte). El gancho no lleva: el episodio ya abre con su título fijo."""
-    titulo = str(info.get("titulo_fijo") or "").strip().upper()
-    if tramo == "gancho":
-        return ""
-    if tramo == "pregunta" and info.get("pregunta"):
-        return _sin_punto(info["pregunta"]).rstrip("?").upper() + "?"
-    if tramo == "remate" and info.get("promesa"):
-        return _sin_punto(info["promesa"]).rstrip("?").upper() + "?"
-    return titulo
+    """Texto grande añadido encima del vídeo. La versión exprés no lleva: abre con la escena del gancho, que ya trae el título fijo del
+    episodio en pantalla desde el fotograma 0 (el render repite el primer fotograma con el título ya entero: sin fundido de entrada)."""
+    return ""
 
 
 def lineas_post(texto):
@@ -629,27 +644,16 @@ def lineas_post(texto):
 
 
 def textos_recorte(tramo, info, post_base):
-    """Texto de cada red para un recorte, en español de España, a partir del post del capítulo (cierre, avisos y música idénticos) y de los
-    datos reales del episodio: nada inventado. Devuelve {'texto', 'youtube': {...}, 'facebook': {...}, 'comentario_fijado'}."""
-    tf = _sin_punto(info.get("titulo_fijo") or "")
-    cita = str(info.get("cita") or "").strip()
-    promesa = str(info.get("promesa") or "").strip()
-    pregunta = str(info.get("pregunta") or "").strip()
-    ensenanza = str(info.get("ensenanza") or "").strip()
-    if tramo == "golpe":
-        l1 = "El golpe: «%s»" % cita if cita and len(cita) <= 80 else "El golpe de: %s" % tf.lower()
-        l3 = "¿Con quién te quedas: Rosa, Felipe o Sindy? Contesta con un nombre."
-    elif tramo == "pregunta":
-        l1 = "La pregunta de Sindy: «%s»" % (pregunta if pregunta.endswith("?") else pregunta + "?") if pregunta else "La pregunta sin respuesta de Sindy"
-        l3 = "¿Tú qué le contestarías? Responde con una palabra."
-    elif tramo == "remate":
-        l1 = "La respuesta de Neo: «%s»" % ensenanza if ensenanza and len(ensenanza) <= 90 else "Así lo resuelve Neo: %s" % tf.lower()
-        l3 = "¿Te ha pasado a ti? Contesta sí o no."
-    else:
-        l1 = "Así empieza: %s" % tf.lower()
-        l3 = (promesa if promesa.endswith("?") else (promesa + "?" if promesa else "¿Quién tiene la culpa?")) + " Contesta con una palabra."
+    """Texto de cada red para la versión exprés, en español de España, a partir del post del capítulo (cierre, avisos y música idénticos) y
+    de los datos reales del episodio: nada inventado. La pieza se vale sola: 1.ª línea = el título fijo; 2.ª = «Mándaselo a …» del ámbito
+    del episodio (la que puso herramientas/montar_episodio.py); 3.ª = pregunta de «esto eres tú». «Episodio completo en el perfil» queda al
+    final de la 3.ª línea (lo sigue exigiendo Calidad), ya no como reclamo. Devuelve {'texto', 'youtube', 'facebook', 'comentario_fijado'}."""
+    tf = _sin_punto(_frase(info.get("titulo_fijo") or ""))
     partes = lineas_post((post_base or {}).get("texto"))
-    l2 = "Episodio completo en el perfil. " + partes.get("l2", "Mándaselo a quien lo necesite.")
+    l1 = tf
+    l2 = partes.get("l2", "Mándaselo a quien lo necesite.")
+    pregunta = "¿Quién es así en tu casa? Contesta con un nombre."
+    l3 = "%s %s." % (pregunta, EP_COMPLETO)
     lineas = [l1, l2, l3, partes.get("hashtags", "#humornegro #serieeljambo"), partes.get("cierre", CIERRE_TEXTO)]
     if partes.get("aviso"):
         lineas.append(partes["aviso"])
@@ -658,16 +662,16 @@ def textos_recorte(tramo, info, post_base):
     base_yt = (post_base or {}).get("youtube") or {}
     base_fb = (post_base or {}).get("facebook") or {}
     desc_base = str(base_yt.get("descripcion") or "")
-    desc = "Recorte del episodio «%s». Episodio completo en el canal.\n%s" % (_frase(tf), desc_base)
+    desc = "%s\nVersión exprés del episodio. Episodio completo en el canal.\n%s" % (tf, desc_base)
     if "By Neogest Lab" not in desc:
         desc += "\nBy Neogest Lab"
     fb_l2 = [x for x in str(base_fb.get("texto") or "").split("\n") if x.startswith("Compártelo")]
-    fb = "\n".join([l1, "Episodio completo en el perfil. " + (fb_l2[0] if fb_l2 else "Compártelo con quien lo necesite 😂"), l3])
+    fb = "\n".join([l1, fb_l2[0] if fb_l2 else "Compártelo con quien lo necesite 😂", l3])
     return {
         "texto": "\n".join(lineas),
         "youtube": {"titulo": titulo_youtube(tramo, info), "descripcion": desc, "etiquetas": list(base_yt.get("etiquetas") or ["humornegro"])},
         "facebook": {"texto": fb, "comentario": base_fb.get("comentario") or "%s" % CIERRE_TEXTO},
-        "comentario_fijado": "%s Episodio completo en el perfil de @neogestlab" % l3,
+        "comentario_fijado": "%s Episodio completo en el perfil de @neogestlab" % pregunta,
     }
 
 
@@ -715,7 +719,9 @@ def corregir_post(post):
         cambios.append("hashtags: %s" % linea)
     texto = "\n".join(lineas)
     if EP_COMPLETO not in texto and len(lineas) >= 1 and lineas[0].strip():
-        lineas.insert(1, EP_COMPLETO + ".")
+        fijas = [i for i, l in enumerate(lineas) if l.strip().startswith("#")]
+        pos = fijas[0] if fijas else len(lineas)          # justo antes de los hashtags: nunca como reclamo de la 2.ª línea
+        lineas.insert(pos, EP_COMPLETO + ".")
         cambios.append("añadido «%s»" % EP_COMPLETO)
         texto = "\n".join(lineas)
     if CIERRE_TEXTO.lower() not in texto.lower():
@@ -797,8 +803,17 @@ def hechos_y_ocupadas(registro, slug):
     return claves, ocupadas
 
 
+MOTIVO_SIN_EXPRES = "sin versión exprés posible (ya hecha, tope por episodio o no cabe en la duración)"
+
+
+def agotado_vigente(entrada):
+    """¿Sigue descartado un episodio de `registro.agotados`? Los marcados «sin más tramos que sacar» son de antes de la versión exprés
+    (04/12/2026): se vuelven a mirar una vez (si no dan versión exprés quedan marcados con el motivo nuevo y ya no se reintentan)."""
+    return bool(entrada) and not str((entrada or {}).get("motivo") or "").startswith("sin más tramos")
+
+
 def id_recorte(slug, tramo, lo):
-    """rec541_golpe6_termostato_invierno: sin «jambo» (el Controlador cuenta así los episodios de Neo) y ordenable."""
+    """rec541_expres7_termostato_invierno (el número es la escena del golpe): sin «jambo» (el Controlador cuenta así los episodios de Neo) y ordenable."""
     m = re.match(r"(\d+)_(.*)", slug)
     num, resto = (m.group(1), m.group(2)) if m else ("0", slug)
     resto = re.sub(r"^jambo_", "", resto)

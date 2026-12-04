@@ -1,0 +1,169 @@
+{
+  "slug": "rebajas_precio_de_antes",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "salon3d",
+  "hora": 18,
+  "ambito": "compras",
+  "capitulo": 24,
+  "titulo_capitulo": "El precio de antes",
+  "titulo_fijo": "CUANDO TE REBAJAN ALGO QUE AYER COSTABA MENOS",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Cuánto ha ahorrado Felipe con el abrigo rebajado?",
+  "giro": "Creían que la tramposa era la tienda y Rosa copia el truco con el alquiler.",
+  "moraleja": "Si te lo rebajan mucho, antes te lo subieron.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Rosa anuncia el cuarto de las escobas como piso «acogedor» por novecientos euros",
+  "por_que_funcionara": "El precio «de antes» inflado lo ha visto todo el que compra en rebajas; Rosa aplicando el truco al alquiler lleva el chiste a la vivienda.",
+  "chiste_base": "La rebaja que se calcula sobre un precio «de antes» que nunca existió, aplicada también dentro de casa.",
+  "resumen": "Felipe presume de un abrigo rebajado que el martes costaba menos, Rosa copia el truco con su alquiler y él acaba dándole las gracias.",
+  "avance_siguiente": "Siguiente: el grupo de la familia anuncia una multa por tender",
+  "caso_real": {
+    "caso_id": "cr24",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "En rebajas el precio anterior tiene que haber sido el habitual al menos un mes; bajar el precio no recorta los derechos."
+  },
+  "pregunta_existencial": {
+    "id": "q055",
+    "tema": "compras",
+    "texto": "Si lo rebajado cuesta la mitad, ¿cuál de las dos mitades me han vendido?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "abrigo"
+  },
+  "gancho_favorito": "¿Quién es en tu casa el que «ahorra» comprando dos?",
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa subió el alquiler de Felipe de trescientos a cuatrocientos «rebajado de quinientos» y él dio las gracias."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "es como el sueldo «según valía»: nadie lo vio",
+      "por_que_incomoda": "Se anuncian precios y sueldos que no existen y nadie responde por ello."
+    },
+    {
+      "escena": 7,
+      "frase": "Gracias, Rosa.",
+      "por_que_incomoda": "Nos suben el alquiler, nos lo bajan un poco y encima lo agradecemos."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Ese abrigo costaba sesenta el martes!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Y hoy noventa, rebajado de ciento veinte. ¡Ahorro treinta!",
+      "por_que_hace_gracia": "Felipe paga treinta euros más y lo cuenta como ahorro.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+      "por_que_hace_gracia": "Compara el precio inventado de la etiqueta con el sueldo inventado de las ofertas de empleo.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando.",
+      "por_que_hace_gracia": "Felipe lleva la lógica de la rebaja hasta arruinarse ahorrando.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Abrigos a veinte, tronco. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El mismo abrigo aparece en el portal a un tercio y sin etiqueta.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+      "set": "salon3d",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "Rosa copia el truco de la tienda con el alquiler de su cuñado.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "rie",
+      "t": "¡Cien de descuento! Gracias, Rosa. Y eso que pagaba trescientos.",
+      "por_que_hace_gracia": "Felipe da las gracias por una subida y él mismo dice la cuenta.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Te roban y das las gracias, Felipe Lotas! ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Sindy dice en voz alta lo que Felipe acaba de celebrar.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Ahorro: menos 130 €",
+      "por_que_hace_gracia": "Neo suma las dos rebajas: Felipe paga más por todo y encima está agradecido.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Si te lo rebajan mucho, antes te lo subieron.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}

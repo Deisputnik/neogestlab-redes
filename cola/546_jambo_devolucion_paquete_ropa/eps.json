@@ -3,59 +3,48 @@
     "slug": "546_jambo_devolucion_paquete_ropa",
     "set": "salon2",
     "hora": 18,
-    "moraleja": "Medir bien la ropa evita abrigos para muñecos",
-    "titulo_fijo": "CUANDO EL PAQUETE DE ROPA LLEGA DOS TALLAS MENOS",
+    "moraleja": "Lo barato sale caro, y además no abriga.",
+    "titulo_fijo": "CUANDO EL CHOLLO DE INTERNET LLEGA EN TALLA BEBÉ",
     "escenas": [
       {
         "e": "gancho",
         "h": "rosa",
-        "v": "¡Mirad este chollo de abrigo que me llegó!",
-        "t": "¡Mirad este chollo de abrigo que me llegó!",
+        "v": "¡Un abrigo de plumas por cuatro euros!",
+        "t": "¡Un abrigo de plumas por cuatro euros!",
         "p": [
           "rosa",
           "felipe"
         ],
-        "emo": "sorpresa",
+        "emo": "chulea",
         "plano": "general"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Coño, Rosa! ¡Eso es para un gato o un niño!",
-        "t": "¡Coño, Rosa! ¡Eso es para un gato o un niño!",
+        "v": "Yo de tallas entiendo: eso es una eme. De muñeco, pero eme.",
+        "t": "Yo de tallas entiendo: eso es una eme. De muñeco, pero eme.",
         "p": [
           "felipe"
-        ],
-        "emo": "grita"
-      },
-      {
-        "e": "gag",
-        "h": "sindy",
-        "v": "¡Madre mía! ¡Si te cubre solo una oreja, mujer!",
-        "t": "¡Madre mía! ¡Si te cubre solo una oreja, mujer!",
-        "p": [
-          "sindy"
-        ],
-        "emo": "rie"
-      },
-      {
-        "e": "gag",
-        "h": "rosa",
-        "v": "¡La talla eme es de cobardes! La tela cede con uso.",
-        "t": "¡La talla eme es de cobardes! La tela cede con uso.",
-        "p": [
-          "rosa"
         ],
         "emo": "chulea"
       },
       {
         "e": "gag",
-        "h": "conchaqueton",
-        "v": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene.",
-        "t": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene.",
+        "h": "sindy",
+        "v": "Eso no es un abrigo: es una manopla con cremallera.",
+        "t": "Eso no es un abrigo: es una manopla con cremallera.",
         "p": [
-          "conchaqueton",
-          "rosa"
+          "sindy"
+        ],
+        "emo": "ironia"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Me lo quedo de guante. Eso lo arreglamos la semana que viene.",
+        "t": "Me lo quedo de guante. Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton"
         ],
         "emo": "cansado",
         "set": "dormitorio"
@@ -63,20 +52,21 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Illo… eso a mí me queda fardón, quillo. Dámelo.",
-        "t": "Illo… eso a mí me queda fardón, quillo. Dámelo.",
+        "v": "Me lo pongo de gorro. Dame algo, por mis hijos.",
+        "t": "Me lo pongo de gorro. Dame algo, por mis hijos.",
         "p": [
-          "jambo"
+          "jambo",
+          "felipe"
         ],
-        "emo": "susurra",
+        "emo": "cansado",
         "plano": "primerplano",
         "set": "portal"
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Hostia! ¡Pone en la etiqueta que es talla tres años!",
-        "t": "¡Hostia! ¡Pone en la etiqueta que es talla tres años!",
+        "v": "¡Hostia! La etiqueta: «Abrigo para perro pequeño». ¡Con capucha para las orejas!",
+        "t": "¡Hostia! La etiqueta: «Abrigo para perro pequeño». ¡Con capucha para las orejas!",
         "p": [
           "felipe"
         ],
@@ -85,44 +75,47 @@
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¿Cómo iba a saber yo que era para bebés?",
-        "t": "¿Cómo iba a saber yo que era para bebés?",
+        "v": "Pues el perro iría mejor vestido que tú, Felipe.",
+        "t": "Pues el perro iría mejor vestido que tú, Felipe.",
         "p": [
-          "rosa"
+          "rosa",
+          "felipe"
         ],
-        "emo": "sorpresa"
+        "emo": "chulea"
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "¡La empresaria del año! ¡Que lo resuelva el Neo!",
-        "t": "¡La empresaria del año! ¡Que lo resuelva el Neo!",
+        "v": "¡Y no tenemos perro, Rosa Melano! ¡Que lo resuelva el Neo!",
+        "t": "¡Y no tenemos perro, Rosa Melano! ¡Que lo resuelva el Neo!",
         "p": [
           "sindy"
         ],
-        "emo": "ironia"
+        "emo": "grita"
       },
       {
         "e": "remate",
         "h": "neo",
-        "v": "Rosa, ese abrigo es ropa infantil. Ya he pedido la recogida y tu reembolso.",
-        "t": "Rosa, ese abrigo es ropa infantil. Ya he pedido la recogida y tu reembolso.",
+        "v": "Dato: Rosa eligió la talla por el precio. Reembolso: cuatro euros. El envío de vuelta cuesta nueve.",
+        "t": "Dato: Rosa eligió la talla por el precio. Reembolso: cuatro euros. El envío de vuelta cuesta nueve.",
         "p": [
           "neo",
           "rosa"
         ],
         "emo": "seco",
-        "plano": "primerplano"
+        "plano": "primerplano",
+        "sello": "Talla: perro"
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Medir bien la ropa evita abrigos para muñecos.",
-        "t": "Medir bien la ropa evita abrigos para muñecos.",
+        "v": "Lo barato sale caro, y además no abriga.",
+        "t": "Lo barato sale caro, y además no abriga.",
         "p": [
           "neo"
         ],
-        "emo": "normal"
+        "emo": "seco",
+        "plano": "medio"
       }
     ]
   }

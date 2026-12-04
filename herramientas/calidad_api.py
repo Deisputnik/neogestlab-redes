@@ -48,6 +48,98 @@ ROL = os.path.join(RAIZ, "equipo", "roles", "calidad.md")
 ESTANDAR = os.path.join(RAIZ, "equipo", "estandar_calidad.md")
 LECCIONES = os.path.join(RAIZ, "equipo", "lecciones_calidad.md")
 DIRECTIVA = os.path.join(RAIZ, "equipo", "DIRECTIVA_VIGENTE.md")
+MANUAL_HUMOR = os.path.join(RAIZ, "equipo", "manual_humor.md")   # 04/12/2026 (V8): oficio de comedia; fórmula §2 y prueba de la risa §4
+
+# 04/12/2026 (orden del dueño: «no me parecen graciosos ni con enganche»): Calidad aprobó con un 94 un episodio sin un solo chiste porque
+# puntuaba una lista de casillas. El bloque V8 «Risa y enganche» de equipo/estandar_calidad.md pesa de verdad en la nota. Para no tumbar
+# episodios ya escritos (su voz está grabada), V8 solo BLOQUEA en guiones generados desde este corte; en los anteriores solo baja nota.
+# Mismo mecanismo de fecha que el corte v7 de version_guion.py (`generado` en pendientes/, `_generado` en cola/<id>/guion.json).
+V8_CORTE = "2026-12-04T14:00:00Z"
+PATRON_MOTIVO_V8 = re.compile(r"\bV8\b(?!\.\d)|\bRISA\b|(?i:prueba de la risa|risa y enganche|risas_detectadas|gancho_segundo_cero)")
+REINTENTOS_RISA = 1   # reintentos que se piden al modelo por V8 (campos sin rellenar, o rechazo solo por V8 de un guion anterior al corte)
+
+
+def es_v8(guion):
+    """True si el guion se generó desde V8_CORTE (manual de humor v8). A diferencia de es_v7, una fecha desconocida NO cuenta como v8:
+    el Guionista siempre escribe la fecha y todas las piezas de cola/ la llevan; ante la duda V8 no bloquea (orden: no parar la cola)."""
+    if not isinstance(guion, dict):
+        return False
+    f = vg._fecha(vg.fecha_generado(guion))
+    return f is not None and f >= vg._fecha(V8_CORTE)
+
+
+def lista_risas(v):
+    """`risas_detectadas` siempre como lista de {"frase", "mecanismo"}. Una risa sin frase literal o sin mecanismo NO cuenta (se descarta)."""
+    if isinstance(v, str):
+        try:
+            v = json.loads(v)
+        except ValueError:
+            return []
+    if isinstance(v, dict):
+        v = [v]
+    out = []
+    for x in v if isinstance(v, (list, tuple)) else []:
+        if not isinstance(x, dict):
+            continue
+        frase, mec = str(x.get("frase") or "").strip(), str(x.get("mecanismo") or "").strip()
+        if frase and mec:
+            out.append({"frase": frase, "mecanismo": mec})
+    return out
+
+
+def gancho_cero(v):
+    """`gancho_segundo_cero` siempre como {"cumple": bool, "por_que": str}. Admite bool o texto que empiece por «sí»/«no»."""
+    if isinstance(v, dict):
+        c = v.get("cumple")
+        cumple = c is True or str(c).strip().lower() in ("true", "si", "sí")
+        return {"cumple": cumple, "por_que": str(v.get("por_que") or v.get("porque") or "").strip()}
+    if isinstance(v, bool):
+        return {"cumple": v, "por_que": ""}
+    if isinstance(v, str):
+        return {"cumple": bool(re.match(r"\s*s[ií]\b", v, re.I)), "por_que": v.strip()}
+    return {"cumple": False, "por_que": ""}
+
+
+def politica_risa(datos, guion, intentos):
+    """Aplica el bloque V8 al veredicto del modelo para un episodio de El Jambo. Devuelve (accion, datos, mensaje), como vg.politica_version:
+      "ok"         escribir tal cual (con risas_detectadas y gancho_segundo_cero normalizados);
+      "forzar"     guion v8 sin dos risas claras o sin gancho en el segundo cero: nunca aprobado (aprobado=false, nota ≤ 89);
+      "reintentar" el modelo no rellenó los dos campos en un guion v8, o rechazó SOLO por V8 un guion anterior al corte;
+      "omitir"     guion anterior al corte, el modelo insiste en rechazarlo solo por V8: no se escribe (se reevalúa en la siguiente pasada)."""
+    datos = dict(datos)
+    faltan_campos = "risas_detectadas" not in datos or "gancho_segundo_cero" not in datos
+    risas, gancho = lista_risas(datos.get("risas_detectadas")), gancho_cero(datos.get("gancho_segundo_cero"))
+    datos["risas_detectadas"], datos["gancho_segundo_cero"] = risas, gancho
+    if es_v8(guion):
+        if faltan_campos and intentos < REINTENTOS_RISA:
+            return "reintentar", datos, (
+                "ERROR: este guion es v8 y el bloque V8 «Risa y enganche» es bloqueante. Vuelve a llamar a escribir_calidad con `risas_detectadas` "
+                "(frases literales que de verdad hacen gracia, cada una con su mecanismo; lista vacía si no hay ninguna) y `gancho_segundo_cero` "
+                "({\"cumple\": true/false, \"por_que\": \"...\"}).")
+        faltas = []
+        if len(risas) < 2:
+            faltas.append("V8 RISA: %d risa(s) clara(s) con mecanismo reconocible (mínimo 2): el episodio no hace gracia" % len(risas))
+        if not gancho["cumple"]:
+            faltas.append("V8 GANCHO: no engancha en el segundo cero" + (" (%s)" % gancho["por_que"][:200] if gancho["por_que"] else ""))
+        if faltas and (datos.get("aprobado") or int(datos.get("nota", 0)) >= 90):
+            datos["aprobado"] = False
+            datos["nota"] = min(int(datos.get("nota", 0)), 89)
+            datos["motivos"] = list(datos.get("motivos") or []) + faltas
+            if not str(datos.get("como_arreglarlo") or "").strip():
+                datos["como_arreglarlo"] = ("GUIONISTA: reescribir el guion con equipo/manual_humor.md (fórmula §2: gancho de 4-7 palabras con acusación o "
+                                            "misterio, un solo juego cómico, cada golpe con mecanismo; prueba de la risa §4). Hace falta rehacer guion, voz y vídeo.")
+            return "forzar", datos, "guion v8 sin risa o sin gancho"
+        return "ok", datos, ""
+    vs = [m for m in datos.get("motivos") or [] if PATRON_MOTIVO_V8.search(str(m))]
+    if datos.get("aprobado") or not vs or len(vs) < len(datos.get("motivos") or []):
+        return "ok", datos, ""   # aprobado, o rechazado (también) por motivos que no son V8
+    if intentos < REINTENTOS_RISA:
+        return "reintentar", datos, (
+            "ERROR: este guion es ANTERIOR al corte v8 (" + str(vg.fecha_generado(guion)) + " < " + V8_CORTE + "): el bloque V8 «Risa y enganche» SOLO BAJA NOTA "
+            "(como mucho 5 puntos y nunca por debajo de 90 por sí solo) y NO puede ser el único motivo de rechazo: su voz ya está grabada. Reevalúa con "
+            "todo lo demás igual de estricto y vuelve a llamar a escribir_calidad; deja lo que hayas visto en risas_detectadas y gancho_segundo_cero y, "
+            "si quieres, en `comentario`. Motivos a retirar: " + " | ".join(str(x) for x in vs)[:600])
+    return "omitir", datos, "guion anterior al corte v8 rechazado solo por V8"
 
 MODELO = "claude-sonnet-5"
 RELEASE = "cola"
@@ -313,6 +405,22 @@ HERRAMIENTAS = [
                             "description": "obligatorio si aprobado=false"},
                 "como_arreglarlo": {"type": "string"},
                 "comentario": {"type": "string", "description": "si aprobado=true"},
+                "risas_detectadas": {
+                    "type": "array",
+                    "description": ("Episodios de El Jambo (bloque V8): SOLO las frases literales del episodio que de verdad hacen gracia a quien no conoce "
+                                    "la serie, cada una con su mecanismo (manual_humor §2.3). Una frase enfadada, un taco, una coletilla suelta o «Que lo "
+                                    "resuelva el Neo» no son risas. Lista vacía si no hay ninguna: no rellenes por cumplir."),
+                    "items": {"type": "object",
+                              "properties": {"frase": {"type": "string"}, "mecanismo": {"type": "string"}},
+                              "required": ["frase", "mecanismo"]},
+                },
+                "gancho_segundo_cero": {
+                    "type": "object",
+                    "description": ("Episodios de El Jambo (bloque V8): ¿la primera frase (4-7 palabras, en mitad del lío, con dinero, culpa o plazo) "
+                                    "plantea una pregunta que solo se contesta al final? cumple=true/false y por qué."),
+                    "properties": {"cumple": {"type": "boolean"}, "por_que": {"type": "string"}},
+                    "required": ["cumple", "por_que"],
+                },
             },
             "required": ["aprobado", "nota"],
         },
@@ -361,10 +469,27 @@ def _es_jambo(pid, post):
     return vg.es_episodio_jambo(pid, post) and os.path.isfile(os.path.join(COLA, pid, "guion.json"))
 
 
+def _linea_v8(guion):
+    """04/12/2026: si el bloque V8 «Risa y enganche» bloquea (guion v8) o solo baja nota (guion anterior al corte)."""
+    gen = vg.fecha_generado(guion)
+    if es_v8(guion):
+        return ("RISA Y ENGANCHE (bloque V8 del estándar): GUION v8 (generado %s, desde el corte %s). V8 ES BLOQUEANTE: sin dos risas claras con mecanismo "
+                "en `risas_detectadas` o con `gancho_segundo_cero.cumple`=false, la nota máxima es 89 aunque cumpla todas las casillas (lo aplica también el "
+                "código). Rellena los dos campos en escribir_calidad.\n\n") % (gen, V8_CORTE)
+    return ("RISA Y ENGANCHE (bloque V8 del estándar): guion ANTERIOR al corte v8 (generado %s; corte %s). V8 SOLO BAJA NOTA, NO BLOQUEA: rellena igualmente "
+            "`risas_detectadas` y `gancho_segundo_cero`; si falla, resta como mucho 5 puntos, nunca dejes la pieza por debajo de 90 solo por esto y no lo "
+            "pongas como motivo de rechazo (su voz ya está grabada).\n\n") % (gen, V8_CORTE)
+
+
 def _bloque_version(pid, post, guion, eps):
-    """1/12/2026: qué versión de guion es la pieza y qué exige por ello. Solo para episodios de El Jambo (no recortes ni promos)."""
+    """1/12/2026: qué versión de guion es la pieza y qué exige por ello. Solo para episodios de El Jambo (no recortes ni promos).
+    04/12/2026: añade la línea del bloque V8 (risa y enganche)."""
     if not _es_jambo(pid, post):
         return ""
+    return _bloque_version_v7(guion, eps, post) + _linea_v8(guion)
+
+
+def _bloque_version_v7(guion, eps, post):
     gen = vg.fecha_generado(guion)
     if vg.es_v7(guion):
         faltas = vg.comprobaciones_pieza(guion, eps, post)
@@ -468,6 +593,7 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
     jambo = _es_jambo(pid, post)
     faltas = vg.comprobaciones_pieza(guion, eps, post) if jambo else []
     intentos_version = 0
+    intentos_risa = 0
 
     mensajes = [{"role": "user", "content": _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps)}]
     resultado = {"pid": pid, "escrito": False, "resumen": ""}
@@ -516,6 +642,16 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
                     accion, datos, aviso = vg.politica_version(datos, guion, faltas, intentos_version)
                     if accion == "reintentar":
                         intentos_version += 1
+                        bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id, "content": aviso, "is_error": True})
+                        continue
+                    if accion == "omitir":
+                        resultado["resumen"] = "no escrito: " + aviso
+                        bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id, "content": "no escrito"})
+                        resultado["omitido"] = True
+                        continue
+                    accion, datos, aviso = politica_risa(datos, guion, intentos_risa)   # 04/12/2026: bloque V8 (risa y enganche)
+                    if accion == "reintentar":
+                        intentos_risa += 1
                         bloques_resultado.append({"type": "tool_result", "tool_use_id": llamada.id, "content": aviso, "is_error": True})
                         continue
                     if accion == "omitir":
@@ -579,6 +715,37 @@ BLOQUE_VERSION_GUION = (
     "mensaje es definitiva."
 )
 
+# 04/12/2026 (orden del dueño: «no me parecen graciosos ni con enganche»): regla general del bloque V8; el detalle por pieza va en _linea_v8.
+BLOQUE_RISA = (
+    "RISA Y ENGANCHE (bloque V8 de equipo/estandar_calidad.md; orden del dueño 04/12/2026; manda sobre cualquier lista de casillas de abajo en CÓMO se "
+    "puntúa un episodio de El Jambo; no lo confundas con la sección «v8 (10/11/2026)» de retención): se aprobó con un 94 un episodio sin un solo chiste "
+    "porque cumplía los campos y las coletillas. Eso se acabó: un episodio se aprueba porque HACE GRACIA y ENGANCHA en el segundo cero, no porque "
+    "cumpla la lista. En TODO episodio de El Jambo rellena en escribir_calidad: `risas_detectadas` = SOLO las frases literales del episodio que de verdad "
+    "hacen gracia a quien no conoce la serie, cada una con su mecanismo (lista del punto 2.3 del manual de humor de abajo); una frase enfadada, un taco, "
+    "una coletilla suelta o «¡Que lo resuelva el Neo!» NO son risas; si no hay ninguna, lista vacía (no rellenes por cumplir: el código cuenta las que "
+    "pones). `gancho_segundo_cero` = {cumple, por_que}: cumple solo si la primera frase (4-7 palabras, en mitad del lío, con dinero, culpa o plazo) "
+    "plantea una pregunta que solo se contesta al final; una queja suelta o un saludo no cumple. Aplica además la prueba de la risa del punto 4 del manual "
+    "al vídeo terminado: réplica que es solo coletilla o solo «Que lo resuelva el Neo», remate de Neo que informa o aconseja en vez de dejar a alguien en "
+    "evidencia, y enseñanza de folleto bajan nota. Las coletillas ya no son una por personaje (biblia §5 v8): la única obligatoria es «Dame "
+    "algo, por mis hijos» en voz del Pintas; además, como mucho dos más y solo si son el chiste: no rechaces ni bajes nota por «falta la coletilla de X». "
+    "Tampoco son bloqueo ni bajan de 90 que ninguna réplica recuerde un episodio anterior o que no se diga el nombre y apellido de un personaje: se "
+    "valoran si están, no se exigen (eran casillas que quitaban sitio al chiste). Cada episodio llega con una línea «RISA Y ENGANCHE…» que dice si V8 es BLOQUEANTE "
+    "(guion v8: sin dos risas claras o sin gancho, nota máxima 89) o si SOLO BAJA NOTA (guion anterior al corte). POLÍTICA (V6 ajustado el 04/12/2026): "
+    "lo vetado es la política de partidos (siglas, partidos, cargos, personas reales, consignas); la sátira social de actualidad (vivienda, crispación, "
+    "bulos, extremos como actitud) está permitida si apunta a actitudes y negocios y el golpe vale para quien vota una cosa y para quien vota la contraria."
+)
+
+LECCIONES_V8 = (
+    "## Lecciones fijas del manual de humor v8 (04/12/2026; mandan sobre las de la biblia v7 si chocan)\n"
+    "- Cumplir la lista de campos no es hacer gracia: sin dos risas claras con mecanismo y sin gancho en el segundo cero no hay 90.\n"
+    "- Una réplica que es solo una coletilla o solo «¡Que lo resuelva el Neo!» es relleno: se reescribe.\n"
+    "- Las coletillas ya no son una por personaje: obligatoria solo «Dame algo, por mis hijos» del Pintas; como mucho dos más, y solo si son el chiste.\n"
+    "- El recuerdo de un episodio anterior y el nombre y apellido dichos se valoran, pero no se exigen ni son motivo de rechazo.\n"
+    "- El remate de Neo deja a alguien en evidencia con un dato, en tres tiempos; si solo informa o aconseja, no vale.\n"
+    "- La enseñanza es un refrán de bar con mala leche (6-9 palabras); «Consultar/Guardar/Firmar X evita/asegura Y» es folleto.\n"
+    "- «Sin partidos ni política» quiere decir política de partidos (siglas, cargos, personas, consignas); la sátira social de actualidad sí vale."
+)
+
 MARCA_VIGENTE = (
     "MARCA Y CIERRE VIGENTES (manda sobre lo que leas abajo si choca; DIRECTIVA §4 y §5). LOGO OFICIAL 2026 = recuadro oscuro de "
     "esquinas redondeadas con la «N» hecha de pistas de circuito (azul-turquesa con nodos verdes) encima del rótulo «NEOGESTLAB» "
@@ -611,7 +778,7 @@ def _lecciones_vigentes():
     """lecciones_calidad.md se genera sola con todos los motivos pasados: se quitan los de duración derogados (20/25/30 s)."""
     txt = _leer(LECCIONES) or ""
     return "\n".join(l for l in txt.split("\n")
-                     if not re.search(r"supera los 20 s|más del doble del límite de 20 s|margen de 35 s|15-25 s", l))
+                     if not re.search(r"supera los 20 s|más del doble del límite de 20 s|margen de 35 s|15-25 s", l)) + "\n\n" + LECCIONES_V8
 
 def _sistema():
     return (
@@ -626,10 +793,12 @@ def _sistema():
         "verificarla, trátala como no verificada (no la aprueba el estándar v9/A3) y dilo en "
         "los motivos, no inventes ni la des por buena. Sé estricto: el mínimo real para publicar "
         "es 90, y si 'suena a IA' el máximo es 89. No relances ciclo.yml ni muevas 'cuando': "
-        "eso lo decide otra pasada.\n\n" + FORMATO_VIGENTE + "\n\n" + BLOQUE_VERSION_GUION + "\n\n" + MARCA_VIGENTE
+        "eso lo decide otra pasada.\n\n" + FORMATO_VIGENTE + "\n\n" + BLOQUE_VERSION_GUION + "\n\n" + BLOQUE_RISA + "\n\n" + MARCA_VIGENTE
         + "\n\n--- equipo/roles/calidad.md ---\n" + _leer(ROL)
         + "\n\n--- equipo/estandar_calidad.md ---\n" + _leer(ESTANDAR)
         + "\n\n--- equipo/lecciones_calidad.md (motivos de rechazo repetidos) ---\n" + _lecciones_vigentes()
+        + "\n\n--- equipo/manual_humor.md (criterio de RISA Y ENGANCHE, bloque V8: fórmula §2 y prueba de la risa §4) ---\n"
+        + (_leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md: aplica el bloque V8 del estándar)")
     )
 
 

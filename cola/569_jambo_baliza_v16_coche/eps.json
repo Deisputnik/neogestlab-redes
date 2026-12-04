@@ -3,38 +3,49 @@
     "slug": "569_jambo_baliza_v16_coche",
     "set": "terraza",
     "hora": 11,
-    "moraleja": "Consultar la norma oficial evita bulos y sustos caros.",
-    "titulo_fijo": "CUANDO TE ASUSTAN CON MULTAS FALSAS DE TRÁFICO",
+    "moraleja": "Quien te mete miedo, algo te quiere vender.",
+    "titulo_fijo": "CUANDO TU CUÑADO SE SABE TODAS LAS MULTAS",
     "escenas": [
       {
         "e": "gancho",
         "h": "felipe",
-        "v": "¡Rosa, la multa por la baliza es monstruosa!",
-        "t": "¡Rosa, la multa por la baliza es monstruosa!",
+        "v": "¡Tres mil euros de multa sin baliza!",
+        "t": "¡Tres mil euros de multa sin baliza!",
         "p": [
           "felipe",
           "rosa"
         ],
-        "emo": "sorpresa",
+        "emo": "grita",
         "plano": "general",
         "risa": false
       },
       {
         "e": "gag",
         "h": "rosa",
-        "v": "¡Hostia! El frío es una actitud, pero esta baliza nos arruina.",
-        "t": "¡Hostia! El frío es una actitud, pero esta baliza nos arruina.",
+        "v": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
+        "t": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
         "p": [
           "rosa"
         ],
-        "emo": "enfado",
+        "emo": "miedo",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Y cárcel. Lo vi en un vídeo de un primo casi abogado.",
+        "t": "Y cárcel. Lo vi en un vídeo de un primo casi abogado.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
         "risa": false
       },
       {
         "e": "gag",
         "h": "sindy",
-        "v": "Verdad como un templo, sin techo. Felipe inventa leyes absurdas.",
-        "t": "Verdad como un templo, sin techo. Felipe inventa leyes absurdas.",
+        "v": "Tu primo es casi abogado como yo soy casi dentista.",
+        "t": "Tu primo es casi abogado como yo soy casi dentista.",
         "p": [
           "sindy"
         ],
@@ -44,8 +55,8 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Illo, dame algo, por mis hijos.",
-        "t": "Illo, dame algo, por mis hijos.",
+        "v": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.",
+        "t": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.",
         "p": [
           "jambo"
         ],
@@ -56,33 +67,37 @@
       },
       {
         "e": "gag",
-        "h": "felipe",
-        "v": "¡Esto me lo dijo un primo! La baliza cuesta tres mil euros.",
-        "t": "¡Esto me lo dijo un primo! La baliza cuesta tres mil euros.",
+        "h": "sindy",
+        "v": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
+        "t": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
         "p": [
-          "felipe"
+          "sindy",
+          "jambo"
         ],
-        "emo": "chulea",
+        "emo": "sorpresa",
         "risa": true
       },
       {
         "e": "gag",
-        "h": "sindy",
-        "v": "¿Y si la ponemos en el techo parpadeando gratis?",
-        "t": "¿Y si la ponemos en el techo parpadeando gratis?",
+        "h": "felipe",
+        "v": "Es prevención. Sin susto, ¿quién me las compra?",
+        "t": "Es prevención. Sin susto, ¿quién me las compra?",
         "p": [
-          "sindy"
+          "felipe",
+          "rosa"
         ],
-        "emo": "pregunta",
+        "emo": "miedo",
+        "set": "terraza",
         "risa": false
       },
       {
         "e": "gag",
-        "h": "rosa",
-        "v": "¡Manda huevos! ¡Que lo resuelva el Neo ya!",
-        "t": "¡Manda huevos! ¡Que lo resuelva el Neo ya!",
+        "h": "sindy",
+        "v": "¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!",
+        "t": "¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!",
         "p": [
-          "rosa"
+          "sindy",
+          "felipe"
         ],
         "emo": "grita",
         "risa": false
@@ -90,25 +105,27 @@
       {
         "e": "remate",
         "h": "neo",
-        "v": "Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.",
-        "t": "Dato verificado sin duda. La falta por baliza son ochenta euros sin puntos.",
+        "v": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
+        "t": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
         "p": [
           "neo",
-          "rosa"
+          "felipe"
         ],
         "emo": "seco",
         "plano": "primerplano",
-        "risa": false
+        "sello": "Bulo desmontado",
+        "risa": true
       },
       {
         "e": "cierre",
         "h": "neo",
-        "v": "Consultar la norma oficial evita bulos y sustos caros.",
-        "t": "Consultar la norma oficial evita bulos y sustos caros.",
+        "v": "Quien te mete miedo, algo te quiere vender.",
+        "t": "Quien te mete miedo, algo te quiere vender.",
         "p": [
           "neo"
         ],
-        "emo": "normal",
+        "emo": "seco",
+        "plano": "medio",
         "risa": false
       },
       {
@@ -137,6 +154,6 @@
       }
     ],
     "capitulo": 14,
-    "titulo_capitulo": "Doce uvas y una baliza"
+    "titulo_capitulo": "Casi abogado"
   }
 ]

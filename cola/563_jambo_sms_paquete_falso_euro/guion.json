@@ -2,81 +2,108 @@
   "slug": "556_sms_paquete_falso_euro",
   "set": "salon2",
   "hora": 12,
-  "moraleja": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
+  "moraleja": "El que paga sin pedir compra para otro.",
   "recuerdo": "551_jambo_paquete_vecino_misterioso",
-  "titulo_fijo": "CUANDO TE PIDEN UN EURO POR UN PAQUETE",
+  "titulo_fijo": "CUANDO TU CUÑADO PAGA UN EURO POR MENSAJE",
   "bucle_visual": "",
-  "gancho_tipo": "amenaza_con_plazo",
-  "promesa": "¿Quién le pide un euro a Felipe por su paquete?",
-  "giro": "Felipe no esperaba ningún envío: se autorregaló unos calzoncillos y pagó a un estafador.",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Qué paquete le llega a Felipe por un euro?",
+  "giro": "Creían que era una estafa lejana y el mensaje lo mandó el vecino.",
   "marca": false,
   "nombre_completo_dicho": "felipe",
-  "por_que_funcionara": "Usa la estafa del SMS de paquetería que sufre todo el mundo diariamente.",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
   "ambito": "compras",
-  "chiste_base": "Pagas un euro por SMS para desbloquear un paquete misterioso que resulta ser una estafa obvia.",
-  "resumen": "Felipe recibe un SMS falso exigiendo un euro por un paquete y Neo demuestra que cayó en una estafa por su propio pedido.",
+  "chiste_base": "Te llega un mensaje pidiendo un euro por un paquete que no has pedido, y el listo de la casa da la tarjeta y el pin.",
+  "resumen": "Felipe paga un euro por mensaje para recibir un paquete que no pidió, y Neo descubre que con su tarjeta el vecino se ha comprado un patinete.",
   "escenas": [
     {
       "e": "gancho",
       "h": "felipe",
-      "emo": "grita",
-      "t": "¡Tengo diez minutos para reclamar este paquete urgente!",
+      "emo": "chulea",
+      "t": "¡Un euro y me traen un paquete!",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "general",
-      "v": "¡Tengo diez minutos para reclamar este paquete urgente!",
-      "risa": false
+      "risa": false,
+      "v": "¡Un euro y me traen un paquete!"
     },
     {
       "e": "gag",
       "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Es una inversión, y la pagas tú, pedazo de listo!",
-      "por_que_hace_gracia": "Rosa amenaza con el desahucio por un micro-gasto no autorizado.",
-      "v": "¡Es una inversión, y la pagas tú, pedazo de listo!",
+      "emo": "ironia",
+      "t": "¿Qué paquete? Tú no pides nada desde la comunión.",
+      "por_que_hace_gracia": "A Felipe no le manda nada nadie desde que era un crío.",
       "risa": false,
+      "v": "¿Qué paquete? Tú no pides nada desde la comunión.",
       "p": [
         "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+      "por_que_hace_gracia": "Razona que no haber pedido nada demuestra que es un regalo, y entrega la tarjeta entera.",
+      "risa": false,
+      "v": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+      "p": [
+        "felipe"
       ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
+      "t": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
       "set": "portal",
       "p": [
         "sindy",
         "jambo"
       ],
-      "t": "Yo es que no sé callarme: te van a desplumar entero.",
-      "por_que_hace_gracia": "Sindy anuncia el error inminente de Felipe como un espectáculo público.",
-      "v": "Yo es que no sé callarme: te van a desplumar entero.",
-      "risa": false
+      "por_que_hace_gracia": "Sindy resume a Felipe: el timado perfecto es el que además agradece.",
+      "risa": true,
+      "v": "Ha dado el pin por mensaje. A ese le roban y da las gracias."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
+      "emo": "susurra",
+      "t": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
       "p": [
-        "jambo"
+        "jambo",
+        "sindy"
       ],
       "plano": "primerplano",
-      "t": "Illo, dame algo, por mis hijos, y te guardo todo.",
-      "por_que_hace_gracia": "El personaje se ofrece como custodio financiero cuando ni tiene cuenta.",
-      "v": "Illo, dame algo, por mis hijos, y te guardo todo.",
-      "risa": false
+      "giro": true,
+      "por_que_hace_gracia": "El estafador no era una banda lejana: era el vecino, que encima sigue pidiendo.",
+      "risa": true,
+      "v": "El mensaje era mío, tronco. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Al vecino no se le da ni la hora y Felipe le ha dado la clave del banco.",
+      "risa": false,
+      "v": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!"
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "giro": true,
-      "risa": true,
-      "t": "¡Fíate de mí, tengo estudios de oído y reclamo mi paquete!",
-      "por_que_hace_gracia": "Felipe presume de conocimientos internacionales mientras le roban la tarjeta.",
-      "v": "¡Fíate de mí, tengo estudios de oído y reclamo mi paquete!",
+      "t": "Es de confianza: me pidió perdón por adelantado.",
+      "por_que_hace_gracia": "Que te pidan perdón antes es la prueba de que te van a hacer algo, y él lo toma como garantía.",
+      "risa": false,
+      "v": "Es de confianza: me pidió perdón por adelantado.",
       "p": [
         "felipe"
       ]
@@ -85,50 +112,41 @@
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡Menudo fantasma! Que intervenga la inteligencia artificial ahora mismo.",
-      "por_que_hace_gracia": "Sindy frena la vacilada de Felipe llamando a la IA.",
-      "v": "¡Menudo fantasma! Que intervenga la inteligencia artificial ahora mismo.",
-      "risa": false,
+      "t": "¡Que lo resuelva el Neo, antes de que le regale la casa!",
       "p": [
-        "sindy"
-      ]
-    },
-    {
-      "e": "gag",
-      "h": "rosa",
-      "emo": "enfado",
-      "t": "Como perdamos un euro más, duermes esta noche en la calle.",
-      "por_que_hace_gracia": "Rosa reacciona con violencia ante el mínimo riesgo económico.",
-      "v": "Como perdamos un euro más, duermes esta noche en la calle.",
+        "sindy",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Visto lo visto, lo siguiente que Felipe entrega por mensaje es la casa.",
       "risa": false,
-      "p": [
-        "rosa"
-      ]
+      "v": "¡Que lo resuelva el Neo, antes de que le regale la casa!"
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
+      "t": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
       "p": [
         "neo",
         "felipe"
       ],
       "plano": "primerplano",
-      "t": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
-      "por_que_hace_gracia": "Neo expone con frialdad el auto-engaño ridículo de Felipe.",
-      "v": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
-      "risa": false
+      "sello": "Paquete localizado",
+      "por_que_hace_gracia": "El paquete por fin existe: lo ha pagado Felipe y es para el vecino.",
+      "risa": true,
+      "v": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana."
     },
     {
       "e": "cierre",
       "h": "neo",
-      "t": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
-      "emo": "normal",
-      "v": "Ninguna agencia seria pide datos bancarios por SMS urgente.",
-      "risa": false,
+      "emo": "seco",
+      "t": "El que paga sin pedir compra para otro.",
       "p": [
         "neo"
-      ]
+      ],
+      "plano": "medio",
+      "v": "El que paga sin pedir compra para otro.",
+      "risa": false
     },
     {
       "e": "pregunta",
@@ -156,7 +174,7 @@
     }
   ],
   "capitulo": 2,
-  "titulo_capitulo": "Felipe lo vio en un vídeo",
+  "titulo_capitulo": "El paquete sorpresa",
   "avance_siguiente": "Siguiente: Sindy tiene una verdad que no cabe en el portal",
   "origen_revelado": "Felipe: la copa abollada del concurso",
   "caso_real": {
@@ -171,27 +189,23 @@
     "respuesta_neo": "Sin datos suficientes."
   },
   "coletillas": {
-    "rosa": "Es una inversión, y la pagas tú.",
-    "felipe": "Fíate de mí, tengo estudios de oído.",
-    "sindy": "Yo es que no sé callarme.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Lo he comprobado dos veces, por si acaso."
+    "jambo": "Dame algo, por mis hijos"
   },
   "gancho_favorito": "¿Quién es el cuñado de tu familia que cae en todos los enlaces?",
   "golpes_humor_negro": [
     {
-      "escena": 2,
-      "frase": "¡Es una inversión, y la pagas tú, pedazo de listo!",
-      "por_que_incomoda": "Equipara un error de un euro en internet con perder la vivienda."
+      "escena": 4,
+      "frase": "A ese le roban y da las gracias.",
+      "por_que_incomoda": "Hay gente a la que estafan y encima queda agradecida."
     },
     {
-      "escena": 8,
-      "frase": "Lo he comprobado dos veces, por si acaso. El paquete era falso y regalaste tu dinero.",
-      "por_que_incomoda": "Reta la capacidad mental del personaje ante timos evidentes."
+      "escena": 7,
+      "frase": "me pidió perdón por adelantado",
+      "por_que_incomoda": "El que te va a robar te avisa y aun así confías en él."
     }
   ],
   "siembra": {
-    "palabra": "paquete"
+    "palabra": "mensaje"
   },
   "memoria_nueva": [
     {
@@ -199,14 +213,9 @@
       "texto": "Felipe debe la tarjeta del banco bloqueada por el SMS."
     }
   ],
-  "coletillas_nuevas": {
-    "rosa": "Es una inversión, y la pagas tú.",
-    "felipe": "Fíate de mí, tengo estudios de oído.",
-    "sindy": "Yo es que no sé callarme.",
-    "jambo": "Dame algo, por mis hijos",
-    "neo": "Lo he comprobado dos veces, por si acaso."
-  },
+  "coletillas_nuevas": {},
   "corregido_en_ronda": 2,
   "_fuente": "gemini",
-  "_generado": "2026-12-01T06:11:09Z"
+  "_generado": "2026-12-01T06:11:09Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
 }

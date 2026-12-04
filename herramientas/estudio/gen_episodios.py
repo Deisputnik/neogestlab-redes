@@ -335,9 +335,9 @@ async def main():
             scenes[0]["transition"] = "none"
             if titulo:
                 scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18, "inmediato": True})   # inmediato: legible ya en el fotograma 0 (segundo cero)
-            # 04/12/2026 (PR 69, datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s, justo cuando acababa el plano mudo de la
-            # casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo) va DESPUÉS del primer golpe, no tras el gancho.
-            # Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
+            # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
+            # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
+            # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
             pos = 2 if len(scenes) > 2 else 1
             if not any(_es_plano_casa(s) for s in scenes[1:pos]):
                 scenes.insert(pos, bookend())
