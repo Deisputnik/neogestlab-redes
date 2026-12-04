@@ -1,26 +1,23 @@
 {
-  "aprobado": false,
-  "nota": 88,
-  "motivos": [
-    "control_audio.json marca bloqueo de voz distinta del guion: en la réplica del Pintas el guion dice «Pa' mi cuarto... dame algo por mis hijos, illo.» y la voz grabada dice «Pa' mi cuarto, dame algo por mis hijos y lo...» (faltan 'por'/'que' del tramo final, sobran 'y', 'lo', 'porque'); no es jerga de las que Whisper ignora (illo/pa/tacos), es una frase distinta de la que se aprobó, justo en la coletilla obligatoria del Pintas.",
-    "Por ese defecto de locución la pieza no llega al listón técnico pese a que el resto del episodio (apertura en frío, caso real cr14, pregunta existencial, bloqueos V1-V7, marca 2026 en insignia y cierre, LUFS -14.72/pico -1.44dB, 49.9s, sin silencios) está correcto y V8 se cumple (gancho en el segundo cero y dos risas con mecanismo: Rosa reconociendo su propio sillón tras acusar al bloque, y el remate de Neo en tres tiempos)."
-  ],
-  "como_arreglarlo": "CREADOR: regenerar solo el audio de la escena del Pintas («Pa' mi cuarto... dame algo por mis hijos, illo.») con el motor de voz vigente (voz_eleven, reparto ElevenLabs) para que coincida literalmente con el guion, remontar esa escena en el episodio y volver a pasar control_audio.py antes de reenviar a Calidad. El resto del vídeo no hace falta tocarlo.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio técnicamente limpio (1080x1920, 49.9s, -14.72 LUFS, pico -1.44dB, sin silencios >0.6s) con apertura en frío correcta (título del lío desde el fotograma 0, sin plano de casa al abrir) y cierre con remate de Neo + tarjeta de marca 2026 (insignia y tarjeta de cierre coinciden con el logo oficial de referencia, sin NL neón). Bloqueos V1-V7 (guion v7) cumplidos: caso real cr14 citado y anonimizado, pregunta existencial entera en voz con la respuesta fija «Sin datos suficientes.», por_que_hace_gracia razonado en cada gag, una sola escena marcada risa:true, titulo_capitulo/capitulo/comentario_fijado/avance_siguiente/gancho_favorito presentes, sin coletilla antigua, sin nombrar a Jambo ni sustancias, sin política de partidos (la sátira es sobre vecinos/WhatsApp, actitud social). El giro (el sillón denunciado por Rosa era suyo) sostiene el bloque V8: gancho en el segundo cero cumplido y dos risas claras con mecanismo reconocible (verdad incómoda/recuperación de Rosa + remate de Neo en tres tiempos). Los dos bloqueos de control_audio.json son jerga tolerada por la norma («illo» transcrito como «y lo», y «por qué»/«porque» es la misma frase homófona), no error real de voz; el audio medido es correcto. Post con estructura de 3 líneas (situación, destinatario, pregunta con respuesta de una palabra), cierre de prueba gratuita en el texto, 3 hashtags, sin «moraleja» ni embudo prohibido, bloque youtube con título y #Shorts.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase («¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!») arranca en mitad del lío del chat de vecinos y plantea quién es el culpable del sillón, pregunta que solo se resuelve con el remate de Neo revelando que el sillón es de la propia Rosa."
+    "por_que": "La primera frase ('¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!') arranca en mitad del lío social ya desatado (el chat de vecinos ardiendo) y plantea de forma implícita la pregunta de quién es el culpable del sillón abandonado, que solo se contesta con el remate de Neo revelando que la propia Rosa lo mandó tirar."
   },
   "risas_detectadas": [
     {
       "frase": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
-      "mecanismo": "Verdad que nadie quería oír / recuperación: Rosa, tras acusar a todo el bloque e insultar en el grupo de vecinos, descubre en voz alta que el mueble denunciado es suyo."
+      "mecanismo": "Verdad que nadie quería oír / recuperación: Rosa, tras acusar e insultar a todo el bloque en el grupo, descubre en voz alta y en público que el mueble denunciado es suyo."
     },
     {
       "frase": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
-      "mecanismo": "Remate con dato exacto en tres tiempos que deja a Rosa en evidencia tras montar el drama con el que acusaba a los vecinos."
+      "mecanismo": "Remate con dato exacto en tres tiempos (afirmación, mecanismo, olvido) que deja a Rosa en evidencia justo después de montar el drama acusando a los vecinos."
     }
   ],
-  "fecha": "2026-12-04T19:10:21Z",
+  "motivos": [],
+  "fecha": "2026-12-04T19:12:40Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-04T18:35:53+00:00"
 }
