@@ -17,6 +17,12 @@ class AudicionElevenTest(unittest.TestCase):
         self.assertFalse(A.es_de_espana(v("3", "C", "male", "middle_aged", "mexican", locale="es-MX")))
         self.assertFalse(A.es_de_espana(v("4", "D", "male", "middle_aged", "american", locale="en-US", idioma="en")))
         self.assertFalse(A.es_de_espana(v("5", "E", "male", "middle_aged", "", locale="", idioma="es")))   # sin acento declarado: no se asume España
+        self.assertTrue(A.es_de_espana(v("6", "F", "male", "middle_aged", "peninsular", locale="")))
+        self.assertTrue(A.es_de_espana(v("7", "G", "female", "middle_aged", "", locale="es-ES")))
+        # voz de otro acento solo «verificada» en es-ES: no vale (primera audición: salieron voces latinas, británicas y americanas)
+        falsa = A.ficha({"voice_id": "8", "name": "H", "accent": "latin american", "language": "es", "verified_languages": [{"language": "es", "accent": "castilian", "locale": "es-ES"}]}, "biblioteca")
+        self.assertFalse(A.es_de_espana(falsa))
+        self.assertFalse(A.es_de_espana(v("9", "I", "female", "young", "standard", locale="es-ES")))
 
     def test_puntua_genero_y_andaluz(self):
         hombre = v("1", "A", "male", "middle_aged", "andalusian", desc="raspy street")
