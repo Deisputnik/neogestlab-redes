@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio v7 completo: caso real cr18 citado y anonimizado, pregunta existencial entera con respuesta fija de Neo, coletilla del Pintas correcta, risas solo en escenas 4/6/9 marcadas, capítulo/título/avance/gancho_favorito presentes. Técnica correcta (1080x1920, 64.8s, -14.69 LUFS, pico -1.33dB, sin silencios largos). Apertura en frío con título en fotograma 0. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin casa al cierre. Giro (suplemento organizadora = cena gratis de Rosa) bien sembrado y remate de Neo en tres tiempos que deja a Felipe/Rosa en evidencia sin aconsejar. Post con cierre de prueba gratuita, pregunta final con cifra, 3 hashtags, sin moraleja escrita ni embudo. Voces ElevenLabs reparto completo, válido.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Sesenta euros! ¡El menú era de veinte!' plantea en 6 palabras una pregunta de dinero (por qué triplica el precio) que solo se resuelve en el remate de Neo con el dato del suplemento de Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Pues que me cobren el pan por diente. Pago tres.",
+      "mecanismo": "Literalidad y cifra exacta: Sindy, a quien le faltan casi todos los dientes, propone pagar el pan en proporción a los dientes que tiene, llevando el suplemento absurdo a su extremo lógico."
+    },
+    {
+      "frase": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
+      "mecanismo": "Giro/recuperación: el suplemento que creían un abuso del bar resulta ser la cena gratis de quien montó el plan, cambiando el culpable de golpe."
+    },
+    {
+      "frase": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa convierte el abuso en un servicio que merece cobrarse."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-04T20:16:54Z",
+  "revisor": "Calidad (API)"
+}
