@@ -1,23 +1,11 @@
 {
- "hora_utc": "2026-12-04 20:09 UTC",
+ "hora_utc": "2026-12-04 21:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-04T20:09:23Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "571_jambo_terraza_en_alquiler",
-    "572_jambo_cena_dos_bandos",
-    "573_jambo_gimnasio_socio_del_mes",
-    "574_jambo_senor_enfadado_videos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 15 guiones en pendientes/ pero ya hay 13 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: ya hay 7 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -131,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 12.3,
+   "horas_para_salir": 11.3,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "ninguna"
   },
@@ -140,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 17.3,
+   "horas_para_salir": 16.3,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "ninguna"
   },
@@ -149,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.3,
+   "horas_para_salir": 17.3,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -158,52 +146,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.9,
+   "horas_para_salir": 19.9,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "554_jambo_grupo_whatsapp_vecinos",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 41.3,
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "568_jambo_menu_cena_suplementos",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 43.3,
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "569_jambo_baliza_v16_coche",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
-   "urgencia": 1,
-   "horas_para_salir": 46.5,
-   "motivo": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "regla": "ESPERA"
-  },
-  {
-   "pieza": "571_jambo_terraza_en_alquiler",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 48.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 70.5,
+   "horas_para_salir": 69.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -211,8 +163,8 @@
    "pieza": "573_jambo_gimnasio_socio_del_mes",
    "tipo": "sin_render",
    "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 72.3,
+   "urgencia": 1,
+   "horas_para_salir": 71.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -221,47 +173,24 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 87.5,
+   "horas_para_salir": 86.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 11,
+  "paradas": 7,
   "por_tipo": {
-   "espera_voz": 3,
    "rechazada": 4,
-   "sin_render": 4
+   "sin_render": 3
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
- "espera_voz": [
-  {
-   "pieza": "554_jambo_grupo_whatsapp_vecinos",
-   "motivo": "gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T19:48:44+00:00",
-   "pasadas": 54,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "568_jambo_menu_cena_suplementos",
-   "motivo": "gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T19:48:46+00:00",
-   "pasadas": 2,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "569_jambo_baliza_v16_coche",
-   "motivo": "gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas)",
-   "desde": "2026-12-04T18:26:08+00:00",
-   "pasadas": 2,
-   "vencida_h": 0
-  }
- ],
+ "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 5
+  "aprobadas": 8
  },
  "cola": {
   "neo_futuros": 13,

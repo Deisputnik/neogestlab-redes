@@ -1,23 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-04 20:09 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-04 21:09 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 12.3 | ninguna |
-| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 17.3 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 18.3 | ninguna |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 20.9 | ninguna |
-| 554_jambo_grupo_whatsapp_vecinos | espera_voz | Cuota | 41.3 | ESPERA |
-| 568_jambo_menu_cena_suplementos | espera_voz | Cuota | 43.3 | ESPERA |
-| 569_jambo_baliza_v16_coche | espera_voz | Cuota | 46.5 | ESPERA |
-| 571_jambo_terraza_en_alquiler | sin_render | Supervisor | 48.3 | R7 |
-| 572_jambo_cena_dos_bandos | sin_render | Supervisor | 70.5 | R7 |
-| 573_jambo_gimnasio_socio_del_mes | sin_render | Supervisor | 72.3 | R7 |
-| 574_jambo_senor_enfadado_videos | sin_render | Supervisor | 87.5 | R7 |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 11.3 | ninguna |
+| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 16.3 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 17.3 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 19.9 | ninguna |
+| 572_jambo_cena_dos_bandos | sin_render | Supervisor | 69.5 | R7 |
+| 573_jambo_gimnasio_socio_del_mes | sin_render | Supervisor | 71.3 | R7 |
+| 574_jambo_senor_enfadado_videos | sin_render | Supervisor | 86.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-04T20:09:23Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T17:49:48Z · R7 · lanzar render_episodios.yml · lanzado
@@ -50,13 +46,11 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 28 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 0, clave 2: 10 (no sirve 3 voces), clave 3: 18 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 16363 de 39756 créditos (partida+repo; el real lo da la API) · 9.16 días al ciclo siguiente · caben ≈ 23 capítulos enteros (≈ 2.6 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 13711 de 39756 créditos (partida+repo; el real lo da la API) · 9.12 días al ciclo siguiente · caben ≈ 19 capítulos enteros (≈ 2.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
-- 554_jambo_grupo_whatsapp_vecinos · gemini: faltan 6 de 8 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T19:48:44+00:00
-- 568_jambo_menu_cena_suplementos · gemini: faltan 7 de 9 réplicas del reparto (2 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T19:48:46+00:00
-- 569_jambo_baliza_v16_coche · gemini: faltan 8 de 9 réplicas del reparto (1 ya aprobadas y guardadas; se completa en las próximas pasadas) · desde 2026-12-04T18:26:08+00:00
+- (ninguna)
 
 ## Sin solución automática
 - (ninguna)
