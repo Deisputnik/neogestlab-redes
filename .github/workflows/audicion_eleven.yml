@@ -1,8 +1,8 @@
 name: Audición de voces ElevenLabs (respaldo de personajes)
 
 # 04/12/2026 (orden del dueño: gastar el saldo del ciclo de ElevenLabs hasta el día 14 sin comprar nada). SOLO AUDICIÓN, manual: no activa el respaldo en los
-# episodios y no publica nada. Genera 3 candidatas por personaje (rosa, felipe, sindy, jambo) con la misma réplica de prueba, sube los 12 mp3 a la release
-# «audicion-eleven», escribe la tabla en equipo/control/audicion_eleven.md y apunta el gasto (≈1.000 créditos, tope duro 1.500) en eleven_gasto.json.
+# episodios y no publica nada. Genera 3 candidatas por personaje (rosa, felipe, sindy, concha, jambo; mp3 a 192 kbps si el plan lo admite) con la misma réplica de prueba, sube los 15 mp3 a la release
+# «audicion-eleven», escribe la tabla en equipo/control/audicion_eleven.md y apunta el gasto (≈1.000-1.300 créditos, tope duro 1.500) en eleven_gasto.json.
 # Secreto: ELEVENLABS_API_KEY. Detalle y diseño del respaldo: equipo/control/audicion_eleven.md.
 on:
   workflow_dispatch:
@@ -29,7 +29,7 @@ jobs:
           import json; e = json.load(open('/tmp/estado.json'))
           print(f"Saldo del ciclo {e['ciclo']}: **{e['restante']}** créditos (fuente: {e['fuente']}; API: {e['saldo']}; error API: {e['error_api']}); días hasta la renovación: {e['dias_restantes']}")
           PY
-      - name: Elegir voces y generar las 12 muestras
+      - name: Elegir voces y generar las 15 muestras
         run: python3 herramientas/audicion_eleven.py /tmp/audicion
       - name: Subir los mp3 a la release «audicion-eleven»
         run: |

@@ -1,4 +1,9 @@
 // Presupuesto de ElevenLabs por CICLO DE FACTURACIÓN (no por mes natural) y saldo real.
+// CAMBIO DE PLAN (04/12/2026, noche): el dueño sube a 121.000 créditos al mes desde la renovación del 14/12/2026 («pasamos todo a Eleven durante un mes»).
+// Hasta entonces sigue el ciclo del 14/11 de 39.756 créditos (17.458 gastados a las 19:00 del 04/12), que se gastan ENTEROS antes del 14. El total y la partida son
+// POR CICLO (equipo/control/eleven_ciclo.json -> ciclos). La fuente de verdad es la API (suscripción); sin API y sin partida del ciclo el saldo es DESCONOCIDO y no se
+// gasta nada. Freno duro: nunca se pasa del saldo del plan (character_limit − character_count); jamás créditos adicionales de pago por uso ni compra de saldo:
+// al llegar a 0 las piezas ESPERAN y el dueño renueva por su cuenta.
 // Orden del dueño (04/12/2026, noche): «Créditos utilizados 17.458 / 39.756. Se renueva el 14 de diciembre. Vamos a gastarlos hasta el día 14, no tiene que
 // quedar un solo crédito». Regla que NO cambia: nunca se compra saldo ni se sube de plan.
 // Fuente de verdad del saldo: la API de ElevenLabs (GET /v1/user/subscription: character_count / character_limit / next_character_count_reset_unix) cuando la
@@ -20,13 +25,15 @@ export const FICHERO_CICLO = process.env.ELEVEN_CICLO_FILE || RAIZ('eleven_ciclo
 const POR_DEFECTO = { dia_renovacion: 14, total_plan: 39756, reparto: { episodios_por_dia: 900, promos_por_dia: 300 }, partida: null };
 const DIA = 86400000;
 
-export function config() {
+// Configuración del ciclo en el que cae `ahora`: valores globales + lo que diga ciclos["AAAA-MM-DD"] (total_plan, partida, reparto).
+export function config(ahora = new Date()) {
   let c = {};
   try { c = JSON.parse(fs.readFileSync(FICHERO_CICLO, 'utf8')); } catch { /* sin fichero: valores por defecto */ }
-  return { ...POR_DEFECTO, ...c, reparto: { ...POR_DEFECTO.reparto, ...(c.reparto || {}) } };
+  const dia = c.dia_renovacion || POR_DEFECTO.dia_renovacion, e = (c.ciclos || {})[inicioCiclo(ahora, dia)] || {};
+  return { ...POR_DEFECTO, ...c, ...e, dia_renovacion: dia, reparto: { ...POR_DEFECTO.reparto, ...(c.reparto || {}), ...(e.reparto || {}) }, partida: e.partida ?? (c.ciclos ? null : c.partida ?? null) };
 }
 // Inicio (AAAA-MM-DD, UTC) del ciclo en el que cae `ahora`: el último día de renovación ya pasado.
-export function inicioCiclo(ahora = new Date(), dia = config().dia_renovacion) {
+export function inicioCiclo(ahora = new Date(), dia = 14) {
   let a = ahora.getUTCFullYear(), m = ahora.getUTCMonth();
   if (ahora.getUTCDate() < dia) { m -= 1; if (m < 0) { m = 11; a -= 1; } }
   return new Date(Date.UTC(a, m, dia)).toISOString().slice(0, 10);
@@ -37,7 +44,7 @@ export function diasRestantes(ahora = new Date(), reinicioMs = null) {
   return Math.max(0, (fin - ahora.getTime()) / DIA);
 }
 // Reserva (caracteres) que un tipo debe dejar a los de mayor prioridad hasta la renovación.
-export function reserva(tipo, dias, rep = config().reparto) {
+export function reserva(tipo, dias, rep = POR_DEFECTO.reparto) {
   const neo = rep.episodios_por_dia * dias, promos = rep.promos_por_dia * dias;
   if (tipo === 'promos') return Math.round(neo);
   if (tipo === 'respaldo' || tipo === 'audicion') return Math.round(neo + promos);
@@ -62,10 +69,11 @@ export function sumar(tipo, n) {
   return d;
 }
 // Gasto estimado en la cuenta SIN API: lo gastado a la fecha de partida (si es de este ciclo) + lo contado por el repo desde entonces.
+// null = desconocido (sin partida de este ciclo no se puede estimar y NO se gasta).
 export function estimado(ahora = new Date()) {
-  const c = config(), g = leer(ahora), p = c.partida;
-  const base = p && p.ciclo === g.ciclo ? Number(p.gastado_en_cuenta) || 0 : 0;
-  return base + TIPOS.reduce((n, t) => n + g[t], 0);
+  const c = config(ahora), g = leer(ahora), p = c.partida;
+  if (!p || p.ciclo !== g.ciclo) return null;
+  return (Number(p.gastado_en_cuenta) || 0) + TIPOS.reduce((n, t) => n + g[t], 0);
 }
 // Saldo real del plan (null si la clave no tiene permiso user_read o falla la red). `ultimoError` dice por qué.
 export let ultimoError = null;
@@ -82,8 +90,9 @@ export async function saldo(clave) {
 }
 // Caracteres disponibles ahora para un tipo: saldo real del ciclo (o estimado) menos la reserva de los tipos de mayor prioridad (se encoge a 0 al llegar la renovación).
 export async function disponible(tipo, clave, ahora = new Date()) {
-  const gastado = leer(ahora)[tipo], s = await saldo(clave), c = config();
-  const usados = s ? s.usados : estimado(ahora), limite = s ? s.limite : c.total_plan;
+  const gastado = leer(ahora)[tipo], s = await saldo(clave), c = config(ahora);
+  const est = s ? null : estimado(ahora), usados = s ? s.usados : est, limite = s ? s.limite : c.total_plan;
+  if (usados === null) return { disponible: 0, tipo, gastado, tope: limite, restante: 0, reserva: 0, dias_restantes: null, ciclo: leer(ahora).ciclo, fuente: 'desconocido', saldo: null };
   const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = reserva(tipo, dias, c.reparto);
   let disp = Math.max(0, restante - res);
   const t = tope(tipo); if (t) disp = Math.min(disp, Math.max(0, t - gastado));

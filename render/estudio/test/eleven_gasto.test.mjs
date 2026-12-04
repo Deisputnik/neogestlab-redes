@@ -56,7 +56,43 @@ test("estimado: partida de este ciclo + lo contado por el repo; la partida de ot
   fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ ciclo: c, episodios: 100, promos: 50, audicion: 1000 }));
   assert.equal(G.estimado(hoy), (c === "2026-11-14" ? 17458 : 0) + 1150);
   ciclo({ ...REAL, partida: { ciclo: "1999-01-14", gastado_en_cuenta: 99999 } });
-  assert.equal(G.estimado(hoy), 1150);
+  assert.equal(G.estimado(hoy), null);
+  ciclo({ ...REAL, partida: null });
+  assert.equal(G.estimado(hoy), null);   // plan nuevo sin partida: saldo desconocido
+});
+
+const POR_CICLO = { dia_renovacion: 14, reparto: { episodios_por_dia: 900, promos_por_dia: 300 }, ciclos: {
+  "2026-11-14": { total_plan: 39756, partida: { ciclo: "2026-11-14", gastado_en_cuenta: 17458 } },
+  "2026-12-14": { total_plan: 121000, partida: null, reparto: { episodios_por_dia: 4200 } } } };
+
+test("config por ciclo: 39.756 con partida hasta el 14/12 y 121.000 sin partida desde entonces", () => {
+  ciclo(POR_CICLO);
+  const a = G.config(d("2026-12-05T10:00:00Z")), n = G.config(d("2026-12-14T10:00:00Z"));
+  assert.equal(a.total_plan, 39756); assert.equal(a.partida.gastado_en_cuenta, 17458); assert.equal(a.reparto.episodios_por_dia, 900);
+  assert.equal(n.total_plan, 121000); assert.equal(n.partida, null); assert.equal(n.reparto.episodios_por_dia, 4200); assert.equal(n.reparto.promos_por_dia, 300);
+});
+
+test("sin API: el ciclo actual se estima con su partida y el ciclo nuevo (sin partida) es desconocido y no se gasta", async () => {
+  ciclo(POR_CICLO);
+  fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ ciclo: "2026-11-14", episodios: 0 }));
+  const antes = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error("sin red"); };
+  try {
+    const a = await G.disponible("episodios", "clave", d("2026-12-05T10:00:00Z"));
+    assert.equal(a.fuente, "estimado"); assert.equal(a.disponible, 22298);
+    const n = await G.disponible("episodios", "clave", d("2026-12-15T10:00:00Z"));
+    assert.equal(n.disponible, 0); assert.equal(n.fuente, "desconocido");
+  } finally { globalThis.fetch = antes; }
+});
+
+test("plan de 121.000: manda el saldo de la API y nunca se pasa del plan (sin créditos de pago por uso)", async () => {
+  ciclo(POR_CICLO);
+  const antes = globalThis.fetch;
+  globalThis.fetch = async () => ({ status: 200, json: async () => ({ character_count: 120500, character_limit: 121000, allowed_to_extend_character_limit: true, next_character_count_reset_unix: Math.floor(Date.parse("2027-01-04T00:00:00Z") / 1000) }) });
+  try {
+    const x = await G.disponible("episodios", "clave", d("2026-12-20T00:00:00Z"));
+    assert.equal(x.fuente, "api"); assert.equal(x.disponible, 500);   // el freno es el saldo del plan; allowed_to_extend_character_limit se ignora
+  } finally { globalThis.fetch = antes; }
 });
 
 test("disponible sin API (estimado): saldo del ciclo menos reserva, sin reserva final de 500", async () => {

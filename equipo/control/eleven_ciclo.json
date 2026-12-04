@@ -1,16 +1,28 @@
 {
- "_nota": "Ciclo de facturación de ElevenLabs de Neogest Lab (orden del dueño 04/12/2026). Lo lee render/eleven_gasto.mjs. La fuente de verdad del saldo es la API de ElevenLabs cuando la clave tiene permiso user_read; este fichero es el respaldo. Nunca se compra saldo ni se sube de plan.",
+ "_nota": "Ciclo de ElevenLabs de Neogest Lab (lo lee render/eleven_gasto.mjs). Total, partida y reparto son POR CICLO (clave = día de inicio). Ciclo actual: 39.756 créditos, 17.458 gastados a 04/12/2026 ~19:00, y se gastan ENTEROS antes del 14/12 (ya están pagados). Desde la renovación del 14/12/2026 el plan es de 121.000 al mes (orden del dueño: ElevenLabs principal durante un mes cuando elija voces). La fuente de verdad del saldo es la API de suscripción (user_read); sin API y sin partida del ciclo el saldo es desconocido y no se gasta. Nunca se compra saldo ni se usan créditos adicionales de pago por uso: al llegar a 0 las piezas esperan y el dueño renueva por su cuenta.",
  "dia_renovacion": 14,
- "total_plan": 39756,
- "partida": {
-  "ciclo": "2026-11-14",
-  "fecha": "2026-12-04T19:00:00+01:00",
-  "gastado_en_cuenta": 17458,
-  "fuente": "captura del dueño: «Créditos utilizados 17.458 / 39.756», se renueva el 14 de diciembre"
- },
  "reparto": {
-  "_nota": "Previsión diaria usada solo para dar prioridad (1 episodios, 2 promos, 3 respaldo y audiciones); las reservas se encogen a 0 al llegar la renovación, así que el último día se gasta todo el saldo.",
+  "_nota": "Previsión diaria solo para dar prioridad (1 episodios, 2 promos, 3 audiciones); las reservas se encogen a 0 al llegar la renovación.",
   "episodios_por_dia": 900,
   "promos_por_dia": 300
+ },
+ "ciclos": {
+  "2026-11-14": {
+   "total_plan": 39756,
+   "partida": {
+    "fecha": "2026-12-04T19:00:00+01:00",
+    "gastado_en_cuenta": 17458,
+    "fuente": "captura del dueño: «Créditos utilizados 17.458 / 39.756», se renueva el 14 de diciembre",
+    "ciclo": "2026-11-14"
+   }
+  },
+  "2026-12-14": {
+   "total_plan": 121000,
+   "partida": null,
+   "reparto": {
+    "episodios_por_dia": 4200,
+    "promos_por_dia": 300
+   }
+  }
  }
 }
