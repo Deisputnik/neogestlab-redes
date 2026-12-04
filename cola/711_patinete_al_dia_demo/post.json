@@ -25,7 +25,7 @@
   },
   "_datos_demo": "Fondo: render/fondos/patinete_captura.mp4, grabado en la app publicada con datos ficticios (modelo «Patinete de ejemplo (demo)», serie «SERIE-EJEMPLO-0000»). La cabecera de la captura muestra los días que faltaban el día de la grabación; la voz no dice ninguna cifra de días.",
   "texto": "¿Tu patinete eléctrico está en regla?\nSegún la DGT, los patinetes sin certificado solo pueden circular hasta el 22 de enero de 2027. Patinete al Día te lo resume en 4 pasos (certificado, registro en la DGT, etiqueta y seguro), guarda la ficha de tu patinete con los días que le quedan al seguro y ordena en «Mis vencimientos» todo lo que caduca.\nGratis, sin cuenta y con los datos solo en tu móvil. No es una app oficial ni de la DGT.\nMándaselo a quien tenga patinete.\n¿Cuántos de los 4 pasos tienes hechos? Dilo con un número.\nApp gratis: enlace en el perfil → https://patinete-al-dia-5f6b9504.base44.app\nVoz generada por IA. Datos de ejemplo.\n#patineteelectrico #DGT #VMP #NeogestLab",
-  "cuando": "2026-12-06T13:40:00+01:00",
+  "cuando": "2026-12-04T19:40:00+01:00",
   "gancho": "¿Tu patinete eléctrico está en regla?",
   "titulo_fijo": "¿Tu patinete está en regla?",
   "formato": "Demo/presentación de app gratuita (orden del dueño 4/12/2026): cuenta atrás y checklist → ficha → Mis vencimientos, sobre la captura real de la app; cierre «gratis» (sin cierre de prueba de pago)",
@@ -44,5 +44,10 @@
   },
   "voz_render": "elevenlabs (frases ya generadas, 0 caracteres nuevos)",
   "_rerender_isotipo": "2026-12-04: re-render solo imagen (isotipo 2026); audio solo desde la caché de ElevenLabs, sin gasto nuevo",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/711_patinete_al_dia_demo.mp4"
+  "cuando_original": "2026-12-06T13:40:00+01:00",
+  "relevo_hueco": "19:40",
+  "_master_ciclo": "2026-12-04T17:58:40+00:00: LUFS -15.4 / pico -1.0 -> loudnorm -14 / -1,5",
+  "renderizado": "2026-12-04T17:58:44+00:00",
+  "asset": "711_patinete_al_dia_demo.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/711_patinete_al_dia_demo.mp4"
 }

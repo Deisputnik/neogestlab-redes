@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 93,
   "comentario": "Demo de Patinete al Día: 1080x1920, 33.5 s (dentro de 25-45 s de la serie apps), pico -0.99 dBFS y -15.46 LUFS (dentro de tolerancia), silencios de 0.52s y 0.76s (bajo el límite de 1.5s de A1). Gancho con pregunta y cifra visible en el primer fotograma (54 días hasta el 22-1-2027). La cifra límite del 22/1/2027 tiene fuente DGT citada en post.json y rotulada en pantalla ('Fuente: DGT, nota del 27-1-2026'). El fondo es captura real de la app con datos de ejemplo claramente marcados ('Seguro (ejemplo)', 'SERIE-EJEMPLO-0000') y aviso en pantalla y en texto de que no es app oficial ni de la DGT. Voz ElevenLabs confirmada en post.json y guion.json, sin coste nuevo (cacheada). Isotipo 2026 correcto en insignia superior y en tarjeta de cierre de 3s, con 'By Neogest Lab' y 'Enlace en el perfil', sin URL en pantalla. Cierre coherente con app gratuita (sin la frase de prueba gratuita de pago, que no aplica aquí). Texto del post con situación, destinatario, pregunta final con cifra, aviso de IA/ficción y 4 hashtags. No se detectan bloqueos.",
   "motivos": [],
   "fecha": "2026-12-04T17:54:01Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 93,
+  "caducado": "2026-12-04T17:58:44+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-04T17:58:44+00:00"
 }
