@@ -1,0 +1,156 @@
+{
+  "slug": "570_jambo_garantia_tres_anos_ticket",
+  "set": "pasillo3d",
+  "hora": 16,
+  "moraleja": "Guardar fotos de los tickets asegura reclamaciones con éxito.",
+  "recuerdo": "Como cuando se estropeó la lavadora en garantía",
+  "titulo_fijo": "CUANDO RECLAMAS LA GARANTÍA DE TRES AÑOS",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Cómo prueba Sindy la garantía con el ticket borrado?",
+  "giro": "El ticket apareció arrugado en la foto de una cena familiar.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Conecta con el problema universal del papel térmico que se borra.",
+  "ambito": "casa",
+  "chiste_base": "Rosa quiere tirar la batidora rota y Sindy exige usar la garantía legal, pero el ticket es un papel blanco.",
+  "resumen": "Rosa intenta tirar un aparato estropeado, pero Neo recupera la prueba de compra de una foto.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Rosa, no tires el ticket de la batidora!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Sindy Entes! Es una inversión, y la pagas tú.",
+      "por_que_hace_gracia": "Compara el ticket desgastado con la falta de presupuesto."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡Eso lo sabe hasta mi sobrino! Papel tirado, papel perdido.",
+      "por_que_hace_gracia": "Felipe apoya la mentira del vendedor como si fuera ley."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tronco, la arreglo… dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Ofrece una reparación casera peligrosa por poco dinero."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡El ticket de compra se ha borrado entero, mira!",
+      "por_que_hace_gracia": "Rosa culpa a los demás de perder la factura de compra.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Madre mía! Lo digo bajito y lo oye el bloque.",
+      "por_que_hace_gracia": "Expresa su frustración a viva voz."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Qué lío! ¡Que lo resuelva el Neo ahora mismo!",
+      "por_que_hace_gracia": "Delega el problema técnico cuando ya no tienen argumentos."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "Base de datos verificada correctamente. La foto del móvil prueba la garantía aunque el ticket esté borrado.",
+      "por_que_hace_gracia": "Neo encuentra la prueba legal en el carrete de fotos de Rosa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Guardar fotos de los tickets asegura reclamaciones con éxito.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 21,
+  "titulo_capitulo": "Garantía de tres años",
+  "avance_siguiente": "Siguiente: el vecino que usa la luz del pasillo para sus inventos.",
+  "origen_revelado": "Sindy guarda las herramientas viejas debajo de su cama.",
+  "caso_real": {
+    "caso_id": "cr11",
+    "tipo_fuente": "nota informativa de consumo",
+    "resumen": "Garantía legal de tres años y validez de pruebas digitales de compra."
+  },
+  "pregunta_existencial": {
+    "id": "q058",
+    "tema": "compras",
+    "texto": "¿Por qué los tickets importantes se borran solos y las multas duran para siempre?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Eso lo sabe hasta mi sobrino!",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Base de datos verificada correctamente."
+  },
+  "gancho_favorito": "¿Eres de los que guardan el ticket o de los que lo tiran con la caja?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Sindy Entes! Es una inversión, y la pagas tú.",
+      "por_que_incomoda": "Broma cruda sobre la falta de dientes y la precariedad económica."
+    },
+    {
+      "escena": 8,
+      "frase": "Base de datos verificada correctamente. La foto del móvil prueba la garantía aunque el ticket esté borrado.",
+      "por_que_incomoda": "Muestra cómo los comercios se aprovechan del deterioro de los tickets para no responder."
+    }
+  ],
+  "siembra": {
+    "palabra": "ticket"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La batidora reparada se queda en el mueble de la cocina."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Es una inversión, y la pagas tú.",
+    "felipe": "Eso lo sabe hasta mi sobrino!",
+    "sindy": "Lo digo bajito y lo oye el bloque.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Base de datos verificada correctamente."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T08:59:42Z",
+  "corregido_en_ronda": 2
+}

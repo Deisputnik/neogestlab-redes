@@ -1,0 +1,156 @@
+{
+  "slug": "569_jambo_oferta_luz_mercado_libre",
+  "set": "cocina3d",
+  "hora": 18,
+  "moraleja": "Comparar tarifas evita regalar dinero al primer comercial.",
+  "recuerdo": "Como la factura de luz que Rosa acusó a todos en verano",
+  "titulo_fijo": "LA OFERTA DE LUZ QUE DUPLICA EL RECIBO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué la tarifa de luz cuesta el doble?",
+  "giro": "El comercial aplicó la tarifa con tramo nocturno a mediodía.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Usa la preocupación real del precio del kilovatio y comerciales engañosos.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Felipe cambia de compañía de luz por un 'descuento de amigo' y termina pagando noventa euros más.",
+  "resumen": "Felipe firma una tarifa eléctrica de puerta en puerta creyendo ahorrar, pero Neo demuestra el timo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, el comercial de luz cobra el doble!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila! Me lo dijo un primo en el bar.",
+      "por_que_hace_gracia": "Presume de un chollo que en realidad ha arruinado a la casa."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Hostia! Te lo digo a la cara, que es gratis.",
+      "por_que_hace_gracia": "Se burla de la ingenuidad de Felipe ante los comerciales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho, pon un puente… dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Propone un puenteado ilegal con total naturalidad."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "giro": true,
+      "t": "¡Aquel comercial me juró que era una oferta buena!",
+      "por_que_hace_gracia": "Confía ciegamente en la palabra hablada de un vendedor.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Qué desastre! ¡Que conste que yo avisé a todos!",
+      "por_que_hace_gracia": "Rosa se lava las manos culpando a todo el grupo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Illo, que lo resuelva el Neo ahora mismo!",
+      "por_que_hace_gracia": "Pide auxilio a la IA antes de que corten la luz."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Lo he comprobado dos veces, por si acaso. El comercial aplicó tramo nocturno y la luz cuesta el doble.",
+      "por_que_hace_gracia": "Neo desglosa la estafa del mercado libre en un segundo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comparar tarifas evita regalar dinero al primer comercial.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 20,
+  "titulo_capitulo": "Luz a precio de amigo",
+  "avance_siguiente": "Siguiente: la garantía del electrodoméstico y un ticket ilegible.",
+  "origen_revelado": "Rosa esconde los recibos viejos debajo del mantel del salón.",
+  "caso_real": {
+    "caso_id": "cr05",
+    "tipo_fuente": "estudio de mercado de asociación de consumidores",
+    "resumen": "Ofertas del mercado libre de luz que resultan más caras que la tarifa regulada."
+  },
+  "pregunta_existencial": {
+    "id": "q034",
+    "tema": "dinero_de_casa",
+    "texto": "¿Por qué la luz sube rapidísimo y el sueldo baja despacito?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Que conste que yo avisé a todos!",
+    "felipe": "Me lo dijo un primo en el bar.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "gancho_favorito": "¿Eres el que contrata ofertas a ciegas o el que revisa el recibo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Tranquila! Me lo dijo un primo en el bar.",
+      "por_que_incomoda": "Muestra la facilidad con la que engañan a la gente humilde en los bares."
+    },
+    {
+      "escena": 8,
+      "frase": "Lo he comprobado dos veces, por si acaso. El comercial aplicó tramo nocturno y la luz cuesta el doble.",
+      "por_que_incomoda": "Evidencia la frialdad de las empresas eléctricas estafando a familias con contratos trampa."
+    }
+  ],
+  "siembra": {
+    "palabra": "comercial"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila cada papel que firma Felipe en el portal."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Que conste que yo avisé a todos!",
+    "felipe": "Me lo dijo un primo en el bar.",
+    "sindy": "Te lo digo a la cara, que es gratis.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Lo he comprobado dos veces, por si acaso."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T08:59:42Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "571_jambo_piso_compartido_luz_titular",
+  "set": "bano3d",
+  "hora": 22,
+  "moraleja": "Repartir los gastos por escrito evita mantener gorrones.",
+  "recuerdo": "Como cuando el Pintas quitó la luz para cargar el patinete",
+  "titulo_fijo": "EL VECINO QUE SE ENCHUFA A TU LUZ",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién gastó el triple de luz en el piso?",
+  "giro": "El Pintas tenía un radiador conectado a la toma del lavabo.",
+  "marca": false,
+  "nombre_completo_dicho": "jambo",
+  "por_que_funcionara": "Situación cómica de convivencia en barrios sobre gorrones y cables cruzados.",
+  "ambito": "barrio",
+  "chiste_base": "Sindy descubre que el recibo de la luz se ha disparado porque el Pintas lleva un mes enganchado al enchufe del patio.",
+  "resumen": "Sindy investiga un gasto desmedido de luz y Neo descubre la conexión pirata del vecino.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Rosa, quién gasta la luz con esa batería!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Mi dinero no sale de aquí! Pregúntale a este tipo.",
+      "por_que_hace_gracia": "Rosa se lava las manos y señala directamente a Jambo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "cocina2",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "t": "Illo, cargaba una batería… dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Minimiza haber robado electricidad a todo el bloque."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Fíate de mí, tengo estudios de oído! Es seguro.",
+      "por_que_hace_gracia": "Inventa un término técnico absurdo para justificar el robo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "giro": true,
+      "t": "¡Verdad como un templo, sin techo! ¡Esa batería es una estufa!",
+      "por_que_hace_gracia": "Destapa que la supuesta batería era una estufa a toda potencia.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡No aguanto más esta ruina en la casa!",
+      "por_que_hace_gracia": "Muestra pánico por la factura desorbitada."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡Que lo resuelva el Neo ahora!",
+      "por_que_hace_gracia": "Felipe pide auxilio a la IA al verse descubierto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "Procedo con calma. El Pintas gastó el triple de luz al enganchar ese radiador.",
+      "por_que_hace_gracia": "Neo corta la trampa recalculando el gasto exacto del gorrón."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Repartir los gastos por escrito evita mantener gorrones.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 22,
+  "titulo_capitulo": "El enchufe pirata",
+  "avance_siguiente": "Siguiente: el bote del regalo de cumpleaños de Concha Quetón.",
+  "origen_revelado": "El Pintas sabe exactamente qué plomo salta en cada piso.",
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "nota de prensa de consumo",
+    "resumen": "Conflictos por contratos de luz a nombre de un solo inquilino en pisos compartidos."
+  },
+  "pregunta_existencial": {
+    "id": "q037",
+    "tema": "barrio",
+    "texto": "¿Por qué el que menos paga en la casa es siempre el que más tarda en ducharse?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Mi dinero no sale de aquí.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Verdad como un templo, sin techo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "gancho_favorito": "¿Eres el que paga la cuenta de luz o el que se engancha al patio?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Illo, cargaba una batería… dame algo, por mis hijos.",
+      "por_que_incomoda": "Justifica el robo de luz al resto de la casa con excusas de necesidad extremo."
+    },
+    {
+      "escena": 8,
+      "frase": "Procedo con calma. El Pintas gastó el triple de luz al enganchar ese radiador.",
+      "por_que_incomoda": "Muestra la indiferencia del vecino que gasta energía ajena sin remordimientos."
+    }
+  ],
+  "siembra": {
+    "palabra": "batería"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa pone candado a la caja de plomillos del descansillo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Mi dinero no sale de aquí.",
+    "felipe": "Fíate de mí, tengo estudios de oído.",
+    "sindy": "Verdad como un templo, sin techo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T08:59:42Z",
+  "corregido_en_ronda": 2
+}

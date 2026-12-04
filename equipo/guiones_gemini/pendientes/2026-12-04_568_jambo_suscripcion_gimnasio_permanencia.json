@@ -1,0 +1,156 @@
+{
+  "slug": "568_jambo_suscripcion_gimnasio_permanencia",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Leer la letra pequeña evita pagar cuotas eternas.",
+  "recuerdo": "Como la permanencia que se comió Felipe con el móvil",
+  "titulo_fijo": "CUANDO TE DAS DE BAJA DEL GIMNASIO EN ENERO",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Cómo cancela Felipe la permanencia de dos años sin pagar?",
+  "giro": "Felipe nunca pisó el gimnasio, solo pagaba el aire acondicionado del bar.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de propósitos de año nuevo y cobros bancarios trampa.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Felipe se borra del gimnasio tras ir un solo día y descubre que tiene dos años de permanencia obligatoria.",
+  "resumen": "Felipe quiere cancelar el gimnasio de enero, pero descubre una permanencia trampa hasta que Neo demuestra que nunca fue.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Me cobran noventa euros del contrato del gimnasio!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Eso te pasa por apuntarte a sudar! Yo mando, tú lo piensas.",
+      "por_que_hace_gracia": "Se burla de su intento de ponerse en forma pagando."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Eso te lo digo bien claro! Tiraste el dinero entero a la basura.",
+      "por_que_hace_gracia": "Destapa que pagó una cuota anual por una sola clase."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, pásame la tarjeta… dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide la tarjeta del gimnasio para revender el acceso por la cara."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Eso lo vi yo en un vídeo! El contrato caducó.",
+      "por_que_hace_gracia": "Felipe sentencia con seguridad absoluta justo antes de ser dejado en evidencia.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Vaya desastre! Pagamos el aire acondicionado del bar.",
+      "por_que_hace_gracia": "Evidencia que el gasto no sirvió para nada."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡Que lo resuelva el Neo de una vez!",
+      "por_que_hace_gracia": "Corta la disputa exigiendo la intervención de la IA."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: yo no me equivoco. Felipe cancela sin pagar porque nunca pisó las instalaciones del gimnasio.",
+      "por_que_hace_gracia": "Neo cancela la deuda demostrando el cero por ciento de uso con datos secos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Leer la letra pequeña evita pagar cuotas eternas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 19,
+  "titulo_capitulo": "Permanencia de hierro",
+  "avance_siguiente": "Siguiente: el recibo de la luz que sube por la cara de un comercial.",
+  "origen_revelado": "Felipe guarda los contratos en una caja de galletas caducadas.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Permanencias abusivas y falta de transparencia al tramitar la baja del gimnasio en enero."
+  },
+  "pregunta_existencial": {
+    "id": "q040",
+    "tema": "salud_y_citas",
+    "texto": "¿Por qué la cuota del gimnasio baja de la cuenta sola pero la grasa no baja de la tripa?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "¡Eso te lo digo bien claro!",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato: yo no me equivoco."
+  },
+  "gancho_favorito": "¿Eres de los que se borran del gimnasio o de los que nunca van?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Eso te pasa por apuntarte a sudar! Yo mando, tú lo piensas.",
+      "por_que_incomoda": "Ríe de la pérdida económica y la ingenuidad familiar sin empatía alguna."
+    },
+    {
+      "escena": 3,
+      "frase": "¡Eso te lo digo bien claro! Tiraste el dinero entero a la basura.",
+      "por_que_incomoda": "Resalta la estupidez de regalar dinero a una gran empresa."
+    }
+  ],
+  "siembra": {
+    "palabra": "contrato"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe aún debe la cuota del primer mes a la cuenta común."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "Yo mando, tú lo piensas.",
+    "felipe": "Eso lo vi yo en un vídeo.",
+    "sindy": "¡Eso te lo digo bien claro!",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Dato: yo no me equivoco."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-04T08:59:42Z",
+  "corregido_en_ronda": 2
+}
