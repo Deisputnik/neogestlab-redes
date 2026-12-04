@@ -1,5 +1,5 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-04 17:28 UTC · 20 piezas paradas.
+Actualizado: 2026-12-04 17:29 UTC · 20 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Calidad 2, Creador 8, Cuota 4, Supervisor 6
