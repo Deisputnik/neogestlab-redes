@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Técnica correcta (1080x1920, 53.4s, -14.24 LUFS, pico -1.44dB, sin silencios largos). Apertura en frío con título en el fotograma 0, casa por fuera tras el primer golpe, cierre con remate de Neo y tarjeta de marca sin plano de casa. Marca (insignia N de circuitos y tarjeta de cierre) coincide con el logo oficial 2026. Voces en voz_eleven, válido. Texto del post cumple estructura de 3 líneas, cierre de prueba gratuita, hashtags y sin moraleja ni embudo. Guion anterior al corte v7/v8: no se exige caso real, pregunta existencial ni risas marcadas; V8 solo resta por gancho algo flojo y remate de Neo correcto que sí deja a Rosa en evidencia con dato en tres tiempos (4€ reembolso vs 9€ envío).",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Un abrigo de plumas por cuatro euros!') es una presunción/alarde, no una acusación con dinero/culpa/plazo que plantee una pregunta clara que solo se resuelva al final; genera cierta curiosidad por el precio bajo pero no es el gancho de 4-7 palabras con tensión que pide el manual. Al ser guion anterior al corte v8, esto solo resta nota, no bloquea."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Yo de tallas entiendo: eso es una eme. De muñeco, pero eme.",
+      "mecanismo": "lógica absurda defendida en serio (Felipe aplica criterio de experto a un disparate)"
+    },
+    {
+      "frase": "Eso no es un abrigo: es una manopla con cremallera.",
+      "mecanismo": "comparación imposible / literalidad exagerada"
+    },
+    {
+      "frase": "¡Hostia! La etiqueta: «Abrigo para perro pequeño». ¡Con capucha para las orejas!",
+      "mecanismo": "giro cómico por revelación literal inesperada"
+    },
+    {
+      "frase": "Dato: Rosa eligió la talla por el precio. Reembolso: cuatro euros. El envío de vuelta cuesta nueve.",
+      "mecanismo": "remate de Neo con dato en tres tiempos que deja a Rosa en evidencia"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-04T19:54:08Z",
+  "revisor": "Calidad (API)"
+}
