@@ -1,0 +1,169 @@
+{
+  "slug": "cita_previa_revendida",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "cocina3d",
+  "hora": 8,
+  "ambito": "salud_y_citas",
+  "capitulo": 23,
+  "titulo_capitulo": "Cita para pedir cita",
+  "titulo_fijo": "CUANDO INTENTAS PEDIR CITA PREVIA",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién se queda con todas las citas?",
+  "giro": "Creían que no había citas y las tiene todas el Pintas para revenderlas.",
+  "moraleja": "Cita previa: la cola de siempre, pero en casa.",
+  "nombre_completo_dicho": "rosa",
+  "recuerdo": "El Pintas es socio del mes del gimnasio con el carné de Felipe",
+  "por_que_funcionara": "Quedarse sin cita a las ocho y un segundo le ha pasado a cualquiera; Rosa copiando el sistema en el baño es la imagen que se comenta.",
+  "chiste_base": "La cita previa que se agota en un segundo, y la jefa de la casa que copia el sistema porque así no atiende a nadie.",
+  "resumen": "Felipe no consigue cita desde marzo, Rosa pone cita previa en el baño y Neo descubre que el Pintas coge todas las citas para venderlas.",
+  "avance_siguiente": "Siguiente: Felipe ahorra treinta euros pagando treinta de más",
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Una asociación de consumidores denunció esperas de hasta veintiocho días y ciudades sin cita para trámites de jubilación o de paro."
+  },
+  "pregunta_existencial": {
+    "id": "q042",
+    "tema": "tiempo",
+    "texto": "Si los minutos pasan igual para todos, ¿por qué en la cola del médico duran el triple?",
+    "respuesta_neo": "No hay datos para esa."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "citas"
+  },
+  "gancho_favorito": "¿Cuánto es lo máximo que has tardado tú en conseguir una cita?",
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa puso cita previa para el baño; el Pintas revende citas a diez euros."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Ya me toca la jubilación.",
+      "por_que_incomoda": "Hay trámites urgentes que tardan tanto que llegan cuando ya no hacen falta."
+    },
+    {
+      "escena": 4,
+      "frase": "no atiendes a nadie y la culpa es suya",
+      "por_que_incomoda": "Un sistema que no atiende consigue que el ciudadano se sienta culpable por no madrugar."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Otra vez sin citas! ¿Quién las coge todas?",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Para pedir cita hace falta cita. Y para esa, otra.",
+      "por_que_hace_gracia": "Sindy describe el trámite tal cual es: una cola para entrar en otra cola.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "cansado",
+      "t": "Pido cita para el paro desde marzo. Ya me toca la jubilación.",
+      "por_que_hace_gracia": "Lleva tanto esperando un trámite que ya le corresponde el siguiente.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Me encanta ese sistema: no atiendes a nadie y la culpa es suya.",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Rosa ve la cita previa con ojos de jefa: el invento perfecto para escaquearse.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Vendo citas, tronco. Diez euros. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "giro": true,
+      "por_que_hace_gracia": "El que nunca hace un trámite resulta que tiene citas de sobra.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Por eso no hay! ¡Las coge el Pintas a las ocho!",
+      "por_que_hace_gracia": "El misterio de las citas agotadas tenía nombre y vive en el portal.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Pues aquí igual: el baño, con cita. Y las vendo yo.",
+      "set": "cocina3d",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Rosa copia el sistema entero, reventa incluida, para el baño de casa.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡No aguanto, Rosa Melano! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "A Felipe la nueva norma le pilla con una urgencia que no admite cola.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: las citas salen a las ocho. A las ocho y un segundo, ninguna. El Pintas tiene cuarenta.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Citas: 40 el Pintas",
+      "por_que_hace_gracia": "Las citas imposibles existían: las tenía todas el vecino que nunca madruga.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Cita previa: la cola de siempre, pero en casa.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ]
+}
