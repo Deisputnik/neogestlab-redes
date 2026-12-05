@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio dentro de formato (61.3s, 1080x1920, -14.47 LUFS, pico -2.1dB), apertura en frío correcta con título desde fotograma 0, sin casa al cierre, tarjeta de marca 2026 correcta en insignia y cierre (coincide con la referencia oficial). Campos v7 completos (caso real cr08, pregunta existencial con respuesta fija, coletilla del Pintas, 3 escenas con risa marcadas 4/7/9). Cumple el bloque V8: gancho en segundo cero con pregunta que solo se resuelve al final, y al menos dos risas claras con mecanismo reconocible. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta con cifra/palabra, cierre fijo de prueba gratuita, aviso de IA y música, 3 hashtags, sin 'moraleja' escrita ni embudo. Voz ElevenLabs (voz_eleven) conforme a orden vigente.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Veinte euros el décimo! ¿Quién ha pagado?' son 7 palabras, en mitad del lío, con dinero de por medio, y plantea una pregunta (quién pagó de verdad) que solo se resuelve con el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Yo elegí el número, Rosa Melano. Elegir es medio pagar.",
+      "mecanismo": "Lógica absurda defendida en serio (Felipe convierte un gesto simbólico en una aportación económica)."
+    },
+    {
+      "frase": "Y yo lo guardo. La custodia cuenta como participación.",
+      "mecanismo": "Desvergüenza con nombre de estrategia (Rosa cobra por la mera tenencia del décimo)."
+    },
+    {
+      "frase": "Nueve pagadores para veinte euros. Esto no es un décimo: es una herencia.",
+      "mecanismo": "Comparación imposible / regla de tres con remate (compara una apuesta de bar con un reparto de herencia por la cantidad de reclamantes)."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-05T13:14:06Z",
+  "revisor": "Calidad (API)"
+}
