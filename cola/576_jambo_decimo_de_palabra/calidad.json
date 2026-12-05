@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 92,
   "comentario": "Episodio dentro de formato (61.3s, 1080x1920, -14.47 LUFS, pico -2.1dB), apertura en frío correcta con título desde fotograma 0, sin casa al cierre, tarjeta de marca 2026 correcta en insignia y cierre (coincide con la referencia oficial). Campos v7 completos (caso real cr08, pregunta existencial con respuesta fija, coletilla del Pintas, 3 escenas con risa marcadas 4/7/9). Cumple el bloque V8: gancho en segundo cero con pregunta que solo se resuelve al final, y al menos dos risas claras con mecanismo reconocible. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta con cifra/palabra, cierre fijo de prueba gratuita, aviso de IA y música, 3 hashtags, sin 'moraleja' escrita ni embudo. Voz ElevenLabs (voz_eleven) conforme a orden vigente.",
   "gancho_segundo_cero": {
@@ -22,5 +22,9 @@
   ],
   "motivos": [],
   "fecha": "2026-12-05T13:14:06Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2026-12-05T13:49:57+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-05T13:49:57+00:00"
 }
