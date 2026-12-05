@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio dentro de formato (61.3s, 1080x1920, -14.47 LUFS, pico -2.1dB), apertura en frío correcta con título desde fotograma 0, sin casa al cierre, tarjeta de marca 2026 correcta en insignia y cierre (coincide con la referencia oficial). Campos v7 completos (caso real cr08, pregunta existencial con respuesta fija, coletilla del Pintas, 3 escenas con risa marcadas 4/7/9). Cumple el bloque V8: gancho en segundo cero con pregunta que solo se resuelve al final, y al menos dos risas claras con mecanismo reconocible. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta con cifra/palabra, cierre fijo de prueba gratuita, aviso de IA y música, 3 hashtags, sin 'moraleja' escrita ni embudo. Voz ElevenLabs (voz_eleven) conforme a orden vigente.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio dentro de formato (61.33s, 1080x1920, -14.47 LUFS, pico -2.1dB, sin silencios largos). Apertura en frío correcta: fotograma 0 ya muestra el lío con título fijo (≤10 palabras) desde el inicio; sin plano de casa al cierre; tarjeta de marca 2026 correcta tanto en insignia como en tarjeta final (coincide con la referencia oficial del isotipo). Campos v7 completos y comprobación mecánica ya dada como conforme (caso real cr08, pregunta existencial con respuesta fija \"Sin datos suficientes\", coletilla única del Pintas, 3 escenas con risa marcadas 4/7/9, sin marcas ni nombres reales, sin sustancias ni política de partidos). Cumple el bloque V8 bloqueante: gancho en segundo cero con pregunta que solo se resuelve en el remate, y tres risas claras con mecanismo reconocible. Remate de Neo deja en evidencia con dato en tres tiempos (no informa ni aconseja). Enseñanza en forma de refrán corto, sin sonar a folleto, sin la palabra \"moraleja\". Registro correcto (Neo culto, resto vulgar de barrio, Pintas gorrón caradura). Texto del post con la estructura exigida, cierre fijo de prueba gratuita, avisos de IA y música, 3 hashtags, sin embudo ni reparto entero. Voz ElevenLabs (voz_eleven) conforme a la orden vigente del 04/12.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Veinte euros el décimo! ¿Quién ha pagado?' son 7 palabras, en mitad del lío, con dinero de por medio, y plantea una pregunta (quién pagó de verdad) que solo se resuelve con el remate de Neo al final."
+    "por_que": "La primera frase '¡Veinte euros el décimo! ¿Quién ha pagado?' son 7 palabras, en mitad del lío, con dinero de por medio, y plantea una pregunta (quién pagó de verdad) que solo se resuelve con el remate de Neo al final del episodio."
   },
   "risas_detectadas": [
     {
       "frase": "Yo elegí el número, Rosa Melano. Elegir es medio pagar.",
-      "mecanismo": "Lógica absurda defendida en serio (Felipe convierte un gesto simbólico en una aportación económica)."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe convierte un gesto simbólico (elegir el número) en una aportación económica real."
     },
     {
       "frase": "Y yo lo guardo. La custodia cuenta como participación.",
-      "mecanismo": "Desvergüenza con nombre de estrategia (Rosa cobra por la mera tenencia del décimo)."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa cobra su parte del premio por el mero hecho de guardar el décimo en el bolso."
     },
     {
       "frase": "Nueve pagadores para veinte euros. Esto no es un décimo: es una herencia.",
-      "mecanismo": "Comparación imposible / regla de tres con remate (compara una apuesta de bar con un reparto de herencia por la cantidad de reclamantes)."
+      "mecanismo": "Comparación imposible / regla de tres con remate: compara una apuesta de bar de veinte euros con el reparto de una herencia por la cantidad de reclamantes (marcada risa:true en escena 4)."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-05T13:14:06Z",
+  "fecha": "2026-12-05T13:51:36Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-05T13:49:57+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-05T13:49:57+00:00"
+  "render": "2026-12-05T13:49:57+00:00"
 }
