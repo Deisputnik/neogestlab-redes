@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio 23 \"Encanto local\": técnica correcta (1080x1920, 63.8s, -14.29 LUFS, pico -1.85 dB, sin silencios), apertura en frío desde el fotograma 0 con título grande, marca y tarjeta de cierre correctas (logo 2026, sin casa al cierre). Cumple V1-V7 (caso real cr20 anonimizado, pregunta existencial completa con respuesta fija, risas marcadas 3/6/9, coletilla del Pintas, sátira social de actualidad sobre pisos turísticos sin tocar política de partidos). Cumple V8: gancho en el segundo cero con pregunta abierta (\"¿Quién alquila el tercero?\") y al menos tres risas con mecanismo claro (desvergüenza de Felipe con \"encanto local\", verdad incómoda de Sindy sobre lo \"auténtico\", Rosa sacando tajada facturando el café). El remate de Neo da un giro real (el casero también anuncia el piso de Rosa) y la enseñanza es un refrán con mala leche de 8 palabras, no folleto. Post con estructura correcta y cierre de prueba gratuita.",
+  "aprobado": true,
+  "nota": 94,
+  "comentario": "Episodio 23 \"Encanto local\": técnica correcta (1080x1920, 63.8s, -14.29 LUFS, pico -1.85 dB, sin silencios). Apertura en frío desde el fotograma 0 con título grande de la situación en mitad del lío; cierre con remate de Neo y tarjeta de marca (logo 2026 completo, \"By Neogest Lab\", sin casa al cierre). Cumple V1-V7 (caso real cr20 anonimizado sin marcas ni organismos, pregunta existencial completa en voz con respuesta fija \"Sin datos suficientes\", risas marcadas en escenas 3/6/9, coletilla del Pintas \"Dame algo, por mis hijos\", sin política de partidos: la sátira sobre pisos turísticos apunta a actitudes/negocio). Cumple V8 con holgura: gancho en segundo cero (\"¡Maletas a las tres! ¿Quién alquila el tercero?\") que solo se resuelve en el remate; tres risas claras con mecanismo reconocible; remate de Neo en tres tiempos que deja a Felipe en evidencia (el casero también anuncia el piso de Rosa); enseñanza de 8 palabras con mala leche, no folleto; un solo juego cómico sostenido. Voces ElevenLabs reparto completo (voz_eleven), válido. Post con estructura correcta (situación/destinatario/pregunta con palabra), cierre de prueba gratuita, hashtags, avisos de IA y música, sin \"moraleja\" ni embudo prohibido; Facebook con enlace en comentario; YouTube con #Shorts.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Maletas a las tres! ¿Quién alquila el tercero?') arranca en mitad del lío con una pregunta concreta sobre quién es el culpable, que solo se resuelve en el remate de Neo al descubrir que el casero también anuncia el piso de Rosa."
+    "por_que": "La primera frase ('¡Maletas a las tres! ¿Quién alquila el tercero?') plantea en mitad del lío, con tono de acusación, una pregunta concreta sobre quién es el responsable/beneficiado, que solo se contesta en el remate de Neo cuando revela que el casero también anuncia el piso de Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
-      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe presume usando el lenguaje publicitario que en realidad lo está expulsando del barrio."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe presume usando el lenguaje publicitario del mismo negocio que lo está expulsando del barrio."
     },
     {
       "frase": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
-      "mecanismo": "Verdad que nadie quería oír: la paradoja de que lo 'auténtico' que se vende es justo lo primero que se elimina."
+      "mecanismo": "Verdad que nadie quería oír: la paradoja de que lo 'auténtico' que se vende al turista es justo lo primero que se elimina."
     },
     {
       "frase": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
-      "mecanismo": "El que saca tajada del desastre: Rosa monetiza el problema en vez de sufrirlo."
+      "mecanismo": "El que saca tajada del desastre: Rosa monetiza el problema en vez de sufrirlo, con cifra exacta."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-05T15:14:29Z",
+  "fecha": "2026-12-05T16:12:56Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-05T16:11:46+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-05T16:11:46+00:00"
+  "render": "2026-12-05T16:11:46+00:00"
 }
