@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-05 18:57 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-05 19:00 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -13,10 +13,9 @@
 | 579_jambo_cita_previa_revendida | sin_render | Supervisor | 71.7 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-05T18:57:54Z · R6 · montar_episodio.py · montado
+- 2026-12-05T19:00:29Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-05T11:08:34Z · R6 · montar_episodio.py · montado
 - 2026-12-05T11:50:56Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-05T12:08:28Z · R6 · montar_episodio.py · montado
 - 2026-12-05T13:08:50Z · R6 · montar_episodio.py · montado
@@ -26,6 +25,7 @@
 - 2026-12-05T15:09:01Z · R9 · expirar cola/rec557_gancho0_bote_cumpleanos_concha · borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
 - 2026-12-05T17:30:20Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-05T18:57:54Z · R6 · montar_episodio.py · montado
+- 2026-12-05T19:00:29Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-04T01:29:06Z · 556_jambo_fichar_turno_rotativo · rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h

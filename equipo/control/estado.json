@@ -1,32 +1,24 @@
 {
- "hora_utc": "2026-12-05 18:57 UTC",
+ "hora_utc": "2026-12-05 19:00 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-05T18:57:54Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-05T19:00:29Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "579_jambo_cita_previa_revendida"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: ya hay 6 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-05T11:08:34Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "575_jambo_anuncio_piso_acogedor"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-05T11:50:56Z",
    "regla": "R10",
@@ -113,6 +105,15 @@
     "579_jambo_cita_previa_revendida"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-05T19:00:29Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "579_jambo_cita_previa_revendida"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -199,9 +200,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 8,
-  "montadas": [
-   "579_jambo_cita_previa_revendida"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -482,7 +481,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-05T17:30:20Z",
-  "R7:render_episodios.yml": "2026-12-05T13:48:22Z",
+  "R7:render_episodios.yml": "2026-12-05T19:00:29Z",
   "R8:guionista_gemini.yml": "2026-12-04T14:13:52Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-05T11:50:56Z",
