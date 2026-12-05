@@ -1298,3 +1298,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-05 11:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (25 al día, 0 sin render todavía) · nada
 2026-12-05 11:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (23 al día, 1 sin render todavía) · nada
 - 2026-12-05 Autocritica Guionista-Calidad: 14 borrador(es) revisado(s), 2 movido(s) a revisar por riesgo de rechazo.
+2026-12-05 11:55 UTC · Calidad (API) · evaluadas 1 piezas: 575_jambo_anuncio_piso_acogedor rechazada (87): V8 bloqueante (guion generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero no cumple. La primera frase, «¡Piso «acogedor» por novecientos euros!», ANUNCIA el hallazgo (cifra + adjetivo) pero no plantea una pregunta que solo se conteste al final: no hay incógnita de qui · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño

@@ -1,0 +1,25 @@
+{
+  "aprobado": false,
+  "nota": 87,
+  "motivos": [
+    "V8 bloqueante (guion generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero no cumple. La primera frase, «¡Piso «acogedor» por novecientos euros!», ANUNCIA el hallazgo (cifra + adjetivo) pero no plantea una pregunta que solo se conteste al final: no hay incógnita de quién, por qué o qué esconde, solo una exclamación de sorpresa ante un dato ya dado. Es el mismo patrón que el ejemplo prohibido del manual («¡Ha tocado el décimo!»): informa, no engancha con un hueco por resolver.",
+    "Con gancho_segundo_cero.cumple=false, el tope de nota es 89 aunque las risas con mecanismo (Sindy y Rosa, eufemismo traducido) sí estén claras y el resto de bloqueos V1-V7 y técnicos estén en orden."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la línea de gancho (primer plano/primera frase en pantalla y voz) para que sea una pregunta o una acusación con incógnita real, de 4-7 palabras, con dinero/culpa/plazo que solo se resuelva en el remate de Neo. Por ejemplo, algo como «¿Quién mete a Felipe en un piso de novecientos euros?» o «Felipe encontró el piso perfecto: ¿cuál es la trampa?» en vez de anunciar directamente la cifra y el adjetivo. No hace falta tocar el resto del guion, los golpes de Sindy y Rosa ni el remate de Neo, que ya funcionan. Tras el cambio de texto/voz del gancho, re-renderizar solo esa escena si el resto del vídeo no se ve afectado.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase («¡Piso «acogedor» por novecientos euros!») es una exclamación que anuncia el hallazgo y la cifra de golpe, sin dejar una pregunta abierta de dinero, culpa o plazo que solo se resuelva al final. Es anunciar lo que pasa, no plantear una incógnita: no genera la tensión de qué esconde esto hasta que, más adelante, Sindy empieza a traducir los adjetivos del anuncio."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "«Acogedor» es que abres la nevera sentado en el váter.",
+      "mecanismo": "Eufemismo traducido: toma la palabra bonita del anuncio inmobiliario y la traduce literalmente a los metros reales que esconde, con la imagen absurda y concreta al final de la frase."
+    },
+    {
+      "frase": "«Luminoso» es que no tiene persianas. Y «con cariño», que no tiene suelo.",
+      "mecanismo": "Eufemismo traducido en regla de tres encadenada: dos traducciones seguidas del mismo tipo (persianas, suelo) que suben la apuesta del juego ya planteado por Sindy."
+    }
+  ],
+  "fecha": "2026-12-05T11:55:34Z",
+  "revisor": "Calidad (API)"
+}
