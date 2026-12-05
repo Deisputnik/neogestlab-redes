@@ -1,24 +1,24 @@
 {
- "hora_utc": "2026-12-05 08:27 UTC",
+ "hora_utc": "2026-12-05 08:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 15 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R11: ya hay 7 recortes en cola (objetivo 4)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1023 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-04T18:26:39Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
+   "hora": "2026-12-05T08:57:21Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
    "piezas": [
-    "715_factura7d_verifactu_retencion_a_ojo"
+    "rec557_gancho0_bote_cumpleanos_concha"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 15 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R11: ya hay 7 recortes en cola (objetivo 4)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1052 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-04T18:31:24Z",
    "regla": "R9",
@@ -105,6 +105,15 @@
     "574_jambo_senor_enfadado_videos"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-05T08:57:21Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec557_gancho0_bote_cumpleanos_concha"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -114,8 +123,8 @@
    "pieza": "rec557_gancho0_bote_cumpleanos_concha",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.0,
+   "urgencia": 3,
+   "horas_para_salir": -0.5,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "R4"
   },
@@ -124,7 +133,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.0,
+   "horas_para_salir": 4.5,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "ninguna"
   },
@@ -133,7 +142,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 6.0,
+   "horas_para_salir": 5.5,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -142,7 +151,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 8.6,
+   "horas_para_salir": 8.1,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
   },
@@ -151,7 +160,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 58.2,
+   "horas_para_salir": 57.7,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -160,7 +169,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 75.2,
+   "horas_para_salir": 74.7,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
@@ -455,7 +464,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
-  "R4:ciclo.yml": "2026-12-04T23:26:42Z",
+  "R4:ciclo.yml": "2026-12-05T08:57:21Z",
   "R7:render_episodios.yml": "2026-12-04T20:09:23Z",
   "R8:guionista_gemini.yml": "2026-12-04T14:13:52Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
