@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-05 16:08 UTC",
+ "hora_utc": "2026-12-05 16:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R11: ya hay 6 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -111,7 +111,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -2.6,
+   "horas_para_salir": -3.0,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "R4"
   },
@@ -120,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.6,
+   "horas_para_salir": -2.0,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "R4"
   },
@@ -129,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.6,
+   "horas_para_salir": -1.0,
    "motivo": "V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue si",
    "regla": "R4"
   },
@@ -138,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.9,
+   "horas_para_salir": 0.6,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "R4"
   },
@@ -147,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 50.5,
+   "horas_para_salir": 50.2,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -156,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 67.5,
+   "horas_para_salir": 67.2,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
@@ -172,7 +172,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 11
+  "aprobadas": 12
  },
  "cola": {
   "neo_futuros": 10,
