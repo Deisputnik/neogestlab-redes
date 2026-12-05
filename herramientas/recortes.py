@@ -753,6 +753,8 @@ def problemas_texto(post):
     t = str(post.get("texto") or "")
     yt_d = post.get("youtube") or {}
     fb_d = post.get("facebook") or {}
+    if any("\\n" in str(x or "") for x in (t, yt_d.get("descripcion"), fb_d.get("texto"))):   # 05/12/2026: rec557 salió con «\n» literales y sin enlace
+        p.append("lleva «\\n» literales (saltos de línea mal escapados)")
     if VETADAS.search(t + json.dumps(yt_d, ensure_ascii=False) + json.dumps(fb_d, ensure_ascii=False)):
         p.append("lleva «moraleja» o un cierre de embudo prohibido")
     if EP_COMPLETO not in t:
