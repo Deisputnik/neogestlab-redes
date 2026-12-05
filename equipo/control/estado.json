@@ -1,34 +1,23 @@
 {
- "hora_utc": "2026-12-05 11:50 UTC",
+ "hora_utc": "2026-12-05 12:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-05T11:50:56Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
+   "hora": "2026-12-05T12:08:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
    "piezas": [
-    "aprendizaje diario"
+    "576_jambo_decimo_de_palabra"
    ],
-   "resultado": "lanzado"
+   "resultado": "montado"
   }
  ],
  "notas": [
-  "R6: 14 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: ya hay 6 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-04T19:27:10Z",
-   "regla": "R9",
-   "accion": "expirar cola/566_jambo_devolucion_compras_online",
-   "piezas": [
-    "566_jambo_devolucion_compras_online"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h"
-  },
   {
    "hora": "2026-12-04T19:36:50Z",
    "regla": "R6",
@@ -115,6 +104,15 @@
     "aprendizaje diario"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-05T12:08:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "576_jambo_decimo_de_palabra"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -125,7 +123,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.3,
+   "horas_para_salir": -3.6,
    "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
    "regla": "R4"
   },
@@ -134,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.7,
+   "horas_para_salir": 1.4,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "R4"
   },
@@ -143,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.7,
+   "horas_para_salir": 2.4,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "ninguna"
   },
@@ -152,25 +150,34 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 3.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.2,
+   "horas_para_salir": 4.9,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "576_jambo_decimo_de_palabra",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 6.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 54.8,
+   "horas_para_salir": 54.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -179,29 +186,31 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 71.8,
+   "horas_para_salir": 71.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 8,
   "por_tipo": {
    "rechazada": 6,
-   "sin_render": 1
+   "sin_render": 2
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 14,
-  "montadas": []
+  "guiones_pendientes": 11,
+  "montadas": [
+   "576_jambo_decimo_de_palabra"
+  ]
  },
  "expiradas": [
   {

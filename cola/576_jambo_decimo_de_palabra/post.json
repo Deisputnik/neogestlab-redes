@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando jugáis un décimo a medias sin papeles\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién pagó de verdad el décimo a medias? Contesta con una palabra.\nSiguiente: a Felipe le escribe un hijo que no tiene. Sigue @neogestlab para no perdértelo.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-05T19:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr08 (equipo/casos_reales.md): guía de consumo de una administración autonómica"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr08 (equipo/casos_reales.md), anonimizado: Compartir un décimo de Navidad sin papel acaba en discusión; se recomienda fotocopiarlo, apuntar cuánto pone cada uno y firmarlo. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: a Felipe le escribe un hijo que no tiene",
+  "youtube": {
+    "titulo": "Cuando jugáis un décimo a medias sin papeles 💸 #Shorts",
+    "descripcion": "Humor negro de ficción: Nueve personas juran haber pagado un décimo de veinte euros y Neo descubre que solo lo pagó el Pintas, con dinero fiado por Rosa. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando jugáis un décimo a medias sin papeles\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Quién pagó de verdad el décimo a medias? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 20,
+  "titulo_capitulo": "Décimo de palabra",
+  "gancho_favorito": "¿Quién es en tu grupo el que juega «de palabra» y cobra el primero?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

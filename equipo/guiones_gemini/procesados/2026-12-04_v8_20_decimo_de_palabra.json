@@ -1,0 +1,207 @@
+{
+  "slug": "decimo_de_palabra",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "cocina2",
+  "hora": 20,
+  "ambito": "dinero_de_casa",
+  "capitulo": 20,
+  "titulo_capitulo": "Décimo de palabra",
+  "titulo_fijo": "CUANDO JUGÁIS UN DÉCIMO A MEDIAS SIN PAPELES",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién pagó de verdad el décimo a medias?",
+  "giro": "Creían que el Pintas iba de gorra y es el único que pagó el décimo.",
+  "moraleja": "Lo jugado de palabra, de palabra se cobra.",
+  "nombre_completo_dicho": "rosa",
+  "recuerdo": "El décimo compartido de la casa acabó lavado en la lavadora",
+  "por_que_funcionara": "El décimo a medias sin papeles lo juega media España estos días; cada golpe es una excusa que todos han oído y el remate le da el décimo al menos pensado.",
+  "chiste_base": "El décimo de Navidad a medias y de palabra: si toca, todos habían pagado; si no toca, nadie jugaba.",
+  "resumen": "Nueve personas juran haber pagado un décimo de veinte euros y Neo descubre que solo lo pagó el Pintas, con dinero fiado por Rosa.",
+  "avance_siguiente": "Siguiente: a Felipe le escribe un hijo que no tiene",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "guía de consumo de una administración autonómica",
+    "resumen": "Compartir un décimo de Navidad sin papel acaba en discusión; se recomienda fotocopiarlo, apuntar cuánto pone cada uno y firmarlo."
+  },
+  "pregunta_existencial": {
+    "id": "q036",
+    "tema": "dinero",
+    "texto": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "décimo"
+  },
+  "gancho_favorito": "¿Quién es en tu grupo el que juega «de palabra» y cobra el primero?",
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El décimo a medias de la casa lo pagó solo el Pintas, con veinte euros que le fio Rosa."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Esto no es un décimo: es una herencia.",
+      "por_que_incomoda": "Las familias se rompen por dinero que todavía no existe."
+    },
+    {
+      "escena": 7,
+      "frase": "Sin papeles somos familia. Con papeles, somos deudores.",
+      "por_que_incomoda": "En muchas familias el cariño dura lo que tarda en apuntarse quién debe."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Veinte euros el décimo! ¿Quién ha pagado?",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo elegí el número, Rosa Melano. Elegir es medio pagar.",
+      "por_que_hace_gracia": "Felipe convierte haber elegido el número en haber puesto dinero.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Y yo lo guardo. La custodia cuenta como participación.",
+      "por_que_hace_gracia": "Rosa cobra su parte por tener el décimo en el bolso.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Nueve pagadores para veinte euros. Esto no es un décimo: es una herencia.",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "por_que_hace_gracia": "Con tanta gente reclamando un papel, el décimo ya parece el reparto de una herencia.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Yo voy de palabra, colega. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El gorrón del barrio se apunta al premio sin enseñar un euro.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño! Nadie quiere firmar el papel del décimo. ¿Por qué será?",
+      "giro": true,
+      "por_que_hace_gracia": "Todos piden su parte y ninguno quiere que quede escrito lo que puso.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Sin papeles somos familia. Con papeles, somos deudores.",
+      "set": "cocina2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "Felipe defiende el lío porque el papel dejaría claro quién debe.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Familia de palabra y morosos por escrito. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy resume a la familia: mucho cariño hablado y ninguna firma.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el décimo costó veinte euros. Los pagó el Pintas. Con los veinte que le fio Rosa.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Dueño: el Pintas",
+      "por_que_hace_gracia": "El único dueño del décimo es el gorrón, y encima lo pagó con dinero de Rosa.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Lo jugado de palabra, de palabra se cobra.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Yo elegí el número, Rosa Melano. Elegir es medio pagar.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Y yo lo guardo. La custodia cuenta como participación.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Nueve pagadores para veinte euros. Esto no es un décimo: es una herencia.",
+          "mecanismo": "comparación imposible"
+        },
+        {
+          "frase": "Yo voy de palabra, colega. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Sin papeles somos familia. Con papeles, somos deudores.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: el décimo costó veinte euros. Los pagó el Pintas. Con los veinte que le fio Rosa.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:51:32.841620Z"
+  },
+  "_montado_como": "576_jambo_decimo_de_palabra",
+  "_montado": "2026-12-05T12:08Z"
+}
