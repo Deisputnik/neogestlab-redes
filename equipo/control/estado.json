@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-05 20:08 UTC",
+ "hora_utc": "2026-12-05 20:24 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-05T20:08:47Z",
-   "regla": "R9",
-   "accion": "expirar cola/561_jambo_ropa_tenida_lavadora",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.6 h"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
@@ -124,7 +114,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.6,
+   "horas_para_salir": -5.9,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "R4"
   },
@@ -133,7 +123,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.6,
+   "horas_para_salir": -4.9,
    "motivo": "V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue si",
    "regla": "R4"
   },
@@ -142,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.1,
+   "horas_para_salir": -3.3,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "R4"
   },
@@ -151,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.5,
+   "horas_para_salir": 46.3,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -160,7 +150,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 63.5,
+   "horas_para_salir": 63.3,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
