@@ -12,7 +12,7 @@
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 74.7 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-05T08:57:21Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-04T18:31:24Z · R9 · expirar cola/rec552_golpe6_factura_agua_cisterna · borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h
