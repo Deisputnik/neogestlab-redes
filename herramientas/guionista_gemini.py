@@ -33,6 +33,7 @@ BIBLIA = os.path.join(RAIZ, "equipo", "serie_jambo.md")
 LECCIONES = os.path.join(RAIZ, "equipo", "lecciones_calidad.md")
 VIRALES = os.path.join(RAIZ, "equipo", "virales_semana.md")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
+BRIEFING = os.path.join(RAIZ, "equipo", "briefing_dia.md")   # 05/12/2026: lo escribe el Estratega cada mañana (DIRECTIVA §0.9); opcional
 MANUAL_HUMOR = os.path.join(RAIZ, "equipo", "manual_humor.md")   # 04/12/2026 (v8): oficio de comedia; va entero en el prompt
 NOTICIAS = os.path.join(RAIZ, "equipo", "noticias_semana.md")   # lo mantiene el Cazador (27/11/2026); opcional
 ESTADISTICAS = os.path.join(RAIZ, "estadisticas.json")
@@ -643,6 +644,7 @@ def _prompt(n):
     biblia = _biblia_para_guion()
     lecciones = _leer(LECCIONES, lineas=25)
     virales = _leer(VIRALES, lineas=60)
+    briefing = _leer(BRIEFING, lineas=40) or "(sin briefing del Estratega hoy: aplica la DIRECTIVA §0.9 tal cual)"
     temas = ", ".join(_temas_recientes()) or "(ninguno todavía)"
 
     esquema = {
@@ -752,6 +754,12 @@ PATRONES DE REELS VIRALES ya estudiados en el nicho (cópialos en estructura, nu
 contenido ni frases literales):
 ---
 {virales}
+---
+
+BRIEFING DEL ESTRATEGA para hoy (monetización, DIRECTIVA §0.9; si choca con la biblia o la calidad, mandan estas; si
+no aplica a este guion, ignóralo sin inventar nada):
+---
+{briefing}
 ---
 
 AVISO DE CALIDAD REAL (esto es lo que el dueño está señalando ahora mismo, 19/11: "tienen
