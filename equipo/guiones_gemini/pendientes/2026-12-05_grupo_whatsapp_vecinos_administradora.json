@@ -1,0 +1,142 @@
+{
+  "slug": "grupo-whatsapp-vecinos-administradora",
+  "set": "salon3d",
+  "hora": 16,
+  "moraleja": "Quien ventila deudas ajenas suele tapar las suyas.",
+  "recuerdo": "Como cuando Rosa acusó al bloque entero por el sillón del portal.",
+  "titulo_fijo": "CUANDO TE METEN EN EL GRUPO VECINAL",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién filtró las deudas vecinales al chat general?",
+  "giro": "Rosa publicó la lista de morosos para ocultar que ella debe novecientos euros.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Refleja el terror colectivo a los grupos vecinales donde se vulnera la privacidad a diario.",
+  "ambito": "barrio",
+  "chiste_base": "Una vecina publica las deudas de todos en WhatsApp para amedrentar y resulta ser la que más debe.",
+  "resumen": "Rosa publica las deudas del bloque en un grupo y Neo demuestra que la mayor morosa es ella misma.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Rosa, publicaron nuestras deudas en el grupo vecinal!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Niego todo. Yo solo publiqué esas deudas con foto.",
+      "por_que_hace_gracia": "Cinismo puro al negar la falta mientras confiesa el delito mayor sin inmutarse."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "set": "terraza",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Hostia! ¡Sindy Entes sale como morosa por tres euros de bombillas!",
+      "por_que_hace_gracia": "Injusticia cómica: exponer públicamente a alguien por una cantidad miserable."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Ese chat vende chatarra buena. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas utiliza el grupo de conflicto vecinal como mercadillo clandestino."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "Publicar deudas no vulnera datos en escalera comunitaria. Está estudiado.",
+      "por_que_hace_gracia": "Sentencia falsa inventando excepciones jurídicas para justificar la chapuza."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡La administradora pirata debe seis cuotas! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Descubrimiento en caliente de la hipocresía de quien reparte culpas."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: difundir deudas vulnera la normativa. Rosa Melano debe novecientos euros. Los demás, tres.",
+      "por_que_hace_gracia": "Demolición en tres tiempos con contraste cuantitativo demoledor."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien ventila deudas ajenas suele tapar las suyas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 36,
+  "titulo_capitulo": "Administradora por la gracia",
+  "avance_siguiente": "Siguiente: la baja del gimnasio pide fe de vida y análisis de orina",
+  "origen_revelado": "Sindy recuerda cuando la echaron del coro parroquial por cantar las deudas del cura.",
+  "caso_real": {
+    "caso_id": "cr14",
+    "tipo_fuente": "resolución de la agencia de protección de datos",
+    "resumen": "Comunidades de propietarios son sancionadas por publicar identidades de vecinos morosos en grupos de mensajería."
+  },
+  "pregunta_existencial": {
+    "id": "q064",
+    "tema": "barrio",
+    "texto": "Si el buzón siempre está lleno de publicidad, ¿quién le escribe al cartero?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "gancho_favorito": "¿Eres de poner verde al vecino en el chat o de silenciar el grupo para siempre?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Niego todo. Yo solo publiqué esas deudas con foto.",
+      "por_que_incomoda": "Trata la humillación pública de familias necesitadas con fría indiferencia burocrática."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: difundir deudas vulnera la normativa. Rosa Melano debe novecientos euros. Los demás, tres.",
+      "por_que_incomoda": "Muestra cómo quien tiene poder en comunidades pequeñas es quien más abusa del resto."
+    }
+  ],
+  "siembra": {
+    "palabra": "deudas"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy no le perdona a Rosa haber subido su foto al chat comunal"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-05T23:32:41Z",
+  "corregido_en_ronda": 1
+}

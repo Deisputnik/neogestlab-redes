@@ -1,0 +1,147 @@
+{
+  "slug": "catorce-dias-plazo-etiqueta",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien estrena gratis acaba pagando la vergüenza.",
+  "recuerdo": "Como cuando Felipe presumió del abrigo que costaba menos.",
+  "titulo_fijo": "CUANDO DEVUELVES LA ROPA DESPUÉS DE ESTRENARLA",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Aceptará la tienda la chaqueta usada con etiqueta falsa?",
+  "giro": "La etiqueta original fue empeñada y la sustituyeron por una de embutido.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón de compras online y picaresca de devolver ropa de fiesta tras usarla.",
+  "ambito": "compras",
+  "chiste_base": "Una mujer usa una chaqueta cara para tres eventos y al devolverla la etiqueta es del supermercado.",
+  "resumen": "Rosa quiere devolver una chaqueta tras usarla en fiestas pero el Pintas le cambió la etiqueta por mortadela.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Catorce días exactos! ¡Devuelvo esta chaqueta con etiqueta!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Coño, Rosa! Si lleva tres bodas y huele a cocido.",
+      "por_que_hace_gracia": "Verdad que nadie quería oír al destapar que la prenda está más que usada."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "Es optimización textil. Yo superviso el desgaste y ellos pagan.",
+      "por_que_hace_gracia": "Desvergüenza con nombre de estrategia llamando optimización a una estafa doméstica."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso lo vi en un vídeo: sin romper nada, es gratis.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que cree haber descubierto un vacío legal infalible."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "La etiqueta la empeñé. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón saca tajada de cualquier objeto y remata con descaro."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡Manda huevos! ¡Rosa Melano le cosió una etiqueta de mortadela!",
+      "por_que_hace_gracia": "Giro absurdo donde se descubre el apaño cutre para devolver la prenda."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "La ley ampara el embutido. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sentencia falsa llevada al extremo justificando colar charcutería por textil."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el plazo venció anteayer. La etiqueta es de fiambre. La tienda no acepta mortadela.",
+      "por_que_hace_gracia": "Literalidad demoledora en tres tiempos que tumba el plan de Rosa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien estrena gratis acaba pagando la vergüenza.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 34,
+  "titulo_capitulo": "Catorce días de etiqueta",
+  "avance_siguiente": "Siguiente: la factura de la luz sube sin encender ni una bombilla",
+  "origen_revelado": "Rosa confiesa que guarda etiquetas de saldo en la sombrerera desde mil novecientos noventa y ocho.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de consumo",
+    "resumen": "En compras a distancia existen catorce días naturales para desistir pero los comercios rechazan artículos usados."
+  },
+  "pregunta_existencial": {
+    "id": "q056",
+    "tema": "compras",
+    "texto": "Si «últimas unidades» lleva tres meses en el escaparate, ¿cuántas hay de las penúltimas?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de devolver ropa usada o de los que pagan por vergüenza ajena?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Coño, Rosa! Si lleva tres bodas y huele a cocido.",
+      "por_que_incomoda": "Asume con total normalidad acudir a eventos sociales oliendo a rancio sin lavar la ropa."
+    },
+    {
+      "escena": 3,
+      "frase": "Es optimización textil. Yo superviso el desgaste y ellos pagan.",
+      "por_que_incomoda": "Trata el abuso comercial con frialdad de gestión corporativa insensible."
+    }
+  ],
+  "siembra": {
+    "palabra": "etiqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "la chaqueta con etiqueta de mortadela cosida"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-05T23:32:41Z",
+  "corregido_en_ronda": 1
+}

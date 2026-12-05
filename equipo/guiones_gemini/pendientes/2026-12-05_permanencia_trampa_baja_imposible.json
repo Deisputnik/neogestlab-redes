@@ -1,0 +1,140 @@
+{
+  "slug": "permanencia-trampa-baja-imposible",
+  "set": "pasillo3d",
+  "hora": 11,
+  "moraleja": "Ahorrar en la cuota te llena de gorrones.",
+  "recuerdo": "Como cuando Felipe pagaba el gimnasio para ser socio del mes.",
+  "titulo_fijo": "CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Por qué cobran la mensualidad si Felipe pidió la baja?",
+  "giro": "Felipe no canceló la matrícula porque subarrendó la taquilla y toallas al Pintas.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Toca la pesadilla universal de las bajas imposibles y los contratos con trampa en gimnasios.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Un hombre intenta cancelar el gimnasio que no pisa y descubren que alquila la taquilla como vivienda.",
+  "resumen": "Felipe protesta por el cobro del gimnasio y Neo descubre que subarrienda la taquilla al Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Cincuenta pavos! ¡Si pedí la baja en mayo!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Coño, Felipe! Para darte de baja tienes que devolver el carné.",
+      "por_que_hace_gracia": "Verdad dolorosa sobre las trabas físicas que ponen para cancelar cuotas."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "Yo te retengo la cuota de la paga. Es una inversión.",
+      "por_que_hace_gracia": "Rosa aprovecha cualquier gasto ajeno para aplicar retenciones fiscales caseras."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tengo tu carné del gimnasio. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aparece con el pase del cuñado demostrando el tráfico de favores."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "Le alquilé el carné y la taquilla al Pintas para amortizar.",
+      "por_que_hace_gracia": "Giro surrealista: montar un subarriendo cutre dentro de una taquilla deportiva."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡El Reseco duerme en la sauna! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Llevar la situación al extremo de convertir las instalaciones en pensión barata."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: cobran la mensualidad porque no hubo baja. Felipe Lotas firmó permanencia para revender el carné.",
+      "por_que_hace_gracia": "Contraste numérico implacable: el titular paga sin ir y el gorrón vive allí."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en la cuota te llena de gorrones.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 37,
+  "titulo_capitulo": "Permanencia eterna",
+  "avance_siguiente": "Siguiente: el paquete que llegó abierto y con piedras dentro",
+  "origen_revelado": "Felipe confiesa que solo se apuntó al gimnasio para usar el secador de pelo gratis.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "denuncia de asociación de consumidores",
+    "resumen": "Consumidores denuncian cláusulas de permanencia abusivas y trabas burocráticas para cancelar servicios deportivos."
+  },
+  "pregunta_existencial": {
+    "id": "q041",
+    "tema": "tiempo",
+    "texto": "¿A qué hora se hace tarde para llegar pronto?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de pagar el gimnasio sin pisarlo o de amortizar la ducha hasta el último céntimo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Yo te retengo la cuota de la paga. Es una inversión.",
+      "por_que_incomoda": "Retener ingresos básicos a familiares como castigo económico unilateral."
+    },
+    {
+      "escena": 6,
+      "frase": "¡El Reseco duerme en la sauna! ¡Que lo resuelva el Neo!",
+      "por_que_incomoda": "Aceptar con total frialdad que la precariedad habitacional empuja a pernoctar en vestuarios."
+    }
+  ],
+  "siembra": {
+    "palabra": "carné"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Felipe tiene prohibido firmar contratos de más de un mes de duración"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-05T23:32:41Z",
+  "corregido_en_ronda": 1
+}
