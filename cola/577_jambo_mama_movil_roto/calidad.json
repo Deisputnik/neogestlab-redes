@@ -1,25 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 87,
-  "motivos": [
-    "Bloque V8 (bloqueante en este guion, generado 2026-12-04T14:45Z): solo puedo verificar con certeza UNA risa clara con mecanismo reconocible (escena 4, Felipe: 'Pero me da los buenos días. Mi familia de verdad, no.' -> verdad incómoda / lógica absurda defendida en serio). El guion.json llega cortado justo en la escena de Rosa ('Ese hijo tambié...') y no incluyo texto completo de las escenas 6 y 8 (las otras dos marcadas risa:true); no puedo confirmar que esos golpes tengan mecanismo de chiste y no sean una coletilla, un taco o una frase de mero avance de trama (el giro de Rosa sacándole dinero al estafador). Sin la confirmación de una segunda risa clara, el estándar exige tope de 89 (politica_risa) y no llega a 90.",
-    "Por la misma razón no puedo descartar relleno (R3): si la escena 6 u 8 es solo la revelación de 'Bloqueada: Rosa' narrada sin chiste con remate, sería una réplica informativa, no una risa."
-  ],
-  "como_arreglarlo": "No hace falta tocar vídeo ni render: pedir al Guionista/Autocrítica el texto completo de las escenas 5, 6, 7 y 8 del guion (las marcadas risa:true son 4, 6 y 8) para que Calidad pueda confirmar el mecanismo de las dos risas que faltan por verificar. Si al leerlas tienen mecanismo real (lógica absurda, desvergüenza, literalidad, etc.) y no son solo coletilla/información de trama, se puede volver a presentar esta misma pieza con el guion completo para re-evaluar sin tocar el vídeo ya renderizado.",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Con la transcripción completa de control_audio.json se confirman las dos risas que faltaban por verificar en el ciclo anterior. Técnica correcta (1080x1920, 56.1s, -13.94 LUFS, pico -1.32 dBFS, sin silencios), apertura en frío correcta (gancho desde fotograma 0, sin casa al cierre), marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (coincide con la referencia oficial), voz_eleven con reparto entero válido. Caso real cr13 citado y anonimizado, sin cifras no verificadas añadidas (el giro de Rosa es ficción explícita). Texto del post con estructura correcta (situación/destinatario/pregunta con palabra, 3 hashtags, cierre de prueba gratuita, sin moraleja, sin embudo prohibido). Gancho en segundo cero cumple y hay al menos dos risas claras con mecanismo reconocible, además del remate de Neo que deja a Rosa en evidencia en tres tiempos. Enseñanza «Hijo que escribe con prisa, hijo de otro» es refrán de bar, no folleto. Nota ajustada a 92 por quedar algo de relleno/trama en medio (escena del Pintas con coletilla pegada a golpe menor) y por ser una pieza que se sostiene pero sin picos de hilaridad enormes; no hay motivo de rechazo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase en pantalla y en voz ('¡Novecientos euros a un hijo que no tienes!') aparece desde el fotograma 0, tiene 7 palabras, está en mitad del lío, lleva cifra de dinero y plantea una pregunta implícita (¿quién es ese hijo y qué pasará con el dinero?) que solo se resuelve con el giro final de Rosa y el remate de Neo."
+    "por_que": "La primera frase, en pantalla desde el fotograma 0 y en voz en el primer segundo ('¡Novecientos euros a un hijo que no tienes!'), tiene 7 palabras, está en mitad del lío, lleva cifra de dinero y plantea una pregunta implícita (¿quién es ese hijo y qué pasa con el dinero?) que solo se resuelve con el giro de Rosa y el remate final de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "Pero me da los buenos días. Mi familia de verdad, no.",
-      "mecanismo": "Verdad que nadie quería oír / lógica absurda defendida en serio: Felipe justifica seguir confiando en el estafador porque es el único contacto que lo saluda a diario, por encima de su familia real."
+      "mecanismo": "Verdad que nadie quería oír / lógica absurda defendida en serio: Felipe justifica seguir confiando en el estafador porque es el único contacto que lo saluda cada día, por encima de su familia real."
+    },
+    {
+      "frase": "Ese hijo también me escribió. Le saqué veinte euros: que ayude en casa.",
+      "mecanismo": "El que saca tajada del desastre / desvergüenza con nombre de estrategia: Rosa convierte a la propia víctima de la estafa (ella) en estafadora del estafador, y lo justifica con lógica doméstica absurda."
+    },
+    {
+      "frase": "Dato: el falso hijo escribió a tres vecinos. Felipe pagó novecientos euros. A Rosa la ha bloqueado él.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos, con el golpe al final: el remate de Neo deja a Rosa en evidencia (hasta el estafador prefirió cortar con ella), no se limita a informar."
     }
   ],
-  "fecha": "2026-12-05T13:52:59Z",
+  "motivos": [],
+  "fecha": "2026-12-05T15:09:51Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 87,
-  "caducado": "2026-12-05T14:09:36+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-05T14:09:36+00:00"
+  "render": "2026-12-05T14:09:36+00:00"
 }
