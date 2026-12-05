@@ -1,15 +1,15 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 24 \"Cita para pedir cita\": apertura en frío correcta (título \"CUANDO INTENTAS PEDIR CITA PREVIA\" desde el fotograma 0, plano de casa tras el primer golpe), técnica dentro de formato (1080x1920, 62,8 s, -14,87 LUFS, pico -3,37 dBFS sin distorsión, sin silencios largos), marca e insignia coinciden con el logo oficial 2026 y la tarjeta de cierre vigente (sin URL, con \"By Neogest Lab\" y \"Pide tu prueba gratuita\"). V1-V7 (guion v7) cumplidos: caso real cr02 anonimizado y citado en _fuentes/_comprobado, pregunta existencial con respuesta fija de Neo, 3 escenas con risa marcada, titulo_capitulo de 4 palabras, comentario fijado y avance_siguiente presentes, coletilla del Pintas correcta, sin nombrar a Jambo ni sustancias ni política de partidos. V8 (guion v8, bloqueante) superado: el gancho (\"¡Otra vez sin citas! ¿Quién las coge todas?\") plantea en el segundo cero una pregunta que solo se resuelve con el giro final (el Pintas revendiendo citas), y hay varias risas con mecanismo reconocible, no solo coletillas. Enseñanza breve y con mala leche, sin la palabra prohibida. Texto del post con la estructura de 3 líneas, cierre de prueba gratuita, avisos de IA/música y hashtags correctos.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 24 \"Cita para pedir cita\": técnica correcta (1080x1920, 62,79 s, -14,87 LUFS, pico -3,37 dBFS, sin silencios largos). Apertura en frío: título \"CUANDO INTENTAS PEDIR CITA PREVIA\" desde el fotograma 0 sobre la escena del lío, plano de casa tras el primer golpe (t≈31s), cierre con remate de Neo y tarjeta de marca de 3 s sin plano de casa. Marca e insignia coinciden con el logo oficial 2026 de referencia; tarjeta de cierre vigente con \"By Neogest Lab\" y \"Pide tu prueba gratuita\", sin URL. V1-V7 (guion v7) cumplidos: caso real cr02 citado y anonimizado en _fuentes/_comprobado, sin marcas/organismos/nombres propios en voz, pregunta existencial entera con respuesta fija de Neo, 3 escenas con risa marcada (3,5,9), titulo_capitulo de 4 palabras, comentario_fijado y avance_siguiente presentes, coletilla del Pintas correcta, Jambo no nombrado en voz, sin sustancias ni política de partidos. V8 (guion v8, bloqueante) superado: gancho en segundo cero con pregunta de identidad del culpable resuelta en el giro final; al menos cuatro frases con mecanismo reconocible de risa (exageración de la espera, verdad incómoda del bucle burocrático, desvergüenza de Rosa, el Pintas sacando tajada). Remate de Neo deja en evidencia con dato en tres tiempos (\"ocho... ocho y un segundo... cuarenta\"), no informa ni aconseja. Enseñanza con mala leche de bar, 8 palabras, sin la palabra prohibida. Texto del post con estructura de 3 líneas, cierre de prueba gratuita, avisos de IA/música, \"Siguiente...\" y hashtags correctos.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Otra vez sin citas! ¿Quién las coge todas?', son 7 palabras dichas en mitad del lío (Felipe ya sin cita), con algo concreto en juego (un recurso escaso) y plantea una pregunta de identidad del culpable que solo se contesta al final con el giro del Pintas revendiendo las citas a diez euros."
+    "por_que": "La primera frase, '¡Otra vez sin citas! ¿Quién las coge todas?', son 7 palabras dichas en mitad del lío (Felipe ya sin cita), con un recurso escaso en juego y una pregunta de identidad del culpable que solo se contesta al final con el giro del Pintas revendiendo citas."
   },
   "risas_detectadas": [
     {
       "frase": "Pido cita para el paro desde marzo. Ya me toca la jubilación.",
-      "mecanismo": "comparación imposible / exageración de la espera: el trámite tarda tanto que ya le toca el siguiente de la vida"
+      "mecanismo": "comparación/exageración de la espera: el trámite tarda tanto que ya le toca el siguiente de la vida"
     },
     {
       "frase": "Para pedir cita hace falta cita. Y para esa, otra.",
@@ -25,10 +25,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-05T19:07:17Z",
+  "fecha": "2026-12-05T19:11:21Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-05T19:10:04+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-05T19:10:04+00:00"
+  "render": "2026-12-05T19:10:04+00:00"
 }
