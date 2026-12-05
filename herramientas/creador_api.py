@@ -31,6 +31,7 @@ COLA = os.path.join(RAIZ, "cola")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 DIRECTIVA = os.path.join(RAIZ, "equipo", "DIRECTIVA_VIGENTE.md")
 ROL = os.path.join(RAIZ, "equipo", "roles", "creador.md")
+BRIEFING = os.path.join(RAIZ, "equipo", "briefing_dia.md")   # 05/12/2026: briefing diario del Estratega (opcional)
 
 MODELO = "claude-sonnet-5"
 MAX_PIEZAS = 4
@@ -173,6 +174,7 @@ def _sistema():
         "Sigue el §5 (formatos) y §7 (publicación) de la directiva y tu rol de abajo.\n\n"
         "--- equipo/DIRECTIVA_VIGENTE.md (extracto completo) ---\n" + _leer(DIRECTIVA)
         + "\n\n--- equipo/roles/creador.md ---\n" + _leer(ROL)
+        + "\n\n--- equipo/briefing_dia.md (Estratega, DIRECTIVA §0.9; puede estar vacío) ---\n" + _leer(BRIEFING)
     )
 
 
