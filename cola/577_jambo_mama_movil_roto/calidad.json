@@ -1,27 +1,27 @@
 {
   "aprobado": true,
-  "nota": 92,
-  "comentario": "Con la transcripción completa de control_audio.json se confirman las dos risas que faltaban por verificar en el ciclo anterior. Técnica correcta (1080x1920, 56.1s, -13.94 LUFS, pico -1.32 dBFS, sin silencios), apertura en frío correcta (gancho desde fotograma 0, sin casa al cierre), marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (coincide con la referencia oficial), voz_eleven con reparto entero válido. Caso real cr13 citado y anonimizado, sin cifras no verificadas añadidas (el giro de Rosa es ficción explícita). Texto del post con estructura correcta (situación/destinatario/pregunta con palabra, 3 hashtags, cierre de prueba gratuita, sin moraleja, sin embudo prohibido). Gancho en segundo cero cumple y hay al menos dos risas claras con mecanismo reconocible, además del remate de Neo que deja a Rosa en evidencia en tres tiempos. Enseñanza «Hijo que escribe con prisa, hijo de otro» es refrán de bar, no folleto. Nota ajustada a 92 por quedar algo de relleno/trama en medio (escena del Pintas con coletilla pegada a golpe menor) y por ser una pieza que se sostiene pero sin picos de hilaridad enormes; no hay motivo de rechazo.",
+  "nota": 93,
+  "comentario": "Episodio 22 \"Mamá, soy yo\": apertura en frío correcta desde el fotograma 0 (título \"CUANDO TE ESCRIBE UN HIJO QUE NO TIENES\", cifra en voz al segundo 0), 56.1 s, 1080x1920, -13.94 LUFS, pico -1.32 dBFS, sin silencios largos. Marca: insignia 2026 correcta en todos los fotogramas y tarjeta de cierre con el logo oficial completo + \"By Neogest Lab\" + \"Pide tu prueba gratuita\", sin plano de casa al cierre. Guion v7: comprobación mecánica completa (caso real cr13, pregunta existencial con respuesta fija, coletilla del Pintas, 3 escenas con risa:true, titulo_capitulo y gancho_favorito presentes). Con el texto completo de las escenas disponible vía control_audio.json se confirman DOS risas claras con mecanismo: escena 4 (Felipe, verdad incómoda/lógica absurda) y escena 6 (Rosa, desvergüenza con nombre de estrategia: estafa de vuelta al estafador y lo llama ayudar en casa), más el remate de Neo en tres tiempos que deja en evidencia a Felipe y a Rosa. Gancho del segundo cero cumple. Enseñanza es refrán corto con mala leche, no folleto. Post: texto con situación/destinatario/pregunta con cifra, cierre de prueba gratuita, hashtags correctos, sin moraleja ni embudo prohibido. Voz \"voz_eleven\" (válida). Se levanta el rechazo anterior (87) al disponer ahora de las escenas completas que faltaban.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, en pantalla desde el fotograma 0 y en voz en el primer segundo ('¡Novecientos euros a un hijo que no tienes!'), tiene 7 palabras, está en mitad del lío, lleva cifra de dinero y plantea una pregunta implícita (¿quién es ese hijo y qué pasa con el dinero?) que solo se resuelve con el giro de Rosa y el remate final de Neo."
+    "por_que": "La primera frase, en pantalla desde el fotograma 0 y en voz en el primer segundo ('¡Novecientos euros a un hijo que no tienes!'), tiene 7 palabras, está en mitad del lío, lleva cifra de dinero y plantea una pregunta implícita (¿quién es ese hijo y qué pasará con el dinero y con la familia?) que solo se resuelve con el giro de Rosa y el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "Pero me da los buenos días. Mi familia de verdad, no.",
-      "mecanismo": "Verdad que nadie quería oír / lógica absurda defendida en serio: Felipe justifica seguir confiando en el estafador porque es el único contacto que lo saluda cada día, por encima de su familia real."
+      "mecanismo": "Verdad que nadie quería oír / lógica absurda defendida en serio: Felipe justifica seguir confiando en el estafador porque es el único contacto que lo saluda cada día, por encima de su propia familia."
     },
     {
       "frase": "Ese hijo también me escribió. Le saqué veinte euros: que ayude en casa.",
-      "mecanismo": "El que saca tajada del desastre / desvergüenza con nombre de estrategia: Rosa convierte a la propia víctima de la estafa (ella) en estafadora del estafador, y lo justifica con lógica doméstica absurda."
+      "mecanismo": "Desvergüenza con nombre de estrategia / el que saca tajada del desastre: Rosa, en vez de alarmarse por la estafa, le saca dinero de vuelta al propio estafador y lo disfraza de disciplina doméstica."
     },
     {
       "frase": "Dato: el falso hijo escribió a tres vecinos. Felipe pagó novecientos euros. A Rosa la ha bloqueado él.",
-      "mecanismo": "Literalidad y cifra exacta en tres tiempos, con el golpe al final: el remate de Neo deja a Rosa en evidencia (hasta el estafador prefirió cortar con ella), no se limita a informar."
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos: el remate de Neo deja en evidencia a Felipe (pagó) y a Rosa (tan pesada regateando que el propio estafador la bloqueó), con el golpe final reservado para Rosa."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-05T15:09:51Z",
+  "fecha": "2026-12-05T15:11:23Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-05T14:09:36+00:00"
 }
