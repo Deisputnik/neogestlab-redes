@@ -2,20 +2,7 @@
  "hora_utc": "2026-12-05 17:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-05T17:30:20Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "561_jambo_ropa_tenida_lavadora",
-    "rec564_golpe3_taladro_vecino_ruido_portal",
-    "575_jambo_anuncio_piso_acogedor",
-    "rec564_pregunta7_taladro_vecino_ruido_portal"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 6 recortes en cola (objetivo 4)"
