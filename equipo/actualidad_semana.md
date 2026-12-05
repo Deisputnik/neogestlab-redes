@@ -1,22 +1,22 @@
 # Actualidad de la semana (ideas para guiones de El Jambo)
-Generado: 05/12/2026 11:51 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
+Generado: 05/12/2026 15:57 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
 Uso: el TITULAR es el único dato; el ángulo es solo una idea. Nunca nombrar personas, partidos, empresas ni tragedias, ni dar cifras como ciertas: se adapta la situación, no el dato.
 Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
 
-1. **El precio del butano desde este sábado 5 de diciembre**
-   - Fuente: Google Trends ES · https://www.lasprovincias.es/economia/precio-butano-sabado-diciembre-20261205084414-nt.html · 05/12/2026
-   - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
-   - Ámbito: compras
-2. **Doña Manolita o la Bruixa d'Or: las administraciones más populares y que más venden en la Lotería de Navidad**
-   - Fuente: Google Trends ES · https://www.rtve.es/rtve/20261204/dona-manolita-bruixa-dor-administraciones-famosas-loteria-navidad/17329165.shtml · 05/12/2026
-   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
-   - Ámbito: familia
-3. **Aemet activa la alerta por lluvias en Valencia durante el puente**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMibkFVX3lxTE1LeUhzSEUzckt2emJEZFkxUUUtbGI1TGxSRWJpUDhaaFVQWHFrdE43OHpBMVdHMVZpZy1md0FkRXoyamxRU3gxOGZDRERrWXZlTEZzLVd2UG5zeTJUU29nWE10aUNKc0xGcW1rWXVn?oc=5 · 05/12/2026
+1. **Qué supermercados abren el puente de diciembre: horarios de Mercadona, Lidl, Aldi, Carrefour y Dia el 6, 7 y 8**
+   - Fuente: Google Trends ES · https://www.elconfidencial.com/espana/2026-12-05/supermercados-abren-puente-diciembre-horarios-1qrt_4478726/ · 05/12/2026
+   - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
+   - Ámbito: ocio_y_viajes
+2. **Aviso amarillo de la Aemet en Andalucía: estas son las dos provincias afectadas este domingo**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMingFBVV95cUxQZUZaZzZnLUFVdHZIME1VYk42a0c2NVMzM1JhMUtBcUpNNjQwREdzc2w4UllLX1kyYXhoU3paLTZDaGQ2NW5NQ0xWZDRMNjJpVTZ4Wll3RGpFN1lzbzNJakRUVWNXQkxpelFUOE0yZExHallCVHZBclJZQWV0T1JMeXpWQjM3dlBhdjZpTUppdmxhRjVCR0VGZGtYdzM2UdIBowFBVV95cUxPVkxrRUxlWjRDSjVxeUxSYW1EalB6WGFoN21uTGdleS12TEdGQ3VFZk5kVlVnbHRwdVYxajRCZDdybGZQUnQ4Q08tWFJ4TkNKNU96N0d5YmswQlowTFBNU2VyLXZuV185TUgyM1h1Ym83U3BaWDlCa2MwdTA0TDdGVnpZVVFpeWtKZldNSGlOTU5pNWN1d2JHbjZTbW1lMGVCT2xz?oc=5 · 05/12/2026
    - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
    - Ámbito: casa
-4. **El tiempo en Bilbao y Bizkaia hoy sube de 4 a 16 grados con la mañana seca y lluvia escasa desde las dos de la tarde**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXEyRjRwOU5Fa1hTSTlOb1ota1VYUGlicVZ6VDdxdGE0STdEQnEtT3preXBmdVdMUk1GbnFYanVkMlBfeGhyV1F0YnpZeWprS0cxUXJkR2Z1UGo3a1h3eE41ZFF5UTM0YldiTVN2QzVWcFdmZklFM3FsMzEzQ1dQOUlNaDdFUXFpSkFGS09FdS1DQkdGVVE?oc=5 · 05/12/2026
+3. **Meta de consumo de energía CREG: qué significa el semáforo de su factura y cómo se cobra**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFYtNmVrUnlTenBvakZXVFVGR1VLUlRibGpoX05RZG9CNEcweGViNkQyN19FZmVEMkdSWlVGdWdmQURWMHRyMzJVUWVjaTFsRmNyeXRZa0haTkMzeU95VWRTcVpKYUk3M3hiWEZsWVF1RWhKYVVIdmxqS1RyYjctY0pPN2xMZmp0cEhCbnBDa0FkM1hDVHpLNnFJY0EtWURPSldOckZCM0Q4dzZjQ0hlTnZLdmFKLUUzNzd0aEk4c2xVUEZVZFdCWEFnRndobHlub3NwVEhsR1Z1UkhlLTdndVd0LWx4b3JZSnpINFdHODY0NnPSAfMBQVVfeXFMT0RWLTZla1J5U3pwb2pGV1RVRkdVS1JUYmxqaF9OUWRvQjRHMHhlYjZEMjdfRWZlRDJHUlpVRnVnZkFEVjB0cjMyVVFlY2kxbEZjcnl0WWtIWk5DM3lPeVVkU3FaSmFJNzN4YlhGbFlRdUVoSmFVSHZsaktUcmI3LWNKTzdsTGZqdHBIQm5wQ2tBZDNYQ1R6SzZxSWNBLVlET0pXTnJGQjNEOHc2Y0NIZU52S3ZhSi1FMzc3dGhJOHNsVVBGVWRXQlhBZ0Z3aGx5bm9zcFRIbEdWdVJIZS03Z3VXdC1seG9yWUp6SDRXRzg2NDZz?oc=5 · 05/12/2026
+   - Ángulo de casa (facturas y recibos): Llega un cargo que nadie reconoce y la casa se convierte en un juicio sumarísimo.
+   - Ámbito: dinero_de_casa
+4. **Aemet activa un aviso por lluvias fuertes y persistentes este domingo en Valencia**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMixgFBVV95cUxNVV9YZUpUYVZncVAwSzY1M28xQ2QxZnZkeTJpRjF3VWF3MTllNGNQV2dtMFdhYURrdnMyYWdMX3hQQ0VfVmlnX1VsRUMwdnktU1BjckZhM0hvNEFmYWdiRjQ0QzRnWDhMZ19fbDV5MG9NZldZZ0ZmTVdRaXVELV9hV2dxeG00b1l3Ql82NTg3R3N1dUI5NUU5blUyd2wyTTRMam1tLWE0cnZQS2E3bHhLNjNlcFVHTzZ6RGRTenExV0ZNazRnYnfSAcsBQVVfeXFMTXhYNW04Z0tsMzhfOTMyZ1N6OEtGWG4tdm5QQ1lfOVhwSUpROTBXWjc0WmVMQXhfN0x3VVQwQm55YXE4d1RrV2hTelJ4Mmd1RFo3MUhPbWFfQkFuV1dOOFlrMEpfMDJxYWRmNEFfcFBCeHJsWXE0VkRoM0NPWlJFeFNpU3dwa0o1U0hoTzItVTJ2cVgtOHIxNEtOMndUS2NiNmxOcENOZ2xHUm1aR01lOW91a0pmWDdxd1hJbHFMTVZTRzZMX0IyLVBvZDg?oc=5 · 05/12/2026
    - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
    - Ámbito: casa
 5. **El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz**
@@ -27,23 +27,23 @@ Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es
    - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrcFloQm1ZeF9OdVAyd0ZnajJzaFFiZHk0OGtQOXAxNDdTTklBYlRUNno4LXZ1UkxKRFpPTnJMYU5ZanZ6N25hejFNU2lXRGFYYkppdFdlNXRfdTR1Rl9PVV8waVV1UQ?oc=5 · 05/12/2026
    - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
    - Ámbito: dinero_de_casa
-7. **Se acaba la paciencia con UPS: “Son mentirosos, informales, manipuladores y un sinfín más”**
-   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWDBZNGVhZHVxcVpxeGRSU0NhWXY2bWhIdklCR0gwbkVydWk4X01KQ25XcDIzdTMzek50Q1QxeDJyWXVHR0x6Si03RG96ZTIwNEhaYW1Jbzl2Y1Zkc3huMXR1TlUxVVVzRXBYUGVVWlhOM3g0Y05sQ1BuUV9oSHRrOWpla1A3NkJnY0lZUWl2dEtIb1VhS3hCaGFYUWtDUUVaS0VUZHlBdHNfZmxSTFJIUnUyQ1JWNENtUnRhQmFTeU9fakdTTm9GUjA2SzA0ajlZV1ZocDVGRlhwODJY0gHiAUFVX3lxTE9vOGlmOS1ZQk8xQi1WdFRtbjlCUDBjamVaU0NMRkJlNklsdk9NRml4eXNxZEdPOEFGUjFJSjBrTWQ5WkFPLVBHNVZxTTFKME41NVp0MHVSLUFXeGpPNDZ3MndfTEtFc1ZQQUZPRXkyUUhjamw1WHpNR2kyRUFRVVJ1aTRpdnhEOXpCZkZrZkxHWFp1eUo5THNWcUYwVGpPNjVkaGdQUlBvaHJUTlVFc05yQW12ekxjejNKbzhaZ0N2Z3VfbjhIVVhSakJuMW1HVTRjU3o4RmNON2FJXzdtTmQ4d0E?oc=5 · 04/12/2026
-   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
-   - Ámbito: compras
-8. **Lotería de Navidad: siete claves para evitar problemas si la suerte llama**
+7. **Lotería de Navidad: siete claves para evitar problemas si la suerte llama**
    - Fuente: OCU · https://www.ocu.org/consumo-familia/derechos-consumidor/loteria-navidad/loterianavidad · 04/12/2026
    - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
    - Ámbito: familia
-9. **El IPC en un clic**
+8. **El IPC en un clic**
    - Fuente: INE (IPC) · https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSEY4aDBlWUhQcVpwWkVZbk9ZRUxBUXpFeHBJbmFSMDdHY1haeFhxWHRzcXVaa3dXV1BMMEY3RXpuR2t0a2trWkpXUUtZOTVkVUtJeC0tRUhWWjdwR19sZHlVdC1KeUFrb2FsWFJzVFVjMGEzTm1rdVZDSmpLQWxUUjRoWnhVWll3TzkyVzVSTmUxaTBuQzhHcmtjczY3VV9LMzVBS1hMcDhBNV9ISXJockhyeDd5YzV1a1YwNHUydGRkdnlzYjZ2WGpQT0Zxb2ZhaG15RUFLdDBmZEJZS3R2QnE3TVEwa0xDalNOcEl3OWtqeGIwd001ZTE2blFfeTA?oc=5 · 04/12/2026
    - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
    - Ámbito: compras
-10. **Hasta -12 grados en España tras el paso de la DANA: las zonas que se congelarán durante el puente de diciembre**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZWNQUlpXdERXd0Q2c0dYYVZOQVpiX0NuNnYyUmZIV2ljTTk4ZjVzbFFBQldFazJLZHh3enpYbWc4T3AwQnk2T1JTNnJQSVBCVDNtU0w1NjBNM3pnWGJJRHZic0phQzRNUGdpZUc2R3ZXTDMwU3ZIekxhckxsRmNrOGgzNUp0OWwzdEJZVTB0RjlROWNaVE5Qd3M4aHN4bzBYNU9DbzRuWUkzRlFaRVJKZm5hU0VjRjVJMHFWanhuNXBTWVZzNzRmaTJjdUF4NjRC0gHkAUFVX3lxTE1qSjFkbnZBaWZLMjJ1RjlpYnZLU2taVVFlWGV3dVQ2RURPSHd6SFM4WEdoNjlld3NIQy1telJCdm1PN3V4MkxnV3JwbjhoamFYRmVUOFUyelBwRnB3OG5pc18wMXpEWEI0aDhGXzNzUFh5UVlwR2I4SktNYmFMb213NDE2SFZCUHJscnhuMWFYZFIxcWpPc3dpRXJhV3ZPVHc3SkNQV2RhY2lvbkdYbGJBbk1SVlhvZzNXOHBWaDhXdEROUm1jY2RTM3d0aWdQMzl3S3hJTXptbnRaWG95NkRCd0JMQw?oc=5 · 04/12/2026
+9. **Última hora de la dana en Alicante: alerta amarilla por lluvias «persistentes e intensas» en el puente**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMikwFBVV95cUxNNUpLRWt3SkVDeVFneXNBUmRoS2Z2NEF3LTZWZHFPUHdaUTRFNXR6YS1uTm1Ga0xVS2VsZkh6aEZWenkxcUVZazljQUYyeDkwNlJWYmpJQWJDaTNmSnI3cktGRXZ5NnE4RC1ILWJ2V3BqbUZPdHZGY0RYYndUY2E4TXZKb2IzUWVYbnptUUM5ZE8wNTDSAZgBQVVfeXFMT0JpV0NLT3lZOURNdTkxT0JEcW93WjY3aThlUzVXZEpJQWM1R2pxZmo2aWJGQTJ6Ui1iNnc1NFB6NHBpMDZyLTdsVXU2TU4yd25pSE43TW01WTdaWmo2MlowdWZqV3YxalVMVEVkZ3JPSHVvLXdFb1dSb2JlbmNQS0V4TGJQalBhSHpNdTgtMDBaMWxUZi1HT2w?oc=5 · 04/12/2026
    - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
    - Ámbito: ocio_y_viajes
-11. **Uso de ordenador, Internet y disposición de teléfono móvil por Comunidades y Ciudades Autónomas y principales variables**
-   - Fuente: INE (IPC) · https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMFRONk01dGYwUWNvMjlOVmFlTFk5VlMwQjhRdlY4b3dTaVZTb0ExR1ZTeC1CNEI2SUl5M044VjM0enIwX1BBY0s2LUpNNHdMQWpjX3FvMERqdVE?oc=5 · 04/12/2026
-   - Ángulo de casa (móviles y tecnología): El móvil de la abuela hace algo raro y el grupo de la familia opina durante tres horas.
-   - Ámbito: casa
+10. **Amplían a más productos y a más marcas la alerta por la presencia de salmonela en huevos de gallina**
+   - Fuente: FACUA · https://facua.org/noticias/amplian-a-mas-productos-y-a-mas-marcas-la-alerta-por-la-presencia-de-salmonela-en-huevos-de-gallina/ · 04/12/2026
+   - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
+   - Ámbito: compras
+11. **Lotería: comprar y compartir sin problemas**
+   - Fuente: OCU · https://www.ocu.org/consumo-familia/derechos-consumidor/consejos/compartir-loteria-navidad · 04/12/2026
+   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
+   - Ámbito: familia
