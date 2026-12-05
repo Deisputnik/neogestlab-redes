@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-05 00:11 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-05 00:12 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
