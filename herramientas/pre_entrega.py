@@ -31,6 +31,8 @@ def revisar(carpeta):
     guion = cargar(os.path.join(carpeta, "guion.json")) or {}
     tipo = post.get("tipo")
     todo = norm(" ".join(textos(post) )) + " " + norm(" ".join(textos(guion)))
+    # 05/12/2026 (rec557: «\n» literales en el texto → el cierre y el enlace /solicitar no salieron): en un texto de post nunca puede haber «\n» escrito como dos caracteres
+    if any("\\n" in x for x in textos(post)): e.append("FORMATO el texto del post lleva «\\n» literales (saltos de línea mal escapados): el enlace y el cierre no se colocan")
     for m in MARCAS:
         if re.search(r"(?<![a-z0-9])" + re.escape(m) + r"(?![a-z0-9])", todo): e.append("B9 marca ajena en texto/guion: «%s»" % m)
     crudo = json.dumps(guion, ensure_ascii=False) + json.dumps(post, ensure_ascii=False)

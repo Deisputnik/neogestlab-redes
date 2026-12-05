@@ -269,6 +269,12 @@ class Textos(unittest.TestCase):
         tx = R.textos_recorte(tramo, self.INFO, self.BASE)
         return {"texto": tx["texto"], "youtube": tx["youtube"], "facebook": tx["facebook"]}, tx
 
+    def test_saltos_de_linea_literales_se_rechazan(self):   # 05/12/2026: rec557 salió con «\n» escritos como dos caracteres
+        post, _ = self.post_de(R.PRIORIDAD[0])
+        self.assertEqual(R.problemas_texto(post), [])
+        malo = dict(post, texto=post["texto"].replace("\n", "\\n"))
+        self.assertTrue(any("literales" in m for m in R.problemas_texto(malo)))
+
     def test_textos_validos_y_distintos(self):
         textos = set()
         for t in R.PRIORIDAD:
