@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-05 19:14 UTC · 6 piezas paradas.
+Actualizado: 2026-12-05 20:25 UTC · 5 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 6
+Por rol: Creador 5
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | 561_jambo_ropa_tenida_lavadora | 2026-12-05T14:30:00+01:00 | rechazada | Creador | Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' la voz generada (ElevenLabs) no pronuncia 'niquelado' de forma inteligible; Whisper transcribe 'ni que la doo'.  | CREADOR: regenerar solo el clip de voz del Pintas para la línea 'Mi chándal rojo, niquelado. Dame algo, por mis hijos.' con ElevenLabs (voz_eleven, reparto vigente de equipo/voz_gemini.json) asegurando que se oiga claramente 'niquelado', y re-renderizar el tra |
 | URGENTE (hora pasada) | rec564_golpe3_taladro_vecino_ruido_portal | 2026-12-05T15:30:00+01:00 | rechazada | Creador | El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe, todas réplicas intermedias del episodio; el vídeo corta de golpe a la tarjeta de marca tras 'la broca entra en el tabique como mantequilla | Esto NO se arregla con texto: hace falta volver a generar el recorte en vídeo. CREADOR/pipeline: ajustar recorte.json → recorte.escenas para que el tramo 'golpe' incluya la réplica que da contexto al 'no' de Felipe (la pregunta o petición previa de Rosa/Sindy  |
 | URGENTE (hora pasada) | 575_jambo_anuncio_piso_acogedor | 2026-12-05T16:30:00+01:00 | rechazada | Creador | V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue sin cumplir. La primera frase, «¡Piso «acogedor» por novecientos euros!», es idéntica a la versión ya rechazada en el calidad.json anterior: A | GUIONISTA: reescribir SOLO la línea de gancho (primer plano/primera frase en pantalla y voz, escena tipo 'gancho') para que sea una pregunta o una acusación con incógnita real, de 4-7 palabras, con dinero/culpa/plazo que solo se resuelva en el remate de Neo. P |
 | URGENTE (hora pasada) | rec564_pregunta7_taladro_vecino_ruido_portal | 2026-12-05T18:05:00+01:00 | rechazada | Creador | El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a esa réplica: primero suenan el remate y el cierre de Neo sobre un caso distinto y ya resuelto del episodio ("ese taladro de la pared lo pres | ver calidad.json |
