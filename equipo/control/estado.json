@@ -1,44 +1,41 @@
 {
- "hora_utc": "2026-12-05 20:24 UTC",
+ "hora_utc": "2026-12-05 21:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "580_jambo_rebajas_precio_de_antes"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec564_golpe3_taladro_vecino_ruido_portal",
+   "piezas": [
+    "rec564_golpe3_taladro_vecino_ruido_portal"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h"
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: ya hay 5 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-05T12:08:28Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "576_jambo_decimo_de_palabra"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-05T13:08:50Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "577_jambo_mama_movil_roto"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-05T13:48:22Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec557_gancho0_bote_cumpleanos_concha",
-    "561_jambo_ropa_tenida_lavadora",
-    "rec564_golpe3_taladro_vecino_ruido_portal",
-    "575_jambo_anuncio_piso_acogedor"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-05T13:48:22Z",
    "regla": "R7",
@@ -104,26 +101,44 @@
     "561_jambo_ropa_tenida_lavadora"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.6 h"
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "580_jambo_rebajas_precio_de_antes"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec564_golpe3_taladro_vecino_ruido_portal",
+   "piezas": [
+    "rec564_golpe3_taladro_vecino_ruido_portal"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h"
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -5.9,
-   "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
-   "regla": "R4"
-  },
-  {
    "pieza": "575_jambo_anuncio_piso_acogedor",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.9,
+   "horas_para_salir": -5.7,
    "motivo": "V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue si",
    "regla": "R4"
   },
@@ -132,16 +147,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.3,
+   "horas_para_salir": -4.1,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "R4"
+  },
+  {
+   "pieza": "580_jambo_rebajas_precio_de_antes",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 14.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.3,
+   "horas_para_salir": 45.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -150,7 +174,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 63.3,
+   "horas_para_salir": 62.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
@@ -158,7 +182,8 @@
  "piezas": {
   "paradas": 5,
   "por_tipo": {
-   "rechazada": 5
+   "rechazada": 4,
+   "sin_render": 1
   },
   "con_accion_auto": 3,
   "sin_solucion_auto": 0
@@ -170,8 +195,10 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 8,
-  "montadas": []
+  "guiones_pendientes": 7,
+  "montadas": [
+   "580_jambo_rebajas_precio_de_antes"
+  ]
  },
  "expiradas": [
   {
@@ -286,6 +313,12 @@
    "hora": "2026-12-05T20:08:47Z",
    "pieza": "561_jambo_ropa_tenida_lavadora",
    "motivo": "rechazada por Calidad (nota 88) y su hora pasó hace 6.6 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-05T21:09:01Z",
+   "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
+   "motivo": "rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h",
    "borrada": true
   }
  ],
@@ -459,7 +492,7 @@
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-05T17:30:20Z",
   "R7:render_episodios.yml": "2026-12-05T19:00:29Z",
-  "R8:guionista_gemini.yml": "2026-12-04T14:13:52Z",
+  "R8:guionista_gemini.yml": "2026-12-05T21:09:01Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-05T11:50:56Z",
   "R11:render_recortes.yml": "2026-12-04T16:05:29Z"
