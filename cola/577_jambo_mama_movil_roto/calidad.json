@@ -1,0 +1,21 @@
+{
+  "aprobado": false,
+  "nota": 87,
+  "motivos": [
+    "Bloque V8 (bloqueante en este guion, generado 2026-12-04T14:45Z): solo puedo verificar con certeza UNA risa clara con mecanismo reconocible (escena 4, Felipe: 'Pero me da los buenos días. Mi familia de verdad, no.' -> verdad incómoda / lógica absurda defendida en serio). El guion.json llega cortado justo en la escena de Rosa ('Ese hijo tambié...') y no incluyo texto completo de las escenas 6 y 8 (las otras dos marcadas risa:true); no puedo confirmar que esos golpes tengan mecanismo de chiste y no sean una coletilla, un taco o una frase de mero avance de trama (el giro de Rosa sacándole dinero al estafador). Sin la confirmación de una segunda risa clara, el estándar exige tope de 89 (politica_risa) y no llega a 90.",
+    "Por la misma razón no puedo descartar relleno (R3): si la escena 6 u 8 es solo la revelación de 'Bloqueada: Rosa' narrada sin chiste con remate, sería una réplica informativa, no una risa."
+  ],
+  "como_arreglarlo": "No hace falta tocar vídeo ni render: pedir al Guionista/Autocrítica el texto completo de las escenas 5, 6, 7 y 8 del guion (las marcadas risa:true son 4, 6 y 8) para que Calidad pueda confirmar el mecanismo de las dos risas que faltan por verificar. Si al leerlas tienen mecanismo real (lógica absurda, desvergüenza, literalidad, etc.) y no son solo coletilla/información de trama, se puede volver a presentar esta misma pieza con el guion completo para re-evaluar sin tocar el vídeo ya renderizado.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase en pantalla y en voz ('¡Novecientos euros a un hijo que no tienes!') aparece desde el fotograma 0, tiene 7 palabras, está en mitad del lío, lleva cifra de dinero y plantea una pregunta implícita (¿quién es ese hijo y qué pasará con el dinero?) que solo se resuelve con el giro final de Rosa y el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Pero me da los buenos días. Mi familia de verdad, no.",
+      "mecanismo": "Verdad que nadie quería oír / lógica absurda defendida en serio: Felipe justifica seguir confiando en el estafador porque es el único contacto que lo saluda a diario, por encima de su familia real."
+    }
+  ],
+  "fecha": "2026-12-05T13:52:59Z",
+  "revisor": "Calidad (API)"
+}
