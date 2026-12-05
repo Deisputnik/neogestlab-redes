@@ -170,5 +170,40 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho no plantea una pregunta abierta ni acusación en el segundo cero; se limita a anunciar la ayuda («¡Ciento quince euros al mes por hijo!»), lo que incumple R1 igual que el ejemplo prohibido del estándar («¡Ha tocado el décimo!»)",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Cambiar la primera réplica de Rosa a una pregunta o acusación directa de 4 a 7 palabras que abra la incógnita hasta el final, por ejemplo: «¿Quién cobra ciento quince euros por hijo?»",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Felipe computa. Come como tres hijos y rinde como ninguno.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Yo cuento como hijo a cargo. Está estudiado.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Te los alquilo. Con retención: de ciento quince, te quedan quince.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Coño! Los hijos del Pintas tienen cuarenta años. Y siguen en su casa.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Dato: ciento quince es solo hasta tres años. Los del Pintas suman ochenta. Felipe, cuarenta y nueve.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-05T11:54:37.066329Z"
+  }
 }

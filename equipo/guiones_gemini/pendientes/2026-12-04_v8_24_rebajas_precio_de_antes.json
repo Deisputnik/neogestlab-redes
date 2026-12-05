@@ -165,5 +165,37 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Y hoy noventa, rebajado de ciento veinte. ¡Ahorro treinta!",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Cien de descuento! Gracias, Rosa. Y eso que pagaba trescientos.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:52:24.735568Z"
+  }
 }

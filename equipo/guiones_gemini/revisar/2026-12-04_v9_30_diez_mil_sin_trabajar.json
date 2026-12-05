@@ -170,5 +170,44 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 falla porque la primera frase ('¡Diez mil al mes sin trabajar!') es una exclamación que solo anuncia la premisa; no plantea una pregunta abierta o misterio en 4-7 palabras con dinero, culpa o plazo que solo se resuelva al final.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho de Felipe en forma de pregunta o misterio con cifra (4-7 palabras), por ejemplo: '¿Quién cobra diez mil al mes sin trabajar?' o '¿De quién son diez mil euros sin trabajar?', manteniendo la réplica de Sindy que remata con 'heredar'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Eso ya existe, Felipe. Se llama heredar.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Pongo doscientos cincuenta y cobro diez mil. Está estudiado.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "De esos diez mil, a esta casa le tocan once mil.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Méteme en lo pasivo, colega. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Coño! El señor de los diez mil no existe. Tus doscientos cincuenta, sí.",
+          "mecanismo": "literalidad y cifra exacta"
+        },
+        {
+          "frase": "Dato: el vídeo de los diez mil es falso. Felipe invirtió doscientos cincuenta. Ingreso pasivo hubo: el del estafador.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-05T11:54:01.143596Z"
+  }
 }

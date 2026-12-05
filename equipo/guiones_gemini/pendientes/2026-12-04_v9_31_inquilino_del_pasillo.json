@@ -170,5 +170,41 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Un joven profesional. Cuarenta y siete años. Con nómina.",
+          "mecanismo": "regla_de_tres"
+        },
+        {
+          "frase": "Experiencia es elegirlo. Lo otro se llama sueldo.",
+          "mecanismo": "eufemismo_traducido"
+        },
+        {
+          "frase": "El pasillo tiene luz natural: cuando abres la nevera.",
+          "mecanismo": "eufemismo_traducido"
+        },
+        {
+          "frase": "Alquilo medio felpudo, colega. Dame algo, por mis hijos.",
+          "mecanismo": "el_que_saca_tajada"
+        },
+        {
+          "frase": "He creado una comisión: la presido yo. ¡Que lo resuelva el Neo!",
+          "mecanismo": "desverguenza_con_nombre_de_estrategia"
+        },
+        {
+          "frase": "Dato: compartir piso crece. Felipe paga cuatrocientos por el pasillo. El piso está a su nombre.",
+          "mecanismo": "literalidad_y_cifra_exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:54:16.934793Z"
+  }
 }

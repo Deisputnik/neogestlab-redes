@@ -169,5 +169,41 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¿A ti? Para quitarte el trabajo primero hay que encontrártelo.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Soy secretario de la comunidad. Llevo tres meses redactando el acta.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Eso no es una máquina, Rosa Melano: es un becario.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Yo pido a mano. Artesanal. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Me ha quitado el trabajo! ¡Que lo resuelva el…! No, ese no.",
+          "mecanismo": "recuperacion"
+        },
+        {
+          "frase": "Dato: Felipe teme perder su trabajo. He buscado su trabajo una hora. No he encontrado nada que quitar.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:53:06.983963Z"
+  }
 }

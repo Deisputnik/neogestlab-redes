@@ -153,5 +153,37 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Me escribió «mamá, se me ha roto el móvil». Eso no se inventa.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Pero me da los buenos días. Mi familia de verdad, no.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Mamá, soy yo, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Ese hijo también me escribió. Le saqué veinte euros: que ayude en casa.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: el falso hijo escribió a tres vecinos. Felipe pagó novecientos euros. A Rosa la ha bloqueado él.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:51:45.367499Z"
+  }
 }
