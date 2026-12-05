@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T02:32:59Z",
+ "generado": "2026-12-05T08:28:00Z",
  "items": [
   {
    "id": "546_jambo_devolucion_paquete_ropa",
@@ -47,22 +47,6 @@
    "publicado_en": "",
    "estado": "aprobado",
    "calidad": 91,
-   "enlaces": {}
-  },
-  {
-   "id": "560_jambo_paquete_firmado_portal",
-   "tipo": "episodio",
-   "titulo": "Cuando pone entregado y tú no tienes nada 🏘️",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-05T12:40:00+01:00",
-   "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 93,
    "enlaces": {}
   },
   {
@@ -2010,6 +1994,26 @@
    }
   },
   {
+   "id": "560_jambo_paquete_firmado_portal",
+   "tipo": "episodio",
+   "titulo": "Cuando pone entregado y tú no tienes nada 🏘️",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-05T08:30:00+01:00",
+   "publicado_en": "2026-12-05T08:10:19+00:00",
+   "estado": "publicado",
+   "calidad": 93,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/Dgj0SrpO1Dk/",
+    "youtube": "https://youtube.com/shorts/rP8hyFLlc-g",
+    "facebook": "https://www.facebook.com/reel/1519446383372959"
+   }
+  },
+  {
    "id": "564_jambo_taladro_vecino_ruido_portal",
    "tipo": "episodio",
    "titulo": "El vecino que taladra a todas horas 🏘️",
@@ -2502,20 +2506,20 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-05 08:00 UTC",
+  "reinicio_utc": "2026-12-06 08:00 UTC",
   "claves": {
    "1": {
-    "libres_hoy": 0,
+    "libres_hoy": 20,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 10,
+    "libres_hoy": 20,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    },
    "3": {
-    "libres_hoy": 18,
+    "libres_hoy": 20,
     "voces_que_no_sirve": 3,
     "invalida_hoy": false
    }
@@ -2540,8 +2544,8 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 28,
-   "episodios": 0
+   "peticiones_libres": 60,
+   "episodios": 6
   },
   "manana": {
    "peticiones": 60,
