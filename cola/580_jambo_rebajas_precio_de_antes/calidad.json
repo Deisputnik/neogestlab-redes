@@ -1,26 +1,23 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Episodio v7/v8 técnicamente correcto: 1080x1920, 65.2s (dentro de 45-70s), −14.54 LUFS, pico −1.75 dBFS, sin silencios largos. Apertura en frío correcta (título fijo desde fotograma 0, sin casa al abrir). Cierre con remate de Neo + tarjeta de marca 2026 válida (coincide con la referencia oficial), sin plano de casa al cierre. Caso real cr24 citado y anonimizado, sin marcas ni cifras inventadas fuera de ficción. Coletilla del Pintas/Jambo bien colocada tras el golpe que la motiva. Hay al menos dos golpes con mecanismo cómico reconocible: Felipe defendiendo con lógica absurda que gastar más es ahorrar más («Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando»), y el golpe del Jambo que revela el timo del precio inflado con el dato concreto de los veinte euros. El remate de Neo deja a Felipe en evidencia con cifra exacta (ahorro: -130€). Gancho se acepta por los pelos: acusación con cifra en el segundo cero, aunque more declarativa que interrogativa.",
+  "comentario": "Episodio v7/v8 técnicamente correcto: 1080x1920, 65.18s (dentro de 45-70s), −14.54 LUFS, pico −1.75 dBFS, sin silencios largos (control_audio aprobado=true, único aviso es jerga de la coletilla del Pintas que Whisper no transcribe bien, no cuenta como error). Apertura en frío correcta: título fijo \"CUANDO TE REBAJAN ALGO QUE AYER COSTABA MENOS\" desde el fotograma 0, sin casa al abrir. Cierre: remate de Neo seguido de tarjeta de marca 2026 (coincide con la referencia oficial: isotipo N de circuitos, rótulo NEOGESTLAB, lema, \"By Neogest Lab\", \"Pide tu prueba gratuita\"), sin plano de casa al cierre. Caso real cr24 citado y anonimizado en _fuentes/_comprobado, sin marcas ni cifras fuera de ficción. Coletilla del Pintas bien colocada tras el golpe que la motiva, sin coletillas de relleno extra. Registro vulgar/choni correcto en el resto del reparto con Neo como único culto. Sin política de partidos; la crítica (precios inflados, alquiler) es sátira social de actitudes/negocios, válida. Post con estructura de 3 líneas, avance del siguiente, hashtags (3) y cierre fijo de prueba gratuita; sin \"moraleja\" dicha ni escrita.",
   "risas_detectadas": [
     {
       "frase": "Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando.",
-      "mecanismo": "lógica absurda defendida en serio (Felipe lleva el argumento de la rebaja hasta arruinarse \"ahorrando\")"
+      "mecanismo": "lógica absurda defendida en serio (Felipe lleva el argumento de la rebaja hasta el punto de arruinarse \"ahorrando\" con una segunda compra innecesaria)"
     },
     {
-      "frase": "Abrigos a veinte, tronco. Dame algo, por mis hijos.",
-      "mecanismo": "el que saca tajada del desastre + literalidad de cifra exacta (revela que el mismo abrigo se vende a un tercio del precio, rompiendo el mito del \"precio de antes\")"
+      "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+      "mecanismo": "comparación imposible / verdad que nadie quería oír: equipara el precio de etiqueta inflado con la promesa salarial vacía de las ofertas de empleo, dos mentiras comerciales reconocibles por cualquiera"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Ese abrigo costaba sesenta el martes!», es una acusación concreta con cifra y plazo (ayer/hoy) que plantea la pregunta de fondo del episodio (¿cuál es el precio real?), resuelta solo en el remate de Neo con el dato de los 130€ de sobrecoste. Es más declarativa que interrogativa, por lo que el gancho es aceptable pero no ejemplar."
+    "por_que": "La primera frase, ¡Ese abrigo costaba sesenta el martes!, es una acusación concreta con cifra y plazo (ayer/hoy) en mitad del lío que deja abierta la pregunta de fondo del episodio (¿cuál es el precio real, quién miente con el precio de antes?), que solo se resuelve en el remate de Neo con el dato de los 130€ de sobrecoste total. Es más declarativa que interrogativa, por lo que cumple por los pelos y no de forma ejemplar."
   },
   "motivos": [],
-  "fecha": "2026-12-05T21:50:34Z",
+  "fecha": "2026-12-05T22:11:22Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-05T22:10:09+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-05T22:10:09+00:00"
+  "render": "2026-12-05T22:10:09+00:00"
 }
