@@ -1330,3 +1330,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-05 19:11 UTC · Calidad (API) · evaluadas 1 piezas: 579_jambo_cita_previa_revendida aprobada (93): Episodio 24 "Cita para pedir cita": técnica correcta (1080x1920, 62,79 s, -14,87 LUFS, pico -3,37 dBFS, sin silencios largos). Apertura en frío: título "CUANDO INTENTAS PEDIR CITA PREVIA" desde el fotograma 0 sobre la escena del lío, plano de casa tras el primer golpe (t≈31s), cierre con remate de N · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-05 20:08 UTC · Comunidad (API) · redactadas 1 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-05 20:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 0 sin render todavía) · nada
+2026-12-05 21:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (22 al día, 0 sin render todavía) · nada
