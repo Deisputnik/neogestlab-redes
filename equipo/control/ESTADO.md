@@ -1,24 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-05 14:08 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-05 15:09 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | -5.6 | R4 |
-| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | -0.6 | R4 |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 0.4 | R4 |
-| 575_jambo_anuncio_piso_acogedor | rechazada | Creador | 1.4 | R4 |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 2.9 | ninguna |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 52.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 69.5 | ninguna |
-| 577_jambo_mama_movil_roto | sin_render | Supervisor | 71.4 | R4 |
-| 578_jambo_piso_turistico_tercero | sin_render | Supervisor | 73.4 | R7 |
+| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | -1.7 | R4 |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | -0.7 | R4 |
+| 575_jambo_anuncio_piso_acogedor | rechazada | Creador | 0.3 | R4 |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 1.9 | R4 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 51.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 68.5 | ninguna |
+| 577_jambo_mama_movil_roto | sin_nota | Calidad | 70.3 | R2 |
+| 578_jambo_piso_turistico_tercero | sin_render | Supervisor | 72.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-05T14:08:27Z · R6 · montar_episodio.py · montado
+- 2026-12-05T15:09:01Z · R9 · expirar cola/rec557_gancho0_bote_cumpleanos_concha · borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
 
 ## Últimas 10 acciones
-- 2026-12-04T20:09:23Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-04T23:26:42Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-05T08:57:21Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-05T11:08:34Z · R6 · montar_episodio.py · montado
@@ -28,13 +26,14 @@
 - 2026-12-05T13:48:22Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-05T13:48:22Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-05T14:08:27Z · R6 · montar_episodio.py · montado
+- 2026-12-05T15:09:01Z · R9 · expirar cola/rec557_gancho0_bote_cumpleanos_concha · borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
 
 ## Expiradas (R9, últimas 5)
-- 2026-12-03T22:09:12Z · 555_jambo_deberes_colegio_ia · rechazada por Calidad (nota 79) y su hora pasó hace 6.7 h
 - 2026-12-04T01:29:06Z · 556_jambo_fichar_turno_rotativo · rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h
 - 2026-12-04T06:08:28Z · rec557_golpe3_bote_cumpleanos_concha · rechazada por Calidad (nota 84) y su hora pasó hace 9.5 h
 - 2026-12-04T18:31:24Z · rec552_golpe6_factura_agua_cisterna · rechazada por Calidad (nota 72) y su hora pasó hace 6.0 h
 - 2026-12-04T19:27:10Z · 566_jambo_devolucion_compras_online · rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h
+- 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
 
 ## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)
 - 2026-12-03T12:56:39Z · 565_jambo_decimo_gordo_compartido_lavadora · 2026-12-03T21:30:00+01:00 -> 2026-12-04T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -48,7 +47,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-06 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 9790 de 39756 créditos (partida+repo; el real lo da la API) · 8.41 días al ciclo siguiente · caben ≈ 13 capítulos enteros (≈ 1.7 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 9790 de 39756 créditos (partida+repo; el real lo da la API) · 8.37 días al ciclo siguiente · caben ≈ 13 capítulos enteros (≈ 1.7 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

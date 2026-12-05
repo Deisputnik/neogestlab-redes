@@ -1,34 +1,26 @@
 {
- "hora_utc": "2026-12-05 14:08 UTC",
+ "hora_utc": "2026-12-05 15:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-05T14:08:27Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-05T15:09:01Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec557_gancho0_bote_cumpleanos_concha",
    "piezas": [
-    "578_jambo_piso_turistico_tercero"
+    "rec557_gancho0_bote_cumpleanos_concha"
    ],
-   "resultado": "montado"
+   "resultado": "borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h"
   }
  ],
  "notas": [
+  "R6: 9 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: ya hay 6 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-04T20:09:23Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "571_jambo_terraza_en_alquiler",
-    "572_jambo_cena_dos_bandos",
-    "573_jambo_gimnasio_socio_del_mes",
-    "574_jambo_senor_enfadado_videos"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-04T23:26:42Z",
    "regla": "R4",
@@ -112,26 +104,26 @@
     "578_jambo_piso_turistico_tercero"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-05T15:09:01Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec557_gancho0_bote_cumpleanos_concha",
+   "piezas": [
+    "rec557_gancho0_bote_cumpleanos_concha"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec557_gancho0_bote_cumpleanos_concha",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -5.6,
-   "motivo": "La pieza NO acaba en el remate de Neo ni en la enseñanza (requisito 5 del recorte exprés): termina con la frase cortada ",
-   "regla": "R4"
-  },
-  {
    "pieza": "561_jambo_ropa_tenida_lavadora",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.6,
+   "horas_para_salir": -1.7,
    "motivo": "Audio: control_audio.json marca bloqueo real (no jerga ignorable): en la réplica del Pintas 'Mi chándal rojo, niquelado.",
    "regla": "R4"
   },
@@ -139,8 +131,8 @@
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.4,
+   "urgencia": 3,
+   "horas_para_salir": -0.7,
    "motivo": "El recorte NO acaba en el remate de Neo ni en la enseñanza: las escenas incluidas (idx 3-6) son Felipe→Sindy→Rosa→Felipe",
    "regla": "R4"
   },
@@ -149,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.4,
+   "horas_para_salir": 0.3,
    "motivo": "V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue si",
    "regla": "R4"
   },
@@ -158,16 +150,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.9,
+   "horas_para_salir": 1.9,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 52.5,
+   "horas_para_salir": 51.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -176,34 +168,35 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 69.5,
+   "horas_para_salir": 68.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
   {
    "pieza": "577_jambo_mama_movil_roto",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 71.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 70.3,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "578_jambo_piso_turistico_tercero",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 73.4,
+   "horas_para_salir": 72.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 8,
   "por_tipo": {
-   "rechazada": 7,
-   "sin_render": 2
+   "rechazada": 6,
+   "sin_nota": 1,
+   "sin_render": 1
   },
   "con_accion_auto": 6,
   "sin_solucion_auto": 0
@@ -216,9 +209,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 9,
-  "montadas": [
-   "578_jambo_piso_turistico_tercero"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -321,6 +312,12 @@
    "hora": "2026-12-04T19:27:10Z",
    "pieza": "566_jambo_devolucion_compras_online",
    "motivo": "rechazada por Calidad (nota 82) y su hora pasó hace 6.1 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-05T15:09:01Z",
+   "pieza": "rec557_gancho0_bote_cumpleanos_concha",
+   "motivo": "rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h",
    "borrada": true
   }
  ],
