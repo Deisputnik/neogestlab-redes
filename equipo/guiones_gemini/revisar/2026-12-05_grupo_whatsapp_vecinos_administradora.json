@@ -138,5 +138,36 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-05T23:32:41Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho en el segundo cero ('¡Rosa, publicaron nuestras deudas en el grupo vecinal!') tiene 8 palabras y anuncia lo que pasa en lugar de ser una pregunta/acusación de 4-7 palabras que abra el misterio.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras en mitad del lío que planteen una pregunta abierta, por ejemplo: '¿Quién filtró las deudas al chat?' o '¡Rosa! ¿Quién subió mis deudas al grupo?'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Niego todo. Yo solo publiqué esas deudas con foto.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Ese chat vende chatarra buena. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Publicar deudas no vulnera datos en escalera comunitaria. Está estudiado.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: difundir deudas vulnera la normativa. Rosa Melano debe novecientos euros. Los demás, tres.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-05T23:35:49.844416Z"
+  }
 }

@@ -143,5 +143,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-05T23:32:41Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho en el segundo cero (R1) se limita a anunciar lo que pasa ('¡Cuatrocientos euros de luz!') sin plantear una pregunta o misterio abierto que solo se conteste al final.",
+      "RISA: Hay menos de cuatro golpes con mecanismo de comedia reconocible (R2) y la escena 7 es relleno enfadado que solo sirve para encajar 'Que lo resuelva el Neo' (R3).",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Cambiar el gancho a una pregunta de acusación/misterio en 4-7 palabras (ej. '¿Quién ha enchufado un reactor en esta casa?'). Darle a Rosa en la escena 7 un golpe con mecanismo de comedia (ej. lógica absurda o recargo impositivo) en lugar de solo gritar, y reforzar la réplica de Sindy o Jambo para garantizar 4 golpes claros.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila, Sindy. Es una lectura estimada, de buena fuente.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Aquí no se enciende nada! El frío conserva el cutis.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Dato: el recibo sube cuatrocientos euros porque Felipe calienta el descansillo para fumar en albornoz.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-05T23:38:12.425697Z"
+  }
 }
