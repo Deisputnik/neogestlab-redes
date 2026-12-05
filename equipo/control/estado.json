@@ -1,36 +1,8 @@
 {
- "hora_utc": "2026-12-05 21:44 UTC",
+ "hora_utc": "2026-12-05 22:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-05T21:44:37Z",
-   "regla": "R9",
-   "accion": "expirar cola/575_jambo_anuncio_piso_acogedor",
-   "piezas": [
-    "575_jambo_anuncio_piso_acogedor"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.2 h"
-  },
-  {
-   "hora": "2026-12-05T21:44:37Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec564_pregunta7_taladro_vecino_ruido_portal"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-05T21:44:37Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "580_jambo_rebajas_precio_de_antes"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 5 recortes en cola (objetivo 4)"
@@ -138,25 +110,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.7,
+   "horas_para_salir": -5.1,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "R4"
-  },
-  {
-   "pieza": "580_jambo_rebajas_precio_de_antes",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 13.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 44.9,
+   "horas_para_salir": 44.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -165,24 +128,23 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 61.9,
+   "horas_para_salir": 61.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 3,
   "por_tipo": {
-   "rechazada": 3,
-   "sin_render": 1
+   "rechazada": 3
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 10,
