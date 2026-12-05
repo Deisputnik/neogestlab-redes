@@ -8,8 +8,7 @@
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 60.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-05T23:28:07Z · R9 · expirar cola/rec564_pregunta7_taladro_vecino_ruido_portal · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.4 h
-- 2026-12-05T23:28:07Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-05T19:00:29Z · R7 · lanzar render_episodios.yml · lanzado

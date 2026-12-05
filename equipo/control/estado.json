@@ -2,26 +2,7 @@
  "hora_utc": "2026-12-05 23:28 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-05T23:28:07Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec564_pregunta7_taladro_vecino_ruido_portal",
-   "piezas": [
-    "rec564_pregunta7_taladro_vecino_ruido_portal"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.4 h"
-  },
-  {
-   "hora": "2026-12-05T23:28:07Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "7 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 5 recortes en cola (objetivo 4)"
