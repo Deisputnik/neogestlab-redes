@@ -1295,3 +1295,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2) El gancho se queda sin resolver porque falta el tramo del golpe del giro.
 3) recorte.json apunta solo al tramo "gancho" (escenas 0-2) en vez de in · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
 2026-12-05 10:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (25 al día, 0 sin render todavía) · nada
+2026-12-05 11:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (25 al día, 0 sin render todavía) · nada
