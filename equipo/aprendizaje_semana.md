@@ -1,59 +1,59 @@
 # Aprendizaje de la semana (qué funciona en cada red y por qué)
-Generado: 04/12/2026 15:25 UTC · 114 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
+Generado: 05/12/2026 11:51 UTC · 121 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
 Métrica: vistas por hora desde la publicación (piezas de menos de 6 h no cuentan; favorece a las recientes porque el alcance se concentra al principio). Con N pequeño es orientativo, nunca una regla.
-Fuentes: instagram: ok (29 piezas, estadisticas.json de 2026-12-04T14:10:46+00:00) · youtube: ok Data API (73 vídeos) · youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay retención ni % visto de YouTube · facebook: ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (reactions)","type":"OAuthException","code":100,"fbtrace_id · tiktok: ok Zernio (71 de 76 posts unidos a piezas)
+Fuentes: instagram: ok (29 piezas, estadisticas.json de 2026-12-05T06:08:48+00:00) · youtube: ok Data API (79 vídeos) · youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload); sin él no hay retención ni % visto de YouTube · facebook: ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (reactions)","type":"OAuthException","code":100,"fbtrace_id · tiktok: ok Zernio (78 de 84 posts unidos a piezas)
 
-## Instagram · N=26 · media 3.66 vistas/h · 28.0 % visto de media
+## Instagram · N=29 · media 2.56 vistas/h · 26.4 % visto de media
 Ganadores (rasgo → vistas/h):
-- ambito = barrio: N=2, 11.6 vistas/h (3.16× la media), 22.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- protagonista = sindy: N=4, 7.36 vistas/h (2.01× la media), 38.8 % visto, 0.0 comentarios de media · N pequeño (<8)
-- nombre_completo_dicho = sindy: N=4, 7.36 vistas/h (2.01× la media), 38.8 % visto, 0.0 comentarios de media · N pequeño (<8)
+- gancho_tipo = amenaza_con_plazo: N=2, 3.76 vistas/h (1.47× la media), 20.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- ambito = barrio: N=2, 3.3 vistas/h (1.29× la media), 22.0 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- gancho_tipo = afirmacion_imposible: N=2, 3.23 vistas/h (1.26× la media), 13.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
 Perdedores:
-- tipo = promo_o_otro: N=2, 0.2 vistas/h (0.06× la media), 0.0 comentarios de media · muy poco fiable (N<3)
-- gancho_tipo = afirmacion_imposible: N=2, 0.85 vistas/h (0.23× la media), 12.2 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- nombre_completo_dicho = conchaqueton: N=2, 1.16 vistas/h (0.32× la media), 21.8 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-Mejores piezas: «La respuesta de Neo: «Hacer deberes ajen» 22.5/h · «EL VECINO QUE TALADRA A TODAS HORAS» 21.64/h
-Peores piezas: «¿Otra llamada solo para preguntar el hor» 0.12/h · «Rosa ficha el domingo por dos personas y» 0.14/h
+- tipo = promo_o_otro: N=2, 0.78 vistas/h (0.3× la media), 0.0 comentarios de media · muy poco fiable (N<3)
+- franja_duracion = >60s: N=2, 1.05 vistas/h (0.41× la media), 17.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- protagonista = rosa: N=6, 1.72 vistas/h (0.67× la media), 22.7 % visto, 0.0 comentarios de media · N pequeño (<8)
+Mejores piezas: «Así empieza: cuando el cuñado arregla la» 6.37/h · «CUANDO COMPARTES EL DÉCIMO SIN FOTO NI F» 5.71/h
+Peores piezas: «CUANDO EL CUÑADO ARREGLA LA CISTERNA» 0.3/h · «El catálogo nuevo llegó en PDF. Otra vez» 0.6/h
 
-## Youtube · N=70 · media 3.41 vistas/h
+## Youtube · N=76 · media 4.31 vistas/h
 Ganadores (rasgo → vistas/h):
-- escenario = cocina2: N=3, 21.98 vistas/h (6.44× la media), 0.67 comentarios de media · N pequeño (<8)
-- nombre_completo_dicho = rosa: N=2, 20.48 vistas/h (6.0× la media), 0.0 comentarios de media · muy poco fiable (N<3)
-- ambito = casa: N=4, 19.38 vistas/h (5.68× la media), 0.5 comentarios de media · N pequeño (<8)
+- ambito = dinero_de_casa: N=5, 24.69 vistas/h (5.72× la media), 0.0 comentarios de media · N pequeño (<8)
+- gancho_tipo = amenaza_con_plazo: N=3, 20.65 vistas/h (4.79× la media), 0.0 comentarios de media · N pequeño (<8)
+- nombre_completo_dicho = felipe: N=4, 20.38 vistas/h (4.72× la media), 0.5 comentarios de media · N pequeño (<8)
 Perdedores:
-- tipo = promo_o_otro: N=17, 0.1 vistas/h (0.03× la media), 0.0 comentarios de media · N aceptable
-- franja_hora = madrugada(0-7): N=4, 0.3 vistas/h (0.09× la media), 0.0 comentarios de media · N pequeño (<8)
-- escenario = salon: N=11, 0.65 vistas/h (0.19× la media), 0.0 comentarios de media · N aceptable
-Mejores piezas: «Así empieza: cuando el cuñado ayuda con » 51.28/h · «CUANDO SOLO HAY SALSAS EN LA NEVERA» 35.05/h
+- tipo = promo_o_otro: N=19, 0.27 vistas/h (0.06× la media), 0.0 comentarios de media · N aceptable
+- franja_hora = madrugada(0-7): N=4, 0.28 vistas/h (0.07× la media), 0.0 comentarios de media · N pequeño (<8)
+- escenario = salon: N=11, 0.59 vistas/h (0.14× la media), 0.0 comentarios de media · N aceptable
+Mejores piezas: «CUANDO COMPARTES EL DÉCIMO SIN FOTO NI F» 46.52/h · «Así empieza: cuando solo hay salsas en l» 46.22/h
 Peores piezas: «POV: preguntan el precio de un tinte a l» 0.0/h · «¿Y si el móvil leyera tus recetas? 📷» 0.0/h
 
 ## Facebook
 Sin piezas con métricas suficientes todavía.
 
-## Tiktok · N=71 · media 0.43 vistas/h · 3.7 % visto de media
+## Tiktok · N=77 · media 0.3 vistas/h · 3.3 % visto de media
 Ganadores (rasgo → vistas/h):
-- escenario = cocina2: N=3, 1.29 vistas/h (3.01× la media), 16.3 % visto, 0.0 comentarios de media · N pequeño (<8)
-- nombre_completo_dicho = felipe: N=3, 1.26 vistas/h (2.95× la media), 9.4 % visto, 0.0 comentarios de media · N pequeño (<8)
-- ambito = casa: N=4, 1.26 vistas/h (2.93× la media), 11.8 % visto, 0.0 comentarios de media · N pequeño (<8)
+- ambito = casa: N=4, 0.86 vistas/h (2.84× la media), 11.8 % visto, 0.0 comentarios de media · N pequeño (<8)
+- escenario = portal: N=2, 0.85 vistas/h (2.81× la media), 8.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- escenario = cocina2: N=3, 0.81 vistas/h (2.69× la media), 16.3 % visto, 0.0 comentarios de media · N pequeño (<8)
 Perdedores:
-- protagonista = felipe: N=3, 0.13 vistas/h (0.3× la media), 3.0 % visto, 0.0 comentarios de media · N pequeño (<8)
-- nombre_completo_dicho = conchaqueton: N=2, 0.23 vistas/h (0.53× la media), 9.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- ambito = dinero_de_casa: N=2, 0.23 vistas/h (0.53× la media), 9.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-Mejores piezas: «Así empieza: cuando el cuñado ayuda con » 2.65/h · «CUANDO ORGANIZAN UN BOTE PARA UN REGALO» 2.34/h
-Peores piezas: «La respuesta de Neo: «Hacer deberes ajen» 0.0/h · «La respuesta de Neo: «Quien busca señal » 0.0/h
+- ambito = dinero_de_casa: N=5, 0.07 vistas/h (0.22× la media), 3.6 % visto, 0.0 comentarios de media · N pequeño (<8)
+- nombre_completo_dicho = conchaqueton: N=3, 0.1 vistas/h (0.32× la media), 6.1 % visto, 0.0 comentarios de media · N pequeño (<8)
+- protagonista = felipe: N=3, 0.1 vistas/h (0.35× la media), 3.0 % visto, 0.0 comentarios de media · N pequeño (<8)
+Mejores piezas: «Así empieza: cuando el cuñado ayuda con » 1.38/h · «CUANDO ORGANIZAN UN BOTE PARA UN REGALO» 1.32/h
+Peores piezas: «El golpe: «¡Te voy a freír esas dichosas» 0.0/h · «La respuesta de Neo: «Hacer deberes ajen» 0.0/h
 
-## Por qué y recomendaciones para el Guionista (redactado por gemini-3.5-flash con los números reales)
+## Por qué y recomendaciones para el Guionista (redactado por gemini-flash-latest con los números reales)
 ### POR QUÉ
-* **Hipótesis para Instagram:** Los ganchos de tipo `pregunta_abierta` ($N=4$, VPH de 7.1 y 41.1% visto medio) y el uso de `sindy` como protagonista ($N=4$, VPH de 7.36 y 38.8% visto medio) enganchan mejor que la media de la red (VPH 3.66). Por contra, la `afirmacion_imposible` ($N=2$, VPH de 0.85, muestra **muy poco fiable**) frena la retención (12.2% visto medio).
-* **Hipótesis sobre la temática de barrio vs. dinero de casa:** El contenido ambientado en `barrio` destaca en Instagram con un VPH de 11.6 ($N=2$, muestra **muy poco fiable**), mientras que el ámbito `dinero_de_casa` no conecta, rindiendo flojo en Instagram (VPH de 1.16, $N=2$, muestra **muy poco fiable**) y en TikTok (VPH de 0.23, $N=2$, muestra **muy poco fiable**).
-* **Hipótesis para YouTube sobre contenidos promocionales:** Las piezas clasificadas como `promo_o_otro` hunden el rendimiento con un VPH de 0.1 ($N=17$), situándose lejísimos del VPH medio de la red (3.41), probablemente porque el espectador detecta la intención comercial y abandona el vídeo.
-* **Hipótesis sobre la localización del sketch:** El escenario `cocina2` potencia el rendimiento al ubicarse por encima de las medias en YouTube (VPH de 21.98, $N=3$) y en TikTok (VPH de 1.29 y 16.3% visto medio, $N=3$). En cambio, el `salon` resulta aburrido visualmente o lento, cayendo en YouTube (VPH de 0.65, $N=11$) y en TikTok (VPH de 0.27, $N=8$).
-* **Hipótesis para YouTube sobre personajes:** Nombrar explícitamente a `rosa` ($N=2$, VPH de 20.48, muestra **muy poco fiable**) o a `felipe` ($N=3$, VPH de 18.59) dispara las vistas por hora, lo que sugiere que la audiencia reconoce y busca estos nombres específicos en el título o diálogo.
-* **Hipótesis para TikTok sobre la construcción del personaje:** El ámbito `casa` funciona bien de forma general ($N=4$, VPH de 1.26 y 11.8% visto medio), pero dar el rol de protagonista principal a `felipe` reduce la efectividad ($N=3$, VPH de 0.13 y 3.0% visto medio), indicando que su personaje rinde mejor como secundario o mencionado.
+* **Tensión económica cotidiana en YouTube:** Planteamos la hipótesis de que los conflictos de pasta de barrio conectan de inmediato con la audiencia de YouTube por pura identificación; el ámbito «dinero_de_casa» alcanza un VPH de 24,69 frente a la media general de 4,31 (hipótesis con N=5).
+* **Ganchos de urgencia:** Existe la hipótesis de que atrapar al espectador con una cuenta atrás o peligro inminente maximiza la retención; el gancho «amenaza_con_plazo» logra 20,65 VPH en YouTube (hipótesis con N=3) y 3,76 VPH en Instagram frente a la media de 2,56 (hipótesis con N=2, dato muy poco fiable).
+* **Efectividad del personaje de Sindy:** Se maneja la hipótesis de que el carisma y tono de Sindy conectan mejor en Instagram que los de otros personajes; sus vídeos promedian 3,12 VPH y un 34,0% de porcentaje visto medio (hipótesis con N=6), mientras que los protagonizados por Rosa caen a 1,72 VPH (hipótesis con N=6).
+* **Costumbrismo doméstico frente a dinero en TikTok:** Proponemos la hipótesis de que en TikTok funciona mejor la situación doméstica reconocible que el enredo financiero; el ámbito «casa» logra un VPH de 0,86 y 11,8% visto (hipótesis con N=4), mientras que «dinero_de_casa» se desploma a 0,07 VPH (hipótesis con N=5).
+* **Pérdida de tracción por exceso de metraje:** La hipótesis es que estirar el sketch diluye el remate y castiga el algoritmo; la franja «>60s» se hunde a 1,05 VPH en Instagram (hipótesis con N=2, dato muy poco fiable) y a 0,18 VPH en TikTok (hipótesis con N=2, dato muy poco fiable).
+* **Rechazo a lo corporativo y promocional:** Se sostiene la hipótesis de que romper el pacto de ficción cómica aleja a la audiencia; el contenido clasificado como «promo_o_otro» cae a 0,27 VPH en YouTube (hipótesis con N=19) y a 0,78 VPH en Instagram (hipótesis con N=2, dato muy poco fiable).
 ---
 ### RECOMENDACIONES
-1. **Escribir más ganchos de `pregunta_abierta` y dar más peso a `sindy`:** Potenciar preguntas directas al espectador al inicio de los vídeos para replicar el 41.1% de pct_visto y 7.1 de VPH en Instagram ($N=4$), usando a Sindy como figura principal para superar el VPH medio de 3.66 de esta plataforma.
-2. **Eliminar los guiones de tipo `promo_o_otro` y desechar la `afirmacion_imposible`:** Reducir a cero las temáticas promocionales explícitas, ya que penalizan severamente en YouTube cayendo a un VPH de 0.1 ($N=17$). Asimismo, evitar ganchos basados en afirmaciones imposibles por su bajo VPH de 0.85 en Instagram ($N=2$, **muy poco fiable**).
-3. **Mover las escenas del `salon` a la `cocina2`:** Rediseñar las situaciones cotidianas para que transcurran en la cocina. La locación `cocina2` logra 21.98 de VPH en YouTube ($N=3$) y 1.29 de VPH en TikTok ($N=3$), superando ampliamente los pobres resultados del `salon` en YouTube (0.65 VPH, $N=11$) y TikTok (0.27 VPH, $N=8$).
-4. **Focalizar las tramas en los ámbitos `casa` y `barrio`, descartando `dinero_de_casa`:** Escribir situaciones centradas en la vida del hogar y la comunidad de vecinos. El ámbito `casa` consigue 19.38 de VPH en YouTube ($N=4$) y 1.26 en TikTok ($N=4$), mientras que las tramas sobre finanzas domésticas (`dinero_de_casa`) se quedan en 1.16 de VPH en Instagram ($N=2$, **muy poco fiable**) y 0.23 en TikTok ($N=2$, **muy poco fiable**).
-5. **Mencionar a `felipe` en los diálogos pero no darle el foco de protagonista en TikTok:** Utilizar la mención del nombre completo de Felipe en los diálogos para aprovechar su buen arrastre en YouTube (18.59 de VPH, $N=3$), pero evitar construir el sketch en TikTok teniéndole a él como protagonista único, donde cae a 0.13 de VPH ($N=3$).
+1. **Escribir más tramas de cuentas y pagos cotidianos pensadas para YouTube:** Explotar situaciones como el décimo compartido, botes comunes o dividir la cuenta a partes iguales, ya que el ámbito «dinero_de_casa» marca un sobresaliente 24,69 VPH en esa plataforma.
+2. **Abrir los guiones con fórmulas de «amenaza con plazo»:** Plantear la primera línea de diálogo con una consecuencia negativa inmediata y tiempo límite (tipo «como no pagues antes de las tres...»), recurso que promedia 20,65 VPH en YouTube y 3,76 VPH en Instagram.
+3. **Ajustar el ritmo para no superar los 60 segundos:** Concentrar la estructura de planteamiento, nudo y remate en la franja de «45-60s» (que registra 15,2 VPH en YouTube) y cortar escenas accesorias para evitar la franja «>60s», que penaliza con 1,05 VPH en Instagram y 0,18 VPH en TikTok.
+4. **Dar más peso de protagonista a Sindy y replantear a Felipe en TikTok:** Priorizar a Sindy como motor cómico de los enredos (3,12 VPH y 34,0% visto en Instagram) y reducir el protagonismo de Felipe en sketches pensados para TikTok, donde este personaje cae a un residual 0,1 VPH.
+5. **Diferenciar la temática de TikTok hacia enredos puramente domésticos:** Para los guiones orientados a TikTok, escribir más sobre dinámicas de cocina, nevera vacía o roces de convivencia («casa» logra 0,86 VPH y 11,8% visto) y descartar para esta red los conflictos de «dinero_de_casa» (0,07 VPH).
