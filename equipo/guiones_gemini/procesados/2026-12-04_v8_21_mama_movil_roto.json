@@ -1,0 +1,191 @@
+{
+  "slug": "mama_movil_roto",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "salon2",
+  "hora": 19,
+  "ambito": "casa",
+  "capitulo": 21,
+  "titulo_capitulo": "Mamá, soy yo",
+  "titulo_fijo": "CUANDO TE ESCRIBE UN HIJO QUE NO TIENES",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién es el hijo que le escribe a Felipe?",
+  "giro": "Creían que solo había picado Felipe y Rosa le sacó dinero al estafador.",
+  "moraleja": "Hijo que escribe con prisa, hijo de otro.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Felipe debe doce plazos del curso del señor que grita en vídeos",
+  "por_que_funcionara": "El mensaje del hijo con el móvil roto le ha llegado a todo el mundo; se manda a la madre de cada uno y el remate deja peor a Rosa que al estafador.",
+  "chiste_base": "El mensaje «mamá, se me ha roto el móvil, este es mi número nuevo», recibido por alguien que ni siquiera tiene hijos.",
+  "resumen": "Felipe paga novecientos euros a un hijo que no tiene porque le da los buenos días, y Neo descubre que a Rosa la bloqueó el propio estafador.",
+  "avance_siguiente": "Siguiente: maletas en la escalera a las tres de la mañana",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "aviso de un organismo público de ciberseguridad",
+    "resumen": "Mensajes que suplantan a alguien de confianza meten prisa para llevar a la víctima a pagar y a dar los datos de su tarjeta."
+  },
+  "pregunta_existencial": {
+    "id": "q025",
+    "tema": "tecnologia",
+    "texto": "Si bostezar es contagioso, ¿se puede contagiar por mensaje?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "hijo"
+  },
+  "gancho_favorito": "¿A quién de tu familia le reenviarías este vídeo antes de que pague?",
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe pagó novecientos euros a un falso hijo por mensaje; Rosa le sacó veinte al estafador."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Mi familia de verdad, no.",
+      "por_que_incomoda": "Hay gente tan sola que el único que le escribe cada día es quien le estafa."
+    },
+    {
+      "escena": 7,
+      "frase": "que no me quite al niño",
+      "por_que_incomoda": "Hay quien prefiere seguir pagando al estafador antes que quedarse sin nadie."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Novecientos euros a un hijo que no tienes!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Me escribió «mamá, se me ha roto el móvil». Eso no se inventa.",
+      "por_que_hace_gracia": "Felipe da por auténtico el mensaje más copiado del país.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Tú no eres madre de nadie, Felipe Lotas. Que sepamos.",
+      "por_que_hace_gracia": "Sindy le recuerda lo evidente y aun así deja la puerta abierta.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Pero me da los buenos días. Mi familia de verdad, no.",
+      "por_que_hace_gracia": "Felipe defiende al estafador porque es el único que le saluda.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Mamá, soy yo, tronco. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El vecino ve que el truco funciona y lo prueba en la cara.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Ese hijo también me escribió. Le saqué veinte euros: que ayude en casa.",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "Rosa no picó: le pidió dinero ella al estafador, y se lo sacó.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Que lo resuelva el Neo! Pero que no me quite al niño.",
+      "por_que_hace_gracia": "Felipe quiere su dinero de vuelta, pero sin perder al hijo falso.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el falso hijo escribió a tres vecinos. Felipe pagó novecientos euros. A Rosa la ha bloqueado él.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Bloqueada: Rosa",
+      "por_que_hace_gracia": "El estafador aguantó a Felipe y no pudo con Rosa: la bloqueó él a ella.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Hijo que escribe con prisa, hijo de otro.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Me escribió «mamá, se me ha roto el móvil». Eso no se inventa.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Pero me da los buenos días. Mi familia de verdad, no.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Mamá, soy yo, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Ese hijo también me escribió. Le saqué veinte euros: que ayude en casa.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: el falso hijo escribió a tres vecinos. Felipe pagó novecientos euros. A Rosa la ha bloqueado él.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:51:45.367499Z"
+  },
+  "_montado_como": "577_jambo_mama_movil_roto",
+  "_montado": "2026-12-05T13:08Z"
+}
