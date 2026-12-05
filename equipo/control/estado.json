@@ -1,68 +1,41 @@
 {
- "hora_utc": "2026-12-05 21:09 UTC",
+ "hora_utc": "2026-12-05 21:44 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-05T21:09:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R9",
+   "accion": "expirar cola/575_jambo_anuncio_piso_acogedor",
+   "piezas": [
+    "575_jambo_anuncio_piso_acogedor"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.2 h"
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec564_pregunta7_taladro_vecino_ruido_portal"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "580_jambo_rebajas_precio_de_antes"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-05T21:09:01Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec564_golpe3_taladro_vecino_ruido_portal",
-   "piezas": [
-    "rec564_golpe3_taladro_vecino_ruido_portal"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h"
-  },
-  {
-   "hora": "2026-12-05T21:09:01Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "7 guiones"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 5 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-05T13:48:22Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "577_jambo_mama_movil_roto"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-05T14:08:27Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "578_jambo_piso_turistico_tercero"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-05T15:09:01Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec557_gancho0_bote_cumpleanos_concha",
-   "piezas": [
-    "rec557_gancho0_bote_cumpleanos_concha"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h"
-  },
   {
    "hora": "2026-12-05T17:30:20Z",
    "regla": "R4",
@@ -128,26 +101,44 @@
     "7 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R9",
+   "accion": "expirar cola/575_jambo_anuncio_piso_acogedor",
+   "piezas": [
+    "575_jambo_anuncio_piso_acogedor"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.2 h"
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec564_pregunta7_taladro_vecino_ruido_portal"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "580_jambo_rebajas_precio_de_antes"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "575_jambo_anuncio_piso_acogedor",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -5.7,
-   "motivo": "V8 bloqueante (guion v7/v8 generado 2026-12-04T14:30Z, tras el corte de las 14:00Z): el gancho del segundo cero sigue si",
-   "regla": "R4"
-  },
-  {
    "pieza": "rec564_pregunta7_taladro_vecino_ruido_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.1,
+   "horas_para_salir": -4.7,
    "motivo": "El recorte abre con el texto-gancho de la pregunta de Sindy desde el fotograma 0, pero el audio tarda ~10 s en llegar a ",
    "regla": "R4"
   },
@@ -156,7 +147,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 14.5,
+   "horas_para_salir": 13.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -165,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 45.5,
+   "horas_para_salir": 44.9,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -174,18 +165,18 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 62.5,
+   "horas_para_salir": 61.9,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 4,
   "por_tipo": {
-   "rechazada": 4,
+   "rechazada": 3,
    "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -196,17 +187,9 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 7,
-  "montadas": [
-   "580_jambo_rebajas_precio_de_antes"
-  ]
+  "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-11-29T18:34:32Z",
-   "pieza": "537_jambo_suscripciones_fantasma",
-   "motivo": "rechazada por Calidad (nota 84) y su hora pasó hace 11.1 h",
-   "borrada": true
-  },
   {
    "hora": "2026-11-29T18:54:06Z",
    "pieza": "708_patinete_al_dia_promo",
@@ -319,6 +302,12 @@
    "hora": "2026-12-05T21:09:01Z",
    "pieza": "rec564_golpe3_taladro_vecino_ruido_portal",
    "motivo": "rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-05T21:44:37Z",
+   "pieza": "575_jambo_anuncio_piso_acogedor",
+   "motivo": "rechazada por Calidad (nota 88) y su hora pasó hace 6.2 h",
    "borrada": true
   }
  ],
@@ -490,8 +479,8 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
-  "R4:ciclo.yml": "2026-12-05T17:30:20Z",
-  "R7:render_episodios.yml": "2026-12-05T19:00:29Z",
+  "R4:ciclo.yml": "2026-12-05T21:44:37Z",
+  "R7:render_episodios.yml": "2026-12-05T21:44:37Z",
   "R8:guionista_gemini.yml": "2026-12-05T21:09:01Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-05T11:50:56Z",
