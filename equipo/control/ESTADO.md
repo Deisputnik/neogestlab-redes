@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-05 22:49 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-05 22:50 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | -5.7 | R4 |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | -5.8 | R4 |
 | 572_jambo_cena_dos_bandos | rechazada | Creador | 43.8 | ninguna |
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 60.8 | ninguna |
 
