@@ -2,12 +2,10 @@
   "slug": "piso_turistico_tercero",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v8",
-  "generado": "2026-12-04T14:45:00Z",
   "set": "salon3d",
   "hora": 3,
   "ambito": "barrio",
-  "capitulo": 22,
+  "capitulo": 23,
   "titulo_capitulo": "Encanto local",
   "titulo_fijo": "CUANDO EN TU BLOQUE PONEN UN PISO TURÍSTICO",
   "gancho_tipo": "pregunta_abierta",
@@ -67,7 +65,8 @@
         "felipe"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¡Maletas a las tres! ¿Quién alquila el tercero?"
     },
     {
       "e": "gag",
@@ -75,7 +74,11 @@
       "emo": "chulea",
       "t": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
       "por_que_hace_gracia": "Felipe presume con el lenguaje del anuncio que le está echando.",
-      "risa": false
+      "risa": false,
+      "v": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -83,7 +86,11 @@
       "emo": "ironia",
       "t": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
       "por_que_hace_gracia": "El turista paga por lo auténtico y lo primero que sobra es el vecino.",
-      "risa": true
+      "risa": true,
+      "v": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -95,7 +102,8 @@
         "sindy"
       ],
       "por_que_hace_gracia": "Rosa no protesta por las maletas: monta un negocio con ellas.",
-      "risa": false
+      "risa": false,
+      "v": "Yo no me quejo: yo facturo. Café en el portal, cinco euros."
     },
     {
       "e": "gag",
@@ -109,7 +117,8 @@
       ],
       "plano": "primerplano",
       "por_que_hace_gracia": "El gorrón del barrio se hace botones del piso turístico.",
-      "risa": false
+      "risa": false,
+      "v": "Les subo las maletas, quillo. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -118,7 +127,11 @@
       "t": "¡Hostia! Las reseñas del tercero: «Todo perfecto, salvo los vecinos. Gritan».",
       "giro": true,
       "por_que_hace_gracia": "Los que no dejaban dormir se quejan del ruido de la familia.",
-      "risa": true
+      "risa": true,
+      "v": "¡Hostia! Las reseñas del tercero: «Todo perfecto, salvo los vecinos. Gritan».",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -131,7 +144,8 @@
         "sindy"
       ],
       "por_que_hace_gracia": "A Felipe le puntúan en su casa igual que a un camarero.",
-      "risa": false
+      "risa": false,
+      "v": "¿Una estrella? ¡En mi propia escalera y soy mal servicio!"
     },
     {
       "e": "gag",
@@ -139,7 +153,11 @@
       "emo": "grita",
       "t": "Nos echan y encima nos puntúan. ¡Que lo resuelva el Neo!",
       "por_que_hace_gracia": "Sindy dice en seco lo que pasa: los vecinos sobran y además reciben nota.",
-      "risa": false
+      "risa": false,
+      "v": "Nos echan y encima nos puntúan. ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -153,7 +171,8 @@
       "plano": "primerplano",
       "sello": "Anuncio: este piso",
       "por_que_hace_gracia": "El que decía que daba nivel aparece de decoración en el anuncio que le echa.",
-      "risa": true
+      "risa": true,
+      "v": "Dato: el tercero renta más por noches. El casero ya anuncia este piso. Felipe sale en las fotos."
     },
     {
       "e": "cierre",
@@ -162,6 +181,32 @@
       "t": "Cuando el barrio se pone de moda, sobras tú.",
       "p": [
         "neo"
+      ],
+      "plano": "medio",
+      "v": "Cuando el barrio se pone de moda, sobras tú.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
+      "t": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
       ],
       "plano": "medio"
     }
@@ -197,5 +242,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-05T11:51:56.493302Z"
-  }
+  },
+  "_fuente": "sesion_claude_v8",
+  "_generado": "2026-12-04T14:45:00Z"
 }

@@ -1,0 +1,203 @@
+{
+  "slug": "piso_turistico_tercero",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "salon3d",
+  "hora": 3,
+  "ambito": "barrio",
+  "capitulo": 22,
+  "titulo_capitulo": "Encanto local",
+  "titulo_fijo": "CUANDO EN TU BLOQUE PONEN UN PISO TURÍSTICO",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién gana con las maletas del tercero?",
+  "giro": "Creían que molestaban los turistas y en las reseñas los que molestan son ellos.",
+  "moraleja": "Cuando el barrio se pone de moda, sobras tú.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Rosa alquila la terraza como «estudio exterior» por quinientos euros",
+  "por_que_funcionara": "Las maletas de madrugada y las cerraduras con código las sufre cualquier bloque; el golpe va contra el negocio y el remate convierte a Felipe en decoración.",
+  "chiste_base": "El piso turístico del bloque: maletas a las tres de la mañana y vecinos de toda la vida convertidos en «encanto local».",
+  "resumen": "Las maletas del piso turístico no dejan dormir, Felipe dice que da nivel al bloque y Neo descubre que el casero ya anuncia también su piso.",
+  "avance_siguiente": "Siguiente: Felipe lleva meses sin conseguir una cita",
+  "caso_real": {
+    "caso_id": "cr20",
+    "tipo_fuente": "consejos de una asociación de consumidores",
+    "resumen": "Ante los ruidos de un vecino se aconseja hablar primero, pedir un requerimiento al presidente y, si siguen, denunciar para que midan."
+  },
+  "pregunta_existencial": {
+    "id": "q016",
+    "tema": "hogar",
+    "texto": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "tercero"
+  },
+  "gancho_favorito": "¿Eres de Felipe, que lo ve como «nivel», o de Sindy, que lleva tres noches sin dormir?",
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "El casero anuncia el piso de Rosa como turístico y Felipe sale en las fotos de «encanto local»."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Por eso sobramos los auténticos.",
+      "por_que_incomoda": "El barrio se vende como auténtico mientras expulsa a quien lo hizo así."
+    },
+    {
+      "escena": 8,
+      "frase": "Nos echan y encima nos puntúan.",
+      "por_que_incomoda": "A los vecinos de siempre los echan de su barrio y además los tratan como un servicio."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Maletas a las tres! ¿Quién alquila el tercero?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
+      "por_que_hace_gracia": "Felipe presume con el lenguaje del anuncio que le está echando.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
+      "por_que_hace_gracia": "El turista paga por lo auténtico y lo primero que sobra es el vecino.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "Rosa no protesta por las maletas: monta un negocio con ellas.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Les subo las maletas, quillo. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "El gorrón del barrio se hace botones del piso turístico.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Hostia! Las reseñas del tercero: «Todo perfecto, salvo los vecinos. Gritan».",
+      "giro": true,
+      "por_que_hace_gracia": "Los que no dejaban dormir se quejan del ruido de la familia.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¿Una estrella? ¡En mi propia escalera y soy mal servicio!",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "A Felipe le puntúan en su casa igual que a un camarero.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Nos echan y encima nos puntúan. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy dice en seco lo que pasa: los vecinos sobran y además reciben nota.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el tercero renta más por noches. El casero ya anuncia este piso. Felipe sale en las fotos.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Anuncio: este piso",
+      "por_que_hace_gracia": "El que decía que daba nivel aparece de decoración en el anuncio que le echa.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Cuando el barrio se pone de moda, sobras tú.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Les subo las maletas, quillo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Hostia! Las reseñas del tercero: «Todo perfecto, salvo los vecinos. Gritan».",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: el tercero renta más por noches. El casero ya anuncia este piso. Felipe sale en las fotos.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:51:56.493302Z"
+  },
+  "_montado_como": "578_jambo_piso_turistico_tercero",
+  "_montado": "2026-12-05T14:08Z"
+}

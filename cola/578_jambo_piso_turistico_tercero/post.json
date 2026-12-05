@@ -1,0 +1,51 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando en tu bloque ponen un piso turístico\nMándaselo al vecino que ya sabes.\n¿Quién gana con las maletas del tercero? Contesta con una palabra.\nSiguiente: Felipe lleva meses sin conseguir una cita. Sigue @neogestlab para no perdértelo.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-08T16:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr20 (equipo/casos_reales.md): consejos de una asociación de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr20 (equipo/casos_reales.md), anonimizado: Ante los ruidos de un vecino se aconseja hablar primero, pedir un requerimiento al presidente y, si siguen, denunciar para que midan. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: Felipe lleva meses sin conseguir una cita",
+  "youtube": {
+    "titulo": "Cuando en tu bloque ponen un piso turístico 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Las maletas del piso turístico no dejan dormir, Felipe dice que da nivel al bloque y Neo descubre que el casero ya anuncia también su piso. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando en tu bloque ponen un piso turístico\nCompártelo con el vecino que ya sabes 😂\n¿Quién gana con las maletas del tercero? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 23,
+  "titulo_capitulo": "Encanto local",
+  "gancho_favorito": "¿Eres de Felipe, que lo ve como «nivel», o de Sindy, que lleva tres noches sin dormir?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "capítulo 22 ya usado: renumerado como 23"
+  ]
+}
