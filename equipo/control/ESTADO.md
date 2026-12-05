@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-05 07:08 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-05 08:08 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 1.4 | R4 |
-| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 6.4 | ninguna |
-| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 7.4 | ninguna |
-| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 9.9 | ninguna |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 59.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 76.5 | ninguna |
+| rec557_gancho0_bote_cumpleanos_concha | rechazada | Creador | 0.4 | R4 |
+| 561_jambo_ropa_tenida_lavadora | rechazada | Creador | 5.4 | ninguna |
+| rec564_golpe3_taladro_vecino_ruido_portal | rechazada | Creador | 6.4 | ninguna |
+| rec564_pregunta7_taladro_vecino_ruido_portal | rechazada | Creador | 8.9 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 58.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 75.5 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -42,10 +42,10 @@
 - 2026-12-04T16:17:27Z · 570_jambo_whatsapp_comunidad_trastos · 2026-12-04T21:30:00+01:00 -> 2026-12-07T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-05 08:00 UTC): 28 peticiones libres = 0 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 0, clave 2: 10 (no sirve 3 voces), clave 3: 18 (no sirve 3 voces)
+- Hoy (hasta el reinicio de cuota, 2026-12-06 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 11763 de 39756 créditos (partida+repo; el real lo da la API) · 8.7 días al ciclo siguiente · caben ≈ 16 capítulos enteros (≈ 1.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 11763 de 39756 créditos (partida+repo; el real lo da la API) · 8.66 días al ciclo siguiente · caben ≈ 16 capítulos enteros (≈ 1.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
