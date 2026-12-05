@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 23 \"Encanto local\": técnica correcta (1080x1920, 63.8s, -14.29 LUFS, pico -1.85 dB, sin silencios), apertura en frío desde el fotograma 0 con título grande, marca y tarjeta de cierre correctas (logo 2026, sin casa al cierre). Cumple V1-V7 (caso real cr20 anonimizado, pregunta existencial completa con respuesta fija, risas marcadas 3/6/9, coletilla del Pintas, sátira social de actualidad sobre pisos turísticos sin tocar política de partidos). Cumple V8: gancho en el segundo cero con pregunta abierta (\"¿Quién alquila el tercero?\") y al menos tres risas con mecanismo claro (desvergüenza de Felipe con \"encanto local\", verdad incómoda de Sindy sobre lo \"auténtico\", Rosa sacando tajada facturando el café). El remate de Neo da un giro real (el casero también anuncia el piso de Rosa) y la enseñanza es un refrán con mala leche de 8 palabras, no folleto. Post con estructura correcta y cierre de prueba gratuita.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Maletas a las tres! ¿Quién alquila el tercero?') arranca en mitad del lío con una pregunta concreta sobre quién es el culpable, que solo se resuelve en el remate de Neo al descubrir que el casero también anuncia el piso de Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe presume usando el lenguaje publicitario que en realidad lo está expulsando del barrio."
+    },
+    {
+      "frase": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
+      "mecanismo": "Verdad que nadie quería oír: la paradoja de que lo 'auténtico' que se vende es justo lo primero que se elimina."
+    },
+    {
+      "frase": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
+      "mecanismo": "El que saca tajada del desastre: Rosa monetiza el problema en vez de sufrirlo."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-05T15:14:29Z",
+  "revisor": "Calidad (API)"
+}
