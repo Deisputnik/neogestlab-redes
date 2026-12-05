@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio v7/v8 técnicamente correcto: 1080x1920, 65.2s (dentro de 45-70s), −14.54 LUFS, pico −1.75 dBFS, sin silencios largos. Apertura en frío correcta (título fijo desde fotograma 0, sin casa al abrir). Cierre con remate de Neo + tarjeta de marca 2026 válida (coincide con la referencia oficial), sin plano de casa al cierre. Caso real cr24 citado y anonimizado, sin marcas ni cifras inventadas fuera de ficción. Coletilla del Pintas/Jambo bien colocada tras el golpe que la motiva. Hay al menos dos golpes con mecanismo cómico reconocible: Felipe defendiendo con lógica absurda que gastar más es ahorrar más («Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando»), y el golpe del Jambo que revela el timo del precio inflado con el dato concreto de los veinte euros. El remate de Neo deja a Felipe en evidencia con cifra exacta (ahorro: -130€). Gancho se acepta por los pelos: acusación con cifra en el segundo cero, aunque more declarativa que interrogativa.",
+  "risas_detectadas": [
+    {
+      "frase": "Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando.",
+      "mecanismo": "lógica absurda defendida en serio (Felipe lleva el argumento de la rebaja hasta arruinarse \"ahorrando\")"
+    },
+    {
+      "frase": "Abrigos a veinte, tronco. Dame algo, por mis hijos.",
+      "mecanismo": "el que saca tajada del desastre + literalidad de cifra exacta (revela que el mismo abrigo se vende a un tercio del precio, rompiendo el mito del \"precio de antes\")"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Ese abrigo costaba sesenta el martes!», es una acusación concreta con cifra y plazo (ayer/hoy) que plantea la pregunta de fondo del episodio (¿cuál es el precio real?), resuelta solo en el remate de Neo con el dato de los 130€ de sobrecoste. Es más declarativa que interrogativa, por lo que el gancho es aceptable pero no ejemplar."
+  },
+  "motivos": [],
+  "fecha": "2026-12-05T21:50:34Z",
+  "revisor": "Calidad (API)"
+}
