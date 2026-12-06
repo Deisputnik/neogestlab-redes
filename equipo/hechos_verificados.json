@@ -189,10 +189,88 @@
       "prohibido_afirmar": ["Verifactu o factura electrónica obligatoria: son facturas simples", "que los avisos por WhatsApp se envían solos", "que está probada por talleres reales o que tiene clientes: es una beta", "cualquier precio: no hay precio fijado"],
       "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso",
       "_verificado": "ficha Producto del Centro y código de la app (src/lib/taller.js, WhatsAppBoton.jsx) por MCP, 4/12/2026; recorrido completo sin probar de extremo a extremo"
+    },
+    "gestoria7d": {
+      "nombre": "Gestoría7D",
+      "url": "https://gestoria7-d-1e795a2d.base44.app",
+      "estado": "activo",
+      "publico": "Particulares, autónomos, sociedades/pymes y gestorías",
+      "hechos_verificados": [
+        "Tu gestoría en una app: calcula y prepara, presenta el usuario",
+        "Operativa con pagos (Stripe); la versión Android no permite contratar dentro de Google Play",
+        "Libros de ingresos y gastos con lectura de facturas y tickets por IA que el usuario confirma",
+        "Modelos 303, 130, 111, 115 y resumen 390; informativos 347, 180 y 190",
+        "Calendario fiscal con avisos y simulador de Renta",
+        "Alquileres con contrato borrador, vencimientos, trámites y escritos",
+        "Sociedades (modelo 202, estimación del 200) y laboral (nóminas, hasta 5 trabajadores)",
+        "Gestor documental, banco (extractos) y tareas",
+        "Modo multicliente para gestorías (hasta 50 clientes) y portal de clientes",
+        "Importa facturas de Factura7D",
+        "Planes sin IVA: Gratis (modo prueba con topes: 20 líneas de libro, 1 trabajador, 1 inmueble, 3 vencimientos, 2 escritos, 5 documentos, 25 movimientos y 1 lectura IA al mes); Particular 3,90 €/mes (3,25 € al año); Autónomo 9,90 € (8,25 €) con 60 lecturas IA; Sociedad/Pyme 24,90 € (20,75 €) con 150; Gestoría desde 49 € (40,75 €) con 500, activación manual"
+      ],
+      "prohibido_afirmar": ["que presenta impuestos ante Hacienda o sustituye a un gestor: calcula y prepara, presenta el usuario", "que los cálculos de Renta o de sociedades son vinculantes: son orientativos", "una prueba gratuita de X días: el gancho es el plan Gratis"],
+      "cta": "prueba el plan Gratis sin tarjeta, sin datos bancarios y sin compromiso",
+      "_verificado": "código de la app por MCP, 6/12/2026"
+    },
+    "appcc-facil": {
+      "nombre": "APPCC Fácil",
+      "url": "https://appcc-facil-9436934f.base44.app",
+      "estado": "activo",
+      "publico": "Hostelería y alimentación (cualquier negocio que deba llevar registros de autocontrol APPCC)",
+      "hechos_verificados": [
+        "Registros de autocontrol APPCC para hostelería y alimentación",
+        "Temperaturas de cámaras con acción correctora en pantalla cuando el valor sale de rango",
+        "Checklist de limpieza diaria y semanal",
+        "Control de aceite de fritura",
+        "Proveedores con registro sanitario y recepción de mercancía",
+        "Informe para Sanidad por fechas, para imprimir o guardar en PDF",
+        "Plantilla de hostelería y enlace a Gestión Integral 7D",
+        "Disponible en Android (TWA)",
+        "Planes: Gratis (2 puntos de control, 2 proveedores, informe solo del día); Local 12,90 €/mes (9,90 € al año) con prueba de 7 días"
+      ],
+      "prohibido_afirmar": ["que garantiza pasar una inspección", "alertas automáticas: solo hay acción correctora en pantalla", "que es para un solo sector"],
+      "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso",
+      "_verificado": "código de la app por MCP, 6/12/2026; comprobar que la URL responde antes de enlazarla"
+    },
+    "bandeja-autonoma": {
+      "nombre": "Bandeja Autónoma",
+      "url": "",
+      "estado": "completa",
+      "publico": "Negocios que reciben facturas, leads y consultas por correo o formulario",
+      "hechos_verificados": [
+        "Clasifica y procesa correos y formularios (facturas, leads, soporte) desde Gmail, un formulario público embebible o un webhook (Zapier, Make, n8n)",
+        "Extrae importe, fecha, nombre y correo",
+        "Ejecuta la acción: registrar, responder con plantilla desde el Gmail del cliente o avisar",
+        "Pide aprobación humana cuando la confianza es baja",
+        "Reglas con umbral y límite diario, actividad y plantillas",
+        "Planes sin IVA: Demo gratis (15 mensajes al mes, sin Gmail ni envíos); Esencial 24 €/mes (240 € al año) con 300 mensajes; Profesional 49 € (490 €) con 1.500 mensajes y IA en dudosos 300 al mes; Negocio 99 € (990 €) con 5.000 mensajes y IA 1.500",
+        "Precios aprobados por el dueño el 6/12/2026"
+      ],
+      "prohibido_afirmar": ["que cobra o suscribe online: aún no hay pasarela de pago", "que lee WhatsApp", "que la IA actúa sin aprobación en casos dudosos", "que envía desde servidores propios: envía desde el Gmail del cliente", "cifras de ahorro inventadas"],
+      "cta": "prueba la demo gratuita sin tarjeta, sin datos bancarios y sin compromiso",
+      "_verificado": "código de la app por MCP, 6/12/2026"
+    },
+    "neogest-secretario": {
+      "nombre": "Neogest Secretario",
+      "url": "",
+      "estado": "en lanzamiento",
+      "publico": "Dueños de negocio que quieren un asistente de voz y texto para gestionar su día",
+      "hechos_verificados": [
+        "Panel de control del asistente de voz y texto del dueño del negocio; no atiende al público (eso es Recepcionista 24h)",
+        "Chat y voz, aprobaciones de acciones, bandeja con triaje, contactos y leads, agenda, aprendizaje, actividad y configuración de conectores",
+        "Login con MFA",
+        "Nada sale sin confirmar: niveles de permiso 0 a 3",
+        "En lanzamiento con demostración guiada de 30 minutos (sin prueba gratuita)",
+        "Planes sin IVA: Esencial 79 €/mes (69 € al año) + alta 290 €, 1 usuario; Pro 129 € (109 €) + alta 490 €, 3 usuarios; Negocio desde 199 € (169 €) + alta desde 1.190 €, hasta 10 usuarios; A medida con presupuesto",
+        "Precios aprobados por el dueño el 6/12/2026"
+      ],
+      "prohibido_afirmar": ["que envía mensajes solo", "que WhatsApp o Gmail funcionan sin conectarlos", "que funciona sin su motor", "una prueba gratuita", "que está verificado con clientes reales: solo hay pruebas propias", "cifras de ahorro"],
+      "cta": "Solicita información gratuita",
+      "_verificado": "código de la app por MCP, 6/12/2026"
     }
   },
   "sin_ficha_o_pendiente_de_verificar": [
-    "Recepcionista 24h", "Gestoría7D", "APPCC Fácil", "Factura7D Verifactu", "Neogest Studio",
+    "Recepcionista 24h", "Factura7D Verifactu", "Neogest Studio",
     "Centro de Contenido Apps (es el hub del perfil, no se promociona como producto aparte)"
   ],
   "regla_comunidad": "Si preguntan por una app que no está en 'apps' arriba, responder solo con la frase genérica de la prueba gratuita y el enlace del Centro, sin inventar ninguna función."
