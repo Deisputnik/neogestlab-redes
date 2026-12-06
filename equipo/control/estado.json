@@ -1,13 +1,12 @@
 {
- "hora_utc": "2026-12-06 09:08 UTC",
+ "hora_utc": "2026-12-06 10:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: ya hay 4 recortes en cola (objetivo 4)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1031 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1091 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -105,20 +104,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "581_jambo_bulo_reenviado_familia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 2.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 33.5,
+   "horas_para_salir": 32.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -127,24 +117,23 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 50.5,
+   "horas_para_salir": 49.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
-   "rechazada": 2,
-   "sin_render": 1
+   "rechazada": 2
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 10,
