@@ -1,41 +1,29 @@
 {
- "hora_utc": "2026-12-06 20:09 UTC",
+ "hora_utc": "2026-12-06 21:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-06T20:09:04Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-06T21:09:15Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
    "piezas": [
-    "5 guiones"
+    "589_jambo_factura_gas_caldera"
    ],
-   "resultado": "lanzado"
-  }
- ],
- "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R11: ya hay 3 recortes en cola (objetivo 4)"
- ],
- "historial": [
+   "resultado": "montado"
+  },
   {
-   "hora": "2026-12-06T15:09:00Z",
+   "hora": "2026-12-06T21:09:15Z",
    "regla": "R11",
    "accion": "lanzar render_recortes.yml",
    "piezas": [
     "recortes: 2 recortes en cola de un objetivo de 4"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-06T16:08:52Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "585_jambo_fin_de_mes_dia_doce"
-   ],
-   "resultado": "montado"
-  },
+  }
+ ],
+ "notas": [],
+ "historial": [
   {
    "hora": "2026-12-06T16:08:52Z",
    "regla": "R6",
@@ -108,6 +96,24 @@
     "5 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-06T21:09:15Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "589_jambo_factura_gas_caldera"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-06T21:09:15Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 2 recortes en cola de un objetivo de 4"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,7 +124,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 22.5,
+   "horas_para_salir": 21.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -127,7 +133,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.5,
+   "horas_para_salir": 38.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -136,7 +142,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 48.3,
+   "horas_para_salir": 47.3,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -145,7 +151,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 67.3,
+   "horas_para_salir": 66.3,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -153,18 +159,28 @@
    "pieza": "585_jambo_fin_de_mes_dia_doce",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 0,
-   "horas_para_salir": 72.3,
+   "urgencia": 1,
+   "horas_para_salir": 71.3,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "589_jambo_factura_gas_caldera",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 93.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 6,
   "por_tipo": {
-   "rechazada": 5
+   "rechazada": 5,
+   "sin_render": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -174,8 +190,10 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 5,
-  "montadas": []
+  "guiones_pendientes": 6,
+  "montadas": [
+   "589_jambo_factura_gas_caldera"
+  ]
  },
  "expiradas": [
   {
@@ -472,6 +490,6 @@
   "R8:guionista_gemini.yml": "2026-12-06T20:09:04Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-06T12:08:51Z",
-  "R11:render_recortes.yml": "2026-12-06T15:09:00Z"
+  "R11:render_recortes.yml": "2026-12-06T21:09:15Z"
  }
 }
