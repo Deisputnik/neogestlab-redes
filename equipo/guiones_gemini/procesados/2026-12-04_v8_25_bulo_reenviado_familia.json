@@ -1,0 +1,207 @@
+{
+  "slug": "bulo_reenviado_familia",
+  "bucle_visual": "",
+  "marca": false,
+  "fuente": "sesion_claude_v8",
+  "generado": "2026-12-04T14:45:00Z",
+  "set": "salon2",
+  "hora": 22,
+  "ambito": "familia",
+  "capitulo": 25,
+  "titulo_capitulo": "Reenviado muchas veces",
+  "titulo_fijo": "CUANDO EL GRUPO DE LA FAMILIA REENVÍA UN BULO",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿De dónde sale la multa por tender la ropa?",
+  "giro": "Creían que el bulo venía de fuera y lo escribió Felipe hace un año.",
+  "moraleja": "Mentira reenviada cien veces sigue siendo de tu cuñado.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Felipe asustó a la casa con una multa falsa para vender balizas",
+  "por_que_funcionara": "El «reenviado muchas veces» del grupo de la familia lo recibe todo el mundo; nadie queda de bueno y el remate vale para cualquier cuñado.",
+  "chiste_base": "El bulo del grupo de la familia que todos obedecen porque arriba pone «reenviado muchas veces».",
+  "resumen": "El grupo de la familia anuncia una multa por tender, Rosa manda secar la ropa puesta y Neo descubre que el bulo lo inventó Felipe.",
+  "avance_siguiente": "Siguiente: Felipe teme que Neo le quite el trabajo",
+  "caso_real": {
+    "caso_id": "cr07",
+    "tipo_fuente": "nota de prensa de un organismo oficial de tráfico",
+    "resumen": "Un organismo oficial tuvo que desmentir los bulos de multas enormes que circulaban por mensajes sobre una norma nueva."
+  },
+  "pregunta_existencial": {
+    "id": "q072",
+    "tema": "tecnologia",
+    "texto": "Si un mensaje pone «reenviado muchas veces», ¿quién fue el primero, que no tenía a quién creer?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "siembra": {
+    "palabra": "ropa"
+  },
+  "gancho_favorito": "¿Quién es en tu grupo de la familia el que lo reenvía todo sin leerlo?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe inventó de broma el bulo de la multa por tender y un año después se lo creyó."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "ya han picado muchos tontos",
+      "por_que_incomoda": "Que una mentira la repita mucha gente solo demuestra cuánta gente se la ha tragado."
+    },
+    {
+      "escena": 8,
+      "frase": "si vuelve reenviado, será verdad",
+      "por_que_incomoda": "Una mentira repetida acaba convenciendo hasta a quien se la inventó."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Seiscientos euros de multa por tender la ropa!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¿Eso quién lo dice, Felipe Lotas?",
+      "por_que_hace_gracia": "Sindy hace la única pregunta que nadie hace en el grupo de la familia.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
+      "por_que_hace_gracia": "Felipe toma el aviso de mensaje reenviado por un sello oficial.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
+      "por_que_hace_gracia": "Sindy traduce la etiqueta: no mide la verdad, mide cuántos se lo creyeron.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Por si acaso, la ropa se seca puesta. Y ahorro pinzas.",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Rosa obedece el bulo y de paso lo convierte en un recorte.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Vendo permisos de tender, quillo. Dame algo, por mis hijos.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Donde hay un bulo con multa, el vecino ya vende el remedio.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño! El bulo de la ropa lo escribiste tú hace un año, de broma.",
+      "giro": true,
+      "por_que_hace_gracia": "El mensaje que asusta a Felipe salió de su propio teléfono.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Pues si vuelve reenviado, será verdad. ¡Que lo resuelva el Neo!",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "Felipe se cree su propia mentira porque le llega avalada por otros.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: la multa no existe. El bulo lo inventó Felipe. Hoy lo ha reenviado: se fía de la fuente.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Fuente: Felipe",
+      "por_que_hace_gracia": "Felipe reenvía el bulo porque confía en quien lo escribió, que es él mismo.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Mentira reenviada cien veces sigue siendo de tu cuñado.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Por si acaso, la ropa se seca puesta. Y ahorro pinzas.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Vendo permisos de tender, quillo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Pues si vuelve reenviado, será verdad. ¡Que lo resuelva el Neo!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: la multa no existe. El bulo lo inventó Felipe. Hoy lo ha reenviado: se fía de la fuente.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:52:50.174229Z"
+  },
+  "_montado_como": "581_jambo_bulo_reenviado_familia",
+  "_montado": "2026-12-06T08:08Z"
+}

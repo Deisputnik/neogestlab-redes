@@ -2,12 +2,10 @@
   "slug": "bulo_reenviado_familia",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v8",
-  "generado": "2026-12-04T14:45:00Z",
   "set": "salon2",
   "hora": 22,
   "ambito": "familia",
-  "capitulo": 25,
+  "capitulo": 26,
   "titulo_capitulo": "Reenviado muchas veces",
   "titulo_fijo": "CUANDO EL GRUPO DE LA FAMILIA REENVÍA UN BULO",
   "gancho_tipo": "afirmacion_imposible",
@@ -67,7 +65,8 @@
         "sindy"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¡Seiscientos euros de multa por tender la ropa!"
     },
     {
       "e": "gag",
@@ -75,7 +74,11 @@
       "emo": "pregunta",
       "t": "¿Eso quién lo dice, Felipe Lotas?",
       "por_que_hace_gracia": "Sindy hace la única pregunta que nadie hace en el grupo de la familia.",
-      "risa": false
+      "risa": false,
+      "v": "¿Eso quién lo dice, Felipe Lotas?",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -83,7 +86,11 @@
       "emo": "chulea",
       "t": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
       "por_que_hace_gracia": "Felipe toma el aviso de mensaje reenviado por un sello oficial.",
-      "risa": false
+      "risa": false,
+      "v": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -91,7 +98,11 @@
       "emo": "ironia",
       "t": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
       "por_que_hace_gracia": "Sindy traduce la etiqueta: no mide la verdad, mide cuántos se lo creyeron.",
-      "risa": true
+      "risa": true,
+      "v": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -103,7 +114,8 @@
         "felipe"
       ],
       "por_que_hace_gracia": "Rosa obedece el bulo y de paso lo convierte en un recorte.",
-      "risa": false
+      "risa": false,
+      "v": "Por si acaso, la ropa se seca puesta. Y ahorro pinzas."
     },
     {
       "e": "gag",
@@ -117,7 +129,8 @@
       ],
       "plano": "primerplano",
       "por_que_hace_gracia": "Donde hay un bulo con multa, el vecino ya vende el remedio.",
-      "risa": false
+      "risa": false,
+      "v": "Vendo permisos de tender, quillo. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -126,7 +139,11 @@
       "t": "¡Coño! El bulo de la ropa lo escribiste tú hace un año, de broma.",
       "giro": true,
       "por_que_hace_gracia": "El mensaje que asusta a Felipe salió de su propio teléfono.",
-      "risa": true
+      "risa": true,
+      "v": "¡Coño! El bulo de la ropa lo escribiste tú hace un año, de broma.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -139,7 +156,8 @@
         "sindy"
       ],
       "por_que_hace_gracia": "Felipe se cree su propia mentira porque le llega avalada por otros.",
-      "risa": false
+      "risa": false,
+      "v": "Pues si vuelve reenviado, será verdad. ¡Que lo resuelva el Neo!"
     },
     {
       "e": "remate",
@@ -153,7 +171,8 @@
       "plano": "primerplano",
       "sello": "Fuente: Felipe",
       "por_que_hace_gracia": "Felipe reenvía el bulo porque confía en quien lo escribió, que es él mismo.",
-      "risa": true
+      "risa": true,
+      "v": "Dato: la multa no existe. El bulo lo inventó Felipe. Hoy lo ha reenviado: se fía de la fuente."
     },
     {
       "e": "cierre",
@@ -162,6 +181,32 @@
       "t": "Mentira reenviada cien veces sigue siendo de tu cuñado.",
       "p": [
         "neo"
+      ],
+      "plano": "medio",
+      "v": "Mentira reenviada cien veces sigue siendo de tu cuñado.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si un mensaje pone «reenviado muchas veces», ¿quién fue el primero, que no tenía a quién creer?",
+      "t": "Si un mensaje pone «reenviado muchas veces», ¿quién fue el primero, que no tenía a quién creer?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
       ],
       "plano": "medio"
     }
@@ -201,5 +246,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-05T11:52:50.174229Z"
-  }
+  },
+  "_fuente": "sesion_claude_v8",
+  "_generado": "2026-12-04T14:45:00Z"
 }

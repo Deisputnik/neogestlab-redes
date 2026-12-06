@@ -1,0 +1,51 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando el grupo de la familia reenvía un bulo\nMándaselo a tu familia, la del grupo de WhatsApp.\n¿De dónde sale la multa por tender la ropa? Contesta con una palabra.\nSiguiente: Felipe teme que Neo le quite el trabajo. Sigue @neogestlab para no perdértelo.\n#familia #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-06T12:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr07 (equipo/casos_reales.md): nota de prensa de un organismo oficial de tráfico"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr07 (equipo/casos_reales.md), anonimizado: Un organismo oficial tuvo que desmentir los bulos de multas enormes que circulaban por mensajes sobre una norma nueva. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si un mensaje pone «reenviado muchas veces», ¿quién fue el primero, que no tenía a quién creer? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: Felipe teme que Neo le quite el trabajo",
+  "youtube": {
+    "titulo": "Cuando el grupo de la familia reenvía un bulo 👨‍👩‍👧 #Shorts",
+    "descripcion": "Humor negro de ficción: El grupo de la familia anuncia una multa por tender, Rosa manda secar la ropa puesta y Neo descubre que el bulo lo inventó Felipe. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "familia",
+      "grupodewhatsapp"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando el grupo de la familia reenvía un bulo\nCompártelo con tu familia, la del grupo de WhatsApp 😂\n¿De dónde sale la multa por tender la ropa? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 26,
+  "titulo_capitulo": "Reenviado muchas veces",
+  "gancho_favorito": "¿Quién es en tu grupo de la familia el que lo reenvía todo sin leerlo?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "capítulo 25 ya usado: renumerado como 26"
+  ]
+}
