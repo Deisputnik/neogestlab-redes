@@ -1,30 +1,30 @@
 # Actualidad de la semana (ideas para guiones de El Jambo)
-Generado: 05/12/2026 15:57 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
+Generado: 06/12/2026 12:09 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
 Uso: el TITULAR es el único dato; el ángulo es solo una idea. Nunca nombrar personas, partidos, empresas ni tragedias, ni dar cifras como ciertas: se adapta la situación, no el dato.
 Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
 
-1. **Qué supermercados abren el puente de diciembre: horarios de Mercadona, Lidl, Aldi, Carrefour y Dia el 6, 7 y 8**
-   - Fuente: Google Trends ES · https://www.elconfidencial.com/espana/2026-12-05/supermercados-abren-puente-diciembre-horarios-1qrt_4478726/ · 05/12/2026
-   - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
-   - Ámbito: ocio_y_viajes
-2. **Aviso amarillo de la Aemet en Andalucía: estas son las dos provincias afectadas este domingo**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMingFBVV95cUxQZUZaZzZnLUFVdHZIME1VYk42a0c2NVMzM1JhMUtBcUpNNjQwREdzc2w4UllLX1kyYXhoU3paLTZDaGQ2NW5NQ0xWZDRMNjJpVTZ4Wll3RGpFN1lzbzNJakRUVWNXQkxpelFUOE0yZExHallCVHZBclJZQWV0T1JMeXpWQjM3dlBhdjZpTUppdmxhRjVCR0VGZGtYdzM2UdIBowFBVV95cUxPVkxrRUxlWjRDSjVxeUxSYW1EalB6WGFoN21uTGdleS12TEdGQ3VFZk5kVlVnbHRwdVYxajRCZDdybGZQUnQ4Q08tWFJ4TkNKNU96N0d5YmswQlowTFBNU2VyLXZuV185TUgyM1h1Ym83U3BaWDlCa2MwdTA0TDdGVnpZVVFpeWtKZldNSGlOTU5pNWN1d2JHbjZTbW1lMGVCT2xz?oc=5 · 05/12/2026
+1. **La AEMET alerta del tiempo en el puente de diciembre: una DANA amenaza con lluvias y llega el frío con posi...**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk5IZ1BONV9XTkRNTEdFM29UNnA3RDhDWTQzQWFZbXBubFB3RTZlSFVSOGJrVmhoM0kwMkJVNGhLZ3U5dnBncUJicWRqUWNhdmRzTTBJckZBazVCQWk2NnNsSGMxbWxsbmYwNnJWbFhiMXhyQjh6YXhZRVV6WjFIb2FRVTloU0otTTNpZ1BVWVFXanNsYjNyb3pWbjFxdUotOE0yM1E5eGI4SFFwdndDczFxZ0hvaHNFWThkRENqOERSSk5ULTUw0gHMAUFVX3lxTFBtQUd3SUMxQkxhVG5ZRnVyTmZBcDFsQUxMU20zWVVhTTEtSUhibnFmWlRCZzNuMkNIbGpqMXNMZjNHaTRvd3ZUZXIzNEljeEtmM1N1T3JmT25ORjNEbkJDTmFKU2dBa01fbFlONndsTy1KbEpQVjlPSUZaQ2VnRjJIamxLM0s4LWNnNDI4SWY3Z2ktck81U3ZteE1TcGcySHhPRUI4ajBuajJsOEp3dFJ2eERtdkVoZEtSbUhDelVlVDFudng4Q0U0ZHYyVQ?oc=5 · 06/12/2026
    - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
    - Ámbito: casa
-3. **Meta de consumo de energía CREG: qué significa el semáforo de su factura y cómo se cobra**
-   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRFYtNmVrUnlTenBvakZXVFVGR1VLUlRibGpoX05RZG9CNEcweGViNkQyN19FZmVEMkdSWlVGdWdmQURWMHRyMzJVUWVjaTFsRmNyeXRZa0haTkMzeU95VWRTcVpKYUk3M3hiWEZsWVF1RWhKYVVIdmxqS1RyYjctY0pPN2xMZmp0cEhCbnBDa0FkM1hDVHpLNnFJY0EtWURPSldOckZCM0Q4dzZjQ0hlTnZLdmFKLUUzNzd0aEk4c2xVUEZVZFdCWEFnRndobHlub3NwVEhsR1Z1UkhlLTdndVd0LWx4b3JZSnpINFdHODY0NnPSAfMBQVVfeXFMT0RWLTZla1J5U3pwb2pGV1RVRkdVS1JUYmxqaF9OUWRvQjRHMHhlYjZEMjdfRWZlRDJHUlpVRnVnZkFEVjB0cjMyVVFlY2kxbEZjcnl0WWtIWk5DM3lPeVVkU3FaSmFJNzN4YlhGbFlRdUVoSmFVSHZsaktUcmI3LWNKTzdsTGZqdHBIQm5wQ2tBZDNYQ1R6SzZxSWNBLVlET0pXTnJGQjNEOHc2Y0NIZU52S3ZhSi1FMzc3dGhJOHNsVVBGVWRXQlhBZ0Z3aGx5bm9zcFRIbEdWdVJIZS03Z3VXdC1seG9yWUp6SDRXRzg2NDZz?oc=5 · 05/12/2026
+2. **La Aemet lanza una advertencia sobre el puente de diciembre en Canarias y enciende los avisos amarillos**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMiugFBVV95cUxONFE0Q3JacXBIMHBraTdqQ2VxdXNzZEZrVml5bzEyNE9zaDBGd1I1dlVpTVlEdkJqZUJjNWFtR1JRTm5QMTlyUThEemlpUkxPdVU5NVVYLTY2WGhaUVBqRTFfQUFRbWhIcWpfcUVabzM5X3NZbW93ejlzU3VqMlRtb1NpWVJ2OTZUckdVd0NQQlZidTF3LWdCT1psVWptMzM5bXYxZGQyb3o1S1pabjgxRzdXOWx0bEJGU1HSAb8BQVVfeXFMUEM3SmdrT0xJblk5cDNNLVlOWlBSQTV2OE1BMFhjaXFCTU5zQUlrMnJ2a3haRGt1UzB1N1pfU1lDNmpGekZ5a0tmZ25xckwyRVlOWnVmYUMyOXdkLXZ4ZkNNcV9ydkhPclZLMXU5UGt2MlQ3b0Rpa3JsdTdWeUtaQ0J6dldUWFNQUmg3anliWkVIcmw5UTVLbmxPSkYyM3J0ODljRTVndzcyZHZXYW00VW0yaUJtYzAzeURZcWI0VUk?oc=5 · 06/12/2026
+   - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
+   - Ámbito: casa
+3. **La Agencia Española de Seguridad Alimentaria y Nutrición acoge la 16ª reunión de la Red de Nanotecnología en alimentos y piensos de EFSA**
+   - Fuente: AESAN (etiquetado) · https://news.google.com/rss/articles/CBMivgFBVV95cUxPbjZDZFJfZDhoT0FkX0JFMlhINTBSVTVvejhqMUw4RzZGdzMwWFJNak5fZWUxazBqZ1phT2NkZzd2TXdURF9WQ0d5d2FNdDVqb3lPOFNTNHoxeVNHMUtBM1B4aVdpalJXQ3M4YTBPbjA4RzBvSUYxRlFSOWQ1a1dlVEdKZGVhaTlrY2oyZm5aRTJiZnJiYzNDMFhSaldhaHEyQlg3SmtYbzJsdGRSdlU3TlVyVktSazYwajJRc2Nn?oc=5 · 05/12/2026
+   - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
+   - Ámbito: compras
+4. **Bonificaciones de UTE Premia se reflejan en factura de diciembre**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMimAFBVV95cUxOTS1JWnJHck0zb3lBR1d5RXJfalRRX3hVTjBQR1ViNG9jYmZpU0Y5eUI4MVdFd2tBTzZoWFp4M2hzSHRXM3RJbmt6OFkzWUt1bm5uRGVFOFZOUngxdjI0ZDk0TjRFYVdkb2cxWm8tdi1XNnFlMTRMcUlNc2dSVG5QQ3lUM2R4TjhDbnI2NlRCTHNhOEp1d09TOdIBngFBVV95cUxNU25URUVXZWItX1hodFZueEl0dmVIZ1BOQWY3UFdDRTBidy02X3M3RzFaNnF4cTV5dnladWlUNHg4SjdSd0tqUlBhZ2F6bm5vNmFwRTJ6XzNxUDZvYklIMWdoanN2dlJMLUNxMnVqWDE3aTRMa1ZWVmdtTDJfd3FGaEtqVHZZVkx0dXd6WmNtTjhNU000T0otekJwT25Idw?oc=5 · 05/12/2026
    - Ángulo de casa (facturas y recibos): Llega un cargo que nadie reconoce y la casa se convierte en un juicio sumarísimo.
    - Ámbito: dinero_de_casa
-4. **Aemet activa un aviso por lluvias fuertes y persistentes este domingo en Valencia**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMixgFBVV95cUxNVV9YZUpUYVZncVAwSzY1M28xQ2QxZnZkeTJpRjF3VWF3MTllNGNQV2dtMFdhYURrdnMyYWdMX3hQQ0VfVmlnX1VsRUMwdnktU1BjckZhM0hvNEFmYWdiRjQ0QzRnWDhMZ19fbDV5MG9NZldZZ0ZmTVdRaXVELV9hV2dxeG00b1l3Ql82NTg3R3N1dUI5NUU5blUyd2wyTTRMam1tLWE0cnZQS2E3bHhLNjNlcFVHTzZ6RGRTenExV0ZNazRnYnfSAcsBQVVfeXFMTXhYNW04Z0tsMzhfOTMyZ1N6OEtGWG4tdm5QQ1lfOVhwSUpROTBXWjc0WmVMQXhfN0x3VVQwQm55YXE4d1RrV2hTelJ4Mmd1RFo3MUhPbWFfQkFuV1dOOFlrMEpfMDJxYWRmNEFfcFBCeHJsWXE0VkRoM0NPWlJFeFNpU3dwa0o1U0hoTzItVTJ2cVgtOHIxNEtOMndUS2NiNmxOcENOZ2xHUm1aR01lOW91a0pmWDdxd1hJbHFMTVZTRzZMX0IyLVBvZDg?oc=5 · 05/12/2026
-   - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
-   - Ámbito: casa
-5. **El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz**
-   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ3gxdzN5MGtRWU5WZmpMaE1KVDRQM1VNUk4xb1RtZ2JrVmt4S3FGbnpzU2JrMzhZUW82OGM4YjJKWE0wVkNTOEc4QVRBem5vVUFvTS1iam9hV3IwZVI1RVdJMThPNGFDcDhtV0RocXE3SV93NGhrdHhKM0JrM3ctUE1ZS19FRkpXWlNhaXVkN2FpMkV3TGFDaDVJaVBkdzg4THFvX3lKVVcxME9hUzVfNTRQN1ZlamJ2VFNOREUtN2xzNlNlYU93QVpyNzN3UDNLcnlIdE9xeDRsSGdpQlhsSmJR0gH2AUFVX3lxTFA1WTloWHYxcDBQc2ZQYVBSbWo3QUNYaV9nN1hwZ1JXc1g3Nl8za0RfMlRyWnVJemZmSDM5Qng1WVNHQnhSX28zdE5rYnJpdzRuS2daMHIzdkJVNWExcWppZkoxR1RQTzVaY3hMaFhZT2ZGNjl1YnNsU3VINF93TFhkVFoxN0FLaFFTMS1abTJ0SGIzWHpuM204cTQwMlBDbVNQRTB0Y2hTM2MtNFpNcWVxQlVWdUFVN29WOGY2TkNJdi1kX2EyQnRYNzNqMUtmS1ZYdWNBc2NtSU5mYllpR1VHbWJCaHB3MHQ0LTQ5SmJ4VWNvQWdrUQ?oc=5 · 05/12/2026
-   - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
+5. **Meta de consumo de energía CREG: qué significa el semáforo de su factura y cómo se cobra**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1lQOXdvS29Kd2FOWWJGYXRuYi1aaE9HTVJzNTU0Qk5nS3BXZVZTTEl1RmRzQTNSY3RCTzBUSXRDWDFFYW1sNU95LUZveU84U1BQUnR1Q1FPdEkyamFhcmVSNEhJQzlWd0RwVkNpM1JoTlV6d0JOTkRzRjk2a2oxQ2lGUkFvajVkZkMxcFZKM1VYaFZSN2NTVnJjQ3hLTnR6S253cnNvSjB5cGxkSG1JTFFzQUFYcjV6WFY3R3BWVXhlMVhGQUhTcTJCc2pRMElFME1NZHoyYVNFbFlZczI00gHzAUFVX3lxTE9EVi02ZWtSeVN6cG9qRldUVUZHVUtSVGJsamhfTlFkb0I0RzB4ZWI2RDI3X0VmZUQyR1JaVUZ1Z2ZBRFYwdHIzMlVRZWNpMWxGY3J5dFlrSFpOQzN5T3lVZFNxWkphSTczeGJYRmxZUXVFaEphVUh2bGpLVHJiNy1jSk83bExmanRwSEJucENrQWQzWENUeks2cUljQS1ZRE9KV05yRkIzRDh3NmNDSGVOdkt2YUotRTM3N3RoSThzbFVQRlVkV0JYQWdGd2hseW5vc3BUSGxHVnVSSGUtN2d1V3QtbHhvcllKekg0V0c4NjQ2cw?oc=5 · 05/12/2026
+   - Ángulo de casa (facturas y recibos): Llega un cargo que nadie reconoce y la casa se convierte en un juicio sumarísimo.
    - Ámbito: dinero_de_casa
-6. **La factura eléctrica roza los 100 euros y marca su máximo desde 2022, según OCU**
-   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrcFloQm1ZeF9OdVAyd0ZnajJzaFFiZHk0OGtQOXAxNDdTTklBYlRUNno4LXZ1UkxKRFpPTnJMYU5ZanZ6N25hejFNU2lXRGFYYkppdFdlNXRfdTR1Rl9PVV8waVV1UQ?oc=5 · 05/12/2026
+6. **El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ3gxdzN5MGtRWU5WZmpMaE1KVDRQM1VNUk4xb1RtZ2JrVmt4S3FGbnpzU2JrMzhZUW82OGM4YjJKWE0wVkNTOEc4QVRBem5vVUFvTS1iam9hV3IwZVI1RVdJMThPNGFDcDhtV0RocXE3SV93NGhrdHhKM0JrM3ctUE1ZS19FRkpXWlNhaXVkN2FpMkV3TGFDaDVJaVBkdzg4THFvX3lKVVcxME9hUzVfNTRQN1ZlamJ2VFNOREUtN2xzNlNlYU93QVpyNzN3UDNLcnlIdE9xeDRsSGdpQlhsSmJR0gH2AUFVX3lxTFA1WTloWHYxcDBQc2ZQYVBSbWo3QUNYaV9nN1hwZ1JXc1g3Nl8za0RfMlRyWnVJemZmSDM5Qng1WVNHQnhSX28zdE5rYnJpdzRuS2daMHIzdkJVNWExcWppZkoxR1RQTzVaY3hMaFhZT2ZGNjl1YnNsU3VINF93TFhkVFoxN0FLaFFTMS1abTJ0SGIzWHpuM204cTQwMlBDbVNQRTB0Y2hTM2MtNFpNcWVxQlVWdUFVN29WOGY2TkNJdi1kX2EyQnRYNzNqMUtmS1ZYdWNBc2NtSU5mYllpR1VHbWJCaHB3MHQ0LTQ5SmJ4VWNvQWdrUQ?oc=5 · 05/12/2026
    - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
    - Ámbito: dinero_de_casa
 7. **Lotería de Navidad: siete claves para evitar problemas si la suerte llama**
@@ -35,15 +35,15 @@ Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es
    - Fuente: INE (IPC) · https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSEY4aDBlWUhQcVpwWkVZbk9ZRUxBUXpFeHBJbmFSMDdHY1haeFhxWHRzcXVaa3dXV1BMMEY3RXpuR2t0a2trWkpXUUtZOTVkVUtJeC0tRUhWWjdwR19sZHlVdC1KeUFrb2FsWFJzVFVjMGEzTm1rdVZDSmpLQWxUUjRoWnhVWll3TzkyVzVSTmUxaTBuQzhHcmtjczY3VV9LMzVBS1hMcDhBNV9ISXJockhyeDd5YzV1a1YwNHUydGRkdnlzYjZ2WGpQT0Zxb2ZhaG15RUFLdDBmZEJZS3R2QnE3TVEwa0xDalNOcEl3OWtqeGIwd001ZTE2blFfeTA?oc=5 · 04/12/2026
    - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
    - Ámbito: compras
-9. **Última hora de la dana en Alicante: alerta amarilla por lluvias «persistentes e intensas» en el puente**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMikwFBVV95cUxNNUpLRWt3SkVDeVFneXNBUmRoS2Z2NEF3LTZWZHFPUHdaUTRFNXR6YS1uTm1Ga0xVS2VsZkh6aEZWenkxcUVZazljQUYyeDkwNlJWYmpJQWJDaTNmSnI3cktGRXZ5NnE4RC1ILWJ2V3BqbUZPdHZGY0RYYndUY2E4TXZKb2IzUWVYbnptUUM5ZE8wNTDSAZgBQVVfeXFMT0JpV0NLT3lZOURNdTkxT0JEcW93WjY3aThlUzVXZEpJQWM1R2pxZmo2aWJGQTJ6Ui1iNnc1NFB6NHBpMDZyLTdsVXU2TU4yd25pSE43TW01WTdaWmo2MlowdWZqV3YxalVMVEVkZ3JPSHVvLXdFb1dSb2JlbmNQS0V4TGJQalBhSHpNdTgtMDBaMWxUZi1HT2w?oc=5 · 04/12/2026
-   - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
-   - Ámbito: ocio_y_viajes
-10. **Amplían a más productos y a más marcas la alerta por la presencia de salmonela en huevos de gallina**
-   - Fuente: FACUA · https://facua.org/noticias/amplian-a-mas-productos-y-a-mas-marcas-la-alerta-por-la-presencia-de-salmonela-en-huevos-de-gallina/ · 04/12/2026
-   - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
-   - Ámbito: compras
-11. **Lotería: comprar y compartir sin problemas**
+9. **Lotería: comprar y compartir sin problemas**
    - Fuente: OCU · https://www.ocu.org/consumo-familia/derechos-consumidor/consejos/compartir-loteria-navidad · 04/12/2026
    - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
    - Ámbito: familia
+10. **Uso de ordenador, Internet y disposición de teléfono móvil por Comunidades y Ciudades Autónomas y principales variables**
+   - Fuente: INE (IPC) · https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaMFRONk01dGYwUWNvMjlOVmFlTFk5VlMwQjhRdlY4b3dTaVZTb0ExR1ZTeC1CNEI2SUl5M044VjM0enIwX1BBY0s2LUpNNHdMQWpjX3FvMERqdVE?oc=5 · 04/12/2026
+   - Ángulo de casa (móviles y tecnología): El móvil de la abuela hace algo raro y el grupo de la familia opina durante tres horas.
+   - Ámbito: casa
+11. **ecológico**
+   - Fuente: Consumo (consumo.gob.es) · https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzNFMxaW4zSWdmNk95NFlEbUlmRnByVXZOQzY5dWZUSU5PWFVGSVVURW9HYVJ0MmpOOVJsZUdFRTZ2Q3Y0WnJ5RGVPM1A2OFVISGtIRVExcHI5UQ?oc=5 · 03/12/2026
+   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
+   - Ámbito: compras
