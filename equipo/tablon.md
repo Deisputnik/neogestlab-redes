@@ -1410,3 +1410,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-06 20:12 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 - 2026-12-06 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 2 movido(s) a revisar por riesgo de rechazo.
 2026-12-06 21:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (20 al día, 0 sin render todavía) · nada
+2026-12-06 21:55 UTC · Calidad (API) · evaluadas 1 piezas: 589_jambo_factura_gas_caldera rechazada (82): V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12): solo hay UNA risa clara con mecanismo (el giro de Sindy sobre el enganche del Pintas a su terraza); no llega a las DOS risas que exige R2.; El remate de Neo ('Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa d · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño

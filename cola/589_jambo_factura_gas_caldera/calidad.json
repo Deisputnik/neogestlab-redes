@@ -1,0 +1,23 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12): solo hay UNA risa clara con mecanismo (el giro de Sindy sobre el enganche del Pintas a su terraza); no llega a las DOS risas que exige R2.",
+    "El remate de Neo ('Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.') es flojo: no deja a nadie en evidencia con un dato en tres tiempos como pide el manual de humor §2.6; además 'esto es cosa de Neo' suena a mención de marca/autopromoción forzada más que a chiste, no a golpe cómico con mecanismo.",
+    "La línea del Pintas ('Illo… dame algo, por mis hijos. Enganché el tubo.') mezcla la coletilla obligatoria con la confesión del giro pero no construye remate propio: es más información que humor, no cuenta como risa independiente.",
+    "Con solo una risa clara, el tope del bloque V8 (estándar v12) impide superar 89 aunque el resto de casillas técnicas, de marca y de biblia v7 estén cumplidas."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir al menos un golpe m\\u00e1s (idealmente el de Felipe o Rosa) con un mecanismo claro de \\u00a72.3 del manual (l\\u00f3gica absurda, comparaci\\u00f3n imposible, eufemismo traducido...) y reforzar el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos, sin la coletilla autopromocional 'esto es cosa de Neo'. No hace falta tocar v\\u00eddeo t\\u00e9cnico ni marca, que est\\u00e1n correctos: re-render tras ajustar el guion y volver a pasar Autocr\\u00edtica.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! ¡El Pintas enganchó la caldera para su terraza!",
+      "mecanismo": "Giro/revelación absurda: el dinero que arruinaba a la familia se estaba fugando literalmente a la terraza del gorrón, mecanismo de recuperación del enganche mencionado antes por el Pintas."
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Seiscientos euros de caldera! ¡Felipe, nos embargan!') tiene cifra concreta y amenaza de embargo en mitad del lio, y plantea una pregunta implícita (¿por qué tanto gasto?) que solo se resuelve con el remate de Neo sobre el enganche del Pintas."
+  },
+  "fecha": "2026-12-06T21:55:12Z",
+  "revisor": "Calidad (API)"
+}
