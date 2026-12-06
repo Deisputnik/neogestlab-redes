@@ -1,23 +1,24 @@
 {
- "hora_utc": "2026-12-06 10:08 UTC",
+ "hora_utc": "2026-12-06 11:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-06T11:09:06Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R11: ya hay 4 recortes en cola (objetivo 4)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1091 min (mínimo 1200))"
+  "R11: ya hay 3 recortes en cola (objetivo 4)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1151 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-05T21:09:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "580_jambo_rebajas_precio_de_antes"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-05T21:09:01Z",
    "regla": "R9",
@@ -98,6 +99,15 @@
     "7 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-06T11:09:06Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "7 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 32.5,
+   "horas_para_salir": 31.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -117,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 49.5,
+   "horas_para_salir": 48.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   }
@@ -133,7 +143,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 11
+  "aprobadas": 12
  },
  "cola": {
   "neo_futuros": 10,
@@ -432,7 +442,7 @@
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-05T21:44:37Z",
   "R7:render_episodios.yml": "2026-12-05T21:44:37Z",
-  "R8:guionista_gemini.yml": "2026-12-06T08:08:41Z",
+  "R8:guionista_gemini.yml": "2026-12-06T11:09:06Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-05T11:50:56Z",
   "R11:render_recortes.yml": "2026-12-04T16:05:29Z"
