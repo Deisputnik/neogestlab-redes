@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 19:08 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-06 19:16 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 23.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 40.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 49.4 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 68.4 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 73.4 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 23.4 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 40.4 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 49.2 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 68.2 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 73.2 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
