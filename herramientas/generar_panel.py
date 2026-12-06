@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SALIDA = os.path.join(RAIZ, "docs", "panel", "data.json")
 DIAS_HISTORIAL = 30
-SECRETO = re.compile(r"(token|api[_-]?key|secret|bearer|sk-[A-Za-z0-9]{8,}|AIza[0-9A-Za-z_-]{10,}|ghp_[A-Za-z0-9]+)", re.I)
+SECRETO = re.compile(r"(token|api[_-]?key|secret(?!ari)|bearer|sk-[A-Za-z0-9]{8,}|AIza[0-9A-Za-z_-]{10,}|ghp_[A-Za-z0-9]+)", re.I)
 
 
 def leer(ruta):
