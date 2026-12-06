@@ -1,0 +1,156 @@
+{
+  "slug": "sofa-tirado-portal-multa",
+  "set": "portal",
+  "hora": 8,
+  "moraleja": "Mueble en descansillo, vergüenza para el bloque.",
+  "recuerdo": "Peor que el sillón abandonado que tiró Rosa en el portal.",
+  "titulo_fijo": "CUANDO ABANDONAN UN SOFÁ EN EL PORTAL",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién dejó tirado ese sofá podrido en los buzones?",
+  "giro": "Felipe cobró veinte pavos a un vecino por tirarlo y lo dejó en la entrada.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Lío clásico de comunidad de vecinos con muebles viejos y pasotismo extremo.",
+  "ambito": "barrio",
+  "chiste_base": "Aparece un mueble mugriento en el descansillo y todos culpan al ayuntamiento.",
+  "resumen": "Aparece un sofá cochambroso en el portal y Neo destapa que Felipe cobró por bajarlo al punto limpio.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Un sofá lleno de ácaros tapa mi buzón!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Eso decora! Ahí cayó mi tarjeta vieja del bar.",
+      "por_que_hace_gracia": "Cuñado justificando la porquería y admitiendo que perdió pertenencias dentro."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "p": [
+        "conchaqueton"
+      ],
+      "plano": "medio",
+      "t": "Concha Quetón tiene frío hasta sentada en la basura.",
+      "por_que_hace_gracia": "Concha se sienta en el trasto infecto solo buscando algo de calor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Duermo ahí por tres duros. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ve un inmueble habitable en un sofá reventado del portal."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "set": "salon3d",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "giro": true,
+      "t": "¡Felipe! ¡En el forro está tu tarjeta del bar!",
+      "por_que_hace_gracia": "Giro sembrado: la basura del rellano tiene la prueba definitiva del culpable dentro.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Cobró por tirarlo y lo empujó dos metros! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El remate del descaro: cobrar el porte y dejar el trasto en la puerta propia."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Es un malentendido de la mudanza, os lo juro!",
+      "por_que_hace_gracia": "El intento desesperado de excusarse cuando ya le han pillado con las manos en la masa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: ese sofá tirado costará multa comunitaria y Felipe cobró veinte euros por abandonarlo.",
+      "por_que_hace_gracia": "Contraste matemático entre la chapuza del cuñado y la sanción oficial respondiendo por el autor."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Mueble en descansillo, vergüenza para el bloque.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 53,
+  "titulo_capitulo": "Salón comunitario",
+  "avance_siguiente": "Siguiente: la clave del vecino que dejó sin internet a toda la escalera",
+  "origen_revelado": "Concha recuerda que en el bloque antes se respetaban las macetas de geranios.",
+  "caso_real": {
+    "caso_id": "cr20",
+    "tipo_fuente": "nota informativa de administradores de fincas",
+    "resumen": "Abandono de enseres y muebles voluminosos en zonas comunes vulnerando normas comunitarias."
+  },
+  "pregunta_existencial": {
+    "id": "q066",
+    "tema": "ropa",
+    "texto": "¿Si el jersey de lana pica, por qué se llama jersey y no cactus?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que bajan los muebles a la acera o de los que denuncian?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Concha Quetón tiene frío hasta sentada en la basura.",
+      "por_que_incomoda": "La crudeza de una anciana tiritando sobre deshechos en su propio edificio."
+    },
+    {
+      "escena": 4,
+      "frase": "Duermo ahí por tres duros. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Normalizar la precariedad de considerar un sofá roto en un descansillo como alojamiento."
+    }
+  ],
+  "siembra": {
+    "palabra": "tarjeta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "La comunidad vigila a Felipe cada vez que baja bolsas de basura."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T14:36:10Z",
+  "corregido_en_ronda": 2
+}

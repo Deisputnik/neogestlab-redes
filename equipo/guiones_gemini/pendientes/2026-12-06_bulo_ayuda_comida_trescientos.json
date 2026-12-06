@@ -1,0 +1,148 @@
+{
+  "slug": "bulo-ayuda-comida-trescientos",
+  "set": "salon2",
+  "hora": 16,
+  "moraleja": "Si regalan dinero fácil, el producto eres tú.",
+  "recuerdo": "Como cuando Felipe se creyó lo de la baliza de tres mil euros.",
+  "titulo_fijo": "CUANDO TE TRAGAS EL BULO DE LA PAGUITA",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién regala trescientos euros sin pedir la cuenta bancaria?",
+  "giro": "Felipe metió la cuenta bancaria en una web de apuestas pirata.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Humor sobre bulos de WhatsApp y ayudas falsas que estafan a los incautos.",
+  "ambito": "compras",
+  "chiste_base": "Creerse un mensaje de texto sobre una ayuda estatal regalada y acabar estafado.",
+  "resumen": "Felipe cree que le regalan trescientos euros por mensaje pero Neo destapa que ha dado las claves.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Nos dan trescientos euros para comer jamón!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Eso es pura mentira! Van a vaciar nuestra cuenta corriente.",
+      "por_que_hace_gracia": "Rosa adivina al instante la trampa financiera tras la euforia de Felipe."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Sindy Entes huele la trampa: nadie regala comida sin veneno.",
+      "por_que_hace_gracia": "Escepticismo brutal de barrio ante las promesas mágicas de dinero."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Pásame el enlace, colega. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas quiere apuntarse a la estafa antes de que caduque."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡Felipe! ¡Nos han volado cincuenta euros de la cuenta!",
+      "por_que_hace_gracia": "Giro sembrado: en vez de ingresar trescientos, ya están cobrando cargos.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Pedían la tarjeta por seguridad! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La ingenuidad suicida del cuñado que da datos confidenciales para recibir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Por tragarte ese bulo nos quedamos sin cenar esta noche!",
+      "por_que_hace_gracia": "La dramática consecuencia inmediata de caer en trampas digitales."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: nadie regala trescientos euros por SMS, solo limpian cuentas bancarias de incautos.",
+      "por_que_hace_gracia": "Neo destroza la fantasía explicando la cruda realidad del timo digital respondiendo a la promesa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si regalan dinero fácil, el producto eres tú.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 52,
+  "titulo_capitulo": "El jamón volador",
+  "avance_siguiente": "Siguiente: la mudanza que metió el sofá ajeno en el salón",
+  "origen_revelado": "Sindy recuerda cuando en los noventa timaban con el timo del tocomocho en la esquina.",
+  "caso_real": {
+    "caso_id": "cr29",
+    "tipo_fuente": "alerta de centro social municipal y buloteca",
+    "resumen": "Mensajes falsos que suplantan a organismos prometiendo ayudas de 300 euros para comida."
+  },
+  "pregunta_existencial": {
+    "id": "q037",
+    "tema": "dinero",
+    "texto": "¿Si la cuenta sale justa, por qué siempre sobran dos euros y nadie los quiere poner?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién en tu grupo de WhatsApp reenvía siempre timos de regalo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Eso es pura mentira! Van a vaciar nuestra cuenta corriente.",
+      "por_que_incomoda": "Tratar la vulnerabilidad económica familiar con pánico desarnado."
+    },
+    {
+      "escena": 3,
+      "frase": "Sindy Entes huele la trampa: nadie regala comida sin veneno.",
+      "por_que_incomoda": "La convicción amarga de que cualquier ayuda social oculta una agresión económica."
+    }
+  ],
+  "siembra": {
+    "palabra": "cuenta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido que Felipe toque la tarjeta bancaria de la casa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T14:36:10Z",
+  "corregido_en_ronda": 2
+}

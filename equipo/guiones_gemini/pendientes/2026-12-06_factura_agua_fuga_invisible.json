@@ -1,0 +1,148 @@
+{
+  "slug": "factura-agua-fuga-invisible",
+  "set": "cocina3d",
+  "hora": 11,
+  "moraleja": "Gota que no miras, charco que te arruina.",
+  "recuerdo": "Peor que la cisterna de Concha Quetón el mes pasado.",
+  "titulo_fijo": "CUANDO LLEGA EL AGUA Y NO HAY PISCINA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién infló la factura de agua a cuatrocientos euros?",
+  "giro": "El Pintas conectó una manguera desde el patio para llenar garrafas.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "El pánico a una factura desorbitada de suministros con decorado 3D.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una factura de agua astronómica en un piso donde nadie se ducha.",
+  "resumen": "Llega un recibo salvaje de agua, se echan las culpas y Neo destapa el enganche clandestino.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Cuatrocientos euros de agua! ¡Nos cortan hoy!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe Lotas! Esconder esa manguera no limpia tu mugre señorial.",
+      "por_que_hace_gracia": "Rosa trata la higiene básica y el gasto de agua como excesos absurdos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Yo huelo a pobre por ahorrar agua. ¿Quién nada aquí?",
+      "por_que_hace_gracia": "Aceptar la miseria con naturalidad aplastante frente al misterio del consumo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Vendo garrafas puras, prima. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas vende agua en garrafas sin disimular el origen sospechoso."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡Esa manguera verde sale de nuestro propio fregadero!",
+      "por_que_hace_gracia": "Giro sembrado: el negocio del Pintas se nutría directamente del grifo de la cocina.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Nos desangra el vecino golfo! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Remate histriónico ante el robo descarado del suministro."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Pagar cuatrocientos pavos de recibo sin ducharnos es de primos!",
+      "por_que_hace_gracia": "La rabia de pagar por un consumo que no han disfrutado en absoluto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: esa factura subió cuatrocientos euros porque llenaba garrafas con tu manguera.",
+      "por_que_hace_gracia": "Neo cuantifica la barbaridad del gasto con frialdad matemática resolviendo el origen del dinero."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Gota que no miras, charco que te arruina.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 51,
+  "titulo_capitulo": "Agua de grifo fino",
+  "avance_siguiente": "Siguiente: el paquete que llegó roto y con ladrillos dentro del portal",
+  "origen_revelado": "Felipe confiesa que de joven quiso ser fontanero pero le daba miedo el agua.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Consumos anómalos desorbitados por fugas o tomas ilegales en viviendas comunitarias."
+  },
+  "pregunta_existencial": {
+    "id": "q031",
+    "tema": "comida",
+    "texto": "¿Si abro la nevera y no hay nada, por qué vuelvo a abrirla esperando otra cosa?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién es el que más derrocha suministros en tu bloque?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Felipe Lotas! Esconder esa manguera no limpia tu mugre señorial.",
+      "por_que_incomoda": "Asumir la falta de higiene por pura precariedad impuesta como disciplina."
+    },
+    {
+      "escena": 3,
+      "frase": "Yo huelo a pobre por ahorrar agua. ¿Quién nada aquí?",
+      "por_que_incomoda": "La resignación de oler mal para no pagar de más a la compañía."
+    }
+  ],
+  "siembra": {
+    "palabra": "manguera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El Pintas debe cuatrocientos euros de agua de su lavacoches."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T14:36:10Z",
+  "corregido_en_ronda": 2
+}
