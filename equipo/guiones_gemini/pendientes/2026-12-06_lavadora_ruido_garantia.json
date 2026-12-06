@@ -1,0 +1,151 @@
+{
+  "slug": "lavadora-ruido-garantia",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Garantía de palabra termina cuando salta la chispa.",
+  "recuerdo": "Felipe recuerda cuando vendió balizas defectuosas en el portal.",
+  "titulo_fijo": "CUANDO EL ELECTRODOMÉSTICO TIENE VIDA PROPIA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "quién rompió la lavadora en garantía",
+  "giro": "la lavadora no estaba rota sino desenchufada por el Pintas",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de avería doméstica con culpable cruzado y reclamos absurdos.",
+  "ambito": "casa",
+  "chiste_base": "Una lavadora que vibra demasiado termina siendo usada como centrifugadora de ropa ajena.",
+  "resumen": "Rosa reclama al técnico por la lavadora rota pero descubren que el Pintas la usaba a escondidas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe Lotas, esa lavadora va a explotar!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila, Rosa. Eso es centrifugado de alta vibración. Está estudiado.",
+      "por_que_hace_gracia": "Defiende como tecnología avanzada un fallo estruendoso del motor."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Vibra tanto que ha movido el sofá dos metros. Menudo arreglo.",
+      "por_que_hace_gracia": "Exagera con frialdad el desastre físico del aparato."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Perdonad, metí mis zapatillas, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Revela que el ruido es por su calzado pesado metido sin permiso."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡El motor funciona perfecto aunque tiemble todo el suelo!",
+      "por_que_hace_gracia": "Insiste absurdamente en defender el estado de la lavadora averiada."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡El Pintas desenchufó la lavadora para poner el cable del vecino!",
+      "por_que_hace_gracia": "Giro donde la avería resulta ser un enganche pirata de corriente.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menudo lío de cables piratas! ¡Que lo resuelva el Neo ya!",
+      "por_que_hace_gracia": "Pide auxilio a la IA antes del remate definitivo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: nadie rompió la lavadora en garantía, eran zapatillas del vecino.",
+      "por_que_hace_gracia": "Neo lista los objetos extraños desmontando la avería ficticia.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Garantía de palabra termina cuando salta la chispa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 42,
+  "titulo_capitulo": "La lavadora con motor desbocado",
+  "avance_siguiente": "Siguiente: el paquete que llegó misteriosamente vacío y pesado",
+  "origen_revelado": "Rosa admite que compra electrodomésticos en saldos sin mirar la marca.",
+  "caso_real": {
+    "caso_id": "cr22",
+    "tipo_fuente": "nota de prensa de consumo",
+    "resumen": "Reclamaciones por averías en aparatos en garantía y presupuestos falsos de reparación."
+  },
+  "pregunta_existencial": {
+    "id": "q011",
+    "tema": "hogar",
+    "texto": "¿Si la lavadora pierde siempre un calcetín, hay un calcetín por ahí viviendo mejor?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado."
+  },
+  "gancho_favorito": "¿Eres de los que culpan al técnico o de los que enganchan el cable?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Vibra tanto que ha movido el sofá dos metros. Menudo arreglo.",
+      "por_que_incomoda": "Acepta que el suelo de la casa se destroza por no pagar un técnico."
+    },
+    {
+      "escena": 6,
+      "frase": "¡El Pintas desenchufó la lavadora para poner el cable del vecino!",
+      "por_que_incomoda": "Asume el fraude eléctrico entre vecinos como trámite habitual."
+    }
+  ],
+  "siembra": {
+    "palabra": "lavadora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El Pintas debe diez euros del centrifugado de zapatillas."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T09:10:34Z",
+  "corregido_en_ronda": 1
+}

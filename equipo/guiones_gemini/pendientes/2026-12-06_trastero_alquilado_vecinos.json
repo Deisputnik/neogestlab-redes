@@ -1,0 +1,152 @@
+{
+  "slug": "trastero-alquilado-vecinos",
+  "set": "portal",
+  "hora": 19,
+  "moraleja": "Espacio común alquilado dura lo que tarda el cerrojo.",
+  "recuerdo": "Sindy recuerda la bronca cuando Rosa alquiló la terraza a turistas.",
+  "titulo_fijo": "CUANDO EL SÓTANO DE LA COMUNIDAD ES HOTEL",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "quién ha puesto un candado en el sótano del edificio",
+  "giro": "el Pintas subarrendaba el sótano a Felipe como almacén privado",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Explotación del conflicto de vivienda y abuso de zonas comunes del bloque.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino alquila el espacio del contador como suite con encanto.",
+  "resumen": "Sindy Entes descubre un candado en el sótano y resulta que el Pintas lo alquilaba.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Hay un colchón tirado en el sótano!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Coño! ¿Quién cobra alquiler en el contador?",
+      "por_que_hace_gracia": "Indignación porque alguien esté haciendo negocio sin su comisión."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "terraza",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "t": "Es suite con luz. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Vende un rincón mugriento como apartamento exclusivo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Yo pagaba ese rincón para mis trastos viejos!",
+      "por_que_hace_gracia": "Descubrimiento de que el inquilino timado es el cuñado enterado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡El Pintas alquiló el sótano entero a tres vecinos!",
+      "por_que_hace_gracia": "Revelación del negocio inmobiliario clandestino en el bloque.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Vende la propiedad común como si fuera un hotel!",
+      "por_que_hace_gracia": "Protesta airada contra el subarriendo ilícito de zonas comunes."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Nos hemos quedado sin almacén! ¡Que lo arregle Neo!",
+      "por_que_hace_gracia": "Exige intervención digital inmediata tras perder su almacén falso."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Esto es ilegal! ¡Que la comunidad eche al inquilino!",
+      "por_que_hace_gracia": "Exige desahucio exprés de las zonas comunes del inmueble."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el sótano es común y cobraban por el espacio.",
+      "por_que_hace_gracia": "Neo aclara la ilegalidad total de la transacción entre los dos.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Espacio común alquilado dura lo que tarda el cerrojo.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 44,
+  "titulo_capitulo": "La suite del cuadro eléctrico",
+  "avance_siguiente": "Siguiente: las horas extra pagadas con pizza fría",
+  "origen_revelado": "Sindy revela que se sabe de memoria las escrituras de la finca.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "informe sobre alquileres informales",
+    "resumen": "Uso irregular de zonas comunes en comunidades de vecinos para subarriendos."
+  },
+  "pregunta_existencial": {
+    "id": "q060",
+    "tema": "trabajo",
+    "texto": "¿Si la reunión pudo ser un correo, el correo pudo ser un silencio?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que alquilan el sótano o de los que ponen el candado?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Es suite con luz. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Normaliza vivir al lado de cables de alta tensión por falta de piso."
+    },
+    {
+      "escena": 4,
+      "frase": "¡Yo pagaba ese rincón para mis trastos viejos!",
+      "por_que_incomoda": "Acepta tirar el dinero en cobros ilegales sin pedir recibo."
+    }
+  ],
+  "siembra": {
+    "palabra": "sótano"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Queda prohibido guardar bicis en la zona del contador de luz."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T09:11:25Z",
+  "corregido_en_ronda": 2
+}

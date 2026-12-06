@@ -1,0 +1,156 @@
+{
+  "slug": "horas-extra-pizza-fichaje",
+  "set": "salon3d",
+  "hora": 21,
+  "moraleja": "Hora extra no pagada nunca se digiere con queso.",
+  "recuerdo": "El Pintas saca a relucir cuando Rosa le descontó el bocadillo.",
+  "titulo_fijo": "CUANDO TE PAGAN LAS HORAS EXTRA EN PIZZA",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "cuántas horas echó Felipe sin cobrarlas en nómina",
+  "giro": "Rosa fichaba por Felipe en la app para quedarse su plus de nocturnidad",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Humor sobre el abuso del registro horario laboral y gratificaciones ridículas.",
+  "ambito": "trabajo",
+  "chiste_base": "Un encargado compensa diez horas de trabajo noctierno con dos porciones de pizza tibia.",
+  "resumen": "Felipe protesta por trabajar gratis de noche y Neo descubre que Rosa cobraba sus horas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Diez horas nocturnas por una triste pizza!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Eso no es trabajo, Felipe: es convivencia de equipo.",
+      "por_que_hace_gracia": "Usa la jerga corporativa para no pagar el tiempo trabajado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "bar",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Te pagan las horas a tres euros con masa fina.",
+      "por_que_hace_gracia": "Calcula con frialdad el salario real en porciones de comida gratis."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame la del borde, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Se apunta a la comida basura cobrada a costa del esfuerzo ajeno."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Tragué cuatro porciones frías por trabajar de madrugada!",
+      "por_que_hace_gracia": "Lamenta amargamente el pago ridículo que recibió por su turno."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Fichaba tus horas extra para cobrar el plus nocturno!",
+      "por_que_hace_gracia": "El giro desvela que Rosa controlaba la aplicación y cobraba el incentivo.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Encima te quedaste el sueldo de mi turno entero!",
+      "por_que_hace_gracia": "Indignación directa ante la estafa salarial descubierta."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Robaban el fichaje en la app! ¡Que resuelva Neo!",
+      "por_que_hace_gracia": "Pide la intervención de la IA para auditar las fichas de trabajo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la pizza no paga horas nocturnas que cobró Rosa.",
+      "por_que_hace_gracia": "Neo detalla el reparto del dinero quitando la máscara a la jefa.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Hora extra no pagada nunca se digiere con queso.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 45,
+  "titulo_capitulo": "El bote de las horas nocturnas",
+  "avance_siguiente": "Siguiente: el nuevo invento para ahorrar en el recibo de la luz",
+  "origen_revelado": "Felipe admite que lleva años aceptando comida como parte del sueldo.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "datos EPA sobre horas extra",
+    "resumen": "Incumplimientos en el registro diario de jornada y horas extraordinarias no pagadas."
+  },
+  "pregunta_existencial": {
+    "id": "q035",
+    "tema": "dinero",
+    "texto": "¿Si el cajero se queda con mi tarjeta, me debe una cena?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que echan horas de más o de los que se comen la pizza?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Te pagan las horas a tres euros con masa fina.",
+      "por_que_incomoda": "Resume la explotación laboral con frialdad de números reales."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Fichaba tus horas extra para cobrar el plus nocturno!",
+      "por_que_incomoda": "Muestra cómo el encargado se queda el dinero de la nocturnidad del obrero."
+    }
+  ],
+  "siembra": {
+    "palabra": "horas"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe el plus de nocturnidad entero a Felipe."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T09:11:25Z",
+  "corregido_en_ronda": 2
+}

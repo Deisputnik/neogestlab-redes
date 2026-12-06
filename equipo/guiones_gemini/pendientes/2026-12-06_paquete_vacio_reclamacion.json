@@ -1,0 +1,149 @@
+{
+  "slug": "paquete-vacio-reclamacion",
+  "set": "pasillo3d",
+  "hora": 11,
+  "moraleja": "Paquete sin abrir guarda la sorpresa más pesada.",
+  "recuerdo": "Rosa saca el tema del abrigo rebajado que le costó el doble.",
+  "titulo_fijo": "CUANDO EL PAQUETE LLEGA VACÍO Y CON NOTA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "qué contiene la caja precintada que llegó a casa",
+  "giro": "la caja contenía escombros puestos por Felipe para devolverla",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Copia el modelo viral del paquete engañoso con estafa doméstica.",
+  "ambito": "compras",
+  "chiste_base": "Un comprador devuelve una caja llena de piedras para cobrar el reembolso de internet.",
+  "resumen": "Rosa Melano quiere reclamar una caja vacía pero resulta que Felipe la llenó de grava.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cien euros por esta caja con piedras adentro!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Te han vendido minerales de colección a precio de oro.",
+      "por_que_hace_gracia": "Se burla llamando colección de piedras al engaño comercial."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Ese repartidor me ha estafado con la entrega.",
+      "por_que_hace_gracia": "Expresa indignación ciega sobre el timo del paquete."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "susurra",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "t": "Tranquila. Esa caja la devolvía yo mañana con piedras.",
+      "por_que_hace_gracia": "Confiesa que la trampa de las piedras la montó él mismo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Son de mi patio, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Reclama cobro por la materia prima usada en la estafa."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Saqué el móvil de la caja para pagar la cena!",
+      "por_que_hace_gracia": "El giro revela que empeñó el teléfono nuevo antes de devolver la caja.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Esto es un fraude enorme! ¡Que lo resuelva Neo ya!",
+      "por_que_hace_gracia": "Exige respuesta inmediata de la IA ante la trampa descubierta."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la caja tenía piedras porque Felipe vendió el móvil.",
+      "por_que_hace_gracia": "Neo aporta el informe técnico exacto del timo de la devolución.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete sin abrir guarda la sorpresa más pesada.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 43,
+  "titulo_capitulo": "El paquete de las tres piedras",
+  "avance_siguiente": "Siguiente: la junta de vecinos sobre el sotano compartido",
+  "origen_revelado": "Felipe confiesa que siempre busca vacíos en las políticas de devolución.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "nota policial sobre estafas",
+    "resumen": "Timos en devoluciones de paquetería y suplantación en envíos a domicilio."
+  },
+  "pregunta_existencial": {
+    "id": "q057",
+    "tema": "compras",
+    "texto": "¿Si la talla única es para todos, por qué no me vale a mí?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que devuelven paquetes o de los que meten grava?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Te han vendido minerales de colección a precio de oro.",
+      "por_que_incomoda": "Trata con sorna fría la pérdida de cien euros en la economía familiar."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Saqué el móvil de la caja para pagar la cena!",
+      "por_que_incomoda": "Muestra la desesperación de empeñar bienes para salir a cenar."
+    }
+  ],
+  "siembra": {
+    "palabra": "caja"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa no le presta ni una caja de cartón a Felipe."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T09:11:25Z",
+  "corregido_en_ronda": 2
+}
