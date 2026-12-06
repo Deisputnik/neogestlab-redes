@@ -1,23 +1,24 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 87,
   "motivos": [
-    "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12): solo hay UNA risa clara con mecanismo (el giro de Sindy sobre el enganche del Pintas a su terraza); no llega a las DOS risas que exige R2.",
-    "El remate de Neo ('Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.') es flojo: no deja a nadie en evidencia con un dato en tres tiempos como pide el manual de humor §2.6; además 'esto es cosa de Neo' suena a mención de marca/autopromoción forzada más que a chiste, no a golpe cómico con mecanismo.",
-    "La línea del Pintas ('Illo… dame algo, por mis hijos. Enganché el tubo.') mezcla la coletilla obligatoria con la confesión del giro pero no construye remate propio: es más información que humor, no cuenta como risa independiente.",
-    "Con solo una risa clara, el tope del bloque V8 (estándar v12) impide superar 89 aunque el resto de casillas técnicas, de marca y de biblia v7 estén cumplidas."
+    "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una de ellas es débil. La clara es el giro de Sindy ('¡Coño! ¡El Pintas enganchó la caldera para su terraza!'); la segunda, el golpe de Felipe ('Es la tarifa regulada del gas. Lo vi.'), es una lógica absurda floja que no provoca una sonrisa segura en quien no conoce la serie: no llega al estándar de DOS risas claras del manual §4.",
+    "El remate de Neo sigue sin corregirse respecto al calidad.json anterior: 'Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.' No deja a nadie en evidencia con cifras en tres tiempos (manual §2.6); solo da una cifra y cierra con una coletilla de marca ('esto es cosa de Neo') que suena a autopromoción forzada, no a golpe cómico con mecanismo. Es el mismo defecto señalado en el rechazo anterior, sin arreglar.",
+    "La línea de el Pintas ('Illo… dame algo, por mis hijos. Enganché el tubo.') sigue mezclando la coletilla obligatoria con la confesión del giro sin construir un remate propio: es información, no una risa independiente con mecanismo.",
+    "El control_audio.json marca un aviso de discrepancia de voz ('nos'/'no', 'hilos'/'Illo'): no bloquea por sí solo pero conviene revisar esas dos palabras en el próximo render si se toca el guion."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir al menos un golpe m\\u00e1s (idealmente el de Felipe o Rosa) con un mecanismo claro de \\u00a72.3 del manual (l\\u00f3gica absurda, comparaci\\u00f3n imposible, eufemismo traducido...) y reforzar el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos, sin la coletilla autopromocional 'esto es cosa de Neo'. No hace falta tocar v\\u00eddeo t\\u00e9cnico ni marca, que est\\u00e1n correctos: re-render tras ajustar el guion y volver a pasar Autocr\\u00edtica.",
+  "como_arreglarlo": "GUIONISTA: reescribir el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos (ej. estilo 'El bote junt\\u00f3 X. El gasto normal es Y. Z fueron al enganche del Pintas'), quitando la coletilla autopromocional 'esto es cosa de Neo'. Adem\\u00e1s, sustituir o reforzar el golpe de Felipe ('Es la tarifa regulada del gas. Lo vi.') por un mecanismo m\\u00e1s claro de \\u00a72.3 del manual de humor (comparaci\\u00f3n imposible, eufemismo traducido, regla de tres) para asegurar DOS risas claras independientes del giro de Sindy. No hace falta tocar v\\u00eddeo t\\u00e9cnico ni marca, que est\\u00e1n correctos: re-render tras ajustar el guion y volver a pasar Autocr\\u00edtica.",
   "risas_detectadas": [
     {
       "frase": "¡Coño! ¡El Pintas enganchó la caldera para su terraza!",
-      "mecanismo": "Giro/revelación absurda: el dinero que arruinaba a la familia se estaba fugando literalmente a la terraza del gorrón, mecanismo de recuperación del enganche mencionado antes por el Pintas."
+      "mecanismo": "Giro/revelación absurda con recuperación: el dinero que arruinaba a la familia se estaba fugando literalmente a la terraza del gorrón, retomando el 'enganché el tubo' dicho justo antes por el Pintas con otro sentido."
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Seiscientos euros de caldera! ¡Felipe, nos embargan!') tiene cifra concreta y amenaza de embargo en mitad del lio, y plantea una pregunta implícita (¿por qué tanto gasto?) que solo se resuelve con el remate de Neo sobre el enganche del Pintas."
+    "por_que": "La primera frase ('¡Seiscientos euros de caldera! ¡Felipe, nos embargan!') tiene cifra concreta y amenaza de plazo/embargo en mitad del lío, y deja abierta una pregunta implícita (¿por qué tanto gasto?) que solo se resuelve con el remate de Neo sobre el enganche del Pintas."
   },
-  "fecha": "2026-12-06T21:55:12Z",
-  "revisor": "Calidad (API)"
+  "fecha": "2026-12-06T22:10:09Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-06T21:56:25+00:00"
 }
