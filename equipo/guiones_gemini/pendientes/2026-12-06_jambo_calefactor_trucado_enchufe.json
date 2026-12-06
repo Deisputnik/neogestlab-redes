@@ -1,0 +1,155 @@
+{
+  "slug": "jambo-calefactor-trucado-enchufe",
+  "set": "bano3d",
+  "hora": 8,
+  "moraleja": "Ahorrar en calor sale caro en bomberos.",
+  "recuerdo": "Como cuando bajaste el termostato a diecisiete, Rosa.",
+  "titulo_fijo": "CUANDO ENCHUFAS LA ESTUFA Y SALEN CHISPAS",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién ha puenteado el calentador del baño para no pagar luz?",
+  "giro": "El calentador no consumía gratis: Felipe lo enchufó a su propio cargador de afeitar.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "El pánico a la factura de la luz en invierno y los inventos caseros peligrosos.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un vecino presume de truco infalible para no gastar calefacción → resulta que está quemando su propia instalación.",
+  "resumen": "Felipe instala un calefactor trucado para evitar facturas y Neo destapa que reventó el cuadro de la casa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡Felipe, aquí sale humo de mi manta eléctrica!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila Concha Quetón! Puenteé todos los plomos. Calor gratis sin pagar ningún peaje.",
+      "por_que_hace_gracia": "Cuñado enterado cometiendo una imprudencia letal con total orgullo y superioridad moral."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "pasillo3d",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Huele a plástico quemado! Como salte el térmico te descuento el sueldo entero.",
+      "por_que_hace_gracia": "Rosa antepone el descuento de la paga a que la vivienda se incendie."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Colega… la lumbre da gustito. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas confunde un cortocircuito peligroso con una fogata acogedora y pide pasta."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Felipe! ¡Eso lo arreglamos la semana que viene con la manta eléctrica!",
+      "por_que_hace_gracia": "Giro sembrado: la coletilla de Concha se junta con el peligro de la manta mojada."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "set": "bano3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Nos vamos a quedar calcinados aquí! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy expone la catástrofe inminente causada por la tacañería extrema del grupo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: el calentador echó humo por el puente. El diferencial del baño acabó totalmente derretido.",
+      "por_que_hace_gracia": "Neo liquida el invento técnico con tres datos que prueban el desastre económico y material."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en calor sale caro en bomberos.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 61,
+  "titulo_capitulo": "Chispas en el baño",
+  "avance_siguiente": "Siguiente: el timo del paquete que llegó a nombre del perro",
+  "origen_revelado": "Concha Quetón duerme con tres abrigos puestos desde que le cortaron el gas en el noventa y dos.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "informe tecnico de aseguradoras sobre incendios domesticos",
+    "resumen": "Aumento de siniestros invernales por uso de calefactores defectuosos o instalaciones manipuladas."
+  },
+  "pregunta_existencial": {
+    "id": "q032",
+    "tema": "comida",
+    "texto": "Si las lentejas se recalientan mejor al día siguiente, ¿están más buenas o solo más resignadas?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "conchaqueton": "Eso lo arreglamos la semana que viene",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que se ponen tres mantas o de los que incendian la casa por ahorrar diez euros?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Huele a plástico quemado! Como salte el térmico te descuento el sueldo entero.",
+      "por_que_incomoda": "Prioriza el castigo monetario a un empleado frente al riesgo de asfixia o fuego."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: el calentador echó humo por el puente. El diferencial del baño acabó totalmente derretido.",
+      "por_que_incomoda": "Detalla la ruina energética asumida por pura precariedad sin ninguna queja sentimental."
+    }
+  ],
+  "siembra": {
+    "palabra": "manta eléctrica"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido que Felipe toque el cuadro de luces del baño."
+    }
+  ],
+  "coletillas_nuevas": {
+    "conchaqueton": "Eso lo arreglamos la semana que viene",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T18:20:05Z",
+  "corregido_en_ronda": 1
+}

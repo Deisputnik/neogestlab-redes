@@ -1,0 +1,155 @@
+{
+  "slug": "jambo-seguro-muerte-plazos",
+  "set": "cocina2",
+  "hora": 16,
+  "moraleja": "Quien te vende tranquilidad te cobra la angustia.",
+  "recuerdo": "Como la baja del seguro que venció ayer, Rosa.",
+  "titulo_fijo": "CUANDO TE METEN UN SEGURO PARA EL BISABUELO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién contrató una póliza de decesos con recargo vitalicio?",
+  "giro": "Felipe no aseguró a la abuela: aseguró la cafetera vieja para cobrar el metal.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Viral de ventas telefónicas abusivas con cuñado que cree hacer el negocio del siglo.",
+  "ambito": "compras",
+  "chiste_base": "Un comercial vende un seguro de entierro para toda la familia → el comprador asegura los electrodomésticos rotos por si acaso.",
+  "resumen": "Felipe contrata una póliza creyendo que incluye herencia y Neo demuestra que asegura una cafetera inservible.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Ochenta euros al mes por la cafetera!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que prefiere fallecer hoy para rentabilizar la cuota del seguro."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
+      "por_que_hace_gracia": "Humor negro frío tratando el fallecimiento como un gasto aplazable según el calendario laboral."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, me hago el muerto. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece fingir su propio deceso como solución rápida para pillar comisión."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Coño! ¡La póliza cubre la cafetera rota de la cocina!",
+      "por_que_hace_gracia": "Giro sembrado: la póliza familiar no era para personas sino para un trasto inservible."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "set": "cocina2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡Esto es culpa de Neogest Lab! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe echa la culpa a la tecnología para eludir su torpeza al firmar contratos sin leer."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: Felipe pagó ochenta euros por la póliza. La cafetera sigue rota y el entierro no entra.",
+      "por_que_hace_gracia": "Neo desmonta la estafa telefónica evidenciando que pagaron por nada útil con frialdad de trámite."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te vende tranquilidad te cobra la angustia.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 59,
+  "titulo_capitulo": "Póliza para la cafetera",
+  "avance_siguiente": "Siguiente: el paquete que llegó vacío con ladrillos dentro",
+  "origen_revelado": "Felipe siempre quiso ser comercial de seguros pero suspendió el examen de hablar despacio.",
+  "caso_real": {
+    "caso_id": "cr23",
+    "tipo_fuente": "reclamacion de asociacion de usuarios de seguros",
+    "resumen": "Venta agresiva telefónica de seguros con permanencia encubierta y coberturas falsas."
+  },
+  "pregunta_existencial": {
+    "id": "q013",
+    "tema": "hogar",
+    "texto": "¿Por qué el plato del microondas quema más que la comida?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "felipe": "Está estudiado",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que firman sin leer o de los que calculan morirse según la nómina?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
+      "por_que_incomoda": "Calcula el beneficio económico de la muerte propia frente a la pérdida humana real."
+    },
+    {
+      "escena": 3,
+      "frase": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
+      "por_que_incomoda": "Subordina el duelo y la defunción a la liquidez de una cuenta bancaria precaria."
+    }
+  ],
+  "siembra": {
+    "palabra": "cafetera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La cafetera rota asegurada por tres años."
+    }
+  ],
+  "coletillas_nuevas": {
+    "felipe": "Está estudiado",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T18:20:05Z",
+  "corregido_en_ronda": 1
+}

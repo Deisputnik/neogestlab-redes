@@ -1,0 +1,153 @@
+{
+  "slug": "jambo-comida-caducada-tupper",
+  "set": "cocina3d",
+  "hora": 21,
+  "moraleja": "La fecha de consumo no caduca por insistir.",
+  "recuerdo": "Peor que la lata de hace cinco años, Felipe.",
+  "titulo_fijo": "CUANDO CENAS TUPPER DE HACE TRES GOBIERNOS",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Qué misterio verde lleva tres semanas creciendo en la nevera?",
+  "giro": "El guiso no era pollo con salsa: era el cebo de pesca que el Pintas guardó en agosto.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Tema universal de comida dudosa en la nevera y tacañería doméstica llevada al extremo.",
+  "ambito": "casa",
+  "chiste_base": "Una familia intenta averiguar si un bote misterioso es comida o experimento biológico → resulta ser algo no comestible guardado por un vecino.",
+  "resumen": "Rosa quiere servir un guiso verde para ahorrar y Neo revela que son gusanos de pesca del Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¿Ese bote azul se come o nos explota?",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Es verdura pochada con gran fundamento económico para cenar barato!",
+      "por_que_hace_gracia": "Desvergüenza de Rosa llamando fundamento económico a comida podrida para no gastar."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
+      "por_que_hace_gracia": "Lógica disparatada de cuñado que justifica intoxicarse comparándolo con posguerras."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "No toquéis ese tarro. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas avisa tarde y con misterio mientras sigue pidiendo pasta por inercia."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Hostia! ¡Ese bote azul tiene lombrices vivas de pescar truchas!",
+      "por_que_hace_gracia": "Giro sembrado: lo que iban a cenar no estaba pasado sino que eran cebos de pesca vivos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "set": "cocina3d",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Sindy Entes casi nos envenena a todos! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Rosa culpa a la que destapó el asco en vez de asumir que casi cocina gusanos."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración.",
+      "por_que_hace_gracia": "Neo remata comparando el menú cochambroso con la factura médica con frialdad matemática."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "La fecha de consumo no caduca por insistir.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 60,
+  "titulo_capitulo": "Guiso de lombriz",
+  "avance_siguiente": "Siguiente: el radiador que consume más que un crucero",
+  "origen_revelado": "Sindy perdió dos dientes masticando un turrón de oferta de hacía tres navidades.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "estudio sobre desperdicio y seguridad alimentaria en hogares",
+    "resumen": "Riesgos de intoxicación por consumo de alimentos mal conservados para estirar el presupuesto mensual."
+  },
+  "pregunta_existencial": {
+    "id": "q031",
+    "tema": "comida",
+    "texto": "Si abro la nevera y no hay nada, ¿por qué vuelvo a abrirla a los cinco minutos esperando otra cosa?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que tiran lo verde o de los que le raspan el moho y pa dentro?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
+      "por_que_incomoda": "Normaliza la ingesta de podredumbre apelando a hambrunas históricas con indiferencia."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración.",
+      "por_que_incomoda": "Trata el envenenamiento alimentario casero como una simple variable de ahorro económico."
+    }
+  ],
+  "siembra": {
+    "palabra": "bote azul"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy no le perdona a Rosa haber querido cobrarle por comer cebo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T18:20:05Z",
+  "corregido_en_ronda": 1
+}
