@@ -1,0 +1,80 @@
+{
+  "episodio": "580_jambo_rebajas_precio_de_antes",
+  "tramo": "expres",
+  "clave": "580_jambo_rebajas_precio_de_antes:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 54.48,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 5,
+  "escenas_idx": [
+    0,
+    5,
+    8,
+    9
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      2.22
+    ],
+    [
+      25.64,
+      31.34
+    ],
+    [
+      41.98,
+      54.48
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -13.9,
+    "pico_dbfs": -2.6,
+    "duracion_s": 21.96,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 20.433
+  },
+  "generado": "2026-12-06T15:09:40+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Ese abrigo costaba sesenta el martes!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+      "risa": false,
+      "t0": 25.72,
+      "t1": 31.12
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
+      "risa": true,
+      "t0": 42.06,
+      "t1": 49.5
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Si te lo rebajan mucho, antes te lo subieron.",
+      "risa": false,
+      "t0": 51.34,
+      "t1": 54.26
+    }
+  ]
+}

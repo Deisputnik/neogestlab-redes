@@ -1,0 +1,58 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando te rebajan algo que ayer costaba menos\nMándaselo a quien siempre firma sin leer.\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-07T09:30:00+01:00",
+  "formula": "Versión exprés de El Jambo que sabe (gancho + golpe del giro + remate)",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "Cuando te rebajan algo que ayer costaba menos #Shorts",
+    "descripcion": "Cuando te rebajan algo que ayer costaba menos\nVersión exprés del episodio. Episodio completo en el canal.\nHumor negro de ficción: Felipe presume de un abrigo rebajado que el martes costaba menos, Rosa copia el truco con su alquiler y él acaba dándole las gracias. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "Cuando te rebajan algo que ayer costaba menos\nCompártelo con quien siempre firma sin leer 😂\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec580_expres5_rebajas_precio_de_antes.mp4"
+  },
+  "recorte": {
+    "episodio": "580_jambo_rebajas_precio_de_antes",
+    "tramo": "expres",
+    "clave": "580_jambo_rebajas_precio_de_antes:expres:0",
+    "escenas": [
+      0,
+      5,
+      8,
+      9
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/recortes.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec580_expres5_rebajas_precio_de_antes.mp4",
+  "renderizado": false
+}

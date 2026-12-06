@@ -1,0 +1,80 @@
+{
+  "episodio": "559_jambo_wifi_vecino",
+  "tramo": "expres",
+  "clave": "559_jambo_wifi_vecino:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 51.02,
+  "estructura": "gancho + golpe del giro + remate (+ enseñanza si cabe); acaba en el remate, sin casa, sin pregunta existencial y sin promo",
+  "golpe": 6,
+  "escenas_idx": [
+    0,
+    6,
+    9,
+    10
+  ],
+  "segmentos_s": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      28.9,
+      32.84
+    ],
+    [
+      39.46,
+      51.02
+    ]
+  ],
+  "union": "cortes en el silencio entre réplicas; fundido de audio de 40 ms a cada lado de cada unión",
+  "hook": "",
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.6,
+    "duracion_s": 20.03,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 18.5
+  },
+  "generado": "2026-12-06T15:09:40+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "conchaqueton",
+      "e": "gancho",
+      "texto": "Rosa, ¿cuál es la clave del wifi?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.78
+    },
+    {
+      "idx": 6,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "La clave la vendo yo. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 28.98,
+      "t1": 32.62
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: hay veintitrés aparatos en vuestro wifi. Dos son vuestros. Clave nueva: «Paga, Pintas», todo junto.",
+      "risa": false,
+      "t0": 39.54,
+      "t1": 47.68
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Lo que das gratis, otro lo cobra.",
+      "risa": false,
+      "t0": 48.52,
+      "t1": 50.8
+    }
+  ]
+}
