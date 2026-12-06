@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando compartes piso a los cuarenta y tantos\nMándaselo a ese de tu casa que siempre lo lía.\n¿Quién paga por dormir en el pasillo? Contesta con una palabra.\nSiguiente: ciento quince euros por hijo. Sigue @neogestlab para no perdértelo.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-10T12:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -44,5 +44,13 @@
   "titulo_capitulo": "El inquilino del pasillo",
   "gancho_favorito": "¿Con cuántos años dejaste de compartir piso? ¿O sigues?",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 726 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/586_jambo_inquilino_del_pasillo.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/586_jambo_inquilino_del_pasillo_corto.mp4"
+  },
+  "_duracion_s": 64.5,
+  "voz_neo": "elevenlabs"
 }
