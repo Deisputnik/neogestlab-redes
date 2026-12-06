@@ -1,30 +1,26 @@
 {
   "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 28 \"Tope: diez euros\": técnica correcta (1080x1920, 63.5s, -14.44 LUFS, pico -1.35 dB, sin silencios largos), apertura en frío con título en el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre (sin plano de casa al cierre), bloqueos V1-V7 de biblia v7 cumplidos (caso real cr10 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, golpes con por_que_hace_gracia, risas solo en escenas 6/7/9, capítulo y avance_siguiente presentes, sin coletilla antigua ni política de partidos). V8 cumple: gancho en segundo cero con cifra y acusación de trampa que solo se resuelve en el remate, y al menos tres chistes con mecanismo reconocible y remate claro, no relleno de coletillas.",
+  "nota": 88,
+  "motivos": [
+    "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' pero la voz real dice 'Mío. Regalo sostenible. Sin dientes. Ya estaba en casa.' (avisos: 'voz distinta del guion: faltan [sindy, entes], sobran [sin, dientes]'). El fotograma t=15.88s confirma que el subtítulo en pantalla muestra 'SINDY ENTES YA', es decir el texto en pantalla y lo que se oye no coinciden: quien ve el vídeo con sonido entiende 'sin dientes', no el nombre del personaje. Esto rompe el chiste de Rosa (eufemismo 'regalo sostenible') y además incumple el campo nombre_completo_dicho=sindy del guion v7, porque el nombre no se pronuncia de forma inteligible.",
+    "Es un error real de pronunciación/montaje de voz (no jerga tipo illo/pa/tacos que Whisper no transcribe), que cambia el sentido de una frase clave del único chiste de Rosa en el episodio."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de la r\\u00e9plica de Rosa 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' con ElevenLabs (reparto eleven_principal) asegurando que se pronuncie claramente 'Sindy Entes' y no 'sin dientes'; remontar ese tramo con render.mjs --final y volver a pasar control_audio.py antes de reenviar a Calidad.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Tope de diez euros! ¿Quién ha hecho trampa?', son 7 palabras en mitad del lío navideño, con cifra concreta (diez euros) y una acusación de culpa que plantea una pregunta (quién tramposeó) que solo se resuelve con el remate de Neo al final del episodio (revela que el tramposo real fue Felipe, no quien parecía)."
+    "por_que": "La primera frase '¡Tope de diez euros! ¿Quién ha hecho trampa?' son 7 palabras en mitad del lío navideño, con cifra concreta (diez euros) y una acusación de culpa (trampa) que plantea una pregunta que solo se resuelve con el remate de Neo al final (revela que el tramposo real fue Felipe, que gastó ochenta y ya no puede devolver el regalo)."
   },
   "risas_detectadas": [
     {
-      "frase": "Me ha tocado un calendario del banco. Del año pasado.",
-      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: el regalo es gratis y encima ya no sirve, rematado con la coletada temporal al final de la frase"
-    },
-    {
-      "frase": "Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.",
-      "mecanismo": "eufemismo traducido: Rosa llama 'sostenible' a regalar algo que tenía tirado en un cajón, la palabra graciosa cierra la frase"
-    },
-    {
       "frase": "Yo gasté ochenta. El tope es para quien no sabe regalar.",
-      "mecanismo": "desvergüenza con lógica absurda defendida en serio: Felipe se salta la norma por arriba y encima usa eso para humillar a los demás"
+      "mecanismo": "desvergüenza con lógica absurda defendida en serio: Felipe se salta la norma por arriba y encima usa eso para humillar a los demás, con el golpe cerrando la frase"
+    },
+    {
+      "frase": "Me ha tocado un calendario del banco. Del año pasado.",
+      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: el regalo ya es gratis y mediocre, y remata con el detalle temporal al final que lo hace aún peor"
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-06T14:27:03Z",
+  "fecha": "2026-12-06T15:12:55Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-06T15:11:21+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-06T15:11:21+00:00"
+  "render": "2026-12-06T15:11:21+00:00"
 }
