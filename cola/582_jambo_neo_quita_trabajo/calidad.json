@@ -1,0 +1,29 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "V8 bloqueante (guion generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero no cumple. La primera frase, '¡En un año Neo nos quita el trabajo!', es un anuncio de miedo/queja (como el ejemplo prohibido '¡Ha tocado el décimo!'), no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No plantea una incógnita concreta: es una afirmación de temor genérico sobre el futuro, sin cifra ni plazo preciso.",
+    "Con gancho_segundo_cero.cumple=false, el tope de nota es 89 aunque el resto (risas, técnica, marca, formato) esté correcto: lo aplica también el código (politica_risa)."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica (gancho) para que en 4-7 palabras plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo (p.ej. algo ligado al acta/secretario, con cifra o plazo, tipo '¿Qué trabajo le queda a Felipe si Neo lo mira?'). No hace falta rehacer vídeo entero: basta con ajustar esa línea en el guion y re-renderizar (el resto del episodio -risas, remate, marca, técnica- ya cumple).",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase, '¡En un año Neo nos quita el trabajo!', es una afirmación/queja de miedo genérico, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No deja una incógnita concreta (no hay cifra ni plazo preciso, solo un 'en un año' vago); es del tipo que el manual descarta explícitamente ('anunciar lo que pasa' no es gancho)."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¿A ti? Para quitarte el trabajo primero hay que encontrártelo.",
+      "mecanismo": "verdad que nadie quería oír / literalidad: Sindy señala que Felipe no tiene trabajo del que preocuparse"
+    },
+    {
+      "frase": "Neo no cobra, no come y no protesta. Aprende, Felipe.",
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa admira con ilusión al empleado ideal porque es gratis y no se queja"
+    },
+    {
+      "frase": "Eso no es una máquina, Rosa Melano: es un becario.",
+      "mecanismo": "comparación imposible / verdad incómoda: lo que Rosa celebra de la máquina ya se les exige a los becarios reales"
+    }
+  ],
+  "fecha": "2026-12-06T13:14:06Z",
+  "revisor": "Calidad (API)"
+}
