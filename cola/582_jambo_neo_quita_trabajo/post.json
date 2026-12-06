@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando dicen que la máquina te quita el trabajo\nMándaselo a ese compañero que ya sabes.\n¿Qué trabajo le va a quitar Neo a Felipe? Contesta con una palabra.\nSiguiente: un amigo invisible con tope que nadie respeta. Sigue @neogestlab para no perdértelo.\n#trabajo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-08T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -48,5 +48,13 @@
   "_avisos_montaje": [
     "capítulo 26 ya usado: renumerado como 27",
     "duración estimada 68 s: cerca del tope de 70 s; Calidad la medirá en el render"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 725 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/582_jambo_neo_quita_trabajo.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/582_jambo_neo_quita_trabajo_corto.mp4"
+  },
+  "_duracion_s": 63.9,
+  "voz_neo": "elevenlabs"
 }
