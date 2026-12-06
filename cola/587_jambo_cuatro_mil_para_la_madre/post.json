@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando el banco del barrio ya es una aplicación\nMándaselo a quien lleva las cuentas de tu casa.\n¿Dónde se cobran los cuatro mil euros? Contesta con una palabra.\nSiguiente: nuevo lío en casa. Sigue @neogestlab para no perdértelo.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-10T14:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr33 (equipo/casos_reales.md): archivo de bulos de un verificador"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr33 (equipo/casos_reales.md), anonimizado: Circula un mensaje que anuncia un pago de cuatro mil euros a los pensionistas que habría que solicitar; un verificador lo tiene como caso abierto, sin confirmar. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si para todo hay una aplicación, ¿cuál es la aplicación para hablar con una persona? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: nuevo lío en casa",
+  "youtube": {
+    "titulo": "Cuando el banco del barrio ya es una 💸 #Shorts",
+    "descripcion": "Humor negro de ficción: Felipe quiere cobrar un pago para su madre que vio en un mensaje, la oficina del barrio ya no está y Neo confirma que el pago tampoco. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando el banco del barrio ya es una aplicación\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Dónde se cobran los cuatro mil euros? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 33,
+  "titulo_capitulo": "La ventanilla",
+  "gancho_favorito": "¿A quién de tu familia le haces tú los trámites del banco?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}
