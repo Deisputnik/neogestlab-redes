@@ -1,0 +1,22 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Gancho en el segundo cero no cumple (R1, bloque V8 bloqueante en este guion v8): la primera frase es '¡Día doce y ya es fin de mes!', un anuncio/queja de la situación, no una pregunta de 4-7 palabras en mitad del lío que solo se conteste al final. Es el mismo patrón que el ejemplo 'ANTES' prohibido del manual de humor.",
+    "Solo se identifica UNA risa clara con mecanismo reconocible (la réplica de Sindy sobre los catorce papeles). El resto de golpes visibles en el guion (Felipe/regla de tres incompleta, Rosa/herencia recibida) son más agridulces o de humor negro frío que chistes con remate claro; no llegan a las dos risas exigidas por R2.",
+    "Con gancho fallido y menos de dos risas claras, el tope del bloque V8 (bloqueante en guiones generados desde 2026-12-04T14:00Z, como este) limita la nota a 89 como máximo aunque el resto de casillas (técnica, marca, duración, apertura en frío, cierre, texto del post) esté correcto."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho como pregunta concreta con dinero/culpa/plazo que solo se conteste en el remate (ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' en vez de anunciar que es fin de mes). Añadir un segundo golpe con mecanismo claro (regla de tres, comparación imposible, eufemismo traducido o recuperación) antes del remate de Neo, no solo la línea de Sindy. Pasar la autocrítica V8 de nuevo antes de volver a renderizar voz; el resto de la pieza (técnica, marca, duración, apertura en frío) ya está correcto y no hace falta tocarlo.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase '¡Día doce y ya es fin de mes!' es un anuncio de la situación (como un saludo o queja), no plantea una pregunta concreta de dinero/culpa/plazo que solo se resuelva en el remate. No hay incógnita: ya nos dice directamente cuál es el lío."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¿Quién te da una ayuda sin pedirte catorce papeles?",
+      "mecanismo": "Verdad que nadie quería oír / literalidad: Sindy señala con lógica aplastante que lo oficial se reconoce por el papeleo, dejando en ridículo la ingenuidad de Felipe con el mensaje falso."
+    }
+  ],
+  "fecha": "2026-12-06T16:41:16Z",
+  "revisor": "Calidad (API)"
+}
