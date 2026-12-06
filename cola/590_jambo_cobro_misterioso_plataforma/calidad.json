@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio con gancho real en el segundo cero (acusación con cifra: \"¡Cincuenta euros por yoga! ¿Quién autorizó esto?\"), varios golpes con mecanismo reconocible (lógica absurda de Felipe, verdad cruda de Sindy, giro inesperado del baño, remate de Neo con cifra exacta que deja a Rosa en evidencia) y enseñanza con mala leche sin sonar a folleto (\"Quien te vende paz mental vive de estresarte\"). Técnica correcta: 1080x1920, 51.4s (dentro de 45-70s), -14.62 LUFS, pico -2.28 dBFS. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, coincide con la referencia oficial. Texto del post cumple estructura (situación / destinatario / pregunta con cifra), cierre de prueba gratuita, hashtags en rango, avisos de IA y música. Coletillas dentro de límite (la obligatoria del Pintas más dos, ambas pegadas a chiste). Sin \"moraleja\" dicha ni escrita. Sin política de partidos; la sátira (economía doméstica, cobro sorpresa) apunta a actitudes, no a partidos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Cincuenta euros por yoga! ¿Quién autorizó esto?', son 7 palabras en mitad del lío, con cifra de dinero y una pregunta de culpa (quién lo autorizó) que solo se resuelve en el remate de Neo, que revela que fue Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe equipara quedarse empanado mirando la pared con la meditación oriental, como si fuera una estrategia calculada."
+    },
+    {
+      "frase": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+      "mecanismo": "Verdad que nadie quería oír: contrapone la espiritualidad de pago con la supervivencia económica real del barrio."
+    },
+    {
+      "frase": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
+      "mecanismo": "Giro con comparación/detalle imposible-ridículo: la acusadora resulta ser la culpable, y el lugar (el baño) remata lo absurdo de la escena."
+    },
+    {
+      "frase": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos, con el golpe al final: deja a Rosa en evidencia contrastando el gasto en calma con su nula calma real."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T23:00:38Z",
+  "revisor": "Calidad (API)"
+}
