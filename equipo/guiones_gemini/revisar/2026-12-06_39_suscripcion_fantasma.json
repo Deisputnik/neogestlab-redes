@@ -146,5 +146,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T08:12:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 gancho no plantea pregunta abierta: '¡Treinta euros al mes por un canal turco!' es una queja y anuncia lo ocurrido; además Felipe confiesa en la réplica 2 ('Acepté las condiciones'), matando el misterio de inmediato.",
+      "RISA: R3 relleno en la escena 7: la frase de Sindy ('Neogest Lab hizo al Neo para esto. ¡Que lo resuelva el Neo!') es relleno para meter la marca y la frase de la serie sin ningún chiste ni mecanismo.",
+      "NO SE ENTIENDE: contradicción en el giro: Felipe dice en la escena 2 que aceptó por ser gratis, en la 6 que aceptó para ver curling y en la 8 Neo dice que aceptó para quitar el cartel.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir con acusación y pregunta: '¿Quién autorizó treinta euros al mes en turco?'. Que Felipe niegue la culpa acusando a hackers rusos en vez de confesar en el segundo dos. Sustituir el relleno de Sindy por un golpe de verdad y unificar el motivo del despiste (cerrar una ventana emergente para quitar el cartel).",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Veo la tele del vecino. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Yo no pago esa factura! Aplico un recargo familiar.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la prueba acabó en agosto. Felipe aceptó las condiciones en turco para quitar el cartel.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T08:13:13.598156Z"
+  }
 }

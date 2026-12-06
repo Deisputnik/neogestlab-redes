@@ -141,5 +141,40 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T08:12:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho en el segundo cero no plantea una pregunta abierta con culpa o misterio que solo se responda al final (es un anuncio/queja suelta de la factura en vez de abrir la incógnita de quién la lió).",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Cambiar la primera frase de Rosa por una acusación directa de 5-6 palabras que abra la pregunta: '¿Quién autorizó noventa euros de teléfono?'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hostia! En esa grabación prometieron fibra gratis si decía sí.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Ese gasto no lo pago, Sindy Entes! Lo pagáis vosotros.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Tengo un cable directo, quillo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Coño! En la grabación dije sí para que colgaran.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el recibo vino al doble porque Felipe contrató fútbol, cine y alarmas en cuarenta segundos.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T08:13:29.126902Z"
+  }
 }

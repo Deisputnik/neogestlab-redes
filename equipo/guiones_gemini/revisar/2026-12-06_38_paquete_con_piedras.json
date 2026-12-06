@@ -146,5 +146,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T08:12:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 gancho no plantea una pregunta abierta que solo se contesta al final; anuncia lo que pasa ('¡Felipe, este paquete solo tiene piedras!')",
+      "RISA: R5 la enseñanza ('Paquete con piedras pesa más en la conciencia') suena a sermón moralizante en lugar de un refrán de bar con mala leche",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras con cifra y pregunta abierta ('¡Ochocientos euros de móvil y son piedras! ¿Quién?'). Cambiar la enseñanza por un refrán de bar mordaz de 6-9 palabras, como 'El que te precinta la caja, te vacía el bolsillo.'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hostia! La cinta venía intacta. Es peso reglamentario.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Vendo adoquines finos, colega. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el móvil está empeñado por cincuenta euros. Felipe compró tres kilos de grava para compensar.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T08:12:53.016221Z"
+  }
 }
