@@ -147,5 +147,32 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T09:10:34Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho no plantea una acusación o pregunta abierta con dinero, culpa o plazo en 4-7 palabras; es solo una alarma anunciando la avería ('¡Felipe Lotas, esa lavadora va a explotar!').",
+      "RISA: hay menos de cuatro golpes con mecanismo de comedia reconocible; la réplica de Felipe insistiendo y la de Rosa del cable son explicaciones enfadadas sin remate al final.",
+      "RISA: el remate de Neo solo informa y resume la situación ('Dato: nadie rompió...') en vez de dejar en evidencia a alguien con un dato en tres tiempos y golpe al final.",
+      "NO SE ENTIENDE: contradicción en el juego cómico: la lavadora vibra y centrifuga zapatillas, pero luego el giro afirma que estaba desenchufada para poner un cable pirata.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre en el segundo cero con dinero o culpa ('¿Quién paga trescientos euros de lavadora?'). Mantén un solo juego cómico sin contradecir si el aparato vibra o está desenchufado. Escribe cuatro golpes con mecanismos claros (lógica absurda de Felipe, desvergüenza de Rosa cobrando la colada, la tajada del Pintas) y haz que Neo remate con un dato en tres tiempos dejando en evidencia el verdadero uso del electrodoméstico.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila, Rosa. Eso es centrifugado de alta vibración. Está estudiado.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Perdonad, metí mis zapatillas, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T09:13:01.264646Z"
+  }
 }

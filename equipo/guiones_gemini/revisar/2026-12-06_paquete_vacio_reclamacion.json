@@ -145,5 +145,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T09:11:25Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho no plantea una pregunta abierta que se responda al final, sino que anuncia directamente lo que pasa ('¡Cien euros por esta caja con piedras adentro!').",
+      "RISA: R4 el remate de Neo no aporta un dato nuevo ni deja en evidencia en tres tiempos, sólo repite lo que Felipe acaba de confesar abiertamente en la escena anterior ('Saqué el móvil...').",
+      "RISA: R2 no se alcanzan 4 golpes con mecanismo cómico reconocible (las réplicas de Rosa son quejas directas y Sindy usa 'Que lo resuelva Neo' como relleno).",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre en el segundo cero con acusación y pregunta: '¿Quién ha pagado cien euros por una caja llena de escombros?'. Haz que Felipe intente colar una excusa absurda ('Es piedra volcánica de diseño') y que sea Neo en el remate quien desvele con datos en tres tiempos el engaño del móvil empeñado: 'Dato: la caja pesaba tres kilos. El móvil costó ochocientos euros. La cena del cuñado incluyó marisco para dos.'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Te han vendido minerales de colección a precio de oro.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Son de mi patio, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Saqué el móvil de la caja para pagar la cena!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T09:13:20.618181Z"
+  }
 }

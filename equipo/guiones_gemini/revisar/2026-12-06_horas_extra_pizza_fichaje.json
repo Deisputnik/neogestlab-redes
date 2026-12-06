@@ -152,5 +152,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T09:11:25Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El remate de Neo ('Dato: la pizza no paga horas nocturnas que cobró Rosa.') solo informa/resume lo que Rosa ya ha confesado y carece de un golpe con datos en tres tiempos que la deje en evidencia.",
+      "RISA: Falta de 4 golpes claros con mecanismo; la escena 6 fuerza a Rosa a confesar el delito de forma antinatural ('¡Fichaba tus horas extra...!') quitándole la gracia al giro, mientras que las réplicas de Felipe (escenas 5 y 7) son solo quejas repetidas.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribe el giro para que Rosa responda con evasivas de político ('No me consta, era una aportación al equipo') y haz que Neo sea quien desvele la estafa en el remate en tres tiempos (ej.: 'Dato: Felipe echó diez horas. Cobró dos porciones frías. Los trescientos euros del plus nocturno ingresaron en la cuenta de Rosa'). Ajusta el gancho para lanzar una acusación con misterio ('¿Quién se ha llevado el sueldo de mis diez horas nocturnas?').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Eso no es trabajo, Felipe: es convivencia de equipo.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Te pagan las horas a tres euros con masa fina.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Dame la del borde, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T09:12:05.123159Z"
+  }
 }

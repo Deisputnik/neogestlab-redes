@@ -148,5 +148,27 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T09:11:25Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R4) El remate de Neo solo informa de un hecho obvio ('Dato: el sótano es común y cobraban por el espacio') en lugar de dejar a alguien en evidencia con un dato en tres tiempos.",
+      "RISA: (R1) El gancho en el segundo cero ('¡Hay un colchón tirado en el sótano!') es un mero aviso de lo que pasa, no plantea una acusación o pregunta abierta con dinero, culpa o plazo.",
+      "RISA: (R2) No hay cuatro golpes con mecanismo cómico reconocible; réplicas como las escenas 6 y 8 ('¡Vende la propiedad común...!', '¡Esto es ilegal!') son solo exclamaciones descriptivas de la trama.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "1. Cambiar el gancho a una acusación directa con dinero/culpa (ej. Sindy: '¿Quién cobra cincuenta euros por dormir junto al contador?'). 2. Reescribir el remate de Neo para rematar en 3 tiempos dejando a los culpables en evidencia (ej. Neo: 'Dato: El Pintas cobró doscientos euros de alquiler. Felipe pagó ochenta por un rincón. Y la luz la paga la abuela.'). 3. Dotar a cada réplica intermedia de un mecanismo claro (lógica absurda, verdad incómoda, eufemismo traducido).",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Es suite con luz. Dame algo, por mis hijos.",
+          "mecanismo": "eufemismo traducido"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T09:14:38.982647Z"
+  }
 }
