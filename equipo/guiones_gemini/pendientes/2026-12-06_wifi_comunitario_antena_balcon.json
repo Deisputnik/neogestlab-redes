@@ -1,0 +1,148 @@
+{
+  "slug": "wifi-comunitario-antena-balcon",
+  "set": "terraza",
+  "hora": 11,
+  "moraleja": "Router que todos comparten, internet que nadie disfruta nunca.",
+  "recuerdo": "Como la suscripción a peines de Felipe que sigue llegando.",
+  "titulo_fijo": "CUANDO EL VECINO TE PINCHA EL ROUTER CON UNA LATA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha cortado el router de toda la casa?",
+  "giro": "El Pintas no hackeó el wifi: Felipe le cobraba cinco euros al mes por emitírselo con un colador.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "La guerra por el ancho de banda y vecinos gorrones conecta directamente con los vídeos más compartidos del canal.",
+  "ambito": "casa",
+  "chiste_base": "Colocar una antena casera de papel aluminio para amplificar el wifi del vecino → el vecino descubre que le cobran por su propia red.",
+  "resumen": "Rosa acusa a Sindy de gastar internet viendo vídeos, pero Neo demuestra que Felipe revende la señal al Pintas con un colador.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Sindy, el router no carga la receta!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Con este router no carga ni la vergüenza, Rosa.",
+      "por_que_hace_gracia": "Sindy equipara la baja velocidad técnica con la nula catadura moral de la casa."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "Eso es el aire nublado. Las ondas rebotan en palomas.",
+      "por_que_hace_gracia": "Explicación pseudocientífica disparatada dicha con aplomo de catedrático de barrio."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Arreglo ese wifi. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón se ofrece a arreglar la señal pirata para pedir propina."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hay un colador atado al router del vecino!",
+      "por_que_hace_gracia": "Se descubre el artefacto chapucero que alimenta la reventa clandestina.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Sindy Entes, aquí nadie regala fibra a los morosos!",
+      "por_que_hace_gracia": "Rosa prioriza el odio a regalar nada por encima de solucionar la conexión."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Era un repetidor solidario! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Felipe disfraza su negocio ilegal con eufemismos de oenegé barata."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
+      "por_que_hace_gracia": "Neo saca a la luz la microeconomía sumergida de Felipe con frialdad fiscal."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Router que todos comparten, internet que nadie disfruta nunca.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 68,
+  "titulo_capitulo": "Fibra óptica de colador",
+  "avance_siguiente": "Siguiente: la derrama del ascensor que pagan los del bajo.",
+  "origen_revelado": "Sindy aprendió a pelar cables de antena con los dientes en el patio del colegio.",
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "informe sobre telecomunicaciones y consumo doméstico",
+    "resumen": "Compartir la titularidad de redes o suministros sin control genera sobrecargas y disputas económicas entre ocupantes."
+  },
+  "pregunta_existencial": {
+    "id": "q024",
+    "tema": "tecnologia",
+    "texto": "¿Por qué el wifi del vecino siempre va mejor que el mío si es el mismo aire?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que sufren el wifi lento o de los que enchufan a medio bloque como Felipe?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Con este router no carga ni la vergüenza, Rosa.",
+      "por_que_incomoda": "Asume que la precariedad tecnológica cotidiana va ligada a la degradación personal."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
+      "por_que_incomoda": "Retrata la economía sumergida de supervivencia donde los vecinos se sangran entre sí."
+    }
+  ],
+  "siembra": {
+    "palabra": "router"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El colador de pasta atado con precinto al cable de red de la terraza."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T23:03:09Z",
+  "corregido_en_ronda": 1
+}

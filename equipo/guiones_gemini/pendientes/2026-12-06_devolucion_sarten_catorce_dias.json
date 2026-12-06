@@ -1,0 +1,143 @@
+{
+  "slug": "devolucion-sarten-catorce-dias",
+  "set": "cocina3d",
+  "hora": 19,
+  "moraleja": "El plazo de devolver siempre acaba cuando te descuidas.",
+  "recuerdo": "Como la fianza que Felipe intentó colar en el IBI.",
+  "titulo_fijo": "CUANDO LLEVAS TRECE DÍAS PROBANDO LO QUE IBAS A DEVOLVER",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Logrará Rosa devolver la sartén antes de medianoche?",
+  "giro": "Rosa no quería devolver la sartén por defecto, sino porque cocinó para toda la semana.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón viral de plazos límite absurdos en compras cotidianas y la tacañería doméstica reconocible.",
+  "ambito": "compras",
+  "chiste_base": "Comprar una sartén antiadherente cara para un banquete familiar → devolverla el día catorce alegando que venía con olor a tortilla.",
+  "resumen": "Rosa quiere devolver una sartén usada alegando defecto legal de catorce días, pero Neo destapa que solo la compró para no fregar.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe, quedan dos horas para devolver la sartén!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila. La ley da un año si dices que huele raro.",
+      "por_que_hace_gracia": "Felipe inventa plazos legales absurdos con absoluta seguridad de cuñado enterado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
+      "por_que_hace_gracia": "Sindy desmonta la farsa con una evidencia física asquerosa y directa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Limpio la sartén. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece un servicio chapucero para sacar dinero de una estafa ajena."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "giro": true,
+      "t": "No me consta usar esa sartén. ¡Fue un testeo!",
+      "por_que_hace_gracia": "Rosa usa lenguaje de auditoría corporativa para justificar haber cocinado catorce días gratis.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Te has hecho doce tortillas de gorra! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy resume el descaro sin filtros antes de pedir arbitraje a la máquina."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
+      "por_que_hace_gracia": "Neo expone en tres tiempos la trampa con números exactos y la deja sin coartada."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El plazo de devolver siempre acaba cuando te descuidas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 66,
+  "titulo_capitulo": "Teflón a prueba de morosos",
+  "avance_siguiente": "Siguiente: el vecino que pide la plancha y devuelve un ladrillo caliente.",
+  "origen_revelado": "Rosa guarda tickets de compras ajenas en una caja de galletas oxidada.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Los consumidores tienen catorce días de desistimiento en compras a distancia, pero abusar usándolo invalida la devolución."
+  },
+  "pregunta_existencial": {
+    "id": "q011",
+    "tema": "hogar",
+    "texto": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta"
+  },
+  "gancho_favorito": "¿Eres más de Rosa que exprime las garantías o de Felipe que inventa leyes?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
+      "por_que_incomoda": "Asume con total normalidad la falta de higiene y la reutilización cutre en la comida familiar."
+    },
+    {
+      "escena": 5,
+      "frase": "No me consta usar esa sartén. ¡Fue un testeo!",
+      "por_que_incomoda": "Trata el fraude deliberado a un comercio modesto con la frialdad burocrática de un político corrupto."
+    }
+  ],
+  "siembra": {
+    "palabra": "sartén"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La sartén quemada que la tienda rechazó y sigue pegada a la vitrocerámica."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T23:03:09Z",
+  "corregido_en_ronda": 1
+}
