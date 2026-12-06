@@ -1,19 +1,8 @@
 {
- "hora_utc": "2026-12-06 16:34 UTC",
+ "hora_utc": "2026-12-06 16:35 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-06T16:34:07Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "585_jambo_fin_de_mes_dia_doce",
-    "586_jambo_inquilino_del_pasillo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 4 recortes en cola (objetivo 4)"

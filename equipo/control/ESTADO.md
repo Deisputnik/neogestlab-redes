@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 16:34 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-06 16:35 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -13,7 +13,7 @@
 | 586_jambo_inquilino_del_pasillo | sin_render | Supervisor | 91.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T16:34:07Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
