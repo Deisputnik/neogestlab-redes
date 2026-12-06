@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando el grupo de la familia reenvía un bulo\nMándaselo a tu familia, la del grupo de WhatsApp.\n¿De dónde sale la multa por tender la ropa? Contesta con una palabra.\nSiguiente: Felipe teme que Neo le quite el trabajo. Sigue @neogestlab para no perdértelo.\n#familia #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-06T12:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -47,5 +47,13 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "capítulo 25 ya usado: renumerado como 26"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 729 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/581_jambo_bulo_reenviado_familia.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/581_jambo_bulo_reenviado_familia_corto.mp4"
+  },
+  "_duracion_s": 64,
+  "voz_neo": "elevenlabs"
 }
