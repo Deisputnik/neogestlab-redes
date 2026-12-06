@@ -144,5 +144,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T11:18:08Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho no plantea una pregunta abierta en 4-7 palabras que solo se conteste al final; es una afirmación/queja directa anunciando el problema.",
+      "RISA: R2 hay menos de cuatro golpes con mecanismo reconocible (la réplica de Sindy en escena 3 es una queja confusa, la de Rosa en escena 6 es drama sin mecanismo y la de Sindy en escena 7 es solo dar paso a Neo).",
+      "RISA: R3 la réplica del Pintas en escena 4 es prácticamente solo la coletilla con una justificación genérica, sin sacar tajada directa del lío del cable.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a pregunta directa con misterio y dinero (ej. Rosa: '¿Quién se gasta trescientos euros en un cable?'). Hacer que el Pintas saque tajada real del puente (ej. vendiendo empalmes al descansillo). Reescribir a Sindy con verdad demoledora o comparación imposible contra la chapuza de Felipe para alcanzar los cuatro golpes antes de Neo.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Tranquila, Rosa! Ese cable puentea la farola municipal gratis.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Coño! Felipe Lotas jamás falla: ese cable venía ya pelado.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T11:21:07.974804Z"
+  }
 }

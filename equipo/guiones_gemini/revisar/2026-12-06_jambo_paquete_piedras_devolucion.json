@@ -150,5 +150,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T11:12:40Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "NO SE ENTIENDE: El remate de Neo contradice el giro y la réplica previa de Concha. Concha afirma en la escena 4 que ella metió adoquines calientes para calentarse, pero en el remate Neo asegura que la caja lleva baldosas del portal puestas por Rosa tras vender el móvil, lo que genera confusión sobre quién metió las piedras y por qué."
+    ],
+    "arreglo_sugerido": "Alinear la réplica de Concha con la resolución de Neo: si Rosa fue quien metió las baldosas para cometer la estafa de devolución, Concha no debería decir que ella metió adoquines, sino hacer un comentario sobre el frío o la dureza del paquete para mantener la coherencia narrativa.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La caja lleva un móvil inteligente que pesa bastante.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Tengo los dedos como mandos de tele: no responden.",
+          "mecanismo": "comparación imposible"
+        },
+        {
+          "frase": "Dame algo, por mis hijos. Esas piedras valen pasta.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: la caja contiene baldosas arrancadas del portal. Rosa vendió el teléfono móvil por internet ayer.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T11:23:56.732530Z"
+  }
 }

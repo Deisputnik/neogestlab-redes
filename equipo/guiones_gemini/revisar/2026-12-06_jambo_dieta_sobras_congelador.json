@@ -150,5 +150,36 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T11:18:08Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho '¡Ese paquete congelado huele a momia!' es una exclamación/anuncio suelto que no plantea una acusación o misterio con dinero, culpa, plazo o cifra ('¿quién? / ¿cuánto?') en el segundo cero (R1).",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho en el segundo cero con acusación o misterio directo sobre dinero, culpa o plazo (ej: '¿Quién ha guardado este paquete misterioso de tres años?'). Unificar también el objeto revelado en el giro (pelos de oveja vs pelucas vs gorro de lana).",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡El paquete madura como el vino! Hoy comemos carne vintage.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Está estudiado: el hielo mata cualquier bicho viviente al instante.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Dame algo, por mis hijos. Comen hielo para almorzar.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el paquete congelado no era carne. Rosa, ibas a cocinar un gorro de lana con polillas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T11:23:04.984884Z"
+  }
 }

@@ -144,5 +144,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T11:18:08Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho («¡Esa carta pide fe de vida!») es un anuncio de lo que pasa y no plantea una pregunta abierta con dinero, culpa o plazo en mitad del lío que solo se resuelva al final",
+      "RISA: faltan golpes con mecanismo cómico de la lista del manual (solo hay 3 claros: Sindy, Jambo y Neo; Rosa y Felipe hacen exposición o queja histérica sin mecanismo)",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir el gancho en mitad del lío con culpa y dinero (ej: «¿Quién pagó el seguro del abuelo muerto?»). Darle a Rosa un mecanismo de 'desvergüenza con nombre de estrategia' o 'Hacienda' (ej: justificar el cobro como tasa de gestión mortuoria) y a Felipe una 'lógica absurda defendida en serio' para alcanzar los cuatro golpes.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "ese seguro cubre goteras en el desierto.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Dame algo, por mis hijos. Finjo estar tieso.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: la carta venció hace un mes. Felipe renovó dos años por un bolígrafo gratis.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T11:20:14.101947Z"
+  }
 }
