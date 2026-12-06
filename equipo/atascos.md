@@ -1,5 +1,5 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-06 22:55 UTC · 7 piezas paradas.
+Actualizado: 2026-12-06 22:56 UTC · 7 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
 Por rol: Creador 6, Supervisor 1
