@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Técnico correcto (1080x1920, 45.5s, -14.51 LUFS, pico -1.47dB, sin silencios), apertura en frío con título en fotograma 0 y frase fuerte inmediata, marca e isotipo 2026 correctos, cierre sin plano de casa. Guion v7 completo (caso real cr16 citado, pregunta existencial correcta, coletilla del Pintas, escena de risa única marcada, capítulo/avance/gancho_favorito presentes, Jambo no nombrado en voz, sin política de partidos). V8 cumplido: gancho en segundo cero con dinero y plazo implícito, dos risas claras con mecanismo reconocible más remate de Neo que deja en evidencia a Felipe en tres tiempos, enseñanza tipo refrán de bar (6 palabras) sin sonar a folleto. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin embudo prohibido.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Cincuenta pavos! ¡Si pedí la baja en mayo!' está en mitad del lío, con cifra de dinero y una incoherencia de plazo (pidió la baja y le siguen cobrando), que plantea la pregunta implícita de por qué sigue pagando; solo se resuelve con el remate de Neo sobre el subarriendo del carné."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño, Felipe! Para darte de baja tienes que devolver el carné.",
+      "mecanismo": "verdad que nadie quería oír: la traba burocrática real y absurda de cancelar servicios, dicha con la frescura de Sindy"
+    },
+    {
+      "frase": "Le alquilé el carné y la taquilla al Pintas para amortizar.",
+      "mecanismo": "lógica absurda defendida en serio / giro surrealista: convertir una taquilla de gimnasio en negocio de subarriendo, presentado como gestión racional"
+    },
+    {
+      "frase": "Dato: cobran la mensualidad porque no hubo baja. Felipe Lotas firmó permanencia para revender el carné.",
+      "mecanismo": "remate de Neo en tres tiempos que deja a Felipe en evidencia con un dato concreto, contraste entre quien paga sin usar y quien vive de ello"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T18:57:36Z",
+  "revisor": "Calidad (API)"
+}
