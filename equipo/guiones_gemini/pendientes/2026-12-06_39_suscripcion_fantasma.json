@@ -1,0 +1,150 @@
+{
+  "slug": "39_suscripcion_fantasma",
+  "set": "salon2",
+  "hora": 21,
+  "moraleja": "Quien acepta sin leer, paga sin querer.",
+  "recuerdo": "Como el gimnasio del Pintas, que nadie canceló.",
+  "titulo_fijo": "CUANDO TE COBRAN UNA SUSCRIPCIÓN QUE NADIE CONOCE",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién autorizó el cobro mensual desconocido?",
+  "giro": "Felipe aceptó las condiciones de pago en un idioma extranjero solo para quitar un anuncio",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "La rabia universal de ver un cargo misterioso en el extracto del banco cada mes.",
+  "ambito": "compras",
+  "chiste_base": "Una familia investiga un cargo mensual misterioso en la cuenta y descubren que alguien aceptó un contrato en otro idioma para cerrar una ventana emergente.",
+  "resumen": "Aparece un cobro mensual por un canal extranjero y Neo demuestra que Felipe se dio de alta sin mirar para cerrar una ventana emergente.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Treinta euros al mes por un canal turco!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hostia! Acepté las condiciones porque era una prueba gratis.",
+      "por_que_hace_gracia": "Cuñado que cree que las cuotas no se cobran si no se abre la aplicación."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Mirar no miras, pero pagas, Rosa Melano. Espabila.",
+      "por_que_hace_gracia": "Sindy expone la hipocresía de vigilar cada céntimo ajeno mientras cuelan cargos propios."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Veo la tele del vecino. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas presume de gorronear pantalla sin pagar nada como modelo económico."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "¡Yo no pago esa factura! Aplico un recargo familiar.",
+      "por_que_hace_gracia": "Rosa inventa impuestos internos a los demás miembros para enjugar su propio despiste financiero.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Coño! Venían condiciones en turco y acepté para ver curling.",
+      "por_que_hace_gracia": "Felipe confiesa que contrató el paquete internacional buscando un deporte absurdo de madrugada.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "Neogest Lab hizo al Neo para esto. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Llamada desesperada a la IA para frenar el sangrado bancario doméstico."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la prueba acabó en agosto. Felipe aceptó las condiciones en turco para quitar el cartel.",
+      "por_que_hace_gracia": "Neo confirma la torpeza del cuñado que firmó una suscripción vitalicia por impaciente.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien acepta sin leer, paga sin querer.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 39,
+  "titulo_capitulo": "La suscripción fantasma",
+  "avance_siguiente": "Siguiente: la llamada del comercial que promete luz regalada",
+  "origen_revelado": "Rosa confiesa que guarda los recibos en una lata de galletas vacía desde los noventa.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "estudio de una confederación de consumidores",
+    "resumen": "Suscripciones trampa que pasan de prueba gratuita a cobro mensual automático con dificultades extremas para la baja."
+  },
+  "pregunta_existencial": {
+    "id": "q020",
+    "tema": "tecnologia",
+    "texto": "Si el móvil llega al cien por cien, ¿por qué no puede llegar al ciento diez?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que revisan el extracto al milímetro o de los que pagan sin enterarse?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Yo no pago esa factura! Aplico un recargo familiar.",
+      "por_que_incomoda": "Comprobar cómo quien gestiona el dinero común repercute sus propios errores en la comida de los demás."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la prueba acabó en agosto. Felipe aceptó las condiciones en turco para quitar el cartel.",
+      "por_que_incomoda": "Asumir con frialdad matemática meses de pérdida de dinero por pura pereza digital."
+    }
+  ],
+  "siembra": {
+    "palabra": "condiciones"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe cuatro mensualidades del canal turco al fondo común."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T08:12:22Z",
+  "corregido_en_ronda": 1
+}

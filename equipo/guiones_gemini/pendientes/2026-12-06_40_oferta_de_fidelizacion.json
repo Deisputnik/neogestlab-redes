@@ -1,0 +1,145 @@
+{
+  "slug": "40_oferta_de_fidelizacion",
+  "set": "cocina3d",
+  "hora": 12,
+  "moraleja": "Decir que sí por prisa sale carísimo.",
+  "recuerdo": "Como la factura de luz con horas inventadas.",
+  "titulo_fijo": "CUANDO LA OFERTA TELEFÓNICA TE DUPLICA EL RECIBO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué el recibo telefónico vino al doble?",
+  "giro": "Felipe contestó afirmativamente a todas las preguntas del comercial solo para que le dejaran comer",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "El acoso de las llamadas comerciales a la hora de comer que acaban en estafa involuntaria.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un usuario acepta una supuesta rebaja telefónica diciendo 'sí' a todo con tal de colgar y le activan todos los servicios de pago.",
+  "resumen": "El recibo del teléfono se duplica tras una llamada comercial y Neo descubre que Felipe aceptó todo por contestar 'sí' mientras comía sopa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡El teléfono vino a noventa euros, estafadores!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hostia! En esa grabación prometieron fibra gratis si decía sí.",
+      "por_que_hace_gracia": "El cuñado creyó que burlaba a la multinacional diciendo que sí a ciegas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Dijiste sí a quedarte pobre, Felipe. Menudo genio.",
+      "por_que_hace_gracia": "Sindy resume el negocio redondo de Felipe con su habitual mordacidad."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Ese gasto no lo pago, Sindy Entes! Lo pagáis vosotros.",
+      "por_que_hace_gracia": "Rosa desvía la pérdida a los demás habitantes de la casa con tono autoritario.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "bar",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tengo un cable directo, quillo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo ofrece un enganche pirata en mitad del bar como solución definitiva."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Coño! En la grabación dije sí para que colgaran.",
+      "por_que_hace_gracia": "Felipe reconoce que su consentimiento legal fue un intento patético de terminar una llamada pesada.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Firmó veinte canales infantiles por vergüenza! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La absurda combinación de paquetes contratados por pura cobardía telefónica."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el recibo vino al doble porque Felipe contrató fútbol, cine y alarmas en cuarenta segundos.",
+      "por_que_hace_gracia": "La frialdad de Neo listando el despropósito de servicios contratados en menos de un minuto.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Decir que sí por prisa sale carísimo.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 40,
+  "titulo_capitulo": "Oferta para no irte",
+  "avance_siguiente": "Siguiente: el acta vecinal que aprobó la derrama secreta",
+  "origen_revelado": "Sindy cuenta que aprendió a colgar llamadas indeseadas quitando la batería al móvil.",
+  "caso_real": {
+    "caso_id": "cr21",
+    "tipo_fuente": "reclamación documentada ante autoridades de consumo",
+    "resumen": "Ofertas telefónicas de fidelización donde se promete precio reducido verbalmente pero se factura el doble con servicios añadidos no solicitados."
+  },
+  "pregunta_existencial": {
+    "id": "q034",
+    "tema": "dinero",
+    "texto": "Si la tienda me hace precio de amigo a mí y a todos, ¿cuántos amigos tiene?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Cuelgas de golpe a los comerciales o acabas comprando lo que no necesitas?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Ese gasto no lo pago, Sindy Entes! Lo pagáis vosotros.",
+      "por_que_incomoda": "La naturalidad con la que el eslabón débil de la casa asume el coste del abuso comercial ajeno."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el recibo vino al doble porque Felipe contrató fútbol, cine y alarmas en cuarenta segundos.",
+      "por_que_incomoda": "Ver la indefensión real de un ciudadano ante las tácticas predatorias de telemarketing."
+    }
+  ],
+  "siembra": {
+    "palabra": "grabación"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido coger llamadas con números que empiecen por novecientos."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T08:12:22Z",
+  "corregido_en_ronda": 1
+}

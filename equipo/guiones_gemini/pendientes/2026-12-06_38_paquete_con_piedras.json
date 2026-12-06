@@ -1,0 +1,150 @@
+{
+  "slug": "38_paquete_con_piedras",
+  "set": "portal",
+  "hora": 13,
+  "moraleja": "Paquete con piedras pesa más en la conciencia.",
+  "recuerdo": "Como las balizas de Felipe, que eran piedras.",
+  "titulo_fijo": "CUANDO TU PAQUETE LLEGA CON PIEDRAS DENTRO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién cambió el móvil por piedras?",
+  "giro": "Felipe empeñó el teléfono y rellenó la caja con grava para que pesara igual",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de paquete abierto y estafa cotidiana con el gancho visual del segundo cero.",
+  "ambito": "compras",
+  "chiste_base": "Un comprador abre un paquete esperando un móvil de alta gama y dentro solo encuentra adoquines pesados con precinto intacto.",
+  "resumen": "Llega un paquete con piedras en vez de un móvil y Neo demuestra que Felipe empeñó el aparato y metió grava.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, este paquete solo tiene piedras!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hostia! La cinta venía intacta. Es peso reglamentario.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que justifica piedras diciendo que el peso de la caja es reglamentario."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Pesa como tu cara, Felipe Lotas. Ábrelo ya entero.",
+      "por_que_hace_gracia": "Verdad sin filtros que compara el morro de Felipe con el peso del adoquín.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Vendo adoquines finos, colega. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Gorrón caradura que intenta hacer negocio vendiendo las mismas piedras del paquete."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "set": "salon3d",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "¡Yo supervisé la entrega! Pagad vosotros este desastre.",
+      "por_que_hace_gracia": "Rosa elude toda culpa y exige que otros asuman el coste de la pérdida."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Coño! Esa cinta verde la usé yo para mis cajas.",
+      "por_que_hace_gracia": "Felipe se delata solo al reconocer la cinta adhesiva que usó para tapar el cambiazo.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Vendió el teléfono y precintó piedras! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Destape final del delito doméstico pidiendo la resolución técnica de Neo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el móvil está empeñado por cincuenta euros. Felipe compró tres kilos de grava para compensar.",
+      "por_que_hace_gracia": "Neo desmonta la jugada con tres datos exactos y demoledores en frío.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete con piedras pesa más en la conciencia.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 38,
+  "titulo_capitulo": "El paquete con piedras",
+  "avance_siguiente": "Siguiente: la suscripción de televisión que nadie dio de alta",
+  "origen_revelado": "Felipe recuerda cuando vendía enciclopedias vacías en el portal.",
+  "caso_real": {
+    "caso_id": "cr19",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Paquetes de compras por internet que llegan abiertos o sustituidos por objetos sin valor como piedras o cartón."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "compras",
+    "texto": "¿Si el paquete dice frágil, por qué lo tiran con tantas ganas?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que reclaman el paquete o de los que empeñan el contenido?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Pesa como tu cara, Felipe Lotas. Ábrelo ya entero.",
+      "por_que_incomoda": "Aceptar con total frialdad que la estafa viene de alguien dentro de la propia casa."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el móvil está empeñado por cincuenta euros. Felipe compró tres kilos de grava para compensar.",
+      "por_que_incomoda": "Tratar la necesidad de empeñar cosas básicas y engañar a la familia como un simple cálculo de peso."
+    }
+  ],
+  "siembra": {
+    "palabra": "cinta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe debe los tres kilos de grava que sacó del patio común."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T08:12:22Z",
+  "corregido_en_ronda": 1
+}
