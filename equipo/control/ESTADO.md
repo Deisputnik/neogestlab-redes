@@ -1,22 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 21:54 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-06 21:57 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec547_expres6_menu_semanal_caducado | aprobada_vencida | Supervisor | -1.2 | ninguna |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 20.8 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 37.8 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 46.6 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 65.6 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 70.6 | ninguna |
-| 589_jambo_factura_gas_caldera | sin_render | Supervisor | 92.8 | R4 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 20.7 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 37.7 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 46.5 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 65.5 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 70.5 | ninguna |
+| 589_jambo_factura_gas_caldera | sin_nota | Calidad | 92.7 | R2 |
+| 590_jambo_cobro_misterioso_plataforma | sin_render | Supervisor | 94.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T21:54:09Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-06T21:57:01Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-06T16:27:55Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-06T16:34:07Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-06T17:09:05Z · R6 · montar_episodio.py · montado
 - 2026-12-06T17:29:23Z · R7 · lanzar render_episodios.yml · lanzado
@@ -26,6 +25,7 @@
 - 2026-12-06T21:09:15Z · R6 · montar_episodio.py · montado
 - 2026-12-06T21:09:15Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-06T21:54:09Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-06T21:57:01Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h

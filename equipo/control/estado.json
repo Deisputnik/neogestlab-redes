@@ -1,31 +1,22 @@
 {
- "hora_utc": "2026-12-06 21:54 UTC",
+ "hora_utc": "2026-12-06 21:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-06T21:54:09Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
+   "hora": "2026-12-06T21:57:01Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
    "piezas": [
-    "589_jambo_factura_gas_caldera"
+    "590_jambo_cobro_misterioso_plataforma"
    ],
-   "resultado": "lanzado"
+   "resultado": "montado"
   }
  ],
  "notas": [
-  "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)"
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-06T16:27:55Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "3 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-06T16:34:07Z",
    "regla": "R7",
@@ -107,26 +98,26 @@
     "589_jambo_factura_gas_caldera"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-06T21:57:01Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "590_jambo_cobro_misterioso_plataforma"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec547_expres6_menu_semanal_caducado",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -1.2,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  },
-  {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.8,
+   "horas_para_salir": 20.7,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -135,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 37.8,
+   "horas_para_salir": 37.7,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -144,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.6,
+   "horas_para_salir": 46.5,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -153,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 65.6,
+   "horas_para_salir": 65.5,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -162,39 +153,50 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 70.6,
+   "horas_para_salir": 70.5,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
   {
    "pieza": "589_jambo_factura_gas_caldera",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 92.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "590_jambo_cobro_misterioso_plataforma",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 94.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
   "paradas": 7,
   "por_tipo": {
-   "aprobada_vencida": 1,
    "rechazada": 5,
+   "sin_nota": 1,
    "sin_render": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 6,
-  "montadas": []
+  "guiones_pendientes": 5,
+  "montadas": [
+   "590_jambo_cobro_misterioso_plataforma"
+  ]
  },
  "expiradas": [
   {

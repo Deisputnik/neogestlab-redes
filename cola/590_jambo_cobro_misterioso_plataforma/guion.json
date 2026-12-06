@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Cincuenta euros por yoga! ¿Quién autorizó esto?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
-      "por_que_hace_gracia": "Lógica absurda de cuñado que equipara quedarse empanado mirando la pared con la meditación oriental."
+      "por_que_hace_gracia": "Lógica absurda de cuñado que equipara quedarse empanado mirando la pared con la meditación oriental.",
+      "v": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
-      "por_que_hace_gracia": "Verdad cruda que contrapone la espiritualidad pija con la pura supervivencia económica del barrio."
+      "por_que_hace_gracia": "Verdad cruda que contrapone la espiritualidad pija con la pura supervivencia económica del barrio.",
+      "v": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Yo levito sin comer. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha la conversación sobre el ayuno y la meditación para pedir dinero con su descaro habitual."
+      "por_que_hace_gracia": "El Pintas aprovecha la conversación sobre el ayuno y la meditación para pedir dinero con su descaro habitual.",
+      "v": "Yo levito sin comer. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,7 +75,11 @@
       "giro": true,
       "t": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
       "por_que_hace_gracia": "Giro sembrado donde se descubre que la tacaña que gritaba fue quien abrió la suscripción a escondidas.",
-      "risa": true
+      "risa": true,
+      "v": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -75,7 +90,9 @@
         "sindy"
       ],
       "t": "¡Fue despiste! ¡Era una inversión de paz! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Desvergüenza política de Rosa justificando su gasto egoísta como sacrificio por los demás."
+      "por_que_hace_gracia": "Desvergüenza política de Rosa justificando su gasto egoísta como sacrificio por los demás.",
+      "v": "¡Fue despiste! ¡Era una inversión de paz! ¡Que lo resuelva el Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -88,13 +105,43 @@
       "plano": "primerplano",
       "t": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
       "por_que_hace_gracia": "Neo desmonta la farsa con datos exactos demostrando que pagar por relajarse no le ha quitado la mala leche.",
-      "risa": true
+      "risa": true,
+      "v": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien te vende paz mental vive de estresarte.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien te vende paz mental vive de estresarte.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si «cargando» tarda más que cargar de verdad, ¿qué está haciendo mientras tanto?",
+      "t": "Si «cargando» tarda más que cargar de verdad, ¿qué está haciendo mientras tanto?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 62,
@@ -144,8 +191,6 @@
     "felipe": "Está estudiado",
     "rosa": "¡Que lo resuelva el Neo!"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T20:12:52Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -174,5 +219,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T20:13:14.146098Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T20:12:52Z"
 }
