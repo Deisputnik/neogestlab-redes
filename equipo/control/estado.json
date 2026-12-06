@@ -1,42 +1,23 @@
 {
- "hora_utc": "2026-12-06 14:20 UTC",
+ "hora_utc": "2026-12-06 15:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-06T14:20:12Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
+   "hora": "2026-12-06T15:09:00Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
    "piezas": [
-    "583_jambo_amigo_invisible_tope",
-    "584_jambo_embargo_de_la_nomina"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-06T14:20:12Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "4 guiones"
+    "recortes: 2 recortes en cola de un objetivo de 4"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R6: 4 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R11: ya hay 3 recortes en cola (objetivo 4)"
+  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-06T08:08:41Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "581_jambo_bulo_reenviado_familia"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-06T08:08:41Z",
    "regla": "R8",
@@ -118,6 +99,15 @@
     "4 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-06T15:09:00Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 2 recortes en cola de un objetivo de 4"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -128,7 +118,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 5.2,
+   "horas_para_salir": 4.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -137,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 28.3,
+   "horas_para_salir": 27.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -146,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 45.3,
+   "horas_para_salir": 44.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -155,36 +145,18 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 54.2,
+   "horas_para_salir": 53.3,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "583_jambo_amigo_invisible_tope",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 73.2,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "584_jambo_embargo_de_la_nomina",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 76.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 4,
   "por_tipo": {
    "rechazada": 3,
-   "sin_render": 3
+   "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -194,7 +166,7 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 4,
+  "guiones_pendientes": 5,
   "montadas": []
  },
  "expiradas": [
@@ -492,6 +464,6 @@
   "R8:guionista_gemini.yml": "2026-12-06T14:20:12Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-06T12:08:51Z",
-  "R11:render_recortes.yml": "2026-12-04T16:05:29Z"
+  "R11:render_recortes.yml": "2026-12-06T15:09:00Z"
  }
 }
