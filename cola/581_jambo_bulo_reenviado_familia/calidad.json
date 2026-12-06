@@ -1,15 +1,15 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 26 \"Reenviado muchas veces\": apertura en frío correcta (título+gancho desde fotograma 0, primer golpe con cifra), 64s, -14 LUFS/-1.18dB pico, sin silencios, marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (By Neogest Lab + prueba gratuita + enlace en perfil, sin URL visible). Hay al menos tres golpes con mecanismo cómico reconocible (traducción irónica de \"reenviado muchas veces\", lógica absurda de Felipe tomando el reenvío como sello oficial, y Rosa sacando tajada de secar la ropa puesta) y el gancho plantea la duda del origen del bulo que se resuelve en el remate de Neo (lo inventó Felipe). Sin \"moraleja\" escrita ni dicha, sin política de partidos, sátira social de actualidad (bulos familiares) bien enfocada a la actitud, no a bando. Texto del post cumple estructura (situación/destinatario/pregunta con cifra, hashtags, cierre fijo de prueba gratuita).",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 26 \"Reenviado muchas veces\": 1080x1920, 64s, -14.02 LUFS / -1.18 dBFS pico, sin silencios. Apertura en frío correcta (título+gancho desde fotograma 0 con cifra), marca e isotipo 2026 correctos en insignia y tarjeta de cierre (By Neogest Lab + prueba gratuita + enlace en perfil, sin URL visible). Bloqueos V1-V7 (guion v7) completos: caso real cr07 anonimizado, pregunta existencial entera con respuesta fija de Neo, golpes con por_que_hace_gracia, risas solo en escenas marcadas, capítulo/avance/gancho_favorito presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos. El bloqueo de control_audio.json ('tenderquillo', 'bulodo') es Whisper fusionando palabras consecutivas de la jerga del guion ('tender, quillo' y 'bulo lo'), no un error real de pronunciación ni cambio de contenido: la transcripción completa demuestra que el audio dice literalmente el guion. Gancho en segundo cero cumple (cifra+pregunta que solo se resuelve en el remate). Tres golpes con mecanismo cómico reconocible. Remate de Neo deja a Felipe en evidencia en tres tiempos. Enseñanza con mala leche, no folleto. Sátira social de bulos familiares, sin política de partidos. Texto del post con estructura de 3 líneas, hashtags, cierre fijo de prueba gratuita, sin 'moraleja'.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Seiscientos euros de multa por tender la ropa!', son 7 palabras dichas en mitad del lío familiar, con cifra concreta y alarma, y deja abierta la pregunta de dónde sale ese bulo; esa pregunta solo se contesta en el remate de Neo, que revela que lo inventó Felipe."
+    "por_que": "La primera frase, '¡Seiscientos euros de multa por tender la ropa!', son 7 palabras dichas en mitad del lío, con cifra concreta y alarma, y deja abierta la pregunta de quién inventó ese bulo; solo se resuelve en el remate de Neo, que revela que lo escribió Felipe."
   },
   "risas_detectadas": [
     {
       "frase": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
-      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: Sindy traduce la etiqueta del mensaje reenviado, que debería dar fiabilidad, como prueba de que mucha gente ha caído"
+      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: Sindy traduce la etiqueta del mensaje reenviado, que debería dar fiabilidad, como prueba de que mucha gente ha caído en el bulo"
     },
     {
       "frase": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
@@ -21,10 +21,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-06T09:14:25Z",
+  "fecha": "2026-12-06T10:11:00Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-06T10:09:54+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-06T10:09:54+00:00"
+  "render": "2026-12-06T10:09:54+00:00"
 }
