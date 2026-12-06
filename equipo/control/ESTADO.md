@@ -11,9 +11,7 @@
 | 584_jambo_embargo_de_la_nomina | sin_render | Supervisor | 76.7 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
-- 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
-- 2026-12-06T13:57:16Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-05T23:28:07Z · R9 · expirar cola/rec564_pregunta7_taladro_vecino_ruido_portal · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.4 h

@@ -2,36 +2,10 @@
  "hora_utc": "2026-12-06 13:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-06T13:57:16Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "583_jambo_amigo_invisible_tope"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-06T13:57:16Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "584_jambo_embargo_de_la_nomina"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-06T13:57:16Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "582_jambo_neo_quita_trabajo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R6: 4 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 109 min (mínimo 120))",
   "R11: ya hay 3 recortes en cola (objetivo 4)"
  ],
@@ -193,10 +167,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 4,
-  "montadas": [
-   "583_jambo_amigo_invisible_tope",
-   "584_jambo_embargo_de_la_nomina"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
