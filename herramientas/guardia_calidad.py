@@ -84,7 +84,9 @@ def _limites_guion(guion, es7=None):
     max_voz = gg.MAX_PALABRAS_VOZ if es7 else max(gg.MAX_PALABRAS_VOZ, MAX_PALABRAS_VOZ_ANTIGUO)
     f = []
     esc = guion.get("escenas") or []
-    voz = sum(len(str(e.get("t", "")).split()) for e in esc)
+    # El Guionista valida el tope sobre el cuerpo del episodio: la pregunta existencial de Sindy y la respuesta de Neo (escenas «pregunta») se añaden
+    # después y no cuentan (581: 130 palabras en total, 110 de cuerpo). Contarlas daba «regresión» falsa en cuanto los últimos publicados eran v7.
+    voz = sum(len(str(e.get("t", "")).split()) for e in esc if e.get("e") != "pregunta")
     if len(esc) < 8:
         f.append(f"{len(esc)} escenas (mínimo 8)")
     if [e.get("e") for e in esc][:1] != ["gancho"]:

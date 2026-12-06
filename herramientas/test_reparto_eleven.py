@@ -27,7 +27,7 @@ class Interruptor(unittest.TestCase):
         c = RE.config()
         self.assertEqual({k: v["id"] for k, v in c["voces"].items()}, {
             "rosa": "CAUZuxZlJAKTgeXNvW7T", "felipe": "9ZO1spxvhrxOOrY16KSJ", "sindy": "lK0ONLTrmcFYJ2Of0rej",
-            "jambo": "dncccyXjHgbGwM56DeeS", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
+            "jambo": "HkLdl9ncnnai8A5kJGcn", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
 
 
 class Ajustes(unittest.TestCase):

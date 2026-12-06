@@ -82,7 +82,7 @@ class Real(unittest.TestCase):
 
     def test_sabotaje_limite_de_palabras_se_detecta(self):
         """Bajar el tope de palabras del Guionista bloquea los guiones v7 publicados (los antiguos se miden con su tope de entonces)."""
-        with mock.patch.object(gg, "MAX_PALABRAS_VOZ", 90):
+        with mock.patch.object(gg, "MAX_PALABRAS_VOZ", 70):
             ms, por_pieza, _ = G.ejecutar(n=40)
         v7 = [m["pid"] for m in ms if vg.es_v7(m["guion"])]
         self.assertTrue(v7, "no hay ningún episodio v7 publicado con nota ≥ 90 para comprobar el tope de palabras")
