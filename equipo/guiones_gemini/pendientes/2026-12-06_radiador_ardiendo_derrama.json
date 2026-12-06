@@ -1,0 +1,148 @@
+{
+  "slug": "radiador-ardiendo-derrama",
+  "set": "salon2",
+  "hora": 21,
+  "moraleja": "Quien manipula la calefacción arruina la comunidad entera.",
+  "recuerdo": "Como el enganche clandestino que reventó el cuadro.",
+  "titulo_fijo": "CUANDO LA CALEFACCIÓN CENTRAL TE ARRUINA EL MES",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién manipuló la llave del radiador para disparar el gasto?",
+  "giro": "Felipe puenteó la tubería creyendo que era una toma de fibra.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Trata el conflicto invernal por los costes de calefacción central y repartidores de gasto.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino manipula la calefacción central creyendo ahorrar y calienta todo el edificio a precio de oro.",
+  "resumen": "Llega una derrama brutal de calefacción y Neo demuestra que Felipe manipuló los tubos comunitarios.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Trescientos euros de calefacción central! ¡Estamos embargados!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Sindy Entes toca la llave del radiador y se congela.",
+      "por_que_hace_gracia": "Contraste absurdo entre pasar frío físico y pagar la casa como si fuera una sauna tropical."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "pasillo3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "Yo ajusté la llave del radiador con tutoriales. Está estudiado.",
+      "por_que_hace_gracia": "Cuñado enterado presumiendo de sabiduría de fontanería aprendida en vídeos de dos minutos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Duermo pegado al tubo caliente. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovechando el calor comunitario ajeno para instalarse gratis en el descansillo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡La llave del radiador está abierta a la caldera!",
+      "por_que_hace_gracia": "Giro sembrado: la supuesta optimización técnica de Felipe consistió en reventar la llave maestra del bloque.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡Pensé que ese grifo daba megas gratis! ¡Soluciónalo, Neo!",
+      "por_que_hace_gracia": "Confundir una cañería de agua hirviendo con una instalación de internet gratis por ignorancia extrema."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Felipe manipuló la llave del radiador y disparó el gasto. Trescientos euros tirados por la tubería.",
+      "por_que_hace_gracia": "Neo remata con datos técnicos la catástrofe provocada por el cuñado que pretendía hackear la comunidad.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien manipula la calefacción arruina la comunidad entera.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 64,
+  "titulo_capitulo": "Sauna comunitaria",
+  "avance_siguiente": "Siguiente: el reloj de fichar que marcaba salida tres horas antes.",
+  "origen_revelado": "Felipe rompió el termo de su madre intentando ponerle Bluetooth.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Conflictos por derramas de calefacción central y repartidores de costes mal calibrados en comunidades."
+  },
+  "pregunta_existencial": {
+    "id": "q014",
+    "tema": "hogar",
+    "texto": "Si la oscuridad es solo falta de luz, ¿cuánta luz falta para que haya poca oscuridad?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "gancho_favorito": "¿Eres de los que pasan frío con la calefacción puesta o de los que tocan llaves sin saber?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Sindy Entes toca la llave del radiador y se congela.",
+      "por_que_incomoda": "Describe con crudeza la precariedad térmica de sufrir el frío y la ruina económica simultáneamente."
+    },
+    {
+      "escena": 4,
+      "frase": "Duermo pegado al tubo caliente. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Refleja con frialdad cómo una persona sin recursos duerme arrimada a las tuberías comunitarias para no congelarse."
+    }
+  ],
+  "siembra": {
+    "palabra": "la llave del radiador"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe trescientos euros a la comunidad por gripar la caldera central."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T20:12:52Z",
+  "corregido_en_ronda": 1
+}

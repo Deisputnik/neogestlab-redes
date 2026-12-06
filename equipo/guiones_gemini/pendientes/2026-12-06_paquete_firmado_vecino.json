@@ -1,0 +1,146 @@
+{
+  "slug": "paquete-firmado-vecino",
+  "set": "portal",
+  "hora": 12,
+  "moraleja": "Firma ajena en tu paquete, disgusto que te promete.",
+  "recuerdo": "Como cuando el Pintas vendió el décimo de Navidad.",
+  "titulo_fijo": "CUANDO EL REPARTIDOR DEJA TU PAQUETE AL VECINO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién se quedó con la caja sellada entregada en el portal?",
+  "giro": "El Pintas interceptó el paquete y se lo revendió al destinatario.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Explota la desesperación común por paquetes perdidos entregados a terceros desconocidos.",
+  "ambito": "compras",
+  "chiste_base": "El mensajero da por entregado tu pedido porque firmó un vecino que pasaba por allí.",
+  "resumen": "Felipe busca un paquete urgente que dice entregado y Neo destapa que el Pintas lo cobró.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Paquete entregado con firma falsa en este portal!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Felipe Lotas, busca la caja con precinto azul por ahí.",
+      "por_que_hace_gracia": "Ataque directo a la poca formación del cuñado insinuando que firma como un analfabeto."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "Yo he retenido la caja por gastos de custodia comunitaria.",
+      "por_que_hace_gracia": "Rosa inventándose un impuesto de aduana doméstica para quedarse cosas ajenas en el salón."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tengo caja barata precintada. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón vendiendo en directo el mismo paquete robado a su legítimo dueño sin ningún pudor."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡La caja con precinto azul era mi pedido! ¡El vecino me la revende!",
+      "por_que_hace_gracia": "Giro sembrado: Felipe descubre que está a punto de comprarle al Pintas su propio paquete extraviado.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Esto es un descontrol descarado! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy culpando al software de gestión por el robo descarado que tienen montado entre vecinos."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el Pintas firmó la caja sellada entregada en el portal y revendió unas simples bayetas.",
+      "por_que_hace_gracia": "Neo expone la cadena de raterío vecinal para descubrir que el botín eran simples bayetas.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Firma ajena en tu paquete, disgusto que te promete.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 63,
+  "titulo_capitulo": "Custodia en el descansillo",
+  "avance_siguiente": "Siguiente: el radiador hirviendo que disparó la derrama comunitaria.",
+  "origen_revelado": "Felipe compra baratijas online para fingir que recibe regalos importantes.",
+  "caso_real": {
+    "caso_id": "cr19",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Paquetes de compras por internet entregados a vecinos desconocidos sin autorización previa del comprador."
+  },
+  "pregunta_existencial": {
+    "id": "q067",
+    "tema": "ropa",
+    "texto": "Si me pica la espalda donde no llego, ¿es un mensaje del universo o de la etiqueta?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que firman por el vecino o de los que pierden paquetes?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Yo he retenido la caja por gastos de custodia comunitaria.",
+      "por_que_incomoda": "Trata la apropiación indebida de bienes ajenos con la frialdad burocrática de un arancel aduanero."
+    },
+    {
+      "escena": 4,
+      "frase": "Tengo caja barata precintada. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Muestra con total impunidad la venta ilegal e inmediata de lo robado al propio vecino necesitado."
+    }
+  ],
+  "siembra": {
+    "palabra": "caja con precinto azul"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "Las bayetas de Felipe que Rosa retuvo en el salón como fianza comunitaria."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T20:12:53Z",
+  "corregido_en_ronda": 1
+}
