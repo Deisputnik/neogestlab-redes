@@ -144,5 +144,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T23:03:09Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple con la estructura v8: gancho de conflicto en marcha, giro inesperado, humor negro, remate de Neo con dato y enseñanza de estilo refrán de bar sin ser folleto. El juego cómico de la reventa de wifi mediante un colador es actual y coherente.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con este router no carga ni la vergüenza, Rosa.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Eso es el aire nublado. Las ondas rebotan en palomas.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Hay un colador atado al router del vecino!",
+          "mecanismo": "Literalidad"
+        },
+        {
+          "frase": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
+          "mecanismo": "Cifra exacta y desvergüenza"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T23:06:34.254088Z"
+  }
 }

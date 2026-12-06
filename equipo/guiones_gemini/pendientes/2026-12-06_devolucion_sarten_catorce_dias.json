@@ -139,5 +139,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T23:03:09Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple con el estándar v8: el gancho es directo, hay mecanismos claros en cada golpe (Felipe: lógica absurda, Sindy: verdad que nadie quería oír, Rosa: desvergüenza/estrategia corporativa, Neo: cifra exacta), el giro es coherente y el remate de Neo deja en evidencia a Rosa con datos.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La ley da un año si dices que huele raro.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Esa sartén tiene ya costra de chorizo.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "No me consta usar esa sartén. ¡Fue un testeo!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T23:05:56.331666Z"
+  }
 }

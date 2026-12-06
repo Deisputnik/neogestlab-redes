@@ -146,5 +146,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T23:03:32Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple con la estructura v8: el gancho plantea una pregunta de dinero/culpa, hay giros, el remate de Neo evidencia el engaño con datos y la moraleja tiene mala leche. El uso de los posavasos es un mecanismo claro de fraude mecánico.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El metabolismo de este piso quema grasa de noche.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Esta báscula cojea porque tiene tres posavasos debajo!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: la báscula estaba trucada. Nadie adelgazó cuatro kilos, Rosa ha ganado dos desde el martes.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T23:06:09.586529Z"
+  }
 }
