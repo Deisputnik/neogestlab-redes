@@ -142,5 +142,23 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T20:12:53Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El guion carece de mecanismos cómicos claros en 4 golpes; las réplicas son quejas directas y no ataques con mecanismo v8.",
+      "RISA: La enseñanza es un refrán de folleto (cumple la estructura vetada 'X evita Y').",
+      "RISA: El remate de Neo es puramente informativo, no deja en evidencia con un dato contundente ni tres tiempos de escalada.",
+      "PRUEBA: El gancho no es una pregunta abierta, es una exclamación informativa.",
+      "RISA: solo 0 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": " Reescribir los golpes para que cada uno sea un ataque con mecanismo v8 (ej. Sindy usando la literalidad para atacar a Felipe, Rosa justificando su robo como una política de gestión 'de Hacienda'). El remate de Neo debe ser: 'Dato: tú firmaste por un vecino; tu paquete nunca salió del almacén'. Enseñanza: 'Cuando el vecino firma, la culpa se termina'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T20:13:37.424263Z"
+  }
 }

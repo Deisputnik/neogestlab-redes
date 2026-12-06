@@ -146,5 +146,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T20:12:52Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Como mejora opcional, en la escena de Sindy, podrías enfatizar más el sarcasmo social comparándolo con algún bulo de internet sobre 'vivir de energías' para darle el toque de actualidad extrema que pide el dueño en la última orden.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La clase de prueba de meditación es gratis. Está estudiado.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "La clase de prueba la activó la jefa desde el baño.",
+          "mecanismo": "Giro"
+        },
+        {
+          "frase": "Dato: Rosa autorizó el paquete maestro zen... Usó cero minutos: sigue gritando igual.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T20:13:14.146098Z"
+  }
 }

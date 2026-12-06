@@ -144,5 +144,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T20:12:52Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Solo asegurar que en el rodaje los tiempos sean rápidos para no exceder los 60s, ya que el texto es algo denso para la velocidad de habla natural.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+          "mecanismo": "Eufemismo traducido"
+        },
+        {
+          "frase": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T20:13:23.723502Z"
+  }
 }
