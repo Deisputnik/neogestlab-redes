@@ -1,26 +1,27 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 85,
   "motivos": [
-    "Gancho en el segundo cero no cumple (R1, bloque V8 bloqueante en este guion v8): la primera frase es '¡Día doce y ya es fin de mes!', un anuncio/queja de la situación, no una pregunta de 4-7 palabras en mitad del lío que solo se conteste al final. Es el mismo patrón que el ejemplo 'ANTES' prohibido del manual de humor.",
-    "Solo se identifica UNA risa clara con mecanismo reconocible (la réplica de Sindy sobre los catorce papeles). El resto de golpes visibles en el guion (Felipe/regla de tres incompleta, Rosa/herencia recibida) son más agridulces o de humor negro frío que chistes con remate claro; no llegan a las dos risas exigidas por R2.",
-    "Con gancho fallido y menos de dos risas claras, el tope del bloque V8 (bloqueante en guiones generados desde 2026-12-04T14:00Z, como este) limita la nota a 89 como máximo aunque el resto de casillas (técnica, marca, duración, apertura en frío, cierre, texto del post) esté correcto."
+    "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '¡Día doce y ya es fin de mes!', idéntica a la ya rechazada en el calidad.json anterior. Es un anuncio/queja de la situación (como el ejemplo 'ANTES' prohibido del manual de humor), no una pregunta de 4-7 palabras en mitad del lío, con dinero/culpa/plazo, que solo se conteste en el remate. El título en pantalla ('CUANDO EL MES SE ACABA EL DÍA DOCE') tampoco es una pregunta.",
+    "Las risas han mejorado levemente respecto a la versión rechazada (ahora hay dos golpes con mecanismo reconocible: la pregunta de Sindy sobre los catorce papeles, y el juego dar/llevar trescientos euros de Rosa), pero el gancho sigue siendo el mismo fallo exacto ya señalado y no se ha tocado.",
+    "Con el gancho del segundo cero sin cumplir, el tope del bloque V8 (bloqueante en guiones generados desde 2026-12-04T14:00Z) limita la nota a un máximo de 89, aunque el resto de la pieza (técnica, marca, duración, apertura en frío, cierre, texto del post, voces ElevenLabs, pico/LUFS dentro de margen) esté correcto."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho como pregunta concreta con dinero/culpa/plazo que solo se conteste en el remate (ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' en vez de anunciar que es fin de mes). Añadir un segundo golpe con mecanismo claro (regla de tres, comparación imposible, eufemismo traducido o recuperación) antes del remate de Neo, no solo la línea de Sindy. Pasar la autocrítica V8 de nuevo antes de volver a renderizar voz; el resto de la pieza (técnica, marca, duración, apertura en frío) ya está correcto y no hace falta tocarlo.",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera frase/gancho como pregunta concreta de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (p.ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' o '¿Quién se ha llevado los trescientos euros?' en vez de anunciar '¡Día doce y ya es fin de mes!'). Ajustar también el titulo_fijo en pantalla si hace falta para que case con la nueva pregunta. No hace falta tocar el resto de golpes (Sindy y el remate de Rosa/dar-llevar ya funcionan como risas), ni el remate de Neo, ni la técnica/marca/duración, que están correctos. Pasar la autocrítica V8 de nuevo antes de volver a renderizar voz.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase '¡Día doce y ya es fin de mes!' es un anuncio de la situación (como un saludo o queja), no plantea una pregunta concreta de dinero/culpa/plazo que solo se resuelva en el remate. No hay incógnita: ya nos dice directamente cuál es el lío."
+    "por_que": "La primera frase en voz, '¡Día doce y ya es fin de mes!', es un anuncio/queja de la situación (anuncia directamente cuál es el lío), no una pregunta de 4-7 palabras con dinero, culpa o plazo que deje una incógnita abierta hasta el remate. Es el mismo patrón ya señalado como fallo en el calidad.json anterior y no se ha corregido en esta versión."
   },
   "risas_detectadas": [
     {
       "frase": "¿Quién te da una ayuda sin pedirte catorce papeles?",
-      "mecanismo": "Verdad que nadie quería oír / literalidad: Sindy señala con lógica aplastante que lo oficial se reconoce por el papeleo, dejando en ridículo la ingenuidad de Felipe con el mensaje falso."
+      "mecanismo": "Verdad que nadie quería oír: Sindy señala con lógica aplastante que lo oficial se reconoce por el papeleo, dejando en ridículo la ingenuidad de Felipe con el mensaje falso."
+    },
+    {
+      "frase": "¡Coño, Rosa Melano! La ayuda no daba trescientos: se ha llevado trescientos",
+      "mecanismo": "Literalidad / giro de palabra: juega con el doble sentido de 'dar' y 'llevarse' trescientos euros, revelando el timo con un chiste de palabras seco al final de la frase."
     }
   ],
-  "fecha": "2026-12-06T16:41:16Z",
+  "fecha": "2026-12-06T17:13:15Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-06T17:10:58+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-06T17:10:58+00:00"
+  "render": "2026-12-06T17:10:58+00:00"
 }
