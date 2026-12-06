@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 19:16 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-06 19:28 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 23.4 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 40.4 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 49.2 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 68.2 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 73.2 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 23.2 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 40.2 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 49.0 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 68.0 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 73.0 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -44,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-07 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 2302 de 39756 créditos (partida+repo; el real lo da la API) · 7.2 días al ciclo siguiente · caben ≈ 3 capítulos enteros (≈ 0.5 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 2302 de 39756 créditos (partida+repo; el real lo da la API) · 7.19 días al ciclo siguiente · caben ≈ 3 capítulos enteros (≈ 0.5 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
