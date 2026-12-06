@@ -18,5 +18,6 @@
 - `/solicitar` ya registra visitas con src (`solicitar_vista`): el atasco de medición queda resuelto.
 
 ## Experimento de la semana (06–12/12)
+Estado: ARRANCADO el 06/12/2026. El dueño cambió el enlace del perfil y se verificó en el perfil (primer enlace = `…/solicitar?app=gestion-integral-7d&src=bio`; el perfil muestra un segundo enlace, probablemente neogestlab.com, que puede restar clics).
 Cambio: el enlace del perfil de Instagram pasa a `…/solicitar?app=gestion-integral-7d&src=bio`; los 3 s finales dicen «Pide tu prueba gratuita: enlace en el perfil»; se quita la URL del pie.
 Regla (se lee el 12/12 en Clic con utm=bio): ≥5 visitas y ≥1 solicitud real → se extiende a todas; 1–4 visitas y 0 solicitudes → una semana más y se cambia el cierre de la promo a la situación «catálogo en PDF»; 0 visitas → se descarta el método.
