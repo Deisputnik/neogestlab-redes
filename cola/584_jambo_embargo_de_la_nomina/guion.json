@@ -2,12 +2,10 @@
   "slug": "embargo_de_la_nomina",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v9",
-  "generado": "2026-12-04T15:30:00Z",
   "set": "salon2",
   "hora": 21,
   "ambito": "dinero_de_casa",
-  "capitulo": 28,
+  "capitulo": 29,
   "titulo_capitulo": "A devolver, pero en junio",
   "titulo_fijo": "CUANDO EN TU CASA TE RETIENEN MÁS QUE HACIENDA",
   "gancho_tipo": "pregunta_abierta",
@@ -69,7 +67,8 @@
         "rosa"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¡Un embargo sobre mi nómina! ¿Quién?"
     },
     {
       "e": "gag",
@@ -77,7 +76,11 @@
       "emo": "seco",
       "t": "No me consta. Aquí solo se practican retenciones.",
       "por_que_hace_gracia": "Pillada reteniendo dinero, Rosa contesta igual que un cargo en rueda de prensa: no le consta y lo llama retención.",
-      "risa": false
+      "risa": false,
+      "v": "No me consta. Aquí solo se practican retenciones.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -85,7 +88,11 @@
       "emo": "enfado",
       "t": "¿Retenciones? ¡Me has quitado medio bocadillo!",
       "por_que_hace_gracia": "La retención de la nómina llevada a lo único que le queda a Felipe: el bocadillo.",
-      "risa": false
+      "risa": false,
+      "v": "¿Retenciones? ¡Me has quitado medio bocadillo!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -93,7 +100,11 @@
       "emo": "chulea",
       "t": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
       "por_que_hace_gracia": "Rosa aplica el tipo de los lujos al pan con tono de ventanilla.",
-      "risa": true
+      "risa": true,
+      "v": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -105,7 +116,8 @@
         "sindy",
         "rosa"
       ],
-      "risa": false
+      "risa": false,
+      "v": "Hacienda al menos manda carta. Lo digo yo, que cobro menos."
     },
     {
       "e": "gag",
@@ -119,7 +131,8 @@
         "felipe"
       ],
       "plano": "primerplano",
-      "risa": false
+      "risa": false,
+      "v": "Recurro embargos a medias, quillo. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -128,7 +141,11 @@
       "t": "¡Coño! El mensaje del embargo es un timo. Quien embarga aquí es Rosa.",
       "por_que_hace_gracia": "El timo de fuera era falso; el de dentro de casa, no.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "¡Coño! El mensaje del embargo es un timo. Quien embarga aquí es Rosa.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -141,7 +158,8 @@
         "rosa",
         "sindy"
       ],
-      "risa": false
+      "risa": false,
+      "v": "Asumo la responsabilidad, pero la culpa es de otro. ¡Que lo resuelva el Neo!"
     },
     {
       "e": "remate",
@@ -155,7 +173,8 @@
       ],
       "plano": "primerplano",
       "sello": "A devolver: en junio",
-      "risa": true
+      "risa": true,
+      "v": "Dato: el mensaje del embargo es falso. Rosa retiene sesenta euros al mes. Le sale a devolver: en junio."
     },
     {
       "e": "cierre",
@@ -164,6 +183,32 @@
       "t": "Al pobre lo embargan; al listo lo asesoran.",
       "p": [
         "neo"
+      ],
+      "plano": "medio",
+      "v": "Al pobre lo embargan; al listo lo asesoran.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla?",
+      "t": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
       ],
       "plano": "medio"
     }
@@ -203,5 +248,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-05T11:53:29.828322Z"
-  }
+  },
+  "_fuente": "sesion_claude_v9",
+  "_generado": "2026-12-04T15:30:00Z"
 }
