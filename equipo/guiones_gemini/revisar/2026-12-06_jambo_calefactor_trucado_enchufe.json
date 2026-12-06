@@ -151,5 +151,30 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T18:20:05Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho en el segundo cero no plantea una pregunta, es una exclamación de alarma. RISA: Menos de cuatro golpes tienen un mecanismo de humor claro; la mayoría son quejas o descripciones de la situación. RISA: El remate de Neo solo informa, no deja a alguien en evidencia con un dato en tres tiempos que cierra el giro. RISA: El uso de 'manta eléctrica' y 'puente' se siente inconexo en lugar de un juego cómico de lógica absurda.",
+      "CHISTE: El guion no se siente actual ni tiene un mensaje social claro; se queda en una queja técnica de barrio.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Ajustar gancho a algo como '¿Quién ha puenteado el cable del baño para ahorrar diez euros?'. Usar el mecanismo de 'Lógica absurda' para Felipe (defendiendo que el humo es 'efecto calor') y 'Desvergüenza' para Rosa (intentando cobrar por el humo). Neo debe rematar con datos fríos que dejen a Felipe en ridículo (ej: 'El puente costó 5 euros. La reparación cuesta 400. Has ahorrado 395 en deuda').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Puenteé todos los plomos. Calor gratis sin pagar ningún peaje.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Como salte el térmico te descuento el sueldo entero.",
+          "mecanismo": "Verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T18:21:18.848245Z"
+  }
 }

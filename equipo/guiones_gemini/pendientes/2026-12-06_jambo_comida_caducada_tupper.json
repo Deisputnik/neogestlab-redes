@@ -149,5 +149,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T18:20:05Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y cumple con los mecanismos de humor negro v8. Para elevarlo a un 95+, asegúrate de que la voz de Rosa en la escena 2 suene como una 'rueda de prensa' política (ej. 'No me consta que esté caducado, es una estrategia de maduración controlada').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Es verdura pochada con gran fundamento económico para cenar barato!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Hostia! ¡Ese bote azul tiene lombrices vivas de pescar truchas!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T18:22:30.693752Z"
+  }
 }
