@@ -1,33 +1,27 @@
 {
   "aprobado": false,
-  "nota": 86,
+  "nota": 87,
   "motivos": [
-    "V8 bloqueante (guion generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero no cumple. La primera frase, '¡En un año Neo nos quita el trabajo!', es un anuncio de miedo/queja (como el ejemplo prohibido '¡Ha tocado el décimo!'), no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No plantea una incógnita concreta: es una afirmación de temor genérico sobre el futuro, sin cifra ni plazo preciso.",
-    "Con gancho_segundo_cero.cumple=false, el tope de nota es 89 aunque el resto (risas, técnica, marca, formato) esté correcto: lo aplica también el código (politica_risa)."
+    "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. La primera frase del vídeo (confirmada en el fotograma t=0.3s y en la transcripción), '¡En un año Neo nos quita el trabajo!', es un anuncio de miedo genérico (mismo patrón que el ejemplo prohibido por el manual: 'anunciar lo que pasa' no es gancho), no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No hay cifra ni plazo concreto ('en un año' es vago) ni una incógnita que el remate resuelva específicamente.",
+    "Esta pieza ya fue rechazada antes por este mismo motivo exacto y el guion no ha cambiado esa línea (misma frase literal en guion.json y en el audio renderizado): el problema no se ha corregido.",
+    "Con gancho_segundo_cero.cumple=false el tope de nota es 89 aunque el resto de la pieza esté correcto (politica_risa del código)."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica (gancho) para que en 4-7 palabras plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo (p.ej. algo ligado al acta/secretario, con cifra o plazo, tipo '¿Qué trabajo le queda a Felipe si Neo lo mira?'). No hace falta rehacer vídeo entero: basta con ajustar esa línea en el guion y re-renderizar (el resto del episodio -risas, remate, marca, técnica- ya cumple).",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera réplica (escena 'gancho', hablante Felipe) para que en 4-7 palabras plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo, en vez de la afirmación de miedo actual. Ejemplo de dirección: algo ligado al acta/trabajo de secretario con cifra o plazo, tipo '¿Qué trabajo me queda si Neo mira el acta?' o '¿Cuánto tardo yo en lo que Neo hace en segundos?'. No hace falta tocar el resto del guion (risas, remate de Neo, marca, técnica ya cumplen): basta ajustar esa línea y volver a renderizar/mezclar la voz de esa escena.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase, '¡En un año Neo nos quita el trabajo!', es una afirmación/queja de miedo genérico, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No deja una incógnita concreta (no hay cifra ni plazo preciso, solo un 'en un año' vago); es del tipo que el manual descarta explícitamente ('anunciar lo que pasa' no es gancho)."
+    "por_que": "La primera frase en pantalla y en voz, '¡En un año Neo nos quita el trabajo!', es una afirmación/queja de miedo genérico sobre el futuro, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. No deja una incógnita concreta (ni cifra ni plazo preciso: 'en un año' es vago), y coincide con el patrón que el manual descarta explícitamente de 'anunciar lo que pasa' en vez de preguntar."
   },
   "risas_detectadas": [
     {
-      "frase": "¿A ti? Para quitarte el trabajo primero hay que encontrártelo.",
-      "mecanismo": "verdad que nadie quería oír / literalidad: Sindy señala que Felipe no tiene trabajo del que preocuparse"
-    },
-    {
       "frase": "Neo no cobra, no come y no protesta. Aprende, Felipe.",
-      "mecanismo": "desvergüenza con nombre de estrategia: Rosa admira con ilusión al empleado ideal porque es gratis y no se queja"
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa celebra con ilusión al empleado ideal porque es gratis y no se queja"
     },
     {
       "frase": "Eso no es una máquina, Rosa Melano: es un becario.",
-      "mecanismo": "comparación imposible / verdad incómoda: lo que Rosa celebra de la máquina ya se les exige a los becarios reales"
+      "mecanismo": "comparación imposible / verdad incómoda: lo que Rosa admira de la máquina ya se le exige a los becarios reales"
     }
   ],
-  "fecha": "2026-12-06T13:14:06Z",
+  "fecha": "2026-12-06T14:01:53Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-06T14:00:52+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-06T14:00:52+00:00"
+  "render": "2026-12-06T14:00:52+00:00"
 }
