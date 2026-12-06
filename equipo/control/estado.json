@@ -2,19 +2,11 @@
  "hora_utc": "2026-12-06 21:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-06T21:57:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "590_jambo_cobro_misterioso_plataforma"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))"
+  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))"
  ],
  "historial": [
   {
@@ -194,9 +186,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 5,
-  "montadas": [
-   "590_jambo_cobro_misterioso_plataforma"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {

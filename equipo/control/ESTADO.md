@@ -13,7 +13,7 @@
 | 590_jambo_cobro_misterioso_plataforma | sin_render | Supervisor | 94.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T21:57:01Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-06T16:34:07Z · R7 · lanzar render_episodios.yml · lanzado
@@ -46,7 +46,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-07 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 1719 de 39756 créditos (partida+repo; el real lo da la API) · 7.09 días al ciclo siguiente · caben ≈ 2 capítulos enteros (≈ 0.3 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 1719 de 39756 créditos (partida+repo; el real lo da la API) · 7.08 días al ciclo siguiente · caben ≈ 2 capítulos enteros (≈ 0.3 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
