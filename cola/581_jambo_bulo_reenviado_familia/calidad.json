@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 26 \"Reenviado muchas veces\": apertura en frío correcta (título+gancho desde fotograma 0, primer golpe con cifra), 64s, -14 LUFS/-1.18dB pico, sin silencios, marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (By Neogest Lab + prueba gratuita + enlace en perfil, sin URL visible). Hay al menos tres golpes con mecanismo cómico reconocible (traducción irónica de \"reenviado muchas veces\", lógica absurda de Felipe tomando el reenvío como sello oficial, y Rosa sacando tajada de secar la ropa puesta) y el gancho plantea la duda del origen del bulo que se resuelve en el remate de Neo (lo inventó Felipe). Sin \"moraleja\" escrita ni dicha, sin política de partidos, sátira social de actualidad (bulos familiares) bien enfocada a la actitud, no a bando. Texto del post cumple estructura (situación/destinatario/pregunta con cifra, hashtags, cierre fijo de prueba gratuita).",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Seiscientos euros de multa por tender la ropa!', son 7 palabras dichas en mitad del lío familiar, con cifra concreta y alarma, y deja abierta la pregunta de dónde sale ese bulo; esa pregunta solo se contesta en el remate de Neo, que revela que lo inventó Felipe."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "«Reenviado muchas veces» es que ya han picado muchos tontos.",
+      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: Sindy traduce la etiqueta del mensaje reenviado, que debería dar fiabilidad, como prueba de que mucha gente ha caído"
+    },
+    {
+      "frase": "El grupo de la familia. Pone «reenviado muchas veces»: más oficial, imposible.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe confunde un aviso técnico de WhatsApp con un sello de autenticidad oficial"
+    },
+    {
+      "frase": "Por si acaso, la ropa se seca puesta. Y ahorro pinzas.",
+      "mecanismo": "el que saca tajada del desastre: Rosa obedece el bulo sin cuestionarlo y de paso le saca un beneficio absurdo (ahorrar pinzas)"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T09:14:25Z",
+  "revisor": "Calidad (API)"
+}
