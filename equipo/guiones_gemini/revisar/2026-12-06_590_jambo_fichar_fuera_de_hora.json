@@ -152,5 +152,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T16:33:37Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R3 - La réplica de la escena 7 ('¡Me cago en la leche! ¡Que lo resuelva Neo ahora mismo!') es únicamente relleno con 'Que lo resuelva el Neo', prohibido por la regla R3.",
+      "RISA: R2 - El guion solo contiene 3 golpes con mecanismo reconocible y el estándar exige al menos 4 en el guion.",
+      "RISA: R1 - La frase inicial de Rosa ('¡Felipe, te faltan tres horas en el registro!') anuncia lo que pasa en lugar de plantear una pregunta o misterio en el segundo cero.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir la escena 7 para darle un golpe cómico con mecanismo real en lugar de solo pedir la intervención de Neo. Transformar el gancho en un misterio o acusación directa con dinero o culpa que deje una pregunta abierta (ej: '¿Quién ha cobrado diez nocturnidades con mi tarjeta?').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Illo, dame algo, por mis hijos. Ficho rápido.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "Tengo diez tarjetas de fichar tiradas por los suelos, jefe.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "Le exigen diez horas sin cobrarlas porque Rosa cobró cincuenta euros con su tarjeta.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T16:35:47.957213Z"
+  }
 }

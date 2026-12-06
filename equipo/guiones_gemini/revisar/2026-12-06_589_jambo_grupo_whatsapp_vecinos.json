@@ -143,5 +143,36 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T16:32:56Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho en el segundo cero ('¡Sindy, han borrado el audio del grupo!') es un anuncio de lo que pasa, incumpliendo R1 por no formular una pregunta abierta o acusación directa con culpa/¿quién? (regla R1/segundo cero).",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir la primera frase del gancho en 4-7 palabras como acusación o pregunta directa, por ejemplo: '¡Sindy! ¿Quién mandó el audio del grupo?'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Lleváis tres horas denunciando el polvo del portal.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Eso se arregla en una junta urgente. Lo sé de oídas.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Illo… dame algo, por mis hijos. Borro el audio.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el audio duró cuatro minutos. Insultaba tres veces a su madre.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T16:34:49.996380Z"
+  }
 }

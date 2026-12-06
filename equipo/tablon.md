@@ -1385,3 +1385,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-06 16:28 UTC · Calidad (API) · evaluadas 1 piezas: rec559_expres6_wifi_vecino aprobada (93): Recorte exprés correcto: 20.03s, 1080x1920, -14.0 LUFS, pico real -1.57 dBFS, sin silencios largos detectados. Estructura gancho (Concha/Rosa pide la clave del wifi, título fijo completo desde el fotograma 0) → golpe del giro (Jambo Reseco confiesa que vende la clave, con su coletilla obligatoria «D · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-06 16:33 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 2026-12-06 16:34 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 2 sin render todavía) · nada
+- 2026-12-06 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 3 movido(s) a revisar por riesgo de rechazo.
