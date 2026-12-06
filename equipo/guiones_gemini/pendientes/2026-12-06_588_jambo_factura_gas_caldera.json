@@ -1,0 +1,149 @@
+{
+  "slug": "588_jambo_factura_gas_caldera",
+  "set": "cocina2",
+  "hora": 19,
+  "moraleja": "Calentar la calle nunca bajó la factura de casa.",
+  "recuerdo": "Como la derrama del portal, la culpa siempre rueda hacia abajo.",
+  "titulo_fijo": "CUANDO LA FACTURA DEL GAS TE DEJA HELADO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué ha venido una factura de gas de seiscientos euros?",
+  "giro": "El gasto excesivo no era de casa sino del enganche a la azotea.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Usa la subida real del gas en invierno y el enganche absurdo de caldera.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una familia se arruina por la factura del gas en invierno → descubren que un vecino enganchó la tubería para calentarse la azotea.",
+  "resumen": "Rosa entra en pánico por una factura de gas enorme, culpa a los radiadores de Concha y Neo descubre que el Pintas había enganchado la caldera al balcón.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Seiscientos euros de caldera! ¡Felipe, nos embargan!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Hostia! Es la tarifa regulada del gas. Lo vi.",
+      "por_que_hace_gracia": "Felipe justifica una sablada colosal pontificando sobre cosas que vio en internet."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "pasillo3d",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ],
+      "t": "Eso lo arreglamos la semana que viene, pero hoy me congelo.",
+      "por_que_hace_gracia": "Concha pospone soluciones mientras pasa frío real."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… dame algo, por mis hijos. Enganché el tubo.",
+      "por_que_hace_gracia": "El Pintas cuenta con absoluta calma que se ha conectado a la calefacción."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡Coño! ¡El Pintas enganchó la caldera para su terraza!",
+      "por_que_hace_gracia": "Giro absurdo: el calor de la factura desorbitada se estaba fugando al balcón del Pintas.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Nos vamos a quedar en la ruina este invierno!",
+      "por_que_hace_gracia": "Rosa sufre por el agujero económico que ha causado el vecino."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡Esto es una ruina! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Felipe exige intervención de la IA tras ver que su presupuesto ha volado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.",
+      "por_que_hace_gracia": "Neo desglosa fríamente el gasto del enganche clandestino nombrando a la empresa creadora."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Calentar la calle nunca bajó la factura de casa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 55,
+  "titulo_capitulo": "Caliente caliente",
+  "avance_siguiente": "Siguiente: la pelea en el grupo de WhatsApp por el bote del portal",
+  "origen_revelado": "Concha confiesa que lleva abrigándose con tres mantas de lana desde el invierno del noventa y dos.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "estimación de una organización de consumidores",
+    "resumen": "La factura anual del gas para un hogar con calefacción oscila entre seiscientos y novecientos euros según el mercado."
+  },
+  "pregunta_existencial": {
+    "id": "q038",
+    "tema": "dinero",
+    "texto": "Si el recibo de la luz tiene tres tramos y yo uso uno, ¿los otros dos los pago de adorno?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Eres de los que se congelan en casa o de los que ponen el brasero a tope?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Eso lo arreglamos la semana que viene, pero hoy me congelo.",
+      "por_que_incomoda": "Normaliza la resignación de los ancianos que pasan frío para no acumular deudas."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.",
+      "por_que_incomoda": "La pérdida económica brutal por picaresca se presenta con total indiferencia contable."
+    }
+  ],
+  "siembra": {
+    "palabra": "caldera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El tubo de plástico con el que el Pintas enganchó la caldera."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T16:32:56Z",
+  "corregido_en_ronda": 1
+}

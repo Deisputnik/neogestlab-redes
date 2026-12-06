@@ -1,0 +1,156 @@
+{
+  "slug": "590_jambo_fichar_fuera_de_hora",
+  "set": "bar",
+  "hora": 22,
+  "moraleja": "Fichar por otro solo enriquece al que no trabaja.",
+  "recuerdo": "Como la nómina embargada de mayo, las horas se evaporan.",
+  "titulo_fijo": "CUANDO TU JEFA TE OBLIGA A FICHAR A DESHORAS",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Por qué le exigen a Felipe fichar diez horas sin cobrarlas?",
+  "giro": "Rosa estaba usando el fichaje de Felipe para cobrarse ella nocturnidades.",
+  "marca": false,
+  "nombre_completo_dicho": "rosamelano",
+  "por_que_funcionara": "Se apoya en la cifra real de horas extra no pagadas y el fraude del fichaje laboral.",
+  "ambito": "trabajo",
+  "chiste_base": "Un trabajador descubre descuadres en su registro de jornada → su encargada le quitaba la tarjeta para cobrarse sus nocturnidades.",
+  "resumen": "Felipe protesta porque le marcan horas extra no cobradas, Rosa Melano niega el descuadre y Neo descubre que Rosa usaba su tarjeta para llevarse el dinero.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe, te faltan tres horas en el registro!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Joder! Si salí a las ocho. Trabajar gratis es muy triste.",
+      "por_que_hace_gracia": "Felipe califica el abuso laboral con una máxima de bar de dudosa lógica."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí todo el trabajo se paga o se descuenta entero siempre.",
+      "por_que_hace_gracia": "Sindy utiliza las propias excusas empresariales para defender su postura extrema."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, dame algo, por mis hijos. Ficho rápido.",
+      "por_que_hace_gracia": "El Pintas ofrece un servicio ilegal de fichaje por sustitución a precio de saldo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡Cojones! ¡Rosa usa el registro de Felipe para cobrar esa nocturnidad!",
+      "por_que_hace_gracia": "Giro de investigación: la jefa tirana estaba suplantando la identidad del empleado."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Aquí mando yo! ¡Eso de las nocturnidades son solo cuentos chinos!",
+      "por_que_hace_gracia": "Rosa usa su autoridad de encargada para negar la evidencia del fraude laboral."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Me cago en la leche! ¡Que lo resuelva Neo ahora mismo!",
+      "por_que_hace_gracia": "Felipe explota de rabia al verse estafado por la propia encargada del local."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Tengo diez tarjetas de fichar tiradas por los suelos, jefe.",
+      "por_que_hace_gracia": "Jambo revela sin querer que trafica con las tarjetas de fichaje de todos."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Le exigen diez horas sin cobrarlas porque Rosa cobró cincuenta euros con su tarjeta.",
+      "por_que_hace_gracia": "Neo destapa fríamente la cifra exacta y la trampa cometida por Rosa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Fichar por otro solo enriquece al que no trabaja.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 57,
+  "titulo_capitulo": "Fichar por dos",
+  "avance_siguiente": "Siguiente: el contrato de alquiler del pasillo por noche",
+  "origen_revelado": "Felipe revela que en su primer trabajo estuvo un mes fichando con un ladrillo sobre el pedal.",
+  "caso_real": {
+    "caso_id": "cr28",
+    "tipo_fuente": "Encuesta de Población Activa del INE",
+    "resumen": "En España se realizan unos 2,5 millones de horas extraordinarias semanales no pagadas por las empresas."
+  },
+  "pregunta_existencial": {
+    "id": "q047",
+    "tema": "transporte",
+    "texto": "Si llevo cinco minutos esperando el autobús y llega, ¿ha llegado tarde o yo temprano?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Aquí mando yo"
+  },
+  "gancho_favorito": "¿Eres de los que echan horas gratis o de los que se van al sonar el timbre?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Trabajar gratis es muy triste.",
+      "por_que_incomoda": "Muestra la impotencia del obrero que intenta disfrazar la explotación con orgullo."
+    },
+    {
+      "escena": 9,
+      "frase": "Le exigen diez horas sin cobrarlas porque Rosa cobró cincuenta euros con su tarjeta.",
+      "por_que_incomoda": "Expone con frialdad matemática el fraude laboral cotidiano institucionalizado."
+    }
+  ],
+  "siembra": {
+    "palabra": "registro"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe tocar los fichadores de jornada sin su presencia."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Aquí mando yo"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T16:33:37Z",
+  "corregido_en_ronda": 2
+}
