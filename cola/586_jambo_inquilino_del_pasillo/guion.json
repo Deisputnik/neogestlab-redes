@@ -2,8 +2,6 @@
   "slug": "inquilino_del_pasillo",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v9",
-  "generado": "2026-12-04T15:30:00Z",
   "set": "salon2",
   "hora": 22,
   "ambito": "casa",
@@ -68,7 +66,8 @@
         "rosa"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¿Quién duerme en el pasillo por cuatrocientos?"
     },
     {
       "e": "gag",
@@ -76,7 +75,11 @@
       "emo": "chulea",
       "t": "Un joven profesional. Cuarenta y siete años. Con nómina.",
       "por_que_hace_gracia": "Regla de tres del anuncio de piso: joven, cuarenta y siete y con nómina.",
-      "risa": false
+      "risa": false,
+      "v": "Un joven profesional. Cuarenta y siete años. Con nómina.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -88,7 +91,8 @@
         "felipe",
         "sindy"
       ],
-      "risa": false
+      "risa": false,
+      "v": "Compartir a los cuarenta es una experiencia. Está estudiado."
     },
     {
       "e": "gag",
@@ -96,7 +100,11 @@
       "emo": "ironia",
       "t": "Experiencia es elegirlo. Lo otro se llama sueldo.",
       "por_que_hace_gracia": "Sindy traduce el eufemismo en seis palabras.",
-      "risa": true
+      "risa": true,
+      "v": "Experiencia es elegirlo. Lo otro se llama sueldo.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -108,7 +116,8 @@
         "rosa",
         "sindy"
       ],
-      "risa": false
+      "risa": false,
+      "v": "El pasillo tiene luz natural: cuando abres la nevera."
     },
     {
       "e": "gag",
@@ -122,7 +131,8 @@
         "sindy"
       ],
       "plano": "primerplano",
-      "risa": false
+      "risa": false,
+      "v": "Alquilo medio felpudo, colega. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -131,7 +141,11 @@
       "t": "¡Coño! El inquilino del pasillo es Felipe. ¡Le cobras por su casa, Rosa Melano!",
       "por_que_hace_gracia": "El extraño del pasillo vivía ya en la casa y pagaba sin saberlo.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "¡Coño! El inquilino del pasillo es Felipe. ¡Le cobras por su casa, Rosa Melano!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -144,7 +158,8 @@
         "rosa",
         "felipe"
       ],
-      "risa": false
+      "risa": false,
+      "v": "He creado una comisión: la presido yo. ¡Que lo resuelva el Neo!"
     },
     {
       "e": "remate",
@@ -158,7 +173,8 @@
       ],
       "plano": "primerplano",
       "sello": "Titular: Felipe",
-      "risa": true
+      "risa": true,
+      "v": "Dato: compartir piso crece. Felipe paga cuatrocientos por el pasillo. El piso está a su nombre."
     },
     {
       "e": "cierre",
@@ -167,6 +183,32 @@
       "t": "Antes se heredaba un piso; ahora, un pasillo.",
       "p": [
         "neo"
+      ],
+      "plano": "medio",
+      "v": "Antes se heredaba un piso; ahora, un pasillo.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si en un piso compartido nadie es el dueño, ¿de quién es el yogur que lleva un mes en la nevera?",
+      "t": "Si en un piso compartido nadie es el dueño, ¿de quién es el yogur que lleva un mes en la nevera?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
       ],
       "plano": "medio"
     }
@@ -206,5 +248,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-05T11:54:16.934793Z"
-  }
+  },
+  "_fuente": "sesion_claude_v9",
+  "_generado": "2026-12-04T15:30:00Z"
 }

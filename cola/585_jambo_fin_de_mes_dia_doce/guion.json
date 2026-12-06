@@ -2,12 +2,10 @@
   "slug": "fin_de_mes_dia_doce",
   "bucle_visual": "",
   "marca": false,
-  "fuente": "sesion_claude_v9",
-  "generado": "2026-12-04T15:30:00Z",
   "set": "cocina2",
   "hora": 20,
   "ambito": "compras",
-  "capitulo": 29,
+  "capitulo": 30,
   "titulo_capitulo": "Fin de mes, día doce",
   "titulo_fijo": "CUANDO EL MES SE ACABA EL DÍA DOCE",
   "gancho_tipo": "conflicto_en_marcha",
@@ -68,7 +66,8 @@
         "felipe"
       ],
       "plano": "general",
-      "risa": false
+      "risa": false,
+      "v": "¡Día doce y ya es fin de mes!"
     },
     {
       "e": "gag",
@@ -76,7 +75,11 @@
       "emo": "chulea",
       "t": "Tranquila. Nos dan trescientos euros de ayuda. Está estudiado.",
       "por_que_hace_gracia": "Felipe arregla el mes con un dinero que solo existe en su móvil.",
-      "risa": false
+      "risa": false,
+      "v": "Tranquila. Nos dan trescientos euros de ayuda. Está estudiado.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -88,7 +91,8 @@
         "sindy",
         "felipe"
       ],
-      "risa": true
+      "risa": true,
+      "v": "¿Quién te da una ayuda sin pedirte catorce papeles?"
     },
     {
       "e": "gag",
@@ -96,7 +100,11 @@
       "emo": "chulea",
       "t": "Un mensaje. Solo pedía la cuenta, la clave y prisa.",
       "por_que_hace_gracia": "Regla de tres: dos datos y la prisa, que es la que delata el timo.",
-      "risa": false
+      "risa": false,
+      "v": "Un mensaje. Solo pedía la cuenta, la clave y prisa.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -108,7 +116,8 @@
         "rosa",
         "sindy"
       ],
-      "risa": false
+      "risa": false,
+      "v": "Mientras tanto, el aceite se sirve con cuentagotas. Es una herencia recibida."
     },
     {
       "e": "gag",
@@ -122,7 +131,8 @@
         "sindy"
       ],
       "plano": "primerplano",
-      "risa": false
+      "risa": false,
+      "v": "Compro huevos a plazos, colega. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -131,7 +141,11 @@
       "t": "¡Coño, Rosa Melano! La ayuda no daba trescientos: se ha llevado trescientos.",
       "por_que_hace_gracia": "La ayuda ha funcionado al revés: ha salido el dinero en vez de entrar.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "¡Coño, Rosa Melano! La ayuda no daba trescientos: se ha llevado trescientos.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -144,7 +158,8 @@
         "felipe",
         "rosa"
       ],
-      "risa": false
+      "risa": false,
+      "v": "Eso está sacado de contexto. ¡Que lo resuelva el Neo!"
     },
     {
       "e": "remate",
@@ -158,7 +173,8 @@
       ],
       "plano": "primerplano",
       "sello": "Clave dada: dos veces",
-      "risa": true
+      "risa": true,
+      "v": "Dato: la ayuda no existe. El mensaje pidió la clave. Felipe la dio dos veces: por educación."
     },
     {
       "e": "cierre",
@@ -167,6 +183,32 @@
       "t": "Con dos sueldos ya no se vive: se aguanta.",
       "p": [
         "neo"
+      ],
+      "plano": "medio",
+      "v": "Con dos sueldos ya no se vive: se aguanta.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si el mes tiene treinta días y el sueldo dura doce, ¿a quién le pertenecen los otros dieciocho?",
+      "t": "Si el mes tiene treinta días y el sueldo dura doce, ¿a quién le pertenecen los otros dieciocho?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
       ],
       "plano": "medio"
     }
@@ -198,5 +240,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-05T11:53:43.367057Z"
-  }
+  },
+  "_fuente": "sesion_claude_v9",
+  "_generado": "2026-12-04T15:30:00Z"
 }

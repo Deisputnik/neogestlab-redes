@@ -1,20 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 15:09 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-06 16:08 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 720_secretario_promo | sin_render | Supervisor | 4.3 | R4 |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 27.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 44.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 53.3 | ninguna |
+| 720_secretario_promo | rechazada | Creador | 3.4 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 26.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 43.5 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 52.4 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 71.4 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | sin_render | Supervisor | 76.4 | R7 |
+| 586_jambo_inquilino_del_pasillo | sin_render | Supervisor | 91.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T15:09:00Z · R11 · lanzar render_recortes.yml · lanzado
+- 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
+- 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-06T08:08:41Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-06T11:09:06Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-06T12:08:51Z · R6 · montar_episodio.py · montado
 - 2026-12-06T12:08:51Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
@@ -23,6 +25,8 @@
 - 2026-12-06T14:20:12Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-06T14:20:12Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-06T15:09:00Z · R11 · lanzar render_recortes.yml · lanzado
+- 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
+- 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
@@ -43,7 +47,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-07 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 4904 de 39756 créditos (partida+repo; el real lo da la API) · 7.37 días al ciclo siguiente · caben ≈ 7 capítulos enteros (≈ 1.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 4904 de 39756 créditos (partida+repo; el real lo da la API) · 7.33 días al ciclo siguiente · caben ≈ 7 capítulos enteros (≈ 1.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
