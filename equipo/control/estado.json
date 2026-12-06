@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-06 13:57 UTC",
+ "hora_utc": "2026-12-06 14:03 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 109 min (mínimo 120))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 114 min (mínimo 120))",
   "R11: ya hay 3 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -109,7 +110,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 28.7,
+   "horas_para_salir": 28.6,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -118,25 +119,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 45.7,
+   "horas_para_salir": 45.6,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
   {
    "pieza": "582_jambo_neo_quita_trabajo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 54.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 54.4,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "583_jambo_amigo_invisible_tope",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 73.5,
+   "horas_para_salir": 73.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -145,7 +146,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 76.7,
+   "horas_para_salir": 76.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -154,7 +155,8 @@
   "paradas": 5,
   "por_tipo": {
    "rechazada": 2,
-   "sin_render": 3
+   "sin_nota": 1,
+   "sin_render": 2
   },
   "con_accion_auto": 3,
   "sin_solucion_auto": 0

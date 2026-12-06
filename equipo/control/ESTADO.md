@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 13:57 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-06 14:03 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 28.7 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 45.7 | ninguna |
-| 582_jambo_neo_quita_trabajo | sin_render | Supervisor | 54.5 | R4 |
-| 583_jambo_amigo_invisible_tope | sin_render | Supervisor | 73.5 | R7 |
-| 584_jambo_embargo_de_la_nomina | sin_render | Supervisor | 76.7 | R7 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 28.6 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 45.6 | ninguna |
+| 582_jambo_neo_quita_trabajo | sin_nota | Calidad | 54.4 | R2 |
+| 583_jambo_amigo_invisible_tope | sin_render | Supervisor | 73.4 | R7 |
+| 584_jambo_embargo_de_la_nomina | sin_render | Supervisor | 76.6 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -44,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-07 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 6293 de 39756 créditos (partida+repo; el real lo da la API) · 7.42 días al ciclo siguiente · caben ≈ 8 capítulos enteros (≈ 1.2 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 6293 de 39756 créditos (partida+repo; el real lo da la API) · 7.41 días al ciclo siguiente · caben ≈ 8 capítulos enteros (≈ 1.2 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
