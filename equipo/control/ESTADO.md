@@ -1,16 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 12:08 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-06 13:08 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 30.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 47.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | sin_render | Supervisor | 56.4 | R7 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 29.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 46.5 | ninguna |
+| 582_jambo_neo_quita_trabajo | sin_render | Supervisor | 55.4 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T12:08:51Z · R6 · montar_episodio.py · montado
-- 2026-12-06T12:08:51Z · R10 · lanzar aprendizaje.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-05T21:44:37Z · R9 · expirar cola/575_jambo_anuncio_piso_acogedor · borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.2 h
@@ -43,7 +42,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-07 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 6995 de 39756 créditos (partida+repo; el real lo da la API) · 7.49 días al ciclo siguiente · caben ≈ 9 capítulos enteros (≈ 1.3 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 6995 de 39756 créditos (partida+repo; el real lo da la API) · 7.45 días al ciclo siguiente · caben ≈ 9 capítulos enteros (≈ 1.3 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
