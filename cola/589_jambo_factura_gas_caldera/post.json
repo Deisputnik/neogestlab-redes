@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando la factura del gas te deja helado\nMándaselo a quien lleva las cuentas de tu casa.\n¿Por qué ha venido una factura de gas de seiscientos euros? Contesta con una palabra.\nSiguiente: la pelea en el grupo de WhatsApp por el bote del portal. Sigue @neogestlab para no perdértelo.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-10T19:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -44,5 +44,13 @@
   "titulo_capitulo": "Caliente caliente",
   "gancho_favorito": "¿Eres de los que se congelan en casa o de los que ponen el brasero a tope?",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 606 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/589_jambo_factura_gas_caldera.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/589_jambo_factura_gas_caldera_corto.mp4"
+  },
+  "_duracion_s": 53.3,
+  "voz_neo": "elevenlabs"
 }
