@@ -1,0 +1,148 @@
+{
+  "slug": "jambo-contador-luz-trucado",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien busca luz gratis acaba pagando la ajena.",
+  "recuerdo": "Como cuando Felipe compró cuarenta balizas que nadie quería.",
+  "titulo_fijo": "CUANDO EL CONTADOR DE LA LUZ GIRA SOLO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha enganchado los cables al contador general?",
+  "giro": "El cable puenteado no robaba corriente municipal: alimentaba a toda la comunidad.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la fórmula viral de líos de comunidad y factura de luz desorbitada en pleno invierno.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un vecino cree que está robando luz a la compañía eléctrica y en realidad se ha puenteado a su propia suegra.",
+  "resumen": "Felipe cree haber pirateado la luz del descansillo pero Neo revela que solo sobrecargó la factura de la casa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe, ese cable da trescientos euros de luz!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila, Rosa! Ese cable puentea la farola municipal gratis.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que presume de cometer una ilegalidad técnica chapucera creyendo ser un genio."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "pasillo3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Hostia! La farola nos cobra hasta morir a oscuras.",
+      "por_que_hace_gracia": "Verdad directa que expone lo ridículo de la explicación sin rodeos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos. Se me hielan en casa.",
+      "por_que_hace_gracia": "El gorrón caradura aprovechando la corriente ajena con su frase habitual."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! Felipe Lotas jamás falla: ese cable venía ya pelado.",
+      "por_que_hace_gracia": "Felipe excusándose con su nombre completo mientras intenta desviar la culpa al cable pelado sembrado."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Nos van a cortar la luz y comeremos frío!",
+      "por_que_hace_gracia": "El drama exagerado de la casera anticipando la miseria total."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Puso el puente al revés! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La evidencia del desastre doméstico culmina en pedir auxilio a la máquina."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el cable puenteado alimenta la escalera. Pagas trescientos euros por la calefacción ajena.",
+      "por_que_hace_gracia": "Dato demoledor en tres tiempos: la picaresca les ha costado pagar la factura de todo el bloque."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien busca luz gratis acaba pagando la ajena.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 46,
+  "titulo_capitulo": "El puente hacia la ruina",
+  "avance_siguiente": "Siguiente: el paquete devuelto que vino con dos kilos de piedras dentro.",
+  "origen_revelado": "Felipe confiesa que aprendió electricidad mirando tutoriales mudos sin subtítulos.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "informe de asociación de consumidores sobre fraudes y errores en facturas eléctricas",
+    "resumen": "Aumentan las disputas por enganches indebidos y derivaciones eléctricas erróneas en comunidades de vecinos."
+  },
+  "pregunta_existencial": {
+    "id": "q021",
+    "tema": "tecnologia",
+    "texto": "Si borro un archivo de la papelera, ¿dónde está la papelera de la papelera?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que tocan el cuadro de luces o de los que pagan a oscuras?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Hostia! La farola nos cobra hasta morir a oscuras.",
+      "por_que_incomoda": "El temor de morir a oscuras por la falta de suministro eléctrico básico."
+    },
+    {
+      "escena": 4,
+      "frase": "Dame algo, por mis hijos. Se me hielan en casa.",
+      "por_que_incomoda": "La visión de niños pasando frío extremo mientras su padre pide limosna para subsistir."
+    }
+  ],
+  "siembra": {
+    "palabra": "cable"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa no le perdona a Felipe los trescientos euros del contador general."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T11:18:08Z",
+  "corregido_en_ronda": 2
+}

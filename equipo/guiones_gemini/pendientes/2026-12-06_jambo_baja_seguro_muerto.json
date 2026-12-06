@@ -1,0 +1,148 @@
+{
+  "slug": "jambo-baja-seguro-muerto",
+  "set": "salon2",
+  "hora": 10,
+  "moraleja": "Cancelar a tiempo cuesta menos que fingir olvido.",
+  "recuerdo": "Desde que Concha dejó a deber el bote del cumpleaños.",
+  "titulo_fijo": "CUANDO DARTE DE BAJA PIDE FE DE VIDA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Dará tiempo a tramitar la carta antes del vencimiento?",
+  "giro": "La carta no cancelaba la póliza: activó una permanencia de dos años.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Toca la frustración universal de intentar cancelar suscripciones y seguros que ponen trabas burocráticas infinitas.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una aseguradora exige presencia física y certificados absurdos para cancelar una póliza que contrataron por error.",
+  "resumen": "Felipe intenta dar de baja una póliza absurda contra plagas y Neo destapa que ya la pagaron por tres años.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Esa carta pide fe de vida!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Pueblo ignorante! La carta protege nuestros muebles viejos de entierros.",
+      "por_que_hace_gracia": "Rosa justificando un gasto absurdo con una pompa ridícula para no admitir el timo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina3d",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Sindy Entes te lo dice: ese seguro cubre goteras en el desierto.",
+      "por_que_hace_gracia": "Metáfora demoledora de la cobertura inútil que han firmado."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos. Finjo estar tieso.",
+      "por_que_hace_gracia": "El Pintas ofreciéndose a fingir su defunción para tramitar el papeleo a cambio de limosna."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Tranquilos! La carta decía baja gratis si firmas aquí mismo.",
+      "por_que_hace_gracia": "Felipe cree haber triunfado con la letra pequeña sin mirar el calendario real."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Nos van a embargar la casa por no leer la letra pequeña!",
+      "por_que_hace_gracia": "La pánico infundado pero plausible ante las garras del banco."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡La fecha venció ayer! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La cruda realidad destruyendo el optimismo falso en el último segundo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la carta venció hace un mes. Felipe renovó dos años por un bolígrafo gratis.",
+      "por_que_hace_gracia": "Neo desvela la metedura de pata en tres golpes secos: atrapados por un mísero regalo publicitario."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cancelar a tiempo cuesta menos que fingir olvido.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 48,
+  "titulo_capitulo": "La baja que resucita",
+  "avance_siguiente": "Siguiente: el menú de fin de semana cocinado con latas de hace cinco años.",
+  "origen_revelado": "Sindy recuerda cuando tuvo que pedir prestado un traje negro para un trámite del paro.",
+  "caso_real": {
+    "caso_id": "cr23",
+    "tipo_fuente": "guía jurídica de asociación de usuarios sobre rescisión de contratos aseguradores",
+    "resumen": "Dificultades y plazos obligatorios de preaviso de un mes para impedir la prórroga tácita de pólizas de hogar."
+  },
+  "pregunta_existencial": {
+    "id": "q061",
+    "tema": "trabajo",
+    "texto": "Si «luego lo vemos» es un sí, un no y un quizá, ¿cuál es el verdadero?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que leen los contratos de seguros o de los que pagan para siempre?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Dame algo, por mis hijos. Finjo estar tieso.",
+      "por_que_incomoda": "Ofrecer simular una muerte biológica por monedas para sacar tajada de un trámite."
+    },
+    {
+      "escena": 8,
+      "frase": "Felipe renovó dos años por un bolígrafo gratis.",
+      "por_que_incomoda": "Quedar atado financieramente por pura miseria moral ante un regalo publicitario insignificante."
+    }
+  ],
+  "siembra": {
+    "palabra": "carta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe la cuota anual del seguro de muebles a Rosa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T11:18:08Z",
+  "corregido_en_ronda": 2
+}

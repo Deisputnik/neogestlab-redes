@@ -1,0 +1,154 @@
+{
+  "slug": "jambo-paquete-piedras-devolucion",
+  "set": "cocina2",
+  "hora": 12,
+  "moraleja": "Comprar con trampa siempre devuelve peso muerto.",
+  "recuerdo": "Igual que cuando Felipe empeñó el teléfono y metió grava.",
+  "titulo_fijo": "CUANDO DEVUELVES UN PAQUETE CON PIEDRAS",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién ha metido dos adoquines en la caja del móvil?",
+  "giro": "El repartidor no robó el teléfono: Concha metió adoquines en la caja.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explotación del meme viral sobre estafas de comercio electrónico y compras devueltas con peso falso.",
+  "ambito": "compras",
+  "chiste_base": "Un comprador devuelve un producto caro con piedras para quedarse el reembolso y le acaban reteniendo la cuenta.",
+  "resumen": "Rosa intenta devolver un pedido metiendo piedras pero Neo descubre que Concha las metió para mantener el calor.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Rosa Melano, esta caja pesa dos kilos!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Calla! La caja lleva un móvil inteligente que pesa bastante.",
+      "por_que_hace_gracia": "Desvergüenza absoluta disfrazada de explicación técnica absurda."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "t": "¡Hostia! Pesa tanto porque trae dentro dos piedras de acera.",
+      "por_que_hace_gracia": "Verdad irrefutable y gráfica de Sindy al destapar la estafa casera."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "p": [
+        "conchaqueton"
+      ],
+      "t": "Tengo los dedos como mandos de tele: no responden. Metí adoquines calientes.",
+      "por_que_hace_gracia": "Uso de la caja precintada como estufa rudimentaria por pura tacañería contra el frío."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Dame algo, por mis hijos. Esas piedras valen pasta.",
+      "por_que_hace_gracia": "El gorrón intentando comercializar piedras encontradas en la calle con su coletilla de remate."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Manda huevos! Neogest Lab grabó meter adoquines en esa caja sellada.",
+      "por_que_hace_gracia": "Felipe descubre el giro: el proceso entero quedó registrado desmintiendo la versión de todos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Esa piedra vino sola! ¡Que lo resuelva el Neo ahora!",
+      "por_que_hace_gracia": "Rosa intentando zafarse del lío culpando al propio objeto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la caja contiene baldosas arrancadas del portal. Rosa vendió el teléfono móvil por internet ayer.",
+      "por_que_hace_gracia": "Neo desenmascara en tres tiempos la doble estafa de Rosa con datos fríos e inapelables."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comprar con trampa siempre devuelve peso muerto.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 47,
+  "titulo_capitulo": "El paquete de adoquines",
+  "avance_siguiente": "Siguiente: la baja del servicio de agua que requiere fe de bautismo.",
+  "origen_revelado": "Concha recuerda que antes usaba ladrillos refractarios para no gastar en butano.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de arbitraje de consumo sobre devoluciones fraudulentas de paquetería",
+    "resumen": "Compradores que sustituyen productos de valor por objetos pesados antes de ejercer el derecho de desistimiento de catorce días."
+  },
+  "pregunta_existencial": {
+    "id": "q058",
+    "tema": "compras",
+    "texto": "¿Si compro un seguro por si se rompe, qué es lo primero que se rompe?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Tengo los dedos como mandos de tele: no responden."
+  },
+  "gancho_favorito": "¿Eres de los que guardan tickets de todo o de los que devuelven piedras?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Tengo los dedos como mandos de tele: no responden. Metí adoquines calientes.",
+      "por_que_incomoda": "La precariedad extrema de una anciana calentándose con pedruscos por falta de calefacción."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la caja contiene baldosas arrancadas del portal.",
+      "por_que_incomoda": "Destrozar la propiedad comunitaria propia para intentar cometer un fraude ridículo."
+    }
+  ],
+  "siembra": {
+    "palabra": "caja"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe manipular cajas precintadas sin inventario previo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Tengo los dedos como mandos de tele: no responden."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T11:12:40Z",
+  "corregido_en_ronda": 1
+}
