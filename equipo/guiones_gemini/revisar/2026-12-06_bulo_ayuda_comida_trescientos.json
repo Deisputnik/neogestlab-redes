@@ -144,5 +144,32 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T14:36:10Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho no es una pregunta abierta, es una exclamación (no cumple R1).",
+      "RISA: Los golpes en las escenas 2 y 3 no tienen mecanismo de humor (son quejas o frases directas, no golpes con mecanismo como requiere el manual v8; falla R2).",
+      "RISA: El giro ocurre en la escena 5 pero no hay una siembra clara previa que prepare el cambio de culpable (la siembra de 'cuenta' es débil y no conecta la estafa de apuestas con la comida).",
+      "RISA: La enseñanza es un consejo directo de folleto ('Si regalan... el producto eres tú'), no un refrán de bar con mala leche (falla R5).",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir gancho a pregunta: '¿Tres cientos euros de ayuda estatal por SMS?'. Usar lógica absurda: Felipe no da la cuenta por dinero, sino por 'estética financiera'. El Pintas debe usar el mecanismo de 'el que saca tajada' de forma más agresiva. Asegurar que Neo no solo informe, sino que humille la lógica de Felipe con el dato del banco. Cambiar moraleja a algo como: 'Si el Estado te escribe al WhatsApp, huye'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Pásame el enlace, colega. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "¡Felipe! ¡Nos han volado cincuenta euros de la cuenta!",
+          "mecanismo": "Verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T14:39:32.083512Z"
+  }
 }

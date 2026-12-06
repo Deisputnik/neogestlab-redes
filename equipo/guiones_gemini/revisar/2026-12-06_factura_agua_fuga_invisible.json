@@ -144,5 +144,32 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-06T14:36:10Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho (segundo cero) plantea una pregunta sobre un producto/causa, no una acusación o misterio directo sobre dinero/plazo; el gancho real es la exclamación de Felipe.",
+      "RISA: Los golpes en las escenas 2 y 3 no tienen un mecanismo de humor negro marcado (la escena 2 es queja directa, la 3 es autocompasión sin giro).",
+      "RISA: El remate de Neo es puramente informativo, no deja en evidencia al Pintas con un dato sarcástico o una lógica demoledora, sino que explica lo que ya sabemos.",
+      "APERTURA: El guion incluye la casa por fuera como título_fijo; el formato exige que el título_fijo describa la situación y que la casa se muestre después del primer golpe.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Cambiar el gancho a: '¡Cuatrocientos euros de agua y sin ducha!' (acusa al sistema/situación). Reescribir los golpes de Rosa y Sindy usando mecanismos de 'verdad que nadie quiere oír' o 'lógica absurda'. El remate de Neo debe enfatizar el robo del Pintas con una cifra que deje a Felipe como un inepto por no verlo antes. Asegurar que el título fijo sea solo la situación y la casa aparezca tras el golpe de Rosa.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Vendo garrafas puras, prima. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "¡Hostia! ¡Esa manguera verde sale de nuestro propio fregadero!",
+          "mecanismo": "Recuperación"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-06T14:41:57.053236Z"
+  }
 }
