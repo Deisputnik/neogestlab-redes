@@ -1,34 +1,24 @@
 {
- "hora_utc": "2026-12-06 16:27 UTC",
+ "hora_utc": "2026-12-06 16:34 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-06T16:27:55Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-06T16:34:07Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
-    "3 guiones"
+    "585_jambo_fin_de_mes_dia_doce",
+    "586_jambo_inquilino_del_pasillo"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 19 min (mínimo 20))",
+  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: ya hay 4 recortes en cola (objetivo 4)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-06T12:08:51Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-06T13:57:16Z",
    "regla": "R6",
@@ -110,6 +100,16 @@
     "3 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-06T16:34:07Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "585_jambo_fin_de_mes_dia_doce",
+    "586_jambo_inquilino_del_pasillo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -120,25 +120,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.0,
+   "horas_para_salir": 2.9,
    "motivo": "Bloqueo 11: el vídeo NO termina con tarjeta de cierre de marca. Los fotogramas finales (t=40.3s, 43.1s, 44.05s, sobre 44",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "rec559_expres6_wifi_vecino",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 18.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.2,
+   "horas_para_salir": 26.1,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -147,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 43.2,
+   "horas_para_salir": 43.1,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -156,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 52.0,
+   "horas_para_salir": 51.9,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -165,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 71.0,
+   "horas_para_salir": 70.9,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -174,7 +165,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 76.0,
+   "horas_para_salir": 75.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -183,19 +174,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 91.2,
+   "horas_para_salir": 91.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 7,
   "por_tipo": {
    "rechazada": 5,
-   "sin_nota": 1,
    "sin_render": 2
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -205,7 +195,7 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 3,
+  "guiones_pendientes": 7,
   "montadas": []
  },
  "expiradas": [
@@ -499,7 +489,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-06T13:57:16Z",
-  "R7:render_episodios.yml": "2026-12-06T14:20:12Z",
+  "R7:render_episodios.yml": "2026-12-06T16:34:07Z",
   "R8:guionista_gemini.yml": "2026-12-06T16:27:55Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-06T12:08:51Z",

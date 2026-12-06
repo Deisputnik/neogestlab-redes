@@ -1,23 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-06 16:27 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-06 16:34 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 720_secretario_promo | rechazada | Creador | 3.0 | ninguna |
-| rec559_expres6_wifi_vecino | sin_nota | Calidad | 18.0 | R2 |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 26.2 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 43.2 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 52.0 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 71.0 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | sin_render | Supervisor | 76.0 | R7 |
-| 586_jambo_inquilino_del_pasillo | sin_render | Supervisor | 91.2 | R7 |
+| 720_secretario_promo | rechazada | Creador | 2.9 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 26.1 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 43.1 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 51.9 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 70.9 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | sin_render | Supervisor | 75.9 | R7 |
+| 586_jambo_inquilino_del_pasillo | sin_render | Supervisor | 91.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-06T16:27:55Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-06T16:34:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-06T12:08:51Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
 - 2026-12-06T13:57:16Z · R6 · montar_episodio.py · montado
 - 2026-12-06T13:57:16Z · R4 · lanzar ciclo.yml · lanzado
@@ -27,6 +25,7 @@
 - 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
 - 2026-12-06T16:08:52Z · R6 · montar_episodio.py · montado
 - 2026-12-06T16:27:55Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-06T16:34:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
