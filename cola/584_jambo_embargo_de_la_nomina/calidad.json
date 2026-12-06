@@ -1,19 +1,19 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 29 técnicamente limpio (1080x1920, 64.6s, -14.03 LUFS, pico -1.26 dB, sin silencios), con apertura en frío correcta (título en fotograma 0 sobre la escena del lío, sin casa al abrir) y cierre con tarjeta de marca 2026 completa sin plano de casa. Texto del post con las tres líneas exigidas, cierre de prueba gratuita en Instagram y enlace en comentario de Facebook, 5 hashtags, sin 'moraleja' ni embudos. El guion cumple la fórmula de humor: gancho en mitad del lío con pregunta que se resuelve al final, al menos dos golpes con mecanismo reconocible (mentira tipo rueda de prensa y comparación que rebaja al personaje), enseñanza en forma de refrán corto y no folleto, coletillas dentro del límite y usadas como chiste, y sátira social (Hacienda/economía doméstica) sin caer en política de partidos.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 29 técnicamente limpio (1080x1920, 64.6s, -14.03 LUFS, pico -1.26 dB, sin silencios detectados), con apertura en frío correcta (título «CUANDO EN TU CASA TE RETIENEN MÁS QUE HACIENDA» sobre la escena del lío desde el fotograma 0, sin casa al abrir) y cierre con tarjeta de marca 2026 completa (isotipo de circuitos, rótulo, lema, «By Neogest Lab», «Pide tu prueba gratuita», sin URL) sin plano de casa. Texto del post con las tres líneas exigidas, cierre de prueba gratuita en Instagram y enlace en primer comentario de Facebook, hashtags dentro de rango, sin «moraleja» ni embudos tipo «comenta X». Bloques V1-V7 (guion v7) cumplidos: caso real cr28 citado y anonimizado sin marcas ni organismos reales, pregunta existencial entera en voz con la respuesta fija de Neo, golpes con por_que_hace_gracia razonado, risas solo en escenas marcadas, titulo_capitulo de 5 palabras, comentario fijado y avance_siguiente presentes, coletilla del Pintas correcta, Jambo no nombrado en voz, sin sustancias ni política de partidos (sátira de actitudes tipo Hacienda/rueda de prensa, válida). Bloque V8: el gancho plantea en 7 palabras una pregunta de dinero («¡Un embargo sobre mi nómina! ¿Quién?») que solo se resuelve con el remate de Neo; hay al menos tres golpes con mecanismo reconocible y gracia real, no solo coletillas o tacos. Discrepancia de Whisper en «embargoz/quillo» es jerga de calle, no error de voz.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Un embargo sobre mi nómina! ¿Quién?', son 7 palabras en mitad del lío, con dinero (nómina/embargo) y una pregunta directa ('¿Quién?') que el espectador solo ve resuelta con el remate de Neo al final, cuando se descubre que quien realmente retiene es Rosa."
+    "por_que": "La primera frase, «¡Un embargo sobre mi nómina! ¿Quién?», son 7 palabras dichas en mitad del lío, con dinero (nómina/embargo) y una pregunta directa que solo se contesta con el remate de Neo al final, cuando se revela que quien realmente retiene en la casa es Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "No me consta. Aquí solo se practican retenciones.",
-      "mecanismo": "mienten como políticos / eufemismo traducido: pillada reteniendo dinero a Felipe, Rosa contesta como en rueda de prensa y disfraza la retención con la palabra oficial"
+      "mecanismo": "mentira tipo rueda de prensa + eufemismo traducido: pillada reteniendo dinero a Felipe, Rosa niega los hechos con la coletilla de cargo público y disfraza la retención con el término oficial de Hacienda"
     },
     {
       "frase": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
-      "mecanismo": "literalidad y cifra exacta: aplica el tipo impositivo de los productos de lujo al pan de cada día, con tono de ventanilla de Hacienda"
+      "mecanismo": "literalidad y cifra exacta: Rosa aplica el tipo impositivo de los productos de lujo al pan de cada día, con tono de ventanilla"
     },
     {
       "frase": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
@@ -21,10 +21,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-06T14:27:05Z",
+  "fecha": "2026-12-06T16:14:02Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-06T16:12:35+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-06T16:12:35+00:00"
+  "render": "2026-12-06T16:12:35+00:00"
 }
