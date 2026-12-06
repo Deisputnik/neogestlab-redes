@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: apertura en frío correcta (gancho con título desde fotograma 0, sin casa al cierre), técnica dentro de parámetros (64.8s, -14.66 LUFS, pico -1.3dB, sin silencios, 1080x1920), marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre. Cumple V1-V7 (caso real cr33 anonimizado, pregunta existencial entera con respuesta fija de Neo, coletillas correctas, sin Jambo nombrado ni política de partidos, giro con siembra de 'madre' pagado en el remate). Cumple V8: gancho en segundo cero real y al menos dos risas con mecanismo claro, remate de Neo que deja a Rosa en evidencia (no informa ni aconseja), enseñanza en forma de refrán con mala leche y no folleto. Texto del post con estructura de 3 líneas, cierre fijo de prueba gratuita y hashtags correctos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Cuatro mil euros para mi madre! ¿Dónde?' (7 palabras) plantea en mitad del lío una pregunta de dinero que solo se resuelve en el remate de Neo, cuando revela que la ventanilla abierta es la de Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Ochenta años y le piden huella, clave y selfi.",
+      "mecanismo": "Regla de tres: tres exigencias que escalan y rematan en lo absurdo de pedirle biometría digital a quien solo quería una ventanilla física."
+    },
+    {
+      "frase": "De los cuatro mil, la casa retiene tres mil. Por gestión.",
+      "mecanismo": "El que saca tajada del desastre, con cifra exacta: Rosa cobra una comisión desproporcionada por un trámite que nadie ha hecho."
+    },
+    {
+      "frase": "Ventanilla abierta: la de Rosa.",
+      "mecanismo": "Recuperación (callback): la 'ventanilla' que abre el episodio (la del banco, cerrada) vuelve en el remate con otro sentido para señalar a la culpable."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T17:33:57Z",
+  "revisor": "Calidad (API)"
+}
