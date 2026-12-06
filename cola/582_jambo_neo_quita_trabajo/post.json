@@ -1,0 +1,52 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando dicen que la máquina te quita el trabajo\nMándaselo a ese compañero que ya sabes.\n¿Qué trabajo le va a quitar Neo a Felipe? Contesta con una palabra.\nSiguiente: un amigo invisible con tope que nadie respeta. Sigue @neogestlab para no perdértelo.\n#trabajo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-08T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr04 (equipo/casos_reales.md): reclamación pública ante una asociación de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr04 (equipo/casos_reales.md), anonimizado: Una vecina reclamó que no le entregaban el acta de la última junta de la comunidad para revisarla y firmarla. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si una inteligencia artificial lo ha leído todo, ¿también se salta los términos y condiciones como yo? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: un amigo invisible con tope que nadie respeta",
+  "youtube": {
+    "titulo": "Cuando dicen que la máquina te quita el 💼 #Shorts",
+    "descripcion": "Humor negro de ficción: Felipe teme que Neo le quite el trabajo de secretario de la comunidad, y Neo, que es literal, busca ese trabajo y no encuentra nada que quitar. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "trabajo",
+      "oficina"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando dicen que la máquina te quita el trabajo\nCompártelo con ese compañero que ya sabes 😂\n¿Qué trabajo le va a quitar Neo a Felipe? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 27,
+  "titulo_capitulo": "Nada que quitar",
+  "gancho_favorito": "¿A quién de tu trabajo no le podría quitar nada una máquina?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "capítulo 26 ya usado: renumerado como 27",
+    "duración estimada 68 s: cerca del tope de 70 s; Calidad la medirá en el render"
+  ]
+}
