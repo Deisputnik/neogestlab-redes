@@ -1,29 +1,12 @@
 {
- "hora_utc": "2026-12-06 18:48 UTC",
+ "hora_utc": "2026-12-06 18:53 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-06T18:48:14Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "588_jambo_permanencia_trampa_baja_imposible"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-06T18:48:14Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "720_secretario_promo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 40 min (mínimo 120))",
+  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 45 min (mínimo 120))",
   "R11: ya hay 3 recortes en cola (objetivo 4)"
  ],
  "historial": [
@@ -123,20 +106,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "720_secretario_promo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 0.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.9,
+   "horas_para_salir": 23.8,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -145,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 40.9,
+   "horas_para_salir": 40.8,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -154,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 49.7,
+   "horas_para_salir": 49.6,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -163,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 68.7,
+   "horas_para_salir": 68.6,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -172,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 73.7,
+   "horas_para_salir": 73.6,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -181,18 +155,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.7,
+   "horas_para_salir": 92.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 6,
   "por_tipo": {
    "rechazada": 5,
-   "sin_render": 2
+   "sin_render": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -203,9 +177,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 5,
-  "montadas": [
-   "588_jambo_permanencia_trampa_baja_imposible"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
