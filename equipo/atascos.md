@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-06 19:10 UTC · 6 piezas paradas.
+Actualizado: 2026-12-06 19:16 UTC · 5 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 1, Creador 5
+Por rol: Creador 5
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -10,5 +10,4 @@ Por rol: Calidad 1, Creador 5
 | sale en < 72 h | 574_jambo_senor_enfadado_videos | 2026-12-08T12:40:00+01:00 | rechazada | Creador | Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la misma del render anterior ya rechazado. Es una proclama/afirmación de postura, no una pregunta de 4-7 palabras con dinero, culpa o plazo que sol | GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', Felipe) para que en 4-7 palabras plantee una pregunta o acusación concreta con dinero, culpa o plazo, ligada al giro (el señor que vende el curso de pago), en vez de la afirmación genér |
 | sale en < 72 h | 582_jambo_neo_quita_trabajo | 2026-12-08T21:30:00+01:00 | rechazada | Creador | V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir, EXACTAMENTE el mismo motivo del calidad.json anterior. En el fotograma t=0.3s y en la transcripción/control_audio la primera frase del ví | GUIONISTA: reescribir SOLO la réplica de gancho (escena 'gancho', hablante Felipe, actualmente '¡En un año Neo nos quita el trabajo!') para que en 4-7 palabras plantee una PREGUNTA concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo, en |
 | sale en < 72 h | 583_jambo_amigo_invisible_tope | 2026-12-09T16:30:00+01:00 | rechazada | Creador | Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' pero la voz real dice 'Mío. Regalo sostenible. Sin dientes. Ya estaba en casa.' (avisos: 'voz distinta del guion: faltan [sindy, entes] | CREADOR: regenerar solo el audio de la r\u00e9plica de Rosa 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' con ElevenLabs (reparto eleven_principal) asegurando que se pronuncie claramente 'Sindy Entes' y no 'sin dientes'; remontar ese tramo con rend |
-| sale en < 72 h | 588_jambo_permanencia_trampa_baja_imposible | 2026-12-10T16:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | más adelante | 585_jambo_fin_de_mes_dia_doce | 2026-12-09T21:30:00+01:00 | rechazada | Creador | Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '¡Día doce y ya es fin de mes!', idéntica a la ya rechazada en el calidad.json anterior. Es un anuncio/queja de la situación (como el ejemplo | GUIONISTA: reescribir SOLO la primera frase/gancho como pregunta concreta de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (p.ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' o '¿Quién se ha llevado los trescientos  |
