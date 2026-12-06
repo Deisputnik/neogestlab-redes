@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 29 técnicamente limpio (1080x1920, 64.6s, -14.03 LUFS, pico -1.26 dB, sin silencios), con apertura en frío correcta (título en fotograma 0 sobre la escena del lío, sin casa al abrir) y cierre con tarjeta de marca 2026 completa sin plano de casa. Texto del post con las tres líneas exigidas, cierre de prueba gratuita en Instagram y enlace en comentario de Facebook, 5 hashtags, sin 'moraleja' ni embudos. El guion cumple la fórmula de humor: gancho en mitad del lío con pregunta que se resuelve al final, al menos dos golpes con mecanismo reconocible (mentira tipo rueda de prensa y comparación que rebaja al personaje), enseñanza en forma de refrán corto y no folleto, coletillas dentro del límite y usadas como chiste, y sátira social (Hacienda/economía doméstica) sin caer en política de partidos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Un embargo sobre mi nómina! ¿Quién?', son 7 palabras en mitad del lío, con dinero (nómina/embargo) y una pregunta directa ('¿Quién?') que el espectador solo ve resuelta con el remate de Neo al final, cuando se descubre que quien realmente retiene es Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "No me consta. Aquí solo se practican retenciones.",
+      "mecanismo": "mienten como políticos / eufemismo traducido: pillada reteniendo dinero a Felipe, Rosa contesta como en rueda de prensa y disfraza la retención con la palabra oficial"
+    },
+    {
+      "frase": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+      "mecanismo": "literalidad y cifra exacta: aplica el tipo impositivo de los productos de lujo al pan de cada día, con tono de ventanilla de Hacienda"
+    },
+    {
+      "frase": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
+      "mecanismo": "comparación imposible / verdad que nadie quería oír: Sindy compara a Rosa con Hacienda y gana Hacienda, rebajando a Rosa con su propia coletilla"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T14:27:05Z",
+  "revisor": "Calidad (API)"
+}

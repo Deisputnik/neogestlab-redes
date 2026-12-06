@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 58,
+  "motivos": [
+    "Bloqueo 11 / A3: el vídeo no termina con la tarjeta de cierre de marca. Los últimos fotogramas inspeccionados (t=40.2s, 43.0s, 44.0s, sobre 44.2s de duración total) muestran solo un fondo de esfera azul genérico sin logo, sin texto 'By Neogest Lab' y sin el botón 'Enlace en el perfil': no hay isotipo 2026 visible en el cierre. Solo aparece un rótulo pequeño 'BY NEOGEST LAB' en la esquina superior del primer fotograma, que no sustituye la tarjeta de cierre exigida por DIRECTIVA §5.",
+    "A3 / Bloqueo 1: el post.json afirma precios concretos ('Esencial 79 €/mes, Pro 129 €/mes y Negocio desde 199 €/mes, más alta') tanto en el texto de Instagram como en YouTube, pero las _fuentes citadas solo cubren funciones comprobadas en Configuración de la app (Gmail, Calendar, formularios, búsqueda, cálculos, cámara, memoria, resumen diario); no hay ninguna fuente documental de precios, solo una nota de que 'el dueño confirma precios' sin tabla ni documento citado. Sin fuente verificable, el estándar v9/A3 obliga a tratar la cifra como no verificada: no se aprueba con una afirmación de precio sin respaldo documental citado.",
+    "LUFS medido en -15.49 (objetivo -14 LUFS); no es el motivo principal del rechazo pero se señala por si el render final no pasó por la normalización."
+  ],
+  "como_arreglarlo": "CREADOR/EDICIÓN DE VÍDEO: añadir al final del vídeo externo (que ya viene montado con motor externo-ffmpeg) la tarjeta de cierre estándar de 3 s con el logo 2026 completo, 'By Neogest Lab' y el botón 'Enlace en el perfil' (sin URL en pantalla), sustituyendo los últimos segundos actuales de fondo genérico sin marca. En paralelo, CREADOR del texto: o bien aportar en post.json una fuente documental citada para los tres precios (Esencial 79€, Pro 129€, Negocio desde 199€) -p. ej. referencia a la tabla de precios oficial de la app o documento donde el dueño los fija por escrito-, o bien quitar las cifras de precio del texto de Instagram/YouTube y sustituirlas por una llamada genérica a pedir información de precios, hasta que exista fuente citable en _fuentes.",
+  "fecha": "2026-12-06T14:26:51Z",
+  "revisor": "Calidad (API)"
+}

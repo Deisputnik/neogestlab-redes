@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 28 \"Tope: diez euros\": técnica correcta (1080x1920, 63.5s, -14.44 LUFS, pico -1.35 dB, sin silencios largos), apertura en frío con título en el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre (sin plano de casa al cierre), bloqueos V1-V7 de biblia v7 cumplidos (caso real cr10 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, golpes con por_que_hace_gracia, risas solo en escenas 6/7/9, capítulo y avance_siguiente presentes, sin coletilla antigua ni política de partidos). V8 cumple: gancho en segundo cero con cifra y acusación de trampa que solo se resuelve en el remate, y al menos tres chistes con mecanismo reconocible y remate claro, no relleno de coletillas.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Tope de diez euros! ¿Quién ha hecho trampa?', son 7 palabras en mitad del lío navideño, con cifra concreta (diez euros) y una acusación de culpa que plantea una pregunta (quién tramposeó) que solo se resuelve con el remate de Neo al final del episodio (revela que el tramposo real fue Felipe, no quien parecía)."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Me ha tocado un calendario del banco. Del año pasado.",
+      "mecanismo": "verdad que nadie quería oír / eufemismo traducido: el regalo es gratis y encima ya no sirve, rematado con la coletada temporal al final de la frase"
+    },
+    {
+      "frase": "Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.",
+      "mecanismo": "eufemismo traducido: Rosa llama 'sostenible' a regalar algo que tenía tirado en un cajón, la palabra graciosa cierra la frase"
+    },
+    {
+      "frase": "Yo gasté ochenta. El tope es para quien no sabe regalar.",
+      "mecanismo": "desvergüenza con lógica absurda defendida en serio: Felipe se salta la norma por arriba y encima usa eso para humillar a los demás"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-06T14:27:03Z",
+  "revisor": "Calidad (API)"
+}
