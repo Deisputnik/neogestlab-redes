@@ -25,14 +25,21 @@
         "rosa",
         "sindy"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Sindy, el router no carga la receta!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "Con este router no carga ni la vergüenza, Rosa.",
-      "por_que_hace_gracia": "Sindy equipara la baja velocidad técnica con la nula catadura moral de la casa."
+      "por_que_hace_gracia": "Sindy equipara la baja velocidad técnica con la nula catadura moral de la casa.",
+      "v": "Con este router no carga ni la vergüenza, Rosa.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "Eso es el aire nublado. Las ondas rebotan en palomas.",
-      "por_que_hace_gracia": "Explicación pseudocientífica disparatada dicha con aplomo de catedrático de barrio."
+      "por_que_hace_gracia": "Explicación pseudocientífica disparatada dicha con aplomo de catedrático de barrio.",
+      "v": "Eso es el aire nublado. Las ondas rebotan en palomas.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Arreglo ese wifi. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón se ofrece a arreglar la señal pirata para pedir propina."
+      "por_que_hace_gracia": "El gorrón se ofrece a arreglar la señal pirata para pedir propina.",
+      "v": "Arreglo ese wifi. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,21 +75,35 @@
       "giro": true,
       "t": "¡Hay un colador atado al router del vecino!",
       "por_que_hace_gracia": "Se descubre el artefacto chapucero que alimenta la reventa clandestina.",
-      "risa": true
+      "risa": true,
+      "v": "¡Hay un colador atado al router del vecino!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
       "t": "¡Sindy Entes, aquí nadie regala fibra a los morosos!",
-      "por_que_hace_gracia": "Rosa prioriza el odio a regalar nada por encima de solucionar la conexión."
+      "por_que_hace_gracia": "Rosa prioriza el odio a regalar nada por encima de solucionar la conexión.",
+      "v": "¡Sindy Entes, aquí nadie regala fibra a los morosos!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
       "t": "¡Era un repetidor solidario! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Felipe disfraza su negocio ilegal con eufemismos de oenegé barata."
+      "por_que_hace_gracia": "Felipe disfraza su negocio ilegal con eufemismos de oenegé barata.",
+      "v": "¡Era un repetidor solidario! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -90,13 +115,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
-      "por_que_hace_gracia": "Neo saca a la luz la microeconomía sumergida de Felipe con frialdad fiscal."
+      "por_que_hace_gracia": "Neo saca a la luz la microeconomía sumergida de Felipe con frialdad fiscal.",
+      "v": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Router que todos comparten, internet que nadie disfruta nunca.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Router que todos comparten, internet que nadie disfruta nunca.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Por qué el wifi del vecino siempre va mejor que el mío si es el mismo aire?",
+      "t": "¿Por qué el wifi del vecino siempre va mejor que el mío si es el mismo aire?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 68,
@@ -142,8 +198,6 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T23:03:09Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -172,5 +226,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T23:06:34.254088Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T23:03:09Z"
 }

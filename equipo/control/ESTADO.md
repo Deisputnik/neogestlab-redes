@@ -1,35 +1,39 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 20:08 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-07 20:54 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -4.6 | R4 |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | -1.5 | R4 |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 15.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 24.4 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 43.4 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 48.4 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 70.5 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 87.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 89.4 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 94.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 96.4 | R7 |
+| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -5.4 | R4 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | -2.2 | R4 |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 14.8 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 16.6 | R7 |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 23.6 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 42.6 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 47.6 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 69.8 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 86.8 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 88.6 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 93.8 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 95.6 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-07T20:54:32Z · R6 · montar_episodio.py · montado
+- 2026-12-07T20:54:32Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-07T20:54:32Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-07T20:54:32Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-07T14:10:49Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-07T14:22:22Z · R6 · montar_episodio.py · montado
-- 2026-12-07T14:25:34Z · R6 · montar_episodio.py · montado
-- 2026-12-07T16:06:36Z · R6 · montar_episodio.py · montado
 - 2026-12-07T16:06:36Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-07T16:06:36Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-07T16:07:24Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-07T16:14:16Z · R6 · montar_episodio.py · montado
 - 2026-12-07T18:09:21Z · R11 · lanzar render_recortes.yml · lanzado
 - 2026-12-07T19:08:31Z · R6 · montar_episodio.py · montado
+- 2026-12-07T20:54:32Z · R6 · montar_episodio.py · montado
+- 2026-12-07T20:54:32Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-07T20:54:32Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-07T20:54:32Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
@@ -50,8 +54,8 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.16 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.13 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Episodios en cola con voz pendiente: 2 (8.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)
