@@ -1,24 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 22:08 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-07 22:11 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 572_jambo_cena_dos_bandos | rechazada | Creador | -3.5 | R4 |
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 13.5 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 15.4 | R7 |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 22.4 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 41.4 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 46.4 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 15.3 | R7 |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 22.3 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 41.3 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 46.3 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 68.5 | ninguna |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 85.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 87.4 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 87.3 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 92.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 94.4 | R7 |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 110.5 | R1 |
+| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 94.3 | R7 |
+| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 110.5 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-07T22:08:34Z · R9 · expirar cola/591_jambo_devolucion_paquete_ropa_usada · borrada: rechazada por Calidad (nota 70) y su hora pasó hace 6.6 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T16:06:36Z · R11 · lanzar render_recortes.yml · lanzado
@@ -55,7 +55,7 @@
 - Episodios en cola con voz pendiente: 2 (8.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
-- (ninguna)
+- 807_gps_andaluz_novedades_v2 · presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api) · desde 2026-12-07T22:10:38.396Z
 
 ## Sin solución automática
 - (ninguna)
