@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe! ¡Este vestido tiene olor a fritanga!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Hostia, Rosa! Con la etiqueta puesta la tienda traga.",
-      "por_que_hace_gracia": "Lógica absurda de cuñado que cree que la etiqueta anula cualquier desastre visible."
+      "por_que_hace_gracia": "Lógica absurda de cuñado que cree que la etiqueta anula cualquier desastre visible.",
+      "v": "¡Hostia, Rosa! Con la etiqueta puesta la tienda traga.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "Tragas tú. El bajo lleva tomate del bautizo.",
-      "por_que_hace_gracia": "Humor negro frío al constatar que el vestido se usó sin vergüenza ajena."
+      "por_que_hace_gracia": "Humor negro frío al constatar que el vestido se usó sin vergüenza ajena.",
+      "v": "Tragas tú. El bajo lleva tomate del bautizo.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Illo… cambio seda por chapa. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha cualquier trapicheo absurdo para colar su petición habitual."
+      "por_que_hace_gracia": "El Pintas aprovecha cualquier trapicheo absurdo para colar su petición habitual.",
+      "v": "Illo… cambio seda por chapa. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,14 +75,23 @@
       "giro": true,
       "t": "¡Manda huevos! El vestido lo usé para secar el coche.",
       "por_que_hace_gracia": "Giro sembrado: la prenda de lujo acabó sirviendo de bayeta grasienta.",
-      "risa": true
+      "risa": true,
+      "v": "¡Manda huevos! El vestido lo usé para secar el coche.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Rosa Melano va a devolver grasa pura! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Destapar el bochorno inminente con nombre completo y llamar a la IA."
+      "por_que_hace_gracia": "Destapar el bochorno inminente con nombre completo y llamar a la IA.",
+      "v": "¡Rosa Melano va a devolver grasa pura! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -83,13 +103,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el vestido cuesta noventa euros. La tintorería, cien. El derecho de desistimiento no cubre grasa de motor, Rosa.",
-      "por_que_hace_gracia": "Neo desmonta la picaresca con las cifras exactas y la norma comercial."
+      "por_que_hace_gracia": "Neo desmonta la picaresca con las cifras exactas y la norma comercial.",
+      "v": "Dato: el vestido cuesta noventa euros. La tintorería, cien. El derecho de desistimiento no cubre grasa de motor, Rosa.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien estrena gratis, acaba pagando la vergüenza.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien estrena gratis, acaba pagando la vergüenza.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si la tienda cierra a las ocho, a las ocho en punto estoy dentro o fuera?",
+      "t": "¿Si la tienda cierra a las ocho, a las ocho en punto estoy dentro o fuera?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 50,
@@ -135,8 +186,6 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T14:22:49Z",
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
     "motivos": [],
@@ -168,5 +217,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T14:40:47.776860Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T14:22:49Z"
 }
