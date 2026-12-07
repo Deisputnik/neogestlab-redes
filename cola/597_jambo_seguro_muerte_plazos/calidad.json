@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: técnica limpia (1080x1920, 51.4s, -14.45 LUFS, pico -1.38 dBFS, sin silencios), apertura en frío correcta con título ≤10 palabras desde el fotograma 0, casa por fuera tras el primer golpe, cierre con remate de Neo + tarjeta de marca 2026 sin plano de casa. V1-V7 (guion v7) cumplidos: caso real cr23 anonimizado, pregunta existencial completa con respuesta fija, risas marcadas en escenas giro/remate, titulo_capitulo, comentario fijado y avance_siguiente presentes, sin coletilla antigua ni Jambo nombrado ni política de partidos. El juego cómico (la póliza de 'vida' que en realidad cubre una cafetera) está bien sembrado y pagado en el giro y en el remate de Neo, que deja a Felipe en evidencia con cifras concretas en tres tiempos. Enseñanza con mala leche y de longitud correcta. Texto del post con las tres líneas del formato, cierre fijo de prueba gratuita, hashtags en rango, sin embudo prohibido.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Ochenta euros al mes por la cafetera!') aparece gritada en el fotograma 0 con una cifra concreta y una confusión evidente (¿por qué se paga tanto por un electrodoméstico roto?): el espectador solo entiende el verdadero objeto de la póliza -y por tanto el sentido de la cifra- al llegar al giro y al remate de Neo, que resuelven el misterio planteado desde el segundo cero."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica con tono de experto que morirse hoy sería rentable."
+    },
+    {
+      "frase": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
+      "mecanismo": "Verdad que nadie quería oír / humor negro frío: trata el fallecimiento como un gasto que se puede posponer según el calendario laboral."
+    },
+    {
+      "frase": "¡Coño! ¡La póliza cubre la cafetera rota de la cocina!",
+      "mecanismo": "Giro sembrado con comparación imposible: lo que parecía un seguro de vida familiar resulta ser un seguro de un electrodoméstico."
+    },
+    {
+      "frase": "Dato: Felipe pagó ochenta euros por la póliza. La cafetera sigue rota y el entierro no entra.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos: Neo desmonta la estafa dejando a Felipe en evidencia con datos concretos, sin aconsejar."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-07T17:28:58Z",
+  "revisor": "Calidad (API)"
+}

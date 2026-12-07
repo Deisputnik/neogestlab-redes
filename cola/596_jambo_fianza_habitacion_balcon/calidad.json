@@ -1,10 +1,10 @@
 {
   "aprobado": true,
-  "nota": 93,
-  "comentario": "Episodio 58 \"Fianza de balcón\": técnica correcta (1080x1920, 52.5s, -14.54 LUFS, pico -1.3dB, sin silencios detectados). Apertura en frío con título grande en fotograma 0, plano de casa tras el primer golpe (formato vigente desde 04/12), cierre con remate de Neo + pregunta existencial + tarjeta de promo de 3s, sin casa al cierre. Marca: insignia e isotipo 2026 correctos en todos los fotogramas, tarjeta de cierre coincide con el logo oficial de referencia (recuadro oscuro, N de circuitos, rótulo NEOGESTLAB, lema). Cumple V1-V7: caso real cr25 citado y anonimizado sin marcas ni nombres propios reales, pregunta existencial completa en voz con respuesta fija \"Sin datos suficientes.\", cada golpe lleva por_que_hace_gracia, risas marcadas en escenas 5 (giro) y 7 (remate) dentro del rango 1-3, titulo_capitulo y avance_siguiente y comentario_fijado presentes, sin coletilla antigua, Jambo no nombrado en voz, sin sustancias ni política de partidos, gancho_favorito presente. Control de audio aprobado (avisos de variantes fonéticas de ElevenLabs, no bloqueantes). Cumple V8: gancho en mitad del lío con cifra concreta (600€) que plantea quién se queda la fianza, resuelto solo en el remate; dos risas claras con mecanismo reconocible. Enseñanza (\"Piso compartido: quien pide fianza nunca devuelve nada\") es refrán con mala leche, no folleto. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, aviso de IA/ficción y atribución musical, hashtags en rango, sin \"comenta X\" ni moraleja escrita.",
+  "nota": 94,
+  "comentario": "Episodio 58 \"Fianza de balcón\": técnica correcta (1080x1920, 52.5s, -14.54 LUFS, pico -1.3dB, sin silencios). Apertura en frío con título ≤10 palabras desde fotograma 0, casa por fuera tras el primer golpe (t≈26s), cierre con remate de Neo + tarjeta de marca sin casa al cierre. Marca (isotipo 2026 completo) correcta en insignia y tarjeta de cierre, coincide con la referencia oficial. Cumple V1-V7: caso real cr25 anonimizado sin marcas/nombres reales, pregunta existencial completa en voz con respuesta fija \"Sin datos suficientes.\", golpes con por_que_hace_gracia razonado, risas marcadas solo en escenas 5 (giro) y 7 (remate), titulo_capitulo/avance_siguiente/comentario_fijado/gancho_favorito presentes, sin coletilla antigua, Jambo no nombrado en voz, sin política de partidos. Cumple V8: gancho en mitad del lío con cifra (600€) que plantea pregunta resuelta en el remate; dos risas claras con mecanismo reconocible; remate deja a Rosa en evidencia con dato concreto, no aconseja; enseñanza es refrán con mala leche, no folleto. Coletilla del Pintas única y correcta. control_audio.json aprobado, avisos de pronunciación/jerga no bloqueantes. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, 3 hashtags, sin \"moraleja\" ni embudo prohibido.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Seiscientos euros por la esterilla del balcón!' (7 palabras) arranca en mitad del lío, con una cifra de dinero concreta, y deja abierta la pregunta de quién se queda esa fianza y por qué tanto dinero por un espacio ridículo; solo se contesta con el remate de Neo."
+    "por_que": "La primera frase '¡Seiscientos euros por la esterilla del balcón!' (7 palabras) arranca en mitad del lío, con una cifra de dinero concreta, y deja abierta la pregunta de quién se queda esa fianza y por qué tanto por un espacio tan pequeño; solo se contesta con el remate de Neo."
   },
   "risas_detectadas": [
     {
@@ -13,11 +13,11 @@
     },
     {
       "frase": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
-      "mecanismo": "Remate en tres tiempos (literalidad y cifra exacta) que deja a Rosa en evidencia como usurera y remata con un bathos absurdo: todo ese dinero acabó en pipas."
+      "mecanismo": "Remate en tres tiempos (literalidad y cifra exacta) que deja a Rosa en evidencia como usurera y cierra con un bathos absurdo: todo ese dinero acabó en pipas."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-07T17:24:42Z",
+  "fecha": "2026-12-07T17:28:56Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-07T17:10:56+00:00"
 }
