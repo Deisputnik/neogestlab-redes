@@ -24,14 +24,21 @@
         "sindy",
         "rosa"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¿Ese bote azul se come o nos explota?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
       "t": "¡Es verdura pochada con gran fundamento económico para cenar barato!",
-      "por_que_hace_gracia": "Desvergüenza de Rosa llamando fundamento económico a comida podrida para no gastar."
+      "por_que_hace_gracia": "Desvergüenza de Rosa llamando fundamento económico a comida podrida para no gastar.",
+      "v": "¡Es verdura pochada con gran fundamento económico para cenar barato!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
       ],
       "plano": "medio",
       "t": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
-      "por_que_hace_gracia": "Lógica disparatada de cuñado que justifica intoxicarse comparándolo con posguerras."
+      "por_que_hace_gracia": "Lógica disparatada de cuñado que justifica intoxicarse comparándolo con posguerras.",
+      "v": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "No toquéis ese tarro. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas avisa tarde y con misterio mientras sigue pidiendo pasta por inercia."
+      "por_que_hace_gracia": "El Pintas avisa tarde y con misterio mientras sigue pidiendo pasta por inercia.",
+      "v": "No toquéis ese tarro. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -69,7 +80,8 @@
       ],
       "plano": "primerplano",
       "t": "¡Hostia! ¡Ese bote azul tiene lombrices vivas de pescar truchas!",
-      "por_que_hace_gracia": "Giro sembrado: lo que iban a cenar no estaba pasado sino que eran cebos de pesca vivos."
+      "por_que_hace_gracia": "Giro sembrado: lo que iban a cenar no estaba pasado sino que eran cebos de pesca vivos.",
+      "v": "¡Hostia! ¡Ese bote azul tiene lombrices vivas de pescar truchas!"
     },
     {
       "e": "gag",
@@ -82,7 +94,9 @@
       ],
       "plano": "medio",
       "t": "¡Sindy Entes casi nos envenena a todos! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Rosa culpa a la que destapó el asco en vez de asumir que casi cocina gusanos."
+      "por_que_hace_gracia": "Rosa culpa a la que destapó el asco en vez de asumir que casi cocina gusanos.",
+      "v": "¡Sindy Entes casi nos envenena a todos! ¡Que lo resuelva el Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -95,13 +109,43 @@
       "plano": "primerplano",
       "risa": true,
       "t": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración.",
-      "por_que_hace_gracia": "Neo remata comparando el menú cochambroso con la factura médica con frialdad matemática."
+      "por_que_hace_gracia": "Neo remata comparando el menú cochambroso con la factura médica con frialdad matemática.",
+      "v": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "La fecha de consumo no caduca por insistir.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "La fecha de consumo no caduca por insistir.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si abro la nevera y no hay nada, ¿por qué vuelvo a abrirla a los cinco minutos esperando otra cosa?",
+      "t": "Si abro la nevera y no hay nada, ¿por qué vuelvo a abrirla a los cinco minutos esperando otra cosa?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 60,
@@ -147,8 +191,6 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T18:20:05Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -177,5 +219,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T18:22:30.693752Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T18:20:05Z"
 }
