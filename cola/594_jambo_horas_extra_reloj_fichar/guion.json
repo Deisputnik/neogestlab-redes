@@ -25,14 +25,21 @@
         "sindy",
         "rosa"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Veinte horas extra! ¡No me da la gana!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
       "t": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
-      "por_que_hace_gracia": "Eufemismo patronal abusivo que cambia dinero por conceptos vacíos como aprendizaje o valores."
+      "por_que_hace_gracia": "Eufemismo patronal abusivo que cambia dinero por conceptos vacíos como aprendizaje o valores.",
+      "v": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "felipe"
       ],
       "t": "Concha Quetón se congela esperando la nómina. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha manteniendo su frío perpetuo y su promesa fija de posponer los pagos una semana más."
+      "por_que_hace_gracia": "Concha manteniendo su frío perpetuo y su promesa fija de posponer los pagos una semana más.",
+      "v": "Concha Quetón se congela esperando la nómina. Eso lo arreglamos la semana que viene.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Yo trabajo con la mente. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El pícaro justificando su vagancia crónica asegurando que pensar cansa tanto como picar piedra."
+      "por_que_hace_gracia": "El pícaro justificando su vagancia crónica asegurando que pensar cansa tanto como picar piedra.",
+      "v": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,7 +75,11 @@
       "giro": true,
       "t": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
       "por_que_hace_gracia": "Giro sembrado: la trampa laboral no era un algoritmo complejo, sino un burdo truco en el reloj de cocina.",
-      "risa": true
+      "risa": true,
+      "v": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -75,7 +90,9 @@
         "rosa"
       ],
       "t": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Indignación de barrio al descubrir que un fraude laboral masivo se sostiene con cinta adhesiva barata."
+      "por_que_hace_gracia": "Indignación de barrio al descubrir que un fraude laboral masivo se sostiene con cinta adhesiva barata.",
+      "v": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -88,13 +105,43 @@
       "plano": "primerplano",
       "t": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros.",
       "por_que_hace_gracia": "Neo dicta sentencia implacable con la cifra exacta de la deuda salarial pillando a Rosa en su propio timo.",
-      "risa": true
+      "risa": true,
+      "v": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros."
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Trabajar por cariño solo llena el bolsillo ajeno.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Trabajar por cariño solo llena el bolsillo ajeno.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Por qué «abreviatura» es una palabra tan larga?",
+      "t": "¿Por qué «abreviatura» es una palabra tan larga?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 65,
@@ -142,8 +189,6 @@
     "jambo": "Dame algo, por mis hijos",
     "conchaqueton": "Eso lo arreglamos la semana que viene"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T20:12:52Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -172,5 +217,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T20:13:23.723502Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T20:12:52Z"
 }

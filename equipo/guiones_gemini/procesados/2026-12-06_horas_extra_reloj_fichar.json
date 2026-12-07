@@ -1,0 +1,178 @@
+{
+  "slug": "horas-extra-reloj-fichar",
+  "set": "cocina2",
+  "hora": 18,
+  "moraleja": "Trabajar por cariño solo llena el bolsillo ajeno.",
+  "recuerdo": "Como cuando Rosa fichaba por dos en el taller.",
+  "titulo_fijo": "CUANDO FICHAS A LAS SEIS PERO SALES A LAS NUEVE",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué el registro horario no marca las horas reales de trabajo?",
+  "giro": "El reloj de pared tenía las pilas puestas del revés a propósito.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Basado en la estadística de que el 42 % de las horas extra en España no se pagan (EPA).",
+  "ambito": "trabajo",
+  "chiste_base": "La empresa exige fichar puntual a la salida pero te obliga a seguir trabajando por ponerse la camiseta.",
+  "resumen": "Discuten por horas extra sin cobrar en el negocio y Neo demuestra que manipulaban el reloj oficial.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Veinte horas extra! ¡No me da la gana!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+      "por_que_hace_gracia": "Eufemismo patronal abusivo que cambia dinero por conceptos vacíos como aprendizaje o valores."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "t": "Concha Quetón se congela esperando la nómina. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha manteniendo su frío perpetuo y su promesa fija de posponer los pagos una semana más."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El pícaro justificando su vagancia crónica asegurando que pensar cansa tanto como picar piedra."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+      "por_que_hace_gracia": "Giro sembrado: la trampa laboral no era un algoritmo complejo, sino un burdo truco en el reloj de cocina.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Indignación de barrio al descubrir que un fraude laboral masivo se sostiene con cinta adhesiva barata."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros.",
+      "por_que_hace_gracia": "Neo dicta sentencia implacable con la cifra exacta de la deuda salarial pillando a Rosa en su propio timo.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Trabajar por cariño solo llena el bolsillo ajeno.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 65,
+  "titulo_capitulo": "Minutos de regalo",
+  "avance_siguiente": "Siguiente: la fianza del perro que Felipe intentó colar en el IBI.",
+  "origen_revelado": "Concha acumula cartas de despido desde el año noventa y dos sin abrirlas.",
+  "caso_real": {
+    "caso_id": "cr30",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Incumplimiento sistemático del registro obligatorio de jornada laboral y horas extraordinarias impagadas."
+  },
+  "pregunta_existencial": {
+    "id": "q005",
+    "tema": "lenguaje",
+    "texto": "¿Por qué «abreviatura» es una palabra tan larga?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Eres de los que se quedan hasta tarde por quedar bien o de los que reclaman el último minuto?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+      "por_que_incomoda": "Retrata con crudeza la explotación real de no pagar el tiempo trabajado amparándose en falsas promesas."
+    },
+    {
+      "escena": 3,
+      "frase": "Concha Quetón se congela esperando la nómina. Eso lo arreglamos la semana que viene.",
+      "por_que_incomoda": "Muestra la desesperación de quien depende de un sueldo atrasado para encender la calefacción básica."
+    }
+  ],
+  "siembra": {
+    "palabra": "el reloj de pared"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy le reclama trescientos sesenta euros de horas extra a Rosa por el reloj atrasado."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-06T20:12:52Z",
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Solo asegurar que en el rodaje los tiempos sean rápidos para no exceder los 60s, ya que el texto es algo denso para la velocidad de habla natural.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+          "mecanismo": "Eufemismo traducido"
+        },
+        {
+          "frase": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T20:13:23.723502Z"
+  },
+  "_montado_como": "594_jambo_horas_extra_reloj_fichar",
+  "_montado": "2026-12-07T14:22Z"
+}

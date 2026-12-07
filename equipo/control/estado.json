@@ -1,22 +1,22 @@
 {
- "hora_utc": "2026-12-07 14:19 UTC",
+ "hora_utc": "2026-12-07 14:22 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-07T14:22:22Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "594_jambo_horas_extra_reloj_fichar"
+   ],
+   "resultado": "montado"
+  }
+ ],
  "notas": [
-  "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-07T03:26:00Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 4"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-07T06:09:03Z",
    "regla": "R11",
@@ -97,6 +97,15 @@
     "6 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-07T14:22:22Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "594_jambo_horas_extra_reloj_fichar"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -107,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.2,
+   "horas_para_salir": 1.1,
    "motivo": "Bloqueo mecánico de audio: control_audio.json de Actions marca 'voz distinta del guion: faltan [cambio, seda, por, chapa",
    "regla": "R4"
   },
@@ -134,7 +143,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 30.2,
+   "horas_para_salir": 30.1,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -143,7 +152,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 49.2,
+   "horas_para_salir": 49.1,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -152,7 +161,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 54.2,
+   "horas_para_salir": 54.1,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -173,15 +182,24 @@
    "horas_para_salir": 93.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
+  },
+  {
+   "pieza": "594_jambo_horas_extra_reloj_fichar",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 95.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 9,
   "por_tipo": {
    "rechazada": 7,
-   "sin_render": 1
+   "sin_render": 2
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -191,8 +209,10 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 6,
-  "montadas": []
+  "guiones_pendientes": 5,
+  "montadas": [
+   "594_jambo_horas_extra_reloj_fichar"
+  ]
  },
  "expiradas": [
   {
@@ -477,8 +497,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 0,
-   "peticiones_pendientes": 0,
+   "episodios_con_voz_pendiente": 1,
+   "peticiones_pendientes": 5.0,
    "fuera_de_capacidad": []
   }
  },
