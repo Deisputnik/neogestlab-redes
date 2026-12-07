@@ -1,0 +1,157 @@
+{
+  "slug": "77_cita_previa_con_peaje",
+  "set": "portal",
+  "hora": 10,
+  "moraleja": "Pagar por lo gratuito es regalar el dinero.",
+  "recuerdo": "587_jambo_cuatro_mil_para_la_madre",
+  "titulo_fijo": "CUANDO TE COBRAN LA CITA PREVIA EN EL PORTAL",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién ha montado un negocio cobrando la cita previa gratis?",
+  "giro": "Felipe ha reservado cita en domingo cuando la oficina pública cierra",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Retrata la indignación social con la reventa de citas previas en administraciones.",
+  "ambito": "trabajo",
+  "chiste_base": "Felipe revende citas gratuitas de la administración en el portal y las saca para días festivos.",
+  "resumen": "Felipe cobra a Concha por una cita previa pública y Neo demuestra que era para la peluquería del Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Veinte euros por un trámite oficial gratuito!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "Concha Quetón, este trámite lleva comisión de cuñado.",
+      "por_que_hace_gracia": "Bautiza la picaresca de cobrar trámites ajenos como tarifa de cuñado."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Aplica su coletilla habitual para aplazar la reclamación del cobro."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Vendo la tanda. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas hace negocio acampando en la puerta para vender el puesto."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "Es un trámite exprés con cita para el domingo.",
+      "por_que_hace_gracia": "El cuñado presumido ha dado hora en un día que todo está cerrado."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Les cobra por una oficina pública cerrada en festivo!",
+      "por_que_hace_gracia": "Rosa denuncia la estafa del trámite en día festivo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "El negocio perfecto es vender lo que es gratis.",
+      "por_que_hace_gracia": "Ironiza sobre la reventa ilegal de turnos en servicios públicos."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Llevo tres años esperando turno con el médico.",
+      "por_que_hace_gracia": "Muestra la desesperación real de esperar citas que nunca llegan."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cita previa es gratis. Felipe montó el negocio.",
+      "por_que_hace_gracia": "Neo aclara que el servicio era totalmente gratuito y Felipe lo revendió."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Pagar por lo gratuito es regalar el dinero.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 77,
+  "titulo_capitulo": "Cita previa con peaje",
+  "avance_siguiente": "Siguiente: la derrama del ascensor que pretenden cobrar a los del bajo.",
+  "origen_revelado": "Concha lleva tres años esperando la cita del médico de cabecera.",
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "denuncia de asociación de consumidores sobre cita previa",
+    "resumen": "Conseguir cita previa en servicios públicos se vuelve inaccesible y proliferan redes ilegales de reventa."
+  },
+  "pregunta_existencial": {
+    "id": "q039",
+    "tema": "tiempo",
+    "texto": "¿Si mañana siempre se convierte en hoy, cuándo toca por fin el mañana?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres más de Concha que espera la cita o de Felipe que la revende?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Vendo la tanda. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Muestra la necesidad extrema de hacer cola de madrugada para vender un sitio."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: la cita previa es gratis. Felipe montó el negocio.",
+      "por_que_incomoda": "Trata el colapso de la administración pública como una oportunidad de estafa."
+    }
+  ],
+  "siembra": {
+    "palabra": "trámite"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe veinte euros a Concha por la cita falsa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T23:58:05Z",
+  "corregido_en_ronda": 2
+}

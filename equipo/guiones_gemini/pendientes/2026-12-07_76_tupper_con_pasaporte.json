@@ -1,0 +1,157 @@
+{
+  "slug": "76_tupper_con_pasaporte",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Comida sin dueño acaba de cena en el hospital.",
+  "recuerdo": "595_jambo_comida_caducada_tupper",
+  "titulo_fijo": "CUANDO TE COMES EL TUPPER DEL VECINO",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién devoró el guiso etiquetado de la nevera?",
+  "giro": "Rosa cobraba peaje de conservación por dejar guardar comida en la nevera",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Basado en el drama cotidiano de los tuppers robados en pisos compartidos.",
+  "ambito": "casa",
+  "chiste_base": "Felipe se come la comida de Sindy alegando que estaba en zona común y Rosa cobra comisión de tenedora.",
+  "resumen": "Sindy reclama su comida de la nevera y Neo desvela que caducó hace meses y Felipe pagó por el pan.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Mi guiso de ternera tenía cinta aislante!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "La nevera compartida es de libre disposición según la red.",
+      "por_que_hace_gracia": "El cuñado justifica comer gratis invocando leyes falsas de la red."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "Lo digo yo, que cobro menos: el tupper llevaba nombre.",
+      "por_que_hace_gracia": "Defiende la propiedad de la comida citando su propia coletilla."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Vendí el tupper. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas vende el envase de plástico ajeno sin importar el contenido."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "bano3d",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "Cobré peaje de conservación por pegarle la cinta.",
+      "por_que_hace_gracia": "Rosa cobra un impuesto por guardar la comida de los demás en el frío."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Cobra un impuesto por guardar la comida en frío!",
+      "por_que_hace_gracia": "Remata la absurda tasa de mantenimiento sobre la cena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Yo solo gasté tres euros en pan para mojar.",
+      "por_que_hace_gracia": "Presume de haber gastado en pan para acompañar la comida robada."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Guardar tuppers ajenos consume electricidad de la casa.",
+      "por_que_hace_gracia": "Justifica cobrar comisión alegando el gasto de la nevera."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+      "por_que_hace_gracia": "Neo aclara que se comió comida podrida creyendo que hacía un gran negocio."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comida sin dueño acaba de cena en el hospital.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 76,
+  "titulo_capitulo": "Tupper con pasaporte",
+  "avance_siguiente": "Siguiente: la cita previa cobrada en la puerta del portal a cinco euros.",
+  "origen_revelado": "Sindy aprendió a marcar la comida cuando vivía en la pensión del puerto.",
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "estudio sobre convivencia en pisos compartidos",
+    "resumen": "El reparto de nevera y gastos de suministros genera constantes conflictos entre convivientes."
+  },
+  "pregunta_existencial": {
+    "id": "q029",
+    "tema": "comida",
+    "texto": "¿Si una tortilla de patata lleva cebolla y otra no, son primas o enemigas?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Lo digo yo, que cobro menos"
+  },
+  "gancho_favorito": "¿Con quién te identificas: con Sindy que marca el tupper o con Felipe que lo limpia?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Vendí el tupper. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Saca beneficio vendiendo objetos de plástico robados por extrema necesidad."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+      "por_que_incomoda": "Acepta con naturalidad ingerir comida podrida con tal de no pagar por alimentarse."
+    }
+  ],
+  "siembra": {
+    "palabra": "cinta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido cobrar tasa de refrigeración por los tuppers."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Lo digo yo, que cobro menos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T23:57:02Z",
+  "corregido_en_ronda": 1
+}

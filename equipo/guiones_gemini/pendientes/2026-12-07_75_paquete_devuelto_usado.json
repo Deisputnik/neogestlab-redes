@@ -1,0 +1,153 @@
+{
+  "slug": "75_paquete_devuelto_usado",
+  "set": "cocina2",
+  "hora": 18,
+  "moraleja": "Usar la tienda de armario sale caro al final.",
+  "recuerdo": "rec580_expres5_rebajas_precio_de_antes",
+  "titulo_fijo": "CUANDO USAS LA ROPA Y LUEGO LA DEVUELVES",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué no pueden devolver la chaqueta manchada?",
+  "giro": "Felipe manchó la prenda con tomate intentando tapar la grasa del Pintas",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Explotar la picaresca cotidiana de devolver ropa usada tras el fin de semana.",
+  "ambito": "compras",
+  "chiste_base": "Rosa intenta devolver un abrigo tras usarlo en una boda, pero el Pintas durmió encima.",
+  "resumen": "Rosa quiere devolver ropa usada en garantía y Neo descubre que el plazo venció y la mancharon en casa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Ochenta euros la chaqueta con etiqueta manchada!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Felipe Lotas! La prenda huele a frito desde el portal.",
+      "por_que_hace_gracia": "Destaca el contraste entre la etiqueta colgada y el olor a fritanga."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Está estudiado. Hay catorce días para la devolución.",
+      "por_que_hace_gracia": "Aplica el derecho de desistimiento a una prenda lavada tres veces."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "t": "La usé de manta. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón usó el abrigo de fiesta como manta improvisada en el patio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Quería estrenar gratis el abrigo durante toda la boda.",
+      "por_que_hace_gracia": "Admite que compró la ropa cara solo para lucirla en una fiesta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "Le puse tomate sobre la etiqueta para disimular la grasa.",
+      "por_que_hace_gracia": "El cuñado arregla una mancha de aceite echando salsa encima."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Echó salsa encima para tapar el manchón de aceite!",
+      "por_que_hace_gracia": "Evidencia el remedio absurdo de tapar grasa con tomate."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Ahora no me cogen la devolución en la tienda.",
+      "por_que_hace_gracia": "Se indigna con el establecimiento tras devolver una prenda arruinada."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el plazo venció. Nadie devolverá esta chaqueta manchada.",
+      "por_que_hace_gracia": "Neo revela que el plazo expiró y la devolución es imposible."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Usar la tienda de armario sale caro al final.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 75,
+  "titulo_capitulo": "Devolución con mancha",
+  "avance_siguiente": "Siguiente: las albóndigas desaparecidas de la nevera con cinta aislante.",
+  "origen_revelado": "Felipe intentó devolver unos zapatos de boda tras correr un maratón.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "informe de consumo sobre desistimiento online",
+    "resumen": "Devolver compras a distancia tiene catorce días naturales pero exige buen estado del producto."
+  },
+  "pregunta_existencial": {
+    "id": "q018",
+    "tema": "compras",
+    "texto": "¿Si un paquete llega roto antes de abrirlo, estaba roto dentro o fuera?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado."
+  },
+  "gancho_favorito": "¿Quién es tu favorito: Rosa que estrena gratis o el Pintas que duerme con ello?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "La usé de manta. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Normaliza pasar el frío nocturno en la terraza con ropa ajena."
+    },
+    {
+      "escena": 6,
+      "frase": "Le puse tomate sobre la etiqueta para disimular la grasa.",
+      "por_que_incomoda": "Muestra la falta de higiene y el destrozo de ropa comprada con estafa."
+    }
+  ],
+  "siembra": {
+    "palabra": "etiqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa le debe ochenta euros a la tienda de ropa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T23:57:02Z",
+  "corregido_en_ronda": 1
+}
