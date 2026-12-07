@@ -1,24 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 23:49 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-07 23:58 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | -5.2 | R4 |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 11.8 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 13.7 | R7 |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 20.7 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 39.7 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 44.7 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 66.8 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 83.8 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 85.7 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 90.8 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 92.7 | R7 |
-| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 108.8 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | -5.3 | R4 |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 11.7 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 13.5 | R7 |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 20.5 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 39.5 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 44.5 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 66.7 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 83.7 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 85.5 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 90.7 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 92.5 | R7 |
+| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 108.7 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-07T23:49:07Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T16:07:24Z · R7 · lanzar render_episodios.yml · lanzado
@@ -51,7 +51,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.01 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.0 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 2 (8.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
