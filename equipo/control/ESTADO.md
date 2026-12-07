@@ -1,24 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 16:14 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-07 17:09 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -0.7 | R4 |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 2.4 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 19.4 | ninguna |
-| 596_jambo_fianza_habitacion_balcon | sin_render | Supervisor | 21.3 | R4 |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 28.3 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 47.3 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 52.3 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | sin_nota | Calidad | 93.3 | R2 |
-| 595_jambo_comida_caducada_tupper | sin_nota | Calidad | 95.3 | R2 |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 74.4 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 91.4 | ninguna |
-| 597_jambo_seguro_muerte_plazos | sin_render | Supervisor | 98.4 | R7 |
+| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -1.7 | R4 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 1.5 | R4 |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 18.5 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 27.3 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 46.3 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 51.3 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 73.5 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 90.5 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 92.3 | ninguna |
+| 597_jambo_seguro_muerte_plazos | sin_render | Supervisor | 97.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-07T16:14:16Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T13:10:59Z · R11 · lanzar render_recortes.yml · lanzado
@@ -51,7 +49,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.32 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.28 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

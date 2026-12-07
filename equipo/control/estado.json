@@ -1,21 +1,13 @@
 {
- "hora_utc": "2026-12-07 16:14 UTC",
+ "hora_utc": "2026-12-07 17:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-07T16:14:16Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "597_jambo_seguro_muerte_plazos"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 64 min (mínimo 120))"
+  "R6: 4 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -118,7 +110,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.7,
+   "horas_para_salir": -1.7,
    "motivo": "Bloqueo mecánico de audio: control_audio.json de Actions marca 'voz distinta del guion: faltan [cambio, seda, por, chapa",
    "regla": "R4"
   },
@@ -127,34 +119,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.4,
+   "horas_para_salir": 1.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "574_jambo_senor_enfadado_videos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.4,
+   "horas_para_salir": 18.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "596_jambo_fianza_habitacion_balcon",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 21.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "582_jambo_neo_quita_trabajo",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 28.3,
+   "horas_para_salir": 27.3,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -163,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 47.3,
+   "horas_para_salir": 46.3,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -172,34 +155,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 52.3,
+   "horas_para_salir": 51.3,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "594_jambo_horas_extra_reloj_fichar",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 93.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "595_jambo_comida_caducada_tupper",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 95.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "589_jambo_factura_gas_caldera",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 74.4,
+   "horas_para_salir": 73.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -208,8 +173,17 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 91.4,
+   "horas_para_salir": 90.5,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "594_jambo_horas_extra_reloj_fichar",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 92.3,
+   "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
   {
@@ -217,19 +191,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 98.4,
+   "horas_para_salir": 97.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 12,
+  "paradas": 10,
   "por_tipo": {
-   "rechazada": 8,
-   "sin_nota": 2,
-   "sin_render": 2
+   "rechazada": 9,
+   "sin_render": 1
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -238,11 +211,9 @@
   "aprobadas": 11
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 11,
   "guiones_pendientes": 4,
-  "montadas": [
-   "597_jambo_seguro_muerte_plazos"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
