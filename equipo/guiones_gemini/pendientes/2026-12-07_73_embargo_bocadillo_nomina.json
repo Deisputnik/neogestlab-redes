@@ -1,0 +1,166 @@
+{
+  "slug": "73_embargo_bocadillo_nomina",
+  "set": "portal",
+  "hora": 8,
+  "moraleja": "Quien te cobra peaje en casa, no tiene vergüenza.",
+  "recuerdo": "Como la permanencia del gimnasio de Felipe, pero en la paga",
+  "titulo_fijo": "CUANDO TU JEFA FICHA Y TE EMBARGA EL ALMUERZO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Por qué le faltan cincuenta euros a Concha?",
+  "giro": "El embargo del sobre no provenía del juzgado sino de una tasa inventada por Rosa",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Sátira social sobre abusos administrativos y falsos embargos domésticos",
+  "ambito": "trabajo",
+  "chiste_base": "Creer que la administración te ha embargado la paga -> Era la casera inventando recargos por el uso del portal.",
+  "resumen": "Concha denuncia un descuento sorpresa en su dinero y Neo saca a la luz que Rosa se lo quedó para sus gastos personales.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡Tengo un embargo de cincuenta euros hoy!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso es un embargo judicial. Está estudiado.",
+      "por_que_hace_gracia": "El cuñado diagnostica un embargo legal sin tener ni idea de lo ocurrido"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "salon3d",
+      "p": [
+        "rosa"
+      ],
+      "t": "Es una retención limpia para gastos comunes.",
+      "por_que_hace_gracia": "Rosa usa lenguaje oficialista para justificar un cobro ilegal"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho, reténme algo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas reformula su petición como si fuera un trámite fiscal"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "set": "portal",
+      "p": [
+        "conchaqueton"
+      ],
+      "t": "¡Eso lo arreglamos la semana que viene!",
+      "por_que_hace_gracia": "Concha aplaza la disputa laboral con su frase recurrente"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "giro": true,
+      "t": "¡Ese embargo lo imprimió la propia Rosa en su casa!",
+      "por_que_hace_gracia": "El giro desvela que la notificación oficial era un borrador casero",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Nos cobran peajes inventados en nuestro propio portal!",
+      "por_que_hace_gracia": "Felipe se escandaliza con el método de recaudo pirata"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Exijo de vuelta mis cincuenta euros ahora mismo!",
+      "por_que_hace_gracia": "Concha reclama airadamente el dinero soplado en su propia casa"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: a Concha le faltan cincuenta euros porque Rosa los quitó para comprar café.",
+      "por_que_hace_gracia": "Neo delata el destino ridículo y egoísta del dinero sisado"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te cobra peaje en casa, no tiene vergüenza.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 73,
+  "titulo_capitulo": "Hacienda somos todos menos Rosa",
+  "avance_siguiente": "Siguiente: la clave del wifi que Felipe dejó abierta para todo el vecindario.",
+  "origen_revelado": "Concha Quetón confesó que lleva congelando el mismo caldo desde las Navidades de 2012.",
+  "caso_real": {
+    "caso_id": "cr28",
+    "tipo_fuente": "alerta de una asociación de consumidores sobre embargos",
+    "resumen": "Notificaciones falsas de embargos judiciales usadas para amedrentar y cobrar importes indebidos."
+  },
+  "pregunta_existencial": {
+    "id": "q068",
+    "tema": "ropa",
+    "texto": "Si los calcetines se pierden de uno en uno, ¿quién los casa cuando aparecen?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Te han retenido alguna vez la paga con excusas de gestión o eres de los que cobran peaje?",
+  "golpes_humor_negro": [
+    {
+      "escena": 6,
+      "frase": "¡Ese embargo lo imprimió la propia Rosa en su casa!",
+      "por_que_incomoda": "Muestra cómo la impunidad permite falsificar documentos para extorsionar a un vecino."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: a Concha le faltan cincuenta euros porque Rosa los quitó para comprar café.",
+      "por_que_incomoda": "Muestra la crueldad de arrebatar ingresos ajenos para caprichos absurdos."
+    }
+  ],
+  "siembra": {
+    "palabra": "embargo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Concha reclama a Rosa los cincuenta euros quitados de la paga"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T15:15:25Z",
+  "corregido_en_ronda": 2
+}

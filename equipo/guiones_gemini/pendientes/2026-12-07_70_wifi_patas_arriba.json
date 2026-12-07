@@ -1,0 +1,159 @@
+{
+  "slug": "70_wifi_patas_arriba",
+  "set": "salon3d",
+  "hora": 16,
+  "moraleja": "Quien regala la clave, termina pagando la factura.",
+  "recuerdo": "Como la factura del gas de Concha, pero en gigas",
+  "titulo_fijo": "CUANDO EL VECINO TE PIDE EL WIFI",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién está gastando el internet de la casa?",
+  "giro": "El router no lo pirateaban los vecinos, lo puso Felipe abierto a toda la calle",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica la estructura viral de 'vecino pide el wifi' (#1 en reproducciones de la cuenta)",
+  "ambito": "casa",
+  "chiste_base": "Compartir la contraseña del wifi con un vecino termina colapsando la red de toda la vivienda -> Neo revela que el router no tenía contraseña.",
+  "resumen": "Rosa protesta porque la conexión va lenta y Neo descubre que Felipe quitó la clave del wifi para toda la calle.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe! ¡El router del internet va lento!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila, Rosa Melano. Este gran plan está estudiado.",
+      "por_que_hace_gracia": "El cuñado defiende la lentitud del wifi alegando planificación"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "pasillo3d",
+      "p": [
+        "sindy"
+      ],
+      "t": "¡Menudo lince! Ahora la tele tarda tres horas en cargar.",
+      "por_que_hace_gracia": "Sindy remarca la lentitud absurda de la conexión vendida"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo… pasadme la clave nueva. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo aprovecha la brecha para pedir acceso gratis como costumbre"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "salon3d",
+      "p": [
+        "rosa"
+      ],
+      "t": "No me consta ningún plan si la red no funciona.",
+      "por_que_hace_gracia": "Rosa desmiente a Felipe usando su coletilla burocrática"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "t": "¡Pff! El router lo dejé sin clave para cobrar peaje.",
+      "por_que_hace_gracia": "El giro revela que quitó la clave creyendo que eso le daría comisiones de los vecinos",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Toda la calle está enganchada! ¡Que lo resuelva Neo ya!",
+      "por_que_hace_gracia": "Sindy pierde la paciencia ante la torpeza de Felipe"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: catorce vecinos están gastando el internet de la casa. Rosa pagaba el giga a precio de oro.",
+      "por_que_hace_gracia": "Neo expone con datos exactos el desastre financiero de Felipe"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien regala la clave, termina pagando la factura.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 70,
+  "titulo_capitulo": "La clave de la discordia",
+  "avance_siguiente": "Siguiente: el abrigo de marca en rebajas que costaba menos el mes pasado.",
+  "origen_revelado": "Rosa Melano llevaba cuentas secretas de la comunidad en una libreta de espiral.",
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Uso compartido de servicios de red en viviendas sin control de costes ni seguridad."
+  },
+  "pregunta_existencial": {
+    "id": "q019",
+    "tema": "tecnologia",
+    "texto": "¿Si el wifi llega a todas partes, por qué se pierde justo en el baño?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "No me consta"
+  },
+  "gancho_favorito": "¿Eres de las que revisan la factura o del cuñado que saca tajada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Menudo lince! Ahora la tele tarda tres horas en cargar.",
+      "por_que_incomoda": "Refleja la precariedad de los servicios básicos en hogares humildes."
+    },
+    {
+      "escena": 8,
+      "frase": "Rosa pagaba el giga a precio de oro.",
+      "por_que_incomoda": "Muestra la crueldad de pagar por errores ajenos sin capacidad de reclamo."
+    }
+  ],
+  "siembra": {
+    "palabra": "router"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe diez euros de la clave del wifi al bloque"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "No me consta"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T15:14:48Z",
+  "corregido_en_ronda": 1
+}
