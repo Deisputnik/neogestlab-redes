@@ -1,34 +1,31 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio 60 cumple técnica (1080x1920, 52.6s, -13.82 LUFS, pico -1.42dB), apertura en frío correcta (título sobre el lío desde el fotograma 0, sin casa al abrir), marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin URL, y los bloqueos V1-V7 de guion v7 (caso real cr18 citado, pregunta existencial completa con respuesta fija de Neo, coletilla del Pintas, dos escenas de risa marcadas, giro sembrado y pagado en el remate). Cumple además V8: gancho en segundo cero con pregunta que solo se resuelve al final, y varias risas con mecanismo reconocible (desvergüenza de Rosa, lógica absurda de Felipe, giro de literalidad de Sindy, remate de Neo con cifra que deja a Rosa en evidencia). Enseñanza final es refrán corto, no folleto. Post con estructura de 3 líneas + pregunta con cifra, cierre de prueba gratuita, hashtags correctos, sin embudo prohibido.",
+  "comentario": "Episodio 60 cumple técnica (1080x1920, 52.6s, -13.82 LUFS, pico -1.42dB, sin silencios largos; control_audio.json aprobado con solo un aviso menor de palabras sueltas sin afectar sentido ni duración), apertura en frío correcta (título \"CUANDO CENAS TUPPER DE HACE TRES GOBIERNOS\" sobre el lío desde el fotograma 0, sin plano de casa al abrir ni al cerrar), marca e isotipo 2026 correctos tanto en la insignia superior como en la tarjeta de cierre (coincide con la referencia oficial), sin URL en pantalla. Bloqueos V1-V7 de guion v7: caso real cr18 citado y anonimizado (riesgo alimentario por estirar el presupuesto), pregunta existencial completa en voz con la respuesta fija de Neo (\"Sin datos suficientes\"), coletilla del Pintas presente y pegada al lío del episodio, dos escenas marcadas con risa (giro y remate) y la risa suena solo ahí, titulo_capitulo y avance_siguiente presentes, sin nombres de marcas/organismos/personas reales, sin sustancias ni política de partidos. V8 (bloqueante, guion v8): gancho en segundo cero cumple (pregunta real sobre el bote azul que solo se resuelve en el giro); cuatro risas detectadas con mecanismo reconocible y distinto cada una (desvergüenza de Rosa, lógica absurda de Felipe, giro de literalidad de Sindy que resignifica todo el misterio, remate de Neo con cifra exacta que deja a Rosa en evidencia sin limitarse a informar o aconsejar). Enseñanza final es refrán corto con mala leche, no folleto, y no se dice ni escribe \"moraleja\". Post con estructura de 3 líneas + pregunta que se contesta con una palabra, cierre de prueba gratuita en Instagram y en comentario de Facebook, hashtags correctos (3-5), sin embudo prohibido, bloque youtube con #Shorts. Motor de voz ElevenLabs conforme a la orden vigente para El Jambo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¿Ese bote azul se come o nos explota?', son 7 palabras en mitad del lío de la cocina, con un misterio (qué hay en el bote) que solo se resuelve en el giro/remate final (son lombrices de pesca). No es queja ni saludo."
+    "por_que": "La primera frase, '¿Ese bote azul se come o nos explota?', son 8 palabras dichas en mitad del lío de la cocina, planteando una incógnita concreta (qué es el bote azul) que solo se resuelve en el giro y el remate final (resulta ser cebo de pesca). No es queja suelta ni saludo: plantea una pregunta real que engancha."
   },
   "risas_detectadas": [
     {
       "frase": "¡Es verdura pochada con gran fundamento económico para cenar barato!",
-      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa dignifica comida podrida llamándola 'fundamento económico'."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa dignifica comida podrida llamándola 'fundamento económico' para justificar la tacañería."
     },
     {
       "frase": "Eso tiene penicilina natural de calidad. En la guerra comían peor y míralos.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica una intoxicación comparándola con la posguerra."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica una posible intoxicación comparándola con la posguerra, con total convicción de cuñado enterado."
     },
     {
       "frase": "¡Hostia! ¡Ese bote azul tiene lombrices vivas de pescar truchas!",
-      "mecanismo": "Giro de literalidad: lo que parecía comida podrida resulta ser cebo de pesca vivo, resignificando todo el gancho."
+      "mecanismo": "Giro de literalidad: lo que parecía comida en mal estado resulta ser cebo de pesca vivo, resignificando de golpe todo el gancho del episodio."
     },
     {
       "frase": "Dato: el misterio del bote azul era cebo de pesca. Rosa quería cobrar cinco euros por ración.",
-      "mecanismo": "Remate con cifra exacta que deja a Rosa en evidencia en tres tiempos (misterio resuelto, dato, golpe final con la cifra)."
+      "mecanismo": "Remate con cifra exacta en tres tiempos que deja a Rosa en evidencia (quería vender como cena algo que no era comida), no es un consejo ni una información neutra."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-07T15:17:05Z",
+  "fecha": "2026-12-07T16:27:35Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-07T16:13:58+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-07T16:13:58+00:00"
+  "render": "2026-12-07T16:10:57+00:00"
 }

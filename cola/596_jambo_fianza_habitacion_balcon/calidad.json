@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 58 \"Fianza de balcón\": técnica correcta (1080x1920, 52.5s, -14.5 LUFS, pico -1.3dB, sin silencios), apertura en frío con título en fotograma 0, casa tras el primer golpe, cierre con remate+promo sin casa. Marca (isotipo 2026) correcta en insignia y tarjeta de cierre. Cumple V1-V7 (caso real cr25 anonimizado, pregunta existencial completa con respuesta fija, risas marcadas en escenas 5 y 7 coincidentes con giro y remate, titulo_capitulo y avance_siguiente presentes, sin coletilla antigua ni Jambo nombrado ni política de partidos, gancho_favorito presente). Cumple V8: gancho en mitad del lío con cifra (600€) y dos risas claras con mecanismo. Enseñanza es refrán con mala leche, no folleto. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita y hashtags en rango.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Seiscientos euros por la esterilla del balcón!' (6 palabras) arranca en mitad del lío, con una cifra de dinero concreta, y deja abierta la pregunta de quién se queda esa fianza y por qué tanto por un espacio ridículo; solo se contesta con el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Felipe Lotas! Es fianza legal de convivencia. Respirar mi aire cuesta dinero.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa disfraza de trámite legal el cobrar por respirar, con cara seria de gestora."
+    },
+    {
+      "frase": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+      "mecanismo": "Remate en tres tiempos (literalidad y cifra exacta) que deja a Rosa en evidencia como usurera y remata con un bathos absurdo: todo ese dinero acabó en pipas."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-07T16:27:32Z",
+  "revisor": "Calidad (API)"
+}
