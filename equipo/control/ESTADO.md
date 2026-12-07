@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 01:11 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-07 01:15 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 17.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 34.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 43.3 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 62.3 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 67.3 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 89.5 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 17.4 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 34.4 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 43.2 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 62.2 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 67.2 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 89.4 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-07T01:11:08Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-06T18:48:14Z · R6 · montar_episodio.py · montado
