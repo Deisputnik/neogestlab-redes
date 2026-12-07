@@ -1,28 +1,26 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 15:10 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-07 16:06 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | 0.3 | R4 |
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 3.5 | ninguna |
-| 592_jambo_devolucion_sarten_catorce_dias | sin_nota | Calidad | 5.3 | R2 |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 20.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 29.3 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 48.3 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 53.3 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | sin_nota | Calidad | 92.5 | R2 |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 75.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | sin_render | Supervisor | 94.3 | R7 |
-| 595_jambo_comida_caducada_tupper | sin_render | Supervisor | 96.3 | R7 |
+| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -0.6 | R4 |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 2.6 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 19.6 | ninguna |
+| 596_jambo_fianza_habitacion_balcon | sin_render | Supervisor | 21.4 | R7 |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 28.4 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 47.4 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 52.4 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 74.6 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 91.6 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | sin_render | Supervisor | 93.4 | R4 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-07T16:06:36Z · R6 · montar_episodio.py · montado
+- 2026-12-07T16:06:36Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-07T16:06:36Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-07T08:09:48Z · R11 · lanzar render_recortes.yml · lanzado
-- 2026-12-07T10:27:07Z · R11 · lanzar render_recortes.yml · lanzado
-- 2026-12-07T11:09:12Z · R6 · montar_episodio.py · montado
 - 2026-12-07T12:09:35Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-07T13:10:59Z · R6 · montar_episodio.py · montado
 - 2026-12-07T13:10:59Z · R11 · lanzar render_recortes.yml · lanzado
@@ -30,6 +28,9 @@
 - 2026-12-07T14:10:49Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-07T14:22:22Z · R6 · montar_episodio.py · montado
 - 2026-12-07T14:25:34Z · R6 · montar_episodio.py · montado
+- 2026-12-07T16:06:36Z · R6 · montar_episodio.py · montado
+- 2026-12-07T16:06:36Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-07T16:06:36Z · R11 · lanzar render_recortes.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T15:09:01Z · rec557_gancho0_bote_cumpleanos_concha · rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h
@@ -50,8 +51,8 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 17 de 39756 créditos (partida+repo; el real lo da la API) · 6.37 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 2 (9.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 6.33 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)

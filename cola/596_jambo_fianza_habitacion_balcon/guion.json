@@ -1,0 +1,229 @@
+{
+  "slug": "jambo-fianza-habitacion-balcon",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Piso compartido: quien pide fianza nunca devuelve nada.",
+  "recuerdo": "Como cuando alquilaste la terraza, Rosa Melano.",
+  "titulo_fijo": "CUANDO TE COBRAN FIANZA POR DORMIR DE PIE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién se ha quedado los seiscientos euros de la fianza?",
+  "giro": "El Pintas no realquilaba una habitación: cobraba fianza por usar la esterilla del perro.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el conflicto de vivienda y fianza abusiva en pisos compartidos con humor negro seco.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un casero pide fianza de dos meses por compartir un armario → el inquilino paga por adelantado pero duerme en el felpudo.",
+  "resumen": "Rosa exige una fianza por una esquina del balcón y Neo destapa que el Pintas ya había cobrado dos meses a Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Seiscientos euros por la esterilla del balcón!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "v": "¡Seiscientos euros por la esterilla del balcón!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Felipe Lotas! Es fianza legal de convivencia. Respirar mi aire cuesta dinero.",
+      "por_que_hace_gracia": "Desvergüenza con nombre de estrategia: Rosa justifica cobrar por respirar como tasa legal.",
+      "v": "¡Felipe Lotas! Es fianza legal de convivencia. Respirar mi aire cuesta dinero.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "terraza",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "Aquí si llueve te ahogas. Con tres dientes veo que esto es intemperie.",
+      "por_que_hace_gracia": "Verdad sin filtro que nadie quería oír comparando la habitación con ahogarse en la calle.",
+      "v": "Aquí si llueve te ahogas. Con tres dientes veo que esto es intemperie.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Illo, el suelo está caro. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón caradura se apunta a pedir dinero aprovechando el conflicto inmobiliario.",
+      "v": "Illo, el suelo está caro. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!",
+      "por_que_hace_gracia": "Giro sembrado: el espacio alquilado era la esterilla del animal cobrada por el vecino pícaro.",
+      "v": "¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Dos fianzas por dormir de pie! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Exageración cómica de la precariedad inmobiliaria donde cobran por no poder tumbarse.",
+      "v": "¡Dos fianzas por dormir de pie! ¡Que lo resuelva el Neo!",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+      "por_que_hace_gracia": "Neo expone en tres tiempos la miseria del negocio y deja a Rosa retratada como usurera cutre.",
+      "v": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Piso compartido: quien pide fianza nunca devuelve nada.",
+      "emo": "normal",
+      "v": "Piso compartido: quien pide fianza nunca devuelve nada.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Hasta dónde se lavan la cara los calvos?",
+      "t": "¿Hasta dónde se lavan la cara los calvos?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 58,
+  "titulo_capitulo": "Fianza de balcón",
+  "avance_siguiente": "Siguiente: el contador de la luz que gira con viento",
+  "origen_revelado": "Rosa cobraba fianza a sus muñecas cuando era niña en el pueblo.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "nota de prensa de una asociacion de inquilinos",
+    "resumen": "Subida abusiva de fianzas y precios medios en habitaciones de pisos compartidos."
+  },
+  "pregunta_existencial": {
+    "id": "q003",
+    "tema": "cuerpo",
+    "texto": "¿Hasta dónde se lavan la cara los calvos?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que cobran fianza hasta por sentarse o de los que duermen en el balcón?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí si llueve te ahogas. Con tres dientes veo que esto es intemperie.",
+      "por_que_incomoda": "Asume con total frialdad que la vivienda ofrecida no protege ni de la lluvia básica."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+      "por_que_incomoda": "Muestra la estafa cotidiana de retener dinero a gente sin recursos por espacios inhabitables."
+    }
+  ],
+  "siembra": {
+    "palabra": "esterilla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe le debe trescientos euros de fianza ficticia a Rosa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Felipe Lotas! Es fianza legal de convivencia. Respirar mi aire cuesta dinero.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Aquí si llueve te ahogas. Con tres dientes veo que esto es intemperie.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Illo, el suelo está caro. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!",
+          "mecanismo": "recuperación"
+        },
+        {
+          "frase": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T18:22:47.973719Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T18:20:05Z"
+}
