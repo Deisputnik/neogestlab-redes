@@ -1,24 +1,24 @@
 {
- "hora_utc": "2026-12-07 17:09 UTC",
+ "hora_utc": "2026-12-07 18:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 4 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-07T13:10:59Z",
+   "hora": "2026-12-07T18:09:21Z",
    "regla": "R11",
    "accion": "lanzar render_recortes.yml",
    "piezas": [
     "recortes: 0 recortes en cola de un objetivo de 4"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 4 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-07T14:10:49Z",
    "regla": "R6",
@@ -100,6 +100,15 @@
     "597_jambo_seguro_muerte_plazos"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-07T18:09:21Z",
+   "regla": "R11",
+   "accion": "lanzar render_recortes.yml",
+   "piezas": [
+    "recortes: 0 recortes en cola de un objetivo de 4"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.7,
+   "horas_para_salir": -2.7,
    "motivo": "Bloqueo mecánico de audio: control_audio.json de Actions marca 'voz distinta del guion: faltan [cambio, seda, por, chapa",
    "regla": "R4"
   },
@@ -119,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.5,
+   "horas_para_salir": 0.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "R4"
   },
@@ -128,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.5,
+   "horas_para_salir": 17.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -137,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 27.3,
+   "horas_para_salir": 26.3,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -146,7 +155,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.3,
+   "horas_para_salir": 45.3,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -155,7 +164,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 51.3,
+   "horas_para_salir": 50.3,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -164,7 +173,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 73.5,
+   "horas_para_salir": 72.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -173,7 +182,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 90.5,
+   "horas_para_salir": 89.5,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -182,27 +191,17 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 92.3,
+   "horas_para_salir": 91.3,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "597_jambo_seguro_muerte_plazos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 97.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 10,
+  "paradas": 9,
   "por_tipo": {
-   "rechazada": 9,
-   "sin_render": 1
+   "rechazada": 9
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -498,8 +497,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 1,
-   "peticiones_pendientes": 4.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },
@@ -510,6 +509,6 @@
   "R8:guionista_gemini.yml": "2026-12-07T14:10:49Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-07T12:09:35Z",
-  "R11:render_recortes.yml": "2026-12-07T16:06:36Z"
+  "R11:render_recortes.yml": "2026-12-07T18:09:21Z"
  }
 }
