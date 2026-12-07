@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 08:09 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-07 09:09 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 572_jambo_cena_dos_bandos | rechazada | Creador | 10.5 | ninguna |
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 27.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 36.3 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 55.3 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 60.3 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 82.5 | ninguna |
+| 572_jambo_cena_dos_bandos | rechazada | Creador | 9.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 26.5 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 35.3 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 54.3 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 59.3 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 81.5 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-07T08:09:48Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-06T21:09:15Z · R6 · montar_episodio.py · montado
@@ -45,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 1139 de 39756 créditos (partida+repo; el real lo da la API) · 6.66 días al ciclo siguiente · caben ≈ 1 capítulos enteros (≈ 0.2 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 1139 de 39756 créditos (partida+repo; el real lo da la API) · 6.62 días al ciclo siguiente · caben ≈ 1 capítulos enteros (≈ 0.2 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
