@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio técnicamente correcto (1080x1920, 52.4s, -14.23 LUFS, pico -1.25dB, sin silencios), apertura en frío con título desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Guion v7 completo (caso real cr16 citado en post.json, pregunta existencial entera con respuesta fija de Neo, coletillas, escena 5 marcada con risa). V8 cumple con margen ajustado: hay al menos tres golpes con mecanismo reconocible (Felipe: lógica absurda defendida en serio del metabolismo nocturno; Concha: frialdad exagerada \"me desintegro\"; Rosa: desvergüenza tipo rueda de prensa \"no me consta, es mi gran voluntad\") y el remate de Neo deja a Rosa en evidencia con dato concreto en tres tiempos. El gancho (\"¡La báscula marca cuatro kilos menos hoy!\") es más flojo que lo ideal pero sí abre un misterio que solo se resuelve en el remate. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin \"moraleja\" ni embudo.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡La báscula marca cuatro kilos menos hoy!') se dice en mitad de la sorpresa, con un dato concreto e imposible, y deja planteada de forma implícita la pregunta '¿cómo/por qué?' que solo se resuelve con el remate de Neo (la báscula trucada con cartones). No es queja suelta ni saludo; engancha y se contesta al final, aunque es más débil que el ideal de pregunta explícita con dinero/culpa/plazo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "El metabolismo de este piso quema grasa de noche.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una teoría pseudocientífica imposible dicha con total convicción."
+    },
+    {
+      "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
+      "mecanismo": "Frialdad/literalidad: Concha acepta con calma de trámite una consecuencia física absurda y extrema."
+    },
+    {
+      "frase": "¡No me consta ningún fallo! ¡Es mi gran voluntad!",
+      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: Rosa niega la evidencia con una frase de manual político aplicada a una báscula."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-07T14:20:42Z",
+  "revisor": "Calidad (API)"
+}
