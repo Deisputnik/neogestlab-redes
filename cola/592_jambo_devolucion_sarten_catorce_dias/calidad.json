@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: gancho con plazo concreto en segundo cero, juego único (la sartén quemada como coartada), dos risas claras con mecanismo, remate de Neo que deja a Rosa en evidencia con dato en tres tiempos, enseñanza con tono de refrán. Técnica correcta (LUFS -14.56, pico -1.41dB, 48.3s, apertura en frío, marca 2026 correcta en insignia y cierre). V1-V7 cumplidos, post.json con estructura de pie correcta y sin 'moraleja'.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Felipe, quedan dos horas para devolver la sartén!' tiene 7 palabras, plantea un plazo concreto (dos horas) en mitad del lío, y la pregunta de si Rosa logrará devolverla solo se resuelve en el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Tranquila. La ley da un año si dices que huele raro.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa un plazo legal disparatado con total seguridad de cuñado enterado."
+    },
+    {
+      "frase": "No me consta usar esa sartén. ¡Fue un testeo!",
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa usa jerga de auditoría corporativa para justificar haber cocinado gratis catorce días."
+    },
+    {
+      "frase": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
+      "mecanismo": "verdad que nadie quería oír: Sindy desmonta la farsa con una prueba física asquerosa y directa."
+    },
+    {
+      "frase": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
+      "mecanismo": "literalidad y cifra/dato exacto que deja a Rosa en evidencia, con el golpe al final de la frase."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-07T14:15:54Z",
+  "revisor": "Calidad (API)"
+}
