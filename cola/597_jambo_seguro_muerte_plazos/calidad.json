@@ -1,34 +1,34 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio sólido: técnica limpia (1080x1920, 51.4s, -14.45 LUFS, pico -1.38 dBFS, sin silencios), apertura en frío correcta con título ≤10 palabras desde el fotograma 0, casa por fuera tras el primer golpe, cierre con remate de Neo + tarjeta de marca 2026 sin plano de casa. V1-V7 (guion v7) cumplidos: caso real cr23 anonimizado, pregunta existencial completa con respuesta fija, risas marcadas en escenas giro/remate, titulo_capitulo, comentario fijado y avance_siguiente presentes, sin coletilla antigua ni Jambo nombrado ni política de partidos. El juego cómico (la póliza de 'vida' que en realidad cubre una cafetera) está bien sembrado y pagado en el giro y en el remate de Neo, que deja a Felipe en evidencia con cifras concretas en tres tiempos. Enseñanza con mala leche y de longitud correcta. Texto del post con las tres líneas del formato, cierre fijo de prueba gratuita, hashtags en rango, sin embudo prohibido.",
+  "nota": 88,
+  "motivos": [
+    "Bloqueo de audio confirmado por control_audio.json: la frase \"¡Esto es culpa de Neogest Lab!\" se locutó como \"Neo Guest Lab\" (Whisper transcribe literalmente \"Esto es culpa de Neo Guest Lab\"; faltan ['neogestlab'], sobran ['y','luego','neo','guest','lab']). No es jerga tipo 'illo/pa' que Whisper ignora: es la propia marca de la empresa mal pronunciada y detectada mecánicamente como discrepancia voz/guion, lo que cuenta como voz que no coincide con el guion (estándar: 'voz ininteligible... rechazo inmediato' aplicado a error de pronunciación de marca).",
+    "El resto de la pieza está limpio (técnica, apertura en frío, marca visual, V1-V7, risas y gancho V8), pero el bloqueo de audio por sí solo impide los 90 puntos mínimos."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de la escena del gag de Felipe ('¡Esto es culpa de Neogest Lab! ¡Que lo resuelva el Neo!') con el motor ElevenLabs vigente, asegurando que pronuncie 'Neogestlab' como una sola palabra y no 'Neo Guest Lab'; volver a mezclar y re-renderizar ese tramo, luego repasar con control_audio.py hasta que el bloqueo desaparezca. No hace falta tocar guion ni el resto de escenas.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Ochenta euros al mes por la cafetera!') aparece gritada en el fotograma 0 con una cifra concreta y una confusión evidente (¿por qué se paga tanto por un electrodoméstico roto?): el espectador solo entiende el verdadero objeto de la póliza -y por tanto el sentido de la cifra- al llegar al giro y al remate de Neo, que resuelven el misterio planteado desde el segundo cero."
+    "por_que": "La primera frase ('¡Ochenta euros al mes por la cafetera!') se grita desde el fotograma 0 con una cifra concreta y una confusión evidente -pagar mucho por un electrodoméstico roto-; solo se entiende el verdadero objeto de la póliza y el sentido real de la cifra al llegar al giro y al remate de Neo, que cierran la pregunta abierta en el segundo cero."
   },
   "risas_detectadas": [
     {
       "frase": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica con tono de experto que morirse hoy sería rentable."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe argumenta con aplomo que morirse hoy sería rentable por la póliza."
     },
     {
       "frase": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
-      "mecanismo": "Verdad que nadie quería oír / humor negro frío: trata el fallecimiento como un gasto que se puede posponer según el calendario laboral."
+      "mecanismo": "Verdad que nadie quería oír / humor negro frío: Sindy trata la muerte como un gasto aplazable según el calendario laboral."
     },
     {
       "frase": "¡Coño! ¡La póliza cubre la cafetera rota de la cocina!",
-      "mecanismo": "Giro sembrado con comparación imposible: lo que parecía un seguro de vida familiar resulta ser un seguro de un electrodoméstico."
+      "mecanismo": "Giro con comparación imposible: lo que sonaba a seguro de vida familiar resulta ser el seguro de un electrodoméstico roto."
     },
     {
       "frase": "Dato: Felipe pagó ochenta euros por la póliza. La cafetera sigue rota y el entierro no entra.",
-      "mecanismo": "Literalidad y cifra exacta en tres tiempos: Neo desmonta la estafa dejando a Felipe en evidencia con datos concretos, sin aconsejar."
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos: Neo deja a Felipe en evidencia con datos concretos sin aconsejar ni moralizar."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-07T17:28:58Z",
+  "fecha": "2026-12-07T19:09:13Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-07T18:13:03+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-07T18:13:03+00:00"
+  "render": "2026-12-07T18:13:03+00:00"
 }
