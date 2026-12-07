@@ -2,30 +2,25 @@
   "aprobado": false,
   "nota": 87,
   "motivos": [
-    "Bloque V8 (bloqueante: guion v8 generado 2026-12-06T23:03:32Z, desde el corte del 04/12/2026 14:00 UTC): el gancho del segundo cero NO cumple. La primera frase del vídeo (fotograma 0.3s y confirmada en control_audio), '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de un resultado/buena noticia, no una pregunta ni una acusación de 4-7 palabras con dinero, culpa o plazo que solo se resuelva en el remate. Es el mismo patrón que el ejemplo expresamente descartado por el manual de humor §2.1 ('¡Ha tocado el décimo!'). El espectador no tiene ninguna incógnita planteada en el segundo 0, solo un dato curioso.",
-    "Esta pieza ya fue rechazada antes exactamente por este mismo motivo (calidad.json anterior, nota 87) y el guion/vídeo no se ha corregido: la línea del gancho es idéntica, palabra por palabra, a la versión ya rechazada.",
-    "Según estandar_calidad.md V8 (R1) y el código (politica_risa), sin gancho en segundo cero la nota máxima es 89 aunque haya risas válidas y el resto de la pieza (técnica, marca, duración, apertura en frío, V1-V7) esté en orden."
+    "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segundo cero NO cumple. La primera frase en vídeo y guion sigue siendo '¡La báscula marca cuatro kilos menos hoy!', un anuncio de la 'buena noticia' (mismo patrón que el ejemplo expresamente descartado en el manual de humor, '¡Ha tocado el décimo!'), no una pregunta de 4-7 palabras que plantee dinero, culpa o plazo como incógnita que solo se resuelve en el remate. Esto activa el tope de 89 (estandar_calidad.md V8 R1, manual_humor.md §2.1), igual que en la revisión anterior de esta misma pieza: el guion no se ha corregido.",
+    "Hay dos risas válidas con mecanismo reconocible (Sindy descubriendo los posavasos y el remate de Neo cuentan como golpes con mecanismo; Felipe y Concha también aportan), y el resto de la pieza (técnica: 1080x1920, -14.23 LUFS, pico -1.25 dBFS, 52.4 s dentro de 45-70 s; apertura en frío correcta con título en fotograma 0; marca con isotipo 2026 correcto en insignia y tarjeta de cierre sin URL; voces ElevenLabs reparto completo; post con estructura de 3 líneas, cierre de prueba gratuita, hashtags y sin moraleja) está en orden, pero el fallo de gancho por sí solo limita la nota a 89 según el código (politica_risa)."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera réplica del gancho (escena 'gancho', hablante Rosa) para convertirla en una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo, que solo se conteste con el remate de Neo. Ejemplo de dirección: algo como '¿Quién me ha trucado otra vez la báscula?' o '¿Cuatro kilos menos... a cambio de qué?' en vez de anunciar directamente el resultado positivo ('la báscula marca cuatro kilos menos'). No hace falta tocar el resto del guion (las risas de Felipe, Concha y Sindy ya cumplen R2, y el resto de la estructura, marca y técnica están correctos): solo rehacer esa línea y su render de voz/vídeo correspondiente (más el texto del post si cambia la frase citada en algún sitio).",
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', hablante Rosa, actualmente '¡La báscula marca cuatro kilos menos hoy!') para que sea una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (ej. '¿Quién me ha trucado la báscula esta vez?' o '¿Por qué esta báscula miente cada día?' en vez de anunciar el resultado positivo). Ajustar también el texto en pantalla de esa escena si lo recoge literalmente. Basta con rehacer esa línea y su render de voz/vídeo correspondiente (no hace falta rehacer el resto del guion).",
   "risas_detectadas": [
     {
       "frase": "El metabolismo de este piso quema grasa de noche.",
-      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para justificar el falso éxito de la dieta)"
+      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para apuntarse al falso éxito)"
     },
     {
       "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
-      "mecanismo": "literalidad/hipérbole fría dicha con tono de trámite (Concha acepta con frialdad su desaparición física como un dato más)"
-    },
-    {
-      "frase": "¡Esta báscula cojea porque tiene tres posavasos debajo!",
-      "mecanismo": "verdad que nadie quería oír / el fraude mecánico que todos fingían no ver, destapado por Sindy"
+      "mecanismo": "verdad/hipérbole fría dicha con tono de trámite médico (Concha asume con frialdad su desaparición física)"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase del vídeo, '¡La báscula marca cuatro kilos menos hoy!', anuncia un resultado/buena noticia en vez de plantear una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo que solo se resuelva al final. Es del mismo tipo que el ejemplo expresamente rechazado en el manual de humor ('¡Ha tocado el décimo!'). No hay incógnita: el espectador ya recibe el dato sorprendente directamente, sin que se formule como pregunta ni se tensione con un plazo o una culpa concretos que el remate de Neo tenga que resolver."
+    "por_que": "La primera frase, '¡La báscula marca cuatro kilos menos hoy!', anuncia una buena noticia en vez de plantear una pregunta con dinero, culpa o plazo que solo se resuelva al final; es del mismo tipo que el ejemplo expresamente rechazado en el manual de humor ('¡Ha tocado el décimo!'). No hay incógnita formulada: el espectador no recibe una pregunta ni una acusación, solo un dato positivo que luego se desmiente, lo que no es gancho en el sentido de R1."
   },
-  "fecha": "2026-12-07T15:11:32Z",
+  "fecha": "2026-12-07T15:12:38Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-07T14:25:14+00:00"
 }

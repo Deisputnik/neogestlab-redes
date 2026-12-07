@@ -1,31 +1,31 @@
 {
   "aprobado": true,
-  "nota": 94,
-  "comentario": "Episodio sólido y gracioso de verdad, no solo \"cumple casillas\". Técnica correcta: 1080x1920, 48.3s, LUFS -14.56, pico -1.41dB, sin silencios. Apertura en frío desde el fotograma 0 (lío + título grande), marca 2026 correcta en insignia y en tarjeta de cierre (sin plano de casa al cierre). V1-V7 (biblia v7) cumplidos: caso real cr10 citado y anonimizado, pregunta existencial entera en voz con respuesta fija de Neo, por_que_hace_gracia en cada golpe, una sola escena risa:true (la 5), capítulo/título/avance_siguiente/gancho_favorito presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos. V8 (risa y enganche) cumplido con margen: gancho en segundo cero con plazo concreto (\"quedan dos horas\"), tres risas claras con mecanismo distinto (lógica absurda de Felipe, desvergüenza corporativa de Rosa, verdad asquerosa de Sindy), remate de Neo que deja a Rosa en evidencia con dato en tres tiempos y golpe al final, un solo juego cómico sostenido, coletillas usadas como chiste real y no como relleno. Enseñanza algo floja de tono pero no es folleto. Post.json con estructura de pie correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, avisos de IA y música, sin \"moraleja\", voz voz_eleven correcta para El Jambo.",
+  "nota": 93,
+  "comentario": "Episodio sólido. Técnica correcta: 1080x1920, 48.3s, LUFS -14.56, pico -1.41dB, sin silencios largos. Apertura en frío correcta (gancho con título desde fotograma 0, sin casa al abrir ni al cerrar). Marca 2026 correcta en insignia y tarjeta de cierre (coincide con la referencia oficial). V1-V7 cumplidos: caso real cr10 anonimizado, pregunta existencial completa con respuesta fija de Neo, golpes con por_que_hace_gracia, risa solo en la escena marcada (5), coletilla correcta del Pintas, sin nombrar a Jambo, sin sustancias ni política de partidos. Gancho en segundo cero con plazo concreto (dos horas) que solo se resuelve en el remate. Juego único mantenido (la sartén \"testeada\" como coartada para no fregar 13 días), con escalada: Felipe inventa ley absurda, Rosa se defiende con jerga corporativa (\"testeo\"), Sindy aporta prueba física, remate de Neo en tres tiempos que la deja en evidencia sin coartada. Enseñanza con tono de refrán, aunque algo floja (\"El plazo de devolver siempre acaba cuando te descuidas\" roza el folleto, pero pasa). Post.json con estructura de pie correcta, cierre fijo de prueba gratuita, sin \"moraleja\", hashtags correctos, sin embudo prohibido.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Felipe, quedan dos horas para devolver la sartén!' (7 palabras) plantea un plazo concreto en mitad del lío; la pregunta de si Rosa logrará devolverla a tiempo solo se resuelve en el remate de Neo, que revela que no podrá por haberla carbonizado."
+    "por_que": "La primera frase '¡Felipe, quedan dos horas para devolver la sartén!' tiene 7 palabras, plantea un plazo concreto (dos horas) en mitad del lío, con dinero/objeto en juego, y la pregunta de si Rosa logrará devolverla a tiempo solo se resuelve en el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "Tranquila. La ley da un año si dices que huele raro.",
-      "mecanismo": "lógica absurda defendida en serio: Felipe inventa un plazo legal disparatado con total seguridad de cuñado enterado."
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa un plazo legal disparatado con seguridad de cuñado enterado."
     },
     {
       "frase": "No me consta usar esa sartén. ¡Fue un testeo!",
-      "mecanismo": "desvergüenza con nombre de estrategia: Rosa usa jerga de auditoría corporativa para justificar haber cocinado gratis catorce días."
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa usa jerga corporativa para justificar haber cocinado gratis catorce días."
     },
     {
       "frase": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
-      "mecanismo": "verdad que nadie quería oír: Sindy desmonta la farsa con una prueba física asquerosa y directa."
+      "mecanismo": "verdad que nadie quería oír: Sindy desmonta la farsa con una prueba física directa y asquerosa."
     },
     {
       "frase": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
-      "mecanismo": "literalidad y dato exacto que deja a Rosa en evidencia, con el golpe (la carbonizó) al final de la frase."
+      "mecanismo": "literalidad y dato exacto que deja a Rosa en evidencia, con el golpe final de la frase."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-07T15:11:32Z",
+  "fecha": "2026-12-07T15:12:39Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-07T14:24:41+00:00"
 }
