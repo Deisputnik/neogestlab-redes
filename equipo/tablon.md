@@ -1466,3 +1466,5 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-07 19:11 UTC · Calidad (API) · evaluadas 1 piezas: 597_jambo_seguro_muerte_plazos rechazada (84): control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sobran: y, luego, neo, guest, lab'). Esto no es jerga que Whisper ignore (illo/pa/tacos): es la propia marca de la empresa pronunciada/segmentada como 'Neo Guest Lab' en vez de 'Neoge · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-07 20:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (20 al día, 1 sin render todavía) · nada
 2026-12-07 20:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (20 al día, 1 sin render todavía) · nada
+2026-12-07 20:56 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 2 sin render todavía) · nada
+2026-12-07 20:56 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 2 sin render todavía) · nada
