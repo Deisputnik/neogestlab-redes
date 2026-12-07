@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-06 22:56 UTC · 7 piezas paradas.
+Actualizado: 2026-12-07 01:12 UTC · 7 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 6, Supervisor 1
+Por rol: Calidad 1, Creador 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -11,5 +11,5 @@ Por rol: Creador 6, Supervisor 1
 | sale en < 72 h | 582_jambo_neo_quita_trabajo | 2026-12-08T21:30:00+01:00 | rechazada | Creador | V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir, EXACTAMENTE el mismo motivo del calidad.json anterior. En el fotograma t=0.3s y en la transcripción/control_audio la primera frase del ví | GUIONISTA: reescribir SOLO la réplica de gancho (escena 'gancho', hablante Felipe, actualmente '¡En un año Neo nos quita el trabajo!') para que en 4-7 palabras plantee una PREGUNTA concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo, en |
 | sale en < 72 h | 583_jambo_amigo_invisible_tope | 2026-12-09T16:30:00+01:00 | rechazada | Creador | Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' pero la voz real dice 'Mío. Regalo sostenible. Sin dientes. Ya estaba en casa.' (avisos: 'voz distinta del guion: faltan [sindy, entes] | CREADOR: regenerar solo el audio de la r\u00e9plica de Rosa 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' con ElevenLabs (reparto eleven_principal) asegurando que se pronuncie claramente 'Sindy Entes' y no 'sin dientes'; remontar ese tramo con rend |
 | sale en < 72 h | 585_jambo_fin_de_mes_dia_doce | 2026-12-09T21:30:00+01:00 | rechazada | Creador | Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '¡Día doce y ya es fin de mes!', idéntica a la ya rechazada en el calidad.json anterior. Es un anuncio/queja de la situación (como el ejemplo | GUIONISTA: reescribir SOLO la primera frase/gancho como pregunta concreta de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (p.ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' o '¿Quién se ha llevado los trescientos  |
+| sale en < 72 h | 590_jambo_cobro_misterioso_plataforma | 2026-12-10T21:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | más adelante | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | rechazada | Creador | V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una de ellas es débil. La clara es el giro de Sindy ('¡Coño! ¡El Pintas enganchó la caldera para su terraza!'); la segunda, el golpe de Felipe  | GUIONISTA: reescribir el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos (ej. estilo 'El bote junt\u00f3 X. El gasto normal es Y. Z fueron al enganche del Pintas'), quitando la coletilla autopromocional 'esto es cosa de Neo'. Adem |
-| más adelante | 590_jambo_cobro_misterioso_plataforma | 2026-12-10T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
