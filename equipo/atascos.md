@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-07 22:10 UTC · 12 piezas paradas.
+Actualizado: 2026-12-07 23:49 UTC · 12 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 9, Supervisor 3
+Por rol: Creador 9, Cuota 1, Supervisor 2
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -17,4 +17,4 @@ Por rol: Creador 9, Supervisor 3
 | más adelante | 594_jambo_horas_extra_reloj_fichar | 2026-12-11T14:30:00+01:00 | rechazada | Creador | Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es una exclamación de rechazo/indignación, no una pregunta concreta con dinero, culpa o plazo que solo se resuelva al final. Anuncia el conflicto | GUIONISTA: reescribir el gancho como pregunta concreta en mitad del lío (ej. '¿Quién atrasó el reloj para robarnos veinte horas?' o similar con cifra/culpa/plazo), no como grito de rechazo. Reescribir la réplica de Concha y la de Sindy para que cada una tenga  |
 | más adelante | 597_jambo_seguro_muerte_plazos | 2026-12-11T19:40:00+01:00 | rechazada | Creador | control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sobran: y, luego, neo, guest, lab'). Esto no es jerga que Whisper ignore (illo/pa/tacos): es la propia marca de la empresa pronunciada/segmenta | CREADOR: regenerar el audio de las frases afectadas ('Illo, me hago el muerto. Dame algo, por mis hijos.' y '¡Esto es culpa de Neogest Lab! ¡Que lo resuelva el Neo!') con el reparto ElevenLabs vigente, verificando que 'Neogest Lab' se pronuncia como una sola m |
 | más adelante | 598_jambo_mensaje_urgente_paquete_timo | 2026-12-11T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| más adelante | 807_gps_andaluz_novedades_v2 | 2026-12-12T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
+| más adelante | 807_gps_andaluz_novedades_v2 | 2026-12-12T13:40:00+01:00 | espera_voz | Cuota | presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
