@@ -1,0 +1,234 @@
+{
+  "slug": "mensaje-urgente-paquete-timo",
+  "set": "salon2",
+  "hora": 16,
+  "moraleja": "Paquete que no pediste, disgusto que te llevas seguro.",
+  "recuerdo": "Como la sartén quemada que Rosa no pudo devolver ayer.",
+  "titulo_fijo": "CUANDO TE LLEGA EL SMS DEL PAQUETE SIN COMPRAR NADA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Caerá Felipe en la trampa del paquete retenido?",
+  "giro": "Felipe pagó dos euros para recibir un paquete sorpresa que resultó ser spam publicitario que él mismo autorizó.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "El fraude por SMS de paquetería falsa es la estafa más reenviada y sufrida por familias actualmente.",
+  "ambito": "compras",
+  "chiste_base": "Llega SMS de paquete retenido por dos euros de aduana → el usuario paga ilusionado pensando que es un regalo secreto y le clavan una suscripción.",
+  "resumen": "Felipe paga en un enlace sospechoso esperando un paquete millonario, pero Neo destapa que ha suscrito a la casa a calcetines mensuales.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Rosa, ha llegado un paquete misterioso al buzón!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general",
+      "v": "¡Rosa, ha llegado un paquete misterioso al buzón!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Felipe Lotas, aquí solo llegan avisos de embargo y multas.",
+      "por_que_hace_gracia": "Rosa normaliza con frialdad absoluta la ruina económica estructural del piso.",
+      "v": "Felipe Lotas, aquí solo llegan avisos de embargo y multas.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Ese paquete huele a estafa. Has pinchado el enlace, bobo.",
+      "por_que_hace_gracia": "Sindy cala la inocentada tecnológica al instante desde el descansillo.",
+      "v": "Ese paquete huele a estafa. Has pinchado el enlace, bobo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Te busco ese paquete. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas propone un asalto logístico callejero a cambio de calderilla.",
+      "v": "Te busco ese paquete. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "Está estudiado. Pagué dos euros para liberar este paquete.",
+      "por_que_hace_gracia": "El cuñado creyó que una fortuna familiar se desbloquea pagando calderilla por SMS.",
+      "risa": true,
+      "v": "Está estudiado. Pagué dos euros para liberar este paquete.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Le has dado la tarjeta al pirata! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy le estalla en la cara la cruda realidad del phishing doméstico.",
+      "v": "¡Le has dado la tarjeta al pirata! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Esta casa no gana para pagar tus paquetes fantasma!",
+      "por_que_hace_gracia": "Rosa se desespera ante la constante pérdida de dinero por las torpezas de Felipe.",
+      "v": "¡Esta casa no gana para pagar tus paquetes fantasma!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+      "por_que_hace_gracia": "Neo desglosa la humillación financiera en tres tiempos exactos.",
+      "v": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete que no pediste, disgusto que te llevas seguro.",
+      "emo": "normal",
+      "v": "Paquete que no pediste, disgusto que te llevas seguro.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si el GPS recalcula y recalcula, en algún momento acepta que me gustan los atajos?",
+      "t": "¿Si el GPS recalcula y recalcula, en algún momento acepta que me gustan los atajos?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 67,
+  "titulo_capitulo": "Aduanas en el rellano",
+  "avance_siguiente": "Siguiente: el cargador trucado que dejó sin tele a toda la manzana.",
+  "origen_revelado": "Felipe cree ciegamente en sorteos online porque una vez ganó una gorra en la feria.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "alerta de ciberseguridad ciudadana",
+    "resumen": "Campañas masivas de SMS falsos simulan paquetes retenidos para captar tarjetas y suscribir a servicios de pago recurrente."
+  },
+  "pregunta_existencial": {
+    "id": "q026",
+    "tema": "tecnologia",
+    "texto": "¿Si el GPS recalcula y recalcula, en algún momento acepta que me gustan los atajos?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "gancho_favorito": "¿Eres de los que caen en enlaces absurdos o de los que avisan tarde como Sindy?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Felipe Lotas, aquí solo llegan avisos de embargo y multas.",
+      "por_que_incomoda": "Retrata la precariedad de un hogar donde lo habitual es recibir notificaciones de deuda."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+      "por_que_incomoda": "Muestra la facilidad con que personas vulnerables pierden el dinero de la compra en trampas digitales."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Los cuarenta euros que el banco cobrará cada mes a Felipe por los peines."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado"
+  },
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple con la estructura v8: gancho potente, juego único (phishing), golpes con mecanismos claros y remate de Neo que deja en evidencia a Felipe. El mensaje social sobre la vulnerabilidad ante estafas digitales encaja perfectamente en la sátira actual exigida.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Felipe Lotas, aquí solo llegan avisos de embargo y multas.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Te busco ese paquete. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "Está estudiado. Pagué dos euros para liberar este paquete.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-06T23:06:20.612311Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T23:03:09Z"
+}
