@@ -1,0 +1,286 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3.3,
+      "texts": [
+        {
+          "text": "¿Tu GPS te cuenta la *historia de Sevilla*?",
+          "style": "hook",
+          "y": 0.34
+        },
+        {
+          "text": "mientras conduces",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Tu GPS te cuenta la historia de Sevilla mientras conduces?"
+      }
+    },
+    {
+      "duration": 2.8,
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "El GPS de siempre",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "*Voz de robot*",
+          "style": "hook",
+          "y": 0.42,
+          "start": 0.4
+        },
+        {
+          "text": "*Repite* la orden",
+          "style": "subtitle",
+          "y": 0.54,
+          "start": 1.1
+        },
+        {
+          "text": "*No te avisa* de nada",
+          "style": "subtitle",
+          "y": 0.62,
+          "start": 1.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "El de siempre: voz de robot, repite y no avisa."
+      }
+    },
+    {
+      "duration": 5.5,
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*GPS Andaluz*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "Guía turístico andaluz",
+          "style": "subtitle",
+          "y": 0.38,
+          "start": 0.4
+        },
+        {
+          "text": "«Mira, miarma, a tu derecha: la *iglesia de San Buenaventura*, en el casco antiguo de Sevilla»",
+          "style": "subtitle",
+          "y": 0.48,
+          "start": 1.6
+        },
+        {
+          "text": "Datos de Wikipedia · Ajustes → Viaje",
+          "style": "subtitle",
+          "y": 0.72,
+          "start": 3.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con GPS Andaluz, sí: a tu derecha, la iglesia de San Buenaventura, en el casco antiguo de Sevilla."
+      }
+    },
+    {
+      "duration": 4.5,
+      "texts": [
+        {
+          "text": "Viaje en directo",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Comparte* tu viaje",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Tu familia ve por dónde vas, a qué hora llegas y cuántos km quedan",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 0.8
+        },
+        {
+          "text": "Sin cuenta ni instalar nada",
+          "style": "subtitle",
+          "y": 0.66,
+          "start": 2.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Comparte el viaje en directo: tu familia ve por dónde vas y a qué hora llegas."
+      }
+    },
+    {
+      "duration": 5.5,
+      "texts": [
+        {
+          "text": "Avisos por voz",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Radares* fijos y de tramo, con su límite",
+          "style": "subtitle",
+          "y": 0.3
+        },
+        {
+          "text": "Accidentes, obras y retenciones en tiempo real",
+          "style": "subtitle",
+          "y": 0.43,
+          "start": 1.5
+        },
+        {
+          "text": "Avisos de otros conductores: *policía, atasco, peligro…*",
+          "style": "subtitle",
+          "y": 0.57,
+          "start": 3.0
+        },
+        {
+          "text": "«Sigue ahí» · «Ya no está»",
+          "style": "subtitle",
+          "y": 0.73,
+          "start": 4.3
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Avisos por voz de radares con su límite, accidentes, obras, retenciones y de otros conductores."
+      }
+    },
+    {
+      "duration": 5.5,
+      "texts": [
+        {
+          "text": "En ruta",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Descanso* a las 2 horas, con gasolineras y cafeterías",
+          "style": "subtitle",
+          "y": 0.3
+        },
+        {
+          "text": "Recuerda *dónde aparcaste*",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.8
+        },
+        {
+          "text": "Avisa si tu ruta entra en una *zona de bajas emisiones*",
+          "style": "subtitle",
+          "y": 0.58,
+          "start": 3.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Te recuerda descansar a las dos horas, dónde aparcaste y si entras en una zona de bajas emisiones."
+      }
+    },
+    {
+      "duration": 5.5,
+      "texts": [
+        {
+          "text": "Y además",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Radios en directo*, YouTube, SoundCloud y Spotify",
+          "style": "subtitle",
+          "y": 0.3
+        },
+        {
+          "text": "Baja sola cuando *habla el GPS*",
+          "style": "subtitle",
+          "y": 0.43,
+          "start": 1.4
+        },
+        {
+          "text": "Voces andaluzas: nueva *MATEO 2*",
+          "style": "subtitle",
+          "y": 0.55,
+          "start": 2.8
+        },
+        {
+          "text": "Satélite, relieve y noche",
+          "style": "subtitle",
+          "y": 0.67,
+          "start": 4.1
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Música con radios en directo que baja sola cuando habla el GPS, voces andaluzas y mapas nuevos."
+      }
+    },
+    {
+      "duration": 4.2,
+      "texts": [
+        {
+          "text": "*Pide tu prueba gratuita*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 0.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso."
+      }
+    },
+    {
+      "duration": 2.8,
+      "texts": [
+        {
+          "text": "GPS Andaluz",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.44,
+          "start": 0.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Enlace en el perfil."
+      }
+    }
+  ]
+}

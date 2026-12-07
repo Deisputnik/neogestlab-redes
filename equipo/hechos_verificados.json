@@ -1,7 +1,7 @@
 {
   "_fuente": "Centro de Contenido Apps (Base44, appId 6ae5244d4e2b32702f0a3cd6), entidad Producto. Compilado el 20/11/2026 a partir de equipo/catalogo_apps.md (8/11), equipo/novedades_apps.md (11/11) y equipo/funciones_vistosas.md (12/11), ya verificados por el Creador/Mejora contra Base44. Lo que NO esté aquí no se afirma.",
   "_mantenimiento": "Mejora y Centro añaden o actualizan una app en cada pasada que verifique algo nuevo en pantalla o en código confirmado; nunca borran una app sin anotar el motivo. Comunidad (API, FB/YouTube) y Creador (API) leen este archivo en vez del MCP de Base44, que no existe fuera de Claude Code.",
-  "_actualizado": "2026-12-04",
+  "_actualizado": "2026-12-07",
   "apps": {
     "gestion-integral-7d": {
       "nombre": "Gestión Integral 7D",
@@ -135,12 +135,27 @@
     "gps-andaluz": {
       "nombre": "GPS Andaluz",
       "url": "https://ruta-mia-alma.base44.app",
-      "estado": "pausado (v1.2 con rutas pendiente de publicar)",
+      "estado": "activo (v2 publicada el 07/12/2026)",
       "publico": "Ocio y humor",
-      "hechos_verificados": ["Búsqueda de sitios cercanos", "Rutas", "Voz andaluza (3 acentos)", "Favoritos"],
-      "prohibido_afirmar": ["\"gratis\"/\"sin registro\"", "voces ya publicadas (hasta que salga la v1.2)"],
-      "cta": null,
-      "nota": "NO PROMOCIONAR hasta que el dueño publique la v1.2."
+      "hechos_verificados": [
+        "Búsqueda de sitios cercanos",
+        "Rutas",
+        "Voz andaluza (3 acentos)",
+        "Favoritos",
+        "Modo guía turístico andaluz: mientras conduces cuenta qué monumento tienes al lado con datos de Wikipedia (se activa en Ajustes → Viaje); frase de la prueba: «Mira, miarma, a tu derecha: la iglesia de San Buenaventura se encuentra en la calle Carlos Cañal, en el casco antiguo de Sevilla» (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Compartir el viaje en directo: un enlace para que la familia vea por dónde vas, a qué hora llegas y cuántos km quedan, sin cuenta ni instalar nada (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Avisos por voz de radares fijos y de tramo con su límite («Ojo, radar fijo a 500 metros, límite 60») y de accidentes, obras, retenciones y cortes en tiempo real (datos DGT y tráfico de Cataluña y País Vasco) (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Avisos de otros conductores estilo comunidad: policía, accidente, atasco, obras, peligro, coche parado, animal, radar móvil y mal tiempo, con «Sigue ahí / Ya no está» (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Zonas de bajas emisiones: avisa si la ruta entra en una ZBE y recuerda revisar si tu etiqueta ambiental puede entrar (solo las zonas que constan en OpenStreetMap) (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Aviso de descanso a las 2 horas al volante (recomendación DGT) con gasolineras y cafeterías cercanas y botón «Llévame» (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Recuerda dónde aparcaste: al llegar pregunta si apunta el coche y deja una P en el mapa (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Música gratis mientras conduces: radios españolas en directo sin cuenta, YouTube, SoundCloud y Spotify; la música baja sola cuando habla el GPS (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Voces con acento andaluz; nueva voz MATEO 2 (gaditana) (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Mapas nuevos: callejero, satélite, relieve y noche; capas de cargadores eléctricos, carriles bici, transporte público y senderismo; la flecha va pegada a la carretera (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)"
+      ],
+      "prohibido_afirmar": ["\"gratis\"/\"sin registro\"", "\"gasolina más barata\" (la fuente oficial no responde; mientras no funcione)", "ZBE: multas u horarios (solo las zonas que constan en OpenStreetMap)", "compararse con marcas concretas o «el mejor»"],
+      "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso",
+      "nota": "07/12/2026: orden del dueño, v2 publicada: ya se puede promocionar (promo 807_gps_andaluz_novedades_v2). Decir «ZBE» en voz como «zona de bajas emisiones»."
     },
     "playmocustoms": {
       "nombre": "PlaymoCustoms",

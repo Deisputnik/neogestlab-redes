@@ -1,0 +1,46 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "GPS Andaluz",
+  "app_slug": "gps-andaluz",
+  "publico": "Conductores (ocio y humor andaluz)",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo de la actualización v2 de GPS Andaluz pedida por el dueño el 07/12/2026 («manda a producir el vídeo indicando la nueva actualización de GPS Andaluz con todas las mejoras»).",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.gps-andaluz, actualizado el 07/12/2026 por orden del dueño: funciones publicadas y probadas en simulación en https://ruta-mia-alma.base44.app (guía turístico con datos de Wikipedia, viaje en directo, avisos de radares y tráfico, avisos de conductores, zonas de bajas emisiones, descanso a las 2 horas, aparcamiento, música, voces andaluzas con MATEO 2, mapas y capas). Frase real de la prueba: «Mira, miarma, a tu derecha: la iglesia de San Buenaventura se encuentra en la calle Carlos Cañal, en el casco antiguo de Sevilla».",
+    "publicados/704_gps_andaluz_corto_reel (publicada 15/11/2026): cierre «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» y enlace /solicitar?app=gps-andaluz; GPS Andaluz no tiene ficha de «gratis» (prohibido_afirmar), así que se usa la regla de §3.",
+    "Zonas de bajas emisiones: solo las que constan en OpenStreetMap; no se promete ninguna multa ni horario. No se menciona «gasolina más barata» (la fuente oficial no responde hoy). Sin comparativas con marcas ni cifras inventadas."
+  ],
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Prueba gratuita de GPS Andaluz (sin tarjeta, sin datos bancarios y sin compromiso)",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace (/solicitar?app=gps-andaluz&src=…)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 665,
+  "_datos_demo": "Sin capturas de la app: texto animado sobre el fondo de marca (degradado de build.mjs) con la firma «By Neogest Lab». No se muestra ningún dato de cliente, real ni ficticio. Sin música: el motor de promos por spec.json no mezcla pista, así que no se cita ninguna atribución musical.",
+  "texto": "¿Tu GPS te cuenta la historia de Sevilla?\nMándaselo a quien conduce por Andalucía con el GPS de siempre.\n¿Con qué te quedas: guía, avisos o viaje en directo? Dilo con una palabra.\nGPS Andaluz estrena versión: guía turístico que te cuenta qué monumento tienes al lado, viaje en directo para tu familia, avisos de radares y tráfico, descanso a las dos horas y dónde aparcaste.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gps-andaluz&src=instagram\nVoz generada por IA.\n#gpsandaluz #andalucia #conducir #sevilla #NeogestLab",
+  "cuando": "2026-12-12T13:40:00+01:00",
+  "gancho": "¿Tu GPS te cuenta la historia de Sevilla?",
+  "titulo_fijo": "¿Tu GPS te cuenta la historia de Sevilla?",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 07/12/2026): gancho en pregunta → el GPS de siempre → montaje de las mejoras de la v2 por orden de impacto → cierre de prueba gratuita. Texto animado sobre el fondo de marca, sin captura de la app.",
+  "comentario_fijado": "¿Con qué te quedas: guía, avisos o viaje en directo? Dilo con una palabra.",
+  "youtube": {
+    "titulo": "Tu GPS te cuenta Sevilla al conducir 🚗 #Shorts",
+    "descripcion": "GPS Andaluz estrena versión: guía turístico con datos de Wikipedia, viaje en directo para tu familia, avisos por voz de radares y tráfico, aviso de descanso a las dos horas y recuerdo de dónde aparcaste. Zonas de bajas emisiones según OpenStreetMap. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gps-andaluz&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#gpsandaluz",
+      "#andalucia",
+      "#conducir"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Tu GPS te cuenta la historia de Sevilla?\nCompártelo con ese amigo que se pierde con el GPS de siempre 😂\n¿Con qué te quedas: guía, avisos o viaje en directo? Dilo con una palabra.\nVoz generada por IA.\n#gpsandaluz #andalucia #conducir"
+  }
+}
