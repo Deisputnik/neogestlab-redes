@@ -1,21 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-07 21:08 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-07 21:10 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -5.6 | R4 |
+| 591_jambo_devolucion_paquete_ropa_usada | rechazada | Creador | -5.7 | R4 |
 | 572_jambo_cena_dos_bandos | rechazada | Creador | -2.5 | R4 |
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 14.5 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 16.4 | R7 |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 23.4 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 42.4 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 47.4 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 16.3 | R7 |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 23.3 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 42.3 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 47.3 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 69.5 | ninguna |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 86.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 88.4 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 88.3 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 93.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 95.4 | R7 |
+| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 95.3 | R7 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 111.5 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
