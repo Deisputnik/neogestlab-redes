@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando llevas trece días probando lo que ibas a devolver\nMándaselo a quien siempre firma sin leer.\n¿Logrará Rosa devolver la sartén antes de medianoche? Contesta con una palabra.\nSiguiente: el vecino que pide la plancha y devuelve un ladrillo caliente. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-07T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr10 (equipo/casos_reales.md): nota de prensa de una asociación de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr10 (equipo/casos_reales.md), anonimizado: Los consumidores tienen catorce días de desistimiento en compras a distancia, pero abusar usándolo invalida la devolución. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: el vecino que pide la plancha y devuelve un ladrillo caliente.",
+  "youtube": {
+    "titulo": "Cuando llevas trece días probando lo que ibas 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa quiere devolver una sartén usada alegando defecto legal de catorce días, pero Neo destapa que solo la compró para no fregar. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando llevas trece días probando lo que ibas a devolver\nCompártelo con quien siempre firma sin leer 😂\n¿Logrará Rosa devolver la sartén antes de medianoche? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 66,
+  "titulo_capitulo": "Teflón a prueba de morosos",
+  "gancho_favorito": "¿Eres más de Rosa que exprime las garantías o de Felipe que inventa leyes?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

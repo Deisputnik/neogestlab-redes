@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe, quedan dos horas para devolver la sartén!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "Tranquila. La ley da un año si dices que huele raro.",
-      "por_que_hace_gracia": "Felipe inventa plazos legales absurdos con absoluta seguridad de cuñado enterado."
+      "por_que_hace_gracia": "Felipe inventa plazos legales absurdos con absoluta seguridad de cuñado enterado.",
+      "v": "Tranquila. La ley da un año si dices que huele raro.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
-      "por_que_hace_gracia": "Sindy desmonta la farsa con una evidencia física asquerosa y directa."
+      "por_que_hace_gracia": "Sindy desmonta la farsa con una evidencia física asquerosa y directa.",
+      "v": "¡Hostia, Rosa Melano! Esa sartén tiene ya costra de chorizo.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "Limpio la sartén. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece un servicio chapucero para sacar dinero de una estafa ajena."
+      "por_que_hace_gracia": "El Pintas ofrece un servicio chapucero para sacar dinero de una estafa ajena.",
+      "v": "Limpio la sartén. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,14 +75,23 @@
       "giro": true,
       "t": "No me consta usar esa sartén. ¡Fue un testeo!",
       "por_que_hace_gracia": "Rosa usa lenguaje de auditoría corporativa para justificar haber cocinado catorce días gratis.",
-      "risa": true
+      "risa": true,
+      "v": "No me consta usar esa sartén. ¡Fue un testeo!",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Te has hecho doce tortillas de gorra! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Sindy resume el descaro sin filtros antes de pedir arbitraje a la máquina."
+      "por_que_hace_gracia": "Sindy resume el descaro sin filtros antes de pedir arbitraje a la máquina.",
+      "v": "¡Te has hecho doce tortillas de gorra! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -83,13 +103,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
-      "por_que_hace_gracia": "Neo expone en tres tiempos la trampa con números exactos y la deja sin coartada."
+      "por_que_hace_gracia": "Neo expone en tres tiempos la trampa con números exactos y la deja sin coartada.",
+      "v": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "El plazo de devolver siempre acaba cuando te descuidas.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "El plazo de devolver siempre acaba cuando te descuidas.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor?",
+      "t": "Si la lavadora pierde siempre un calcetín y nunca los dos, ¿hay un calcetín por ahí viviendo mejor?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 66,
@@ -137,8 +188,6 @@
     "jambo": "Dame algo, por mis hijos",
     "rosa": "No me consta"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-06T23:03:09Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -167,5 +216,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-06T23:05:56.331666Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-06T23:03:09Z"
 }
