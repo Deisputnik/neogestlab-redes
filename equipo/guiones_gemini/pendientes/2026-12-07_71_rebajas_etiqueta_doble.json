@@ -152,5 +152,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-07T15:14:48Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple correctamente con la estructura de humor de la v8: el gancho plantea un misterio sobre el precio de las rebajas, hay al menos cuatro golpes con mecanismos reconocibles (Sindy con verdad que nadie quería oír, el Pintas con el que saca tajada, Neo con literalidad y cifra exacta), un giro claro en la escena 6, un remate que deja en evidencia con datos y una enseñanza con tono de bar. Se puede renderizar directamente.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Esa pegatina tapa otra peor. La despego y lloramos.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Tronco… vendemela tirada. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡La etiqueta roja tapa un precio más barato antes!",
+          "mecanismo": "regla de tres"
+        },
+        {
+          "frase": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-07T15:16:32.391858Z"
+  }
 }
