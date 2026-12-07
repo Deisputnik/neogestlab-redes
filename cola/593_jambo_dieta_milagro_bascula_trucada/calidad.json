@@ -1,26 +1,25 @@
 {
-  "aprobado": true,
-  "nota": 91,
-  "comentario": "Episodio técnicamente correcto (1080x1920, 52.4s, -14.23 LUFS, pico -1.25dB, sin silencios), apertura en frío con título desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Guion v7 completo (caso real cr16 citado en post.json, pregunta existencial entera con respuesta fija de Neo, coletillas, escena 5 marcada con risa). V8 cumple con margen ajustado: hay al menos tres golpes con mecanismo reconocible (Felipe: lógica absurda defendida en serio del metabolismo nocturno; Concha: frialdad exagerada \"me desintegro\"; Rosa: desvergüenza tipo rueda de prensa \"no me consta, es mi gran voluntad\") y el remate de Neo deja a Rosa en evidencia con dato concreto en tres tiempos. El gancho (\"¡La báscula marca cuatro kilos menos hoy!\") es más flojo que lo ideal pero sí abre un misterio que solo se resuelve en el remate. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin \"moraleja\" ni embudo.",
-  "gancho_segundo_cero": {
-    "cumple": true,
-    "por_que": "La primera frase ('¡La báscula marca cuatro kilos menos hoy!') se dice en mitad de la sorpresa, con un dato concreto e imposible, y deja planteada de forma implícita la pregunta '¿cómo/por qué?' que solo se resuelve con el remate de Neo (la báscula trucada con cartones). No es queja suelta ni saludo; engancha y se contesta al final, aunque es más débil que el ideal de pregunta explícita con dinero/culpa/plazo."
-  },
+  "aprobado": false,
+  "nota": 87,
+  "motivos": [
+    "Bloque V8 (bloqueante: guion generado 2026-12-06T23:03:32Z, desde el corte del 04/12/2026 14:00 UTC): el gancho del segundo cero NO cumple. La primera frase, '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de la 'buena noticia' (igual que el ejemplo expresamente descartado en el manual de humor, '¡Ha tocado el décimo!'), no una pregunta que solo se responde al final ni plantea dinero, culpa o plazo como incógnita. Eso activa el tope de 89 (estandar_calidad.md V8 R1, manual_humor.md §2.1) aunque el resto de la pieza (técnica, marca, V1-V7, risas) esté en orden.",
+    "Aunque hay dos risas válidas con mecanismo, el fallo de gancho por sí solo limita la nota a 89 según el código (politica_risa)."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (escena 'gancho', hablante Rosa) para que sea una pregunta o acusaci\\u00f3n de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (ej. algo del estilo '\\u00bfQui\\u00e9n me ha trucado la b\\u00e1scula esta vez?' en vez de anunciar el resultado positivo). No hace falta rehacer el resto del guion ni el render completo m\\u00e1s que el ajuste de esa l\\u00ednea y su render de voz/v\\u00eddeo correspondiente.",
   "risas_detectadas": [
     {
       "frase": "El metabolismo de este piso quema grasa de noche.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una teoría pseudocientífica imposible dicha con total convicción."
+      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para apuntarse al falso éxito)"
     },
     {
       "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
-      "mecanismo": "Frialdad/literalidad: Concha acepta con calma de trámite una consecuencia física absurda y extrema."
-    },
-    {
-      "frase": "¡No me consta ningún fallo! ¡Es mi gran voluntad!",
-      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: Rosa niega la evidencia con una frase de manual político aplicada a una báscula."
+      "mecanismo": "verdad/hipérbole fría dicha con tono de trámite médico (Concha asume con frialdad su desaparición física)"
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-07T14:20:42Z",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase, '¡La báscula marca cuatro kilos menos hoy!', anuncia una buena noticia en vez de plantear una pregunta con dinero, culpa o plazo que solo se resuelva al final; es del mismo tipo que el ejemplo expresamente rechazado en el manual de humor ('¡Ha tocado el décimo!'). No hay incógnita: el espectador ya sabe que algo raro pasa con la báscula desde la primera frase, pero no se formula como pregunta ni se tensiona con un plazo o una culpa concretos."
+  },
+  "fecha": "2026-12-07T14:22:03Z",
   "revisor": "Calidad (API)"
 }
