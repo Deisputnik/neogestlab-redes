@@ -1,34 +1,36 @@
 {
   "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 50 \"Etiqueta por fuera\": técnica correcta (1080x1920, 50.5s, -14.84 LUFS, pico -1.5dB, sin silencios largos), apertura en frío con título en el fotograma 0 sobre la escena del lío, marca e insignia correctas (coinciden con el logo oficial 2026), tarjeta de cierre vigente sin plano de casa. Tiene al menos tres golpes con mecanismo cómico reconocible (lógica absurda de Felipe, verdad incómoda de Sindy, giro de desvergüenza con el vestido usado como bayeta) y un remate de Neo que deja a Rosa en evidencia con cifras exactas, no un simple aviso. Caso real cr10 citado y anonimizado, sin marcas ni nombres reales. Coletilla del Pintas presente y es el chiste. Texto del post con estructura correcta (situación, destinatario, pregunta con respuesta de una palabra), cierre de prueba gratuita, hashtags, aviso de IA/ficción. Enseñanza de 7 palabras sin decir \"moraleja\". Voz en ElevenLabs (voz_eleven) conforme a orden vigente.",
+  "nota": 70,
+  "motivos": [
+    "Bloqueo mecánico de audio: control_audio.json de Actions marca 'voz distinta del guion: faltan [cambio, seda, por, chapa, dame, algo, por, mis, hijos]'. Toda la escena del Pintas (réplica completa 'Illo… cambio seda por chapa. Dame algo, por mis hijos.') falta en el audio renderizado; la transcripción de Whisper salta directamente de la réplica de Sindy ('Tragas tú...') a la de Felipe ('¡Manda huevos!...').",
+    "La coletilla obligatoria única del estándar v8 ('Dame algo, por mis hijos', en voz del Pintas) no suena en el vídeo final: no está presente donde debería, aunque sí figura en el guion.",
+    "El Pintas, parte del reparto que 'aporta algo cada uno', desaparece por completo del episodio renderizado por este fallo de render/voz: no hay ninguna línea suya en el audio final.",
+    "Con esa escena perdida solo quedan 3 golpes con mecanismo verificable en el audio real emitido (Felipe lógica absurda, Sindy verdad incómoda, giro de Felipe + remate de Neo), por debajo del mínimo de 4 golpes con mecanismo que exige la prueba de la risa del manual §4."
+  ],
+  "como_arreglarlo": "CREADOR: el fallo es de render/montaje, no de guion ni de voz del resto del reparto. Repasar por qué montar_episodio.py / el render del estudio (estudio-actions) ha omitido la escena 4 (jambo/Pintas) al unir los clips de audio: o se generó sin esa línea de voz, o se recortó en el montaje. Regenerar la voz de esa escena del Pintas con el reparto ElevenLabs vigente (voz_eleven) y volver a montar/renderizar el episodio completo con las 9 escenas del guion.json, verificando después con control_audio.py que las 9 réplicas, incluida 'Illo… cambio seda por chapa. Dame algo, por mis hijos.', aparecen íntegras en la transcripción antes de volver a pedir revisión de Calidad.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Felipe! ¡Este vestido tiene olor a fritanga!') plantea en 7 palabras una acusación en mitad del lío de devolución con culpa implícita (¿quién estropeó el vestido?), que solo se resuelve con el giro final de Felipe ('lo usé para secar el coche') y el remate de Neo. No es un saludo ni una queja vacía: abre una incógnita concreta sobre el culpable, coherente con la promesa del guion."
+    "por_que": "La primera frase ('¡Felipe! ¡Este vestido tiene olor a fritanga!') son 7 palabras, en mitad del lío, con una acusación implícita (¿quién manchó el vestido?) que solo se resuelve con el giro de Felipe y el remate de Neo. No es saludo ni queja vacía."
   },
   "risas_detectadas": [
     {
       "frase": "¡Hostia, Rosa! Con la etiqueta puesta la tienda traga.",
-      "mecanismo": "Lógica absurda defendida en serio (Felipe, cuñado enterado que cree que la etiqueta anula cualquier desastre)."
+      "mecanismo": "Lógica absurda defendida en serio (Felipe cree que la etiqueta anula cualquier desastre visible)."
     },
     {
       "frase": "Tragas tú. El bajo lleva tomate del bautizo.",
-      "mecanismo": "Verdad incómoda / humor negro frío dicho con desparpajo (Sindy constata el desastre sin vergüenza ajena)."
+      "mecanismo": "Verdad incómoda dicha con desparpajo / humor negro frío (Sindy constata el desastre sin vergüenza ajena)."
     },
     {
       "frase": "¡Manda huevos! El vestido lo usé para secar el coche.",
-      "mecanismo": "Giro de desvergüenza: la prenda de fiesta cara acaba usada como bayeta grasienta, revelado con sorpresa cómica."
+      "mecanismo": "Giro de desvergüenza: la prenda de fiesta cara acaba usada como bayeta grasienta."
     },
     {
       "frase": "Dato: el vestido cuesta noventa euros. La tintorería, cien. El derecho de desistimiento no cubre grasa de motor, Rosa.",
-      "mecanismo": "Literalidad y cifra exacta que deja a Rosa en evidencia, con el golpe al final de la frase."
+      "mecanismo": "Literalidad y cifra exacta que deja a Rosa en evidencia, con el golpe al final."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-07T12:15:48Z",
+  "fecha": "2026-12-07T13:15:36Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-07T13:14:27+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-07T13:14:27+00:00"
+  "render": "2026-12-07T13:14:27+00:00"
 }
