@@ -12,7 +12,7 @@
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 87.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-07T03:26:00Z · R11 · lanzar render_recortes.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-06T18:48:14Z · R4 · lanzar ciclo.yml · lanzado
