@@ -1,49 +1,32 @@
 {
- "hora_utc": "2026-12-07 13:10 UTC",
+ "hora_utc": "2026-12-07 14:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-07T13:10:59Z",
+   "hora": "2026-12-07T14:10:49Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "592_jambo_devolucion_sarten_catorce_dias"
+    "593_jambo_dieta_milagro_bascula_trucada"
    ],
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-07T13:10:59Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
+   "hora": "2026-12-07T14:10:49Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "recortes: 0 recortes en cola de un objetivo de 4"
+    "6 guiones"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 62 min (mínimo 120))"
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-06T22:54:51Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "5 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-07T01:11:08Z",
-   "regla": "R11",
-   "accion": "lanzar render_recortes.yml",
-   "piezas": [
-    "recortes: 2 recortes en cola de un objetivo de 4"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-07T03:26:00Z",
    "regla": "R11",
@@ -115,17 +98,44 @@
     "recortes: 0 recortes en cola de un objetivo de 4"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-07T14:10:49Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "593_jambo_dieta_milagro_bascula_trucada"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-07T14:10:49Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "6 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "591_jambo_devolucion_paquete_ropa_usada",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 1.3,
+   "motivo": "Bloqueo mecánico de audio: control_audio.json de Actions marca 'voz distinta del guion: faltan [cambio, seda, por, chapa",
+   "regla": "R4"
+  },
+  {
    "pieza": "572_jambo_cena_dos_bandos",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.5,
+   "horas_para_salir": 4.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "ninguna"
   },
@@ -134,7 +144,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 7.3,
+   "horas_para_salir": 6.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -143,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 22.5,
+   "horas_para_salir": 21.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -152,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
+   "horas_para_salir": 30.3,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -161,7 +171,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 50.3,
+   "horas_para_salir": 49.3,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -170,7 +180,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 55.3,
+   "horas_para_salir": 54.3,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -179,30 +189,39 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 77.5,
+   "horas_para_salir": 76.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "593_jambo_dieta_milagro_bascula_trucada",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 93.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 9,
   "por_tipo": {
-   "rechazada": 6,
-   "sin_render": 1
+   "rechazada": 7,
+   "sin_render": 2
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 7,
+  "guiones_pendientes": 6,
   "montadas": [
-   "592_jambo_devolucion_sarten_catorce_dias"
+   "593_jambo_dieta_milagro_bascula_trucada"
   ]
  },
  "expiradas": [
@@ -497,7 +516,7 @@
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-06T21:54:09Z",
   "R7:render_episodios.yml": "2026-12-06T22:54:51Z",
-  "R8:guionista_gemini.yml": "2026-12-06T22:54:51Z",
+  "R8:guionista_gemini.yml": "2026-12-07T14:10:49Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-07T12:09:35Z",
   "R11:render_recortes.yml": "2026-12-07T13:10:59Z"
