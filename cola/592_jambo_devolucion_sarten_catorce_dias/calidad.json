@@ -1,10 +1,10 @@
 {
-  "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio sólido: gancho con plazo concreto en segundo cero, juego único (la sartén quemada como coartada), dos risas claras con mecanismo, remate de Neo que deja a Rosa en evidencia con dato en tres tiempos, enseñanza con tono de refrán. Técnica correcta (LUFS -14.56, pico -1.41dB, 48.3s, apertura en frío, marca 2026 correcta en insignia y cierre). V1-V7 cumplidos, post.json con estructura de pie correcta y sin 'moraleja'.",
+  "aprobado": true,
+  "nota": 94,
+  "comentario": "Episodio sólido y gracioso de verdad, no solo \"cumple casillas\". Técnica correcta: 1080x1920, 48.3s, LUFS -14.56, pico -1.41dB, sin silencios. Apertura en frío desde el fotograma 0 (lío + título grande), marca 2026 correcta en insignia y en tarjeta de cierre (sin plano de casa al cierre). V1-V7 (biblia v7) cumplidos: caso real cr10 citado y anonimizado, pregunta existencial entera en voz con respuesta fija de Neo, por_que_hace_gracia en cada golpe, una sola escena risa:true (la 5), capítulo/título/avance_siguiente/gancho_favorito presentes, sin coletilla antigua ni nombre de Jambo en voz, sin política de partidos. V8 (risa y enganche) cumplido con margen: gancho en segundo cero con plazo concreto (\"quedan dos horas\"), tres risas claras con mecanismo distinto (lógica absurda de Felipe, desvergüenza corporativa de Rosa, verdad asquerosa de Sindy), remate de Neo que deja a Rosa en evidencia con dato en tres tiempos y golpe al final, un solo juego cómico sostenido, coletillas usadas como chiste real y no como relleno. Enseñanza algo floja de tono pero no es folleto. Post.json con estructura de pie correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, avisos de IA y música, sin \"moraleja\", voz voz_eleven correcta para El Jambo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Felipe, quedan dos horas para devolver la sartén!' tiene 7 palabras, plantea un plazo concreto (dos horas) en mitad del lío, y la pregunta de si Rosa logrará devolverla solo se resuelve en el remate de Neo."
+    "por_que": "La primera frase '¡Felipe, quedan dos horas para devolver la sartén!' (7 palabras) plantea un plazo concreto en mitad del lío; la pregunta de si Rosa logrará devolverla a tiempo solo se resuelve en el remate de Neo, que revela que no podrá por haberla carbonizado."
   },
   "risas_detectadas": [
     {
@@ -21,14 +21,11 @@
     },
     {
       "frase": "Dato: el plazo venció ayer. Rosa no logrará devolver esa sartén porque la carbonizó por completo.",
-      "mecanismo": "literalidad y cifra/dato exacto que deja a Rosa en evidencia, con el golpe al final de la frase."
+      "mecanismo": "literalidad y dato exacto que deja a Rosa en evidencia, con el golpe (la carbonizó) al final de la frase."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-07T14:15:54Z",
+  "fecha": "2026-12-07T15:11:32Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-07T14:24:41+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-07T14:24:41+00:00"
+  "render": "2026-12-07T14:24:41+00:00"
 }

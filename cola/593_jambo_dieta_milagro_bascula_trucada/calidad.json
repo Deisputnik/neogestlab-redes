@@ -2,28 +2,30 @@
   "aprobado": false,
   "nota": 87,
   "motivos": [
-    "Bloque V8 (bloqueante: guion generado 2026-12-06T23:03:32Z, desde el corte del 04/12/2026 14:00 UTC): el gancho del segundo cero NO cumple. La primera frase, '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de la 'buena noticia' (igual que el ejemplo expresamente descartado en el manual de humor, '¡Ha tocado el décimo!'), no una pregunta que solo se responde al final ni plantea dinero, culpa o plazo como incógnita. Eso activa el tope de 89 (estandar_calidad.md V8 R1, manual_humor.md §2.1) aunque el resto de la pieza (técnica, marca, V1-V7, risas) esté en orden.",
-    "Aunque hay dos risas válidas con mecanismo, el fallo de gancho por sí solo limita la nota a 89 según el código (politica_risa)."
+    "Bloque V8 (bloqueante: guion v8 generado 2026-12-06T23:03:32Z, desde el corte del 04/12/2026 14:00 UTC): el gancho del segundo cero NO cumple. La primera frase del vídeo (fotograma 0.3s y confirmada en control_audio), '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de un resultado/buena noticia, no una pregunta ni una acusación de 4-7 palabras con dinero, culpa o plazo que solo se resuelva en el remate. Es el mismo patrón que el ejemplo expresamente descartado por el manual de humor §2.1 ('¡Ha tocado el décimo!'). El espectador no tiene ninguna incógnita planteada en el segundo 0, solo un dato curioso.",
+    "Esta pieza ya fue rechazada antes exactamente por este mismo motivo (calidad.json anterior, nota 87) y el guion/vídeo no se ha corregido: la línea del gancho es idéntica, palabra por palabra, a la versión ya rechazada.",
+    "Según estandar_calidad.md V8 (R1) y el código (politica_risa), sin gancho en segundo cero la nota máxima es 89 aunque haya risas válidas y el resto de la pieza (técnica, marca, duración, apertura en frío, V1-V7) esté en orden."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (escena 'gancho', hablante Rosa) para que sea una pregunta o acusaci\\u00f3n de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (ej. algo del estilo '\\u00bfQui\\u00e9n me ha trucado la b\\u00e1scula esta vez?' en vez de anunciar el resultado positivo). No hace falta rehacer el resto del guion ni el render completo m\\u00e1s que el ajuste de esa l\\u00ednea y su render de voz/v\\u00eddeo correspondiente.",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera réplica del gancho (escena 'gancho', hablante Rosa) para convertirla en una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo, que solo se conteste con el remate de Neo. Ejemplo de dirección: algo como '¿Quién me ha trucado otra vez la báscula?' o '¿Cuatro kilos menos... a cambio de qué?' en vez de anunciar directamente el resultado positivo ('la báscula marca cuatro kilos menos'). No hace falta tocar el resto del guion (las risas de Felipe, Concha y Sindy ya cumplen R2, y el resto de la estructura, marca y técnica están correctos): solo rehacer esa línea y su render de voz/vídeo correspondiente (más el texto del post si cambia la frase citada en algún sitio).",
   "risas_detectadas": [
     {
       "frase": "El metabolismo de este piso quema grasa de noche.",
-      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para apuntarse al falso éxito)"
+      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para justificar el falso éxito de la dieta)"
     },
     {
       "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
-      "mecanismo": "verdad/hipérbole fría dicha con tono de trámite médico (Concha asume con frialdad su desaparición física)"
+      "mecanismo": "literalidad/hipérbole fría dicha con tono de trámite (Concha acepta con frialdad su desaparición física como un dato más)"
+    },
+    {
+      "frase": "¡Esta báscula cojea porque tiene tres posavasos debajo!",
+      "mecanismo": "verdad que nadie quería oír / el fraude mecánico que todos fingían no ver, destapado por Sindy"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase, '¡La báscula marca cuatro kilos menos hoy!', anuncia una buena noticia en vez de plantear una pregunta con dinero, culpa o plazo que solo se resuelva al final; es del mismo tipo que el ejemplo expresamente rechazado en el manual de humor ('¡Ha tocado el décimo!'). No hay incógnita: el espectador ya sabe que algo raro pasa con la báscula desde la primera frase, pero no se formula como pregunta ni se tensiona con un plazo o una culpa concretos."
+    "por_que": "La primera frase del vídeo, '¡La báscula marca cuatro kilos menos hoy!', anuncia un resultado/buena noticia en vez de plantear una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo que solo se resuelva al final. Es del mismo tipo que el ejemplo expresamente rechazado en el manual de humor ('¡Ha tocado el décimo!'). No hay incógnita: el espectador ya recibe el dato sorprendente directamente, sin que se formule como pregunta ni se tensione con un plazo o una culpa concretos que el remate de Neo tenga que resolver."
   },
-  "fecha": "2026-12-07T14:22:03Z",
+  "fecha": "2026-12-07T15:11:32Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 87,
-  "caducado": "2026-12-07T14:25:14+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-07T14:25:14+00:00"
+  "render": "2026-12-07T14:25:14+00:00"
 }
