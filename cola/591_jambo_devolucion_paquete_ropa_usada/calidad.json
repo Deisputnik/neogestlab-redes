@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 50 \"Etiqueta por fuera\": técnica correcta (1080x1920, 50.5s, -14.84 LUFS, pico -1.5dB, sin silencios largos), apertura en frío con título en el fotograma 0 sobre la escena del lío, marca e insignia correctas (coinciden con el logo oficial 2026), tarjeta de cierre vigente sin plano de casa. Tiene al menos tres golpes con mecanismo cómico reconocible (lógica absurda de Felipe, verdad incómoda de Sindy, giro de desvergüenza con el vestido usado como bayeta) y un remate de Neo que deja a Rosa en evidencia con cifras exactas, no un simple aviso. Caso real cr10 citado y anonimizado, sin marcas ni nombres reales. Coletilla del Pintas presente y es el chiste. Texto del post con estructura correcta (situación, destinatario, pregunta con respuesta de una palabra), cierre de prueba gratuita, hashtags, aviso de IA/ficción. Enseñanza de 7 palabras sin decir \"moraleja\". Voz en ElevenLabs (voz_eleven) conforme a orden vigente.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Felipe! ¡Este vestido tiene olor a fritanga!') plantea en 7 palabras una acusación en mitad del lío de devolución con culpa implícita (¿quién estropeó el vestido?), que solo se resuelve con el giro final de Felipe ('lo usé para secar el coche') y el remate de Neo. No es un saludo ni una queja vacía: abre una incógnita concreta sobre el culpable, coherente con la promesa del guion."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Hostia, Rosa! Con la etiqueta puesta la tienda traga.",
+      "mecanismo": "Lógica absurda defendida en serio (Felipe, cuñado enterado que cree que la etiqueta anula cualquier desastre)."
+    },
+    {
+      "frase": "Tragas tú. El bajo lleva tomate del bautizo.",
+      "mecanismo": "Verdad incómoda / humor negro frío dicho con desparpajo (Sindy constata el desastre sin vergüenza ajena)."
+    },
+    {
+      "frase": "¡Manda huevos! El vestido lo usé para secar el coche.",
+      "mecanismo": "Giro de desvergüenza: la prenda de fiesta cara acaba usada como bayeta grasienta, revelado con sorpresa cómica."
+    },
+    {
+      "frase": "Dato: el vestido cuesta noventa euros. La tintorería, cien. El derecho de desistimiento no cubre grasa de motor, Rosa.",
+      "mecanismo": "Literalidad y cifra exacta que deja a Rosa en evidencia, con el golpe al final de la frase."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-07T12:15:48Z",
+  "revisor": "Calidad (API)"
+}
