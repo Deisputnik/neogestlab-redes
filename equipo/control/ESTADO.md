@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 05:25 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 05:26 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,6 +10,7 @@
 | 583_jambo_amigo_invisible_tope | rechazada | Creador | 34.1 | ninguna |
 | 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 39.1 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 61.2 | ninguna |
+| 813_gestion_integral_7d_traer_datos | sin_nota | Calidad | 247.2 | R2 |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 78.2 | ninguna |
 | 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 80.1 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 85.2 | ninguna |
@@ -20,10 +21,9 @@
 | 810_patinete_al_dia_dias_seguro | rechazada | Creador | 175.2 | ninguna |
 | 811_secretario_hablas_organiza_dia | rechazada | Creador | 199.2 | ninguna |
 | 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 223.2 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 247.2 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-08T05:25:21Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T20:54:32Z · R8 · lanzar guionista_gemini.yml · lanzado

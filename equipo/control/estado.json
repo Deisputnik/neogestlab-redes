@@ -1,20 +1,11 @@
 {
- "hora_utc": "2026-12-08 05:25 UTC",
+ "hora_utc": "2026-12-08 05:26 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-08T05:25:21Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 1 min (mínimo 25))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -170,6 +161,15 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "813_gestion_integral_7d_traer_datos",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 247.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -258,15 +258,6 @@
    "horas_para_salir": 223.2,
    "motivo": "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "813_gestion_integral_7d_traer_datos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 247.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
   }
  ],
  "piezas": {
@@ -274,7 +265,7 @@
   "por_tipo": {
    "espera_voz": 2,
    "rechazada": 14,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
