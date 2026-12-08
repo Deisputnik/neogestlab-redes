@@ -1,0 +1,151 @@
+{
+  "slug": "84_baliza_v16_multa_cuñado",
+  "set": "terraza",
+  "hora": 12,
+  "moraleja": "Quien te mete miedo, algo te quiere vender.",
+  "recuerdo": "Como la báscula trucada con cartón del capítulo sesenta.",
+  "titulo_fijo": "CUANDO TU CUÑADO TE ASUSTA CON MULTAS",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Cuánto es de verdad la multa por no llevar baliza?",
+  "giro": "Felipe compró cuarenta balizas en el rastro para revenderlas asustando.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Aprovecha el bulo circulante sobre multas desorbitadas de tráfico y la baliza V16.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Un cuñado mete pánico a la familia con multas inventadas para venderles linternas baratas.",
+  "resumen": "Felipe asegura que la multa por no llevar la baliza es de tres mil euros y Neo revela que solo quiere vender su stock.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Sindy! ¡Tres mil euros por la baliza!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Hostia! ¡Tres mil pavos por un bote con luz!",
+      "por_que_hace_gracia": "Sorpresa ante la desproporción entre el objeto y la sanción atribuida.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "conchaqueton"
+      ],
+      "t": "¡Por esa barbaridad vendo el coche con Felipe dentro!",
+      "por_que_hace_gracia": "Rosa valora a su compañero por debajo del coste de la multa ficticia.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tronco, llevo una vela. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "La alternativa absurda y precaria del Pintas para cumplir con la norma.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Está estudiado! Vendo cada baliza a cincuenta euros hoy mismo.",
+      "por_que_hace_gracia": "Se revela el motivo comercial detrás del alarmismo difundido.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Este sinvergüenza nos quiere desplumar a todos hoy!",
+      "por_que_hace_gracia": "Reacción airada al notar el intento de sablazo familiar.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Nos timan en la cara! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Descubrimiento de la jugada del cuñado enterado.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la multa por la baliza son ochenta euros. Felipe compró cuarenta balizas caducadas para revenderlas.",
+      "por_que_hace_gracia": "Neo desmonta la cifra inventada y expone el stock inservible del cuñado.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te mete miedo, algo te quiere vender.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 84,
+  "titulo_capitulo": "La baliza de tres mil",
+  "avance_siguiente": "Siguiente: el menú de nochevieja que se pagaba a partes iguales.",
+  "origen_revelado": "Sindy conduce un coche de tercera mano sin ITV desde el año dos mil diez.",
+  "caso_real": {
+    "tipo_fuente": "nota informativa oficial de tráfico",
+    "resumen": "Desmentido de bulos sobre sanciones abusivas por no portar la baliza de emergencia conectada."
+  },
+  "pregunta_existencial": {
+    "id": "q048",
+    "texto": "Si el semáforo en ámbar significa «acelera» para todos, ¿quién decidió que significaba «frena»?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "sindy": "Nos timan"
+  },
+  "gancho_favorito": "¿Eres de los que se creen los bulos del grupo de WhatsApp o de los que investigan?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Por esa barbaridad vendo el coche con Felipe dentro!",
+      "por_que_incomoda": "Trata la venta de un allegado con total frialdad contable frente a una sanción."
+    },
+    {
+      "escena": 4,
+      "frase": "Tronco, llevo una vela. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Frialdad absoluta ante el peligro real de circular sin medidas de seguridad."
+    }
+  ],
+  "siembra": {
+    "palabra": "baliza"
+  },
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "sindy": "Nos timan"
+  },
+  "memoria_nueva": [],
+  "fuente": "gemini",
+  "generado": "2026-12-08T17:12:10Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "81_habitacion_pasillo_alquiler",
+  "set": "salon3d",
+  "hora": 14,
+  "moraleja": "Antes se heredaba piso, alquilas el pasillo.",
+  "recuerdo": "Como la factura del gas del jueves, pero con más morro.",
+  "titulo_fijo": "CUANDO TU CASERA TE ALQUILA EL PASILLO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿De quién es legalmente el pasillo que alquila Rosa?",
+  "giro": "Felipe paga cien euros a Rosa por dormir en el pasillo de su propio contrato.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica la fórmula viral de sátira sobre el precio del alquiler.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una casera alquila el pasillo con una cortina como estudio con vistas al termo.",
+  "resumen": "Rosa alquila el pasillo a Felipe cobrándole cien euros hasta que Neo descubre que el contrato del piso está a nombre de Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe! ¡Cien euros por el pasillo!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Coño, Rosa! ¡El pasillo ni tiene cortina!",
+      "por_que_hace_gracia": "Indignación exagerada al cobrar un espacio de paso sin privacidad.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Esa cortina de baño da privacidad!",
+      "por_que_hace_gracia": "Desvergüenza al vender deficiencias graves como comodidades de lujo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Manda huevos! El término medio entre piso y calle es este sitio.",
+      "por_que_hace_gracia": "Verdad directa sobre la degradación de la vivienda compartida.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Alquilo el felpudo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón busca sacar tajada alquilando hasta la entrada.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Está estudiado! Esa cortina es zona común según mi prima.",
+      "por_que_hace_gracia": "El cuñado sentencia leyes falsas citando familiares inexistentes.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Aquí se paga hasta el aire que se respira!",
+      "por_que_hace_gracia": "La casera defiende el cobro abusivo con total desfachatez.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menuda estafa! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Llamada al orden antes de que la discusión se desborde.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el pasillo es de Felipe. Él firmó el contrato original y Rosa le cobraba indebidamente cada mes.",
+      "por_que_hace_gracia": "Neo desmonta la jugada revelando que la víctima era la verdadera titular del piso.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Antes se heredaba piso, alquilas el pasillo.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 81,
+  "titulo_capitulo": "Acogedor con vistas",
+  "avance_siguiente": "Siguiente: la cita previa que se revende en el portal a diez euros.",
+  "origen_revelado": "Rosa lleva administrando los gastos de la casa desde que se quedó sin saldo en noventa y ocho.",
+  "caso_real": {
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "El alquiler de habitaciones crece y el piso completo se vuelve inaccesible para la renta media."
+  },
+  "pregunta_existencial": {
+    "id": "q017",
+    "texto": "¿Si la escalera huele a sopa a las dos, la sopa sube o baja?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "Aquí se paga"
+  },
+  "gancho_favorito": "¿Eres más de Rosa que cobra por el pasillo o de Felipe que lo paga?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Manda huevos! El término medio entre piso y calle es este sitio.",
+      "por_que_incomoda": "Muestra la aceptación de vivir en la absoluta precariedad sin alternativa."
+    },
+    {
+      "escena": 7,
+      "frase": "¡Aquí se paga hasta el aire que se respira!",
+      "por_que_incomoda": "Refleja la codicia sin límites en el mercado del alquiler."
+    }
+  ],
+  "siembra": {
+    "palabra": "cortina"
+  },
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "Aquí se paga"
+  },
+  "memoria_nueva": [],
+  "fuente": "gemini",
+  "generado": "2026-12-08T17:12:10Z",
+  "corregido_en_ronda": 2
+}

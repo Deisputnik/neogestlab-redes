@@ -1,0 +1,151 @@
+{
+  "slug": "83_descuento_luz_mercado_libre",
+  "set": "cocina2",
+  "hora": 20,
+  "moraleja": "Oferta con precio de amigo arruina al cliente.",
+  "recuerdo": "Como la clave del wifi que vendió el Pintas antes.",
+  "titulo_fijo": "EL RECIBO DE LA LUZ CON PRECIO DE AMIGO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién firmó la nueva tarifa de luz que ha duplicado el recibo?",
+  "giro": "El comercial era un contestador automático al que Felipe dijo sí.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Usa la preocupación real del coste eléctrico y los engaños por llamada.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un cuñado firma una oferta telefónica de luz creyendo que ahorra y el recibo sube.",
+  "resumen": "Felipe cambia la tarifa de la luz creyendo que es una oferta única y Neo demuestra que el comercial era una grabación.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe! ¡El recibo de luz vino al doble!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila! Prometieron un descuento increíble por teléfono.",
+      "por_que_hace_gracia": "Seguridad ciega tras caer en una trampa telefónica evidente.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Joder! Con esa oferta nos congelamos este invierno.",
+      "por_que_hace_gracia": "Ironía sobre la mala calidad de las ofertas comerciales agresivas.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Que nos embargan todo por culpa de Felipe!",
+      "por_que_hace_gracia": "Reacción dramática extrema ante el descuadre de la economía del hogar.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho, engancho la luz. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas presume de estar enganchado a la red ajena sin pagar.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Está estudiado! El descuento traía mantenimiento de caldera inexistente.",
+      "por_que_hace_gracia": "El personaje justifica un cobro ridículo por un servicio que no usa.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Menuda estafa! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Indignación ante el contrato leonino firmado a ciegas.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Felipe aceptó el recibo telefónico. Le vendió el contrato una grabación que decía sí a todo.",
+      "por_que_hace_gracia": "Neo aclara en seco que la negociación genial fue una estafa automatizada.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Oferta con precio de amigo arruina al cliente.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 83,
+  "titulo_capitulo": "El recibo del amigo",
+  "avance_siguiente": "Siguiente: la baliza obligatoria que vendía Felipe a precio de oro.",
+  "origen_revelado": "Felipe cree que sabe de contratos desde que vendió enciclopedias en noventa y cinco.",
+  "caso_real": {
+    "tipo_fuente": "estudio de una asociación de consumidores",
+    "resumen": "Treinta y siete de sesenta y cuatro ofertas de luz en mercado libre son más caras que la tarifa regulada."
+  },
+  "pregunta_existencial": {
+    "id": "q015",
+    "texto": "Si el reloj parado acierta dos veces al día, ¿es mejor que el que va mal siempre?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "Que nos embargan"
+  },
+  "gancho_favorito": "¿Eres del mercado regulado o del que se cree las ofertas por teléfono?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Joder! Con esa oferta nos congelamos este invierno.",
+      "por_que_incomoda": "Retrata la frialdad con que las familias asumen pasar frío para evitar facturas astronómicas."
+    },
+    {
+      "escena": 4,
+      "frase": "¡Que nos embargan todo por culpa de Felipe!",
+      "por_que_incomoda": "Muestra el terror real a perder la vivienda por facturas imprevistas."
+    }
+  ],
+  "siembra": {
+    "palabra": "descuento"
+  },
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Está estudiado",
+    "rosa": "Que nos embargan"
+  },
+  "memoria_nueva": [],
+  "fuente": "gemini",
+  "generado": "2026-12-08T17:12:10Z",
+  "corregido_en_ronda": 2
+}
