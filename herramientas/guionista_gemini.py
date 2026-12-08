@@ -75,7 +75,7 @@ PATRON_ARGUMENTO = re.compile(
     re.IGNORECASE,
 )
 MAX_PALABRAS_GAG = 14   # 26/11/2026 (orden del dueño, opción b): 18 → 14; réplicas largas = más fallos de dicción de la voz diseñada
-MAX_PALABRAS_REMATE, MAX_PALABRAS_JAMBO = 20, 10
+MAX_PALABRAS_REMATE, MAX_PALABRAS_JAMBO = 20, 14   # 08/12/2026: Jambo de 10 a 14 (el tope de un golpe) para caber la muletilla de calle + la coletilla fija
 # 26/11/2026: palabras que la voz diseñada (Gemini TTS) dice mal y que Calidad rechaza por control_audio (equipo/voz_palabras_dificiles.json)
 try:
     _VPD = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "equipo", "voz_palabras_dificiles.json"), encoding="utf-8"))
@@ -88,7 +88,7 @@ except Exception:
 # Formato vigente (v11): gancho + 5-8 golpes + remate de Neo + cierre, 120-185 palabras de voz, con Jambo en escena y
 # una emoción de voz por réplica ("emo"), que gen_episodios.py convierte en entonación.
 MIN_GAGS, MAX_GAGS = 5, 8
-MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 80, 112   # 30/11/2026 (v7): el cuerpo baja de 170 a 112 palabras para que, con la pregunta existencial de Sindy (≈ 4-6 s), el episodio no pase de 70 s (referencia: 105 palabras ≈ 55-57 s en 539/541)
+MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 80, 116   # 30/11/2026 (v7): el cuerpo baja de 170 a 112 palabras para que, con la pregunta existencial de Sindy (≈ 4-6 s), el episodio no pase de 70 s (referencia: 105 palabras ≈ 55-57 s en 539/541)
 # Estancias para guiones NUEVOS: los cuatro decorados con profundidad del 27/11/2026 (salon2, cocina2, portal, terraza) y los que no tienen
 # sustituto (dormitorio, bar, calle). «salon» y «cocina» (antiguos) solo siguen valiendo en gen_episodios.py para los guiones ya escritos.
 ESTANCIAS = {"salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"}   # 30/11/2026: decorados 3D activos (PR #56); el render pone día/noche por la hora del episodio
@@ -244,6 +244,9 @@ PATRON_VEINTE_DUROS = re.compile(r"veinte\s+dur|durillos|20\s+dur", re.I)
 PATRON_ORGANIZACIONES = re.compile(r"\b(OCU|FACUA|INCIBE|AEPD|DGT|CNMC)\b")
 PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (anterior|pasado|uno|dos|\d+)|como (en|dijo|vimos)|ya sabemos|el que (ha )?visto|si has visto|quien (ha )?visto la serie|toda la serie|en la serie", re.I)
 COLETILLA_JAMBO = "dame algo por mis hijos"
+# 08/12/2026 (orden del dueño): el Pintas REPITE mucho su expresión de calle «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (biblia §5 y §18).
+PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b|\bpero que dices loco\b")
+MIN_MULETILLAS_JAMBO = 2   # apariciones mínimas por episodio en sus réplicas (suman las dos expresiones)
 # v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): la lista de casillas dejaba el guion sin un solo chiste.
 MAX_COLETILLAS = 3   # como mucho la del Pintas y dos más, y solo si SON el chiste (manual_humor.md §2.8)
 PATRON_FOLLETO = re.compile(r"\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|ahorra disgustos|es fundamental|es importante)\b", re.I)
@@ -509,6 +512,9 @@ def _validar_v7(ep, escenas, gags, remate):
                 m.append(f"coletillas.{q} no sale en ninguna réplica de ese personaje: {f!r}")
             elif q not in ("jambo", "conchaqueton") and _norm(f) in recientes.get(q, set()):
                 m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra o ninguna")
+    n_mul = sum(len(PATRON_MULETILLA_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"])
+    if n_mul < MIN_MULETILLAS_JAMBO:
+        m.append(f"el Pintas dice {n_mul} veces su muletilla de calle y tiene que repetirla mucho (≥ {MIN_MULETILLAS_JAMBO}): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)")
     if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
         m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
     # --- v8: prueba de la risa, la parte que se puede comprobar sin leer (manual_humor.md §4)
@@ -619,6 +625,9 @@ P4. PERSONALIDADES Y COLETILLAS (biblia §13, v8). Cada personaje reacciona a su
     SIEMPRE detrás de una petición o de una frase que salga del lío de ese episodio (nunca sola), en ortografía normal; el chiste es su morro, nunca su
     situación; los hijos nunca se ven ni corren riesgo. PROHIBIDA la coletilla antigua de los duros. "gancho_favorito":
     una pregunta que haga elegir personaje favorito («¿Eres más de Rosa que manda o de Concha que debe?»).
+    MULETILLA DE CALLE DEL PINTAS (orden del dueño 08/12/2026): el Pintas REPITE MUCHO «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (≥ 2 veces en sus
+    réplicas, como reacción a lo que oye y como arranque de sus peticiones; tal cual, ortografía normal). Habla como quien ha pasado una mala vida: frases
+    cortas, de calle, con su jerga. Es independiente de «coletillas» (no cuenta en el máximo de tres ni se rechaza por repetida) y no sustituye a «Dame algo, por mis hijos».
 P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate llevan "por_que_hace_gracia": 1 frase de 5-25 palabras que explica el
     chiste a quien NO conoce la serie; si necesitas más o necesitas saber de capítulos anteriores, el chiste se reescribe; (b) "golpes_humor_negro": al
     menos 2 golpes de humor negro REAL (tratar algo importante con frialdad de trámite, aceptar como normal lo injusto), con la frase tal cual y lo que
@@ -862,7 +871,7 @@ Reglas duras (si no las cumples, el episodio se rechaza):
 6 bis. VOZ QUE SE ENTIENDA (26/11/2026, orden del dueño): las réplicas se dicen con una voz sintética
    y se comprueban con un transcriptor; si una palabra se oye mal, el episodio se rechaza. Por eso:
    frases de 3 a 8 palabras separadas por punto; golpes de 14 palabras como mucho, remate de 20,
-   Jambo 10; palabras corrientes, nada de diminutivos inventados ni palabras raras largas; nada de
+   Jambo 14; palabras corrientes, nada de diminutivos inventados ni palabras raras largas; nada de
    imperativos con pronombre pegado («devuélvala») ni «señora/señor» delante del nombre. PROHIBIDAS
    (la voz las dice mal): {', '.join(PALABRAS_DIFICILES)}.
 7. Prohibido: suicidio, autolesión, enfermedades o muertes reales, víctimas, política de
@@ -894,7 +903,7 @@ Reglas duras (si no las cumples, el episodio se rechaza):
    - cambia de humor en seco: del susurro pedigüeño al grito impaciente y otra vez a la calma, como si nada;
    - es listo a lo pícaro: se sabe las deudas de todo el barrio y las trampas del sistema.
    Orden del dueño 23/11 22:57: su estado NORMAL es de colocado y con sueño (nunca lo dice ni nadie lo
-   comenta: se le nota). Habla muy despacio, así que sus réplicas son CORTAS: máximo 10 palabras cada una.
+   comenta: se le nota). Habla muy despacio, así que sus réplicas son CORTAS: máximo 14 palabras cada una (caben «¡Qué pasa, loco!», «¡Pero qué dices, loco!» y «Dame algo, por mis hijos»).
    Es el más desaliñado de todos (melena larga de heavy de los 80, ojeras, barba, camiseta con manchas): los demás pueden aludir a
    su pinta. NADIE pronuncia la palabra «Jambo» en ninguna réplica (la voz la dice mal): se le llama
    «el Pintas», «el Piezas», «este», «el vecino».
@@ -1506,7 +1515,7 @@ def _prompt_correccion(malos):
         "- Jambo Reseco (\"h\": \"jambo\") dice al menos un golpe; cada escena lleva \"emo\" (grita, enfado, sorpresa, ironia, chulea, cansado, "
         "susurra, miedo, llora, rie, seco, pregunta o normal) y casi ninguna es normal;\n"
         "- la moraleja tiene entre 6 y 9 palabras;\n"
-        "- las réplicas de \"jambo\" tienen 10 palabras como máximo, los golpes 14 y el remate 20, sin palabras de la lista de voz difícil y ninguna réplica de nadie contiene la palabra «Jambo»;\n"
+        "- las réplicas de \"jambo\" tienen 14 palabras como máximo, y entre todas llevan «¡Qué pasa, loco!» / «¡Pero qué dices, loco!» al menos 2 veces, los golpes 14 y el remate 20, sin palabras de la lista de voz difícil y ninguna réplica de nadie contiene la palabra «Jambo»;\n"
         "- retención: \"gancho_tipo\", \"promesa\" (5-10 palabras) y \"giro\" (6-14 palabras) van rellenos; el gancho arranca en mitad del lío (sin saludar "
         "ni explicar) y lleva exclamación, pregunta, cifra o puntos suspensivos; exactamente UN golpe lleva \"giro\": true, entre el 3.º y el penúltimo; "
         "nunca dos réplicas seguidas del mismo personaje; el remate de Neo repite una palabra del gancho o de la promesa y la responde;\n"

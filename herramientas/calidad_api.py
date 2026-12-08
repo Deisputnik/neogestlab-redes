@@ -738,6 +738,8 @@ BLOQUE_RISA = (
     "al vídeo terminado: réplica que es solo coletilla o solo «Que lo resuelva el Neo», remate de Neo que informa o aconseja en vez de dejar a alguien en "
     "evidencia, y enseñanza de folleto bajan nota. Las coletillas ya no son una por personaje (biblia §5 v8): la única obligatoria es «Dame "
     "algo, por mis hijos» en voz del Pintas; además, como mucho dos más y solo si son el chiste: no rechaces ni bajes nota por «falta la coletilla de X». "
+    "Excepción (orden del dueño 08/12/2026): el Pintas repite a propósito, muchas veces, su muletilla de calle «¡Qué pasa, loco!» / «¡Pero qué dices, loco!»; "
+    "NO es relleno, NO es repetición y NO baja nota. Lo que sí baja nota es que su voz suene a actor y no a alguien de la calle que ha pasado una mala vida. "
     "Tampoco son bloqueo ni bajan de 90 que ninguna réplica recuerde un episodio anterior o que no se diga el nombre y apellido de un personaje: se "
     "valoran si están, no se exigen (eran casillas que quitaban sitio al chiste). Cada episodio llega con una línea «RISA Y ENGANCHE…» que dice si V8 es BLOQUEANTE "
     "(guion v8: sin dos risas claras o sin gancho, nota máxima 89) o si SOLO BAJA NOTA (guion anterior al corte). POLÍTICA (V6 ajustado el 04/12/2026): "

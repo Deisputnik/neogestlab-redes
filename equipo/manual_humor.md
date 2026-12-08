@@ -39,7 +39,7 @@ Por qué fallaban los nuestros: 112 palabras repartidas en once casillas obligat
 5. **Giro = cambia el culpable o cambia de qué iba la pelea**, con una cosa sembrada en los tres primeros planos.
 6. **Remate de Neo = dato que deja en evidencia, en tres tiempos, con el golpe al final.** «El bote juntó sesenta euros. La manta costó cinco. Cincuenta y cinco fueron a tu peluquería.» Prohibido el remate que solo informa o aconseja («ya tienes cita», «la factura ha sido corregida»). Neo no gasta palabras en muletillas: como mucho «Dato:».
 7. **La enseñanza es un refrán de bar con mala leche**, de 6 a 9 palabras, que alguien mandaría por mensaje: «Quien te mete miedo, algo te quiere vender.» Prohibido el folleto: «Consultar la norma evita sustos», «Guardar los tickets asegura…».
-8. **Coletillas: solo si SON el chiste.** Como mucho dos por episodio además de la del Pintas. La del Pintas («Dame algo, por mis hijos») va siempre detrás de una petición que sale del lío de ese episodio.
+8. **Coletillas: solo si SON el chiste.** Como mucho dos por episodio además de la del Pintas. La del Pintas («Dame algo, por mis hijos») va siempre detrás de una petición que sale del lío de ese episodio. Aparte (orden del dueño 08/12/2026), el Pintas repite mucho «¡Qué pasa, loco!» y «¡Pero qué dices, loco!»: es su muletilla de calle, repetirla es el chiste y no cuenta como coletilla.
 9. **«Que lo resuelva el Neo»** se dice pegado a un golpe, nunca como frase de relleno sola.
 
 ## 3. Actualidad con humor inteligente
