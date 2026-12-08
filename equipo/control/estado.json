@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-08 03:54 UTC",
+ "hora_utc": "2026-12-08 03:55 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 10 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -111,7 +112,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.8,
+   "horas_para_salir": 7.7,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -156,16 +157,34 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 62.8,
+   "horas_para_salir": 62.7,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "809_appcc_facil_viene_sanidad",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 104.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "808_gestoria7d_trimestre_encima",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 128.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 79.8,
+   "horas_para_salir": 79.7,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -183,7 +202,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 86.8,
+   "horas_para_salir": 86.7,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
@@ -197,29 +216,11 @@
    "regla": "ESPERA"
   },
   {
-   "pieza": "809_appcc_facil_viene_sanidad",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 104.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
-   "pieza": "808_gestoria7d_trimestre_encima",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 128.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
    "pieza": "807_gps_andaluz_novedades_v2",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 152.8,
+   "horas_para_salir": 152.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
@@ -228,7 +229,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 176.8,
+   "horas_para_salir": 176.7,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -237,7 +238,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 200.8,
+   "horas_para_salir": 200.7,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -246,7 +247,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 224.8,
+   "horas_para_salir": 224.7,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -255,7 +256,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 248.8,
+   "horas_para_salir": 248.7,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   }
@@ -265,7 +266,8 @@
   "por_tipo": {
    "espera_voz": 6,
    "rechazada": 8,
-   "sin_render": 3
+   "sin_nota": 2,
+   "sin_render": 1
   },
   "con_accion_auto": 3,
   "sin_solucion_auto": 0

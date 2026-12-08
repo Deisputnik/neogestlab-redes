@@ -1,26 +1,26 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 03:54 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 03:55 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 7.8 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 7.7 | ninguna |
 | 582_jambo_neo_quita_trabajo | rechazada | Creador | 16.6 | ninguna |
 | 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 9.6 | ESPERA |
 | 583_jambo_amigo_invisible_tope | rechazada | Creador | 35.6 | ninguna |
 | 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 40.6 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 62.8 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 79.8 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 62.7 | ninguna |
+| 809_appcc_facil_viene_sanidad | sin_nota | Calidad | 104.7 | R2 |
+| 808_gestoria7d_trimestre_encima | sin_nota | Calidad | 128.7 | R2 |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 79.7 | ninguna |
 | 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 81.6 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 86.8 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 86.7 | ninguna |
 | 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 88.6 | ESPERA |
-| 809_appcc_facil_viene_sanidad | sin_render | Supervisor | 104.8 | R1 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 128.8 | R1 |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 152.8 | R1 |
-| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 176.8 | ninguna |
-| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 200.8 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 224.8 | ninguna |
-| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 248.8 | ninguna |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 152.7 | R1 |
+| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 176.7 | ninguna |
+| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 200.7 | ninguna |
+| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 224.7 | ninguna |
+| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 248.7 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
