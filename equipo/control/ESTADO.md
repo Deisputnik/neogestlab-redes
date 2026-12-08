@@ -1,29 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 00:41 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 00:43 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 11.0 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 10.9 | ninguna |
 | 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 12.8 | R7 |
 | 582_jambo_neo_quita_trabajo | rechazada | Creador | 19.8 | ninguna |
 | 583_jambo_amigo_invisible_tope | rechazada | Creador | 38.8 | ninguna |
 | 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 43.8 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 66.0 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 83.0 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 65.9 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 82.9 | ninguna |
 | 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 84.8 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 90.0 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 89.9 | ninguna |
 | 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 91.8 | R7 |
-| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 108.0 | ninguna |
-| 808_gestoria7d_trimestre_encima | espera_voz | Cuota | 132.0 | ninguna |
-| 809_appcc_facil_viene_sanidad | espera_voz | Cuota | 156.0 | ninguna |
-| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 180.0 | ninguna |
-| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 204.0 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 228.0 | ninguna |
-| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 252.0 | ninguna |
+| 809_appcc_facil_viene_sanidad | espera_voz | Cuota | 107.9 | ninguna |
+| 808_gestoria7d_trimestre_encima | espera_voz | Cuota | 131.9 | ninguna |
+| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 155.9 | ninguna |
+| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 179.9 | ninguna |
+| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 203.9 | ninguna |
+| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 227.9 | ninguna |
+| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 251.9 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-08T00:41:44Z · R9 · expirar cola/572_jambo_cena_dos_bandos · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T18:09:21Z · R11 · lanzar render_recortes.yml · lanzado
