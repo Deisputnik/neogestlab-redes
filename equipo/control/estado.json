@@ -1,39 +1,11 @@
 {
- "hora_utc": "2026-12-08 16:34 UTC",
+ "hora_utc": "2026-12-08 16:35 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-08T16:34:06Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "574_jambo_senor_enfadado_videos"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-08T16:34:06Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "602_jambo_tupper_con_pasaporte"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-08T16:34:06Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 1 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 86 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 87 min (mínimo 120))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -150,15 +122,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "602_jambo_tupper_con_pasaporte",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 20.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "583_jambo_amigo_invisible_tope",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -182,6 +145,15 @@
    "rol": "Cuota",
    "urgencia": 1,
    "horas_para_salir": 19.1,
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "regla": "ESPERA"
+  },
+  {
+   "pieza": "602_jambo_tupper_con_pasaporte",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 20.9,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -315,11 +287,10 @@
  "piezas": {
   "paradas": 20,
   "por_tipo": {
-   "espera_voz": 4,
-   "rechazada": 15,
-   "sin_render": 1
+   "espera_voz": 5,
+   "rechazada": 15
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -348,6 +319,13 @@
    "pieza": "601_jambo_embargo_bocadillo_nomina",
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "desde": "2026-12-08T10:55:06.690502+00:00",
+   "pasadas": null,
+   "vencida_h": 0
+  },
+  {
+   "pieza": "602_jambo_tupper_con_pasaporte",
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "desde": "2026-12-08T16:35:15.380578+00:00",
    "pasadas": null,
    "vencida_h": 0
   }
@@ -658,8 +636,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 1,
-   "peticiones_pendientes": 4.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },

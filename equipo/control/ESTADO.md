@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 16:34 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-08 16:35 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | -4.9 | R4 |
 | 582_jambo_neo_quita_trabajo | rechazada | Creador | 3.9 | ninguna |
-| 602_jambo_tupper_con_pasaporte | sin_render | Supervisor | 20.9 | R7 |
 | 583_jambo_amigo_invisible_tope | rechazada | Creador | 22.9 | ninguna |
 | 601_jambo_embargo_bocadillo_nomina | espera_voz | Cuota | 2.1 | ESPERA |
 | 600_jambo_rebajas_etiqueta_doble | espera_voz | Cuota | 19.1 | ESPERA |
+| 602_jambo_tupper_con_pasaporte | espera_voz | Cuota | 20.9 | ESPERA |
 | 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 27.9 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 50.1 | ninguna |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 67.1 | ninguna |
@@ -26,9 +26,7 @@
 | 813_gestion_integral_7d_traer_datos | rechazada | Creador | 236.1 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-08T16:34:06Z · R4 · lanzar ciclo.yml · lanzado
-- 2026-12-08T16:34:06Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-08T16:34:06Z · R10 · lanzar aprendizaje.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-08T10:46:51Z · R4 · lanzar ciclo.yml · lanzado
@@ -62,13 +60,14 @@
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 5.31 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
+- Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - 598_jambo_mensaje_urgente_paquete_timo · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T01:16:49.394570+00:00
 - 599_jambo_wifi_comunitario_antena_balcon · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T01:16:49.393643+00:00
 - 600_jambo_rebajas_etiqueta_doble · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T09:09:25.599346+00:00
 - 601_jambo_embargo_bocadillo_nomina · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T10:55:06.690502+00:00
+- 602_jambo_tupper_con_pasaporte · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T16:35:15.380578+00:00
 
 ## Sin solución automática
 - (ninguna)
