@@ -2,14 +2,12 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "Bloqueo A1 (huecos de voz): el reel declara locución en todas las escenas (ElevenLabs, guion con texto en cada escena) pero el silencedetect a -45dB muestra varios huecos por encima del límite de 1,5s para promos con voz: 1,62s (6,24-7,86), 1,87s (12,68-14,55), 2,49s (20,45-22,93), 1,52s (26,84-28,36) y 2,4s (34,26-36,66). El de 2,49s cae justo en la transición de la escena de 'Tarifas y descuentos', dejando la pantalla sin narración casi 2,5s seguidos.",
-    "Aunque el pico de audio (-1,04 dB) y el formato (1080x1920, 42,4s) cumplen, y la marca/cierre/isotipo 2026 son correctos en todos los fotogramas, el hueco de voz repetido es un bloqueo mecánico (A1) y no se puede aprobar con nota >=90 mientras esté presente."
+    "Bloqueo A1 (huecos de voz) SIN CORREGIR respecto al calidad.json anterior: el reel declara locución en todas las escenas (ElevenLabs) pero el silencedetect a -45dB sigue mostrando huecos por encima del límite de 1,5s para promos con voz: 1,62s (6,24-7,86), 1,87s (12,68-14,55), 2,48s (20,45-22,93) y 2,4s (34,26-36,66); además 1,52s (26,84-28,36) roza el límite. El de 2,48s vuelve a caer justo en la transición a la escena de 'Tarifas y descuentos', dejando esa pantalla casi 2,5s sin narración.",
+    "El vídeo es un render nuevo (renderizado 2026-12-08T05:26:13Z) pero los tiempos de los huecos son prácticamente idénticos a los del rechazo anterior (78/100), por lo que el ajuste de montaje pedido en 'como_arreglarlo' no se ha aplicado todavía.",
+    "El resto cumple: 1080x1920, 42,5s (dentro de 25-45s para promo de app), LUFS -14,67 y pico -1,24 dB correctos, marca/isotipo 2026 y tarjeta de cierre correctos en todos los fotogramas, cierre 'Enlace en el perfil' sin URL en pantalla, afirmaciones ('Traer mis datos', tarifas y descuentos por cliente, cadena presupuesto-pedido-albarán-factura con enlace de pago) respaldadas por _fuentes citadas en post.json."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta regrabar toda la voz ni recrear clips; revisar el montaje/temporización del render (render.mjs) para que no queden huecos de más de 1,5s entre la voz de una escena y la siguiente (ajustar duration/start de las escenas 3-7 del spec, especialmente la de 'Tarifas y descuentos' con el hueco de 2,49s) y volver a exportar el vídeo final. El audio en sí (ElevenLabs, LUFS, pico) está bien: es un problema de ritmo/edición, no de voz ni de contenido.",
-  "fecha": "2026-12-08T05:03:54Z",
+  "como_arreglarlo": "CREADOR: no hace falta regrabar la voz ni recrear clips (el audio ElevenLabs, LUFS y pico están bien). Hay que corregir el montaje/temporización en el spec de render.mjs para que no queden huecos de voz >1,5s entre escenas: revisar especialmente la escena 3→4 (transición a 'Tarifas y descuentos', hueco de 2,48s) y la escena hacia los 34-37s (hueco de 2,4s). Ajustar duration/start de los textos y la voz para que la narración cubra mejor el tiempo de cada escena o acortar la duración de las escenas sin voz, y volver a renderizar y subir el asset.",
+  "fecha": "2026-12-08T06:09:29Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 78,
-  "caducado": "2026-12-08T05:26:13+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-08T05:26:13+00:00"
+  "render": "2026-12-08T05:26:13+00:00"
 }

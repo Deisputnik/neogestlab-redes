@@ -1499,4 +1499,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-08 05:26 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 2 sin render todavía) · nada
 2026-12-08 05:26 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 2 sin render todavía) · nada
 
-2026-12-08 06:08 UTC · Comunidad (API) · redactadas 1 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-08 06:08 UTC · Comunidad (API) · redactadas 1 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-08 06:09 UTC · Calidad (API) · evaluadas 1 piezas: 813_gestion_integral_7d_traer_datos rechazada (78): Bloqueo A1 (huecos de voz) SIN CORREGIR respecto al calidad.json anterior: el reel declara locución en todas las escenas (ElevenLabs) pero el silencedetect a -45dB sigue mostrando huecos por encima del límite de 1,5s para promos con voz: 1,62s (6,24-7,86), 1,87s (12,68-14,55), 2,48s (20,45-22,93) y  · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
