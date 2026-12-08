@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-08 09:08 UTC",
+ "hora_utc": "2026-12-08 10:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 2 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: pasada la fecha_fin (2026-12-07)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 772 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 832 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -113,25 +113,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.5,
+   "horas_para_salir": 1.5,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "600_jambo_rebajas_etiqueta_doble",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 6.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "regla": "R4"
   },
   {
    "pieza": "582_jambo_neo_quita_trabajo",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 11.4,
+   "horas_para_salir": 10.4,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -140,7 +131,16 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 4.4,
+   "horas_para_salir": 3.4,
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "regla": "ESPERA"
+  },
+  {
+   "pieza": "600_jambo_rebajas_etiqueta_doble",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 5.4,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -149,7 +149,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 30.4,
+   "horas_para_salir": 29.4,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -158,7 +158,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 35.4,
+   "horas_para_salir": 34.4,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -167,7 +167,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 57.5,
+   "horas_para_salir": 56.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -176,7 +176,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 74.5,
+   "horas_para_salir": 73.5,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -185,7 +185,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 76.4,
+   "horas_para_salir": 75.4,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -194,7 +194,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 81.5,
+   "horas_para_salir": 80.5,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
@@ -203,7 +203,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 83.4,
+   "horas_para_salir": 82.4,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -212,7 +212,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 99.5,
+   "horas_para_salir": 98.5,
    "motivo": "A1 (huecos de voz, repite el rechazo anterior sin cambios): el reel declara locución ElevenLabs (Martin Osborne) y sigue",
    "regla": "ninguna"
   },
@@ -221,7 +221,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 123.5,
+   "horas_para_salir": 122.5,
    "motivo": "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que",
    "regla": "ninguna"
   },
@@ -230,7 +230,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 147.5,
+   "horas_para_salir": 146.5,
    "motivo": "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar ",
    "regla": "ninguna"
   },
@@ -239,7 +239,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 171.5,
+   "horas_para_salir": 170.5,
    "motivo": "Bloqueo A1 (promo de app con voz): sigue sin corregirse. Hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo",
    "regla": "ninguna"
   },
@@ -248,7 +248,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 195.5,
+   "horas_para_salir": 194.5,
    "motivo": "Bloqueo A1 persiste sin cambios: el vídeo entregado es el mismo render que ya se rechazó. Lleva locución ElevenLabs pero",
    "regla": "ninguna"
   },
@@ -257,7 +257,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 219.5,
+   "horas_para_salir": 218.5,
    "motivo": "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de ",
    "regla": "ninguna"
   },
@@ -266,7 +266,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 243.5,
+   "horas_para_salir": 242.5,
    "motivo": "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando l",
    "regla": "ninguna"
   }
@@ -274,9 +274,8 @@
  "piezas": {
   "paradas": 18,
   "por_tipo": {
-   "espera_voz": 2,
-   "rechazada": 15,
-   "sin_render": 1
+   "espera_voz": 3,
+   "rechazada": 15
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
@@ -295,11 +294,18 @@
    "desde": "2026-12-08T01:16:49.393643+00:00",
    "pasadas": null,
    "vencida_h": 0
+  },
+  {
+   "pieza": "600_jambo_rebajas_etiqueta_doble",
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "desde": "2026-12-08T09:09:25.599346+00:00",
+   "pasadas": null,
+   "vencida_h": 0
   }
  ],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 9
+  "aprobadas": 8
  },
  "cola": {
   "neo_futuros": 10,
@@ -589,8 +595,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 1,
-   "peticiones_pendientes": 4.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },
