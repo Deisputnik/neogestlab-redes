@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-08 15:31 UTC",
+ "hora_utc": "2026-12-08 15:34 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 2 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: pasada la fecha_fin (2026-12-07)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1155 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1158 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -117,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.0,
+   "horas_para_salir": 4.9,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -126,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 24.0,
+   "horas_para_salir": 23.9,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -153,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 29.0,
+   "horas_para_salir": 28.9,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -180,7 +180,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 70.0,
+   "horas_para_salir": 69.9,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -198,7 +198,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 77.0,
+   "horas_para_salir": 76.9,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -216,7 +216,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 96.0,
+   "horas_para_salir": 95.9,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
