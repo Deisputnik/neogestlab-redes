@@ -1,10 +1,11 @@
 {
- "hora_utc": "2026-12-08 03:51 UTC",
+ "hora_utc": "2026-12-08 03:52 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -197,30 +198,30 @@
   },
   {
    "pieza": "809_appcc_facil_viene_sanidad",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 104.8,
-   "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
-   "regla": "ninguna"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R1"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 128.8,
-   "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
-   "regla": "ninguna"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R1"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "espera_voz",
-   "rol": "Cuota",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 152.8,
-   "motivo": "presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fu",
-   "regla": "ninguna"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R1"
   },
   {
    "pieza": "810_patinete_al_dia_dias_seguro",
@@ -262,10 +263,11 @@
  "piezas": {
   "paradas": 17,
   "por_tipo": {
-   "espera_voz": 9,
-   "rechazada": 8
+   "espera_voz": 6,
+   "rechazada": 8,
+   "sin_render": 3
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -280,27 +282,6 @@
    "pieza": "599_jambo_wifi_comunitario_antena_balcon",
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "desde": "2026-12-08T01:16:49.393643+00:00",
-   "pasadas": null,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "807_gps_andaluz_novedades_v2",
-   "motivo": "presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api)",
-   "desde": "2026-12-07T22:10:38.396Z",
-   "pasadas": null,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "808_gestoria7d_trimestre_encima",
-   "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
-   "desde": "2026-12-08T00:30:00.000Z",
-   "pasadas": null,
-   "vencida_h": 0
-  },
-  {
-   "pieza": "809_appcc_facil_viene_sanidad",
-   "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
-   "desde": "2026-12-08T00:30:00.000Z",
    "pasadas": null,
    "vencida_h": 0
   },
