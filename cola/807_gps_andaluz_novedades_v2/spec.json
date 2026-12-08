@@ -9,12 +9,12 @@
         {
           "text": "¿Tu GPS te cuenta la *historia de Sevilla*?",
           "style": "hook",
-          "y": 0.34
+          "y": 0.7
         },
         {
           "text": "mientras conduces",
           "style": "subtitle",
-          "y": 0.52,
+          "y": 0.8,
           "start": 1.6
         }
       ],
@@ -22,6 +22,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "¿Tu GPS te cuenta la historia de Sevilla mientras conduces?"
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_guia.mp4",
+        "trimStart": 2.0,
+        "dim": 0.45
       }
     },
     {
@@ -98,6 +104,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Con GPS Andaluz, sí: a tu derecha, la iglesia de San Buenaventura, en el casco antiguo de Sevilla."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_navegar.mp4",
+        "trimStart": 0,
+        "dim": 0.42
       }
     },
     {
@@ -116,7 +128,7 @@
         {
           "text": "Tu familia ve por dónde vas, a qué hora llegas y cuántos km quedan",
           "style": "subtitle",
-          "y": 0.46,
+          "y": 0.58,
           "start": 0.8
         },
         {
@@ -130,6 +142,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Comparte el viaje en directo: tu familia ve por dónde vas y a qué hora llegas."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_compartir.mp4",
+        "trimStart": 1.0,
+        "dim": 0.42
       }
     },
     {
@@ -168,6 +186,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Avisos por voz de radares con su límite, accidentes, obras, retenciones y de otros conductores."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_radar.mp4",
+        "trimStart": 0.3,
+        "dim": 0.42
       }
     },
     {
@@ -181,18 +205,18 @@
         {
           "text": "*Descanso* a las 2 horas, con gasolineras y cafeterías",
           "style": "subtitle",
-          "y": 0.3
+          "y": 0.63
         },
         {
           "text": "Recuerda *dónde aparcaste*",
           "style": "subtitle",
-          "y": 0.46,
+          "y": 0.72,
           "start": 1.8
         },
         {
           "text": "Avisa si tu ruta entra en una *zona de bajas emisiones*",
           "style": "subtitle",
-          "y": 0.58,
+          "y": 0.81,
           "start": 3.4
         }
       ],
@@ -200,6 +224,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Te recuerda descansar a las dos horas, dónde aparcaste y si entras en una zona de bajas emisiones."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_descanso_zbe.mp4",
+        "trimStart": 0,
+        "dim": 0.42
       }
     },
     {
@@ -238,6 +268,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Música con radios en directo que baja sola cuando habla el GPS, voces andaluzas y mapas nuevos."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_musica_voces.mp4",
+        "trimStart": 0,
+        "dim": 0.42
       }
     },
     {
@@ -259,6 +295,12 @@
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
         "text": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso."
+      },
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_capas.mp4",
+        "trimStart": 0,
+        "dim": 0.5
       }
     },
     {
