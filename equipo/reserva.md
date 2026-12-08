@@ -1,8 +1,8 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-08 15:33 UTC · aprobadas con vídeo en cola: 6 · estado: OK
+Actualizado: 2026-12-08 16:10 UTC · aprobadas con vídeo en cola: 6 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
-- 584_jambo_embargo_de_la_nomina · sale 2026-12-09 19:40
+- 584_jambo_embargo_de_la_nomina · sale 2026-12-08 16:41
 - 586_jambo_inquilino_del_pasillo · sale 2026-12-10 12:40
 - 587_jambo_cuatro_mil_para_la_madre · sale 2026-12-10 14:30
 - 588_jambo_permanencia_trampa_baja_imposible · sale 2026-12-10 16:30
