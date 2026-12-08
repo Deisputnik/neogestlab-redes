@@ -1,12 +1,13 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-08 10:08 UTC · 18 piezas paradas.
+Actualizado: 2026-12-08 10:53 UTC · 19 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 15, Cuota 3
+Por rol: Creador 15, Cuota 3, Supervisor 1
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
 | sale en < 24 h | 574_jambo_senor_enfadado_videos | 2026-12-08T12:40:00+01:00 | rechazada | Creador | Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la misma del render anterior ya rechazado. Es una proclama/afirmación de postura, no una pregunta de 4-7 palabras con dinero, culpa o plazo que sol | GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', Felipe) para que en 4-7 palabras plantee una pregunta o acusación concreta con dinero, culpa o plazo, ligada al giro (el señor que vende el curso de pago), en vez de la afirmación genér |
+| sale en < 24 h | 601_jambo_embargo_bocadillo_nomina | 2026-12-08T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 24 h | 582_jambo_neo_quita_trabajo | 2026-12-08T21:30:00+01:00 | rechazada | Creador | V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir, EXACTAMENTE el mismo motivo del calidad.json anterior. En el fotograma t=0.3s y en la transcripción/control_audio la primera frase del ví | GUIONISTA: reescribir SOLO la réplica de gancho (escena 'gancho', hablante Felipe, actualmente '¡En un año Neo nos quita el trabajo!') para que en 4-7 palabras plantee una PREGUNTA concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo, en |
 | sale en < 72 h | 599_jambo_wifi_comunitario_antena_balcon | 2026-12-08T14:30:00+01:00 | espera_voz | Cuota | neo sin cuota de ElevenLabs: ElevenLabs 404 | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 600_jambo_rebajas_etiqueta_doble | 2026-12-08T16:30:00+01:00 | espera_voz | Cuota | neo sin cuota de ElevenLabs: ElevenLabs 404 | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
