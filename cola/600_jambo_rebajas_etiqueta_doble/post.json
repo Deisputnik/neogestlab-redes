@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando las rebajas cuestan más que antes\nMándaselo a quien siempre firma sin leer.\n¿Cuánto costaba la chaqueta antes de la gran rebaja? Contesta con una palabra.\nSiguiente: la pelea familiar en la mesa de la cocina por el único radiador que funciona. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-08T16:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr24 (equipo/casos_reales.md): informe de una asociación de consumidores sobre rebajas"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr24 (equipo/casos_reales.md), anonimizado: Aumento previo de precios antes de rebajas para simular grandes porcentajes de descuento. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: la pelea familiar en la mesa de la cocina por el único radiador que funciona.",
+  "youtube": {
+    "titulo": "Cuando las rebajas cuestan más que antes 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa presume de un abrigo rebajado pero Neo demuestra que lo subieron de precio antes de aplicar el descuento. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando las rebajas cuestan más que antes\nCompártelo con quien siempre firma sin leer 😂\n¿Cuánto costaba la chaqueta antes de la gran rebaja? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 71,
+  "titulo_capitulo": "Chollos que salen caros",
+  "gancho_favorito": "¿Eres de los que se creen los chollos o de los que miran debajo de la etiqueta?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

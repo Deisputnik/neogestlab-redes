@@ -1,0 +1,186 @@
+{
+  "slug": "71_rebajas_etiqueta_doble",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "El gran descuento es no comprar lo innecesario.",
+  "recuerdo": "Como la báscula trucada de la semana pasada, pero en ropa",
+  "titulo_fijo": "CUANDO LAS REBAJAS CUESTAN MÁS QUE ANTES",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Cuánto costaba la chaqueta antes de la gran rebaja?",
+  "giro": "La etiqueta roja de oferta ocultaba un precio anterior más bajo que el rebajado",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Basado en la denuncia real de una asociación de consumidores sobre falsos descuentos en periodo de rebajas",
+  "ambito": "compras",
+  "chiste_base": "Comprar una prenda en rebajas creyendo que es una ganga -> El precio de antes era más barato que la oferta actual.",
+  "resumen": "Rosa presume de un abrigo rebajado pero Neo demuestra que lo subieron de precio antes de aplicar el descuento.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe Lotas! ¡Mira la etiqueta de este chollo!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Buah! Un ochenta por ciento de descuento está estudiado.",
+      "por_que_hace_gracia": "Felipe se cree la estrategia comercial más básica sin dudar"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy"
+      ],
+      "t": "Esa pegatina tapa otra peor. La despego y lloramos.",
+      "por_que_hace_gracia": "Sindy insinúa la trampa del etiquetado con frialdad"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Tronco… vendemela tirada. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas intenta comprar un abrigo de estreno a precio de saldo"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "No me consta ningún engaño en esta tienda oficial.",
+      "por_que_hace_gracia": "Rosa defiende ciegamente su compra con su coletilla formal"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "giro": true,
+      "t": "¡La etiqueta roja tapa un precio más barato antes!",
+      "por_que_hace_gracia": "Destapan el engaño del precio inflado en directo",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Nos han timado en la cara! ¡Que resuelva Neo!",
+      "por_que_hace_gracia": "Felipe cambia de bando al instante ante la evidencia"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
+      "por_que_hace_gracia": "Neo desarma la trampa comercial con frialdad matemática"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El gran descuento es no comprar lo innecesario.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 71,
+  "titulo_capitulo": "Chollos que salen caros",
+  "avance_siguiente": "Siguiente: la pelea familiar en la mesa de la cocina por el único radiador que funciona.",
+  "origen_revelado": "Felipe confesó que vendió su primera bicicleta para comprar participaciones de un negocio fantasma.",
+  "caso_real": {
+    "caso_id": "cr24",
+    "tipo_fuente": "informe de una asociación de consumidores sobre rebajas",
+    "resumen": "Aumento previo de precios antes de rebajas para simular grandes porcentajes de descuento."
+  },
+  "pregunta_existencial": {
+    "id": "q028",
+    "tema": "comida",
+    "texto": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta",
+    "felipe": "Está estudiado"
+  },
+  "gancho_favorito": "¿Eres de los que se creen los chollos o de los que miran debajo de la etiqueta?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Esa pegatina tapa otra peor. La despego y lloramos.",
+      "por_que_incomoda": "Trata con ironía la frustración de ser engañado por la publicidad comercial."
+    },
+    {
+      "escena": 8,
+      "frase": "Subieron el precio a ochenta para rebajar el cincuenta.",
+      "por_que_incomoda": "Revela la impunidad con la que las grandes tiendas manipulan los precios."
+    }
+  ],
+  "siembra": {
+    "palabra": "etiqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El abrigo de rebajas falsas colgado en el recibidor"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta",
+    "felipe": "Está estudiado"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-07T15:14:48Z",
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple correctamente con la estructura de humor de la v8: el gancho plantea un misterio sobre el precio de las rebajas, hay al menos cuatro golpes con mecanismos reconocibles (Sindy con verdad que nadie quería oír, el Pintas con el que saca tajada, Neo con literalidad y cifra exacta), un giro claro en la escena 6, un remate que deja en evidencia con datos y una enseñanza con tono de bar. Se puede renderizar directamente.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Esa pegatina tapa otra peor. La despego y lloramos.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Tronco… vendemela tirada. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡La etiqueta roja tapa un precio más barato antes!",
+          "mecanismo": "regla de tres"
+        },
+        {
+          "frase": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-07T15:16:32.391858Z"
+  },
+  "_montado_como": "600_jambo_rebajas_etiqueta_doble",
+  "_montado": "2026-12-08T08:08Z"
+}

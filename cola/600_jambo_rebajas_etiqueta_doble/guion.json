@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Felipe Lotas! ¡Mira la etiqueta de este chollo!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Buah! Un ochenta por ciento de descuento está estudiado.",
-      "por_que_hace_gracia": "Felipe se cree la estrategia comercial más básica sin dudar"
+      "por_que_hace_gracia": "Felipe se cree la estrategia comercial más básica sin dudar",
+      "v": "¡Buah! Un ochenta por ciento de descuento está estudiado.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -43,7 +50,9 @@
         "sindy"
       ],
       "t": "Esa pegatina tapa otra peor. La despego y lloramos.",
-      "por_que_hace_gracia": "Sindy insinúa la trampa del etiquetado con frialdad"
+      "por_que_hace_gracia": "Sindy insinúa la trampa del etiquetado con frialdad",
+      "v": "Esa pegatina tapa otra peor. La despego y lloramos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -54,7 +63,9 @@
       ],
       "plano": "primerplano",
       "t": "Tronco… vendemela tirada. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas intenta comprar un abrigo de estreno a precio de saldo"
+      "por_que_hace_gracia": "El Pintas intenta comprar un abrigo de estreno a precio de saldo",
+      "v": "Tronco… vendemela tirada. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -66,7 +77,9 @@
         "sindy"
       ],
       "t": "No me consta ningún engaño en esta tienda oficial.",
-      "por_que_hace_gracia": "Rosa defiende ciegamente su compra con su coletilla formal"
+      "por_que_hace_gracia": "Rosa defiende ciegamente su compra con su coletilla formal",
+      "v": "No me consta ningún engaño en esta tienda oficial.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -75,14 +88,23 @@
       "giro": true,
       "t": "¡La etiqueta roja tapa un precio más barato antes!",
       "por_que_hace_gracia": "Destapan el engaño del precio inflado en directo",
-      "risa": true
+      "risa": true,
+      "v": "¡La etiqueta roja tapa un precio más barato antes!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¡Nos han timado en la cara! ¡Que resuelva Neo!",
-      "por_que_hace_gracia": "Felipe cambia de bando al instante ante la evidencia"
+      "por_que_hace_gracia": "Felipe cambia de bando al instante ante la evidencia",
+      "v": "¡Nos han timado en la cara! ¡Que resuelva Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -94,13 +116,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
-      "por_que_hace_gracia": "Neo desarma la trampa comercial con frialdad matemática"
+      "por_que_hace_gracia": "Neo desarma la trampa comercial con frialdad matemática",
+      "v": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "El gran descuento es no comprar lo innecesario.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "El gran descuento es no comprar lo innecesario.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada?",
+      "t": "Si «pan con pan» es comida de tontos, ¿qué es una tostada con tostada?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 71,
@@ -150,8 +203,6 @@
     "rosa": "No me consta",
     "felipe": "Está estudiado"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-07T15:14:48Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -180,5 +231,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-07T15:16:32.391858Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-07T15:14:48Z"
 }
