@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-07 23:58 UTC",
+ "hora_utc": "2026-12-08 00:02 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 10 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 10 min (mínimo 20))",
+  "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 14 min (mínimo 20))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -109,7 +109,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.3,
+   "horas_para_salir": -5.4,
    "motivo": "V8 bloqueante (guion generado 2026-12-04T14:30Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumplir. L",
    "regla": "R4"
   },
@@ -118,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 11.7,
+   "horas_para_salir": 11.6,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
   },
@@ -163,7 +163,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 66.7,
+   "horas_para_salir": 66.6,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -172,7 +172,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 83.7,
+   "horas_para_salir": 83.6,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -190,7 +190,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 90.7,
+   "horas_para_salir": 90.6,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
@@ -208,7 +208,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 108.7,
+   "horas_para_salir": 108.6,
    "motivo": "presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fu",
    "regla": "ninguna"
   }
@@ -238,7 +238,7 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 5,
+  "guiones_pendientes": 3,
   "montadas": []
  },
  "expiradas": [
