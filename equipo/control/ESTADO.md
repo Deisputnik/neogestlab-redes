@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 01:15 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 01:16 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -23,7 +23,7 @@
 | 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 251.4 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-08T01:15:30Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T20:54:32Z · R6 · montar_episodio.py · montado

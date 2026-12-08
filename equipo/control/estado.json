@@ -1,19 +1,8 @@
 {
- "hora_utc": "2026-12-08 01:15 UTC",
+ "hora_utc": "2026-12-08 01:16 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-08T01:15:30Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "598_jambo_mensaje_urgente_paquete_timo",
-    "599_jambo_wifi_comunitario_antena_balcon"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: pasada la fecha_fin (2026-12-07)"
