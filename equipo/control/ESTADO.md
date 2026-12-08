@@ -1,32 +1,31 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 01:16 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 03:50 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 10.4 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 12.2 | R7 |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 19.2 | ninguna |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 38.2 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 43.2 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 65.4 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 82.4 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 84.2 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 89.4 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | sin_render | Supervisor | 91.2 | R7 |
-| 809_appcc_facil_viene_sanidad | espera_voz | Cuota | 107.4 | ninguna |
-| 808_gestoria7d_trimestre_encima | espera_voz | Cuota | 131.4 | ninguna |
-| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 155.4 | ninguna |
-| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 179.4 | ninguna |
-| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 203.4 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 227.4 | ninguna |
-| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 251.4 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 7.8 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 16.7 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 9.7 | ESPERA |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 35.7 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 40.7 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 62.8 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 79.8 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 81.7 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 86.8 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 88.7 | ESPERA |
+| 809_appcc_facil_viene_sanidad | espera_voz | Cuota | 104.8 | ninguna |
+| 808_gestoria7d_trimestre_encima | espera_voz | Cuota | 128.8 | ninguna |
+| 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 152.8 | ninguna |
+| 810_patinete_al_dia_dias_seguro | espera_voz | Cuota | 176.8 | ninguna |
+| 811_secretario_hablas_organiza_dia | espera_voz | Cuota | 200.8 | ninguna |
+| 812_factura7d_verifactu_numero_saltado | espera_voz | Cuota | 224.8 | ninguna |
+| 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 248.8 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-08T03:50:05Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-07T20:54:32Z · R6 · montar_episodio.py · montado
 - 2026-12-07T20:54:32Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-07T20:54:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-07T20:54:32Z · R11 · lanzar render_recortes.yml · lanzado
@@ -36,6 +35,7 @@
 - 2026-12-08T00:41:44Z · R9 · expirar cola/572_jambo_cena_dos_bandos · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h
 - 2026-12-08T00:53:21Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-08T01:15:30Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-08T03:50:05Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-05T21:09:01Z · rec564_golpe3_taladro_vecino_ruido_portal · rechazada por Calidad (nota 72) y su hora pasó hace 6.7 h
@@ -56,17 +56,18 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 5.95 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 2 (8.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 5.84 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
+- 598_jambo_mensaje_urgente_paquete_timo · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T01:16:49.394570+00:00
+- 599_jambo_wifi_comunitario_antena_balcon · neo sin cuota de ElevenLabs: ElevenLabs 404 · desde 2026-12-08T01:16:49.393643+00:00
 - 807_gps_andaluz_novedades_v2 · presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api) · desde 2026-12-07T22:10:38.396Z
 - 808_gestoria7d_trimestre_encima · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
 - 809_appcc_facil_viene_sanidad · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
 - 810_patinete_al_dia_dias_seguro · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
 - 811_secretario_hablas_organiza_dia · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
 - 812_factura7d_verifactu_numero_saltado · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
-- 813_gestion_integral_7d_traer_datos · espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo · desde 2026-12-08T00:30:00.000Z
 
 ## Sin solución automática
 - (ninguna)

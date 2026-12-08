@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-08 01:16 UTC",
+ "hora_utc": "2026-12-08 03:50 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-08T03:50:05Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "3 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-07T20:54:32Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "599_jambo_wifi_comunitario_antena_balcon"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-07T20:54:32Z",
    "regla": "R7",
@@ -100,6 +101,15 @@
     "599_jambo_wifi_comunitario_antena_balcon"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-08T03:50:05Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "3 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,34 +120,34 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 10.4,
+   "horas_para_salir": 7.8,
    "motivo": "Gancho del segundo cero sigue sin cumplir (V8-R1): la primera frase ('¡Nos engañan a todos! ¡He despertado!') es la mism",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "599_jambo_wifi_comunitario_antena_balcon",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 12.2,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "582_jambo_neo_quita_trabajo",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.2,
+   "horas_para_salir": 16.7,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "599_jambo_wifi_comunitario_antena_balcon",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
+   "urgencia": 1,
+   "horas_para_salir": 9.7,
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "regla": "ESPERA"
   },
   {
    "pieza": "583_jambo_amigo_invisible_tope",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 38.2,
+   "horas_para_salir": 35.7,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -146,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 43.2,
+   "horas_para_salir": 40.7,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -155,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 65.4,
+   "horas_para_salir": 62.8,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -164,7 +174,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 82.4,
+   "horas_para_salir": 79.8,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -173,7 +183,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 84.2,
+   "horas_para_salir": 81.7,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -182,25 +192,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 89.4,
+   "horas_para_salir": 86.8,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
   {
    "pieza": "598_jambo_mensaje_urgente_paquete_timo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "espera_voz",
+   "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 91.2,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 88.7,
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "regla": "ESPERA"
   },
   {
    "pieza": "809_appcc_facil_viene_sanidad",
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 107.4,
+   "horas_para_salir": 104.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -209,7 +219,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 131.4,
+   "horas_para_salir": 128.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -218,7 +228,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 155.4,
+   "horas_para_salir": 152.8,
    "motivo": "presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fu",
    "regla": "ninguna"
   },
@@ -227,7 +237,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 179.4,
+   "horas_para_salir": 176.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -236,7 +246,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 203.4,
+   "horas_para_salir": 200.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -245,7 +255,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 227.4,
+   "horas_para_salir": 224.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   },
@@ -254,7 +264,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 251.4,
+   "horas_para_salir": 248.8,
    "motivo": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el cicl",
    "regla": "ninguna"
   }
@@ -262,14 +272,27 @@
  "piezas": {
   "paradas": 17,
   "por_tipo": {
-   "espera_voz": 7,
-   "rechazada": 8,
-   "sin_render": 2
+   "espera_voz": 9,
+   "rechazada": 8
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
+  {
+   "pieza": "598_jambo_mensaje_urgente_paquete_timo",
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "desde": "2026-12-08T01:16:49.394570+00:00",
+   "pasadas": null,
+   "vencida_h": 0
+  },
+  {
+   "pieza": "599_jambo_wifi_comunitario_antena_balcon",
+   "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
+   "desde": "2026-12-08T01:16:49.393643+00:00",
+   "pasadas": null,
+   "vencida_h": 0
+  },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "motivo": "presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api)",
@@ -612,8 +635,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 2,
-   "peticiones_pendientes": 8.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },
@@ -621,7 +644,7 @@
   "R1:render_piezas.yml": "2026-12-04T18:26:39Z",
   "R4:ciclo.yml": "2026-12-07T16:06:36Z",
   "R7:render_episodios.yml": "2026-12-08T01:15:30Z",
-  "R8:guionista_gemini.yml": "2026-12-07T23:49:07Z",
+  "R8:guionista_gemini.yml": "2026-12-08T03:50:05Z",
   "R2:calidad_api.yml": "2026-12-01T15:02:52Z",
   "R10:aprendizaje.yml": "2026-12-07T12:09:35Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
