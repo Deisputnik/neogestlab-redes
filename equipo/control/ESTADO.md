@@ -23,7 +23,7 @@
 | 813_gestion_integral_7d_traer_datos | espera_voz | Cuota | 248.8 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-08T03:50:05Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T20:54:32Z · R7 · lanzar render_episodios.yml · lanzado
