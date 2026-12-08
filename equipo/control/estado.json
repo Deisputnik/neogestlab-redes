@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-08 00:02 UTC",
+ "hora_utc": "2026-12-08 00:03 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 14 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 15 min (mínimo 20))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -127,7 +127,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 13.5,
+   "horas_para_salir": 13.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -136,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.5,
+   "horas_para_salir": 20.4,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -145,7 +145,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.5,
+   "horas_para_salir": 39.4,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -154,7 +154,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 44.5,
+   "horas_para_salir": 44.4,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -181,7 +181,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 85.5,
+   "horas_para_salir": 85.4,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -199,7 +199,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.5,
+   "horas_para_salir": 92.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
