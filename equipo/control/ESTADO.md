@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 04:27 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 04:30 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,12 +10,12 @@
 | 583_jambo_amigo_invisible_tope | rechazada | Creador | 35.0 | ninguna |
 | 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 40.0 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 62.2 | ninguna |
-| 809_appcc_facil_viene_sanidad | sin_nota | Calidad | 104.2 | R2 |
-| 808_gestoria7d_trimestre_encima | sin_nota | Calidad | 128.2 | R2 |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 79.2 | ninguna |
 | 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 81.0 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 86.2 | ninguna |
 | 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 88.0 | ESPERA |
+| 809_appcc_facil_viene_sanidad | rechazada | Creador | 104.2 | ninguna |
+| 808_gestoria7d_trimestre_encima | rechazada | Creador | 128.2 | ninguna |
 | 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 152.2 | R1 |
 | 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 176.2 | R1 |
 | 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 200.2 | R1 |

@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-08 04:27 UTC",
+ "hora_utc": "2026-12-08 04:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -162,24 +161,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "809_appcc_facil_viene_sanidad",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 104.2,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "808_gestoria7d_trimestre_encima",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 128.2,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -214,6 +195,24 @@
    "horas_para_salir": 88.0,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
+  },
+  {
+   "pieza": "809_appcc_facil_viene_sanidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 104.2,
+   "motivo": "A1 (huecos de voz, repite el rechazo anterior sin cambios): el reel declara locución ElevenLabs (Martin Osborne) y sigue",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "808_gestoria7d_trimestre_encima",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 128.2,
+   "motivo": "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que",
+   "regla": "ninguna"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
@@ -265,11 +264,10 @@
   "paradas": 17,
   "por_tipo": {
    "espera_voz": 3,
-   "rechazada": 8,
-   "sin_nota": 2,
+   "rechazada": 10,
    "sin_render": 4
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
