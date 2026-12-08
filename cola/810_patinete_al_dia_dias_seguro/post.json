@@ -1,0 +1,49 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Patinete al Día",
+  "app_slug": "patinete-al-dia",
+  "publico": "Propietarios de patinete eléctrico (VMP)",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.patinete-al-dia (ficha Producto y código de la app por MCP, 4/12/2026): cuenta atrás, checklist de 4 pasos, ficha con días que le quedan al seguro, «Mis vencimientos» ordenados y con color, datos solo en el navegador. prohibido_afirmar respetado: no es oficial ni de la DGT, no envía avisos, no registra nada en la DGT, no cifras de afectados, ni fecha de registro ni multas, no Google Play.",
+    "Fondo: render/fondos/patinete_captura.mp4 (captura de la app con datos ficticios, la misma de 711); tramos 8 s (cuatro pasos), 24 s (ficha) y 30,5 s (Mis vencimientos). Ventana de promoción hasta el 22-1-2027."
+  ],
+  "monetizacion": {
+    "objetivo": "clic_enlace",
+    "oferta": "Patinete al Día gratis (captación) → prueba gratuita de Gestión Integral 7D en /solicitar",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 492,
+  "_datos_demo": "Captura real de la app publicada con datos ficticios (modelo «Patinete de ejemplo (demo)», serie «SERIE-EJEMPLO-0000»), reutilizada de render/fondos/patinete_captura.mp4; subtítulos en la banda inferior para no tapar la interfaz. Plano propio de patinete pedido en equipo/cola_gemini.md; hasta que llegue vale el plano genérico (flow-1).",
+  "_clips_biblioteca": "patinete_captura.mp4 (captura propia), flow-1-problema-papeleo (sustituto del plano de patinete pedido a Flow)",
+  "texto": "¿Cuántos días le quedan al seguro de tu patinete?\nMándaselo a quien siempre se entera tarde de lo que caduca.\n¿Cuántos días le quedan a tu seguro? Dilo con un número.\nEn Patinete al Día apuntas en la ficha el fin del seguro y la app te cuenta los días que le quedan. En «Mis vencimientos» añades lo que caduca con su fecha, ordenado y con color según lo urgente, y marcas los cuatro pasos de certificado, registro en la DGT, etiqueta y seguro. Gratis, sin cuenta y con los datos solo en tu móvil. No es una app oficial ni de la DGT.\nApp gratis → https://patinete-al-dia-5f6b9504.base44.app\n¿Tienes un negocio? Pide tu prueba gratuita de Gestión Integral 7D: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nVoz generada por IA. Datos de ejemplo.\n#patineteelectrico #VMP #seguro #NeogestLab",
+  "cuando": "2026-12-15T13:40:00+01:00",
+  "gancho": "¿Cuántos días le quedan a tu seguro?",
+  "titulo_fijo": "¿Cuántos días le quedan a tu seguro?",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuántos días le quedan a tu seguro? Dilo con un número. App gratis: enlace en el perfil.",
+  "avance_siguiente": "Siguiente: Secretario, el asistente de voz del dueño del negocio",
+  "youtube": {
+    "titulo": "¿Cuándo caduca el seguro de tu patinete? 🛴 #Shorts",
+    "descripcion": "Patinete al Día (gratis, sin cuenta): ficha con los días que le quedan al seguro, «Mis vencimientos» ordenados y con color según lo urgente y la lista de cuatro pasos. No es una app oficial ni de la DGT. App: https://patinete-al-dia-5f6b9504.base44.app · ¿Tienes un negocio? Pide tu prueba gratuita de Gestión Integral 7D: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#patineteelectrico",
+      "#VMP",
+      "#seguro"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Cuántos días le quedan al seguro de tu patinete?\nCompártelo con quien siempre se entera tarde de lo que caduca 😂\n¿Cuántos días le quedan a tu seguro? Dilo con un número.\nVoz generada por IA.\n#patineteelectrico #VMP #seguro"
+  },
+  "_espera_voz": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
+  "_espera_voz_desde": "2026-12-08T00:30:00.000Z"
+}

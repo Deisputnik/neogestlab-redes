@@ -1,0 +1,206 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3.0,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 24,
+        "dim": 0.45
+      },
+      "texts": [
+        {
+          "text": "¿Cuántos días le quedan a tu *seguro*?",
+          "style": "hook",
+          "y": 0.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Cuántos días le quedan al seguro de tu patinete?"
+      }
+    },
+    {
+      "duration": 4.3,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 3,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Seguro, revisión, garantía…",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "*Cada cosa caduca* otro día",
+          "style": "hook",
+          "y": 0.44,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Seguro, revisión, garantía: cada cosa caduca un día distinto."
+      }
+    },
+    {
+      "duration": 9.5,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 24,
+        "dim": 0.3
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.08
+        },
+        {
+          "text": "*Patinete al Día*",
+          "style": "hook",
+          "y": 0.14
+        },
+        {
+          "text": "Apuntas el fin del seguro y cuenta los días que le quedan",
+          "style": "subtitle",
+          "y": 0.86,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con Patinete al Día apuntas en la ficha el fin del seguro y la app te cuenta los días que le quedan."
+      }
+    },
+    {
+      "duration": 8.3,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 30.5,
+        "dim": 0.3
+      },
+      "texts": [
+        {
+          "text": "Mis vencimientos",
+          "style": "badge",
+          "y": 0.08
+        },
+        {
+          "text": "Lo que caduca, ordenado y con color según lo urgente",
+          "style": "subtitle",
+          "y": 0.86,
+          "start": 0.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "En Mis vencimientos añades lo que caduca con su fecha, y lo ves ordenado, con color según lo urgente."
+      }
+    },
+    {
+      "duration": 6.3,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 8,
+        "dim": 0.3
+      },
+      "texts": [
+        {
+          "text": "Y los cuatro pasos",
+          "style": "badge",
+          "y": 0.08
+        },
+        {
+          "text": "Certificado · registro en la DGT · etiqueta · seguro",
+          "style": "subtitle",
+          "y": 0.86,
+          "start": 0.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y la lista de cuatro pasos: certificado, registro en la DGT, etiqueta y seguro."
+      }
+    },
+    {
+      "duration": 6.3,
+      "background": {
+        "type": "video",
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/patinete_captura.mp4",
+        "trimStart": 24,
+        "dim": 0.3
+      },
+      "texts": [
+        {
+          "text": "App gratis · sin cuenta",
+          "style": "badge",
+          "y": 0.08
+        },
+        {
+          "text": "Tus datos se quedan en tu móvil · No es una app oficial ni de la DGT",
+          "style": "subtitle",
+          "y": 0.86,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Es gratis, no pide cuenta y tus datos se quedan solo en tu móvil."
+      }
+    },
+    {
+      "duration": 3.1,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 4,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "Patinete al Día",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "App gratis · no es una app oficial ni de la DGT",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pruébala gratis. Enlace en el perfil."
+      }
+    }
+  ]
+}

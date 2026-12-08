@@ -1,0 +1,49 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Secretario",
+  "app_slug": "secretario",
+  "publico": "Dueños de negocio de cualquier sector",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.neogest-secretario (código de la app por MCP, 6/12/2026): chat y voz, aprobaciones de acciones, bandeja con triaje, contactos y leads, agenda, login con MFA, nada sale sin confirmar, en lanzamiento con demostración guiada de 30 minutos (sin prueba gratuita). prohibido_afirmar respetado: no envía mensajes solo, no WhatsApp/Gmail sin conectarlos, no prueba gratuita, no verificado con clientes, sin cifras de ahorro. Cierre «Solicita información gratuita» (hechos y encargo repaso 06/12, punto 10). Sin precios en la pieza.",
+    "Aviso para Calidad/Centro: la promo ya publicada 720_secretario_promo cierra con «Pide tu prueba gratuita» y cita precios, lo que contradice prohibido_afirmar («una prueba gratuita»); esta pieza usa el cierre correcto."
+  ],
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Información gratuita y demostración guiada de 30 minutos de Secretario",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace (/solicitar?app=secretario&src=…)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 504,
+  "_datos_demo": "Sin capturas de la app (acceso con MFA; sin entorno de pruebas accesible desde la nube). Clips genéricos de la Biblioteca (gemini-15, flow-6; sin caras ni marcas). Plano propio pedido en equipo/cola_gemini.md; hasta que llegue vale el plano genérico.",
+  "_clips_biblioteca": "gemini-15-oficina-noche, flow-6-solucion-portatil",
+  "texto": "Hablas. Tu secretario organiza el día.\nMándaselo a ese dueño de negocio que no llega a todo.\n¿Qué le pedirías primero a tu secretario? Dilo con una palabra.\nSecretario es el asistente de voz y texto del dueño del negocio: chat y voz, bandeja con triaje, agenda, contactos y posibles clientes. Nada sale sin que lo confirmes: tú apruebas cada acción. Acceso con verificación en dos pasos. Se conecta a tus herramientas (por ejemplo, Gmail) cuando las conectas tú. En lanzamiento, con demostración guiada de 30 minutos.\nSolicita información gratuita → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=secretario&src=instagram\nVoz generada por IA. Demostración con datos ficticios.\n#Secretario #asistente #autonomos #pymes #NeogestLab",
+  "cuando": "2026-12-16T13:40:00+01:00",
+  "gancho": "Hablas. Tu secretario organiza el día.",
+  "titulo_fijo": "Hablas. Tu secretario organiza el día.",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Qué le pedirías primero a tu secretario? Dilo con una palabra.",
+  "avance_siguiente": "Siguiente: la factura con su número y su huella encadenada",
+  "youtube": {
+    "titulo": "Hablas y tu secretario organiza el día 🎙️ #Shorts",
+    "descripcion": "Secretario: el asistente de voz y texto del dueño del negocio. Bandeja con triaje, agenda, contactos y posibles clientes; nada sale sin que lo confirmes. En lanzamiento, con demostración guiada de 30 minutos. Solicita información gratuita → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=secretario&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#Secretario",
+      "#asistente",
+      "#autonomos"
+    ]
+  },
+  "facebook": {
+    "texto": "Hablas. Tu secretario organiza el día.\nCompártelo con ese dueño de negocio que no llega a todo 😂\n¿Qué le pedirías primero a tu secretario? Dilo con una palabra.\nVoz generada por IA.\n#Secretario #asistente #autonomos"
+  },
+  "_espera_voz": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
+  "_espera_voz_desde": "2026-12-08T00:30:00.000Z"
+}

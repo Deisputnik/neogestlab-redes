@@ -1,0 +1,49 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Gestoría7D",
+  "app_slug": "gestoria7d",
+  "publico": "Autónomos y pymes",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.gestoria7d (código de la app por MCP, 6/12/2026): libros de ingresos y gastos con lectura de facturas y tickets por IA que el usuario confirma; modelos 303, 130, 111 y 115; calendario fiscal; plan Gratis como modo prueba con topes. prohibido_afirmar respetado: no presenta impuestos ni sustituye a un gestor, cálculos orientativos, sin «prueba de X días» (el gancho es el plan Gratis), sin precios.",
+    "Comprobado de nuevo el 08/12/2026 por lectura de código (Base44, solo lectura): «Calendario fiscal» en src/components/Shell.jsx y funciones calc303/calc130 en src/routes/_authed/panel.jsx."
+  ],
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Prueba gratuita de Gestoría7D (sin tarjeta, sin datos bancarios y sin compromiso)",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace (/solicitar?app=gestoria7d&src=…)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 474,
+  "_datos_demo": "Sin capturas de la app: la pantalla de la app exige sesión iniciada y no hay entorno de pruebas accesible desde la nube; se usan clips genéricos de la Biblioteca de Neogest Studio (flow-1, gemini-20, flow-6; sin caras ni marcas) con texto animado. Ningún dato de cliente.",
+  "_clips_biblioteca": "flow-1-problema-papeleo, gemini-20-facturas-plazo, flow-6-solucion-portatil",
+  "texto": "El trimestre se te echa encima.\nMándaselo a ese autónomo que deja las facturas para el último día.\n¿Cuándo preparas tus modelos: ya o a última hora? Dilo con una palabra.\nGestoría7D lleva tus ingresos y gastos, lee tus facturas y tickets con IA (tú confirmas los datos antes de guardar), calcula los modelos 303, 130, 111 y 115 y te marca los plazos en el calendario fiscal. Calcula y prepara; presentas tú. Los cálculos son orientativos. Empieza con el plan Gratis, una versión de prueba con topes.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestoria7d&src=instagram\nVoz generada por IA.\n#gestoria7d #autonomos #impuestos #NeogestLab",
+  "cuando": "2026-12-13T13:40:00+01:00",
+  "gancho": "El trimestre se te echa encima.",
+  "titulo_fijo": "El trimestre se te echa encima.",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuándo preparas tus modelos: ya o a última hora? Dilo con una palabra.",
+  "avance_siguiente": "Siguiente: la cocina que lleva sus registros en el móvil",
+  "youtube": {
+    "titulo": "Autónomo: el trimestre se echa encima 🧾 #Shorts",
+    "descripcion": "Gestoría7D: tus ingresos y gastos, lectura de facturas y tickets que tú confirmas, modelos 303, 130, 111 y 115 y calendario fiscal. Calcula y prepara; presentas tú. Los cálculos son orientativos. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestoria7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#gestoria7d",
+      "#autonomos",
+      "#impuestos"
+    ]
+  },
+  "facebook": {
+    "texto": "El trimestre se te echa encima.\nCompártelo con ese autónomo que deja las facturas para el último día 😂\n¿Cuándo preparas tus modelos: ya o a última hora? Dilo con una palabra.\nVoz generada por IA.\n#gestoria7d #autonomos #impuestos"
+  },
+  "_espera_voz": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
+  "_espera_voz_desde": "2026-12-08T00:30:00.000Z"
+}

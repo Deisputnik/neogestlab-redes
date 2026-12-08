@@ -1,0 +1,204 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.8,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/e06325e99_gemini-20-facturas-plazo.mp4",
+        "trimStart": 0,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "¿Y si te saltas *un número* de factura?",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Y si te saltas un número de factura?"
+      }
+    },
+    {
+      "duration": 4.7,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/e06325e99_gemini-20-facturas-plazo.mp4",
+        "trimStart": 3,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Numerar a mano",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "Y *rezar* para que no falte ninguna",
+          "style": "hook",
+          "y": 0.44,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Numerar a mano y rezar para que no falte ninguna."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 1,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*Factura7D Verifactu*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "Numeración correlativa por serie y año",
+          "style": "subtitle",
+          "y": 0.4,
+          "start": 0.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con Factura Siete D la numeración es correlativa, por serie y por año."
+      }
+    },
+    {
+      "duration": 4.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 3,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Cada factura",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Su huella, *encadenada* a la anterior",
+          "style": "hook",
+          "y": 0.3
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Cada factura lleva su huella, encadenada a la anterior."
+      }
+    },
+    {
+      "duration": 7.1,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 4,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Verificar integridad",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Huellas, encadenado y *que no haya huecos*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Con un toque",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 1.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con un toque verificas la integridad: las huellas, el encadenado y que no falte ninguna factura."
+      }
+    },
+    {
+      "duration": 3.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 2,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Preparada para *Verifactu*",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Una facturación preparada para Verifactu."
+      }
+    },
+    {
+      "duration": 5.5,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 5,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "Factura7D",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Pruébala gratis · 2 facturas al mes, sin permanencia",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pruébala gratis: dos facturas al mes, sin permanencia. Enlace en el perfil."
+      }
+    }
+  ]
+}

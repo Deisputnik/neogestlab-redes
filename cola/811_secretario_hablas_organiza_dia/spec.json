@@ -1,0 +1,247 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.8,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/fc9bda771_gemini-15-oficina-noche.mp4",
+        "trimStart": 1,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "Hablas. Tu secretario *organiza el día*.",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Hablas. Tu secretario organiza el día."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/fc9bda771_gemini-15-oficina-noche.mp4",
+        "trimStart": 4,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Bandeja desbordada",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "Contactos *por todas partes*",
+          "style": "hook",
+          "y": 0.44,
+          "start": 1.0
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "La bandeja desbordada, los contactos por todas partes y la agenda a medias."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 1,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*Secretario*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "El asistente de voz y texto del dueño del negocio",
+          "style": "subtitle",
+          "y": 0.38,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con Secretario hablas o escribes, y él te ayuda a gestionar tu día."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 3,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "Todo en un panel",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Clasifica tu *bandeja*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Agenda, contactos y posibles clientes",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Clasifica tu bandeja y reúne la agenda, los contactos y los posibles clientes."
+      }
+    },
+    {
+      "duration": 4.7,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/fc9bda771_gemini-15-oficina-noche.mp4",
+        "trimStart": 6,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "Tú mandas",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Nada sale sin confirmar*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Tú apruebas cada acción",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Nada sale sin que lo confirmes: tú apruebas cada acción."
+      }
+    },
+    {
+      "duration": 3.6,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 5,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "Acceso protegido",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Verificación *en dos pasos*",
+          "style": "hook",
+          "y": 0.3
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y el acceso va protegido con verificación en dos pasos."
+      }
+    },
+    {
+      "duration": 6.3,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 2,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "En lanzamiento",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Demostración guiada de *30 minutos*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Con datos ficticios",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Te lo enseñamos en una demostración guiada de treinta minutos, con datos de ejemplo."
+      }
+    },
+    {
+      "duration": 3.5,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 4,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "Secretario",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Solicita información gratuita",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Solicita información gratuita. Enlace en el perfil."
+      }
+    }
+  ]
+}

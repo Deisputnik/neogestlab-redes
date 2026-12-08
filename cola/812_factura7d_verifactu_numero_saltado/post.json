@@ -1,0 +1,50 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Factura7D Verifactu",
+  "app_slug": "factura7d-verifactu",
+  "publico": "Autónomos y pymes",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+  "_fuentes": [
+    "Factura7D Verifactu sigue en «sin_ficha_o_pendiente_de_verificar» de equipo/hechos_verificados.json. Hechos tomados de la ficha Producto del Centro (hechos_verificados, código de la app por MCP el 14/11/2026): numeración correlativa por serie y año (A-AAAA-0001), huella SHA-256 encadenada al emitir o anular, «Verificar integridad» (comprueba huellas, encadenamiento y que no haya huecos). Comprobado de nuevo el 08/12/2026 por lectura de código (Base44, solo lectura): botón «Verificar integridad» en src/routes/_authed/registro.jsx. Plan gratis de 2 facturas al mes (directiva §5).",
+    "prohibido_afirmar respetado (ficha Producto): no envía registros a la AEAT, no está certificada ni homologada, no integración con Gestión Integral 7D, no Google Play, no «sin tarjeta, sin datos» (el alta pide cuenta), no tickets F2/F3 gratis. Se dice solo «preparada para Verifactu». Cierre propio de Factura7D (§3). Distinta de 715 (retención/QR) y 702.",
+    "Para Centro: añadir esta ficha a equipo/hechos_verificados.json si Calidad la exige."
+  ],
+  "monetizacion": {
+    "objetivo": "clic_enlace",
+    "oferta": "Factura7D: plan gratis de 2 facturas al mes, sin permanencia",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 423,
+  "_datos_demo": "Sin capturas de la app (exige cuenta; sin entorno de pruebas accesible desde la nube). Clips genéricos de la Biblioteca (gemini-20, flow-6; sin caras ni marcas) con texto animado. Ningún dato de cliente.",
+  "_clips_biblioteca": "gemini-20-facturas-plazo, flow-6-solucion-portatil",
+  "texto": "¿Y si te saltas un número de factura?\nMándaselo a ese autónomo que numera las facturas a mano.\n¿Cuántas facturas emites al mes? Dilo con un número.\nFactura7D Verifactu numera cada factura de forma correlativa por serie y año, le pone su huella encadenada a la anterior y, con «Verificar integridad», comprueba las huellas, el encadenado y que no haya huecos. Una facturación preparada para Verifactu.\nPruébala gratis: 2 facturas al mes, sin permanencia. Enlace en el perfil.\nVoz generada por IA.\n#verifactu #autonomos #facturacion #NeogestLab",
+  "cuando": "2026-12-17T13:40:00+01:00",
+  "gancho": "¿Y si te saltas un número de factura?",
+  "titulo_fijo": "¿Y si te saltas un número de factura?",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuántas facturas emites al mes? Dilo con un número.",
+  "avance_siguiente": "Siguiente: traer tus datos a Gestión Integral 7D",
+  "youtube": {
+    "titulo": "Autónomo: ¿y si te saltas una factura? 🧾 #Shorts",
+    "descripcion": "Factura7D Verifactu: numeración correlativa por serie y año, huella encadenada a la anterior y «Verificar integridad» para comprobar que no hay huecos. Pruébala gratis: 2 facturas al mes, sin permanencia. Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#verifactu",
+      "#autonomos",
+      "#facturacion"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Y si te saltas un número de factura?\nCompártelo con ese autónomo que numera las facturas a mano 😂\n¿Cuántas facturas emites al mes? Dilo con un número.\nVoz generada por IA.\n#verifactu #autonomos #facturacion"
+  },
+  "_espera_voz": "espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo",
+  "_espera_voz_desde": "2026-12-08T00:30:00.000Z"
+}

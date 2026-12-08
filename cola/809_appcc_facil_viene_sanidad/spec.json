@@ -1,0 +1,259 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 2.6,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 0,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "¿Y si mañana *viene Sanidad*?",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Y si mañana viene Sanidad?"
+      }
+    },
+    {
+      "duration": 6.3,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/c6dc77780_gemini-2-bar-hora-punta.mp4",
+        "trimStart": 1,
+        "dim": 0.45
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Temperaturas en un papel",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "Y la carpeta, *sin aparecer*",
+          "style": "hook",
+          "y": 0.44,
+          "start": 1.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Las temperaturas en un papel, el aceite en otro, y la carpeta nunca aparece."
+      }
+    },
+    {
+      "duration": 6.7,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 1,
+        "dim": 0.5
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*APPCC Fácil*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "Tus registros de autocontrol, en el móvil",
+          "style": "subtitle",
+          "y": 0.38,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Con A P P C C Fácil llevas tus registros de autocontrol en el móvil."
+      }
+    },
+    {
+      "duration": 7.1,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 2,
+        "dim": 0.5
+      },
+      "texts": [
+        {
+          "text": "Cada día",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Temperatura de cámaras",
+          "style": "subtitle",
+          "y": 0.3
+        },
+        {
+          "text": "*Acción correctora* si sale de rango",
+          "style": "hook",
+          "y": 0.4,
+          "start": 1.6
+        },
+        {
+          "text": "Aceite de fritura y limpieza, también",
+          "style": "subtitle",
+          "y": 0.56,
+          "start": 2.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Apuntas la temperatura de las cámaras y, si sale de rango, te pide la acción correctora."
+      }
+    },
+    {
+      "duration": 5.5,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/c6dc77780_gemini-2-bar-hora-punta.mp4",
+        "trimStart": 5,
+        "dim": 0.5
+      },
+      "texts": [
+        {
+          "text": "Proveedores",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Con su *registro sanitario*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Y la recepción de mercancía",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Guardas tus proveedores con su registro sanitario y la recepción de mercancía."
+      }
+    },
+    {
+      "duration": 5.5,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 3,
+        "dim": 0.5
+      },
+      "texts": [
+        {
+          "text": "Informe",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Informe para Sanidad* por fechas",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Para imprimir o guardar en PDF",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 1.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y sacas el informe por fechas, para imprimir o guardar en PDF."
+      }
+    },
+    {
+      "duration": 4.7,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 4,
+        "dim": 0.5
+      },
+      "texts": [
+        {
+          "text": "Para cualquier negocio de alimentación",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Bares · obradores · comedores · tiendas",
+          "style": "subtitle",
+          "y": 0.34
+        },
+        {
+          "text": "*Plan gratis* con dos puntos de control",
+          "style": "hook",
+          "y": 0.46,
+          "start": 1.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Para cualquier negocio de alimentación. Empieza con el plan gratis."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
+        "trimStart": 0.5,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "APPCC Fácil",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Pide tu prueba gratuita · sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita, sin tarjeta y sin compromiso. Enlace en el perfil."
+      }
+    }
+  ]
+}
