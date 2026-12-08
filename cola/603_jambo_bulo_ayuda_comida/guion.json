@@ -1,0 +1,212 @@
+{
+  "slug": "87_bulo_ayuda_comida",
+  "set": "cocina3d",
+  "hora": 13,
+  "moraleja": "Quien promete dinero fácil se queda con tus datos.",
+  "recuerdo": "Como la oferta de luz regulada que Felipe contrató con un robot.",
+  "titulo_fijo": "EL BULO DE LA AYUDA QUE PIDE TU TARJETA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Es real la ayuda de trescientos euros para comida?",
+  "giro": "Felipe dio la tarjeta en una web falsa buscando la ayuda oficial.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Basado en los bulos de phishing de supuestas ayudas alimentarias del Gobierno.",
+  "ambito": "compras",
+  "chiste_base": "Un vecino cae en un SMS falso de ayuda para comida y acaba suscrito a un seguro de sartenes.",
+  "resumen": "Felipe cree que le van a dar una ayuda de trescientos euros y Neo descubre que ha pagado gastos de gestión en una web falsa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Sindy! ¡Trescientos euros gratis para comer esta tarde!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general",
+      "v": "¡Sindy! ¡Trescientos euros gratis para comer esta tarde!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
+      "por_que_hace_gracia": "Sindy aplica el sentido común inmediato ante la oferta absurda.",
+      "v": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "De fuente fiable, seguro. Te lo dijo un vídeo gritando.",
+      "por_que_hace_gracia": "Rosa se burla de las fuentes dudosas habituales de Felipe.",
+      "v": "De fuente fiable, seguro. Te lo dijo un vídeo gritando.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Pasa el enlace, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas busca sacar tajada de la supuesta ayuda de inmediato.",
+      "v": "Pasa el enlace, tronco. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "giro": true,
+      "risa": true,
+      "t": "¡Metí la tarjeta en una web para comprobar datos!",
+      "por_que_hace_gracia": "Felipe confiesa haber metido los datos bancarios en el enlace trampa.",
+      "v": "¡Metí la tarjeta en una web para comprobar datos!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!",
+      "por_que_hace_gracia": "Pánico al descubrir la estafa pidiendo la ayuda del robot.",
+      "v": "¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "pregunta",
+      "t": "¡Felipe! ¿Cuánto has pagado por hacer ese trámite tonto?",
+      "por_que_hace_gracia": "Rosa anticipa la pérdida de dinero antes de que Neo la confirme.",
+      "v": "¡Felipe! ¿Cuánto has pagado por hacer ese trámite tonto?",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
+      "por_que_hace_gracia": "Neo contrasta la ilusión del cobro con la triste realidad del cargo en tarjeta.",
+      "v": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien promete dinero fácil se queda con tus datos.",
+      "emo": "normal",
+      "v": "Quien promete dinero fácil se queda con tus datos.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si «ahora voy» significa dentro de media hora, ¿cuánto tarda «ahora mismo»?",
+      "t": "Si «ahora voy» significa dentro de media hora, ¿cuánto tarda «ahora mismo»?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 87,
+  "titulo_capitulo": "Trescientos para cenar",
+  "avance_siguiente": "Siguiente: el décimo de Lotería que acabó picado en la lavadora.",
+  "origen_revelado": "Sindy cuenta que perdió los dientes intentando abrir una lata de atún de oferta.",
+  "caso_real": {
+    "caso_id": "cr29",
+    "tipo_fuente": "aviso de verometría y buloteca sobre estafas de ayuda alimentaria",
+    "resumen": "Suplantación de organismos para robar datos bancarios prometiendo ayudas."
+  },
+  "pregunta_existencial": {
+    "id": "q008",
+    "tema": "lenguaje",
+    "texto": "Si «ahora voy» significa dentro de media hora, ¿cuánto tarda «ahora mismo»?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "¡Manda huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que se creen los chollos de WhatsApp o de los que revisan la tarjeta?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
+      "por_que_incomoda": "La cruda certeza de que los necesitados nunca reciben ayuda sin trampa."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
+      "por_que_incomoda": "Frialdad al constatar cómo los timos castigan a las familias con menos recursos."
+    }
+  ],
+  "siembra": {
+    "palabra": "tarjeta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy no le deja tocar el móvil a Felipe para mirar ofertas."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "¡Manda huevos!"
+  },
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "mecanica",
+    "fecha": "2026-12-08T20:15:34.106390Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-08T20:12:51Z"
+}
