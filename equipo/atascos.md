@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-08 20:57 UTC · 19 piezas paradas.
+Actualizado: 2026-12-08 21:08 UTC · 21 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 14, Cuota 5
+Por rol: Creador 14, Cuota 5, Supervisor 2
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -12,6 +12,8 @@ Por rol: Creador 14, Cuota 5
 | sale en < 72 h | 600_jambo_rebajas_etiqueta_doble | 2026-12-09T12:40:00+01:00 | espera_voz | Cuota | neo sin cuota de ElevenLabs: ElevenLabs 404 | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 602_jambo_tupper_con_pasaporte | 2026-12-09T14:30:00+01:00 | espera_voz | Cuota | neo sin cuota de ElevenLabs: ElevenLabs 404 | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
 | sale en < 72 h | 601_jambo_embargo_bocadillo_nomina | 2026-12-09T19:40:00+01:00 | espera_voz | Cuota | neo sin cuota de ElevenLabs: ElevenLabs 404 | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| sale en < 72 h | 603_jambo_bulo_ayuda_comida | 2026-12-10T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 72 h | 604_jambo_decimo_lavadora_loteria | 2026-12-10T14:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | rechazada | Creador | V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una de ellas es débil. La clara es el giro de Sindy ('¡Coño! ¡El Pintas enganchó la caldera para su terraza!'); la segunda, el golpe de Felipe  | GUIONISTA: reescribir el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos (ej. estilo 'El bote junt\u00f3 X. El gasto normal es Y. Z fueron al enganche del Pintas'), quitando la coletilla autopromocional 'esto es cosa de Neo'. Adem |
 | sale en < 72 h | 593_jambo_dieta_milagro_bascula_trucada | 2026-12-11T12:40:00+01:00 | rechazada | Creador | Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segundo cero NO cumple. La primera frase en vídeo y guion sigue siendo '¡La báscula marca cuatro kilos menos hoy!', un anuncio de la 'buena noti | GUIONISTA: reescribir solo la primera réplica del gancho (escena 'gancho', hablante Rosa, actualmente '¡La báscula marca cuatro kilos menos hoy!') para que sea una pregunta o acusación de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate |
 | sale en < 72 h | 594_jambo_horas_extra_reloj_fichar | 2026-12-11T14:30:00+01:00 | rechazada | Creador | Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es una exclamación de rechazo/indignación, no una pregunta concreta con dinero, culpa o plazo que solo se resuelva al final. Anuncia el conflicto | GUIONISTA: reescribir el gancho como pregunta concreta en mitad del lío (ej. '¿Quién atrasó el reloj para robarnos veinte horas?' o similar con cifra/culpa/plazo), no como grito de rechazo. Reescribir la réplica de Concha y la de Sindy para que cada una tenga  |
