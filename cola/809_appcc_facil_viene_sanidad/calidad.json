@@ -2,14 +2,12 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "A1 (huecos de voz): el reel declara locución (ElevenLabs, voz Martin Osborne) y tiene 5 silencios de audio por encima de 1,5 s (1,7 s en 5,76-7,46; 2,1 s en 12,02-14,12; 1,91 s en 19,35-21,26; 2,28 s en 24,49-26,77; 2,14 s en 34,92-37,06), además de otros dos cerca del límite (1,24 s y 1,2 s). No es un hueco aislado sino un patrón repetido en casi toda la pieza: entre bloque y bloque la voz calla más de 2 s mientras solo queda el vídeo de ambiente, lo que da sensación de ritmo cortado y poco natural (roza H3/B5 de ritmo muerto aunque el texto en pantalla siga).",
-    "Pico de audio en -1.05 dBFS, justo por encima del límite de -1 dB; no es la causa principal del rechazo pero súmalo al ajustar la mezcla."
+    "A1 (huecos de voz) sigue sin corregirse: el reel declara locución (ElevenLabs, Martin Osborne) y mantiene el mismo patrón de silencios de más de 1,5 s detectado en la revisión anterior: 1,7 s (5,77-7,46), 2,1 s (12,02-14,12), 1,91 s (19,35-21,26), 2,28 s (24,49-26,77) y 2,14 s (34,93-37,06), más dos cerca del límite (1,24 s y 1,18 s). Son 5 huecos por encima de 1,5 s repartidos por casi toda la pieza, no uno aislado: entre bloque y bloque la voz calla y solo queda el vídeo de ambiente con el texto, lo que da sensación de ritmo cortado (roza H3/B5).",
+    "Pico real en -1.14 dBFS (control_audio.json: -1.1), por encima del límite de -1 dBFS. control_audio.py lo marca 'aprobado: null' precisamente por faltar el guion.json completo para comparar, pero el pico y los silencios son comprobables igualmente y no cumplen.",
+    "Esta pieza es un re-envío idéntico del render ya rechazado el 2026-12-08T03:54:17Z (mismos tiempos de silencio exactos, misma duración 42.9 s): no se aplicó ninguno de los cambios pedidos en 'como_arreglarlo' antes de volver a subir el asset."
   ],
-  "como_arreglarlo": "No hace falta rehacer guion ni contenido (las afirmaciones están bien fundadas en _fuentes y el formato ANTES/DESPUÉS, marca y cierre están correctos). Hay que CREADOR: volver a renderizar el audio para que la voz de ElevenLabs no deje huecos de más de 1,5 s entre frase y frase (ajustar el spec para que la voz de cada escena entre antes o se solape ligeramente con el cambio de escena, o acortar el silencio entre escenas en el montaje), y bajar el pico real a ≤ -1.0 dBFS en el masterizado final (loudnorm). Con eso resuelto, la pieza puede volver a pasar por Calidad.",
-  "fecha": "2026-12-08T03:54:17Z",
+  "como_arreglarlo": "No hace falta tocar guion ni contenido (afirmaciones bien fundadas en _fuentes, formato ANTES/DESPUÉS correcto, marca e isotipo 2026 correctos, cierre con 'Enlace en el perfil' y prueba gratuita correctos). Sigue pendiente lo mismo que la vez anterior: CREADOR, volver a renderizar el audio para que la voz de ElevenLabs no deje huecos de más de 1,5 s entre frase y frase (que la voz de cada escena entre antes o se solape ligeramente con el cambio de escena, o acortar el silencio de montaje entre bloques), y bajar el pico real a ≤ -1.0 dBFS en el masterizado (loudnorm). Verificar antes de volver a subir que el nuevo render efectivamente cambió los tiempos de silencio respecto al anterior.",
+  "fecha": "2026-12-08T04:28:11Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-08T03:55:19+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-08T03:55:19+00:00"
+  "render": "2026-12-08T03:55:19+00:00"
 }

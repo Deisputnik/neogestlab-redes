@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Bloqueo A1 (promo de app con locución): huecos sin voz de más de 1,5 s. silencedetect marca 2,27 s (5.39-7.66s), 1,96 s (11.59-13.55s), 1,92 s (22.70-24.61s) y 1,64 s (30.13-31.77s): cuatro silencios por encima del máximo permitido, no uno aislado. El reel declara locución (voz ElevenLabs en todas las escenas del spec) así que no aplica la excepción de música en primer plano sin voz.",
+    "Ritmo irregular derivado de esos huecos: con voz entrando y cortando varias veces por encima de 1,5 s sin música que lo sostenga en primer plano, el tramo central (del segundo 5 al 25 aprox.) se siente muerto entre frase y frase."
+  ],
+  "como_arreglarlo": "CREADOR: no hace falta tocar guion ni fuentes (las afirmaciones están bien respaldadas en _fuentes y el cierre/marca están correctos). Re-renderizar el vídeo ajustando el spec para que no queden huecos de voz > 1,5 s entre escenas: o se recorta el silencio entre el fin de una línea de voz y el inicio de la siguiente (ajustar trimStart/duration de cada scene para que la voz entre antes), o se sube la música de fondo en primer plano durante esas transiciones para que no se perciban como silencio. Revisar especialmente las escenas 2→3 (tras \"...rezar para que no falte ninguna\"), 3→4 y 4→5. Una vez re-renderizado, volver a pasar por inspeccionar_video.",
+  "fecha": "2026-12-08T04:28:13Z",
+  "revisor": "Calidad (API)"
+}
