@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-08 05:01 UTC",
+ "hora_utc": "2026-12-08 05:04 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -121,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.5,
+   "horas_para_salir": 15.4,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "ninguna"
   },
@@ -130,7 +129,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 8.5,
+   "horas_para_salir": 8.4,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -139,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 34.4,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -148,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.5,
+   "horas_para_salir": 39.4,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -160,24 +159,6 @@
    "horas_para_salir": 61.6,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 151.6,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "810_patinete_al_dia_dias_seguro",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 175.6,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
@@ -193,7 +174,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 80.5,
+   "horas_para_salir": 80.4,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -211,7 +192,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 87.5,
+   "horas_para_salir": 87.4,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -231,6 +212,24 @@
    "urgencia": 0,
    "horas_para_salir": 127.6,
    "motivo": "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "807_gps_andaluz_novedades_v2",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 151.6,
+   "motivo": "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar ",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "810_patinete_al_dia_dias_seguro",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 175.6,
+   "motivo": "Bloqueo A1 (promo de app con voz): sigue sin corregirse. Hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo",
    "regla": "ninguna"
   },
   {
@@ -265,11 +264,10 @@
   "paradas": 17,
   "por_tipo": {
    "espera_voz": 2,
-   "rechazada": 10,
-   "sin_nota": 2,
+   "rechazada": 12,
    "sin_render": 3
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
