@@ -1,0 +1,146 @@
+{
+  "slug": "88_decimo_lavadora_loteria",
+  "set": "salon2",
+  "hora": 20,
+  "moraleja": "Compartir billete sin copia deja la cuenta a cero.",
+  "recuerdo": "Como la factura de gas gigante por la caldera enganchada del Pintas.",
+  "titulo_fijo": "CUANDO EL DÉCIMO COMPARTIDO ENTRA EN LA LAVADORA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿De quién era el décimo rotado en la lavadora?",
+  "giro": "El décimo lavado era una fotocopia del Pintas; Concha guardaba el verdadero en el abrigo.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Caso clásico de la Lotería compartida en lavadora antes de Navidad.",
+  "ambito": "familia",
+  "chiste_base": "Una familia cree haber destruido el décimo del grupo en el centrifugado y descubre que era una copia sin valor.",
+  "resumen": "Discuten por un décimo de Lotería deshecho en la lavadora y Neo descubre que el boleto real lo tenía Concha seco.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Concha! ¡El décimo del grupo se ha centrifugado!",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡Ay, mi madre! Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha tira de su coletilla fija en pleno drama de la Lotería."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Si el boleto está mojado, Hacienda nos lo embarga igual.",
+      "por_que_hace_gracia": "Felipe suelta una teoría sobre deudas con total desparpajo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "pasillo3d",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Yo puse un euro. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas reclama su participación sin haber pagado un duro."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Esperad! ¡Este décimo roto tiene la firma del Pintas!",
+      "por_que_hace_gracia": "Descubrimiento en la lavadora que cambia la propiedad del papel centrifugado."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Lavamos una copia sin valor! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Grito de desahogo al comprender que el décimo destruido era falso."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Casi nos da un infarto por un papel deshecho!",
+      "por_que_hace_gracia": "Sarcasmo ante el susto colectivo por nada."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el décimo centrifugado era falso. Concha guardaba el verdadero en el abrigo.",
+      "por_que_hace_gracia": "Neo aclara la confusión revelando dónde estaba el verdadero boleto."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Compartir billete sin copia deja la cuenta a cero.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 88,
+  "titulo_capitulo": "Lotería a noventa grados",
+  "avance_siguiente": "Siguiente: las horas extra del reloj de fichar que marcaban el doble.",
+  "origen_revelado": "Concha confiesa que guarda los billetes en el abrigo porque no se lo quita ni para dormir.",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "consejos de consumo sobre compartir décimos de Lotería",
+    "resumen": "Problemas de validez y conservación de décimos compartidos sin documento."
+  },
+  "pregunta_existencial": {
+    "id": "q051",
+    "tema": "navidad",
+    "texto": "Si en Nochevieja comemos doce uvas para el año que viene, ¿qué comemos para que este no se acabe?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Eres de los que lavan los boletos o de las que los esconden en el abrigo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Si el boleto está mojado, Hacienda nos lo embarga igual.",
+      "por_que_incomoda": "La resignación a que las deudas se lleven cualquier mínima suerte económica."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el décimo centrifugado era falso. Concha guardaba el verdadero en el abrigo.",
+      "por_que_incomoda": "La desesperación absoluta de una familia al límite angustiada por un billete roto."
+    }
+  ],
+  "siembra": {
+    "palabra": "décimo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El abrigo de Concha con el bolsillo donde guarda la Lotería."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-08T20:12:51Z",
+  "corregido_en_ronda": 2
+}

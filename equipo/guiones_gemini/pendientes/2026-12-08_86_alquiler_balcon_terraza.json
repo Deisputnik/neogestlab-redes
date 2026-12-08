@@ -1,0 +1,146 @@
+{
+  "slug": "86_alquiler_balcon_terraza",
+  "set": "salon2",
+  "hora": 16,
+  "moraleja": "Quien subarrienda el balcón termina durmiendo en el rellano.",
+  "recuerdo": "Como cuando Rosa intentó cobrar peaje por usar la cisterna del baño.",
+  "titulo_fijo": "CUANDO TU CASERA ALQUILA HASTA EL BALCÓN",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién va a pagar trescientos euros por alquilar la terraza?",
+  "giro": "El balcón ya lo tenía alquilado el Pintas por cinco euros al mes como tenderero.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Sátira social directa sobre la crisis del alquiler de habitaciones y espacios absurdos.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una casera alquila la terraza como estudio exterior con vistas y descubre que su inquilino actual ya la usaba de trastero.",
+  "resumen": "Rosa intenta alquilar el balcón como habitación exterior y Neo descubre que se lo tenía cedido al Pintas por casi nada.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Alquilo el balcón por trescientos euros al mes!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Joder, Rosa! Ahí solo cabe una maceta y el tendedero.",
+      "por_que_hace_gracia": "Reacción absurda ante las dimensiones irreales del espacio en alquiler."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Con aire acondicionado natural: si llueve te mojas y te hielas.",
+      "por_que_hace_gracia": "Traducción sarcástica de la falta total de aislamiento del balcón."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "terraza",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "El balcón es mío. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas reclama el espacio que ya usaba ilegalmente."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡Mentira! ¡Ese balcón es mío! Eso se cobra aparte.",
+      "por_que_hace_gracia": "Rosa suelta su coletilla mercantil en pleno lío de propiedad."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Tenías la terraza adjudicada al vecino desde hace un año!",
+      "por_que_hace_gracia": "Descubrimiento de la doble adjudicación del espacio."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Nos estafas a todos! ¡Que lo resuelva el Neo ahora!",
+      "por_que_hace_gracia": "Protesta general ante la avaricia de la casera."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el balcón mide un metro. El Pintas paga cinco euros. Rosa reventó el alquiler.",
+      "por_que_hace_gracia": "Neo desmonta el negocio ficticio revelando las medidas ridículas y el cobro."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien subarrienda el balcón termina durmiendo en el rellano.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 86,
+  "titulo_capitulo": "Estudio exterior",
+  "avance_siguiente": "Siguiente: el bulo de los trescientos euros gratis para comprar comida.",
+  "origen_revelado": "Rosa admite que aprendió a cobrar por todo cuando vendía refrescos en la puerta del colegio.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "informe sobre el precio medio del alquiler de habitaciones",
+    "resumen": "Alquiler de espacios mínimos y habitaciones a precios fuera del alcance medio."
+  },
+  "pregunta_existencial": {
+    "id": "q099",
+    "tema": "vivienda",
+    "texto": "Si alquilas un estudio con vistas al patio, ¿el aire del patio entra en el contrato?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Eso se cobra aparte."
+  },
+  "gancho_favorito": "¿Eres de las que alquilan hasta el pasillo o de los que se cuelan en el balcón?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Con aire acondicionado natural: si llueve te mojas y te hielas.",
+      "por_que_incomoda": "Normalización trágica de las pésimas condiciones de infravivienda a precios altos."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el balcón mide un metro. El Pintas paga cinco euros. Rosa reventó el alquiler.",
+      "por_que_incomoda": "Detalle crudo de cómo se especula cobrando por un rincón insalubre."
+    }
+  ],
+  "siembra": {
+    "palabra": "balcón"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido tender ropa en el balcón sin pagarle peaje a Rosa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Eso se cobra aparte."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-08T20:12:51Z",
+  "corregido_en_ronda": 2
+}

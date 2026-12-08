@@ -1552,3 +1552,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-08 20:09 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 5 sin render todavía) · nada
 2026-12-08 20:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 5 sin render todavía) · nada
 2026-12-08 20:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 5 sin render todavía) · nada
+2026-12-08 20:12 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 3 guardados, 1 rechazados por el validador (85_reserva_gimnasio_taquilla: giro sin sembrar: «permanencia» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro) · pendientes en equipo/guiones_gemini/pendientes/
