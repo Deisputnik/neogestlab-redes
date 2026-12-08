@@ -25,21 +25,33 @@
         "sindy",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Mi guiso de ternera tenía cinta aislante!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "La nevera compartida es de libre disposición según la red.",
-      "por_que_hace_gracia": "El cuñado justifica comer gratis invocando leyes falsas de la red."
+      "por_que_hace_gracia": "El cuñado justifica comer gratis invocando leyes falsas de la red.",
+      "v": "La nevera compartida es de libre disposición según la red.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
       "t": "Lo digo yo, que cobro menos: el tupper llevaba nombre.",
-      "por_que_hace_gracia": "Defiende la propiedad de la comida citando su propia coletilla."
+      "por_que_hace_gracia": "Defiende la propiedad de la comida citando su propia coletilla.",
+      "v": "Lo digo yo, que cobro menos: el tupper llevaba nombre.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -50,7 +62,9 @@
       ],
       "plano": "primerplano",
       "t": "Vendí el tupper. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas vende el envase de plástico ajeno sin importar el contenido."
+      "por_que_hace_gracia": "El Pintas vende el envase de plástico ajeno sin importar el contenido.",
+      "v": "Vendí el tupper. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,28 +78,44 @@
       "giro": true,
       "risa": true,
       "t": "Cobré peaje de conservación por pegarle la cinta.",
-      "por_que_hace_gracia": "Rosa cobra un impuesto por guardar la comida de los demás en el frío."
+      "por_que_hace_gracia": "Rosa cobra un impuesto por guardar la comida de los demás en el frío.",
+      "v": "Cobré peaje de conservación por pegarle la cinta."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Cobra un impuesto por guardar la comida en frío!",
-      "por_que_hace_gracia": "Remata la absurda tasa de mantenimiento sobre la cena."
+      "por_que_hace_gracia": "Remata la absurda tasa de mantenimiento sobre la cena.",
+      "v": "¡Cobra un impuesto por guardar la comida en frío!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "Yo solo gasté tres euros en pan para mojar.",
-      "por_que_hace_gracia": "Presume de haber gastado en pan para acompañar la comida robada."
+      "por_que_hace_gracia": "Presume de haber gastado en pan para acompañar la comida robada.",
+      "v": "Yo solo gasté tres euros en pan para mojar.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
       "t": "Guardar tuppers ajenos consume electricidad de la casa.",
-      "por_que_hace_gracia": "Justifica cobrar comisión alegando el gasto de la nevera."
+      "por_que_hace_gracia": "Justifica cobrar comisión alegando el gasto de la nevera.",
+      "v": "Guardar tuppers ajenos consume electricidad de la casa.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "remate",
@@ -97,13 +127,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la carne caducó. Felipe devoró el guiso robado.",
-      "por_que_hace_gracia": "Neo aclara que se comió comida podrida creyendo que hacía un gran negocio."
+      "por_que_hace_gracia": "Neo aclara que se comió comida podrida creyendo que hacía un gran negocio.",
+      "v": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Comida sin dueño acaba de cena en el hospital.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Comida sin dueño acaba de cena en el hospital.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si una tortilla de patata lleva cebolla y otra no, son primas o enemigas?",
+      "t": "¿Si una tortilla de patata lleva cebolla y otra no, son primas o enemigas?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 76,
@@ -151,8 +212,6 @@
     "jambo": "Dame algo, por mis hijos",
     "sindy": "Lo digo yo, que cobro menos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-07T23:57:02Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -185,5 +244,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-08T00:00:59.345155Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-07T23:57:02Z"
 }
