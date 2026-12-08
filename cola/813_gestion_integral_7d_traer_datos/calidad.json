@@ -7,5 +7,9 @@
   ],
   "como_arreglarlo": "CREADOR: no hace falta regrabar toda la voz ni recrear clips; revisar el montaje/temporización del render (render.mjs) para que no queden huecos de más de 1,5s entre la voz de una escena y la siguiente (ajustar duration/start de las escenas 3-7 del spec, especialmente la de 'Tarifas y descuentos' con el hueco de 2,49s) y volver a exportar el vídeo final. El audio en sí (ElevenLabs, LUFS, pico) está bien: es un problema de ritmo/edición, no de voz ni de contenido.",
   "fecha": "2026-12-08T05:03:54Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 78,
+  "caducado": "2026-12-08T05:26:13+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-08T05:26:13+00:00"
 }
