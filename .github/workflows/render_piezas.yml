@@ -14,9 +14,11 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY_2 || secrets.ELEVENLABS_API_KEY }}" }
+    env: { GH_TOKEN: "${{ github.token }}", ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}" }
     steps:
       - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
+        run: python3 herramientas/elegir_eleven.py
       - name: ¿Hay algo que renderizar?
         id: hay
         run: |

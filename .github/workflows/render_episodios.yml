@@ -41,12 +41,15 @@ jobs:
       ids: ${{ steps.listos.outputs.ids }}
     env:
       GH_TOKEN: ${{ github.token }}
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY_2 || secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
       MAX_PIEZAS: ${{ inputs.max || '4' }}
       PIEZA: ${{ inputs.pieza }}
       ELEVEN_PRINCIPAL_FORZAR: ${{ inputs.pieza != '' && inputs.forzar_eleven == '1' && '1' || '' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
+        run: python3 herramientas/elegir_eleven.py
 
       - name: ¿Hay episodios sin vídeo?
         id: hay
@@ -189,12 +192,15 @@ jobs:
         id: ${{ fromJSON(needs.voces.outputs.ids) }}
     env:
       GH_TOKEN: ${{ github.token }}
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY_2 || secrets.ELEVENLABS_API_KEY }}   # solo para listar voces (gratis); ELEVEN_SOLO_CACHE impide cualquier gasto
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}   # solo para listar voces (gratis); ELEVEN_SOLO_CACHE impide cualquier gasto
       NEO_PREGENERADO: "1"
       TIEMPO_MAX_MIN: "35"
       MAX_PIEZAS: "1"
     steps:
       - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
+        run: python3 herramientas/elegir_eleven.py
 
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
