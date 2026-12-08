@@ -153,5 +153,37 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-07T23:57:02Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y sigue la estructura v8. Como mejora mínima para el futuro, podrías hacer que la respuesta de Sindy sobre el precio del pan fuera más incisiva para aprovechar mejor el mecanismo de 'verdad que nadie quería oír'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La nevera compartida es de libre disposición según la red.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Lo digo yo, que cobro menos: el tupper llevaba nombre.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Vendí el tupper. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada del desastre"
+        },
+        {
+          "frase": "Cobré peaje de conservación por pegarle la cinta.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-08T00:00:59.345155Z"
+  }
 }

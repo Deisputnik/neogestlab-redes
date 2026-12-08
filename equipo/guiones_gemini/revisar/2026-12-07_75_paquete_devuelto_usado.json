@@ -149,5 +149,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-07T23:57:02Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho '¡Ochenta euros la chaqueta con etiqueta manchada!' es una queja/anuncio de lo que pasa y no plantea una pregunta o misterio en el segundo cero.",
+      "RISA: No se alcanzan los 4 golpes con mecanismo cómico (la escena 7 '¡Echó salsa encima...' es una mera repetición explicativa de la escena 6, y la escena 8 es relleno).",
+      "RISA: El remate de Neo ('Dato: el plazo venció. Nadie devolverá esta chaqueta manchada.') solo informa del plazo vencido en vez de dejar a alguien en evidencia con un desglose cómico.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre en frío con una acusación directa (ej: '¿Quién ha embadurnado la chaqueta de ochenta euros?'). Elimina la réplica repetida de Sindy y sustitúyela por una respuesta con mecanismo. Haz que el remate de Neo deje en evidencia a Rosa y Felipe desglosando las manchas, los eventos a los que la llevaron y la fecha de la compra.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La usé de manta. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Le puse tomate sobre la etiqueta para disimular la grasa.",
+          "mecanismo": "lógica absurda defendida en serio"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-07T23:59:48.796344Z"
+  }
 }
