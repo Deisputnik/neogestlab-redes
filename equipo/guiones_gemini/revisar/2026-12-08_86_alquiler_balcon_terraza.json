@@ -142,5 +142,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-08T20:12:51Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1. El gancho ('¡Alquilo el balcón por trescientos euros al mes!') es un anuncio de 8 palabras, no una pregunta/acusación en 4-7 palabras que abra el misterio.",
+      "RISA: R3. La escena 7 es réplica de relleno únicamente para meter '¡Que lo resuelva el Neo ahora!' sin un golpe propio.",
+      "RISA: R2. Se detectan solo 3 golpes con mecanismo de comedia reconocible (se exigen al menos 4 en guion).",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "1. Reformular el gancho a 4-7 palabras con acusación/misterio (ej: '¿Quién ha subarrendado el balcón por trescientos?'). 2. Reescribir la réplica de Felipe en la escena 2 usando lógica absurda (ej: 'El alquiler sin techo es tendencia: estimula las defensas'). 3. Fusionar la protesta de la escena 7 pegando '¡Que lo resuelva el Neo!' directamente a un golpe con verdad incómoda de Sindy.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con aire acondicionado natural: si llueve te mojas y te hielas.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "El balcón es mío. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el balcón mide un metro. El Pintas paga cinco euros. Rosa reventó el alquiler.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-08T20:13:55.079466Z"
+  }
 }
