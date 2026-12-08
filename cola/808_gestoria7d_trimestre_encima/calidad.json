@@ -1,13 +1,13 @@
 {
   "aprobado": false,
-  "nota": 80,
+  "nota": 82,
   "motivos": [
-    "Bloqueo A1 persiste (ya señalado en el calidad.json anterior y NO corregido en este render): el reel lleva voz en casi todas las escenas, por lo que se aplica el límite de huecos sin voz ≤ 1,5 s. Huecos que lo superan: 5.95-7.64 s (1.68 s), 16.2-18.64 s (2.44 s), 26.07-27.74 s (1.67 s) y 34.27-36.04 s (1.77 s). Son los mismos 4 cortes de ritmo muerto de la versión rechazada el 08/12, repartidos por todo el vídeo, no un caso aislado. Hay además dos huecos nuevos más cortos (2.39-2.93 s y 11.16-12.3 s) que, aunque no superan el límite por sí solos, refuerzan la sensación de voz espaciada.",
-    "Pico real medido -0.3 dBFS, por encima del máximo exigido de -1 dBFS (confirmado por control_audio.json: 'pico real > -1 dB'). El LUFS sí está ya correcto en -14.61.",
-    "El contenido (ANTES/DESPUÉS, fuentes citadas en hechos_verificados, cierre con prueba gratuita, marca/isotipo 2026 correctos en insignia y tarjeta final, voz ElevenLabs según post.json) está bien y no requiere cambios."
+    "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que ya generó el calidad.json anterior). Reel con voz en casi todas las escenas → límite de huecos sin voz ≤ 1,5 s. Siguen los mismos 4 cortes de ritmo muerto del rechazo anterior: 5.95-7.64 s (1.68 s), 16.2-18.64 s (2.44 s), 26.07-27.74 s (1.67 s) y 34.27-36.04 s (1.77 s); se añade uno nuevo en 2.39-2.93 s (0.54 s, este sí dentro de tolerancia). El de 40.7-41.9 s (1.2 s) cae ya en la tarjeta de cierre estática y no cuenta como ritmo muerto.",
+    "No se ha re-renderizado el vídeo: es el mismo asset con el mismo defecto señalado en la revisión previa, pese a que como_arreglarlo pedía explícitamente acortar esos huecos.",
+    "Pico real medido -0.3 dBFS, por encima del máximo -1 dBFS (lo señala también control_audio.json: 'pico real > -1 dB'). LUFS -14.61 ya está correcto y no es motivo de rechazo."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta tocar guion ni texto del post. Hay que re-renderizar el vídeo: (1) acortar los huecos sin voz entre escenas (recortar trimStart/duration de los clips de fondo o añadir una frase/conector de voz en los tramos de \"Facturas en papel…\", \"Modelos por trimestre…\" y \"Calcula y prepara…\" para que ningún hueco supere 1,5 s); (2) bajar el pico real a ≤ -1 dBFS en el masterizado final (actualmente está en -0.3 dBFS). Es el mismo defecto detectado en el ciclo anterior (calidad.json del 08/12 a las 03:54): el render subido después (03:55:30) no lo corrigió.",
-  "fecha": "2026-12-08T04:28:17Z",
+  "como_arreglarlo": "CREADOR: no hace falta tocar guion ni texto del post (contenido, fuentes, ANTES/DESPUÉS, cierre y marca ya están validados). Hace falta re-renderizar de verdad el vídeo: acortar el trimStart/duration de los clips de fondo en los tramos tras 'El trimestre se te echa encima', tras 'Facturas en papel... y las fechas, a ojo', tras 'Modelos por trimestre / 303·130·111·115' y tras 'Calcula y prepara / Presentas tú' para que no queden huecos sin voz por encima de 1,5 s (actualmente hay 4 huecos de 1,67 a 2,44 s). Alternativa más simple: añadir una micro-frase o conector de voz en esos puntos de transición. Además bajar el pico real a ≤ -1 dBFS en el masterizado de audio (normalizar/limitar antes de exportar). Verificar con inspeccionar_video que el nuevo render tiene un 'renderizado' distinto antes de reenviarlo a Calidad.",
+  "fecha": "2026-12-08T04:29:39Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-08T03:55:30+00:00"
 }

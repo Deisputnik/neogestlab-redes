@@ -1,12 +1,11 @@
 {
   "aprobado": false,
-  "nota": 70,
+  "nota": 78,
   "motivos": [
-    "Bloqueo A1 (promo de app con voz declarada): hay dos silencios muy por encima del máximo de 1,5 s entre locuciones: 4,28 s (12,72-17,0 s) y 3,18 s (34,76-37,94 s). No es música en primer plano cubriendo el hueco (A1 solo exime de esto a reels de presentación sin ninguna voz); aquí sí hay voz en el resto de la pieza, así que el límite de 1,5 s se aplica y se incumple dos veces.",
-    "Bloqueo B5 (ritmo muerto): más de 3,5 s sin cambio de voz/narración en los mismos dos tramos, lo que coincide con los huecos de audio detectados por silencedetect a -45 dB.",
-    "El LUFS medido (-15,41) queda algo por debajo de -14, aunque el pico (-0,95 dBFS) sí cumple; no es motivo de rechazo por sí solo pero conviene revisarlo al remezclar."
+    "Bloqueo A1 (promo de app con voz): hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo tras el ANTES/DESPUÉS, al entrar en la escena de la ficha de la app), muy por encima del máximo de 1,5 s. Hay otro hueco de 3,18 s entre 34,76 y 37,94 (tramo final, cierre de app gratis/datos en el móvil). No es un reel de presentación sin ninguna voz (lleva locución en el resto de escenas), así que se aplica el límite de 1,5 s, no la excepción de música en primer plano.",
+    "Silencios adicionales de 1,9 s (23,42-25,32) y 1,43 s (30,2-31,63) también superan el margen cómodo, aunque menos graves que los dos anteriores; indican que el ritmo de voz no está bien casado con los cortes de escena."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta tocar el guion ni las afirmaciones (están bien fundamentadas en _fuentes). Hay que rehacer el render/mezcla para cerrar los huecos de voz de 12,72-17,0 s y de 34,76-37,94 s (parece que faltan fragmentos de la locución de esas escenas, o el audio no se insertó donde tocaba al montar los tramos de patinete_captura.mp4). Revisar el guion.json: las escenas de \"Mis vencimientos\" (9,5s) y \"cuatro pasos\"/cierre podrían tener la pista de voz mal recortada o desincronizada frente a la duración de la escena. Volver a renderizar con render.mjs --final una vez corregido, y pasar de nuevo control_audio.py antes de reenviar a Calidad.",
-  "fecha": "2026-12-08T04:28:07Z",
+  "como_arreglarlo": "CREADOR: no hace falta regenerar guion ni fuentes (el texto del post y las afirmaciones están bien contrastadas con _fuentes/hechos_verificados). Hay que rehacer el RENDER del vídeo para cerrar los huecos de audio: revisar el spec de escenas (sobre todo la transición hacia el tramo de \"Mis vencimientos\" en 12,7-17 s y el cierre en 34,8-37,9 s) y asegurar que la voz de ElevenLabs cubre cada escena sin dejar más de 1,5 s sin locución entre frases o al cambiar de plano; si la voz ya está grabada, ajustar duraciones/timings de las escenas en el guion.mjs para que no queden huecos, y volver a renderizar con el estudio (render.mjs --final).",
+  "fecha": "2026-12-08T04:29:30Z",
   "revisor": "Calidad (API)"
 }

@@ -1,13 +1,12 @@
 {
   "aprobado": false,
-  "nota": 78,
+  "nota": 82,
   "motivos": [
-    "Contradicción con las propias fuentes citadas en post.json: '_fuentes' dice explícitamente 'Sin precios en la pieza', pero el guion sí muestra precios en pantalla y en voz ('Desde 79€/mes + IVA', '69€/mes en anual · alta 290€') y el texto del post también los repite. O se quita el precio del vídeo/post o se corrige la nota de fuentes: tal como está, no se puede verificar que ese acuerdo se haya respetado.",
-    "Gancho B1: 'Hablas. Tu secretario organiza el día' es descriptivo/funcional (anuncia qué hace la app), no plantea conflicto, cifra, error en primera persona ni POV; es el tipo de gancho que B1 bloquea para reels de apps (salvo que se entienda como la excepción A1/v7 de presentación sin voz, pero aquí SÍ hay voz desde el segundo 0, así que aplica B1 completo).",
-    "Varios silencios entre escenas superan el límite de 1.5s para piezas de promo de app con voz (A1): 2.22s, 2.55s, 1.9s, 1.69s. Con voz presente (no es el caso de presentación muda con música en primer plano), estos huecos son un fallo técnico de A1.",
-    "LUFS medido -16.84, algo por debajo del objetivo -14 (no bloqueante por sí solo, pero se suma a los demás fallos)."
+    "Bloqueo A1: el reel lleva locución (voz ElevenLabs) pero tiene varios huecos sin voz por encima de 1,5 s: 2.22 s (12.55-14.76), 1.69 s (23.66-25.35), 2.55 s (29.92-32.47) y 1.9 s (36.83-38.73), además de otros de 1.28-1.35 s. El límite de 1,5 s en piezas con voz no se cumple en 4 de los 7 huecos detectados.",
+    "Ritmo con tramos muertos: los silencios largos coinciden con cambios de escena sin voz que sostenga el ritmo (sensación de bache entre bloque de precio y bloque de 'en lanzamiento'), lo que resta a retención aunque el texto en pantalla siga.",
+    "LUFS medido en -16.84, algo por debajo del estándar de -14 LUFS (no es motivo de rechazo por sí solo según la norma, se deja como observación para la máquina de corrección)."
   ],
-  "como_arreglarlo": "CREADOR: (1) decidir si la pieza lleva precio o no, y hacer coincidir post.json._fuentes, el texto del post, el texto en pantalla y la voz — si la orden es 'sin precios en la pieza', quitar la escena final de precios y su voz, o si se decide incluir precio, corregir la nota de fuentes para que no contradiga lo publicado; (2) reescribir el gancho inicial con conflicto/cifra/POV en vez de anunciar la función (ej. partir de un problema real: bandeja desbordada, agenda a medias, antes de nombrar la app); (3) revisar el render para acortar los huecos entre escenas a ≤1.5s (ajustar trimStart/duration o añadir relleno de voz/música en las transiciones). No hace falta regenerar voz con ElevenLabs: el problema es de montaje y de guion, no de motor de voz.",
-  "fecha": "2026-12-08T04:28:17Z",
+  "como_arreglarlo": "CREADOR: no hace falta rehacer el guion ni la voz (el texto, cifras y cierre son correctos y están respaldados por hechos_verificados). Hay que re-renderizar el vídeo recortando o rellenando los huecos sin voz de más de 1,5 s entre escenas (especialmente en los cortes de 12.55-14.76s, 23.66-25.35s, 29.92-32.47s y 36.83-38.73s): o se acorta el tramo de pantalla sin voz, o se añade locución/música con más presencia para que no haya bache. Revisar también subir el LUFS a -14 en el render final.",
+  "fecha": "2026-12-08T04:29:38Z",
   "revisor": "Calidad (API)"
 }

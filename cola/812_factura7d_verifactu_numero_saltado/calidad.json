@@ -2,10 +2,10 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "Bloqueo A1 (promo de app con locución): huecos sin voz de más de 1,5 s. silencedetect marca 2,27 s (5.39-7.66s), 1,96 s (11.59-13.55s), 1,92 s (22.70-24.61s) y 1,64 s (30.13-31.77s): cuatro silencios por encima del máximo permitido, no uno aislado. El reel declara locución (voz ElevenLabs en todas las escenas del spec) así que no aplica la excepción de música en primer plano sin voz.",
-    "Ritmo irregular derivado de esos huecos: con voz entrando y cortando varias veces por encima de 1,5 s sin música que lo sostenga en primer plano, el tramo central (del segundo 5 al 25 aprox.) se siente muerto entre frase y frase."
+    "Bloqueo A1 (estándar v7, series APPS): el reel declara locución pero tiene varios huecos sin voz por encima de 1,5 s: 5.39-7.66s (2.27s), 11.59-13.55s (1.96s), 22.70-24.61s (1.92s) y 30.13-31.77s (1.64s). No es música en primer plano sustituyendo la voz (excepción del 8/11 solo vale si NO hay voz en absoluto); aquí hay voz en el resto de la pieza, así que se aplica el límite de 1,5 s por hueco.",
+    "Estos huecos coinciden con los puntos en que el spec de guion.json mete texto en pantalla sin voz paralela (p.ej. 'badge' + 'subtitle' sosteniéndose varios segundos mientras la locución ya terminó la frase anterior): el montaje deja la imagen sin narración de apoyo durante demasiado tiempo."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta tocar guion ni fuentes (las afirmaciones están bien respaldadas en _fuentes y el cierre/marca están correctos). Re-renderizar el vídeo ajustando el spec para que no queden huecos de voz > 1,5 s entre escenas: o se recorta el silencio entre el fin de una línea de voz y el inicio de la siguiente (ajustar trimStart/duration de cada scene para que la voz entre antes), o se sube la música de fondo en primer plano durante esas transiciones para que no se perciban como silencio. Revisar especialmente las escenas 2→3 (tras \"...rezar para que no falte ninguna\"), 3→4 y 4→5. Una vez re-renderizado, volver a pasar por inspeccionar_video.",
-  "fecha": "2026-12-08T04:28:13Z",
+  "como_arreglarlo": "CREADOR: no hace falta tocar fuentes ni precios (están bien citados y verificados). Hay que re-renderizar ajustando el guion.json para que la voz cubra mejor cada escena: o se alarga/añade texto de locución en las transiciones (p.ej. una frase de enlace entre 'Numeración correlativa...' y el siguiente bloque, y entre 'Verificar integridad' y 'Preparada para Verifactu'), o se recorta la duración de esas escenas para que no sobren más de 1,5 s sin voz. Revisar especialmente los tramos 5.4-7.7s, 11.6-13.6s, 22.7-24.6s y 30.1-31.8s del mp4 actual. El resto de la pieza (técnica de audio, marca, fuentes, pie del post, formato ANTES/DESPUÉS) está correcto y no necesita cambios.",
+  "fecha": "2026-12-08T04:29:40Z",
   "revisor": "Calidad (API)"
 }
