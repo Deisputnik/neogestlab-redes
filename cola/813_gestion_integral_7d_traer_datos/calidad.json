@@ -2,11 +2,10 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "A1: hay varios huecos de voz por encima de 1,5 s (1,62 s en 6,24-7,86; 1,87 s en 12,68-14,55; 2,49 s en 20,45-22,93; 1,52 s en 26,84-28,36; 2,4 s en 34,26-36,66). Esta pieza SÍ lleva voz (no es el caso de la excepción A1 de reel de presentación sin ninguna voz con música en primer plano), así que el límite de 1,5 s se aplica y se incumple en 5 tramos.",
-    "A3 / bloqueo 1: el propio post.json reconoce en _fuentes que «Traer mis datos» y «Tarifas y descuentos» constan en la ficha Producto del Centro pero NO están en equipo/hechos_verificados.json, y pide expresamente que Calidad lo exija si corresponde. Sin esa cifra/función confirmada en los hechos_verificados citados, son afirmaciones de producto no verificadas por el estándar.",
-    "Precio concreto «Desde 15 €/usuario/mes en anual (19 € mensual)» se dice en voz, texto del post y YouTube sin que _fuentes cite de dónde sale ese precio (solo se citan la ficha de importación/tarifas y hechos_verificados para la cadena de documentos); una cifra de precio sin fuente citada no se puede dar por buena."
+    "Bloqueo A1 (huecos de voz): el reel declara locución en todas las escenas (ElevenLabs, guion con texto en cada escena) pero el silencedetect a -45dB muestra varios huecos por encima del límite de 1,5s para promos con voz: 1,62s (6,24-7,86), 1,87s (12,68-14,55), 2,49s (20,45-22,93), 1,52s (26,84-28,36) y 2,4s (34,26-36,66). El de 2,49s cae justo en la transición de la escena de 'Tarifas y descuentos', dejando la pantalla sin narración casi 2,5s seguidos.",
+    "Aunque el pico de audio (-1,04 dB) y el formato (1080x1920, 42,4s) cumplen, y la marca/cierre/isotipo 2026 son correctos en todos los fotogramas, el hueco de voz repetido es un bloqueo mecánico (A1) y no se puede aprobar con nota >=90 mientras esté presente."
   ],
-  "como_arreglarlo": "No hace falta rehacer el vídeo entero: 1) CREADOR/GUIONISTA: añadir «Traer mis datos» y «Tarifas y descuentos» a equipo/hechos_verificados.json (entidad gestion-integral-7d) con su fuente, o si no se puede verificar ya, quitar esas dos funciones del guion y sustituirlas por otras que sí estén en hechos_verificados; igual con la cifra de precio (15€/19€): citar su fuente en post.json._fuentes o quitarla de voz, texto, YouTube y Facebook. 2) Volver a renderizar el audio ajustando los huecos de más de 1,5 s entre frases (recortar el silencio en el montaje o acortar las pausas de la locución en esos 5 puntos) y pasar de nuevo por inspección.",
-  "fecha": "2026-12-08T05:02:43Z",
+  "como_arreglarlo": "CREADOR: no hace falta regrabar toda la voz ni recrear clips; revisar el montaje/temporización del render (render.mjs) para que no queden huecos de más de 1,5s entre la voz de una escena y la siguiente (ajustar duration/start de las escenas 3-7 del spec, especialmente la de 'Tarifas y descuentos' con el hueco de 2,49s) y volver a exportar el vídeo final. El audio en sí (ElevenLabs, LUFS, pico) está bien: es un problema de ritmo/edición, no de voz ni de contenido.",
+  "fecha": "2026-12-08T05:03:54Z",
   "revisor": "Calidad (API)"
 }
