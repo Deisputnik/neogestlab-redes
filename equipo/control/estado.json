@@ -5,7 +5,8 @@
  "acciones": [],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 12 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: pasada la fecha_fin (2026-12-07)"
  ],
  "historial": [
@@ -161,6 +162,24 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "807_gps_andaluz_novedades_v2",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 152.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "810_patinete_al_dia_dias_seguro",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 176.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -215,24 +234,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 152.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
-   "pieza": "810_patinete_al_dia_dias_seguro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 176.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
    "pieza": "811_secretario_hablas_organiza_dia",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -265,7 +266,8 @@
   "por_tipo": {
    "espera_voz": 3,
    "rechazada": 10,
-   "sin_render": 4
+   "sin_nota": 2,
+   "sin_render": 2
   },
   "con_accion_auto": 4,
   "sin_solucion_auto": 0
