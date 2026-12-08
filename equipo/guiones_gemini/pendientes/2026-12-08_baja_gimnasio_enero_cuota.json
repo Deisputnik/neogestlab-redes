@@ -1,0 +1,150 @@
+{
+  "slug": "baja_gimnasio_enero_cuota",
+  "set": "salon2",
+  "hora": 18,
+  "moraleja": "Borrarse del gimnasio cuesta más que entrenar.",
+  "recuerdo": "Como cuando el Pintas enganchó la caldera al balcón.",
+  "titulo_fijo": "CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿quién sigue pagando la cuota del gimnasio sin ir?",
+  "giro": "Rosa vendía la taquilla de la suscripción de Felipe a un tercero",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Conflicto ultrareconocible de permanencias abusivas en enero.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Felipe intenta darse de baja de un gimnasio y descubre que Rosa subarrienda la taquilla para ganarle dinero.",
+  "resumen": "Felipe quiere cancelar su suscripción deportiva, pero Neo demuestra que Rosa revende la taquilla a Jambo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "pregunta",
+      "t": "¡¿Quién paga la taquilla del gimnasio?!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "cansado",
+      "t": "¡Yo no voy desde dos mil veinte! Exijo mi baja.",
+      "por_que_hace_gracia": "El cuñado lleva años pagando la suscripción únicamente por pereza."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Sigues pagando! Lo digo yo, que cobro menos.",
+      "por_que_hace_gracia": "Sindy echa en cara el despilfarro desde su precaria perspectiva económica."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "calle",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "t": "La permanencia es salud, Felipe. Es una inversión social.",
+      "por_que_hace_gracia": "Rosa disfraza la trampa del contrato deportivo como un bien moral."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Guardo abrigos allí. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el vestuario deportivo como trastero improvisado."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "giro": true,
+      "t": "No hay baja. Alquilo tu taquilla a un tercero.",
+      "por_que_hace_gracia": "Rosa desvela con absoluta fraldad su negocio paralelo con el pase ajeno.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Pago el aire de otros! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El afectado estalla al descubrir que financia el espacio del estraperlo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cuota son cuarenta euros. Felipe no va. Rosa alquila su taquilla al Pintas.",
+      "por_que_hace_gracia": "Neo desglosa la estafa del alquiler secundario de la taquilla con números fríos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Borrarse del gimnasio cuesta más que entrenar.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 80,
+  "titulo_capitulo": "Socio del mes",
+  "avance_siguiente": "Siguiente: el fichaje obligatorio que se hace con reloj de cuco.",
+  "origen_revelado": "Sindy perdió los dientes intentando morder un candado del vestuario.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "denuncia de la asociación de consumidores",
+    "resumen": "Los gimnasios imponen cláusulas de permanencia oscuras para impedir bajas a principios de año."
+  },
+  "pregunta_existencial": {
+    "id": "q018",
+    "tema": "hogar",
+    "texto": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Lo digo yo, que cobro menos"
+  },
+  "gancho_favorito": "¿Eres de los que pagan el gimnasio por si acaso o de los que guardan mantas en la taquilla?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Yo no voy desde dos mil veinte! Exijo mi baja.",
+      "por_que_incomoda": "La resignación a perder dinero mensual durante años por burocracia."
+    },
+    {
+      "escena": 5,
+      "frase": "Guardo abrigos allí. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Usar un centro deportivo como almacén de supervivencia por falta de espacio."
+    }
+  ],
+  "siembra": {
+    "palabra": "taquilla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La taquilla del gimnasio la usa el Pintas para abrigos"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Lo digo yo, que cobro menos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-08T14:12:34Z",
+  "corregido_en_ronda": 1
+}
