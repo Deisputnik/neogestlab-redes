@@ -2,14 +2,12 @@
   "aprobado": false,
   "nota": 70,
   "motivos": [
-    "Bloqueo B4 (inventar/inflar datos): el propio post.json declara en _datos_demo que el radar fijo (límite 80, SE-30) y la zona de bajas emisiones 'Cartuja Norte' son 'datos ficticios verosímiles, no oficiales' porque Overpass no respondía. En el vídeo (fotograma t=22.75s) ese radar se muestra como un dato concreto y real (icono de radar, '40 m', 'Radar fijo · lí... SE-30', límite 80 en la señal), sin ningún rótulo de 'ejemplo' o 'simulado'. Un dato inventado presentado como real en pantalla es rechazo inmediato según el estándar (B4), y también choca con el bloqueo 1 (cifra/dato que no coincide con la documentación/realidad verificada).",
-    "La zona de bajas emisiones 'Cartuja Norte' tampoco aparece rotulada como aproximada/ficticia en ningún fotograma visible; de mostrarse en el tramo no inspeccionado debe llevar el mismo aviso."
+    "Bloqueo B4 / Bloqueo 1 (dato inventado presentado como real): el propio post.json (_datos_demo) declara que el radar fijo 'límite 80, SE-30' y la zona de bajas emisiones 'Cartuja Norte' son datos FICTICIOS VEROSÍMILES, no oficiales, porque el servicio Overpass no respondía en el momento de grabar. Sin embargo en el vídeo (fotograma t=22.75s) ese radar se muestra exactamente igual que en el render anterior ya rechazado: como un dato concreto y real (icono de cámara, 'Radar fijo · lí... SE-30', '40 m', señal de límite 80), sin ningún rótulo visible de 'ejemplo', 'simulación' o similar.",
+    "Este es el mismo fallo exacto del calidad.json anterior (nota 70, rechazado el 2026-12-08T03:54:16Z): no se ha corregido la escena pese a que el como_arreglarlo pedía sustituir el dato por uno real verificado o, en su defecto, superponer un rótulo visible de 'Ejemplo'/'Simulación' en esa escena concreta.",
+    "No se ha podido comprobar si la ZBE 'Cartuja Norte' aparece en el tramo no inspeccionado del vídeo (entre los fotogramas revisados); de aparecer, debe llevar el mismo aviso visible, ya que tampoco consta como verificada."
   ],
-  "como_arreglarlo": "CREADOR: no se trata de retocar el texto del post, hace falta tocar el vídeo/guion. O bien (a) sustituir esa escena por un radar y una ZBE reales y verificados (reintentar Overpass o usar otra fuente oficial citada en _fuentes), o (b) si se mantiene el dato ficticio verosímil, añadir en pantalla un rótulo visible tipo 'Ejemplo' o 'Simulación' superpuesto en esa escena concreta (no basta con la aclaración interna de post.json, que el espectador no ve). Reemplazar esa escena en el spec (background gps_v2_* correspondiente) y volver a renderizar esa parte; el resto del vídeo (apertura, viaje en directo, cierre, marca) está bien y no hace falta tocarlo.",
-  "fecha": "2026-12-08T03:54:16Z",
+  "como_arreglarlo": "CREADOR: sigue pendiente exactamente lo mismo que en el ciclo anterior, no es un retoque de texto del post. En el spec (escena del background gps_v2_navegar o la que contiene el radar en torno a t=22.75s), o bien (a) sustituir el radar fijo SE-30/80 y la ZBE 'Cartuja Norte' por un dato real y verificado (reintentar Overpass, o usar otra fuente oficial ya citada en _fuentes, p. ej. el registro DGT nap.dgt.es/DATEX II que ya se usó para el aviso de obras de la SE-30), o (b) si se mantiene el dato ficticio verosímil, añadir un rótulo superpuesto VISIBLE tipo 'Ejemplo' o 'Simulado' en esa escena concreta del vídeo (no basta con la aclaración interna de _datos_demo, que el espectador no ve). Volver a renderizar solo esa escena; el resto del vídeo (apertura, viaje en directo, avisos por voz salvo el radar, ajustes de voz, cierre con prueba gratuita, tarjeta de marca con logo 2026 correcto) está bien, el audio cumple (-15 LUFS, pico -1.1 dBFS, silencios cortos) y no hace falta tocarlo.",
+  "fecha": "2026-12-08T05:02:41Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 70,
-  "caducado": "2026-12-08T04:30:33+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-08T04:30:33+00:00"
+  "render": "2026-12-08T04:30:33+00:00"
 }

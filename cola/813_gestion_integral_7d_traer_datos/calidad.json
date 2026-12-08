@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "A1: hay varios huecos de voz por encima de 1,5 s (1,62 s en 6,24-7,86; 1,87 s en 12,68-14,55; 2,49 s en 20,45-22,93; 1,52 s en 26,84-28,36; 2,4 s en 34,26-36,66). Esta pieza SÍ lleva voz (no es el caso de la excepción A1 de reel de presentación sin ninguna voz con música en primer plano), así que el límite de 1,5 s se aplica y se incumple en 5 tramos.",
+    "A3 / bloqueo 1: el propio post.json reconoce en _fuentes que «Traer mis datos» y «Tarifas y descuentos» constan en la ficha Producto del Centro pero NO están en equipo/hechos_verificados.json, y pide expresamente que Calidad lo exija si corresponde. Sin esa cifra/función confirmada en los hechos_verificados citados, son afirmaciones de producto no verificadas por el estándar.",
+    "Precio concreto «Desde 15 €/usuario/mes en anual (19 € mensual)» se dice en voz, texto del post y YouTube sin que _fuentes cite de dónde sale ese precio (solo se citan la ficha de importación/tarifas y hechos_verificados para la cadena de documentos); una cifra de precio sin fuente citada no se puede dar por buena."
+  ],
+  "como_arreglarlo": "No hace falta rehacer el vídeo entero: 1) CREADOR/GUIONISTA: añadir «Traer mis datos» y «Tarifas y descuentos» a equipo/hechos_verificados.json (entidad gestion-integral-7d) con su fuente, o si no se puede verificar ya, quitar esas dos funciones del guion y sustituirlas por otras que sí estén en hechos_verificados; igual con la cifra de precio (15€/19€): citar su fuente en post.json._fuentes o quitarla de voz, texto, YouTube y Facebook. 2) Volver a renderizar el audio ajustando los huecos de más de 1,5 s entre frases (recortar el silencio en el montaje o acortar las pausas de la locución en esos 5 puntos) y pasar de nuevo por inspección.",
+  "fecha": "2026-12-08T05:02:43Z",
+  "revisor": "Calidad (API)"
+}

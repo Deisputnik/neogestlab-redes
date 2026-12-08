@@ -2,14 +2,12 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "Bloqueo A1 (promo de app con voz): hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo tras el ANTES/DESPUÉS, al entrar en la escena de la ficha de la app), muy por encima del máximo de 1,5 s. Hay otro hueco de 3,18 s entre 34,76 y 37,94 (tramo final, cierre de app gratis/datos en el móvil). No es un reel de presentación sin ninguna voz (lleva locución en el resto de escenas), así que se aplica el límite de 1,5 s, no la excepción de música en primer plano.",
-    "Silencios adicionales de 1,9 s (23,42-25,32) y 1,43 s (30,2-31,63) también superan el margen cómodo, aunque menos graves que los dos anteriores; indican que el ritmo de voz no está bien casado con los cortes de escena."
+    "Bloqueo A1 (promo de app con voz, huecos máximo 1,5 s): persisten los mismos huecos de audio del render anterior, sin corregir. Hueco de 4,28 s entre 12,72 s y 17,0 s, justo en la transición del ANTES/DESPUÉS a la escena de la ficha de la app ('Patinete al Día... apuntas el fin del seguro'). Hueco de 3,18 s entre 34,76 s y 37,94 s, en el cierre (tramo 'app gratis / datos en el móvil' hacia la tarjeta final). Esta pieza NO es un reel de presentación sin ninguna voz (lleva locución en el resto de escenas, con música de fondo, no en primer plano como única pista), así que se aplica el límite de 1,5 s de A1, no la excepción del 8/11.",
+    "Huecos adicionales por encima del margen cómodo: 1,89 s (23,43-25,32 s) y 1,42 s (30,21-31,62 s), que indican que el casado entre el guion de voz (spec de escenas) y los cortes visuales sigue sin ajustar bien.",
+    "El resto de la pieza está correcto: 1080x1920, 41 s dentro de 25-45 s, −14,52 LUFS y pico −1,16 dBFS dentro de norma, afirmaciones contrastadas con _fuentes/hechos_verificados (ficha, checklist 4 pasos, Mis vencimientos, datos solo en el navegador, aviso de 'no es app oficial ni de la DGT'), voz ElevenLabs (Martin Osborne) conforme a la orden del 23/11, logo 2026 correcto en insignia y tarjeta de cierre con 'By Neogest Lab' y 'Enlace en el perfil', texto del post con estructura de 3 líneas, cierre de prueba gratuita y hashtags correctos. El único problema es el mismo defecto técnico de render ya señalado y no corregido."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta regenerar guion ni fuentes (el texto del post y las afirmaciones están bien contrastadas con _fuentes/hechos_verificados). Hay que rehacer el RENDER del vídeo para cerrar los huecos de audio: revisar el spec de escenas (sobre todo la transición hacia el tramo de \"Mis vencimientos\" en 12,7-17 s y el cierre en 34,8-37,9 s) y asegurar que la voz de ElevenLabs cubre cada escena sin dejar más de 1,5 s sin locución entre frases o al cambiar de plano; si la voz ya está grabada, ajustar duraciones/timings de las escenas en el guion.mjs para que no queden huecos, y volver a renderizar con el estudio (render.mjs --final).",
-  "fecha": "2026-12-08T04:29:30Z",
+  "como_arreglarlo": "CREADOR: el vídeo subido (_video_externo_usado, renderizado 2026-12-08T04:30:39Z) es el mismo render ya rechazado por huecos de audio; no se ha vuelto a generar. No hace falta tocar guion ni fuentes (el texto y las afirmaciones ya están bien). Hay que: 1) revisar el spec de escenas en los tramos de la escena 3 (fin de la escena 2 \"ANTES\" de 4,3 s hacia la escena 3 \"DESPUÉS\" de 9,5 s, sobre el segundo 12,7-17,0) y en la escena final (fin de la escena 6 de app gratis hacia la tarjeta de cierre, sobre 34,8-37,9), para que la voz de ElevenLabs cubra el cambio de plano sin dejar más de 1,5 s de silencio; 2) revisar también las transiciones en 23,4-25,3 y 30,2-31,6; 3) volver a renderizar con el estudio (render.mjs --final) y confirmar con control_audio.py que los huecos bajan de 1,5 s antes de subir el nuevo asset.",
+  "fecha": "2026-12-08T05:02:37Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 78,
-  "caducado": "2026-12-08T04:30:39+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-08T04:30:39+00:00"
+  "render": "2026-12-08T04:30:39+00:00"
 }
