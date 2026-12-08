@@ -1,19 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 03:50 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 03:51 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 574_jambo_senor_enfadado_videos | rechazada | Creador | 7.8 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 16.7 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 9.7 | ESPERA |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 35.7 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 40.7 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 16.6 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 9.6 | ESPERA |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 35.6 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 40.6 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 62.8 | ninguna |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 79.8 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 81.7 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 81.6 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 86.8 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 88.7 | ESPERA |
+| 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 88.6 | ESPERA |
 | 809_appcc_facil_viene_sanidad | espera_voz | Cuota | 104.8 | ninguna |
 | 808_gestoria7d_trimestre_encima | espera_voz | Cuota | 128.8 | ninguna |
 | 807_gps_andaluz_novedades_v2 | espera_voz | Cuota | 152.8 | ninguna |
