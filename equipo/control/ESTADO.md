@@ -1,29 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-08 06:08 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-08 07:08 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 574_jambo_senor_enfadado_videos | rechazada | Creador | 5.5 | ninguna |
-| 582_jambo_neo_quita_trabajo | rechazada | Creador | 14.4 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 7.4 | ESPERA |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 33.4 | ninguna |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 38.4 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 60.5 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_nota | Calidad | 246.5 | R2 |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 77.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 79.4 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 84.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 86.4 | ESPERA |
-| 809_appcc_facil_viene_sanidad | rechazada | Creador | 102.5 | ninguna |
-| 808_gestoria7d_trimestre_encima | rechazada | Creador | 126.5 | ninguna |
-| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 150.5 | ninguna |
-| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 174.5 | ninguna |
-| 811_secretario_hablas_organiza_dia | rechazada | Creador | 198.5 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 222.5 | ninguna |
+| 574_jambo_senor_enfadado_videos | rechazada | Creador | 4.5 | ninguna |
+| 582_jambo_neo_quita_trabajo | rechazada | Creador | 13.4 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | espera_voz | Cuota | 6.4 | ESPERA |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 32.4 | ninguna |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 37.4 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 59.5 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 76.5 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 78.4 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 83.5 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | espera_voz | Cuota | 85.4 | ESPERA |
+| 809_appcc_facil_viene_sanidad | rechazada | Creador | 101.5 | ninguna |
+| 808_gestoria7d_trimestre_encima | rechazada | Creador | 125.5 | ninguna |
+| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 149.5 | ninguna |
+| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 173.5 | ninguna |
+| 811_secretario_hablas_organiza_dia | rechazada | Creador | 197.5 | ninguna |
+| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 221.5 | ninguna |
+| 813_gestion_integral_7d_traer_datos | rechazada | Creador | 245.5 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-08T06:08:26Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-07T20:54:32Z · R11 · lanzar render_recortes.yml · lanzado
@@ -56,7 +56,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-08 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 5.74 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 5.7 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
