@@ -7,5 +7,9 @@
   ],
   "como_arreglarlo": "CREADOR: no se trata de retocar el texto del post, hace falta tocar el vídeo/guion. O bien (a) sustituir esa escena por un radar y una ZBE reales y verificados (reintentar Overpass o usar otra fuente oficial citada en _fuentes), o (b) si se mantiene el dato ficticio verosímil, añadir en pantalla un rótulo visible tipo 'Ejemplo' o 'Simulación' superpuesto en esa escena concreta (no basta con la aclaración interna de post.json, que el espectador no ve). Reemplazar esa escena en el spec (background gps_v2_* correspondiente) y volver a renderizar esa parte; el resto del vídeo (apertura, viaje en directo, cierre, marca) está bien y no hace falta tocarlo.",
   "fecha": "2026-12-08T03:54:16Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 70,
+  "caducado": "2026-12-08T04:30:33+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-08T04:30:33+00:00"
 }

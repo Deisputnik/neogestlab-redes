@@ -7,5 +7,9 @@
   ],
   "como_arreglarlo": "CREADOR: no hace falta regenerar guion ni fuentes (el texto del post y las afirmaciones están bien contrastadas con _fuentes/hechos_verificados). Hay que rehacer el RENDER del vídeo para cerrar los huecos de audio: revisar el spec de escenas (sobre todo la transición hacia el tramo de \"Mis vencimientos\" en 12,7-17 s y el cierre en 34,8-37,9 s) y asegurar que la voz de ElevenLabs cubre cada escena sin dejar más de 1,5 s sin locución entre frases o al cambiar de plano; si la voz ya está grabada, ajustar duraciones/timings de las escenas en el guion.mjs para que no queden huecos, y volver a renderizar con el estudio (render.mjs --final).",
   "fecha": "2026-12-08T04:29:30Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 78,
+  "caducado": "2026-12-08T04:30:39+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-08T04:30:39+00:00"
 }
