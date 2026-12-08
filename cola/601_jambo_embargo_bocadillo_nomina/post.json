@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando tu jefa ficha y te embarga el almuerzo\nMándaselo a ese compañero que ya sabes.\n¿Por qué le faltan cincuenta euros a Concha? Contesta con una palabra.\nSiguiente: la clave del wifi que Felipe dejó abierta para todo el vecindario. Sigue @neogestlab para no perdértelo.\n#trabajo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-08T19:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr28 (equipo/casos_reales.md): alerta de una asociación de consumidores sobre embargos"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr28 (equipo/casos_reales.md), anonimizado: Notificaciones falsas de embargos judiciales usadas para amedrentar y cobrar importes indebidos. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si los calcetines se pierden de uno en uno, ¿quién los casa cuando aparecen? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: la clave del wifi que Felipe dejó abierta para todo el vecindario.",
+  "youtube": {
+    "titulo": "Cuando tu jefa ficha y te embarga el almuerzo 💼 #Shorts",
+    "descripcion": "Humor negro de ficción: Concha denuncia un descuento sorpresa en su dinero y Neo saca a la luz que Rosa se lo quedó para sus gastos personales. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "trabajo",
+      "oficina"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando tu jefa ficha y te embarga el almuerzo\nCompártelo con ese compañero que ya sabes 😂\n¿Por qué le faltan cincuenta euros a Concha? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 73,
+  "titulo_capitulo": "Hacienda somos todos menos Rosa",
+  "gancho_favorito": "¿Te han retenido alguna vez la paga con excusas de gestión o eres de los que cobran peaje?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}
