@@ -7,5 +7,9 @@
   ],
   "como_arreglarlo": "No hace falta rehacer guion ni contenido (las afirmaciones están bien fundadas en _fuentes y el formato ANTES/DESPUÉS, marca y cierre están correctos). Hay que CREADOR: volver a renderizar el audio para que la voz de ElevenLabs no deje huecos de más de 1,5 s entre frase y frase (ajustar el spec para que la voz de cada escena entre antes o se solape ligeramente con el cambio de escena, o acortar el silencio entre escenas en el montaje), y bajar el pico real a ≤ -1.0 dBFS en el masterizado final (loudnorm). Con eso resuelto, la pieza puede volver a pasar por Calidad.",
   "fecha": "2026-12-08T03:54:17Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 82,
+  "caducado": "2026-12-08T03:55:19+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-08T03:55:19+00:00"
 }
