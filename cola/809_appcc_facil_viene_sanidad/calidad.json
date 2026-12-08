@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Bloqueo A1 (huecos de voz >1,5 s en un reel con locución): silencedetect a -45 dB marca huecos de 1.7s (5.76-7.46), 2.1s (12.02-14.12), 1.91s (19.35-21.26) y 2.28s (24.49-26.77) y 2.14s (34.92-37.06); el estándar v7/v6 de la serie APPCC exige que ningún hueco sin voz supere 1,5 s cuando el reel declara locución (lleva voz ElevenLabs de principio a fin).",
+    "Sin ninguna captura ni demo real de la app en todo el vídeo (post.json lo reconoce: 'Sin capturas de la app... Clips genéricos de la Biblioteca'); la pieza entera son planos de un camarero de bar con texto superpuesto, sin un solo fotograma de la interfaz de APPCC Fácil. Para una promo de app esto debilita mucho el 'resultado visible' y la confianza, aunque las funciones citadas sí estén respaldadas en _fuentes.",
+    "LUFS medido -15.42, algo por debajo del objetivo de -14 (no bloqueante por sí solo, pero se suma a la debilidad de ritmo/mezcla)."
+  ],
+  "como_arreglarlo": "CREADOR: 1) Recortar o rellenar los huecos de silencio de la locución (>1,5 s) entre escenas: o se ajusta el guion.json para que la voz no deje esos vacíos, o se solapa música/efecto que cubra la transición sin quedar como corte muerto; re-renderizar con hyperframes-actions. 2) En cuanto esté disponible el plano propio de cocina pedido en equipo/cola_gemini.md, o mejor aún capturas reales de la app (aunque sea con datos de demo ficticios, rotulados como 'ejemplo'), sustituir los clips genéricos de camarero por al menos 2-3 planos que muestren la pantalla de APPCC Fácil (registro de temperatura, checklist, informe PDF) para cumplir el criterio de 'demo clara de la app' de la serie v6. 3) Revisar la mezcla para acercar el LUFS a -14.",
+  "fecha": "2026-12-08T03:53:07Z",
+  "revisor": "Calidad (API)"
+}
