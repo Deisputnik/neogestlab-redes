@@ -1,7 +1,7 @@
 {
   "_fuente": "Centro de Contenido Apps (Base44, appId 6ae5244d4e2b32702f0a3cd6), entidad Producto. Compilado el 20/11/2026 a partir de equipo/catalogo_apps.md (8/11), equipo/novedades_apps.md (11/11) y equipo/funciones_vistosas.md (12/11), ya verificados por el Creador/Mejora contra Base44. Lo que NO esté aquí no se afirma.",
   "_mantenimiento": "Mejora y Centro añaden o actualizan una app en cada pasada que verifique algo nuevo en pantalla o en código confirmado; nunca borran una app sin anotar el motivo. Comunidad (API, FB/YouTube) y Creador (API) leen este archivo en vez del MCP de Base44, que no existe fuera de Claude Code.",
-  "_actualizado": "2026-12-07",
+  "_actualizado": "2026-12-08",
   "apps": {
     "gestion-integral-7d": {
       "nombre": "Gestión Integral 7D",
@@ -15,7 +15,10 @@
         "Cartera de clientes con ranking ABC",
         "\"Mi día\" con paradas ordenadas por carretera y hora prevista, aviso y orden en línea recta si falla el servicio de rutas",
         "Importar catálogo desde Excel, CSV, PDF o imagen con extracción por IA",
-        "Agentes IA que proponen acciones; el usuario aprueba o rechaza, nunca actúan solos"
+        "Agentes IA que proponen acciones; el usuario aprueba o rechaza, nunca actúan solos",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Gestión Integral 7D 19 €/usuario/mes en pago mensual o 15 €/usuario/mes en anual, prueba de 7 días sin tarjeta; la app no aclara si el importe lleva IVA, así que no se dice «más IVA». Fuente: código de la app src/lib/planes.js (precioMensual 19, precioAnual 15, DIAS_PRUEBA = 7), 08/12/2026.",
+        "«Traer mis datos» (menú /importar): asistente para importar proveedores, artículos, descuentos, stock inicial y facturas pendientes desde un archivo de otro programa; lo sube el usuario, no es una integración. Fuente: código de la app (src/lib/importacionDatos.js, src/components/Layout.jsx), 08/12/2026.",
+        "«Tarifas y descuentos» (menú /tarifas): precios por tarifa de cliente, descuentos de venta y de compra, precios especiales y un probador de precio. Fuente: código de la app (src/components/Layout.jsx) y ficha Producto, 08/12/2026."
       ],
       "prohibido_afirmar": ["Verifactu", "que los agentes actúan solos", "contabilidad o impuestos", "app nativa", "integraciones ERP", "plazos de cobro garantizados"],
       "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso"
@@ -190,7 +193,8 @@
       "url": "https://patinete-al-dia-5f6b9504.base44.app",
       "estado": "activo",
       "publico": "Propietarios de patinete eléctrico (VMP)",
-      "hechos_verificados": ["Cuenta atrás de días hasta el 22-1-2027; pasada esa fecha muestra los días para el próximo vencimiento", "Checklist de 4 pasos con casilla y barra de progreso: certificado, registro en la DGT, etiqueta identificativa y seguro obligatorio", "Ficha del patinete (marca y modelo, número de serie, fecha de compra y fin del seguro); con la fecha del seguro muestra los días que le quedan", "«Mis vencimientos»: el usuario añade lo que caduca con nombre y fecha; la app muestra los días que faltan, ordenados y con color según urgencia", "Los datos se guardan solo en el navegador del dispositivo: sin cuentas, sin servidor", "DGT (nota de prensa del 27-1-2026): los VMP sin certificado de circulación pueden seguir circulando hasta el 22 de enero de 2027 y, a partir de esa fecha, no podrán circular"],
+      "hechos_verificados": ["Cuenta atrás de días hasta el 22-1-2027; pasada esa fecha muestra los días para el próximo vencimiento", "Checklist de 4 pasos con casilla y barra de progreso: certificado, registro en la DGT, etiqueta identificativa y seguro obligatorio", "Ficha del patinete (marca y modelo, número de serie, fecha de compra y fin del seguro); con la fecha del seguro muestra los días que le quedan", "«Mis vencimientos»: el usuario añade lo que caduca con nombre y fecha; la app muestra los días que faltan, ordenados y con color según urgencia", "Los datos se guardan solo en el navegador del dispositivo: sin cuentas, sin servidor", "DGT (nota de prensa del 27-1-2026): los VMP sin certificado de circulación pueden seguir circulando hasta el 22 de enero de 2027 y, a partir de esa fecha, no podrán circular",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Patinete al Día es gratis (no se dice «gratis para siempre»). Fuente: ficha Producto del Centro (precio_resumen «Gratis»), 08/12/2026."],
       "prohibido_afirmar": ["que es una app oficial o de la DGT, o que da asesoría legal", "que envía avisos por correo o notificaciones", "que registra el patinete en la DGT o gestiona el trámite", "que guarda los datos en la nube o los sincroniza entre dispositivos", "cifras de propietarios o afectados", "fecha de inicio del registro, plazo de inscripción o multa por no registrarse", "que está en Google Play"],
       "cta": "app gratis (sin cierre de prueba de pago)",
       "_verificado": "ficha Producto del Centro y código de la app por MCP, 4/12/2026"
@@ -221,7 +225,8 @@
         "Gestor documental, banco (extractos) y tareas",
         "Modo multicliente para gestorías (hasta 50 clientes) y portal de clientes",
         "Importa facturas de Factura7D",
-        "Planes sin IVA: Gratis (modo prueba con topes: 20 líneas de libro, 1 trabajador, 1 inmueble, 3 vencimientos, 2 escritos, 5 documentos, 25 movimientos y 1 lectura IA al mes); Particular 3,90 €/mes (3,25 € al año); Autónomo 9,90 € (8,25 €) con 60 lecturas IA; Sociedad/Pyme 24,90 € (20,75 €) con 150; Gestoría desde 49 € (40,75 €) con 500, activación manual"
+        "Planes sin IVA: Gratis (modo prueba con topes: 20 líneas de libro, 1 trabajador, 1 inmueble, 3 vencimientos, 2 escritos, 5 documentos, 25 movimientos y 1 lectura IA al mes); Particular 3,90 €/mes (3,25 € al año); Autónomo 9,90 € (8,25 €) con 60 lecturas IA; Sociedad/Pyme 24,90 € (20,75 €) con 150; Gestoría desde 49 € (40,75 €) con 500, activación manual",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Gestoría7D gratis (modo prueba con topes) o desde 3,25 €/mes en plan anual (Particular 3,90 €, Autónomo 9,90 €, Sociedad/Pyme 24,90 € al mes). Fuente: código de la app src/lib/fmt.js (Base44, solo lectura, 08/12/2026) y ficha Producto del Centro."
       ],
       "prohibido_afirmar": ["que presenta impuestos ante Hacienda o sustituye a un gestor: calcula y prepara, presenta el usuario", "que los cálculos de Renta o de sociedades son vinculantes: son orientativos", "una prueba gratuita de X días: el gancho es el plan Gratis"],
       "cta": "prueba el plan Gratis sin tarjeta, sin datos bancarios y sin compromiso",
@@ -241,7 +246,8 @@
         "Informe para Sanidad por fechas, para imprimir o guardar en PDF",
         "Plantilla de hostelería y enlace a Gestión Integral 7D",
         "Disponible en Android (TWA)",
-        "Planes: Gratis (2 puntos de control, 2 proveedores, informe solo del día); Local 12,90 €/mes (9,90 € al año) con prueba de 7 días"
+        "Planes: Gratis (2 puntos de control, 2 proveedores, informe solo del día); Local 12,90 €/mes (9,90 € al año) con prueba de 7 días",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): APPCC Fácil gratis con límites (2 puntos de control, informe de 1 día) o plan Local 12,90 €/mes (9,90 €/mes en anual), con prueba de 7 días. Fuente: código de la app src/lib/appcc.js (DIAS_PRUEBA = 7, planes), 08/12/2026. Conflicto: la ficha Producto del Centro aún dice 14,99 €/mes (12,49 en anual); el código no contiene esas cifras, así que se mantiene 12,90/9,90 hasta que el dueño decida otra cosa."
       ],
       "prohibido_afirmar": ["que garantiza pasar una inspección", "alertas automáticas: solo hay acción correctora en pantalla", "que es para un solo sector"],
       "cta": "prueba gratuita sin tarjeta, sin datos bancarios y sin compromiso",
@@ -277,11 +283,35 @@
         "Nada sale sin confirmar: niveles de permiso 0 a 3",
         "En lanzamiento con demostración guiada de 30 minutos (sin prueba gratuita)",
         "Planes sin IVA: Esencial 79 €/mes (69 € al año) + alta 290 €, 1 usuario; Pro 129 € (109 €) + alta 490 €, 3 usuarios; Negocio desde 199 € (169 €) + alta desde 1.190 €, hasta 10 usuarios; A medida con presupuesto",
-        "Precios aprobados por el dueño el 6/12/2026"
+        "Precios aprobados por el dueño el 6/12/2026",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Secretario desde 79 €/mes (69 €/mes en anual) más alta de 290 €, más IVA; sin prueba gratuita; cierre «Solicita información gratuita». Fuente: ya aprobado por el dueño el 06/12/2026 (hecho anterior de esta ficha) y encargo repaso 06/12."
       ],
       "prohibido_afirmar": ["que envía mensajes solo", "que WhatsApp o Gmail funcionan sin conectarlos", "que funciona sin su motor", "una prueba gratuita", "que está verificado con clientes reales: solo hay pruebas propias", "cifras de ahorro"],
       "cta": "Solicita información gratuita",
       "_verificado": "código de la app por MCP, 6/12/2026"
+    },
+    "factura7d-verifactu": {
+      "nombre": "Factura7D Verifactu",
+      "url": "https://factura7d-verifactu.base44.app",
+      "estado": "activo",
+      "publico": "Autónomos y pymes de cualquier sector",
+      "hechos_verificados": [
+        "Numeración correlativa por serie y año; huella SHA-256 encadenada al emitir o anular; «Verificar integridad» comprueba huellas, encadenamiento y que no haya huecos (ficha Producto, código 14/11/2026; botón comprobado en src/routes/_authed/registro.jsx, 08/12/2026)",
+        "IVA al 21, 10, 4 y 0 %, retención de IRPF con total a pagar y QR tributario con la leyenda VERI*FACTU (ficha Producto)",
+        "Preparada para Verifactu (nunca certificada, homologada ni «envía a la AEAT»)",
+        "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Plan Gratis de 2 facturas completas al mes, sin permanencia; Autónomo 14,90 €/mes (12,90 €/mes en anual) más alta de 29 €; Pro 29,90 €/mes (24,90 € en anual) más alta de 49 €, más IVA. Fuente: código de la app src/lib/fmt.js (LIMITE_GRATIS_MES = 2, PLANES), 08/12/2026."
+      ],
+      "prohibido_afirmar": [
+        "que envía los registros a la AEAT (en preparación)",
+        "que está certificada u homologada por la AEAT",
+        "la integración con Gestión Integral 7D como hecho (es «próximamente»)",
+        "pagos online de los planes",
+        "«sin tarjeta, sin datos»: el alta pide cuenta",
+        "que los tickets F2 o F3 son gratis",
+        "que está en Google Play"
+      ],
+      "cta": "Pruébala gratis: 2 facturas al mes, sin permanencia",
+      "_verificado": "código de la app por MCP (solo lectura), 08/12/2026"
     }
   },
   "sin_ficha_o_pendiente_de_verificar": [

@@ -148,7 +148,7 @@
       }
     },
     {
-      "duration": 3.6,
+      "duration": 8.3,
       "background": {
         "type": "video",
         "url": "https://media.base44.com/videos/public/6af862101565c330cf06389f/4c4a51524_toma-factura.mp4",
@@ -159,19 +159,25 @@
         {
           "text": "Gestión Integral 7D · demo con datos ficticios",
           "style": "badge",
-          "y": 0.82
+          "y": 0.78
         },
         {
           "text": "Cada factura, con su enlace de pago",
           "style": "subtitle",
-          "y": 0.88,
+          "y": 0.84,
           "start": 0.4
+        },
+        {
+          "text": "Desde 15 €/usuario/mes en anual (19 € mensual)",
+          "style": "subtitle",
+          "y": 0.9,
+          "start": 2.6
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Cada factura, con su enlace de pago."
+        "text": "Cada factura, con su enlace de pago. Desde quince euros por usuario al mes, con siete días de prueba."
       }
     },
     {

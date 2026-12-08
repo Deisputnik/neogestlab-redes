@@ -25,7 +25,7 @@
       }
     },
     {
-      "duration": 6.3,
+      "duration": 4.7,
       "background": {
         "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/c6dc77780_gemini-2-bar-hora-punta.mp4",
@@ -53,7 +53,7 @@
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Las temperaturas en un papel, el aceite en otro, y la carpeta nunca aparece."
+        "text": "Las temperaturas en un papel y la carpeta, sin aparecer."
       }
     },
     {
@@ -130,38 +130,6 @@
       "duration": 5.5,
       "background": {
         "type": "video",
-        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/c6dc77780_gemini-2-bar-hora-punta.mp4",
-        "trimStart": 5,
-        "dim": 0.5
-      },
-      "texts": [
-        {
-          "text": "Proveedores",
-          "style": "badge",
-          "y": 0.2
-        },
-        {
-          "text": "Con su *registro sanitario*",
-          "style": "hook",
-          "y": 0.3
-        },
-        {
-          "text": "Y la recepción de mercancía",
-          "style": "subtitle",
-          "y": 0.46,
-          "start": 1.6
-        }
-      ],
-      "voice": {
-        "provider": "elevenlabs",
-        "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Guardas tus proveedores con su registro sanitario y la recepción de mercancía."
-      }
-    },
-    {
-      "duration": 5.5,
-      "background": {
-        "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
         "trimStart": 3,
         "dim": 0.5
@@ -191,7 +159,7 @@
       }
     },
     {
-      "duration": 4.7,
+      "duration": 10.3,
       "background": {
         "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/0973263d3_Waiter_tidying_tapas_bar_counter_53cc34d5.mp4",
@@ -210,16 +178,22 @@
           "y": 0.34
         },
         {
-          "text": "*Plan gratis* con dos puntos de control",
+          "text": "Gratis · o desde 9,90 €/mes en anual + IVA",
           "style": "hook",
           "y": 0.46,
           "start": 1.8
+        },
+        {
+          "text": "Prueba de 7 días",
+          "style": "subtitle",
+          "y": 0.6,
+          "start": 3.4
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Para cualquier negocio de alimentación. Empieza con el plan gratis."
+        "text": "Para cualquier negocio de alimentación. Plan gratis, o desde nueve euros con noventa al mes en anual, más IVA, con siete días de prueba."
       }
     },
     {

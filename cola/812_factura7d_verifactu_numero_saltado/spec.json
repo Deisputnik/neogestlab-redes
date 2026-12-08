@@ -147,7 +147,7 @@
       }
     },
     {
-      "duration": 3.0,
+      "duration": 7.1,
       "background": {
         "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
@@ -158,13 +158,19 @@
         {
           "text": "Preparada para *Verifactu*",
           "style": "hook",
-          "y": 0.34
+          "y": 0.3
+        },
+        {
+          "text": "Desde 12,90 €/mes en anual + IVA",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.0
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Una facturación preparada para Verifactu."
+        "text": "Una facturación preparada para Verifactu, desde doce euros con noventa al mes en anual, más IVA."
       }
     },
     {

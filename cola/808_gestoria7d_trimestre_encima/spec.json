@@ -153,7 +153,7 @@
       }
     },
     {
-      "duration": 4.7,
+      "duration": 8.3,
       "background": {
         "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
@@ -172,16 +172,22 @@
           "y": 0.3
         },
         {
-          "text": "Presentas tú · plan Gratis para empezar",
+          "text": "Presentas tú",
           "style": "subtitle",
-          "y": 0.46,
-          "start": 1.5
+          "y": 0.44,
+          "start": 1.2
+        },
+        {
+          "text": "Gratis · o desde 3,25 €/mes en anual + IVA",
+          "style": "subtitle",
+          "y": 0.56,
+          "start": 2.6
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Calcula y prepara; tú presentas. Empieza con el plan gratis."
+        "text": "Calcula y prepara; tú presentas. Plan gratis, o desde tres euros con veinticinco al mes en anual, más IVA."
       }
     },
     {

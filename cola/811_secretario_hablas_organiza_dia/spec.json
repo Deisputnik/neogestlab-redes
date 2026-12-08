@@ -153,7 +153,7 @@
       }
     },
     {
-      "duration": 3.6,
+      "duration": 7.1,
       "background": {
         "type": "video",
         "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
@@ -162,20 +162,21 @@
       },
       "texts": [
         {
-          "text": "Acceso protegido",
-          "style": "badge",
-          "y": 0.2
-        },
-        {
-          "text": "Verificación *en dos pasos*",
+          "text": "Desde *79 €/mes* + IVA",
           "style": "hook",
           "y": 0.3
+        },
+        {
+          "text": "69 €/mes en anual · alta 290 €",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 1.0
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Y el acceso va protegido con verificación en dos pasos."
+        "text": "Desde setenta y nueve euros al mes, más IVA, y un alta de doscientos noventa euros."
       }
     },
     {
