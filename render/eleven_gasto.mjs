@@ -93,7 +93,7 @@ export async function disponible(tipo, clave, ahora = new Date()) {
   const gastado = leer(ahora)[tipo], s = await saldo(clave), c = config(ahora);
   const est = s ? null : estimado(ahora), usados = s ? s.usados : est, limite = s ? s.limite : c.total_plan;
   if (usados === null) return { disponible: 0, tipo, gastado, tope: limite, restante: 0, reserva: 0, dias_restantes: null, ciclo: leer(ahora).ciclo, fuente: 'desconocido', saldo: null };
-  const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = reserva(tipo, dias, c.reparto);
+  const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = Math.min(reserva(tipo, dias, c.reparto), Math.round(restante * (tipo === 'promos' ? (c.fraccion_max_reserva_neo ?? 0.6) : 1)));   // 08/12/2026: con cuentas de plazo largo (darbishf, ~1 mes) la reserva diaria de Neo superaba todo el saldo y las promos no salían nunca; Neo nunca se queda con más del 60 % del saldo frente a las promos
   let disp = Math.max(0, restante - res);
   const t = tope(tipo); if (t) disp = Math.min(disp, Math.max(0, t - gastado));
   return { disponible: disp, tipo, gastado, tope: limite, restante, reserva: res, dias_restantes: Math.round(dias * 100) / 100, ciclo: leer(ahora).ciclo, fuente: s ? 'api' : 'estimado', saldo: s ? { usados: s.usados, limite: s.limite } : null };
