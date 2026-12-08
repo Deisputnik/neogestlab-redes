@@ -155,5 +155,39 @@
   "memoria_nueva": [],
   "fuente": "gemini",
   "generado": "2026-12-08T17:12:10Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md)"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Esa cortina de baño da privacidad!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Manda huevos! El término medio entre piso y calle es este sitio.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Alquilo el felpudo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Está estudiado! Esa cortina es zona común según mi prima.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el pasillo es de Felipe. Él firmó el contrato original y Rosa le cobraba indebidamente cada mes.",
+          "mecanismo": "literalidad y dato que deja en evidencia"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-08T17:13:13.128183Z"
+  }
 }

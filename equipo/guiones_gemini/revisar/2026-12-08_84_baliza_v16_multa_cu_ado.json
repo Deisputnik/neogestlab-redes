@@ -147,5 +147,30 @@
   "memoria_nueva": [],
   "fuente": "gemini",
   "generado": "2026-12-08T17:12:10Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md)",
+      "RISA: El gancho no es una pregunta abierta (es una exclamación y una cifra), RISA: Menos de cuatro golpes tienen un mecanismo de humor claro (muchos son quejas o exclamaciones), RISA: La enseñanza suena a folleto moralizante y no a refrán de bar con mala leche, RISA: Falta giro real en el remate de Neo, que solo informa y no deja en evidencia al cuñado con un golpe cómico final.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho como una pregunta de sospecha ('¿Quién te ha contado lo de los tres mil euros?'). Reescribir los golpes para que cada uno sea un mecanismo v8 (ejemplo: Sindy usando la 'verdad que nadie quiere oír'). El remate de Neo debe ser un golpe seco que exponga la estafa de las balizas caducadas con cifra exacta, sin aconsejar ni usar el formato de enseñanza de folleto actual.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tu primo es casi abogado como yo soy casi dentista.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.",
+          "mecanismo": "El que saca tajada del desastre"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-08T17:15:14.824120Z"
+  }
 }
