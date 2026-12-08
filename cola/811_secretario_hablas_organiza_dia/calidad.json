@@ -2,15 +2,12 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Bloqueo A1: el reel lleva locución (voz ElevenLabs) pero tiene varios huecos sin voz por encima de 1,5 s: 2.22 s (12.55-14.76), 1.69 s (23.66-25.35), 2.55 s (29.92-32.47) y 1.9 s (36.83-38.73), además de otros de 1.28-1.35 s. El límite de 1,5 s en piezas con voz no se cumple en 4 de los 7 huecos detectados.",
-    "Ritmo con tramos muertos: los silencios largos coinciden con cambios de escena sin voz que sostenga el ritmo (sensación de bache entre bloque de precio y bloque de 'en lanzamiento'), lo que resta a retención aunque el texto en pantalla siga.",
-    "LUFS medido en -16.84, algo por debajo del estándar de -14 LUFS (no es motivo de rechazo por sí solo según la norma, se deja como observación para la máquina de corrección)."
+    "Bloqueo A1 persiste sin cambios: el vídeo entregado es el mismo render que ya se rechazó. Lleva locución ElevenLabs pero mantiene 4 huecos sin voz por encima de 1,5 s: 2.21 s (12.55-14.76), 1.68 s (23.67-25.35), 2.54 s (29.93-32.47) y 1.89 s (36.84-38.73). El límite de 1,5 s en piezas con voz sigue sin cumplirse.",
+    "Ritmo con baches: esos silencios coinciden con los cambios de bloque (bandeja/triaje → presentación de Secretario, 'nada sale sin confirmar' → precio, precio → 'en lanzamiento'), lo que corta la retención justo en las transiciones clave del ANTES/DESPUÉS y de la oferta.",
+    "LUFS ya corregido: ahora mide -14.99 LUFS y pico -1.05 dBFS, dentro del estándar; esto ya no es un motivo de rechazo (se retira de los motivos respecto a la pasada anterior)."
   ],
-  "como_arreglarlo": "CREADOR: no hace falta rehacer el guion ni la voz (el texto, cifras y cierre son correctos y están respaldados por hechos_verificados). Hay que re-renderizar el vídeo recortando o rellenando los huecos sin voz de más de 1,5 s entre escenas (especialmente en los cortes de 12.55-14.76s, 23.66-25.35s, 29.92-32.47s y 36.83-38.73s): o se acorta el tramo de pantalla sin voz, o se añade locución/música con más presencia para que no haya bache. Revisar también subir el LUFS a -14 en el render final.",
-  "fecha": "2026-12-08T04:29:38Z",
+  "como_arreglarlo": "CREADOR: el texto, las cifras, el cierre y la voz son correctos y no hace falta tocarlos (_fuentes ya lo confirma, cierre correcto con 'Solicita información gratuita'). Hace falta volver a renderizar el VÍDEO: o se acortan los tramos de B-roll sin voz en los 4 puntos señalados (12.55-14.76, 23.67-25.35, 29.93-32.47, 36.84-38.73) para que ningún hueco pase de 1,5 s, o se añade más locución/música con presencia para tapar el bache. El LUFS/pico de este render ya están bien (-14.99 LUFS, -1.05 dBFS): no toques eso, solo el montaje para cerrar los huecos.",
+  "fecha": "2026-12-08T05:25:05Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-08T05:05:03+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-08T05:05:03+00:00"
+  "render": "2026-12-08T05:05:03+00:00"
 }
