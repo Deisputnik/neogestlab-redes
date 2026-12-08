@@ -41,7 +41,7 @@ test("reserva: prioridad 1 episodios sin reserva, 2 promos reservan a Neo, 3 res
 test("leer: contador vacío si cambia de ciclo; sumar acumula por tipo; tipo desconocido falla", () => {
   ciclo(REAL);
   fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ mes: "2026-12", episodios: 2048, promos: 1618 }));
-  assert.deepEqual(G.leer(d("2026-12-05T10:00:00Z")), { ciclo: "2026-11-14", episodios: 0, promos: 0, respaldo: 0, audicion: 0 });   // formato antiguo (mes natural): no cuenta
+  assert.deepEqual(G.leer(d("2026-12-05T10:00:00Z")), { ciclo: "2026-11-14", episodios: 0, promos: 0, respaldo: 0, audicion: 0, banco: 0 });   // formato antiguo (mes natural): no cuenta
   fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ ciclo: G.inicioCiclo(), episodios: 100 }));
   G.sumar("episodios", 40); G.sumar("audicion", 7);
   const l = G.leer();
@@ -144,4 +144,10 @@ test("saldo: sin permiso user_read devuelve null y explica el motivo", async () 
     assert.match(G.ultimoError, /401/);
     assert.equal(await G.saldo(""), null);
   } finally { globalThis.fetch = antes; }
+});
+
+test("banco: reserva = parrilla + otros proyectos y solo gasta en los últimos días", () => {
+  const rep = { episodios_por_dia: 1400, promos_por_dia: 300, reserva_otros_proyectos: 3000 };
+  assert.equal(G.reserva("banco", 2, rep), (1400 + 300) * 2 + 3000);
+  assert.equal(G.reserva("banco", 0, rep), 3000);
 });

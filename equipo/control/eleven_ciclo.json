@@ -3,8 +3,9 @@
  "dia_renovacion": 14,
  "reparto": {
   "_nota": "04/12/2026: con el reparto de ElevenLabs como voz principal un capítulo cuesta ≈ 700 caracteres y se hacen ≈ 2,7 al día hasta el 14/12 (≈ 1.900/día); antes 900 (solo Neo). Las promos solo gastan lo que sobra tras reservar esto.",
-  "episodios_por_dia": 1900,
-  "promos_por_dia": 300
+  "episodios_por_dia": 1400,
+  "promos_por_dia": 300,
+  "_cambio_2026_12_09": "3 vídeos al día (orden 09/12): 2 episodios ≈ 1.400 caracteres/día + 1 promo ≈ 300. Antes 1.900 (y 4.200 en el ciclo nuevo)."
  },
  "ciclos": {
   "2026-11-14": {
@@ -20,7 +21,7 @@
    "total_plan": 121000,
    "partida": null,
    "reparto": {
-    "episodios_por_dia": 4200,
+    "episodios_por_dia": 1400,
     "promos_por_dia": 300
    }
   }
@@ -37,5 +38,8 @@
    "validez": "1 mes desde 2026-12-08",
    "clave": "pendiente de poner como secreto (ver equipo/pendiente_usuario.md)"
   }
- }
+ },
+ "reserva_otros_proyectos": 3000,
+ "banco_dias_max": 3,
+ "_banco_voz": "09/12/2026 (idea del dueño): el sobrante que se perdería al renovar/caducar una cuenta se gasta en el BANCO DE VOZ (equipo/banco_voz/, render/banco_voz.mjs): textos y diálogos de futuras promos ya locutados, para montar luego en vídeo. Solo gasta en los últimos `banco_dias_max` días del ciclo y tras reservar parrilla + `reserva_otros_proyectos` (créditos para otros proyectos, p. ej. el vídeo del Secretario). Nunca pago por uso."
 }

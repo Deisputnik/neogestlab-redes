@@ -18,7 +18,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-export const TIPOS = ['episodios', 'promos', 'respaldo', 'audicion'];
+export const TIPOS = ['episodios', 'promos', 'respaldo', 'audicion', 'banco'];
 const RAIZ = (f) => fileURLToPath(new URL('../equipo/control/' + f, import.meta.url));
 export const FICHERO = process.env.ELEVEN_GASTO_FILE || RAIZ('eleven_gasto.json');
 export const FICHERO_CICLO = process.env.ELEVEN_CICLO_FILE || RAIZ('eleven_ciclo.json');
@@ -48,6 +48,7 @@ export function reserva(tipo, dias, rep = POR_DEFECTO.reparto) {
   const neo = rep.episodios_por_dia * dias, promos = rep.promos_por_dia * dias;
   if (tipo === 'promos') return Math.round(neo);
   if (tipo === 'respaldo' || tipo === 'audicion') return Math.round(neo + promos);
+  if (tipo === 'banco') return Math.round(neo + promos + (Number(rep.reserva_otros_proyectos) || 0));   // 09/12/2026: banco de voz = lo último; deja la parrilla y la reserva para otros proyectos (p. ej. vídeo del Secretario)
   return 0;
 }
 export function tope(tipo) {   // tope manual opcional (ELEVEN_TOPE_<TIPO>), p. ej. para pruebas; sin él no hay tope fijo
@@ -58,7 +59,7 @@ export function leer(ahora = new Date()) {
   const ciclo = inicioCiclo(ahora);
   let d = {};
   try { d = JSON.parse(fs.readFileSync(FICHERO, 'utf8')); } catch { /* sin fichero: ciclo vacío */ }
-  const base = { ciclo, episodios: 0, promos: 0, respaldo: 0, audicion: 0 };
+  const base = { ciclo, episodios: 0, promos: 0, respaldo: 0, audicion: 0, banco: 0 };
   return d.ciclo === ciclo ? { ...base, ...Object.fromEntries(TIPOS.map((t) => [t, d[t] || 0])) } : base;
 }
 export function sumar(tipo, n) {
@@ -95,6 +96,7 @@ export async function disponible(tipo, clave, ahora = new Date()) {
   if (usados === null) return { disponible: 0, tipo, gastado, tope: limite, restante: 0, reserva: 0, dias_restantes: null, ciclo: leer(ahora).ciclo, fuente: 'desconocido', saldo: null };
   const dias = diasRestantes(ahora, s?.reinicio_ms), restante = Math.max(0, limite - usados), res = Math.min(reserva(tipo, dias, c.reparto), Math.round(restante * (tipo === 'promos' ? (c.fraccion_max_reserva_neo ?? 0.6) : 1)));   // 08/12/2026: con cuentas de plazo largo (darbishf, ~1 mes) la reserva diaria de Neo superaba todo el saldo y las promos no salían nunca; Neo nunca se queda con más del 60 % del saldo frente a las promos
   let disp = Math.max(0, restante - res);
+  if (tipo === 'banco' && dias > (c.banco_dias_max ?? 3)) disp = 0;   // 09/12/2026: el banco solo gasta lo que de verdad se perdería: en los últimos días antes de la renovación/caducidad
   const t = tope(tipo); if (t) disp = Math.min(disp, Math.max(0, t - gastado));
   return { disponible: disp, tipo, gastado, tope: limite, restante, reserva: res, dias_restantes: Math.round(dias * 100) / 100, ciclo: leer(ahora).ciclo, fuente: s ? 'api' : 'estimado', saldo: s ? { usados: s.usados, limite: s.limite } : null };
 }

@@ -1,0 +1,11 @@
+{
+  "_nota": "Textos para el banco de voz (render/banco_voz.mjs). Cada entrada: id único, voz (clave de equipo/voz_gemini.json o un voiceId directo), texto. Solo frases SIN afirmaciones de funciones (las funciones salen de hechos_verificados.json y se añaden aquí ya verificadas por Creador). Ya generadas = las que están en manifest.json. Añadir al final; nunca editar un id ya generado.",
+  "voz_promos": "Martin",
+  "textos": [
+    {"id": "cierre_prueba_gratuita", "voz": "promos", "texto": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso. Enlace en el perfil. By Neogest Lab."},
+    {"id": "cierre_factura7d", "voz": "promos", "texto": "Pruébala gratis: dos facturas al mes, sin permanencia. Enlace en el perfil. By Neogest Lab."},
+    {"id": "gancho_entregado", "voz": "promos", "texto": "Cuando pone entregado y tú no tienes nada. Esto le pasa a media España."},
+    {"id": "gancho_presupuesto", "voz": "promos", "texto": "¿Te piden un presupuesto y tardas tres días en mandarlo? Así lo pierdes."},
+    {"id": "gancho_fin_de_mes", "voz": "promos", "texto": "Fin de mes, y tú todavía buscando facturas por el móvil."}
+  ]
+}

@@ -1,0 +1,35 @@
+name: Banco de voz (sobrante de ElevenLabs en locuciones para futuras promos)
+
+# 09/12/2026 (idea del dueño): el sobrante que se perdería al renovar o caducar la cuenta se convierte en locuciones guardadas
+# (equipo/banco_voz/textos.json -> mp3 en la release «banco-voz» + equipo/banco_voz/manifest.json). Solo gasta lo que devuelve
+# render/eleven_gasto.mjs `disponible('banco')`: últimos días del ciclo, tras reservar parrilla y otros proyectos. Nunca pago por uso.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 20 * * *"   # una vez al día (21:17 Madrid)
+
+permissions: { contents: write }
+concurrency: { group: banco-voz, cancel-in-progress: false }
+
+jobs:
+  banco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
+        run: python3 herramientas/elegir_eleven.py
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Generar locuciones con el sobrante
+        run: node render/banco_voz.mjs
+      - name: Subir a la release «banco-voz» y apuntar el gasto
+        run: |
+          if ls banco_voz_out/*.mp3 >/dev/null 2>&1; then
+            gh release view banco-voz >/dev/null 2>&1 || gh release create banco-voz --title "Banco de voz" --notes "Locuciones de ElevenLabs guardadas con el sobrante de créditos (manifest en equipo/banco_voz/manifest.json)"
+            gh release upload banco-voz banco_voz_out/*.mp3 --clobber
+          fi
+          git config user.name "banco-voz"; git config user.email "banco-voz@users.noreply.github.com"
+          git add equipo/banco_voz/manifest.json equipo/control/eleven_gasto.json
+          git diff --cached --quiet || { git commit -q -m "Banco de voz: locuciones nuevas con el sobrante [skip ci]"; git pull -q --rebase origin main; git push -q origin HEAD:main; }
