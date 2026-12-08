@@ -33,7 +33,7 @@ TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 LEADS = os.path.join(RAIZ, "equipo", "leads.json")
 
 MODELO = "claude-haiku-5-5"
-MAX_COMENTARIOS = 20   # tope por pasada (coste/tiempo)
+MAX_COMENTARIOS = 10   # tope por pasada (coste/tiempo)
 
 # Cuentas propias del dueño: nunca se les redacta respuesta ni cuentan como lead.
 CUENTAS_PROPIAS = {"themillionds", "d.a.v.i.d___d.a.v.i.d", "david marín", "david marin"}

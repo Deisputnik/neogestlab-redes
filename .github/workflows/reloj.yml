@@ -52,13 +52,13 @@ jobs:
           }
 
           # Comunidad (comentarios de Facebook y YouTube): una vez por hora
-          if [ "$(hace comunidad.yml)" -ge 50 ]; then
+          if [ "$(hace comunidad.yml)" -ge 180 ]; then
             gh workflow run comunidad.yml -R "$REPO" --ref main || echo "no se pudo lanzar comunidad"
           fi
 
           # Calidad (API): en cada pasada del reloj (cada 30 min; antes 1/h). 26/11/2026, orden del dueño «haz que calidad
           # pase más veces al día». Sin piezas pendientes no llama a la API (coste cero). Además la lanza el ciclo al subir un render.
-          if [ "$(hace calidad_api.yml)" -ge 25 ]; then
+          if [ "$(hace calidad_api.yml)" -ge 60 ]; then
             gh workflow run calidad_api.yml -R "$REPO" --ref main -f origen=reloj || echo "no se pudo lanzar calidad"
           fi
 

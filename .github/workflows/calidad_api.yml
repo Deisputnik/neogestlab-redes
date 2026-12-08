@@ -82,7 +82,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CALIDAD_SILENCIOSA: ${{ (github.event.inputs.origen == 'reloj' || github.event_name == 'workflow_run') && '1' || '' }}
           CALIDAD_HILOS: "5"
-          CALIDAD_MAX_PIEZAS: "12"
+          CALIDAD_MAX_PIEZAS: "4"
           CALIDAD_PRESUPUESTO_S: "600"
           CALIDAD_STASH: ${{ runner.temp }}/calidad_stash
         run: python3 herramientas/calidad_api.py

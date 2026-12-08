@@ -2,7 +2,7 @@
   "_nota": "Interruptor de los recortes de El Jambo (herramientas/recortes.py). activo=false apaga TODO: no se generan, no se descargan y no se publican (los ya creados se quedan en cola/ sin salir). tope_dia = recortes al día ADEMÁS de los capítulos. fecha_fin = último día para generar recortes nuevos (AAAA-MM-DD). redes_max_dia: YouTube, Facebook y TikTok reciben como mucho esos recortes al día (0 = ninguno); Instagram recibe todos. En publicación, YouTube y Facebook además respetan sus topes dejando sitio a los capítulos que faltan hoy.",
   "_cambio_2026_12_04": "tope_dia 5->2, por_episodio_max 3->1 y redes_max_dia youtube 2->1, facebook 2->1, tiktok 4->2 (datos en equipo/retencion_baseline_2026-12-03.md). Para deshacerlo: tope_dia 5, por_episodio_max 3, redes_max_dia youtube 2 / facebook 2 / tiktok 4.",
   "_expres_2026_12_04": "Cada recorte es la versión exprés del episodio (gancho + golpe del giro + remate; acaba en el remate): duracion_total_s = mínimo y máximo de la pieza entera (TikTok y Calidad piden ≤ 25 s; el código admite hasta 30); tarjeta_s 2.4->1.6 = cierre de marca mínimo; por_episodio_max cuenta TODOS los recortes del episodio, también los antiguos (uno exprés por episodio como mucho).",
-  "activo": true,
+  "activo": false,
   "tope_dia": 2,
   "fecha_fin": "2026-12-07",
   "separacion_min": 120,
@@ -42,5 +42,6 @@
       "facebook": 2,
       "tiktok": 4
     }
-  }
+  },
+  "_cambio_2026_12_09": "activo true->false (orden del dueño 09/12/2026: 3 vídeos al día en total; los recortes son vídeos extra y gastan render). Para deshacerlo: activo true."
 }
