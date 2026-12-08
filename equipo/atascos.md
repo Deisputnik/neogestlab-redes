@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-07 23:49 UTC · 12 piezas paradas.
+Actualizado: 2026-12-08 00:30 UTC · 18 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 9, Cuota 1, Supervisor 2
+Por rol: Creador 9, Cuota 7, Supervisor 2
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -18,3 +18,9 @@ Por rol: Creador 9, Cuota 1, Supervisor 2
 | más adelante | 597_jambo_seguro_muerte_plazos | 2026-12-11T19:40:00+01:00 | rechazada | Creador | control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sobran: y, luego, neo, guest, lab'). Esto no es jerga que Whisper ignore (illo/pa/tacos): es la propia marca de la empresa pronunciada/segmenta | CREADOR: regenerar el audio de las frases afectadas ('Illo, me hago el muerto. Dame algo, por mis hijos.' y '¡Esto es culpa de Neogest Lab! ¡Que lo resuelva el Neo!') con el reparto ElevenLabs vigente, verificando que 'Neogest Lab' se pronuncia como una sola m |
 | más adelante | 598_jambo_mensaje_urgente_paquete_timo | 2026-12-11T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | más adelante | 807_gps_andaluz_novedades_v2 | 2026-12-12T13:40:00+01:00 | espera_voz | Cuota | presupuesto de ElevenLabs agotado (promos: faltan 590, quedan 0; saldo del ciclo 66 de 39756, reserva para Neo 13092, fuente api) | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 808_gestoria7d_trimestre_encima | 2026-12-13T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 809_appcc_facil_viene_sanidad | 2026-12-14T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 810_patinete_al_dia_dias_seguro | 2026-12-15T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 811_secretario_hablas_organiza_dia | 2026-12-16T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 812_factura7d_verifactu_numero_saltado | 2026-12-17T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
+| más adelante | 813_gestion_integral_7d_traer_datos | 2026-12-18T13:40:00+01:00 | espera_voz | Cuota | espera de la renovación de ElevenLabs (ciclo del 14/12/2026): orden del dueño 08/12/2026, no se gasta voz antes; el ciclo la renderiza solo cuando haya saldo | se reintenta solo (cron de render_episodios.yml) cuando cambie el mes, el saldo, la clave o la cuota de Gemini |
