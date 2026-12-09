@@ -43,7 +43,7 @@
   "capitulo": 68,
   "titulo_capitulo": "Fibra óptica de colador",
   "gancho_favorito": "¿Eres de los que sufren el wifi lento o de los que enchufan a medio bloque como Felipe?",
-  "renderizado": false,
+  "renderizado": "2026-12-09T06:50:34+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 581 caracteres)",
@@ -54,10 +54,11 @@
     "de": "2026-12-08T14:30:00+01:00",
     "motivo": "espera voz: sale en 1.4 h"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/599_jambo_wifi_comunitario_antena_balcon.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/599_jambo_wifi_comunitario_antena_balcon_corto.mp4"
   },
   "_duracion_s": 50.3,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "599_jambo_wifi_comunitario_antena_balcon.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/599_jambo_wifi_comunitario_antena_balcon.mp4"
 }
