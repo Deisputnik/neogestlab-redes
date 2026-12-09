@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-09 13:08 UTC · aprobadas con vídeo en cola: 8 · estado: OK
+Actualizado: 2026-12-09 13:39 UTC · aprobadas con vídeo en cola: 9 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 602_jambo_tupper_con_pasaporte · sale 2026-12-09 14:30
@@ -10,3 +10,4 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 595_jambo_comida_caducada_tupper · sale 2026-12-11 16:30
 - 605_jambo_calefaccion_central_contador · sale 2026-12-12 19:40
 - 606_jambo_comunidad_grupo_whatsapp_derrama · sale 2026-12-12 21:30
+- 610_jambo_baja_gimnasio_permanencia · sale 2026-12-14 16:30
