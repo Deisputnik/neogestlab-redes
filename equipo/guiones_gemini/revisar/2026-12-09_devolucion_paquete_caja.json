@@ -135,5 +135,27 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T18:15:39Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho 'Catorce días cumplidos! ¡Devuelvo el abrigo hoy!' no plantea una pregunta abierta con dinero, culpa o plazo como requiere el V8; es una declaración de intenciones.",
+      "RISA: No se cumplen los cuatro golpes con mecanismo. El golpe de Sindy es denuncia directa, pero no un mecanismo de comedia refinado según el manual v8. El de Felipe es una frase de cuñado pero sin remate de risa. El de Jambo es un servicio, no un chiste. Solo hay un golpe claro que roza el mecanismo (Neo: literalidad/evidencia).",
+      "RISA: El remate de Neo informa, no deja en evidencia al usuario con el golpe humorístico final, es demasiado descriptivo.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho hacia una acusación o misterio (ej: '¿Quién ha usado este abrigo catorce días?'). Los golpes deben seguir la estructura de humor negro/frialdad: que Rosa justifique el uso del abrigo como una 'auditoría de calidad del tejido' (desvergüenza como estrategia), Felipe sentencie algo absurdo y Sindy lo desmonte. El remate de Neo debe ser un dato humillante en tres tiempos, no un simple resumen de la trama.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Dato: la devolución falla porque Rosa empaquetó el abrigo sucio del Pintas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T18:17:28.197117Z"
+  }
 }
