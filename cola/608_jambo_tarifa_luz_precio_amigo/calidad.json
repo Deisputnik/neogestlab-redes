@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 89,
+  "motivos": [
+    "V8 bloqueante (guion v8, generado 2026-12-09, desde el corte 2026-12-04T14:00Z): el gancho_segundo_cero NO cumple. La primera frase, '¡Nos regalan la caldera con la luz!', es un anuncio de lo que pasa (chollo/regalo), no una pregunta de 4-7 palabras en mitad del lío con dinero, culpa o plazo que solo se conteste al final. El propio estándar pone como ejemplo de fallo justo este tipo de frase ('¡Ha tocado el décimo!' no es gancho). Con gancho_segundo_cero.cumple=false el tope de nota es 89 aunque el resto esté bien.",
+    "El remate de Neo ('Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera') es más informativo/explicativo que un golpe que deje a alguien en evidencia en tres tiempos con el golpe al final (R4); funciona pero se queda corto respecto al patrón ideal del manual.",
+    "No se ve en los fotogramas muestreados el plano de la casa por fuera con el título del capítulo tras el primer golpe (puede estar entre los segundos 2-13 no capturados; no lo doy como bloqueo pero lo señalo para revisión)."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho para que sea una pregunta concreta de 4-7 palabras con dinero/culpa/plazo en juego, no un anuncio tipo '¡Nos regalan la caldera!'. Por ejemplo algo del estilo '¿Quién paga la caldera que \"regalan\"?' o '¿De verdad sale gratis la luz?' dicho en mitad del lío, no como presunción inicial de Felipe. Ajustar el remate de Neo para que, además del dato, deje a Felipe claramente en evidencia con un golpe final más seco (ej. aportar la cifra exacta de lo que pagó de más y a quién benefició). El resto del episodio (risas con mecanismo, duración, marca, audio, cierre) está correcto y no hace falta tocarlo.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase '¡Nos regalan la caldera con la luz!' anuncia el supuesto chollo en vez de plantear una pregunta de dinero/culpa/plazo que solo se resuelva al final; es del mismo tipo que el ejemplo de fallo del manual ('¡Ha tocado el décimo!')."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Felipe Lotas, regalar aquí solo regala disgustos el casero.",
+      "mecanismo": "Verdad que nadie quería oír / escepticismo seco de Rosa, que sabe que en el barrio nadie regala nada."
+    },
+    {
+      "frase": "Con tres dientes veo más que tú con treinta. Te han timado.",
+      "mecanismo": "Comparación imposible / metáfora gráfica de Sindy sobre su propia dentadura para remarcar su vista para los timos."
+    },
+    {
+      "frase": "¡Nos van a embargar hasta los rulos por tu culpa!",
+      "mecanismo": "Exageración cómica de Rosa (regla de tres rota con un objeto ridículo: los rulos)."
+    }
+  ],
+  "fecha": "2026-12-09T06:54:35Z",
+  "revisor": "Calidad (API)"
+}
