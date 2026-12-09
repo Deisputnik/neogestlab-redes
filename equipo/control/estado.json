@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-09 14:57 UTC",
+ "hora_utc": "2026-12-09 14:59 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 7 min (mínimo 25))",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1189 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1191 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -152,6 +153,24 @@
    "horas_para_salir": 27.7,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "590_jambo_cobro_misterioso_plataforma",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 29.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "593_jambo_dieta_milagro_bascula_trucada",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 44.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "594_jambo_horas_extra_reloj_fichar",
@@ -308,21 +327,22 @@
   }
  ],
  "piezas": {
-  "paradas": 22,
+  "paradas": 24,
   "por_tipo": {
    "rechazada": 18,
+   "sin_nota": 2,
    "sin_render": 4
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 7
+  "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 13,
+  "neo_futuros": 11,
   "guiones_pendientes": 0,
   "montadas": []
  },
