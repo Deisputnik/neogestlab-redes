@@ -1,0 +1,29 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "R1 (gancho en el segundo cero) no se cumple: la primera frase en voz es '¡Rosa! ¡Un SMS del juzgado embarga la nómina!', una afirmación de pánico que ANUNCIA el lío, no una pregunta de 4-7 palabras que solo se conteste al final. El manual de humor (bloque V8, R1) es explícito en que anunciar lo que pasa (su propio ejemplo es '¡Ha tocado el décimo!') no es gancho. La pregunta '¿Quién ha enviado el mensaje...?' solo aparece en el texto del post y en gancho_favorito, no en la primera réplica hablada del episodio.",
+    "Guion v8 (generado 2026-12-09, después del corte 2026-12-04T14:00Z): V8 es BLOQUEANTE según la propia instrucción del turno. Sin gancho_segundo_cero.cumple=true, el tope de nota es 89 aunque el resto esté bien (hay sí dos risas claras con mecanismo: Sindy y Jambo)."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica (escena 'gancho') para que sea una pregunta corta (4-7 palabras) en mitad del lío, con dinero/culpa/plazo, que solo se resuelva en el remate de Neo — por ejemplo algo tipo '¿Quién me ha embargado la nómina, Rosa?' en vez de anunciar ya que es 'un SMS del juzgado'. No hace falta tocar el resto del episodio (los golpes de Sindy y Jambo ya tienen mecanismo y el remate de Neo funciona). Tras el cambio de texto, regenerar voz solo de esa línea y re-renderizar, y volver a pasar por Calidad.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase del episodio ('¡Rosa! ¡Un SMS del juzgado embarga la nómina!') es una exclamación que anuncia directamente el conflicto (hay un SMS, embarga la nómina), no una pregunta que deje la incógnita abierta hasta el remate. El manual de humor pone como ejemplo de lo que NO vale precisamente anunciar lo que pasa ('¡Ha tocado el décimo!'). La pregunta de verdad ('¿quién lo envió?') solo vive en el texto del post, no en la apertura del vídeo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder! A ti te embargan las ganas de trabajar.",
+      "mecanismo": "literalidad/doble sentido: usa el verbo 'embargar' (legal, del lío) para liquidar a Jambo llamándole vago, girando la palabra del conflicto hacia otro sentido"
+    },
+    {
+      "frase": "¡Pero qué dices, loco! A mí me embargan hasta las chanclas.",
+      "mecanismo": "regla de tres / hipérbole: exagera el embargo hasta lo absurdo y cotidiano (las chanclas), rompiendo la escala del problema real"
+    },
+    {
+      "frase": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
+      "mecanismo": "literalidad y cifra exacta: Neo desmonta el miedo al juzgado con un dato frío y deja a Rosa en evidencia con una cantidad concreta y un destino ridículo (la freidora)"
+    }
+  ],
+  "fecha": "2026-12-09T14:14:55Z",
+  "revisor": "Calidad (API)"
+}
