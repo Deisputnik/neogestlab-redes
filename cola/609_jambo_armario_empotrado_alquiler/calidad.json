@@ -2,13 +2,13 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "R1 (gancho en el segundo cero) sigue sin cumplirse: la pieza se ha vuelto a entregar con la MISMA frase de apertura que ya fue rechazada en el calidad.json anterior ('¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!'), confirmado en el fotograma t=0.3s. Es un anuncio declarativo de un hecho ya consumado (ya hay armario alquilado, ya hay precio) y no una pregunta o incógnita de dinero/culpa/plazo que solo se conteste en el remate. El guion no se ha corregido pese al como_arreglarlo ya dado.",
-    "Tope V8 aplicado (guion v8, generado 2026-12-09T11:15:24Z, tras el corte 04/12/2026 14:00 UTC): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto (técnica, marca, dos risas con mecanismo) esté correcto, según estándar y código (politica_risa)."
+    "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.json y confirmada en el fotograma t=0.3s del vídeo sigue siendo '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!', idéntica a la ya rechazada en el calidad.json anterior (nota 86) por el mismo motivo exacto. Es un anuncio declarativo de un hecho ya consumado (ya hay armario alquilado, ya hay precio fijado) y no una pregunta o incógnita de dinero/culpa/plazo que solo se resuelva en el remate de Neo. El como_arreglarlo del ciclo anterior pedía reescribir ESA frase concreta y no se ha hecho: el render de hoy (2026-12-09T13:45:06Z) lleva el mismo audio y el mismo plano en la escena 'gancho'.",
+    "Tope V8 aplicado (guion v8, generado 2026-12-09T11:15:24Z, tras el corte 2026-12-04T14:00:00Z): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto de la pieza (técnica, marca, dos risas con mecanismo, duración, voces) esté correcto, según estándar v12 y código (politica_risa)."
   ],
-  "como_arreglarlo": "GUIONISTA: sigue pendiente el mismo cambio que se pidió en el ciclo anterior y no se ha aplicado: reescribir SOLO la primera línea del gancho (escena 'gancho', personaje Rosa) como pregunta o acusación con dinero/culpa/plazo que no se resuelva hasta el remate de Neo, por ejemplo algo tipo '¿Quién coño paga cincuenta pavos por dormir en un armario?' en vez de anunciar el hecho ya cerrado ('¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!'). No hace falta tocar el resto del guion, las voces ni el resto de escenas; solo rehacer el audio y el plano de la escena 1 (gancho) y volver a montar/renderizar. Verificar antes de volver a enviar a Calidad que el cambio se aplicó realmente en el vídeo final, no solo en el guion.json.",
+  "como_arreglarlo": "GUIONISTA: el cambio pedido en el ciclo anterior sigue sin aplicarse en el render. Reescribir SOLO la primera línea del gancho (escena 'gancho', personaje Rosa) como pregunta o acusación con dinero/culpa/plazo sin resolver, por ejemplo '¿Quién coño paga cincuenta pavos por dormir en un armario?' o '¿A quién coño le he alquilado yo el armario?' en vez de anunciar el hecho ya cerrado. No hace falta tocar el resto de escenas, voces ni montaje; solo rehacer el audio y el texto en pantalla de la escena 1 y volver a montar/renderizar con herramientas/montar_episodio.py. IMPORTANTE: antes de reenviar a Calidad, comprobar en el MP4 final (no solo en guion.json) que el fotograma t≈0.3s y el audio del segundo 0 ya llevan la frase nueva; los dos ciclos anteriores se reenviaron sin ese cambio aplicado al vídeo.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La frase '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!' anuncia el hecho ya cerrado (ya alquilado, ya con precio puesto) en vez de abrir una pregunta de quién paga, por qué o qué pasará, que solo se resuelva en el remate de Neo. Es una exclamación de sorpresa ante un dato ya conocido por el espectador desde el segundo 0, no una incógnita con dinero, culpa o plazo pendiente de respuesta. Es literalmente la misma frase ya rechazada en el ciclo anterior por el mismo motivo: no se ha corregido."
+    "por_que": "La frase '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!' (confirmada en pantalla y audio en t=0.3s) anuncia el hecho ya cerrado -ya alquilado, ya con precio puesto- en vez de abrir una pregunta de quién paga, por qué o qué pasará, que solo se resuelva en el remate de Neo. Es una exclamación de sorpresa ante un dato ya conocido por el espectador desde el segundo 0, no una incógnita con dinero, culpa o plazo pendiente. Es la misma frase ya rechazada en el ciclo anterior exactamente por este motivo: no se ha corregido en esta tercera entrega."
   },
   "risas_detectadas": [
     {
@@ -24,10 +24,7 @@
       "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a Rosa en evidencia con el golpe al final"
     }
   ],
-  "fecha": "2026-12-09T13:14:49Z",
+  "fecha": "2026-12-09T14:09:38Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-09T13:45:06+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T13:45:06+00:00"
+  "render": "2026-12-09T13:45:06+00:00"
 }
