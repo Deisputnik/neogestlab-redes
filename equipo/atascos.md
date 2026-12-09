@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-09 20:41 UTC · 18 piezas paradas.
+Actualizado: 2026-12-09 22:10 UTC · 17 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 18
+Por rol: Creador 17
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| URGENTE (hora pasada) | 583_jambo_amigo_invisible_tope | 2026-12-09T16:30:00+01:00 | rechazada | Creador | Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' pero la voz real dice 'Mío. Regalo sostenible. Sin dientes. Ya estaba en casa.' (avisos: 'voz distinta del guion: faltan [sindy, entes] | CREADOR: regenerar solo el audio de la r\u00e9plica de Rosa 'Mío. Regalo sostenible, Sindy Entes: ya estaba en casa.' con ElevenLabs (reparto eleven_principal) asegurando que se pronuncie claramente 'Sindy Entes' y no 'sin dientes'; remontar ese tramo con rend |
 | URGENTE (hora pasada) | 585_jambo_fin_de_mes_dia_doce | 2026-12-09T21:30:00+01:00 | rechazada | Creador | Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '¡Día doce y ya es fin de mes!', idéntica a la ya rechazada en el calidad.json anterior. Es un anuncio/queja de la situación (como el ejemplo | GUIONISTA: reescribir SOLO la primera frase/gancho como pregunta concreta de 4-7 palabras con dinero, culpa o plazo que solo se conteste en el remate (p.ej. algo tipo '¿Y los trescientos euros de la ayuda, dónde están?' o '¿Quién se ha llevado los trescientos  |
 | sale en < 24 h | 603_jambo_bulo_ayuda_comida | 2026-12-10T12:40:00+01:00 | rechazada | Creador | Gancho del segundo cero no cumple (R1 bloqueante en guion v8): la primera frase «¡Sindy! ¡Trescientos euros gratis para comer esta tarde!» ANUNCIA la supuesta buena noticia en vez de abrir una pregunta o un misterio con dinero/culpa/plazo que solo se resuelva  | GUIONISTA: reescribir solo el gancho (escena 'e':'gancho' de Felipe) para que sea una amenaza o pregunta con plazo/dinero que no se resuelva hasta el remate, p. ej. algo en la línea de '¿Trescientos euros o la cuenta a cero, Sindy?' en vez de anunciar directam |
 | sale en < 24 h | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | rechazada | Creador | V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una de ellas es débil. La clara es el giro de Sindy ('¡Coño! ¡El Pintas enganchó la caldera para su terraza!'); la segunda, el golpe de Felipe  | GUIONISTA: reescribir el remate de Neo para que deje a alguien en evidencia con cifras en tres tiempos (ej. estilo 'El bote junt\u00f3 X. El gasto normal es Y. Z fueron al enganche del Pintas'), quitando la coletilla autopromocional 'esto es cosa de Neo'. Adem |
