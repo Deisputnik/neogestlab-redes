@@ -1,30 +1,31 @@
 {
   "aprobado": false,
-  "nota": 82,
+  "nota": 89,
   "motivos": [
-    "Gancho del segundo cero flojo: la primera frase («¡Felipe Lotas! ¡Mira la etiqueta de este chollo!») es un reclamo/anuncio tipo «mira esto», no una acusación de 4-7 palabras con dinero, culpa o plazo que plantee una pregunta que solo se responda al final (R1 del bloque V8). No cumple gancho_segundo_cero.",
-    "Con V8 bloqueante (guion generado desde el corte del 04/12), el fallo de R1 limita la nota máxima a 89 aunque el resto del episodio esté bien resuelto.",
-    "El resto del episodio sí funciona: hay risas claras con mecanismo (Felipe con lógica absurda defendida en serio, Rosa con negación tipo rueda de prensa/«No me consta», remate de Neo con cifra exacta que deja a Rosa/Felipe en evidencia), apertura en frío correcta, técnica y marca sin incidencias."
+    "R1 gancho_segundo_cero sigue sin cumplirse: la primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un reclamo/anuncio tipo «mira esto» (4-7 palabras sí, pero sin dinero, culpa ni plazo) y no plantea ninguna pregunta concreta que solo se conteste en el remate. Es exactamente el mismo texto que ya se rechazó en la pasada anterior por este motivo (calidad.json previo); no se ha tocado.",
+    "Con V8 bloqueante en esta pieza (guion v8, generado 2026-12-07T15:14:48Z, desde el corte 04/12/2026 14:00 UTC), el fallo de R1 limita la nota máxima a 89 aunque el resto del episodio esté resuelto.",
+    "Resto de la pieza correcta: técnica (1080x1920, 56.9 s, -14.9 LUFS, pico -1.59 dBFS, sin silencios largos, whisper coincide con guion), apertura en frío con título fijo desde el fotograma 0, marca/isotipo 2026 correctos en insignia y cierre, texto del post con estructura v8 (línea 1 situación, línea 2 destinatario, línea 3 pregunta con cifra, hashtags, cierre de prueba gratuita), sin 'moraleja' escrita, voz ElevenLabs correcta para El Jambo, caso real cr24 citado y anonimizado sin cifras reales inventadas."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (escena 'e':'gancho') para que sean 4-7 palabras en mitad del lío, con dinero/culpa/plazo y que planteen una pregunta concreta que solo se conteste en el remate de Neo (p.ej. algo tipo «¡Nos han timado ochenta euros!» o similar que anticipe la cifra sin desvelarla). No hace falta tocar el resto del guion, los golpes intermedios ni el remate, que ya cumplen. Tras el cambio, volver a pasar por Autocrítica (prueba de la risa) y regenerar voz/render de esa escena antes de re-enviar a Calidad.",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera réplica del gancho (escena 'e':'gancho', hablante Rosa) para que en 4-7 palabras, en mitad del lío, con dinero/culpa/plazo, plantee una pregunta concreta que solo se resuelva en el remate de Neo (p. ej. algo que anticipe la cifra del timo sin desvelarla, tipo «¡Nos han timado cuarenta euros en rebajas!» o similar, adaptado al tono de Rosa). No hace falta tocar los golpes intermedios ni el remate, que ya cumplen y tienen risas claras. Tras el cambio: pasar de nuevo por Autocrítica (prueba de la risa, R1) y regenerar voz/render de esa única escena antes de reenviar a Calidad.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un reclamo para que el otro mire algo (como un saludo/anuncio), no una acusación con dinero, culpa o plazo que plantee una pregunta concreta que solo se resuelva al final. No hay cifra, plazo ni culpa en esas primeras palabras; la pregunta real (cuánto costaba antes) no queda sembrada hasta más adelante."
+    "por_que": "La primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un reclamo para que el otro mire algo, estructuralmente un saludo/anuncio de atención, no una acusación con dinero, culpa o plazo. No hay cifra ni plazo en esas palabras y la pregunta real (cuánto costaba antes la chaqueta) no se siembra hasta bastante después; no cumple R1 pese a tener la longitud correcta."
   },
   "risas_detectadas": [
     {
       "frase": "¡Buah! Un ochenta por ciento de descuento está estudiado.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe se traga la estrategia comercial más básica como si fuera una genialidad."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe se traga la estrategia comercial más básica como si fuera un cálculo inteligente."
     },
     {
       "frase": "No me consta ningún engaño en esta tienda oficial.",
-      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: Rosa niega la evidencia con una fórmula impersonal tipo político."
+      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: Rosa niega la evidencia con una fórmula impersonal tipo político (coletilla que es el chiste)."
     },
     {
       "frase": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
-      "mecanismo": "Literalidad y cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia (remate de Neo)."
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos, remate de Neo que deja a Rosa y Felipe en evidencia."
     }
   ],
-  "fecha": "2026-12-09T01:34:03Z",
-  "revisor": "Calidad (API)"
+  "fecha": "2026-12-09T02:07:13Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-09T01:34:36+00:00"
 }

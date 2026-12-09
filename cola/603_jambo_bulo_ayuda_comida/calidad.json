@@ -2,29 +2,27 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Gancho del segundo cero no cumple: la primera frase («¡Sindy! ¡Trescientos euros gratis para comer esta tarde!») ANUNCIA la noticia en vez de abrir una pregunta que solo se conteste al final; es el mismo patrón que el manual pone como ejemplo explícito de lo que NO vale («¡Ha tocado el décimo!»).",
-    "Menos de dos risas claras con mecanismo reconocible: la mayoría de réplicas son reacción de pánico, sentido común o avance de trama (Sindy «¡Manda huevos! Nadie te pide la tarjeta...», Rosa «¿Cuánto has pagado...?», Sindy «¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!» -esta última es justo el tipo de frase de relleno que el estándar descarta explícitamente). Solo encuentro un golpe con mecanismo de 'el que saca tajada' claro (el Pintas) y el remate de Neo con mecanismo de cifra/evidencia; no llegan a las dos risas exigidas con solidez.",
-    "El bloque V8 es bloqueante en este guion (generado tras el corte del 04/12 14:00 UTC): sin gancho válido y sin dos risas claras, la nota máxima es 89 aunque el resto de casillas (V1-V7, técnica, marca) estén cumplidas."
+    "Mismo guion, misma voz y mismo vídeo que el intento anterior rechazado (transcripción de control_audio.json idéntica palabra por palabra): no se ha corregido nada.",
+    "Gancho del segundo cero sigue sin cumplir: la primera frase ('¡Sindy! ¡Trescientos euros gratis para comer esta tarde!') ANUNCIA la supuesta buena noticia en vez de abrir una pregunta/misterio con dinero, culpa o plazo que solo se resuelva en el remate. Es el mismo patrón que el manual descarta explícitamente ('¡Ha tocado el décimo!').",
+    "Menos de dos risas claras con mecanismo reconocible: Sindy '¡Manda huevos! Nadie te pide la tarjeta...' es sentido común/reacción, no un chiste con mecanismo; Rosa '¿Cuánto has pagado...?' es pregunta de trama; Sindy '¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!' es justo la frase de relleno (pánico + 'que lo resuelva el Neo' sin pegar a un golpe) que el manual descarta explícitamente. Solo quedan sólidos el golpe del Pintas ('Pasa el enlace, tronco. Dame algo, por mis hijos') y el remate de Neo con cifra exacta: no llegan a las dos risas que exige el bloqueo.",
+    "V8 es bloqueante en este guion (generado 2026-12-08T20:12:51Z, tras el corte del 04/12 14:00 UTC): sin gancho válido y sin dos risas claras, la nota máxima es 89 aunque el resto (V1-V7, técnica, marca, audio, post) esté correcto."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho para que sea una pregunta/misterio con dinero o plazo que solo se resuelva en el remate (no anunciar directamente 'trescientos euros gratis'); por ejemplo arrancar con la amenaza o el plazo ('¿Trescientos euros o la cuenta a cero? Sindy, el enlace ya está metido'). Reescribir al menos dos golpes intermedios para que tengan mecanismo de risa claro (lógica absurda, eufemismo, comparación imposible, regla de tres) en vez de reacciones de pánico o 'que lo resuelva el Neo' sueltas. No hace falta rehacer vídeo si solo se toca el guion y se vuelve a renderizar con el mismo reparto de voz.",
+  "como_arreglarlo": "GUIONISTA: este guion ya fue rechazado una vez por exactamente estos dos motivos y se ha vuelto a mandar sin cambios a render. Hace falta reescribir de verdad el guion.json (no solo re-renderizar): (1) cambiar el gancho para que sea una amenaza o misterio con plazo/dinero que solo se resuelve al final, por ejemplo arrancando con el momento en que ya se ha dado la tarjeta o con una cifra amenazante en vez de anunciar '300 euros gratis'; (2) reescribir al menos dos golpes intermedios (los de Sindy sobre todo) con mecanismo real de la lista del manual §2.3 (lógica absurda, eufemismo, comparación imposible, regla de tres, desvergüenza) en vez de reacciones de pánico o 'que lo resuelva el Neo' sueltas tras el susto. Una vez reescrito el guion, pasa Autocrítica, se regrava la voz (puede mantenerse motor_voz voz_eleven) y se vuelve a renderizar.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase anuncia directamente la supuesta buena noticia ('¡Trescientos euros gratis para comer esta tarde!') en lugar de plantear una pregunta o misterio con dinero, culpa o plazo que solo se resuelva al final; coincide con el ejemplo que el manual descarta explícitamente ('¡Ha tocado el décimo!')."
+  },
   "risas_detectadas": [
     {
       "frase": "Pasa el enlace, tronco. Dame algo, por mis hijos.",
-      "mecanismo": "el que saca tajada del desastre (el Pintas aprovecha la estafa ajena para pedir su parte, en vez de alarmarse)"
+      "mecanismo": "el que saca tajada del desastre (el Pintas aprovecha la estafa ajena para pedir su parte en vez de alarmarse)"
     },
     {
       "frase": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
       "mecanismo": "literalidad y cifra exacta que deja a Felipe en evidencia (remate de Neo)"
     }
   ],
-  "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "La primera frase anuncia directamente la supuesta buena noticia ('¡Trescientos euros gratis para comer esta tarde!') en vez de plantear una pregunta o un misterio con dinero/culpa/plazo que solo se resuelva al final; es del mismo tipo que el ejemplo que el manual descarta explícitamente ('¡Ha tocado el décimo!')."
-  },
-  "fecha": "2026-12-09T01:35:58Z",
+  "fecha": "2026-12-09T02:07:16Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-09T01:38:27+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T01:38:27+00:00"
+  "render": "2026-12-09T01:38:27+00:00"
 }
