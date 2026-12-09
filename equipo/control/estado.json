@@ -1,33 +1,10 @@
 {
- "hora_utc": "2026-12-09 02:06 UTC",
+ "hora_utc": "2026-12-09 02:07 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-09T02:06:39Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "582_jambo_neo_quita_trabajo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-09T02:06:39Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "604_jambo_decimo_lavadora_loteria",
-    "605_jambo_calefaccion_central_contador",
-    "606_jambo_comunidad_grupo_whatsapp_derrama",
-    "607_jambo_paquete_devolucion_caja_vacia"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 1 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R6: 1 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -143,12 +120,12 @@
   },
   {
    "pieza": "600_jambo_rebajas_etiqueta_doble",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 9.6,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 9.5,
+   "motivo": "R1 gancho_segundo_cero sigue sin cumplirse: la primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un ",
+   "regla": "ninguna"
   },
   {
    "pieza": "583_jambo_amigo_invisible_tope",
@@ -158,15 +135,6 @@
    "horas_para_salir": 13.4,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "601_jambo_embargo_bocadillo_nomina",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 16.6,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "585_jambo_fin_de_mes_dia_doce",
@@ -179,12 +147,12 @@
   },
   {
    "pieza": "603_jambo_bulo_ayuda_comida",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 33.6,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 33.5,
+   "motivo": "Mismo guion, misma voz y mismo vídeo que el intento anterior rechazado (transcripción de control_audio.json idéntica pal",
+   "regla": "ninguna"
   },
   {
    "pieza": "604_jambo_decimo_lavadora_loteria",
@@ -200,7 +168,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 40.6,
+   "horas_para_salir": 40.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -209,7 +177,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 57.6,
+   "horas_para_salir": 57.5,
    "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
    "regla": "ninguna"
   },
@@ -227,7 +195,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 64.6,
+   "horas_para_salir": 64.5,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
@@ -245,7 +213,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 82.6,
+   "horas_para_salir": 82.5,
    "motivo": "A1 (huecos de voz, repite el rechazo anterior sin cambios): el reel declara locución ElevenLabs (Martin Osborne) y sigue",
    "regla": "ninguna"
   },
@@ -263,7 +231,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 88.6,
+   "horas_para_salir": 88.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -281,7 +249,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 106.6,
+   "horas_para_salir": 106.5,
    "motivo": "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que",
    "regla": "ninguna"
   },
@@ -299,7 +267,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 130.6,
+   "horas_para_salir": 130.5,
    "motivo": "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar ",
    "regla": "ninguna"
   },
@@ -308,7 +276,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 154.6,
+   "horas_para_salir": 154.5,
    "motivo": "Bloqueo A1 (promo de app con voz): sigue sin corregirse. Hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo",
    "regla": "ninguna"
   },
@@ -317,7 +285,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 178.6,
+   "horas_para_salir": 178.5,
    "motivo": "Bloqueo A1 persiste sin cambios: el vídeo entregado es el mismo render que ya se rechazó. Lleva locución ElevenLabs pero",
    "regla": "ninguna"
   },
@@ -326,7 +294,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 202.6,
+   "horas_para_salir": 202.5,
    "motivo": "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de ",
    "regla": "ninguna"
   },
@@ -335,20 +303,19 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 226.6,
+   "horas_para_salir": 226.5,
    "motivo": "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando l",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 23,
+  "paradas": 22,
   "por_tipo": {
    "espera_voz": 2,
-   "rechazada": 14,
-   "sin_nota": 3,
+   "rechazada": 16,
    "sin_render": 4
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -369,10 +336,10 @@
  ],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 5
+  "aprobadas": 4
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 11,
   "guiones_pendientes": 1,
   "montadas": []
  },
