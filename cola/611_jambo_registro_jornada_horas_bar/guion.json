@@ -25,14 +25,21 @@
         "sindy",
         "rosa"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Rosa! ¡El reloj de fichar quita dos horas!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "chulea",
       "t": "¡Coño, Sindy! Aquí no se descuenta: se invierte en familia.",
-      "por_que_hace_gracia": "Aplica el eufemismo corporativo de 'familia' para no pagar las horas."
+      "por_que_hace_gracia": "Aplica el eufemismo corporativo de 'familia' para no pagar las horas.",
+      "v": "¡Coño, Sindy! Aquí no se descuenta: se invierte en familia.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "jambo"
       ],
       "t": "¡Felipe Lotas apoya la causa! El turno de noche cura.",
-      "por_que_hace_gracia": "Felipe cuñadéa apoyando el trabajo gratis de noche como medicina mental."
+      "por_que_hace_gracia": "Felipe cuñadéa apoyando el trabajo gratis de noche como medicina mental.",
+      "v": "¡Felipe Lotas apoya la causa! El turno de noche cura.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! El Pintas no ficha jamás. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Jambo presumiendo de su historial ininterrumpido sin trabajar jamás."
+      "por_que_hace_gracia": "Jambo presumiendo de su historial ininterrumpido sin trabajar jamás.",
+      "v": "¡Qué pasa, loco! El Pintas no ficha jamás. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -69,7 +80,8 @@
       "giro": true,
       "risa": true,
       "t": "¡El reloj atrasa al fichar cada vez que parpadeas!",
-      "por_que_hace_gracia": "Giro: revela el truco físico exacto con el que Rosa manipula la máquina."
+      "por_que_hace_gracia": "Giro: revela el truco físico exacto con el que Rosa manipula la máquina.",
+      "v": "¡El reloj atrasa al fichar cada vez que parpadeas!"
     },
     {
       "e": "gag",
@@ -79,14 +91,21 @@
         "jambo"
       ],
       "t": "¡Pero qué dices, loco! A mí me atrasa la vida entera.",
-      "por_que_hace_gracia": "Jambo filosofa con sorna sobre sus propios horarios desastrosos."
+      "por_que_hace_gracia": "Jambo filosofa con sorna sobre sus propios horarios desastrosos.",
+      "v": "¡Pero qué dices, loco! A mí me atrasa la vida entera.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¡Manda huevos! ¡Rosa inventó la hora corta! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Felipe admira la matemática absurda inventada para estafar en el fichaje."
+      "por_que_hace_gracia": "Felipe admira la matemática absurda inventada para estafar en el fichaje.",
+      "v": "¡Manda huevos! ¡Rosa inventó la hora corta! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -98,13 +117,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la máquina de fichar estaba trucada. Rosa ha borrado diez horas a Sindy.",
-      "por_que_hace_gracia": "Neo apoya su resolución en la cifra oficial real dejando en evidencia a Rosa."
+      "por_que_hace_gracia": "Neo apoya su resolución en la cifra oficial real dejando en evidencia a Rosa.",
+      "v": "Dato: la máquina de fichar estaba trucada. Rosa ha borrado diez horas a Sindy.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Fichar por cariño no paga las facturas del mes.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Fichar por cariño no paga las facturas del mes.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si el turrón duro se ablanda con los años, el blando se endurece con la edad?",
+      "t": "¿Si el turrón duro se ablanda con los años, el blando se endurece con la edad?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 96,
@@ -150,8 +200,6 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-09T11:15:24Z",
   "corregido_en_ronda": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -180,5 +228,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-09T12:15:21.620198Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T11:15:24Z"
 }

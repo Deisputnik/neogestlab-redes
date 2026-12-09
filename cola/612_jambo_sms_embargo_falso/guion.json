@@ -1,0 +1,234 @@
+{
+  "slug": "jambo-sms-embargo-falso",
+  "set": "cocina3d",
+  "hora": 9,
+  "moraleja": "Si embarga la jefa, no culpes al banco.",
+  "recuerdo": "Como las horas extra falsas del reloj del mes pasado.",
+  "titulo_fijo": "EL SMS DEL EMBARGO QUE VIENE DEL BANCO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién ha enviado el mensaje reteniendo la paga de la casa?",
+  "giro": "El embargo por SMS no venía del juzgado, sino de un cobro interno de Rosa.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aprovecha la alarma social de los mensajes fraudulentos mezclada con la tacañería de la jefa.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Felipe recibe un SMS de embargo judicial falso → Neo descubre que la retención la hace Rosa.",
+  "resumen": "Felipe se asusta por un mensaje de embargo en el móvil y Neo aclara que la retención es de Rosa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Rosa! ¡Un SMS del juzgado embarga la nómina!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "v": "¡Rosa! ¡Un SMS del juzgado embarga la nómina!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Coño, Felipe! La justicia descuenta rápido y sin avisar.",
+      "por_que_hace_gracia": "Rosa celebra el embargo ajeno como un trámite administrativo impecable.",
+      "v": "¡Coño, Felipe! La justicia descuenta rápido y sin avisar.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "terraza",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Joder! A ti te embargan las ganas de trabajar.",
+      "por_que_hace_gracia": "Sindy liquida el drama de Felipe señalando su falta de ganas laborales.",
+      "v": "¡Joder! A ti te embargan las ganas de trabajar.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Borra el mensaje, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo resuelve un conflicto legal borrando el texto y pidiendo dinero de paso.",
+      "v": "¡Qué pasa, loco! Borra el mensaje, tronco. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "set": "cocina3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡El número del embargo tiene el prefijo de esta cocina!",
+      "por_que_hace_gracia": "Giro: la supuesta orden judicial se ha enviado desde la propia casa.",
+      "v": "¡El número del embargo tiene el prefijo de esta cocina!"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "enfado",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Pero qué dices, loco! A mí me embargan hasta las chanclas.",
+      "por_que_hace_gracia": "Jambo interviene exagerando las pérdidas de sus pertenencias ante embargos.",
+      "v": "¡Pero qué dices, loco! A mí me embargan hasta las chanclas.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Hostia! ¡Rosa manda mensajes falsos! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy destapa que Rosa usurpa la identidad del juzgado para cobrar peajes.",
+      "v": "¡Hostia! ¡Rosa manda mensajes falsos! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
+      "por_que_hace_gracia": "Neo confirma que el mensaje es mentira pero acusa a Rosa del embargo casero.",
+      "v": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si embarga la jefa, no culpes al banco.",
+      "emo": "normal",
+      "v": "Si embarga la jefa, no culpes al banco.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Por qué nadie ha visto nunca una paloma bebé en la plaza?",
+      "t": "¿Por qué nadie ha visto nunca una paloma bebé en la plaza?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 95,
+  "titulo_capitulo": "Embargo en la cocina",
+  "avance_siguiente": "Siguiente: las horas de trabajo contadas en el bar de la esquina.",
+  "origen_revelado": "Rosa admite que aprendió contabilidad mandando cartas de cobro falsas.",
+  "caso_real": {
+    "caso_id": "cr28",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Circulan mensajes fraudulentos que suplantan a juzgados reclamando embargos falsos."
+  },
+  "pregunta_existencial": {
+    "id": "q044",
+    "tema": "animales",
+    "texto": "¿Por qué nadie ha visto nunca una paloma bebé en la plaza?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién es el tacaño de tu casa que embarga la paga antes de cobrarla?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Coño, Felipe! La justicia descuenta rápido y sin avisar.",
+      "por_que_incomoda": "Frialdad absoluta ante la retirada inmediata de ingresos de primera necesidad."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
+      "por_que_incomoda": "Ver normalizada la estafa doméstica suplantando notificaciones judiciales."
+    }
+  ],
+  "siembra": {
+    "palabra": "embargo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa usó un SMS falso para embargar cincuenta euros a Felipe."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Coño, Felipe! La justicia descuenta rápido y sin avisar.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Joder! A ti te embargan las ganas de trabajar.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡El número del embargo tiene el prefijo de esta cocina!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T12:15:38.322058Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T11:15:24Z"
+}
