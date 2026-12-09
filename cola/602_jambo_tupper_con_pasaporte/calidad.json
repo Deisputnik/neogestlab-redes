@@ -1,27 +1,27 @@
 {
   "aprobado": true,
   "nota": 91,
-  "comentario": "Técnicamente correcto: 1080x1920, 50.9s, -14.5 LUFS, pico -1.24dB, sin silencios. Apertura en frío con título claro desde el fotograma 0, marca 2026 correcta en insignia y en tarjeta de cierre (sin plano de casa al cierre). Cumple V1-V7 (bloqueantes en esta pieza v7): caso real cr15 citado y anonimizado sin marcas ni nombres reales, pregunta existencial completa en voz con respuesta fija de Neo, una sola escena de risa marcada (nº5), titulo_capitulo/avance_siguiente/gancho_favorito presentes, coletilla del Pintas correcta, sin política de partidos ni sustancias, con humor negro real (comida caducada vendida/explotada). V8 risa y enganche cumple el mínimo: dos risas claras con mecanismo reconocible (desvergüenza con nombre de estrategia de Rosa y lógica absurda de Felipe), más el remate de Neo dejando a Felipe en evidencia con dato seco en tres tiempos. El gancho es un misterio concreto ligado al lío que se resuelve en el giro de Rosa. Post con estructura correcta (situación/destinatario/pregunta con palabra), cierre de prueba gratuita, hashtags y avisos de IA. Enseñanza natural (6-9 palabras) sin la palabra prohibida.",
+  "comentario": "Episodio técnicamente correcto (1080x1920, 50.9s, -14.5 LUFS, pico -1.24dB, sin silencios), apertura en frío con título claro desde el fotograma 0, marca 2026 correcta en insignia y en la tarjeta de cierre (sin casa al cierre, isotipo N de circuitos íntegro). Cumple V1-V7 (guion v7): caso real cr15 citado y anonimizado sin cifras inventadas, pregunta existencial completa con respuesta fija de Neo, una sola escena marcada risa:true (la 5, coincide con escenas_con_risa_true), titulo_capitulo ≤6 palabras, comentario fijado y avance_siguiente presentes, sin coletilla antigua de Jambo ni nombre de Jambo en voz, sin sustancias ni política de partidos. V8: hay gancho en el segundo cero y al menos tres risas con mecanismo reconocible, ninguna reducible a coletilla o relleno. Enseñanza final es refrán con mala leche de 8 palabras, no folleto. Post con estructura correcta (situación/destinatario/pregunta con palabra), cierre de prueba gratuita, hashtags, avisos de IA y sin 'moraleja' escrita.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Mi guiso de ternera tenía cinta aislante!' plantea un misterio concreto en mitad del lío (¿por qué hay cinta aislante en la comida y quién la puso?) que solo se resuelve en el giro, cuando se revela que Rosa cobraba un 'peaje de conservación' por pegar cinta a la comida ajena guardada en la nevera. No es un saludo ni una queja genérica, aunque la tensión de dinero/culpa es algo indirecta hasta el giro."
+    "por_que": "La primera frase '¡Mi guiso de ternera tenía cinta aislante!' plantea en 7 palabras un misterio con culpa (alguien manipuló la comida de Sindy de forma rara) que solo se resuelve en el remate, cuando se revela que fue Rosa quien pegó la cinta para cobrar un 'peaje de conservación' por guardar tuppers ajenos. No es queja suelta ni saludo: abre una pregunta concreta de quién y por qué."
   },
   "risas_detectadas": [
     {
-      "frase": "Cobré peaje de conservación por pegarle la cinta.",
-      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa inventa un impuesto absurdo para justificar meter mano en la comida ajena de la nevera."
+      "frase": "La nevera compartida es de libre disposición según la red.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe invoca una autoridad falsa ('la red') para justificar comerse comida ajena, con total seriedad de cuñado enterado."
     },
     {
-      "frase": "La nevera compartida es de libre disposición según la red.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe invoca una autoridad falsa ('la red') para justificar comerse comida que no es suya."
+      "frase": "Cobré peaje de conservación por pegarle la cinta.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa se inventa un impuesto absurdo por el simple hecho de guardar comida ajena en su nevera, y lo dice como quien recita una tarifa oficial."
     },
     {
       "frase": "Dato: la carne caducó. Felipe devoró el guiso robado.",
-      "mecanismo": "Literalidad y remate en tres tiempos: Neo deja en evidencia que Felipe se jugó el pellejo por comida caducada que encima no era suya."
+      "mecanismo": "Remate en tres tiempos con literalidad: Neo deja a Felipe en evidencia revelando que se jugó el tipo robando comida que encima estaba caducada, golpe seco al final de la frase."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T02:07:22Z",
+  "fecha": "2026-12-09T02:09:03Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-09T01:35:20+00:00"
 }

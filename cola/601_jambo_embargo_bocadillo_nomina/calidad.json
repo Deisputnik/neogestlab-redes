@@ -1,31 +1,27 @@
 {
   "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio 73 \"Hacienda somos todos menos Rosa\": técnica correcta (1080x1920, 56 s, -14.59 LUFS, pico -1.45 dB, sin silencios largos). Apertura en frío correcta: título grande desde el fotograma 0 con el lío ya planteado, casa no aparece al cierre, marca e isotipo 2026 correctos en insignia y tarjeta de cierre (coincide con la referencia oficial). V1-V7 cumplidos (caso real cr28 anonimizado, pregunta existencial con respuesta fija de Neo, por_que_hace_gracia razonado en cada golpe, risa solo en escena 6 marcada, capítulo/avance/favorito presentes, coletilla del Pintas correcta, Jambo no nombrado en voz, sin sustancias ni política de partidos; la sátira sobre embargos/falsas notificaciones apunta a una actitud abusiva, no a partidos). V8 (bloqueante): gancho en mitad del lío con cifra de dinero que deja abierta la pregunta de quién/por qué hasta el remate (cumple). Al menos 3 golpes con mecanismo claro: Felipe diagnostica con falsa autoridad (\"lógica absurda defendida en serio\"), Rosa disfraza el cobro con eufemismo oficialista, Sindy da el giro revelando que el embargo era un montaje casero de Rosa, y Neo remata con cifra exacta que deja a Rosa en evidencia (café vs. embargo \"judicial\"). Enseñanza en forma de refrán con mala leche, no folleto. Sin relleno: cada réplica aporta, la coletilla del Pintas está pegada a su petición del lío. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags, avisos de IA y música, sin \"moraleja\" ni embudos de comentario.",
+  "comentario": "Episodio 73 \"Hacienda somos todos menos Rosa\": apertura en frío correcta (título grande desde fotograma 0, lío inmediato con cifra), 56 s, 1080x1920, audio dentro de norma (-14.59 LUFS, pico -1.45 dB), sin silencios largos según control_audio. Marca e isotipo 2026 correctos en insignia (todos los fotogramas) y en la tarjeta de cierre (coincide con la referencia oficial), sin plano de casa al cierre. V1-V7 completos: caso real cr28 anonimizado sin marcas ni organismos, pregunta existencial entera en voz con respuesta fija de Neo, por_que_hace_gracia razonado en cada golpe, risa solo en escena 6 (marcada risa:true), capítulo/avance_siguiente/gancho_favorito presentes, sin coletilla antigua, Jambo no nombrado en voz, sin sustancias ni política de partidos (sátira social de abusos administrativos, válida). V8 (bloqueante en este guion): gancho cumple (7 palabras, mitad del lío, cifra de dinero, pregunta abierta hasta el remate); tres golpes con mecanismo claro (eufemismo oficialista de Rosa, giro revelador de Sindy, remate de Neo con literalidad/cifra exacta que deja a Rosa en evidencia); enseñanza en forma de refrán (\"Quien te cobra peaje en casa, no tiene vergüenza\"), sin folleto; sin relleno de coletillas. Texto del post cumple estructura (situación/destinatario/pregunta con cifra, cierre de prueba gratuita, hashtags, avisos de IA y música).",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Tengo un embargo de cincuenta euros hoy!', son 7 palabras dichas en mitad del lío con una cifra de dinero concreta; plantea quién se ha quedado el dinero y por qué, pregunta que solo se resuelve con el remate de Neo."
+    "por_que": "La primera frase, '¡Tengo un embargo de cincuenta euros hoy!', son 7 palabras dichas en mitad del lío con una cifra de dinero concreta; deja abierta la pregunta de quién se lo ha quitado y por qué, que solo se resuelve con el remate de Neo."
   },
   "risas_detectadas": [
     {
-      "frase": "Eso es un embargo judicial. Está estudiado.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe diagnostica con total seguridad un supuesto embargo legal sin tener ni idea de lo ocurrido."
-    },
-    {
       "frase": "Es una retención limpia para gastos comunes.",
-      "mecanismo": "Eufemismo traducido / desvergüenza con nombre de estrategia: Rosa disfraza un cobro ilegítimo con lenguaje de ventanilla administrativa."
+      "mecanismo": "Eufemismo traducido / desvergüenza con nombre de estrategia: Rosa disfraza un cobro ilegal con lenguaje de ventanilla oficial."
     },
     {
       "frase": "¡Ese embargo lo imprimió la propia Rosa en su casa!",
-      "mecanismo": "Verdad que nadie quería oír / giro: revela que el supuesto embargo judicial era un montaje casero, rompiendo de golpe la lógica que sostenía Felipe."
+      "mecanismo": "Giro / verdad que nadie quería oír: revela que el supuesto embargo judicial era un montaje casero, rompiendo la lógica defendida por Felipe."
     },
     {
       "frase": "Dato: a Concha le faltan cincuenta euros porque Rosa los quitó para comprar café.",
-      "mecanismo": "Literalidad y cifra exacta: el remate de Neo deja a Rosa en evidencia con un dato concreto y ridículamente trivial frente a la gravedad fingida del 'embargo'."
+      "mecanismo": "Literalidad y cifra exacta: el remate de Neo deja a Rosa en evidencia con un destino del dinero ridículamente pequeño frente al drama montado."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T02:07:13Z",
+  "fecha": "2026-12-09T02:08:48Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-09T01:37:44+00:00"
 }
