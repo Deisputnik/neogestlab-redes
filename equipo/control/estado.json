@@ -1,33 +1,11 @@
 {
- "hora_utc": "2026-12-09 01:32 UTC",
+ "hora_utc": "2026-12-09 01:36 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-09T01:32:51Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "582_jambo_neo_quita_trabajo",
-    "600_jambo_rebajas_etiqueta_doble",
-    "602_jambo_tupper_con_pasaporte",
-    "601_jambo_embargo_bocadillo_nomina",
-    "603_jambo_bulo_ayuda_comida"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-09T01:32:51Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -134,52 +112,34 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.0,
+   "horas_para_salir": -5.1,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "R4"
   },
   {
    "pieza": "600_jambo_rebajas_etiqueta_doble",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 10.1,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "602_jambo_tupper_con_pasaporte",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 12.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "583_jambo_amigo_invisible_tope",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 14.0,
+   "horas_para_salir": 13.9,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "601_jambo_embargo_bocadillo_nomina",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 17.1,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "585_jambo_fin_de_mes_dia_doce",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.0,
+   "horas_para_salir": 18.9,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -197,7 +157,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 36.0,
+   "horas_para_salir": 35.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -224,7 +184,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 60.0,
+   "horas_para_salir": 59.9,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -242,7 +202,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 67.0,
+   "horas_para_salir": 66.9,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -260,7 +220,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 86.0,
+   "horas_para_salir": 85.9,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -320,13 +280,14 @@
   }
  ],
  "piezas": {
-  "paradas": 21,
+  "paradas": 19,
   "por_tipo": {
    "espera_voz": 2,
    "rechazada": 14,
-   "sin_render": 5
+   "sin_nota": 1,
+   "sin_render": 2
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [
@@ -350,7 +311,7 @@
   "aprobadas": 3
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 8,
   "guiones_pendientes": 0,
   "montadas": []
  },
