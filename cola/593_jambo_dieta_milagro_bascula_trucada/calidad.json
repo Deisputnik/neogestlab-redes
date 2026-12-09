@@ -1,0 +1,29 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Bloque V8 (bloqueante en este guion v8, generado 2026-12-06T23:03:32Z): el gancho del segundo cero no cumple (ver gancho_segundo_cero). Por el tope del bloque V8, aunque el resto cumpla, la nota máxima es 89.",
+    "Técnica, marca, duración, apertura en frío, caso real (cr16), pregunta existencial, coletillas, risas marcadas y resto de casillas V1-V7 están correctos: el único motivo de rechazo es el gancho."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la escena 'gancho' (no hace falta tocar el resto). Cambiar la frase de apertura de Rosa de un anuncio de resultado ('¡La báscula marca cuatro kilos menos hoy!') a una frase de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que plantee una pregunta que solo se resuelva con el remate de Neo (tono de sospecha/misterio en vez de celebración plana). Mantener el resto del guion, las risas marcadas y los golpes intactos; no hace falta regenerar voz completa, solo la línea del gancho y re-renderizar.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase, '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de un resultado/alegría ya cerrado, igual que el ejemplo expresamente prohibido en equipo/manual_humor.md §2.1 ('¡Ha tocado el décimo!'). No es una acusación o misterio de 4-7 palabras con dinero, culpa o plazo que plantee una pregunta abierta hasta el remate: es la premisa del episodio dicha de golpe, en tono de celebración, sin generar intriga."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "El metabolismo de este piso quema grasa de noche.",
+      "mecanismo": "Lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para apuntarse al falso éxito)."
+    },
+    {
+      "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
+      "mecanismo": "Humor negro/frialdad de trámite: Concha acepta con calma médica su propia desaparición física ante un dato absurdo."
+    },
+    {
+      "frase": "¡No me consta ningún fallo! ¡Es mi gran voluntad!",
+      "mecanismo": "Mentira de rueda de prensa / desvergüenza: Rosa niega la evidencia con una frase de manual político en vez de aceptar el fraude."
+    }
+  ],
+  "fecha": "2026-12-09T14:53:54Z",
+  "revisor": "Calidad (API)"
+}

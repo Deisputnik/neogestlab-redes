@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: apertura en frío correcta (título sobre el lío desde el fotograma 0, sin plano de casa al abrir ni al cerrar), técnica limpia (53s, -14.7 LUFS, pico -1.5dB, sin silencios), marca 2026 correcta en insignia y tarjeta de cierre. Guion v7: caso real cr01 anonimizado, pregunta existencial completa con respuesta fija de Neo, coletillas correctas (Pintas, Felipe, Rosa), escenas de risa marcadas en giro y remate. V8: gancho en el segundo cero cumple (pregunta de dinero/culpa que solo se resuelve al final) y hay cuatro golpes con mecanismo cómico reconocible, con remate de Neo que deja a Rosa en evidencia con cifra exacta y golpe final, y enseñanza con mala leche sin sonar a folleto. Post con estructura de 3 líneas correcta y cierre de prueba gratuita presente.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Cincuenta euros por yoga! ¿Quién autorizó esto?», son 7 palabras en mitad del lío con dinero y culpa, y plantea una pregunta (quién autorizó el cobro) que solo se resuelve en el remate de Neo cuando revela que fue la propia Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe iguala quedarse pasmado mirando la pared con la meditación oriental, con el remate seco de su coletilla."
+    },
+    {
+      "frase": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+      "mecanismo": "Verdad que nadie quería oír: contrapone la espiritualidad de pago con la supervivencia económica real del barrio."
+    },
+    {
+      "frase": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
+      "mecanismo": "Giro con recuperación: revela que quien gritaba acusando a los demás es la propia culpable, sembrado y pagado al final."
+    },
+    {
+      "frase": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos, con el golpe (sigue gritando igual) al final, dejando a Rosa en evidencia."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T14:53:51Z",
+  "revisor": "Calidad (API)"
+}

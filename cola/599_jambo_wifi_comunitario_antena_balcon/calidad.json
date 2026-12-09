@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Gancho del segundo cero no cumple V8/R1: la primera frase en voz e imagen es \"¡Sindy, el router no carga la receta!\", una queja doméstica sobre cocinar, no una pregunta con dinero, culpa o plazo que solo se conteste al final. El título fijo en pantalla (\"CUANDO EL VECINO TE PINCHA EL ROUTER CON UNA LATA\") sugiere conflicto pero la réplica hablada que abre la escena es un reproche genérico, no la acusación/misterio de 4-7 palabras que exige el manual de humor §2.1.",
+    "Por el tope V8 (guion generado 2026-12-06, posterior al corte 2026-12-04T14:00Z): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto esté bien, así que no puede aprobarse con >=90.",
+    "Técnica, marca, duración y voces correctas; no hay más bloqueos."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho para que en 4-7 palabras plantee una acusación o misterio con dinero, culpa o plazo que se resuelva en el remate de Neo (ej. algo como «¿Quién nos ha pinchado la fibra, Rosa?» o similar ligado al colador/cinco euros del giro), en vez de la queja sobre la receta que no carga. No hace falta rehacer el resto del episodio ni el render completo si se puede sustituir solo esa línea/escena de gancho y remontar con el mismo audio de las demás escenas; si el workflow no permite tocar solo esa escena, regenerar guion y voz de esa réplica y volver a renderizar.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase del episodio (\"¡Sindy, el router no carga la receta!\") es una queja doméstica sin dinero, culpa ni plazo explícitos: no plantea la pregunta que el remate de Neo resuelve (quién pirateó el router y por qué). El título fijo en pantalla sí anuncia el lío, pero la réplica hablada de apertura, que es lo que exige R1, es floja y genérica (una queja de cocina), no la acusación concreta que pide el manual."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Con este router no carga ni la vergüenza, Rosa.",
+      "mecanismo": "Verdad que nadie quería oír: Sindy convierte la queja técnica en un dardo moral directo a Rosa."
+    },
+    {
+      "frase": "Eso es el aire nublado. Las ondas rebotan en palomas.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe da una explicación pseudocientífica disparatada con aplomo de experto."
+    },
+    {
+      "frase": "¡Era un repetidor solidario! ¡Que lo resuelva Neo!",
+      "mecanismo": "Eufemismo traducido: Felipe disfraza su negocio ilegal de reventa de wifi como una obra benéfica."
+    }
+  ],
+  "fecha": "2026-12-09T14:53:45Z",
+  "revisor": "Calidad (API)"
+}

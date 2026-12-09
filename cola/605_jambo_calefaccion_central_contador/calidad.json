@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 89 \"El radiador congelado\": técnica correcta (60.1s, 1080x1920, -14.33 LUFS, pico -1.48dB, sin silencios), apertura en frío con título desde el fotograma 0, marca y tarjeta de cierre con isotipo 2026 válidas, sin plano de casa al cierre. Cumple V1-V7 (caso real cr17 anonimizado, pregunta existencial con respuesta fija de Neo, por_que_hace_gracia en cada golpe, una sola escena con risa:true, titulo_capitulo/comentario fijado/avance_siguiente presentes, sin coletilla antigua ni política de partidos). Gancho en segundo cero cumple y hay al menos dos risas con mecanismo reconocible, por lo que no aplica el tope de 89. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin embudo tipo \"comenta X\".",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Doscientos euros con radiadores cerrados!' es una acusación con cifra en mitad del lío (dinero) y plantea la pregunta de quién gasta esa calefacción, que solo se responde con el remate de Neo sobre el chanchullo del Pintas."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Eso lo vi yo en un vídeo. El calor sube.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe sentencia con pseudociencia de cuñado para parecer entendido sin aportar nada."
+    },
+    {
+      "frase": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
+      "mecanismo": "Recuperación/giro: resignifica de golpe el gasto de calefacción como un chanchullo eléctrico del Pintas, cambiando el culpable."
+    },
+    {
+      "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
+      "mecanismo": "Literalidad y cifra exacta: Neo desglosa en frío la cifra concreta dejando claro quién paga el abuso de otro."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T14:53:55Z",
+  "revisor": "Calidad (API)"
+}
