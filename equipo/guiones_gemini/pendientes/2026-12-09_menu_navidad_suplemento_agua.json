@@ -1,0 +1,152 @@
+{
+  "slug": "menu-navidad-suplemento-agua",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Reserva barata siempre esconde el plato más caro.",
+  "recuerdo": "Como la derrama del radiador que pagamos sin encenderlo.",
+  "titulo_fijo": "CUANDO EL MENÚ DE NAVIDAD COBRA SUPLEMENTOS",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué el menú cerrado acabó duplicando la cuenta acordada?",
+  "giro": "El restaurante cobraba suplemento obligatorio hasta por servir jarras de agua del grifo.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aprovecha la época de cenas familiares y el conflicto recurrente de los extras abusivos en hostelería.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Contratar un menú económico cerrado de grupo → al llegar la cuenta te cobran el pan, el servicio y el agua a precio de oro.",
+  "resumen": "Rosa organiza la cena familiar barata, Felipe presume de sitio y Neo destapa que les cobran un suplemento abusivo por el agua.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Cincuenta euros! ¡Vaya suplemento nos han clavado!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila, mujer! Felipe Lotas reservó precio pactado. Pan aparte.",
+      "por_que_hace_gracia": "Felipe defiende como una victoria haber negociado un menú que acaba siendo una estafa evidente."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí cenamos disgustos todo el año. Hoy cobran por servilleta.",
+      "por_que_hace_gracia": "Sindy equipara la miseria cotidiana con el lujo ficticio de pagar por pasar un mal rato."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Busco sobras. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas se postula para recolectar las sobras del local mientras exige dinero descaradamente."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Nos meten un suplemento solo por el agua de grifo!",
+      "por_que_hace_gracia": "Se descubre el absurdo truco del local: cobrar una fortuna por servir el agua más básica.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! El agua no se paga jamás.",
+      "por_que_hace_gracia": "El Pintas indignado ante la idea de pagar por algo tan básico como el agua del grifo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Es culpa de Neogest Lab! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Felipe culpa absurdamente a los creadores de la IA para zafarse de su desastrosa reserva."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el agua es gratis. El suplemento compensa el menú de quince.",
+      "por_que_hace_gracia": "Neo desmonta la picaresca del restaurante que infló los precios ilegalmente para maquillar la oferta.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Reserva barata siempre esconde el plato más caro.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 105,
+  "titulo_capitulo": "Menú con recargo",
+  "avance_siguiente": "Siguiente: el décimo de lotería que apareció dentro del cubo de fregar.",
+  "origen_revelado": "Felipe saca pecho intentando ligar con la camarera y acaba pagando el suplemento de todos.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "nota informativa de consumo",
+    "resumen": "Restaurantes que cobran suplementos indebidos por reservas o agua de grifo en menús navideños."
+  },
+  "pregunta_existencial": {
+    "id": "q043",
+    "tema": "animales",
+    "texto": "¿Si un perro se persigue la cola, quién gana cuando la alcanza?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que montan el pollo con la cuenta o pagas callado para irte?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí cenamos disgustos todo el año. Hoy cobran por servilleta.",
+      "por_que_incomoda": "Trata con total frialdad el hecho de que la amargura y la precariedad sean la dieta diaria."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el agua es gratis. El suplemento compensa el menú de quince.",
+      "por_que_incomoda": "Constata la normalización del fraude comercial directo hacia la gente que intenta ahorrar."
+    }
+  ],
+  "siembra": {
+    "palabra": "suplemento"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe tiene prohibido volver a elegir restaurante para el grupo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T20:17:24Z",
+  "corregido_en_ronda": 1
+}

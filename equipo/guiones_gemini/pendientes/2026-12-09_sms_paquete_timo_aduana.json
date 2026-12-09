@@ -1,0 +1,154 @@
+{
+  "slug": "sms-paquete-timo-aduana",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Paquete que no pediste, disgusto que te llevas.",
+  "recuerdo": "Como el mensaje falso de embargo que casi nos mata del susto.",
+  "titulo_fijo": "CUANDO PICAS EN EL MENSAJE DEL PAQUETE FALSO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Qué envío urgente intenta desbloquear Felipe pagando tasas sospechosas?",
+  "giro": "El paquete retenido no existía y el link clonó la tarjeta prepago.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Explota la epidemia de estafas por SMS de paquetería que todo el mundo recibe en el teléfono a diario.",
+  "ambito": "compras",
+  "chiste_base": "Recibir un SMS diciendo que tu paquete está retenido por falta de datos → pagar un euro para liberarlo y perder los ahorros.",
+  "resumen": "Felipe paga tasas por un supuesto paquete retenido, Concha pide su parte y Neo destapa que era un timo para vaciar la tarjeta.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Pago dos euros o devuelven mi paquete!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Yo no he sido: he supervisado. Si te embargan, pagas tú.",
+      "por_que_hace_gracia": "Rosa elude cualquier apoyo y aplica su doctrina de que las pérdidas siempre son ajenas."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "set": "dormitorio3d",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "t": "Concha Quetón se queda helada. Mis compras nunca llegan. Sigo viva.",
+      "por_que_hace_gracia": "Concha mezcla su morosidad crónica y su frío permanente con un fatalismo demoledor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Traigo esa caja. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas se ofrece como repartidor exprés de un paquete que ni sabe dónde está a cambio de calderilla."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Coño! ¡Si yo no he pedido ningún paquete desde dos mil veinte!",
+      "por_que_hace_gracia": "Felipe recuerda tardíamente que su prisa por pagar era para rescatar un envío que jamás hizo.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Entonces la caja me la quedo yo.",
+      "por_que_hace_gracia": "El Pintas reclama inmediatamente la propiedad de un paquete inexistente."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Le dio los datos al pirata! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy sentencia la estupidez del cuñado al regalar su dinero a una web fraudulenta."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: ese paquete es falso. La tarjeta tenía doce euros. El estafador perdió dinero.",
+      "por_que_hace_gracia": "Neo remata con humor negro: la cuenta estaba tan pelada que el estafador salió perdiendo por las comisiones.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete que no pediste, disgusto que te llevas.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 107,
+  "titulo_capitulo": "Aduana en el móvil",
+  "avance_siguiente": "Siguiente: el contador trucado que empezó a girar hacia atrás en el rellano.",
+  "origen_revelado": "Concha Quetón admite que nunca abre las cartas certificadas porque teme que traigan frío y recibos.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "alerta de seguridad informática",
+    "resumen": "Mensajes SMS fraudulentos que suplantan a empresas de reparto para sustraer datos de pago con pequeñas cantidades señuelo."
+  },
+  "pregunta_existencial": {
+    "id": "q099",
+    "tema": "correo",
+    "texto": "¿Si una carta no tiene remitente ni destinatario, se la queda el cartero para siempre?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Yo no he sido: he supervisado."
+  },
+  "gancho_favorito": "¿Alguna vez has picado con el SMS del paquete o eres inmune a los enlaces raros?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Concha Quetón se queda helada. Mis compras nunca llegan. Sigo viva.",
+      "por_que_incomoda": "Refleja la soledad y el abandono de los mayores que asumen seguir vivos sin esperanza ni estímulos."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: ese paquete es falso. La tarjeta tenía doce euros. El estafador perdió dinero.",
+      "por_que_incomoda": "Retrata una miseria tan severa que ni siquiera los ladrones informáticos pueden sacar provecho económico."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe doce euros tras bloquear la tarjeta por el SMS."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "Yo no he sido: he supervisado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T20:17:24Z",
+  "corregido_en_ronda": 1
+}

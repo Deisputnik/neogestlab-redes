@@ -1,0 +1,154 @@
+{
+  "slug": "suscripcion-tarjeta-rosa",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Quien regala el primer mes, cobra el descuido.",
+  "recuerdo": "El paquete de calcetines sigue tirado en la entrada.",
+  "titulo_fijo": "CUANDO TE COBRAN LA SUSCRIPCIÓN QUE OLVIDASTE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién autorizó el cobro oculto de la suscripción?",
+  "giro": "El cargo mensual venía de un vídeo de Felipe.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica la estructura viral de cobros absurdos y suscripciones trampa que nadie recuerda cancelar.",
+  "ambito": "compras",
+  "chiste_base": "Dar de alta una prueba gratis sin acordarse de cancelarla → el cargo llega y nadie admite la culpa.",
+  "resumen": "Rosa descubre un cargo mensual misterioso, culpa a todos en casa y Neo revela que Felipe lo contrató para ver tonterías.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Treinta euros de suscripción! ¡¿Quién ha sido?!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Venga ya! Eso lo vi yo en un vídeo.",
+      "por_que_hace_gracia": "Felipe justifica el cobro absurdo apelando a sus vídeos de internet."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Rosa Melano, aquí solo pagamos aire. No se puede piratear.",
+      "por_que_hace_gracia": "Sindy expone la tacañería extrema que impera en el hogar de forma irónica."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo ofertas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el lío de facturas para intentar pedir dinero y vender algo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¿La suscripción cobró tras la prueba gratis?",
+      "por_que_hace_gracia": "Se destapa que la suscripción fantasma era una prueba no cancelada de Felipe.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Yo prefiero ver el fútbol gratis.",
+      "por_que_hace_gracia": "El Pintas presume de piratear todo justo cuando descubren la suscripción pagada."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Inútil! ¡No me consta esa tarjeta! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Rosa niega la tarjeta y exige una solución informática a Neo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la suscripción la contrató Rosa. Treinta euros gastados en balde.",
+      "por_que_hace_gracia": "Neo desvela que la propia Rosa fue la culpable del gasto de la suscripción.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien regala el primer mes, cobra el descuido.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 104,
+  "titulo_capitulo": "Suscripción sin frenos",
+  "avance_siguiente": "Siguiente: el menú de Navidad que nadie quiere pagar en la cena.",
+  "origen_revelado": "Rosa revisa cuentas de noche bajo la manta para que nadie vea sus gastos personales.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Pruebas gratuitas que derivan en suscripciones periódicas difíciles de cancelar sin control del extracto bancario."
+  },
+  "pregunta_existencial": {
+    "id": "q002",
+    "tema": "animales",
+    "texto": "¿Si un gato cae de pie y la tostada con mantequilla boca abajo, qué pasa si atas la tostada al gato?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "gancho_favorito": "¿Eres de los que se suscriben a todo o de los que nunca pagan nada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Rosa Melano, aquí solo pagamos aire. No se puede piratear.",
+      "por_que_incomoda": "Resume la cruda resignación de vivir en la miseria donde no se puede asumir ni un gasto básico."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la suscripción la contrató Rosa. Treinta euros gastados en balde.",
+      "por_que_incomoda": "Demuestra con frialdad matemática que quien castiga y recorta en casa es la primera en despilfarrar."
+    }
+  ],
+  "siembra": {
+    "palabra": "suscripción"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa le debe treinta euros a la cuenta común por la telenovela."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T20:17:53Z",
+  "corregido_en_ronda": 2
+}
