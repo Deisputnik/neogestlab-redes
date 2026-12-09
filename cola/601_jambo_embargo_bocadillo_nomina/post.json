@@ -43,7 +43,7 @@
   "capitulo": 73,
   "titulo_capitulo": "Hacienda somos todos menos Rosa",
   "gancho_favorito": "¿Te han retenido alguna vez la paga con excusas de gestión o eres de los que cobran peaje?",
-  "renderizado": false,
+  "renderizado": "2026-12-09T01:37:44+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 600 caracteres)",
@@ -54,10 +54,11 @@
     "de": "2026-12-08T19:40:00+01:00",
     "motivo": "espera voz: sale en 1.5 h"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/601_jambo_embargo_bocadillo_nomina.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/601_jambo_embargo_bocadillo_nomina_corto.mp4"
   },
   "_duracion_s": 56,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "601_jambo_embargo_bocadillo_nomina.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/601_jambo_embargo_bocadillo_nomina.mp4"
 }
