@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-09 15:01 UTC",
+ "hora_utc": "2026-12-09 15:04 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1193 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1197 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,7 +122,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.5,
+   "horas_para_salir": 0.4,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "R4"
   },
@@ -131,7 +131,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.5,
+   "horas_para_salir": 5.4,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -154,21 +154,12 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "590_jambo_cobro_misterioso_plataforma",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 29.5,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 44.6,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -176,7 +167,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.5,
+   "horas_para_salir": 46.4,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -194,7 +185,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 53.5,
+   "horas_para_salir": 53.4,
    "motivo": "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue",
    "regla": "ninguna"
   },
@@ -212,7 +203,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 72.5,
+   "horas_para_salir": 72.4,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -230,7 +221,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 96.5,
+   "horas_para_salir": 96.4,
    "motivo": "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neoge",
    "regla": "ninguna"
   },
@@ -248,7 +239,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 101.5,
+   "horas_para_salir": 101.4,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.js",
    "regla": "ninguna"
   },
@@ -266,7 +257,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 125.5,
+   "horas_para_salir": 125.4,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
    "regla": "ninguna"
   },
@@ -305,34 +296,16 @@
    "horas_para_salir": 213.6,
    "motivo": "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando l",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "584_jambo_embargo_de_la_nomina_yt",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 26852.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "587_jambo_cuatro_mil_para_la_madre_yt",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 26852.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 24,
+  "paradas": 21,
   "por_tipo": {
    "rechazada": 18,
-   "sin_nota": 2,
-   "sin_render": 4
+   "sin_nota": 1,
+   "sin_render": 2
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
