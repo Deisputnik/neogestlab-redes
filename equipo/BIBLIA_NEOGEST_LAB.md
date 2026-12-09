@@ -1,0 +1,642 @@
+# Biblia de Neogest Lab
+
+Versión del 9-12-2026 · By Neogest Lab
+
+## 0. Cómo usar esta biblia
+
+- **Qué es:** el documento único de Neogest Lab. Reúne las directrices vigentes de empresa, imagen corporativa, aplicaciones, webs, precios, legal, redes y forma de trabajo, para que cualquier proyecto o agente de Claude trabaje con las mismas reglas sin tener que preguntar.
+- **Fecha de esta versión:** 9-12-2026. Catálogo contrastado ese día con la cuenta de Base44.
+- **Dónde vive:** doc compartible «Biblia de Neogest Lab» (https://claude.ai/artifact/6BTSnHZY7GWr4VNBrWhxSM), copia en el proyecto Neogest Lab Corporativo (`claude/BIBLIA-NEOGEST-LAB.md`), copia en el repo `Deisputnik/neogestlab-redes` (`equipo/BIBLIA_NEOGEST_LAB.md`) y skill `biblia-neogest-lab`, que la carga en cualquier proyecto.
+- **Qué manda si hay contradicción:** 1) la última orden del dueño; 2) para redes y vídeo, `equipo/DIRECTIVA_VIGENTE.md` del repo `Deisputnik/neogestlab-redes`; 3) el documento fuente de cada tema (sección 9); 4) esta biblia, que es su resumen.
+- **Antes de afirmar en público una función o un precio:** comprobarlo en el código o en la app real con el MCP de Base44. La biblia orienta; el código manda.
+- **«Sin dato»** significa que no consta en ninguna fuente: no se inventa, se comprueba o se pregunta.
+- **Cómo se actualiza:** una orden nueva se escribe primero en el documento que manda en ese tema, sustituyendo la línea antigua, y el mismo día se corrige la sección de la biblia en todas sus copias (doc, proyecto y repo). No se crean documentos «parche».
+
+## 1. La empresa
+
+### Quién es y qué hace
+- **Neogest Lab** es la empresa de David Marín. Desarrolla y publica apps propias en **Base44** y hace **páginas web a medida** para cualquier negocio o afición. También ofrece automatización con IA y sistemas de gestión a medida.
+- Objetivo comercial: generar apps viables para comercializar.
+- Toda app lleva la firma **«By Neogest Lab»** y conserva su nombre de producto («Gestión Integral 7D» es una app, no la empresa).
+- **Posicionamiento (regla del dueño, 8-11-2026):** ninguna app se presenta centrada en un solo sector. Todo se vende adaptable a medida para cualquier negocio, emprendedor o necesidad, con CTA «Solicita información gratuita» (formulario /solicitar del Centro) cuando aplique.
+- **Diferenciación (10-11-2026):** Neogest Lab hace software a medida y personalizado y debe ir un paso más allá que los demás del nicho.
+- **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
+
+### Relación con el taller
+ajreparacion.com es la web real del taller AJ Reparación y la muestra real de lo que Neogest Lab hace como web a medida. La app AJ Sistema (AjReparacion Gestión) está en uso real en el taller y se comercializa como sistema de gestión a medida.
+
+### Contacto público
+| Dato | Valor |
+|---|---|
+| WhatsApp (fijo en neogestlab.com) | 601 30 75 91 |
+| Teléfono | 971 913 356 |
+| Dirección | Plaça Miquel Riera i Perelló, 10-A, Sa Indiotería, 07009 Palma de Mallorca |
+| Horario | L-J 9:00-15:00, V 9:00-14:00 |
+| Fundación de Neogest Lab | 19/08/2016 |
+| Correo legal y de privacidad | sat@ajreparacion.es |
+| Correo interno del dueño (avisos de soporte; no publicar) | ajreparcion@gmail.com |
+
+### Webs
+- **neogestlab.com** (dominio propio desde el 25-11-2026; es la web que figura en todos los perfiles de redes) = Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6). No debe estar demasiado enfocada a taller: tiene que servir a cualquier negocio (orden del 6-12-2026).
+- **ajreparacion.com** = web del taller, con una sección de Neogest Lab como escaparate (qué app la sirve: ver sección 10).
+
+### Redes
+Instagram, YouTube (NeogestLab) y Facebook (página «Neogestlab»), todas @neogestlab; TikTok @neogestlab (sin punto). Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes` (antes `ajreparacion/instagram`, suspendida el 21-11-2026); fuente de verdad: `equipo/DIRECTIVA_VIGENTE.md`. Única cuenta antigua en uso: **@nosabesloquehasvisto** (Instagram y TikTok, canal de Expedientes Imposibles), que también sirve para publicitar apps.
+
+### Plan de empresa y costes
+- Plan de empresa (1-11-2026): https://claude.ai/artifact/UY7ei2TERF1y4YXtv8JTV6
+- Coste fijo: 158 €/mes (Claude + Base44) más ElevenLabs Starter, la única herramienta de pago (voces y tope de caracteres: secciones 7 y 10).
+- Ads: tope 30 €/mes desde el mes 3. Umbral de rentabilidad: 9 usuarios de pago de 7D.
+
+### Dedicación y entorno del dueño
+- Unas 20 h/semana fuera del taller.
+- Ordenador con Linux (Zorin OS 18, basado en Ubuntu); no se maneja con la terminal.
+- Todo el trabajo corre en la nube; única excepción: la cola de Gemini, que se procesa solo con su PC encendido.
+- Claude trabaja en automático, sin preguntas, y entrega siempre un informe; pide al usuario solo lo que no pueda hacer.
+
+Fuentes: claude/contexto-neogest-lab.md; claude/imagen-corporativa.md; claude/auditoria-rgpd-2026-12-06.md; claude/auditoria-rgpd-correcciones-2026-12-06.md
+
+## 2. Imagen corporativa
+
+### Logo 2026 (rige desde el 14-11-2026; manda sobre cualquier regla anterior)
+- Composición: isotipo «N» futurista de circuitos (azul marino → turquesa, nodos verde lima) + «NEOGEST» (azul marino, o blanco en negativo) + «LAB» (turquesa) + «Sistemas Digitales, Automatización e IA a Medida». No redibujar nunca.
+- URL permanente: https://media.base44.com/images/public/6ae5244d4e2b32702f0a3cd6/711454aae_neogestlab-logo-2026.webp
+- Imagen para compartir: https://media.base44.com/images/public/6ae5244d4e2b32702f0a3cd6/f68e9a2c7_neogestlab-og-2026.jpg
+- Versiones: fondo oscuro → negativo; fondo claro → color; tamaños pequeños e iconos de perfil → isotipo solo.
+- La versión para fondo oscuro (texto claro) necesita placa #071226 sobre fondo claro.
+- **Prohibido el logo antiguo «NL» neón** y la paleta azul/magenta/coral asociada: sustituir donde aparezca. En el repo de redes lo vigila `herramientas/comprobar_logo.py`. No usar el logo de Studio Beats PRO como referencia.
+
+### Paleta 2026
+| Color | Hex |
+|---|---|
+| Azul marino | #13305A |
+| Turquesa digital | #12B8C8 |
+| Verde inteligente | #8DC63F |
+| Gris oscuro | #404040 |
+| Fondo negativo (azul noche) | #071226 |
+| Fondo claro | hsl(214 47% 97%) |
+
+### Tipografía y firma
+- **Montserrat** en todo, pesos 400/500/600/700/800. Web: `https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap`; en las apps se sirve en local con `@fontsource` (ver sección 6).
+- Firma exacta **«By Neogest Lab»** (B mayúscula, sin punto): pie, intro, «Acerca de» y cierre de posts y vídeos.
+
+### Intro v3
+`intro-neogest.js` del kit 2026: nombre de la app → logo con glitch, rayos, impacto y sonido de cortocircuito. Va en las apps (primera línea de `<body>`, con `data-nombre` y `data-acento`; acento #12B8C8). **No va en la home pública de neogestlab.com** (tapaba la web de ventas). En Neogest Studio se inyecta desde `RootComponent` y se salta /render, /_render, /api y /soporte-admin.
+
+### Estilo gráfico unificado (orden del dueño, 6-12-2026)
+Aplicado el 6-12-2026 en 13 apps: Gestión Integral 7D, MEDICATOR, GPS Andaluz, GH PLUS · Gestión Hogar, Insultator, Factura7D Verifactu, APPCC Fácil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA, Son Nasi Gestión y PlaymoCustons. Gestoría7D, Secretario, Taller, Bandeja Autónoma y Patinete al Día ya lo cumplían.
+
+**Estándar:** primario #13305A en claro y #12B8C8 en oscuro; verde #8DC63F para éxito; texto #404040; fondo oscuro #071226; Montserrat; radios 0.75rem; cabecera con logo 2026 (≈32 px) más nombre del producto; pie con «By Neogest Lab» y logo 2026; theme_color #13305A y background_color #071226. Modo oscuro con conmutador visible obligatorio en toda app.
+
+| App | Matiz |
+|---|---|
+| MEDICATOR | Botones con turquesa #0B7F8F y verde #4E8A1E (contraste AA); tarjetas de 28 px y ancho 640 px por accesibilidad |
+| GH PLUS | Escalas indigo/violet de Tailwind recoloreadas a rampa marino/turquesa |
+| Insultator | Conserva colores de categoría (#ff6b4a, #ffc93c, #4cc9f0, #b69cff, #3ddc97) |
+| GPS Andaluz | Conserva colores de mapa, ruta y posición (verdes) |
+| Gestión Integral 7D | No toca `MarcaEmpresa` de cada cliente ni el ámbar de «urgente» |
+| Centro | `--nl-celeste/violeta` en turquesa; `--nl-magenta/coral` en verde |
+| CajaSegura IA | Botón principal en degradado turquesa→verde, texto #071226; cartel PDF con logo 2026 |
+| Son Nasi Gestión | Paletas violet/purple/indigo remapeadas a turquesa y marino; temas «Neogest Oscuro» y «Neogest Claro»; PDFs en marino |
+| PlaymoCustons | yellow/orange/amber → turquesa-marino; violet/purple/indigo → marino; pink/rose/fuchsia → verde; cabecera degradado marino→#0B7F8F |
+
+### Producto vs empresa
+Cada app mantiene su logo de producto (7D, Studio Beats PRO «S-B neón», GH PLUS) junto a la marca de empresa 2026.
+
+### Iconos
+- Corporativo: isotipo con resplandor turquesa sobre azul noche (`icono-*.png` del kit).
+- Producto nuevo: cuadrado redondeado (rx 112 sobre 512), fondo #071226→#13305A, pictograma de línea (trazo 26 px) en degradado #12B8C8→#8DC63F, sin texto; 512 px PNG + 192 px WebP; generador `marca-kit/generar-iconos.cjs`.
+- Las 18 apps del Centro usan el icono neón oscuro (`?v=2`; originales en `public/apps/originales/`).
+
+### Kit público
+https://flashy-seven-flow-pro.base44.app/marca-2026/ (alojado en 7D, `public/marca-2026/`): `neogest-lab-transparente.webp`, `neogest-lab-color.webp`, `neogest-lab.webp`, `neogest-simbolo.webp`, isotipos `nl2026-isotipo-*.png/.svg`, `icono-1024/512/192/180/48/32.png`, `og-neogest-lab.jpg`, `intro-neogest.js`, `rebrand.cjs`. Iconos de producto: https://centro-de-contenido-apps-2f0a3cd6.base44.app/marca-neogest/iconos/
+
+### Excluidas a propósito
+AJ Sistema original (intocable), ajreparacion.com (Barlow Condensed y acento ember, decisión del dueño), copias y pruebas.
+
+### Sin verificar a ojo
+Solo build, lint y grep: 7D, MEDICATOR, GPS Andaluz, GH PLUS, Studio Beats PRO, neogestlab.com, CajaSegura IA, Son Nasi, PlaymoCustons y Neogest Studio. Vista móvil y modo claro: ninguna. Verificadas en pantalla (escritorio, oscuro): Factura7D (contraste de enlaces del pie sin reverificar), APPCC Fácil, Insultator, sección Planes del Centro. Antes de grabar capturas, verificar cada app desplegada; las capturas anteriores al 6-12-2026 muestran colores antiguos.
+
+Fuentes: claude/contexto-neogest-lab.md; claude/imagen-corporativa.md; claude/marca_2026_LEEME.md
+
+## 3. Catálogo de aplicaciones
+
+### 3.1 Tabla resumen
+
+La cuenta de Base44 lista **22 apps a 9-12-2026** (comprobado ese día con el MCP de Base44). Respecto a la revisión del 6-12-2026 (26 apps) hay una nueva, Secretario Taller, y cinco que ya no aparecen en la cuenta: PlaymoCustons, Expedientes Imposibles, AjReparacion (Copy) (Copy), Puebas2310 y untitled. Recepcionista 24h es un servicio, no una app.
+
+Prioridad = orden de la «Estrategia de marketing» de `contexto-neogest-lab.md`.
+
+| App | ID Base44 | URL | Tipo | Estado | Prioridad comercial |
+|---|---|---|---|---|---|
+| Gestión Integral 7D | 6ac607e743d526b624cc6fda | https://flashy-seven-flow-pro.base44.app (también aloja el kit de marca en /marca-2026/) | Producto de pago | Factura; prueba 7 días | 1 (vender) |
+| Factura7D Verifactu | 6af77614f92db82358294131 | https://factura7d-verifactu.base44.app | Producto de pago (plan Gratis) | Operativa, PWA/Android; no envía a la AEAT | 1 (gancho Verifactu) |
+| Gestoría7D | 6af85ffb11c53a971e795a2d | https://gestoria7-d-1e795a2d.base44.app | Producto de pago (plan Gratis) | Operativa; promoción desde 15-11-2026 | 1 |
+| Patinete al Día | 6b0a9e2e51d6903e5f6b9504 | https://patinete-al-dia-5f6b9504.base44.app | Gratuita | Publicada | 2 (hasta 22-1-2027) |
+| GPS Andaluz | 6ad8699bb2abc8b652033c8e | sin dato | Gratuita (gancho viral) | 1 voz, sin publicar | 3 (cuando haya voces) |
+| MEDICATOR | 6ae67de2f75ccdad6e36ab92 | sin dato | Gratuita | Operativa | 4 |
+| GH PLUS · Gestión Hogar | 6ae705e57f4fee62c9185d78 | sin dato | Gratuita | PWA v1.0.0 | 4 |
+| AJ Sistema (AjReparacion Gestión) | 698ebd645b1870b1a0a9be3b | sin dato | Sistema a medida (se comercializa; solo demos en la DEMO) | En uso real; intocable | 5 |
+| AJ Web (ajreparacion.com) | 6a28f87ed486ec55c40122d6 | https://ajreparacion.com | Web (muestra de web a medida) | En producción | 5 |
+| Centro de Contenido Apps (neogestlab.com) | 6ae5244d4e2b32702f0a3cd6 | https://neogestlab.com (también https://centro-de-contenido-apps-2f0a3cd6.base44.app) | Web | En producción | 5 |
+| Bandeja Autónoma | 6b0867fdc04bf7ee5f490e69 | https://bandeja-autonoma-5f490e69.base44.app | Producto de pago (Demo gratis) | La más madura de las nuevas; sin cobro online | 6 |
+| Neogest Secretario | 6b0b3cd26ac28cde51602d1f | privada con login (slug neogest-secretario-51602d1f; URL sin probar) | Producto de pago | En lanzamiento, demostración guiada; panel en desarrollo | 6 |
+| Neogest Taller | 6b11f24b09248d4f5a943bd2 | sin dato | Producto (sin precio) | Sin planes ni prueba; demo en preparación | 6 |
+| APPCC Fácil | 6af77e4deb4364f79436934f | https://appcc-facil-9436934f.base44.app | Producto de pago (plan Gratis) | Pasa a llamarse SaniFacil y se está rehaciendo (orden del 9-12-2026) | No promocionar hasta nueva ficha |
+| Studio Beats PRO | 6a42cf03a2cce63090db9f3b | sin dato | Gratuita hoy | Pausado comercialmente | 7 |
+| Insultator | 6aea3aab63113bda1259793a | sin dato | Gratuita | Operativa | 7 |
+| Neogest Studio | 6af862101565c330cf06389f | https://neogest-studio-cf06389f.base44.app | Herramienta interna | Con login; no se vende | Interna |
+| Secretario Taller | 6b19ac6075bc19e8feb86780 | sin dato | Entorno interno (el Secretario crea ahí pequeñas apps y agentes de prueba; aprobado el 9-12-2026) | Sin inspeccionar | Interna, no promocionar |
+| Expedientes Imposibles | 6aecf6db89aecc23bdf431bd | sin dato | Proyecto del canal (no comercial) | Sin uso; ya no aparece en la cuenta (9-12-2026) | No comercial |
+| CajaSegura IA | 6a801c8eceb85c58ee317628 | https://safe-till-watch.base44.app | Por documentar; uso interno en el taller | Riesgos de seguridad pendientes | Tras inspeccionar |
+| Son Nasi Gestión | 6ad1e720b32aea517d51be38 | https://aj-reparacion-gestion-copy-7d51be38.base44.app | Por documentar | PIN solo en cliente | Tras inspeccionar |
+| PlaymoCustons | 69c2f78afe14be74277b087d | https://play-mod-craft.base44.app | Por documentar | Sin uso; ya no aparece en la cuenta (9-12-2026) | No promocionar |
+| Recepcionista 24h | Producto del Centro 6afb421703366f1f7ba05d58 (no es app Base44) | `/solicitar?app=recepcionista-24h&src=<canal>` | Servicio | Sin precio fijado | sin dato |
+| Beats Studio · AJ Sistema DEMO | ver 3.3 | sin dato | Plantilla vacía / copia de demos | No promocionar | Ninguna |
+
+### 3.2 Fichas
+
+#### Gestión Integral 7D
+- **Qué es:** gestión comercial para autónomos y pymes de cualquier sector.
+- **Para quién:** autónomos y pymes.
+- **Estado:** factura; aloja el kit de marca 2026.
+- **Funciones comprobadas:** clientes, agenda y ruta del día con GPS y control de visitas; presupuesto→pedido→albarán→factura con PDF; cobros online (Stripe, TPV con Bizum, transferencia); compras/stock/márgenes; agentes IA que proponen y el usuario aprueba; importación de catálogo con IA (PDF/Excel); chat de soporte; marca propia en documentos.
+- **Lo diferencial:** sin dato en promos_diferenciales (solo «sacar de hechos_verificados»: IA, cámara, enlaces de pago, automatizaciones).
+- **Planes y precios:** 19 €/usuario/mes; 15 €/usuario/mes anual (180 €/usuario/año); soporte prioritario y formación 49 €/empresa/mes; implantación opcional 690 €; máx. 50 usuarios; prueba 7 días sin tarjeta ni permanencia.
+- **Prohibido afirmar:** Verifactu/certificado (su FAQ dice que NO sustituye a un sistema certificado); planes múltiples.
+- **CTA:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso».
+- **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
+
+#### Factura7D Verifactu
+- **Qué es:** facturación preparada para Verifactu.
+- **Para quién:** autónomos y pymes.
+- **Estado:** operativa, PWA/Android.
+- **Funciones comprobadas:** facturas con huella SHA-256 encadenada y QR tributario; «Verificar integridad»; rectificativas, tickets F2 y sustitución F3; retención IRPF y exenciones de IVA; clientes; exportación CSV/JSON; envío opcional a Gestoría7D.
+- **Lo diferencial:** huella encadenada, QR y verificación en un clic.
+- **Planes y precios (sin IVA):** Gratis 2 facturas completas/mes; Autónomo 14,90 €/mes (12,90 anual) + alta 29 €; Pro 29,90 (24,90) + alta 49 €. Sin prueba de X días: el gancho es el plan Gratis.
+- **Prohibido afirmar:** «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
+- **CTA:** plan Gratis (sin dato de fórmula literal).
+- **Notas:** Google Play: no hay constancia de publicación. Calendario que cita su web: 1-1-2027 sociedades, 1-7-2027 resto (ver la duda 2 de la sección 10 antes de citar fechas).
+
+#### Gestoría7D
+- **Qué es:** «tu gestoría en una app»: calcula y prepara, presenta el usuario.
+- **Para quién:** particulares, autónomos, sociedades/pymes y gestorías.
+- **Estado:** operativa; se promociona desde 15-11-2026.
+- **Funciones comprobadas:** libros con lectura IA que el usuario confirma; modelos 303, 130, 111, 115, 390 (347, 180, 190 informativos); calendario fiscal; Renta, alquileres, trámites; sociedades (202, 200); nóminas (hasta 5 trabajadores); banco; multicliente (50 clientes) y portal; importa de Factura7D.
+- **Lo diferencial:** lectura IA de facturas/tickets; notificaciones oficiales con resumen, plazo y borrador; conciliación de extracto (CSV, Excel, Norma 43).
+- **Planes y precios (sin IVA):** Gratis (modo prueba con topes); Particular 3,90 €/mes (3,25 anual); Autónomo 9,90 (8,25), 60 lecturas IA; Sociedad/Pyme 24,90 (20,75), 150; Gestoría desde 49 (40,75), 500, activación manual.
+- **Prohibido afirmar:** presentar ante AEAT/SS/SEPE; sustituir al gestor; que la AEAT acepta sus ficheros; Google Play; pago con tarjeta.
+- **CTA:** «prueba el plan Gratis sin tarjeta, sin datos bancarios y sin compromiso».
+- **Notas:** Android sin contratación (política de pagos).
+
+#### Neogest Secretario
+- **Qué es:** panel del asistente de voz y texto «secretario total» del dueño del negocio.
+- **Para quién:** autónomos y pymes (no atiende al público: eso es Recepcionista 24h).
+- **Estado:** en lanzamiento con demostración guiada de 30 min; sin prueba gratuita; panel en desarrollo; probado solo en pruebas propias.
+- **Funciones comprobadas:** Inicio, Chat, Aprobaciones, Bandeja con triaje, Contactos y leads, Agenda, Aprendizaje, Configuración; MFA; nada externo sale sin proponer, leer literal y confirmar; permisos 0-3.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA, sin cobro implementado):** Esencial 79 €/mes (69 anual), alta 290 €; Pro 129 (109), alta 490 €; Negocio desde 199 (169), alta desde 1.190 €; A medida con presupuesto.
+- **Prohibido afirmar:** WhatsApp/Gmail operativos sin conectar; envío autónomo; funcionamiento sin motor; prueba gratuita; verificado con clientes reales.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** motor externo (Pipecat). Prueba de voz real pendiente.
+
+#### Neogest Taller
+- **Qué es:** gestión de talleres pequeños, multi-taller.
+- **Para quién:** talleres pequeños.
+- **Estado:** sin planes, precios, Stripe ni prueba; demo en preparación (encargo 712).
+- **Funciones comprobadas:** órdenes con estados (Recibido a Entregado); clientes; mano de obra y material con IVA 21 % configurable; presupuesto imprimible/factura; aviso por WhatsApp prellenado; panel; MFA.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** sin precio definido.
+- **Prohibido afirmar:** Verifactu («facturas simples… todavía no homologadas»); multi-trabajador; stock; citas; cámara/IA; precios.
+- **CTA:** «Probar ahora» (landing).
+- **Notas:** solo con demo y ficha.
+
+#### Bandeja Autónoma
+- **Qué es:** clasifica y procesa correos y formularios y ejecuta la acción.
+- **Para quién:** negocios con correo y formularios entrantes (sin dato de segmento).
+- **Estado:** la más madura de las nuevas; sin cobro online.
+- **Funciones comprobadas:** entrada por Gmail, formulario embebible o webhook (Zapier/Make/n8n); extrae importe, fecha, nombre, correo; registra, responde con plantilla o avisa; pide aprobación si la confianza es baja; reglas, plantillas, RGPD.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA, aprobados 6-12-2026):** Demo gratis 15 mensajes/mes; Esencial 24 €/mes (240/año) 300 msg; Profesional 49 (490) 1.500 + IA 300; Negocio 99 (990) 5.000 + IA 1.500.
+- **Prohibido afirmar:** cobro online; lectura de WhatsApp; IA sin aprobación en dudosos; cifras de ahorro.
+- **CTA:** «Prueba» = plan Demo, no la frase «prueba gratuita sin tarjeta».
+- **Notas:** ficha de repo sin la URL rellenada.
+
+#### Patinete al Día
+- **Qué es:** utilidad gratuita de una pantalla sobre el registro de patinetes.
+- **Para quién:** propietarios de patinete.
+- **Estado:** publicada (v2.0 permanente).
+- **Funciones comprobadas:** cuenta atrás al 22-1-2027; checklist de 4 pasos (certificado, registro DGT, etiqueta, seguro); ficha del patinete; «Mis vencimientos» (hasta 50); datos solo en el navegador.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** oficial/DGT o asesoría legal; avisos o notificaciones; nube; que registre el patinete; cifras de propietarios.
+- **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
+- **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
+
+#### GPS Andaluz
+- **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
+- **Para quién:** sin dato.
+- **Estado:** 1 voz (JONATAN, «Andaluz pasota»), sin publicar.
+- **Funciones comprobadas:** Navegar, Favoritos, Ajustes, Estudio de voces (solo admin); rutas privadas con login y consentimiento RGPD.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** «ya con voces andaluzas» hasta publicar voces reales.
+- **CTA:** sin dato.
+- **Notas:** gancho viral; no promocionar sin voces grabadas.
+
+#### MEDICATOR
+- **Qué es:** citas médicas y medicación para personas mayores.
+- **Para quién:** mayores y cuidadores.
+- **Estado:** operativa; demo con usuario ficticio «Carmen».
+- **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, modo cuidador, avisos push, copia de seguridad, alergias, consentimiento RGPD.
+- **Lo diferencial:** cámara escanea la caja y trae datos de CIMA (AEMPS); lectura de recetas e informes en el móvil (en las promos no se dice «IA»: lo manda la directiva, sección 7); alerta roja de alergias y de componentes repetidos; modo «Muy fácil».
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; el ciclo no es método anticonceptivo.
+- **CTA:** sin dato.
+- **Notas:** prioridad 1 de rehacer promo (16-11).
+
+#### GH PLUS · Gestión Hogar
+- **Qué es:** finanzas del hogar.
+- **Para quién:** particulares y parejas.
+- **Estado:** PWA v1.0.0.
+- **Funciones comprobadas:** saldo y dinero disponible, gastos fijos, nóminas/pagas extra/embargos, préstamos, importación CSV, recibos, escaneo, gasto de hijos, hogar compartido con código, MFA.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratis, sin precio definido.
+- **Prohibido afirmar:** conexión bancaria (solo CSV).
+- **CTA:** sin dato.
+- **Notas:** datos financieros reales: capturas solo con cuenta de pruebas ficticia (crear usuario demo requiere visto bueno del dueño).
+
+#### APPCC Fácil (pasa a llamarse SaniFacil)
+- **Qué es:** registros de autocontrol APPCC.
+- **Para quién:** hostelería y alimentación.
+- **Estado:** **en rehacer (orden del dueño, 9-12-2026):** pasa a llamarse SaniFacil y cambian pantallas, funciones y planes. No se producen promos ni se prometen funciones hasta que `equipo/hechos_verificados.json` (`apps.appcc-facil`) tenga el nombre y las funciones nuevas. Lo que sigue describe la versión anterior (TWA/Android; portada corregida el 6-12-2026).
+- **Funciones comprobadas:** temperaturas con acción correctora, limpieza, aceite, proveedores con registro sanitario, recepción, informe para Sanidad (imprimir/PDF), plantilla de hostelería.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA):** Gratis (2 puntos, 2 proveedores, informe de hoy); Local 12,90 €/mes (9,90 anual) con prueba de 7 días.
+- **Prohibido afirmar:** garantía de inspección; sustituye al plan APPCC; IA en albaranes; avisos automáticos; pago en la app; 30 días de prueba; integración con 7D; «10 segundos».
+- **CTA:** sin dato.
+- **Notas:** Google Play: no afirmar; en Android no se muestran precios. La dirección actual dejará de funcionar al pasar a la de SaniFacil: habrá que cambiar el enlace en la web, el Centro, las bios y las descripciones.
+
+#### Neogest Studio (interna)
+- **Qué es:** estudio de vídeo interno con login.
+- **Para quién:** uso interno de Neogest Lab.
+- **Estado:** sin planes; no se vende.
+- **Funciones comprobadas:** editor por escenas y plantillas, voces (Piper, propia, subida, ElevenLabs), subtítulos Whisper, música con ducking, MP4 1080x1920/1920x1080 solo desde Chrome/Edge de escritorio.
+- **Lo diferencial:** no aplica.
+- **Planes y precios:** ninguno.
+- **Prohibido afirmar:** que se vende; exporta desde móvil; IA generativa de vídeo.
+- **CTA:** no aplica.
+- **Notas:** regla de voz: ElevenLabs solo en guiones definitivos; borradores con Piper. Pendiente: taza «NL» antigua.
+
+#### Insultator
+- **Qué es:** soundboard de humor.
+- **Para quién:** público general, sin cuenta.
+- **Estado:** operativa; 6 capturas reales.
+- **Funciones comprobadas:** categorías, buscador, favoritos, atajos, volumen, packs, Loop Studio, voz del navegador; admin sube voces.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** voces grabadas sin comprobar.
+- **CTA:** sin dato.
+- **Notas:** frases de humor negro muy duras: nunca en promoción.
+
+#### Studio Beats PRO
+- **Qué es:** estudio musical.
+- **Para quién:** sin dato.
+- **Estado:** pausado comercialmente.
+- **Funciones comprobadas:** SongStudio (Suno), multipista, DJ, vocal, biblioteca, exportación WAV/stems.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** todo gratis hoy (`FREE_FOR_ALL = true`); «Gratis» y «Pro» sin precio.
+- **Prohibido afirmar:** precio o plan de pago.
+- **CTA:** sin dato.
+- **Notas:** no usar su logo como referencia de marca.
+
+#### Expedientes Imposibles
+- **Qué es:** web de una página, enlace de la bio de @nosabesloquehasvisto.
+- **Para quién:** audiencia del canal.
+- **Estado:** sin uso (dicho por el dueño el 6-12-2026); ya no aparece en la cuenta de Base44 a 9-12-2026.
+- **Funciones comprobadas:** sin dato.
+- **Lo diferencial:** no aplica.
+- **Planes y precios:** ninguno.
+- **Prohibido afirmar:** que sea app comercial.
+- **CTA:** no aplica.
+- **Notas:** 4 capturas reales; proyecto del canal.
+
+#### AJ Sistema (AjReparacion Gestión)
+- **Qué es:** sistema de gestión del taller, comercializado como sistema a medida.
+- **Para quién:** negocios que quieran un sistema a medida.
+- **Estado:** en uso real con datos sensibles.
+- **Funciones comprobadas:** sin dato (sacar de `hechos_verificados`).
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** sistema a medida desde 2.900 € (ver 5).
+- **Prohibido afirmar:** nada sacado de la original.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** original intocable; demos, capturas y marca solo en AJ Sistema DEMO.
+
+#### Centro de Contenido Apps y AJ Web
+- Son las webs de la sección 4. Centro: pública, entidad Producto con ficha por app; 18 apps con icono neón. AJ Web: no tocar.
+
+#### CajaSegura IA, Son Nasi Gestión, PlaymoCustons
+- **Qué es:** apps por documentar; funciones sin inspeccionar.
+- **Estado:** estilo 2026 aplicado el 6-12-2026; sin demo.
+- **Prohibido afirmar:** cualquier función hasta inspeccionar vía MCP.
+- **Notas (riesgos):** CajaSegura: proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` (`config.json`, `proxy.js`) por revisar por credenciales de cámaras. Son Nasi: PIN solo en cliente (`PinLock.jsx`); `CopiaSeguridad.jsx` monta servidor local. PlaymoCustons: `PasswordGate.jsx` en cliente, PIN en claro.
+
+#### Recepcionista 24h (servicio)
+- **Qué es:** asistente telefónico con IA (IONOS) contratado, configurado y mantenido por Neogest Lab para cada cliente.
+- **Para quién:** negocios que quieren que les cojan el teléfono.
+- **Estado:** precios propuestos por Claude, pendientes de confirmar por el dueño. Producto del Centro 6afb421703366f1f7ba05d58.
+- **Funciones comprobadas:** las que anuncia IONOS (24/7, desvío, calendario, resumen por correo); asistente de demostración del taller.
+- **Planes y precios:** sin precio fijado; no inventar. Propuesta: alta 290 €; Ilimitado 190 €/mes; 100 llamadas 150 €/mes; pack con web alta 990 € y 229 €/mes.
+- **Prohibido afirmar:** nombrar al proveedor; usar el número directo del asistente (+34 941 681 571); llamadas de clientes.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** contrato a nombre del cliente. Sin confirmar si IONOS permite revender.
+
+#### Soporte por tickets (módulo común)
+- **Qué es:** botón flotante de ayuda en las apps; ticket y chat con aviso por correo a ajreparcion@gmail.com.
+- **Estado:** publicado el 15-11-2026 en las apps del Centro (no en AjReparacion Gestión, DEMO, copias ni pruebas); Gestoría7D tiene sistema propio.
+- **Precio:** ninguno; no es producto de venta.
+- **Notas:** los correos a clientes solo llegan si están registrados en la app. Panel en `/soporte-admin`.
+
+### 3.3 No promocionar
+- AJ Sistema DEMO · 6ae702b32d473b8561ad5afb (solo para demos internas)
+- Beats Studio · 6ae2f0647e409d45852e7be8 (plantilla vacía)
+- Secretario Taller · 6b19ac6075bc19e8feb86780 (entorno interno de pruebas del Secretario)
+- Cualquier copia, prueba o app «untitled» que aparezca en la cuenta. Las tres que había (AjReparacion (Copy) (Copy) 69d883c603df205c6ac4964e, Puebas2310 6adb4d9572a0aa52d78cbcfe y untitled 6adbaba0089ac4f3c70b238e) ya no aparecen a 9-12-2026.
+
+Fuentes: claude/contexto-neogest-lab.md; claude/revision-apps-2026-12-06.md; claude/apps/factura7d-verifactu.md; claude/apps/gestoria7d.md; claude/apps/appcc-facil.md; claude/apps/neogest-studio.md; claude/apps/secretario-total.md; claude/apps/secretario-prueba-voz-real.md; claude/apps/recepcionista-24h.md; claude/apps/patinete-al-dia.md; claude/apps/soporte-tickets.md; claude/apps/factura7d-google-play.md; claude/apps/gestoria7d-google-play.md; claude/redes/promos_diferenciales_2026-11-15.md
+
+## 4. Webs
+
+### neogestlab.com
+Es el Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6).
+- **Página pública «/»:** hero con vídeo de 7D, cifras, catálogo «¿Qué necesitas resolver?», un día en el taller, beneficios, Planes y precios (publicada el 6-12-2026, 7 filas), Servicios, pasos, bloque «Pide tu prueba gratuita» («Sin tarjeta, sin datos bancarios y sin compromiso»), contacto y WhatsApp fijo.
+- **Rutas públicas:** /solicitar, /demo, /tiktok, /ir/:slug y legales. **Privada:** /panel (login).
+- **Planes:** 7D, Factura7D, Gestoría7D, APPCC Fácil, Bandeja Autónoma, Secretario y apps gratuitas. Si cambia un precio, editar `PlanesEstudio.jsx`.
+- **WhatsApp fijo:** 601 30 75 91.
+- **Intro de marca:** no en la home (tapaba la web de ventas).
+
+### ajreparacion.com
+Web real del taller (AJ Web, 6a28f87ed486ec55c40122d6, según el catálogo; ver la duda 1 de la sección 10) y muestra real de web a medida.
+- **Páginas:** Home, Marcas, Servicio, Alquiler, Blog, Contacto, Marketing, Automatización, EquipScan AI, Tienda, Recambios, Pedidos, Portal de clientes (registro/login) y paneles admin.
+- **Regla:** no tocar su código (conserva Barlow Condensed y acento ember por decisión del dueño).
+- **No afirmar** funciones del portal o la tienda sin comprobarlas página a página.
+
+### Servicios a medida (sin IVA, aprobados 14-11)
+- Web desde 790 €.
+- IA/asistente telefónico desde 1.490 € + 39 €/mes.
+- Sistema de gestión a medida desde 2.900 €.
+- Mantenimiento 49 €/mes (web) o 99 €/mes (web + sistema + automatizaciones).
+- CTA: «Solicita información gratuita» (/solicitar).
+
+Fuentes: claude/contexto-neogest-lab.md; claude/revision-apps-2026-12-06.md; claude/ideas/plan-precios-suscripciones-neogest-2026-12-06.md
+
+## 5. Precios y política de planes
+
+### Precios vigentes (sin IVA)
+| Producto | Precio |
+|---|---|
+| Gestión Integral 7D | 19 €/usuario/mes (15 anual); soporte 49 €/empresa/mes; implantación 690 € |
+| Factura7D Verifactu | Gratis (2 facturas/mes) · Autónomo 14,90 (12,90 anual) + alta 29 € · Pro 29,90 (24,90) + alta 49 € |
+| Gestoría7D | Gratis · Particular 3,90 · Autónomo 9,90 · Sociedad/Pyme 24,90 · Gestoría desde 49 €/mes (anual −17 %) |
+| APPCC Fácil (futura SaniFacil) | Gratis · Local 12,90 (9,90 anual). Planes en revisión: la app se está rehaciendo |
+| Neogest Secretario | Esencial 79 (69) + alta 290 · Pro 129 (109) + alta 490 · Negocio desde 199 (169) + alta desde 1.190 · A medida |
+| Bandeja Autónoma | Demo gratis · 24 · 49 · 99 €/mes |
+| Servicios a medida | Web desde 790 € · IA/asistente telefónico desde 1.490 € + 39 €/mes · sistema desde 2.900 € · mantenimiento 49 / 99 €/mes |
+| Gratuitas | GH PLUS, Patinete al Día, MEDICATOR, Insultator, GPS Andaluz, Studio Beats PRO |
+
+Extras del Secretario (propuesta): usuario 12 €/mes; WhatsApp 15 €/mes; cámara 15 €/mes; integración CRM/ERP desde 490 €; formación 60 €/h; pack de uso 15 €. Pack Gestión (7D + Factura7D + Secretario): −10 % si es anual.
+
+### Política de planes
+- En todas las apps con planes el plan Gratis es solo una pequeña muestra (cebo); lo valioso va en la suscripción. Las pruebas de pago son cortas (7 días). Toda app nueva con planes nace así.
+- Vigente: 7D (prueba 7 días); Factura7D (Gratis = 2 facturas F1/mes); APPCC Fácil (prueba 7 días de Local).
+- Sin permanencia; anual ≈ 2 meses gratis.
+- Los planes gratis van muy limitados y con publicidad (orden del 15-11-2026).
+- **Criterio de rentabilidad del dueño:** toda cuota tiene que cubrir servidor, tiempo de trabajo y hardware; no interesan clientes que dejen 4-5 €. Se admite cobrar un alta inicial además de la cuota e incluir en la cuota el coste de servicios de terceros.
+- **Apps gratuitas:** MEDICATOR, Patinete al Día y GH PLUS son gratis, y sus demos y vídeos deben decirlo.
+- **Pasarela de pago aparcada** (orden del 22-11-2026): no se trabaja en ella hasta que haya suficientes clientes.
+
+### Límites de uso del Secretario (valores iniciales, se ajustan con coste medido)
+| | Esencial | Pro | Negocio |
+|---|---|---|---|
+| Voz (min/mes) | 120 | 400 | 1.200 |
+| Mensajes | 600 | 2.000 | 6.000 |
+| Acciones avanzadas | 20 (solo con extra de cámara) | 150 | 500 |
+| Usuarios | 1 | 3 | hasta 10 |
+Al 80 % aviso; al 100 % se pausa lo que gasta IA hasta la renovación; nunca factura sorpresa.
+Lecturas IA/mes Gestoría7D: 60 / 150 / 500 (Autónomo / Sociedad / Gestoría).
+
+### Aprobados sin cobro implementado
+- Secretario y Bandeja Autónoma (aprobados el 6-12-2026; sin cobro online).
+- Factura7D y Gestoría7D: los planes se piden por solicitud y se activan a mano; Stripe de Gestoría7D sin claves.
+
+### Sin precio: no inventar
+Neogest Taller; Recepcionista 24h (solo propuesta); Studio Beats PRO «Pro»; Neogest Studio; soporte por tickets.
+
+Fuentes: claude/contexto-neogest-lab.md; claude/ideas/plan-precios-suscripciones-neogest-2026-12-06.md; claude/ideas/limites-de-uso-por-plan.md; claude/apps/recepcionista-24h.md; claude/apps/gestoria7d.md; claude/apps/factura7d-verifactu.md
+
+## 6. Legal, RGPD y entornos de pruebas
+
+### Titular y correo legal
+Titular legal de las apps: **AJ Reparación y Mantenimiento, S.L.** (marca Neogest Lab; CIF B57677940, Plaça Miquel Riera i Perelló 10-A, Palma), con correo de privacidad **sat@ajreparacion.es**. Confirmado por el dueño el 6-12-2026 (el buzón existe y el número del domicilio es 10-A). AJ Sistema usa `rgpd@ajreparacion.es`. Pendientes del kit: datos del Registro Mercantil.
+
+Uso real de algunas apps (dicho por el dueño, 6-12-2026): CajaSegura IA se usa solo de forma interna en el taller; Expedientes Imposibles y PlaymoCustons no se usan.
+
+### Textos legales exigibles
+Cada app con datos personales: política de privacidad, aviso legal, política de cookies y casilla de aceptación con versión y fecha en el alta. Apps que tratan datos de terceros: contrato de encargo (art. 28). Apps con cuenta: exportar y eliminar datos. Montserrat servido en local (`@fontsource`), nunca Google Fonts remoto.
+
+### Correcciones aplicadas (6-12-2026; checkpoints «Antes de RGPD 2026-12»)
+| App | Aplicado |
+|---|---|
+| Todas | Google Fonts retirado; widget de soporte y service worker declarados en cookies |
+| Neogest Taller | /privacidad, /aviso-legal, /cookies, /contrato-encargo; casilla; exportar JSON/CSV; eliminar cuenta |
+| Neogest Secretario | /privacidad, /aviso-legal, /cookies (solo con sesión) |
+| Bandeja Autónoma | Política con proveedor de IA, contrato de encargo, privacidad en formulario público, casilla |
+| Gestoría7D | Contrato de encargo, /cookies, casilla, plazos, aviso de datos de salud; subidas privadas con URL firmada de 300 s |
+| Factura7D | Contrato de encargo, /cookies, borrado y exportación ampliados |
+| APPCC Fácil | /cookies, casilla, `eliminarMiCuenta` en servidor, descarga JSON |
+| MEDICATOR | IA declarada con consentimiento previo, borrado ampliado, PIN con PBKDF2 |
+| GH PLUS | Borrado de GastoHijo y LimiteHijos; `SolicitudHogar` para unirse a un hogar |
+| GPS Andaluz | «Guardar mi recorrido» apagado por defecto, purga a 30 días, teselas declaradas |
+| ajreparacion.com | Dirección «11» → «10-A» |
+
+**Sin probar en vivo:** alta, eliminar cuenta, descarga, subidas privadas de Gestoría7D, solicitud de hogar de GH PLUS y alta con Google (Taller, Bandeja, Factura7D, Gestoría7D).
+
+### Pendientes y riesgos abiertos
+1. Condiciones de desistimiento del pago de presupuestos (`/aceptar-presupuesto`): redactables por Claude, con revisión del dueño.
+2. Archivos subidos de MEDICATOR y GH PLUS no se pueden borrar al eliminar la cuenta (declarado en la política).
+3. Páginas legales de CajaSegura IA y Secretario no públicas (uso interno).
+4. Desactivar en Base44 el contador de visitas de neogestlab.com (cookie `base44_referrer_origin`).
+5. El dueño debe revisar los textos redactados por Claude (contratos, plazos, baja de 7D).
+6. **Seguridad:** IBAN en claro en 7D; PIN de 4 dígitos en Son Nasi; PIN en claro en el código de PlaymoCustons (`PasswordGate.jsx`); proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` en CajaSegura IA (comprobar credenciales de cámaras); originales públicos de Gestoría7D siguen accesibles por enlace.
+7. Son Nasi Gestión se despliega en la URL `aj-reparacion-gestion-copy`: comprobar que es la app prevista.
+
+### AJ Sistema original intocable
+**AjReparacion Gestión (698ebd645b1870b1a0a9be3b) no se toca nunca** (ni lectura ni escritura): uso real en el taller con datos sensibles. Única excepción documentada: su parte de web pública, y solo con autorización expresa del dueño para ese cambio concreto. Demos, capturas y versiones con marca, solo en **AJ Sistema DEMO, id 6ae702b32d473b8561ad5afb** (https://aj-reparacion-gestion-copy-61ad5afb.base44.app). No promocionar la DEMO.
+
+### Entornos de pruebas (datos ficticios; acceso por enlace de inicio generado vía API de Base44)
+| App | Entorno |
+|---|---|
+| Gestión Integral 7D | Empresa «Entorno de pruebas Neogest»; demo.7d.neogest@example.com (empleado); la licencia de prueba venció el 30-11-2026: renovarla antes de usarlo |
+| GPS Andaluz | demo.gps.neogest@example.com (5 favoritos andaluces) |
+| Studio Beats PRO | demo.beats.neogest@example.com (nivel 7) |
+| AJ Sistema | App «AJ Sistema DEMO»; demo.ajsistema.neogest@example.com (admin); PIN y usuario de la demo en `claude/entornos-de-pruebas.md` |
+| MEDICATOR | Usuario ficticio «Carmen» |
+| ajreparacion.com | No necesita: todo es público |
+| GH PLUS | **Falta**: crear cuenta de pruebas requiere visto bueno del dueño |
+| Neogest Taller | Demo en preparación |
+| Factura7D, Gestoría7D, APPCC Fácil, Bandeja, Secretario, Neogest Studio, CajaSegura, Son Nasi, PlaymoCustons | Sin entorno documentado |
+
+### GH PLUS
+Guarda finanzas personales (nóminas, embargos, préstamos): capturas solo desde una cuenta de pruebas con datos ficticios, nunca la cuenta real.
+
+Fuentes: claude/contexto-neogest-lab.md; claude/entornos-de-pruebas.md; claude/auditoria-rgpd-2026-12-06.md; claude/auditoria-rgpd-correcciones-2026-12-06.md; claude/marca_2026_LEEME.md
+
+## 7. Comunicación, redes y vídeo
+
+Esta sección es un resumen. Para producir o publicar contenido manda siempre el texto completo de `equipo/DIRECTIVA_VIGENTE.md` del repo `Deisputnik/neogestlab-redes`.
+
+### Cuentas (§5)
+- Instagram @neogestlab · YouTube NeogestLab (@neogestlab, ID `UCEDMuvCre43IhS0sR6aNEew`) · Facebook página «Neogestlab» (ID `1437632859434095`) · TikTok @neogestlab (sin punto).
+- «@neogest.lab» (con punto) es OTRA cuenta: nunca se publica ahí. LinkedIn y Google Business los crea el dueño (§8).
+- Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes`.
+- Todo el sistema de redes vive en GitHub (Actions) y funciona con el PC del dueño apagado; los vídeos no se hacen a mano con Claude (orden del 29-11-2026).
+- Cuenta aparte del dueño: @nosabesloquehasvisto (Instagram y TikTok, canal de Expedientes Imposibles), que también usa para publicitar apps. No es cuenta de la marca.
+
+### Cadencia (§3, orden del 9-12-2026, hasta nueva orden)
+- **3 vídeos al día por canal**, sin recortes: promo de app 13:40; El Jambo 16:30 y 21:30 (Madrid).
+- Mínimo 100 min entre piezas de un canal.
+- Promos: 70 % presupuestos y facturas para autónomos y pymes, 30 % trucos de IA.
+- LinkedIn y Google Business: sin dato.
+- Menos API: Calidad evalúa 4 piezas por pasada como máximo; Comunidad, 10 comentarios.
+
+### Reglas de contenido y marca (§0, §5)
+- Solo funciones de `equipo/hechos_verificados.json`; nada de clientes, reseñas, cifras ni precios inventados. Demos con datos ficticios.
+- La promo abre con lo que no hacen las demás (IA, cámara) y sigue ANTES/DESPUÉS; su gancho copia las 3 mejores piezas de la semana.
+- MEDICATOR: «consulta la base de datos oficial de la AEMPS» (nunca «avalada»), sin consejos médicos ni «IA».
+- Logo 2026: isotipo «N» de circuitos + «NEOGEST LAB»; Montserrat; «By Neogest Lab». PROHIBIDO el logo «NL» neón.
+- Métrica: altas en prueba gratuita de Gestión Integral 7D. Enlaces con `src=<red>`.
+- **SaniFacil** (antes APPCC Fácil, 9-12-2026): se está rehaciendo; no se promociona ni se prometen sus funciones hasta actualizar `hechos_verificados.json`.
+
+### Formatos (§3)
+- **Episodio de El Jambo, 45-70 s:** apertura en frío con `titulo_fijo` (≤ 10 palabras) desde el fotograma 0; remate de Neo + enseñanza (nunca «moraleja»); promo de 3 s al final; silencios ≤ 0,6 s. Versión corta ≤ 25 s para TikTok y 1 de cada 5 en YouTube.
+- **Promo de app, 25-45 s** (TikTok ≤ 20 s): silencios ≤ 1,5 s; cierre ≤ 3 s con logo 2026 y «By Neogest Lab»; «Enlace en el perfil», nunca la URL.
+- **Reel de datos, corto:** cifra con fuente oficial verificada.
+- Todo: −14 LUFS, pico −1 dB.
+- Instagram: 3-5 hashtags. YouTube: título ≤ 45 caracteres + « #Shorts». Facebook: enlace solo en el primer comentario. TikTok: etiqueta «Generado por IA».
+
+### Cierres (§3)
+- Obligatorio: «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso», con `/solicitar?app=<slug>&src=instagram|facebook|youtube|tiktok|linkedin|google`.
+- Excepciones: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia»; Recepcionista 24h («desde 150 € al mes», sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Solicita información gratuita».
+- Prohibido: «comenta X y te envío», «palabra clave → DM». Nunca escribir a quien no lo pidió (LSSI art. 21).
+
+### Voces y música (§6, §10)
+- Neo: Johnny `HMCmDsbKeaSZp5LMOYKR`. Promos, datos y empresa: Martin Osborne `D7dkYvH17OKLgp4SLulf`.
+- Jambo: «Jambo versión final» (darbishf) `2uar2a6UCD19RcUBbrlp` (8-12-2026). Rosa: Engracia `CAUZuxZlJAKTgeXNvW7T`; Felipe: Anselmo `9ZO1spxvhrxOOrY16KSJ`; Sindy: Candela `lK0ONLTrmcFYJ2Of0rej`; Pintas: Marcos Peralta `dncccyXjHgbGwM56DeeS`; Concha: Granny `M9RTtrzRACmbUzsEMq8p`.
+- Reparto ElevenLabs hasta el 4-1-2027; Gemini es la reserva; un capítulo nunca mezcla motores; sin saldo la pieza espera. edge-tts NO es respaldo. Prohibida la voz del dueño y sus clones.
+- El Pintas repite «¡Qué pasa, loco!» al menos 3 veces por episodio.
+- Voz: «Ajota» por AJ, «Éxcel»; cifras en letra, sin inglés ni «IA».
+- Música: Kevin MacLeod («Música: "<título>" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0») o Pixabay. Prohibidas `comedia:2` y `comedia:4`.
+
+### ElevenLabs y gasto (§0.4, §6)
+- Única herramienta de pago de las redes. Nunca saldo extra ni pago por uso.
+- Dos cuentas (8-12-2026): ajreparcion se renueva el 12-12 con 30.000 créditos; darbishf tiene 40.000 durante un mes desde el 8-12. Se gasta primero lo que caduca; manda la API.
+- Prioridad: Neo, luego promos y datos, luego respaldos. Ningún audio se genera dos veces.
+- Banco de voz (9-12-2026): el sobrante que se perdería se guarda como locuciones de futuras promos (`equipo/banco_voz/`), solo en los últimos 3 días del ciclo y tras reservar la parrilla y 3.000 caracteres.
+- Sin publicidad de pago salvo orden del dueño.
+
+### Calidad y atascos (§4, §8, §9)
+- Solo se publica con `calidad.json` aprobado y nota ≥ 90 (si suena a IA, máximo 89); el visto bueno expreso del dueño manda.
+- La revisión de Calidad se hace nada más crear cada vídeo, y todo lo programado se publica a su hora (orden del 15-11-2026).
+- **Copyright (orden del 9-12-2026):** antes de publicar nada se comprueba la licencia de la música y del resto del material. Alguien revisa YouTube Studio cada día: las reclamaciones de audio de Content ID bloquean vídeos y ponen en riesgo la cuenta. `youtube_guardia.yml` vigila 3 veces al día; Suno gratis no vale.
+
+### Apps: prioridad
+Orden vigente (estrategia del 6-12-2026): Gestión Integral 7D (vender) + Factura7D (gancho Verifactu) + Gestoría7D → Patinete al Día (hasta el 22-1-2027) → GPS Andaluz (cuando haya voces) → MEDICATOR y GH PLUS → AJ Sistema y webs a medida → Bandeja Autónoma, Secretario y Neogest Taller (Taller solo con demo y ficha, sin precio) → resto. La directiva no fija otro orden.
+
+### Qué se le pide al dueño
+Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo que solo él puede dar: claves, `PAGE_TOKEN` de Meta, credenciales de YouTube, decisiones, crear LinkedIn y Google Business.
+
+### Pendiente de decidir
+Precios de Gestión Integral 7D y medios de pago concretos; clave de darbishf en los secretos; saldo de ElevenLabs el 12-12; enlace nuevo de SaniFacil.
+
+Fuentes: `equipo/DIRECTIVA_VIGENTE.md` (leída entera el 9-12-2026) y órdenes del dueño registradas hasta el 9-12-2026.
+
+## 8. Forma de trabajo
+
+### Autonomía
+- Claude hace todo lo que pueda por sí mismo (clics, navegación, configuración), en automático y sin preguntas, y entrega siempre un informe de lo hecho.
+- Al dueño se le pide, uno a uno, solo lo que Claude no pueda hacer: claves, decisiones y acciones manuales. Cada petición lleva el enlace directo para hacerla.
+- Las credenciales (contraseñas, claves de API, tokens) las introduce siempre el dueño; Claude nunca las teclea.
+- Lo técnico se le explica en lenguaje llano, sin siglas. El dueño no usa la terminal.
+- Los equipos de agentes comparten entre ellos lo que ya tienen en vez de volver a pedírselo al dueño.
+
+### Base44
+- Los cambios se hacen editando el código por MCP. **Nunca el builder ni el chat de IA de Base44** (no se gastan créditos de edición).
+- Flujo (skill `base44-trabajo-seguro`): inspeccionar → punto de restauración → cambio mínimo → build y lint → publicar → abrir la app desplegada y comprobar que carga → resumen.
+- **Publicar siempre al terminar cada cambio, sin preguntar** (`POST /api/apps/{app_id}/deploy` con `execute_api`; si responde «App changed while publishing», reintentar).
+- En el sandbox del Centro: agrupar el trabajo en pocos comandos, escribir en /tmp antes de copiar a /app y, si dice «busy saving», esperar y reintentar.
+- Toda app nueva nace con: marca 2026 (sección 2), textos legales (sección 6), soporte por tickets y, si tiene planes, la política de la sección 5.
+
+### Modelos y tokens
+- Lo mecánico en Haiku; redactar, evaluar y programar en Sonnet; Opus solo si Sonnet no basta.
+- **Fable solo para desatascar la producción y publicación de vídeos** cuando queden vídeos sin publicar o haya embudo. En cualquier otro caso, nunca. Los vídeos los produce el sistema de GitHub, no Claude: esa excepción es para reparar el sistema cuando se atasca.
+- Delegar en agentes con el modelo más barato que resuelva la tarea, leer solo lo necesario y dejar siempre un 10 % de reserva del límite semanal (se renueva los viernes a las 16:00).
+
+### Nube y repositorio
+- Todo corre en la nube: nada depende del ordenador del dueño. Excepciones: la cola de Gemini, que se procesa cuando su PC está encendido, y los comentarios de Instagram, que corren en su PC de 17 a 20 h.
+- Para escribir en `Deisputnik/neogestlab-redes`: llamar antes a `add_repo` con acceso de escritura y usar las herramientas de GitHub por MCP; ante un 401 o 403, repetir `add_repo` y reintentar una vez. No se dice que el acceso está resuelto sin un push que haya funcionado. Vía alternativa: el editor web de GitHub.
+
+### Gasto
+- Solo herramientas y canales gratuitos. Única excepción de pago: ElevenLabs. En redes, la revisión de Calidad y los arreglos de texto gastan además créditos de la API de Anthropic.
+- Publicidad de pago solo si el dueño lo pide: tope 30 €/mes desde el mes 3 y solo para amplificar vídeos que ya funcionan.
+- Los audios generados se guardan y se reutilizan; no se genera dos veces lo mismo.
+
+### Skills de la cuenta
+`biblia-neogest-lab` · `neogest-marca` · `posts-apps-neogest` · `base44-trabajo-seguro` · `enrutador-modelos` · `diseno-grafico-neogest` · `paletas-temas-neogest` · `laboratorio-ideas-neogest` · `hyperframes`.
+
+Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neogest-lab.md; órdenes del dueño registradas hasta el 9-12-2026.
+
+## 9. Fuentes de verdad y enlaces
+
+| Tema | Documento que manda |
+|---|---|
+| Redes, vídeo, voz, música, cierres, cadencia, equipo de agentes | `equipo/DIRECTIVA_VIGENTE.md` y `equipo/roles/` del repo `Deisputnik/neogestlab-redes` (guía: `claude/directiva-vigente.md`) |
+| Hechos verificados de cada app para posts | `equipo/hechos_verificados.json` del repo |
+| Catálogo de apps, estado y precios | `claude/contexto-neogest-lab.md` y fichas `claude/apps/` |
+| Marca | `claude/imagen-corporativa.md` y `claude/marca_2026_LEEME.md` |
+| Planes, precios y márgenes | `claude/ideas/plan-precios-suscripciones-neogest-2026-12-06.md` y `claude/ideas/plan-ingresos-2026.md` |
+| Promos (lo diferencial de cada app) | `claude/redes/promos_diferenciales_2026-11-15.md` |
+| Legal y RGPD | `claude/auditoria-rgpd-2026-12-06.md` y `claude/auditoria-rgpd-correcciones-2026-12-06.md` |
+| Entornos de pruebas | `claude/entornos-de-pruebas.md` |
+| Qué documento manda en cada tema | `claude/LEEME-indice.md` |
+
+Todos los documentos `claude/…` están en el proyecto de claude.ai «Neogest Lab Corporativo».
+
+| Recurso | Enlace |
+|---|---|
+| Logo 2026 | https://media.base44.com/images/public/6ae5244d4e2b32702f0a3cd6/711454aae_neogestlab-logo-2026.webp |
+| Kit de marca 2026 | https://flashy-seven-flow-pro.base44.app/marca-2026/ |
+| Web de la empresa | https://www.neogestlab.com |
+| Web del taller (muestra de web a medida) | https://ajreparacion.com |
+| Plan de empresa (1-11-2026) | https://claude.ai/artifact/UY7ei2TERF1y4YXtv8JTV6 |
+| Presentación de venta de Factura7D | https://claude.ai/artifact/QuVLNJr7C9frvZfYFrNE8J |
+| Guion de grabación de voces de GPS Andaluz | https://claude.ai/artifact/XWrURa4ASPQTQgHwB5crMe |
+
+## 10. Pendientes y dudas abiertas
+
+Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resuelvan, no se afirma nada sobre ellos sin comprobarlo.
+
+1. **Qué app sirve ajreparacion.com.** El catálogo dice AJ Reparación web (6a28f87ed486ec55c40122d6); las correcciones RGPD dicen que la sirve la app original AJ Sistema. Comprobar el dominio en Base44 antes de tocar nada.
+2. **Fecha de obligación de Verifactu.** Una fuente cita 1-1-2027 (sociedades) y 1-7-2027 (resto); otra, 6-10-2028 pendiente de convalidación. Comprobar la norma vigente en la web de la AEAT antes de citar fechas en un post.
+3. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas con su propio saldo. Corregir las instrucciones.
+4. **@nosabesloquehasvisto.** La directiva lo trata como nombre antiguo de la cuenta de la marca; el dueño lo usa como cuenta aparte. Aclararlo y dejar una sola versión.
+5. **Cobro en Gestoría7D.** El catálogo dice «operativa con pagos (webhook Stripe en código)»; su ficha, que faltan las claves y solo hay «Solicitar plan». No afirmar pago con tarjeta.
+6. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
+7. **Recepcionista 24h.** Sin precio aprobado (solo propuesta) y sin confirmar si el proveedor permite la reventa.
+8. **Apps que ya no aparecen en Base44** (PlaymoCustons, Expedientes Imposibles y tres copias): confirmar con el dueño si se borraron a propósito y retirarlas del Centro y de los documentos.
+9. **Secretario Taller** (6b19ac6075bc19e8feb86780): app nueva sin inspeccionar ni ficha.
+10. **Entornos de pruebas que faltan:** GH PLUS (requiere visto bueno del dueño), Factura7D, Gestoría7D, APPCC Fácil, Bandeja Autónoma, Secretario, Neogest Studio; la licencia del entorno de 7D está vencida.
+11. **Verificación visual del estilo 2026:** falta comprobar a ojo la mayoría de las apps, y en todas la vista móvil y el modo claro. Las capturas anteriores al 6-12-2026 hay que rehacerlas.
+12. **Seguridad y RGPD abiertos:** ver «Pendientes y riesgos abiertos» de la sección 6.
+13. **Sin URL pública documentada:** GPS Andaluz, MEDICATOR, GH PLUS, Insultator, Studio Beats PRO, Neogest Taller y AJ Sistema.
+14. **Comisión sobre cada cobro** (Base44 o Stripe): pendiente de confirmar.
+15. **SaniFacil (antes APPCC Fácil):** nombre, funciones, planes y dirección nuevos sin publicar. Cuando estén, actualizar su ficha (sección 3), los precios (sección 5), `PlanesEstudio.jsx`, el Centro y los enlaces.
