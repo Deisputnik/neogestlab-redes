@@ -1000,6 +1000,8 @@ def carpetas_cola():
         post = leer_json(os.path.join(carpeta, "post.json"))
         if post is None:
             continue
+        if post.get("_solo_youtube"):   # 09/12/2026: pieza re-renderizada para YouTube (herramientas/guardia_youtube.py); Instagram/Facebook/TikTok ya la tienen
+            continue
         try:
             cuando = leer_fecha(post["cuando"])
         except Exception as e:

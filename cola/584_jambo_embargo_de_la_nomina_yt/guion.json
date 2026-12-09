@@ -1,0 +1,254 @@
+{
+  "slug": "embargo_de_la_nomina",
+  "bucle_visual": "",
+  "marca": false,
+  "set": "salon2",
+  "hora": 21,
+  "ambito": "dinero_de_casa",
+  "capitulo": 29,
+  "titulo_capitulo": "A devolver, pero en junio",
+  "titulo_fijo": "CUANDO EN TU CASA TE RETIENEN MÁS QUE HACIENDA",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién le embarga la nómina a Felipe?",
+  "giro": "Creían que embargaba un mensaje y quien embarga en casa es Rosa.",
+  "moraleja": "Al pobre lo embargan; al listo lo asesoran.",
+  "nombre_completo_dicho": "felipe",
+  "recuerdo": "Rosa cobraba una retención sobre el bocadillo de Felipe",
+  "por_que_funcionara": "Todo el mundo ha recibido el mensaje del embargo y todo el mundo siente que cobra menos de lo que gana; Rosa habla como una ventanilla y como una rueda de prensa.",
+  "chiste_base": "Rosa administra la casa como una agencia tributaria y, cuando la pillan, contesta como en una rueda de prensa.",
+  "resumen": "A Felipe le llega un mensaje de embargo, Rosa dice que no le consta y Neo descubre que el mensaje es un timo y que la que retiene es ella.",
+  "avance_siguiente": "Siguiente: día doce y ya es fin de mes",
+  "caso_real": {
+    "caso_id": "cr28",
+    "tipo_fuente": "archivo de bulos de un verificador",
+    "resumen": "Circula un mensaje al móvil que dice haber pedido al juzgado el embargo de tus ingresos y tu patrimonio; un verificador lo tiene como caso abierto en la categoría de timos."
+  },
+  "pregunta_existencial": {
+    "id": "q073",
+    "tema": "dinero",
+    "texto": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta",
+    "sindy": "Lo digo yo, que cobro menos"
+  },
+  "siembra": {
+    "palabra": "embargo"
+  },
+  "gancho_favorito": "¿Quién te retiene más a final de mes: Hacienda, el casero o tu familia?",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa retenía sesenta euros al mes a Felipe y le prometió devolverlos en junio."
+    }
+  ],
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "El pan es un lujo",
+      "por_que_incomoda": "Con lo que ha subido la compra, la frase ya no suena a exageración."
+    },
+    {
+      "escena": 9,
+      "frase": "Le sale a devolver: en junio",
+      "por_que_incomoda": "Lo que te quitan se cobra hoy y lo que te deben siempre llega dentro de unos meses."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Un embargo sobre mi nómina! ¿Quién?",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general",
+      "risa": false,
+      "v": "¡Un embargo sobre mi nómina! ¿Quién?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "No me consta. Aquí solo se practican retenciones.",
+      "por_que_hace_gracia": "Pillada reteniendo dinero, Rosa contesta igual que un cargo en rueda de prensa: no le consta y lo llama retención.",
+      "risa": false,
+      "v": "No me consta. Aquí solo se practican retenciones.",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¿Retenciones? ¡Me has quitado medio bocadillo!",
+      "por_que_hace_gracia": "La retención de la nómina llevada a lo único que le queda a Felipe: el bocadillo.",
+      "risa": false,
+      "v": "¿Retenciones? ¡Me has quitado medio bocadillo!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+      "por_que_hace_gracia": "Rosa aplica el tipo de los lujos al pan con tono de ventanilla.",
+      "risa": true,
+      "v": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
+      "por_que_hace_gracia": "Sindy compara a Rosa con Hacienda y sale ganando Hacienda.",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "risa": false,
+      "v": "Hacienda al menos manda carta. Lo digo yo, que cobro menos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Recurro embargos a medias, quillo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Donde hay un susto con dinero, el vecino ya se ofrece de gestor.",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "risa": false,
+      "v": "Recurro embargos a medias, quillo. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Coño! El mensaje del embargo es un timo. Quien embarga aquí es Rosa.",
+      "por_que_hace_gracia": "El timo de fuera era falso; el de dentro de casa, no.",
+      "giro": true,
+      "risa": true,
+      "v": "¡Coño! El mensaje del embargo es un timo. Quien embarga aquí es Rosa.",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Asumo la responsabilidad, pero la culpa es de otro. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "La frase de manual del que nunca paga las consecuencias, dicha en zapatillas.",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "risa": false,
+      "v": "Asumo la responsabilidad, pero la culpa es de otro. ¡Que lo resuelva el Neo!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el mensaje del embargo es falso. Rosa retiene sesenta euros al mes. Le sale a devolver: en junio.",
+      "por_que_hace_gracia": "El «a devolver» que nunca llega a tiempo, aplicado dentro de casa.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "A devolver: en junio",
+      "risa": true,
+      "v": "Dato: el mensaje del embargo es falso. Rosa retiene sesenta euros al mes. Le sale a devolver: en junio."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Al pobre lo embargan; al listo lo asesoran.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "v": "Al pobre lo embargan; al listo lo asesoran.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla?",
+      "t": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "No me consta. Aquí solo se practican retenciones.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+          "mecanismo": "literalidad y cifra exacta"
+        },
+        {
+          "frase": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Recurro embargos a medias, quillo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Asumo la responsabilidad, pero la culpa es de otro. ¡Que lo resuelva el Neo!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el mensaje del embargo es falso. Rosa retiene sesenta euros al mes. Le sale a devolver: en junio.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-05T11:53:29.828322Z"
+  },
+  "_fuente": "sesion_claude_v9",
+  "_generado": "2026-12-04T15:30:00Z"
+}

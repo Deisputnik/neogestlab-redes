@@ -1,0 +1,59 @@
+name: YouTube · guardia de copyright y republicación
+
+# 09/12/2026 (orden del dueño: «asegurar el copyright antes de publicar»; nadie revisaba YouTube Studio). 3 veces al día:
+#  republicar: sube como NO LISTADO las piezas de equipo/control/youtube_republicar.json ya renderizadas (solo YouTube).
+#  revisar   : lee el canal por API, apunta vídeos con licencia de terceros o bloqueados en equipo/control/youtube_bloqueados.json y registro.log;
+#              hace público lo no listado solo si pasa la revisión. Ver herramientas/guardia_youtube.py.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 7,13,19 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-guardia
+  cancel-in-progress: false
+
+jobs:
+  guardia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Republicar y revisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python3 herramientas/guardia_youtube.py republicar
+          python3 herramientas/guardia_youtube.py revisar
+      - name: Guardar cambios
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Guardia YouTube $(date -u +%FT%H:%MZ)"
+          # 22/11/2026: si este paso falla se pierde todo lo que el workflow acaba de anotar (en el ciclo
+          # eso dejaba vídeos ya subidos sin su marca «renderizado», sin publicar y caducando a las 36 h).
+          # Varios workflows empujan a la vez: se aborta el rebase antes de reintentar y se espera más.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          RAMA="rescate/${GITHUB_WORKFLOW// /-}-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. Los cambios están a salvo en la rama ${RAMA}: hay que integrarlos a mano."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate. Los cambios de esta pasada se han perdido."
+          fi
+          exit 1

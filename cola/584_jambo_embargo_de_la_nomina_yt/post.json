@@ -1,0 +1,56 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando en tu casa te retienen más que hacienda\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién le embarga la nómina a Felipe? Contesta con una palabra.\nSiguiente: día doce y ya es fin de mes. Sigue @neogestlab para no perdértelo.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2030-01-01T12:00:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr28 (equipo/casos_reales.md): archivo de bulos de un verificador"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr28 (equipo/casos_reales.md), anonimizado: Circula un mensaje al móvil que dice haber pedido al juzgado el embargo de tus ingresos y tu patrimonio; un verificador lo tiene como caso abierto en la categoría de timos. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "Si Hacienda somos todos, ¿por qué nunca me toca a mí estar al otro lado de la ventanilla? Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: día doce y ya es fin de mes",
+  "youtube": {
+    "titulo": "Cuando en tu casa te retienen más que 💸 #Shorts",
+    "descripcion": "Humor negro de ficción: A Felipe le llega un mensaje de embargo, Rosa dice que no le consta y Neo descubre que el mensaje es un timo y que la que retiene es ella. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando en tu casa te retienen más que hacienda\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Quién le embarga la nómina a Felipe? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 29,
+  "titulo_capitulo": "A devolver, pero en junio",
+  "gancho_favorito": "¿Quién te retiene más a final de mes: Hacienda, el casero o tu familia?",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "capítulo 28 ya usado: renumerado como 29"
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 714 caracteres)",
+  "tiktok": {},
+  "voz_neo": "elevenlabs",
+  "_solo_youtube": true,
+  "_nota_rerender": "09/12/2026: re-render sin comedia:2 (Content ID) para republicar SOLO en YouTube (herramientas/republicar_youtube.py); Instagram/Facebook/TikTok ya lo tienen."
+}
