@@ -1,11 +1,13 @@
 {
- "hora_utc": "2026-12-09 14:45 UTC",
+ "hora_utc": "2026-12-09 14:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1177 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1179 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -153,13 +155,22 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "590_jambo_cobro_misterioso_plataforma",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 29.7,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 1,
    "horas_para_salir": 44.9,
-   "motivo": "Bloque V8 (bloqueante: guion v8, generado 2026-12-06T23:03:32Z, desde el corte 2026-12-04T14:00 UTC): el gancho del segu",
-   "regla": "ninguna"
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "594_jambo_horas_extra_reloj_fichar",
@@ -198,13 +209,40 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "611_jambo_registro_jornada_horas_bar",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 123.9,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "612_jambo_sms_embargo_falso",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 125.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "599_jambo_wifi_comunitario_antena_balcon",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 72.7,
-   "motivo": "Gancho del segundo cero sigue sin cumplir (V8 R1, bloqueante en este guion v8): la primera frase hablada es «¡Sindy, el ",
-   "regla": "ninguna"
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "605_jambo_calefaccion_central_contador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 75.9,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
@@ -226,12 +264,12 @@
   },
   {
    "pieza": "608_jambo_tarifa_luz_precio_amigo",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 99.9,
-   "motivo": "V8 bloqueante (guion v8, generado 2026-12-09T01:37:08Z, desde el corte 2026-12-04T14:00Z): gancho_segundo_cero NO cumple",
-   "regla": "ninguna"
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "609_jambo_armario_empotrado_alquiler",
@@ -250,15 +288,6 @@
    "horas_para_salir": 117.9,
    "motivo": "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "612_jambo_sms_embargo_falso",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 125.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "810_patinete_al_dia_dias_seguro",
@@ -298,21 +327,22 @@
   }
  ],
  "piezas": {
-  "paradas": 21,
+  "paradas": 24,
   "por_tipo": {
-   "rechazada": 20,
-   "sin_render": 1
+   "rechazada": 17,
+   "sin_nota": 2,
+   "sin_render": 5
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 7
+  "aprobadas": 9
  },
  "cola": {
-  "neo_futuros": 9,
+  "neo_futuros": 6,
   "guiones_pendientes": 0,
   "montadas": []
  },
