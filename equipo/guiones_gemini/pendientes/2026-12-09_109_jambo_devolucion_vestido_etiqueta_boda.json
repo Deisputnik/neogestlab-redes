@@ -1,0 +1,151 @@
+{
+  "slug": "109_jambo_devolucion_vestido_etiqueta_boda",
+  "set": "dormitorio3d",
+  "hora": 11,
+  "moraleja": "Estrenar ropa gratis suele terminar en bochorno público",
+  "recuerdo": "Como cuando Rosa intentó devolver la caja vacía.",
+  "titulo_fijo": "CUANDO VAS DE BODA CON LA ETIQUETA PUESTA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Podrá Rosa devolver el traje tras usarlo en el convite?",
+  "giro": "Felipe cortó la etiqueta de seguridad pensando que era un cupón de descuento.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Explota la picaresca española de comprar ropa para bodas y devolverla el lunes sin quitar la alarma.",
+  "ambito": "compras",
+  "chiste_base": "Rosa pretende lucir un traje caro escondiendo la etiqueta y descubre que ya no lo puede devolver.",
+  "resumen": "Rosa quiere ir a una boda gratis escondiendo la etiqueta del vestido, pero Felipe la destroza y Neo destapa el gasto.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Felipe Lotas sabe de protocolo! En la boda pensarán que eres marquesa.",
+      "por_que_hace_gracia": "Felipe confunde el postureo cutre con distinción aristocrática."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+      "por_que_hace_gracia": "Sindy describe con crudeza gráfica la incomodidad de la trampa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Yo quito alarmas con tenazas, quillo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece servicios de dudosa procedencia para tapar la picaresca."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Tarde! Corté la etiqueta creyendo que era un rasca con premio.",
+      "por_que_hace_gracia": "El cuñado arruina la devolución por pura codicia infantil."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Has rajado el forro de seda!",
+      "por_que_hace_gracia": "El gorrón se escandaliza ante la torpeza monumental de Felipe."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "rie",
+      "t": "Ni Neogest Lab te salva de pagar eso. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy se burla metiendo la marca de pasada mientras exige el veredicto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+      "por_que_hace_gracia": "Neo demuestra que la trampa ya era inviable antes de destrozar la prenda."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Estrenar ropa gratis suele terminar en bochorno público",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 109,
+  "titulo_capitulo": "Etiqueta con solera",
+  "avance_siguiente": "Siguiente: el colapso de citas en el mostrador del ambulatorio.",
+  "origen_revelado": "Felipe admite que lleva recortando etiquetas desde que intentó devolver un bañador usado.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Prácticas de desistimiento y devoluciones de prendas de vestir tras su uso en eventos sociales."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "costura",
+    "texto": "¿Por qué los bolsillos de los pantalones de mujer nunca tienen espacio ni para una moneda de diez céntimos?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que esconden la etiqueta para devolver o de los que pagan y no van a la boda?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+      "por_que_incomoda": "Retrata la vergüenza social de aparentar riqueza sin tener recursos."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+      "por_que_incomoda": "Asumir una deuda obligada por un evento social al que apenas se puede asistir."
+    }
+  ],
+  "siembra": {
+    "palabra": "etiqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa le reclama a Felipe los doscientos euros del vestido rasgado."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T22:29:40Z",
+  "corregido_en_ronda": 1
+}

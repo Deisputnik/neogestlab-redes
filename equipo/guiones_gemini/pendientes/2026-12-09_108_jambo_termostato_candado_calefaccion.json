@@ -1,0 +1,151 @@
+{
+  "slug": "108_jambo_termostato_candado_calefaccion",
+  "set": "salon3d",
+  "hora": 20,
+  "moraleja": "Ahorrar pasando frío suele salir el triple de caro",
+  "recuerdo": "Como la factura de luz inventada que pagó Felipe.",
+  "titulo_fijo": "CUANDO PONEN CANDADO AL TERMOSTATO DE LA CASA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién tiene la llave del termostato bajo candado?",
+  "giro": "Felipe quemó el sensor con un mechero para falsear la temperatura y disparó la caldera.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el conflicto cotidiano del termostato en invierno con apertura de acusación y dinero en el segundo cero.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Rosa pone candado al termostato a quince grados y Felipe intenta engañar al sensor con un mechero quemando el aparato.",
+  "resumen": "Rosa bloquea la calefacción para no gastar, Felipe calienta el sensor con fuego y Neo revela el desastre de la factura.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Quince grados y candado en el termostato, Rosa!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Rosa Melano administra, no regala! El frío tonifica los huesos.",
+      "por_que_hace_gracia": "Rosa disfraza la tacañería extrema con supuestos beneficios médicos absurdos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí nos congelamos igual que en la calle, pero pagando alquiler.",
+      "por_que_hace_gracia": "Humor negro frío que equipara vivir bajo techo con la indigencia."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo ganzúas térmicas, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas vende chatarra inservible aprovechando la necesidad ajena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Tranquilos! Quemo el candado con este mechero y la calefacción salta sola.",
+      "por_que_hace_gracia": "Felipe cree burlar la física aplicando fuego directo al termostato."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Que sale humo negro de la pared!",
+      "por_que_hace_gracia": "El pícaro callejero entra en pánico ante la chapuza del cuñado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Has achicharrado el termostato entero! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy estalla al ver la casa en peligro por no pasar frío."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el candado del termostato no sirvió. Caldera al máximo: trescientos euros de factura.",
+      "por_que_hace_gracia": "Neo cuantifica con frialdad matemática el coste absurdo del intento de ahorro."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar pasando frío suele salir el triple de caro",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 108,
+  "titulo_capitulo": "Bajo cero con candado",
+  "avance_siguiente": "Siguiente: la boda familiar con vestidos devueltos a la tienda.",
+  "origen_revelado": "Rosa confiesa que aprendió a poner candados vigilando el congelador de su tía.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Hogares que reducen el termostato al extremo para afrontar la subida del gas en invierno."
+  },
+  "pregunta_existencial": {
+    "id": "q045",
+    "tema": "fontaneria",
+    "texto": "¿Por qué el agua caliente siempre tarda más en salir cuando tienes prisa y estás temblando desnudo?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que ponen el termostato a dieciséis o de los que encienden el brasero a escondidas?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí nos congelamos igual que en la calle, pero pagando alquiler.",
+      "por_que_incomoda": "Resume con frialdad la precariedad de pagar por una vivienda sin confort básico."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el candado del termostato no sirvió. Caldera al máximo: trescientos euros de factura.",
+      "por_que_incomoda": "Demuestra cómo una torpeza doméstica arruina el presupuesto mensual de una familia humilde."
+    }
+  ],
+  "siembra": {
+    "palabra": "candado"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe acercar llamas a menos de un metro de cualquier aparato."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T22:29:40Z",
+  "corregido_en_ronda": 1
+}
