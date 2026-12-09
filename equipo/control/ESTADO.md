@@ -1,29 +1,29 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-09 13:39 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-09 13:45 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 600_jambo_rebajas_etiqueta_doble | rechazada | Creador | -2.0 | R4 |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 1.8 | R4 |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 6.8 | ninguna |
-| 603_jambo_bulo_ayuda_comida | rechazada | Creador | 22.0 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 29.0 | ninguna |
-| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 46.0 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 47.8 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 53.0 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 54.8 | ninguna |
-| 809_appcc_facil_viene_sanidad | rechazada | Creador | 71.0 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 73.8 | ninguna |
-| 808_gestoria7d_trimestre_encima | rechazada | Creador | 95.0 | ninguna |
-| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 97.8 | ninguna |
-| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 101.0 | ninguna |
-| 609_jambo_armario_empotrado_alquiler | sin_render | Supervisor | 102.8 | R4 |
-| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 119.0 | ninguna |
-| 611_jambo_registro_jornada_horas_bar | sin_render | Supervisor | 125.0 | R7 |
-| 612_jambo_sms_embargo_falso | sin_render | Supervisor | 126.8 | R7 |
-| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 143.0 | ninguna |
-| 811_secretario_hablas_organiza_dia | rechazada | Creador | 167.0 | ninguna |
+| 600_jambo_rebajas_etiqueta_doble | rechazada | Creador | -2.1 | R4 |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 1.7 | R4 |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 6.7 | ninguna |
+| 603_jambo_bulo_ayuda_comida | rechazada | Creador | 21.9 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 28.9 | ninguna |
+| 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 45.9 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 47.7 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 52.9 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 54.7 | ninguna |
+| 809_appcc_facil_viene_sanidad | rechazada | Creador | 70.9 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | sin_nota | Calidad | 102.7 | R2 |
+| 610_jambo_baja_gimnasio_permanencia | sin_nota | Calidad | 121.7 | R2 |
+| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 73.7 | ninguna |
+| 808_gestoria7d_trimestre_encima | rechazada | Creador | 94.9 | ninguna |
+| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 97.7 | ninguna |
+| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 100.9 | ninguna |
+| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 118.9 | ninguna |
+| 611_jambo_registro_jornada_horas_bar | sin_render | Supervisor | 124.9 | R7 |
+| 612_jambo_sms_embargo_falso | sin_render | Supervisor | 126.7 | R7 |
+| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 142.9 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
