@@ -1,7 +1,7 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio 89 \"El radiador congelado\". Técnica impecable (1080x1920, 60.1s, -14.33 LUFS, pico -1.48dB, sin silencios, marca e isotipo 2026 correctos en todos los fotogramas, tarjeta de cierre sin casa). Apertura en frío correcta: gancho con cifra y título grande desde fotograma 0. Cumple mecánica v7 (caso real cr17 citado y anonimizado, pregunta existencial completa con respuesta fija, coletilla del Pintas, escena de risa marcada en el giro). V8: gancho en segundo cero cumple y hay dos risas claras con mecanismo (giro del chanchullo eléctrico del Pintas, y remate de Neo con cifra exacta y golpe final \"el resto alimenta al vecino\"). Texto del post correcto: 3 líneas, cierre de prueba gratuita, 3 hashtags, sin moraleja ni embudo.",
+  "comentario": "Episodio 89 \"El radiador congelado\". Técnica correcta: 1080x1920, 60.1s, -14.33 LUFS, pico -1.48dB, sin silencios, marca e isotipo 2026 correctos en insignia y tarjeta de cierre (coincide con la referencia oficial), tarjeta de cierre sin plano de casa. Apertura en frío correcta: título grande desde el fotograma 0, gancho con cifra en mitad del lío. Mecánica v7 cumplida: caso real cr17 citado y anonimizado en _fuentes/_comprobado, pregunta existencial completa en voz con respuesta fija de la lista (\"Esa no la resuelvo\"), coletilla del Pintas (\"Dame algo, por mis hijos\") detrás de su petición, escena de risa marcada en el giro (escena 6, risa:true), sin Jambo nombrado, sin sustancias ni política de partidos. V8: gancho en segundo cero cumple (5 palabras, cifra de dinero, pregunta que solo resuelve el remate) y hay dos risas claras con mecanismo: el giro del chanchullo eléctrico del Pintas y el remate de Neo con cifra exacta y golpe final que deja en evidencia el reparto de costes. Voces ElevenLabs (reparto entero, coherente con orden del dueño). Audio: aviso menor de control_audio (paraguas/paragua, jerga de pronunciación) no es bloqueo. Texto del post correcto: línea 1 situación, línea 2 destinatario, línea 3 pregunta con cifra/palabra, cierre de prueba gratuita, 3 hashtags, sin moraleja ni embudo prohibido.",
   "gancho_segundo_cero": {
     "cumple": true,
     "por_que": "La primera frase, «¡Doscientos euros con radiadores cerrados!», son 5 palabras en mitad del lío, con cifra de dinero, y plantea una pregunta (¿quién gasta si los radiadores están apagados?) que solo se resuelve en el remate de Neo con el chanchullo del Pintas."
@@ -13,14 +13,11 @@
     },
     {
       "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
-      "mecanismo": "Literalidad y cifra exacta con el golpe cómico al final de la frase, dejando en evidencia el abuso sin que Neo aconseje ni informe neutro."
+      "mecanismo": "Literalidad y cifra exacta con el golpe cómico al final de la frase, dejando en evidencia el abuso del reparto comunitario sin que Neo aconseje ni informe neutro."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T14:56:49Z",
+  "fecha": "2026-12-09T15:10:48Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-09T15:07:13+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T15:07:13+00:00"
+  "render": "2026-12-09T15:07:13+00:00"
 }

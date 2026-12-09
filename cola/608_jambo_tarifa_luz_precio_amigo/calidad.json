@@ -2,29 +2,27 @@
   "aprobado": false,
   "nota": 82,
   "motivos": [
-    "Gancho en el segundo cero no cumple (V8 R1, bloqueante): la primera frase, '¡Nos regalan la caldera con la luz!', es una jactancia/anuncio de lo que pasa, igual que el ejemplo prohibido del manual ('¡Ha tocado el décimo!'). No plantea una pregunta de dinero, culpa o plazo que solo se resuelva al final; es declarativa y no genera intriga real.",
-    "Remate de Neo flojo (V8 R4): 'Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera' informa el coste pero no deja a Felipe en evidencia con un golpe en tres tiempos ni una cifra que desmonte algo concreto con sorpresa (compárese con el ejemplo del manual: bote de 60€, manta de 5€, 55€ a la peluquería). Aquí solo confirma lo que ya se sabía (que la caldera cuesta), sin remate con mordiente.",
-    "Solo encuentro dos risas aprovechables con mecanismo claro (Sindy 'con tres dientes veo más que tú con treinta' y Rosa 'nos van a embargar hasta los rulos'), pero al fallar el gancho en el segundo cero (R1) el tope de V8 ya es 89 como máximo, y la debilidad del remate (R4) refuerza que el episodio no engancha de verdad aunque cumpla las casillas técnicas y de marca."
+    "Gancho en el segundo cero no cumple (V8 R1, BLOQUEANTE en este guion v8): la primera frase, '¡Nos regalan la caldera con la luz!', es una jactancia/anuncio de lo que ya está pasando, igual que el ejemplo prohibido del manual ('¡Ha tocado el décimo!'). No es una pregunta ni una acusación de dinero, culpa o plazo que solo se resuelva al final; no deja nada en suspenso.",
+    "Remate de Neo flojo (V8 R4): 'Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera' informa el coste pero no deja a Felipe en evidencia con un dato en tres tiempos ni una cifra que desmonte algo con sorpresa (compárese con el ejemplo del manual: bote de 60€, manta de 5€, 55€ a la peluquería). Solo confirma lo que ya se sabía.",
+    "Solo hay dos risas aprovechables con mecanismo claro (Sindy 'con tres dientes veo más que tú con treinta' y Rosa 'nos van a embargar hasta los rulos'); al fallar el gancho (R1), el tope V8 es 89 como máximo con independencia de las risas.",
+    "Esta pieza es un re-render idéntico en guion al ya rechazado (82 puntos): el '_nota_rerender' indica que solo se sustituyó la música por Content ID, sin tocar gancho ni remate. El vídeo inspeccionado confirma línea por línea el mismo texto ya evaluado."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho para que la primera frase (4-7 palabras) sea una pregunta o una acusación con dinero/culpa/plazo sin resolver (p. ej. algo tipo '¿Quién nos mete el muerto de la caldera?' o similar, en mitad del lío, sin anunciar el final). Reescribir el remate de Neo para que deje a Felipe en evidencia con un dato concreto en tres tiempos y un golpe de cifra al final (no solo confirmar el coste mensual). Mantener el resto del episodio (técnica, marca, cierre, duración, voces) que está correcto. Repasar con la Autocrítica la prueba de la risa del manual_humor.md §4 antes de volver a renderizar.",
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho para que la primera frase (4-7 palabras) sea una pregunta o acusación con dinero/culpa/plazo sin resolver, en mitad del lío, sin anunciar el final (ej.: algo tipo '¿Quién paga el muerto de esta caldera?'). Reescribir el remate de Neo para que deje a Felipe en evidencia con un dato concreto en tres tiempos y golpe de cifra al final, no solo confirmar un gasto mensual. Pasar de nuevo por Autocrítica la prueba de la risa (manual_humor.md §4) antes de volver a renderizar. El resto (técnica, marca, cierre, duración, voces, audio) está correcto y no hace falta tocarlo.",
   "risas_detectadas": [
     {
       "frase": "Con tres dientes veo más que tú con treinta. Te han timado.",
-      "mecanismo": "Comparación imposible/hipérbole autodespectiva que remata con una verdad seca (Sindy convierte su dentadura precaria en prueba de perspicacia)."
+      "mecanismo": "Comparación imposible/hipérbole autodespectiva que remata con una verdad seca: Sindy convierte su dentadura precaria en prueba de perspicacia."
     },
     {
       "frase": "¡Nos van a embargar hasta los rulos por tu culpa!",
-      "mecanismo": "Exageración cómica (regla de tres implícita: de lo grave a lo ridículo), Rosa reduce el desastre económico a un objeto trivial y vanidoso."
+      "mecanismo": "Exageración cómica (de lo grave a lo trivial): Rosa reduce el desastre económico a un objeto vanidoso y ridículo."
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase, '¡Nos regalan la caldera con la luz!', es un anuncio/jactancia de lo que ya está pasando, no una pregunta ni una incógnita de dinero, culpa o plazo que solo se resuelva al final. Es el mismo patrón que el manual_humor.md señala como fallo ('¡Ha tocado el décimo!'): no deja nada en suspenso, solo presenta la situación."
+    "por_que": "La primera frase, '¡Nos regalan la caldera con la luz!', es un anuncio/jactancia de la situación, no una pregunta ni una incógnita de dinero, culpa o plazo que solo se resuelva al final. Coincide con el patrón que el manual_humor.md señala como fallo ('¡Ha tocado el décimo!'): no deja nada en suspenso, solo presenta el hecho."
   },
-  "fecha": "2026-12-09T15:04:37Z",
+  "fecha": "2026-12-09T15:10:46Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-09T15:09:19+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T15:09:19+00:00"
+  "render": "2026-12-09T15:09:19+00:00"
 }
