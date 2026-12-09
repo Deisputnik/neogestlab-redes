@@ -1,37 +1,31 @@
 {
-  "aprobado": false,
-  "nota": 89,
-  "comentario": "Episodio 606 (v7, cr14, grupo de WhatsApp vecinal). Técnico correcto (1080x1920, 57.2s, -13.97 LUFS, pico -1.36 dB, sin silencios largos). Apertura en frío con título en fotograma 0, sin casa al cierre, marca e isotipo 2026 correctos en insignia y tarjeta final. Bloqueos V1-V7 completos: caso real cr14 anonimizado, pregunta existencial entera con respuesta fija de Neo, risa solo en la escena marcada (6), capítulo/avance/comentario fijado/gancho favorito presentes, coletilla del Pintas, sin nombrar a Jambo ni sustancias ni política de partidos. V8: hay al menos cuatro golpes con mecanismo reconocible y remate de Neo que deja en evidencia con una cifra concreta (doce euros), no solo informa. El gancho plantea una pregunta de identidad que se resuelve en el giro/remate.",
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 606 (v7/v8, cr14, grupo de WhatsApp vecinal). Técnico correcto: 1080x1920, 57.2s, -13.97 LUFS, pico -1.36 dB, sin silencios largos. Apertura en frío con título grande desde el fotograma 0 sobre la escena del lío; sin plano de casa al cierre; marca e isotipo 2026 correctos en insignia (esquina superior derecha en todos los planos) y en la tarjeta final (coincide con la referencia oficial), con «By Neogest Lab» y «Pide tu prueba gratuita / Sin tarjeta · sin datos bancarios · sin compromiso». Bloqueos V1-V7 completos: caso real cr14 anonimizado sin marcas ni nombres propios en voz; pregunta existencial entera en voz con la respuesta fija de Neo («Esa no la resuelvo»); risa marcada solo en la escena 6 (el giro); capítulo, avance_siguiente, comentario_fijado y gancho_favorito presentes; coletilla del Pintas presente; Jambo no se nombra en voz, sin sustancias ni política de partidos. V8: hay cuatro golpes con mecanismo reconocible (verdad incómoda al exponer la deuda de Rosa, lógica absurda de Felipe disfrazando la filtración de 'transparencia vecinal', el Pintas sacando tajada del lío con el peaje, y el remate de Neo con cifra exacta y ridícula -doce euros- que deja en evidencia al administrador sin limitarse a informar o aconsejar). El gancho '¿Quién metió al bloque en este grupo?' plantea una incógnita de culpabilidad en mitad del lío de la filtración de datos que solo se resuelve con el giro y el remate; cumple el mínimo de la regla aunque no lleve cifra o plazo explícitos en la propia frase. Un solo juego cómico (el grupo de vecinos como arma de exposición y extorsión), sin relleno de coletillas sueltas. Texto del post con estructura correcta (situación/destinatario/pregunta con palabra), hashtags 3, cierre de prueba gratuita en Instagram y en comentario de Facebook, avisos de IA y música, sin 'moraleja' ni embudos prohibidos.",
   "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "{\"cumple\": true, \"por_que\": \"La primera frase '¿Quién metió al bloque en este grupo?' plantea una pregunta de identidad/culpa en mitad del lío (la filtración de datos en el chat vecinal) que solo se contesta en el giro y el remate de Neo (el Pintas cobraba peaje por salir del grupo que él mismo montó). No es un saludo ni una queja suelta.\""
+    "cumple": true,
+    "por_que": "La primera frase '¿Quién metió al bloque en este grupo?' (7 palabras) se dice en mitad del lío -la filtración de datos y deudas en el chat vecinal- y plantea una pregunta de culpabilidad que solo se contesta con el giro (el Pintas cobra peaje por salir del grupo que él mismo montó) y el remate de Neo (el administrador cobró doce euros). No es un saludo ni una queja suelta ni un anuncio de lo que pasa."
   },
   "risas_detectadas": [
     {
       "frase": "¡Hostia! Han puesto mi recibo pendiente en la foto de perfil.",
-      "mecanismo": "Verdad que nadie quería oír / humillación pública instantánea: la deuda privada de Rosa expuesta como foto de perfil del grupo."
+      "mecanismo": "Verdad que nadie quería oír / humillación pública instantánea: la deuda privada de Rosa queda expuesta como foto de perfil del grupo de vecinos."
     },
     {
       "frase": "Eso es legal. Es transparencia vecinal. Yo puse los números.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica una filtración de datos personales con una palabra de manual ('transparencia')."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe disfraza una filtración de datos personales con una palabra de manual ('transparencia')."
     },
     {
       "frase": "¡El Pintas cobra peaje por salir de este grupo!",
-      "mecanismo": "El que saca tajada del desastre: el estafador monetiza el propio lío que ha provocado el pánico colectivo."
+      "mecanismo": "El que saca tajada del desastre: el estafador monetiza el propio lío de pánico vecinal que ha provocado."
     },
     {
       "frase": "Dato: el grupo vulnera la privacidad vecinal. El administrador cobró doce euros antes de cerrarlo.",
-      "mecanismo": "Literalidad y cifra exacta en el remate: Neo deja en evidencia al culpable con un dato concreto y ridículamente pequeño."
+      "mecanismo": "Literalidad y cifra exacta en el remate: Neo deja en evidencia al culpable con un dato concreto y ridículamente pequeño, sin limitarse a informar o aconsejar."
     }
   ],
-  "motivos": [
-    "V8 GANCHO: no engancha en el segundo cero ({\"cumple\": true, \"por_que\": \"La primera frase '¿Quién metió al bloque en este grupo?' plantea una pregunta de identidad/culpa en mitad del lío (la filtración de datos en el chat vecinal) que solo se c)"
-  ],
-  "como_arreglarlo": "GUIONISTA: reescribir el guion con equipo/manual_humor.md (fórmula §2: gancho de 4-7 palabras con acusación o misterio, un solo juego cómico, cada golpe con mecanismo; prueba de la risa §4). Hace falta rehacer guion, voz y vídeo.",
-  "fecha": "2026-12-09T06:15:54Z",
+  "motivos": [],
+  "fecha": "2026-12-09T07:11:53Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 89,
-  "caducado": "2026-12-09T07:09:46+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T07:09:46+00:00"
+  "render": "2026-12-09T07:09:46+00:00"
 }
