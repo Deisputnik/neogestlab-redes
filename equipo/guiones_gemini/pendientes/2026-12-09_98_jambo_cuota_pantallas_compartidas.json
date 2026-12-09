@@ -1,0 +1,140 @@
+{
+  "slug": "98_jambo_cuota_pantallas_compartidas",
+  "set": "salon3d",
+  "hora": 21,
+  "moraleja": "Compartir contraseña sale caro si invita el vecino.",
+  "recuerdo": "Como cuando la señal del router se revendía con un colador.",
+  "titulo_fijo": "CUANDO RECOBRAN EL NETFLIX COMPARTIDO EN EL PORTAL",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "averiguar quién metió diez dispositivos en la cuenta pagada por una",
+  "giro": "el Pintas había instalado un repetidor en el rellano y cobraba cuota a todo el bloque",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Toca el dolor actual sobre las restricciones de cuentas compartidas en plataformas.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una vecina se queja de que la plataforma le cobra extra por hogar secundario -> el vecino enganchó la tele del bar al wifi.",
+  "resumen": "Rosa recibe una penalización por compartir suscripción y Neo demuestra que el Pintas revendía el acceso a la comunidad.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Veinte pavos extra por la pantalla!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Coño! Si nos quitan el cable, a oscuras tampoco se nota la mugre.",
+      "por_que_hace_gracia": "El cuñado responde a las penas del servicio con humor negro de supervivencia."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Illo, Rosa Melano! Hay seis teles conectadas desde la terraza.",
+      "por_que_hace_gracia": "Revela la cifra absurda de televisores chupando de la misma suscripción doméstica."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón usa sus dos frases míticas para justificarse y pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! Puso un repetidor para cobrar por ver la pantalla.",
+      "por_que_hace_gracia": "Giro del culpable: el vecino gorrón creó su propia red pirata para la pantalla.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "En este bloque el que no roba cobre es porque no tiene alicates.",
+      "por_que_hace_gracia": "Aceptación cómica y cínica de la picaresca en la comunidad."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el contrato prohíbe reemitir. Hay doce usuarios en la pantalla de Rosa.",
+      "por_que_hace_gracia": "Neo contrasta el desastre de la pantalla de Rosa con la frialdad de los datos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Compartir contraseña sale caro si invita el vecino.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 98,
+  "titulo_capitulo": "Pantalla dividida",
+  "avance_siguiente": "Siguiente: el patinete eléctrico enganchado a la luz de los trasteros.",
+  "origen_revelado": "Rosa admite que aprendió a administrar gastos recortando las meriendas del colegio.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Cargos adicionales y bloqueos en servicios digitales por uso en múltiples ubicaciones."
+  },
+  "pregunta_existencial": {
+    "id": "q043",
+    "tema": "animales",
+    "texto": "¿Si un perro se persigue la cola, quién gana cuando la alcanza?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que pagan la plataforma o de los que piden la clave?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Si nos quitan el cable, a oscuras tampoco se nota la mugre.",
+      "por_que_incomoda": "Aceptación fría y fatalista de la precariedad en la vivienda."
+    },
+    {
+      "escena": 6,
+      "frase": "En este bloque el que no roba cobre es porque no tiene alicates.",
+      "por_que_incomoda": "Trata la delincuencia de necesidad como norma asumida por la comunidad."
+    }
+  ],
+  "siembra": {
+    "palabra": "pantalla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El Pintas debe cuarenta euros a Rosa por la retransmisión pirata de la tele."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T14:11:56Z",
+  "corregido_en_ronda": 1
+}

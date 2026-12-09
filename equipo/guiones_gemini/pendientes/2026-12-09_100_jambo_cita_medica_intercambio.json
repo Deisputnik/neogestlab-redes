@@ -1,0 +1,142 @@
+{
+  "slug": "100_jambo_cita_medica_intercambio",
+  "set": "bar",
+  "hora": 9,
+  "moraleja": "La cita previa no se cambia en el bar.",
+  "recuerdo": "Como cuando el Pintas vendía el taladro que le prestó Felipe.",
+  "titulo_fijo": "CUANDO SE REVENDEN CITAS PREVIAS EN EL BARRIO",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "descubrir quién acaparó los turnos del médico para comerciar",
+  "giro": "Concha Quetón guardaba cinco citas para cambiarlas por favores y caldo caliente",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Sátira social cruda sobre las dificultades reales para conseguir cita en servicios públicos.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Un vecino acapara citas del médico a primera hora para revender el turno en el bar -> era la vecina que quería compañía.",
+  "resumen": "Felipe se indigna porque no hay citas en el médico y Neo descubre que Concha Quetón las acaparó para cambiar turnos.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Un mes para pedir una cita médica, Rosa!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Coño! Si el médico tarda tres meses, la dolencia cura sola.",
+      "por_que_hace_gracia": "Rosa ironiza brutalmente con el retraso de la sanidad pública."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece un turno sanitario mientras exige su limosna habitual."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "susurra",
+      "p": [
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "t": "Eso lo arreglamos la semana que viene. Tengo cinco turnos guardados.",
+      "por_que_hace_gracia": "La anciana usa su coletilla revelando que acapara las reservas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! Concha acaparó cada cita para pedir estufas gratis a todos.",
+      "por_que_hace_gracia": "Giro absurdo: acaparó la cita médica para intercambiarla por estufas.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "Concha prefiere morirse de tos que pagar diez euros de calefacción.",
+      "por_que_hace_gracia": "Critica el agarre extremo de la abuela frente a su propia salud."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Concha reservó cada cita sin DNI. El sistema canceló todos los turnos.",
+      "por_que_hace_gracia": "Neo demuestra la inutilidad informática del plan al no meter DNI en la cita."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "La cita previa no se cambia en el bar.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 100,
+  "titulo_capitulo": "Turno de mañana",
+  "avance_siguiente": "Siguiente: el coche sin baliza V16 parado en mitad de la rotonda.",
+  "origen_revelado": "Concha cuenta que en sus tiempos las consultas se hacían esperando en la puerta desde el alba.",
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Demoras y colapso en la obtención de citas previas en la administración pública."
+  },
+  "pregunta_existencial": {
+    "id": "q004",
+    "tema": "historia",
+    "texto": "¿Por qué los Picapiedra celebraban la Navidad si vivían en la prehistoria?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que madrugan para la cita o de los que protestan en el bar?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Si el médico tarda tres meses, la dolencia cura sola.",
+      "por_que_incomoda": "Frialdad absoluta ante los plazos de espera en la atención sanitaria."
+    },
+    {
+      "escena": 6,
+      "frase": "Concha prefiere morirse de tos que pagar diez euros de calefacción.",
+      "por_que_incomoda": "Expone la miseria energética tratada como una simple costumbre de la anciana."
+    }
+  ],
+  "siembra": {
+    "palabra": "cita"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La lista de turnos impresos que Concha guarda en el bolsillo del abrigo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T14:11:46Z",
+  "corregido_en_ronda": 1
+}

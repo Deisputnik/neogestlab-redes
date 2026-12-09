@@ -1,0 +1,142 @@
+{
+  "slug": "97_jambo_resena_falsa_hostal",
+  "set": "salon2",
+  "hora": 14,
+  "moraleja": "Quien inventa el problema casi siempre vende la solución.",
+  "recuerdo": "Como cuando Felipe presumía de la tarifa de luz barata.",
+  "titulo_fijo": "CUANDO EL VECINO CHANTAJEA CON RESEÑAS FALSAS",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "descubrir quién escribió la reseña falsa para sacar descuento",
+  "giro": "Felipe chantajeaba al hostal de su propio primo para repartirse el dinero del chantaje",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la fórmula de chantaje cotidiano y picaresca con reseñas online de los virales.",
+  "ambito": "compras",
+  "chiste_base": "Un tipo pone una reseña terrible a un hostal para sacar noches gratis -> el hostal es de su primo y se reparten el descuento.",
+  "resumen": "Rosa descubre una reseña chantajista escrita en la casa y Neo demuestra que Felipe compinchado con su primo fingía el desastre.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cien euros por una mala reseña, Felipe!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! Eso lo vi yo en un vídeo.",
+      "por_que_hace_gracia": "El cuñado justifica la extorsión comercial porque lo aprendió en un vídeo de internet."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Joder, Rosa! Si nos echan del barrio, el frío nos iguala a todos.",
+      "por_que_hace_gracia": "Destapa la precariedad de la casa con sarcasmo crudo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro comentarios. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón se ofrece a borrar pruebas digitales usando sus dos muletillas míticas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! El hostal del primo me pagaba la mitad por la reseña.",
+      "por_que_hace_gracia": "Giro absurdo: la víctima de la reseña era su propio familiar compinchado.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Si el negocio quiebra, la indemnización la cobramos en salud.",
+      "por_que_hace_gracia": "Indignación con humor negro sobre la quiebra del negocio local."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la reseña citaba chinches. La IP es de Rosa. Cobraron cincuenta euros.",
+      "por_que_hace_gracia": "Neo expone con datos fríos el rastreo de IP y el reparto del botín de la reseña."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien inventa el problema casi siempre vende la solución.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 97,
+  "titulo_capitulo": "Reseñas de cinco estrellas",
+  "avance_siguiente": "Siguiente: el recargo del internet compartido cuando la plataforma descubre al vecino.",
+  "origen_revelado": "Felipe revela que aprendió informática básica vendiendo enciclopedias por correo.",
+  "caso_real": {
+    "caso_id": "cr12",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Reseñas falsas y chantajes en internet para obtener reembolsos o descuentos indebidos."
+  },
+  "pregunta_existencial": {
+    "id": "q002",
+    "tema": "animales",
+    "texto": "¿Si un gato cae siempre de pie y una tostada con mantequilla boca abajo, qué pasa si atas la tostada a la espalda del gato?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "gancho_favorito": "¿Eres de los que leen reseñas o de los que amenazan al camarero?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Si nos echan del barrio, el frío nos iguala a todos.",
+      "por_que_incomoda": "Muestra la indiferencia social ante la amenaza real de desahucio o pobreza urbana."
+    },
+    {
+      "escena": 6,
+      "frase": "Si el negocio quiebra, la indemnización la cobramos en salud.",
+      "por_que_incomoda": "Trata la ruina laboral y económica con la frialdad de un trámite rutinario."
+    }
+  ],
+  "siembra": {
+    "palabra": "reseña"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila los comentarios que Felipe escribe en internet desde la casa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T14:11:46Z",
+  "corregido_en_ronda": 1
+}

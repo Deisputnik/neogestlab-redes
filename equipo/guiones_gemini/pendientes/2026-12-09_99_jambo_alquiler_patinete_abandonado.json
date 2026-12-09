@@ -1,0 +1,142 @@
+{
+  "slug": "99_jambo_alquiler_patinete_abandonado",
+  "set": "portal",
+  "hora": 11,
+  "moraleja": "El enchufe comunitario no es fondo perdido de nadie.",
+  "recuerdo": "Como cuando el Pintas trucó el grupo de WhatsApp de la derrama.",
+  "titulo_fijo": "CUANDO ROBAN ENCHUFES DEL PORTAL PARA CUALQUIER COSA",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿quién conectó diez patinetes al enchufe de la comunidad?",
+  "giro": "Sindy había puesto a cargar los patinetes de la empresa para cobrar la comisión de recarga",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Conflicto muy reconocible en comunidades por abusos con la electricidad del portal.",
+  "ambito": "barrio",
+  "chiste_base": "Un vecino carga patinetes de alquiler en el portal público -> es un negocio pirata para cobrar bonus de recarga.",
+  "resumen": "Rosa descubre patinetes cargando en el portal a costa del bloque y Neo desvela que Sindy cobraba por recargarlos.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cinco patinetes chupando del enchufe del portal!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "chulea",
+      "t": "¡Te lo digo a la cara, que es gratis! Eso da vida.",
+      "por_que_hace_gracia": "Sindy defiende con su coletilla que el abuso da categoría al barrio."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "set": "cocina3d",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "t": "¡Joder! Si no hay luz en el portal, tropezarse en la escalera es gratis.",
+      "por_que_hace_gracia": "El cuñado ironiza con el peligro de quedarse a oscuras por la recarga pirata."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el desorden en el portal para pedir dinero."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Hostia! ¡Sindy Entes cobra por cada batería usando el enchufe!",
+      "por_que_hace_gracia": "Descubrimiento del negocio pirata vinculado al enchufe común.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "Aquí la derrama se paga o se embarga el felpudo.",
+      "por_que_hace_gracia": "Pánico al gasto desmedido por el consumo eléctrico no autorizado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el recibo del enchufe subió cuarenta euros. Sindy ingresó quince.",
+      "por_que_hace_gracia": "Neo demuestra la mala rentabilidad del vecindario frente al beneficio individual del enchufe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El enchufe comunitario no es fondo perdido de nadie.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 99,
+  "titulo_capitulo": "Baterías de alquiler",
+  "avance_siguiente": "Siguiente: la reventa de citas previas en la puerta del centro de salud.",
+  "origen_revelado": "Sindy recuerda cuando trabajaba repartiendo cartas a pie sin rechistar.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Uso fraudulento de enchufes y suministros comunes en comunidades de propietarios."
+  },
+  "pregunta_existencial": {
+    "id": "q046",
+    "tema": "animales",
+    "texto": "Si llueve y el pez ya está en el agua, ¿alguien le ha avisado de que se está mojando más?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "gancho_favorito": "¿Eres de los que cargan el móvil en el trabajo o de los que pagan la luz?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Si no hay luz en el portal, tropezarse en la escalera es gratis.",
+      "por_que_incomoda": "Riesgo de accidente físico tratado con la pasividad cotidiana del barrio."
+    },
+    {
+      "escena": 6,
+      "frase": "Aquí la derrama se paga o se embarga el felpudo.",
+      "por_que_incomoda": "Frialdad extrema ante el cobro coercitivo de deudas de poca cuantía."
+    }
+  ],
+  "siembra": {
+    "palabra": "enchufe"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohibió conectar aparatos eléctricos en los enchufes del portal."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T14:11:46Z",
+  "corregido_en_ronda": 1
+}
