@@ -1,22 +1,30 @@
 {
   "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio 33 \"La ventanilla\": apertura en frío correcta (título + lío desde fotograma 0), 65.5s, 1080x1920, -14.6 LUFS, pico -1.41 dBFS, sin silencios largos. Marca e insignia correctas en todos los fotogramas (coincide con logo oficial 2026), tarjeta de cierre con isotipo, \"By Neogest Lab\" y prueba gratuita, sin plano de casa al cierre. V1-V7 (guion v7) cumplidos: caso real cr33 anonimizado sin marcas/nombres propios, pregunta existencial completa con respuesta fija de Neo, golpes con por_que_hace_gracia, 3 escenas de risa marcadas, titulo_capitulo/comentario_fijado/avance_siguiente presentes, sin sustancias ni política de partidos (sátira social de bulos bancarios permitida), gancho_favorito presente. Remate de Neo deja a Rosa en evidencia (\"Ventanilla abierta: la de Rosa\") y la enseñanza del guion funciona como refrán con mala leche. Texto del post cumple estructura de 3 líneas + hashtags + cierre de prueba gratuita; sin \"moraleja\" escrita. Gancho y dos risas claras con mecanismo (V8) superan el tope de 89.",
+  "comentario": "Episodio sólido: técnica limpia (1080x1920, 65.5s, -14.6 LUFS, pico -1.41 dBFS, sin silencios largos), apertura en frío correcta con título y lío desde el fotograma 0, marca y tarjeta de cierre con el logo 2026 válidas, cierre sin plano de casa. Cumple V1-V7 (caso real cr33 anonimizado sin marcas, pregunta existencial completa en voz con respuesta fija de Neo, golpes de humor negro con por_que_incomoda razonado, risas marcadas en escenas 3,7,9, titulo_capitulo y avance_siguiente presentes, coletillas correctas sin la antigua, Jambo no nombrado, sin sustancias ni política de partidos). Gancho en segundo cero cumple y hay al menos dos risas claras con mecanismo reconocible. El remate de Neo deja a Rosa en evidencia (la ventanilla que cobra la comisión era ella), no se limita a informar.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Cuatro mil euros para mi madre! ¿Dónde?', son 7 palabras dichas en mitad del lío, con dinero concreto (cuatro mil euros) y una pregunta de ubicación que solo se resuelve en el remate de Neo ('Ventanilla abierta: la de Rosa'), cuando se descubre que el dinero nunca existió y Rosa ya lo había gastado."
+    "por_que": "La primera frase, '¡Cuatro mil euros para mi madre! ¿Dónde?', son 6 palabras en mitad del lío, con dinero y una pregunta concreta (¿dónde se cobra?) que solo se responde al final cuando Neo revela que la ventanilla real era la de Rosa. No es queja ni saludo, plantea el misterio que sostiene todo el episodio."
   },
   "risas_detectadas": [
     {
       "frase": "Ochenta años y le piden huella, clave y selfi.",
-      "mecanismo": "regla de tres: lo que el banco exige a un mayor que solo quería una ventanilla, remate seco con la palabra más ajena (selfi) al final"
+      "mecanismo": "Regla de tres: tres exigencias tecnológicas crecientes que rematan el contraste entre la edad de la madre y lo que el banco le exige solo para cobrar lo suyo."
     },
     {
-      "frase": "De los cuatro mil, la casa retiene tres mil. Por gestion.",
-      "mecanismo": "desverguenza con tono de ventanilla oficial: Rosa cobra comision de un tramite que nadie ha hecho, logica absurda defendida en serio"
+      "frase": "De los cuatro mil, la casa retiene tres mil. Por gestión.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa cobra una comisión desproporcionada ('tres mil de gestión') de un trámite que nadie ha hecho, con tono de ventanilla oficial."
+    },
+    {
+      "frase": "Yo se lo tramito. Ya le pedí la clave. Está estudiado.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta como un plan calculado ('está estudiado') el típico timo de pedir la clave bancaria a un mayor."
+    },
+    {
+      "frase": "Ventanilla abierta: la de Rosa.",
+      "mecanismo": "Recuperación/remate con cifra en tres tiempos: Neo cierra el misterio del gancho revelando que la única 'ventanilla' que de verdad cobraba algo era la propia Rosa, dejándola en evidencia."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T15:02:50Z",
+  "fecha": "2026-12-09T15:04:21Z",
   "revisor": "Calidad (API)"
 }

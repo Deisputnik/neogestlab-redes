@@ -1,26 +1,26 @@
 {
   "aprobado": true,
-  "nota": 93,
-  "comentario": "Episodio 29 \"A devolver, pero en junio\": apertura en frío correcta (título grande desde fotograma 0, lío inmediato), 66.2s dentro de rango, 1080x1920, -14.32 LUFS y pico -2.35 dB dentro de norma, marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (sin plano de casa al cierre). Caso real cr28 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, coletillas correctas (Pintas/Rosa/Sindy), sin partidos ni sustancias ni nombrar a Jambo en voz. El guion tiene un juego cómico único y sostenido (Rosa administrando la casa como Hacienda) con mecanismos de humor reales y al menos tres risas claras, remate de Neo que deja a Rosa en evidencia con dato concreto en vez de solo informar, y enseñanza con mala leche de 7 palabras, no folleto. Texto del post cumple estructura exigida, sin moraleja escrita ni embudos de comentario.",
+  "nota": 92,
+  "comentario": "Episodio sólido: apertura en frío correcta (título + lío desde fotograma 0), técnica limpia (1080x1920, 66.2s, -14.32 LUFS, pico -2.35 dB, sin silencios), marca y cierre con el isotipo 2026 correctos. Mecánica v7 completa (caso real cr28 citado y anonimizado, pregunta existencial entera con respuesta fija, coletillas, 3 escenas con risa marcada, título de capítulo, avance). Bloque V8 cumplido: el gancho ('¡Un embargo sobre mi nómina! ¿Quién?') plantea una pregunta de culpa/dinero que solo se resuelve al final (es Rosa quien retiene). Hay varias réplicas con mecanismo de humor reconocible, no solo coletillas. El remate de Neo deja a Rosa en evidencia con un dato concreto. Pie del post con estructura correcta (situación, destinatario, pregunta con palabra), cierre de prueba gratuita, hashtags en rango, sin 'moraleja' ni embudo prohibido. Voz en ElevenLabs (voz_eleven), acorde a la orden vigente.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Un embargo sobre mi nómina! ¿Quién?', son 6 palabras dichas en mitad del lío, con dinero (nómina/embargo) de por medio, y plantea una pregunta (¿quién embarga de verdad?) que solo se resuelve con el remate de Neo, que revela que quien retiene en realidad es Rosa."
+    "por_que": "La primera frase '¡Un embargo sobre mi nómina! ¿Quién?' tiene 6 palabras, está en mitad del lío, con dinero y culpa de por medio, y plantea una pregunta (quién embarga) que solo se contesta en el remate de Neo, donde se revela que es Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "No me consta. Aquí solo se practican retenciones.",
-      "mecanismo": "Desvergüenza con tono de rueda de prensa institucional: pillada reteniendo dinero a Felipe, Rosa lo niega y rebautiza su abuso con lenguaje de ventanilla oficial."
+      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: pillada reteniendo dinero a Felipe, Rosa lo niega y lo rebautiza con eufemismo administrativo."
     },
     {
       "frase": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
-      "mecanismo": "Literalidad y cifra exacta: aplica el tipo impositivo de los artículos de lujo al pan, con remate seco al final de la frase."
+      "mecanismo": "Literalidad y cifra exacta: aplica el tipo impositivo de los productos de lujo al pan con tono de ventanilla de Hacienda, absurdo defendido en serio."
     },
     {
       "frase": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
-      "mecanismo": "Verdad incómoda por comparación: Sindy compara a Rosa con Hacienda y sale perdiendo Rosa, usando su propia situación (cobrar menos) como aval de autoridad."
+      "mecanismo": "Verdad que nadie quería oír: Sindy compara a Rosa con Hacienda y sale perdiendo Rosa, rematado con la coletilla que es parte del chiste."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T15:02:54Z",
+  "fecha": "2026-12-09T15:04:22Z",
   "revisor": "Calidad (API)"
 }
