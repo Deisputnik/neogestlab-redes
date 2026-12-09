@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio sólido: apertura en frío correcta (título del lío en el fotograma 0), técnica limpia (53.1s, 1080x1920, -14.65 LUFS, pico -2.38dB, sin silencios), marca 2026 correcta en insignia y cierre sin plano de casa. Cumple V1-V7 (caso real cr08 anonimizado, pregunta existencial con respuesta fija de Neo, golpes con por_que_hace_gracia, única escena con risa marcada, metadatos de capítulo completos, sin sustancias/política, gancho_favorito presente). V8: gancho en mitad del lío con el décimo en juego, al menos tres golpes con mecanismo reconocible (lógica absurda de Felipe con Hacienda, giro de Rosa revelando la firma, el Pintas sacando tajada con su coletilla), remate de Neo que deja a Concha en evidencia con dato concreto, y enseñanza en forma de refrán sin sonar a folleto. Post con estructura correcta (situación/destinatario/pregunta con cifra-palabra), cierre de prueba gratuita, hashtags en rango, youtube con #Shorts.",
+  "comentario": "Episodio sólido técnica y narrativamente. Técnica: 53.1s, 1080x1920, -14.65 LUFS, pico -2.38dB, sin silencios, control_audio aprobado (solo variante léxica billete/billetes sin bloqueo). Apertura en frío correcta: fotograma 0 con título del lío, sin casa al abrir ni al cerrar. Marca 2026 correcta en insignia (todos los fotogramas) y en tarjeta de cierre (coincide con la referencia oficial), con \"By Neogest Lab\" y \"Pide tu prueba gratuita\". V1-V7 cumplidos: caso real cr08 anonimizado, pregunta existencial entera con respuesta fija de Neo, golpes con por_que_hace_gracia, única escena marcada risa:true, metadatos de capítulo completos, sin sustancias ni política de partidos, coletilla del Pintas correcta y gancho_favorito presente. V8: gancho en mitad del lío con el décimo y el dinero en juego, resuelto solo en el remate; al menos tres golpes con mecanismo reconocible (lógica absurda fiscal de Felipe, giro de la firma del Pintas, el Pintas sacando tajada con su coletilla pegada al chiste de \"un euro\"); remate de Neo que deja a Concha en evidencia con dato concreto en dos tiempos; enseñanza en forma de refrán sin sonar a folleto. Post con estructura correcta (situación/destinatario/pregunta con palabra), cierre de prueba gratuita, hashtags en rango, YouTube con #Shorts.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡Concha! ¡El décimo del grupo se ha centrifugado!') tiene 7 palabras, arranca en mitad del lío con el dinero del décimo compartido en juego, y plantea una pregunta que solo se resuelve en el remate de Neo (si el boleto perdido era el válido o no)."
+    "por_que": "La primera frase ('¡Concha! ¡El décimo del grupo se ha centrifugado!') tiene 7 palabras, arranca en mitad del lío con el dinero del décimo compartido en juego, y plantea una pregunta que solo se resuelve en el remate de Neo (si el boleto destruido era el válido o una copia)."
   },
   "risas_detectadas": [
     {
       "frase": "Si el boleto está mojado, Hacienda nos lo embarga igual.",
-      "mecanismo": "lógica absurda defendida en serio (Felipe inventa una amenaza fiscal disparatada con total seriedad)"
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa una amenaza fiscal disparatada con total seriedad"
     },
     {
       "frase": "¡Esperad! ¡Este décimo roto tiene la firma del Pintas!",
-      "mecanismo": "giro/recuperación: revela que lo centrifugado no era lo que creían, cambiando de golpe la propiedad del papel"
+      "mecanismo": "giro/recuperación: revela que lo centrifugado no era el décimo real, cambiando de golpe la propiedad del papel"
     },
     {
       "frase": "Yo puse un euro. Dame algo, por mis hijos.",
-      "mecanismo": "el que saca tajada del desastre: el Pintas reclama parte del premio tras poner una cantidad ridícula"
+      "mecanismo": "el que saca tajada del desastre: el Pintas reclama parte del premio tras poner una cantidad ridícula, la coletilla aquí ES el chiste"
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T02:13:13Z",
+  "fecha": "2026-12-09T06:50:05Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-09T06:14:24+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T06:14:24+00:00"
+  "render": "2026-12-09T06:14:24+00:00"
 }
