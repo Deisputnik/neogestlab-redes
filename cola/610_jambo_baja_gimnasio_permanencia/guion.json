@@ -1,0 +1,208 @@
+{
+  "slug": "jambo-baja-gimnasio-permanencia",
+  "set": "salon2",
+  "hora": 17,
+  "moraleja": "Quien te regala la matrícula, te cobra la baja.",
+  "recuerdo": "Como lo de la baliza de tres mil euros.",
+  "titulo_fijo": "CUANDO DARTE DE BAJA DEL GIMNASIO ES UN MISTERIO",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué cobraron el gimnasio con la puerta cerrada?",
+  "giro": "El cobro del gimnasio era una suscripción de Neogest Lab que usaba el bar.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Sátira viral sobre las trabas absurdas para cancelar suscripciones mensuales.",
+  "ambito": "compras",
+  "chiste_base": "Felipe intenta darse de baja del gimnasio tras un año sin ir → resulta que pagaba el aire del bar.",
+  "resumen": "Felipe reclama por la permanencia del gimnasio y Neo descubre que pagaba el aire acondicionado del bar.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe! ¡Cuarenta pavos tirados en el gimnasio!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "v": "¡Felipe! ¡Cuarenta pavos tirados en el gimnasio!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Joder, Rosa! ¡Pago la permanencia por estar en forma!",
+      "por_que_hace_gracia": "Justifica pagar una cuota mensual sin acudir como un mérito ético.",
+      "v": "¡Joder, Rosa! ¡Pago la permanencia por estar en forma!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Te lo digo a la cara, que es gratis! Ni has pisado el gimnasio.",
+      "por_que_hace_gracia": "Sindy expone la inactividad física absoluta de Felipe con sorna.",
+      "v": "¡Te lo digo a la cara, que es gratis! Ni has pisado el gimnasio.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Cancelo el contrato, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo promete cancelar cualquier contrato a cambio de dinero.",
+      "v": "¡Qué pasa, loco! Cancelo el contrato, tronco. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Si este contrato de gimnasio es para entrenar desde el sofá!",
+      "por_que_hace_gracia": "Giro: Felipe pensaba que la aplicación le ponía en forma sin moverse.",
+      "v": "¡Si este contrato de gimnasio es para entrenar desde el sofá!"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Pero qué dices, loco! Yo entreno durmiendo en el banco.",
+      "por_que_hace_gracia": "Jambo contrapone el entrenamiento pasivo con su rutina callejera.",
+      "v": "¡Pero qué dices, loco! Yo entreno durmiendo en el banco.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡Se cree que el sofá hace flexiones! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy se burla de la fe ciega de Felipe en la tecnología pasiva.",
+      "v": "¡Manda huevos! ¡Se cree que el sofá hace flexiones! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cuota del gimnasio es falsa. Felipe ha pagado doce meses de aire al bar.",
+      "por_que_hace_gracia": "Neo revela que el recibo del gimnasio era en verdad la climatización del bar vecinal.",
+      "v": "Dato: la cuota del gimnasio es falsa. Felipe ha pagado doce meses de aire al bar.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te regala la matrícula, te cobra la baja.",
+      "emo": "normal",
+      "v": "Quien te regala la matrícula, te cobra la baja.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si Papá Noel llega a todas las casas en una noche, por qué el repartidor tarda tres días?",
+      "t": "¿Si Papá Noel llega a todas las casas en una noche, por qué el repartidor tarda tres días?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 94,
+  "titulo_capitulo": "Baja en el gimnasio",
+  "avance_siguiente": "Siguiente: el mensaje falso de embargo que llegó a la cocina.",
+  "origen_revelado": "Sindy recuerda cuando trabajaba limpiando pesas en el gimnasio del barrio.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Denuncian permanencias largas y falta de transparencia al cancelar suscripciones deportivas."
+  },
+  "pregunta_existencial": {
+    "id": "q049",
+    "tema": "transporte",
+    "texto": "¿Si Papá Noel llega a todas las casas en una noche, por qué el repartidor tarda tres días?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "gancho_favorito": "¿Eres de los que se apuntan al gimnasio para no ir o de los que cobran la cuota?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Joder, Rosa! ¡Pago la permanencia por estar en forma!",
+      "por_que_incomoda": "Resignación ante el desembolso continuado de dinero en cuotas inútiles."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la cuota del gimnasio es falsa. Felipe ha pagado doce meses de aire al bar.",
+      "por_que_incomoda": "Descubrir que llevas un año financiado gastos de suministros de un negocio ajeno."
+    }
+  ],
+  "siembra": {
+    "palabra": "gimnasio"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe financió el aire acondicionado del bar durante un año."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T11:15:24Z"
+}

@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Felipe Lotas ve chollos! ¡Tiene suite interior!",
-      "por_que_hace_gracia": "Defiende como ventaja un armario a pie de pasillo sin ventanas."
+      "por_que_hace_gracia": "Defiende como ventaja un armario a pie de pasillo sin ventanas.",
+      "v": "¡Felipe Lotas ve chollos! ¡Tiene suite interior!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "jambo"
       ],
       "t": "¡Coño, Rosa! ¿Un perchero doblado lo llamas habitación exterior?",
-      "por_que_hace_gracia": "Sindy destapa la ridiculez de llamar suite a un armario de la casa."
+      "por_que_hace_gracia": "Sindy destapa la ridiculez de llamar suite a un armario de la casa.",
+      "v": "¡Coño, Rosa! ¿Un perchero doblado lo llamas habitación exterior?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Alquila la percha, tronco. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Jambo intenta gorronear sacando tajada del alquiler de una simple percha."
+      "por_que_hace_gracia": "Jambo intenta gorronear sacando tajada del alquiler de una simple percha.",
+      "v": "¡Qué pasa, loco! Alquila la percha, tronco. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -69,7 +80,8 @@
       "giro": true,
       "risa": true,
       "t": "¡Si el recibo mensual del armario lo he pagado yo a Rosa!",
-      "por_que_hace_gracia": "Giro: Felipe ha pagado a Rosa por alquilar el armario de su propia vivienda."
+      "por_que_hace_gracia": "Giro: Felipe ha pagado a Rosa por alquilar el armario de su propia vivienda.",
+      "v": "¡Si el recibo mensual del armario lo he pagado yo a Rosa!"
     },
     {
       "e": "gag",
@@ -79,14 +91,21 @@
         "jambo"
       ],
       "t": "¡Pero qué dices, loco! Yo duermo de pie por cinco pavos.",
-      "por_que_hace_gracia": "Jambo compara el alquiler abusivo con sus propias soluciones callejeras extremas."
+      "por_que_hace_gracia": "Jambo compara el alquiler abusivo con sus propias soluciones callejeras extremas.",
+      "v": "¡Pero qué dices, loco! Yo duermo de pie por cinco pavos.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Manda huevos! ¡Felipe paga por vivir entre abrigos! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Sindy alucina con el descaro tacaño de Rosa cobrando a Felipe por el trastero."
+      "por_que_hace_gracia": "Sindy alucina con el descaro tacaño de Rosa cobrando a Felipe por el trastero.",
+      "v": "¡Manda huevos! ¡Felipe paga por vivir entre abrigos! ¡Que lo resuelva Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -98,13 +117,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
-      "por_que_hace_gracia": "Neo expone con frialdad y datos el abuso del alquiler del armario."
+      "por_que_hace_gracia": "Neo expone con frialdad y datos el abuso del alquiler del armario.",
+      "v": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Antes se alquilaba un piso, hoy un perchero.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Antes se alquilaba un piso, hoy un perchero.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si un gato cae de pie y la tostada con mantequilla boca abajo, qué pasa si los atas?",
+      "t": "¿Si un gato cae de pie y la tostada con mantequilla boca abajo, qué pasa si los atas?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 93,
@@ -150,7 +200,7 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-09T11:15:24Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T11:15:24Z"
 }
