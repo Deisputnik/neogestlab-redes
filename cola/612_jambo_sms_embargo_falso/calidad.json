@@ -2,32 +2,25 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "R1 (gancho en el segundo cero) no se cumple: la primera frase en voz es '¡Rosa! ¡Un SMS del juzgado embarga la nómina!', una afirmación de pánico que ANUNCIA el lío, no una pregunta de 4-7 palabras que solo se conteste al final. El manual de humor (bloque V8, R1) es explícito en que anunciar lo que pasa (su propio ejemplo es '¡Ha tocado el décimo!') no es gancho. La pregunta '¿Quién ha enviado el mensaje...?' solo aparece en el texto del post y en gancho_favorito, no en la primera réplica hablada del episodio.",
-    "Guion v8 (generado 2026-12-09, después del corte 2026-12-04T14:00Z): V8 es BLOQUEANTE según la propia instrucción del turno. Sin gancho_segundo_cero.cumple=true, el tope de nota es 89 aunque el resto esté bien (hay sí dos risas claras con mecanismo: Sindy y Jambo)."
+    "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase hablada del episodio es '¡Rosa! ¡Un SMS del juzgado embarga la nómina!', una exclamación de pánico que ANUNCIA el conflicto completo (hay un SMS, es del juzgado, embarga la nómina) en vez de dejar una pregunta de 4-7 palabras abierta hasta el remate. El manual de humor (bloque V8, punto 2.1 y la prueba de la risa §4) pone como ejemplo explícito de lo que NO vale precisamente anunciar lo que pasa ('¡Ha tocado el décimo!'), que es estructuralmente igual a esta frase. La pregunta real ('¿quién ha enviado el mensaje?') solo vive en gancho_favorito y en el texto del post, no en el audio del segundo 0. Este es el mismo motivo de la pasada anterior (calidad.json previo, nota 86): el vídeo se ha vuelto a renderizar (mismo guion.json, misma escena 'gancho' sin tocar) sin corregir la línea que se pidió reescribir.",
+    "Guion v8 (generado 2026-12-09T11:15:24Z, después del corte 2026-12-04T14:00Z): V8 es BLOQUEANTE según la instrucción del turno y según el propio estándar. Con gancho_segundo_cero.cumple=false, el tope de nota es 89 aunque el resto del episodio funcione (las risas de Sindy y Neo sí tienen mecanismo claro)."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica (escena 'gancho') para que sea una pregunta corta (4-7 palabras) en mitad del lío, con dinero/culpa/plazo, que solo se resuelva en el remate de Neo — por ejemplo algo tipo '¿Quién me ha embargado la nómina, Rosa?' en vez de anunciar ya que es 'un SMS del juzgado'. No hace falta tocar el resto del episodio (los golpes de Sindy y Jambo ya tienen mecanismo y el remate de Neo funciona). Tras el cambio de texto, regenerar voz solo de esa línea y re-renderizar, y volver a pasar por Calidad.",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la réplica de la escena 'gancho' (la de Felipe) para que sea una pregunta corta de 4-7 palabras, en mitad del lío, con dinero/culpa/plazo, que solo se conteste en el remate de Neo. Por ejemplo algo del tipo '¿Quién me ha embargado la nómina, Rosa?' en vez de anunciar ya que es 'un SMS del juzgado'. No hace falta tocar el resto del episodio (los golpes de Sindy y Jambo ya tienen mecanismo, el remate de Neo funciona y el resto de técnica/marca/audio está correcto). Tras cambiar el texto, regenerar voz solo de esa línea (voz_eleven, Felipe), volver a montar/renderizar y pasar de nuevo por Calidad.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase del episodio ('¡Rosa! ¡Un SMS del juzgado embarga la nómina!') es una exclamación que anuncia directamente el conflicto (hay un SMS, embarga la nómina), no una pregunta que deje la incógnita abierta hasta el remate. El manual de humor pone como ejemplo de lo que NO vale precisamente anunciar lo que pasa ('¡Ha tocado el décimo!'). La pregunta de verdad ('¿quién lo envió?') solo vive en el texto del post, no en la apertura del vídeo."
+    "por_que": "La primera frase hablada ('¡Rosa! ¡Un SMS del juzgado embarga la nómina!') anuncia directamente el conflicto completo (qué es, quién lo envía supuestamente, qué hace) en vez de abrir una pregunta de 4-7 palabras que solo se responda al final. Es el mismo patrón que el manual de humor señala como ejemplo de lo que NO vale ('¡Ha tocado el décimo!'). La pregunta de verdad ('¿quién lo envió?') queda fuera del vídeo, solo en gancho_favorito/texto del post."
   },
   "risas_detectadas": [
     {
       "frase": "¡Joder! A ti te embargan las ganas de trabajar.",
-      "mecanismo": "literalidad/doble sentido: usa el verbo 'embargar' (legal, del lío) para liquidar a Jambo llamándole vago, girando la palabra del conflicto hacia otro sentido"
-    },
-    {
-      "frase": "¡Pero qué dices, loco! A mí me embargan hasta las chanclas.",
-      "mecanismo": "regla de tres / hipérbole: exagera el embargo hasta lo absurdo y cotidiano (las chanclas), rompiendo la escala del problema real"
+      "mecanismo": "literalidad/doble sentido: reutiliza la palabra 'embargar' del conflicto legal para liquidar a Jambo llamándole vago, girando el término hacia otro sentido"
     },
     {
       "frase": "Dato: el embargo es un SMS falso. Rosa retuvo cincuenta euros para la freidora.",
-      "mecanismo": "literalidad y cifra exacta: Neo desmonta el miedo al juzgado con un dato frío y deja a Rosa en evidencia con una cantidad concreta y un destino ridículo (la freidora)"
+      "mecanismo": "literalidad y cifra exacta: Neo desmonta el miedo al juzgado con un dato frío y deja a Rosa en evidencia con una cantidad concreta y un destino doméstico ridículo"
     }
   ],
-  "fecha": "2026-12-09T14:14:55Z",
+  "fecha": "2026-12-09T14:47:35Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-09T14:46:19+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T14:46:19+00:00"
+  "render": "2026-12-09T14:46:19+00:00"
 }
