@@ -308,6 +308,34 @@ def con_atribucion(texto, motor):
     return (texto or "").rstrip() + "\n\n" + linea
 
 
+# Experimento de monetización 06–12/12/2026 (§0.9): Instagram no hace clicable una URL escrita en el pie (0 toques de enlace
+# con la URL puesta), así que en Instagram el pie dice «Enlace en el perfil.» y el enlace medible es el de la bio (src=bio).
+# Solo cambia lo que se envía a Instagram: post["texto"] no se toca, porque YouTube y Facebook sacan de él su enlace clicable.
+_URL_PIE_IG = re.compile(r"[ \t]*(?:→|->)?[ \t]*https?://\S*/solicitar\?\S*")
+
+
+def pie_instagram(texto):
+    """Pie para Instagram: quita la URL de /solicitar y deja «Enlace en el perfil.» en su sitio (una sola vez)."""
+    texto = texto or ""
+    if not _URL_PIE_IG.search(texto):
+        return texto
+    ya = "enlace en el perfil" in texto.lower()
+
+    def cambio(m):
+        nonlocal ya
+        antes = texto[:m.start()].rstrip(" \t")
+        if ya:
+            return ""
+        ya = True
+        if not antes or antes.endswith("\n"):
+            return "Enlace en el perfil."
+        return (" " if antes[-1] in ".!?:…" else ". ") + "Enlace en el perfil."
+
+    limpio = _URL_PIE_IG.sub(cambio, texto)
+    limpio = re.sub(r"[ \t]+\n", "\n", limpio)
+    return re.sub(r"\n{3,}", "\n\n", limpio).strip()
+
+
 def duracion_wav(ruta):
     with wave.open(ruta) as w:
         return w.getnframes() / float(w.getframerate())
@@ -1472,7 +1500,7 @@ def _subir_directo(cfg, params, video, intentos=2, espera=20):
 
 def publicar_reel(cfg, video, post):
     params = {"media_type": "REELS", "upload_type": "resumable",
-              "caption": con_atribucion(post.get("texto", ""), post.get("motor_voz")),
+              "caption": con_atribucion(pie_instagram(post.get("texto", "")), post.get("motor_voz")),
               "share_to_feed": "true" if post.get("compartir_en_feed", True) else "false"}
     if post.get("portada_ms") is not None:
         params["thumb_offset"] = str(int(post["portada_ms"]))
@@ -1619,7 +1647,7 @@ def publicar_carrusel(cfg, carpeta, post):
             return api(cfg, f"{cfg['ig_user_id']}/media", "POST", image_url=url_directa_release(nombre), **extra)["id"]
 
     if len(urls) == 1:
-        r = {"id": contenedor_imagen(urls[0], caption=post.get("texto", ""))}
+        r = {"id": contenedor_imagen(urls[0], caption=pie_instagram(post.get("texto", "")))}
         cid = r["id"]
     else:
         hijos = []
@@ -1628,7 +1656,7 @@ def publicar_carrusel(cfg, carpeta, post):
             esperar_contenedor(cfg, h, max_seg=300)
             hijos.append(h)
         cid = api(cfg, f"{cfg['ig_user_id']}/media", "POST", media_type="CAROUSEL",
-                  children=",".join(hijos), caption=post.get("texto", ""))["id"]
+                  children=",".join(hijos), caption=pie_instagram(post.get("texto", "")))["id"]
     esperar_contenedor(cfg, cid, max_seg=300)
     mid = api(cfg, f"{cfg['ig_user_id']}/media_publish", "POST", creation_id=cid)["id"]
     enlace = ""
