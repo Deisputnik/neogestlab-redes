@@ -1,3 +1,5 @@
+2026-12-02 10:09  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
+2026-12-02 10:10  publicado por video_url desde la URL pública del vídeo (la subida directa falló)
 2026-12-02 10:10  548_jambo_tupper_lentejas_congelador: YouTube publicado https://youtube.com/shorts/LOvQAAiN_2E
 2026-12-02 10:11  548_jambo_tupper_lentejas_congelador: Facebook publicado https://www.facebook.com/reel/1091914707205350
 2026-12-02 10:11  548_jambo_tupper_lentejas_congelador: publicado https://www.instagram.com/reel/DgcM0-GNpJY/
@@ -586,15 +588,13 @@
 2026-12-09 09:10  608_jambo_tarifa_luz_precio_amigo: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-09 13:08  600_jambo_rebajas_etiqueta_doble: NO publicado, sin aprobación de Calidad (nota >= 90) ni del dueño
 2026-12-09 14:09  Estadísticas actualizadas (30 posts, 1597 seguidores)
-2026-12-09 14:39  602_jambo_tupper_con_pasaporte: publicando…
-2026-12-09 14:40  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-09 14:41  publicado por video_url desde la URL pública del vídeo (la subida directa falló)
-2026-12-09 14:41  602_jambo_tupper_con_pasaporte: YouTube publicado https://youtube.com/shorts/BY8jCfbmnaQ
-2026-12-09 14:41  602_jambo_tupper_con_pasaporte: Facebook publicado https://www.facebook.com/reel/1175612338215883
-2026-12-09 14:41  602_jambo_tupper_con_pasaporte: publicado https://www.instagram.com/reel/DgutWEbJ5fv/
-2026-12-09 14:42  Control de audio: OK; duración 60.5 s
-2026-12-09 14:42  609_jambo_armario_empotrado_alquiler: control de audio del vídeo externo: aprobado=True LUFS=-14.6 pico=-1.9
-2026-12-09 14:42  609_jambo_armario_empotrado_alquiler: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-09 14:43  Control de audio: OK; duración 60.2 s
-2026-12-09 14:43  610_jambo_baja_gimnasio_permanencia: control de audio del vídeo externo: aprobado=True LUFS=-14.8 pico=-1.9
-2026-12-09 14:43  610_jambo_baja_gimnasio_permanencia: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-09 14:44  602_jambo_tupper_con_pasaporte: publicando…
+2026-12-09 14:44  602_jambo_tupper_con_pasaporte: fallo al publicar 1/3: gh release download cola: no assets match the file pattern
+2026-12-09 14:45  Control de audio: OK; duración 60.5 s
+2026-12-09 14:45  609_jambo_armario_empotrado_alquiler: control de audio del vídeo externo: aprobado=True LUFS=-14.6 pico=-1.9
+2026-12-09 14:45  609_jambo_armario_empotrado_alquiler: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-09 14:45  Control de audio: OK; duración 60.2 s
+2026-12-09 14:45  610_jambo_baja_gimnasio_permanencia: control de audio del vídeo externo: aprobado=True LUFS=-14.8 pico=-1.9
+2026-12-09 14:45  610_jambo_baja_gimnasio_permanencia: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-09 14:45  602_jambo_tupper_con_pasaporte: publicando…
+2026-12-09 14:45  602_jambo_tupper_con_pasaporte: fallo al publicar 2/3: gh release download cola: no assets match the file pattern
