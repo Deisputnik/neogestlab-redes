@@ -15,8 +15,6 @@
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 51.8 | ninguna |
 | 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 53.7 | ninguna |
 | 809_appcc_facil_viene_sanidad | rechazada | Creador | 69.8 | ninguna |
-| 611_jambo_registro_jornada_horas_bar | sin_nota | Calidad | 123.8 | R2 |
-| 612_jambo_sms_embargo_falso | sin_nota | Calidad | 125.7 | R2 |
 | 599_jambo_wifi_comunitario_antena_balcon | sin_render | Supervisor | 72.7 | R7 |
 | 605_jambo_calefaccion_central_contador | sin_render | Supervisor | 75.8 | R7 |
 | 808_gestoria7d_trimestre_encima | rechazada | Creador | 93.8 | ninguna |
@@ -24,6 +22,8 @@
 | 608_jambo_tarifa_luz_precio_amigo | sin_render | Supervisor | 99.8 | R7 |
 | 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 101.7 | ninguna |
 | 807_gps_andaluz_novedades_v2 | rechazada | Creador | 117.8 | ninguna |
+| 612_jambo_sms_embargo_falso | rechazada | Creador | 125.7 | ninguna |
+| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 141.8 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)

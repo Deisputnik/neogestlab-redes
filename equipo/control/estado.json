@@ -4,7 +4,6 @@
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1181 min (mínimo 1200))"
@@ -209,24 +208,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "611_jambo_registro_jornada_horas_bar",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 123.8,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "612_jambo_sms_embargo_falso",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 125.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "599_jambo_wifi_comunitario_antena_balcon",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -290,6 +271,15 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "612_jambo_sms_embargo_falso",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 125.7,
+   "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
+   "regla": "ninguna"
+  },
+  {
    "pieza": "810_patinete_al_dia_dias_seguro",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -327,13 +317,12 @@
   }
  ],
  "piezas": {
-  "paradas": 24,
+  "paradas": 23,
   "por_tipo": {
-   "rechazada": 17,
-   "sin_nota": 2,
+   "rechazada": 18,
    "sin_render": 5
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -342,7 +331,7 @@
   "aprobadas": 9
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 7,
   "guiones_pendientes": 0,
   "montadas": []
  },
