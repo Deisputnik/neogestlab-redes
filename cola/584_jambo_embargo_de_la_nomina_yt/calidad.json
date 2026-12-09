@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 29 \"A devolver, pero en junio\": apertura en frío correcta (título grande desde fotograma 0, lío inmediato), 66.2s dentro de rango, 1080x1920, -14.32 LUFS y pico -2.35 dB dentro de norma, marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre (sin plano de casa al cierre). Caso real cr28 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, coletillas correctas (Pintas/Rosa/Sindy), sin partidos ni sustancias ni nombrar a Jambo en voz. El guion tiene un juego cómico único y sostenido (Rosa administrando la casa como Hacienda) con mecanismos de humor reales y al menos tres risas claras, remate de Neo que deja a Rosa en evidencia con dato concreto en vez de solo informar, y enseñanza con mala leche de 7 palabras, no folleto. Texto del post cumple estructura exigida, sin moraleja escrita ni embudos de comentario.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Un embargo sobre mi nómina! ¿Quién?', son 6 palabras dichas en mitad del lío, con dinero (nómina/embargo) de por medio, y plantea una pregunta (¿quién embarga de verdad?) que solo se resuelve con el remate de Neo, que revela que quien retiene en realidad es Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "No me consta. Aquí solo se practican retenciones.",
+      "mecanismo": "Desvergüenza con tono de rueda de prensa institucional: pillada reteniendo dinero a Felipe, Rosa lo niega y rebautiza su abuso con lenguaje de ventanilla oficial."
+    },
+    {
+      "frase": "El veintiuno por ciento, Felipe Lotas. El pan es un lujo.",
+      "mecanismo": "Literalidad y cifra exacta: aplica el tipo impositivo de los artículos de lujo al pan, con remate seco al final de la frase."
+    },
+    {
+      "frase": "Hacienda al menos manda carta. Lo digo yo, que cobro menos.",
+      "mecanismo": "Verdad incómoda por comparación: Sindy compara a Rosa con Hacienda y sale perdiendo Rosa, usando su propia situación (cobrar menos) como aval de autoridad."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T15:02:54Z",
+  "revisor": "Calidad (API)"
+}

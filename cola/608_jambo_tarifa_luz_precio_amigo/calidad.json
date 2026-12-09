@@ -1,0 +1,27 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase, '¡Nos regalan la caldera con la luz!', anuncia una supuesta buena noticia (como '¡Ha tocado el décimo!' del ejemplo prohibido del manual), no plantea una pregunta de dinero, culpa o plazo que solo se resuelva al final. No hay incógnita: el espectador no se pregunta nada concreto, solo espera ver si es verdad, que es más débil que el patrón exigido de 4-7 palabras en mitad del lío con cifra o '¿quién?'."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Con tres dientes veo más que tú con treinta. Te han timado.",
+      "mecanismo": "Comparación imposible / literalidad del cuerpo: usa su propia dentadura precaria como medida de vista, mezclando dos cosas que no deberían compararse para dejar un golpe seco."
+    },
+    {
+      "frase": "¡Seguro de muelas en el recibo! ¡Que lo resuelva el Neo!",
+      "mecanismo": "Literalidad absurda: mezcla el timo eléctrico con la obsesión dental de Sindy, llevando el malentendido a un extremo imposible pero dicho en serio."
+    }
+  ],
+  "motivos": [
+    "Gancho en el segundo cero (R1) no cumple: la primera frase anuncia una buena noticia ('¡Nos regalan la caldera con la luz!') en vez de abrir una pregunta de dinero/culpa/plazo que se resuelva al final; es el mismo patrón que el manual pone como ejemplo de lo que NO vale ('¡Ha tocado el décimo!').",
+    "Tope V8 aplicado: aunque hay dos risas con mecanismo reconocible (Sindy), al fallar el gancho en el segundo cero la nota máxima es 89.",
+    "Remate de Neo flojo para R4: 'Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera' informa el dato pero no deja a Felipe en evidencia con un golpe final tipo 'en tres tiempos' (compárese con el ejemplo del manual: bote/manta/peluquería); es más cercano a informar que a rematar.",
+    "El golpe de Rosa 'Felipe Lotas, regalar aquí solo regala disgustos el casero' es confuso gramaticalmente y no aterriza como chiste con mecanismo claro; no se cuenta como risa."
+  ],
+  "como_arreglarlo": "\"GUIONISTA: reescribir el gancho del segundo cero para que sea una pregunta real con dinero/culpa/plazo en 4-7 palabras (ej. algo tipo '¿Quién paga la caldera gratis?' o una cifra concreta en juego), evitando que suene a anuncio de buena noticia. Reforzar el remate de Neo para que deje a Felipe en evidencia en tres tiempos (dato → dato → golpe final que lo deja callado), no solo informando la cifra. Revisar la línea de Rosa del segundo golpe para que el mecanismo del chiste se entienda a la primera. No hace falta tocar audio ni render técnico, que está correcto; esto es reescritura de guion y nuevo render de voz/vídeo.\"",
+  "fecha": "2026-12-09T15:02:52Z",
+  "revisor": "Calidad (API)"
+}
