@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando te llega el sms del paquete sin comprar nada\nMándaselo a quien siempre firma sin leer.\n¿Caerá Felipe en la trampa del paquete retenido? Contesta con una palabra.\nSiguiente: el cargador trucado que dejó sin tele a toda la manzana. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-11T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -47,6 +47,10 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 632 caracteres)",
-  "_espera_voz": "neo sin cuota de ElevenLabs: ElevenLabs 404",
-  "_espera_voz_desde": "2026-12-08T01:16:49.394570+00:00"
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/598_jambo_mensaje_urgente_paquete_timo.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/598_jambo_mensaje_urgente_paquete_timo_corto.mp4"
+  },
+  "_duracion_s": 53.7,
+  "voz_neo": "elevenlabs"
 }
