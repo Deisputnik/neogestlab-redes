@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando las rebajas cuestan más que antes\nMándaselo a quien siempre firma sin leer.\n¿Cuánto costaba la chaqueta antes de la gran rebaja? Contesta con una palabra.\nSiguiente: la pelea familiar en la mesa de la cocina por el único radiador que funciona. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-09T12:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -47,13 +47,17 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 598 caracteres)",
-  "_espera_voz": "neo sin cuota de ElevenLabs: ElevenLabs 404",
-  "_espera_voz_desde": "2026-12-08T09:09:25.599346+00:00",
   "_cuando_original": "2026-12-08T16:30:00+01:00",
   "_reprogramado": {
     "veces": 1,
     "ultima": "2026-12-08T14:08:36Z",
     "de": "2026-12-08T16:30:00+01:00",
     "motivo": "espera voz: sale en 1.4 h"
-  }
+  },
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/600_jambo_rebajas_etiqueta_doble.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/600_jambo_rebajas_etiqueta_doble_corto.mp4"
+  },
+  "_duracion_s": 56.9,
+  "voz_neo": "elevenlabs"
 }
