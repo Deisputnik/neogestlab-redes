@@ -82,6 +82,7 @@ Fuentes: claude/contexto-neogest-lab.md; claude/imagen-corporativa.md; claude/au
 
 ### Intro v3
 `intro-neogest.js` del kit 2026: nombre de la app → logo con glitch, rayos, impacto y sonido de cortocircuito. Va en las apps (primera línea de `<body>`, con `data-nombre` y `data-acento`; acento #12B8C8). **No va en la home pública de neogestlab.com** (tapaba la web de ventas). En Neogest Studio se inyecta desde `RootComponent` y se salta /render, /_render, /api y /soporte-admin.
+**Solo la primera vez (orden del dueño, 9-12-2026):** la intro completa se muestra la primera vez en cada aparato, o si hace más de 7 días que no se ve; en el resto de cargas se salta, para no retrasar el uso diario (tardaba de 6 a 9 segundos en cada carga). No se elimina: es marca de la casa. Rige para todas las apps; la lógica va dentro del propio `intro-neogest.js` del kit para que todas se comporten igual.
 
 ### Estilo gráfico unificado (orden del dueño, 6-12-2026)
 Aplicado el 6-12-2026 en 13 apps: Gestión Integral 7D, MEDICATOR, GPS Andaluz, GH PLUS · Gestión Hogar, Insultator, Factura7D Verifactu, APPCC Fácil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA, Son Nasi Gestión y PlaymoCustons. Gestoría7D, Secretario, Taller, Bandeja Autónoma y Patinete al Día ya lo cumplían.
@@ -757,3 +758,4 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 12. **Sin URL pública documentada:** GPS Andaluz, MEDICATOR, GH PLUS, Insultator, Studio Beats PRO, Neogest Taller y AJ Sistema.
 13. **Comisión sobre cada cobro** (Base44 o Stripe): pendiente de confirmar.
 14. **SaniFacil (antes APPCC Fácil):** nombre, funciones, planes y dirección nuevos sin publicar. Cuando estén, actualizar su ficha (sección 3), los precios (sección 5), `PlanesEstudio.jsx`, el Centro y los enlaces.
+15. **Intro solo la primera vez:** aplicada en SaniFacil el 9-12-2026; pendiente de llevarla al kit (`intro-neogest.js`) y al resto de apps, publicando cada una y comprobando que carga. AJ Sistema original no se toca.
