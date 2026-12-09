@@ -744,17 +744,16 @@ Todos los documentos `claude/…` están en el proyecto de claude.ai «Neogest L
 Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resuelvan, no se afirma nada sobre ellos sin comprobarlo.
 
 1. **Qué app sirve ajreparacion.com.** El catálogo dice AJ Reparación web (6a28f87ed486ec55c40122d6); las correcciones RGPD dicen que la sirve la app original AJ Sistema. Comprobar el dominio en Base44 antes de tocar nada.
-2. **Fecha de obligación de Verifactu.** Una fuente cita 1-1-2027 (sociedades) y 1-7-2027 (resto); otra, 6-10-2028 pendiente de convalidación. Comprobar la norma vigente en la web de la AEAT antes de citar fechas en un post.
-3. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas con su propio saldo. Corregir las instrucciones.
-4. **@nosabesloquehasvisto ya no existe** (dicho por el dueño el 9-12-2026). Retirar las menciones que queden en documentos, bios, descripciones y enlaces.
-5. **Cobro en Gestoría7D.** El catálogo dice «operativa con pagos (webhook Stripe en código)»; su ficha, que faltan las claves y solo hay «Solicitar plan». No afirmar pago con tarjeta.
-6. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
-7. **Recepcionista 24h.** Sin precio aprobado (solo propuesta) y sin confirmar si el proveedor permite la reventa.
-8. **Apps que ya no aparecen en Base44** (PlaymoCustons, Expedientes Imposibles y tres copias): confirmar con el dueño si se borraron a propósito y retirarlas del Centro y de los documentos.
-9. **Secretario Taller** (6b19ac6075bc19e8feb86780): app nueva sin inspeccionar ni ficha.
-10. **Entornos de pruebas que faltan:** GH PLUS (requiere visto bueno del dueño), Factura7D, Gestoría7D, APPCC Fácil, Bandeja Autónoma, Secretario, Neogest Studio; la licencia del entorno de 7D está vencida.
-11. **Verificación visual del estilo 2026:** falta comprobar a ojo la mayoría de las apps, y en todas la vista móvil y el modo claro. Las capturas anteriores al 6-12-2026 hay que rehacerlas.
-12. **Seguridad y RGPD abiertos:** ver «Pendientes y riesgos abiertos» de la sección 6.
-13. **Sin URL pública documentada:** GPS Andaluz, MEDICATOR, GH PLUS, Insultator, Studio Beats PRO, Neogest Taller y AJ Sistema.
-14. **Comisión sobre cada cobro** (Base44 o Stripe): pendiente de confirmar.
-15. **SaniFacil (antes APPCC Fácil):** nombre, funciones, planes y dirección nuevos sin publicar. Cuando estén, actualizar su ficha (sección 3), los precios (sección 5), `PlanesEstudio.jsx`, el Centro y los enlaces.
+2. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas con su propio saldo. Corregir las instrucciones.
+3. **@nosabesloquehasvisto ya no existe** (dicho por el dueño el 9-12-2026). Retirar las menciones que queden en documentos, bios, descripciones y enlaces.
+4. **Cobro en Gestoría7D.** El catálogo dice «operativa con pagos (webhook Stripe en código)»; su ficha, que faltan las claves y solo hay «Solicitar plan». No afirmar pago con tarjeta.
+5. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
+6. **Recepcionista 24h.** Sin precio aprobado (solo propuesta) y sin confirmar si el proveedor permite la reventa.
+7. **Apps que ya no aparecen en Base44** (PlaymoCustons, Expedientes Imposibles y tres copias): confirmar con el dueño si se borraron a propósito y retirarlas del Centro y de los documentos.
+8. **Secretario Taller** (6b19ac6075bc19e8feb86780): app nueva sin inspeccionar ni ficha.
+9. **Entornos de pruebas que faltan:** GH PLUS (requiere visto bueno del dueño), Factura7D, Gestoría7D, APPCC Fácil, Bandeja Autónoma, Secretario, Neogest Studio; la licencia del entorno de 7D está vencida.
+10. **Verificación visual del estilo 2026:** falta comprobar a ojo la mayoría de las apps, y en todas la vista móvil y el modo claro. Las capturas anteriores al 6-12-2026 hay que rehacerlas.
+11. **Seguridad y RGPD abiertos:** ver «Pendientes y riesgos abiertos» de la sección 6.
+12. **Sin URL pública documentada:** GPS Andaluz, MEDICATOR, GH PLUS, Insultator, Studio Beats PRO, Neogest Taller y AJ Sistema.
+13. **Comisión sobre cada cobro** (Base44 o Stripe): pendiente de confirmar.
+14. **SaniFacil (antes APPCC Fácil):** nombre, funciones, planes y dirección nuevos sin publicar. Cuando estén, actualizar su ficha (sección 3), los precios (sección 5), `PlanesEstudio.jsx`, el Centro y los enlaces.
