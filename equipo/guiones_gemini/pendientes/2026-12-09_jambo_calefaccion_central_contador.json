@@ -1,0 +1,148 @@
+{
+  "slug": "jambo-calefaccion-central-contador",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Quien apaga el radiador paga la derrama ajena.",
+  "recuerdo": "Como la factura de gas del balcón con el Pintas.",
+  "titulo_fijo": "CUANDO TE COBRAN LA CALEFACCIÓN ESTANDO HELADO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién gasta la calefacción con los radiadores cerrados?",
+  "giro": "El calor de los radiadores venía del minado del Pintas.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Aplica la fórmula de conflicto de comunidad en invierno y gastos compartidos que triunfa en vídeos cortos.",
+  "ambito": "barrio",
+  "chiste_base": "Cierras todos los radiadores de casa para ahorrar en invierno → te llega el doble en la cuota comunitaria por repartidores de costes.",
+  "resumen": "Rosa y Concha discuten por el gasto del radiador cerrado, pero Neo desvela que el gasto real era un chanchullo del Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Doscientos euros con radiadores cerrados!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "¡Hostia, Rosa! Mis dedos parecen mandos. No responden.",
+      "por_que_hace_gracia": "Exagera el frío físico como excusa para justificar que no ha consumido nada de calefacción."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Eso lo vi yo en un vídeo. El calor sube.",
+      "por_que_hace_gracia": "Cuñado que sentencia con física básica inventada para dárselas de entendido sin solucionar nada."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón encadena sus muletillas callejeras para pedir limosna aprovechando la discusión."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Concha Quetón se congela y nosotras pagamos el vapor, ¡joder!",
+      "por_que_hace_gracia": "Verdad directa que expone la injusticia del reparto comunitario donde el pobre siempre pierde."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
+      "por_que_hace_gracia": "Se descubre que el calor registrado en el contador no es calefacción sino un puente eléctrico chapucero.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Nos cobra por congelarnos! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Indignación definitiva ante el abuso antes de pedir la intervención de la inteligencia artificial."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
+      "por_que_hace_gracia": "Neo desglosa fríamente cómo pagar sin consumir es la norma en los gastos comunitarios."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien apaga el radiador paga la derrama ajena.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 89,
+  "titulo_capitulo": "El radiador congelado",
+  "avance_siguiente": "Siguiente: el paquete misterioso devuelto con un ladrillo dentro.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Los repartidores de costes y términos fijos disparan la factura comunitaria aunque los radiadores individuales estén apagados."
+  },
+  "pregunta_existencial": {
+    "id": "q018",
+    "tema": "hogar",
+    "texto": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "gancho_favorito": "¿Eres de los que apagan el radiador o de los que pagan la derrama?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Hostia, Rosa! Mis dedos parecen mandos. No responden.",
+      "por_que_incomoda": "La pobreza energética cotidiana asumida como un problema muscular ordinario."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
+      "por_que_incomoda": "Pagar facturas abusivas por servicios que ni siquiera se han podido encender."
+    }
+  ],
+  "siembra": {
+    "palabra": "radiadores"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Concha debe sesenta euros del término fijo de la calefacción."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T01:35:22Z",
+  "corregido_en_ronda": 1
+}

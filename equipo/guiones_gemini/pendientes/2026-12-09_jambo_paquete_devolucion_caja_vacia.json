@@ -1,0 +1,148 @@
+{
+  "slug": "jambo-paquete-devolucion-caja-vacia",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Devolver gato por liebre acaba costando el doble.",
+  "recuerdo": "Como cuando Rosa intentó devolver la ropa manchada.",
+  "titulo_fijo": "CUANDO INTENTAS COLAR UN PAQUETE VACÍO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Colarán la devolución de este paquete a tiempo?",
+  "giro": "El paquete de devolución contenía la cafetera de Felipe rota.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Utiliza la picaresca española en compras online y devoluciones que genera alta identificación.",
+  "ambito": "compras",
+  "chiste_base": "Intentar devolver un producto por internet dentro del plazo legal metiendo un trasto viejo en la caja → te pillan por el peso.",
+  "resumen": "Rosa intenta devolver un paquete online metiendo peso falso, pero Neo descubre que sellaron la caja con pertenencias de Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Quedan dos horas para devolver este paquete!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Manda huevos! Te lo has puesto tres fines de semana.",
+      "por_que_hace_gracia": "Desmonta la hipocresía de devolver ropa usada fingiendo que acaba de salir de la caja."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Rosa Melano no gasta: supervisa el armario. Cállate.",
+      "por_que_hace_gracia": "Uso de eufemismos ridículos para justificar el fraude como una refinada estrategia financiera."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "t": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
+      "por_que_hace_gracia": "Sentencia absurda de cuñado que asegura calibrar pesos comerciales a ojo con el oído."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón lanza su doble saludo callejero pidiendo dinero en mitad de la estafa."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Ese paquete lleva dentro la cafetera rota de Felipe, inútiles!",
+      "por_que_hace_gracia": "En las prisas por rellenar peso han empaquetado un electrodoméstico útil de la casa.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Pánico egoísta al perder el café matutino sumado a pasarle el marrón a la inteligencia artificial."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
+      "por_que_hace_gracia": "Neo confirma con precisión milimétrica la torpeza del engaño y el coste económico añadido."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Devolver gato por liebre acaba costando el doble.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 90,
+  "titulo_capitulo": "Paquete con trampa",
+  "avance_siguiente": "Siguiente: la suscripción al canal de cocina que nadie recuerda haber contratado.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "El derecho de desistimiento de catorce días genera conflictos por productos usados devueltos de forma irregular."
+  },
+  "pregunta_existencial": {
+    "id": "q006",
+    "tema": "lenguaje",
+    "texto": "Si un monosílabo tiene una sola sílaba, ¿por qué «monosílabo» tiene cinco?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Fíate de mí, tengo estudios de oído."
+  },
+  "gancho_favorito": "¿Eres de los que estiran las devoluciones o de los que pagan los portes?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Manda huevos! Te lo has puesto tres fines de semana.",
+      "por_que_incomoda": "Normalización de vestir con ropa que se pretende devolver sin lavar."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
+      "por_que_incomoda": "El intento cutre de estafa castigado con más penalizaciones económicas inmediatas."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe culpa a Rosa por casi mandar su cafetera a un almacén de devoluciones."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Fíate de mí, tengo estudios de oído."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T01:35:22Z",
+  "corregido_en_ronda": 1
+}

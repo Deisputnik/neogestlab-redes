@@ -1,0 +1,158 @@
+{
+  "slug": "jambo-tarifa-luz-precio-amigo",
+  "set": "salon3d",
+  "hora": 21,
+  "moraleja": "Precio de amigo suele esconder la cuenta más cara.",
+  "recuerdo": "Como la oferta milagrosa de la operadora que aceptó Felipe.",
+  "titulo_fijo": "CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CHOLLO",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Nos saldrá gratis la luz este mes?",
+  "giro": "La caldera regalada escondía un mantenimiento de dos años.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "El engaño telefónico de tarifas eléctricas es una de las estafas más comentadas y sufridas en España.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un comercial llama ofreciendo luz baratísima 'de amigo' → en letra pequeña cobran mantenimiento obligatorio el triple de caro.",
+  "resumen": "Felipe presume de haber bajado la factura de luz negociando por teléfono, pero Neo demuestra que contrató extras inútiles.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Nos regalan la caldera con la luz!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Felipe Lotas, regalar aquí solo regala disgustos el casero.",
+      "por_que_hace_gracia": "Escepticismo de casera amargada que sabe que nadie regala nada en un barrio obrero."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Con tres dientes veo más que tú con treinta. Te han timado.",
+      "por_que_hace_gracia": "Metáfora gráfica sobre su dentadura precaria para dejar claro que ve venir el timo a la legua."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aparición del gorrón repitiendo su saludo habitual para pedir dinero ante el supuesto ahorro."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "giro": true,
+      "t": "¡Esa caldera incluía un seguro de dos años obligatorios!",
+      "por_que_hace_gracia": "Descubre que el supuesto chollo esconde una permanencia carísima en una casa con caldera rota.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Seguro de muelas en el recibo! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El absurdo llevado al límite al mezclar el timo eléctrico con su obsesión dental."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "¡Nos van a embargar hasta los rulos por tu culpa!",
+      "por_que_hace_gracia": "Exageración cómica de Rosa temiendo perder sus pertenencias más ridículas por culpa de Felipe."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera.",
+      "por_que_hace_gracia": "Neo reduce a pura matemática despiadada el falso ahorro de cuñado respondiendo a la promesa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Precio de amigo suele esconder la cuenta más cara.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 91,
+  "titulo_capitulo": "Luz a precio de amigo",
+  "avance_siguiente": "Siguiente: el grupo de mensajería del portal donde se vota expulsar al vecino.",
+  "origen_revelado": "Neo desconfía de las eléctricas desde que le facturaron la farola de la calle.",
+  "caso_real": {
+    "caso_id": "cr05",
+    "tipo_fuente": "estudio de una asociación de consumidores",
+    "resumen": "Las ofertas de luz en mercado libre con servicios adicionales encarecen el recibo frente a tarifas reguladas."
+  },
+  "pregunta_existencial": {
+    "id": "q045",
+    "tema": "animales",
+    "texto": "Si los patos no se mojan, ¿para qué se bañan?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Con tres dientes veo más que tú con treinta."
+  },
+  "gancho_favorito": "¿Eres de los que caen en las llamadas comerciales o de los que cuelgan?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Felipe Lotas, regalar aquí solo regala disgustos el casero.",
+      "por_que_incomoda": "Resignación amarga ante la precariedad de la vivienda y la hostilidad del arrendador."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera.",
+      "por_que_incomoda": "Contratos trampa que atan a familias vulnerables durante años sin salida fácil."
+    }
+  ],
+  "siembra": {
+    "palabra": "caldera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido que Felipe conteste al teléfono cuando llamen de compañías eléctricas."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Con tres dientes veo más que tú con treinta."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T01:37:08Z",
+  "corregido_en_ronda": 2
+}
