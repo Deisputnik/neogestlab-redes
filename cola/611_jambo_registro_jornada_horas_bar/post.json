@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando tu jefa ficha las horas a su favor\nMándaselo a ese compañero que ya sabes.\n¿Por qué la máquina de fichar cuenta la mitad del tiempo? Contesta con una palabra.\nSiguiente: la derrama del tejado que se aprobó por mensaje. Sigue @neogestlab para no perdértelo.\n#trabajo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-14T19:40:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -44,5 +44,13 @@
   "titulo_capitulo": "Fichaje a la baja",
   "gancho_favorito": "¿Eres de los que echan horas extra por amor al arte o de los que exigen el fichaje?",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 623 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/611_jambo_registro_jornada_horas_bar.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/611_jambo_registro_jornada_horas_bar_corto.mp4"
+  },
+  "_duracion_s": 57.5,
+  "voz_neo": "elevenlabs"
 }
