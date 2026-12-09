@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio técnicamente correcto (1080x1920, 50.9s, -14.5 LUFS, pico -1.24dB, sin silencios), apertura en frío con título claro, marca 2026 correcta en insignia y cierre sin casa. Cumple V1-V7: caso real cr15 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, una sola escena de risa marcada, titulo_capitulo, avance_siguiente y gancho_favorito presentes, sin marcas ni política de partidos. Post con estructura correcta (situación/destinatario/pregunta con cifra-palabra), cierre de prueba gratuita, hashtags y avisos de IA.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Mi guiso de ternera tenía cinta aislante!' plantea un misterio concreto (¿por qué/quién le puso cinta al guiso?) ligado a una manipulación rara de la comida; la pregunta de culpa solo se resuelve en el remate, donde se revela que Rosa cobraba un 'peaje de conservación' por pegar la cinta al guardar comida ajena en la nevera."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Cobré peaje de conservación por pegarle la cinta.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: Rosa inventa un impuesto absurdo para justificar meter mano en la nevera de los demás."
+    },
+    {
+      "frase": "La nevera compartida es de libre disposición según la red.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe invoca una autoridad falsa ('la red') para justificar comerse comida ajena."
+    },
+    {
+      "frase": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+      "mecanismo": "Literalidad y remate en tres tiempos: Neo deja en evidencia que Felipe se jugó el tipo por comida caducada que ni siquiera era suya."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T01:34:03Z",
+  "revisor": "Calidad (API)"
+}

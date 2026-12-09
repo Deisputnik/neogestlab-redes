@@ -1,0 +1,26 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Gancho del segundo cero incumple R1: la primera frase ('¡Sindy! ¡Trescientos euros gratis para comer esta tarde!') es un ANUNCIO de lo que pasa, como el ejemplo expresamente prohibido del manual ('¡Ha tocado el décimo!'), no una pregunta que solo se responda al final. No hay incertidumbre planteada en el segundo 0: ya sabemos que es el supuesto chollo, falta el 'quién paga esto' o el plazo/culpa en juego.",
+    "Solo se identifican dos golpes con mecanismo cómico reconocible y claro (Sindy y Rosa); el resto de réplicas son exposición de trama (confesión de Felipe), pánico (Sindy '¡Que lo resuelva Neo!') o la coletilla obligatoria del Pintas, que no cuentan como risas adicionales. El tope de V8 aplica por fallo de gancho aunque el número de risas esté en el límite.",
+    "Por V8 (bloqueante en este guion), sin gancho_segundo_cero.cumple=true la nota máxima es 89; se fija en 86 por el fallo claro y porque el gancho es justo el tipo de apertura que el manual pone como ejemplo de lo que NO vale."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho (primera réplica) para que sea una pregunta o una acusación con dinero/culpa/plazo sin resolver, de 4-7 palabras, en mitad del lío (ej. estilo 'gancho_favorito' del propio post: '¿Chollo de WhatsApp o estafa con tu tarjeta?'), en vez de anunciar la cifra como hecho ya ocurrido. Mantener el resto del episodio (giro, remate de Neo, enseñanza) que sí funciona. No hace falta rehacer vídeo si se ajusta el guion y se vuelve a renderizar solo el gancho; si se mantiene el resto igual, re-renderizar episodio completo con el nuevo guion.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase anuncia un hecho ('¡Trescientos euros gratis para comer esta tarde!') en vez de abrir una pregunta sin resolver con dinero, culpa o plazo; es el mismo patrón que el manual pone como ejemplo de lo que NO vale ('¡Ha tocado el décimo!'). No hay incógnita real hasta que se explica el giro."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
+      "mecanismo": "Verdad que nadie quería oír / sentido común aplicado de golpe contra la ilusión de Felipe, con remate seco al final de la frase."
+    },
+    {
+      "frase": "De fuente fiable, seguro. Te lo dijo un vídeo gritando.",
+      "mecanismo": "Ironía / eufemismo traducido: 'fuente fiable' se revela como un vídeo gritando, chasco cómico al final de la frase."
+    }
+  ],
+  "fecha": "2026-12-09T01:34:08Z",
+  "revisor": "Calidad (API)"
+}

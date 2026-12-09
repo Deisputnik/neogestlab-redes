@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Gancho del segundo cero flojo: la primera frase («¡Felipe Lotas! ¡Mira la etiqueta de este chollo!») es un reclamo/anuncio tipo «mira esto», no una acusación de 4-7 palabras con dinero, culpa o plazo que plantee una pregunta que solo se responda al final (R1 del bloque V8). No cumple gancho_segundo_cero.",
+    "Con V8 bloqueante (guion generado desde el corte del 04/12), el fallo de R1 limita la nota máxima a 89 aunque el resto del episodio esté bien resuelto.",
+    "El resto del episodio sí funciona: hay risas claras con mecanismo (Felipe con lógica absurda defendida en serio, Rosa con negación tipo rueda de prensa/«No me consta», remate de Neo con cifra exacta que deja a Rosa/Felipe en evidencia), apertura en frío correcta, técnica y marca sin incidencias."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (escena 'e':'gancho') para que sean 4-7 palabras en mitad del lío, con dinero/culpa/plazo y que planteen una pregunta concreta que solo se conteste en el remate de Neo (p.ej. algo tipo «¡Nos han timado ochenta euros!» o similar que anticipe la cifra sin desvelarla). No hace falta tocar el resto del guion, los golpes intermedios ni el remate, que ya cumplen. Tras el cambio, volver a pasar por Autocrítica (prueba de la risa) y regenerar voz/render de esa escena antes de re-enviar a Calidad.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un reclamo para que el otro mire algo (como un saludo/anuncio), no una acusación con dinero, culpa o plazo que plantee una pregunta concreta que solo se resuelva al final. No hay cifra, plazo ni culpa en esas primeras palabras; la pregunta real (cuánto costaba antes) no queda sembrada hasta más adelante."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Buah! Un ochenta por ciento de descuento está estudiado.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe se traga la estrategia comercial más básica como si fuera una genialidad."
+    },
+    {
+      "frase": "No me consta ningún engaño en esta tienda oficial.",
+      "mecanismo": "Desvergüenza con lenguaje de rueda de prensa: Rosa niega la evidencia con una fórmula impersonal tipo político."
+    },
+    {
+      "frase": "Dato: el chollo costaba cuarenta euros antes. Subieron el precio a ochenta para rebajar el cincuenta.",
+      "mecanismo": "Literalidad y cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia (remate de Neo)."
+    }
+  ],
+  "fecha": "2026-12-09T01:34:03Z",
+  "revisor": "Calidad (API)"
+}

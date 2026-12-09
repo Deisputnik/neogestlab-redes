@@ -1,0 +1,26 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "V8 bloqueante (guion generado 2026-12-07, tras el corte del 04/12): el gancho del segundo cero ('¡Tengo un embargo de cincuenta euros hoy!') es una exclamación/anuncio del problema, no una pregunta de 4-7 palabras que solo se conteste al final; no cumple gancho_segundo_cero.",
+    "Solo 2 réplicas tienen mecanismo cómico reconocible claro (Felipe 'Está estudiado' y Rosa 'retención limpia para gastos comunes'); el resto son frases enfadadas sin chiste (Felipe 'peajes inventados', Concha 'exijo de vuelta'), la revelación de Sindy es información de giro sin mecanismo cómico, y la línea de Jambo es solo la coletilla obligatoria reformulada. No llegan con claridad a las DOS risas exigidas por R2 más allá del remate de Neo (que es el remate obligatorio, no una risa adicional).",
+    "Tope V8 aplicado: sin gancho en segundo cero y con las risas claras en el límite, nota máxima 89 aunque el resto de casillas técnicas estén cumplidas."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el guion v8 antes de gastar más voz/render. 1) Cambiar el gancho de Concha a una pregunta corta de 4-7 palabras con cifra o culpa que solo se resuelva en el remate (p. ej. '¿Quién me ha robado cincuenta euros hoy?' en vez de la exclamación-anuncio actual). 2) Convertir al menos dos réplicas más en golpes con mecanismo explícito de manual_humor §2.3 (p.ej. que Felipe o Concha suelten una comparación imposible o un eufemismo traducido en vez de solo gritar enfadados), dejando la revelación de Sindy con un remate cómico propio, no solo informativo. 3) Mantener el remate de Neo, que sí funciona (literalidad y cifra exacta con golpe al final). Tras reescribir, volver a pasar por Autocrítica antes de re-renderizar voz.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Tengo un embargo de cincuenta euros hoy!') es una exclamación que anuncia directamente el problema con cifra, pero no formula una pregunta que quede abierta y solo se conteste al final: es un aviso del lío, no una incógnita (no hay '¿quién?' ni duda sembrada). Falla el patrón exigido de 4-7 palabras con pregunta abierta de dinero/culpa/plazo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Eso es un embargo judicial. Está estudiado.",
+      "mecanismo": "Lógica absurda defendida en serio: el cuñado enterado (Felipe) diagnostica con aplomo un embargo judicial sin tener ni idea de lo ocurrido, usando su coletilla de autoridad falsa."
+    },
+    {
+      "frase": "Es una retención limpia para gastos comunes.",
+      "mecanismo": "Desvergüenza con lenguaje oficialista: Rosa disfraza un cobro ilegítimo con jerga burocrática ('retención limpia'), como quien justifica un abuso con nombre de trámite."
+    }
+  ],
+  "fecha": "2026-12-09T01:34:08Z",
+  "revisor": "Calidad (API)"
+}
