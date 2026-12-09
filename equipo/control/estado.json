@@ -2,39 +2,10 @@
  "hora_utc": "2026-12-09 13:39 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-09T13:39:14Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "611_jambo_registro_jornada_horas_bar"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-09T13:39:14Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "612_jambo_sms_embargo_falso"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-09T13:39:14Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "600_jambo_rebajas_etiqueta_doble",
-    "583_jambo_amigo_invisible_tope",
-    "609_jambo_armario_empotrado_alquiler"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 91 min (mínimo 120))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 92 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1111 min (mínimo 1200))"
  ],
@@ -353,10 +324,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 0,
-  "montadas": [
-   "611_jambo_registro_jornada_horas_bar",
-   "612_jambo_sms_embargo_falso"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {

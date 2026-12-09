@@ -26,9 +26,7 @@
 | 811_secretario_hablas_organiza_dia | rechazada | Creador | 167.0 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-09T13:39:14Z · R6 · montar_episodio.py · montado
-- 2026-12-09T13:39:14Z · R6 · montar_episodio.py · montado
-- 2026-12-09T13:39:14Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-09T06:08:48Z · R8 · lanzar guionista_gemini.yml · lanzado
