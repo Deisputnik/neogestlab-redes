@@ -138,5 +138,28 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T14:11:46Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho («¡Cien euros por una mala reseña, Felipe!») no plantea una pregunta abierta con dinero o culpa que solo se responda al final, sino una queja/anuncio exclamativo.",
+      "RISA: menos de cuatro golpes tienen mecanismo cómico real y se rompe el juego único (las réplicas de Sindy sobre el frío del barrio y cobrar indemnizaciones en salud son frases genéricas desconectadas de las reseñas del hostal; la réplica del Pintas es prácticamente solo muletillas y coletilla).",
+      "REPARTO: falta la frase obligatoria de la serie («Que lo resuelva el Neo») pegada a un golpe, y Felipe dice «¡Pero qué dices, loco!», que es la muletilla exclusiva del Pintas.",
+      "NO SE ENTIENDE: el giro plantea que el primo de Felipe le pagaba la mitad del chantaje, pero el remate de Neo acusa de golpe a Rosa («La IP es de Rosa») sin explicación ni coherencia previa.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir con pregunta en el segundo cero (ej. Rosa: «¿Quién cobró cien euros por hundir un hostal?»). Mantener el juego único del chantaje familiar: que Felipe defienda con lógica absurda que criticar chinches es auditoría de calidad, que Sindy suelte la verdad («Tú no viajas desde la comunión de tu primo») y que dé paso a Neo («¡Que lo resuelva el Neo!»). Neo debe rematar en 3 tiempos dejando en evidencia a Felipe y su primo, no cambiando el culpable a Rosa sin siembra.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hostia! El hostal del primo me pagaba la mitad por la reseña.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T14:13:48.815261Z"
+  }
 }

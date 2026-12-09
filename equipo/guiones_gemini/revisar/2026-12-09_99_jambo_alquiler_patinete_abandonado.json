@@ -138,5 +138,22 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T14:11:46Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho (escena 1) es una afirmacion directa de Rosa ('¡Cinco patinetes chupando del enchufe del portal!'), no una pregunta abierta en el segundo cero con dinero, culpa o plazo como exige la V8.",
+      "RISA: Faltan golpes con mecanismo de humor negro/absurdo bien estructurados segun el manual de humor v8 (las frases de las escenas 2 y 6 son flojas o genericas, y el por_que_hace_gracia no aplica un mecanismo valido).",
+      "RISA: El remate de Neo (escena 7) informa y describe el recibo en vez de dejar en evidencia a alguien con un golpe demoledor en tres tiempos.",
+      "RISA: solo 0 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Cambiar el gancho de Rosa por una pregunta con cifra y culpa en 4-7 palabras (ej: '¿De quién son los cinco patinetes en el enchufe?'). Rediseñar los golpes de Sindy y Felipe aplicando mecanismos del manual (ej: regla de tres o verdad que nadie quería oír) y hacer que el remate de Neo deje en evidencia a Sindy con el dato exacto de su ganancia frente a la molestia del vecino.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T14:15:21.131850Z"
+  }
 }

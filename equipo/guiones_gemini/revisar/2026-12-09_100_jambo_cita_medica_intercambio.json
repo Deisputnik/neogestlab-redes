@@ -138,5 +138,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T14:11:46Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: Gancho en el segundo cero (R1) no plantea una pregunta abierta de 4-7 palabras con culpa, plazo o dinero que solo se responda al final ('¡Un mes para pedir una cita médica, Rosa!' es una queja suelta).",
+      "RISA: Réplica de relleno (R3): la intervención de Jambo ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es exclusivamente muletilla y coletilla sin intervenir en el lío ni sacar tajada del desastre.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho para arrancar con acusación/misterio de 4-7 palabras (ej: '¿Quién acaparó las citas del médico?'). Hacer que el Pintas intervenga ofreciendo revender un turno concreto a cambio de dinero/favores en lugar de soltar solo la coletilla. Ajustar la enseñanza para que suene a refrán de bar con mala leche.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Si el médico tarda tres meses, la dolencia cura sola.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Concha prefiere morirse de tos que pagar diez euros de calefacción.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Dato: Concha reservó cada cita sin DNI. El sistema canceló todos los turnos.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T14:12:36.957416Z"
+  }
 }
