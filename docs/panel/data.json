@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T07:13:25Z",
+ "generado": "2026-12-09T13:45:59Z",
  "items": [
   {
    "id": "583_jambo_amigo_invisible_tope",
@@ -210,22 +210,6 @@
    "enlaces": {}
   },
   {
-   "id": "602_jambo_tupper_con_pasaporte",
-   "tipo": "episodio",
-   "titulo": "Cuando te comes el tupper del vecino 🏠",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-09T14:30:00+01:00",
-   "publicado_en": "",
-   "estado": "aprobado",
-   "calidad": 91,
-   "enlaces": {}
-  },
-  {
    "id": "603_jambo_bulo_ayuda_comida",
    "tipo": "episodio",
    "titulo": "El bulo de la ayuda que pide tu tarjeta 🛒",
@@ -285,7 +269,7 @@
    ],
    "cuando": "2026-12-12T21:30:00+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
+   "estado": "aprobado",
    "calidad": 91,
    "enlaces": {}
   },
@@ -301,8 +285,8 @@
    ],
    "cuando": "2026-12-13T16:30:00+01:00",
    "publicado_en": "",
-   "estado": "pendiente",
-   "calidad": 91,
+   "estado": "rechazado",
+   "calidad": 88,
    "enlaces": {}
   },
   {
@@ -318,7 +302,69 @@
    "cuando": "2026-12-13T19:40:00+01:00",
    "publicado_en": "",
    "estado": "rechazado",
-   "calidad": 89,
+   "calidad": 87,
+   "enlaces": {}
+  },
+  {
+   "id": "609_jambo_armario_empotrado_alquiler",
+   "tipo": "episodio",
+   "titulo": "Cuando te alquilan el armario empotrado 🏠",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-13T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "pendiente",
+   "calidad": 86,
+   "enlaces": {}
+  },
+  {
+   "id": "610_jambo_baja_gimnasio_permanencia",
+   "tipo": "episodio",
+   "titulo": "Cuando darte de baja del gimnasio es un 🛒",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-14T16:30:00+01:00",
+   "publicado_en": "",
+   "estado": "pendiente",
+   "calidad": 92,
+   "enlaces": {}
+  },
+  {
+   "id": "611_jambo_registro_jornada_horas_bar",
+   "tipo": "episodio",
+   "titulo": "Cuando tu jefa ficha las horas a su favor 💼",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-14T19:40:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
+   "enlaces": {}
+  },
+  {
+   "id": "612_jambo_sms_embargo_falso",
+   "tipo": "episodio",
+   "titulo": "El sms del embargo que viene del banco 💸",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2026-12-14T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "en render",
+   "calidad": null,
    "enlaces": {}
   },
   {
@@ -425,21 +471,6 @@
    "estado": "rechazado",
    "calidad": 78,
    "enlaces": {}
-  },
-  {
-   "id": "102_formula_prompt",
-   "tipo": "pieza",
-   "titulo": "Con esta fórmula la IA por fin te entiende.",
-   "redes": [
-    "instagram"
-   ],
-   "cuando": "2026-11-09T11:10:00+01:00",
-   "publicado_en": "2026-11-09T10:22:47+00:00",
-   "estado": "publicado",
-   "calidad": 90,
-   "enlaces": {
-    "instagram": "https://www.instagram.com/p/DfhG07DFzQm/"
-   }
   },
   {
    "id": "104_ia_negocio",
@@ -561,21 +592,6 @@
    "enlaces": {}
   },
   {
-   "id": "201_medicator_reel",
-   "tipo": "promo",
-   "titulo": "Pastillas y citas, con letra grande 💊",
-   "redes": [
-    "instagram"
-   ],
-   "cuando": "2026-11-09T13:40:00+01:00",
-   "publicado_en": "2026-11-09T12:51:45+00:00",
-   "estado": "publicado",
-   "calidad": 90,
-   "enlaces": {
-    "instagram": "https://www.instagram.com/reel/DfhX2RRgesw/"
-   }
-  },
-  {
    "id": "202_gestion_integral_7d_carrusel",
    "tipo": "promo",
    "titulo": "¿Tu ruta de visitas sigue en papel? 🚗",
@@ -630,19 +646,6 @@
    "enlaces": {
     "instagram": "https://www.instagram.com/p/DfpeynwDiJn/"
    }
-  },
-  {
-   "id": "203_studio_beats_pro_historia1",
-   "tipo": "promo",
-   "titulo": "(sin título)",
-   "redes": [
-    "instagram"
-   ],
-   "cuando": "2026-11-09T09:30:00+01:00",
-   "publicado_en": "2026-11-09T08:36:09+00:00",
-   "estado": "publicado",
-   "calidad": 92,
-   "enlaces": {}
   },
   {
    "id": "203_studio_beats_pro_historia2",
@@ -2322,6 +2325,26 @@
    }
   },
   {
+   "id": "602_jambo_tupper_con_pasaporte",
+   "tipo": "episodio",
+   "titulo": "Cuando te comes el tupper del vecino 🏠",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook",
+    "tiktok"
+   ],
+   "cuando": "2026-12-09T14:30:00+01:00",
+   "publicado_en": "2026-12-09T13:41:33+00:00",
+   "estado": "publicado",
+   "calidad": 91,
+   "enlaces": {
+    "instagram": "https://www.instagram.com/reel/DgutWEbJ5fv/",
+    "youtube": "https://youtube.com/shorts/BY8jCfbmnaQ",
+    "facebook": "https://www.facebook.com/reel/1175612338215883"
+   }
+  },
+  {
    "id": "701_gestion_integral_7d_corto_reel",
    "tipo": "promo",
    "titulo": "¿Tu cliente te paga a 90 días?",
@@ -2974,7 +2997,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-09 08:00 UTC",
+  "reinicio_utc": "2026-12-10 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
