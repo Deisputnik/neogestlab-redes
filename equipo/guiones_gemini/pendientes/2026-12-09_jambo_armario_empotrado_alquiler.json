@@ -1,0 +1,156 @@
+{
+  "slug": "jambo-armario-empotrado-alquiler",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Antes se alquilaba un piso, hoy un perchero.",
+  "recuerdo": "Como cuando Rosa vendió el sofá en la lavadora.",
+  "titulo_fijo": "CUANDO TE ALQUILAN EL ARMARIO EMPOTRADO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién está durmiendo dentro del armario del pasillo?",
+  "giro": "El inquilino del armario resulta ser Felipe pagando alquiler a Rosa.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de sátira sobre el alquiler de habitaciones en espacios absurdos.",
+  "ambito": "casa",
+  "chiste_base": "Rosa alquila un armario empotrado como habitación exterior → el inquilino que paga es Felipe.",
+  "resumen": "Rosa alquila un armario de la casa para ganar dinero y resulta que Felipe ha pagado por dormir dentro.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Felipe Lotas ve chollos! ¡Tiene suite interior!",
+      "por_que_hace_gracia": "Defiende como ventaja un armario a pie de pasillo sin ventanas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "pasillo3d",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "¡Coño, Rosa! ¿Un perchero doblado lo llamas habitación exterior?",
+      "por_que_hace_gracia": "Sindy destapa la ridiculez de llamar suite a un armario de la casa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Alquila la percha, tronco. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo intenta gorronear sacando tajada del alquiler de una simple percha."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Si el recibo mensual del armario lo he pagado yo a Rosa!",
+      "por_que_hace_gracia": "Giro: Felipe ha pagado a Rosa por alquilar el armario de su propia vivienda."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Pero qué dices, loco! Yo duermo de pie por cinco pavos.",
+      "por_que_hace_gracia": "Jambo compara el alquiler abusivo con sus propias soluciones callejeras extremas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Manda huevos! ¡Felipe paga por vivir entre abrigos! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy alucina con el descaro tacaño de Rosa cobrando a Felipe por el trastero."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
+      "por_que_hace_gracia": "Neo expone con frialdad y datos el abuso del alquiler del armario."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Antes se alquilaba un piso, hoy un perchero.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 93,
+  "titulo_capitulo": "Estudio con armario",
+  "avance_siguiente": "Siguiente: la permanencia del gimnasio que nunca se puede cancelar.",
+  "origen_revelado": "Felipe revela que duerme de pie desde que vendió la cama para pagar facturas.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "El alquiler por habitaciones en pisos compartidos sube de precio y se ofertan espacios inverosímiles."
+  },
+  "pregunta_existencial": {
+    "id": "q002",
+    "tema": "animales",
+    "texto": "¿Si un gato cae de pie y la tostada con mantequilla boca abajo, qué pasa si los atas?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que mandan como Rosa o de los que pagan el armario como Felipe?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Felipe Lotas ve chollos! ¡Tiene suite interior!",
+      "por_que_incomoda": "Aceptar como normal que dormir dentro de un armario sea una suite por la crisis de vivienda."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
+      "por_que_incomoda": "Frialdad al constatar el cobro abusivo por espacio donde no se puede ni dormir tumbado."
+    }
+  ],
+  "siembra": {
+    "palabra": "armario"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa cobró alquiler por el armario del pasillo a Felipe."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T11:15:24Z",
+  "corregido_en_ronda": 2
+}

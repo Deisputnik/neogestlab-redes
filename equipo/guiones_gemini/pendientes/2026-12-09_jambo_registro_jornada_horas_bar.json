@@ -1,0 +1,156 @@
+{
+  "slug": "jambo-registro-jornada-horas-bar",
+  "set": "bar",
+  "hora": 20,
+  "moraleja": "Fichar por cariño no paga las facturas del mes.",
+  "recuerdo": "Como lo de la fianza del piso en el trastero.",
+  "titulo_fijo": "CUANDO TU JEFA FICHA LAS HORAS A SU FAVOR",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué la máquina de fichar cuenta la mitad del tiempo?",
+  "giro": "Rosa modificó el reloj de fichar para que el turno nocturno valga la mitad.",
+  "marca": false,
+  "nombre_completo_dicho": "jambo",
+  "por_que_funcionara": "Basado en los datos de la EPA: 2,5 millones de horas extra no pagadas a la semana en España.",
+  "ambito": "trabajo",
+  "chiste_base": "Rosa modifica el registro de jornada del bar para restar horas → Neo demuestra el fraude.",
+  "resumen": "Sindy protesta porque el reloj de fichar quita horas y Neo demuestra que Rosa trucó el aparato.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Rosa! ¡El reloj de fichar quita dos horas!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Coño, Sindy! Aquí no se descuenta: se invierte en familia.",
+      "por_que_hace_gracia": "Aplica el eufemismo corporativo de 'familia' para no pagar las horas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "cocina2",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "t": "¡Felipe Lotas apoya la causa! El turno de noche cura.",
+      "por_que_hace_gracia": "Felipe cuñadéa apoyando el trabajo gratis de noche como medicina mental."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! El Pintas no ficha jamás. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo presumiendo de su historial ininterrumpido sin trabajar jamás."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "set": "bar",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡El reloj atrasa al fichar cada vez que parpadeas!",
+      "por_que_hace_gracia": "Giro: revela el truco físico exacto con el que Rosa manipula la máquina."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Pero qué dices, loco! A mí me atrasa la vida entera.",
+      "por_que_hace_gracia": "Jambo filosofa con sorna sobre sus propios horarios desastrosos."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Manda huevos! ¡Rosa inventó la hora corta! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Felipe admira la matemática absurda inventada para estafar en el fichaje."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la máquina de fichar estaba trucada. Rosa ha borrado diez horas a Sindy.",
+      "por_que_hace_gracia": "Neo apoya su resolución en la cifra oficial real dejando en evidencia a Rosa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Fichar por cariño no paga las facturas del mes.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 96,
+  "titulo_capitulo": "Fichaje a la baja",
+  "avance_siguiente": "Siguiente: la derrama del tejado que se aprobó por mensaje.",
+  "origen_revelado": "Rosa cuenta que su primer trabajo fue un contrato de prueba de tres años.",
+  "caso_real": {
+    "caso_id": "cr28",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "El 42 % de las horas extraordinarias en España no se pagan ni se compensan según la EPA."
+  },
+  "pregunta_existencial": {
+    "id": "q054",
+    "tema": "navidad",
+    "texto": "¿Si el turrón duro se ablanda con los años, el blando se endurece con la edad?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que echan horas extra por amor al arte o de los que exigen el fichaje?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Coño, Sindy! Aquí no se descuenta: se invierte en familia.",
+      "por_que_incomoda": "Normalizar el trabajo no pagado camuflándolo de afecto empresarial."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la máquina de fichar estaba trucada. Rosa ha borrado diez horas a Sindy.",
+      "por_que_incomoda": "Exponer la sustracción sistemática de salario en el registro laboral."
+    }
+  ],
+  "siembra": {
+    "palabra": "fichar"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe diez horas de sueldo robadas a Sindy en la máquina de fichar."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T11:15:24Z",
+  "corregido_en_ronda": 2
+}
