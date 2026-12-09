@@ -24,21 +24,33 @@
         "rosa",
         "sindy"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Quedan dos horas para devolver este paquete!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "¡Manda huevos! Te lo has puesto tres fines de semana.",
-      "por_que_hace_gracia": "Desmonta la hipocresía de devolver ropa usada fingiendo que acaba de salir de la caja."
+      "por_que_hace_gracia": "Desmonta la hipocresía de devolver ropa usada fingiendo que acaba de salir de la caja.",
+      "v": "¡Manda huevos! Te lo has puesto tres fines de semana.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "chulea",
       "t": "Rosa Melano no gasta: supervisa el armario. Cállate.",
-      "por_que_hace_gracia": "Uso de eufemismos ridículos para justificar el fraude como una refinada estrategia financiera."
+      "por_que_hace_gracia": "Uso de eufemismos ridículos para justificar el fraude como una refinada estrategia financiera.",
+      "v": "Rosa Melano no gasta: supervisa el armario. Cállate.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -50,7 +62,9 @@
         "jambo"
       ],
       "t": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
-      "por_que_hace_gracia": "Sentencia absurda de cuñado que asegura calibrar pesos comerciales a ojo con el oído."
+      "por_que_hace_gracia": "Sentencia absurda de cuñado que asegura calibrar pesos comerciales a ojo con el oído.",
+      "v": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -61,7 +75,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón lanza su doble saludo callejero pidiendo dinero en mitad de la estafa."
+      "por_que_hace_gracia": "El gorrón lanza su doble saludo callejero pidiendo dinero en mitad de la estafa.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -70,14 +86,23 @@
       "giro": true,
       "t": "¡Ese paquete lleva dentro la cafetera rota de Felipe, inútiles!",
       "por_que_hace_gracia": "En las prisas por rellenar peso han empaquetado un electrodoméstico útil de la casa.",
-      "risa": true
+      "risa": true,
+      "v": "¡Ese paquete lleva dentro la cafetera rota de Felipe, inútiles!",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "grita",
       "t": "¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Pánico egoísta al perder el café matutino sumado a pasarle el marrón a la inteligencia artificial."
+      "por_que_hace_gracia": "Pánico egoísta al perder el café matutino sumado a pasarle el marrón a la inteligencia artificial.",
+      "v": "¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -89,13 +114,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
-      "por_que_hace_gracia": "Neo confirma con precisión milimétrica la torpeza del engaño y el coste económico añadido."
+      "por_que_hace_gracia": "Neo confirma con precisión milimétrica la torpeza del engaño y el coste económico añadido.",
+      "v": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Devolver gato por liebre acaba costando el doble.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Devolver gato por liebre acaba costando el doble.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si un monosílabo tiene una sola sílaba, ¿por qué «monosílabo» tiene cinco?",
+      "t": "Si un monosílabo tiene una sola sílaba, ¿por qué «monosílabo» tiene cinco?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Esa no la resuelvo.",
+      "t": "Esa no la resuelvo.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 90,
@@ -142,7 +198,7 @@
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Fíate de mí, tengo estudios de oído."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-09T01:35:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T01:35:22Z"
 }

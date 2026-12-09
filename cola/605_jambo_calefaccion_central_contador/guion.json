@@ -24,21 +24,33 @@
         "rosa",
         "felipe"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Doscientos euros con radiadores cerrados!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "cansado",
       "t": "¡Hostia, Rosa! Mis dedos parecen mandos. No responden.",
-      "por_que_hace_gracia": "Exagera el frío físico como excusa para justificar que no ha consumido nada de calefacción."
+      "por_que_hace_gracia": "Exagera el frío físico como excusa para justificar que no ha consumido nada de calefacción.",
+      "v": "¡Hostia, Rosa! Mis dedos parecen mandos. No responden.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "Eso lo vi yo en un vídeo. El calor sube.",
-      "por_que_hace_gracia": "Cuñado que sentencia con física básica inventada para dárselas de entendido sin solucionar nada."
+      "por_que_hace_gracia": "Cuñado que sentencia con física básica inventada para dárselas de entendido sin solucionar nada.",
+      "v": "Eso lo vi yo en un vídeo. El calor sube.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -49,7 +61,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón encadena sus muletillas callejeras para pedir limosna aprovechando la discusión."
+      "por_que_hace_gracia": "El gorrón encadena sus muletillas callejeras para pedir limosna aprovechando la discusión.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -61,7 +75,9 @@
         "rosa"
       ],
       "t": "Concha Quetón se congela y nosotras pagamos el vapor, ¡joder!",
-      "por_que_hace_gracia": "Verdad directa que expone la injusticia del reparto comunitario donde el pobre siempre pierde."
+      "por_que_hace_gracia": "Verdad directa que expone la injusticia del reparto comunitario donde el pobre siempre pierde.",
+      "v": "Concha Quetón se congela y nosotras pagamos el vapor, ¡joder!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -70,14 +86,23 @@
       "giro": true,
       "t": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
       "por_que_hace_gracia": "Se descubre que el calor registrado en el contador no es calefacción sino un puente eléctrico chapucero.",
-      "risa": true
+      "risa": true,
+      "v": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
       "t": "¡Nos cobra por congelarnos! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Indignación definitiva ante el abuso antes de pedir la intervención de la inteligencia artificial."
+      "por_que_hace_gracia": "Indignación definitiva ante el abuso antes de pedir la intervención de la inteligencia artificial.",
+      "v": "¡Nos cobra por congelarnos! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -89,13 +114,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
-      "por_que_hace_gracia": "Neo desglosa fríamente cómo pagar sin consumir es la norma en los gastos comunitarios."
+      "por_que_hace_gracia": "Neo desglosa fríamente cómo pagar sin consumir es la norma en los gastos comunitarios.",
+      "v": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien apaga el radiador paga la derrama ajena.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien apaga el radiador paga la derrama ajena.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
+      "t": "Si el paraguas estorba cuando no llueve, ¿se queda sin trabajo el resto del año?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Esa no la resuelvo.",
+      "t": "Esa no la resuelvo.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 89,
@@ -142,7 +198,7 @@
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Eso lo vi yo en un vídeo."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-09T01:35:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T01:35:22Z"
 }

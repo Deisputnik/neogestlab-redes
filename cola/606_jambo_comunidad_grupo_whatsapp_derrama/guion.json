@@ -24,14 +24,21 @@
         "sindy",
         "rosa"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¿Quién metió al bloque en este grupo?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
       "t": "¡Hostia! Han puesto mi recibo pendiente en la foto de perfil.",
-      "por_que_hace_gracia": "Humillación pública instantánea al exponer deudas íntimas ante todo el vecindario."
+      "por_que_hace_gracia": "Humillación pública instantánea al exponer deudas íntimas ante todo el vecindario.",
+      "v": "¡Hostia! Han puesto mi recibo pendiente en la foto de perfil.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -43,14 +50,21 @@
         "rosa"
       ],
       "t": "Eso es legal. Es transparencia vecinal. Yo puse los números.",
-      "por_que_hace_gracia": "El cuñado defendiendo violaciones de protección de datos como si fuera un jurista moderno."
+      "por_que_hace_gracia": "El cuñado defendiendo violaciones de protección de datos como si fuera un jurista moderno.",
+      "v": "Eso es legal. Es transparencia vecinal. Yo puse los números.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "Sindy Entes: Te lo digo a la cara, que es gratis. Nos multan.",
-      "por_que_hace_gracia": "Sentido común brutal advirtiendo de las consecuencias legales con su coletilla característica."
+      "por_que_hace_gracia": "Sentido común brutal advirtiendo de las consecuencias legales con su coletilla característica.",
+      "v": "Sindy Entes: Te lo digo a la cara, que es gratis. Nos multan.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -62,7 +76,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Aprovecha el lío vecinal en el portal para pedir dinero como siempre."
+      "por_que_hace_gracia": "Aprovecha el lío vecinal en el portal para pedir dinero como siempre.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -71,14 +87,23 @@
       "giro": true,
       "t": "¡El Pintas cobra peaje por salir de este grupo!",
       "por_que_hace_gracia": "El estafador callejero utilizando la conexión robada de la propia denunciante para el negocio.",
-      "risa": true
+      "risa": true,
+      "v": "¡El Pintas cobra peaje por salir de este grupo!",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
       "t": "¡Llegan denuncias al chat! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Pánico inmediato al ver que las bravuconadas digitales tienen consecuencias reales."
+      "por_que_hace_gracia": "Pánico inmediato al ver que las bravuconadas digitales tienen consecuencias reales.",
+      "v": "¡Llegan denuncias al chat! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -90,13 +115,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el grupo vulnera la privacidad vecinal. El administrador cobró doce euros antes de cerrarlo.",
-      "por_que_hace_gracia": "Neo resuelve respondiendo a la incógnita del grupo con frialdad matemática."
+      "por_que_hace_gracia": "Neo resuelve respondiendo a la incógnita del grupo con frialdad matemática.",
+      "v": "Dato: el grupo vulnera la privacidad vecinal. El administrador cobró doce euros antes de cerrarlo.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Grupo vecinal sin orden termina en juicio rápido.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Grupo vecinal sin orden termina en juicio rápido.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si el silencio se rompe al decir «silencio», ¿cómo se pide silencio sin romperlo?",
+      "t": "Si el silencio se rompe al decir «silencio», ¿cómo se pide silencio sin romperlo?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Esa no la resuelvo.",
+      "t": "Esa no la resuelvo.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 92,
@@ -143,7 +199,7 @@
     "jambo": "Dame algo, por mis hijos",
     "sindy": "Te lo digo a la cara, que es gratis."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-09T01:35:22Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T01:35:22Z"
 }
