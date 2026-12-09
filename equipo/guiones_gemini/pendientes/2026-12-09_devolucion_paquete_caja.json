@@ -1,0 +1,139 @@
+{
+  "slug": "devolucion-paquete-caja",
+  "set": "dormitorio3d",
+  "hora": 17,
+  "moraleja": "Usar la ropa catorce días termina costando la fianza.",
+  "recuerdo": "607_jambo_paquete_devolucion_caja_vacia",
+  "titulo_fijo": "CUANDO LLEVAS DOS SEMANAS USANDO LO QUE IBAS A DEVOLVER",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿conseguirá Rosa devolver la prenda usada el último día?",
+  "giro": "Rosa metió en la caja la cazadora vieja del Pintas en lugar del abrigo caro",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Situación cotidiana de compras por internet jugada al límite de la fecha de desistimiento.",
+  "ambito": "compras",
+  "chiste_base": "Apuras el plazo legal de devolución tras usar el producto y la caja lleva lo que no es.",
+  "resumen": "Rosa intenta devolver un abrigo usado catorce días pero empaqueta la cazadora sucia del Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Catorce días cumplidos! ¡Devuelvo el abrigo hoy!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "Te lo digo a la cara, que es gratis. Llevas tres fiestas usándolo.",
+      "por_que_hace_gracia": "Denuncia directa con coletilla del truco de estrenar ropa gratis."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Te empaqueto la ropa. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Oferta absurda de servicios de mensajería pirata en el portal."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "No pasa nada. Con precinto nuevo cuela en la tienda.",
+      "por_que_hace_gracia": "Cuñadismo dando tácticas de picaresca comercial que suelen fallar."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "por_que_hace_gracia": "El Pintas descubre que en la caja metieron sus harapos viejos.",
+      "t": "¡Pero qué dices, loco! ¡En la caja envías mi abrigo viejo!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Me van a denegar la devolución! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Angustia de la tacaña cuando ve peligrar el dinero de la devolución."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la devolución falla porque Rosa empaquetó el abrigo sucio del Pintas.",
+      "por_que_hace_gracia": "Neo responde a la promesa confirmando el fracaso del reembolso."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Usar la ropa catorce días termina costando la fianza.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 103,
+  "titulo_capitulo": "Devolución al límite",
+  "avance_siguiente": "Siguiente: el mensaje judicial de embargo que asusta a todo el bloque.",
+  "origen_revelado": "Sindy pilló a Rosa con etiquetas en noventa y siete.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "guía de derechos del consumidor",
+    "resumen": "El derecho de desistimiento en compras online exige devolver el producto en catorce días."
+  },
+  "pregunta_existencial": {
+    "id": "q015",
+    "tema": "compras",
+    "texto": "¿Si devuelves un espejo usado, te devuelven tu imagen o la del siguiente comprador?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "gancho_favorito": "¿Has devuelto alguna vez ropa tras usarla en una fiesta?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Te lo digo a la cara, que es gratis. Llevas tres fiestas usándolo.",
+      "por_que_incomoda": "Admitir la trampa de aparentar estatus usando artículos sin pagarlos."
+    },
+    {
+      "escena": 7,
+      "frase": "Dato: la devolución falla porque Rosa empaquetó el abrigo sucio del Pintas.",
+      "por_que_incomoda": "Fria constatación de cómo la avaricia se convierte en ridículo."
+    }
+  ],
+  "siembra": {
+    "palabra": "abrigo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa culpa al Pintas por perder la devolución del abrigo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-09T18:15:39Z",
+  "corregido_en_ronda": 1
+}
