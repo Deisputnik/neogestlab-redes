@@ -46,8 +46,13 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 718 caracteres)",
-  "tiktok": {},
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/587_jambo_cuatro_mil_para_la_madre_yt_corto.mp4"
+  },
   "voz_neo": "elevenlabs",
   "_solo_youtube": true,
-  "_nota_rerender": "09/12/2026: re-render sin comedia:2 (Content ID) para republicar SOLO en YouTube (herramientas/republicar_youtube.py); Instagram/Facebook/TikTok ya lo tienen."
+  "_nota_rerender": "09/12/2026: re-render sin comedia:2 (Content ID) para republicar SOLO en YouTube (herramientas/republicar_youtube.py); Instagram/Facebook/TikTok ya lo tienen.",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/587_jambo_cuatro_mil_para_la_madre_yt.mp4",
+  "_duracion_s": 65.5,
+  "renderizado": false
 }
