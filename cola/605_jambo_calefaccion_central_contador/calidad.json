@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Apertura en frío correcta (gancho con cifra en el segundo 0, sin casa al abrir ni al cerrar), marca e insignia 2026 correctas en todos los fotogramas, tarjeta de cierre con logo completo + By Neogest Lab + prueba gratuita. Técnico en regla: 1080x1920, 60.1s, -14.37 LUFS, pico -1.49 dB, sin silencios largos. Caso real cr17 citado y anonimizado sin cifras externas infladas. V1-V7 cumplidos: pregunta existencial entera con respuesta fija, una sola escena de risa marcada (6, coincide con el giro), sin marcas/sustancias/política de partidos, coletillas dentro del límite. Hay gancho real en el segundo cero (cifra + conflicto) y al menos dos golpes con mecanismo reconocible. El remate de Neo roza lo informativo pero cierra con un golpe que deja a Concha en evidencia. Post con estructura correcta, cierre de prueba gratuita, hashtags en rango, sin moraleja escrita ni dicha, YouTube con #Shorts.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Doscientos euros con radiadores cerrados!», son 5 palabras en mitad del lío con cifra concreta de dinero; plantea la pregunta de cómo se puede gastar calefacción con los radiadores apagados, que solo se responde con el giro del minado del Pintas y el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Eso lo vi yo en un vídeo. El calor sube.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe sentencia con física inventada sacada de un vídeo para parecer entendido sin aportar nada."
+    },
+    {
+      "frase": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
+      "mecanismo": "Giro de desvelamiento absurdo: lo que parecía gasto de calefacción es en realidad un puente eléctrico chapucero del gorrón de la familia."
+    },
+    {
+      "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
+      "mecanismo": "Literalidad y cifra exacta con remate seco que deja a Concha en evidencia: 'alimenta al vecino' convierte el dato frío en un golpe final."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T02:13:27Z",
+  "revisor": "Calidad (API)"
+}

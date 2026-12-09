@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "Gancho del segundo cero flojo: la frase de apertura hablada es «¡Sindy, el router no carga la receta!», una queja doméstica banal, no una acusación con dinero, culpa o plazo que plantee una pregunta que solo se conteste al final (V8 R1). El `gancho_favorito` de producto no sustituye a la línea de apertura real del episodio.",
+    "Pico de audio real medido en -2.31 dBFS, más bajo de lo habitual pero dentro de tolerancia (no bloquea), se anota para seguimiento.",
+    "El giro (descubrir el colador) está marcado como risa pero es la revelación del misterio, no un chiste con mecanismo cómico por sí mismo; cuenta como giro, no como una de las dos risas exigidas."
+  ],
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir solo la primera réplica del gancho (guion.json, escena 'gancho') para que en 4-7 palabras plantee una acusación con dinero, culpa o plazo (p. ej. algo tipo «¿Quién nos ha dejado sin wifi y nos cobra por ello?» o similar en boca de Rosa), manteniendo el resto del episodio igual; no hace falta rehacer vídeo entero si se puede recortar/regenerar solo esa línea y su voz. El resto del episodio (risas con mecanismo en Sindy y Felipe, remate de Neo, marca, técnica) ya cumple.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase hablada del episodio es «¡Sindy, el router no carga la receta!» (Rosa), una queja doméstica sin dinero, culpa ni plazo, que no plantea ninguna pregunta que solo se resuelva en el remate. El título en pantalla anuncia la situación pero la réplica de apertura no engancha con una incógnita concreta."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Con este router no carga ni la vergüenza, Rosa.",
+      "mecanismo": "comparación imposible / verdad que nadie quería oír: iguala la lentitud técnica con la falta de decoro de la casa"
+    },
+    {
+      "frase": "Eso es el aire nublado. Las ondas rebotan en palomas.",
+      "mecanismo": "lógica absurda defendida en serio, dicha con aplomo de catedrático de barrio"
+    },
+    {
+      "frase": "¡Era un repetidor solidario!",
+      "mecanismo": "eufemismo traducido: disfraza el negocio ilegal de obra benéfica"
+    }
+  ],
+  "fecha": "2026-12-09T02:13:16Z",
+  "revisor": "Calidad (API)"
+}
