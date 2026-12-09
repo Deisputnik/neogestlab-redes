@@ -41,7 +41,7 @@ ajreparacion.com es la web real del taller AJ Reparación y la muestra real de l
 - **ajreparacion.com** = web del taller, con una sección de Neogest Lab como escaparate (qué app la sirve: ver sección 10).
 
 ### Redes
-Instagram, YouTube (NeogestLab) y Facebook (página «Neogestlab»), todas @neogestlab; TikTok @neogestlab (sin punto). Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes` (antes `ajreparacion/instagram`, suspendida el 21-11-2026); fuente de verdad: `equipo/DIRECTIVA_VIGENTE.md`. Única cuenta antigua en uso: **@nosabesloquehasvisto** (Instagram y TikTok, canal de Expedientes Imposibles), que también sirve para publicitar apps.
+Instagram, YouTube (NeogestLab) y Facebook (página «Neogestlab»), todas @neogestlab; TikTok @neogestlab (sin punto). Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes` (antes `ajreparacion/instagram`, suspendida el 21-11-2026); fuente de verdad: `equipo/DIRECTIVA_VIGENTE.md`. **@nosabesloquehasvisto ya no existe** (dicho por el dueño el 9-12-2026): es un nombre antiguo y no se menciona ni se enlaza.
 
 ### Plan de empresa y costes
 - Plan de empresa (1-11-2026): https://claude.ai/artifact/UY7ei2TERF1y4YXtv8JTV6
@@ -311,7 +311,7 @@ Prioridad = orden de la «Estrategia de marketing» de `contexto-neogest-lab.md`
 - **Notas:** no usar su logo como referencia de marca.
 
 #### Expedientes Imposibles
-- **Qué es:** web de una página, enlace de la bio de @nosabesloquehasvisto.
+- **Qué es:** web de una página que era el enlace de la bio de @nosabesloquehasvisto, cuenta que ya no existe.
 - **Para quién:** audiencia del canal.
 - **Estado:** sin uso (dicho por el dueño el 6-12-2026); ya no aparece en la cuenta de Base44 a 9-12-2026.
 - **Funciones comprobadas:** sin dato.
@@ -500,7 +500,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - «@neogest.lab» (con punto) es OTRA cuenta: nunca se publica ahí. LinkedIn y Google Business los crea el dueño (§8).
 - Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes`.
 - Todo el sistema de redes vive en GitHub (Actions) y funciona con el PC del dueño apagado; los vídeos no se hacen a mano con Claude (orden del 29-11-2026).
-- Cuenta aparte del dueño: @nosabesloquehasvisto (Instagram y TikTok, canal de Expedientes Imposibles), que también usa para publicitar apps. No es cuenta de la marca.
+- @nosabesloquehasvisto y @iafacil.trucos son nombres antiguos (§5). @nosabesloquehasvisto ya no existe (dicho por el dueño el 9-12-2026): no se publica, no se menciona ni se enlaza.
 
 ### Cadencia (§3, orden del 9-12-2026, hasta nueva orden)
 - **3 vídeos al día por canal**, sin recortes: promo de app 13:40; El Jambo 16:30 y 21:30 (Madrid).
@@ -628,7 +628,7 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 1. **Qué app sirve ajreparacion.com.** El catálogo dice AJ Reparación web (6a28f87ed486ec55c40122d6); las correcciones RGPD dicen que la sirve la app original AJ Sistema. Comprobar el dominio en Base44 antes de tocar nada.
 2. **Fecha de obligación de Verifactu.** Una fuente cita 1-1-2027 (sociedades) y 1-7-2027 (resto); otra, 6-10-2028 pendiente de convalidación. Comprobar la norma vigente en la web de la AEAT antes de citar fechas en un post.
 3. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas con su propio saldo. Corregir las instrucciones.
-4. **@nosabesloquehasvisto.** La directiva lo trata como nombre antiguo de la cuenta de la marca; el dueño lo usa como cuenta aparte. Aclararlo y dejar una sola versión.
+4. **@nosabesloquehasvisto ya no existe** (dicho por el dueño el 9-12-2026). Retirar las menciones que queden en documentos, bios, descripciones y enlaces.
 5. **Cobro en Gestoría7D.** El catálogo dice «operativa con pagos (webhook Stripe en código)»; su ficha, que faltan las claves y solo hay «Solicitar plan». No afirmar pago con tarjeta.
 6. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
 7. **Recepcionista 24h.** Sin precio aprobado (solo propuesta) y sin confirmar si el proveedor permite la reventa.
