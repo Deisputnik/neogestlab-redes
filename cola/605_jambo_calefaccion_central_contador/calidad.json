@@ -1,26 +1,22 @@
 {
   "aprobado": true,
-  "nota": 91,
-  "comentario": "Episodio 89 \"El radiador congelado\": técnica correcta (60.1s, 1080x1920, -14.33 LUFS, pico -1.48dB, sin silencios), apertura en frío con título desde el fotograma 0, marca y tarjeta de cierre con isotipo 2026 válidas, sin plano de casa al cierre. Cumple V1-V7 (caso real cr17 anonimizado, pregunta existencial con respuesta fija de Neo, por_que_hace_gracia en cada golpe, una sola escena con risa:true, titulo_capitulo/comentario fijado/avance_siguiente presentes, sin coletilla antigua ni política de partidos). Gancho en segundo cero cumple y hay al menos dos risas con mecanismo reconocible, por lo que no aplica el tope de 89. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin embudo tipo \"comenta X\".",
+  "nota": 92,
+  "comentario": "Episodio 89 \"El radiador congelado\". Técnica impecable (1080x1920, 60.1s, -14.33 LUFS, pico -1.48dB, sin silencios, marca e isotipo 2026 correctos en todos los fotogramas, tarjeta de cierre sin casa). Apertura en frío correcta: gancho con cifra y título grande desde fotograma 0. Cumple mecánica v7 (caso real cr17 citado y anonimizado, pregunta existencial completa con respuesta fija, coletilla del Pintas, escena de risa marcada en el giro). V8: gancho en segundo cero cumple y hay dos risas claras con mecanismo (giro del chanchullo eléctrico del Pintas, y remate de Neo con cifra exacta y golpe final \"el resto alimenta al vecino\"). Texto del post correcto: 3 líneas, cierre de prueba gratuita, 3 hashtags, sin moraleja ni embudo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Doscientos euros con radiadores cerrados!' es una acusación con cifra en mitad del lío (dinero) y plantea la pregunta de quién gasta esa calefacción, que solo se responde con el remate de Neo sobre el chanchullo del Pintas."
+    "por_que": "La primera frase, «¡Doscientos euros con radiadores cerrados!», son 5 palabras en mitad del lío, con cifra de dinero, y plantea una pregunta (¿quién gasta si los radiadores están apagados?) que solo se resuelve en el remate de Neo con el chanchullo del Pintas."
   },
   "risas_detectadas": [
     {
-      "frase": "Eso lo vi yo en un vídeo. El calor sube.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe sentencia con pseudociencia de cuñado para parecer entendido sin aportar nada."
-    },
-    {
       "frase": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
-      "mecanismo": "Recuperación/giro: resignifica de golpe el gasto de calefacción como un chanchullo eléctrico del Pintas, cambiando el culpable."
+      "mecanismo": "Giro/recuperación: resignifica de golpe todo el conflicto anterior con una imagen absurda y concreta (un puente eléctrico chapucero haciéndose pasar por consumo de calefacción)."
     },
     {
       "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
-      "mecanismo": "Literalidad y cifra exacta: Neo desglosa en frío la cifra concreta dejando claro quién paga el abuso de otro."
+      "mecanismo": "Literalidad y cifra exacta con el golpe cómico al final de la frase, dejando en evidencia el abuso sin que Neo aconseje ni informe neutro."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T14:53:55Z",
+  "fecha": "2026-12-09T14:56:49Z",
   "revisor": "Calidad (API)"
 }

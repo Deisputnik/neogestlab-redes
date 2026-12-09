@@ -1,29 +1,26 @@
 {
-  "aprobado": false,
-  "nota": 86,
-  "motivos": [
-    "Bloque V8 (bloqueante en este guion v8, generado 2026-12-06T23:03:32Z): el gancho del segundo cero no cumple (ver gancho_segundo_cero). Por el tope del bloque V8, aunque el resto cumpla, la nota máxima es 89.",
-    "Técnica, marca, duración, apertura en frío, caso real (cr16), pregunta existencial, coletillas, risas marcadas y resto de casillas V1-V7 están correctos: el único motivo de rechazo es el gancho."
-  ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la escena 'gancho' (no hace falta tocar el resto). Cambiar la frase de apertura de Rosa de un anuncio de resultado ('¡La báscula marca cuatro kilos menos hoy!') a una frase de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que plantee una pregunta que solo se resuelva con el remate de Neo (tono de sospecha/misterio en vez de celebración plana). Mantener el resto del guion, las risas marcadas y los golpes intactos; no hace falta regenerar voz completa, solo la línea del gancho y re-renderizar.",
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 69 \"Kilos de gomaespuma\": 54.2s, 1080x1920, -14.08 LUFS, pico -1.25 dB, sin silencios largos. Apertura en frío correcta (título \"CUANDO LA BÁSCULA DEL BAÑO TE REGALA CINCO KILOS\" desde fotograma 0 sobre la escena del lío, sin casa al abrir). Cierre sin plano de casa: remate de Neo + tarjeta de marca 2026 con isotipo, \"By Neogest Lab\" y promo, tal como exige el formato vigente. Marca correcta en insignia y tarjeta de cierre (coincide con la referencia oficial). Caso real cr16 citado y anonimizado, sin cifras inventadas. Humor negro cumplido (Concha \"me desintegro\", Rosa negando la evidencia). Giro (báscula trucada con cartones) sembrado y resuelto, remate de Neo con cifra concreta que deja a Rosa en evidencia en tres tiempos. Enseñanza \"Báscula que no duele es báscula que miente\" sin la palabra prohibida. Coletillas: solo la obligatoria del Pintas y \"No me consta\" de Rosa (dentro del límite de dos). Texto del post con estructura correcta (situación/destinatario/pregunta con respuesta de una palabra), cierre de prueba gratuita, hashtags y aviso de IA/ficción. Voces ElevenLabs (voz_eleven), válido. Dos risas claras con mecanismo y gancho en segundo cero cumplidos: supera el tope de 89.",
   "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "La primera frase, '¡La báscula marca cuatro kilos menos hoy!', es un anuncio de un resultado/alegría ya cerrado, igual que el ejemplo expresamente prohibido en equipo/manual_humor.md §2.1 ('¡Ha tocado el décimo!'). No es una acusación o misterio de 4-7 palabras con dinero, culpa o plazo que plantee una pregunta abierta hasta el remate: es la premisa del episodio dicha de golpe, en tono de celebración, sin generar intriga."
+    "cumple": true,
+    "por_que": "La primera frase en voz, '¡La báscula marca cuatro kilos menos hoy!', es una afirmación imposible en mitad del lío (una pérdida de peso que no cuadra) que solo se resuelve al final cuando Neo revela que la báscula estaba trucada con cartones y que Rosa en realidad ha ganado peso. No es un saludo ni una queja suelta: plantea un misterio concreto con un desenlace que lo contradice."
   },
   "risas_detectadas": [
     {
       "frase": "El metabolismo de este piso quema grasa de noche.",
-      "mecanismo": "Lógica absurda defendida en serio (Felipe inventa una teoría biológica imposible para apuntarse al falso éxito)."
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa una teoría biológica imposible para apuntarse al falso éxito de adelgazar"
     },
     {
       "frase": "Esa báscula dice que peso treinta kilos. Me desintegro.",
-      "mecanismo": "Humor negro/frialdad de trámite: Concha acepta con calma médica su propia desaparición física ante un dato absurdo."
+      "mecanismo": "frialdad/eufemismo traducido: Concha acepta con tono médico y sereno su propia desaparición física"
     },
     {
-      "frase": "¡No me consta ningún fallo! ¡Es mi gran voluntad!",
-      "mecanismo": "Mentira de rueda de prensa / desvergüenza: Rosa niega la evidencia con una frase de manual político en vez de aceptar el fraude."
+      "frase": "¡Esta báscula cojea porque tiene tres posavasos debajo!",
+      "mecanismo": "recuperación/detective: Sindy destapa con desparpajo el fraude mecánico que todos fingían no ver, escena marcada como risa"
     }
   ],
-  "fecha": "2026-12-09T14:53:54Z",
+  "motivos": [],
+  "fecha": "2026-12-09T14:57:00Z",
   "revisor": "Calidad (API)"
 }

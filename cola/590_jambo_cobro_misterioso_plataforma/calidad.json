@@ -1,30 +1,30 @@
 {
   "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio sólido: apertura en frío correcta (título sobre el lío desde el fotograma 0, sin plano de casa al abrir ni al cerrar), técnica limpia (53s, -14.7 LUFS, pico -1.5dB, sin silencios), marca 2026 correcta en insignia y tarjeta de cierre. Guion v7: caso real cr01 anonimizado, pregunta existencial completa con respuesta fija de Neo, coletillas correctas (Pintas, Felipe, Rosa), escenas de risa marcadas en giro y remate. V8: gancho en el segundo cero cumple (pregunta de dinero/culpa que solo se resuelve al final) y hay cuatro golpes con mecanismo cómico reconocible, con remate de Neo que deja a Rosa en evidencia con cifra exacta y golpe final, y enseñanza con mala leche sin sonar a folleto. Post con estructura de 3 líneas correcta y cierre de prueba gratuita presente.",
-  "gancho_segundo_cero": {
-    "cumple": true,
-    "por_que": "La primera frase, «¡Cincuenta euros por yoga! ¿Quién autorizó esto?», son 7 palabras en mitad del lío con dinero y culpa, y plantea una pregunta (quién autorizó el cobro) que solo se resuelve en el remate de Neo cuando revela que fue la propia Rosa."
-  },
+  "comentario": "Episodio 62 \"Paz mental a plazos\": apertura en frío correcta (título grande desde el fotograma 0, lío con cifra), gancho que plantea pregunta resuelta solo en el remate, cuatro golpes con mecanismo cómico reconocible (lógica absurda de cuñado, verdad cruda de Sindy, giro revelador de Felipe, remate de Neo en tres tiempos que deja a Rosa en evidencia), humor negro con ternura, enseñanza en forma de refrán con mala leche que apunta arriba (quien vende paz mental, no quien la sufre). Coletillas usadas como chiste real, sin relleno. Técnica correcta: 1080x1920, 53 s, -14.7 LUFS, pico -1.5 dBFS, sin silencios largos. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin plano de casa al cierre. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags en rango, sin embudo prohibido, sin \"moraleja\". Voz ElevenLabs válida.",
   "risas_detectadas": [
     {
       "frase": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe iguala quedarse pasmado mirando la pared con la meditación oriental, con el remate seco de su coletilla."
+      "mecanismo": "lógica absurda defendida en serio: el cuñado enterado equipara quedarse empanado mirando la pared con meditar"
     },
     {
       "frase": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
-      "mecanismo": "Verdad que nadie quería oír: contrapone la espiritualidad de pago con la supervivencia económica real del barrio."
+      "mecanismo": "verdad que nadie quería oír: contrapone la espiritualidad de pago con la supervivencia económica del barrio"
     },
     {
       "frase": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
-      "mecanismo": "Giro con recuperación: revela que quien gritaba acusando a los demás es la propia culpable, sembrado y pagado al final."
+      "mecanismo": "giro/recuperación: revela que la que gritaba acusando a otros fue quien contrató el cargo a escondidas"
     },
     {
       "frase": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
-      "mecanismo": "Literalidad y cifra exacta en tres tiempos, con el golpe (sigue gritando igual) al final, dejando a Rosa en evidencia."
+      "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa en evidencia (pagó por calmarse y no cambió nada)"
     }
   ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Cincuenta euros por yoga! ¿Quién autorizó esto?', son 7 palabras en mitad del lío, con cifra de dinero y una pregunta de culpa que solo se contesta en el remate de Neo (fue Rosa). No es queja suelta ni saludo."
+  },
   "motivos": [],
-  "fecha": "2026-12-09T14:53:51Z",
+  "fecha": "2026-12-09T14:56:55Z",
   "revisor": "Calidad (API)"
 }

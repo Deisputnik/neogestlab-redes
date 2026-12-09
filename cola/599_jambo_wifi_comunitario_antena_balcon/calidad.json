@@ -1,30 +1,29 @@
 {
   "aprobado": false,
-  "nota": 86,
+  "nota": 89,
   "motivos": [
-    "Gancho del segundo cero no cumple V8/R1: la primera frase en voz e imagen es \"¡Sindy, el router no carga la receta!\", una queja doméstica sobre cocinar, no una pregunta con dinero, culpa o plazo que solo se conteste al final. El título fijo en pantalla (\"CUANDO EL VECINO TE PINCHA EL ROUTER CON UNA LATA\") sugiere conflicto pero la réplica hablada que abre la escena es un reproche genérico, no la acusación/misterio de 4-7 palabras que exige el manual de humor §2.1.",
-    "Por el tope V8 (guion generado 2026-12-06, posterior al corte 2026-12-04T14:00Z): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto esté bien, así que no puede aprobarse con >=90.",
-    "Técnica, marca, duración y voces correctas; no hay más bloqueos."
+    "Gancho del segundo cero flojo: la primera frase («¡Sindy, el router no carga la receta!») es un grito de queja doméstica, no una pregunta con dinero/culpa/plazo que solo se resuelva al final (R1 del bloque V8, bloqueante en guion v8). No alcanza el listón de 'pregunta que solo se contesta al final': es un aviso de problema técnico cotidiano, equivalente a una queja suelta.",
+    "Con gancho_segundo_cero.cumple=false el tope de nota es 89 aunque el resto de casillas (técnica, marca, V1-V7, risas) esté cumplido: lo marca el propio estándar V8 y lo aplica el código (politica_risa)."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho para que en 4-7 palabras plantee una acusación o misterio con dinero, culpa o plazo que se resuelva en el remate de Neo (ej. algo como «¿Quién nos ha pinchado la fibra, Rosa?» o similar ligado al colador/cinco euros del giro), en vez de la queja sobre la receta que no carga. No hace falta rehacer el resto del episodio ni el render completo si se puede sustituir solo esa línea/escena de gancho y remontar con el mismo audio de las demás escenas; si el workflow no permite tocar solo esa escena, regenerar guion y voz de esa réplica y volver a renderizar.",
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (escena 'gancho', personaje Rosa) para que en 4-7 palabras plantee una pregunta o acusaci\\u00f3n con dinero, culpa o plazo que el espectador solo resuelva en el remate de Neo \\u2014 p.ej. algo tipo '\\u00bfQui\\u00e9n me ha dejado sin wifi, cabr\\u00f3n?' o '\\u00a1Alguien me est\\u00e1 cobrando el wifi!' en vez de la queja de 'no carga la receta'. No hace falta tocar el resto del guion, el giro, las risas ni el remate, que ya funcionan. Tras el cambio de texto, regenerar solo esa l\\u00ednea de voz (Eleven, personaje Rosa) y volver a montar/renderizar el episodio con montar_episodio.py; luego reevaluar.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase del episodio (\"¡Sindy, el router no carga la receta!\") es una queja doméstica sin dinero, culpa ni plazo explícitos: no plantea la pregunta que el remate de Neo resuelve (quién pirateó el router y por qué). El título fijo en pantalla sí anuncia el lío, pero la réplica hablada de apertura, que es lo que exige R1, es floja y genérica (una queja de cocina), no la acusación concreta que pide el manual."
+    "por_que": "La primera frase ('¡Sindy, el router no carga la receta!') es un grito de queja cotidiana sin dinero, culpa concreta ni plazo, y no formula una pregunta: es un aviso de avería, no un misterio que enganche hasta el remate. El misterio real ('quién cortó/pincha el router') aparece en el gancho_favorito y en el post, pero no en la primera frase del vídeo."
   },
   "risas_detectadas": [
     {
       "frase": "Con este router no carga ni la vergüenza, Rosa.",
-      "mecanismo": "Verdad que nadie quería oír: Sindy convierte la queja técnica en un dardo moral directo a Rosa."
+      "mecanismo": "Literalidad / doble sentido: traslada la lentitud técnica del router a un juicio moral sobre la casa, usando el mismo verbo 'cargar'."
     },
     {
       "frase": "Eso es el aire nublado. Las ondas rebotan en palomas.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe da una explicación pseudocientífica disparatada con aplomo de experto."
+      "mecanismo": "Lógica absurda defendida en serio: pseudociencia disparatada dicha con aplomo de catedrático de barrio (Felipe)."
     },
     {
       "frase": "¡Era un repetidor solidario! ¡Que lo resuelva Neo!",
-      "mecanismo": "Eufemismo traducido: Felipe disfraza su negocio ilegal de reventa de wifi como una obra benéfica."
+      "mecanismo": "Eufemismo traducido: Felipe disfraza su negocio ilegal de reventa de wifi con lenguaje de ONG."
     }
   ],
-  "fecha": "2026-12-09T14:53:45Z",
+  "fecha": "2026-12-09T14:57:02Z",
   "revisor": "Calidad (API)"
 }
