@@ -1631,3 +1631,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 
 2026-12-09 21:50 UTC · Dueño (vía sesión Bar Frontera) · SaniFacil (antes APPCC Fácil): el enlace appcc-facil-9436934f.base44.app cambiará al pasar a la dirección nueva y el antiguo dejará de funcionar · quien lo use en web, Centro, bios o descripciones tendrá que cambiarlo; el nuevo se anotará en hechos_verificados → apps.appcc-facil · ver DIRECTIVA §10
 2026-12-09 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
+2026-12-09 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (27 al día, 0 sin render todavía) · nada
