@@ -147,5 +147,40 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T22:29:40Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 gancho no plantea una pregunta abierta que solo se conteste al final; es una queja/anuncio de la situación («¡Quince grados y candado en el termostato, Rosa!») en lugar de una acusación o misterio con dinero, plazo o autoría.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reformular la primera réplica de Felipe en 4-7 palabras con una pregunta directa o acusación con dinero/culpa que cree intriga hasta el remate, por ejemplo: «¿Quién ha encadenado el termostato a quince grados?» o «¿Quién asume la factura congelando la casa, Rosa?».",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Rosa Melano administra, no regala! El frío tonifica los huesos.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Aquí nos congelamos igual que en la calle, pero pagando alquiler.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo ganzúas térmicas, tronco. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Tranquilos! Quemo el candado con este mechero y la calefacción salta sola.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el candado del termostato no sirvió. Caldera al máximo: trescientos euros de factura.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T22:31:52.209870Z"
+  }
 }

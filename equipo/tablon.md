@@ -1633,3 +1633,4 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-09 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
 2026-12-09 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (27 al día, 0 sin render todavía) · nada
 2026-12-09 22:29 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
+- 2026-12-09 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 1 movido(s) a revisar por riesgo de rechazo.

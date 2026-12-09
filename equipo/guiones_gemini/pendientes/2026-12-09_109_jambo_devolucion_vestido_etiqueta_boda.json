@@ -147,5 +147,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T22:29:40Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion cumple con la estructura v8: el gancho plantea el conflicto inmediato de la devolución, hay un juego cómico consistente (la picaresca de devolver ropa usada) y los golpes escalan el problema. Los mecanismos de humor están presentes y el remate de Neo es satisfactorio.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Tarde! Corté la etiqueta creyendo que era un rasca con premio.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Has rajado el forro de seda!",
+          "mecanismo": "comparación imposible"
+        },
+        {
+          "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T22:32:05.079059Z"
+  }
 }

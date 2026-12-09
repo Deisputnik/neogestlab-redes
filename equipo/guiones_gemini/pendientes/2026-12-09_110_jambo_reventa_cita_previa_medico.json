@@ -149,5 +149,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T22:29:40Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y cumple con los estándares v8. Se mantiene la estructura, los mecanismos de humor están presentes y el remate de Neo deja en evidencia la ineptitud de los personajes con datos. Como sugerencia menor, asegurar que el 'Pintas' incluya las muletillas de calle '¡Qué pasa, loco!' y '¡Pero qué dices, loco!' según la orden del 08/12 para maximizar el tono de barrio.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
+          "mecanismo": "Regla de tres (revelación del origen del fraude)"
+        },
+        {
+          "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T22:32:15.166372Z"
+  }
 }
