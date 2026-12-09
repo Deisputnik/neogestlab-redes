@@ -2,18 +2,18 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "R1 (gancho en el segundo cero) no se cumple: la primera frase '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!' es un anuncio declarativo de la situación, no plantea una pregunta de dinero/culpa/plazo que solo se conteste al final. No deja intriga: ya sabemos que alguien paga por el armario desde el segundo 0, así que el giro posterior (que el inquilino es Felipe) pierde parte de su efecto sorpresa.",
-    "Tope V8 aplicado (guion v8, generado tras el corte 04/12/2026 14:00 UTC): sin gancho en el segundo cero, nota máxima 89 aunque el resto cumpla, según estándar y código (politica_risa)."
+    "R1 (gancho en el segundo cero) sigue sin cumplirse: la pieza se ha vuelto a entregar con la MISMA frase de apertura que ya fue rechazada en el calidad.json anterior ('¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!'), confirmado en el fotograma t=0.3s. Es un anuncio declarativo de un hecho ya consumado (ya hay armario alquilado, ya hay precio) y no una pregunta o incógnita de dinero/culpa/plazo que solo se conteste en el remate. El guion no se ha corregido pese al como_arreglarlo ya dado.",
+    "Tope V8 aplicado (guion v8, generado 2026-12-09T11:15:24Z, tras el corte 04/12/2026 14:00 UTC): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto (técnica, marca, dos risas con mecanismo) esté correcto, según estándar y código (politica_risa)."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera línea del gancho (escena 'gancho', personaje Rosa) para que sea una pregunta o acusación con dinero/culpa/plazo que no se resuelva hasta el remate de Neo, p. ej. algo tipo '¿Quién coño paga cincuenta pavos por dormir en un armario?' en vez de anunciar directamente el hecho. No hace falta tocar el resto del guion, las voces ni el render completo del resto de escenas; solo rehacer el audio y el plano del gancho (escena 1) y volver a montar/renderizar.",
+  "como_arreglarlo": "GUIONISTA: sigue pendiente el mismo cambio que se pidió en el ciclo anterior y no se ha aplicado: reescribir SOLO la primera línea del gancho (escena 'gancho', personaje Rosa) como pregunta o acusación con dinero/culpa/plazo que no se resuelva hasta el remate de Neo, por ejemplo algo tipo '¿Quién coño paga cincuenta pavos por dormir en un armario?' en vez de anunciar el hecho ya cerrado ('¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!'). No hace falta tocar el resto del guion, las voces ni el resto de escenas; solo rehacer el audio y el plano de la escena 1 (gancho) y volver a montar/renderizar. Verificar antes de volver a enviar a Calidad que el cambio se aplicó realmente en el vídeo final, no solo en el guion.json.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La frase '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!' anuncia el hecho (ya alquilado, ya con precio) en vez de abrir una pregunta de quién/por qué/qué pasará que solo se resuelva en el remate. Es una exclamación de sorpresa ante un dato ya cerrado, no una incógnita con dinero, culpa o plazo pendiente de respuesta."
+    "por_que": "La frase '¡Hostia, Felipe! ¡Cincuenta pavos por el armario empotrado!' anuncia el hecho ya cerrado (ya alquilado, ya con precio puesto) en vez de abrir una pregunta de quién paga, por qué o qué pasará, que solo se resuelva en el remate de Neo. Es una exclamación de sorpresa ante un dato ya conocido por el espectador desde el segundo 0, no una incógnita con dinero, culpa o plazo pendiente de respuesta. Es literalmente la misma frase ya rechazada en el ciclo anterior por el mismo motivo: no se ha corregido."
   },
   "risas_detectadas": [
     {
       "frase": "¡Qué pasa, loco! Alquila la percha, tronco. Dame algo, por mis hijos.",
-      "mecanismo": "el que saca tajada del desastre (Jambo intenta gorronear sugiriendo alquilar hasta una percha, rematado con su coletilla obligatoria)"
+      "mecanismo": "el que saca tajada del desastre: el Pintas intenta gorronear sugiriendo alquilar hasta una percha, rematado con su coletilla obligatoria"
     },
     {
       "frase": "¡Si el recibo mensual del armario lo he pagado yo a Rosa!",
@@ -21,13 +21,10 @@
     },
     {
       "frase": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
-      "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a Rosa en evidencia con el remate al final"
+      "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a Rosa en evidencia con el golpe al final"
     }
   ],
-  "fecha": "2026-12-09T13:14:49Z",
+  "fecha": "2026-12-09T13:44:59Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-09T13:42:45+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T13:42:45+00:00"
+  "render": "2026-12-09T13:42:45+00:00"
 }
