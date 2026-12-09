@@ -1,7 +1,11 @@
 {
   "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio 607 \"Paquete con trampa\": técnica correcta (1080x1920, 55.6s, -14.17 LUFS, pico -1.22dB, sin silencios), apertura en frío con título y lío desde el fotograma 0, cierre con remate de Neo + tarjeta de marca 3s sin casa al cierre, marca/isotipo 2026 correcto. Guion v7: comprobación mecánica ya dada como completa (caso real cr10, pregunta existencial entera con respuesta fija, coletilla del Pintas, una sola escena marcada risa:true en el golpe del giro, sin nombres de marcas/organismos/sustancias/política). V8 (bloqueante) cumple con margen ajustado: dos risas claras con mecanismo y gancho que plantea plazo resuelto en el remate. Nota ajustada (91, no más) porque la réplica de Felipe sobre \"Neogest Lab\" mezcla el chiste con mención de marca forzada, y el golpe del giro (cafetera en la caja) es más giro de trama que chiste con remate cómico propio.",
+  "nota": 88,
+  "motivos": [
+    "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neogest Lab» (faltan ['neogestlab'], sobran ['neo','guest','lab']). No es jerga tipo illo/pa/tacos que Whisper ignora: es el propio nombre de la marca mal pronunciado, un error de voz real (bloqueo 3 del estándar: voz con errores/pronunciación defectuosa).",
+    "La réplica de Felipe que contiene el nombre de la marca («¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!») mezcla el golpe cómico con una mención de marca forzada y remata en «Que lo resuelva el Neo» pegado sin que sea un chiste propio con mecanismo: resta en R3 (sin relleno) y en naturalidad."
+  ],
+  "como_arreglarlo": "CREADOR/estudio de voces: regenerar solo el audio de la frase de Felipe «¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!» con el reparto ElevenLabs vigente, forzando la pronunciación correcta de «Neogest Lab» como una sola marca (puede ayudar separar con guion fonético o ajustar el texto de entrada al TTS, p.ej. «Neo-guest-lab» no vale, probar variantes de grafía que el motor sí lea bien), y volver a montar/renderizar el episodio con ese clip corregido. El resto del vídeo (técnica, marca, gancho, risas, cierre) no requiere cambios.",
   "gancho_segundo_cero": {
     "cumple": true,
     "por_que": "La primera frase, «¡Quedan dos horas para devolver este paquete!», son 7 palabras dichas en mitad del lío con un plazo concreto (dos horas) que plantea una tensión que solo se resuelve en el remate de Neo (el paquete fue rechazado por peso extra y cobran portes). No es un saludo ni una queja suelta: es una cuenta atrás con algo en juego."
@@ -12,19 +16,15 @@
       "mecanismo": "Verdad que nadie quería oír: desmonta en público la hipocresía de fingir que la ropa devuelta está sin usar."
     },
     {
-      "frase": "Rosa Melano no gasta: supervisa el armario. Cállate.",
-      "mecanismo": "Desvergüenza con nombre de estrategia: viste el fraude de las devoluciones como un cargo de gestión serio."
+      "frase": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe certifica un peso exacto a partir de un «estudio» inventado y ridículo."
     },
     {
-      "frase": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe certifica un peso exacto con un «estudio» inventado y ridículo."
+      "frase": "Rosa Melano no gasta: supervisa el armario. Cállate.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: viste el fraude de las devoluciones como un cargo de gestión serio."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-09T06:15:52Z",
+  "fecha": "2026-12-09T07:14:15Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-09T07:12:58+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T07:12:58+00:00"
+  "render": "2026-12-09T07:12:58+00:00"
 }
