@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-09 14:55 UTC",
+ "hora_utc": "2026-12-09 14:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1187 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1189 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,7 +122,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.6,
+   "horas_para_salir": 0.5,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "R4"
   },
@@ -131,7 +131,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.6,
+   "horas_para_salir": 5.5,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -154,20 +154,11 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "593_jambo_dieta_milagro_bascula_trucada",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 44.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
    "pieza": "594_jambo_horas_extra_reloj_fichar",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.6,
+   "horas_para_salir": 46.5,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -185,7 +176,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 53.6,
+   "horas_para_salir": 53.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue",
    "regla": "ninguna"
   },
@@ -203,7 +194,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 72.6,
+   "horas_para_salir": 72.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -221,7 +212,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 96.6,
+   "horas_para_salir": 96.5,
    "motivo": "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neoge",
    "regla": "ninguna"
   },
@@ -239,7 +230,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 101.6,
+   "horas_para_salir": 101.5,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.js",
    "regla": "ninguna"
   },
@@ -257,7 +248,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 125.6,
+   "horas_para_salir": 125.5,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
    "regla": "ninguna"
   },
@@ -302,7 +293,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 26852.1,
+   "horas_para_salir": 26852.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -311,18 +302,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 26852.1,
+   "horas_para_salir": 26852.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 23,
+  "paradas": 22,
   "por_tipo": {
    "rechazada": 18,
-   "sin_render": 5
+   "sin_render": 4
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -331,7 +322,7 @@
   "aprobadas": 7
  },
  "cola": {
-  "neo_futuros": 12,
+  "neo_futuros": 13,
   "guiones_pendientes": 0,
   "montadas": []
  },
