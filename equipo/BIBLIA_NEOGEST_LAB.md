@@ -598,6 +598,31 @@ Fuentes: `equipo/DIRECTIVA_VIGENTE.md` (leída entera el 9-12-2026) y órdenes d
 - En el sandbox del Centro: agrupar el trabajo en pocos comandos, escribir en /tmp antes de copiar a /app y, si dice «busy saving», esperar y reintentar.
 - Toda app nueva nace con: marca 2026 (sección 2), textos legales (sección 6), soporte por tickets y, si tiene planes, la política de la sección 5.
 
+### Procedimiento para crear o rehacer una app (orden del dueño, 9-12-2026; validado con SaniFacil)
+Es el procedimiento correcto para toda app nueva o rehecha. Quien dirige planifica y delega; no construye.
+1. **Inspección en solo lectura** (Sonnet): informe corto de pantallas, datos, flujos, separación entre clientes, planes, problemas de uso y fallos. Sin tocar nada.
+2. **Comprobar hechos y normativa** en fuentes oficiales antes de prometer nada. Los valores legales van con su fuente y siempre editables por el cliente.
+3. **Preguntar al dueño solo lo que cambia el plan** (qué hace el cliente, dónde, quién la usa y con qué aparato, de qué parte, condiciones comerciales). Lo desconocido se hace configurable.
+4. **Plan escrito en un único documento del proyecto:** reglas, decisiones del dueño, estado de partida, fases con su criterio de «hecho», valores verificados y pendientes. Cada orden nueva se anota ahí.
+5. **Nombre comercial:** comprobar coincidencias (web, Google Play, dominio). En Base44 el nombre y la dirección son independientes: cambiar el nombre no rompe el enlace; cambiar la dirección sí, y se hace en un solo paso junto con el Centro de Contenido, neogestlab.com y `hechos_verificados.json`, avisando antes al equipo de redes.
+6. **Construcción por fases, un agente por fase y siempre en serie** (nunca dos agentes a la vez sobre la misma app), con punto de restauración antes y después, build y lint, y un informe corto de formato fijo (hecho / parcial / no hecho, archivos, lo no verificado, costes y decisiones del dueño):
+
+| Fase | Qué | Modelo |
+|---|---|---|
+| 1 | Facilidad de uso: alta guiada, registro de un toque, navegación, lenguaje llano, nombre | Sonnet |
+| 1B | Diseño y marca 2026: un sistema de diseño único antes de añadir funciones | Sonnet (skills `neogest-marca` y `frontend-design`) |
+| 2 | Funciones propias del sector | Sonnet |
+| 3 | Avisos y automatismos; todo lo que tenga coste queda preparado y apagado tras un interruptor | Sonnet |
+| 4 | Planes en un único archivo, validación en servidor, panel de administración y revisión de seguridad | Opus |
+| Repaso | Textos: ningún sector único, restos del nombre antiguo, cierre comercial | Sonnet (toca código); Haiku solo para comprobaciones mecánicas |
+| 5 | Revisión visual en móvil y tablet con cuenta de demostración ficticia, arreglos y tutorial en PDF con capturas reales | Sonnet |
+| 6 | Publicar y comprobar que carga; actualizar esta biblia (ficha de la sección 3), el Centro de Contenido, la web y `hechos_verificados.json` | Haiku o Sonnet |
+
+7. **«Compila» no es «probado».** Nadie afirma que algo funciona hasta verlo en pantalla; el informe separa siempre lo comprobado de lo no comprobado.
+8. **Redes:** si hay piezas en cola con el nombre o las funciones antiguas, se retienen en `revision/` con su motivo (`RETENIDA.md`) y se avisa en la DIRECTIVA §10, en `hechos_verificados.json` (campo `_aviso` de la app) y en el tablón.
+9. **Entrega al cliente piloto:** gratis a cambio de hacer de probador; el dueño le activa el plan desde Administración (correo y fecha de fin) y le entrega el tutorial. El vídeo para otros clientes se hace después del piloto, cuando las pantallas ya no cambien.
+10. **Si la sesión se corta,** se reanuda el agente desde donde iba; no se relanza la fase desde cero.
+
 ### Modelos y tokens
 - Lo mecánico en Haiku; redactar, evaluar y programar en Sonnet; Opus solo si Sonnet no basta.
 - **Fable solo para desatascar la producción y publicación de vídeos** cuando queden vídeos sin publicar o haya embudo. En cualquier otro caso, nunca. Los vídeos los produce el sistema de GitHub, no Claude: esa excepción es para reparar el sistema cuando se atasca.
