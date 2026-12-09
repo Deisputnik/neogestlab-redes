@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-09 14:49 UTC",
+ "hora_utc": "2026-12-09 14:50 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1181 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1182 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -328,7 +328,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 9
+  "aprobadas": 7
  },
  "cola": {
   "neo_futuros": 7,
