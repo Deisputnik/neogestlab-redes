@@ -43,7 +43,7 @@
   "capitulo": 71,
   "titulo_capitulo": "Chollos que salen caros",
   "gancho_favorito": "¿Eres de los que se creen los chollos o de los que miran debajo de la etiqueta?",
-  "renderizado": false,
+  "renderizado": "2026-12-09T01:34:36+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 598 caracteres)",
@@ -54,10 +54,11 @@
     "de": "2026-12-08T16:30:00+01:00",
     "motivo": "espera voz: sale en 1.4 h"
   },
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/600_jambo_rebajas_etiqueta_doble.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/600_jambo_rebajas_etiqueta_doble_corto.mp4"
   },
   "_duracion_s": 56.9,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "600_jambo_rebajas_etiqueta_doble.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/600_jambo_rebajas_etiqueta_doble.mp4"
 }
