@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 92,
   "comentario": "Apertura en frío correcta: primer fotograma es la escena del lío con título grande (≤10 palabras) y cifra «DOSCIENTOS EUROS» en el segundo 0, sin casa al abrir ni al cerrar. Marca e insignia 2026 correctas en todos los fotogramas inspeccionados; tarjeta de cierre con logo completo, «By Neogest Lab» y «Pide tu prueba gratuita / Sin tarjeta · sin datos bancarios · sin compromiso», sin URL en pantalla. Técnico en regla: 1080x1920, 60.1s, -14.37 LUFS, pico -1.49 dB, sin silencios largos. VERSIÓN v7: caso real cr17 citado y anonimizado sin cifras externas infladas, sin marcas/organismos/nombres propios en voz, pregunta existencial entera en voz con la respuesta fija de Neo («Esa no la resuelvo»), una sola escena marcada risa:true (6, coincide con el giro del minado del Pintas), titulo_capitulo ≤6 palabras, comentario_fijado y avance_siguiente presentes, coletillas dentro del límite (Pintas + «Eso lo vi yo en un vídeo» de Felipe), sin sustancias ni política de partidos. V8 Risa y Enganche: gancho en segundo cero cumple (cifra + conflicto en 5 palabras que solo se resuelve con el giro y el remate) y hay al menos dos golpes con mecanismo cómico reconocible (lógica absurda de Felipe, giro de desvelamiento del minado, remate con cifra exacta y golpe final sobre «el vecino»); no es solo lista de casillas, hay un juego cómico encadenado. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita en Instagram, enlace en primer comentario de Facebook, 3 hashtags, sin moraleja escrita ni dicha, sin reparto completo, YouTube con #Shorts. control_audio aprobado sin bloqueos; el aviso de Whisper sobre «paraguas/paragua» es transcripción imperfecta de jerga, no error de voz.",
   "gancho_segundo_cero": {
@@ -23,5 +23,9 @@
   "motivos": [],
   "fecha": "2026-12-09T06:52:29Z",
   "revisor": "Calidad (API)",
-  "render": "2026-12-09T06:51:12+00:00"
+  "render": "2026-12-09T06:51:12+00:00",
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2026-12-09T14:47:05+00:00",
+  "motivo_caducidad": "re-render por cambio de música (Content ID, 09/12/2026)"
 }
