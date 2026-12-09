@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-09 14:50 UTC",
+ "hora_utc": "2026-12-09 14:52 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1182 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1184 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.7,
+   "horas_para_salir": 0.6,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "R4"
   },
@@ -131,7 +130,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.7,
+   "horas_para_salir": 5.6,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -158,9 +157,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 29.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 29.6,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
@@ -168,15 +167,15 @@
    "rol": "Supervisor",
    "urgencia": 1,
    "horas_para_salir": 44.8,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "594_jambo_horas_extra_reloj_fichar",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 46.7,
+   "horas_para_salir": 46.6,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -194,7 +193,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 53.7,
+   "horas_para_salir": 53.6,
    "motivo": "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue",
    "regla": "ninguna"
   },
@@ -212,9 +211,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 72.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 72.6,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "605_jambo_calefaccion_central_contador",
@@ -222,8 +221,8 @@
    "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 75.8,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
@@ -239,7 +238,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 96.7,
+   "horas_para_salir": 96.6,
    "motivo": "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neoge",
    "regla": "ninguna"
   },
@@ -249,15 +248,15 @@
    "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 99.8,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 101.7,
+   "horas_para_salir": 101.6,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.js",
    "regla": "ninguna"
   },
@@ -275,7 +274,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 125.7,
+   "horas_para_salir": 125.6,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
    "regla": "ninguna"
   },
@@ -331,7 +330,7 @@
   "aprobadas": 7
  },
  "cola": {
-  "neo_futuros": 7,
+  "neo_futuros": 12,
   "guiones_pendientes": 0,
   "montadas": []
  },
