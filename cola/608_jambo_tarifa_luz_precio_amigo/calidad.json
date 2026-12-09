@@ -1,34 +1,31 @@
 {
   "aprobado": false,
-  "nota": 89,
+  "nota": 87,
   "motivos": [
-    "V8 bloqueante (guion v8, generado 2026-12-09, desde el corte 2026-12-04T14:00Z): el gancho_segundo_cero NO cumple. La primera frase, '¡Nos regalan la caldera con la luz!', es un anuncio de lo que pasa (chollo/regalo), no una pregunta de 4-7 palabras en mitad del lío con dinero, culpa o plazo que solo se conteste al final. El propio estándar pone como ejemplo de fallo justo este tipo de frase ('¡Ha tocado el décimo!' no es gancho). Con gancho_segundo_cero.cumple=false el tope de nota es 89 aunque el resto esté bien.",
-    "El remate de Neo ('Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera') es más informativo/explicativo que un golpe que deje a alguien en evidencia en tres tiempos con el golpe al final (R4); funciona pero se queda corto respecto al patrón ideal del manual.",
-    "No se ve en los fotogramas muestreados el plano de la casa por fuera con el título del capítulo tras el primer golpe (puede estar entre los segundos 2-13 no capturados; no lo doy como bloqueo pero lo señalo para revisión)."
+    "V8 bloqueante (guion v8, generado 2026-12-09T01:37:08Z, desde el corte 2026-12-04T14:00Z): gancho_segundo_cero NO cumple. La primera frase, '¡Nos regalan la caldera con la luz!', anuncia el supuesto chollo (afirmación/exclamación de lo que ya pasa) en vez de plantear una pregunta concreta de 4-7 palabras con dinero, culpa o plazo que solo se conteste al final. Es exactamente el patrón que el propio manual/estándar pone como ejemplo de fallo ('¡Ha tocado el décimo!' no es gancho). Con gancho_segundo_cero.cumple=false el tope de nota es 89 aunque el resto esté correcto (política de riesgo del estándar y del código).",
+    "El remate de Neo ('Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera') es correcto en dato pero más informativo que un golpe en tres tiempos que deje a Felipe claramente en evidencia con una cifra exacta y destino concreto del dinero (R4); funciona, pero se queda por debajo del patrón ideal del manual de humor §2.6.",
+    "Este es el mismo guion ya evaluado y rechazado antes por el mismo motivo (gancho tipo anuncio); el vídeo se ha vuelto a renderizar pero el guion no se corrigió, así que el problema de fondo persiste sin cambios."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho para que sea una pregunta concreta de 4-7 palabras con dinero/culpa/plazo en juego, no un anuncio tipo '¡Nos regalan la caldera!'. Por ejemplo algo del estilo '¿Quién paga la caldera que \"regalan\"?' o '¿De verdad sale gratis la luz?' dicho en mitad del lío, no como presunción inicial de Felipe. Ajustar el remate de Neo para que, además del dato, deje a Felipe claramente en evidencia con un golpe final más seco (ej. aportar la cifra exacta de lo que pagó de más y a quién benefició). El resto del episodio (risas con mecanismo, duración, marca, audio, cierre) está correcto y no hace falta tocarlo.",
+  "como_arreglarlo": "GUIONISTA: reescribir la escena de gancho para que la primera frase sea una pregunta concreta de 4-7 palabras con dinero, culpa o plazo en juego (no un anuncio/exclamación de lo que ya ha pasado). Ejemplos de arreglo: '¿Quién paga la caldera que \"regalan\"?' o '¿De verdad sale gratis esta luz?', dicha en mitad del lío (Felipe ya discutiendo, no presumiendo desde cero). Mantener el resto del episodio igual: las risas con mecanismo, la duración, la marca, el audio y la voz están correctos y no hace falta tocarlos. De paso, afinar el remate de Neo para que cierre con una cifra exacta y un destinatario concreto del sobrecoste (p. ej. 'Son 360 euros al año. Y el único que ahorra es el comercial que te llamó'), dejando a Felipe en evidencia en vez de solo informar del coste mensual.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase '¡Nos regalan la caldera con la luz!' anuncia el supuesto chollo en vez de plantear una pregunta de dinero/culpa/plazo que solo se resuelva al final; es del mismo tipo que el ejemplo de fallo del manual ('¡Ha tocado el décimo!')."
+    "por_que": "La primera frase '¡Nos regalan la caldera con la luz!' es un anuncio/exclamación de un supuesto chollo, no una pregunta de 4-7 palabras con dinero, culpa o plazo que solo se resuelva al final. Coincide con el ejemplo de fallo explícito del manual ('¡Ha tocado el décimo!')."
   },
   "risas_detectadas": [
     {
       "frase": "Felipe Lotas, regalar aquí solo regala disgustos el casero.",
-      "mecanismo": "Verdad que nadie quería oír / escepticismo seco de Rosa, que sabe que en el barrio nadie regala nada."
+      "mecanismo": "Verdad que nadie quería oír: el escepticismo seco de Rosa, que sabe por experiencia que en el barrio nadie regala nada, pincha de inmediato la ilusión de Felipe."
     },
     {
       "frase": "Con tres dientes veo más que tú con treinta. Te han timado.",
-      "mecanismo": "Comparación imposible / metáfora gráfica de Sindy sobre su propia dentadura para remarcar su vista para los timos."
+      "mecanismo": "Comparación imposible: Sindy usa su propia dentadura precaria como medida absurda de clarividencia para remarcar lo obvio del timo."
     },
     {
       "frase": "¡Nos van a embargar hasta los rulos por tu culpa!",
-      "mecanismo": "Exageración cómica de Rosa (regla de tres rota con un objeto ridículo: los rulos)."
+      "mecanismo": "Regla de tres rota con un objeto ridículo: Rosa exagera el desastre económico hasta un objeto doméstico insignificante (los rulos), lo que rompe la seriedad de la amenaza."
     }
   ],
-  "fecha": "2026-12-09T06:54:35Z",
+  "fecha": "2026-12-09T08:11:24Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 89,
-  "caducado": "2026-12-09T08:10:17+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T08:10:17+00:00"
+  "render": "2026-12-09T08:10:17+00:00"
 }
