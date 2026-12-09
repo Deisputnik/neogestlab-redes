@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-09 02:08 UTC",
+ "hora_utc": "2026-12-09 02:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -114,7 +114,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -5.6,
+   "horas_para_salir": -5.7,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-04T14:45Z, desde el corte 14:00Z): el gancho del segundo cero sigue sin cumpli",
    "regla": "R4"
   },
@@ -124,7 +124,7 @@
    "rol": "Creador",
    "urgencia": 2,
    "horas_para_salir": 9.5,
-   "motivo": "R1 gancho_segundo_cero sigue sin cumplirse: la primera frase, «¡Felipe Lotas! ¡Mira la etiqueta de este chollo!», es un ",
+   "motivo": "Gancho del segundo cero sigue sin corregirse (mismo fallo que en la revisión anterior): la primera frase, «¡Felipe Lotas",
    "regla": "ninguna"
   },
   {
@@ -132,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.4,
+   "horas_para_salir": 13.3,
    "motivo": "Fallo de locución confirmado por control_audio.json: el guion dice 'Mío. Regalo sostenible, Sindy Entes: ya estaba en ca",
    "regla": "ninguna"
   },
@@ -141,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.4,
+   "horas_para_salir": 18.3,
    "motivo": "Gancho en el segundo cero sigue sin cumplir (R1, bloque V8 bloqueante en este guion v8/v7): la primera frase en voz es '",
    "regla": "ninguna"
   },
@@ -151,7 +151,7 @@
    "rol": "Creador",
    "urgencia": 1,
    "horas_para_salir": 33.5,
-   "motivo": "Mismo guion, misma voz y mismo vídeo que el intento anterior rechazado (transcripción de control_audio.json idéntica pal",
+   "motivo": "Gancho del segundo cero no cumple (R1 bloqueante en guion v8): la primera frase «¡Sindy! ¡Trescientos euros gratis para ",
    "regla": "ninguna"
   },
   {
@@ -159,7 +159,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 35.4,
+   "horas_para_salir": 35.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -186,7 +186,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 59.4,
+   "horas_para_salir": 59.3,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -204,7 +204,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 1,
-   "horas_para_salir": 66.4,
+   "horas_para_salir": 66.3,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -222,7 +222,7 @@
    "tipo": "espera_voz",
    "rol": "Cuota",
    "urgencia": 0,
-   "horas_para_salir": 85.4,
+   "horas_para_salir": 85.3,
    "motivo": "neo sin cuota de ElevenLabs: ElevenLabs 404",
    "regla": "ESPERA"
   },
@@ -240,7 +240,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 90.4,
+   "horas_para_salir": 90.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -258,7 +258,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 109.4,
+   "horas_para_salir": 109.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
