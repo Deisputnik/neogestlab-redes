@@ -150,5 +150,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T20:17:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho '¡Pago dos euros o devuelven mi paquete!' plantea una situación de urgencia pero no es una pregunta abierta, es una exclamación. RISA: Menos de cuatro golpes tienen un mecanismo claro; la réplica de Rosa es queja y la de Sindy es advertencia sin mecanismo cómico de la lista. RISA: El Pintas tiene más de tres muletillas/coletillas en el diálogo que distraen del juego principal. RISA: El remate de Neo, aunque seco, se siente como una resolución informativa plana más que un golpe de humor negro impactante.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Simplificar el gancho a una pregunta de misterio: '¿Quién ha bloqueado mi envío de diez euros?'. Ajustar los golpes para que Rosa, Sindy y Felipe usen mecanismos de la lista (ej: lógica absurda, comparación imposible). Centrar el juego único en la estupidez de pagar para desbloquear algo que no existe. El remate debe evidenciar a Felipe no solo con datos, sino con una comparación mordaz sobre su capacidad de ser timado.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Yo no he sido: he supervisado.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "El Pintas se ofrece como repartidor exprés de un paquete que ni sabe dónde está.",
+          "mecanismo": "el que saca tajada del desastre"
+        },
+        {
+          "frase": "Dato: ese paquete es falso. La tarjeta tenía doce euros.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T20:20:41.630947Z"
+  }
 }

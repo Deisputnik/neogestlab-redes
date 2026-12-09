@@ -148,5 +148,33 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T20:17:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Como optimización, se podría reforzar el mecanismo de 'desvergüenza' de Rosa en el cierre para que su reacción sea aún más cínica (por ejemplo: 'La multa que la paguen los chavales, que han disfrutado de vistas').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Brillante! Ponle que es un ático ecológico con ventilación directa.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Sindy Entes no duerme en la intemperie. Para congelarnos gratis ya tenemos el portal.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Esos chavales me pagan fianza a mí.",
+          "mecanismo": "el que saca tajada del desastre"
+        },
+        {
+          "frase": "Dato: el Pintas cobró fianza por la terraza. No es habitable. Multa prevista.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T20:19:17.649169Z"
+  }
 }

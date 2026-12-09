@@ -150,5 +150,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T20:17:53Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "NO SE ENTIENDE: el guion se contradice entre el giro y el remate; el resumen, el campo giro y la escena 5 indican que el cobro venía de la prueba gratis de Felipe, pero el remate final de Neo afirma que la suscripción la contrató Rosa."
+    ],
+    "arreglo_sugerido": "Alinear la culpabilidad: si la culpable real es Rosa, reescribir la escena 5 para que Felipe no admita haber caído en la prueba gratis; si el culpable es Felipe, corregir la frase de Neo a 'Dato: la suscripción la contrató Felipe. Treinta euros gastados en balde.'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Rosa Melano, aquí solo pagamos aire. No se puede piratear.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo ofertas. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Yo prefiero ver el fútbol gratis.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la suscripción la contrató Rosa. Treinta euros gastados en balde.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T20:20:56.794175Z"
+  }
 }

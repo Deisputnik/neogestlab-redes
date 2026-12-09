@@ -148,5 +148,32 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-09T20:17:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho no es pregunta abierta, es una queja (Falta cumplir el requisito de los 4-7 palabras y plantear una pregunta que solo se contesta al final).",
+      "RISA: Los golpes no tienen los mecanismos de humor definidos; son principalmente quejas o descripciones.",
+      "RISA: El remate de Neo informa (el agua es gratis) en lugar de dejar en evidencia con una estructura de tres tiempos y el golpe al final.",
+      "RISA: Falta la muletilla de calle del Pintas '¡Qué pasa, loco!' y '¡Pero qué dices, loco!' exigida el 08/12/2026.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho: '¡Cincuenta euros por un vaso de agua! ¿Quién paga esto?'. Incluir los golpes con mecanismos claros: Felipe con lógica absurda ('La factura es una inversión en prestigio'), Sindy con verdad incómoda y el Pintas con su desvergüenza y sus muletillas de calle obligatorias. Ajustar el remate de Neo para que el dato desmonte la estafa en 3 tiempos: 'El menú costaba quince. El agua cuesta cero. Los otros treinta y cinco son el alquiler de la silla donde te sientas'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tu primo es casi abogado como yo soy casi dentista.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Aquí cenamos disgustos todo el año. Hoy cobran por servilleta.",
+          "mecanismo": "Comparación imposible"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-09T20:19:27.843657Z"
+  }
 }
