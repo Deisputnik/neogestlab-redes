@@ -21,8 +21,9 @@ class PistasProhibidas(unittest.TestCase):
     def test_episodio_no_puede_pedirla(self):
         ns = _cargar()
         for n in ("546", "550", "554"):
-            m = ns["musica_final"](n, {"musica": {"track": "comedia:4"}})
-            self.assertNotEqual(m["track"], "comedia:4")
+            for t in ("comedia:4", "comedia:2"):
+                m = ns["musica_final"](n, {"musica": {"track": t}})
+                self.assertNotIn(m["track"], ns["PISTAS_PROHIBIDAS"])
 
     def test_consecutivos_distintos(self):
         ns = _cargar()
@@ -32,6 +33,7 @@ class PistasProhibidas(unittest.TestCase):
     def test_directiva_la_recoge(self):
         d = (pathlib.Path(__file__).parent.parent / "equipo" / "DIRECTIVA_VIGENTE.md").read_text(encoding="utf-8")
         self.assertIn("comedia:4", d)
+        self.assertIn("comedia:2", d)
 
 
 if __name__ == "__main__":

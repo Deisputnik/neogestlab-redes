@@ -215,10 +215,12 @@ MUSICA = {"track": "comedia:1", "volume": 0.34, "duck": True, "duckLevel": 0.45}
 # seguidos nunca comparten música. "musica" en el episodio sigue mandando si viene.
 # 02/12/2026: YouTube (Content ID) reclamó el audio del 550 («Funny Music», Birthday PAPA) y lo bloqueó en todo el mundo. 550 % 4 = 2 → comedia:4,
 # así que esa pista queda fuera de la rotación. Quedan comedia:1-3 (sin reclamaciones conocidas).
-PISTAS = ["comedia:1", "comedia:3", "comedia:2"]
+# 09/12/2026: YouTube (Content ID) reclamó el audio del 587 («Backyard Bonanza», The_Mountain) y lo bloqueó en todo el mundo. 587 % 3 = 2 → comedia:2,
+# así que esa pista también queda fuera. Quedan comedia:1 y comedia:3 (sin reclamaciones conocidas).
+PISTAS = ["comedia:1", "comedia:3"]
 
 # PISTAS PROHIBIDAS (reclamación de Content ID en YouTube, 02/12/2026): nunca se usan, ni por rotación ni por "musica" del episodio.
-PISTAS_PROHIBIDAS = {"comedia:4"}
+PISTAS_PROHIBIDAS = {"comedia:4", "comedia:2"}
 
 def musica_de(n):
     try:
