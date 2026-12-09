@@ -1,32 +1,32 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-09 14:43 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-09 14:45 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 600_jambo_rebajas_etiqueta_doble | rechazada | Creador | -3.1 | R4 |
-| 583_jambo_amigo_invisible_tope | rechazada | Creador | 0.8 | R4 |
-| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 5.8 | ninguna |
+| 583_jambo_amigo_invisible_tope | rechazada | Creador | 0.7 | R4 |
+| 585_jambo_fin_de_mes_dia_doce | rechazada | Creador | 5.7 | ninguna |
 | 603_jambo_bulo_ayuda_comida | rechazada | Creador | 20.9 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 27.9 | ninguna |
 | 593_jambo_dieta_milagro_bascula_trucada | rechazada | Creador | 44.9 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 46.8 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 46.7 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 51.9 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 53.8 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 53.7 | ninguna |
 | 809_appcc_facil_viene_sanidad | rechazada | Creador | 69.9 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 72.8 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 72.7 | ninguna |
 | 808_gestoria7d_trimestre_encima | rechazada | Creador | 93.9 | ninguna |
-| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 96.8 | ninguna |
+| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 96.7 | ninguna |
 | 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 99.9 | ninguna |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 101.8 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 101.7 | ninguna |
 | 807_gps_andaluz_novedades_v2 | rechazada | Creador | 117.9 | ninguna |
-| 612_jambo_sms_embargo_falso | sin_render | Supervisor | 125.8 | R4 |
+| 612_jambo_sms_embargo_falso | sin_render | Supervisor | 125.7 | R4 |
 | 810_patinete_al_dia_dias_seguro | rechazada | Creador | 141.9 | ninguna |
 | 811_secretario_hablas_organiza_dia | rechazada | Creador | 165.9 | ninguna |
 | 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 189.9 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-09T14:43:55Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-09T06:48:48Z · R4 · lanzar ciclo.yml · lanzado
