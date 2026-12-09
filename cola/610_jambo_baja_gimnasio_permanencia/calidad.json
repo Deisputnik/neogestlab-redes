@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Técnico correcto (1080x1920, 60.2s, −14.92 LUFS, pico −1.94 dBFS, sin silencios largos). Apertura en frío con título fijo desde el fotograma 0 sobre la escena del lío. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin casa al cierre. Gancho del segundo cero cumple: frase corta, en mitad del lío, con cifra y culpa, que solo se resuelve en el remate. Hay al menos dos risas claras con mecanismo reconocible (lógica absurda de Felipe, verdad incómoda de Sindy) más un remate de Neo que deja a Felipe en evidencia con literalidad y cifra exacta. Enseñanza final es refrán de bar (9 palabras), sin la palabra prohibida. Coletilla del Pintas coherente con el lío; muletilla 'loco' no cuenta como coletilla extra. Post con estructura de 3 líneas, cierre fijo de prueba gratuita, 3 hashtags, sin embudo prohibido. Guion v7: caso real cr16 citado y anonimizado, pregunta existencial completa en voz con respuesta fija de Neo, escena de risa marcada coincide con el giro.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Felipe! ¡Cuarenta pavos tirados en el gimnasio!') tiene 6 palabras, surge en mitad del lío, incluye una cifra de dinero y una acusación implícita de despilfarro; la pregunta de por qué se paga esa cuota solo se resuelve con el remate de Neo sobre el aire del bar."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder, Rosa! ¡Pago la permanencia por estar en forma!",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta pagar sin ir al gimnasio como una virtud."
+    },
+    {
+      "frase": "¡Te lo digo a la cara, que es gratis! Ni has pisado el gimnasio.",
+      "mecanismo": "Verdad que nadie quería oír, dicha con desparpajo por Sindy."
+    },
+    {
+      "frase": "Dato: la cuota del gimnasio es falsa. Felipe ha pagado doce meses de aire al bar.",
+      "mecanismo": "Literalidad y cifra exacta en el remate de Neo, que deja a Felipe en evidencia."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-09T13:14:48Z",
+  "revisor": "Calidad (API)"
+}
