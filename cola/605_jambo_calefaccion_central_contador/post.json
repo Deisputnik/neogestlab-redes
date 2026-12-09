@@ -46,7 +46,12 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 634 caracteres)",
-  "tiktok": {},
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/605_jambo_calefaccion_central_contador_corto.mp4"
+  },
   "voz_neo": "elevenlabs",
-  "_nota_rerender": "09/12/2026: re-render por Content ID (comedia:2 «Backyard Bonanza» vetada); rotación nueva comedia:1/3."
+  "_nota_rerender": "09/12/2026: re-render por Content ID (comedia:2 «Backyard Bonanza» vetada); rotación nueva comedia:1/3.",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/605_jambo_calefaccion_central_contador.mp4",
+  "_duracion_s": 60.1,
+  "renderizado": false
 }
