@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 91,
-  "comentario": "Apertura en frío correcta (gancho con cifra en el segundo 0, sin casa al abrir ni al cerrar), marca e insignia 2026 correctas en todos los fotogramas, tarjeta de cierre con logo completo + By Neogest Lab + prueba gratuita. Técnico en regla: 1080x1920, 60.1s, -14.37 LUFS, pico -1.49 dB, sin silencios largos. Caso real cr17 citado y anonimizado sin cifras externas infladas. V1-V7 cumplidos: pregunta existencial entera con respuesta fija, una sola escena de risa marcada (6, coincide con el giro), sin marcas/sustancias/política de partidos, coletillas dentro del límite. Hay gancho real en el segundo cero (cifra + conflicto) y al menos dos golpes con mecanismo reconocible. El remate de Neo roza lo informativo pero cierra con un golpe que deja a Concha en evidencia. Post con estructura correcta, cierre de prueba gratuita, hashtags en rango, sin moraleja escrita ni dicha, YouTube con #Shorts.",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Apertura en frío correcta: primer fotograma es la escena del lío con título grande (≤10 palabras) y cifra «DOSCIENTOS EUROS» en el segundo 0, sin casa al abrir ni al cerrar. Marca e insignia 2026 correctas en todos los fotogramas inspeccionados; tarjeta de cierre con logo completo, «By Neogest Lab» y «Pide tu prueba gratuita / Sin tarjeta · sin datos bancarios · sin compromiso», sin URL en pantalla. Técnico en regla: 1080x1920, 60.1s, -14.37 LUFS, pico -1.49 dB, sin silencios largos. VERSIÓN v7: caso real cr17 citado y anonimizado sin cifras externas infladas, sin marcas/organismos/nombres propios en voz, pregunta existencial entera en voz con la respuesta fija de Neo («Esa no la resuelvo»), una sola escena marcada risa:true (6, coincide con el giro del minado del Pintas), titulo_capitulo ≤6 palabras, comentario_fijado y avance_siguiente presentes, coletillas dentro del límite (Pintas + «Eso lo vi yo en un vídeo» de Felipe), sin sustancias ni política de partidos. V8 Risa y Enganche: gancho en segundo cero cumple (cifra + conflicto en 5 palabras que solo se resuelve con el giro y el remate) y hay al menos dos golpes con mecanismo cómico reconocible (lógica absurda de Felipe, giro de desvelamiento del minado, remate con cifra exacta y golpe final sobre «el vecino»); no es solo lista de casillas, hay un juego cómico encadenado. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita en Instagram, enlace en primer comentario de Facebook, 3 hashtags, sin moraleja escrita ni dicha, sin reparto completo, YouTube con #Shorts. control_audio aprobado sin bloqueos; el aviso de Whisper sobre «paraguas/paragua» es transcripción imperfecta de jerga, no error de voz.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Doscientos euros con radiadores cerrados!», son 5 palabras en mitad del lío con cifra concreta de dinero; plantea la pregunta de cómo se puede gastar calefacción con los radiadores apagados, que solo se responde con el giro del minado del Pintas y el remate de Neo."
+    "por_que": "La primera frase, «¡Doscientos euros con radiadores cerrados!», son 5 palabras en mitad del lío con cifra concreta de dinero; plantea la pregunta de cómo se gasta calefacción con los radiadores cerrados, que solo se contesta con el giro del minado del Pintas y el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "Eso lo vi yo en un vídeo. El calor sube.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe sentencia con física inventada sacada de un vídeo para parecer entendido sin aportar nada."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe sentencia con física inventada sacada de un vídeo para parecer entendido sin aportar nada a la discusión."
     },
     {
       "frase": "¡El tubo de esos radiadores va directo a los ordenadores del Pintas!",
-      "mecanismo": "Giro de desvelamiento absurdo: lo que parecía gasto de calefacción es en realidad un puente eléctrico chapucero del gorrón de la familia."
+      "mecanismo": "Giro de desvelamiento absurdo: lo que parecía gasto de calefacción resulta ser un chanchullo eléctrico del gorrón de la familia, cambiando de golpe el sentido de todo lo anterior."
     },
     {
       "frase": "Dato: el término fijo cobra ciento cuarenta euros con radiadores apagados. El resto alimenta al vecino.",
-      "mecanismo": "Literalidad y cifra exacta con remate seco que deja a Concha en evidencia: 'alimenta al vecino' convierte el dato frío en un golpe final."
+      "mecanismo": "Literalidad y cifra exacta con remate seco que deja a Concha/al Pintas en evidencia: «alimenta al vecino» convierte el dato frío en golpe final."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-09T02:13:27Z",
+  "fecha": "2026-12-09T06:52:29Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-09T06:51:12+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T06:51:12+00:00"
+  "render": "2026-12-09T06:51:12+00:00"
 }

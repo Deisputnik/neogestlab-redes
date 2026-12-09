@@ -2,33 +2,30 @@
   "aprobado": false,
   "nota": 88,
   "motivos": [
-    "Gancho del segundo cero flojo: la frase de apertura hablada es «¡Sindy, el router no carga la receta!», una queja doméstica banal, no una acusación con dinero, culpa o plazo que plantee una pregunta que solo se conteste al final (V8 R1). El `gancho_favorito` de producto no sustituye a la línea de apertura real del episodio.",
-    "Pico de audio real medido en -2.31 dBFS, más bajo de lo habitual pero dentro de tolerancia (no bloquea), se anota para seguimiento.",
-    "El giro (descubrir el colador) está marcado como risa pero es la revelación del misterio, no un chiste con mecanismo cómico por sí mismo; cuenta como giro, no como una de las dos risas exigidas."
+    "Gancho del segundo cero sigue sin cumplir (V8 R1, bloqueante en este guion v8): la primera frase hablada es «¡Sindy, el router no carga la receta!», una queja doméstica banal sin dinero, culpa ni plazo, que no plantea ninguna pregunta que solo se resuelva en el remate. Es exactamente el mismo defecto señalado en el calidad.json anterior (rechazado también por esto); el guion y el vídeo no se han tocado en ese punto (mismo audio, misma escena 'gancho').",
+    "El título en pantalla y el gancho_favorito del post son correctos y enganchan, pero no sustituyen a la réplica real de apertura del episodio, que es la que cuenta para R1.",
+    "Pico de audio real -2.31 dBFS: por debajo del límite de -1 dBFS que exige el estándar para 'pico ≤ -1 dB'; se anota aunque el LUFS (-14.64) esté bien."
   ],
-  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir solo la primera réplica del gancho (guion.json, escena 'gancho') para que en 4-7 palabras plantee una acusación con dinero, culpa o plazo (p. ej. algo tipo «¿Quién nos ha dejado sin wifi y nos cobra por ello?» o similar en boca de Rosa), manteniendo el resto del episodio igual; no hace falta rehacer vídeo entero si se puede recortar/regenerar solo esa línea y su voz. El resto del episodio (risas con mecanismo en Sindy y Felipe, remate de Neo, marca, técnica) ya cumple.",
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir solo la primera réplica del gancho (guion.json, escena 'gancho', personaje Rosa) para que en 4-7 palabras plantee una acusación con dinero, culpa o plazo que abra una pregunta que solo se conteste en el remate de Neo (p. ej. algo en la línea de «¿Quién nos ha dejado sin wifi para cobrarnos por ello?»), y regenerar solo esa línea de voz (ElevenLabs) y el recorte de vídeo correspondiente; el resto del episodio (risas con mecanismo de Sindy y Felipe, giro, remate de Neo, coletilla del Pintas, marca, técnica) ya cumple y no hace falta rehacerlo. De paso, revisar por qué el pico de audio ronda -2.3 dBFS si el objetivo de masterizado es -1 dBFS.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase hablada del episodio es «¡Sindy, el router no carga la receta!» (Rosa), una queja doméstica sin dinero, culpa ni plazo, que no plantea ninguna pregunta que solo se resuelva en el remate. El título en pantalla anuncia la situación pero la réplica de apertura no engancha con una incógnita concreta."
+    "por_que": "La primera frase hablada del episodio es «¡Sindy, el router no carga la receta!» (Rosa), una queja doméstica sin dinero, culpa ni plazo, que no abre ninguna pregunta que solo se resuelva en el remate final. No cambia respecto a la versión ya rechazada: el guion no corrigió esta línea."
   },
   "risas_detectadas": [
     {
       "frase": "Con este router no carga ni la vergüenza, Rosa.",
-      "mecanismo": "comparación imposible / verdad que nadie quería oír: iguala la lentitud técnica con la falta de decoro de la casa"
+      "mecanismo": "comparación imposible / verdad que nadie quería oír: iguala la lentitud técnica del router con la falta de decoro de la casa"
     },
     {
       "frase": "Eso es el aire nublado. Las ondas rebotan en palomas.",
-      "mecanismo": "lógica absurda defendida en serio, dicha con aplomo de catedrático de barrio"
+      "mecanismo": "lógica absurda defendida en serio, con aplomo de catedrático de barrio (Felipe)"
     },
     {
       "frase": "¡Era un repetidor solidario!",
-      "mecanismo": "eufemismo traducido: disfraza el negocio ilegal de obra benéfica"
+      "mecanismo": "eufemismo traducido: disfraza el negocio ilegal de reventa de wifi como obra benéfica"
     }
   ],
-  "fecha": "2026-12-09T02:13:16Z",
+  "fecha": "2026-12-09T06:52:13Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 88,
-  "caducado": "2026-12-09T06:50:34+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-09T06:50:34+00:00"
+  "render": "2026-12-09T06:50:34+00:00"
 }
