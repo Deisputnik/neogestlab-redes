@@ -1,0 +1,32 @@
+{
+  "aprobado": false,
+  "nota": 89,
+  "motivos": [
+    "Gancho del segundo cero (V8, bloqueante en este guion v8): la primera frase, '¡Cuatrocientos pavos al mes por esta terraza exterior!', es una jactancia/afirmación con cifra, no una pregunta que solo se responde al final (no hay incógnita de quién, ni plazo, ni culpa planteada como misterio). Es anunciar la situación, no abrir un enigma: no cumple R1 tal como exige el manual de humor §2.1 y el estándar v8 (bloque V8)."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (no hace falta tocar el resto del guion ni regrabar voz si se puede ajustar en guion y volver a montar/renderizar esa línea) para que plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo. Ejemplo de dirección: algo tipo '¿Quién me ha alquilado ya la terraza sin avisar?' en vez de anunciar la cifra de entrada; mantener la cifra para después. El resto del episodio (risas, giro, remate, enseñanza, marca, técnica) está correcto y no requiere cambios.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Cuatrocientos pavos al mes por esta terraza exterior!') es una jactancia con cifra, pero no plantea una pregunta ni una incógnita que se resuelva al final: es un anuncio de la situación (Rosa presumiendo del precio), no un misterio de quién, cuánto se descubrirá o qué plazo hay. No cumple el requisito de 'pregunta que solo se contesta al final'."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Brillante! Ponle que es un ático ecológico con ventilación directa. Fíate de mí.",
+      "mecanismo": "Eufemismo traducido: Felipe disfraza con jerga inmobiliaria de lujo ('ático ecológico con ventilación directa') el hecho de dormir a la intemperie."
+    },
+    {
+      "frase": "Sindy Entes no duerme en la intemperie. Para congelarnos gratis ya tenemos el portal.",
+      "mecanismo": "Verdad que nadie quería oír: Sindy responde con frialdad seca señalando que ya sufren el frío dentro de casa, sin necesidad de pagar por sufrirlo fuera."
+    },
+    {
+      "frase": "¡Hostia! ¡Hay chavales dentro de sacos en la terraza!",
+      "mecanismo": "Giro/recuperación: revela que el disparate ya era un negocio clandestino en marcha, sorpresa que sube la apuesta del chiste de golpe."
+    },
+    {
+      "frase": "¡¿Quién cobra aquí sin mi permiso?! ¡Que lo resuelva Neo!",
+      "mecanismo": "Desvergüenza con nombre de estrategia: a Rosa no le indigna la infravivienda sino no llevarse comisión, egoísmo defendido en serio."
+    }
+  ],
+  "fecha": "2026-12-10T12:15:22Z",
+  "revisor": "Calidad (API)"
+}
