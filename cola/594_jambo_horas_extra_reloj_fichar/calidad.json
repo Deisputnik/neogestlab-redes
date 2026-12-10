@@ -1,10 +1,10 @@
 {
-  "aprobado": false,
-  "nota": 91,
-  "comentario": "Corrige los defectos del ciclo anterior (82): el gancho ya es una pregunta concreta con cifra y culpa, y los golpes de Felipe y Sindy tienen mecanismo propio en vez de ser solo informativos. Técnica correcta (67.5s, 1080x1920, -14.11 LUFS, pico -1.4 dBFS, sin silencios), apertura en frío sin casa al abrir ni al cerrar, marca 2026 correcta, campos V1-V7 de la biblia completos (caso real cr30 citado, pregunta existencial con respuesta fija, risas marcadas en 2 escenas, título de capítulo, avance). Texto del post con la estructura de 3 líneas, cierre de prueba gratuita y avisos.",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 65 \"Minutos de regalo\": corrige los defectos de la pasada anterior (82) y mantiene los aciertos de la pasada de 91 (caducada solo por re-render del vídeo, no por contenido). Técnica correcta: 1080x1920, 67.5s, -14.11 LUFS, pico -1.4 dBFS, sin silencios. Apertura en frío desde el fotograma 0 con título fijo, sin plano de casa al abrir ni al cerrar; tarjeta de cierre con el logo 2026 completo, \"By Neogest Lab\" y el cierre de prueba gratuita. Gancho en el segundo cero cumple (pregunta con cifra y culpa que solo se resuelve en el remate). Al menos cuatro golpes con mecanismo identificable (eufemismo de Rosa, giro de Felipe, literalidad de Sindy, remate de Neo en tres tiempos dejando a Rosa/Pintas en evidencia). Campos V1-V7 completos (caso real cr30 citado y anonimizado, pregunta existencial con respuesta fija, risas marcadas en 2 escenas, título de capítulo, avance, coletilla del Pintas). Texto del post con la estructura de 3 líneas, cierre de prueba gratuita, hashtags y avisos; YouTube con #Shorts.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¿Quién me debe veinte horas, Rosa?' son 6 palabras, en mitad del lío, con cifra (veinte horas) y culpa (quién debe), y la pregunta solo se contesta con el remate de Neo sobre el reloj manipulado. No es queja ni saludo."
+    "por_que": "La primera frase '¿Quién me debe veinte horas, Rosa?' son 6 palabras, planteadas en mitad del lío, con cifra concreta (veinte horas) y culpa (quién debe), y la pregunta solo se contesta al final con el remate de Neo sobre el reloj manipulado con celofán. No es queja suelta ni saludo."
   },
   "risas_detectadas": [
     {
@@ -13,22 +13,19 @@
     },
     {
       "frase": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
-      "mecanismo": "comparación imposible / giro: convierte el robo de horas en un envoltorio de regalo, rebajando lo grave a lo doméstico"
+      "mecanismo": "comparación imposible / giro: convierte el robo sistemático de horas en un envoltorio de regalo doméstico, rebajando lo grave a lo trivial"
     },
     {
       "frase": "¡Esto no es fichar, es manualidades!",
-      "mecanismo": "literalidad: reduce el fraude laboral sistemático a una manualidad de cinta adhesiva"
+      "mecanismo": "literalidad: reduce el fraude laboral a una manualidad de cinta adhesiva"
     },
     {
-      "frase": "Dato: el registro falló porque atrasaron el reloj. Veinte horas robadas, el celofán alquilado por el Pintas.",
-      "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a los culpables en evidencia"
+      "frase": "Dato: el registro falló porque atrasaron el reloj. Veinte horas extra sin pagar. Rosa debe trescientos euros.",
+      "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a los culpables en evidencia al final"
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T15:45:10Z",
+  "fecha": "2026-12-10T16:15:54Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-10T16:14:39+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T16:14:39+00:00"
+  "render": "2026-12-10T16:14:39+00:00"
 }
