@@ -88,7 +88,7 @@ def preflight(candidatas, cfg):
         if PADRE_ID not in vs:
             err = anadir_gaspar(clave)
             md(f"  - añadir Gaspar desde la biblioteca: {'OK' if not err else 'FALLO: ' + err}")
-            if err: motivos.append(f"{nombre}: Gaspar no se pudo añadir ({err})"); continue
+            if err: md("  - se probará igualmente con Gaspar de la biblioteca (la clave no puede añadirla); sus réplicas se generan las primeras: si falla, no se gasta nada")
         return (nombre, clave), motivos
     return None, motivos
 
@@ -148,7 +148,7 @@ def main():
     if total > TOPE_CHARS:
         md(f"\n**ABORTA sin generar nada:** {total} caracteres > tope {TOPE_CHARS}."); fin(4)
     cache, gastado, fallo = {}, 0, None
-    for r in plan:
+    for r in sorted(plan, key=lambda x: x["voz"] != PADRE_ID):   # Gaspar primero: si no se puede usar, se para antes de gastar nada
         if r["k"] in cache: continue
         cuerpo = {"text": r["texto"], "model_id": MODELO, "voice_settings": {**r["ajustes"], "similarity_boost": 0.8, "use_speaker_boost": True}}
         st, d = http("POST", f"/text-to-speech/{r['voz']}/with-timestamps?output_format=mp3_44100_128", clave, cuerpo)
