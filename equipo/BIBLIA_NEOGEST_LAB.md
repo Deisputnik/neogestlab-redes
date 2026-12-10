@@ -569,7 +569,7 @@ Ficha completa de cada uno: `equipo/personajes/<nombre>.md`; manda sobre cualqui
 - Jambo: voz elegida por el dueño `xHfmrlMkHQXHx8NGLGLE` (10-12-2026), lenta y arrastrada (velocidad ×0,86, tope 0,94 en `reparto_eleven.py`). Rosa: Engracia `CAUZuxZlJAKTgeXNvW7T`; Felipe: Anselmo `9ZO1spxvhrxOOrY16KSJ`; Sindy: Candela `lK0ONLTrmcFYJ2Of0rej`; Pintas: Marcos Peralta `dncccyXjHgbGwM56DeeS`; Concha: Granny `M9RTtrzRACmbUzsEMq8p`.
 - Reparto ElevenLabs hasta el 4-1-2027; Gemini es la reserva; un capítulo nunca mezcla motores; sin saldo la pieza espera. edge-tts NO es respaldo. Prohibida la voz del dueño y sus clones.
 - **El Pintas (orden del dueño, 10-12-2026): estafador total, pero con gracia.** Timador de barrio con labia, aplomo y sonrisa («negocio», «precio de amigo», «solo hoy»); si lo pillan, no pierde el aire. Estafas de cartón, sin víctimas reales ni métodos replicables. Repite «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» **al menos 3 veces por episodio** (el validador lo exige) y cierra sus peticiones con «Dame algo, por mis hijos». Réplicas de hasta 14 palabras; emociones `chulea`, `ironia`, `susurra`, `grita`, nunca `cansado`. Voz más expresiva y fluida (`AJUSTES_JAMBO` en `herramientas/reparto_eleven.py`). Ficha: `equipo/personajes/jambo.md` y `equipo/serie_jambo.md` §5.
-- **Voz del Pintas:** la eligió el dueño el 10-12-2026 en su cuenta de ElevenLabs. Cambiarla otra vez es solo cambiar el `id` en `equipo/voz_gemini.json` (`eleven_principal.voces.jambo`); los IDs son por cuenta, así que la voz debe estar en la cuenta de la clave que usa el pipeline y también en ajreparcion antes del 12-12 (sin comprobar). Antes de producción: prueba de `control_audio.py`, acento de España/andaluz y tildes.
+- **Voz del Pintas:** la eligió el dueño el 10-12-2026 en su cuenta de ElevenLabs y está en darbishf, con el resto del reparto. Cambiarla otra vez es solo cambiar el `id` en `equipo/voz_gemini.json` (`eleven_principal.voces.jambo`); los IDs son por cuenta, así que la voz debe estar en la cuenta de la clave que usa el pipeline y también en ajreparcion antes de usar esa cuenta (sin comprobar). Antes de producción: prueba de `control_audio.py`, acento de España/andaluz y tildes.
 - **«Neogest Lab» se pronuncia «Neojést Lab»** (corrección de código en `reparto_eleven.pronunciar_marca`, `gen_episodios.py` y `gen_promos.py`; los subtítulos no cambian). El control de audio rechaza «Neo Guest Lab».
 - **Tildes y acentos:** español de España con todas las tildes y los signos ¿?¡! de apertura y cierre; el acento andaluz lo pone la voz, nunca el texto (no se escribe ceceo ni «illo»/«pa» nuevos).
 - Voz: «Ajota» por AJ, «Éxcel»; cifras en letra, sin inglés ni «IA».
@@ -599,7 +599,7 @@ Orden vigente (estrategia del 6-12-2026): Gestión Integral 7D (vender) + Factur
 Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo que solo él puede dar: claves, `PAGE_TOKEN` de Meta, credenciales de YouTube, decisiones, crear LinkedIn y Google Business.
 
 ### Pendiente de decidir
-Precios de Gestión Integral 7D y medios de pago concretos; clave de darbishf en los secretos; saldo de ElevenLabs el 12-12; enlace nuevo de SaniFacil.
+Precios de Gestión Integral 7D y medios de pago concretos; clave de ajreparcion en los secretos (la pone el dueño el 12-12); saldo real de ajreparcion tras su renovación (el conector indicó el 14-12 y el dueño dice el 12: se comprueba por API); enlace nuevo de SaniFacil.
 
 Fuentes: `equipo/DIRECTIVA_VIGENTE.md` (leída entera el 10-12-2026) y órdenes del dueño registradas hasta el 10-12-2026.
 
@@ -745,7 +745,7 @@ Todos los documentos `claude/…` están en el proyecto de claude.ai «Neogest L
 Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resuelvan, no se afirma nada sobre ellos sin comprobarlo.
 
 1. **Qué app sirve ajreparacion.com.** El catálogo dice AJ Reparación web (6a28f87ed486ec55c40122d6); las correcciones RGPD dicen que la sirve la app original AJ Sistema. Comprobar el dominio en Base44 antes de tocar nada.
-2. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas con su propio saldo. Corregir las instrucciones.
+2. **ElevenLabs en las instrucciones del proyecto.** Siguen diciendo «voz Johnny» y «tope de 20.000 caracteres». Lo vigente es lo de la directiva (sección 7): Martin Osborne narra, Johnny es solo Neo y hay dos cuentas (darbishf ≈ 20.000 créditos; ajreparcion se renueva el 12-12) con su propio saldo. Corregir las instrucciones.
 3. **Cobro en Gestoría7D.** El catálogo dice «operativa con pagos (webhook Stripe en código)»; su ficha, que faltan las claves y solo hay «Solicitar plan». No afirmar pago con tarjeta.
 4. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
 5. **Recepcionista 24h.** Sin precio aprobado (solo propuesta) y sin confirmar si el proveedor permite la reventa.
