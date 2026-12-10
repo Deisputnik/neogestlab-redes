@@ -1,0 +1,161 @@
+{
+  "slug": "jambo-menu-navidad-suplemento-silla",
+  "set": "cocina3d",
+  "hora": 21,
+  "moraleja": "Quien reparte la cena se queda la propina.",
+  "recuerdo": "Como los cuarenta euros de aduana por pendientes cutres.",
+  "titulo_fijo": "CUANDO TE COBRAN POR RESPIRAR EN LA CENA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué el restaurante cobra suplemento por comensal?",
+  "giro": "El restaurante no cobra por la silla, Rosa infló el menú para pagarse el taxi.",
+  "marca": true,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Temática de cenas familiares navideñas y el clásico timo del organizador que redondea al alza.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Un organizador de cena de grupo añade un concepto inventado a la cuenta para que los demás le paguen el transporte.",
+  "resumen": "Rosa pide diez euros extra a todos por sentarse en mesa larga y Neo revela que era para su transporte privado.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Diez euros más por persona por la silla!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "La reserva del local cobra desgaste de madera. Protocolo.",
+      "por_que_hace_gracia": "Desvergüenza absoluta inventando tasas absurdas de hostelería sin pestañear."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Sindy Entes cenará de pie. Ahorro para el entierro.",
+      "por_que_hace_gracia": "Humor negro lapidario: prefiere no sentarse para guardar calderilla fúnebre."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aparece pidiendo limosna con su letanía en medio del conflicto por la cuenta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "set": "cocina3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Pero la reserva no tiene suplemento! ¡Pone viaje de vuelta!",
+      "por_que_hace_gracia": "Descubre que el canon de la silla es un desvío directo al transporte de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Qué pasa, loco! Yo llevo banqueta vieja del parque.",
+      "por_que_hace_gracia": "Propone mobiliario urbano robado como alternativa de bajo coste para la cena."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Esto es cosa de Neogest Lab. Que lo resuelva el Neo.",
+      "por_que_hace_gracia": "Menciona la empresa mientras exige la auditoría inmediata del fraude familiar."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: el menú cuesta veinte euros. La silla ficticia financia el taxi de Rosa.",
+      "por_que_hace_gracia": "Neo desglosa la estafa respondiendo al gancho y dejando en ridículo a la organizadora."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien reparte la cena se queda la propina.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 122,
+  "titulo_capitulo": "El canon del tenedor",
+  "avance_siguiente": "Siguiente: el contrato de alquiler que exige fianza por el desgaste del felpudo.",
+  "origen_revelado": "Rosa considera que organizar cualquier evento familiar le da derecho a dietas de representación.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "denuncia colectiva de consumidores",
+    "resumen": "Prácticas en restauración donde se aplican suplementos abusivos por cubierto, reserva o modificación de menús cerrados."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "restaurantes",
+    "texto": "¿Por qué el agua del grifo en jarra elegante parece que deba cobrarse?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que pagan sin mirar la cuenta o de los que revisan el pan?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Sindy Entes cenará de pie. Ahorro para el entierro.",
+      "por_que_incomoda": "Calcula con frialdad presupuestaria el ahorro fúnebre a costa de cenar de pie."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el menú cuesta veinte euros. La silla ficticia financia el taxi de Rosa.",
+      "por_que_incomoda": "Revela el parasitismo impune entre familiares con escasos recursos económicos."
+    }
+  ],
+  "siembra": {
+    "palabra": "reserva"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe vigila cada cuenta que organiza Rosa tras el timo del suplemento."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T20:13:43Z",
+  "corregido_en_ronda": 1
+}

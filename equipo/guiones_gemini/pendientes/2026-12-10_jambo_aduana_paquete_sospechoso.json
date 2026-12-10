@@ -1,0 +1,172 @@
+{
+  "slug": "jambo-aduana-paquete-sospechoso",
+  "set": "portal",
+  "hora": 11,
+  "moraleja": "Paquete sin remitente trae deuda en caliente.",
+  "recuerdo": "Como cuando Felipe trucó el contador con masilla.",
+  "titulo_fijo": "CUANDO LLEGA UN PAQUETE CON CARGO SORPRESA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿De quién es el paquete con recargo de aduana?",
+  "giro": "El paquete era de Rosa, que pidió bisutería a un euro creyendo que no pagaba impuestos.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Juega con la tensión cotidiana de los paquetes con cargos inesperados y el morro vecinal.",
+  "ambito": "compras",
+  "chiste_base": "Un vecino se niega a recibir un paquete con tasas de aduanas creyendo que es una estafa y resulta ser su propia compra barata.",
+  "resumen": "Un repartidor exige cuarenta euros de aranceles por una caja misteriosa y Neo demuestra que son pendientes cutres de Rosa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Piden cuarenta euros por esta caja podrida!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Estafa! ¡Mira esa etiqueta! ¡Rosa Melano no paga caprichos!",
+      "por_que_hace_gracia": "Indignación fingida de quien sospecha de todo usando su propio nombre completo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "t": "Eso es un envío diplomático. Lo confiscan si tardamos.",
+      "por_que_hace_gracia": "Invento paranoico del cuñado para darle categoría de espionaje a un bulto mugriento."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Interrumpe la disputa aduanera exigiendo limosna con su doble muletilla callejera."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Si trae veneno nos ahorramos dos meses de alquiler.",
+      "por_que_hace_gracia": "Tratar la muerte hipotética como una simple desgravación del coste de vivienda."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "set": "portal",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Espera! La etiqueta tiene tu firma recortada, Rosa.",
+      "por_que_hace_gracia": "Descubre la prueba física del autoengaño en directo sobre el paquete."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Qué pasa, loco! Yo abro ese bulto con la uña.",
+      "por_que_hace_gracia": "Propone forzar el paquete retenido con herramientas corporales precarias."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Tanto misterio para nada. Que lo resuelva el Neo.",
+      "por_que_hace_gracia": "Harta del drama doméstico corta en seco invocando a la máquina."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: compraste pendientes baratos fuera de Europa. El paquete acumula cuarenta euros de tasas.",
+      "por_que_hace_gracia": "Neo expone el ridículo financiero de pagar cuarenta euros por bisutería china."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete sin remitente trae deuda en caliente.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 121,
+  "titulo_capitulo": "Aduanas en el rellano",
+  "avance_siguiente": "Siguiente: el menú de Navidad donde cobran recargo por sentarse cerca del pasillo.",
+  "origen_revelado": "Felipe cree entender de comercio internacional porque una vez le retuvieron un reloj falso.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "aviso de seguridad aduanera",
+    "resumen": "Compras en plataformas extracomunitarias con importes mínimos que acaban generando gastos de gestión y aranceles inesperados."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "paquetes",
+    "texto": "¿Por qué guardamos cajas vacías por si compramos algo del mismo tamaño?",
+    "respuesta_neo": "Esa no la resuelvo."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que compran chatarra online o de los que huyen del repartidor?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "Si trae veneno nos ahorramos dos meses de alquiler.",
+      "por_que_incomoda": "Celebra la posibilidad de morir envenenados con tal de librarse del arrendamiento."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: compraste pendientes baratos fuera de Europa. El paquete acumula cuarenta euros de tasas.",
+      "por_que_incomoda": "Retrata la miseria cotidiana de arruinar el presupuesto por aparentar con baratijas."
+    }
+  ],
+  "siembra": {
+    "palabra": "etiqueta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La caja de aduanas con pendientes falsos sin recoger en el portal."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T20:13:43Z",
+  "corregido_en_ronda": 1
+}

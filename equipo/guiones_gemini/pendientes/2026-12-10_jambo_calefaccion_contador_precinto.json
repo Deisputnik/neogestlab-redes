@@ -1,0 +1,161 @@
+{
+  "slug": "jambo-calefaccion-contador-precinto",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien precinta el contador paga el doble.",
+  "recuerdo": "Como la derrama inventada por el chat de vecinos.",
+  "titulo_fijo": "CUANDO TU CUÑADO TRUCA EL CONTADOR DE CALEFACCIÓN",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha manipulado el contador de la calefacción?",
+  "giro": "El contador no estaba roto, Felipe le puso masilla para no pagar.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el gancho de rotura o trampa doméstica en el segundo cero con alta identificación invernal.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un vecino sella el repartidor de costes de la calefacción para ahorrar y la central le factura el máximo estimado.",
+  "resumen": "Rosa descubre un recibo de calefacción astronómico y Neo destapa que Felipe selló el contador con masilla escolar.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Trescientos pavos de gas! ¡Hiela dentro!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila. La masilla en el contador de casa frena todo el consumo.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que cree que tapar un sensor frena la factura."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aparece de la nada soltando sus consignas callejeras para pedir calderilla."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí el frío te anestesia los labios gratis sin pasar por clínica.",
+      "por_que_hace_gracia": "Humor negro que equipara la congelación doméstica con un tratamiento estético sin coste."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Felipe Lotas nunca falla! ¡Esa masilla aislaba el radiador del frío!",
+      "por_que_hace_gracia": "Admite con orgullo haber saboteado la instalación comunitaria creyendo que es una genialidad."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Qué pasa, loco! Tengo leña seca para quemar en la bañera.",
+      "por_que_hace_gracia": "Ofrece una solución pirómana y disparatada para calentarse dentro del piso."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Tapaste la sonda del gas. Que lo resuelva el Neo.",
+      "por_que_hace_gracia": "Corta la fantasía técnica del cuñado exponiendo la cruda realidad del sabotaje."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Felipe manipuló el contador: pagaréis trescientos pavos de gas por romper la sonda.",
+      "por_que_hace_gracia": "Neo desmonta la picaresca confirmando que manipular el contador disparó la factura."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien precinta el contador paga el doble.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 120,
+  "titulo_capitulo": "Calor bajo sospecha",
+  "avance_siguiente": "Siguiente: el paquete con aduana pendiente que nadie reconoce haber comprado online.",
+  "origen_revelado": "Rosa prefiere no poner calefacción antes que admitir que no entiende el contrato de gas.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota informativa de asociación de consumidores",
+    "resumen": "Edificios con calefacción central y repartidores de costes donde bloquear la lectura genera estimación de consumo máxima."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "calefacción",
+    "texto": "¿Si el frío conserva los alimentos, por qué nos arruga las manos?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que se abrigan en casa o de los que tocan el contador?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Aquí el frío te anestesia los labios gratis sin pasar por clínica.",
+      "por_que_incomoda": "Acepta como ventaja estética el hecho de congelarse por no pagar calefacción."
+    },
+    {
+      "escena": 8,
+      "frase": "Felipe manipuló el contador: pagaréis trescientos pavos de gas por romper la sonda.",
+      "por_que_incomoda": "Trata con frialdad matemática la ruina doméstica de una familia congelada."
+    }
+  ],
+  "siembra": {
+    "palabra": "masilla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe la penalización de trescientos euros de gas a la comunidad."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T20:15:04Z",
+  "corregido_en_ronda": 2
+}

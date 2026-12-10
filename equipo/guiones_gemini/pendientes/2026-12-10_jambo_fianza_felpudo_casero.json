@@ -1,0 +1,161 @@
+{
+  "slug": "jambo-fianza-felpudo-casero",
+  "set": "portal",
+  "hora": 16,
+  "moraleja": "Fianza que entregas nunca vuelve entera a casa.",
+  "recuerdo": "Como los diez euros de suplemento para el chófer de Rosa.",
+  "titulo_fijo": "CUANDO EL CASERO SE QUEDA LA FIANZA POR NADA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué retiene el casero toda la fianza del piso?",
+  "giro": "El casero no reclamaba desperfectos reales, usó fotos de otro piso para no pagar.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "La vivienda y los abusos con las fianzas de alquiler son el tema de crispación social número uno.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un propietario envía fotos de humedades para no devolver la fianza y resulta que las imágenes son sacadas de internet.",
+  "resumen": "El casero se niega a devolver ochocientos euros por un arañazo y Neo prueba que las fotos son de un portal inmobiliario.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡Ochocientos euros de fianza retenidos por polvo!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Concha Quetón, manda una foto alegando ruina total.",
+      "por_que_hace_gracia": "Consejo fiscal absurdo de cuñado que intenta convertir la mugre en deducción."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí si respiras hondo te descuentan del depósito.",
+      "por_que_hace_gracia": "Humor negro sobre cómo el alquiler penaliza hasta el consumo biológico de aire."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide monedas a destiempo repitiendo sus muletillas ante el drama del alquiler."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "set": "portal",
+      "p": [
+        "rosa",
+        "conchaqueton"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡Mira la foto del informe! ¡Ese suelo tiene parquet y aquí terrazo!",
+      "por_que_hace_gracia": "El giro descubre la chapuza cutre de la estafa fotográfica del arrendador."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "t": "¡Qué pasa, loco! Yo pinto la pared con calizo.",
+      "por_que_hace_gracia": "Ofrece un apaño cutre para disimular rozaduras a cambio de calderilla."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡Nos meten fotos falsas! Que lo resuelva el Neo.",
+      "por_que_hace_gracia": "El cuñado se escandaliza tarde y pide auxilio técnico a la máquina."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "Dato: retener la fianza con fotos de internet es fraude. Reclamación formal enviada.",
+      "por_que_hace_gracia": "Neo desmonta el engaño respondiendo al gancho de la fianza con frialdad legal."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Fianza que entregas nunca vuelve entera a casa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 123,
+  "titulo_capitulo": "Fianza evaporada",
+  "avance_siguiente": "Siguiente: la bombilla inteligente que cobra suscripción por encenderse en rojo.",
+  "origen_revelado": "Concha acumula deudas porque los caseros se quedaron sus últimas tres fianzas de alquiler.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "asociación de inquilinos urbanos",
+    "resumen": "Propietarios que retienen fianzas completas imputando desgastes normales o averías preexistentes sin facturas reales."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "alquiler",
+    "texto": "¿Por qué la fianza se llama fianza si no te rescata de la cárcel?",
+    "respuesta_neo": "No hay datos para esa."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que limpian antes de mudarse o de los que dan la fianza por perdida?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí si respiras hondo te descuentan del depósito.",
+      "por_que_incomoda": "Normaliza el abuso patronal e inmobiliario hasta límites asfixiantes para el inquilino."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: retener la fianza con fotos de internet es fraude. Reclamación formal enviada.",
+      "por_que_incomoda": "Evidencia la indefensión habitual del inquilino ante fraudes sistemáticos descarados."
+    }
+  ],
+  "siembra": {
+    "palabra": "foto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Fotografiar cada baldosa del piso antes de firmar cualquier papel."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T20:13:43Z",
+  "corregido_en_ronda": 1
+}
