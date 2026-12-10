@@ -163,5 +163,37 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T01:10:20Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho no plantea una pregunta abierta con culpa, dinero o plazo que solo se resuelva al final; es una exclamación que anuncia lo ocurrido",
+      "PRUEBA: la pregunta existencial (abrir la nevera) no guarda relación con el tema del episodio (permanencia telefónica y penalizaciones)",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reformular el gancho en 4-7 palabras abriendo misterio o acusación concreta (ejemplo: '¿Quién firmó doscientos euros de multa?'). Cambiar la pregunta existencial a un absurdo sobre contratos o telefonía, y convertir las réplicas puramente quejumbrosas de Rosa y Sindy en mecanismos cómicos.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Qué pasa, loco! Vendo cables pelados. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Yo no firmo ni la condicional.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "¡Era una inversión! ¡Que lo resuelva el Neo!",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la multa son doscientos euros. El reloj vale cuatro. Felipe lo perdió.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T01:11:23.704732Z"
+  }
 }
