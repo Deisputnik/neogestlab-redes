@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-10 20:27 UTC",
+ "hora_utc": "2026-12-10 20:29 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 19 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 6 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -132,6 +133,15 @@
    "regla": "R4"
   },
   {
+   "pieza": "614_jambo_reventa_cita_previa_medico",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 39.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -139,6 +149,15 @@
    "horas_para_salir": 64.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
+  },
+  {
+   "pieza": "609_jambo_armario_empotrado_alquiler",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 72.0,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
@@ -187,21 +206,22 @@
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 9,
   "por_tipo": {
    "rechazada": 1,
+   "sin_nota": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 21
+  "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 22,
+  "neo_futuros": 20,
   "guiones_pendientes": 0,
   "montadas": []
  },
