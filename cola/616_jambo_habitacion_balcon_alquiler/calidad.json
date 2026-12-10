@@ -2,12 +2,12 @@
   "aprobado": false,
   "nota": 89,
   "motivos": [
-    "Gancho del segundo cero (V8, bloqueante en este guion v8): la primera frase, '¡Cuatrocientos pavos al mes por esta terraza exterior!', es una jactancia/afirmación con cifra, no una pregunta que solo se responde al final (no hay incógnita de quién, ni plazo, ni culpa planteada como misterio). Es anunciar la situación, no abrir un enigma: no cumple R1 tal como exige el manual de humor §2.1 y el estándar v8 (bloque V8)."
+    "Gancho del segundo cero (V8, bloqueante en este guion v8/v7): la primera frase, '¡Cuatrocientos pavos al mes por esta terraza exterior!', sigue siendo una jactancia/afirmación con cifra, no una pregunta que solo se responde al final. No hay incógnita de quién, plazo o culpa planteada como misterio: es anunciar la situación (Rosa presumiendo del precio), no abrir un enigma. No cumple R1 (manual_humor §2.1, estándar v8 bloque V8). Este es exactamente el mismo defecto señalado en el calidad.json anterior (nota 89, mismo motivo) y el guion.json adjunto confirma que la réplica del gancho NO se ha reescrito: sigue siendo idéntica palabra por palabra."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (no hace falta tocar el resto del guion ni regrabar voz si se puede ajustar en guion y volver a montar/renderizar esa línea) para que plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo. Ejemplo de dirección: algo tipo '¿Quién me ha alquilado ya la terraza sin avisar?' en vez de anunciar la cifra de entrada; mantener la cifra para después. El resto del episodio (risas, giro, remate, enseñanza, marca, técnica) está correcto y no requiere cambios.",
+  "como_arreglarlo": "GUIONISTA: reescribir SOLO la primera réplica del gancho para que plantee una pregunta concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo (ejemplo de dirección: '¿Quién me ha alquilado ya la terraza sin avisar?' o similar, dejando la cifra de 400 € para después, no en la frase de apertura). Tras ajustar esa línea en el guion, volver a montar/renderizar (no hace falta regrabar voz si se puede recortar/reordenar, o solo regrabar esa frase). El resto del episodio —técnica (1080x1920, 60s, -14 LUFS, pico -1.5dB), apertura en frío, marca, risas con mecanismo, giro, remate, enseñanza, texto del post— está correcto y no requiere cambios.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Cuatrocientos pavos al mes por esta terraza exterior!') es una jactancia con cifra, pero no plantea una pregunta ni una incógnita que se resuelva al final: es un anuncio de la situación (Rosa presumiendo del precio), no un misterio de quién, cuánto se descubrirá o qué plazo hay. No cumple el requisito de 'pregunta que solo se contesta al final'."
+    "por_que": "La primera frase ('¡Cuatrocientos pavos al mes por esta terraza exterior!') es una jactancia con cifra pronunciada por Rosa, pero no plantea una pregunta ni una incógnita que se resuelva al final: es un anuncio directo de la situación, no un misterio de quién, cuánto se descubrirá o qué plazo hay. Sigue sin cumplir el requisito de 'pregunta que solo se contesta al final' pese al rechazo anterior por el mismo motivo."
   },
   "risas_detectadas": [
     {
@@ -27,10 +27,7 @@
       "mecanismo": "Desvergüenza con nombre de estrategia: a Rosa no le indigna la infravivienda sino no llevarse comisión, egoísmo defendido en serio."
     }
   ],
-  "fecha": "2026-12-10T12:15:22Z",
+  "fecha": "2026-12-10T13:15:25Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 89,
-  "caducado": "2026-12-10T13:14:04+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T13:14:04+00:00"
+  "render": "2026-12-10T13:14:04+00:00"
 }
