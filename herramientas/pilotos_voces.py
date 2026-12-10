@@ -94,7 +94,12 @@ def preflight(candidatas, cfg):
 
 def palabras(al):
     words, cur = [], None
+    en_tag = False
     for k, ch in enumerate(al["characters"]):
+        if ch == "<": en_tag = True
+        if en_tag:   # las etiquetas SSML (<break .../>) no son palabras
+            if ch == ">": en_tag = False
+            continue
         if ch.isspace():
             if cur: words.append(cur); cur = None
             continue
