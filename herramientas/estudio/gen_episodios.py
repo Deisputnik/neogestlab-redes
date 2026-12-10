@@ -161,6 +161,7 @@ async def tts(text, who, path, accion="habla", emo=None):
 HOOK_CASA = "Esta casa del barrio tiene truco 👀"
 
 def bookend(hook=False, texto=None, dur=None):
+    dur = dur or CASA_DUR
     # [DEROGADO 27/11/2026: ya no se usa al cierre; solo tras el gancho y entre estancias] Misma tarjeta EXACTA en apertura y cierre (bucle imperceptible); solo
     # cambia el overlay de texto, que va únicamente en la apertura (hook=True).
     # Empuje de cámara hacia el porche/puerta iluminada (orden del dueño 26/11: "ampliar partes de la
@@ -177,6 +178,9 @@ def bookend(hook=False, texto=None, dur=None):
     if dur and COSAS_DE_CASA_VIDEO: bg["camera"] = [{**kf, "t": round(kf["t"] * float(dur) / 1.6, 3), **({"move": round(kf["move"] * float(dur) / 1.6, 3)} if "move" in kf else {})} for kf in bg["camera"]]
     return {"id": uid(), "duration": float(dur) if dur else 1.6, "transition": "none", "voice": None, "background": bg, "texts": texts}
 
+# 10/12/2026 (orden del dueño: «recortamos el tiempo de transición con la casa a más corto, con todos los vídeos»): TODO plano de casa dura 0,7 s
+# por defecto (antes 1,6 s tras el gancho y 1,2 s entre estancias). "casa_dur" del episodio puede cambiarlo.
+CASA_DUR = 0.7
 # 27/11/2026 (orden del dueño: «que vayan intercalando diferentes planos de la casa exterior, la de la intro, para cambiar de estancia y
 # conversación… hacer la transición de plano con la imagen inicial de la casa, al estilo comedia americana»). Una escena del episodio puede
 # llevar "set" propio; al cambiar de estancia se mete un plano corto de la casa por fuera, cada vez con un encuadre distinto del mismo
@@ -201,6 +205,7 @@ def _es_plano_casa(sc):
     return (not sc.get("voice")) and (not sc.get("characters")) and (bg.get("type") == "video" or bg.get("set") == "casa")
 
 def transicion_casa(k, dur=None):
+    dur = dur or CASA_DUR
     # 28/11/2026: CASA_VECTORIAL=1 usa el set dibujado «casa» en los planos entre estancias (Calidad rechazó 537 por un plano
     # que parecía fotorrealista a mitad de episodio). Sin la variable, igual que antes (vídeo de la intro).
     vect = os.environ.get("CASA_VECTORIAL") == "1"
