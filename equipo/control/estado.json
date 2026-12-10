@@ -1,35 +1,26 @@
 {
- "hora_utc": "2026-12-10 17:10 UTC",
+ "hora_utc": "2026-12-10 18:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-10T17:10:28Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-10T18:10:28Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
    "piezas": [
-    "0 guiones"
+    "aprendizaje diario"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
   "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1162 min (mínimo 1200))"
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-10T11:10:27Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "2 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-10T13:10:38Z",
    "regla": "R6",
@@ -129,6 +120,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-10T18:10:28Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -139,16 +139,34 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 1.5,
+   "horas_para_salir": 0.5,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
    "regla": "R4"
+  },
+  {
+   "pieza": "597_jambo_seguro_muerte_plazos",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 24.5,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "598_jambo_mensaje_urgente_paquete_timo",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 26.3,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "614_jambo_reventa_cita_previa_medico",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 42.5,
+   "horas_para_salir": 41.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -157,61 +175,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 67.5,
+   "horas_para_salir": 66.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "607_jambo_paquete_devolucion_caja_vacia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 70.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "608_jambo_tarifa_luz_precio_amigo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 73.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "609_jambo_armario_empotrado_alquiler",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 75.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 91.5,
+   "horas_para_salir": 90.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "612_jambo_sms_embargo_falso",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 99.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "810_patinete_al_dia_dias_seguro",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 115.5,
+   "horas_para_salir": 114.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -220,7 +202,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 118.3,
+   "horas_para_salir": 117.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -229,7 +211,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 121.5,
+   "horas_para_salir": 120.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -238,7 +220,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 139.5,
+   "horas_para_salir": 138.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -247,7 +229,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 142.3,
+   "horas_para_salir": 141.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -256,7 +238,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 163.5,
+   "horas_para_salir": 162.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -265,27 +247,28 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 187.5,
+   "horas_para_salir": 186.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 15,
+  "paradas": 13,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 14
+   "sin_nota": 2,
+   "sin_render": 10
   },
-  "con_accion_auto": 15,
+  "con_accion_auto": 13,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 14
  },
  "cola": {
-  "neo_futuros": 21,
+  "neo_futuros": 19,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -618,7 +601,7 @@
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
   "R8:guionista_gemini.yml": "2026-12-10T17:10:28Z",
   "R2:calidad_api.yml": "2026-12-09T06:48:48Z",
-  "R10:aprendizaje.yml": "2026-12-09T16:08:22Z",
+  "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
  }
 }

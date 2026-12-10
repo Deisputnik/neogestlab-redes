@@ -1,30 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 17:10 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-10 18:10 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | 1.5 | R4 |
-| 614_jambo_reventa_cita_previa_medico | sin_render | Supervisor | 42.5 | R4 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 67.5 | R1 |
-| 607_jambo_paquete_devolucion_caja_vacia | sin_render | Supervisor | 70.3 | R7 |
-| 608_jambo_tarifa_luz_precio_amigo | sin_render | Supervisor | 73.5 | R7 |
-| 609_jambo_armario_empotrado_alquiler | sin_render | Supervisor | 75.3 | R7 |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 91.5 | R1 |
-| 612_jambo_sms_embargo_falso | sin_render | Supervisor | 99.3 | R7 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 115.5 | R1 |
-| 616_jambo_habitacion_balcon_alquiler | sin_render | Supervisor | 118.3 | R7 |
-| 617_jambo_streaming_clave_compartida | sin_render | Supervisor | 121.5 | R7 |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 139.5 | R1 |
-| 619_jambo_reserva_cena_suplemento_silla | sin_render | Supervisor | 142.3 | R7 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 163.5 | R1 |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 187.5 | R1 |
+| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | 0.5 | R4 |
+| 597_jambo_seguro_muerte_plazos | sin_nota | Calidad | 24.5 | R2 |
+| 598_jambo_mensaje_urgente_paquete_timo | sin_nota | Calidad | 26.3 | R2 |
+| 614_jambo_reventa_cita_previa_medico | sin_render | Supervisor | 41.5 | R4 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 66.5 | R1 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 90.5 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 114.5 | R1 |
+| 616_jambo_habitacion_balcon_alquiler | sin_render | Supervisor | 117.3 | R7 |
+| 617_jambo_streaming_clave_compartida | sin_render | Supervisor | 120.5 | R7 |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 138.5 | R1 |
+| 619_jambo_reserva_cena_suplemento_silla | sin_render | Supervisor | 141.3 | R7 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 162.5 | R1 |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 186.5 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-10T17:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-10T18:10:28Z · R10 · lanzar aprendizaje.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-10T11:10:27Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-10T13:10:38Z · R6 · montar_episodio.py · montado
 - 2026-12-10T13:10:38Z · R6 · montar_episodio.py · montado
 - 2026-12-10T14:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -34,6 +31,7 @@
 - 2026-12-10T15:37:19Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-10T15:37:19Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-10T17:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-10T18:10:28Z · R10 · lanzar aprendizaje.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-08T18:08:56Z · 574_jambo_senor_enfadado_videos · rechazada por Calidad (nota 87) y su hora pasó hace 6.5 h
@@ -54,7 +52,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-11 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.28 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.24 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
