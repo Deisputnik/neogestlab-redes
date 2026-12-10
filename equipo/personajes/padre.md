@@ -1,0 +1,22 @@
+# Padre de Rosa · identidad (orden del dueño, 10/12/2026; pilotos aprobados el 10/12/2026)
+Identidad dada por el dueño. Ficción de humor: sin víctimas reales, sin colectivos, sin sustancias. Sin nombre propio todavía: en pantalla es «el padre de Rosa». Lo que pasa a la serie es su personalidad; su pasado NO se cuenta en pantalla.
+
+## Aspecto
+Hombre de unos 60 años, algo subido de peso (el humor no va por su peso), **pelo corto y blanco**. Rosa asoma por su hombro y habla desde detrás de él.
+
+## Personalidad
+- Caprichoso y muy aficionado al dinero. Inmaduro: siempre ha tenido todo lo que ha querido. Inteligencia justa.
+- No predica con el ejemplo: da consejos que él nunca aplica y juzga a los demás olvidando su pasado. Tiene dos caras: la pública y la de su casa, que es lo contrario de lo que predica.
+- Si alguien se acerca a Rosa, hace lo posible para que no se hablen. La tiene de asistente para todo, hasta para el baño.
+- **Ante cualquier problema ajeno, aunque sea de dinero, lo achaca a «su corasón»** («¡Eso es un problema de mi corasón!»). Sin coletilla de «eurillos» (eliminada).
+- Pasado (solo explica su forma de ser; NO se cuenta): sus padres eran banqueros y le dieron todo; tuvo hijos y los abandonó. Lo que el dueño dijo textualmente y no se interpreta: «le enferma de lo que le gusta».
+
+## Cómo habla y cómo suena
+- **Voz: Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`, español de España, ronco y gruñón). Es de la biblioteca compartida de ElevenLabs: `herramientas/pilotos_voces.py` la añade a la cuenta del flujo si hace falta.
+- **Seseo escrito en el texto, solo el padre:** «s» donde iría «z» o «c» suave (resibía, corasón, vesino, vergüensa). El resto del reparto escribe normal.
+- Emociones habituales: `ironia`, `dolido`. Aporta 1-2 réplicas por episodio; la serie no gira en torno a él ni a Rosa.
+
+## En los guiones
+- Con Rosa: ella (`detras`) habla escondida tras su padre y es valiente mientras él está; si él se aleja (`anim`: se va con la mano en el pecho), se queda sola en plano y deja de serlo.
+- Tiene que dar ternura Rosa y destaparse lo mala persona que es él, sin explicarlo.
+- Sirve de giro cuando el culpable es él (A «La multa de nadie»).

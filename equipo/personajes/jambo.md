@@ -12,3 +12,7 @@ Se presenta en el Capítulo 4 (ver `equipo/arco_diciembre.md`). Cada trozo es un
 
 ## Actitud (orden del dueño 10/12/2026): estafador total, pero con gracia
 Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador de barrio con labia: seguro de sí mismo, encantador, siempre con un «negocio» entre manos y un «precio de amigo». Cuando lo pillan no pierde el aplomo (vende que se ha caído a propósito) y sigue pidiendo: «Dame algo, por mis hijos». Repite sin parar «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (mínimo 3 por episodio). La gracia es el morro; la ternura sigue en lo de siempre: devuelve algo, aunque sea una naranja, y se pone colorado si se lo agradecen. Estafas de cartón, sin víctimas reales ni métodos replicables. Reglas completas en `equipo/serie_jambo.md` §5 y `equipo/roles/rescate_guion.md`.
+
+## Cambios del 10/12/2026 (pilotos aprobados)
+- **«Dame algo, [pausa de 0,6 s] por mis hijos»:** el silencio va siempre antes de «por mis hijos» (SSML `<break time="0.6s" />` solo en el TTS; guion y subtítulos no cambian; `reparto_eleven.pausa_coletilla`).
+- **Final del episodio:** él hace la pregunta absurda pero original (ejemplo: «Si me trago un código de barras, ¿me cobran al salir?») y Neo contesta «Sin créditos de uso.».

@@ -1,4 +1,5 @@
 # Concha Quetón · origen (biblia v7, 30/11/2026)
+**Es una mujer** (corregido el 10/12/2026: se dibujaba como hombre con gafas y tenía voz de mujer). Dibujo: moño, pestañas, blusa verde azulado y sin corbata; voz Granny (`M9RTtrzRACmbUzsEMq8p`).
 Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
 
 ## Versión corta (100 palabras)

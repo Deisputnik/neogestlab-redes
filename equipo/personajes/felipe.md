@@ -9,3 +9,6 @@ Se crió en un pueblo de interior donde el que más hablaba era el que más sab�
 
 ## Revelación gradual
 Se presenta en el Capítulo 2 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 2: la copa abollada, en una réplica. Cap. 9: flashback de 3 s del tío y la patada a una lavadora. Cap. 16: el empate del concurso (la niña se llamaba Pili). Cap. 23: su madre contesta el teléfono. Objeto recurrente: la copa abollada.
+
+## Coletilla (orden del dueño 10/12/2026)
+**«Lo vi en Tok Tok.»** Sustituye a «Eso lo vi yo en un vídeo.» y a «eso lo sé yo de buena tinta» (retiradas; la voz leía «guanatinta»).

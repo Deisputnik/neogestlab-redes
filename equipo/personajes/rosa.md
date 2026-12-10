@@ -15,7 +15,8 @@ Las parejas que ha tenido no le han funcionado. Para ella el amor es una tara me
 - Aun así, su padre la acompaña siempre, a todas partes: a ella le da seguridad.
 - La tiene manipulada emocionalmente porque no quiere que madure: si madura, se irá y lo dejará solo, y él no sabe estar solo. Le tiene miedo a la soledad.
 - Ella le compra hasta la ropa interior.
-- El padre aún no tiene nombre ni voz en la serie: lo decide el dueño.
+- El padre ya tiene personalidad y voz en la serie (ver `equipo/personajes/padre.md`): sin nombre propio, pelo corto y blanco, voz Gaspar con seseo.
+- Rosa habla siempre escondida detrás de su padre: detrás es valiente; si él se mueve, deja de serlo (~25 años). Tiene que dar ternura al público.
 
 ## Por qué sigue así
 Está en la comodidad: con el tema de la vivienda, ahora mismo no puede permitirse irse.

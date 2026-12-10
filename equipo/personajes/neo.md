@@ -1,4 +1,5 @@
 # Neo · origen (biblia v7, 30/11/2026)
+**Cierre fijo desde el 10/12/2026 (pilotos aprobados):** en el último golpe del episodio el Jambo le hace una pregunta absurda pero original y Neo responde siempre con la misma frase seca, como una IA que se queda sin sesión: **«Sin créditos de uso.»** (emoción `seco`). Sustituye a «Sin datos suficientes.» en ese puesto.
 Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
 
 ## Versión corta (101 palabras)
