@@ -141,5 +141,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T11:13:04Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Te lo digo a la cara, que es gratis. ¡Eso es moho!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Esa pintura blanca es harina caducada con agua podrida!",
+          "mecanismo": "Literalidad y cifra exacta"
+        },
+        {
+          "frase": "Dato: no salvarás las llaves ni la mancha. El arreglo cuesta cuatrocientos euros.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-10T11:15:27.620556Z"
+  }
 }

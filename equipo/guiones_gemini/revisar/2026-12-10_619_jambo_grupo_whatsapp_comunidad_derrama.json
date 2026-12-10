@@ -141,5 +141,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T11:13:04Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La réplica de Jambo (escena 4) es solo una acumulación de muletillas y coletilla sin chiste ni contenido.",
+      "RISA: La réplica de Felipe (escena 7) es únicamente '¡Que lo resuelva Neo ahora mismo!', lo cual viola R3 (prohibido réplicas que son solo relleno o solo invocación a Neo).",
+      "RISA: Hay menos de cuatro golpes con mecanismo cómico reconocible.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Ajustar el gancho a una pregunta/misterio con cifra o culpa ('¿Quién aprobó quinientos euros de derrama en el chat?'). Dar a Jambo en escena 4 un chiste real (ej: 'Yo rescato la antena por diez euros y la contraseña del wifi. Dame algo, por mis hijos'). Integrar 'Que lo resuelva Neo' en escena 7 pegado a un golpe de humor en vez de dejarlo como réplica de relleno sola.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Se votó en WhatsApp! Quien no responde, paga todo.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Es de fijo! La antena necesita fibra de carbono.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: la antena funciona. Felipe inventó la derrama para comprarse una tele.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T11:15:43.964995Z"
+  }
 }
