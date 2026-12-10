@@ -22,8 +22,7 @@
 | 813_gestion_integral_7d_traer_datos | rechazada | Creador | 200.0 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-10T04:39:06Z · R9 · expirar cola/585_jambo_fin_de_mes_dia_doce · borrada: rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
-- 2026-12-10T04:39:06Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-09T17:08:43Z · R8 · lanzar guionista_gemini.yml · lanzado

@@ -2,26 +2,7 @@
  "hora_utc": "2026-12-10 04:39 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-10T04:39:06Z",
-   "regla": "R9",
-   "accion": "expirar cola/585_jambo_fin_de_mes_dia_doce",
-   "piezas": [
-    "585_jambo_fin_de_mes_dia_doce"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h"
-  },
-  {
-   "hora": "2026-12-10T04:39:06Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "6 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 6 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
