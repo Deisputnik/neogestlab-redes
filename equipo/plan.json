@@ -562,24 +562,38 @@
   "_nota": "22/11/2026 (Coordinación, orden del dueño): ÚNICA fuente de los huecos del día (hora de Madrid). Creador, Calidad y el ciclo la leen; `dias` es histórico. Relevo: sin nota ≥ 90 a 60 min del hueco, lo ocupa la siguiente aprobada; nunca un hueco vacío habiendo aprobadas en cola.",
   "huecos": [
    {
+    "hora": "08:30",
+    "contenido": "El Jambo (episodio 1)"
+   },
+   {
+    "hora": "11:30",
+    "contenido": "¿Sabías que? (historia curiosa real y verificada; si no hay aprobada, siguiente Jambo aprobado)"
+   },
+   {
     "hora": "13:40",
     "contenido": "promo de app aprobada (si no hay, siguiente Jambo aprobado)"
    },
    {
     "hora": "16:30",
-    "contenido": "El Jambo (episodio 1)"
+    "contenido": "El Jambo (episodio 2)"
+   },
+   {
+    "hora": "19:40",
+    "contenido": "El Jambo (episodio 3)"
    },
    {
     "hora": "21:30",
-    "contenido": "El Jambo (episodio 2)"
+    "contenido": "El Jambo (episodio 4)"
    }
   ],
-  "maximo_por_canal_y_dia": 3,
+  "maximo_por_canal_y_dia": 6,
   "minimo_minutos_entre_piezas_del_mismo_canal": 100,
-  "el_jambo_al_dia": 2,
+  "el_jambo_al_dia": 4,
   "promos_al_dia": 1,
   "produccion": "El render lo hace la tarea del Creador (09:51 y 15:51): lo renderizado en la pasada de la mañana alimenta 13:40 y 16:30; el de la tarde alimenta 19:40, 21:30 y los dos huecos de la mañana siguiente.",
-  "_cambio_2026_12_09": "Orden del dueño 09/12/2026: 3 vídeos al día en total (1 promo + 2 episodios), hasta nueva orden. Antes: 5 episodios + 1 promo, máx. 6 por canal. Para deshacerlo: huecos 08:30, 11:30, 13:40, 16:30, 19:40, 21:30, maximo_por_canal_y_dia 6, el_jambo_al_dia 5."
+  "_cambio_2026_12_09": "Orden del dueño 09/12/2026: 3 vídeos al día en total (1 promo + 2 episodios), hasta nueva orden. Antes: 5 episodios + 1 promo, máx. 6 por canal. Para deshacerlo: huecos 08:30, 11:30, 13:40, 16:30, 19:40, 21:30, maximo_por_canal_y_dia 6, el_jambo_al_dia 5.",
+  "sabias_que_al_dia": 1,
+  "_cambio_2026_12_10": "Orden del dueño 10/12/2026: 6 publicaciones al día por canal = 4 de El Jambo + 1 promo + 1 «¿Sabías que?». Sustituye a la parrilla de 3 del 09/12. Un vídeo que no funciona se rehace y se republica y cuenta como publicación nueva. Para volver a 3: huecos 13:40, 16:30, 21:30, máximo 3, el_jambo_al_dia 2."
  },
  "dias_plan_anterior_20_26_nov": [
   {

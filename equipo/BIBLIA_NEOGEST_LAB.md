@@ -531,8 +531,10 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - Todo el sistema de redes vive en GitHub (Actions) y funciona con el PC del dueño apagado; los vídeos no se hacen a mano con Claude (orden del 29-11-2026).
 - Las cuentas antiguas ya no existen: no se publica en ellas, no se mencionan ni se enlazan.
 
-### Cadencia (§3, orden del 9-12-2026, hasta nueva orden)
-- **3 vídeos al día por canal**, sin recortes: promo de app 13:40; El Jambo 16:30 y 21:30 (Madrid).
+### Cadencia (§3, orden del 10-12-2026, hasta nueva orden)
+- **6 publicaciones al día por canal**: 4 de El Jambo (08:30, 16:30, 19:40 y 21:30), 1 promo de app (13:40) y 1 «¿Sabías que?» (11:30), hora de Madrid. Sustituye a los 3 al día del 9-12.
+- **Lo que no funciona se rehace y se republica, y cuenta como publicación nueva.**
+- **«¿Sabías que?»**: historia curiosa y real que engancha, para variar la serie. Gancho «¿Sabías que…?» en menos de 3 s, 45-70 s, Neo da el dato verificado (fuente anotada en `post.json`), Felipe y Sindy reaccionan, moraleja de bar. Cero invención. Hasta que el dueño dé el visto bueno al piloto, si ese hueco no tiene pieza aprobada lo ocupa el siguiente Jambo aprobado.
 - Mínimo 100 min entre piezas de un canal.
 - Promos: 70 % presupuestos y facturas para autónomos y pymes, 30 % trucos de IA.
 - LinkedIn y Google Business: sin dato.
