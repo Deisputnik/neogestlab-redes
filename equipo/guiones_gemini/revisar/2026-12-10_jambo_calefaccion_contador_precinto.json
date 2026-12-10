@@ -157,5 +157,38 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T20:15:04Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La escena 3 es relleno compuesto únicamente por la coletilla y muletilla del Pintas sin ningún mecanismo de chiste vinculado al conflicto (violación de R3).",
+      "RISA: El remate de Neo en la escena 8 es meramente informativo y de explicación técnica en lugar de dejar a Felipe en evidencia mediante un desglose de datos en tres tiempos (violación de R4).",
+      "RISA: El gancho exclamativo ('¡Trescientos pavos de gas! ¡Hiela dentro!') no formula una pregunta o acusación directa con misterio/culpable en el primer segundo.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "1. Ajusta el gancho a una acusación directa con pregunta: '¡Trescientos euros de gas! ¿Quién tocó el contador?'. 2. En la escena 3, evita que Jambo diga solo la coletilla sola; dale un chiste (ej. 'Te vendo mantas de bar, quillo. Dame algo, por mis hijos'). 3. Reház el remate de Neo en tres tiempos con golpe al final: 'Dato: la masilla costó un euro, la sonda rota trescientos. Felipe acaba de inventar la calefacción más cara del barrio'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila. La masilla en el contador de casa frena todo el consumo.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Aquí el frío te anestesia los labios gratis sin pasar por clínica.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "¡Felipe Lotas nunca falla! ¡Esa masilla aislaba el radiador del frío!",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Tengo leña seca para quemar en la bañera.",
+          "mecanismo": "el que saca tajada"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T20:16:43.564017Z"
+  }
 }

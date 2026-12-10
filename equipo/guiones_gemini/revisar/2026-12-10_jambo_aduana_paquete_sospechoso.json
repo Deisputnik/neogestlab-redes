@@ -168,5 +168,32 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T20:13:43Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho es una queja/anuncio ('¡Piden cuarenta euros por esta caja podrida!') y no plantea una pregunta abierta con ¿quién?, culpa o misterio que se resuelva al final",
+      "RISA: R3 réplica de Jambo en escena 3 es puro relleno de muletillas y coletilla ('¡Pero qué dices, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.') sin una petición ligada al lío",
+      "RISA: R2 menos de cuatro golpes con mecanismo cómico reconocible (solo dos claros)",
+      "RISA: R4 el remate de Neo informa del paquete y las tasas en vez de construir un dato en tres tiempos que remate el ridículo",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir con pregunta directa ('¡Cuarenta euros de aduana por esta caja! ¿Quién?'). Dar a Jambo una petición con tajada del paquete antes de su coletilla ('Yo firmo la entrega si me quedo lo de dentro. Dame algo, por mis hijos.'). Reescribir a Neo en tres tiempos con golpe final ('Dato: los pendientes costaron un euro. La gestión de aduanas, treinta y nueve. Rosa se ha ahorrado cero euros.').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Eso es un envío diplomático. Lo confiscan si tardamos.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Si trae veneno nos ahorramos dos meses de alquiler.",
+          "mecanismo": "verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T20:16:24.111080Z"
+  }
 }

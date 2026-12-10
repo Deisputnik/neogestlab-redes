@@ -157,5 +157,38 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T20:13:43Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho ('¡Diez euros más por persona por la silla!') es una queja/exclamación de 8 palabras y no plantea una pregunta abierta con dinero o culpa en 4-7 palabras.",
+      "RISA: R3 la réplica de Jambo en la escena 4 ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es exclusivamente muletilla y coletilla sin ninguna petición que nazca del lío.",
+      "RISA: R3 la réplica de Sindy en la escena 7 ('Esto es cosa de Neogest Lab. Que lo resuelva el Neo.') es relleno de marca y coletilla sin golpe cómico.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a pregunta directa de 4-7 palabras ('¿Quién cobra diez euros por sentarse?'). Darle a Jambo en la escena 4 una propuesta pícara antes de pedir ('Yo como de pie si me dais cinco pavos. Dame algo, por mis hijos.'). Integrar 'Que lo resuelva el Neo' en un golpe mordaz de Sindy contra el morro de Rosa en vez de meter la marca como relleno.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La reserva del local cobra desgaste de madera. Protocolo.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Sindy Entes cenará de pie. Ahorro para el entierro.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Yo llevo banqueta vieja del parque.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el menú cuesta veinte euros. La silla ficticia financia el taxi de Rosa.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T20:17:24.798299Z"
+  }
 }

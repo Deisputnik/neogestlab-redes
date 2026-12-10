@@ -1714,3 +1714,4 @@ Puntos clave:
 - Apertura en frío: título desde fotograma 0, en mitad del lío. OK.
 - Marca: logo 2026 correcto en insignia y tarjeta de cierre, sin plano de casa al cierre. OK.
 - **Problema crítico de audio**: la transcripción de control_audio.json sigu) · 608_jambo_tarifa_luz_precio_amigo aprobada (91): Episodio 91 "Luz a precio de amigo", re-render idéntico en guion/voces/marca al ya aprobado con 91 (único cambio: pista de música por Content ID, "comedia:2 Backyard Bonanza" vetada → rotación nueva). Confirmado en vídeo: 1080x1920, 55.5s, -14.37 LUFS, pico -1.34 dB, sin silencios largos; marca e in · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+- 2026-12-10 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 4 movido(s) a revisar por riesgo de rechazo.

@@ -157,5 +157,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T20:13:43Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
+    ],
+    "arreglo_sugerido": "El guion cumple con la estructura v8 y las pruebas de humor exigidas. El juego cómico sobre la estafa de la fianza está bien definido y el giro es claro.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Aquí si respiras hondo te descuentan del depósito.",
+          "mecanismo": "Eufemismo traducido"
+        },
+        {
+          "frase": "¡Mira la foto del informe! ¡Ese suelo tiene parquet y aquí terrazo!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: retener la fianza con fotos de internet es fraude. Reclamación formal enviada.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-10T20:16:54.365970Z"
+  }
 }
