@@ -23,11 +23,12 @@ class Interruptor(unittest.TestCase):
         self.assertTrue(RE.activo({**CFG, "activo": False}, dt.datetime(2026, 12, 5, tzinfo=UTC), forzar=True))   # prueba real de un capítulo
         self.assertFalse(RE.activo({"activo": True}, forzar=True))   # sin voces elegidas no hay reparto
 
-    def test_config_real_tiene_las_cinco_voces_elegidas(self):
+    def test_config_real_tiene_las_seis_voces_elegidas(self):
         c = RE.config()
         self.assertEqual({k: v["id"] for k, v in c["voces"].items()}, {
             "rosa": "CAUZuxZlJAKTgeXNvW7T", "felipe": "9ZO1spxvhrxOOrY16KSJ", "sindy": "lK0ONLTrmcFYJ2Of0rej",
-            "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
+            "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p",
+            "padre": "nMvZRihyU408YNgNXHuX"})   # 10/12/2026: el padre de Rosa (Gaspar)
 
 
 class Ajustes(unittest.TestCase):

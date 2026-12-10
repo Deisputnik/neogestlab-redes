@@ -20,12 +20,15 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import formato_serie as FS  # noqa: E402  10/12/2026: final nuevo (pregunta_final)
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLA = os.path.join(RAIZ, "cola")
 
 # PR #58 fusionado el 30/11/2026 16:57 (hora de Madrid, UTC+1) = 15:57 UTC; el corte se redondea a las 16:00 UTC.
 V7_CORTE = "2026-11-30T16:00:00Z"
-V7_CLAVES = ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "coletillas", "origen_revelado", "gancho_favorito")
+V7_CLAVES = ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "pregunta_final", "coletillas", "origen_revelado", "gancho_favorito")
 DUROS = "veinte " + "duros"   # coletilla antigua de Jambo (derogada en la biblia v7)
 PATRON_MOTIVO_V = re.compile(r"\bV[1-7]\b(?!\.\d)|(?i:biblia\s*v7|caso_id|pregunta\s+existencial|titulo_capitulo|gancho_favorito)")   # «V5» sí; «v5.3» (versión del formato) no
 
@@ -75,9 +78,9 @@ def comprobaciones_guion(ep):
         m.append("V7 CAPITULO: falta titulo_capitulo o pasa de 6 palabras")
     if not isinstance(ep.get("caso_real"), dict) or not ep["caso_real"].get("caso_id"):
         m.append("V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md)")
-    pq = ep.get("pregunta_existencial")
+    pq = FS.final_de(ep) or ep.get("pregunta_existencial")   # 10/12/2026: final nuevo (pregunta_final) o antiguo (pregunta_existencial)
     if not isinstance(pq, dict) or not str(pq.get("texto") or "").strip() or not str(pq.get("respuesta_neo") or "").strip():
-        m.append("V7 PREGUNTA: falta pregunta_existencial con texto y respuesta_neo")
+        m.append("V7 PREGUNTA: falta pregunta_final (o pregunta_existencial antigua) con texto y respuesta_neo")
     if not str(ep.get("avance_siguiente") or "").strip():
         m.append("V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo)")
     gf = ep.get("gancho_favorito")
@@ -116,9 +119,9 @@ def comprobaciones_pieza(guion, eps=None, post=None):
         ees = e0.get("escenas") or []
         if not 1 <= sum(1 for e in ees if e.get("risa") is True) <= 3:
             m.append("V4 eps.json: debe haber entre 1 y 3 escenas con risa:true")
-        pq = (guion or {}).get("pregunta_existencial")
+        pq = FS.final_de(guion or {}) or (guion or {}).get("pregunta_existencial")
         if isinstance(pq, dict) and not any(e.get("e") == "pregunta" for e in ees):
-            m.append("V2 eps.json sin las escenas de la pregunta existencial (el vídeo no la diría)")
+            m.append("V2 eps.json sin las escenas del final (pregunta y respuesta de Neo): el vídeo no las diría")
     if isinstance(post, dict):
         cid = ((guion or {}).get("caso_real") or {}).get("caso_id") if isinstance((guion or {}).get("caso_real"), dict) else None
         if cid and cid not in json.dumps(post.get("_fuentes") or [], ensure_ascii=False):
@@ -155,7 +158,7 @@ def politica_version(datos, guion, faltas, intentos):
     if intentos < 2:
         return "reintentar", datos, (
             "ERROR: esta pieza es ANTIGUA (guion generado antes de la biblia v7, " + str(fecha_generado(guion)) + "): los bloqueos V1-V7 y los campos "
-            "capitulo, titulo_capitulo, caso_real/caso_id, pregunta_existencial, gancho_favorito, risa:true y la coletilla «Dame algo, por mis hijos» "
+            "capitulo, titulo_capitulo, caso_real/caso_id, pregunta_final/pregunta_existencial, gancho_favorito, risa:true y la coletilla «Dame algo, por mis hijos» "
             "NO SE EXIGEN. Reevalúa con el estándar v10 (audio, LUFS, 45-70 s, cold open, marca, humor, voces…, sin relajar nada de eso) y vuelve a "
             "llamar a escribir_calidad sin citar V1-V7 ni la biblia v7 en motivos ni en como_arreglarlo. Motivos a retirar: " + " | ".join(vs)[:600])
     resto = [x for x in datos.get("motivos") or [] if x not in vs]

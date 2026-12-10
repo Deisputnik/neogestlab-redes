@@ -28,6 +28,7 @@ CICLO = os.environ.get("ELEVEN_CICLO_FILE") or os.path.join(RAIZ, "equipo", "con
 GASTO = os.environ.get("ELEVEN_GASTO_FILE") or os.path.join(RAIZ, "equipo", "control", "eleven_gasto.json")
 UTC = dt.timezone.utc
 PERSONAJES = ("rosa", "felipe", "sindy", "jambo", "conchaqueton")
+SOLO_ELEVEN = ("padre",)   # 10/12/2026: el padre de Rosa (Gaspar) no tiene voz de Gemini ni de edge-tts: un capítulo con él se hace entero con ElevenLabs o espera saldo, nunca con el respaldo de Gemini
 NEO_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny: solo Neo
 MODELO = "eleven_multilingual_v2"
 CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)
@@ -177,6 +178,11 @@ def cubiertos(ep, c=None):
     return all(e["h"] == "neo" or voz_de(e["h"], c) for e in lineas(ep))
 
 
+def solo_eleven(ep):
+    """True si en el capítulo habla alguien que solo tiene voz de ElevenLabs (el padre de Rosa): no puede volver a Gemini."""
+    return any(e.get("h") in SOLO_ELEVEN for e in lineas(ep or {}))
+
+
 def coste_capitulo(ep, c=None):
     """Caracteres que cuesta el capítulo entero (todas las réplicas, Neo incluido) con el texto real del TTS. La versión corta repite frases: va a caché."""
     c = config() if c is None else c
@@ -193,6 +199,9 @@ def decidir(post, ep, activa, *, voces_gemini=False, replicas_gemini=0, puede=No
     """(reparto, motivo, fijar). `voces_gemini`: voces completas de Gemini ya hechas (caché o carpeta); `replicas_gemini`: réplicas aprobadas y guardadas;
     `puede(coste)`: ¿cabe el capítulo en el saldo real? `fijar`=True: se guarda en post.json y no cambia."""
     fijado = post.get("_reparto_voz")
+    if solo_eleven(ep) and activa and cubiertos(ep, c if c is not None else config()):
+        # 10/12/2026: sin respaldo de Gemini para el padre de Rosa. Se fija «eleven»; si no hay saldo, preparar_listos.py lo deja esperando (no baja a Gemini).
+        return "eleven", "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs", True
     # 04/12/2026 (noche, orden del dueño: «elimina el cuello de botella», los créditos del ciclo se gastan enteros antes del 14/12): un capítulo que ESPERA
     # cuota de Gemini sin tener las voces de Gemini completas se rehace entero con ElevenLabs en cuanto el saldo cubre el capítulo entero. Las réplicas
     # parciales de Gemini se descartan (son gratis; los créditos del ciclo caducan). Nunca se mezclan dos repartos dentro de un capítulo.

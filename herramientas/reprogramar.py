@@ -103,7 +103,7 @@ def tiene_video(post):
 
 def es_episodio(pid, post, hay_eps):
     """Episodio de El Jambo con eps.json (nunca recortes ni promos de app: esas no se reprograman aquí)."""
-    return bool(hay_eps) and "jambo" in str(pid).lower() and (post or {}).get("tipo") != "recorte"
+    return bool(hay_eps) and ("jambo" in str(pid).lower() or "sabias_que" in str(pid).lower()) and (post or {}).get("tipo") != "recorte"   # 10/12/2026: «¿Sabías que?» también es un episodio con voz
 
 
 def antiguedad_dias(post, ahora):

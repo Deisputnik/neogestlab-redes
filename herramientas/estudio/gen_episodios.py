@@ -45,6 +45,8 @@ if REPARTO_ELEVEN:
     import reparto_eleven as RE
     RE_CFG = RE.config()
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
 # episodios (presentes y futuros) pasan a usarla automáticamente; hasta entonces None = set
@@ -64,7 +66,7 @@ PLANOS = ("medio", "primerplano", "general")   # valores válidos del campo opci
 # además de la etiqueta en pantalla al entrar cada personaje, que a veces pasa desapercibida,
 # el reparto completo se repite siempre al final como créditos de cine).
 NOMBRES = {"rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes", "neo": "Neo",
-           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco"}
+           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa"}
 
 # ---------------------------------------------------------------------------------------------------------
 # EXPRESIVIDAD DE VOZ v6 (23/11/2026, orden del dueño: «haz que mejoren las expresiones de voz»).
@@ -270,6 +272,8 @@ def creditos(elenco):
 async def main():
     global ELEVEN_CHARS
     for ep in EPS:
+        FS.normalizar_padre(ep["escenas"])   # 10/12/2026: idempotente; montar_episodio.py ya lo aplica al montar (las piezas viejas no tienen padre)
+        FS.cabra_auto(ep["slug"], ep["escenas"])   # 10/12/2026: la cabra cruza sola (1-3 veces, determinista por id); idempotente y sin tocar los pilotos, que ya traen la suya
         n = ep["slug"][:3]; bg = {"type": "set", "set": ep["set"], "hour": ep["hora"], "night": ep["hora"] >= 21}; scenes = []
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])

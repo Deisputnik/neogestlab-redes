@@ -25,12 +25,6 @@
     "tipo_fuente": "estudio de una organización sobre la polarización",
     "resumen": "La gente señala a las redes sociales entre lo que más alimenta la crispación, y la mayoría evita hablar de política para no discutir."
   },
-  "pregunta_existencial": {
-    "id": "q070",
-    "tema": "sociedad",
-    "texto": "Si todos los que gritan tienen razón, ¿quién gana cuando gritan dos a la vez?",
-    "respuesta_neo": "Esa no la resuelvo."
-  },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos"
   },
@@ -109,7 +103,7 @@
       "e": "gag",
       "h": "jambo",
       "emo": "cansado",
-      "t": "¡Pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "t": "¡Pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos. ¡Pasa, loco!",
       "set": "portal",
       "p": [
         "jambo",
@@ -165,5 +159,11 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "pregunta_final": {
+    "id": "q070",
+    "tema": "sociedad",
+    "texto": "Si le grito al vídeo, ¿el vídeo me responde por escrito?",
+    "respuesta_neo": "Sin créditos de uso."
+  }
 }

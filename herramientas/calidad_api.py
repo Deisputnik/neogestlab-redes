@@ -504,7 +504,7 @@ def _bloque_version_v7(guion, eps, post):
     if vg.es_v7(guion):
         faltas = vg.comprobaciones_pieza(guion, eps, post)
         g = guion if isinstance(guion, dict) else {}
-        resumen = {k: g.get(k) for k in ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "avance_siguiente", "gancho_favorito", "coletillas")}
+        resumen = {k: g.get(k) for k in ("capitulo", "titulo_capitulo", "caso_real", "pregunta_final", "pregunta_existencial", "avance_siguiente", "gancho_favorito", "coletillas")}
         resumen["escenas_con_risa_true"] = [i + 1 for i, e in enumerate(g.get("escenas") or []) if e.get("risa") is True]
         return ("VERSIÓN DEL GUION: v7 (biblia v7; generado %s, desde el corte %s). Los bloqueos V1-V7 de equipo/estandar_calidad.md SON BLOQUEANTES.\n"
                 "Comprobación mecánica determinista (no la discutas): %s\nCampos v7 del guion (completos, el guion de abajo puede ir recortado):\n```json\n%s\n```\n\n") % (

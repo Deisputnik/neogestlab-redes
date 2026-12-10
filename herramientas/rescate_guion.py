@@ -56,8 +56,9 @@ def _validar(guion):
     # conoce ni cuenta en sus palabras; (2) su capítulo, su pregunta y sus coletillas figuran como «usados» POR ELLA MISMA. Se valida el guion sin esas escenas y se
     # descartan esos avisos propios; el resto del validador (gancho, golpes, remate, muletillas, palabras de voz) vale entero.
     sin_pregunta = dict(guion, escenas=[e for e in guion.get("escenas", []) if e.get("e") != "pregunta"])
-    propios = ("el capítulo", "pregunta_existencial repetida")
-    return [m for m in gg._validar(sin_pregunta)
+    propios = ("el capítulo", "pregunta_existencial repetida", "pregunta_final repetida")
+    antiguo = "pregunta_existencial" in guion and "pregunta_final" not in guion   # 10/12/2026: piezas montadas con el final antiguo de Sindy se rescatan sin exigirles el nuevo
+    return [m for m in gg._validar(sin_pregunta, final_antiguo_ok=antiguo)
             if not (m.lower().startswith(propios) and ("ya está usado" in m or "REPETIDA" in m)) and "repetida de un episodio reciente" not in m]
 
 

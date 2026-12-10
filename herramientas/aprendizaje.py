@@ -157,7 +157,7 @@ def rasgos_pieza(slug, guion, post, resultado, tz=None):
         "franja_hora": bloque_hora(hora),
         "duracion_s": dur,
         "franja_duracion": bloque_duracion(dur),
-        "pregunta_existencial": truthy(guion.get("pregunta_existencial")),
+        "pregunta_existencial": truthy(guion.get("pregunta_final") or guion.get("pregunta_existencial")),   # 10/12/2026: final nuevo o antiguo (mismo rasgo histórico)
         "caso_real": truthy(guion.get("caso_real") if "caso_real" in guion else guion.get("actualidad")),
         "coletilla": truthy(coletillas) if "coletillas_nuevas" in guion else None,
         "nombre_completo_dicho": guion.get("nombre_completo_dicho") if es_jambo and "nombre_completo_dicho" in guion else None,
