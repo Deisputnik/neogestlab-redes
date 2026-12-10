@@ -1,0 +1,21 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Gancho del segundo cero flojo (R1, V8 bloqueante en guion v8): la primera frase '¡Rosa Melano no paga películas a todos!' es una queja/afirmación de enfado, no una pregunta ni un planteamiento con dinero, culpa o plazo que se resuelva solo al final. No cumple el formato exigido de 4-7 palabras en mitad del lío con una incógnita clara (el verdadero gancho, 'gancho_favorito' del post, es mucho mejor pero no es el que abre el vídeo).",
+    "Solo hay una risa claramente fuerte con mecanismo reconocible y bien ejecutada (el remate de Neo con la cifra exacta de los catorce euros). No llegan a las dos risas claras exigidas por el tope de 89 del bloque V8: las demás réplicas son exposición de trama, enfado o coletilla, no chistes con remate propio."
+  ],
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir el guion con autocr\\u00edtica antes de volver a renderizar. 1) Cambiar la primera frase del gancho por una pregunta real de 4-7 palabras con dinero, culpa o plazo (p. ej. usar directamente '\\u00bfEres el que paga la plataforma o el que pide la clave?' como primera l\\u00ednea en vez de la queja de Rosa). 2) A\\u00f1adir un segundo golpe con mecanismo claro de risa (manual_humor.md \\u00a72.3: comparaci\\u00f3n imposible, eufemismo traducido, regla de tres...) antes del remate, no solo exposici\\u00f3n de la trama por parte de Sindy. El remate de Neo ya funciona y se puede conservar.",
+  "risas_detectadas": [
+    {
+      "frase": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
+      "mecanismo": "Literalidad y cifra exacta (Neo): el remate da un número preciso y absurdamente pequeño para el chanchullo, dejando al Pintas en evidencia con el golpe al final de la frase."
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase del vídeo ('¡Rosa Melano no paga películas a todos!') es una queja/afirmación de enfado sin pregunta ni incógnita; no plantea algo que solo se resuelva en el remate (el dato de las seis pantallas y los catorce euros no responde a esa frase, sino al 'gancho_favorito' del texto del post, que nunca se dice en voz al principio del vídeo)."
+  },
+  "fecha": "2026-12-10T14:16:32Z",
+  "revisor": "Calidad (API)"
+}
