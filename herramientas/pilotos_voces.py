@@ -164,7 +164,7 @@ def main():
     if total > TOPE_CHARS:
         md(f"\n**ABORTA sin generar nada:** {total} caracteres > tope {TOPE_CHARS}."); fin(4)
     cache, gastado, fallo = {}, 0, None
-    for r in sorted(plan, key=lambda x: x["voz"] != PADRE_ID):   # Gaspar primero: si no se puede usar, se para antes de gastar nada
+    for r in sorted(plan_gen, key=lambda x: x["voz"] != PADRE_ID):   # Gaspar primero: si no se puede usar, se para antes de gastar nada
         if r["k"] in cache: continue
         cuerpo = {"text": r["texto"], "model_id": MODELO, "voice_settings": {**r["ajustes"], "similarity_boost": 0.8, "use_speaker_boost": True}}
         st, d = http("POST", f"/text-to-speech/{r['voz']}/with-timestamps?output_format=mp3_44100_128", clave, cuerpo)
