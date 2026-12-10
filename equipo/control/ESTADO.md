@@ -1,35 +1,34 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 14:10 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-10 15:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 603_jambo_bulo_ayuda_comida | rechazada | Creador | -2.5 | R4 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Creador | -0.7 | R4 |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 4.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 23.3 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 28.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 30.3 | ninguna |
-| 614_jambo_reventa_cita_previa_medico | rechazada | Creador | 45.5 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 49.3 | ninguna |
-| 808_gestoria7d_trimestre_encima | rechazada | Creador | 70.5 | ninguna |
-| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 73.3 | ninguna |
-| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 76.5 | ninguna |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 78.3 | ninguna |
-| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 94.5 | ninguna |
-| 612_jambo_sms_embargo_falso | rechazada | Creador | 102.3 | ninguna |
-| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 118.5 | ninguna |
-| 616_jambo_habitacion_balcon_alquiler | rechazada | Creador | 121.3 | ninguna |
-| 617_jambo_streaming_clave_compartida | sin_render | Supervisor | 124.5 | R7 |
-| 618_jambo_plaza_garaje_trastero_clandestino | sin_render | Supervisor | 126.3 | R7 |
-| 811_secretario_hablas_organiza_dia | rechazada | Creador | 142.5 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 166.5 | ninguna |
+| 603_jambo_bulo_ayuda_comida | rechazada | Creador | -3.5 | R4 |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Creador | -1.7 | R4 |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 3.5 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 22.3 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 27.5 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 29.3 | ninguna |
+| 614_jambo_reventa_cita_previa_medico | rechazada | Creador | 44.5 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 48.3 | ninguna |
+| 808_gestoria7d_trimestre_encima | rechazada | Creador | 69.5 | ninguna |
+| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 72.3 | ninguna |
+| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 75.5 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 77.3 | ninguna |
+| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 93.5 | ninguna |
+| 612_jambo_sms_embargo_falso | rechazada | Creador | 101.3 | ninguna |
+| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 117.5 | ninguna |
+| 616_jambo_habitacion_balcon_alquiler | rechazada | Creador | 120.3 | ninguna |
+| 617_jambo_streaming_clave_compartida | sin_render | Supervisor | 123.5 | R4 |
+| 811_secretario_hablas_organiza_dia | rechazada | Creador | 141.5 | ninguna |
+| 619_jambo_reserva_cena_suplemento_silla | sin_render | Supervisor | 144.3 | R7 |
+| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 165.5 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-10T14:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-10T15:10:32Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-10T04:39:06Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-10T07:10:29Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-10T09:10:37Z · R6 · montar_episodio.py · montado
 - 2026-12-10T09:10:37Z · R6 · montar_episodio.py · montado
@@ -39,6 +38,7 @@
 - 2026-12-10T13:10:38Z · R6 · montar_episodio.py · montado
 - 2026-12-10T13:10:38Z · R6 · montar_episodio.py · montado
 - 2026-12-10T14:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-10T15:10:32Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-08T18:08:56Z · 574_jambo_senor_enfadado_videos · rechazada por Calidad (nota 87) y su hora pasó hace 6.5 h
@@ -59,8 +59,8 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-11 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.41 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 2 (9.0 peticiones); fuera de capacidad a su hora: ninguno
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.37 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)

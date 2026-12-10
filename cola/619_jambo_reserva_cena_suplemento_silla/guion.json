@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡Ochenta euros con suplemento o no cenamos!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Hostia! El menú era de veinte. Eso lo vi yo en un vídeo.",
-      "por_que_hace_gracia": "Felipe justifica una tarifa inflada recurriendo a su típica sabiduría desinformada de internet."
+      "por_que_hace_gracia": "Felipe justifica una tarifa inflada recurriendo a su típica sabiduría desinformada de internet.",
+      "v": "¡Hostia! El menú era de veinte. Eso lo vi yo en un vídeo.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "Rosa Melano cobra hasta por sentarse. Menudo negocio montas.",
-      "por_que_hace_gracia": "Sindy denuncia la avaricia familiar señalando el absurdo de cobrar por usar una silla."
+      "por_que_hace_gracia": "Sindy denuncia la avaricia familiar señalando el absurdo de cobrar por usar una silla.",
+      "v": "Rosa Melano cobra hasta por sentarse. Menudo negocio montas.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Pongo diez pelas. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece calderilla inservible mientras gorronea dinero invocando a su prole."
+      "por_que_hace_gracia": "El Pintas ofrece calderilla inservible mientras gorronea dinero invocando a su prole.",
+      "v": "¡Qué pasa, loco! Pongo diez pelas. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -66,7 +77,9 @@
         "jambo"
       ],
       "t": "¡Aquí se paga la reserva o coméis en la calle!",
-      "por_que_hace_gracia": "Rosa extorsiona a los suyos como si fuera la portera de un local exclusivo."
+      "por_que_hace_gracia": "Rosa extorsiona a los suyos como si fuera la portera de un local exclusivo.",
+      "v": "¡Aquí se paga la reserva o coméis en la calle!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -77,7 +90,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Yo como de pie y gratis.",
-      "por_que_hace_gracia": "El Pintas prefiere degradarse comiendo de pie antes que soltar un céntimo."
+      "por_que_hace_gracia": "El Pintas prefiere degradarse comiendo de pie antes que soltar un céntimo.",
+      "v": "¡Pero qué dices, loco! Yo como de pie y gratis.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -86,7 +101,11 @@
       "giro": true,
       "risa": true,
       "t": "¡Coño! El suplemento de mesa va a la cuenta de Rosa.",
-      "por_que_hace_gracia": "Se descubre que el sobrecoste abusivo no era del mesón sino estafa de Rosa."
+      "por_que_hace_gracia": "Se descubre que el sobrecoste abusivo no era del mesón sino estafa de Rosa.",
+      "v": "¡Coño! El suplemento de mesa va a la cuenta de Rosa.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -97,7 +116,9 @@
         "felipe"
       ],
       "t": "¡Nos cobra comisión privada! ¡Que lo resuelva el Neo ahora!",
-      "por_que_hace_gracia": "Sindy pierde los papeles al ver que su cuñada les sisa dinero descaradamente."
+      "por_que_hace_gracia": "Sindy pierde los papeles al ver que su cuñada les sisa dinero descaradamente.",
+      "v": "¡Nos cobra comisión privada! ¡Que lo resuelva el Neo ahora!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -109,13 +130,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el menú son veinte euros. Ochenta pedía Rosa por el suplemento inventado.",
-      "por_que_hace_gracia": "Neo desglosa la estafa en tres tiempos dejando a Rosa en evidencia matemática."
+      "por_que_hace_gracia": "Neo desglosa la estafa en tres tiempos dejando a Rosa en evidencia matemática.",
+      "v": "Dato: el menú son veinte euros. Ochenta pedía Rosa por el suplemento inventado.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien te cobra el cubierto, te roba despierto.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien te cobra el cubierto, te roba despierto.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si un gato cae siempre de pie y una tostada con mantequilla cae siempre boca abajo, ¿qué pasa si atas la tostada a la espalda del gato?",
+      "t": "Si un gato cae siempre de pie y una tostada con mantequilla cae siempre boca abajo, ¿qué pasa si atas la tostada a la espalda del gato?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 112,
@@ -163,8 +215,6 @@
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Eso lo vi yo en un vídeo."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-10T01:10:20Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -193,5 +243,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-10T01:13:02.762931Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-10T01:10:20Z"
 }
