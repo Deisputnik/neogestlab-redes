@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Corrige los defectos del ciclo anterior (82): el gancho ya es una pregunta concreta con cifra y culpa, y los golpes de Felipe y Sindy tienen mecanismo propio en vez de ser solo informativos. Técnica correcta (67.5s, 1080x1920, -14.11 LUFS, pico -1.4 dBFS, sin silencios), apertura en frío sin casa al abrir ni al cerrar, marca 2026 correcta, campos V1-V7 de la biblia completos (caso real cr30 citado, pregunta existencial con respuesta fija, risas marcadas en 2 escenas, título de capítulo, avance). Texto del post con la estructura de 3 líneas, cierre de prueba gratuita y avisos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¿Quién me debe veinte horas, Rosa?' son 6 palabras, en mitad del lío, con cifra (veinte horas) y culpa (quién debe), y la pregunta solo se contesta con el remate de Neo sobre el reloj manipulado. No es queja ni saludo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "El reloj de pared marca compromiso. Eso cotiza en el alma.",
+      "mecanismo": "eufemismo traducido: cambia dinero adeudado por conceptos vacíos de empresa (compromiso, alma)"
+    },
+    {
+      "frase": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
+      "mecanismo": "comparación imposible / giro: convierte el robo de horas en un envoltorio de regalo, rebajando lo grave a lo doméstico"
+    },
+    {
+      "frase": "¡Esto no es fichar, es manualidades!",
+      "mecanismo": "literalidad: reduce el fraude laboral sistemático a una manualidad de cinta adhesiva"
+    },
+    {
+      "frase": "Dato: el registro falló porque atrasaron el reloj. Veinte horas robadas, el celofán alquilado por el Pintas.",
+      "mecanismo": "literalidad y cifra exacta en tres tiempos, dejando a los culpables en evidencia"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T15:45:10Z",
+  "revisor": "Calidad (API)"
+}

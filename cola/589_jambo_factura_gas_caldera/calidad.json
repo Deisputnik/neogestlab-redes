@@ -1,0 +1,22 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "V8 bloqueante (guion v8, generado 2026-12-06, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con mecanismo reconocible (Sindy: giro absurdo del enganche a la terraza). La línea del Pintas ('Calor gratis. Dame algo, por mis hijos') mezcla la coletilla obligatoria con la confesión del giro y es demasiado floja como para contar como segunda risa independiente: no hay un remate propio ni una vuelta de tuerca, es solo la entrega de información envuelta en la coletilla. El resto de réplicas (Felipe, Concha, Rosa) son quejas o aplazamientos sin mecanismo de chiste (lógica absurda, literalidad, comparación, eufemismo, regla de tres...); no llegan a las DOS risas exigidas por R2.",
+    "Gancho en el segundo cero flojo: '¿Quién ha gastado seiscientos euros de caldera?' ya da la cifra y el problema de golpe; no deja una pregunta que 'solo se contesta al final' (manual §2.1), es más un anuncio de la situación que una intriga con dinero/culpa/plazo genuina. No cumple con solidez el estándar R1.",
+    "Consecuencia directa (estándar V8, tope de 89): sin dos risas claras y con el gancho dudoso, la nota máxima es 89 aunque el resto (técnica, marca, remate de Neo con cifras en tres tiempos, enseñanza de 8 palabras, formato 45-70s, apertura en frío) esté correcto."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el guion antes de volver a render/voz. (1) Cambiar el gancho a una frase de 4-7 palabras que plantee una pregunta/misterio real con dinero o culpa, no que anuncie ya la cifra del problema (ej. algo tipo '¿Quién nos está robando el calor?' sin dar la cifra hasta el remate). (2) Separar la confesión del Pintas de su coletilla: que primero suelte un chiste propio con mecanismo claro (desvergüenza, literalidad...) y DESPUÉS, en otra frase, la coletilla 'Dame algo, por mis hijos'. (3) Dar a Felipe o Concha un golpe con mecanismo reconocible (lógica absurda defendida en serio, comparación imposible, eufemismo) en vez de solo quejarse o aplazar, para asegurar las dos risas claras exigidas por R2 antes de gastar otro render.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! ¡El Pintas engancho la caldera para su terraza!",
+      "mecanismo": "Giro absurdo defendido en serio (manual §2.3): el gasto desorbitado de la factura resulta ser un enganche clandestino a la calefacción para calentar una terraza, revelado con sorpresa seca de Sindy."
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¿Quién ha gastado seiscientos euros de caldera?') ya da la cifra exacta del problema de golpe: no dosifica la información ni deja una pregunta que 'solo se contesta al final' (quién es el culpable sí queda abierto, pero el misterio es débil porque el dato más fuerte -la cifra- ya se ha entregado en el segundo cero en vez de reservarlo para el remate de Neo). Es más un anuncio de la situación que una acusación o misterio con dinero/culpa/plazo genuino según el manual §2.1."
+  },
+  "fecha": "2026-12-10T15:45:14Z",
+  "revisor": "Calidad (API)"
+}

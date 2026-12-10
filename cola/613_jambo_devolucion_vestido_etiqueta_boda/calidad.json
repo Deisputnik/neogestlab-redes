@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 109 «Etiqueta con solera»: apertura en frío correcta (título grande sobre la escena del lío desde el fotograma 0, sin casa al abrir), cierre con tarjeta de marca 2026 vigente sin plano de casa, −14.4 LUFS y pico −2.4 dBFS dentro de norma, 65.6 s. Caso real cr10 citado y anonimizado, sin marcas ni política de partidos, coletilla del Pintas presente y usada como chiste, pregunta existencial entera en voz con la respuesta fija de Neo. Cumple el bloque V8: gancho en mitad del lío y dos risas claras con mecanismo reconocible.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, 'No toques esa etiqueta, mañana devuelvo el vestido', es una orden gritada en mitad del lío de la devolución, con un plazo (mañana) y la trampa ya en marcha; deja abierta la pregunta de si Rosa conseguirá devolver el traje, que solo se contesta en el remate de Neo con la cifra de los 200 euros."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+      "mecanismo": "verdad incómoda con imagen gráfica / comparación imposible: Sindy desmonta el postureo de Rosa con un detalle físico ridículo y una consecuencia absurda pero lógica"
+    },
+    {
+      "frase": "¡Tarde! Corté la etiqueta pensando que era un cupón de descuento.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe arruina el plan por una confusión estúpida que él presenta como algo razonable, y es además el giro del episodio"
+    },
+    {
+      "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+      "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia, revelando que la trampa ya era inviable antes del destrozo"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T15:45:10Z",
+  "revisor": "Calidad (API)"
+}

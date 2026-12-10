@@ -1,0 +1,34 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 87 \"Trescientos para cenar\": apertura en frío correcta (título de 10 palabras desde el fotograma 0, luego golpe, casa después), gancho en forma de pregunta sobre dinero que solo se resuelve en el remate, al menos cuatro golpes con mecanismo reconocible (verdad incómoda de Sindy, ironía de Rosa sobre fuentes dudosas, confesión absurda de Felipe, desvergüenza final del Pintas) y remate de Neo que deja a Felipe en evidencia con cifra exacta en dos tiempos. Caso real cr29 anonimizado, sin marcas ni nombres propios en voz, pregunta existencial completa con respuesta fija, escena de risa única y dentro del rango, coletillas correctas (la del Pintas y \"Manda huevos\" de Sindy, ambas con chiste, más la muletilla de calle exceptuada). Técnica correcta: 1080x1920, 59.9s, -13.88 LUFS, pico -1.3dB, silencio máximo 0.57s. Marca e insignia coinciden con el logo oficial 2026 en todos los fotogramas y en el cierre, sin plano de casa al final. Voces ElevenLabs reparto completo. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, sin \"moraleja\" escrita ni embudos prohibidos. Mejora clara frente a la versión anterior rechazada (87): el gancho ya no anuncia la buena noticia, sino que pregunta por el dinero perdido.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
+      "mecanismo": "verdad que nadie quería oír / sentido común brutal frente a la ingenuidad de Felipe"
+    },
+    {
+      "frase": "De fuente fiable, seguro. Te lo dijo un vídeo gritando.",
+      "mecanismo": "ironía seca sobre las fuentes de desinformación habituales, verdad incómoda"
+    },
+    {
+      "frase": "¡Qué pasa, loco! Te lo gestiono. Dame algo, por mis hijos.",
+      "mecanismo": "el que saca tajada del desastre ajeno, con la coletilla obligatoria del Pintas"
+    },
+    {
+      "frase": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
+      "mecanismo": "literalidad y cifra exacta que deja a Felipe en evidencia, golpe al final de la frase"
+    },
+    {
+      "frase": "¡Pero qué dices, loco! ¿Cincuenta? ¡Qué pasa, loco, yo cobraba la mitad!",
+      "mecanismo": "desvergüenza con remate propio: el Pintas saca tajada incluso del fracaso ajeno"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¿Dónde están mis trescientos euros, Sindy?» (6 palabras), está en mitad del lío, gira sobre dinero concreto y plantea una pregunta real (¿era de verdad la ayuda? ¿qué pasó con ese dinero?) que solo se contesta con el remate de Neo, que revela que era un bulo y que Felipe pagó 50 euros. No es un anuncio de la buena noticia como en la versión anterior rechazada, sino una reclamación que abre el misterio."
+  },
+  "motivos": [],
+  "fecha": "2026-12-10T15:45:11Z",
+  "revisor": "Calidad (API)"
+}
