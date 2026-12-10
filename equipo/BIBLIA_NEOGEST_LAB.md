@@ -270,7 +270,7 @@ Prioridad = orden de la «Estrategia de marketing» de `contexto-neogest-lab.md`
 - **Estado:** **en rehacer (orden del dueño, 9-12-2026):** pasa a llamarse SaniFacil y cambian pantallas, funciones y planes. No se producen promos ni se prometen funciones hasta que `equipo/hechos_verificados.json` (`apps.appcc-facil`) tenga el nombre y las funciones nuevas. Lo que sigue describe la versión anterior (TWA/Android; portada corregida el 6-12-2026).
 - **Funciones comprobadas:** temperaturas con acción correctora, limpieza, aceite, proveedores con registro sanitario, recepción, informe para Sanidad (imprimir/PDF), plantilla de hostelería.
 - **Lo diferencial:** sin dato.
-- **Planes y precios (sin IVA):** Gratis (2 puntos, 2 proveedores, informe de hoy); Local 12,90 €/mes (9,90 anual) con prueba de 7 días.
+- **Planes y precios (sin IVA):** Gratis (2 puntos, 2 proveedores, informe de hoy); Local 14,99 €/mes (12,49 anual) con prueba de 7 días.
 - **Prohibido afirmar:** garantía de inspección; sustituye al plan APPCC; IA en albaranes; avisos automáticos; pago en la app; 30 días de prueba; integración con 7D; «10 segundos».
 - **CTA:** sin dato.
 - **Notas:** Google Play: no afirmar; en Android no se muestran precios. La dirección actual dejará de funcionar al pasar a la de SaniFacil: habrá que cambiar el enlace en la web, el Centro, las bios y las descripciones.
@@ -385,7 +385,7 @@ Fuentes: claude/contexto-neogest-lab.md; claude/revision-apps-2026-12-06.md; cla
 | Gestión Integral 7D | 19 €/usuario/mes (15 anual); soporte 49 €/empresa/mes; implantación 690 € |
 | Factura7D Verifactu | Gratis (2 facturas/mes) · Autónomo 14,90 (12,90 anual) + alta 29 € · Pro 29,90 (24,90) + alta 49 € |
 | Gestoría7D | Gratis · Particular 3,90 · Autónomo 9,90 · Sociedad/Pyme 24,90 · Gestoría desde 49 €/mes (anual −17 %) |
-| APPCC Fácil (futura SaniFacil) | Gratis · Local 12,90 (9,90 anual). Planes en revisión: la app se está rehaciendo |
+| APPCC Fácil (futura SaniFacil) | Gratis · Local 14,99 (12,49 anual) (precio confirmado por el dueño el 10-12-2026) |
 | Neogest Secretario | Esencial 79 (69) + alta 290 · Pro 129 (109) + alta 490 · Negocio desde 199 (169) + alta desde 1.190 · A medida |
 | Bandeja Autónoma | Demo gratis · 24 · 49 · 99 €/mes |
 | Servicios a medida | Web desde 790 € · IA/asistente telefónico desde 1.490 € + 39 €/mes · sistema desde 2.900 € · mantenimiento 49 / 99 €/mes |
