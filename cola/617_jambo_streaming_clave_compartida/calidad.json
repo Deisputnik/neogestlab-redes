@@ -2,24 +2,21 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "Gancho del segundo cero flojo (R1, V8 bloqueante en guion v8): la primera frase '¡Rosa Melano no paga películas a todos!' es una queja/afirmación de enfado, no una pregunta ni un planteamiento con dinero, culpa o plazo que se resuelva solo al final. No cumple el formato exigido de 4-7 palabras en mitad del lío con una incógnita clara (el verdadero gancho, 'gancho_favorito' del post, es mucho mejor pero no es el que abre el vídeo).",
-    "Solo hay una risa claramente fuerte con mecanismo reconocible y bien ejecutada (el remate de Neo con la cifra exacta de los catorce euros). No llegan a las dos risas claras exigidas por el tope de 89 del bloque V8: las demás réplicas son exposición de trama, enfado o coletilla, no chistes con remate propio."
+    "Gancho del segundo cero sigue sin cumplir (R1, V8 bloqueante en guion v8): el vídeo abre con el título fijo 'CUANDO TU VECINO REVENDE TU PLATAFORMA DE VIDEO' y la primera voz es '¡Rosa Melano no paga películas a todos!', una frase de enfado/afirmación confusa, no una pregunta de 4-7 palabras con dinero, culpa o plazo que se resuelva solo al final. El verdadero gancho bueno ('¿Eres el que paga la plataforma o el que pide la clave?', campo gancho_favorito) está en el texto del post pero nunca se dice en voz al principio del vídeo: sigue siendo el mismo problema que en el calidad.json anterior, el guion no se ha reescrito.",
+    "Solo una risa con mecanismo claro y bien ejecutado: el remate de Neo (literalidad y cifra exacta: 'hay seis pantallas... catorce euros'). La excusa de Felipe ('¡Cobro la entrada porque Neo me dijo que era seguro!') apunta a un mecanismo real (lógica absurda/excusa tipo rueda de prensa) pero es floja y no provoca una sonrisa clara a quien no conoce la serie; las demás réplicas son exposición de trama (Sindy, Rosa), coletillas (Pintas) o frases de enfado sin remate (Sindy 'Que lo resuelva Neo'). No llegan a las dos risas claras que exige el tope de 89 del bloque V8."
   ],
-  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir el guion con autocr\\u00edtica antes de volver a renderizar. 1) Cambiar la primera frase del gancho por una pregunta real de 4-7 palabras con dinero, culpa o plazo (p. ej. usar directamente '\\u00bfEres el que paga la plataforma o el que pide la clave?' como primera l\\u00ednea en vez de la queja de Rosa). 2) A\\u00f1adir un segundo golpe con mecanismo claro de risa (manual_humor.md \\u00a72.3: comparaci\\u00f3n imposible, eufemismo traducido, regla de tres...) antes del remate, no solo exposici\\u00f3n de la trama por parte de Sindy. El remate de Neo ya funciona y se puede conservar.",
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir el guion (todavía no se ha tocado desde el rechazo anterior) y volver a renderizar. 1) Sustituir la primera línea de voz por una pregunta real de 4-7 palabras con dinero, culpa o plazo: usar directamente '¿Eres el que paga la plataforma o el que pide la clave?' (gancho_favorito) como primera frase en vez de la queja de Rosa, manteniendo el título fijo en pantalla desde el fotograma 0. 2) Añadir o reforzar un segundo golpe con mecanismo de risa reconocible (manual_humor.md §2.3: comparación imposible, eufemismo traducido, regla de tres, verdad que nadie quería oír) antes del remate, en vez de que Sindy y Rosa solo expongan trama o se enfaden. El remate de Neo (seis pantallas / catorce euros) ya funciona y se puede conservar tal cual.",
   "risas_detectadas": [
     {
       "frase": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
-      "mecanismo": "Literalidad y cifra exacta (Neo): el remate da un número preciso y absurdamente pequeño para el chanchullo, dejando al Pintas en evidencia con el golpe al final de la frase."
+      "mecanismo": "Literalidad y cifra exacta (Neo): remate seco con un número preciso y absurdamente pequeño para el chanchullo, golpe al final de la frase."
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase del vídeo ('¡Rosa Melano no paga películas a todos!') es una queja/afirmación de enfado sin pregunta ni incógnita; no plantea algo que solo se resuelva en el remate (el dato de las seis pantallas y los catorce euros no responde a esa frase, sino al 'gancho_favorito' del texto del post, que nunca se dice en voz al principio del vídeo)."
+    "por_que": "La primera frase en voz y el título fijo ('CUANDO TU VECINO REVENDE TU PLATAFORMA DE VIDEO' / '¡Rosa Melano no paga películas a todos!') son una queja y un enunciado de la situación, no una pregunta con dinero, culpa o plazo que solo se resuelva en el remate. El gancho realmente bueno (gancho_favorito) existe en el post.json pero no abre el vídeo."
   },
-  "fecha": "2026-12-10T14:16:32Z",
+  "fecha": "2026-12-10T15:13:43Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-10T15:11:25+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T15:11:25+00:00"
+  "render": "2026-12-10T15:11:25+00:00"
 }
