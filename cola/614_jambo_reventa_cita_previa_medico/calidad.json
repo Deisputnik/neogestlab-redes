@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Episodio 110 aprobado. Técnico correcto (1080x1920, 65.99s, −14.49 LUFS, pico −2.4 dBFS, sin silencios). Apertura en frío con título fijo desde el fotograma 0, marca 2026 correcta en insignia y tarjeta de cierre (coincide con la referencia oficial), cierre sin plano de casa. Gancho de culpa con deuda implícita que el remate de Neo resuelve con datos concretos (catorce llamadas tarifadas, bloqueo por spam). Al menos dos golpes con mecanismo cómico reconocible (verdad brutal de Sindy sobre plazos mortales de la sanidad; cinismo mercantil de Concha) más el giro de Rosa que desvela el negocio desde su propia cocina. Comprobación mecánica v7 (V1-V7) determinista: todo presente. La réplica de Felipe pegada a \"Que lo resuelva el Neo\" es relleno y no se cuenta como risa, pero no hace falta porque hay otras dos independientes.",
+  "comentario": "Episodio 110 aprobado. Técnico correcto: 1080x1920, 65.99s, −14.49 LUFS, pico −2.4 dBFS, sin silencios largos. Apertura en frío con título fijo desde el fotograma 0 (\"CUANDO HAY REVENTA DE CITAS DEL MÉDICO\"), casa/cocina de fondo tras el golpe, marca 2026 correcta en insignia (todas las tomas) y en la tarjeta de cierre (coincide con la referencia oficial), cierre sin plano de casa, solo tarjeta de marca con \"By Neogest Lab\" y \"Pide tu prueba gratuita\". Comprobación mecánica v7 (V1-V7) determinista: todo presente (caso real cr02 anonimizado, pregunta existencial entera con respuesta fija de Neo, coletilla del Pintas, escena de risa marcada en el golpe del giro, titulo_capitulo y avance_siguiente). Gancho de culpa/deuda (\"¿Quién me debe la cita, Rosa?\", 6 palabras) que solo se resuelve en el remate de Neo con el dato del bloqueo por spam y la deuda de Rosa: cumple V8-R1. Al menos tres risas con mecanismo reconocible e independientes entre sí (ver risas_detectadas): humor negro lapidario de Sindy, cinismo mercantil de Concha, y el giro de recuperación de Rosa. Remate de Neo deja a Rosa en evidencia con datos concretos en tres tiempos. Aviso menor no bloqueante: control_audio detecta que la muletilla del Pintas \"¡Pero qué dices, loco!\" solo se pronuncia una vez en el audio final en vez de las dos del guion; no cambia el sentido del golpe ni invalida el mecanismo cómico y no es jerga ignorada por Whisper, pero conviene revisar esa toma en el próximo render si se retoca la pieza. La réplica de Felipe pegada a \"Que lo resuelva el Neo\" sigue siendo relleno y no cuenta como risa, pero no hace falta porque hay otras independientes que sí cumplen.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, \"¿Quién me debe la cita, Rosa?\" (6 palabras), plantea en mitad del lío una acusación de deuda/culpa que solo se resuelve al final: el remate de Neo revela que es Rosa quien debe catorce llamadas tarifadas y que el culpable real es el bloqueo del teléfono de su propia cocina. No es queja ni saludo: es pregunta de culpa con plazo implícito."
+    "por_que": "La primera frase, '¿Quién me debe la cita, Rosa?' (6 palabras), plantea en mitad del lío una acusación de deuda/culpa que solo se resuelve al final: el remate de Neo revela que el sistema bloqueó el número por spam y que es Rosa quien debe catorce llamadas tarifadas, financiando sin saberlo el negocio de Concha desde su propia cocina. No es queja ni saludo: es pregunta de culpa con deuda implícita."
   },
   "risas_detectadas": [
     {
       "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
-      "mecanismo": "Humor negro real: frialdad de trámite ante los plazos mortales de la sanidad pública, dicho con desparpajo de experta de barrio."
+      "mecanismo": "Humor negro real: frialdad de trámite ante los plazos mortales de la sanidad pública, dicho con desparpajo de experta de barrio (verdad que nadie quería oír)."
     },
     {
       "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
-      "mecanismo": "Lógica absurda/desvergüenza defendida en serio: Concha mercantiliza la salud de sus vecinos con total cinismo, como si fuera un trámite administrativo normal."
+      "mecanismo": "Lógica absurda/desvergüenza defendida en serio: Concha mercantiliza la salud de sus vecinos con total cinismo, tratándola como un trámite administrativo normal."
     },
     {
       "frase": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
-      "mecanismo": "Giro de recuperación: revela que el negocio de reventa se financiaba desde la propia casa de quien se queja, dando la vuelta a la acusación inicial."
+      "mecanismo": "Giro de recuperación (callback): revela que el negocio de reventa se financiaba desde la propia casa de quien se queja, dando la vuelta a la acusación inicial."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T20:26:33Z",
+  "fecha": "2026-12-10T21:12:04Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-10T20:28:42+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T20:28:42+00:00"
+  "render": "2026-12-10T20:28:42+00:00"
 }
