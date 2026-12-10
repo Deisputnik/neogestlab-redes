@@ -16,7 +16,7 @@ Rosa y su padre son personalidades que se integran en la serie que ya existe; la
 - Si alguien se acerca a Rosa, hace lo posible para que no se hablen.
 - Tiene a su hija de asistente para todo, hasta para el baño.
 - Dos caras: la pública y la de su casa, que es lo contrario de lo que predica.
-- Cualquier problema de salud lo achaca al corazón.
+- Ante cualquier problema ajeno, aunque sea económico, dice que eso es un problema de su corazón (orden del dueño 10/12; sustituye a «lo de salud lo achaca al corazón»).
 - Sin coletilla: la de «Venitisco eurillos» se eliminó (orden del dueño 10/12).
 - Pasado (NO se cuenta en pantalla, solo explica su forma de ser): sus padres eran banqueros y le dieron todo; tuvo hijos y los abandonó.
 - Del dueño, sin interpretar: «le enferma de lo que le gusta».
@@ -64,7 +64,7 @@ Gags ≤ 14 palabras, remate ≤ 20, voz total 80-116, Jambo con ≥ 3 muletilla
 |---|---|---|---|---|
 | 1 | FELIPE | chulea | ¡La comunidad pide trescientos euros por vivienda para arreglar el portal! |  |
 | 2 | CONCHA | frio | Eso lo arreglamos la semana que viene. ¡Qué frío hace aquí! |  |
-| 3 | PADRE | dolido | A mí no me pidan nada. Me duele el corasón. | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
+| 3 | PADRE | dolido | ¿Derrama? ¡Eso es un problema de mi corasón! | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
 | 4 | ROSA | enfado | ¡Eso! Que se lo pidan al presidente. ¡Cómeme los huevos! | Valiente desde detrás. |
 | 5 | JAMBO | chulea | ¡Qué pasa, loco! Yo te pago la derrama por treinta pelas. | Cocina, a solas con Felipe. |
 | 6 | FELIPE | chulea | Trato hecho. Treinta por trescientos: soy un genio de las finanzas. |  |
