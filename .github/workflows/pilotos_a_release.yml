@@ -1,0 +1,24 @@
+name: Pilotos aprobados · subir a la release render (a mano)
+
+# 10/12/2026 (el dueño aprobó los pilotos A, B y C): sube los mp4 aprobados (artefacto «pilotos-mp4» de un render_pilotos) a la release «render»
+# con el nombre de su pieza de cola (901_/902_/903_), para que post.json los use como video_externo. Solo workflow_dispatch. No toca el repo.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "Id del run de render_pilotos cuyo artefacto pilotos-mp4 es el aprobado", required: true }
+
+permissions: { contents: write, actions: read }
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          mkdir -p /tmp/p && gh run download "${{ inputs.run_id }}" -R "$GITHUB_REPOSITORY" -n pilotos-mp4 -D /tmp/p
+          cp /tmp/p/piloto_A.mp4 /tmp/901_piloto_a_la_multa_de_nadie.mp4
+          cp /tmp/p/piloto_B.mp4 /tmp/902_piloto_b_la_derrama.mp4
+          cp /tmp/p/piloto_C.mp4 /tmp/903_piloto_c_sabias_que_chicles.mp4
+          gh release upload render /tmp/90*.mp4 -R "$GITHUB_REPOSITORY" --clobber
+          gh release view render -R "$GITHUB_REPOSITORY" --json assets -q '.assets[].name' | grep '^90'
