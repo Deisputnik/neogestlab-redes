@@ -1,0 +1,34 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Bloque V8 bloqueante (guion generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple=false. '¿Quién me ha quitado la cita?' es una queja de víctima/pregunta genérica de 6 palabras, pero no trae dinero, culpa concreta ni plazo tangible (manual_humor §2.1 pide un enunciado con cifra o con un '¿quién?' que abra un misterio con algo en juego claro); no logra ser la 'acusación o misterio' que exige la fórmula, queda como un simple arranque de confusión sin apuesta clara. Sin ese gancho fuerte el episodio no llega a 90 aunque las risas sí cumplan (politica_risa, nota máxima 89).",
+    "La réplica de Felipe '¡Pedir cita ya cuesta dinero! ¡Que lo resuelva el Neo!' sigue siendo relleno de pánico pegado a la coletilla de resolución, sin mecanismo cómico propio (R3): no cuenta como risa.",
+    "Aviso técnico menor no bloqueante: la toma '¿Queréis médico a las nueve?' se entiende algo forzada en la pronunciación ('¿Edico a las nueve?' según control previo), conviene revisar esa toma en un próximo render si se reutiliza el audio."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir solo la línea de gancho de Felipe para que en 4-7 palabras plantee una acusación o misterio con dinero, culpa o plazo concreto (ej. algo tipo '¿Quién me ha robado la cita de las nueve?' con cifra o plazo tangible, o una acusación directa a alguien de la casa) en vez de la queja genérica actual; no hace falta tocar el resto del guion ni el remate. También sustituir la réplica de relleno de Felipe ('Pedir cita ya cuesta dinero. ¡Que lo resuelva el Neo!') por un golpe con mecanismo propio antes de volver a render. Tras el cambio de guion, regenerar voz y vídeo (no basta con tocar el texto del post).",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "'¿Quién me ha quitado la cita?' es una pregunta de queja genérica (6 palabras) sin dinero, culpa concreta ni plazo tangible; no plantea la acusación o misterio con algo en juego que exige la fórmula del manual de humor, así que no logra enganchar como gancho fuerte de segundo cero pese a resolverse al final con el giro de Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "mecanismo": "humor negro: verdad fría y seca sobre los plazos mortales de la burocracia sanitaria, dicha como un aviso de servicio"
+    },
+    {
+      "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+      "mecanismo": "desvergüenza con tono de trámite: Concha mercantiliza la salud de los vecinos con la frialdad de una gestora"
+    },
+    {
+      "frase": "Turnos de Concha, precio de amigo. Dame algo, por mis hijos.",
+      "mecanismo": "el que saca tajada del desastre: el Pintas se cuela como intermediario de un mercado negro de citas básicas"
+    },
+    {
+      "frase": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
+      "mecanismo": "giro/recuperación: el negocio de Concha se destapa financiado desde la propia casa de Rosa, cambiando quién es el cómplice real"
+    }
+  ],
+  "fecha": "2026-12-10T16:18:37Z",
+  "revisor": "Calidad (API)"
+}

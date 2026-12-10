@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio sólido: gancho con dinero y pregunta abierta en el segundo cero, al menos tres golpes con mecanismo reconocible (verdad incómoda de Rosa, lógica absurda de Felipe, remate de cifra exacta de Neo que deja a Felipe en ridículo con los \"cuarenta euros por peines\"), giro bien sembrado, enseñanza en forma de refrán sin sonar a folleto. Técnica correcta (1080x1920, 59.4s, -14.11 LUFS, pico -1.47 dBFS, sin silencios), apertura en frío sin plano de casa al abrir ni al cerrar, marca e isotipo 2026 correctos en todos los fotogramas y en la tarjeta de cierre. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags en rango y sin moraleja escrita. Caso real cr13 bien anonimizado y citado.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase en voz, '¿Rosa, dónde está el paquete que pagué?', son 7 palabras dichas en mitad del lío con un elemento de dinero (pagué) y plantea una pregunta (qué pasó con el paquete/el dinero) que solo se resuelve en el remate de Neo, donde se revela que era spam y Felipe pagó 40€ por peines."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Felipe Lotas, aquí solo llegan avisos de embargo y multas.",
+      "mecanismo": "verdad que nadie quería oír / frialdad absoluta de Rosa ante la ruina económica de la casa"
+    },
+    {
+      "frase": "Está estudiado. Pagué dos euros para liberar este paquete.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe cree que una fortuna se libera pagando calderilla por SMS"
+    },
+    {
+      "frase": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+      "mecanismo": "literalidad y cifra exacta en tres tiempos; remate que deja a Felipe en evidencia con un dato ridículo y concreto"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T16:18:30Z",
+  "revisor": "Calidad (API)"
+}

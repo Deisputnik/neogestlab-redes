@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio con apertura en frío correcta (título \"CUANDO TE METEN UN SEGURO PARA EL BISABUELO\" desde el fotograma 0 con cifra de shock), escalada de golpes con mecanismo de humor negro reconocible, giro sembrado (la póliza era para la cafetera, no para la familia), remate de Neo que deja a Felipe en evidencia con datos concretos en tres tiempos, y enseñanza de refrán de bar (\"Quien te vende tranquilidad te cobra la angustia\"). Técnica correcta: 52.9s, 1080x1920, -14.56 LUFS, pico -1.37 dB, sin silencios largos. Marca y cierre correctos (logo 2026 completo, tarjeta sin URL, sin plano de casa al cierre). Post con estructura de pie correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin moraleja escrita.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Ochenta euros al mes por la cafetera!' tiene 6 palabras, aparece en mitad del lío (grito de shock) y plantea una cifra concreta cuyo origen (que la póliza familiar en realidad cubre un electrodoméstico) solo se resuelve con el giro y el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe prefiere fallecer hoy para rentabilizar la cuota del seguro, con total convicción."
+    },
+    {
+      "frase": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
+      "mecanismo": "Humor negro frío: trata la muerte como un gasto aplazable según el calendario laboral."
+    },
+    {
+      "frase": "¡Coño! ¡La póliza cubre la cafetera rota de la cocina!",
+      "mecanismo": "Giro absurdo sembrado: lo que parecía un seguro de vida familiar resulta ser para un electrodoméstico inservible."
+    },
+    {
+      "frase": "Dato: Felipe pagó ochenta euros por la póliza. La cafetera sigue rota y el entierro no entra.",
+      "mecanismo": "Remate en tres tiempos que deja a Felipe en evidencia con la cifra exacta y la consecuencia absurda."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T16:18:19Z",
+  "revisor": "Calidad (API)"
+}
