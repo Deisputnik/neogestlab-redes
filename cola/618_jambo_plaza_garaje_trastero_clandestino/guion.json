@@ -25,14 +25,21 @@
         "rosa",
         "felipe"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¿Quién ha metido colchones en mi garaje?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Hostia! Es optimización de espacio. Eso se hace en Japón.",
-      "por_que_hace_gracia": "Felipe compara un parking mugriento con el urbanismo de vanguardia nipón."
+      "por_que_hace_gracia": "Felipe compara un parking mugriento con el urbanismo de vanguardia nipón.",
+      "v": "¡Hostia! Es optimización de espacio. Eso se hace en Japón.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -44,7 +51,9 @@
         "rosa"
       ],
       "t": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha aparece temblando usando su evasiva de siempre para no marcharse."
+      "por_que_hace_gracia": "Concha aparece temblando usando su evasiva de siempre para no marcharse.",
+      "v": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +64,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Parcela con viga. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas promociona un trozo de asfalto con pretensiones inmobiliarias de lujo."
+      "por_que_hace_gracia": "El Pintas promociona un trozo de asfalto con pretensiones inmobiliarias de lujo.",
+      "v": "¡Qué pasa, loco! Parcela con viga. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -66,7 +77,9 @@
         "jambo"
       ],
       "t": "¡La plaza es mía y no permito campamentos!",
-      "por_que_hace_gracia": "Rosa defiende la plaza sin tener coche solo para especular ella sola."
+      "por_que_hace_gracia": "Rosa defiende la plaza sin tener coche solo para especular ella sola.",
+      "v": "¡La plaza es mía y no permito campamentos!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -77,7 +90,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Aquí caben tres familias bien apretadas.",
-      "por_que_hace_gracia": "El Pintas propone hacinar indigentes en una plaza de coche sin ruborizarse."
+      "por_que_hace_gracia": "El Pintas propone hacinar indigentes en una plaza de coche sin ruborizarse.",
+      "v": "¡Pero qué dices, loco! Aquí caben tres familias bien apretadas.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -86,7 +101,11 @@
       "giro": true,
       "risa": true,
       "t": "¡Manda huevos! El Pintas cobraba cien euros por los colchones.",
-      "por_que_hace_gracia": "Se revela la cadena de estafa inmobiliaria entre los vecinos más vulnerables."
+      "por_que_hace_gracia": "Se revela la cadena de estafa inmobiliaria entre los vecinos más vulnerables.",
+      "v": "¡Manda huevos! El Pintas cobraba cien euros por los colchones.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -97,7 +116,9 @@
         "sindy"
       ],
       "t": "¡Hay contrato verbal de palabra! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Felipe intenta otorgar validez jurídica al timo más cutre de la finca."
+      "por_que_hace_gracia": "Felipe intenta otorgar validez jurídica al timo más cutre de la finca.",
+      "v": "¡Hay contrato verbal de palabra! ¡Que lo resuelva el Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -109,13 +130,44 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la plaza es comunitaria. Los colchones eran robados. Pintas cobró tres meses.",
-      "por_que_hace_gracia": "Neo desmonta la farsa desvelando que ninguno tenía derecho sobre ese suelo."
+      "por_que_hace_gracia": "Neo desmonta la farsa desvelando que ninguno tenía derecho sobre ese suelo.",
+      "v": "Dato: la plaza es comunitaria. Los colchones eran robados. Pintas cobró tres meses.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien alquila lo ajeno, duerme en terreno cenagoso.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien alquila lo ajeno, duerme en terreno cenagoso.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Por qué guardamos cajas vacías de electrodomésticos por si nos mudamos a vivir dentro?",
+      "t": "¿Por qué guardamos cajas vacías de electrodomésticos por si nos mudamos a vivir dentro?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "No hay datos para esa.",
+      "t": "No hay datos para esa.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
     }
   ],
   "capitulo": 115,
@@ -165,8 +217,6 @@
     "conchaqueton": "Eso lo arreglamos la semana que viene.",
     "sindy": "¡Manda huevos!"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-10T01:10:20Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -199,5 +249,7 @@
       "gancho_pregunta_abierta": true
     },
     "fecha": "2026-12-10T01:12:44.842322Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-10T01:10:20Z"
 }
