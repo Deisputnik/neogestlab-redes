@@ -1,0 +1,26 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "Bloque V8 (bloqueante en este guion v8): gancho_segundo_cero.cumple=false. El gancho del segundo cero es una queja/anuncio de la situación ('¡Tres semanas esperando cita en el médico!'), no una pregunta que solo se contesta al final con dinero, culpa o plazo en juego. No cumple el patrón exigido (4-7 palabras, pregunta abierta en mitad del lío); por tanto el tope de nota es 89 aunque el resto de casillas estén bien.",
+    "La réplica de Felipe '¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!' es relleno de pánico pegado a la coletilla de resolución, no un golpe con mecanismo propio (R3).",
+    "El resto (técnico, marca, V1-V7, voces, estructura, remate de Neo) está correcto, pero el tope V8 por el gancho impide llegar a 90."
+  ],
+  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (escena 'gancho', Felipe) para que sea una pregunta de 4-7 palabras en mitad del l\\u00edo, con dinero, culpa o plazo, que solo se conteste al final (p.ej. algo tipo '\\u00bfQui\\u00e9n me ha robado la cita de las nueve?' en vez de anunciar la espera). No hace falta tocar el resto del episodio ni el remate de Neo, que ya funciona. Tras el cambio de texto, regenerar voz y render de esa escena y volver a pasar por Calidad.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "mecanismo": "verdad que nadie quería oír, rematada con comparación lapidaria (humor negro sobre los plazos de la sanidad)"
+    },
+    {
+      "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+      "mecanismo": "literalidad y cifra exacta que deja a Rosa en evidencia en tres tiempos (remate de Neo)"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Tres semanas esperando cita en el médico!') es una queja/anuncio de la situación, no una pregunta que se resuelva solo al final; no plantea dinero, culpa o plazo como incógnita, solo informa del problema de partida."
+  },
+  "fecha": "2026-12-10T10:16:54Z",
+  "revisor": "Calidad (API)"
+}

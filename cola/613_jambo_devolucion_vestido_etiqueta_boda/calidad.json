@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio con juego cómico único (la picaresca de devolver ropa de boda usada), bien escalado, con gancho en mitad del lío y remate de Neo que deja a Rosa en evidencia con cifra concreta. Técnica, marca y formato correctos (1080x1920, 62.5s, -14 LUFS, pico -1.35dB, apertura en frío sin casa al cierre, logo 2026 correcto en insignia y tarjeta). Texto del post cumple estructura de 3 líneas, hashtags y cierre de prueba gratuita.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!') está en mitad del lío, con un plazo implícito ('mañana') y plantea la pregunta de si Rosa logrará devolver el vestido, que solo se resuelve con el remate de Neo revelando que ya debía 200€."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Felipe Lotas sabe de protocolo! En la boda pensarán que eres marquesa.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe confunde el postureo cutre con distinción aristocrática"
+    },
+    {
+      "frase": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+      "mecanismo": "comparación imposible / literalidad gráfica que desinfla la fantasía anterior"
+    },
+    {
+      "frase": "¡Tarde! Corté la etiqueta creyendo que era un rasca con premio.",
+      "mecanismo": "desvergüenza/codicia infantil: Felipe arruina el plan por pura torpeza avariciosa"
+    },
+    {
+      "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+      "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa en evidencia"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T10:16:37Z",
+  "revisor": "Calidad (API)"
+}
