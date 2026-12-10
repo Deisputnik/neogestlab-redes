@@ -8,6 +8,7 @@ export const SETS_3D = [
   ["dormitorio3d", "Dormitorio 3D (cama, armario y ventana)"],
   ["bano3d", "Baño 3D (bañera, lavabo e inodoro)"],
   ["pasillo3d", "Pasillo 3D (puerta de entrada y consola)"],
+  ["portal3d", "Portal 3D (buzones, puerta de cristal y escalera)"],
 ];
 export const isSet3d = (set) => SETS_3D.some(([id]) => id === set);
 
