@@ -797,14 +797,6 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   const introChars = [];
   const txRisa = scene.risa === true || !Object.prototype.hasOwnProperty.call(scene, "risa") ? (scene.texts || []).find((x) => x.sfx === "risas") : null;
   const tRisa = txRisa ? Number(txRisa.start || 0) : null;   // instante en que entra la risa: desde ahí, mirada a cámara
-  // La cabra (10/12/2026): campo opcional scene.cabra = {t0, dur, dir}. Cruza el fondo de lado a lado, por detrás de los personajes, sin voz ni subtítulo.
-  if (scene.cabra) {
-    const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.5, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
-    if (p > -0.001 && p < 1.001) {
-      const h = H * 0.17, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
-      drawCabra(ctx, x, H * (cb.y ?? 0.855), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
-    }
-  }
   // Orden de dibujo: los personajes con `detras` (p. ej. Rosa asomando por el hombro del padre) van primero, detrás de los demás. La semilla sigue siendo la posición original.
   const orden = chars.map((c, i) => [c, i]).sort((a, b) => (b[0].detras ? 1 : 0) - (a[0].detras ? 1 : 0));
   orden.forEach(([c, i]) => {
@@ -839,6 +831,14 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.restore();
     if (c.intro) introChars.push(c);
   });
+  // La cabra (10/12/2026): campo opcional scene.cabra = {t0, dur, dir}. Cruza el fondo de lado a lado, POR DELANTE de los personajes (11/12: detrás quedaba oculta tras las piernas y no se veía el adorno), sin voz ni subtítulo.
+  if (scene.cabra) {
+    const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.5, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
+    if (p > -0.001 && p < 1.001) {
+      const h = H * 0.23, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
+      drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
+    }
+  }
   drawForeground(ctx, bg.set || "oficina", W, H);
   ctx.restore();
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del
