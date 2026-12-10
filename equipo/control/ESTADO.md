@@ -1,20 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 20:10 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-10 20:23 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | -1.5 | R4 |
-| 614_jambo_reventa_cita_previa_medico | rechazada | Rescate de guion | 39.5 | ninguna |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 64.5 | R1 |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 88.5 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 112.5 | R1 |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 136.5 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 160.5 | R1 |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 184.5 | R1 |
+| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | -1.7 | R4 |
+| 614_jambo_reventa_cita_previa_medico | sin_render | Supervisor | 39.3 | R4 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 64.3 | R1 |
+| 607_jambo_paquete_devolucion_caja_vacia | sin_nota | Calidad | 67.1 | R2 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 88.3 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 112.3 | R1 |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 136.3 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 160.3 | R1 |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 184.3 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-10T20:10:26Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-10T13:10:38Z · R6 · montar_episodio.py · montado
@@ -47,7 +48,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-11 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.16 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.15 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
