@@ -21,10 +21,10 @@ Rosa y su padre son personalidades que se integran en la serie que ya existe; la
 - Pasado (NO se cuenta en pantalla, solo explica su forma de ser): sus padres eran banqueros y le dieron todo; tuvo hijos y los abandonó.
 - Del dueño, sin interpretar: «le enferma de lo que le gusta».
 
-## Voces propuestas (ElevenLabs, hombre ~60, seseo, español latinoamericano)
-- **Lautaro · Strong Host** (`9ntP1t8nQlNzqDRvAwtk`): voz de 60 años de toda una vida en la radio, cálida y muy expresiva. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/a514bc1ba55f432a8646b6b221bb4f03/voices/9ntP1t8nQlNzqDRvAwtk/fb500d50-81d0-412e-a6aa-c971720e8021.mp3
-- **Lalo · Husky Grandpa Character** (`w1rsvPqUG3rlqfR8qlTU`): madura, ronca y cercana, acento peruano, tono de personaje. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/72e11e697030499a949be89a036e27da/voices/w1rsvPqUG3rlqfR8qlTU/6GlE30dFxaFT4WJdsGR8.mp3
-- Son voces de la biblioteca: para usarlas en la serie hay que añadirlas a la cuenta de ElevenLabs del flujo.
+## Voces propuestas (ElevenLabs, hombre ~60, español de España; el dueño descartó las latinas)
+- **Luis · Pleasant, Mature, Engaging** (`GojDwihhnL1f7RrBuXsJ`): hombre de 62 años, cálido y con fondo. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/8f832f68794e4e7cb6cdb17339b25e9c/voices/GojDwihhnL1f7RrBuXsJ/4QJcYrdP20KGernlza4s.mp3
+- **Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`): ronco y gruñón, sarcástico, de personaje cómico. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/d53067ffacd64e828b296e9be8fb947f/voices/nMvZRihyU408YNgNXHuX/M54yESNSSKfM5q6RAAVP.mp3
+- Ninguna de las dos tiene seseo de serie (acento peninsular estándar). En la biblioteca solo hay una voz andaluza («David - andalus Accent», de unos 30 años). El seseo se consigue escribiendo las réplicas con «s» (ceceo/seseo en el texto) o diseñando una voz andaluza de 60 años (gasta créditos).
 
 ## La cabra (orden del dueño 10/12, para TODOS los capítulos)
 Una cabra cruza el fondo de vez en cuando (2-3 veces por episodio), sin motivo y sin que nadie la comente ni reaccione. Es solo imagen: ni réplica ni subtítulo. Pendiente de visto bueno para pasarla al patrón fijo (`serie_jambo.md` §6), al render y a la Biblia.
