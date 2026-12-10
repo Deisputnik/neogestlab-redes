@@ -2,7 +2,7 @@
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
-import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra } from "./characters";
+import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
 import { voiceEnvelope } from "./audio";
 
 export const FORMATS = { "9:16": [1080, 1920], "16:9": [1920, 1080], "1:1": [1080, 1080] };
@@ -802,7 +802,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.5, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
     if (p > -0.001 && p < 1.001) {
       const h = H * 0.17, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
-      drawCabra(ctx, x, H * (cb.y ?? 0.855), h, absT, dir);
+      drawCabra(ctx, x, H * (cb.y ?? 0.855), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
     }
   }
   // Orden de dibujo: los personajes con `detras` (p. ej. Rosa asomando por el hombro del padre) van primero, detrás de los demás. La semilla sigue siendo la posición original.

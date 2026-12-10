@@ -794,7 +794,8 @@ export function drawForeground(ctx, set, W, H) {
 
 // ---------- La cabra (orden del dueño 10/12/2026): cruza el fondo de vez en cuando, sin motivo; nadie la mira ni la comenta ----------
 // Se dibuja en el decorado (detrás de los personajes), con los pies en (x, y) y altura h; dir = 1 camina hacia la derecha, -1 hacia la izquierda.
-export function drawCabra(ctx, x, y, h, t, dir = 1) {
+export const ADORNOS_CABRA = ["fiesta", "gafas_cadena", "tutu", "cono_obra", "chistera", "flotador", "flores", "capa", "corona", "auriculares"];
+export function drawCabra(ctx, x, y, h, t, dir = 1, adorno = null) {
   const u = h / 100, paso = Math.sin(t * 9), bob = Math.abs(Math.sin(t * 9)) * 1.2 * u;
   const crema = "#f1ead9", sombra = "#d3c9b0", cuerno = "#a89870";
   ctx.save();
@@ -838,5 +839,20 @@ export function drawCabra(ctx, x, y, h, t, dir = 1) {
   ctx.fillStyle = INK; ctx.fillRect(hx + 1.2 * u, hy - 3 * u, 3.6 * u, 1.2 * u);
   // barbita
   ctx.beginPath(); ctx.moveTo(hx + 7 * u, hy + 7 * u); ctx.lineTo(hx + 6 * u, hy + 15 * u); ctx.lineTo(hx + 10 * u, hy + 8 * u); ctx.closePath(); ctx.fillStyle = sombra; ctx.fill(); ctx.lineWidth = 1.4 * u; ctx.stroke();
+  // Adorno bizarro (orden del dueño 10/12/2026): la cabra nunca pasa «desnuda»; cada pasada lleva uno distinto
+  const el = (cx, cy, rx, ry, fill, rot = 0) => { ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, rot, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 1.5 * u; ctx.strokeStyle = INK; ctx.stroke(); };
+  const tri = (a, b, c, fill) => { ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(c[0], c[1]); ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke(); };
+  const rect = (x0, y0, w, hh, fill) => { ctx.fillStyle = fill; ctx.fillRect(x0, y0, w, hh); ctx.lineWidth = 1.5 * u; ctx.strokeStyle = INK; ctx.strokeRect(x0, y0, w, hh); };
+  const cx = hx - 2 * u, cy = hy - 8 * u, by = -48 * u - bob;
+  if (adorno === "fiesta") { tri([cx - 6 * u, cy], [cx + 6 * u, cy], [cx, cy - 20 * u], "#ff4fa3"); el(cx, cy - 21 * u, 3 * u, 3 * u, "#ffd400"); [-3, 1, 4].forEach((d, i) => el(cx + d * u, cy - (5 + i * 5) * u, 1.3 * u, 1.3 * u, "#2fd3ff")); }
+  else if (adorno === "gafas_cadena") { rect(hx + 0 * u, hy - 5 * u, 9 * u, 5 * u, "#111"); ctx.fillStyle = "#6cf"; ctx.fillRect(hx + 1 * u, hy - 4 * u, 3 * u, 1 * u); ctx.beginPath(); ctx.arc(26 * u, by - 12 * u, 17 * u, 0.2, Math.PI - 0.2); ctx.lineWidth = 3 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = "#ffcc1a"; ctx.stroke(); el(26 * u, by + 5 * u, 4 * u, 4 * u, "#ffcc1a"); }
+  else if (adorno === "tutu") { for (let i = -3; i <= 3; i++) el(i * 6 * u, by + 15 * u, 6 * u, 3.5 * u, i % 2 ? "#ff8ad8" : "#ffb3e8", i * 0.12); }
+  else if (adorno === "cono_obra") { tri([cx - 7 * u, cy + 1 * u], [cx + 7 * u, cy + 1 * u], [cx, cy - 18 * u], "#ff7a1a"); rect(cx - 5 * u, cy - 7 * u, 10 * u, 3 * u, "#fff"); rect(cx - 9 * u, cy + 1 * u, 18 * u, 2.4 * u, "#ff7a1a"); }
+  else if (adorno === "chistera") { rect(cx - 5 * u, cy - 15 * u, 10 * u, 15 * u, "#222"); rect(cx - 10 * u, cy - 1 * u, 20 * u, 3 * u, "#222"); rect(cx - 5 * u, cy - 5 * u, 10 * u, 2.4 * u, "#c0172d"); tri([hx + 3 * u, hy + 10 * u], [hx + 12 * u, hy + 8 * u], [hx + 8 * u, hy + 15 * u], "#c0172d"); tri([hx + 3 * u, hy + 10 * u], [hx - 4 * u, hy + 8 * u], [hx - 2 * u, hy + 15 * u], "#c0172d"); }
+  else if (adorno === "flotador") { ctx.beginPath(); ctx.ellipse(0, by, 24 * u, 15 * u, 0, 0, Math.PI * 2); ctx.lineWidth = 9 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 6.6 * u; ctx.strokeStyle = "#ffe14a"; ctx.stroke(); el(30 * u, by - 14 * u, 6 * u, 5 * u, "#ffe14a"); el(35 * u, by - 12 * u, 3 * u, 1.6 * u, "#ff8a1a"); }
+  else if (adorno === "flores") { for (let i = 0; i < 6; i++) el((18 + i * 3.4) * u, by - (10 + i * 1.2) * u + 7 * u, 3.6 * u, 3.6 * u, ["#ff4f6d", "#ffd400", "#ff8a1a"][i % 3]); for (let i = 0; i < 3; i++) el(cx - 5 * u + i * 5 * u, cy + 1 * u, 3 * u, 3 * u, ["#ffd400", "#ff4fa3", "#7ee86b"][i]); }
+  else if (adorno === "capa") { ctx.beginPath(); ctx.moveTo(24 * u, by - 10 * u); ctx.quadraticCurveTo(-10 * u, by - 24 * u - Math.sin(t * 9) * 5 * u, -52 * u, by - 8 * u + Math.sin(t * 9 + 1) * 6 * u); ctx.lineTo(-48 * u, by + 16 * u); ctx.quadraticCurveTo(-8 * u, by + 6 * u, 24 * u, by + 4 * u); ctx.closePath(); ctx.fillStyle = "#e0172d"; ctx.fill(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = INK; ctx.stroke(); }
+  else if (adorno === "corona") { tri([cx - 8 * u, cy + 1 * u], [cx - 5 * u, cy - 10 * u], [cx - 1 * u, cy + 1 * u], "#ffcc1a"); tri([cx - 3 * u, cy + 1 * u], [cx + 1 * u, cy - 12 * u], [cx + 5 * u, cy + 1 * u], "#ffcc1a"); tri([cx + 3 * u, cy + 1 * u], [cx + 7 * u, cy - 10 * u], [cx + 10 * u, cy + 1 * u], "#ffcc1a"); el(cx + 1 * u, cy - 12 * u, 1.8 * u, 1.8 * u, "#e0172d"); rect(cx - 8 * u, cy + 1 * u, 18 * u, 3 * u, "#ffcc1a"); el(30 * u, by - 14 * u, 5 * u, 5 * u, "#ffcc1a"); }
+  else if (adorno === "auriculares") { ctx.beginPath(); ctx.arc(hx - 2 * u, hy - 3 * u, 12 * u, Math.PI * 1.05, Math.PI * 1.95); ctx.lineWidth = 3.4 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = "#444"; ctx.stroke(); el(hx - 12 * u, hy - 1 * u, 4.4 * u, 5.4 * u, "#e0172d"); el(hx + 8 * u, hy - 1 * u, 4.4 * u, 5.4 * u, "#e0172d"); }
   ctx.restore();
 }
