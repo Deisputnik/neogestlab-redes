@@ -1,10 +1,14 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Episodio con juego cómico único (la picaresca de devolver ropa de boda usada), bien escalado, con gancho en mitad del lío y remate de Neo que deja a Rosa en evidencia con cifra concreta. Técnica, marca y formato correctos (1080x1920, 62.5s, -14 LUFS, pico -1.35dB, apertura en frío sin casa al cierre, logo 2026 correcto en insignia y tarjeta). Texto del post cumple estructura de 3 líneas, hashtags y cierre de prueba gratuita.",
+  "nota": 82,
+  "motivos": [
+    "control_audio.json marca \"aprobado\": false: la voz sintetizada no coincide con el guion en frases que son el chiste. En el golpe del giro (el más fuerte del episodio, escena risa:true) Felipe dice 'rascacompremio' en vez de 'un rasca con premio', y antes dice 'tenazaski y yo' en vez de 'tenazas, quillo'; más adelante 'ese edad' en vez de 'seda'. El remate del giro ('Corté la etiqueta creyendo que era un rasca con premio') es justo el mecanismo cómico (literalidad/comparación con un rascar de lotería) y con la pronunciación real resulta ininteligible o suena a otra palabra, lo que rompe el chiste central del episodio.",
+    "Esto es bloqueo técnico de voz (voz ininteligible / no coincide con el guion en un pasaje clave), no un matiz de jerga tipo 'illo' o 'pa' que Whisper no transcribe: aquí son palabras distintas de las del guion en el golpe que más se supone que hace reír."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar con el estudio de voces (gen_promos.py / render.mjs --final, herramientas/estudio/LEEME.md) solo los clips de las frases señaladas por control_audio.json: la línea de Felipe 'Tarde! Corté la etiqueta creyendo que era un rasca con premio.', la línea del Pintas 'Yo quito alarmas con tenazas, quillo.' y la línea 'Has rajado el forro de seda.'; luego remontar el vídeo (montar_episodio.py) y relanzar render_episodios.yml para que control_audio.json salga con aprobado=true antes de reenviar a Calidad.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!') está en mitad del lío, con un plazo implícito ('mañana') y plantea la pregunta de si Rosa logrará devolver el vestido, que solo se resuelve con el remate de Neo revelando que ya debía 200€."
+    "por_que": "La primera frase ('¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!') está en mitad del lío, con plazo ('mañana') y plantea si Rosa logrará devolver el vestido ya usado, pregunta que solo se resuelve con el remate de Neo."
   },
   "risas_detectadas": [
     {
@@ -16,19 +20,11 @@
       "mecanismo": "comparación imposible / literalidad gráfica que desinfla la fantasía anterior"
     },
     {
-      "frase": "¡Tarde! Corté la etiqueta creyendo que era un rasca con premio.",
-      "mecanismo": "desvergüenza/codicia infantil: Felipe arruina el plan por pura torpeza avariciosa"
-    },
-    {
       "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
       "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa en evidencia"
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-10T10:16:37Z",
+  "fecha": "2026-12-10T10:52:16Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-10T10:50:39+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T10:50:39+00:00"
+  "render": "2026-12-10T10:50:39+00:00"
 }

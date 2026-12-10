@@ -2,29 +2,27 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "Bloque V8 (bloqueante en este guion v8): gancho_segundo_cero.cumple=false. El gancho del segundo cero es una queja/anuncio de la situación ('¡Tres semanas esperando cita en el médico!'), no una pregunta que solo se contesta al final con dinero, culpa o plazo en juego. No cumple el patrón exigido (4-7 palabras, pregunta abierta en mitad del lío); por tanto el tope de nota es 89 aunque el resto de casillas estén bien.",
-    "La réplica de Felipe '¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!' es relleno de pánico pegado a la coletilla de resolución, no un golpe con mecanismo propio (R3).",
-    "El resto (técnico, marca, V1-V7, voces, estructura, remate de Neo) está correcto, pero el tope V8 por el gancho impide llegar a 90."
+    "Bloque V8 (bloqueante en este guion, generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple=false. La primera réplica del gancho sigue siendo, sin cambios respecto a la versión ya rechazada, '¡Tres semanas esperando cita en el médico!': es un anuncio/queja de la situación de partida, no una pregunta de 4-7 palabras en mitad del lío con dinero, culpa o plazo que solo se conteste al final. No plantea ninguna incógnita (no hay '¿quién?', no hay cifra en juego, no hay plazo límite): solo informa de un hecho ya consumado. Por tanto el tope de nota es 89 aunque el resto esté correcto (código politica_risa).",
+    "La réplica de Felipe '¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!' sigue siendo relleno de pánico pegado a la coletilla de resolución del Neo, sin mecanismo cómico propio (R3): no suma como risa ni aporta al gancho.",
+    "Aviso técnico menor (no bloqueante): control_audio reporta una diferencia de pronunciación en '¿Queréis médico a las nueve?' transcrita como '¿Edico a las nueve?'; se entiende por contexto pero conviene revisar esa toma de voz.",
+    "El resto (técnico 1080x1920/63.6s, −14.14 LUFS, pico −1.48 dBFS, apertura en frío con título fijo, casa de fondo tras el golpe, marca 2026 correcta en insignia y tarjeta de cierre sin URL, remate de Neo con cifra que deja a Rosa en evidencia, enseñanza sin la palabra moraleja, V1-V7, voces ElevenLabs reparto completo, texto del post con estructura y cierre de prueba gratuita) está correcto, pero el tope V8 por el gancho impide llegar a 90."
   ],
-  "como_arreglarlo": "CREADOR/GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (escena 'gancho', Felipe) para que sea una pregunta de 4-7 palabras en mitad del l\\u00edo, con dinero, culpa o plazo, que solo se conteste al final (p.ej. algo tipo '\\u00bfQui\\u00e9n me ha robado la cita de las nueve?' en vez de anunciar la espera). No hace falta tocar el resto del episodio ni el remate de Neo, que ya funciona. Tras el cambio de texto, regenerar voz y render de esa escena y volver a pasar por Calidad.",
+  "como_arreglarlo": "CREADOR/GUIONISTA: esta pieza ya se rechazó una vez por el mismo motivo exacto y el gancho no se ha tocado. Reescribir SOLO la primera réplica de la escena 'gancho' (Felipe) como una pregunta de 4-7 palabras en mitad del lío, con dinero, culpa o plazo como incógnita que solo se resuelve en el remate de Neo (p.ej. algo del estilo '¿Quién me ha robado la cita de las nueve?' o '¿Quién vacía la lista de citas cada noche?', nunca anunciar '¡Tres semanas esperando!'). De paso, sustituir o recortar la réplica de Felipe '¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!' por un golpe con mecanismo propio, o fundirla con el golpe anterior. Regenerar voz (ElevenLabs) y render solo de esas tomas y devolver a Calidad.",
   "risas_detectadas": [
     {
       "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
-      "mecanismo": "verdad que nadie quería oír, rematada con comparación lapidaria (humor negro sobre los plazos de la sanidad)"
+      "mecanismo": "verdad que nadie quería oír rematada con comparación lapidaria: humor negro sobre los plazos mortales de la sanidad pública"
     },
     {
       "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
-      "mecanismo": "literalidad y cifra exacta que deja a Rosa en evidencia en tres tiempos (remate de Neo)"
+      "mecanismo": "literalidad y cifra exacta en tres tiempos que deja a Rosa en evidencia (remate de Neo)"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Tres semanas esperando cita en el médico!') es una queja/anuncio de la situación, no una pregunta que se resuelva solo al final; no plantea dinero, culpa o plazo como incógnita, solo informa del problema de partida."
+    "por_que": "La primera frase ('¡Tres semanas esperando cita en el médico!') es, igual que en la versión ya rechazada, un anuncio/queja de la situación de partida: no es una pregunta de 4-7 palabras, no plantea dinero, culpa o plazo como incógnita abierta, y no deja nada pendiente de resolver solo al final. Un espectador que no conoce la serie no se queda con ninguna pregunta tras oírla."
   },
-  "fecha": "2026-12-10T10:16:54Z",
+  "fecha": "2026-12-10T10:52:17Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-10T10:51:11+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T10:51:11+00:00"
+  "render": "2026-12-10T10:51:11+00:00"
 }
