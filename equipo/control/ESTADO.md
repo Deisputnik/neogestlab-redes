@@ -1,18 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 20:23 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-10 20:27 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | -1.7 | R4 |
-| 614_jambo_reventa_cita_previa_medico | sin_render | Supervisor | 39.3 | R4 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 64.3 | R1 |
-| 607_jambo_paquete_devolucion_caja_vacia | sin_nota | Calidad | 67.1 | R2 |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 88.3 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 112.3 | R1 |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 136.3 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 160.3 | R1 |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 184.3 | R1 |
+| 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | -1.8 | R4 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 64.2 | R1 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 88.2 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 112.2 | R1 |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 136.2 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 160.2 | R1 |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 184.2 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
