@@ -149,7 +149,8 @@ PAUSA_COLETILLA = '<break time="0.6s" />'   # orden del dueño 10/12/2026: peque
 
 def pausa_coletilla(texto):
     """«Dame algo, por mis hijos»: silencio de 0,6 s antes de «por mis hijos» (SSML <break>, solo en el TTS del Pintas; subtítulos y guion no cambian)."""
-    return re.sub(r"(?i)(dame\s+algo)\s*[,.…]*\s*(por\s+mis\s+hijos)", lambda m: f"{m.group(1)}, {PAUSA_COLETILLA} {m.group(2)}", texto)
+    # 10/12/2026: se aplica DESPUÉS del ceceo/alargue del Pintas, que escribe «por miz hijooz»; con «mis hijos» literal la pausa no se aplicaba nunca (comprobado en los pilotos v3)
+    return re.sub(r"(?i)(dame\s+alg[oó]+)\s*[,.…]*\s*(por\s+mi[sz]+\s+hij[oó]+[sz]*)", lambda m: f"{m.group(1)}, {PAUSA_COLETILLA} {m.group(2)}", texto)
 
 
 def voz_de(quien, c=None):

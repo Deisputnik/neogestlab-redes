@@ -8,8 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       rama: { description: "Rama con el código de los pilotos (personaje padre, cabra, eps.json)", required: false, default: "piloto-padre-rosa" }
+      reusar_run: { description: "Id de un run anterior cuyas voces (artefacto pilotos-voces) se reutilizan; solo se regeneran las réplicas con pausa SSML", required: false, default: "" }
 
-permissions: { contents: read }
+permissions: { contents: read, actions: read }
 
 concurrency: { group: render-pilotos, cancel-in-progress: false }
 
@@ -30,6 +31,13 @@ jobs:
 
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+
+      - name: Voces anteriores (solo si se pide reutilizar)
+        if: ${{ inputs.reusar_run != '' }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p /tmp/prev && gh run download "${{ inputs.reusar_run }}" -R "$GITHUB_REPOSITORY" -n pilotos-voces -D /tmp/prev
+          echo "REUSAR_DIR=/tmp/prev" >> "$GITHUB_ENV"; ls /tmp/prev | head -3
 
       - name: Voces (preflight sin gasto; si falta saldo o alguna voz, aborta sin generar nada)
         run: python3 herramientas/pilotos_voces.py "$OUT"

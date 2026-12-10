@@ -11,7 +11,7 @@ Uso: ELEVEN_KEY_A=... [ELEVEN_KEY_B=...] python3 herramientas/pilotos_voces.py <
    `<n>_<i>.mp3` y `<n>_voces.json` (formato VOCES_PREFAB de gen_episodios.py, con palabras de la alineación y el guion como texto visible).
    Ante cualquier error de la API se PARA (no hay reintentos que gasten dos veces).
 No toca cola/, equipo/control/ ni ningún otro fichero del repo; el gasto va al resumen del job (GITHUB_STEP_SUMMARY) y a <salida>/resumen.json."""
-import base64, hashlib, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import base64, shutil, hashlib, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 HERR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERR)
@@ -144,8 +144,19 @@ def main():
     nombre, clave = elegida
     antes, _ = saldo(clave)
     plan = planificar(cfg)
+    # REUSAR_DIR: voces de un run anterior (artefacto pilotos-voces). Se reutilizan TAL CUAL las réplicas sin pausa SSML (ya aprobadas por el dueño);
+    # solo se vuelven a generar las que llevan <break> (10/12/2026: la pausa de «por mis hijos» no se había aplicado). Sin gasto en lo demás.
+    reuso = {}
+    rd = os.environ.get("REUSAR_DIR", "").strip()
+    if rd:
+        for n, _ruta in EPISODIOS:
+            try: prev = json.load(open(os.path.join(rd, f"{n}_voces.json"), encoding="utf-8"))
+            except Exception: prev = {}
+            for kk, vv in prev.items():
+                if os.path.exists(os.path.join(rd, vv["archivo"])): reuso[kk] = vv
+    plan_gen = [r for r in plan if "<break" in r["texto"] or f"{r['n']}_{r['i']}" not in reuso]
     unicas = {}
-    for r in plan:
+    for r in plan_gen:
         k = hashlib.sha1(json.dumps([r["voz"], r["ajustes"], r["texto"]], ensure_ascii=False).encode()).hexdigest()
         r["k"] = k; unicas.setdefault(k, r)
     total = sum(len(r["texto"]) for r in unicas.values())
@@ -163,7 +174,11 @@ def main():
         print(f"  {r['n']}_{r['i']} {r['quien']:<13} {len(r['texto']):>3} car. OK", flush=True)
     voces_json = {}
     for r in plan:
-        d = cache.get(r["k"])
+        kk = f"{r['n']}_{r['i']}"
+        if rd and kk in reuso and r not in plan_gen:
+            shutil.copy(os.path.join(rd, reuso[kk]["archivo"]), os.path.join(salida, reuso[kk]["archivo"]))
+            voces_json.setdefault(r["n"], {})[kk] = reuso[kk]; continue
+        d = cache.get(r.get("k"))
         if not d: continue
         al = d["alignment"]
         with open(os.path.join(salida, f"{r['n']}_{r['i']}.mp3"), "wb") as f: f.write(base64.b64decode(d["audio_base64"]))
