@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-10 22:20 UTC",
+ "hora_utc": "2026-12-10 22:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -127,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -3.7,
+   "horas_para_salir": -3.8,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
    "regla": "R4"
   },
@@ -136,7 +136,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 62.3,
+   "horas_para_salir": 62.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -145,7 +145,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 70.2,
+   "horas_para_salir": 70.0,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -154,7 +154,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 86.3,
+   "horas_para_salir": 86.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -163,7 +163,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 110.3,
+   "horas_para_salir": 110.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -172,7 +172,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 116.3,
+   "horas_para_salir": 116.2,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -181,7 +181,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 134.3,
+   "horas_para_salir": 134.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -190,7 +190,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 158.3,
+   "horas_para_salir": 158.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -199,7 +199,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 182.3,
+   "horas_para_salir": 182.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
