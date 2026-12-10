@@ -1,16 +1,15 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-10 20:16 UTC · 10 piezas paradas.
+Actualizado: 2026-12-10 20:29 UTC · 9 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Rescate de guion 2, Supervisor 6
+Por rol: Calidad 2, Rescate de guion 1, Supervisor 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
 | URGENTE (hora pasada) | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | rechazada | Rescate de guion | V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con mecanismo reconocible (Sindy: '¡Coño! ¡El Pintas enganchó la caldera para su terraza!', giro absurdo revelado con sorpresa seca). El resto de ré | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. GUIONISTA: reescribir el guion antes de volver a gastar render/voz. (1) Cambiar el gancho para que NO entregue la cifra exacta (600€) en la primera frase: usar algo tipo '¿Quién nos está robando el calor de casa?' o '¿Por qué hemos vuelto a pasar frío pagando  |
-| sale en < 72 h | 614_jambo_reventa_cita_previa_medico | 2026-12-12T12:40:00+01:00 | rechazada | Rescate de guion | Bloque V8 bloqueante (guion generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple=false. El gancho sigue siendo, sin ningún cambio respecto a la versión ya rechazada el 2026-12-10, '¿Quién me ha quitado la cita?' (confirmado en tr | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. GUIONISTA: este guion es idéntico al ya rechazado el 2026-12-10 (mismo gancho, misma réplica de relleno de Felipe); no se ha aplicado la corrección pedida entonces. Reescribir SOLO la línea de gancho de Felipe para que en 4-7 palabras plantee una acusación o m |
+| sale en < 72 h | 614_jambo_reventa_cita_previa_medico | 2026-12-12T12:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 808_gestoria7d_trimestre_encima | 2026-12-13T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
-| sale en < 72 h | 607_jambo_paquete_devolucion_caja_vacia | 2026-12-13T16:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 72 h | 608_jambo_tarifa_luz_precio_amigo | 2026-12-13T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | 609_jambo_armario_empotrado_alquiler | 2026-12-13T21:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | más adelante | 807_gps_andaluz_novedades_v2 | 2026-12-14T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | más adelante | 810_patinete_al_dia_dias_seguro | 2026-12-15T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | más adelante | 811_secretario_hablas_organiza_dia | 2026-12-16T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |

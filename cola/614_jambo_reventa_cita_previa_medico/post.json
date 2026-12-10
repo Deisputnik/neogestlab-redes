@@ -43,7 +43,7 @@
   "capitulo": 110,
   "titulo_capitulo": "La cola del ambulatorio",
   "gancho_favorito": "¿Eres de los que madrugan para pedir cita o de los que esperan a que se cure solo?",
-  "renderizado": false,
+  "renderizado": "2026-12-10T20:28:42+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 710 caracteres)",
@@ -71,6 +71,7 @@
       "motivo": "Ajuste tras rechazo del validador: se mantiene la palabra «cita» sembrada en el gancho junto con la acusación directa y la cifra/deuda."
     }
   ],
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/614_jambo_reventa_cita_previa_medico.mp4",
-  "_duracion_s": 66
+  "_duracion_s": 66,
+  "asset": "614_jambo_reventa_cita_previa_medico.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/614_jambo_reventa_cita_previa_medico.mp4"
 }
