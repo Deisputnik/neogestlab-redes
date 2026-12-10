@@ -19,14 +19,14 @@
     {
       "e": "gancho",
       "h": "rosa",
-      "emo": "grita",
-      "t": "¡Sindy, el router no carga la receta!",
+      "emo": "enfado",
+      "t": "¿Quién ha cortado el wifi, Sindy?",
       "p": [
         "rosa",
         "sindy"
       ],
       "plano": "general",
-      "v": "¡Sindy, el router no carga la receta!",
+      "v": "¿Quién ha cortado el wifi, Sindy?",
       "risa": false
     },
     {
@@ -58,14 +58,14 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Arreglo ese wifi. Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! Te arreglo el wifi. Dame algo, por mis hijos.",
       "por_que_hace_gracia": "El gorrón se ofrece a arreglar la señal pirata para pedir propina.",
-      "v": "Arreglo ese wifi. Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! Te arreglo el wifi. Dame algo, por mis hijos.",
       "risa": false
     },
     {
@@ -117,6 +117,18 @@
       "t": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
       "por_que_hace_gracia": "Neo saca a la luz la microeconomía sumergida de Felipe con frialdad fiscal.",
       "v": "Dato: el router está pirateado. Nadie cortó la señal, Felipe cobra cinco euros a los vecinos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Qué pasa, loco! ¿Cinco? ¡Pero qué dices, loco!",
+      "v": "¡Qué pasa, loco! ¿Cinco? ¡Pero qué dices, loco!",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
       "risa": false
     },
     {
@@ -228,5 +240,6 @@
     "fecha": "2026-12-06T23:06:34.254088Z"
   },
   "_fuente": "gemini",
-  "_generado": "2026-12-06T23:03:09Z"
+  "_generado": "2026-12-06T23:03:09Z",
+  "corregido_en_rescate": "2026-12-10T15:35:53Z"
 }

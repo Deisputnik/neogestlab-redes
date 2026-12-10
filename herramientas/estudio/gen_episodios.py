@@ -287,7 +287,7 @@ async def main():
             elif neo_eleven:
                 # Sin audio local: render.mjs --final genera la voz con el secreto de la app y pone la duración real (durationAuto).
                 txt = e["v"].replace("*", ""); dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
-                voice = {"text": e["v"], "provider": "elevenlabs", "voiceId": NEO_VOICE_ID, "model": "eleven_multilingual_v2",
+                voice = {"text": RE.pronunciar_marca(e["v"]), "provider": "elevenlabs", "voiceId": NEO_VOICE_ID, "model": "eleven_multilingual_v2",
                          "stability": 0.45, "style": 0.45, "speed": 1.0, "speaker": "neo", "offset": 0.05, "tail": 0.12}
             else:
                 if hecho:

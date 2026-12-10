@@ -47,7 +47,20 @@
   },
   "voz_render": "elevenlabs 444 caracteres",
   "_master_ciclo": "2026-12-08T05:26:07+00:00: LUFS -15.1 / pico -1.0 -> loudnorm -14 / -1,5",
-  "renderizado": "2026-12-08T05:26:13+00:00",
-  "asset": "813_gestion_integral_7d_traer_datos.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/813_gestion_integral_7d_traer_datos.mp4"
+  "renderizado": false,
+  "_calidad_previa": {
+    "nota": 78,
+    "fecha": "2026-12-08T06:10:26Z",
+    "motivos": [
+      "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando los mismos huecos por encima del límite de 1,5s que en la revisión anterior: 1,87s (12,68-14,55s, jus",
+      "El vídeo subido (42,5s, renderizado 2026-12-08T05:26:13Z) es prácticamente idéntico en temporización al que ya se rechazó: no se aprecia que se haya reeditado el ritmo de las escenas 3-7 para cerrar esos huecos.",
+      "Resto correcto: 1080x1920, LUFS -14,67 y pico -1,24 dBFS dentro de tolerancia, isotipo 2026 y 'By Neogest Lab' correctos en insignia y cierre, ANTES/DESPUÉS presente, afirmaciones (Traer mis datos, Tarifas y descuentos, "
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:05Z",
+      "motivo": "montaje de promos: la escena dura lo que dura su voz (build.mjs) para cerrar huecos sin voz > 1,5 s (Calidad A1)"
+    }
+  ]
 }

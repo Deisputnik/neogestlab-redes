@@ -101,8 +101,8 @@ def revisar_26(carpeta, post, guion, e, a):
                 if re.search(r"(?<![a-z])" + re.escape(norm(w)) + r"(?![a-z])", norm(voz)):
                     e.append("VOZ palabra que la voz diseñada dice mal: «%s» (equipo/voz_palabras_dificiles.json): cámbiala antes del pedido de voces" % w)
             for x in (guion.get("escenas") or []):
-                if isinstance(x, dict) and x.get("h") == "jambo" and len(str(x.get("v") or x.get("t") or "").split()) > 10:
-                    a.append("VOZ réplica de Jambo de más de 10 palabras: más riesgo de fallo de dicción")
+                if isinstance(x, dict) and x.get("h") == "jambo" and len(str(x.get("v") or x.get("t") or "").split()) > 14:
+                    a.append("VOZ réplica de Jambo de más de 14 palabras: más riesgo de fallo de dicción")
         if (post.get("musica") or guion.get("musica")) and not re.search(r"m[uú]sica\s*:", post.get("texto", ""), re.I):
             e.append("MÚSICA falta la atribución «Música: …» en el texto del post (rechazo automático de Calidad)")
     elif (not jambo and (post.get("app") or post.get("app_slug")) and str(post.get("motor") or "") in ("neogest-studio", "estudio-actions")

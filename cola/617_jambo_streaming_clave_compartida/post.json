@@ -43,15 +43,26 @@
   "capitulo": 117,
   "titulo_capitulo": "Cine en el descansillo",
   "gancho_favorito": "¿Eres el que paga la plataforma o el que pide la clave?",
-  "renderizado": "2026-12-10T15:11:25+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 591 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/617_jambo_streaming_clave_compartida_corto.mp4"
   },
-  "_duracion_s": 53.9,
   "voz_neo": "elevenlabs",
-  "asset": "617_jambo_streaming_clave_compartida.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/617_jambo_streaming_clave_compartida.mp4"
+  "_calidad_previa": {
+    "nota": 86,
+    "fecha": "2026-12-10T15:13:43Z",
+    "motivos": [
+      "Gancho del segundo cero sigue sin cumplir (R1, V8 bloqueante en guion v8): el vídeo abre con el título fijo 'CUANDO TU VECINO REVENDE TU PLATAFORMA DE VIDEO' y la primera voz es '¡Rosa Melano no paga películas a todos!',",
+      "Solo una risa con mecanismo claro y bien ejecutado: el remate de Neo (literalidad y cifra exacta: 'hay seis pantallas... catorce euros'). La excusa de Felipe ('¡Cobro la entrada porque Neo me dijo que era seguro!') apunt"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:24Z",
+      "motivo": "Gancho como pregunta con culpa y dinero; el Pintas estafador con gracia y 3 muletillas"
+    }
+  ]
 }

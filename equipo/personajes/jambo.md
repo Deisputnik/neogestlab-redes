@@ -9,3 +9,6 @@ Creció entre ferias, atracciones y mil oficios que nunca duraron más de un ver
 
 ## Revelación gradual
 Se presenta en el Capítulo 4 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 4: los cromos firmados. Cap. 11: flashback de 3 s de la sombra alquilada. Cap. 18: el café que le fio Concha. Cap. 25: devuelve algo y se pone colorado. Nunca: sustancias, enfermedad ni hijos en imagen.
+
+## Actitud (orden del dueño 10/12/2026): estafador total, pero con gracia
+Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador de barrio con labia: seguro de sí mismo, encantador, siempre con un «negocio» entre manos y un «precio de amigo». Cuando lo pillan no pierde el aplomo (vende que se ha caído a propósito) y sigue pidiendo: «Dame algo, por mis hijos». Repite sin parar «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (mínimo 3 por episodio). La gracia es el morro; la ternura sigue en lo de siempre: devuelve algo, aunque sea una naranja, y se pone colorado si se lo agradecen. Estafas de cartón, sin víctimas reales ni métodos replicables. Reglas completas en `equipo/serie_jambo.md` §5 y `equipo/roles/rescate_guion.md`.

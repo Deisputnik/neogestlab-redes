@@ -43,15 +43,28 @@
   "capitulo": 65,
   "titulo_capitulo": "Minutos de regalo",
   "gancho_favorito": "¿Eres de los que se quedan hasta tarde por quedar bien o de los que reclaman el último minuto?",
-  "renderizado": "2026-12-07T16:13:25+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 574 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/594_jambo_horas_extra_reloj_fichar_corto.mp4"
   },
-  "_duracion_s": 53.5,
   "voz_neo": "elevenlabs",
-  "asset": "594_jambo_horas_extra_reloj_fichar.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/594_jambo_horas_extra_reloj_fichar.mp4"
+  "_calidad_previa": {
+    "nota": 82,
+    "fecha": "2026-12-07T16:27:38Z",
+    "motivos": [
+      "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es una exclamación de rechazo/indignación, no una pregunta concreta con dinero, culpa o plazo que solo se",
+      "Persisten las dos réplicas de relleno ya señaladas en el ciclo anterior y no corregidas: Concha 'Eso lo arreglamos la semana que viene' (coletilla sin chiste propio) y Sindy '¡El registro es un timo! ¡Que lo resuelva el ",
+      "El golpe de Felipe que destapa el giro ('el reloj tiene la hora atrasada con celofán') sigue siendo informativo/de sorpresa, sin remate cómico propio con mecanismo identificable; no cuenta como risa clara pese a llevar r",
+      "Solo quedan como risas claras con mecanismo la de Rosa (eufemismo) y el remate de Neo (literalidad+cifra); al fallar R1 el tope de nota es 89 (política de risa del estándar V8, bloqueante en este guion). Además persisten"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:52Z",
+      "motivo": "Gancho como pregunta; Concha y Sindy con chiste propio; giro de Felipe con remate; Pintas estafador con muletillas"
+    }
+  ]
 }

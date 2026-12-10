@@ -43,15 +43,26 @@
   "capitulo": 67,
   "titulo_capitulo": "Aduanas en el rellano",
   "gancho_favorito": "¿Eres de los que caen en enlaces absurdos o de los que avisan tarde como Sindy?",
-  "renderizado": "2026-12-09T06:15:00+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 632 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/598_jambo_mensaje_urgente_paquete_timo_corto.mp4"
   },
-  "_duracion_s": 53.7,
   "voz_neo": "elevenlabs",
-  "asset": "598_jambo_mensaje_urgente_paquete_timo.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/598_jambo_mensaje_urgente_paquete_timo.mp4"
+  "_calidad_previa": {
+    "nota": 86,
+    "fecha": "2026-12-09T06:49:58Z",
+    "motivos": [
+      "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue siendo \"¡Rosa, ha llegado un paquete misterioso al buzón!\", idéntico al de la versión ya rechazada.",
+      "No se ha aplicado la corrección pedida en el calidad.json anterior (reescribir solo la primera réplica): el vídeo es el mismo guion con el mismo gancho fallido."
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:53Z",
+      "motivo": "Gancho como pregunta con dinero; Pintas estafador con muletillas"
+    }
+  ]
 }

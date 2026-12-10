@@ -43,15 +43,27 @@
   "capitulo": 87,
   "titulo_capitulo": "Trescientos para cenar",
   "gancho_favorito": "¿Eres de los que se creen los chollos de WhatsApp o de los que revisan la tarjeta?",
-  "renderizado": "2026-12-09T01:38:27+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 597 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/603_jambo_bulo_ayuda_comida_corto.mp4"
   },
-  "_duracion_s": 53.1,
   "voz_neo": "elevenlabs",
-  "asset": "603_jambo_bulo_ayuda_comida.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/603_jambo_bulo_ayuda_comida.mp4"
+  "_calidad_previa": {
+    "nota": 87,
+    "fecha": "2026-12-09T02:09:08Z",
+    "motivos": [
+      "Gancho del segundo cero no cumple (R1 bloqueante en guion v8): la primera frase «¡Sindy! ¡Trescientos euros gratis para comer esta tarde!» ANUNCIA la supuesta buena noticia en vez de abrir una pregunta o un misterio con ",
+      "Es el mismo guion ya rechazado en el calidad.json anterior por este mismo motivo (texto idéntico, confirmado contra la transcripción de control_audio.json y los fotogramas): no se ha reescrito el gancho pese al 'como_arr",
+      "Relleno en el cuerpo: la réplica de Sindy «¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!» es justo el tipo de frase de pánico + 'que lo resuelva el Neo' pegada sin golpe previo que el manual descarta como relleno"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:52Z",
+      "motivo": "Gancho como pregunta con dinero; Pintas estafador con muletillas; Sindy con mecanismo de chiste"
+    }
+  ]
 }

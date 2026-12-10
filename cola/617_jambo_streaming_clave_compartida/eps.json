@@ -9,8 +9,8 @@
       {
         "e": "gancho",
         "h": "rosa",
-        "v": "¡Rosa Melano no paga películas a todos!",
-        "t": "¡Rosa Melano no paga películas a todos!",
+        "v": "¿Quién ha vendido mi clave, Felipe?",
+        "t": "¿Quién ha vendido mi clave, Felipe?",
         "p": [
           "rosa",
           "felipe"
@@ -44,12 +44,12 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.",
         "p": [
           "jambo"
         ],
-        "emo": "cansado",
+        "emo": "chulea",
         "plano": "primerplano",
         "set": "terraza",
         "risa": false
@@ -98,6 +98,18 @@
         ],
         "emo": "seco",
         "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "chulea",
+        "t": "¡Qué pasa, loco! Catorce euros, y sin factura. Dame algo, por mis hijos.",
+        "v": "¡Qué pasa, loco! Catorce euros, y sin factura. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "por_que_hace_gracia": "El Pintas presume de su negocio sin factura con total aplomo.",
         "risa": false
       },
       {

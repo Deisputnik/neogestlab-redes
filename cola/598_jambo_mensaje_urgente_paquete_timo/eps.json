@@ -9,13 +9,13 @@
       {
         "e": "gancho",
         "h": "felipe",
-        "v": "¡Rosa, ha llegado un paquete misterioso al buzón!",
-        "t": "¡Rosa, ha llegado un paquete misterioso al buzón!",
+        "v": "¿Rosa, dónde está el paquete que pagué?",
+        "t": "¿Rosa, dónde está el paquete que pagué?",
         "p": [
           "felipe",
           "rosa"
         ],
-        "emo": "sorpresa",
+        "emo": "enfado",
         "plano": "general",
         "risa": false
       },
@@ -46,12 +46,12 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Te busco ese paquete. Dame algo, por mis hijos.",
-        "t": "Te busco ese paquete. Dame algo, por mis hijos.",
+        "v": "¡Qué pasa, loco! Lo busco. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Lo busco. Dame algo, por mis hijos.",
         "p": [
           "jambo"
         ],
-        "emo": "susurra",
+        "emo": "chulea",
         "plano": "primerplano",
         "risa": false
       },
@@ -99,6 +99,18 @@
         ],
         "emo": "seco",
         "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "grita",
+        "t": "¡Qué pasa, loco! ¿Peines? ¡Pero qué dices, loco!",
+        "v": "¡Qué pasa, loco! ¿Peines? ¡Pero qué dices, loco!",
+        "p": [
+          "jambo"
+        ],
+        "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
         "risa": false
       },
       {

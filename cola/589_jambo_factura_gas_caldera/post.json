@@ -43,15 +43,28 @@
   "capitulo": 55,
   "titulo_capitulo": "Caliente caliente",
   "gancho_favorito": "¿Eres de los que se congelan en casa o de los que ponen el brasero a tope?",
-  "renderizado": "2026-12-06T21:56:25+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 606 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/589_jambo_factura_gas_caldera_corto.mp4"
   },
-  "_duracion_s": 53.3,
   "voz_neo": "elevenlabs",
-  "asset": "589_jambo_factura_gas_caldera.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/589_jambo_factura_gas_caldera.mp4"
+  "_calidad_previa": {
+    "nota": 87,
+    "fecha": "2026-12-06T22:10:09Z",
+    "motivos": [
+      "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una de ellas es débil. La clara es el giro de Sindy ('¡Coño! ¡El Pintas enganchó la caldera para su ter",
+      "El remate de Neo sigue sin corregirse respecto al calidad.json anterior: 'Dato: la caldera gastó cuatrocientos euros en el balcón. Y esto es cosa de Neo.' No deja a nadie en evidencia con cifras en tres tiempos (manual §",
+      "La línea de el Pintas ('Illo… dame algo, por mis hijos. Enganché el tubo.') sigue mezclando la coletilla obligatoria con la confesión del giro sin construir un remate propio: es información, no una risa independiente con",
+      "El control_audio.json marca un aviso de discrepancia de voz ('nos'/'no', 'hilos'/'Illo'): no bloquea por sí solo pero conviene revisar esas dos palabras en el próximo render si se toca el guion."
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:34Z",
+      "motivo": "Gancho como pregunta con dinero; remate de Neo en tres tiempos sin coletilla; golpe de Felipe con comparación; Pintas estafador con gracia y 3 muletillas."
+    }
+  ]
 }

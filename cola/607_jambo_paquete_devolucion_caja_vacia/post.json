@@ -43,15 +43,26 @@
   "capitulo": 90,
   "titulo_capitulo": "Paquete con trampa",
   "gancho_favorito": "¿Eres de los que estiran las devoluciones o de los que pagan los portes?",
-  "renderizado": "2026-12-09T07:12:58+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 616 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/607_jambo_paquete_devolucion_caja_vacia_corto.mp4"
   },
-  "_duracion_s": 55.6,
   "voz_neo": "elevenlabs",
-  "asset": "607_jambo_paquete_devolucion_caja_vacia.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/607_jambo_paquete_devolucion_caja_vacia.mp4"
+  "_calidad_previa": {
+    "nota": 88,
+    "fecha": "2026-12-09T07:14:15Z",
+    "motivos": [
+      "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neogest Lab» (faltan ['neogestlab'], sobran ['neo','guest','lab']). No es jerga tipo illo/pa/tacos que Wh",
+      "La réplica de Felipe que contiene el nombre de la marca («¡Mi café! Esto es de Neogest Lab. ¡Que lo resuelva el Neo!») mezcla el golpe cómico con una mención de marca forzada y remata en «Que lo resuelva el Neo» pegado s"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:32:40Z",
+      "motivo": "pronunciación de Neogest Lab corregida en código (Neojést); vuelve a renderizar con el mismo guion"
+    }
+  ]
 }

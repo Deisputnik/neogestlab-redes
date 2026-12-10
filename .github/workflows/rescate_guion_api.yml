@@ -1,0 +1,52 @@
+name: Rescate de guion · agente de apoyo por API (10/12/2026)
+
+# Orden del dueño 10/12/2026: «si hace falta algún agente de apoyo lo creamos por API». Cierra el hueco por el que las piezas de El Jambo
+# rechazadas por el GUION o el AUDIO (gancho, remate, muletillas, palabra que la voz dice mal) no las reescribía nadie: Creador API solo toca
+# el texto del post y el Guionista solo genera episodios nuevos. Reescribe SOLO las réplicas señaladas (Sonnet vía API), aplica el cambio a
+# guion.json y eps.json, pasa el validador y deja la pieza lista para que render_episodios.yml la vuelva a hacer. Sin piezas candidatas no
+# llama a la API (coste 0). Tope: 3 piezas por pasada y 3 rescates por pieza. Lo lanza reloj.yml (función «toca»).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rescate-guion-api
+  cancel-in-progress: false
+
+jobs:
+  rescate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install --quiet anthropic
+
+      - name: Rescate de guion (Sonnet vía API)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 herramientas/rescate_guion_api.py
+
+      - name: Guardar y subir
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add equipo/tablon.md cola/
+          if git diff --cached --quiet; then
+            echo "Sin cambios que commitear"
+            exit 0
+          fi
+          git commit -m "Rescate de guion (API): pasada automática"
+          for i in 1 2 3 4 5; do
+            git push origin main && break
+            git rebase --abort 2>/dev/null || true
+            git pull --rebase --autostash origin main || { git rebase --abort 2>/dev/null || true; }
+            sleep $((i * 5))
+          done

@@ -43,15 +43,26 @@
   "capitulo": 93,
   "titulo_capitulo": "Estudio con armario",
   "gancho_favorito": "¿Eres de los que mandan como Rosa o de los que pagan el armario como Felipe?",
-  "renderizado": "2026-12-09T13:45:06+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 674 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/609_jambo_armario_empotrado_alquiler_corto.mp4"
   },
-  "_duracion_s": 60.5,
   "voz_neo": "elevenlabs",
-  "asset": "609_jambo_armario_empotrado_alquiler.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/609_jambo_armario_empotrado_alquiler.mp4"
+  "_calidad_previa": {
+    "nota": 86,
+    "fecha": "2026-12-09T14:09:38Z",
+    "motivos": [
+      "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.json y confirmada en el fotograma t=0.3s del vídeo sigue siendo '¡Hostia, Felipe! ¡Cincuenta pavos por",
+      "Tope V8 aplicado (guion v8, generado 2026-12-09T11:15:24Z, tras el corte 2026-12-04T14:00:00Z): sin gancho en el segundo cero, la nota máxima es 89 aunque el resto de la pieza (técnica, marca, dos risas con mecanismo, du"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:24Z",
+      "motivo": "Gancho como pregunta de deuda (aplicado y validado); Pintas estafador con gracia."
+    }
+  ]
 }

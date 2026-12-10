@@ -9,13 +9,13 @@
       {
         "e": "gancho",
         "h": "rosa",
-        "v": "¡Sindy, el router no carga la receta!",
-        "t": "¡Sindy, el router no carga la receta!",
+        "v": "¿Quién ha cortado el wifi, Sindy?",
+        "t": "¿Quién ha cortado el wifi, Sindy?",
         "p": [
           "rosa",
           "sindy"
         ],
-        "emo": "grita",
+        "emo": "enfado",
         "plano": "general",
         "risa": false
       },
@@ -46,12 +46,12 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Arreglo ese wifi. Dame algo, por mis hijos.",
-        "t": "Arreglo ese wifi. Dame algo, por mis hijos.",
+        "v": "¡Qué pasa, loco! Te arreglo el wifi. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Te arreglo el wifi. Dame algo, por mis hijos.",
         "p": [
           "jambo"
         ],
-        "emo": "cansado",
+        "emo": "chulea",
         "plano": "primerplano",
         "risa": false
       },
@@ -99,6 +99,18 @@
         ],
         "emo": "seco",
         "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "grita",
+        "t": "¡Qué pasa, loco! ¿Cinco? ¡Pero qué dices, loco!",
+        "v": "¡Qué pasa, loco! ¿Cinco? ¡Pero qué dices, loco!",
+        "p": [
+          "jambo"
+        ],
+        "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
         "risa": false
       },
       {

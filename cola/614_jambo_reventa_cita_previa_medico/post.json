@@ -43,15 +43,28 @@
   "capitulo": 110,
   "titulo_capitulo": "La cola del ambulatorio",
   "gancho_favorito": "¿Eres de los que madrugan para pedir cita o de los que esperan a que se cure solo?",
-  "renderizado": "2026-12-10T10:51:11+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 710 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/614_jambo_reventa_cita_previa_medico_corto.mp4"
   },
-  "_duracion_s": 63.6,
   "voz_neo": "elevenlabs",
-  "asset": "614_jambo_reventa_cita_previa_medico.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/614_jambo_reventa_cita_previa_medico.mp4"
+  "_calidad_previa": {
+    "nota": 86,
+    "fecha": "2026-12-10T10:52:17Z",
+    "motivos": [
+      "Bloque V8 (bloqueante en este guion, generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple=false. La primera réplica del gancho sigue siendo, sin cambios respecto a la versión ya rechazada, ",
+      "La réplica de Felipe '¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!' sigue siendo relleno de pánico pegado a la coletilla de resolución del Neo, sin mecanismo cómico propio (R3): no suma como risa ni aport",
+      "Aviso técnico menor (no bloqueante): control_audio reporta una diferencia de pronunciación en '¿Queréis médico a las nueve?' transcrita como '¿Edico a las nueve?'; se entiende por contexto pero conviene revisar esa toma ",
+      "El resto (técnico 1080x1920/63.6s, −14.14 LUFS, pico −1.48 dBFS, apertura en frío con título fijo, casa de fondo tras el golpe, marca 2026 correcta en insignia y tarjeta de cierre sin URL, remate de Neo con cifra que dej"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:18Z",
+      "motivo": "Gancho como pregunta de culpa que resuelve el remate de Neo; golpe de Felipe con mecanismo propio; Pintas con aplomo y 3 muletillas"
+    }
+  ]
 }

@@ -46,7 +46,20 @@
   },
   "voz_render": "elevenlabs 520 caracteres",
   "_master_ciclo": "2026-12-08T03:55:25+00:00: LUFS -15.4 / pico -1.0 -> loudnorm -14 / -1,5",
-  "renderizado": "2026-12-08T03:55:30+00:00",
-  "asset": "808_gestoria7d_trimestre_encima.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/808_gestoria7d_trimestre_encima.mp4"
+  "renderizado": false,
+  "_calidad_previa": {
+    "nota": 82,
+    "fecha": "2026-12-08T04:29:39Z",
+    "motivos": [
+      "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que ya generó el calidad.json anterior). Reel con voz en casi todas las escenas → límite de huecos sin ",
+      "No se ha re-renderizado el vídeo: es el mismo asset con el mismo defecto señalado en la revisión previa, pese a que como_arreglarlo pedía explícitamente acortar esos huecos.",
+      "Pico real medido -0.3 dBFS, por encima del máximo -1 dBFS (lo señala también control_audio.json: 'pico real > -1 dB'). LUFS -14.61 ya está correcto y no es motivo de rechazo."
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:05Z",
+      "motivo": "montaje de promos: la escena dura lo que dura su voz (build.mjs) para cerrar huecos sin voz > 1,5 s (Calidad A1)"
+    }
+  ]
 }

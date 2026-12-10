@@ -124,9 +124,18 @@ def diagnosticar(ahora=None):
                         "motivo": f"renderizada hace {espera:.1f} h sin calidad.json vigente",
                         "arreglo": "la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano"})
             continue
-        out.append({**base, "tipo": "rechazada", "rol": "Creador", "urgencia": urg, "nota": cal.get("nota"),
-                    "motivo": "; ".join(_motivos(cal.get("motivos")) or [str(cal.get("comentario") or "")])[:260],
-                    "arreglo": _arreglo_rechazada(cal, d)})
+        mot = _motivos(cal.get("motivos")) or [str(cal.get("comentario") or "")]
+        # 10/12/2026: una rechazada de El Jambo por GUION o AUDIO tiene dueño: «Rescate de guion» (rescate_guion_api.yml, cada pocas horas).
+        # Antes figuraba como «Creador» y el Creador por API solo toca el texto del post, así que nadie la reescribía (la 609 llegó a 3 entregas iguales).
+        rescate = False
+        try:
+            import rescate_guion_api as _ra
+            rescate = "jambo" in pid and any(k in " ".join(mot).lower() for k in _ra.CLAVES_GUION) and len(post.get("_rescates") or []) < _ra.RG.MAX_RESCATES
+        except Exception:
+            pass
+        out.append({**base, "tipo": "rechazada", "rol": "Rescate de guion" if rescate else "Creador", "urgencia": urg, "nota": cal.get("nota"),
+                    "motivo": "; ".join(mot)[:260],
+                    "arreglo": ("lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. " if rescate else "") + _arreglo_rechazada(cal, d)})
     out.sort(key=lambda x: (-x.get("urgencia", 0), x.get("horas_para_salir") if x.get("horas_para_salir") is not None else 9e9))
     return out
 

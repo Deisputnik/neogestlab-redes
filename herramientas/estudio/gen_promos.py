@@ -15,7 +15,13 @@ promos.json: [{"slug","musica","escenas":[{"q":narr|asis|cli,"v":texto de voz,"b
 Escribe para la voz: frases cortas, una idea por frase, alguna pregunta y alguna exclamación (ElevenLabs las
 interpreta); las cifras en letra; «Ajota» para AJ y «Éxcel» para Excel; la voz no dice «Neogest Lab».
 """
-import json, asyncio, random, sys, os
+import json, asyncio, random, sys, os, re
+
+
+def _pronunciar(t):
+    """10/12/2026: solo para el TTS, «Neogest» → «Neojést» (la voz leía «Neo Guest»); los subtítulos no cambian."""
+    return re.sub(r"\bNeogest\b", "Neojést", t, flags=re.I)
+
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 EDGE = "--voz" in sys.argv and sys.argv[sys.argv.index("--voz") + 1] == "edge"
 # ElevenLabs («Mis voces», acento peninsular): narrador Martin Osborne (28/11/2026, antes Johnny); asistente Lydia; quien llama Raquel.
@@ -48,7 +54,7 @@ async def main():
                 sc = {"id": uid(), "duration": round(dur + pad, 2)}
             else:
                 st, sy, sp = EMO.get(e.get("emo", "normal"), EMO["normal"])
-                voice = {"text": e["v"], "provider": "elevenlabs", "voiceId": ELEVEN[q], "model": "eleven_multilingual_v2",
+                voice = {"text": _pronunciar(e["v"]), "provider": "elevenlabs", "voiceId": ELEVEN[q], "model": "eleven_multilingual_v2",
                          "stability": st, "style": sy, "speed": sp, "speaker": q, "offset": 0.08, "tail": 0.1}
                 chars += len(e["v"].replace("*", ""))
                 # la duración real la pone render.mjs cuando tiene el audio (durationAuto); esto es solo una estimación

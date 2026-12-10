@@ -246,7 +246,7 @@ PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (ant
 COLETILLA_JAMBO = "dame algo por mis hijos"
 # 08/12/2026 (orden del dueño): el Pintas REPITE mucho su expresión de calle «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (biblia §5 y §18).
 PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b|\bpero que dices loco\b")
-MIN_MULETILLAS_JAMBO = 2   # apariciones mínimas por episodio en sus réplicas (suman las dos expresiones)
+MIN_MULETILLAS_JAMBO = 3   # apariciones mínimas por episodio en sus réplicas (suman las dos expresiones)
 # v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): la lista de casillas dejaba el guion sin un solo chiste.
 MAX_COLETILLAS = 3   # como mucho la del Pintas y dos más, y solo si SON el chiste (manual_humor.md §2.8)
 PATRON_FOLLETO = re.compile(r"\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|ahorra disgustos|es fundamental|es importante)\b", re.I)
@@ -1515,7 +1515,7 @@ def _prompt_correccion(malos):
         "- Jambo Reseco (\"h\": \"jambo\") dice al menos un golpe; cada escena lleva \"emo\" (grita, enfado, sorpresa, ironia, chulea, cansado, "
         "susurra, miedo, llora, rie, seco, pregunta o normal) y casi ninguna es normal;\n"
         "- la moraleja tiene entre 6 y 9 palabras;\n"
-        "- las réplicas de \"jambo\" tienen 14 palabras como máximo, y entre todas llevan «¡Qué pasa, loco!» / «¡Pero qué dices, loco!» al menos 2 veces, los golpes 14 y el remate 20, sin palabras de la lista de voz difícil y ninguna réplica de nadie contiene la palabra «Jambo»;\n"
+        "- las réplicas de \"jambo\" tienen 14 palabras como máximo, y entre todas llevan «¡Qué pasa, loco!» / «¡Pero qué dices, loco!» al menos 3 veces, los golpes 14 y el remate 20, sin palabras de la lista de voz difícil y ninguna réplica de nadie contiene la palabra «Jambo»;\n"
         "- retención: \"gancho_tipo\", \"promesa\" (5-10 palabras) y \"giro\" (6-14 palabras) van rellenos; el gancho arranca en mitad del lío (sin saludar "
         "ni explicar) y lleva exclamación, pregunta, cifra o puntos suspensivos; exactamente UN golpe lleva \"giro\": true, entre el 3.º y el penúltimo; "
         "nunca dos réplicas seguidas del mismo personaje; el remate de Neo repite una palabra del gancho o de la promesa y la responde;\n"

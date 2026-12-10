@@ -19,14 +19,14 @@
     {
       "e": "gancho",
       "h": "sindy",
-      "emo": "grita",
-      "t": "¡Veinte horas extra! ¡No me da la gana!",
+      "emo": "enfado",
+      "t": "¿Quién me debe veinte horas, Rosa?",
       "p": [
         "sindy",
         "rosa"
       ],
       "plano": "general",
-      "v": "¡Veinte horas extra! ¡No me da la gana!",
+      "v": "¿Quién me debe veinte horas, Rosa?",
       "risa": false
     },
     {
@@ -58,14 +58,14 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! Yo te ficho. Dame algo, por mis hijos.",
       "por_que_hace_gracia": "El pícaro justificando su vagancia crónica asegurando que pensar cansa tanto como picar piedra.",
-      "v": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! Yo te ficho. Dame algo, por mis hijos.",
       "risa": false
     },
     {
@@ -73,13 +73,25 @@
       "h": "felipe",
       "emo": "sorpresa",
       "giro": true,
-      "t": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+      "t": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
       "por_que_hace_gracia": "Giro sembrado: la trampa laboral no era un algoritmo complejo, sino un burdo truco en el reloj de cocina.",
       "risa": true,
-      "v": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+      "v": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
       "p": [
         "felipe"
       ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Pero qué dices, loco! El celofán lo alquilo yo.",
+      "v": "¡Pero qué dices, loco! El celofán lo alquilo yo.",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -89,9 +101,21 @@
         "sindy",
         "rosa"
       ],
-      "t": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
+      "t": "¡Esto no es fichar, es manualidades!",
       "por_que_hace_gracia": "Indignación de barrio al descubrir que un fraude laboral masivo se sostiene con cinta adhesiva barata.",
-      "v": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
+      "v": "¡Esto no es fichar, es manualidades!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¡Qué pasa, loco! La mente no ficha, cobra.",
+      "v": "¡Qué pasa, loco! La mente no ficha, cobra.",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
       "risa": false
     },
     {
@@ -219,5 +243,6 @@
     "fecha": "2026-12-06T20:13:23.723502Z"
   },
   "_fuente": "gemini",
-  "_generado": "2026-12-06T20:12:52Z"
+  "_generado": "2026-12-06T20:12:52Z",
+  "corregido_en_rescate": "2026-12-10T15:35:52Z"
 }

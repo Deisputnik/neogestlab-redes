@@ -19,13 +19,13 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Rosa Melano no paga películas a todos!",
+      "t": "¿Quién ha vendido mi clave, Felipe?",
       "p": [
         "rosa",
         "felipe"
       ],
       "plano": "general",
-      "v": "¡Rosa Melano no paga películas a todos!",
+      "v": "¿Quién ha vendido mi clave, Felipe?",
       "risa": false
     },
     {
@@ -55,15 +55,15 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
+      "emo": "chulea",
       "set": "terraza",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.",
       "por_que_hace_gracia": "El Pintas admite sin pudor que está negociando con la cuenta ajena",
-      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.",
       "risa": false
     },
     {
@@ -115,6 +115,18 @@
       "t": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
       "por_que_hace_gracia": "Neo da la cifra exacta del chanchullo dejando a Felipe en ridículo",
       "v": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Catorce euros, y sin factura. Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! Catorce euros, y sin factura. Dame algo, por mis hijos.",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas presume de su negocio sin factura con total aplomo.",
       "risa": false
     },
     {
@@ -228,5 +240,6 @@
     "fecha": "2026-12-10T11:15:02.161674Z"
   },
   "_fuente": "gemini",
-  "_generado": "2026-12-10T11:13:04Z"
+  "_generado": "2026-12-10T11:13:04Z",
+  "corregido_en_rescate": "2026-12-10T15:36:24Z"
 }

@@ -17,7 +17,11 @@ spec.scenes.forEach((sc, i) => {
   tCierre = t;
   const mp3 = path.join(vocesDir, `escena_${i}.mp3`);
   const hasVoz = fs.existsSync(mp3);
-  const d = Math.max(sc.duration || 2, hasVoz ? dur(mp3) + (sc.voice?.offset ?? 0.08) + (sc.voice?.tail ?? 0.1) : 0);
+  // 10/12/2026: con voz, la escena dura lo que dura la frase + offset + cola + `pad` (0,30 s por defecto): la duración del spec era una ESTIMACIÓN y, cuando la voz real salía más corta,
+  // dejaba huecos sin voz de 2-2,5 s en los cambios de bloque (Calidad A1: máximo 1,5 s; 806-813 rechazadas varias veces). `hold: true` conserva la duración del spec como mínimo.
+  const voz = hasVoz ? dur(mp3) + (sc.voice?.offset ?? 0.08) + (sc.voice?.tail ?? 0.1) : 0;
+  const ultTexto = Math.max(0, ...(sc.texts || []).map((x) => x.start || 0)) + 1.2;   // el último rótulo se ve al menos 1,2 s
+  const d = Math.max(hasVoz && !sc.hold ? voz + (sc.pad ?? 0.3) : Math.max(sc.duration || 2, voz), ultTexto);
   const bg = sc.background || {};
   const id = `s${i}`;
   let inner = '';

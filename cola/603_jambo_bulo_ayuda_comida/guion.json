@@ -19,14 +19,14 @@
     {
       "e": "gancho",
       "h": "felipe",
-      "emo": "chulea",
-      "t": "¡Sindy! ¡Trescientos euros gratis para comer esta tarde!",
+      "emo": "enfado",
+      "t": "¿Dónde están mis trescientos euros, Sindy?",
       "p": [
         "felipe",
         "sindy"
       ],
       "plano": "general",
-      "v": "¡Sindy! ¡Trescientos euros gratis para comer esta tarde!",
+      "v": "¿Dónde están mis trescientos euros, Sindy?",
       "risa": false
     },
     {
@@ -56,15 +56,15 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
+      "emo": "chulea",
       "set": "portal",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Pasa el enlace, tronco. Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! Te lo gestiono. Dame algo, por mis hijos.",
       "por_que_hace_gracia": "El Pintas busca sacar tajada de la supuesta ayuda de inmediato.",
-      "v": "Pasa el enlace, tronco. Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! Te lo gestiono. Dame algo, por mis hijos.",
       "risa": false
     },
     {
@@ -84,9 +84,9 @@
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!",
+      "t": "¡Gratis pagando por adelantado! ¡Eso es un restaurante, Felipe!",
       "por_que_hace_gracia": "Pánico al descubrir la estafa pidiendo la ayuda del robot.",
-      "v": "¡Nos has arruinado! ¡Que lo resuelva Neo ahora mismo!",
+      "v": "¡Gratis pagando por adelantado! ¡Eso es un restaurante, Felipe!",
       "risa": false,
       "p": [
         "sindy"
@@ -116,6 +116,18 @@
       "t": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
       "por_que_hace_gracia": "Neo contrasta la ilusión del cobro con la triste realidad del cargo en tarjeta.",
       "v": "Dato: los trescientos euros eran un bulo. Felipe pagó cincuenta euros.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! ¿Cincuenta? ¡Qué pasa, loco, yo cobraba la mitad!",
+      "v": "¡Pero qué dices, loco! ¿Cincuenta? ¡Qué pasa, loco, yo cobraba la mitad!",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
       "risa": false
     },
     {
@@ -208,5 +220,6 @@
     "fecha": "2026-12-08T20:15:34.106390Z"
   },
   "_fuente": "gemini",
-  "_generado": "2026-12-08T20:12:51Z"
+  "_generado": "2026-12-08T20:12:51Z",
+  "corregido_en_rescate": "2026-12-10T15:35:52Z"
 }

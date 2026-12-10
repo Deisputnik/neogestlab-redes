@@ -19,14 +19,14 @@
     {
       "e": "gancho",
       "h": "felipe",
-      "emo": "sorpresa",
-      "t": "¡Rosa, ha llegado un paquete misterioso al buzón!",
+      "emo": "enfado",
+      "t": "¿Rosa, dónde está el paquete que pagué?",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "general",
-      "v": "¡Rosa, ha llegado un paquete misterioso al buzón!",
+      "v": "¿Rosa, dónde está el paquete que pagué?",
       "risa": false
     },
     {
@@ -58,14 +58,14 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "Te busco ese paquete. Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! Lo busco. Dame algo, por mis hijos.",
       "por_que_hace_gracia": "El Pintas propone un asalto logístico callejero a cambio de calderilla.",
-      "v": "Te busco ese paquete. Dame algo, por mis hijos.",
+      "v": "¡Qué pasa, loco! Lo busco. Dame algo, por mis hijos.",
       "risa": false
     },
     {
@@ -117,6 +117,18 @@
       "t": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
       "por_que_hace_gracia": "Neo desglosa la humillación financiera en tres tiempos exactos.",
       "v": "Dato: el mensaje era falso. Felipe no liberó ningún paquete, pagó cuarenta euros por peines.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Qué pasa, loco! ¿Peines? ¡Pero qué dices, loco!",
+      "v": "¡Qué pasa, loco! ¿Peines? ¡Pero qué dices, loco!",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
       "risa": false
     },
     {
@@ -230,5 +242,6 @@
     "fecha": "2026-12-06T23:06:20.612311Z"
   },
   "_fuente": "gemini",
-  "_generado": "2026-12-06T23:03:09Z"
+  "_generado": "2026-12-06T23:03:09Z",
+  "corregido_en_rescate": "2026-12-10T15:35:52Z"
 }

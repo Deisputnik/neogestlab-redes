@@ -43,15 +43,25 @@
   "capitulo": 106,
   "titulo_capitulo": "Estudio con ventilación",
   "gancho_favorito": "¿Defenderías cobrar por el balcón o te parece pura usura de barrio?",
-  "renderizado": "2026-12-10T13:14:04+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 692 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/616_jambo_habitacion_balcon_alquiler_corto.mp4"
   },
-  "_duracion_s": 60,
   "voz_neo": "elevenlabs",
-  "asset": "616_jambo_habitacion_balcon_alquiler.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/616_jambo_habitacion_balcon_alquiler.mp4"
+  "_calidad_previa": {
+    "nota": 89,
+    "fecha": "2026-12-10T13:15:25Z",
+    "motivos": [
+      "Gancho del segundo cero (V8, bloqueante en este guion v8/v7): la primera frase, '¡Cuatrocientos pavos al mes por esta terraza exterior!', sigue siendo una jactancia/afirmación con cifra, no una pregunta que solo se respo"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:35:18Z",
+      "motivo": "Gancho como pregunta de dinero que resuelve el remate de Neo; Pintas con aplomo y 3 muletillas"
+    }
+  ]
 }

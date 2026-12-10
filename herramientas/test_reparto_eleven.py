@@ -41,10 +41,16 @@ class Ajustes(unittest.TestCase):
         self.assertGreater(RE.ajustes_voz("rosa", "grita")["speed"], RE.ajustes_voz("rosa", "cansado")["speed"])
         self.assertEqual(RE.ajustes_voz("rosa", "inventada"), RE.ajustes_voz("rosa", "normal"))
 
-    def test_el_pintas_nunca_se_acelera(self):
+    def test_el_pintas_es_fluido_pero_no_se_dispara(self):
+        # 10/12/2026: estafador con labia (ya no «colocado y cansino»): fluido, pero con tope de velocidad y más expresivo que antes.
         for emo in RE.POR_EMO:
-            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 1.0)
-            self.assertLess(RE.ajustes_voz("jambo", emo)["speed"], RE.ajustes_voz("rosa", emo)["speed"] + 1e-9)
+            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 1.06)
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.94)
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
+
+    def test_neogest_se_pronuncia_en_espanol(self):
+        self.assertEqual(RE.pronunciar_marca("Esto es de Neogest Lab."), "Esto es de Neojést Lab.")
+        self.assertEqual(RE.pronunciar_marca("Neo dice hola"), "Neo dice hola")
 
 
 class Texto(unittest.TestCase):

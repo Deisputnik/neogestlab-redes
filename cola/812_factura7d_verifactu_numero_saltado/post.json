@@ -47,7 +47,20 @@
   },
   "voz_render": "elevenlabs 403 caracteres",
   "_master_ciclo": "2026-12-08T05:05:07+00:00: LUFS -15.1 / pico -1.2 -> loudnorm -14 / -1,5",
-  "renderizado": "2026-12-08T05:05:12+00:00",
-  "asset": "812_factura7d_verifactu_numero_saltado.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/812_factura7d_verifactu_numero_saltado.mp4"
+  "renderizado": false,
+  "_calidad_previa": {
+    "nota": 78,
+    "fecha": "2026-12-08T05:25:06Z",
+    "motivos": [
+      "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de 1,5 s en los mismos puntos que el calidad.json anterior: 5.39-7.66s (2.27s), 11.59-13.55s (1.96s), 2",
+      "El guion.json confirma que no se ha retocado el reparto voz/duración: la escena 2 dura 4.7s pero su voz ('Numerar a mano y rezar para que no falte ninguna.') ocupa solo ~2.4s, dejando el resto de la escena (con el texto ",
+      "El resto de la pieza (fuentes citadas y verificadas por lectura de código, prohibido_afirmar respetado, marca/isotipo 2026 correcto en todos los fotogramas, cierre sin URL con 'Enlace en el perfil' y 'By Neogest Lab', vo"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:05Z",
+      "motivo": "montaje de promos: la escena dura lo que dura su voz (build.mjs) para cerrar huecos sin voz > 1,5 s (Calidad A1)"
+    }
+  ]
 }

@@ -44,7 +44,20 @@
     "texto": "¿Tu GPS te cuenta la historia de Sevilla?\nCompártelo con ese amigo que se pierde con el GPS de siempre 😂\n¿Con qué te quedas: guía, avisos o viaje en directo? Dilo con una palabra.\nVoz generada por IA.\n#gpsandaluz #andalucia #conducir"
   },
   "voz_render": "elevenlabs 590 caracteres",
-  "renderizado": "2026-12-08T04:30:33+00:00",
-  "asset": "807_gps_andaluz_novedades_v2.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/807_gps_andaluz_novedades_v2.mp4"
+  "renderizado": false,
+  "_calidad_previa": {
+    "nota": 70,
+    "fecha": "2026-12-08T05:03:57Z",
+    "motivos": [
+      "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar fijo · lí... SE-30', '40 m', límite 80 en la señal, como un dato real y concreto de avisos de radare",
+      "La zona de bajas emisiones 'Cartuja Norte' (también declarada ficticia/aproximada en _datos_demo) no aparece en los 7 fotogramas inspeccionados, pero si sigue en el tramo no visto del spec (bloque 'Avisos por voz' u otro",
+      "Duración 45.5 s, por encima del límite de 45 s para promos de app (25-45 s); margen mínimo pero el estándar no deja margen de tolerancia explícito."
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:05Z",
+      "motivo": "montaje de promos: la escena dura lo que dura su voz (build.mjs) para cerrar huecos sin voz > 1,5 s (Calidad A1)"
+    }
+  ]
 }

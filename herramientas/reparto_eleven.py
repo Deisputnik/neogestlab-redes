@@ -53,9 +53,30 @@ POR_EMO = {
     "seco":     {"stability": 0.60, "style": 0.15, "speed": 0.97},
     "pregunta": {"stability": 0.42, "style": 0.35, "speed": 1.00},
 }
-# El Pintas habla despacio y no se acelera nunca (regla de Gemini, DIRECTIVA §6); Concha, algo más pausada.
-FACTOR_VELOCIDAD = {"jambo": 0.92, "conchaqueton": 0.95}
-TOPE_VELOCIDAD = {"jambo": 1.0}
+# 10/12/2026 (orden del dueño): el Pintas es un ESTAFADOR TOTAL PERO CON GRACIA (labia, aplomo, sonrisa; ya no «colocado y cansino»). Más expresivo
+# (stability baja, style alto) y más fluido: el arrastre desaparece, la calle se queda en el acento y la jerga. Solo cambia el Pintas.
+AJUSTES_JAMBO = {
+    "normal":   {"stability": 0.36, "style": 0.55, "speed": 1.00},
+    "chulea":   {"stability": 0.32, "style": 0.62, "speed": 1.02},   # el vendedor seguro de sí mismo (su estado natural)
+    "ironia":   {"stability": 0.38, "style": 0.55, "speed": 0.98},
+    "susurra":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # el trato «entre tú y yo»
+    "cansado":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # ya no hay Pintas cansino: se trata como susurra
+    "grita":    {"stability": 0.28, "style": 0.65, "speed": 1.05},   # «¡Qué pasa, loco!» / «¡Pero qué dices, loco!»
+    "enfado":   {"stability": 0.28, "style": 0.62, "speed": 1.04},
+    "sorpresa": {"stability": 0.30, "style": 0.60, "speed": 1.03},
+    "pregunta": {"stability": 0.36, "style": 0.55, "speed": 1.00},
+}
+# Concha, algo más pausada. El Pintas ya no se frena (antes 0,92): fluido, con labia.
+FACTOR_VELOCIDAD = {"jambo": 1.0, "conchaqueton": 0.95}
+TOPE_VELOCIDAD = {"jambo": 1.06}
+MARCA_PRONUNCIADA = ((re.compile(r"\bNeogest\b", re.I), "Neojést"),)   # 10/12/2026: la voz leía «Neo Guest Lab» (g de «guest»); en español es «Neojést» (j de «gesto»)
+
+
+def pronunciar_marca(texto):
+    """Solo para el TTS (nunca para subtítulos ni para el guion): «Neogest Lab» → «Neojést Lab». Los nombres de pila no cambian."""
+    for rx, nuevo in MARCA_PRONUNCIADA:
+        texto = rx.sub(nuevo, texto)
+    return texto
 VELOCIDAD_API = (0.7, 1.2)
 
 
@@ -99,7 +120,8 @@ def activo(c=None, ahora=None, forzar=None):
 
 def ajustes_voz(quien, emo):
     """{stability, style, speed} de una réplica según la emoción del guion y el personaje (valores de POR_EMO, velocidad dentro del rango de la API)."""
-    a = dict(POR_EMO.get(str(emo or "normal").lower(), POR_EMO["normal"]))
+    tabla = AJUSTES_JAMBO if quien == "jambo" else POR_EMO
+    a = dict(tabla.get(str(emo or "normal").lower(), tabla["normal"]))
     v = a["speed"] * FACTOR_VELOCIDAD.get(quien, 1.0)
     v = min(v, TOPE_VELOCIDAD.get(quien, VELOCIDAD_API[1]))
     a["speed"] = round(min(max(v, VELOCIDAD_API[0]), VELOCIDAD_API[1]), 2)
@@ -118,7 +140,7 @@ def texto_tts(quien, escena, claras):
     texto = str(escena.get("voz_tts") or escena["v"]).replace("*", "")
     if quien == "jambo":
         texto = VG.alargar(VG.ceceo(texto, claras), claras)
-    return " ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto
+    return pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
 
 
 def voz_de(quien, c=None):

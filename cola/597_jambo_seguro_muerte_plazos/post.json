@@ -43,15 +43,26 @@
   "capitulo": 59,
   "titulo_capitulo": "Póliza para la cafetera",
   "gancho_favorito": "¿Eres de los que firman sin leer o de los que calculan morirse según la nómina?",
-  "renderizado": "2026-12-07T18:13:03+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 576 caracteres)",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/597_jambo_seguro_muerte_plazos_corto.mp4"
   },
-  "_duracion_s": 51.4,
   "voz_neo": "elevenlabs",
-  "asset": "597_jambo_seguro_muerte_plazos.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/597_jambo_seguro_muerte_plazos.mp4"
+  "_calidad_previa": {
+    "nota": 84,
+    "fecha": "2026-12-07T19:11:21Z",
+    "motivos": [
+      "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sobran: y, luego, neo, guest, lab'). Esto no es jerga que Whisper ignore (illo/pa/tacos): es la propia ",
+      "El nombre de la marca pronunciado como 'Neo Guest Lab' (fragmentado, como si fuera una marca distinta) daña el pie de marca y puede sonar a error de doblaje/anuncio mal hecho justo en la frase que menciona la empresa."
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:32:40Z",
+      "motivo": "pronunciación de Neogest Lab corregida en código (Neojést); vuelve a renderizar con el mismo guion"
+    }
+  ]
 }

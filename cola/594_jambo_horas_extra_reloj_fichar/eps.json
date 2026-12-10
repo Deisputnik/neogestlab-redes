@@ -9,13 +9,13 @@
       {
         "e": "gancho",
         "h": "sindy",
-        "v": "¡Veinte horas extra! ¡No me da la gana!",
-        "t": "¡Veinte horas extra! ¡No me da la gana!",
+        "v": "¿Quién me debe veinte horas, Rosa?",
+        "t": "¿Quién me debe veinte horas, Rosa?",
         "p": [
           "sindy",
           "rosa"
         ],
-        "emo": "grita",
+        "emo": "enfado",
         "plano": "general",
         "risa": false
       },
@@ -46,20 +46,20 @@
       {
         "e": "gag",
         "h": "jambo",
-        "v": "Yo trabajo con la mente. Dame algo, por mis hijos.",
-        "t": "Yo trabajo con la mente. Dame algo, por mis hijos.",
+        "v": "¡Qué pasa, loco! Yo te ficho. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Yo te ficho. Dame algo, por mis hijos.",
         "p": [
           "jambo"
         ],
-        "emo": "cansado",
+        "emo": "chulea",
         "plano": "primerplano",
         "risa": false
       },
       {
         "e": "gag",
         "h": "felipe",
-        "v": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
-        "t": "¡Hostia! ¡El reloj de pared tiene la hora atrasada con celofán!",
+        "v": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
+        "t": "¡Anda! ¡Atrasaron el reloj con celofán! ¡Veinte horas robadas y envueltas para regalo!",
         "p": [
           "felipe"
         ],
@@ -68,14 +68,38 @@
       },
       {
         "e": "gag",
+        "h": "jambo",
+        "emo": "grita",
+        "t": "¡Pero qué dices, loco! El celofán lo alquilo yo.",
+        "v": "¡Pero qué dices, loco! El celofán lo alquilo yo.",
+        "p": [
+          "jambo"
+        ],
+        "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
+        "risa": false
+      },
+      {
+        "e": "gag",
         "h": "sindy",
-        "v": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
-        "t": "¡El registro es un timo! ¡Que lo resuelva el Neo!",
+        "v": "¡Esto no es fichar, es manualidades!",
+        "t": "¡Esto no es fichar, es manualidades!",
         "p": [
           "sindy",
           "rosa"
         ],
         "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "ironia",
+        "t": "¡Qué pasa, loco! La mente no ficha, cobra.",
+        "v": "¡Qué pasa, loco! La mente no ficha, cobra.",
+        "p": [
+          "jambo"
+        ],
+        "por_que_hace_gracia": "El Pintas vende humo con total aplomo y se le ve el truco.",
         "risa": false
       },
       {
