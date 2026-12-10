@@ -14,12 +14,15 @@ export const CHARACTERS = {
   sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", pants: "#2f5f86", shoes: "#e9e6e0", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
   neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
   cliente: { label: "Cliente (humano)", kind: "human", pants: "#2b2f3b", shoes: "#14151b", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
-  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
+  // Concha es una mujer (10/12/2026, orden del dueño: se dibujaba como un hombre con corbata y tenía voz de mujer): moño canoso, pestañas, blusa y sin corbata.
+  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#4f8f8c", tie: null, hair: "#8a8f9a", belly: 1.1, glasses: true, lashes: true, bun: true },
   bit: { label: "Bit (IA de trucos)", kind: "bot", body: "#caa13a", body2: "#7a5e1a", glow: "#ffe27a", shape: "ball" },
   // Jambo Reseco (vuelve al reparto 21/11, orden del dueño: tío chungo, de poca confianza, mal hablado).
   // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): melena larga heavy de los 80 (01/12/2026; antes pelo de punta),
   // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
+  // Padre de Rosa (~60 años, piloto 10/12/2026; aún sin nombre): algo subido de peso, pelo corto y blanco (orden del dueño 10/12/2026), chaleco de punto sobre polo, cara de caprichoso.
+  padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#f1f1f4", belly: 1.32, papada: true, mofletes: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
@@ -202,7 +205,16 @@ function drawHuman(ctx, c, u, st) {
   ctx.quadraticCurveTo(22 * u, -42 * u, 24 * u * b, -26 * u);
   ctx.lineTo(22 * u * b, 0);
   ctx.closePath();
-  fillStroke(ctx, c.suit ? "#3a3e4b" : c.shirt, 2 * u);
+  fillStroke(ctx, c.suit ? "#3a3e4b" : (c.chaleco || c.shirt), 2 * u);
+  if (c.chaleco) {
+    // chaleco de punto abierto en uve sobre el polo, con botones y costuras
+    ctx.beginPath(); ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -14 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
+    fillStroke(ctx, c.shirt, 1.4 * u);
+    ctx.fillStyle = INK;
+    [-9, -4, 1].forEach((y) => { ctx.beginPath(); ctx.arc(0, y * u, 1.5 * u, 0, Math.PI * 2); ctx.fill(); });
+    ctx.strokeStyle = "rgba(0,0,0,0.22)"; ctx.lineWidth = 1.1 * u;
+    [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 14 * u * b, -36 * u); ctx.lineTo(k * 15 * u * b, -2 * u); ctx.stroke(); });
+  }
   if (c.suit) {
     ctx.beginPath();
     ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -22 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
@@ -249,7 +261,15 @@ function drawHuman(ctx, c, u, st) {
   ctx.clip();
   ctx.fillStyle = c.hair;
   if (c.bald) { ctx.fillRect(-20 * u, -66 * u, 6 * u, 14 * u); ctx.fillRect(14 * u, -66 * u, 6 * u, 14 * u); }
-  else {
+  else if (c.entradas) {
+    // entradas profundas: pelo canoso solo en las sienes y sobre las orejas, con un mechón peinado sobre la coronilla y brillo en la frente
+    [-1, 1].forEach((k) => {
+      ctx.beginPath(); ctx.moveTo(k * 20.5 * u, -47 * u); ctx.quadraticCurveTo(k * 21.5 * u, -68 * u, k * 14 * u, -76 * u);
+      ctx.quadraticCurveTo(k * 16.5 * u, -66 * u, k * 16 * u, -50 * u); ctx.closePath(); ctx.fill();
+    });
+    ctx.beginPath(); ctx.moveTo(-12 * u, -77 * u); ctx.quadraticCurveTo(0, -86 * u, 12 * u, -77 * u); ctx.quadraticCurveTo(0, -78.5 * u, -12 * u, -77 * u); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.beginPath(); ctx.ellipse(-4 * u, -74 * u, 4.5 * u, 2 * u, -0.3, 0, Math.PI * 2); ctx.fill();
+  } else {
     ctx.beginPath();
     ctx.moveTo(-20 * u, -60 * u);
     ctx.quadraticCurveTo(-18 * u, -86 * u, 0, -85 * u);
@@ -259,6 +279,15 @@ function drawHuman(ctx, c, u, st) {
     ctx.fill();
   }
   ctx.restore();
+  if (c.bun) {
+    // moño canoso sobre la coronilla y mechones que enmarcan la cara (mujer mayor)
+    ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u; ctx.lineJoin = "round";
+    ctx.beginPath(); ctx.ellipse(0, -87 * u, 9 * u, 7 * u, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    [-1, 1].forEach((k) => {
+      ctx.beginPath(); ctx.moveTo(k * 19 * u, -74 * u); ctx.quadraticCurveTo(k * 24 * u, -58 * u, k * 20 * u, -47 * u);
+      ctx.quadraticCurveTo(k * 17 * u, -58 * u, k * 15 * u, -68 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    });
+  }
   ctx.beginPath();
   ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
   ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
@@ -307,7 +336,13 @@ function drawHuman(ctx, c, u, st) {
       ctx.beginPath(); ctx.arc(Math.cos(a) * r * u * 1.05, (-62 + Math.sin(a) * r * 1.12) * u, 0.62 * u, 0, Math.PI * 2); ctx.fill();
     }
   }
+  if (c.mofletes) { ctx.fillStyle = "rgba(215,105,95,0.30)"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.ellipse(k * 12.5 * u, -53 * u, 5 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
   humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
+  if (c.papada) {
+    // papada: doble pliegue bajo la barbilla (la cabeza se inclina sobre el cuello, así que va con la cabeza)
+    ctx.strokeStyle = "rgba(60,30,20,0.55)"; ctx.lineWidth = 1.5 * u; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(-9 * u, -43.5 * u); ctx.quadraticCurveTo(0, -38.5 * u, 9 * u, -43.5 * u); ctx.stroke();
+  }
   if (expr === "enfadado") { ctx.fillStyle = "rgba(220,60,60,0.18)"; ctx.beginPath(); ctx.ellipse(0, -60 * u, 18 * u, 19 * u, 0, 0, Math.PI * 2); ctx.fill(); }
   if (expr === "feliz") { ctx.fillStyle = "rgba(255,120,130,0.3)"; [-1, 1].forEach((s2) => { ctx.beginPath(); ctx.ellipse(s2 * 12.5 * u, -54 * u, 4 * u, 2.6 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
   if (expr === "sorprendido") { ctx.beginPath(); ctx.moveTo(20 * u, -80 * u); ctx.quadraticCurveTo(24 * u, -74 * u, 20 * u, -70 * u); ctx.quadraticCurveTo(16 * u, -74 * u, 20 * u, -80 * u); fillStroke(ctx, "#9fd8f5", 1.1 * u); }
@@ -524,7 +559,7 @@ export function drawReaccion(ctx, who, o) {
 // ---------- etiqueta de nombre completo (aparece brevemente al entrar el personaje) ----------
 export const NOMBRES_COMPLETOS = {
   rosa: "Rosa Melano", felipe: "Felipe Lotas", sindy: "Sindy Entes", neo: "Neo",
-  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco",
+  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco", padre: "Padre de Rosa",
 };
 
 export function drawNombreTag(ctx, x, y, who, alpha, S) {
@@ -753,5 +788,71 @@ export function drawForeground(ctx, set, W, H) {
     ctx.fillStyle = "#fff"; ctx.fillRect(-18 * S, -70 * S, 36 * S, 12 * S);
     ctx.restore();
   }
+  ctx.restore();
+}
+
+
+// ---------- La cabra (orden del dueño 10/12/2026): cruza el fondo de vez en cuando, sin motivo; nadie la mira ni la comenta ----------
+// Se dibuja en el decorado (detrás de los personajes), con los pies en (x, y) y altura h; dir = 1 camina hacia la derecha, -1 hacia la izquierda.
+export const ADORNOS_CABRA = ["fiesta", "gafas_cadena", "tutu", "cono_obra", "chistera", "flotador", "flores", "capa", "corona", "auriculares"];
+export function drawCabra(ctx, x, y, h, t, dir = 1, adorno = null) {
+  const u = h / 100, paso = Math.sin(t * 9), bob = Math.abs(Math.sin(t * 9)) * 1.2 * u;
+  const crema = "#f1ead9", sombra = "#d3c9b0", cuerno = "#a89870";
+  ctx.save();
+  ctx.translate(x, y); ctx.scale(dir, 1);
+  ctx.lineJoin = "round"; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.ellipse(0, 0, 38 * u, 3.5 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.20)"; ctx.fill();   // sombra en el suelo
+  const pata = (px, fase, lejos) => {
+    const sw = Math.sin(t * 9 + fase) * 6 * u, lift = Math.max(0, Math.cos(t * 9 + fase)) * 3 * u;
+    ctx.beginPath(); ctx.moveTo(px * u, -34 * u - bob); ctx.lineTo(px * u + sw, -lift - 2 * u);
+    ctx.lineWidth = 5.4 * u; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.lineWidth = 3.4 * u; ctx.strokeStyle = lejos ? sombra : crema; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(px * u + sw + 1 * u, -lift - 1.6 * u, 3 * u, 2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();   // pezuña
+  };
+  pata(-20, 0, true); pata(18, Math.PI, true);
+  // cola corta y levantada
+  ctx.beginPath(); ctx.moveTo(-32 * u, -54 * u - bob); ctx.quadraticCurveTo(-40 * u, -64 * u, -36 * u, -70 * u - bob);
+  ctx.quadraticCurveTo(-31 * u, -62 * u, -29 * u, -52 * u - bob); ctx.closePath(); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke();
+  // cuerpo
+  ctx.beginPath(); ctx.ellipse(0, -48 * u - bob, 34 * u, 17 * u, 0, 0, Math.PI * 2); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2.2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(-4 * u, -40 * u - bob, 24 * u, 8 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(160,140,100,0.25)"; ctx.fill();   // vientre
+  pata(-26, Math.PI, false); pata(24, 0, false);
+  // cuello y cabeza (mira al frente, ligeramente hacia abajo; no mira a nadie)
+  const cab = Math.sin(t * 4.5) * 1.2 * u;
+  ctx.beginPath(); ctx.moveTo(22 * u, -58 * u - bob); ctx.quadraticCurveTo(34 * u, -66 * u, 40 * u, -70 * u - bob + cab); ctx.lineTo(41 * u, -56 * u - bob + cab); ctx.quadraticCurveTo(34 * u, -44 * u, 24 * u, -38 * u - bob); ctx.closePath();
+  ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  const hx = 46 * u, hy = -66 * u - bob + cab;
+  // cuernos hacia atrás
+  [[-3, 0], [3, -2]].forEach(([dx, dy], i) => {
+    ctx.beginPath(); ctx.moveTo(hx - 4 * u + dx * u, hy - 8 * u + dy * u); ctx.quadraticCurveTo(hx - 12 * u, hy - 24 * u, hx - 24 * u, hy - 20 * u);
+    ctx.lineWidth = 4.4 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 2.6 * u; ctx.strokeStyle = i ? "#8e7f58" : cuerno; ctx.stroke();
+  });
+  // cabeza y hocico
+  ctx.beginPath(); ctx.ellipse(hx, hy, 11 * u, 9 * u, 0.15, 0, Math.PI * 2); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(hx + 9 * u, hy + 3 * u, 6.5 * u, 5 * u, 0.2, 0, Math.PI * 2); ctx.fillStyle = sombra; ctx.fill(); ctx.stroke();
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(hx + 12 * u, hy + 2 * u, 1.1 * u, 0, Math.PI * 2); ctx.fill();   // nariz
+  // oreja
+  ctx.beginPath(); ctx.moveTo(hx - 5 * u, hy - 3 * u); ctx.quadraticCurveTo(hx - 16 * u, hy - 4 * u, hx - 15 * u, hy + 3 * u); ctx.quadraticCurveTo(hx - 9 * u, hy + 3 * u, hx - 5 * u, hy + 1 * u); ctx.closePath();
+  ctx.fillStyle = sombra; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke();
+  // ojo ámbar con pupila horizontal
+  ctx.beginPath(); ctx.ellipse(hx + 3 * u, hy - 2.5 * u, 2.6 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#e8b73c"; ctx.fill(); ctx.lineWidth = 1.2 * u; ctx.stroke();
+  ctx.fillStyle = INK; ctx.fillRect(hx + 1.2 * u, hy - 3 * u, 3.6 * u, 1.2 * u);
+  // barbita
+  ctx.beginPath(); ctx.moveTo(hx + 7 * u, hy + 7 * u); ctx.lineTo(hx + 6 * u, hy + 15 * u); ctx.lineTo(hx + 10 * u, hy + 8 * u); ctx.closePath(); ctx.fillStyle = sombra; ctx.fill(); ctx.lineWidth = 1.4 * u; ctx.stroke();
+  // Adorno bizarro (orden del dueño 10/12/2026): la cabra nunca pasa «desnuda»; cada pasada lleva uno distinto
+  const el = (cx, cy, rx, ry, fill, rot = 0) => { ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, rot, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 1.5 * u; ctx.strokeStyle = INK; ctx.stroke(); };
+  const tri = (a, b, c, fill) => { ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(c[0], c[1]); ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke(); };
+  const rect = (x0, y0, w, hh, fill) => { ctx.fillStyle = fill; ctx.fillRect(x0, y0, w, hh); ctx.lineWidth = 1.5 * u; ctx.strokeStyle = INK; ctx.strokeRect(x0, y0, w, hh); };
+  const cx = hx - 2 * u, cy = hy - 8 * u, by = -48 * u - bob;
+  if (adorno === "fiesta") { tri([cx - 6 * u, cy], [cx + 6 * u, cy], [cx, cy - 20 * u], "#ff4fa3"); el(cx, cy - 21 * u, 3 * u, 3 * u, "#ffd400"); [-3, 1, 4].forEach((d, i) => el(cx + d * u, cy - (5 + i * 5) * u, 1.3 * u, 1.3 * u, "#2fd3ff")); }
+  else if (adorno === "gafas_cadena") { rect(hx + 0 * u, hy - 5 * u, 9 * u, 5 * u, "#111"); ctx.fillStyle = "#6cf"; ctx.fillRect(hx + 1 * u, hy - 4 * u, 3 * u, 1 * u); ctx.beginPath(); ctx.arc(26 * u, by - 12 * u, 17 * u, 0.2, Math.PI - 0.2); ctx.lineWidth = 3 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = "#ffcc1a"; ctx.stroke(); el(26 * u, by + 5 * u, 4 * u, 4 * u, "#ffcc1a"); }
+  else if (adorno === "tutu") { for (let i = -3; i <= 3; i++) el(i * 6 * u, by + 15 * u, 6 * u, 3.5 * u, i % 2 ? "#ff8ad8" : "#ffb3e8", i * 0.12); }
+  else if (adorno === "cono_obra") { tri([cx - 7 * u, cy + 1 * u], [cx + 7 * u, cy + 1 * u], [cx, cy - 18 * u], "#ff7a1a"); rect(cx - 5 * u, cy - 7 * u, 10 * u, 3 * u, "#fff"); rect(cx - 9 * u, cy + 1 * u, 18 * u, 2.4 * u, "#ff7a1a"); }
+  else if (adorno === "chistera") { rect(cx - 5 * u, cy - 15 * u, 10 * u, 15 * u, "#222"); rect(cx - 10 * u, cy - 1 * u, 20 * u, 3 * u, "#222"); rect(cx - 5 * u, cy - 5 * u, 10 * u, 2.4 * u, "#c0172d"); tri([hx + 3 * u, hy + 10 * u], [hx + 12 * u, hy + 8 * u], [hx + 8 * u, hy + 15 * u], "#c0172d"); tri([hx + 3 * u, hy + 10 * u], [hx - 4 * u, hy + 8 * u], [hx - 2 * u, hy + 15 * u], "#c0172d"); }
+  else if (adorno === "flotador") { ctx.beginPath(); ctx.ellipse(0, by, 24 * u, 15 * u, 0, 0, Math.PI * 2); ctx.lineWidth = 9 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 6.6 * u; ctx.strokeStyle = "#ffe14a"; ctx.stroke(); el(30 * u, by - 14 * u, 6 * u, 5 * u, "#ffe14a"); el(35 * u, by - 12 * u, 3 * u, 1.6 * u, "#ff8a1a"); }
+  else if (adorno === "flores") { for (let i = 0; i < 6; i++) el((18 + i * 3.4) * u, by - (10 + i * 1.2) * u + 7 * u, 3.6 * u, 3.6 * u, ["#ff4f6d", "#ffd400", "#ff8a1a"][i % 3]); for (let i = 0; i < 3; i++) el(cx - 5 * u + i * 5 * u, cy + 1 * u, 3 * u, 3 * u, ["#ffd400", "#ff4fa3", "#7ee86b"][i]); }
+  else if (adorno === "capa") { ctx.beginPath(); ctx.moveTo(24 * u, by - 10 * u); ctx.quadraticCurveTo(-10 * u, by - 24 * u - Math.sin(t * 9) * 5 * u, -52 * u, by - 8 * u + Math.sin(t * 9 + 1) * 6 * u); ctx.lineTo(-48 * u, by + 16 * u); ctx.quadraticCurveTo(-8 * u, by + 6 * u, 24 * u, by + 4 * u); ctx.closePath(); ctx.fillStyle = "#e0172d"; ctx.fill(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = INK; ctx.stroke(); }
+  else if (adorno === "corona") { tri([cx - 8 * u, cy + 1 * u], [cx - 5 * u, cy - 10 * u], [cx - 1 * u, cy + 1 * u], "#ffcc1a"); tri([cx - 3 * u, cy + 1 * u], [cx + 1 * u, cy - 12 * u], [cx + 5 * u, cy + 1 * u], "#ffcc1a"); tri([cx + 3 * u, cy + 1 * u], [cx + 7 * u, cy - 10 * u], [cx + 10 * u, cy + 1 * u], "#ffcc1a"); el(cx + 1 * u, cy - 12 * u, 1.8 * u, 1.8 * u, "#e0172d"); rect(cx - 8 * u, cy + 1 * u, 18 * u, 3 * u, "#ffcc1a"); el(30 * u, by - 14 * u, 5 * u, 5 * u, "#ffcc1a"); }
+  else if (adorno === "auriculares") { ctx.beginPath(); ctx.arc(hx - 2 * u, hy - 3 * u, 12 * u, Math.PI * 1.05, Math.PI * 1.95); ctx.lineWidth = 3.4 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 1.8 * u; ctx.strokeStyle = "#444"; ctx.stroke(); el(hx - 12 * u, hy - 1 * u, 4.4 * u, 5.4 * u, "#e0172d"); el(hx + 8 * u, hy - 1 * u, 4.4 * u, 5.4 * u, "#e0172d"); }
   ctx.restore();
 }

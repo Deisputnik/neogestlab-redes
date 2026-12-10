@@ -140,7 +140,16 @@ def texto_tts(quien, escena, claras):
     texto = str(escena.get("voz_tts") or escena["v"]).replace("*", "")
     if quien == "jambo":
         texto = VG.alargar(VG.ceceo(texto, claras), claras)
-    return pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
+    t = pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
+    return pausa_coletilla(t) if quien == "jambo" else t
+
+
+PAUSA_COLETILLA = '<break time="0.6s" />'   # orden del dueño 10/12/2026: pequeño silencio antes de «por mis hijos»
+
+
+def pausa_coletilla(texto):
+    """«Dame algo, por mis hijos»: silencio de 0,6 s antes de «por mis hijos» (SSML <break>, solo en el TTS del Pintas; subtítulos y guion no cambian)."""
+    return re.sub(r"(?i)(dame\s+algo)\s*[,.…]*\s*(por\s+mis\s+hijos)", lambda m: f"{m.group(1)}, {PAUSA_COLETILLA} {m.group(2)}", texto)
 
 
 def voz_de(quien, c=None):

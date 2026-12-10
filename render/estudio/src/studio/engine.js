@@ -2,7 +2,7 @@
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
 import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
-import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion } from "./characters";
+import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
 import { voiceEnvelope } from "./audio";
 
 export const FORMATS = { "9:16": [1080, 1920], "16:9": [1920, 1080], "1:1": [1080, 1080] };
@@ -797,12 +797,18 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   const introChars = [];
   const txRisa = scene.risa === true || !Object.prototype.hasOwnProperty.call(scene, "risa") ? (scene.texts || []).find((x) => x.sfx === "risas") : null;
   const tRisa = txRisa ? Number(txRisa.start || 0) : null;   // instante en que entra la risa: desde ahí, mirada a cámara
-  chars.forEach((c, i) => {
+  // Orden de dibujo: los personajes con `detras` (p. ej. Rosa asomando por el hombro del padre) van primero, detrás de los demás. La semilla sigue siendo la posición original.
+  const orden = chars.map((c, i) => [c, i]).sort((a, b) => (b[0].detras ? 1 : 0) - (a[0].detras ? 1 : 0));
+  orden.forEach(([c, i]) => {
     const isSpk = c.who === speakerId;
+    // `anim` = {t0, t1, x1}: el personaje se desplaza en horizontal de c.x a x1 entre t0 y t1 (p. ej. el padre se aleja con la mano en el pecho)
+    const mv = c.anim ? easeInOut(clamp((lt - c.anim.t0) / Math.max(0.1, c.anim.t1 - c.anim.t0))) : 0;
+    const xNow = c.anim ? (c.x ?? 0.5) + (c.anim.x1 - (c.x ?? 0.5)) * mv : (c.x ?? 0.5);
+    const andando = c.anim && mv > 0.001 && mv < 0.999;
     const enter = c.enter === false ? 1 : backOut(clamp(lt / 0.45));
     const look = isSpk ? (chars.length > 1 ? Math.sign((chars.find((o) => o.who !== c.who)?.x ?? 0.5) - (c.x ?? 0.5)) * 0.6 : 0) : speaker ? Math.sign(speaker.x - (c.x ?? 0.5)) : 0;
     // 04/12/2026: reacción exagerada en los golpes (animacion.js reaccion): aditiva y gobernada por emo/golpe/risa del guion
-    const cx0 = (c.x ?? 0.5) * W, cy0 = feetY + (index === 0 || c.enter ? (1 - enter) * ch * (index === 0 && !c.enter ? 0.2 : 0.6) : 0), chh = ch * (c.scale || 1);
+    const cx0 = xNow * W, cy0 = feetY + (index === 0 || c.enter ? (1 - enter) * ch * (index === 0 && !c.enter ? 0.2 : 0.6) : 0) - (andando ? Math.abs(Math.sin(absT * 8)) * ch * 0.012 : 0), chh = ch * (c.scale || 1);
     const R = reaccion({ emo: scene.emo, golpe: scene.golpe, risa: scene.risa === true, expr: c.expr, habla: isSpk, hayHablante: !!speaker, lt, t: absT, tRisa, vozIni: scene.voice?.offset ?? 0.25, seed: i + 1 });
     ctx.save();
     if (R.sx !== 1 || R.sy !== 1 || R.dx || R.dy) { ctx.translate(cx0 + R.dx * chh, cy0 + R.dy * chh); ctx.scale(R.sx, R.sy); ctx.translate(-cx0, -cy0); }
@@ -825,6 +831,14 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.restore();
     if (c.intro) introChars.push(c);
   });
+  // La cabra (10/12/2026): campo opcional scene.cabra = {t0, dur, dir}. Cruza el fondo de lado a lado, POR DELANTE de los personajes (11/12: detrás quedaba oculta tras las piernas y no se veía el adorno), sin voz ni subtítulo.
+  if (scene.cabra) {
+    const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.5, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
+    if (p > -0.001 && p < 1.001) {
+      const h = H * 0.23, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
+      drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
+    }
+  }
   drawForeground(ctx, bg.set || "oficina", W, H);
   ctx.restore();
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del

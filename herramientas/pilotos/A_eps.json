@@ -1,0 +1,207 @@
+[
+ {
+  "slug": "901_piloto_a_la_multa_de_nadie",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "El que más sermonea, más multas esconde.",
+  "titulo_fijo": "CUANDO TE LLEGA UNA MULTA Y NADIE LA RECONOCE",
+  "escenas": [
+   {
+    "e": "gancho",
+    "h": "sindy",
+    "v": "¡Ciento cincuenta euros de multa! ¿De quién?",
+    "t": "¡Ciento cincuenta euros de multa! ¿De quién?",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Prescriben al mes. Lo vi en Tok Tok.",
+    "t": "Prescriben al mes. Lo vi en Tok Tok.",
+    "p": [
+     "felipe",
+     "sindy"
+    ],
+    "emo": "chulea",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "padre",
+    "v": "Yo nunca he resibido multas. La gente no sabe aparcar.",
+    "t": "Yo nunca he resibido multas. La gente no sabe aparcar.",
+    "p": [
+     "padre",
+     "rosa"
+    ],
+    "emo": "ironia",
+    "risa": false,
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": 1
+    },
+    "plano": "general",
+    "cast": {
+     "padre": {
+      "x": 0.46,
+      "flip": true
+     },
+     "rosa": {
+      "x": 0.63,
+      "flip": true,
+      "scale": 0.94,
+      "detras": true
+     }
+    }
+   },
+   {
+    "e": "gag",
+    "h": "rosa",
+    "v": "¡Eso! Quien sea, ¡cómeme los huevos!",
+    "t": "¡Eso! Quien sea, ¡cómeme los huevos!",
+    "p": [
+     "rosa",
+     "padre"
+    ],
+    "emo": "enfado",
+    "risa": false,
+    "plano": "general",
+    "cast": {
+     "padre": {
+      "x": 0.46,
+      "flip": true
+     },
+     "rosa": {
+      "x": 0.63,
+      "flip": true,
+      "scale": 0.94,
+      "detras": true
+     }
+    }
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.",
+    "t": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.",
+    "p": [
+     "jambo",
+     "felipe"
+    ],
+    "emo": "chulea",
+    "risa": false,
+    "set": "cocina3d"
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Toma veinte. ¿De quién?",
+    "t": "Toma veinte. ¿De quién?",
+    "p": [
+     "felipe",
+     "jambo"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Pero qué dices, loco! Otro me pagó treinta por callar.",
+    "t": "¡Pero qué dices, loco! Otro me pagó treinta por callar.",
+    "p": [
+     "jambo",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": true,
+    "plano": "general",
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": -1
+    }
+   },
+   {
+    "e": "gag",
+    "h": "sindy",
+    "v": "Un secreto de segunda mano, Felipe Lotas.",
+    "t": "Un secreto de segunda mano, Felipe Lotas.",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "ironia",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Qué pasa, loco! Con garantía. Dame algo, por mis hijos.",
+    "t": "¡Qué pasa, loco! Con garantía. Dame algo, por mis hijos.",
+    "p": [
+     "jambo",
+     "sindy"
+    ],
+    "emo": "chulea",
+    "risa": false
+   },
+   {
+    "e": "remate",
+    "h": "neo",
+    "v": "Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.",
+    "t": "Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "cierre",
+    "h": "neo",
+    "v": "El que más sermonea, más multas esconde.",
+    "t": "El que más sermonea, más multas esconde.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "normal",
+    "risa": false
+   },
+   {
+    "e": "pregunta",
+    "h": "jambo",
+    "v": "¿Una multa de nadie se paga con dinero de nadie?",
+    "t": "¿Una multa de nadie se paga con dinero de nadie?",
+    "p": [
+     "jambo",
+     "neo"
+    ],
+    "emo": "chulea",
+    "risa": false,
+    "plano": "medio"
+   },
+   {
+    "e": "pregunta",
+    "h": "neo",
+    "v": "Sin créditos de uso.",
+    "t": "Sin créditos de uso.",
+    "p": [
+     "neo",
+     "jambo"
+    ],
+    "emo": "seco",
+    "risa": false,
+    "plano": "medio"
+   }
+  ]
+ }
+]

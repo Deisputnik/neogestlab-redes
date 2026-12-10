@@ -6,7 +6,8 @@
 // y momento del día en public/decorados3d/ (Vite lo copia tal cual a dist/decorados3d/).
 // Uso: node scripts/decorados3d.mjs [id ...] [--modo dia|noche] [--sin-optimizar] [--debug]
 //   sin ids = todas las estancias; sin --modo = día y noche. Necesita Google Chrome del sistema (CHROME_PATH) y ffmpeg (para optimizar el PNG).
-// El código de las escenas (navegador) está en scripts/decorados3d/escenas.js.
+// El código de las escenas (navegador) está en scripts/decorados3d/: escenas.js (render y postproceso), lib.js (texturas, piezas, luces) y habitaciones.js (las estancias, incluido portal3d).
+// Estilo: dibujo animado 3D (PBR suave, sombras suaves, oclusión ambiental falsa, texturas procedurales); no lleva contorno negro.
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { existsSync, mkdirSync, writeFileSync, statSync, renameSync, rmSync } from "node:fs";
@@ -18,7 +19,7 @@ import { tmpdir } from "node:os";
 const AQUI = fileURLToPath(new URL(".", import.meta.url));
 const APP = join(AQUI, "..");
 const SALIDA = join(APP, "public", "decorados3d");
-const ESTANCIAS = ["salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"];
+const ESTANCIAS = ["salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d", "portal3d"];
 
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
@@ -40,7 +41,7 @@ const servidor = createServer(async (req, res) => {
   const p = decodeURIComponent(new URL(req.url, "http://x").pathname);
   let f = null;
   if (p === "/") { res.writeHead(200, { "content-type": "text/html" }); return res.end(HTML); }
-  if (p === "/escenas.js") f = join(AQUI, "decorados3d", "escenas.js");
+  if (/^\/[\w-]+\.js$/.test(p)) f = join(AQUI, "decorados3d", p.slice(1)); // escenas.js, lib.js, habitaciones.js
   else if (p.startsWith("/three/")) { f = normalize(join(APP, "node_modules", p)); if (!f.startsWith(join(APP, "node_modules", "three"))) f = null; }
   if (!f || !existsSync(f)) { res.writeHead(404); return res.end("no encontrado"); }
   res.writeHead(200, { "content-type": TIPOS[extname(f)] || "application/octet-stream" });
@@ -68,10 +69,10 @@ for (const id of quiero) for (const modo of modos) {
   writeFileSync(bruto, Buffer.from(url.split(",")[1], "base64"));
   const destino = join(SALIDA, `${id}_${modo}.png`);
   if (hayFfmpeg && !flag("--sin-optimizar")) {
-    // paleta de 192 colores sin tramado: planos y degradados suaves pesan una fracción del PNG de 24 bits
+    // paleta de 256 colores con tramado suave (sierra2_4a): el render 3D pesa ~6 MB en 24 bits y así queda en ~1,5 MB sin pérdida visible
     const pal = join(tmp, "pal.png"), opt = join(tmp, `${id}_${modo}_opt.png`);
-    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", bruto, "-vf", "palettegen=max_colors=192:stats_mode=full", pal]);
-    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", bruto, "-i", pal, "-lavfi", "paletteuse=dither=bayer:bayer_scale=4", opt]);
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", bruto, "-vf", "palettegen=max_colors=256:stats_mode=full", pal]);
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", bruto, "-i", pal, "-lavfi", "paletteuse=dither=sierra2_4a", opt]);
     renameSync(opt, destino);
   } else renameSync(bruto, destino);
   console.log(`${id}_${modo}.png  ${Math.round(statSync(destino).size / 1024)} KB  (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
