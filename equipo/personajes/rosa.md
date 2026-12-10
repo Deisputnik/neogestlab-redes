@@ -1,11 +1,26 @@
-# Rosa Melano · origen (biblia v7, 30/11/2026)
-Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
+# Rosa Melano · identidad (orden del dueño, 10/12/2026)
+Identidad dada por el dueño; sustituye a cualquier origen anterior de Rosa. Ficción de humor: sin víctimas reales, sin colectivos, sin sustancias. El humor sale de sus contradicciones y la gente tiene que poder quererla.
 
-## Versión corta (108 palabras)
-Rosa fue la mayor de siete hermanos y repartía el único yogur del domingo con una regla de cocina: de ahí manda tanto y cuenta cada trozo. Llegó al barrio a los veintidós años con una maleta y una sartén. Le dolió que en la boda de su hermana la sentaran al fondo «por mandona». Sueña con una mesa enorme donde nadie cuente los trozos y con un cartel de «Presidenta de la Escalera». Su primera amiga fue Sindy, que el primer día le dijo que el vestido le quedaba pequeño. Su primer enemigo, la calculadora de su madre. Por eso no soporta que le suban el recibo.
+## Quién es
+Mujer muy guapa, sin madurar emocionalmente y llena de complejos inexistentes. Parece segura y no lo está.
 
-## Versión larga
-Nació en un piso de tres habitaciones donde dormían nueve. Aprendió pronto que lo que no se reparte con reglas se lo comen y que el que reparte nunca se queda sin su parte. A los doce hacía las cuentas de la casa en la espalda de un calendario. A los veintidós se vino al barrio con una maleta, una sartén y la decisión de no volver a sentarse al fondo. Cuando su hermana se casó, la sentaron en la mesa de los primos, junto a la cocina, «por mandona»: esa mesa sigue pinchándole. Se hizo cursi para que no se le notara el miedo a que la quieran solo por lo que reparte. Sueña con una mesa grande donde nadie cuente los trozos y con ser Presidenta de la Escalera con cartel. Cuando se le cae la máscara suelta un exabrupto de barrio y se le ve la niña de la calculadora. Su vulnerabilidad: de madrugada hace cuentas con el móvil bajo la manta y se le encoge el estómago; nadie lo sabe salvo Neo, que lo ve en el historial.
+## Coletilla fija
+**«¡Cómeme los huevos!»**
 
-## Revelación gradual
-Se presenta en el Capítulo 1 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 1: su origen corto en una réplica («el yogur del domingo»). Cap. 8: flashback de 4 s con las siete sillas. Cap. 15: la boda y la mesa del fondo. Cap. 22: la calculadora de su madre aparece en un cajón. Objeto recurrente: la regla de cocina.
+## Su idea del amor
+Las parejas que ha tenido no le han funcionado. Para ella el amor es una tara mental.
+
+## Su padre
+- Su padre abandonó a sus hijos para vivir una vida mejor, sin ellos. Por eso, para ella el amor es una tara mental.
+- Aun así, su padre la acompaña siempre, a todas partes: a ella le da seguridad.
+- La tiene manipulada emocionalmente porque no quiere que madure: si madura, se irá y lo dejará solo, y él no sabe estar solo. Le tiene miedo a la soledad.
+- Ella le compra hasta la ropa interior.
+- El padre aún no tiene nombre ni voz en la serie: lo decide el dueño.
+
+## Por qué sigue así
+Está en la comodidad: con el tema de la vivienda, ahora mismo no puede permitirse irse.
+
+## Cómo usarla en los guiones
+- Se usa la identidad tal como está: no se inventan hechos nuevos de su pasado, de su padre ni de sus parejas; lo que falte lo pone el dueño.
+- La coletilla va solo cuando es el chiste de la réplica (máximo 3 coletillas por episodio, §5 de `equipo/serie_jambo.md`).
+- Se muestra con humor y sin burlarse de ella: su manera de ser tiene causa y la gente tiene que poder entenderla.

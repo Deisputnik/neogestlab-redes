@@ -37,7 +37,7 @@ Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo d
 - **Antes de escribir se mira qué ha funcionado y por qué**: los vídeos propios que más se vieron y más retuvieron (`estadisticas.json`), las fórmulas virales (`equipo/virales_semana.md`) y las noticias de la semana (`equipo/noticias_semana.md` y la búsqueda de Gemini). Cada guion dice en `por_que_funcionara` qué aplica.
 
 ## 4. Tono: humor negro de lo cotidiano
-- Frialdad y naturalidad ante lo que da rabia o apuro de verdad; no indignación disfrazada de chiste. La pobreza es el escenario (un barrio humilde), nunca el chiste. Se castiga con ironía a quien manda y se escaquea (Rosa) y a quien sentencia sin saber (Felipe).
+- Frialdad y naturalidad ante lo que da rabia o apuro de verdad; no indignación disfrazada de chiste. La pobreza es el escenario (un barrio humilde), nunca el chiste. Se castiga con ironía a quien sentencia sin saber (Felipe).
 - Prueba de cada golpe: si al quitarle la gracia queda una frase que incomoda de verdad, es humor negro; si solo queda una queja normal, es sarcasmo blanco y hay que subirlo. Al menos un golpe por episodio es del primer tipo.
 - Ejemplo de sarcasmo blanco (no basta): «Ya puestos, tráete también a mi suegra, que así hacemos piña.» Ejemplos de humor negro real, llevados a casa: tratar algo importante con frialdad de trámite («Mamá, el sábado me caso. ¿Quién friega ese día, o lo cuento como falta?»), aceptar como normal lo injusto («Tranquila, que aquí el frío nos iguala a todos») o nombrarlo en seco.
 - Registro: castellano de barrio, vulgar y muy mal hablado (tacos comunes del español de España entre exclamaciones), con réplicas más listas de lo que su forma de hablar haría esperar. Neo es el único culto y habla siempre con respeto. Se llaman por su nombre entre ellos.
@@ -45,7 +45,7 @@ Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo d
 
 ## 5. Personajes
 Si una réplica la podría decir otro personaje sin que se note, está mal escrita.
-- **Rosa Melano**. Manda en la casa igual que mandaría en un negocio: reparte tareas, pone normas absurdas, se escaquea, se lleva el mérito y jamás reconoce un error. Tacaña con los demás y generosa consigo misma. Cursi hasta que se le cae la máscara y suelta un exabrupto de barrio. Móvil siempre en la mano.
+- **Rosa Melano** (identidad dada por el dueño el 10-12-2026; ficha completa en `equipo/personajes/rosa.md`). Mujer muy guapa, sin madurar emocionalmente y llena de complejos inexistentes. Para ella el amor es una tara mental; su padre abandonó a sus hijos para vivir mejor y aun así la acompaña a todas partes, manipulándola para que no madure porque le tiene miedo a la soledad. Ella no se va por comodidad (la vivienda no se lo permite) y le compra hasta la ropa interior. Coletilla fija: «¡Cómeme los huevos!».
 - **Felipe Lotas**. El cuñado enterado: no sabe nada y cree saberlo todo; sentencia cosas falsas con seguridad total («eso lo sé yo de buena tinta») y la realidad o Neo le dejan en evidencia. Cara de empanado, reacciona un segundo tarde. Un ligón al que todo le sale mal.
 - **Sindy Entes**. Le faltan todos los dientes salvo tres y sonríe igual. Directa, sin filtros, jerga de calle; la única que dice la verdad a la cara, con un argumento que no se puede rebatir.
 - **Concha Quetón** (no sale siempre). Siempre tiene frío. Pide plazos y favores imposibles y nunca paga a tiempo. Coletilla fija: «Eso lo arreglamos la semana que viene».
@@ -307,6 +307,8 @@ Todo lo demás (`virales_semana.md`, `monetizan.md`, `tecnicas_virales.md`, `for
 
 ## 13. Personalidades y orígenes (v7, orden del dueño 30/11/2026)
 Objetivo: que el espectador QUIERA a los personajes y cada uno tenga un favorito. Cada personaje reacciona distinto ante el MISMO problema (ejemplo: «sube el recibo»). Los orígenes completos y su revelación gradual están en `equipo/personajes/<nombre>.md` (versión corta ≤ 120 palabras y larga). Se suelta un trozo por capítulo (réplica o flashback de 3-5 s, campo `origen_revelado`). Sin tragedias reales, sin colectivos, sin sustancias.
+**Rosa Melano:** manda su identidad vigente de `equipo/personajes/rosa.md` (10-12-2026) sobre su columna de esta tabla, que se rehará cuando el dueño cierre el reparto.
+
 | | Rosa Melano | Felipe Lotas | Sindy Entes | Concha Quetón | Jambo, «el Pintas» | Neo |
 |---|---|---|---|---|---|---|
 | Deseo | que la admiren sin pagar | que alguien le diga «tenías razón» | decir una verdad sin que la corten | calor y compañía | un negocio que no falle y que le inviten sin pedir | un «gracias» sin petición detrás |
@@ -319,7 +321,7 @@ Objetivo: que el espectador QUIERA a los personajes y cada uno tenga un favorito
 | Gancho de favorito | «¿Eres de los que mandan o de los que se escaquean?» | «¿Quién es el cuñado de tu familia?» | «¿Te atreves a decirlo a la cara?» | «¿Cuántos días tardas tú en pagar?» | «¿Quién es el Pintas de tu grupo?» | «¿A quién le dirías que lo resuelva?» |
 
 **Coletillas (banco; uso según el §5 v8: solo si son el chiste, máximo la del Pintas y dos más por episodio).** No se repite la de los últimos episodios. El banco se puede ampliar con otras igual de buenas (`coletillas` aceptadas = cualquiera que salga en la réplica, pero no la reciente).
-- **Rosa**: «Yo no he sido: he supervisado.» · «Es una inversión, y la pagas tú.» · «El frío es una actitud.» · Banco: «Eso se descuenta de la paga.» · «Yo mando, tú lo piensas.» · «Mi dinero no sale de aquí.» · «Apúntalo en tu cuenta.»
+- **Rosa**: fija «¡Cómeme los huevos!» (orden del dueño, 10-12-2026).
 - **Felipe**: «Eso lo vi yo en un vídeo.» · «De buena tinta, que me lo dijo un primo.» · «Con todo el respeto: no.» · Banco: «Fíate de mí, tengo estudios de oído.» · «Yo ya lo sabía, pero llegué tarde.» · «Esto con una charla se arregla.» · «Lo digo por experiencia ajena.»
 - **Sindy**: «Te lo digo a la cara, que es gratis.» · «Lo digo bajito y lo oye el bloque.» · «Con tres dientes veo más que tú con treinta.» · Banco: «Verdad como un templo, sin techo.» · «Yo es que no sé callarme: me sale el repuesto.» · «Que alguien lo diga: ya lo digo yo.»
 - **Concha**: fija «Eso lo arreglamos la semana que viene.» + nuevas: «Tengo los dedos como mandos de tele: no responden.» · «Hasta mis deudas se me han quedado heladas.» · «Si me abrigo más, ya no te pago.» · Banco: «Ramón dice que sí.» · «Me estoy quedando sin dedos, pero te pago.»
@@ -391,7 +393,7 @@ Orden literal tras leer los guiones v8: «no me terminan de gustar, al leerlos n
 - **Más crudo y real:** el lío es un problema social que duele hoy (no llegar a fin de mes, compartir piso a los cuarenta, el contrato de una semana, la lista de espera, el banco que cierra la oficina). Ironía seca, con voz de trámite.
 - **Mienten como políticos:** al que pillan habla como en una rueda de prensa, con frases de manual que no son de nadie: «No me consta», «es una herencia recibida», «he creado una comisión: la presido yo», «eso está sacado de contexto». Nunca siglas ni personas (§4).
 - **Roban como Hacienda:** Rosa administra la casa como una agencia tributaria: retención sobre el bocadillo, recargo de nocturnidad, embargo de la paga, «te sale a devolver, pero en junio».
-- **Coletillas «de famoso»:** se copia el mecanismo (corta, rítmica, para decirla en el bar), no la frase literal de una serie, un anuncio o una persona real: da reclamaciones (YouTube ya bloqueó el episodio 550 por un audio) y la biblia veta personas reales. Coletillas propias que nacen aquí: Rosa «No me consta».
+- **Coletillas «de famoso»:** se copia el mecanismo (corta, rítmica, para decirla en el bar), no la frase literal de una serie, un anuncio o una persona real: da reclamaciones (YouTube ya bloqueó el episodio 550 por un audio) y la biblia veta personas reales. Coletillas propias que nacen aquí: Rosa «¡Cómeme los huevos!».
 - **Actualidad y bulos:** cada guion parte de un bulo desmentido o de una noticia social de la semana, como caso real con fuente.
 - **Mensaje social:** lo lleva la enseñanza final y apunta arriba (al que abusa, especula o miente), nunca al que lo sufre.
 - Aplicado: 562 («Por eso los pobres duramos tanto», «No me consta ningún radiador. Y si existe, es una herencia recibida») y 561 (recargo de nocturnidad); capítulos 28 en adelante en `pendientes/` (ficheros `_v9_`) y manual §7.

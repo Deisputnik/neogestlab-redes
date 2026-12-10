@@ -558,6 +558,12 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - Excepciones: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia»; Recepcionista 24h («desde 150 € al mes», sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Solicita información gratuita».
 - Prohibido: «comenta X y te envío», «palabra clave → DM». Nunca escribir a quien no lo pidió (LSSI art. 21).
 
+### Personajes de El Jambo (identidad dada por el dueño; se completa personaje a personaje)
+Ficha completa de cada uno: `equipo/personajes/<nombre>.md`; manda sobre cualquier origen anterior. Ficción de humor, sin víctimas reales. No se inventan hechos de su pasado: lo que falta lo pone el dueño.
+- **Rosa Melano** (10-12-2026). Mujer muy guapa, sin madurar emocionalmente y llena de complejos inexistentes. Coletilla fija: «¡Cómeme los huevos!». Las parejas que ha tenido no le han funcionado: para ella el amor es una tara mental. Su padre abandonó a sus hijos para vivir mejor sin ellos y, aun así, la acompaña a todas partes porque a ella le da seguridad. La tiene manipulada emocionalmente para que no madure: si madura se irá y lo dejará solo, y él no sabe estar solo (le tiene miedo a la soledad). Ella tampoco se mueve por comodidad: con la vivienda como está, ahora no puede permitirse irse. Le compra hasta la ropa interior a su padre. El padre aún no tiene nombre ni voz en la serie.
+- **El Pintas:** ver «Voces y música» (estafador total, pero con gracia).
+- Felipe, Sindy, Concha y Neo: pendientes de que el dueño dé su identidad.
+
 ### Voces y música (§6, §10)
 - Neo: Johnny `HMCmDsbKeaSZp5LMOYKR`. Promos, datos y empresa: Martin Osborne `D7dkYvH17OKLgp4SLulf`.
 - Jambo: voz elegida por el dueño `xHfmrlMkHQXHx8NGLGLE` (10-12-2026), lenta y arrastrada (velocidad ×0,86, tope 0,94 en `reparto_eleven.py`). Rosa: Engracia `CAUZuxZlJAKTgeXNvW7T`; Felipe: Anselmo `9ZO1spxvhrxOOrY16KSJ`; Sindy: Candela `lK0ONLTrmcFYJ2Of0rej`; Pintas: Marcos Peralta `dncccyXjHgbGwM56DeeS`; Concha: Granny `M9RTtrzRACmbUzsEMq8p`.
