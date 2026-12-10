@@ -1,23 +1,12 @@
 {
- "hora_utc": "2026-12-10 18:10 UTC",
+ "hora_utc": "2026-12-10 19:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-10T18:10:28Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -138,35 +127,17 @@
    "pieza": "589_jambo_factura_gas_caldera",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
-   "urgencia": 2,
-   "horas_para_salir": 0.5,
+   "urgencia": 3,
+   "horas_para_salir": -0.5,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
    "regla": "R4"
-  },
-  {
-   "pieza": "597_jambo_seguro_muerte_plazos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 24.5,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "598_jambo_mensaje_urgente_paquete_timo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 26.3,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "614_jambo_reventa_cita_previa_medico",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.5,
+   "horas_para_salir": 40.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -175,7 +146,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 66.5,
+   "horas_para_salir": 65.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -184,7 +155,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 90.5,
+   "horas_para_salir": 89.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -193,52 +164,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 114.5,
+   "horas_para_salir": 113.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "616_jambo_habitacion_balcon_alquiler",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 117.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "617_jambo_streaming_clave_compartida",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 120.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "811_secretario_hablas_organiza_dia",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 138.5,
+   "horas_para_salir": 137.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "619_jambo_reserva_cena_suplemento_silla",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 141.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "812_factura7d_verifactu_numero_saltado",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 162.5,
+   "horas_para_salir": 161.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -247,19 +191,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 186.5,
+   "horas_para_salir": 185.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 8,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 2,
-   "sin_render": 10
+   "sin_render": 7
   },
-  "con_accion_auto": 13,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -268,7 +211,7 @@
   "aprobadas": 14
  },
  "cola": {
-  "neo_futuros": 19,
+  "neo_futuros": 21,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -590,8 +533,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 1,
-   "peticiones_pendientes": 4.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },
