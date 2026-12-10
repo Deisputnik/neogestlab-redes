@@ -314,6 +314,10 @@ async def main():
                     ex = "neutral" if w == "neo" else (EMO_CARA if w == e["h"] else EMO_CARA_OYE).get(str(e.get("emo") or "").lower(), "neutral")
                 if e["e"] == "remate": ex = "chulo" if w == e["h"] else "sorprendido"
                 entry = {"who": w, "x": xs[w], "expr": ex}
+                # 10/12/2026 (pilotos del padre de Rosa): `cast` opcional por escena = {personaje: {x, flip, scale, detras, anim:{t0,t1,x1}}}. Rosa asoma por el
+                # hombro del padre (`detras`: se dibuja antes, detrás) y el padre puede alejarse (`anim`). Sin `cast` todo es idéntico a antes.
+                for k_, v_ in ((e.get("cast") or {}).get(w) or {}).items():
+                    if k_ in ("x", "flip", "scale", "detras", "anim", "expr", "enter"): entry[k_] = v_
                 if w in merch: entry["merch"] = True   # 27/11/2026: camiseta con «NEOGEST LAB» (opcional; el estudio la dibuja solo en humanos)
                 if w not in vistos: entry["intro"] = True; vistos[w] = True
                 cast.append(entry)
@@ -341,6 +345,13 @@ async def main():
                 cola_risa = {"remate": 1.7, "giro": 1.4}.get(e["e"], 1.25)
                 sc["duration"] = max(sc["duration"], dur + cola_risa)
                 if sc.get("durationAuto"): sc["pad"] = max(sc.get("pad", 0.3), cola_risa)
+            if e.get("cola"): sc["duration"] = round(sc["duration"] + float(e["cola"]), 2)   # 10/12/2026: segundos extra al final de la escena (p. ej. Rosa sola en plano)
+            for c_ in sc["characters"]:   # `anim` con fracciones de la réplica: {f0, f1, x1} -> {t0, t1, x1} en segundos de la escena
+                a_ = c_.get("anim")
+                if isinstance(a_, dict) and "f0" in a_: c_["anim"] = {"t0": round(0.05 + a_["f0"] * dur, 2), "t1": round(0.05 + a_["f1"] * dur, 2), "x1": a_["x1"]}
+            if isinstance(e.get("cabra"), dict):   # 10/12/2026: la cabra cruza el fondo (engine.js drawStage); solo imagen, sin voz ni subtítulo. f0/f1 = fracciones de la escena
+                cb = e["cabra"]; d_ = sc["duration"]
+                sc["cabra"] = {"t0": round(cb.get("f0", 0.04) * d_, 2), "dur": round((cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_, 2), "dir": cb.get("dir", 1)}
             scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).

@@ -20,6 +20,8 @@ export const CHARACTERS = {
   // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): melena larga heavy de los 80 (01/12/2026; antes pelo de punta),
   // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
+  // Padre de Rosa (~60 años, piloto 10/12/2026; aún sin nombre): algo subido de peso, canoso con entradas, chaleco de punto sobre polo, cara de caprichoso.
+  padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#b9b9c0", belly: 1.32, entradas: true, papada: true, mofletes: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
@@ -202,7 +204,16 @@ function drawHuman(ctx, c, u, st) {
   ctx.quadraticCurveTo(22 * u, -42 * u, 24 * u * b, -26 * u);
   ctx.lineTo(22 * u * b, 0);
   ctx.closePath();
-  fillStroke(ctx, c.suit ? "#3a3e4b" : c.shirt, 2 * u);
+  fillStroke(ctx, c.suit ? "#3a3e4b" : (c.chaleco || c.shirt), 2 * u);
+  if (c.chaleco) {
+    // chaleco de punto abierto en uve sobre el polo, con botones y costuras
+    ctx.beginPath(); ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -14 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
+    fillStroke(ctx, c.shirt, 1.4 * u);
+    ctx.fillStyle = INK;
+    [-9, -4, 1].forEach((y) => { ctx.beginPath(); ctx.arc(0, y * u, 1.5 * u, 0, Math.PI * 2); ctx.fill(); });
+    ctx.strokeStyle = "rgba(0,0,0,0.22)"; ctx.lineWidth = 1.1 * u;
+    [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 14 * u * b, -36 * u); ctx.lineTo(k * 15 * u * b, -2 * u); ctx.stroke(); });
+  }
   if (c.suit) {
     ctx.beginPath();
     ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -22 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
@@ -249,7 +260,15 @@ function drawHuman(ctx, c, u, st) {
   ctx.clip();
   ctx.fillStyle = c.hair;
   if (c.bald) { ctx.fillRect(-20 * u, -66 * u, 6 * u, 14 * u); ctx.fillRect(14 * u, -66 * u, 6 * u, 14 * u); }
-  else {
+  else if (c.entradas) {
+    // entradas profundas: pelo canoso solo en las sienes y sobre las orejas, con un mechón peinado sobre la coronilla y brillo en la frente
+    [-1, 1].forEach((k) => {
+      ctx.beginPath(); ctx.moveTo(k * 20.5 * u, -47 * u); ctx.quadraticCurveTo(k * 21.5 * u, -68 * u, k * 14 * u, -76 * u);
+      ctx.quadraticCurveTo(k * 16.5 * u, -66 * u, k * 16 * u, -50 * u); ctx.closePath(); ctx.fill();
+    });
+    ctx.beginPath(); ctx.moveTo(-12 * u, -77 * u); ctx.quadraticCurveTo(0, -86 * u, 12 * u, -77 * u); ctx.quadraticCurveTo(0, -78.5 * u, -12 * u, -77 * u); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.beginPath(); ctx.ellipse(-4 * u, -74 * u, 4.5 * u, 2 * u, -0.3, 0, Math.PI * 2); ctx.fill();
+  } else {
     ctx.beginPath();
     ctx.moveTo(-20 * u, -60 * u);
     ctx.quadraticCurveTo(-18 * u, -86 * u, 0, -85 * u);
@@ -307,7 +326,13 @@ function drawHuman(ctx, c, u, st) {
       ctx.beginPath(); ctx.arc(Math.cos(a) * r * u * 1.05, (-62 + Math.sin(a) * r * 1.12) * u, 0.62 * u, 0, Math.PI * 2); ctx.fill();
     }
   }
+  if (c.mofletes) { ctx.fillStyle = "rgba(215,105,95,0.30)"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.ellipse(k * 12.5 * u, -53 * u, 5 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
   humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
+  if (c.papada) {
+    // papada: doble pliegue bajo la barbilla (la cabeza se inclina sobre el cuello, así que va con la cabeza)
+    ctx.strokeStyle = "rgba(60,30,20,0.55)"; ctx.lineWidth = 1.5 * u; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(-9 * u, -43.5 * u); ctx.quadraticCurveTo(0, -38.5 * u, 9 * u, -43.5 * u); ctx.stroke();
+  }
   if (expr === "enfadado") { ctx.fillStyle = "rgba(220,60,60,0.18)"; ctx.beginPath(); ctx.ellipse(0, -60 * u, 18 * u, 19 * u, 0, 0, Math.PI * 2); ctx.fill(); }
   if (expr === "feliz") { ctx.fillStyle = "rgba(255,120,130,0.3)"; [-1, 1].forEach((s2) => { ctx.beginPath(); ctx.ellipse(s2 * 12.5 * u, -54 * u, 4 * u, 2.6 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
   if (expr === "sorprendido") { ctx.beginPath(); ctx.moveTo(20 * u, -80 * u); ctx.quadraticCurveTo(24 * u, -74 * u, 20 * u, -70 * u); ctx.quadraticCurveTo(16 * u, -74 * u, 20 * u, -80 * u); fillStroke(ctx, "#9fd8f5", 1.1 * u); }
@@ -524,7 +549,7 @@ export function drawReaccion(ctx, who, o) {
 // ---------- etiqueta de nombre completo (aparece brevemente al entrar el personaje) ----------
 export const NOMBRES_COMPLETOS = {
   rosa: "Rosa Melano", felipe: "Felipe Lotas", sindy: "Sindy Entes", neo: "Neo",
-  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco",
+  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco", padre: "Padre de Rosa",
 };
 
 export function drawNombreTag(ctx, x, y, who, alpha, S) {
@@ -753,5 +778,55 @@ export function drawForeground(ctx, set, W, H) {
     ctx.fillStyle = "#fff"; ctx.fillRect(-18 * S, -70 * S, 36 * S, 12 * S);
     ctx.restore();
   }
+  ctx.restore();
+}
+
+
+// ---------- La cabra (orden del dueño 10/12/2026): cruza el fondo de vez en cuando, sin motivo; nadie la mira ni la comenta ----------
+// Se dibuja en el decorado (detrás de los personajes), con los pies en (x, y) y altura h; dir = 1 camina hacia la derecha, -1 hacia la izquierda.
+export function drawCabra(ctx, x, y, h, t, dir = 1) {
+  const u = h / 100, paso = Math.sin(t * 9), bob = Math.abs(Math.sin(t * 9)) * 1.2 * u;
+  const crema = "#f1ead9", sombra = "#d3c9b0", cuerno = "#a89870";
+  ctx.save();
+  ctx.translate(x, y); ctx.scale(dir, 1);
+  ctx.lineJoin = "round"; ctx.lineCap = "round";
+  ctx.beginPath(); ctx.ellipse(0, 0, 38 * u, 3.5 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.20)"; ctx.fill();   // sombra en el suelo
+  const pata = (px, fase, lejos) => {
+    const sw = Math.sin(t * 9 + fase) * 6 * u, lift = Math.max(0, Math.cos(t * 9 + fase)) * 3 * u;
+    ctx.beginPath(); ctx.moveTo(px * u, -34 * u - bob); ctx.lineTo(px * u + sw, -lift - 2 * u);
+    ctx.lineWidth = 5.4 * u; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.lineWidth = 3.4 * u; ctx.strokeStyle = lejos ? sombra : crema; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(px * u + sw + 1 * u, -lift - 1.6 * u, 3 * u, 2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();   // pezuña
+  };
+  pata(-20, 0, true); pata(18, Math.PI, true);
+  // cola corta y levantada
+  ctx.beginPath(); ctx.moveTo(-32 * u, -54 * u - bob); ctx.quadraticCurveTo(-40 * u, -64 * u, -36 * u, -70 * u - bob);
+  ctx.quadraticCurveTo(-31 * u, -62 * u, -29 * u, -52 * u - bob); ctx.closePath(); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke();
+  // cuerpo
+  ctx.beginPath(); ctx.ellipse(0, -48 * u - bob, 34 * u, 17 * u, 0, 0, Math.PI * 2); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2.2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(-4 * u, -40 * u - bob, 24 * u, 8 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(160,140,100,0.25)"; ctx.fill();   // vientre
+  pata(-26, Math.PI, false); pata(24, 0, false);
+  // cuello y cabeza (mira al frente, ligeramente hacia abajo; no mira a nadie)
+  const cab = Math.sin(t * 4.5) * 1.2 * u;
+  ctx.beginPath(); ctx.moveTo(22 * u, -58 * u - bob); ctx.quadraticCurveTo(34 * u, -66 * u, 40 * u, -70 * u - bob + cab); ctx.lineTo(41 * u, -56 * u - bob + cab); ctx.quadraticCurveTo(34 * u, -44 * u, 24 * u, -38 * u - bob); ctx.closePath();
+  ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  const hx = 46 * u, hy = -66 * u - bob + cab;
+  // cuernos hacia atrás
+  [[-3, 0], [3, -2]].forEach(([dx, dy], i) => {
+    ctx.beginPath(); ctx.moveTo(hx - 4 * u + dx * u, hy - 8 * u + dy * u); ctx.quadraticCurveTo(hx - 12 * u, hy - 24 * u, hx - 24 * u, hy - 20 * u);
+    ctx.lineWidth = 4.4 * u; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 2.6 * u; ctx.strokeStyle = i ? "#8e7f58" : cuerno; ctx.stroke();
+  });
+  // cabeza y hocico
+  ctx.beginPath(); ctx.ellipse(hx, hy, 11 * u, 9 * u, 0.15, 0, Math.PI * 2); ctx.fillStyle = crema; ctx.fill(); ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(hx + 9 * u, hy + 3 * u, 6.5 * u, 5 * u, 0.2, 0, Math.PI * 2); ctx.fillStyle = sombra; ctx.fill(); ctx.stroke();
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(hx + 12 * u, hy + 2 * u, 1.1 * u, 0, Math.PI * 2); ctx.fill();   // nariz
+  // oreja
+  ctx.beginPath(); ctx.moveTo(hx - 5 * u, hy - 3 * u); ctx.quadraticCurveTo(hx - 16 * u, hy - 4 * u, hx - 15 * u, hy + 3 * u); ctx.quadraticCurveTo(hx - 9 * u, hy + 3 * u, hx - 5 * u, hy + 1 * u); ctx.closePath();
+  ctx.fillStyle = sombra; ctx.fill(); ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK; ctx.stroke();
+  // ojo ámbar con pupila horizontal
+  ctx.beginPath(); ctx.ellipse(hx + 3 * u, hy - 2.5 * u, 2.6 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#e8b73c"; ctx.fill(); ctx.lineWidth = 1.2 * u; ctx.stroke();
+  ctx.fillStyle = INK; ctx.fillRect(hx + 1.2 * u, hy - 3 * u, 3.6 * u, 1.2 * u);
+  // barbita
+  ctx.beginPath(); ctx.moveTo(hx + 7 * u, hy + 7 * u); ctx.lineTo(hx + 6 * u, hy + 15 * u); ctx.lineTo(hx + 10 * u, hy + 8 * u); ctx.closePath(); ctx.fillStyle = sombra; ctx.fill(); ctx.lineWidth = 1.4 * u; ctx.stroke();
   ctx.restore();
 }

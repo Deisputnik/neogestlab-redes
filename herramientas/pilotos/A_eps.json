@@ -1,0 +1,193 @@
+[
+ {
+  "slug": "901_piloto_a_la_multa_de_nadie",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Quien paga por enterarse de su propia multa, la paga dos veces.",
+  "titulo_fijo": "CUANDO TE LLEGA UNA MULTA Y NADIE LA RECONOCE",
+  "escenas": [
+   {
+    "e": "gancho",
+    "h": "sindy",
+    "v": "¡Ha llegado una multa de ciento cincuenta euros y nadie la quiere!",
+    "t": "¡Ha llegado una multa de ciento cincuenta euros y nadie la quiere!",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Las multas prescriben al mes. Eso lo sé yo de buena tinta.",
+    "t": "Las multas prescriben al mes. Eso lo sé yo de buena tinta.",
+    "p": [
+     "felipe",
+     "sindy"
+    ],
+    "emo": "chulea",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "padre",
+    "v": "En mis tiempos nadie resibía multas. La gente no sabe aparcar.",
+    "t": "En mis tiempos nadie resibía multas. La gente no sabe aparcar.",
+    "p": [
+     "padre",
+     "rosa"
+    ],
+    "emo": "ironia",
+    "risa": false,
+    "plano": "general",
+    "cast": {
+     "padre": {
+      "x": 0.46,
+      "flip": true
+     },
+     "rosa": {
+      "x": 0.63,
+      "flip": true,
+      "scale": 0.94,
+      "detras": true
+     }
+    },
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": 1
+    }
+   },
+   {
+    "e": "gag",
+    "h": "rosa",
+    "v": "¡Eso! Quien haya sido, ¡cómeme los huevos!",
+    "t": "¡Eso! Quien haya sido, ¡cómeme los huevos!",
+    "p": [
+     "rosa",
+     "padre"
+    ],
+    "emo": "enfado",
+    "risa": false,
+    "plano": "general",
+    "cast": {
+     "padre": {
+      "x": 0.46,
+      "flip": true
+     },
+     "rosa": {
+      "x": 0.63,
+      "flip": true,
+      "scale": 0.94,
+      "detras": true
+     }
+    }
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo cuento.",
+    "t": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo cuento.",
+    "p": [
+     "jambo",
+     "felipe"
+    ],
+    "emo": "chulea",
+    "risa": false,
+    "set": "cocina2"
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Toma veinte. Yo ya lo sospechaba.",
+    "t": "Toma veinte. Yo ya lo sospechaba.",
+    "p": [
+     "felipe",
+     "jambo"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Pero qué dices, loco! Es tuya, Felipe Lotas. ¡Dame algo, por mis hijos!",
+    "t": "¡Pero qué dices, loco! Es tuya, Felipe Lotas. ¡Dame algo, por mis hijos!",
+    "p": [
+     "jambo",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": true,
+    "plano": "general",
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": -1
+    }
+   },
+   {
+    "e": "gag",
+    "h": "sindy",
+    "v": "Has pagado veinte pelas por enterarte de tus propias multas.",
+    "t": "Has pagado veinte pelas por enterarte de tus propias multas.",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "jambo",
+    "v": "¡Qué pasa, loco! Servicio de información: cobrado y entregado.",
+    "t": "¡Qué pasa, loco! Servicio de información: cobrado y entregado.",
+    "p": [
+     "jambo",
+     "sindy"
+    ],
+    "emo": "chulea",
+    "risa": false
+   },
+   {
+    "e": "remate",
+    "h": "neo",
+    "v": "Dato: no prescribe al mes. Felipe debe ciento cincuenta euros y veinte pelas de timo.",
+    "t": "Dato: no prescribe al mes. Felipe debe ciento cincuenta euros y veinte pelas de timo.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "pregunta",
+    "h": "sindy",
+    "v": "Si un semáforo en ámbar lo cruzan todos, ¿de qué color es en realidad?",
+    "t": "Si un semáforo en ámbar lo cruzan todos, ¿de qué color es en realidad?",
+    "p": [
+     "sindy",
+     "neo"
+    ],
+    "emo": "pregunta",
+    "plano": "medio"
+   },
+   {
+    "e": "pregunta",
+    "h": "neo",
+    "v": "Sin datos suficientes.",
+    "t": "Sin datos suficientes.",
+    "p": [
+     "neo",
+     "sindy"
+    ],
+    "emo": "seco",
+    "plano": "medio"
+   }
+  ]
+ }
+]

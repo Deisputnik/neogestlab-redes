@@ -1,0 +1,94 @@
+name: Render · pilotos del padre de Rosa (a mano, NO publica)
+
+# 10/12/2026 (orden del dueño: ver como vídeo los pilotos A «La multa de nadie» y B «La derrama» antes de publicar nada).
+# Solo workflow_dispatch: sin cron, sin push y sin workflow_run; ningún otro workflow lo nombra en `workflows:` (el Controlador no lo recoge).
+# NO escribe en cola/, equipo/control/ ni en ninguna otra parte del repo: no hace commit. Deja los mp4 y las voces como ARTEFACTOS (3 días).
+# Voces: herramientas/pilotos_voces.py (preflight sin gasto, tope duro de 2.000 caracteres, cada réplica UNA vez). Secretos ELEVENLABS_API_KEY / _2.
+on:
+  workflow_dispatch:
+    inputs:
+      rama: { description: "Rama con el código de los pilotos (personaje padre, cabra, eps.json)", required: false, default: "piloto-padre-rosa" }
+
+permissions: { contents: read }
+
+concurrency: { group: render-pilotos, cancel-in-progress: false }
+
+jobs:
+  pilotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      OUT: /tmp/pilotos/out
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ inputs.rama }}" }
+
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+
+      - name: Voces (preflight sin gasto; si falta saldo o alguna voz, aborta sin generar nada)
+        run: python3 herramientas/pilotos_voces.py "$OUT"
+
+      - name: Chrome del runner
+        id: chrome
+        run: echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Chrome estable (solo si el runner no lo trae)
+        if: steps.chrome.outputs.chrome == ''
+        id: setup_chrome
+        uses: browser-actions/setup-chrome@v1
+        with: { chrome-version: stable }
+
+      - name: Herramientas (ffmpeg, fuentes, motor)
+        run: |
+          bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
+          CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
+          echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
+          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+
+      - name: Rhubarb Lip Sync 1.14.0 (gratuito; si no se puede bajar, la boca va por envolvente)
+        continue-on-error: true
+        run: |
+          mkdir -p "$HOME/rhubarb" && cd /tmp
+          curl -fsSL --retry 3 -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q -o rhubarb.zip && cp -r Rhubarb-Lip-Sync-1.14.0-Linux/. "$HOME/rhubarb/"
+          "$HOME/rhubarb/rhubarb" --version && echo "RHUBARB_BIN=$HOME/rhubarb/rhubarb" >> "$GITHUB_ENV"
+
+      - name: "Specs y render (sin ElevenLabs, voces ya hechas; sin --final, sin contador de gasto)"
+        run: |
+          for p in "901 A" "902 B"; do
+            set -- $p
+            VOCES_PREFAB="$OUT/$1_voces.json" NEO_VOZ=gemini python3 herramientas/estudio/gen_episodios.py "herramientas/pilotos/$2_eps.json" "$OUT"
+            node render/estudio/scripts/render.mjs "$OUT/$1.json" "$OUT/piloto_$2.mp4" --hoja
+          done
+          ls -la "$OUT"/*.mp4
+
+      - name: Artefacto con los mp4 (3 días)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilotos-mp4
+          path: |
+            /tmp/pilotos/out/piloto_*.mp4
+            /tmp/pilotos/out/piloto_*.mp4.jpg
+            /tmp/pilotos/out/piloto_*.mp4.qc.json
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Artefacto con las voces y los specs (3 días; para re-renderizar sin volver a gastar)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pilotos-voces
+          path: |
+            /tmp/pilotos/out/*.mp3
+            /tmp/pilotos/out/*_voces.json
+            /tmp/pilotos/out/90?.json
+            /tmp/pilotos/out/resumen.json
+          retention-days: 3
+          if-no-files-found: ignore
