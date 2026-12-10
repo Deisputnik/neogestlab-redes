@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-10 06:26 UTC",
+ "hora_utc": "2026-12-10 06:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -126,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 31.1,
+   "horas_para_salir": 31.0,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -144,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 38.1,
+   "horas_para_salir": 38.0,
    "motivo": "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue",
    "regla": "ninguna"
   },
@@ -153,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 57.1,
+   "horas_para_salir": 57.0,
    "motivo": "Gancho del segundo cero sigue sin cumplir (R1, bloqueante en guion v8 generado 2026-12-06, posterior al corte V8 del 04/",
    "regla": "ninguna"
   },
@@ -171,7 +171,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 81.1,
+   "horas_para_salir": 81.0,
    "motivo": "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neoge",
    "regla": "ninguna"
   },
@@ -189,7 +189,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 86.1,
+   "horas_para_salir": 86.0,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.js",
    "regla": "ninguna"
   },
@@ -207,7 +207,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 110.1,
+   "horas_para_salir": 110.0,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
    "regla": "ninguna"
   },

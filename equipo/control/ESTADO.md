@@ -1,21 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 06:26 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-10 06:27 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 603_jambo_bulo_ayuda_comida | rechazada | Creador | 5.2 | ninguna |
 | 589_jambo_factura_gas_caldera | rechazada | Creador | 12.2 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 31.1 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 31.0 | ninguna |
 | 597_jambo_seguro_muerte_plazos | rechazada | Creador | 36.2 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 38.1 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 57.1 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 38.0 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 57.0 | ninguna |
 | 808_gestoria7d_trimestre_encima | rechazada | Creador | 78.2 | ninguna |
-| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 81.1 | ninguna |
+| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 81.0 | ninguna |
 | 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 84.2 | ninguna |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 86.1 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 86.0 | ninguna |
 | 807_gps_andaluz_novedades_v2 | rechazada | Creador | 102.2 | ninguna |
-| 612_jambo_sms_embargo_falso | rechazada | Creador | 110.1 | ninguna |
+| 612_jambo_sms_embargo_falso | rechazada | Creador | 110.0 | ninguna |
 | 810_patinete_al_dia_dias_seguro | rechazada | Creador | 126.2 | ninguna |
 | 811_secretario_hablas_organiza_dia | rechazada | Creador | 150.2 | ninguna |
 | 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 174.2 | ninguna |
