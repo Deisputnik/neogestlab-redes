@@ -153,5 +153,36 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T22:13:17Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho '¡Esta nevera apesta a muerto!' es una queja suelta sin pregunta abierta, culpa ni dinero (R1)",
+      "RISA: la réplica del Pintas en la escena 4 es solo relleno de muletillas y coletilla sin propuesta que salga del lío (R3)",
+      "NO SE ENTIENDE: incoherencia total en el remate; si apestaba y goteaba caldo verde, rematar con que era corcho pintado rompe la lógica y contradice la etiqueta de merluza del 90",
+      "RISA: el remate de Neo no tiene estructura en tres tiempos ni aporta datos/cifras que dejen en evidencia la estafa real (R4)",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir en el segundo cero con acusación y dinero ('¿Quién pagó sesenta pavos por pescado podrido?'). Centrar el juego en que el Pintas vendió pescado descongelado de contenedor como 'pescado madurado gourmet'. Dar al Pintas una réplica con chiste de caradura vendiendo la peste como 'aroma de alta mar'. En el remate de Neo, usar tres tiempos con cifras exactas: 'Dato: costó cuarenta euros. Caducó en 2018. El Pintas lo sacó gratis del cubo del súper.'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Huele como el futuro del barrio: tieso y olvidado.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Es merluza madurada. Lo vi en Tok Tok, es alta cocina.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Es néctar del mar cantábrico recién cogido.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T22:14:54.612323Z"
+  }
 }

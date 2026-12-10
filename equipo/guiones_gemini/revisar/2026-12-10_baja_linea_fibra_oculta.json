@@ -153,5 +153,42 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T22:13:17Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: la escena 4 de Jambo es solo muletilla y coletilla sin petición ni chiste vinculado al lío, violando R3",
+      "RISA: el gancho plantea quién metió la antena pero Felipe se delata inmediatamente en la réplica 2 en vez de resolverse al final (R1)",
+      "RISA: la enseñanza empieza por 'Firmar a ciegas...', incurriendo en la fórmula de folleto prohibida por R5",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Hacer que el gancho plantee un misterio económico ('¿Por qué la fibra cuesta novecientos euros?'); dar a Jambo en la escena 4 un timo relacionado con la antena (vender gorros de plata contra las ondas) antes de pedir por sus hijos; y cambiar la enseñanza por un refrán de bar sin verbos de folleto, como 'Te regalan el router para cobrarte hasta el tejado'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Yo negocié tarifa plana de por vida. Nos pagan por respirar.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Aquí respirar es gratis solo porque aún no han puesto contador.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Calienta la cama en invierno. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Corto los cables del tejado por dos duros.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: el contrato de internet es nulo. Felipe firmó con el DNI de su difunta tía.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T22:14:23.141996Z"
+  }
 }

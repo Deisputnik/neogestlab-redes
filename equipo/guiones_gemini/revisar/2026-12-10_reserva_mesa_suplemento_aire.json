@@ -155,5 +155,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T22:13:17Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho ('¡Nos clavan suplemento por las servilletas!') no plantea una pregunta abierta con dinero, culpa o plazo que solo se responda al final, sino que es una queja que anuncia el problema.",
+      "RISA: la réplica de Jambo en la escena 5 es puro relleno compuesto únicamente de muletillas y coletilla ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') sin vincularse a una petición del lío.",
+      "RISA: menos de 4 golpes tienen mecanismo cómico reconocible (Concha solo suelta su coletilla, la escena 5 es relleno y Felipe en escena 8 solo repite lo ocurrido para pedir que intervenga Neo).",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a pregunta de 4-7 palabras ('¿Quién metió cincuenta euros por las servilletas?'); hacer que el Pintas en su primera intervención intente cobrar por el papel en vez de soltar la coletilla vacía; dar a Felipe un chiste de lógica absurda antes de llamar a Neo; y afilar el remate de Neo en tres tiempos cerrando con el gasto exacto.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La celulosa cotiza en bolsa. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Concha Quetón gasta menos en pagar que un muerto en corbatas.",
+          "mecanismo": "comparación imposible"
+        },
+        {
+          "frase": "Yo controlo el peaje hacia el retrete.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-10T22:15:36.224733Z"
+  }
 }

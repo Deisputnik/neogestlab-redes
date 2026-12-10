@@ -148,5 +148,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-10T22:13:17Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: la escena 7 ('¡Imbécil! ¡Cómeme los huevos! ¡Que lo resuelva el Neo!') incumple la regla R3 al ser una réplica compuesta únicamente por una coletilla, insulto y la frase de paso a Neo sin aportar chiste ni desarrollo; asimismo, la escena 3 es puro relleno de muletillas."
+    ],
+    "arreglo_sugerido": "Reescribe la réplica de Rosa en la escena 7 para que contenga un golpe o acusación real antes de dar paso a Neo (ej.: '¡Has contratado tarifa de balneario para un balcón con corrientes! ¡Cómeme los huevos, Felipe!') y dale a Jambo un chiste sobre el gas en la escena 3 en lugar de solo muletillas.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila. Lo vi en Tok Tok. Quemar oxígeno desgrava.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Aquí pasamos frío de pobres y pagamos calefacción de marqueses.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Yo puenteo el tubo con chicle enseguida.",
+          "mecanismo": "Desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: el recibo del gas subió por mentiroso. Cero sauna y la vecina te ha bloqueado.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-10T22:16:00.497596Z"
+  }
 }
