@@ -534,7 +534,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 ### Cadencia (§3, orden del 10-12-2026, hasta nueva orden)
 - **6 publicaciones al día por canal**: 4 de El Jambo (08:30, 16:30, 19:40 y 21:30), 1 promo de app (13:40) y 1 «¿Sabías que?» (11:30), hora de Madrid. Sustituye a los 3 al día del 9-12.
 - **Lo que no funciona se rehace y se republica, y cuenta como publicación nueva.**
-- **«¿Sabías que?»**: historia curiosa y real que engancha, para variar la serie. Gancho «¿Sabías que…?» en menos de 3 s, 45-70 s, Neo da el dato verificado (fuente anotada en `post.json`), Felipe y Sindy reaccionan, moraleja de bar. Cero invención. **Piloto aprobado por el dueño el 10-12-2026** (`cola/903_piloto_c_sabias_que_chicles`, programado el 11-12 a las 11:30: el primer código de barras escaneado fue un paquete de chicles, Ohio 1974). Aún no hay generador propio del hueco: si no tiene pieza aprobada, lo ocupa el siguiente Jambo aprobado. Ficha del formato: `equipo/serie_jambo.md` §19.
+- **«¿Sabías que?»**: historia curiosa y real que engancha, para variar la serie. Gancho «¿Sabías que…?» en menos de 3 s, 45-70 s, Neo da el dato verificado (fuente anotada en `post.json`), Felipe y Sindy reaccionan, moraleja de bar. Cero invención. **Piloto aprobado por el dueño el 10-12-2026** (`cola/903_piloto_c_sabias_que_chicles`, programado el 11-12 a las 11:30: el primer código de barras escaneado fue un paquete de chicles, Ohio 1974). Ya existe su generador (`guionista_gemini.py --formato sabias_que`, solo con datos verificados del banco `equipo/sabias_que_hechos.json`): si el hueco no tiene pieza aprobada, lo sigue ocupando el siguiente Jambo aprobado. Ficha del formato: `equipo/serie_jambo.md` §19.
 - Mínimo 100 min entre piezas de un canal.
 - Promos: 70 % presupuestos y facturas para autónomos y pymes, 30 % trucos de IA.
 - LinkedIn y Google Business: sin dato.
@@ -607,7 +607,7 @@ Orden vigente (estrategia del 6-12-2026): Gestión Integral 7D (vender) + Factur
 Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo que solo él puede dar: claves, `PAGE_TOKEN` de Meta, credenciales de YouTube, decisiones, crear LinkedIn y Google Business.
 
 ### Pendiente de decidir
-**Código de la serie pendiente (10-12-2026):** el Guionista y su validador (`pregunta_existencial`) todavía piden el final antiguo de Sindy; falta adaptarlos al final nuevo (Jambo + Neo «Sin créditos de uso.»), añadir al padre de Rosa al reparto de los guiones nuevos (`voz_gemini.json`), la cabra automática en `montar_episodio.py` y el generador de «¿Sabías que?». Los pilotos 901-903 ya están en cola; mientras tanto la serie sigue con lo anterior.
+**Código de la serie adaptado el 10-12-2026:** Guionista y validadores con el final nuevo (Jambo + Neo «Sin créditos de uso.»), padre de Rosa en el reparto de los guiones nuevos (`voz_gemini.json`), cabra automática en `montar_episodio.py` y generador de «¿Sabías que?» (`--formato sabias_que`). Detalle en `equipo/serie_jambo.md` §6, §14 y §19.
 
 Precios de Gestión Integral 7D y medios de pago concretos; clave de ajreparcion en los secretos (la pone el dueño el 12-12); saldo real de ajreparcion tras su renovación (el conector indicó el 14-12 y el dueño dice el 12: se comprueba por API); enlace nuevo de SaniFacil.
 
