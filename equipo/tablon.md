@@ -1700,3 +1700,17 @@ PEN · 566_jambo_devolucion_compras_online sin arreglo de texto: Los 3 motivos d
 2026-12-10 20:10 UTC · Rescate de guion (API) · 3 de 5 candidatas: 589_jambo_factura_gas_caldera sin arreglo: validador: reemplazo: la réplica '¡Qué pasa, loco! ¡Pero qué dices, loco! Yo gestiono calor. Dame algo, por mis hijos.' aparece 0 veces (debe ser 1) · 593_jambo_dieta_milagro_bascula_trucada sin arreglo: El motivo de rechazo indica control_audio.json aprobado=false pero el detalle viene vacío ({}), sin especificar qué palabra o nombre falló en la voz. Sin saber qué término concreto rechazó el audio (equipo/voz_palabras_dificiles.json), no puedo identificar con certeza qué réplica reescribir sin arri · 614_jambo_reventa_cita_previa_medico reescrita y a renderizar: Ajuste tras rechazo del validador: se mantiene la palabra «cita» sembrada en el gancho junto con la acusación directa y la cifra/deuda.
 2026-12-10 20:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (23 al día, 6 sin render todavía) · nada
 2026-12-10 20:15 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
+2026-12-10 20:17 UTC · Calidad (API) · evaluadas 2 piezas: 607_jambo_paquete_devolucion_caja_vacia SIN calidad.json nuevo (Reviso lo técnico, el audio ya corregido (whisper ahora dice "Neo Guest Lab" en vez de "Neogest Lab" — sigue mal pronunciado), y el contenido cómico.
+
+Puntos clave:
+- Técnico: 1080x1920, 54.9s (dentro de 45-70s), -14.15 LUFS, pico -1.28 dBFS, sin silencios. OK.
+- Apertura en frío: título desde fotograma 0, en mitad del lío. OK.
+- Marca: logo 2026 correcto en insignia y tarjeta de cierre, sin plano de casa al cierre. OK.
+- **Problema crítico de audio**: la transcripción de control_audio.json sigu) · 608_jambo_tarifa_luz_precio_amigo aprobada (91): Episodio 91 "Luz a precio de amigo", re-render idéntico en guion/voces/marca al ya aprobado con 91 (único cambio: pista de música por Content ID, "comedia:2 Backyard Bonanza" vetada → rotación nueva). Confirmado en vídeo: 1080x1920, 55.5s, -14.37 LUFS, pico -1.34 dB, sin silencios largos; marca e in · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-10 20:17 UTC · Calidad (API) · evaluadas 2 piezas: 607_jambo_paquete_devolucion_caja_vacia SIN calidad.json nuevo (Reviso lo técnico, el audio ya corregido (whisper ahora dice "Neo Guest Lab" en vez de "Neogest Lab" — sigue mal pronunciado), y el contenido cómico.
+
+Puntos clave:
+- Técnico: 1080x1920, 54.9s (dentro de 45-70s), -14.15 LUFS, pico -1.28 dBFS, sin silencios. OK.
+- Apertura en frío: título desde fotograma 0, en mitad del lío. OK.
+- Marca: logo 2026 correcto en insignia y tarjeta de cierre, sin plano de casa al cierre. OK.
+- **Problema crítico de audio**: la transcripción de control_audio.json sigu) · 608_jambo_tarifa_luz_precio_amigo aprobada (91): Episodio 91 "Luz a precio de amigo", re-render idéntico en guion/voces/marca al ya aprobado con 91 (único cambio: pista de música por Content ID, "comedia:2 Backyard Bonanza" vetada → rotación nueva). Confirmado en vídeo: 1080x1920, 55.5s, -14.37 LUFS, pico -1.34 dB, sin silencios largos; marca e in · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
