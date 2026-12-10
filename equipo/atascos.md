@@ -1,17 +1,15 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-10 16:14 UTC · 19 piezas paradas.
+Actualizado: 2026-12-10 17:12 UTC · 17 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Supervisor 17
+Por rol: Calidad 2, Rescate de guion 1, Supervisor 14
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| sale en < 24 h | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 24 h | 594_jambo_horas_extra_reloj_fichar | 2026-12-11T14:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 72 h | 597_jambo_seguro_muerte_plazos | 2026-12-11T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 598_jambo_mensaje_urgente_paquete_timo | 2026-12-11T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 614_jambo_reventa_cita_previa_medico | 2026-12-12T12:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
-| sale en < 72 h | 599_jambo_wifi_comunitario_antena_balcon | 2026-12-12T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 24 h | 589_jambo_factura_gas_caldera | 2026-12-10T19:40:00+01:00 | rechazada | Rescate de guion | V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con mecanismo reconocible (Sindy: '¡Coño! ¡El Pintas enganchó la caldera para su terraza!', giro absurdo revelado con sorpresa seca). El resto de ré | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. GUIONISTA: reescribir el guion antes de volver a gastar render/voz. (1) Cambiar el gancho para que NO entregue la cifra exacta (600€) en la primera frase: usar algo tipo '¿Quién nos está robando el calor de casa?' o '¿Por qué hemos vuelto a pasar frío pagando  |
+| sale en < 72 h | 597_jambo_seguro_muerte_plazos | 2026-12-11T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | 598_jambo_mensaje_urgente_paquete_timo | 2026-12-11T21:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 72 h | 614_jambo_reventa_cita_previa_medico | 2026-12-12T12:40:00+01:00 | sin_render | Supervisor | esperando al ciclo (descarga del vídeo externo) | si pasa de 1 h, lanzar ciclo.yml |
 | sale en < 72 h | 808_gestoria7d_trimestre_encima | 2026-12-13T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | sale en < 72 h | 607_jambo_paquete_devolucion_caja_vacia | 2026-12-13T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
 | más adelante | 608_jambo_tarifa_luz_precio_amigo | 2026-12-13T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
