@@ -160,7 +160,8 @@ async def tts(text, who, path, accion="habla", emo=None):
 # noche de "nunca texto en pantalla". Solo en la apertura, nunca en el cierre, para no repetirlo).
 HOOK_CASA = "Esta casa del barrio tiene truco 👀"
 
-def bookend(hook=False, texto=None):
+def bookend(hook=False, texto=None, dur=None):
+    dur = dur or CASA_DUR
     # [DEROGADO 27/11/2026: ya no se usa al cierre; solo tras el gancho y entre estancias] Misma tarjeta EXACTA en apertura y cierre (bucle imperceptible); solo
     # cambia el overlay de texto, que va únicamente en la apertura (hook=True).
     # Empuje de cámara hacia el porche/puerta iluminada (orden del dueño 26/11: "ampliar partes de la
@@ -174,8 +175,12 @@ def bookend(hook=False, texto=None):
         {"t": 1.6, "x": 0.39, "y": 0.60, "zoom": 1.38, "move": 1.6},
     ]} if COSAS_DE_CASA_VIDEO else {"type": "set", "set": "casa", "hour": 19, "night": False}
     texts = [{"id": uid(), "text": texto or HOOK_CASA, "style": "hook", "anim": "pop", "start": 0.1, "y": 0.18}] if hook else []
-    return {"id": uid(), "duration": 1.6, "transition": "none", "voice": None, "background": bg, "texts": texts}
+    if dur and COSAS_DE_CASA_VIDEO: bg["camera"] = [{**kf, "t": round(kf["t"] * float(dur) / 1.6, 3), **({"move": round(kf["move"] * float(dur) / 1.6, 3)} if "move" in kf else {})} for kf in bg["camera"]]
+    return {"id": uid(), "duration": float(dur) if dur else 1.6, "transition": "none", "voice": None, "background": bg, "texts": texts}
 
+# 10/12/2026 (orden del dueño: «recortamos el tiempo de transición con la casa a más corto, con todos los vídeos»): TODO plano de casa dura 0,7 s
+# por defecto (antes 1,6 s tras el gancho y 1,2 s entre estancias). "casa_dur" del episodio puede cambiarlo.
+CASA_DUR = 0.7
 # 27/11/2026 (orden del dueño: «que vayan intercalando diferentes planos de la casa exterior, la de la intro, para cambiar de estancia y
 # conversación… hacer la transición de plano con la imagen inicial de la casa, al estilo comedia americana»). Una escena del episodio puede
 # llevar "set" propio; al cambiar de estancia se mete un plano corto de la casa por fuera, cada vez con un encuadre distinto del mismo
@@ -199,13 +204,17 @@ def _es_plano_casa(sc):
     bg = sc.get("background") or {}
     return (not sc.get("voice")) and (not sc.get("characters")) and (bg.get("type") == "video" or bg.get("set") == "casa")
 
-def transicion_casa(k):
+def transicion_casa(k, dur=None):
+    dur = dur or CASA_DUR
     # 28/11/2026: CASA_VECTORIAL=1 usa el set dibujado «casa» en los planos entre estancias (Calidad rechazó 537 por un plano
     # que parecía fotorrealista a mitad de episodio). Sin la variable, igual que antes (vídeo de la intro).
     vect = os.environ.get("CASA_VECTORIAL") == "1"
-    bg = ({"type": "video", "url": COSAS_DE_CASA_VIDEO, "start": 0.0, "camera": ENCUADRES_CASA[k % len(ENCUADRES_CASA)]} if COSAS_DE_CASA_VIDEO and not vect
+    cam = ENCUADRES_CASA[k % len(ENCUADRES_CASA)]
+    if dur:   # 10/12/2026 (orden del dueño: la transición a la casa más corta, la gente abandona ahí): "casa_dur" del episodio comprime el encuadre al plano corto
+        f = float(dur) / 1.2; cam = [{**kf, **({"t": round(kf["t"] * f, 3)}), **({"move": round(kf["move"] * f, 3)} if "move" in kf else {})} for kf in cam]
+    bg = ({"type": "video", "url": COSAS_DE_CASA_VIDEO, "start": 0.0, "camera": cam} if COSAS_DE_CASA_VIDEO and not vect
           else {"type": "set", "set": "casa", "hour": 19, "night": False})
-    return {"id": uid(), "duration": 1.2, "transition": "fade", "voice": None, "background": bg, "texts": []}
+    return {"id": uid(), "duration": float(dur) if dur else 1.2, "transition": "fade", "voice": None, "background": bg, "texts": []}
 
 # Música (orden del dueño 23/11 22:42: «falta música»): antes iba a 0,16 y bajaba a 0,3 bajo la voz, y medida quedaba a
 # -30 dB en los huecos y casi inaudible bajo las voces. Ahora 0,34 y 0,45 bajo la voz. "musica" en el episodio lo cambia.
@@ -270,7 +279,7 @@ async def main():
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
             if est != estancia and cambios < MAX_CAMBIOS_ESTANCIA:
-                if os.environ.get("CASA_VECTORIAL") != "2": scenes.append(transicion_casa(cambios))   # CASA_VECTORIAL=2: sin plano de casa entre estancias (el set «casa» dibujado sale como puerta suelta; Calidad rechazó 537 v3, 55)
+                if os.environ.get("CASA_VECTORIAL") != "2": scenes.append(transicion_casa(cambios, ep.get("casa_dur")))   # CASA_VECTORIAL=2: sin plano de casa entre estancias (el set «casa» dibujado sale como puerta suelta; Calidad rechazó 537 v3, 55)
                 cambios += 1; estancia = est   # plano de la casa por fuera entre estancias, como en las comedias americanas
             bg = bg0 if estancia == ep["set"] else {**bg0, "set": estancia}
             accion = e["a"].get(e["h"], "habla") if e.get("a") else "habla"
@@ -314,6 +323,10 @@ async def main():
                     ex = "neutral" if w == "neo" else (EMO_CARA if w == e["h"] else EMO_CARA_OYE).get(str(e.get("emo") or "").lower(), "neutral")
                 if e["e"] == "remate": ex = "chulo" if w == e["h"] else "sorprendido"
                 entry = {"who": w, "x": xs[w], "expr": ex}
+                # 10/12/2026 (pilotos del padre de Rosa): `cast` opcional por escena = {personaje: {x, flip, scale, detras, anim:{t0,t1,x1}}}. Rosa asoma por el
+                # hombro del padre (`detras`: se dibuja antes, detrás) y el padre puede alejarse (`anim`). Sin `cast` todo es idéntico a antes.
+                for k_, v_ in ((e.get("cast") or {}).get(w) or {}).items():
+                    if k_ in ("x", "flip", "scale", "detras", "anim", "expr", "enter"): entry[k_] = v_
                 if w in merch: entry["merch"] = True   # 27/11/2026: camiseta con «NEOGEST LAB» (opcional; el estudio la dibuja solo en humanos)
                 if w not in vistos: entry["intro"] = True; vistos[w] = True
                 cast.append(entry)
@@ -341,6 +354,15 @@ async def main():
                 cola_risa = {"remate": 1.7, "giro": 1.4}.get(e["e"], 1.25)
                 sc["duration"] = max(sc["duration"], dur + cola_risa)
                 if sc.get("durationAuto"): sc["pad"] = max(sc.get("pad", 0.3), cola_risa)
+            if e.get("cola"): sc["duration"] = round(sc["duration"] + float(e["cola"]), 2)   # 10/12/2026: segundos extra al final de la escena (p. ej. Rosa sola en plano)
+            for c_ in sc["characters"]:   # `anim` con fracciones de la réplica: {f0, f1, x1} -> {t0, t1, x1} en segundos de la escena
+                a_ = c_.get("anim")
+                if isinstance(a_, dict) and "f0" in a_: c_["anim"] = {"t0": round(0.05 + a_["f0"] * dur, 2), "t1": round(0.05 + a_["f1"] * dur, 2), "x1": a_["x1"]}
+            if isinstance(e.get("cabra"), dict):   # 10/12/2026: la cabra cruza el fondo (engine.js drawStage); solo imagen, sin voz ni subtítulo. f0/f1 = fracciones de la escena
+                cb = e["cabra"]; d_ = sc["duration"]
+                dur_ = min(1.5, (cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_)   # 10/12/2026: la cabra cruza rápido (≤1,5 s)
+                sc["cabra"] = {"t0": round(cb.get("f0", 0.04) * d_ + max(0.0, ((cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_ - dur_) / 2), 2), "dur": round(dur_, 2), "dir": cb.get("dir", 1)}
+                if cb.get("adorno"): sc["cabra"]["adorno"] = cb["adorno"]
             scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).
@@ -355,9 +377,9 @@ async def main():
             # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
             # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
-            pos = 2 if len(scenes) > 2 else 1
-            if not any(_es_plano_casa(s) for s in scenes[1:pos]):
-                scenes.insert(pos, bookend())
+            pos = int(ep.get("casa_pos", 2)) if len(scenes) > int(ep.get("casa_pos", 2)) else 1   # 10/12/2026: "casa_pos": 1 = la casa justo tras el primer golpe (¿Sabías que?)
+            if not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 10/12/2026: incluye la posición de inserción (antes con el cambio de estancia en ese punto salían DOS planos de casa seguidos)
+                scenes.insert(pos, bookend(dur=ep.get("casa_dur")))
         else:
             scenes.insert(0, bookend(hook=True, texto=titulo))
         # 27/11/2026 (orden del dueño: «quita el final donde salen los nombres de los personajes, para hacer el efecto bucle»): ya NO hay
