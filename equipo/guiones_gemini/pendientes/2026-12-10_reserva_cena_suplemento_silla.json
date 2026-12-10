@@ -1,0 +1,169 @@
+{
+  "slug": "reserva-cena-suplemento-silla",
+  "set": "salon2",
+  "hora": 21,
+  "moraleja": "Quien te cobra el cubierto, te roba despierto.",
+  "recuerdo": "Como cuando el Pintas vendió el sofá del bloque.",
+  "titulo_fijo": "CUANDO EL RESTAURANTE COBRA SUPLEMENTO POR RESPIRAR",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién coló los suplementos ocultos del menú?",
+  "giro": "El suplemento abusivo de reserva lo pactó Rosa para cobrar comisión propia.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón de comidas con menú cerrado y suplementos abusivos que indignan en redes.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Un restaurante cobra suplemento por sentarse y cubierto aparte → Quien gestiona el grupo cobra tajada propia.",
+  "resumen": "Rosa quiere cobrar a todos un recargo absurdo por reservar la cena familiar pero Neo demuestra que ella cobra comisión.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Ochenta euros con suplemento o no cenamos!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hostia! El menú era de veinte. Eso lo vi yo en un vídeo.",
+      "por_que_hace_gracia": "Felipe justifica una tarifa inflada recurriendo a su típica sabiduría desinformada de internet."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Rosa Melano cobra hasta por sentarse. Menudo negocio montas.",
+      "por_que_hace_gracia": "Sindy denuncia la avaricia familiar señalando el absurdo de cobrar por usar una silla."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Pongo diez pelas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece calderilla inservible mientras gorronea dinero invocando a su prole."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "t": "¡Aquí se paga la reserva o coméis en la calle!",
+      "por_que_hace_gracia": "Rosa extorsiona a los suyos como si fuera la portera de un local exclusivo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Yo como de pie y gratis.",
+      "por_que_hace_gracia": "El Pintas prefiere degradarse comiendo de pie antes que soltar un céntimo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! El suplemento de mesa va a la cuenta de Rosa.",
+      "por_que_hace_gracia": "Se descubre que el sobrecoste abusivo no era del mesón sino estafa de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Nos cobra comisión privada! ¡Que lo resuelva el Neo ahora!",
+      "por_que_hace_gracia": "Sindy pierde los papeles al ver que su cuñada les sisa dinero descaradamente."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el menú son veinte euros. Ochenta pedía Rosa por el suplemento inventado.",
+      "por_que_hace_gracia": "Neo desglosa la estafa en tres tiempos dejando a Rosa en evidencia matemática."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te cobra el cubierto, te roba despierto.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 112,
+  "titulo_capitulo": "El suplemento fantasma",
+  "avance_siguiente": "Siguiente: el contador de agua trucado que marca litros de madrugada.",
+  "origen_revelado": "Rosa cobraba peaje a sus hermanos por entrar a ver la tele.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Restaurantes cobran suplementos abusivos por cubierto, hielo o reserva sin anunciarlo claramente en el precio final."
+  },
+  "pregunta_existencial": {
+    "id": "q002",
+    "tema": "animales",
+    "texto": "Si un gato cae siempre de pie y una tostada con mantequilla cae siempre boca abajo, ¿qué pasa si atas la tostada a la espalda del gato?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "gancho_favorito": "¿Eres de los que pagan sin mirar la cuenta o de los que cobran comisión?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Aquí se paga la reserva o coméis en la calle!",
+      "por_que_incomoda": "Muestra a una familia dispuesta a privar de alimento a los suyos por dinero."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: el menú son veinte euros. Ochenta pedía Rosa por el suplemento inventado.",
+      "por_que_incomoda": "Constata el timo premeditado y sin escrúpulos entre familiares directos."
+    }
+  ],
+  "siembra": {
+    "palabra": "suplemento"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa intentó cobrar sesenta euros de recargo a la familia por cenar."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Eso lo vi yo en un vídeo."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T01:10:20Z",
+  "corregido_en_ronda": 1
+}

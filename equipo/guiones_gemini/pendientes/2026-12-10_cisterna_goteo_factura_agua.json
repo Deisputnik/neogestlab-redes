@@ -1,0 +1,169 @@
+{
+  "slug": "cisterna-goteo-factura-agua",
+  "set": "bano3d",
+  "hora": 11,
+  "moraleja": "Avería que no miras, recibo que te tira.",
+  "recuerdo": "Como la fuga del radiador en casa de Concha.",
+  "titulo_fijo": "CUANDO EL CUÑADO ARREGLA LA CISTERNA Y LLEGA EL RECIBO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué gasta tanta agua el retrete reparado?",
+  "giro": "Felipe ató la boya con un cable suelto provocando una fuga permanente.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "El dolor doméstico de facturas sorpresa por pequeñas fugas o arreglos caseros desastrosos.",
+  "ambito": "casa",
+  "chiste_base": "Un cuñado arregla el váter para ahorrar fontanero → La factura cuadruplica el sueldo.",
+  "resumen": "Rosa exige explicaciones por un recibo de agua disparatado y Neo demuestra que la chapuza de Felipe provocó la inundación.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Trescientos euros de agua! ¡Felipe Lotas, ven!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquila! Arreglé la boya con cinta. Está estudiado.",
+      "por_que_hace_gracia": "Felipe presume de fontanería cutre ante un desastre que cuesta trescientos pavos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Ese váter suena como una presa rota. ¡Manda huevos!",
+      "por_que_hace_gracia": "Sindy describe el estropicio con exageración gráfica y desprecio absoluto."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Bebo de la fuente. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el tema del agua para justificar su mendicidad de barrio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "t": "¡Doscientos litros por hora pierde esta cisterna reventada!",
+      "por_que_hace_gracia": "Rosa cuantifica el chorreo como si le estuvieran vaciando la sangre a cubos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Con esa fuga llenamos un pantano.",
+      "por_que_hace_gracia": "El Pintas minimiza el descalabro financiero imaginando un embalse público en el baño."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Hostia! Felipe ató la boya con el cable de Neogest Lab.",
+      "por_que_hace_gracia": "Se destapa que la chapuza de Felipe bloqueó el mecanismo con material ajeno."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "t": "¡Era para darle presión! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe disfraza su absoluta inutilidad de técnica hidráulica avanzada e incomprendida."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el agua corrió doce días. Trescientos euros perdidos. La boya era corcho.",
+      "por_que_hace_gracia": "Neo destapa con precisión clínica la ridiculez del apaño casero de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Avería que no miras, recibo que te tira.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 113,
+  "titulo_capitulo": "Flujo continuo",
+  "avance_siguiente": "Siguiente: el paquete misterioso con gastos de aduana que nadie ha pedido.",
+  "origen_revelado": "Felipe inundó el bajo del vecino intentando instalar un bidé de plástico.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "nota informativa de empresa municipal de aguas",
+    "resumen": "Fugas silenciosas en cisternas provocan subidas masivas e inesperadas de cientos de euros en la factura doméstica."
+  },
+  "pregunta_existencial": {
+    "id": "q014",
+    "tema": "tiempo",
+    "texto": "¿Por qué cuando se corta el agua cerramos la llave con fuerza como si pudiera fugarse el aire?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "¡Manda huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que llaman al fontanero o del cuñado que pone cinta aislante?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Qué pasa, loco! Bebo de la fuente. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Refleja la miseria extrema de quien carece de agua corriente potable."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: el agua corrió doce días. Trescientos euros perdidos. La boya era corcho.",
+      "por_que_incomoda": "Evidencia la ruina doméstica provocada por una negligencia absurda e irreparable."
+    }
+  ],
+  "siembra": {
+    "palabra": "boya"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe trescientos euros del recibo del agua por su chapuza."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "¡Manda huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T01:10:20Z",
+  "corregido_en_ronda": 1
+}

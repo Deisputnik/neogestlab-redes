@@ -1,0 +1,171 @@
+{
+  "slug": "plaza-garaje-trastero-clandestino",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien alquila lo ajeno, duerme en terreno cenagoso.",
+  "recuerdo": "Como el armario empotrado que Rosa cobraba como habitación.",
+  "titulo_fijo": "CUANDO TU VECINA SUBARRIENDA EL GARAJE COMO VIVIENDA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién metió colchones en la plaza de garaje comunitaria?",
+  "giro": "El Pintas dormía en la plaza cobrándole subarriendo a Concha Quetón.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "La crisis habitacional extrema donde se alquilan trasteros, garajes y balcones a precios de oro.",
+  "ambito": "barrio",
+  "chiste_base": "Vecina alquila su plaza de aparcamiento → El gorrón del barrio la convierte en pensión ilegal.",
+  "resumen": "Rosa quiere desalojar la plaza de aparcamiento para hacer negocio y Neo revela una red clandestina de subarriendos.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¿Quién ha metido colchones en mi garaje?",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hostia! Es optimización de espacio. Eso se hace en Japón.",
+      "por_que_hace_gracia": "Felipe compara un parking mugriento con el urbanismo de vanguardia nipón."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "portal",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "t": "Concha Quetón tiene frío. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha aparece temblando usando su evasiva de siempre para no marcharse."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Parcela con viga. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas promociona un trozo de asfalto con pretensiones inmobiliarias de lujo."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "t": "¡La plaza es mía y no permito campamentos!",
+      "por_que_hace_gracia": "Rosa defiende la plaza sin tener coche solo para especular ella sola."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Aquí caben tres familias bien apretadas.",
+      "por_que_hace_gracia": "El Pintas propone hacinar indigentes en una plaza de coche sin ruborizarse."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Manda huevos! El Pintas cobraba cien euros por los colchones.",
+      "por_que_hace_gracia": "Se revela la cadena de estafa inmobiliaria entre los vecinos más vulnerables."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "t": "¡Hay contrato verbal de palabra! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe intenta otorgar validez jurídica al timo más cutre de la finca."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la plaza es comunitaria. Los colchones eran robados. Pintas cobró tres meses.",
+      "por_que_hace_gracia": "Neo desmonta la farsa desvelando que ninguno tenía derecho sobre ese suelo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien alquila lo ajeno, duerme en terreno cenagoso.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 115,
+  "titulo_capitulo": "Suite con viga",
+  "avance_siguiente": "Siguiente: la factura de calefacción comunitaria tras sellar el contador con masilla.",
+  "origen_revelado": "El Pintas vivió dos meses dentro de una furgoneta averiada en el descampado.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "denuncia vecinal ante policía municipal",
+    "resumen": "Propietarios y subarrendadores convierten garajes y trasteros sin cédula de habitabilidad en infraviviendas de alquiler."
+  },
+  "pregunta_existencial": {
+    "id": "q029",
+    "tema": "espacio",
+    "texto": "¿Por qué guardamos cajas vacías de electrodomésticos por si nos mudamos a vivir dentro?",
+    "respuesta_neo": "No hay datos para esa."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "sindy": "¡Manda huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que alquilan hasta el aire o de los que duermen donde les dejen?",
+  "golpes_humor_negro": [
+    {
+      "escena": 6,
+      "frase": "¡Pero qué dices, loco! Aquí caben tres familias bien apretadas.",
+      "por_que_incomoda": "Normaliza el hacinamiento miserable en un aparcamiento de coches subterráneo."
+    },
+    {
+      "escena": 7,
+      "frase": "¡Manda huevos! El Pintas cobraba cien euros por los colchones.",
+      "por_que_incomoda": "Muestra la explotación despiadada entre indigentes por un pedazo de suelo sucio."
+    }
+  ],
+  "siembra": {
+    "palabra": "colchones"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Concha reclama cien euros al Pintas por el alquiler del garaje."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "sindy": "¡Manda huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T01:10:20Z",
+  "corregido_en_ronda": 1
+}
