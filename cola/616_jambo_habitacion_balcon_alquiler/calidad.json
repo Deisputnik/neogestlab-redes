@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 106 \"Estudio con ventilación\": apertura en frío correcta (título en fotograma 0, lío inmediato), gancho en pregunta con dinero/culpa que se resuelve en el remate, al menos cuatro golpes con mecanismo reconocible (eufemismo de Felipe, verdad seca de Sindy, desvergüenza del Pintas, remate de Neo con dato en evidencia), giro que cambia el sentido del lío (el Pintas ya subarrendaba el balcón), enseñanza con mala leche sin la palabra prohibida. Técnico correcto: 62.7s, 1080x1920, -13.95 LUFS, pico -1.5dB, sin silencios largos, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Voz ElevenLabs reparto completo según post.json. Texto del post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¿Quién paga por dormir en mi terraza?' (7 palabras) plantea en mitad del lío una pregunta de dinero/vivienda que solo se resuelve con el remate de Neo, que revela quién cobraba realmente (el Pintas con fianza ilegal)."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Brillante! Ponle que es un ático ecológico con ventilación directa. Fíate de mí.",
+      "mecanismo": "Eufemismo traducido: dormir a la intemperie se disfraza de lujo inmobiliario con jerga de moda."
+    },
+    {
+      "frase": "Sindy Entes no duerme en la intemperie. Para congelarnos gratis ya tenemos el portal.",
+      "mecanismo": "Verdad que nadie quería oír: Sindy confronta con sequedad la miseria real que ya viven dentro de casa."
+    },
+    {
+      "frase": "¡Pero qué dices, loco! ¡Pero qué dices, loco! Me pagan fianza a mí.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: el Pintas admite con orgullo que cobra una fianza ilegal por un espacio que no es suyo."
+    },
+    {
+      "frase": "Dato: el Pintas cobró fianza por la terraza. No es habitable. Multa prevista.",
+      "mecanismo": "Remate de Neo en tres tiempos que deja al Pintas en evidencia con un dato concreto y el golpe al final."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T18:16:44Z",
+  "revisor": "Calidad (API)"
+}
