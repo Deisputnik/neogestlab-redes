@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio técnicamente correcto: 1080x1920, 54.9s dentro de 45-70s, -14.15 LUFS, pico -1.28 dBFS, sin silencios largos. Apertura en frío correcta (título desde fotograma 0, lío inmediato), marca con logo 2026 válido en insignia y tarjeta de cierre, sin plano de casa al cierre. El rescate documentado corrige la pronunciación de \"Neogest Lab\" que causó el rechazo previo (88). Cumple V8: hay al menos dos risas con mecanismo reconocible (\"¡Manda huevos! Te lo has puesto tres fines de semana\" -verdad incómoda sobre hipocresía- y \"Fíate de mí, tengo estudios de oído. Pesa lo mismo\" -lógica absurda de cuñado-), y el gancho plantea la urgencia del plazo en mitad del lío desde la primera frase. Remate de Neo con dato en tres tiempos que deja en evidencia el coste. Enseñanza final breve sin la palabra prohibida. Voces ElevenLabs, registro vulgar correcto en el resto del reparto frente a Neo culto.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Quedan dos horas para devolver este paquete!', son 7 palabras dichas en mitad del lío con un plazo concreto (dos horas); deja abierta la pregunta de si conseguirán colar la devolución a tiempo, que solo se resuelve con el remate de Neo revelando que el paquete fue rechazado por peso. No es saludo ni queja suelta."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Manda huevos! Te lo has puesto tres fines de semana.",
+      "mecanismo": "Verdad que nadie quería oír: desmonta la hipocresía de fingir que la ropa devuelta está nueva cuando se ha usado repetidamente."
+    },
+    {
+      "frase": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta una pseudo-credencial ridícula (calibrar peso por oído) como garantía fiable."
+    },
+    {
+      "frase": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
+      "mecanismo": "Literalidad y cifra exacta: Neo revela con precisión fría el fracaso del engaño y su coste añadido, dejando a Rosa en evidencia."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-10T17:16:56Z",
+  "revisor": "Calidad (API)"
+}
