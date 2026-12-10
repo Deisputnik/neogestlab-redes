@@ -1,67 +1,15 @@
 {
- "hora_utc": "2026-12-10 15:37 UTC",
+ "hora_utc": "2026-12-10 16:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R12",
-   "accion": "reprogramar 603_jambo_bulo_ayuda_comida",
-   "piezas": [
-    "603_jambo_bulo_ayuda_comida"
-   ],
-   "resultado": "movida: 2026-12-10T12:40:00+01:00 -> 2026-12-16T19:40:00+01:00 · sin vídeo: su hora pasó hace 4.0 h"
-  },
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R12",
-   "accion": "reprogramar 613_jambo_devolucion_vestido_etiqueta_boda",
-   "piezas": [
-    "613_jambo_devolucion_vestido_etiqueta_boda"
-   ],
-   "resultado": "movida: 2026-12-10T14:30:00+01:00 -> 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h"
-  },
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "589_jambo_factura_gas_caldera",
-    "594_jambo_horas_extra_reloj_fichar",
-    "597_jambo_seguro_muerte_plazos",
-    "598_jambo_mensaje_urgente_paquete_timo",
-    "599_jambo_wifi_comunitario_antena_balcon",
-    "603_jambo_bulo_ayuda_comida",
-    "607_jambo_paquete_devolucion_caja_vacia",
-    "608_jambo_tarifa_luz_precio_amigo",
-    "609_jambo_armario_empotrado_alquiler",
-    "612_jambo_sms_embargo_falso",
-    "613_jambo_devolucion_vestido_etiqueta_boda",
-    "614_jambo_reventa_cita_previa_medico",
-    "616_jambo_habitacion_balcon_alquiler",
-    "617_jambo_streaming_clave_compartida",
-    "619_jambo_reserva_cena_suplemento_silla"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1069 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1102 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -182,25 +130,16 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "594_jambo_horas_extra_reloj_fichar",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 21.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 2.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "597_jambo_seguro_muerte_plazos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 27.0,
+   "horas_para_salir": 26.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -209,7 +148,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.9,
+   "horas_para_salir": 28.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -218,7 +157,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.0,
+   "horas_para_salir": 43.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -227,7 +166,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 47.9,
+   "horas_para_salir": 47.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -236,7 +175,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 69.0,
+   "horas_para_salir": 68.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -245,7 +184,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 71.9,
+   "horas_para_salir": 71.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -254,7 +193,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 75.0,
+   "horas_para_salir": 74.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -263,7 +202,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 76.9,
+   "horas_para_salir": 76.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -272,7 +211,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 93.0,
+   "horas_para_salir": 92.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -281,7 +220,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 100.9,
+   "horas_para_salir": 100.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -290,7 +229,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 117.0,
+   "horas_para_salir": 116.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -299,7 +238,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 119.9,
+   "horas_para_salir": 119.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -308,7 +247,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 123.0,
+   "horas_para_salir": 122.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -317,7 +256,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 141.0,
+   "horas_para_salir": 140.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -326,16 +265,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 143.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "603_jambo_bulo_ayuda_comida",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 147.0,
+   "horas_para_salir": 143.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -344,35 +274,26 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 165.0,
+   "horas_para_salir": 164.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 167.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "813_gestion_integral_7d_traer_datos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 189.0,
+   "horas_para_salir": 188.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 21,
+  "paradas": 18,
   "por_tipo": {
-   "sin_render": 21
+   "sin_render": 18
   },
-  "con_accion_auto": 21,
+  "con_accion_auto": 18,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -381,7 +302,7 @@
   "aprobadas": 9
  },
  "cola": {
-  "neo_futuros": 23,
+  "neo_futuros": 22,
   "guiones_pendientes": 0,
   "montadas": []
  },
