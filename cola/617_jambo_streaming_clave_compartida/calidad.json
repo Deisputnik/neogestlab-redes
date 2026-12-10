@@ -1,10 +1,16 @@
 {
   "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio 117 \"Cine en el descansillo\": técnica correcta (1080x1920, 61.1s, -13.98 LUFS, pico -1.28 dB, sin silencios), apertura en frío sin plano de casa (título fijo desde el fotograma 0, escena del lío), marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin URL. Gancho del segundo cero cumple: \"¿Quién ha vendido mi clave, Felipe?\" plantea en mitad del lío, con culpa, una pregunta que solo se resuelve con el remate de Neo. Hay dos risas con mecanismo reconocible: la excusa de Felipe culpando a la tecnología (desvergüenza/lógica absurda) y el remate de Neo con la cifra exacta de lo ganado por el Pintas (literalidad y cifra exacta), que deja a Felipe en evidencia. Un solo juego cómico (compartir la clave deriva en negocio clandestino), giro (el Pintas cobraba por pase nocturno) y enseñanza breve. Jambo presente, coletilla obligatoria del Pintas y muletilla de calle \"¡Qué pasa, loco!\" según la excepción vigente. Texto del post con estructura correcta (situación, destinatario, pregunta con cifra/palabra, prueba gratuita, hashtags). Nota ajustada a 91 por ser solo dos risas (justo el mínimo exigido) y no más, pero suficiente para superar el tope de 89.",
+  "nota": 70,
+  "comentario": "",
+  "motivos": [
+    "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' (bloqueos: 'voz distinta del guion: faltan [...]'). No es jerga que Whisper ignore (illo/pa/tacos sueltos): es una frase entera de 11 palabras que no suena en el audio final, confirmado también al oído en el tramo t=15-16s donde Jambo Reseco solo dice 'Pero qué dices' sin el resto.",
+    "Esa frase es justo el golpe donde el Pintas revela el negocio del 'pase nocturno, un euro': al faltar, el giro (el Pintas cobraba por pase nocturno) no se entiende bien antes del remate de Neo, debilitando la cadena gancho→giro→remate exigida por v11/V8.",
+    "Consecuencia: solo queda una risa con mecanismo claramente completo y bien ejecutado en el audio real (el remate de Neo con la cifra exacta); la otra réplica candidata (Felipe culpando a Neo) se mantiene, pero el golpe del Pintas que debía reforzar el giro está roto en audio, debilitando el tramo central."
+  ],
+  "como_arreglarlo": "CREADOR/pipeline de voces: regenerar el audio de la escena 4 (Jambo Reseco, set terraza) para que incluya completa la frase '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' y volver a renderizar el episodio (herramientas/montar_episodio.py + render_episodios.yml) para que control_audio.py y Whisper validen la coincidencia con el guion antes de pasar de nuevo por Calidad.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase en voz, '¿Quién ha vendido mi clave, Felipe?' (6 palabras), arranca en mitad del lío con una acusación de culpa y plantea una pregunta (quién vendió la clave y por qué) que solo se responde con el remate de Neo identificando al Pintas y la cifra ganada."
+    "por_que": "La primera frase en voz, '¿Quién ha vendido mi clave, Felipe?' (6 palabras), arranca en mitad del lío con una acusación de culpa (dinero/clave compartida) y plantea una pregunta que solo se responde con el remate de Neo. Esto en sí cumple, pero no basta para aprobar dado el bloqueo mecánico de audio."
   },
   "risas_detectadas": [
     {
@@ -16,11 +22,7 @@
       "mecanismo": "Literalidad y cifra exacta: el remate de Neo da un dato concreto y frío que deja en evidencia el negocio clandestino, con la cifra como golpe final."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-10T18:16:43Z",
+  "fecha": "2026-12-10T22:13:55Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-10T22:11:50+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T22:11:50+00:00"
+  "render": "2026-12-10T22:11:50+00:00"
 }

@@ -1,11 +1,11 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Apertura en frío correcta (título fijo desde fotograma 0, lío inmediato). Gancho en segundo cero cumple: amenaza con plazo y cifra concreta. Dos risas claras con mecanismo reconocible (Felipe y el Pintas). Remate de Neo deja a Rosa en evidencia en tres tiempos, sin aconsejar. Enseñanza con forma de refrán de bar, sin la palabra prohibida. Marca y cierre coinciden con el logo oficial 2026 en todos los fotogramas inspeccionados. Audio dentro de parámetros (pico -1.51 dB, -14.68 LUFS), duración 60.5s dentro de 45-70s. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin embudos prohibidos. Voz ElevenLabs conforme a orden vigente. Nota moderada porque algunos golpes (Sindy, giro de Felipe) son más revelación de trama que chiste con remate cómico propio, y la densidad de risas es ajustada al mínimo exigido.",
+  "comentario": "Apertura en frío correcta: fotograma 0 ya es la escena del lío con el título fijo (≤10 palabras) y la cifra se grita en el primer segundo. Gancho en segundo cero cumple (6 palabras, cifra + plazo de no cenar, pregunta de quién se beneficia que solo resuelve el remate). Dos risas claras con mecanismo reconocible (Felipe: desinformación de vídeo citada como prueba de autoridad; el Pintas: desvergüenza llevada al extremo de comer de pie antes que pagar). Remate de Neo deja a Rosa en evidencia en tres tiempos sin aconsejar. Enseñanza con forma de refrán de bar (8 palabras), sin la palabra prohibida. V1-V7 (guion v7): caso real cr18 citado y anonimizado, pregunta existencial completa con respuesta fija, coletilla del Pintas correcta, escena de risa marcada coincide con el giro, título de capítulo y avance siguiente presentes. Marca e isotipo 2026 correctos en todos los fotogramas, tarjeta de cierre sin plano de casa, con «By Neogest Lab» y prueba gratuita. Audio dentro de parámetros (pico -1.51 dB, -14.68 LUFS), 60.5s dentro de 45-70s, sin silencios. Post con estructura línea 1/2/3 correcta, hashtags en rango, sin embudos, YouTube con #Shorts. Voz ElevenLabs conforme a la orden vigente. Nota moderada (no más alta) porque el resto de golpes (Sindy, giro de Felipe) son más denuncia de trama que chiste con remate cómico propio, y la densidad de risas es ajustada al mínimo exigido por V8.",
   "risas_detectadas": [
     {
       "frase": "¡Hostia! El menú era de veinte. Eso lo vi yo en un vídeo.",
-      "mecanismo": "Lógica absurda defendida en serio / desinformación de internet citada como prueba"
+      "mecanismo": "Lógica absurda defendida en serio / desinformación de internet citada como prueba de autoridad"
     },
     {
       "frase": "¡Pero qué dices, loco! Yo como de pie y gratis.",
@@ -17,10 +17,7 @@
     "por_que": "La primera frase, '¡Ochenta euros con suplemento o no cenamos!', son 6 palabras en mitad del lío con una cifra y una amenaza de plazo (no cenar); plantea quién se beneficia del suplemento, pregunta que solo se resuelve con el remate de Neo que destapa la comisión de Rosa."
   },
   "motivos": [],
-  "fecha": "2026-12-10T18:16:44Z",
+  "fecha": "2026-12-10T22:14:06Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-10T22:12:36+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T22:12:36+00:00"
+  "render": "2026-12-10T22:12:36+00:00"
 }
