@@ -1,0 +1,165 @@
+{
+ "slug": "903_piloto_c_sabias_que_chicles",
+ "set": "salon3d",
+ "hora": 19,
+ "moraleja": "Lo que no se registra, no se cobra.",
+ "titulo_fijo": "EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "sindy",
+   "v": "¿Sabías que unos chicles cambiaron las tiendas?",
+   "t": "¿Sabías que unos chicles cambiaron las tiendas?",
+   "p": [
+    "sindy",
+    "felipe"
+   ],
+   "emo": "grita",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "v": "Los inventó mi primo. Lo vi en Tok Tok.",
+   "t": "Los inventó mi primo. Lo vi en Tok Tok.",
+   "p": [
+    "felipe",
+    "sindy"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": 1
+   },
+   "set": "cocina3d"
+  },
+  {
+   "e": "gag",
+   "h": "neo",
+   "v": "Dato: mil novecientos setenta y cuatro, Ohio. Primer producto escaneado en una tienda: diez chicles.",
+   "t": "Dato: mil novecientos setenta y cuatro, Ohio. Primer producto escaneado en una tienda: diez chicles.",
+   "p": [
+    "neo",
+    "sindy"
+   ],
+   "emo": "seco",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "v": "¿Y cuánto costaban?",
+   "t": "¿Y cuánto costaban?",
+   "p": [
+    "sindy",
+    "neo"
+   ],
+   "emo": "pregunta",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "neo",
+   "v": "Sesenta y siete céntimos.",
+   "t": "Sesenta y siete céntimos.",
+   "p": [
+    "neo",
+    "sindy"
+   ],
+   "emo": "seco",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "v": "Yo escaneé mi nómina y salió «producto no encontrado».",
+   "t": "Yo escaneé mi nómina y salió «producto no encontrado».",
+   "p": [
+    "felipe",
+    "sindy"
+   ],
+   "emo": "sorpresa",
+   "risa": true,
+   "plano": "general",
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": -1
+   }
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "v": "Hasta el láser se rinde con tu sueldo.",
+   "t": "Hasta el láser se rinde con tu sueldo.",
+   "p": [
+    "sindy",
+    "felipe"
+   ],
+   "emo": "ironia",
+   "risa": false
+  },
+  {
+   "e": "remate",
+   "h": "neo",
+   "v": "Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.",
+   "t": "Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.",
+   "p": [
+    "neo",
+    "felipe"
+   ],
+   "emo": "seco",
+   "risa": false
+  },
+  {
+   "e": "cierre",
+   "h": "neo",
+   "v": "Lo que no se registra, no se cobra.",
+   "t": "Lo que no se registra, no se cobra.",
+   "p": [
+    "neo",
+    "felipe"
+   ],
+   "emo": "normal",
+   "risa": false
+  },
+  {
+   "e": "pregunta",
+   "h": "jambo",
+   "v": "Si me trago un código de barras, ¿me cobran al salir?",
+   "t": "Si me trago un código de barras, ¿me cobran al salir?",
+   "p": [
+    "jambo",
+    "neo"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "plano": "medio"
+  },
+  {
+   "e": "pregunta",
+   "h": "neo",
+   "v": "Sin créditos de uso.",
+   "t": "Sin créditos de uso.",
+   "p": [
+    "neo",
+    "jambo"
+   ],
+   "emo": "seco",
+   "risa": false,
+   "plano": "medio"
+  }
+ ],
+ "casa_pos": 1,
+ "casa_dur": 0.7,
+ "giro": "El primer código de barras escaneado fue un paquete de chicles; la nómina de Felipe, no existe para el láser.",
+ "resumen": "Capítulo «¿Sabías que?»: en 1974, en una tienda de Ohio, se escaneó por primera vez un producto con código de barras, un paquete de chicles de 67 céntimos.",
+ "gancho_favorito": "¿Sabías que unos chicles cambiaron las tiendas?",
+ "pregunta_final": {
+  "jambo": "Si me trago un código de barras, ¿me cobran al salir?",
+  "neo": "Sin créditos de uso."
+ },
+ "_fuente": "piloto aprobado por el dueño 10/12/2026"
+}
