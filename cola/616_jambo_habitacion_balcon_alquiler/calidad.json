@@ -1,34 +1,31 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio 106 \"Estudio con ventilación\": apertura en frío correcta (título en fotograma 0, lío inmediato), gancho en pregunta con dinero/culpa que se resuelve en el remate, al menos cuatro golpes con mecanismo reconocible (eufemismo de Felipe, verdad seca de Sindy, desvergüenza del Pintas, remate de Neo con dato en evidencia), giro que cambia el sentido del lío (el Pintas ya subarrendaba el balcón), enseñanza con mala leche sin la palabra prohibida. Técnico correcto: 62.7s, 1080x1920, -13.95 LUFS, pico -1.5dB, sin silencios largos, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Voz ElevenLabs reparto completo según post.json. Texto del post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos.",
+  "comentario": "Episodio 106 \"Estudio con ventilación\": apertura en frío correcta (título fijo desde el fotograma 0, lío inmediato sin saludo), gancho en pregunta de dinero/vivienda (\"¿Quién paga por dormir en mi terraza?\") que se resuelve en el remate de Neo. Al menos tres golpes con mecanismo reconocible (eufemismo inmobiliario de Felipe, verdad seca de Sindy sobre el frío del portal, desvergüenza del Pintas al admitir que cobra fianza ilegal) más el remate de Neo en tres tiempos que deja al Pintas en evidencia con dato concreto. Giro que cambia el sentido del lío (el Pintas ya subarrendaba el balcón a estudiantes). Enseñanza con mala leche y sin la palabra prohibida. Pregunta existencial entera en voz con la respuesta fija de Neo. Técnico correcto: 62.7s (dentro de 45-70s), 1080x1920, -13.95 LUFS, pico -1.5dB, sin silencios largos; insignia y tarjeta de cierre con el logo 2026 oficial, sin plano de casa al cierre. Voz ElevenLabs con reparto completo; la muletilla \"loco\" del Pintas es su voz de calle, no defecto. Texto del post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, sin \"moraleja\" ni embudo. El bloqueo de control_audio.json por duración (\">30s\") es un falso positivo del script genérico: El Jambo tiene formato vigente de 45-70s (bloques derogados de 20/25/30/35s), no aplica.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¿Quién paga por dormir en mi terraza?' (7 palabras) plantea en mitad del lío una pregunta de dinero/vivienda que solo se resuelve con el remate de Neo, que revela quién cobraba realmente (el Pintas con fianza ilegal)."
+    "por_que": "La primera frase '¿Quién paga por dormir en mi terraza?' (7 palabras) plantea en mitad del lío una pregunta de dinero/vivienda que solo se resuelve con el remate de Neo, que revela quién cobraba realmente por el espacio (el Pintas con fianza ilegal)."
   },
   "risas_detectadas": [
     {
       "frase": "¡Brillante! Ponle que es un ático ecológico con ventilación directa. Fíate de mí.",
-      "mecanismo": "Eufemismo traducido: dormir a la intemperie se disfraza de lujo inmobiliario con jerga de moda."
+      "mecanismo": "Eufemismo traducido: dormir a la intemperie se disfraza de lujo inmobiliario con jerga de moda, dicho con el aplomo chulesco de Felipe."
     },
     {
       "frase": "Sindy Entes no duerme en la intemperie. Para congelarnos gratis ya tenemos el portal.",
-      "mecanismo": "Verdad que nadie quería oír: Sindy confronta con sequedad la miseria real que ya viven dentro de casa."
+      "mecanismo": "Verdad que nadie quería oír: Sindy responde con sequedad confirmando que ya viven en condiciones precarias dentro de casa, sin dramatismo."
     },
     {
       "frase": "¡Pero qué dices, loco! ¡Pero qué dices, loco! Me pagan fianza a mí.",
-      "mecanismo": "Desvergüenza con nombre de estrategia: el Pintas admite con orgullo que cobra una fianza ilegal por un espacio que no es suyo."
+      "mecanismo": "Desvergüenza con nombre de estrategia: el Pintas admite con total naturalidad que cobra una fianza ilegal por un espacio que no es suyo."
     },
     {
       "frase": "Dato: el Pintas cobró fianza por la terraza. No es habitable. Multa prevista.",
-      "mecanismo": "Remate de Neo en tres tiempos que deja al Pintas en evidencia con un dato concreto y el golpe al final."
+      "mecanismo": "Remate de Neo en tres tiempos que deja al Pintas en evidencia con un dato concreto y el golpe legal al final."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T18:16:44Z",
+  "fecha": "2026-12-10T21:15:38Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-10T21:13:38+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T21:13:38+00:00"
+  "render": "2026-12-10T21:13:38+00:00"
 }
