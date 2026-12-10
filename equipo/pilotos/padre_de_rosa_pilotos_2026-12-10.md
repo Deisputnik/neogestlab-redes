@@ -21,10 +21,9 @@ Rosa y su padre son personalidades que se integran en la serie que ya existe; la
 - Pasado (NO se cuenta en pantalla, solo explica su forma de ser): sus padres eran banqueros y le dieron todo; tuvo hijos y los abandonó.
 - Del dueño, sin interpretar: «le enferma de lo que le gusta».
 
-## Voces propuestas (ElevenLabs, hombre ~60, español de España; el dueño descartó las latinas)
-- **Luis · Pleasant, Mature, Engaging** (`GojDwihhnL1f7RrBuXsJ`): hombre de 62 años, cálido y con fondo. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/8f832f68794e4e7cb6cdb17339b25e9c/voices/GojDwihhnL1f7RrBuXsJ/4QJcYrdP20KGernlza4s.mp3
-- **Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`): ronco y gruñón, sarcástico, de personaje cómico. Muestra: https://storage.googleapis.com/eleven-public-prod/database/workspace/d53067ffacd64e828b296e9be8fb947f/voices/nMvZRihyU408YNgNXHuX/M54yESNSSKfM5q6RAAVP.mp3
-- Ninguna de las dos tiene seseo de serie (acento peninsular estándar). En la biblioteca solo hay una voz andaluza («David - andalus Accent», de unos 30 años). El seseo se consigue escribiendo las réplicas con «s» (ceceo/seseo en el texto) o diseñando una voz andaluza de 60 años (gasta créditos).
+## Voz elegida (orden del dueño 10/12)
+- **Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`), español de España, ronco y gruñón. Es de la biblioteca: hay que añadirla a la cuenta de ElevenLabs del flujo.
+- **Seseo escrito en el texto:** las réplicas del padre llevan «s» donde iría «z» o «c» suave (resibía, corasón, vesino, vergüensa). Solo el padre; el resto del reparto escribe normal. Vale para todas sus réplicas futuras.
 
 ## La cabra (orden del dueño 10/12, para TODOS los capítulos)
 Una cabra cruza el fondo de vez en cuando (2-3 veces por episodio), sin motivo y sin que nadie la comente ni reaccione. Es solo imagen: ni réplica ni subtítulo. Pendiente de visto bueno para pasarla al patrón fijo (`serie_jambo.md` §6), al render y a la Biblia.
@@ -43,7 +42,7 @@ Gags ≤ 14 palabras, remate ≤ 20, voz total 80-116, Jambo con ≥ 3 muletilla
 |---|---|---|---|---|
 | 1 | SINDY | grita | ¡Ha llegado una multa de ciento cincuenta euros y nadie la quiere! |  |
 | 2 | FELIPE | chulea | Las multas prescriben al mes. Eso lo sé yo de buena tinta. |  |
-| 3 | PADRE | ironia | En mis tiempos nadie recibía multas. La gente no sabe aparcar. | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
+| 3 | PADRE | ironia | En mis tiempos nadie resibía multas. La gente no sabe aparcar. | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
 | 4 | ROSA | enfado | ¡Eso! Quien haya sido, ¡cómeme los huevos! | Valiente desde detrás. |
 | 5 | JAMBO | chulea | ¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo cuento. | Cocina, a solas con Felipe. |
 | 6 | FELIPE | seco | Toma veinte. Yo ya lo sospechaba. |  |
@@ -65,13 +64,13 @@ Gags ≤ 14 palabras, remate ≤ 20, voz total 80-116, Jambo con ≥ 3 muletilla
 |---|---|---|---|---|
 | 1 | FELIPE | chulea | ¡La comunidad pide trescientos euros por vivienda para arreglar el portal! |  |
 | 2 | CONCHA | frio | Eso lo arreglamos la semana que viene. ¡Qué frío hace aquí! |  |
-| 3 | PADRE | dolido | A mí no me pidan nada. Me duele el corazón. | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
+| 3 | PADRE | dolido | A mí no me pidan nada. Me duele el corasón. | Rosa asoma por su hombro. Una cabra cruza el fondo sin que nadie lo comente. |
 | 4 | ROSA | enfado | ¡Eso! Que se lo pidan al presidente. ¡Cómeme los huevos! | Valiente desde detrás. |
 | 5 | JAMBO | chulea | ¡Qué pasa, loco! Yo te pago la derrama por treinta pelas. | Cocina, a solas con Felipe. |
 | 6 | FELIPE | chulea | Trato hecho. Treinta por trescientos: soy un genio de las finanzas. |  |
 | 7 | SINDY | grita | ¡Que no paga nada, Felipe Lotas! ¡Te ha cobrado treinta por una promesa! | GIRO. Risa. |
 | 8 | JAMBO | grita | ¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Intermediación! ¡Dame algo, por mis hijos! | Una cabra cruza el fondo sin que nadie lo comente. |
-| 9 | PADRE | dolido | ¡Qué vergüenza, estafar a un vecino! ¡Ay, el corazón! | Se aleja con la mano en el pecho; Rosa lo busca con la mirada, sola en plano. |
+| 9 | PADRE | dolido | ¡Qué vergüensa, estafar a un vesino! ¡Ay, el corasón! | Se aleja con la mano en el pecho; Rosa lo busca con la mirada, sola en plano. |
 | 10 | NEO | seco | Dato: la derrama sigue sin pagar. Felipe pagó treinta por nada; Concha, la semana que viene. |  |
 | · | SINDY | pregunta | Si el portal se rompe y nadie lo arregla, ¿sigue siendo entrada o ya es salida? | pregunta existencial |
 | · | NEO | seco | Sin datos suficientes. | |
