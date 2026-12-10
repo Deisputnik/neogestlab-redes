@@ -1,34 +1,32 @@
 {
- "hora_utc": "2026-12-10 10:49 UTC",
+ "hora_utc": "2026-12-10 11:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-10T11:10:27Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "616_jambo_habitacion_balcon_alquiler"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-10T11:10:27Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "2 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R6: 3 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 99 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-09T22:08:23Z",
-   "regla": "R9",
-   "accion": "expirar cola/583_jambo_amigo_invisible_tope",
-   "piezas": [
-    "583_jambo_amigo_invisible_tope"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.6 h"
-  },
-  {
-   "hora": "2026-12-09T22:08:23Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "585_jambo_fin_de_mes_dia_doce"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-09T22:25:03Z",
    "regla": "R8",
@@ -100,6 +98,24 @@
     "615_jambo_parte_falso_seguro_gotera"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-10T11:10:27Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "616_jambo_habitacion_balcon_alquiler"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-10T11:10:27Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "2 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,16 +126,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 0.8,
+   "horas_para_salir": 0.5,
    "motivo": "Gancho del segundo cero no cumple (R1 bloqueante en guion v8): la primera frase «¡Sindy! ¡Trescientos euros gratis para ",
    "regla": "R4"
+  },
+  {
+   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 2.3,
+   "motivo": "control_audio.json marca \"aprobado\": false: la voz sintetizada no coincide con el guion en frases que son el chiste. En ",
+   "regla": "ninguna"
   },
   {
    "pieza": "589_jambo_factura_gas_caldera",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.8,
+   "horas_para_salir": 7.5,
    "motivo": "V8 bloqueante (guion generado 2026-12-06, tras el corte del 04/12 14:00 UTC): como mucho hay DOS risas defendibles y una",
    "regla": "ninguna"
   },
@@ -128,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.3,
    "motivo": "Gancho en el segundo cero (R1, bloqueante en guion v8): la primera frase '¡Veinte horas extra! ¡No me da la gana!' es un",
    "regla": "ninguna"
   },
@@ -137,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 31.8,
+   "horas_para_salir": 31.5,
    "motivo": "control_audio.json del pipeline marca aprobado:false: la voz generada no coincide con el guion ('faltan: neogestlab; sob",
    "regla": "ninguna"
   },
@@ -146,34 +171,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 33.7,
+   "horas_para_salir": 33.3,
    "motivo": "V8 bloqueante (guion generado 2026-12-06T23:03:09Z, tras el corte del 04/12 14:00 UTC): el gancho del segundo cero sigue",
    "regla": "ninguna"
   },
   {
    "pieza": "614_jambo_reventa_cita_previa_medico",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 48.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "615_jambo_parte_falso_seguro_gotera",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 50.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 48.5,
+   "motivo": "Bloque V8 (bloqueante en este guion, generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple",
+   "regla": "ninguna"
   },
   {
    "pieza": "599_jambo_wifi_comunitario_antena_balcon",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 52.7,
+   "horas_para_salir": 52.3,
    "motivo": "Gancho del segundo cero sigue sin cumplir (R1, bloqueante en guion v8 generado 2026-12-06, posterior al corte V8 del 04/",
    "regla": "ninguna"
   },
@@ -182,7 +198,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 73.8,
+   "horas_para_salir": 73.5,
    "motivo": "Bloqueo A1 persiste: el vídeo es prácticamente idéntico al rechazado antes (mismo 'renderizado' 2026-12-08T03:55:30Z que",
    "regla": "ninguna"
   },
@@ -191,7 +207,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 76.7,
+   "horas_para_salir": 76.3,
    "motivo": "Bloqueo técnico de voz: control_audio.json marca aprobado=false porque el TTS pronuncia «Neo Guest Lab» en vez de «Neoge",
    "regla": "ninguna"
   },
@@ -200,7 +216,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 79.8,
+   "horas_para_salir": 79.5,
    "motivo": "Gancho en el segundo cero no cumple (V8 R1, BLOQUEANTE en este guion v8): la primera frase, '¡Nos regalan la caldera con",
    "regla": "ninguna"
   },
@@ -209,7 +225,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 81.7,
+   "horas_para_salir": 81.3,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse, TERCERA entrega con el MISMO fallo: la frase de apertura en guion.js",
    "regla": "ninguna"
   },
@@ -218,7 +234,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 97.8,
+   "horas_para_salir": 97.5,
    "motivo": "Bloqueo B4 persiste (no se corrigió desde la pasada anterior): en el fotograma t=22.75s se muestra el radar fijo 'Radar ",
    "regla": "ninguna"
   },
@@ -227,7 +243,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 105.7,
+   "horas_para_salir": 105.3,
    "motivo": "R1 (gancho en el segundo cero) sigue sin cumplirse: la primera frase en voz y en pantalla (fotograma 0: 'EL SMS DEL EMBA",
    "regla": "ninguna"
   },
@@ -236,16 +252,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 121.8,
+   "horas_para_salir": 121.5,
    "motivo": "Bloqueo A1 (promo de app con voz): sigue sin corregirse. Hueco sin voz de 4,28 s entre el segundo 12,72 y el 17,0 (justo",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "616_jambo_habitacion_balcon_alquiler",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 124.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "811_secretario_hablas_organiza_dia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 145.8,
+   "horas_para_salir": 145.5,
    "motivo": "Bloqueo A1 persiste sin cambios: el vídeo entregado es el mismo render que ya se rechazó. Lleva locución ElevenLabs pero",
    "regla": "ninguna"
   },
@@ -254,7 +279,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 169.8,
+   "horas_para_salir": 169.5,
    "motivo": "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de ",
    "regla": "ninguna"
   },
@@ -263,29 +288,31 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 193.8,
+   "horas_para_salir": 193.5,
    "motivo": "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando l",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 18,
+  "paradas": 19,
   "por_tipo": {
-   "rechazada": 16,
-   "sin_render": 2
+   "rechazada": 18,
+   "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 8
+  "aprobadas": 9
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 3,
-  "montadas": []
+  "guiones_pendientes": 2,
+  "montadas": [
+   "616_jambo_habitacion_balcon_alquiler"
+  ]
  },
  "expiradas": [
   {
@@ -600,7 +627,7 @@
   "R1:render_piezas.yml": "2026-12-08T05:25:21Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-09T06:48:48Z",
-  "R8:guionista_gemini.yml": "2026-12-10T07:10:29Z",
+  "R8:guionista_gemini.yml": "2026-12-10T11:10:27Z",
   "R2:calidad_api.yml": "2026-12-09T06:48:48Z",
   "R10:aprendizaje.yml": "2026-12-09T16:08:22Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
