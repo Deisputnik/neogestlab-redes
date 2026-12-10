@@ -66,9 +66,9 @@ AJUSTES_JAMBO = {
     "sorpresa": {"stability": 0.30, "style": 0.60, "speed": 1.03},
     "pregunta": {"stability": 0.36, "style": 0.55, "speed": 1.00},
 }
-# Concha, algo más pausada. El Pintas ya no se frena (antes 0,92): fluido, con labia.
-FACTOR_VELOCIDAD = {"jambo": 1.0, "conchaqueton": 0.95}
-TOPE_VELOCIDAD = {"jambo": 1.06}
+# Concha, algo más pausada. El Pintas (10/12/2026, voz nueva elegida por el dueño): más lento y arrastrado (velocidad x0,86, tope 0,94); el alargue de vocales sigue solo en el TTS.
+FACTOR_VELOCIDAD = {"jambo": 0.86, "conchaqueton": 0.95}   # 10/12/2026 (orden del dueño): voz nueva, más lenta y arrastrada
+TOPE_VELOCIDAD = {"jambo": 0.94}
 MARCA_PRONUNCIADA = ((re.compile(r"\bNeogest\b", re.I), "Neojést"),)   # 10/12/2026: la voz leía «Neo Guest Lab» (g de «guest»); en español es «Neojést» (j de «gesto»)
 
 

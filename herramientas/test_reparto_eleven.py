@@ -27,7 +27,7 @@ class Interruptor(unittest.TestCase):
         c = RE.config()
         self.assertEqual({k: v["id"] for k, v in c["voces"].items()}, {
             "rosa": "CAUZuxZlJAKTgeXNvW7T", "felipe": "9ZO1spxvhrxOOrY16KSJ", "sindy": "lK0ONLTrmcFYJ2Of0rej",
-            "jambo": "2uar2a6UCD19RcUBbrlp", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
+            "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
 
 
 class Ajustes(unittest.TestCase):
@@ -41,11 +41,11 @@ class Ajustes(unittest.TestCase):
         self.assertGreater(RE.ajustes_voz("rosa", "grita")["speed"], RE.ajustes_voz("rosa", "cansado")["speed"])
         self.assertEqual(RE.ajustes_voz("rosa", "inventada"), RE.ajustes_voz("rosa", "normal"))
 
-    def test_el_pintas_es_fluido_pero_no_se_dispara(self):
+    def test_el_pintas_es_lento_y_arrastrado(self):
         # 10/12/2026: estafador con labia (ya no «colocado y cansino»): fluido, pero con tope de velocidad y más expresivo que antes.
         for emo in RE.POR_EMO:
-            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 1.06)
-            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.94)
+            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.94)   # 10/12/2026: voz nueva más lenta y arrastrada
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.80)
             self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
 
     def test_neogest_se_pronuncia_en_espanol(self):
