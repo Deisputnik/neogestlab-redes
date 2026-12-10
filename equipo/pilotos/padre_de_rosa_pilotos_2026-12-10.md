@@ -1,5 +1,5 @@
 # Pilotos del padre de Rosa · BORRADOR (10/12/2026, v2)
-**Estado: sin publicar.** No está en `cola/`, ni en las fichas, ni en la Biblia. Con el visto bueno del dueño se pasa todo a `equipo/personajes/`, `equipo/serie_jambo.md` y la Biblia.
+**Estado: APROBADOS por el dueño el 10/12/2026.** Los 3 pilotos (v3) están en `cola/901_piloto_a_la_multa_de_nadie`, `cola/902_piloto_b_la_derrama` y `cola/903_piloto_c_sabias_que_chicles`, programados el 11/12 (08:30 y 11:30) y el 12/12 (08:30). Personajes, serie y Biblia ya actualizados; este borrador queda solo como histórico: sus finales y opciones de voz están superados por `equipo/personajes/` y `equipo/serie_jambo.md`.
 
 ## Principio (orden del dueño 10/12)
 Rosa y su padre son personalidades que se integran en la serie que ya existe; la serie no gira en torno a ellos. Cada episodio sigue siendo de su tema (multa, derrama…) con el reparto de siempre; ellos aportan 1-2 réplicas.
