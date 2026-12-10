@@ -31,10 +31,12 @@
   "ajreparcion": {
    "renueva": "2026-12-12",
    "creditos_al_renovar": 30000,
-   "estado_08_12": "39.690/39.756 gastados (API, plan Starter, ciclo del 14/11)"
+   "estado_08_12": "39.690/39.756 gastados (API, plan Starter, ciclo del 14/11)",
+   "estado_10_12": "agotada (39.754/39.756 en el conector) hasta la renovación del 12/12/2026 (dato del dueño; el conector indicó el 14/12 19:32 UTC: se comprueba el día 12). Su clave la pone el dueño el 12/12 como ELEVENLABS_API_KEY_2. El conector MCP de ElevenLabs de las sesiones de Claude está en ESTA cuenta."
   },
   "darbishf": {
    "creditos": 40000,
+   "creditos_aprox_10_12": 20000,
    "validez": "1 mes desde 2026-12-08",
    "clave": "puesta en el repo como ELEVENLABS_API_KEY (09/12/2026)"
   },

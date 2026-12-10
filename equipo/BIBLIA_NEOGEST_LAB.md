@@ -577,7 +577,8 @@ Ficha completa de cada uno: `equipo/personajes/<nombre>.md`; manda sobre cualqui
 
 ### ElevenLabs y gasto (§0.4, §6)
 - Única herramienta de pago de las redes. Nunca saldo extra ni pago por uso.
-- Dos cuentas (8-12-2026): ajreparcion se renueva el 12-12 con 30.000 créditos; darbishf tiene 40.000 durante un mes desde el 8-12. Se gasta primero lo que caduca; manda la API.
+- **Dos cuentas de ElevenLabs y créditos de sobra (orden del dueño, 10-12-2026, la tercera vez que lo dice):** darbishf tiene unos 20.000 créditos y su clave ya está en el repo (`ELEVENLABS_API_KEY`); ajreparcion se renueva el 12-12 con 30.000 y su clave la pone el dueño ese día (`ELEVENLABS_API_KEY_2`). Se gasta primero lo que caduca; manda la API.
+- **El conector de ElevenLabs de las sesiones de Claude está en ajreparcion, no en la cuenta del repo:** no vale para saber el saldo del pipeline ni para generar voces de la serie mientras esté agotada, y los `voice_id` son por cuenta (la voz del Pintas está en darbishf). Hay que convivir con las dos: `herramientas/elegir_eleven.py` elige la de más saldo y toda voz del reparto debe existir en ambas.
 - Prioridad: Neo, luego promos y datos, luego respaldos. Ningún audio se genera dos veces.
 - Banco de voz (9-12-2026): el sobrante que se perdería se guarda como locuciones de futuras promos (`equipo/banco_voz/`), solo en los últimos 3 días del ciclo y tras reservar la parrilla y 3.000 caracteres.
 - Sin publicidad de pago salvo orden del dueño.
