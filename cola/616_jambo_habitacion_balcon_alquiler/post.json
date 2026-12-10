@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando tu casera alquila hasta la terraza\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién ha puesto un colchón de camping en alquiler en la azotea? Contesta con una palabra.\nSiguiente: el paquete devuelto que volvió con un ladrillo dentro. Sigue @neogestlab para no perdértelo.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-15T16:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -44,5 +44,13 @@
   "titulo_capitulo": "Estudio con ventilación",
   "gancho_favorito": "¿Defenderías cobrar por el balcón o te parece pura usura de barrio?",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 692 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/616_jambo_habitacion_balcon_alquiler.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/616_jambo_habitacion_balcon_alquiler_corto.mp4"
+  },
+  "_duracion_s": 60,
+  "voz_neo": "elevenlabs"
 }
