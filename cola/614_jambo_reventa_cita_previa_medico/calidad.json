@@ -1,30 +1,26 @@
 {
   "aprobado": true,
-  "nota": 92,
-  "comentario": "Técnico correcto (1080x1920, 65.99s, -14.49 LUFS, pico -2.4 dBFS, sin silencios). Apertura en frío con título fijo desde el fotograma 0, casa/cocina tras el golpe, remate de Neo + tarjeta de marca 2026 sin plano de casa al cierre. Gancho de Felipe ('¿Quién me debe la cita, Rosa?') plantea pregunta de culpa que solo resuelve el remate de Neo. Hay al menos 4 golpes con mecanismo cómico reconocible (Sindy con comparación fatalista, Concha con eufemismo mercantil de trámite, el giro de Rosa como recuperación, el remate de Neo con cifra exacta en tres tiempos que deja a Rosa en evidencia). Humor negro real sobre la saturación sanitaria sin caer en política de partidos. Enseñanza con refrán de bar, sin la palabra 'moraleja'. Coletillas dentro de límite (Pintas obligatoria + 'loco' como muletilla de calle, Concha con la suya propia). Única pega menor: la réplica de Felipe pegada a 'Que lo resuelva el Neo' es relleno de pánico sin mecanismo propio, pero no arrastra el conjunto porque hay suficientes risas claras alrededor.",
+  "nota": 91,
+  "comentario": "Episodio 110 aprobado. Técnico correcto (1080x1920, 65.99s, −14.49 LUFS, pico −2.4 dBFS, sin silencios). Apertura en frío con título fijo desde el fotograma 0, marca 2026 correcta en insignia y tarjeta de cierre (coincide con la referencia oficial), cierre sin plano de casa. Gancho de culpa con deuda implícita que el remate de Neo resuelve con datos concretos (catorce llamadas tarifadas, bloqueo por spam). Al menos dos golpes con mecanismo cómico reconocible (verdad brutal de Sindy sobre plazos mortales de la sanidad; cinismo mercantil de Concha) más el giro de Rosa que desvela el negocio desde su propia cocina. Comprobación mecánica v7 (V1-V7) determinista: todo presente. La réplica de Felipe pegada a \"Que lo resuelva el Neo\" es relleno y no se cuenta como risa, pero no hace falta porque hay otras dos independientes.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¿Quién me debe la cita, Rosa?', son 6 palabras dichas a gritos en mitad del lío, con una acusación de deuda/culpa concreta que solo se resuelve en el remate de Neo ('Rosa debe catorce llamadas tarifadas'); no es queja suelta ni saludo."
+    "por_que": "La primera frase, \"¿Quién me debe la cita, Rosa?\" (6 palabras), plantea en mitad del lío una acusación de deuda/culpa que solo se resuelve al final: el remate de Neo revela que es Rosa quien debe catorce llamadas tarifadas y que el culpable real es el bloqueo del teléfono de su propia cocina. No es queja ni saludo: es pregunta de culpa con plazo implícito."
   },
   "risas_detectadas": [
     {
       "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
-      "mecanismo": "Humor negro con regla de tres/comparación fatalista: enuncia con frialdad de trámite un desenlace mortal sobre la saturación sanitaria."
+      "mecanismo": "Humor negro real: frialdad de trámite ante los plazos mortales de la sanidad pública, dicho con desparpajo de experta de barrio."
     },
     {
       "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
-      "mecanismo": "Eufemismo traducido / desvergüenza con tono administrativo: Concha mercantiliza la salud con la frialdad de una ventanilla."
+      "mecanismo": "Lógica absurda/desvergüenza defendida en serio: Concha mercantiliza la salud de sus vecinos con total cinismo, como si fuera un trámite administrativo normal."
     },
     {
       "frase": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
-      "mecanismo": "Recuperación (callback) que cambia el culpable del golpe y escala el giro de la trama."
-    },
-    {
-      "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
-      "mecanismo": "Literalidad y cifra exacta en tres tiempos: Neo deja a Rosa en evidencia con el golpe final concreto."
+      "mecanismo": "Giro de recuperación: revela que el negocio de reventa se financiaba desde la propia casa de quien se queja, dando la vuelta a la acusación inicial."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T20:24:06Z",
+  "fecha": "2026-12-10T20:26:33Z",
   "revisor": "Calidad (API)"
 }

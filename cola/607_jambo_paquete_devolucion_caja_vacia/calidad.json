@@ -1,19 +1,19 @@
 {
   "aprobado": true,
-  "nota": 92,
-  "comentario": "Episodio técnicamente correcto: 1080x1920, 54.9s (dentro de 45-70s), -14.15 LUFS, pico -1.28 dBFS, sin silencios largos. Apertura en frío correcta (título «CUANDO INTENTAS COLAR UN PAQUETE VACÍO» desde fotograma 0, lío inmediato con plazo), marca con isotipo 2026 correcto en insignia (todos los fotogramas) y tarjeta de cierre (logo completo, «By Neogest Lab», «Pide tu prueba gratuita», sin URL en pantalla), sin plano de casa al cierre. control_audio.json viene aprobado=true (el «Neo Guest Lab» es transcripción fonética de Whisper, ya resuelto con el rescate documentado del 10/12, igual que illo/pa/tacos no es error real de voz). Cumple V8 bloqueante: gancho en segundo cero con plazo concreto y tres risas con mecanismo reconocible. V1-V7 (guion v7): caso real cr10 citado y anonimizado sin marcas/organismos reales, pregunta existencial completa en voz con respuesta fija de Neo, risa solo en la escena marcada risa:true (el giro), título de capítulo ≤6 palabras, comentario fijado y avance_siguiente presentes, coletilla del Pintas correcta, Jambo no nombrado en voz, sin sustancias ni política de partidos. Remate de Neo deja a Rosa en evidencia con dato en tres tiempos y coste añadido; enseñanza («Devolver gato por liebre acaba costando el doble») es refrán de bar, no folleto. Registro vulgar correcto en el reparto frente a Neo culto. Texto del post con cierre de prueba gratuita, estructura de líneas correcta, hashtags 3-5, sin «moraleja» ni embudo.",
+  "nota": 91,
+  "comentario": "Episodio técnicamente correcto: 1080x1920, 54.9s (dentro de 45-70s), -14.15 LUFS, pico -1.28 dBFS, sin silencios largos detectados. Apertura en frío: título \"CUANDO INTENTAS COLAR UN PAQUETE VACÍO\" desde el fotograma 0, lío inmediato con plazo (\"¡Quedan dos horas para devolver este paquete!\"). Marca correcta: isotipo 2026 válido en insignia en todos los fotogramas y tarjeta de cierre con logo completo, \"By Neogest Lab\" y botón de prueba gratuita, sin plano de casa al cierre. control_audio.json con aprobado=true y sin bloqueos (el rescate ya corrigió la pronunciación de \"Neogest Lab\" que causó el rechazo previo de 88). Cumple V8 bloqueante: gancho en segundo cero válido (7 palabras, mitad del lío, con plazo concreto que se resuelve en el remate) y al menos dos risas claras con mecanismo reconocible, más el giro de la cafetera de Felipe como sorpresa bien sembrada. Remate de Neo en tres tiempos que deja a Rosa en evidencia con el coste añadido (portes). Enseñanza final de 8 palabras con mala leche, sin decir \"moraleja\". Pregunta existencial entera en voz con la respuesta fija de Neo (\"Esa no la resuelvo\"). Coletilla obligatoria del Pintas presente y su muletilla de calle \"¡Qué pasa, loco!\" no cuenta como relleno. Registro vulgar correcto en el resto del reparto frente al habla culta de Neo; voces ElevenLabs (reparto completo). Único matiz menor: la réplica de Felipe sobre \"Neogest Lab\" pegada a \"Que lo resuelva el Neo\" es mención de marca algo forzada, pero no llega a bloquear.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Quedan dos horas para devolver este paquete!', son 7 palabras dichas en mitad del lío con un plazo concreto (dos horas); deja abierta la pregunta de si conseguirán colar la devolución a tiempo, que solo se resuelve con el remate de Neo revelando que el paquete fue rechazado por peso extra. No es saludo ni queja suelta."
+    "por_que": "La primera frase, '¡Quedan dos horas para devolver este paquete!', son 7 palabras dichas en mitad del lío con un plazo concreto; plantea si conseguirán colar la devolución a tiempo, pregunta que solo se resuelve con el remate de Neo revelando el rechazo por peso extra. No es saludo ni queja suelta."
   },
   "risas_detectadas": [
     {
       "frase": "¡Manda huevos! Te lo has puesto tres fines de semana.",
-      "mecanismo": "Verdad que nadie quería oír: desmonta la hipocresía de fingir que la ropa devuelta está nueva cuando se ha usado repetidamente."
+      "mecanismo": "Verdad que nadie quería oír: desmonta la hipocresía de fingir que la ropa devuelta no se ha usado, cuando se ha llevado repetidamente."
     },
     {
       "frase": "Fíate de mí, tengo estudios de oído. Pesa lo mismo.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta una pseudo-credencial ridícula (calibrar peso por oído) como garantía fiable."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta una pseudo-credencial ridícula (calibrar peso por oído) como garantía fiable, propia del cuñado enterado."
     },
     {
       "frase": "Dato: el repartidor pesó el paquete. Rechazado por dos kilos extra y cobran portes.",
@@ -21,7 +21,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T20:24:18Z",
+  "fecha": "2026-12-10T20:26:44Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-10T20:15:16+00:00"
 }
