@@ -1,0 +1,152 @@
+{
+  "slug": "tarifa-fantasma-gas",
+  "set": "salon3d",
+  "hora": 20,
+  "moraleja": "Quien te promete abrigo te deja en tirantes.",
+  "recuerdo": "Como la fianza evaporada del piso por aquel arañazo.",
+  "titulo_fijo": "CUANDO TE LLEGA EL RECIBO ESTIMADO DEL GAS",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha inflado el recibo del gas este mes?",
+  "giro": "La lectura estimada la mandó Felipe diciendo que tenían sauna para ligar.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la frustración viral por los recibos del gas en invierno y facturas estimadas abusivas.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "La compañía cobra el triple de gas estimando consumo de fábrica → el cuñado infló el dato por fardar.",
+  "resumen": "Rosa se asusta por un recibo de gas desorbitado y Neo descubre que Felipe infló los datos para presumir de sauna.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Trescientos de gas por una sauna!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Tranquila. Lo vi en Tok Tok. Quemar oxígeno desgrava.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que asegura que gastar gas desgrava en impuestos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón entra con su doble muletilla pidiendo dinero sin enterarse de nada."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Aquí pasamos frío de pobres y pagamos calefacción de marqueses.",
+      "por_que_hace_gracia": "Humor negro de frialdad sobre la resignación ante facturas abusivas pasando frío.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! Yo puenteo el tubo con chicle enseguida.",
+      "por_que_hace_gracia": "El Pintas ofrece una chapuza peligrosa e ilegal como solución técnica."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "Felipe Lotas declaró sauna finlandesa en el balcón para impresionar.",
+      "por_que_hace_gracia": "El giro desvela que el recibo subió porque el cuñado inventó un lujo falso para ligar."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Imbécil! ¡Cómeme los huevos! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Estallido vulgar y desproporcionado de Rosa ante la estafa de su compañero."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el recibo del gas subió por mentiroso. Cero sauna y la vecina te ha bloqueado.",
+      "por_que_hace_gracia": "Neo desmonta la farsa respondiendo al misterio del recibo y rematando el ridículo de Felipe.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te promete abrigo te deja en tirantes.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 124,
+  "titulo_capitulo": "Sauna en el descansillo",
+  "avance_siguiente": "Siguiente: el robot de cocina que compra langostinos por su cuenta.",
+  "origen_revelado": "Rosa confiesa que su padre la engañaba con las facturas para no pagarle los estudios.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota informativa de asociación de consumidores",
+    "resumen": "Disparate en facturas invernales por lecturas estimadas y tarifas abusivas no contrastadas."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "calefacción",
+    "texto": "¿Por qué cuando te tapas los pies se te destapa la cabeza?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok.",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que se congelan en casa o de los que fardan sin un duro?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Aquí pasamos frío de pobres y pagamos calefacción de marqueses.",
+      "por_que_incomoda": "Asume la precariedad energética cotidiana tratada con resignación total."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el recibo del gas subió por mentiroso. Cero sauna y la vecina te ha bloqueado.",
+      "por_que_incomoda": "Resume deudas impagables y soledad afectiva tratadas como una fría liquidación."
+    }
+  ],
+  "siembra": {
+    "palabra": "sauna"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe doscientos euros a la distribuidora del gas."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok.",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T22:13:17Z",
+  "corregido_en_ronda": 1
+}
