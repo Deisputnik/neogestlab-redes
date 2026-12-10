@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-10 22:29 UTC",
+ "hora_utc": "2026-12-10 22:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -132,6 +132,24 @@
    "regla": "R4"
   },
   {
+   "pieza": "901_piloto_a_la_multa_de_nadie",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 9.0,
+   "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "903_piloto_c_sabias_que_chicles",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 12.0,
+   "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
+   "regla": "ninguna"
+  },
+  {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -205,9 +223,9 @@
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 11,
   "por_tipo": {
-   "rechazada": 3,
+   "rechazada": 5,
    "sin_render": 6
   },
   "con_accion_auto": 7,
@@ -216,7 +234,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 20
+  "aprobadas": 22
  },
  "cola": {
   "neo_futuros": 19,

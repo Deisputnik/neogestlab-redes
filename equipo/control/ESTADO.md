@@ -1,10 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 22:29 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-10 22:30 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 589_jambo_factura_gas_caldera | rechazada | Rescate de guion | -3.8 | R4 |
+| 901_piloto_a_la_multa_de_nadie | rechazada | Creador | 9.0 | ninguna |
+| 903_piloto_c_sabias_que_chicles | rechazada | Creador | 12.0 | ninguna |
 | 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 62.2 | R1 |
 | 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 70.0 | ninguna |
 | 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 86.2 | R1 |
