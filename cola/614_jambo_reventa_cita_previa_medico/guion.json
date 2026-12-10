@@ -1,0 +1,234 @@
+{
+  "slug": "110_jambo_reventa_cita_previa_medico",
+  "set": "portal",
+  "hora": 8,
+  "moraleja": "Vender citas médicas gratuitas retrata la bajeza vecinal",
+  "recuerdo": "Como las horas perdidas discutiendo en la comunidad.",
+  "titulo_fijo": "CUANDO HAY REVENTA DE CITAS DEL MÉDICO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién está bloqueando las citas médicas del centro de salud?",
+  "giro": "Concha acaparó todas las citas telefónicas fingiendo mareos para revender los turnos mañaneros.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Refleja la crispación real con el colapso de citas en la sanidad pública y el trapicheo vecinal.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "No quedan citas en el ambulatorio porque una vecina las pide en masa para trapichear en el portal.",
+  "resumen": "Felipe no consigue cita médica, descubre que Concha Quetón las acapara para cambiarlas por favores y Neo desvela el fraude.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Tres semanas esperando cita en el médico!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "v": "¡Tres semanas esperando cita en el médico!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "por_que_hace_gracia": "Humor negro lapidario sobre los plazos mortales de la burocracia sanitaria.",
+      "v": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "cocina3d",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "t": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha mercantiliza la salud de sus propios vecinos a sangre fría.",
+      "v": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Concha Quetón me fía los turnos. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón entra como intermediario en un mercado negro de citas básicas.",
+      "v": "¡Qué pasa, loco! Concha Quetón me fía los turnos. Dame algo, por mis hijos.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "giro": true,
+      "risa": true,
+      "t": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
+      "por_que_hace_gracia": "El giro desvela que el negocio de Concha se financia desde la casa de Rosa.",
+      "v": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Que yo solo quería jarabe pal pecho!",
+      "por_que_hace_gracia": "El Pintas se hace la víctima cuando salta la trama de reventa.",
+      "v": "¡Pero qué dices, loco! ¡Que yo solo quería jarabe pal pecho!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe dramatiza con pánico burocrático buscando que la máquina le salve.",
+      "v": "¡Nos multarán a todos por su culpa! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+      "por_que_hace_gracia": "Neo sentencia el fracaso total: sin médico y con recargo en la factura.",
+      "v": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Vender citas médicas gratuitas retrata la bajeza vecinal",
+      "emo": "normal",
+      "v": "Vender citas médicas gratuitas retrata la bajeza vecinal",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Por qué las batas de hospital se atan por la espalda dejando al aire justo lo que uno quiere tapar?",
+      "t": "¿Por qué las batas de hospital se atan por la espalda dejando al aire justo lo que uno quiere tapar?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 110,
+  "titulo_capitulo": "La cola del ambulatorio",
+  "avance_siguiente": "Siguiente: el parte de seguro falso para pintar el techo del baño.",
+  "origen_revelado": "Concha confiesa que lleva cincuenta años sacando números en ventanillas para hacer amigos.",
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Esperas excesivas y saturación en plataformas públicas de cita previa sanitaria y administrativa."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "salud",
+    "texto": "¿Por qué las batas de hospital se atan por la espalda dejando al aire justo lo que uno quiere tapar?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que madrugan para pedir cita o de los que esperan a que se cure solo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "por_que_incomoda": "Refleja la cruda realidad de los retrasos médicos en barrios obreros."
+    },
+    {
+      "escena": 3,
+      "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+      "por_que_incomoda": "Normaliza cobrar dinero a vecinos desesperados por una consulta de salud."
+    }
+  ],
+  "siembra": {
+    "palabra": "cita"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa no deja a Concha acercarse al teléfono fijo de la cocina."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y cumple con los estándares v8. Se mantiene la estructura, los mecanismos de humor están presentes y el remate de Neo deja en evidencia la ineptitud de los personajes con datos. Como sugerencia menor, asegurar que el 'Pintas' incluya las muletillas de calle '¡Qué pasa, loco!' y '¡Pero qué dices, loco!' según la orden del 08/12 para maximizar el tono de barrio.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "¡Concha reservó toda cita con el teléfono fijo de mi cocina!",
+          "mecanismo": "Regla de tres (revelación del origen del fraude)"
+        },
+        {
+          "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-09T22:32:15.166372Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-09T22:29:40Z"
+}
