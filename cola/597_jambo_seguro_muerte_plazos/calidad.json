@@ -1,34 +1,31 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
-  "comentario": "Episodio con apertura en frío correcta (título \"CUANDO TE METEN UN SEGURO PARA EL BISABUELO\" desde el fotograma 0 con cifra de shock), escalada de golpes con mecanismo de humor negro reconocible, giro sembrado (la póliza era para la cafetera, no para la familia), remate de Neo que deja a Felipe en evidencia con datos concretos en tres tiempos, y enseñanza de refrán de bar (\"Quien te vende tranquilidad te cobra la angustia\"). Técnica correcta: 52.9s, 1080x1920, -14.56 LUFS, pico -1.37 dB, sin silencios largos. Marca y cierre correctos (logo 2026 completo, tarjeta sin URL, sin plano de casa al cierre). Post con estructura de pie correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en rango, sin moraleja escrita.",
+  "comentario": "Episodio con apertura en frío correcta: fotograma 0 ya muestra el título \"CUANDO TE METEN UN SEGURO PARA EL BISABUELO\" (9 palabras) sobre la escena del lío con cifra de shock entrando (\"OCHENTA EUROS AL...\"). Escalada de golpes con mecanismo de humor negro reconocible (lógica absurda de Felipe, verdad incómoda de Sindy, el Pintas sacando tajada), giro sembrado y pagado (la póliza familiar era para la cafetera), remate de Neo en tres tiempos que deja a Felipe en evidencia con cifra exacta, y enseñanza de refrán de bar (\"Quien te vende tranquilidad te cobra la angustia\"), nunca escrita como \"moraleja\". Técnica correcta: 52.9s, 1080x1920, -14.56 LUFS, pico -1.37 dB, sin silencios largos. Marca y cierre correctos: insignia 2026 en todos los fotogramas, tarjeta de cierre con el logo completo, \"By Neogest Lab\", \"Pide tu prueba gratuita...\", sin URL en pantalla y sin plano de casa al cierre. Bloqueos V1-V7 (guion v7): todos superados -- caso real cr23 citado y anonimizado, pregunta existencial completa con respuesta fija de Neo, por_que_hace_gracia razonado en cada golpe, 2 risas marcadas (escenas 5 y 7, dentro de 1-3), titulo_capitulo y avance_siguiente presentes, sin coletilla antigua, Jambo sin nombrarse en voz, sin sustancias ni política de partidos. V8 Risa y enganche: gancho en segundo cero cumple y hay dos risas claras con mecanismo (ver campos). Control de audio del pipeline: aprobado=true, sin bloqueos (el aviso de 'y'/'yo' es jerga menor, no error); el rescate de pronunciación de Neogest Lab ya corrigió el fallo de la revisión previa (84). Post con estructura de pie correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, aviso de IA y ficción, hashtags en rango, sin moraleja escrita, sin embudo de comentarios.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Ochenta euros al mes por la cafetera!' tiene 6 palabras, aparece en mitad del lío (grito de shock) y plantea una cifra concreta cuyo origen (que la póliza familiar en realidad cubre un electrodoméstico) solo se resuelve con el giro y el remate de Neo al final."
+    "por_que": "La primera frase '¡Ochenta euros al mes por la cafetera!' tiene 7 palabras, suelta en mitad del lío (grito de shock de Rosa) y plantea una cifra concreta ligada a un electrodoméstico absurdo dentro de lo que se presenta como un seguro familiar; esa contradicción (¿por qué una cafetera en una póliza de vida?) solo se resuelve con el giro ('la póliza cubre la cafetera rota') y el remate de Neo al final."
   },
   "risas_detectadas": [
     {
       "frase": "¡Está estudiado! Póliza total de vida. Si palmamos hoy, nos sale a cuenta.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe prefiere fallecer hoy para rentabilizar la cuota del seguro, con total convicción."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe calcula con total convicción que morirse hoy sería rentable, como si fuera una inversión financiera normal."
     },
     {
       "frase": "Felipe Lotas, morirse sale carísimo. Mejor esperamos a cobrar la extra de julio.",
-      "mecanismo": "Humor negro frío: trata la muerte como un gasto aplazable según el calendario laboral."
+      "mecanismo": "Humor negro frío: Sindy sigue el juego y trata la muerte de Felipe como un trámite que conviene aplazar hasta cobrar la paga extra, con tono de calendario laboral."
     },
     {
       "frase": "¡Coño! ¡La póliza cubre la cafetera rota de la cocina!",
-      "mecanismo": "Giro absurdo sembrado: lo que parecía un seguro de vida familiar resulta ser para un electrodoméstico inservible."
+      "mecanismo": "Giro absurdo sembrado: lo que todo el episodio presenta como un seguro de vida familiar resulta ser, en realidad, un seguro para un electrodoméstico inservible."
     },
     {
       "frase": "Dato: Felipe pagó ochenta euros por la póliza. La cafetera sigue rota y el entierro no entra.",
-      "mecanismo": "Remate en tres tiempos que deja a Felipe en evidencia con la cifra exacta y la consecuencia absurda."
+      "mecanismo": "Remate en tres tiempos (cifra, consecuencia, chasco) que deja a Felipe en evidencia con frialdad de trámite, sin aconsejar ni moralizar."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-10T16:18:19Z",
+  "fecha": "2026-12-10T18:11:52Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-10T17:11:34+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-10T17:11:34+00:00"
+  "render": "2026-12-10T17:11:34+00:00"
 }
