@@ -1,24 +1,24 @@
 {
- "hora_utc": "2026-12-10 21:10 UTC",
+ "hora_utc": "2026-12-10 22:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-10T22:10:36Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-10T13:10:38Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "618_jambo_plaza_garaje_trastero_clandestino"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-10T14:10:28Z",
    "regla": "R8",
@@ -118,6 +118,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-10T22:10:36Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -128,43 +137,34 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -2.5,
+   "horas_para_salir": -3.5,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
    "regla": "R4"
-  },
-  {
-   "pieza": "614_jambo_reventa_cita_previa_medico",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 38.5,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 63.5,
+   "horas_para_salir": 62.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
   {
    "pieza": "609_jambo_armario_empotrado_alquiler",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 71.3,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 70.3,
+   "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
+   "regla": "ninguna"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 87.5,
+   "horas_para_salir": 86.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -173,7 +173,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 111.5,
+   "horas_para_salir": 110.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -182,7 +182,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 135.5,
+   "horas_para_salir": 134.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -191,7 +191,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 159.5,
+   "horas_para_salir": 158.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -200,28 +200,27 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 183.5,
+   "horas_para_salir": 182.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 8,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 2,
+   "rechazada": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 22
+  "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 19,
+  "neo_futuros": 20,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -552,7 +551,7 @@
   "R1:render_piezas.yml": "2026-12-10T15:37:19Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
-  "R8:guionista_gemini.yml": "2026-12-10T20:10:26Z",
+  "R8:guionista_gemini.yml": "2026-12-10T22:10:36Z",
   "R2:calidad_api.yml": "2026-12-09T06:48:48Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
