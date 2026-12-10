@@ -1,28 +1,28 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-10 07:10 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-10 08:10 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 603_jambo_bulo_ayuda_comida | rechazada | Creador | 4.5 | ninguna |
-| 589_jambo_factura_gas_caldera | rechazada | Creador | 11.5 | ninguna |
-| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 30.3 | ninguna |
-| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 35.5 | ninguna |
-| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 37.3 | ninguna |
-| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 56.3 | ninguna |
-| 808_gestoria7d_trimestre_encima | rechazada | Creador | 77.5 | ninguna |
-| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 80.3 | ninguna |
-| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 83.5 | ninguna |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 85.3 | ninguna |
-| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 101.5 | ninguna |
-| 612_jambo_sms_embargo_falso | rechazada | Creador | 109.3 | ninguna |
-| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 125.5 | ninguna |
-| 811_secretario_hablas_organiza_dia | rechazada | Creador | 149.5 | ninguna |
-| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 173.5 | ninguna |
-| 813_gestion_integral_7d_traer_datos | rechazada | Creador | 197.5 | ninguna |
+| 603_jambo_bulo_ayuda_comida | rechazada | Creador | 3.5 | ninguna |
+| 589_jambo_factura_gas_caldera | rechazada | Creador | 10.5 | ninguna |
+| 594_jambo_horas_extra_reloj_fichar | rechazada | Creador | 29.3 | ninguna |
+| 597_jambo_seguro_muerte_plazos | rechazada | Creador | 34.5 | ninguna |
+| 598_jambo_mensaje_urgente_paquete_timo | rechazada | Creador | 36.3 | ninguna |
+| 599_jambo_wifi_comunitario_antena_balcon | rechazada | Creador | 55.3 | ninguna |
+| 808_gestoria7d_trimestre_encima | rechazada | Creador | 76.5 | ninguna |
+| 607_jambo_paquete_devolucion_caja_vacia | rechazada | Creador | 79.3 | ninguna |
+| 608_jambo_tarifa_luz_precio_amigo | rechazada | Creador | 82.5 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Creador | 84.3 | ninguna |
+| 807_gps_andaluz_novedades_v2 | rechazada | Creador | 100.5 | ninguna |
+| 612_jambo_sms_embargo_falso | rechazada | Creador | 108.3 | ninguna |
+| 810_patinete_al_dia_dias_seguro | rechazada | Creador | 124.5 | ninguna |
+| 811_secretario_hablas_organiza_dia | rechazada | Creador | 148.5 | ninguna |
+| 812_factura7d_verifactu_numero_saltado | rechazada | Creador | 172.5 | ninguna |
+| 813_gestion_integral_7d_traer_datos | rechazada | Creador | 196.5 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-10T07:10:29Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-09T18:10:32Z · R9 · expirar cola/600_jambo_rebajas_etiqueta_doble · borrada: rechazada por Calidad (nota 85) y su hora pasó hace 6.5 h
@@ -52,10 +52,10 @@
 - 2026-12-08T17:08:26Z · 601_jambo_embargo_bocadillo_nomina · 2026-12-08T19:40:00+01:00 -> 2026-12-09T19:40:00+01:00 · espera voz: sale en 1.5 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-10 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Hoy (hasta el reinicio de cuota, 2026-12-11 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.7 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.66 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
