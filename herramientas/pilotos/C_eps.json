@@ -33,7 +33,8 @@
      "f0": 0.04,
      "f1": 0.96,
      "dir": 1
-    }
+    },
+    "set": "cocina2"
    },
    {
     "e": "gag",
@@ -45,8 +46,7 @@
      "sindy"
     ],
     "emo": "seco",
-    "risa": false,
-    "set": "cocina2"
+    "risa": false
    },
    {
     "e": "gag",
@@ -152,6 +152,8 @@
     "risa": false,
     "plano": "medio"
    }
-  ]
+  ],
+  "casa_pos": 1,
+  "casa_dur": 0.7
  }
 ]
