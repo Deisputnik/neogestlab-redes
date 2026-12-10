@@ -1,0 +1,145 @@
+{
+  "slug": "618_jambo_fianza_alquiler_pintura_pared",
+  "set": "bano3d",
+  "hora": 11,
+  "moraleja": "Si pintas la humedad pierdes la fianza entera",
+  "recuerdo": "Como la vez del parte falso al seguro por la gotera",
+  "titulo_fijo": "CUANDO PINTAS LA HUMEDAD PARA QUE NO SE NOTE",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Conseguirán engañar al propietario antes de entregar las llaves?",
+  "giro": "La pintura blanca que usaron era en realidad enlucido caducado de Jambo",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Aplica la problemática social cr25 y el humor negro sobre el alquiler que arrasa en TikTok",
+  "ambito": "barrio",
+  "chiste_base": "Rosa tapa un desconchón con cal barata → Neo demuestra que tapar el Moho ha costado tres veces la fianza.",
+  "resumen": "Rosa intenta ocultar humedades del baño con pintura barata y Neo revela que la chapuza ha destrozado la pared.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Sindy Entes, tapa esa mancha de pintura ya!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Te lo digo a la cara, que es gratis. ¡Eso es moho!",
+      "por_que_hace_gracia": "Respuesta seca sobre la podredumbre de la pared usando su coletilla"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Paso de ti! Con un brochazo ni se nota.",
+      "por_que_hace_gracia": "Solución absurda de cuñado chapuzas"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas vende material defectuoso de procedencia dudosa"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "t": "¡Esa pintura blanca es harina caducada con agua podrida!",
+      "por_que_hace_gracia": "Descubrimiento disparatado del verdadero ingrediente",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡La pared colapsa! ¡Que lo resuelva Neo volando!",
+      "por_que_hace_gracia": "Pánico del cuñado cuando la chapuza colapsa"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Quiero salvar el dinero de las llaves como sea!",
+      "por_que_hace_gracia": "La desesperación por no perder dinero del depósito"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: no salvarás las llaves ni la mancha. El arreglo cuesta cuatrocientos euros.",
+      "por_que_hace_gracia": "Neo demuestra matemáticamente el fracaso del ahorro rancio"
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si pintas la humedad pierdes la fianza entera",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 118,
+  "titulo_capitulo": "Manchas y fianzas",
+  "avance_siguiente": "Siguiente: la derrama secreta en el chat de la comunidad.",
+  "origen_revelado": "Felipe confiesa que durmió tres meses en un trastero sin ventana.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "asociación de inquilinos",
+    "resumen": "Intentar reparar desperfectos graves con trucos caseros provoca la pérdida total de la fianza."
+  },
+  "pregunta_existencial": {
+    "id": "",
+    "tema": "vivienda",
+    "texto": "¿Si la pared respira, tiene derecho a empadronarse?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "gancho_favorito": "¿Eres de los que arreglan las cosas bien o con cinta aislante?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Te lo digo a la cara, que es gratis. ¡Eso es moho!",
+      "por_que_incomoda": "Trata las pésimas condiciones de habitabilidad con indiferencia sarcástica."
+    },
+    {
+      "escena": 8,
+      "frase": "El arreglo cuesta cuatrocientos euros.",
+      "por_que_incomoda": "Frialdad total ante la pérdida de dinero de una familia humilde."
+    }
+  ],
+  "siembra": {
+    "palabra": "pintura"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El bote de cal podrida del Pintas sigue en el portal"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "sindy": "Te lo digo a la cara, que es gratis."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-10T11:13:04Z",
+  "corregido_en_ronda": 1
+}
