@@ -61,7 +61,7 @@ jobs:
 
       - name: "Specs y render (sin ElevenLabs, voces ya hechas; sin --final, sin contador de gasto)"
         run: |
-          for p in "901 A" "902 B"; do
+          for p in "901 A" "902 B" "903 C"; do
             set -- $p
             VOCES_PREFAB="$OUT/$1_voces.json" NEO_VOZ=gemini python3 herramientas/estudio/gen_episodios.py "herramientas/pilotos/$2_eps.json" "$OUT"
             node render/estudio/scripts/render.mjs "$OUT/$1.json" "$OUT/piloto_$2.mp4" --hoja

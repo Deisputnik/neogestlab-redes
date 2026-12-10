@@ -14,14 +14,15 @@ export const CHARACTERS = {
   sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", pants: "#2f5f86", shoes: "#e9e6e0", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
   neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
   cliente: { label: "Cliente (humano)", kind: "human", pants: "#2b2f3b", shoes: "#14151b", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
-  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#9c8a6a", tie: "#6b5a3a", hair: "#766a52", belly: 1.1, glasses: true },
+  // Concha es una mujer (10/12/2026, orden del dueño: se dibujaba como un hombre con corbata y tenía voz de mujer): moño canoso, pestañas, blusa y sin corbata.
+  conchaqueton: { label: "Concha Quetón (clienta morosa, humana)", kind: "human", pants: "#5e4c3a", shoes: "#2a2018", skin: "#e0a97c", shirt: "#4f8f8c", tie: null, hair: "#8a8f9a", belly: 1.1, glasses: true, lashes: true, bun: true },
   bit: { label: "Bit (IA de trucos)", kind: "bot", body: "#caa13a", body2: "#7a5e1a", glow: "#ffe27a", shape: "ball" },
   // Jambo Reseco (vuelve al reparto 21/11, orden del dueño: tío chungo, de poca confianza, mal hablado).
   // Pinta MUY desaliñada, el que más de todo el reparto (orden del dueño 23/11 noche): melena larga heavy de los 80 (01/12/2026; antes pelo de punta),
   // párpados caídos y ojeras fijas (su estado normal es de sueño), barba de varios días, camiseta dada de sí,
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
-  // Padre de Rosa (~60 años, piloto 10/12/2026; aún sin nombre): algo subido de peso, canoso con entradas, chaleco de punto sobre polo, cara de caprichoso.
-  padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#b9b9c0", belly: 1.32, entradas: true, papada: true, mofletes: true },
+  // Padre de Rosa (~60 años, piloto 10/12/2026; aún sin nombre): algo subido de peso, pelo corto y blanco (orden del dueño 10/12/2026), chaleco de punto sobre polo, cara de caprichoso.
+  padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#f1f1f4", belly: 1.32, papada: true, mofletes: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
@@ -278,6 +279,15 @@ function drawHuman(ctx, c, u, st) {
     ctx.fill();
   }
   ctx.restore();
+  if (c.bun) {
+    // moño canoso sobre la coronilla y mechones que enmarcan la cara (mujer mayor)
+    ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u; ctx.lineJoin = "round";
+    ctx.beginPath(); ctx.ellipse(0, -87 * u, 9 * u, 7 * u, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    [-1, 1].forEach((k) => {
+      ctx.beginPath(); ctx.moveTo(k * 19 * u, -74 * u); ctx.quadraticCurveTo(k * 24 * u, -58 * u, k * 20 * u, -47 * u);
+      ctx.quadraticCurveTo(k * 17 * u, -58 * u, k * 15 * u, -68 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    });
+  }
   ctx.beginPath();
   ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
   ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();

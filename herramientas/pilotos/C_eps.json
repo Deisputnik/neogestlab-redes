@@ -1,0 +1,157 @@
+[
+ {
+  "slug": "903_piloto_c_sabias_que_chicles",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Lo que no se registra, no se cobra.",
+  "titulo_fijo": "EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE",
+  "escenas": [
+   {
+    "e": "gancho",
+    "h": "sindy",
+    "v": "¿Sabías que unos chicles cambiaron las tiendas?",
+    "t": "¿Sabías que unos chicles cambiaron las tiendas?",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "grita",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Los inventó mi primo. Eso lo vi yo en un vídeo.",
+    "t": "Los inventó mi primo. Eso lo vi yo en un vídeo.",
+    "p": [
+     "felipe",
+     "sindy"
+    ],
+    "emo": "chulea",
+    "risa": false,
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": 1
+    }
+   },
+   {
+    "e": "gag",
+    "h": "neo",
+    "v": "Dato: mil novecientos setenta y cuatro, Ohio. Primer producto escaneado en una tienda: diez chicles.",
+    "t": "Dato: mil novecientos setenta y cuatro, Ohio. Primer producto escaneado en una tienda: diez chicles.",
+    "p": [
+     "neo",
+     "sindy"
+    ],
+    "emo": "seco",
+    "risa": false,
+    "set": "cocina2"
+   },
+   {
+    "e": "gag",
+    "h": "sindy",
+    "v": "¿Y cuánto costaban?",
+    "t": "¿Y cuánto costaban?",
+    "p": [
+     "sindy",
+     "neo"
+    ],
+    "emo": "pregunta",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "neo",
+    "v": "Sesenta y siete céntimos.",
+    "t": "Sesenta y siete céntimos.",
+    "p": [
+     "neo",
+     "sindy"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "gag",
+    "h": "felipe",
+    "v": "Yo escaneé mi nómina y salió «producto no encontrado».",
+    "t": "Yo escaneé mi nómina y salió «producto no encontrado».",
+    "p": [
+     "felipe",
+     "sindy"
+    ],
+    "emo": "sorpresa",
+    "risa": true,
+    "plano": "general",
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": -1
+    }
+   },
+   {
+    "e": "gag",
+    "h": "sindy",
+    "v": "Hasta el láser se rinde con tu sueldo.",
+    "t": "Hasta el láser se rinde con tu sueldo.",
+    "p": [
+     "sindy",
+     "felipe"
+    ],
+    "emo": "ironia",
+    "risa": false
+   },
+   {
+    "e": "remate",
+    "h": "neo",
+    "v": "Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.",
+    "t": "Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "seco",
+    "risa": false
+   },
+   {
+    "e": "cierre",
+    "h": "neo",
+    "v": "Lo que no se registra, no se cobra.",
+    "t": "Lo que no se registra, no se cobra.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "normal",
+    "risa": false
+   },
+   {
+    "e": "pregunta",
+    "h": "sindy",
+    "v": "Si un código de barras se lee a sí mismo, ¿cuánto vale?",
+    "t": "Si un código de barras se lee a sí mismo, ¿cuánto vale?",
+    "p": [
+     "sindy",
+     "neo"
+    ],
+    "emo": "pregunta",
+    "risa": false,
+    "plano": "medio"
+   },
+   {
+    "e": "pregunta",
+    "h": "neo",
+    "v": "Sin datos suficientes.",
+    "t": "Sin datos suficientes.",
+    "p": [
+     "neo",
+     "sindy"
+    ],
+    "emo": "seco",
+    "risa": false,
+    "plano": "medio"
+   }
+  ]
+ }
+]

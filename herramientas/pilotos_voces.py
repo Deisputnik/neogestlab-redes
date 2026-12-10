@@ -19,10 +19,10 @@ import reparto_eleven as RE
 
 API = "https://api.elevenlabs.io/v1"
 SALDO_MIN = 3000
-TOPE_CHARS = 2000
+TOPE_CHARS = 4000
 PADRE_ID = "nMvZRihyU408YNgNXHuX"          # Gaspar · Raspy Grumpy Spanish Man (padre de Rosa)
 JAMBO_ID = "xHfmrlMkHQXHx8NGLGLE"          # voz del Pintas elegida por el dueño el 10/12/2026
-EPISODIOS = [("901", os.path.join(HERR, "pilotos", "A_eps.json")), ("902", os.path.join(HERR, "pilotos", "B_eps.json"))]
+EPISODIOS = [("901", os.path.join(HERR, "pilotos", "A_eps.json")), ("902", os.path.join(HERR, "pilotos", "B_eps.json")), ("903", os.path.join(HERR, "pilotos", "C_eps.json"))]
 NEO_AJUSTES = {"stability": 0.45, "style": 0.45, "speed": 1.0}   # los mismos que Neo en gen_episodios.py
 MODELO = RE.MODELO
 

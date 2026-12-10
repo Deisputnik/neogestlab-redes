@@ -3,26 +3,26 @@
   "slug": "902_piloto_b_la_derrama",
   "set": "portal",
   "hora": 19,
-  "moraleja": "Quien te cobra por pagar tu deuda, solo te cambia de deuda.",
+  "moraleja": "Quien levanta la mano, firma sin querer.",
   "titulo_fijo": "CUANDO LA COMUNIDAD PIDE DERRAMA PARA EL PORTAL",
   "escenas": [
    {
     "e": "gancho",
     "h": "felipe",
-    "v": "¡La comunidad pide trescientos euros por vivienda para arreglar el portal!",
-    "t": "¡La comunidad pide trescientos euros por vivienda para arreglar el portal!",
+    "v": "¡Trescientos euros de derrama! ¿Quién la votó?",
+    "t": "¡Trescientos euros de derrama! ¿Quién la votó?",
     "p": [
      "felipe",
      "conchaqueton"
     ],
-    "emo": "chulea",
+    "emo": "grita",
     "risa": false
    },
    {
     "e": "gag",
     "h": "conchaqueton",
-    "v": "Eso lo arreglamos la semana que viene. ¡Qué frío hace aquí!",
-    "t": "Eso lo arreglamos la semana que viene. ¡Qué frío hace aquí!",
+    "v": "Yo no estuve. Cenaba.",
+    "t": "Yo no estuve. Cenaba.",
     "p": [
      "conchaqueton",
      "felipe"
@@ -33,14 +33,19 @@
    {
     "e": "gag",
     "h": "padre",
-    "v": "¿Derrama? ¡Eso es un problema de mi corasón!",
-    "t": "¿Derrama? ¡Eso es un problema de mi corasón!",
+    "v": "Yo pago siempre a tiempo. La gente no ahorra.",
+    "t": "Yo pago siempre a tiempo. La gente no ahorra.",
     "p": [
      "padre",
      "rosa"
     ],
-    "emo": "llora",
+    "emo": "ironia",
     "risa": false,
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": 1
+    },
     "plano": "general",
     "cast": {
      "padre": {
@@ -53,18 +58,13 @@
       "scale": 0.94,
       "detras": true
      }
-    },
-    "cabra": {
-     "f0": 0.04,
-     "f1": 0.96,
-     "dir": 1
     }
    },
    {
     "e": "gag",
     "h": "rosa",
-    "v": "¡Eso! Que se lo pidan al presidente. ¡Cómeme los huevos!",
-    "t": "¡Eso! Que se lo pidan al presidente. ¡Cómeme los huevos!",
+    "v": "¡Eso! Al que la votó, ¡cómeme los huevos!",
+    "t": "¡Eso! Al que la votó, ¡cómeme los huevos!",
     "p": [
      "rosa",
      "padre"
@@ -88,8 +88,8 @@
    {
     "e": "gag",
     "h": "jambo",
-    "v": "¡Qué pasa, loco! Yo te pago la derrama por treinta pelas.",
-    "t": "¡Qué pasa, loco! Yo te pago la derrama por treinta pelas.",
+    "v": "¡Qué pasa, loco! Te pago la derrama: treinta. Dame algo, por mis hijos.",
+    "t": "¡Qué pasa, loco! Te pago la derrama: treinta. Dame algo, por mis hijos.",
     "p": [
      "jambo",
      "felipe"
@@ -101,8 +101,8 @@
    {
     "e": "gag",
     "h": "felipe",
-    "v": "Trato hecho. Treinta por trescientos: soy un genio de las finanzas.",
-    "t": "Trato hecho. Treinta por trescientos: soy un genio de las finanzas.",
+    "v": "Trato hecho. ¡Genio!",
+    "t": "Trato hecho. ¡Genio!",
     "p": [
      "felipe",
      "jambo"
@@ -113,8 +113,8 @@
    {
     "e": "gag",
     "h": "sindy",
-    "v": "¡Que no paga nada, Felipe Lotas! ¡Te ha cobrado treinta por una promesa!",
-    "t": "¡Que no paga nada, Felipe Lotas! ¡Te ha cobrado treinta por una promesa!",
+    "v": "El acta dice que la votaste tú, Felipe Lotas.",
+    "t": "El acta dice que la votaste tú, Felipe Lotas.",
     "p": [
      "sindy",
      "felipe"
@@ -124,9 +124,21 @@
    },
    {
     "e": "gag",
+    "h": "felipe",
+    "v": "¡Solo levanté la mano para pedir un boli!",
+    "t": "¡Solo levanté la mano para pedir un boli!",
+    "p": [
+     "felipe",
+     "sindy"
+    ],
+    "emo": "sorpresa",
+    "risa": false
+   },
+   {
+    "e": "gag",
     "h": "jambo",
-    "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Intermediación! ¡Dame algo, por mis hijos!",
-    "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Intermediación! ¡Dame algo, por mis hijos!",
+    "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Comisión aparte.",
+    "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Comisión aparte.",
     "p": [
      "jambo",
      "sindy"
@@ -143,8 +155,8 @@
    {
     "e": "gag",
     "h": "padre",
-    "v": "¡Qué vergüensa, estafar a un vesino! ¡Ay, el corasón!",
-    "t": "¡Qué vergüensa, estafar a un vesino! ¡Ay, el corasón!",
+    "v": "¡Treinta euros! ¡Qué problema para mi corasón!",
+    "t": "¡Treinta euros! ¡Qué problema para mi corasón!",
     "p": [
      "padre",
      "rosa"
@@ -172,10 +184,22 @@
     "cola": 1.3
    },
    {
+    "e": "gag",
+    "h": "rosa",
+    "v": "¡Cómeme los... ¿papá? ¡Papá, vuelve!",
+    "t": "¡Cómeme los... ¿papá? ¡Papá, vuelve!",
+    "p": [
+     "rosa",
+     "felipe"
+    ],
+    "emo": "sorpresa",
+    "risa": false
+   },
+   {
     "e": "remate",
     "h": "neo",
-    "v": "Dato: la derrama sigue sin pagar. Felipe pagó treinta por nada; Concha, la semana que viene.",
-    "t": "Dato: la derrama sigue sin pagar. Felipe pagó treinta por nada; Concha, la semana que viene.",
+    "v": "Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.",
+    "t": "Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.",
     "p": [
      "neo",
      "felipe"
@@ -184,15 +208,28 @@
     "risa": false
    },
    {
+    "e": "cierre",
+    "h": "neo",
+    "v": "Quien levanta la mano, firma sin querer.",
+    "t": "Quien levanta la mano, firma sin querer.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "normal",
+    "risa": false
+   },
+   {
     "e": "pregunta",
     "h": "sindy",
-    "v": "Si el portal se rompe y nadie lo arregla, ¿sigue siendo entrada o ya es salida?",
-    "t": "Si el portal se rompe y nadie lo arregla, ¿sigue siendo entrada o ya es salida?",
+    "v": "Si un portal no cierra, ¿es entrada o salida?",
+    "t": "Si un portal no cierra, ¿es entrada o salida?",
     "p": [
      "sindy",
      "neo"
     ],
     "emo": "pregunta",
+    "risa": false,
     "plano": "medio"
    },
    {
@@ -205,6 +242,7 @@
      "sindy"
     ],
     "emo": "seco",
+    "risa": false,
     "plano": "medio"
    }
   ]

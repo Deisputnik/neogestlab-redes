@@ -3,14 +3,14 @@
   "slug": "901_piloto_a_la_multa_de_nadie",
   "set": "salon2",
   "hora": 19,
-  "moraleja": "Quien paga por enterarse de su propia multa, la paga dos veces.",
+  "moraleja": "El que más sermonea, más multas esconde.",
   "titulo_fijo": "CUANDO TE LLEGA UNA MULTA Y NADIE LA RECONOCE",
   "escenas": [
    {
     "e": "gancho",
     "h": "sindy",
-    "v": "¡Ha llegado una multa de ciento cincuenta euros y nadie la quiere!",
-    "t": "¡Ha llegado una multa de ciento cincuenta euros y nadie la quiere!",
+    "v": "¡Ciento cincuenta euros de multa! ¿De quién?",
+    "t": "¡Ciento cincuenta euros de multa! ¿De quién?",
     "p": [
      "sindy",
      "felipe"
@@ -21,8 +21,8 @@
    {
     "e": "gag",
     "h": "felipe",
-    "v": "Las multas prescriben al mes. Eso lo sé yo de buena tinta.",
-    "t": "Las multas prescriben al mes. Eso lo sé yo de buena tinta.",
+    "v": "Prescriben al mes. Eso lo vi yo en un vídeo.",
+    "t": "Prescriben al mes. Eso lo vi yo en un vídeo.",
     "p": [
      "felipe",
      "sindy"
@@ -33,14 +33,19 @@
    {
     "e": "gag",
     "h": "padre",
-    "v": "En mis tiempos nadie resibía multas. La gente no sabe aparcar.",
-    "t": "En mis tiempos nadie resibía multas. La gente no sabe aparcar.",
+    "v": "Yo nunca he resibido multas. La gente no sabe aparcar.",
+    "t": "Yo nunca he resibido multas. La gente no sabe aparcar.",
     "p": [
      "padre",
      "rosa"
     ],
     "emo": "ironia",
     "risa": false,
+    "cabra": {
+     "f0": 0.04,
+     "f1": 0.96,
+     "dir": 1
+    },
     "plano": "general",
     "cast": {
      "padre": {
@@ -53,18 +58,13 @@
       "scale": 0.94,
       "detras": true
      }
-    },
-    "cabra": {
-     "f0": 0.04,
-     "f1": 0.96,
-     "dir": 1
     }
    },
    {
     "e": "gag",
     "h": "rosa",
-    "v": "¡Eso! Quien haya sido, ¡cómeme los huevos!",
-    "t": "¡Eso! Quien haya sido, ¡cómeme los huevos!",
+    "v": "¡Eso! Quien sea, ¡cómeme los huevos!",
+    "t": "¡Eso! Quien sea, ¡cómeme los huevos!",
     "p": [
      "rosa",
      "padre"
@@ -88,8 +88,8 @@
    {
     "e": "gag",
     "h": "jambo",
-    "v": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo cuento.",
-    "t": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo cuento.",
+    "v": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.",
+    "t": "¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.",
     "p": [
      "jambo",
      "felipe"
@@ -101,8 +101,8 @@
    {
     "e": "gag",
     "h": "felipe",
-    "v": "Toma veinte. Yo ya lo sospechaba.",
-    "t": "Toma veinte. Yo ya lo sospechaba.",
+    "v": "Toma veinte. ¿De quién?",
+    "t": "Toma veinte. ¿De quién?",
     "p": [
      "felipe",
      "jambo"
@@ -113,8 +113,8 @@
    {
     "e": "gag",
     "h": "jambo",
-    "v": "¡Pero qué dices, loco! Es tuya, Felipe Lotas. ¡Dame algo, por mis hijos!",
-    "t": "¡Pero qué dices, loco! Es tuya, Felipe Lotas. ¡Dame algo, por mis hijos!",
+    "v": "¡Pero qué dices, loco! Otro me pagó treinta por callar.",
+    "t": "¡Pero qué dices, loco! Otro me pagó treinta por callar.",
     "p": [
      "jambo",
      "felipe"
@@ -131,20 +131,20 @@
    {
     "e": "gag",
     "h": "sindy",
-    "v": "Has pagado veinte pelas por enterarte de tus propias multas.",
-    "t": "Has pagado veinte pelas por enterarte de tus propias multas.",
+    "v": "Un secreto de segunda mano, Felipe Lotas.",
+    "t": "Un secreto de segunda mano, Felipe Lotas.",
     "p": [
      "sindy",
      "felipe"
     ],
-    "emo": "grita",
+    "emo": "ironia",
     "risa": false
    },
    {
     "e": "gag",
     "h": "jambo",
-    "v": "¡Qué pasa, loco! Servicio de información: cobrado y entregado.",
-    "t": "¡Qué pasa, loco! Servicio de información: cobrado y entregado.",
+    "v": "¡Qué pasa, loco! Con garantía. Dame algo, por mis hijos.",
+    "t": "¡Qué pasa, loco! Con garantía. Dame algo, por mis hijos.",
     "p": [
      "jambo",
      "sindy"
@@ -155,8 +155,8 @@
    {
     "e": "remate",
     "h": "neo",
-    "v": "Dato: no prescribe al mes. Felipe debe ciento cincuenta euros y veinte pelas de timo.",
-    "t": "Dato: no prescribe al mes. Felipe debe ciento cincuenta euros y veinte pelas de timo.",
+    "v": "Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.",
+    "t": "Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.",
     "p": [
      "neo",
      "felipe"
@@ -165,15 +165,28 @@
     "risa": false
    },
    {
+    "e": "cierre",
+    "h": "neo",
+    "v": "El que más sermonea, más multas esconde.",
+    "t": "El que más sermonea, más multas esconde.",
+    "p": [
+     "neo",
+     "felipe"
+    ],
+    "emo": "normal",
+    "risa": false
+   },
+   {
     "e": "pregunta",
     "h": "sindy",
-    "v": "Si un semáforo en ámbar lo cruzan todos, ¿de qué color es en realidad?",
-    "t": "Si un semáforo en ámbar lo cruzan todos, ¿de qué color es en realidad?",
+    "v": "Si todos cruzan en ámbar, ¿de qué color es?",
+    "t": "Si todos cruzan en ámbar, ¿de qué color es?",
     "p": [
      "sindy",
      "neo"
     ],
     "emo": "pregunta",
+    "risa": false,
     "plano": "medio"
    },
    {
@@ -186,6 +199,7 @@
      "sindy"
     ],
     "emo": "seco",
+    "risa": false,
     "plano": "medio"
    }
   ]
