@@ -75,3 +75,12 @@ Gags ≤ 14 palabras, remate ≤ 20, voz total 80-116, Jambo con ≥ 3 muletilla
 | · | SINDY | pregunta | Si el portal se rompe y nadie lo arregla, ¿sigue siendo entrada o ya es salida? | pregunta existencial |
 | · | NEO | seco | Sin datos suficientes. | |
 
+
+
+## Actualización 10/12/2026 (tarde): pilotos v2 y formato «¿Sabías que?» (borrador, sin publicar)
+Lo que NO pasa al repertorio de la serie hasta el visto bueno del dueño. Los guiones vigentes están en la rama `piloto-padre-rosa` (`herramientas/pilotos/{A,B,C}_eps.json`).
+- **Cambios pedidos por el dueño:** padre de pelo corto y blanco; Concha Quetón pasa a ser mujer (moño, pestañas, blusa), porque tenía voz de mujer; guiones más coherentes con la fórmula de la Biblia (gancho de 4-7 palabras con dinero y culpa, giro que cambia al culpable, remate de Neo en tres tiempos, enseñanza de bar); la cabra cruza en ≤ 1,5 s y lleva un adorno bizarro distinto cada vez; decorados 3D más vistosos.
+- **A «La multa de nadie»** (62 s): gancho «¡Ciento cincuenta euros de multa! ¿De quién?»; el padre dice que nunca recibe multas; el Pintas vende el secreto dos veces; remate: la multa es del padre de Rosa; enseñanza «El que más sermonea, más multas esconde.»
+- **B «La derrama»** (63 s): gancho «¡Trescientos euros de derrama! ¿Quién la votó?»; el padre atribuye el problema a su corazón; remate: siete votos, uno fue la mano de Felipe pidiendo un boli; enseñanza «Quien levanta la mano, firma sin querer.»
+- **C «¿Sabías que?» (formato nuevo)** (48 s): historia real y verificada. Dato: el 26 de junio de 1974, en un supermercado Marsh de Troy (Ohio), el primer producto escaneado con código de barras fue un paquete de 10 chicles Wrigley's Juicy Fruit; costaba 67 céntimos. Fuentes: GS1 (gs1.org, «Marsh holds place of honor in history of GS1 barcode»), Smithsonian National Museum of American History (si.edu, «Supermarket Scanner») y Supermarket News. Los chistes (la nómina de Felipe, el láser que se rinde) son ficción y se distinguen del dato. Estructura: gancho «¿Sabías que…?» ≤ 3 s, Neo da el dato en «Dato:», Felipe y Sindy reaccionan, remate y enseñanza.
+- **Coletilla de Felipe:** al dueño no le gusta «eso lo sé yo de buena tinta» (además la voz leía «guanatinta»). Propuestas enviadas; pendiente de elección.
