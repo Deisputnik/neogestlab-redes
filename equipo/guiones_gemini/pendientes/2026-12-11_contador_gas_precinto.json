@@ -1,0 +1,156 @@
+{
+  "slug": "contador-gas-precinto",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Ahorrar con trampas siempre sale a pagar el doble.",
+  "recuerdo": "Como la factura de luz que subió por el aire acondicionado.",
+  "titulo_fijo": "CUANDO TU CUÑADO TRUCA LA CALEFACCIÓN",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha inflado el contador del gas?",
+  "giro": "Felipe creyó frenar el contador pero puenteó el circuito al revés.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de factura disparada en invierno con chapuza doméstica que sale al revés.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un cuñado trucando el contador para pagar menos termina disparando la lectura de todo el bloque.",
+  "resumen": "Rosa descubre un recibo brutal de gas porque Felipe trucó el contador creyendo que ahorraba.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Cuatrocientos euros de gas, Felipe Lotas!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Pff! Culpa del frío. El contador gira con rabia.",
+      "por_que_hace_gracia": "Culpar al clima de que un aparato gire demuestra su ignorancia con aires de experto."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Gira porque le pegaste un imán de propaganda, enterado.",
+      "por_que_hace_gracia": "Desmonta el truco ridículo de frenar maquinaria moderna con un imán de nevera."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Entra repitiendo su saludo callejero para pedir limosna aprovechando la discusión ajena."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "pasillo3d",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "¡Hostia! Si explota el bloque, que sea fuera de horario.",
+      "por_que_hace_gracia": "Trata el riesgo de explosión con la frialdad de no querer molestias personales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! Vendo calor robado bien barato.",
+      "por_que_hace_gracia": "Pretende comercializar el calor residual del descansillo como si fuera gas natural."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "Ese imán frena lecturas trucadas. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Defiende una teoría absurda de internet justo cuando ha provocado el desastre."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Felipe ha calefactado la escalera entera! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Descubre la chapuza que pagarán entre todos antes de pedir auxilio técnico."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el imán alteró el contador. Consumo disparado. Habéis pagado la sauna del presidente, Rosa.",
+      "por_que_hace_gracia": "Expone con frialdad matemática cómo el invento casero financió el confort del vecino rival."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar con trampas siempre sale a pagar el doble.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 128,
+  "titulo_capitulo": "Calor a traición",
+  "avance_siguiente": "Siguiente: el SMS misterioso de aduanas que exige dos euros para liberar un paquete.",
+  "origen_revelado": "Rosa confiesa que guarda las cartas del banco sin abrir para no estresarse.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Manipulaciones caseras en repartidores de calefacción central que terminan alterando lecturas y encareciendo recibos comunitarios."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "gas y calefacción",
+    "texto": "¿Si congelo el gas me devuelven el recibo en cubitos?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que tocan el contador o de los que pagan temblando?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Hostia! Si explota el bloque, que sea fuera de horario.",
+      "por_que_incomoda": "Acepta una posible catástrofe mortal en el vecindario preocupándose solo de no perder horas de descanso."
+    },
+    {
+      "escena": 9,
+      "frase": "Habéis pagado la sauna del presidente, Rosa.",
+      "por_que_incomoda": "La cruda realidad económica de los bloques donde el vecino abusador vive a costa del incauto."
+    }
+  ],
+  "siembra": {
+    "palabra": "imán"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe cuatrocientos euros del recibo inflado de gas."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T06:14:27Z",
+  "corregido_en_ronda": 1
+}

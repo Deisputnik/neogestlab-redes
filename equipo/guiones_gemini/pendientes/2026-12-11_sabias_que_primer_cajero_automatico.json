@@ -1,0 +1,114 @@
+{
+  "slug": "primer_cajero_automatico",
+  "set": "bar",
+  "hora": 20,
+  "titulo_fijo": "EL PRIMER CAJERO AUTOMÁTICO DIO DIEZ LIBRAS",
+  "moraleja": "El cajero da dinero, pero nunca hace milagros.",
+  "titular_post": "¿Sabías que el primer cajero automático del mundo lo estrenó un actor en Londres?",
+  "resumen": "Neo cuenta cuándo se estrenó el primer cajero automático en Londres y Felipe confiesa su drama con el saldo.",
+  "hecho_id": "primer_cajero_automatico",
+  "pregunta_final": {
+    "jambo": "¿Si abrazo al cajero automático, me da dinero por cariño?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que un actor estrenó el primer cajero?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "grita",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Seguro que pidió un préstamo en directo. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: En mil novecientos sesenta y siete, el primer cajero en Enfield dio diez libras a Reg Varney.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Hoy metes la tarjeta y el cajero te mira con mucha pena.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "A mí el mío me traga la tarjeta y me da las gracias.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "enfado",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Normal, si hasta la máquina sabe que vienes sin saldo.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "En aquel estreno salió dinero, no como en tu cuenta corriente.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El cajero da dinero, pero nunca hace milagros.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Barclays: «From the archives: the ATM is 50» (home.barclays, 2017)",
+    "Guinness World Records: «First cash dispenser»"
+  ],
+  "hecho_dato": "El 27 de junio de 1967 se estrenó el primer cajero automático del mundo, en una sucursal de Barclays en Enfield, al norte de Londres: daba un billete de 10 libras por vez y el primero en sacar dinero fue el actor Reg Varney.",
+  "fuente": "gemini",
+  "generado": "2026-12-11T06:16:09Z"
+}

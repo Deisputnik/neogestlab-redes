@@ -1,0 +1,156 @@
+{
+  "slug": "alquiler-sofa-por-horas",
+  "set": "salon2",
+  "hora": 15,
+  "moraleja": "Cobrar por el sofá sale caro al inquilino.",
+  "recuerdo": "Como cuando Rosa intentó alquilar la terraza por cuatrocientos euros.",
+  "titulo_fijo": "CUANDO ALQUILAS EL SOFÁ POR HORAS",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién ha reservado el sofá del salón?",
+  "giro": "El Pintas metió a dormir en el sofá al mismísimo dueño del piso.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Toca la crisis brutal de vivienda y la especulación salvaje llevada al extremo del mobiliario básico.",
+  "ambito": "casa",
+  "chiste_base": "Cobrar a los propios convivientes por sentarse en el salón y acabar alquilándoselo al propietario.",
+  "resumen": "Rosa intenta cobrar peaje por usar el sofá y Neo descubre que se lo alquilaron al casero.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "seco",
+      "t": "¡El sofá está reservado hasta las seis!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Rosa! ¿Cobras por sentarse en nuestra propia casa?",
+      "por_que_hace_gracia": "Indignación genuina del gorrón al ver que le aplican su propia medicina monetaria."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¡Cómeme los huevos! Aquí cada cojín amortiza su espacio.",
+      "por_que_hace_gracia": "Usa jerga tributaria absurda para justificar la tacañería más cutre."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Se cuela soltando su saludo en bucle para rascar monedas del negocio ajeno."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "terraza",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Concha Quetón debe tres semanas de siesta en terciopelo.",
+      "por_que_hace_gracia": "Incluso en el sofá por horas hay deudas crónicas de vecinos morosos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! Subarriendo la esquina blanda barato.",
+      "por_que_hace_gracia": "Revende fracciones de un mueble que ni siquiera le pertenece."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡En ese sofá duerme don Anselmo, el casero!",
+      "por_que_hace_gracia": "Descubren que han metido en el negocio clandestino al único que puede desahuciarlos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Le cobraste peaje al dueño! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Señala la audacia suicida de estafar a quien tiene la sartén por el mango."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el casero pagó diez euros por el sofá. Mañana os sube el alquiler trescientos.",
+      "por_que_hace_gracia": "Neo expone el balance económico desastroso: diez euros ganados frente a trescientos perdidos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cobrar por el sofá sale caro al inquilino.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 131,
+  "titulo_capitulo": "Peaje en el tres plazas",
+  "avance_siguiente": "Siguiente: la báscula de baño inteligente que cobra comisión por marcar sobrepeso.",
+  "origen_revelado": "Rosa admite que de niña cobraba entrada a sus hermanos para mirar por el balcón.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "informe sobre el mercado del alquiler urbano",
+    "resumen": "Proliferación del subarriendo informal de espacios mínimos en viviendas compartidas para compensar el coste del alquiler."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "alquiler y descanso",
+    "texto": "¿Si duermo de pie cuenta como plaza de garaje?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "rosa": "¡Cómeme los huevos!",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Cobrarías por dejar sitio en el sofá o prefieres paz en casa?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Cómeme los huevos! Aquí cada cojín amortiza su espacio.",
+      "por_que_incomoda": "La mercantilización extrema del hogar donde sentarse deja de ser un derecho y se vuelve peaje."
+    },
+    {
+      "escena": 9,
+      "frase": "Mañana os sube el alquiler trescientos.",
+      "por_que_incomoda": "El terror asfixiante a que cualquier intento torpe de llegar a fin de mes termine en desahucio fulminante."
+    }
+  ],
+  "siembra": {
+    "palabra": "sofá"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila al casero para que no vuelva a colarse a echar la siesta."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "¡Cómeme los huevos!",
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T06:14:27Z",
+  "corregido_en_ronda": 1
+}

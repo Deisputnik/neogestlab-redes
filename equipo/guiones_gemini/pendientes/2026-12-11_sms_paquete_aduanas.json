@@ -1,0 +1,147 @@
+{
+  "slug": "sms-paquete-aduanas",
+  "set": "portal",
+  "hora": 11,
+  "moraleja": "Quien busca chollos por mensaje acaba perdiendo la cartera.",
+  "recuerdo": "Como la fianza que Rosa perdió por pintar encima de la humedad.",
+  "titulo_fijo": "CUANDO TE COBRAN POR UN PAQUETE FALSO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿De quién es el paquete retenido en aduanas?",
+  "giro": "No existía paquete alguno y la tarjeta se usó en suscripciones trampa.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explota la epidemia de SMS fraudulentos de paquetería con el gancho del temor a perder un envío.",
+  "ambito": "compras",
+  "chiste_base": "Creer que te retienen un regalo valioso por dos euros y acabar regalando las claves bancarias.",
+  "resumen": "Felipe convence a Rosa de pagar un recargo por un paquete falso y Neo destapa el engaño.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Piden tarjeta o queman el paquete, Rosa!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Rosa Melano jamás paga rescates por correo!",
+      "por_que_hace_gracia": "Se niega al chantaje con orgullo absurdo mientras sospecha del gasto ajeno."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Hostia! Que arda todo el almacén con los carteros dentro.",
+      "por_que_hace_gracia": "Responde con una brutalidad desproporcionada ante un simple trámite de paquetería."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aparece de repente multiplicando su muletilla para pedir dinero en pleno follón."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "Metí la tarjeta porque vi sellos oficiales muy bonitos.",
+      "por_que_hace_gracia": "Cree que unos iconos gráficos garantizan honradez institucional absoluta."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! Yo descargo cajas sin preguntas.",
+      "por_que_hace_gracia": "Ofrece sus servicios de porteador clandestino para paquetes inexistentes."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Diste las claves a mafias! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Pasa del desprecio al pánico al ver el agujero económico que acaban de abrir."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: no había paquete. Con tu tarjeta pagan masajes en Manila, Rosa.",
+      "por_que_hace_gracia": "La IA detalla con frialdad el destino absurdo del dinero robado por culpa de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien busca chollos por mensaje acaba perdiendo la cartera.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 129,
+  "titulo_capitulo": "Rescate en el buzón",
+  "avance_siguiente": "Siguiente: la foto de una bolsa sospechosa que incendia el grupo de vecinos.",
+  "origen_revelado": "Felipe presume de haber trabajado de informático por reiniciar una fotocopiadora.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "alerta de la oficina de seguridad del internauta",
+    "resumen": "Campañas masivas de SMS falsos simulando envíos postales para robar tarjetas mediante cargos menores iniciales."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "estafas y envíos",
+    "texto": "¿Si denuncio un timo me abonan el disgusto en puntos?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Te fías de cualquier SMS o revisas hasta el remitente?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Hostia! Que arda todo el almacén con los carteros dentro.",
+      "por_que_incomoda": "Desea la muerte violenta de trabajadores postales por un simple paquete sospechoso."
+    },
+    {
+      "escena": 8,
+      "frase": "Con tu tarjeta pagan masajes en Manila, Rosa.",
+      "por_que_incomoda": "La indefensión de perder dinero real en estafas internacionales sin posibilidad de recuperación."
+    }
+  ],
+  "siembra": {
+    "palabra": "tarjeta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila los movimientos bancarios para que Felipe no toque el móvil."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T06:14:27Z",
+  "corregido_en_ronda": 1
+}
