@@ -506,6 +506,8 @@ def main():
     cands = candidatas()
     reales, base_mut = seleccionar(cands)
     piezas = list(reales) + [mutar(c, k) for k, c in enumerate(base_mut)]
+    if os.environ.get("CALIDAD_GEMINI_SOLO_MUTANTES"):   # 2.ª pasada: la 1.ª agotó MAX_LLAMADAS (503 de Gemini) antes de llegar a los mutantes
+        piezas = piezas[len(reales):]
     print(f"Candidatas evaluadas por Calidad (API): {len(cands)}; elegidas {len(reales)} reales + {len(piezas) - len(reales)} mutantes")
     cli = Cliente()
     if not args.seco and not cli.hay_claves():

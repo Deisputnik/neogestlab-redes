@@ -47,6 +47,8 @@ jobs:
       - name: Evaluar con Gemini y comparar con Calidad (API)
         env:
           CALIDAD_GEMINI_SALIDA: ${{ runner.temp }}/calidad_gemini
+          CALIDAD_GEMINI_SOLO_MUTANTES: "1"   # 2.ª pasada (11/12): solo los 4 mutantes; las 16 reales ya se evaluaron en la 1.ª
+          CALIDAD_GEMINI_MAX_LLAMADAS: "25"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
