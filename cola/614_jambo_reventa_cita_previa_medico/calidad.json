@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio sólido: apertura en frío correcta (título grande desde el fotograma 0 sobre la escena del lío), técnica limpia (63.7s, -14.3 LUFS, pico -1.49 dBFS, sin silencios), marca y cierre correctos (isotipo 2026 en insignia y tarjeta, sin plano de casa al cierre). Gancho en segundo cero cumple y hay varios golpes con mecanismo de humor negro reconocible, con remate de Neo que deja a Rosa en evidencia con cifra exacta. Enseñanza con tono de refrán, sin la palabra prohibida. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra, hashtags, cierre de prueba gratuita) y voces ElevenLabs (reparto completo, válido).",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién me debe la cita, Rosa?', son 6 palabras en mitad del lío que plantean una acusación de deuda/culpa que solo se resuelve en el remate de Neo (quién debe realmente las llamadas tarifadas)."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
+      "mecanismo": "Humor negro: frialdad de trámite ante un plazo mortal, dicho como aviso administrativo."
+    },
+    {
+      "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
+      "mecanismo": "Desvergüenza con lógica fría: Concha trata la urgencia médica como un trámite burocrático que puede esperar, sin inmutarse."
+    },
+    {
+      "frase": "Turnos de Concha, precio de amigo. Dame algo, por mis hijos.",
+      "mecanismo": "El que saca tajada del desastre: el Pintas se cuela como intermediario de un mercado negro de citas básicas."
+    },
+    {
+      "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
+      "mecanismo": "Remate con cifra exacta al final que deja a Rosa en evidencia: sin médico y encima con recargo en la factura."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-11T11:51:46Z",
+  "revisor": "Calidad (API)"
+}
