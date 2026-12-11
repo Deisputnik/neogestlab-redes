@@ -1,10 +1,19 @@
 {
- "hora_utc": "2026-12-11 00:22 UTC",
+ "hora_utc": "2026-12-11 02:03 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-11T00:22:47Z",
+   "hora": "2026-12-11T02:03:54Z",
+   "regla": "R9",
+   "accion": "expirar cola/589_jambo_factura_gas_caldera",
+   "piezas": [
+    "589_jambo_factura_gas_caldera"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h"
+  },
+  {
+   "hora": "2026-12-11T02:03:54Z",
    "regla": "R1",
    "accion": "lanzar render_piezas.yml",
    "piezas": [
@@ -16,41 +25,13 @@
     "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-11T00:22:47Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
   }
  ],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R12",
-   "accion": "reprogramar 603_jambo_bulo_ayuda_comida",
-   "piezas": [
-    "603_jambo_bulo_ayuda_comida"
-   ],
-   "resultado": "movida: 2026-12-10T12:40:00+01:00 -> 2026-12-16T19:40:00+01:00 · sin vídeo: su hora pasó hace 4.0 h"
-  },
-  {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R12",
-   "accion": "reprogramar 613_jambo_devolucion_vestido_etiqueta_boda",
-   "piezas": [
-    "613_jambo_devolucion_vestido_etiqueta_boda"
-   ],
-   "resultado": "movida: 2026-12-10T14:30:00+01:00 -> 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h"
-  },
   {
    "hora": "2026-12-10T15:37:19Z",
    "regla": "R1",
@@ -146,26 +127,40 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T02:03:54Z",
+   "regla": "R9",
+   "accion": "expirar cola/589_jambo_factura_gas_caldera",
+   "piezas": [
+    "589_jambo_factura_gas_caldera"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h"
+  },
+  {
+   "hora": "2026-12-11T02:03:54Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "589_jambo_factura_gas_caldera",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 3,
-   "horas_para_salir": -5.7,
-   "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
-   "regla": "R4"
-  },
-  {
    "pieza": "901_piloto_a_la_multa_de_nadie",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.1,
+   "horas_para_salir": 5.4,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -174,7 +169,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 10.1,
+   "horas_para_salir": 8.4,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -183,8 +178,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 31.1,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 29.4,
+   "motivo": "renderizada hace 1.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -192,7 +187,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 60.3,
+   "horas_para_salir": 58.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -201,16 +196,16 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 68.1,
+   "horas_para_salir": 66.4,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
   {
-   "pieza": "603_jambo_bulo_ayuda_comida",
+   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 138.3,
+   "horas_para_salir": 157.4,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -219,7 +214,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 84.3,
+   "horas_para_salir": 82.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -228,7 +223,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 108.3,
+   "horas_para_salir": 106.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -237,7 +232,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 114.3,
+   "horas_para_salir": 112.6,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -246,7 +241,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 132.3,
+   "horas_para_salir": 130.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -255,7 +250,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 156.3,
+   "horas_para_salir": 154.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -264,19 +259,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 180.3,
+   "horas_para_salir": 178.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 13,
+  "paradas": 12,
   "por_tipo": {
-   "rechazada": 5,
+   "rechazada": 4,
    "sin_nota": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -290,12 +285,6 @@
   "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-12-03T16:30:03Z",
-   "pieza": "rec547_golpe5_menu_semanal_caducado",
-   "motivo": "rechazada por Calidad (nota 83) y su hora pasó hace 6.0 h",
-   "borrada": true
-  },
   {
    "hora": "2026-12-03T18:41:22Z",
    "pieza": "551_jambo_paquete_vecino_misterioso",
@@ -408,6 +397,12 @@
    "hora": "2026-12-10T04:39:06Z",
    "pieza": "585_jambo_fin_de_mes_dia_doce",
    "motivo": "rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-11T02:03:54Z",
+   "pieza": "589_jambo_factura_gas_caldera",
+   "motivo": "rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h",
    "borrada": true
   }
  ],
@@ -613,7 +608,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-11T00:22:47Z",
+  "R1:render_piezas.yml": "2026-12-11T02:03:54Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
   "R8:guionista_gemini.yml": "2026-12-11T00:22:47Z",
