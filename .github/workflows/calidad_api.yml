@@ -80,6 +80,11 @@ jobs:
         if: steps.hay.outputs.n != '0'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # 11/12/2026: respaldo de Calidad con Gemini (herramientas/calidad_gemini.py; interruptor equipo/control/calidad_respaldo.json). Solo se usa si Anthropic
+          # no está disponible por un motivo permanente (sin clave, 401/402/403, saldo agotado, cuenta suspendida); con Anthropic funcionando no se toca.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
           CALIDAD_SILENCIOSA: ${{ (github.event.inputs.origen == 'reloj' || github.event_name == 'workflow_run') && '1' || '' }}
           CALIDAD_HILOS: "5"
           CALIDAD_MAX_PIEZAS: "4"

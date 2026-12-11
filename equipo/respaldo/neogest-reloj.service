@@ -1,0 +1,11 @@
+[Unit]
+Description=Neogest Lab - lanzar el Reloj de GitHub Actions (respaldo)
+Documentation=https://github.com/Deisputnik/neogestlab-redes/blob/main/equipo/respaldo/LEEME.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/neogest-reloj-servidor
+# el token lo lee el propio script de /etc/neogest/reloj.env (solo root); no va en este fichero
+TimeoutStartSec=90

@@ -824,7 +824,7 @@ def _linea_tablon(resultados, sin_render_n, al_dia_n):
     for r in resultados:
         if r["escrito"]:
             estado = f"aprobada ({r['nota']})" if r["aprobado"] else f"rechazada ({r.get('nota')})"
-            partes.append(f"{r['pid']} {estado}: {r['resumen']}")
+            partes.append(f"{r['pid']} {estado}{' [respaldo Gemini]' if r.get('respaldo') else ''}: {r['resumen']}")
         else:
             partes.append(f"{r['pid']} SIN calidad.json nuevo ({r['resumen'] or 'sin resumen'})")
     cuerpo = " · ".join(partes)
@@ -840,7 +840,11 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
     corte = inicio + (PRESUPUESTO_S if presupuesto_s is None else presupuesto_s)
     duro = corte + (GRACIA_S if gracia_s is None else gracia_s)
 
+    caido = threading.Event()   # 11/12/2026: Anthropic no disponible por un motivo PERMANENTE (ver _es_permanente): no se sigue llamándola en esta pasada
+
     def tarea(pid):
+        if caido.is_set():
+            return {"pid": pid, "escrito": False, "permanente": True, "resumen": "Anthropic no disponible (error permanente)"}
         if time.monotonic() > corte:
             return None                      # no empezada: queda para la siguiente pasada
         try:
@@ -848,6 +852,10 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
         except PresupuestoAgotado:
             return {"pid": pid, "escrito": False, "resumen": "sin tiempo en esta pasada: se reintenta en la siguiente"}
         except Exception as e:
+            if _es_permanente(e):
+                caido.set()
+                return {"pid": pid, "escrito": False, "permanente": True, "motivo_permanente": f"{type(e).__name__} {getattr(e, 'status_code', '')}".strip(),
+                        "resumen": f"error: {e}"}
             return {"pid": pid, "escrito": False, "resumen": f"error: {e}"}
 
     por_pid = {}
@@ -858,6 +866,46 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
             if r is not None:
                 por_pid[futuros[fut]] = r
     return [por_pid[p] for p in pids if p in por_pid]
+
+
+def _es_permanente(e):
+    """11/12/2026 (respaldo de Calidad con Gemini): True solo para 401/402/403 o saldo agotado/cuenta suspendida; nunca 429/5xx/timeouts."""
+    try:
+        import calidad_gemini
+        return calidad_gemini.es_error_permanente(e)
+    except Exception:
+        return False
+
+
+def _modo_respaldo():
+    """«auto» | «off» | «forzar» (equipo/control/calidad_respaldo.json). Si el módulo del respaldo no carga, «off»: comportamiento de siempre."""
+    try:
+        import calidad_gemini
+        return calidad_gemini.leer_modo()
+    except Exception:
+        return "off"
+
+
+def evaluar_lote(cliente, sistema, pids, modo="auto", directo=False, respaldo=None):
+    """Anthropic primero (como siempre). Solo si falla por un motivo PERMANENTE (o `directo`: sin clave / modo forzar) las piezas sin veredicto
+    pasan a Calidad de respaldo con Gemini (herramientas/calidad_gemini.py). 429/5xx/timeouts NO activan el respaldo. `respaldo` = módulo inyectable."""
+    def por_respaldo(lista, motivo):
+        r = respaldo
+        if r is None:
+            import calidad_gemini as r
+        r.anotar_aviso(motivo)
+        print(f"Calidad: Anthropic no disponible ({motivo}); {len(lista)} pieza(s) al respaldo de Gemini", flush=True)
+        return r.evaluar_lote(lista)
+
+    if directo:
+        return por_respaldo(pids, "modo forzar" if modo == "forzar" else "falta ANTHROPIC_API_KEY")
+    resultados = evaluar_en_paralelo(cliente, sistema, pids)
+    caidas = [r for r in resultados if r.get("permanente")]
+    if caidas and modo != "off":
+        motivo = next((r.get("motivo_permanente") for r in caidas if r.get("motivo_permanente")), "error permanente de Anthropic")
+        nuevos = {r["pid"]: r for r in por_respaldo([r["pid"] for r in caidas], motivo)}
+        resultados = [nuevos.get(r["pid"], r) if r.get("permanente") else r for r in resultados]
+    return resultados
 
 
 def guardar():
@@ -874,7 +922,9 @@ def guardar():
         if j and j.get("calidad"):
             piezas[n[:-5]] = j
     linea = _leer(os.path.join(STASH, "tablon.txt"))
-    if not piezas and not linea:
+    aviso = _leer(os.path.join(STASH, "registro.txt"))      # 11/12/2026: respaldo de Calidad (AVISO en registro.log)
+    pendiente = _leer(os.path.join(STASH, "pendiente.txt"))  # ... y UNA línea al día en equipo/pendiente_usuario.md
+    if not piezas and not linea and not aviso:
         print("Calidad (guardar): nada que subir")
         return 0
 
@@ -894,13 +944,22 @@ def guardar():
         if linea:
             with open(TABLON, "a", encoding="utf-8") as f:
                 f.write(linea if linea.endswith("\n") else linea + "\n")
+        if aviso:
+            with open(os.path.join(RAIZ, "registro.log"), "a", encoding="utf-8") as f:
+                f.write(aviso if aviso.endswith("\n") else aviso + "\n")
+        if pendiente:
+            ruta = os.path.join(RAIZ, "equipo", "pendiente_usuario.md")
+            clave = pendiente.split(")")[0]     # «- Calidad en respaldo Gemini (11/12/2026»: una línea por día
+            if clave not in _leer(ruta):
+                with open(ruta, "a", encoding="utf-8") as f:
+                    f.write(pendiente if pendiente.endswith("\n") else pendiente + "\n")
         return n
 
     git("config", "user.name", "expedientes-bot")
     git("config", "user.email", "expedientes-bot@users.noreply.github.com")
     for intento in range(1, 7):
         aplicar()
-        git("add", "equipo/tablon.md", "cola/")
+        git("add", "equipo/tablon.md", "cola/", "registro.log", "equipo/pendiente_usuario.md")
         if git("diff", "--cached", "--quiet").returncode == 0:
             print("Sin cambios que commitear")
             return 0
@@ -920,22 +979,27 @@ def guardar():
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "guardar":
         sys.exit(guardar())
-    try:
-        import anthropic
-    except ImportError:
-        print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
-        sys.exit(1)
+    # 11/12/2026: respaldo con Gemini (equipo/control/calidad_respaldo.json). Con Anthropic funcionando nada de esto cambia el comportamiento.
+    modo = _modo_respaldo()
     api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
-        sys.exit(1)
+    directo = modo == "forzar" or (modo == "auto" and not api_key)   # sin llamar a Anthropic
+    anthropic = None
+    if not directo:
+        try:
+            import anthropic
+        except ImportError:
+            print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
+            sys.exit(1)
+        if not api_key:
+            print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
+            sys.exit(1)
 
     shutil.rmtree(STASH, ignore_errors=True)
     pendientes, al_dia, sin_render = piezas_pendientes()
     resultados = []
     if pendientes:
-        cliente = anthropic.Anthropic(api_key=api_key, max_retries=0, timeout=240.0)   # los reintentos los hace _crear_mensaje
-        resultados = evaluar_en_paralelo(cliente, _sistema(), pendientes[:MAX_PIEZAS])
+        cliente = None if directo else anthropic.Anthropic(api_key=api_key, max_retries=0, timeout=240.0)   # los reintentos los hace _crear_mensaje
+        resultados = evaluar_lote(cliente, None if directo else _sistema(), pendientes[:MAX_PIEZAS], modo, directo)
         if len(pendientes) > len(resultados):
             print(f"Calidad (API): {len(pendientes) - len(resultados)} piezas quedan para la siguiente pasada")
 
