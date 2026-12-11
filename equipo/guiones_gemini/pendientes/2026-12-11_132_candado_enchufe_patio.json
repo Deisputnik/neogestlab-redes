@@ -1,0 +1,150 @@
+{
+  "slug": "132_candado_enchufe_patio",
+  "set": "salon2",
+  "hora": 14,
+  "moraleja": "Ahorrar en enchufes suele calentar la cuenta ajena.",
+  "recuerdo": "615_jambo_parte_falso_seguro_gotera",
+  "titulo_fijo": "CUANDO LA JEFA PONE CANDADO AL ENCHUFE",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién paga la luz del alargador de la nevera?",
+  "giro": "El alargador no alimentaba la nevera, alimentaba la tostadora del Pintas.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de conflicto doméstico por consumo de luz e insolidaridad de barrio en el salón.",
+  "ambito": "casa",
+  "chiste_base": "Rosa pone candado a los enchufes para ahorrar y descubre que el alargador del pasillo paga la merienda del vecino.",
+  "resumen": "Rosa bloquea los enchufes de la casa para ahorrar luz y Neo descubre que la casa paga la tostadora del Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Felipe, le he puesto candado al alargador!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Hostia, Rosa! ¡Felipe Lotas no enfria ni el yogur! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe se indigna al no poder usar electrodomésticos básicos por la tacañería de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas gorronea ayuda mientras se aprovecha de la situación."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Manda huevos! Tenéis la leche tibia y los yogures bailando salsa.",
+      "por_que_hace_gracia": "Sindy ironiza con frialdad sobre el estado nauseabundo de la comida sin nevera."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Qué pasa, loco! Se me congela el pan en la calle.",
+      "por_que_hace_gracia": "El Pintas se queja absurdamente del frío exterior para dar pena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Tranquilos! Conecté el alargador al portal. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe presumía de solución genial conectando cables al azar por el patio.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Coño, Felipe! ¡El cable vuelve a la cocina! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy descubre que el enchufe robado del portal vuelve a alimentar su propia casa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el alargador alimenta la tostadora del Pintas. Pagáis el candado del desayuno.",
+      "por_que_hace_gracia": "Neo desmonta la jugada revelando que solo financiaban el desayuno del gorrón."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en enchufes suele calentar la cuenta ajena.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 132,
+  "titulo_capitulo": "Enchufes bajo llave",
+  "avance_siguiente": "Siguiente: la devolución de la freidora con grasa de tres cumpleaños.",
+  "origen_revelado": "Rosa guarda todas las llaves en un joyero antiguo de su madre.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Reparto de consumos de electricidad y lecturas estimadas en pisos compartidos."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "luz",
+    "texto": "¿Si desenchufo el cargador del móvil sigue saliendo electricidad a la calle?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres más de Rosa que pone candados o de Felipe que tira cables al patio?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Tenéis la leche tibia y los yogures bailando salsa.",
+      "por_que_incomoda": "Trata el consumo de alimentos podridos por tacañería con total indiferencia."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el alargador alimenta la tostadora del Pintas.",
+      "por_que_incomoda": "Constata con frialdad presupuestaria que la pobreza propia financia el abuso ajeno."
+    }
+  ],
+  "siembra": {
+    "palabra": "alargador"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa guarda el candado del enchufe para la nevera del pasillo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T11:13:24Z",
+  "corregido_en_ronda": 1
+}

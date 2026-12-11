@@ -1,0 +1,150 @@
+{
+  "slug": "133_freidora_aire_devolucion",
+  "set": "cocina3d",
+  "hora": 19,
+  "moraleja": "Usar la garantía como buffet siempre sale caro.",
+  "recuerdo": "613_jambo_devolucion_vestido_etiqueta_boda",
+  "titulo_fijo": "CUANDO INTENTAS DEVOLVER LA FREIDORA TRAS LA FIESTA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Conseguirá Rosa devolver la freidora usada?",
+  "giro": "La freidora no la compró Rosa; la alquiló Felipe con permanencia.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Usa la picaresca española de usar un electrodoméstico y devolverlo raspando el plazo legal.",
+  "ambito": "compras",
+  "chiste_base": "Rosa intenta devolver una freidora tras trece días de uso pero Felipe le borra la marca al limpiarla.",
+  "resumen": "Rosa quiere devolver una freidora usada trece días y acaba comprándola porque borraron la marca al raspar.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Rosa Melano exige limpiar esta marca de freidora!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Lo vi en Tok Tok! Tienes catorce días naturales, Rosa.",
+      "por_que_hace_gracia": "Felipe pontifica sobre leyes de consumo para justificarse."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha para pedir limosna durante la discusión."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "¡Pero si huele a chistorra a tres manzanas, pedazo de tacaña!",
+      "por_que_hace_gracia": "Sindy desenmascara el intento miserable de devolver un aparato sucio."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Qué pasa, loco! Tráete dos croquetas de la freidora.",
+      "por_que_hace_gracia": "El Pintas quiere comida gratis antes de que se lleven el electrodoméstico."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "t": "¡Tranquilas! Borré la grasa raspando la marca con nanas.",
+      "por_que_hace_gracia": "Felipe cree haber solucionado el problema destrozando la identidad del producto.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Habéis destruido el aparato! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy se desespera al ver el estropicio y llama a la IA."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la freidora era alquilada. Al raspar la marca habéis comprado un plástico.",
+      "por_que_hace_gracia": "Neo confirma que al intentar engañar a la tienda se han quedado con la deuda."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Usar la garantía como buffet siempre sale caro.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 133,
+  "titulo_capitulo": "Garantía con chistorra",
+  "avance_siguiente": "Siguiente: el misterio de las cartas del buzón quemadas en la terraza.",
+  "origen_revelado": "Sindy trabajó un verano de cajera en un supermercado de descuento.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "informe de consumo sobre desistimiento",
+    "resumen": "Plazo de catorce días para devolución de compras a distancia y uso indebido."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "compras",
+    "texto": "¿Si devuelvo la caja vacía me devuelven la mitad del dinero?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de las que devuelven la ropa usada o de los que la raspan con estropajo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Pero si huele a chistorra a tres manzanas, pedazo de tacaña!",
+      "por_que_incomoda": "Muestra la falta de vergüenza al intentar colar basura usada como nueva."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la freidora era alquilada. Al raspar la marca habéis comprado un plástico.",
+      "por_que_incomoda": "Evidencia el castigo económico automático a la torpeza del consumidor estafador."
+    }
+  ],
+  "siembra": {
+    "palabra": "marca"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe doscientos euros de la freidora lijada."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T11:13:24Z",
+  "corregido_en_ronda": 1
+}

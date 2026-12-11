@@ -1,0 +1,150 @@
+{
+  "slug": "135_patinetes_pasillo_cobro",
+  "set": "salon3d",
+  "hora": 16,
+  "moraleja": "Alquilar el pasillo para enchufes ajenos arruina la luz.",
+  "recuerdo": "616_jambo_habitacion_balcon_alquiler",
+  "titulo_fijo": "CUANDO ALQUILAS EL PASILLO DE APARCAMIENTO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿De quién son los cuatro patinetes que bloquean el pasillo?",
+  "giro": "El Pintas no aparcaba patinetes; cobraba por cargar baterías con la luz de la casa.",
+  "marca": false,
+  "nombre_completo_dicho": "jambo",
+  "por_que_funcionara": "Refleja el descontrol del espacio compartido y el negocio pirata con la luz de la comunidad.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Rosa alquila el pasillo para guardar patinetes y descubre que el Pintas los enchufaba a su contador.",
+  "resumen": "Rosa cobra por aparcar patinetes en el pasillo y Neo desvela que el Pintas recargaba baterías con la luz de Rosa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Cobro dos euros por aparcar patinetes aquí!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Manda huevos, Rosa! ¡Hay trastos tapando toda la salida!",
+      "por_que_hace_gracia": "Sindy se indigna por el peligro de incendio y bloqueo en la vivienda."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "pasillo3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡Felipe Lotas sabe que la movilidad se paga sola! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe usa jerga ecológica moderna para justificar el estorbo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas se justifica pidiendo limosna."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "giro": true,
+      "t": "¡El Reseco me paga por guardar sus patinetes aquí!",
+      "por_que_hace_gracia": "Rosa presume de mente empresarial cobrando por destrozar la casa.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Qué pasa, loco! Son de mis colegas del barrio.",
+      "por_que_hace_gracia": "El Pintas admite el origen pirata de los vehículos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Coño, Rosa! ¡Están todos enchufados! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy descubre los cables ocultos consumiendo luz a toda mecha."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: cobrar por patinetes cuesta noventa euros de luz. El Pintas recarga gratis.",
+      "por_que_hace_gracia": "Neo demuestra la ridícula rentabilidad del negocio de Rosa frente a la estafa del Pintas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Alquilar el pasillo para enchufes ajenos arruina la luz.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 135,
+  "titulo_capitulo": "Patinetes en el pasillo",
+  "avance_siguiente": "Siguiente: el menú de Navidad con recargo por sentarse cerca del pasillo.",
+  "origen_revelado": "Neo mantiene su batería al catorce por ciento desde la fabricación.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "estudio sobre vivienda compartida y gastos",
+    "resumen": "Especulación con zonas comunes de la casa para usos comerciales o almacenaje."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "patinetes",
+    "texto": "¿Si un patinete no tiene gasolina por qué gasta mi luz?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de las que alquilan hasta el suelo o de los que cargan el patinete gratis?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Manda huevos, Rosa! ¡Hay trastos tapando toda la salida!",
+      "por_que_incomoda": "Denuncia el riesgo real de quedar atrapados por sacar unos míseros euros."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: cobrar por patinetes cuesta noventa euros de luz. El Pintas recarga gratis.",
+      "por_que_incomoda": "Pone de manifiesto la ruina de quien intenta especular sin saber sumar."
+    }
+  ],
+  "siembra": {
+    "palabra": "patinetes"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Queda prohibido aparcar vehículos con rueda en el pasillo."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T11:13:25Z",
+  "corregido_en_ronda": 1
+}

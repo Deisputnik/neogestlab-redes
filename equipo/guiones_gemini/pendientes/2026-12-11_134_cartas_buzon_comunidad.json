@@ -1,0 +1,178 @@
+{
+  "slug": "134_cartas_buzon_comunidad",
+  "set": "portal",
+  "hora": 11,
+  "moraleja": "Quemar la correspondencia ajena solo acelera la multa.",
+  "recuerdo": "618_jambo_plaza_garaje_trastero_clandestino",
+  "titulo_fijo": "CUANDO SE PIERDEN LAS CARTAS DEL BUZÓN",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién usa los sobres del portal para la barbacoa?",
+  "giro": "Rosa quemó la carta creyendo que era publicidad y era su propio aviso de embargo.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Conflicto tipiquísimo de vecindario humilde con correspondencia perdida y avisos oficiales ignoraos.",
+  "ambito": "barrio",
+  "chiste_base": "Sindy busca sus cartas de la pensión y resulta que Rosa y el Pintas usaron el buzón como leña.",
+  "resumen": "Sindy reclama cartas robadas del buzón y Neo demuestra que Rosa quemó tres avisos de embargo propios.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "¡Sindy Entes exige saber quién roba mis cartas!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Lo vi en Tok Tok! Serán los ladrones de identidad.",
+      "por_que_hace_gracia": "Felipe culpa a ciberdelincuentes internacionales de un despiste de escalera."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "terraza",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas confiesa y pide limosna disimuladamente."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "llora",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Ay, mi corasón! ¡Sin mi carta no resibo la pensión!",
+      "por_que_hace_gracia": "El Padre sesea y culpa a su corazón de la pérdida del pago.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Qué pasa, loco! Los sobres arden de cine, tronco.",
+      "por_que_hace_gracia": "El Pintas admite usar las cartas como papel de encendido."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "giro": true,
+      "t": "¡Rosa Melano quemó esas cartas para encender la barbacoa!",
+      "por_que_hace_gracia": "Rosa admite haber destruido correspondencia confidencial para cocinar.",
+      "risa": true,
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Coño, Rosa! ¡Eran citaciones judiciales! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy entra en pánico al saber que quemó notificaciones oficiales."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Rosa quemó las cartas del portal en la barbacoa. El fuego cuesta mil euros.",
+      "por_que_hace_gracia": "Neo calcula la factura exacta en penalizaciones por quemar las cartas."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quemar la correspondencia ajena solo acelera la multa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 134,
+  "titulo_capitulo": "Cenizas en el buzón",
+  "avance_siguiente": "Siguiente: el alquiler de huecos en el pasillo para guardar patinetes.",
+  "origen_revelado": "El Padre de Rosa guarda las recetas de médico en un sobre amarillo.",
+  "caso_real": {
+    "caso_id": "cr14",
+    "tipo_fuente": "nota informativa de la junta de propietarios",
+    "resumen": "Custodia y pérdida de documentos oficiales en casilleros postales comunitarios."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "cartas",
+    "texto": "¿Si quemo la carta del banco la deuda se vuelve ceniza?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de los que guardan las cartas o de las que las usan para la barbacoa?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Qué pasa, loco! Los sobres arden de cine, tronco.",
+      "por_que_incomoda": "Acepta la destrucción de derechos del vecino con absoluta tranquilidad."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: Rosa quemó las cartas del portal en la barbacoa.",
+      "por_que_incomoda": "La negligencia absurda se traduce directamente en bancarrota involuntaria."
+    }
+  ],
+  "siembra": {
+    "palabra": "cartas"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy no le perdona a Rosa la cita perdida del médico."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T11:13:24Z",
+  "corregido_en_ronda": 1
+}
