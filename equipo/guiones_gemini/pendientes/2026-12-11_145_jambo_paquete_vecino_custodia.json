@@ -1,0 +1,152 @@
+{
+  "slug": "145_jambo_paquete_vecino_custodia",
+  "set": "pasillo3d",
+  "hora": 12,
+  "moraleja": "Confiar el correo al vecino sale muy caro.",
+  "recuerdo": "607_jambo_devolucion_vestido_etiqueta_boda",
+  "titulo_fijo": "CUANDO EL VECINO TE SECUESTRA EL PAQUETE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Dónde están las botas retenidas en el descansillo?",
+  "giro": "El Pintas usó las botas del paquete retenido en el portal.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Aprovecha la tirantez cotidiana del reparto a domicilio y paquetes en el portal.",
+  "ambito": "barrio",
+  "chiste_base": "Sindy busca sus zapatillas y el Pintas le exige dos euros por haber custodiado la caja.",
+  "resumen": "Sindy reclama un paquete urgente retenido y el vecino le exige cobro tras habérselo estrenado.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Exijo saber quién tiene mis botas!",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Custodia de felpudo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas cobra comisión por secuestrar la correspondencia ajena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "El derecho de depósito vence hoy. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe justifica el secuestro de paquetes inventando leyes mercantiles."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! El paquete está guardado bajo llave.",
+      "por_que_hace_gracia": "El Pintas finge que tiene un almacén de alta seguridad en el descansillo."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Yo por custodiar cajas ajenas cobro retención de nocturnidad.",
+      "por_que_hace_gracia": "Rosa aprovecha cualquier abuso para intentar rascar su propia tasa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
+      "por_que_hace_gracia": "El Pintas ya se ha estrenado el calzado que contenía el paquete."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Lleva mis zapatillas puestas! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy descubre al caradura llevando puesto el paquete robado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
+      "por_que_hace_gracia": "Neo confirma con precisión la estafa absurda del punto de recogida pirata.",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Confiar el correo al vecino sale muy caro.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 145,
+  "titulo_capitulo": "Peaje en el felpudo",
+  "avance_siguiente": "Siguiente: la garantía congelada en la nevera de la cocina.",
+  "origen_revelado": "Sindy lleva tres años esperando un paquete que se perdió en la oficina postal.",
+  "caso_real": {
+    "caso_id": "cr19",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Extravíos y entregas a terceros no autorizados en bloques de viviendas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "paquetes",
+    "texto": "¿Si me abro una carta de despido, me cobran la entrega urgente?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de los que dejan la caja al vecino o de los que cobran peaje?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Qué pasa, loco! Custodia de felpudo. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Asumir la extorsión cotidiana entre vecinos por el correo."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
+      "por_que_incomoda": "La frialdad con la que se adueña y usa la propiedad ajena."
+    }
+  ],
+  "siembra": {
+    "palabra": "botas"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El Pintas le debe unas zapatillas nuevas a Sindy."
+    }
+  ],
+  "premisa_una_frase": "Sindy busca un paquete retenido en el portal y el Pintas exige custodia tras habérselo estrenado.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T17:17:42Z",
+  "corregido_en_ronda": 2
+}
