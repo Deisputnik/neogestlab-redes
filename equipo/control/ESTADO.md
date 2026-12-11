@@ -1,10 +1,9 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-11 08:10 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-11 08:12 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 901_piloto_a_la_multa_de_nadie | rechazada | Creador | -0.7 | R4 |
 | 903_piloto_c_sabias_que_chicles | rechazada | Creador | 2.3 | ninguna |
 | 902_piloto_b_la_derrama | sin_nota | Calidad | 23.3 | R2 |
 | 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 52.5 | R1 |
@@ -18,10 +17,9 @@
 | 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 172.5 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-11T08:10:32Z · R2 · lanzar calidad_api.yml · lanzado
+- 2026-12-11T08:12:59Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-11T00:22:47Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-11T00:22:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-11T02:03:54Z · R9 · expirar cola/589_jambo_factura_gas_caldera · borrada: rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h
 - 2026-12-11T02:03:54Z · R1 · lanzar render_piezas.yml · lanzado
@@ -31,6 +29,7 @@
 - 2026-12-11T06:10:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-11T07:10:32Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-11T08:10:32Z · R2 · lanzar calidad_api.yml · lanzado
+- 2026-12-11T08:12:59Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-09T06:08:48Z · 582_jambo_neo_quita_trabajo · rechazada por Calidad (nota 88) y su hora pasó hace 9.6 h

@@ -1,40 +1,24 @@
 {
- "hora_utc": "2026-12-11 08:10 UTC",
+ "hora_utc": "2026-12-11 08:12 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-11T08:10:32Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-11T08:12:59Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "902_piloto_b_la_derrama"
+    "3 guiones"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
   "R6: 3 guiones en pendientes/ pero ya hay 18 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-11T00:22:47Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-11T00:22:47Z",
    "regla": "R8",
@@ -125,20 +109,20 @@
     "902_piloto_b_la_derrama"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T08:12:59Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "3 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
-  {
-   "pieza": "901_piloto_a_la_multa_de_nadie",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -0.7,
-   "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
-   "regla": "R4"
-  },
   {
    "pieza": "903_piloto_c_sabias_que_chicles",
    "tipo": "rechazada",
@@ -154,7 +138,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 23.3,
-   "motivo": "renderizada hace 7.8 h sin calidad.json vigente",
+   "motivo": "renderizada hace 7.9 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -240,13 +224,13 @@
   }
  ],
  "piezas": {
-  "paradas": 12,
+  "paradas": 11,
   "por_tipo": {
-   "rechazada": 5,
+   "rechazada": 4,
    "sin_nota": 1,
    "sin_render": 6
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -586,7 +570,7 @@
   "R1:render_piezas.yml": "2026-12-11T03:45:01Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
-  "R8:guionista_gemini.yml": "2026-12-11T06:10:32Z",
+  "R8:guionista_gemini.yml": "2026-12-11T08:12:59Z",
   "R2:calidad_api.yml": "2026-12-11T08:10:32Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
