@@ -1,15 +1,15 @@
 {
   "aprobado": false,
-  "nota": 78,
+  "nota": 70,
   "motivos": [
-    "Bloqueo técnico de voz: control_audio.json marca \"aprobado\": false porque el audio no dice 'sin datos suficientes', la respuesta fija de Neo a la pregunta existencial (faltan esas palabras en la transcripción Whisper). No es jerga tipo 'illo'/'pa' ignorable: son palabras estándar del guion que no se pronunciaron.",
-    "El subtítulo en pantalla (fotograma t=61.59s) SÍ muestra 'SIN DATOS SUFICIENTES', pero la pista de audio no la contiene: hay un desajuste entre imagen y voz en el cierre obligatorio del episodio (V2/V5 de la biblia v7), que es precisamente el remate narrativo final.",
-    "Falta también en el audio la repetición doble de '¡Pero qué dices, loco!' del Pintas que pide el guion (dice una vez en vez de dos); de menor gravedad, pero confirma que el render de voz se quedó corto respecto al guion en más de un punto."
+    "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transcripción real las palabras 'pero que dices loco' (repetición de Jambo Reseco tras el giro de Felipe) y, sobre todo, 'sin datos suficientes', que es la RESPUESTA FIJA de Neo a la pregunta_existencial (campo bloqueante V2 de la biblia v7: 'sin final entero en voz'). El audio se corta tras la pregunta del Jambo y nunca se oye a Neo responder 'Sin datos suficientes.', aunque esa frase sí está en el guion y en el texto escrito del post/comentario fijado.",
+    "Esto no es jerga tipo 'illo'/'pa' que Whisper ignora: son palabras completas del guion ausentes en el audio final, en un pasaje clave (remate de la pregunta existencial), igual que en el _calidad_previa anterior (nota 82) con otra frase distinta; el rescate del 2026-12-10 arregló 'rasca con premio' pero no este segundo fallo de síntesis.",
+    "Consecuencia: V2 no se cumple de forma verificable en el audio (no hay constancia de que Neo diga su respuesta fija), aunque el campo exista en el JSON del guion."
   ],
-  "como_arreglarlo": "CREADOR: regenerar/rehacer el audio de Neo para que pronuncie literalmente 'Sin datos suficientes.' al final (y, si se puede en la misma pasada, que el Pintas repita dos veces '¡Pero qué dices, loco!' como pide el guion), y volver a renderizar con el estudio de Actions (render/estudio) antes de pasar otra vez por control_audio.py. El resto del episodio (apertura en frío, marca, cierre, duración, LUFS/pico, humor y gancho) ya está bien y no hace falta tocarlo.",
+  "como_arreglarlo": "CREADOR: regenerar/rehacer solo el audio del tramo final (pregunta existencial + respuesta de Neo 'Sin datos suficientes.') con ElevenLabs y volver a renderizar con el estudio (render.mjs --final), verificando después con control_audio.py que whisper transcribe exactamente esa frase. No hace falta tocar guion ni el resto del vídeo, que cumple apertura en frío, marca, LUFS/pico, caso real, coletilla y V8 (risa y gancho).",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!', es una orden gritada en mitad del lío de la devolución con un plazo claro (mañana) y la trampa ya en marcha; deja abierta la pregunta de si Rosa podrá devolver el traje, que solo se resuelve en el remate de Neo con la cifra de los 200 euros."
+    "por_que": "La primera frase, '¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!', es una orden gritada en mitad del lío de la devolución encubierta, con un plazo concreto (mañana) y la trampa ya en marcha; deja abierta la pregunta de si Rosa conseguirá devolver el traje tras usarlo, que solo se resuelve en el remate de Neo con la cifra de los 200 euros."
   },
   "risas_detectadas": [
     {
@@ -25,7 +25,7 @@
       "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia, revelando que la trampa ya era inviable antes del destrozo"
     }
   ],
-  "fecha": "2026-12-11T02:04:51Z",
+  "fecha": "2026-12-11T02:06:16Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-11T02:03:35+00:00"
 }
