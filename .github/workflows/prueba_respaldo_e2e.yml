@@ -1,0 +1,45 @@
+name: Prueba · respaldo de Calidad extremo a extremo (EXPERIMENTAL, solo rama de prueba)
+
+# 11/12/2026. Solo en la rama claude/prueba-respaldo-e2e; NO está en main. Ejecuta calidad_api.main sobre COPIAS temporales con una ANTHROPIC_API_KEY
+# inválida a propósito (401 real) y comprueba que cae al respaldo de Gemini sin tocar cola/, publicados/ ni ningún calidad.json real. No hace push.
+on:
+  push:
+    branches: ["claude/prueba-respaldo-e2e"]
+    paths: ["herramientas/e2e_respaldo.py", "herramientas/calidad_gemini.py", "herramientas/calidad_api.py", ".github/workflows/prueba_respaldo_e2e.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prueba-respaldo-e2e
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ffmpeg (si falta) y anthropic
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; fi
+          pip install --quiet anthropic
+      - name: Pruebas del respaldo (sin red)
+        run: python3 -m pytest herramientas -q
+      - name: Extremo a extremo (clave de Anthropic inválida a propósito)
+        env:
+          E2E_SALIDA: ${{ runner.temp }}/e2e_respaldo
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python3 herramientas/e2e_respaldo.py
+      - name: Subir resultado
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-respaldo
+          path: ${{ runner.temp }}/e2e_respaldo/
+          if-no-files-found: warn
