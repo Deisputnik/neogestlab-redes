@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-11 11:10 UTC",
+ "hora_utc": "2026-12-11 11:46 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-11T11:10:37Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-11T11:46:18Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
-    "3 guiones"
+    "614_jambo_reventa_cita_previa_medico"
    ],
    "resultado": "lanzado"
   }
@@ -20,20 +20,6 @@
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-11T03:45:01Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-11T03:45:01Z",
    "regla": "R2",
@@ -119,6 +105,15 @@
     "3 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T11:46:18Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "614_jambo_reventa_cita_previa_medico"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -129,16 +124,25 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 20.3,
-   "motivo": "renderizada hace 10.8 h sin calidad.json vigente",
+   "horas_para_salir": 19.7,
+   "motivo": "renderizada hace 11.4 h sin calidad.json vigente",
    "regla": "R2"
+  },
+  {
+   "pieza": "614_jambo_reventa_cita_previa_medico",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 23.9,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 49.5,
+   "horas_para_salir": 48.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -147,7 +151,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 57.3,
+   "horas_para_salir": 56.7,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -156,7 +160,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 73.5,
+   "horas_para_salir": 72.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -165,7 +169,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 97.5,
+   "horas_para_salir": 96.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -174,7 +178,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 103.5,
+   "horas_para_salir": 102.9,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -183,7 +187,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 121.5,
+   "horas_para_salir": 120.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -192,7 +196,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 145.5,
+   "horas_para_salir": 144.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -201,7 +205,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 148.3,
+   "horas_para_salir": 147.7,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -210,25 +214,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 169.5,
+   "horas_para_salir": 168.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 10,
+  "paradas": 11,
   "por_tipo": {
    "rechazada": 3,
    "sin_nota": 1,
-   "sin_render": 6
+   "sin_render": 7
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 20
+  "aprobadas": 19
  },
  "cola": {
   "neo_futuros": 18,
@@ -561,7 +565,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-11T10:38:13Z",
   "R4:ciclo.yml": "2026-12-11T10:38:13Z",
-  "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
+  "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
   "R8:guionista_gemini.yml": "2026-12-11T11:10:37Z",
   "R2:calidad_api.yml": "2026-12-11T08:10:32Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
