@@ -146,5 +146,28 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T11:13:25Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R3) La escena 4 de Jambo es solo una coletilla y muletillas de relleno, sin chiste ni petición integrada en el lío del pasillo.",
+      "RISA: (R1) El gancho ('¡Cobro dos euros por aparcar patinetes aquí!') anuncia la situación pero no plantea una pregunta o misterio en el segundo cero.",
+      "RISA: (R2) El guion carece de 4 golpes con mecanismo de comedia reconocible; abundan las quejas planas ('¡Hay trastos tapando toda la salida!') y las frases explicativas.",
+      "RISA: (R5) La enseñanza ('Alquilar el pasillo para enchufes ajenos arruina la luz.') suena a folleto moralizante en vez de a refrán de bar con mala leche.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Arrancar el gancho en mitad del conflicto planteando una acusación/misterio con cifra ('¿Quién mete cuatro patinetes en mi pasillo?'). Reescribir la réplica del Pintas para que saque tajada con un chiste real (p. ej. vender adaptadores o cobrar comisión), dar a Sindy y Felipe réplicas con mecanismos (comparación imposible o ironía fiscal) y reformular la enseñanza como refrán de bar ('Quien te alquila el enchufe te paga la luz a medias').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Dato: cobrar por patinetes cuesta noventa euros de luz. El Pintas recarga gratis.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T11:16:45.054075Z"
+  }
 }

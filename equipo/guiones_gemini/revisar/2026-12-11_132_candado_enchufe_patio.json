@@ -146,5 +146,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T11:13:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El gancho en t=0 es un mero anuncio de lo que pasa ('¡Felipe, le he puesto candado al alargador!') en lugar de una pregunta o acusación abierta con dinero/culpa en 4-7 palabras (R1).",
+      "RISA: La réplica 3 de Jambo es solo coletilla y muletilla de relleno sin ninguna petición vinculada al enchufe o lío del episodio (R3).",
+      "RISA: Se detectan solo 2 golpes con mecanismo claro de comedia; la autocrítica exige al menos 4 golpes con mecanismo reconocido (R2).",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Arrancar con pregunta/acusación directa ('¿Quién se está chupando la luz de mi nevera?'), hacer que la réplica de Jambo pida algo concreto del enchufe ('Enchúfame el tostador al pasillo, colega. Dame algo, por mis hijos') y meter mecanismos claros en Felipe (lógica absurda) y Rosa (desvergüenza).",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tenéis la leche tibia y los yogures bailando salsa.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Dato: el alargador alimenta la tostadora del Pintas. Pagáis el candado del desayuno.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T11:14:23.205518Z"
+  }
 }

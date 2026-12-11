@@ -174,5 +174,29 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T11:13:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "R1: El gancho supera las 7 palabras (8 palabras), es un anuncio/queja en tercera persona y no plantea una pregunta abierta con dinero, plazo o culpa que enganche.",
+      "R3: La réplica 3 de Jambo ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es puro relleno de coletillas sin chiste ni acción.",
+      "R2: Faltan 4 golpes con mecanismo cómico claro del manual; varias réplicas son solo anuncios explicativos o quejas.",
+      "R4: El remate de Neo no tiene estructura en tres tiempos y desperdicia el giro del guion (que Rosa quemó sus propios embargos creyendo que era carbón/publicidad).",
+      "R5: La enseñanza ('Quemar la correspondencia ajena solo acelera la multa') suena a folleto administrativo y no a refrán de bar con mala leche.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre en frío con un gancho directo de 5-6 palabras con dinero o culpa ('¿Quién quemó cuarenta cartas del portal?'). Elimina la réplica vacía del Pintas e intégralo confesando que vendió los sobres como combustible. Haz que Rosa justifique la quema con desvergüenza ('Yo solo purifico el buzón') y que Neo remate en tres tiempos revelando que entre las cenizas iban tres avisos de embargo de la propia Rosa. Cierra con enseñanza de bar tipo: 'Quien quema las cartas, acaba pagando las brasas.'",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Qué pasa, loco! Los sobres arden de cine, tronco.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T11:16:07.498027Z"
+  }
 }

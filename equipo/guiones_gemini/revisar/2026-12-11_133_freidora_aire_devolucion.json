@@ -146,5 +146,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T11:13:24Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 - El gancho ('¡Rosa Melano exige limpiar esta marca de freidora!') tiene 8 palabras, anuncia lo que pasa en vez de abrir en frío en mitad del lío y no plantea una pregunta abierta con dinero, culpa o plazo que se responda al final.",
+      "RISA: R3 - La réplica del Pintas en la escena 3 ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es relleno compuesto exclusivamente por muletillas y la coletilla, sin petición integrada en el conflicto.",
+      "RISA: R2 - El guion no alcanza cuatro golpes con mecanismos claros del manual §2.3; abundan las quejas enfadadas y la llamada a Neo ('¡Que lo resuelva el Neo!') va pegada a una frase que solo constata el problema.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre en el segundo cero con un gancho de 4-7 palabras con plazo y culpa ('¿Quién devuelve una freidora con chistorra?'). Elimina la réplica de relleno del Pintas y dale un golpe donde intente sacar tajada de la devolución. Añade golpes con mecanismos claros (lógica absurda de Felipe defendiendo que el estropajo quita el uso, verdad que nadie quería oír con Sindy comparando el electrodoméstico) para llegar a los 4 golpes antes del remate en tres tiempos de Neo.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Tranquilas! Borré la grasa raspando la marca con nanas.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: la freidora era alquilada. Al raspar la marca habéis comprado un plástico.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T11:15:41.158736Z"
+  }
 }
