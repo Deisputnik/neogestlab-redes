@@ -1,39 +1,10 @@
 {
- "hora_utc": "2026-12-11 02:03 UTC",
+ "hora_utc": "2026-12-11 03:45 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-11T02:03:54Z",
-   "regla": "R9",
-   "accion": "expirar cola/589_jambo_factura_gas_caldera",
-   "piezas": [
-    "589_jambo_factura_gas_caldera"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h"
-  },
-  {
-   "hora": "2026-12-11T02:03:54Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
-  {
-   "hora": "2026-12-10T15:37:19Z",
+   "hora": "2026-12-11T03:45:01Z",
    "regla": "R1",
    "accion": "lanzar render_piezas.yml",
    "piezas": [
@@ -47,37 +18,28 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-10T15:37:19Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
+   "hora": "2026-12-11T03:45:01Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "589_jambo_factura_gas_caldera",
-    "594_jambo_horas_extra_reloj_fichar",
-    "597_jambo_seguro_muerte_plazos",
-    "598_jambo_mensaje_urgente_paquete_timo",
-    "599_jambo_wifi_comunitario_antena_balcon",
-    "603_jambo_bulo_ayuda_comida",
-    "607_jambo_paquete_devolucion_caja_vacia",
-    "608_jambo_tarifa_luz_precio_amigo",
-    "609_jambo_armario_empotrado_alquiler",
-    "612_jambo_sms_embargo_falso",
-    "613_jambo_devolucion_vestido_etiqueta_boda",
-    "614_jambo_reventa_cita_previa_medico",
-    "616_jambo_habitacion_balcon_alquiler",
-    "617_jambo_streaming_clave_compartida",
-    "619_jambo_reserva_cena_suplemento_silla"
+    "902_piloto_b_la_derrama"
    ],
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-10T17:10:28Z",
+   "hora": "2026-12-11T03:45:01Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-10T18:10:28Z",
    "regla": "R10",
@@ -150,6 +112,38 @@
     "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T03:45:01Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T03:45:01Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "902_piloto_b_la_derrama"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T03:45:01Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -160,7 +154,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.4,
+   "horas_para_salir": 3.7,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -169,7 +163,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 8.4,
+   "horas_para_salir": 6.7,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -177,9 +171,9 @@
    "pieza": "902_piloto_b_la_derrama",
    "tipo": "sin_nota",
    "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 29.4,
-   "motivo": "renderizada hace 1.7 h sin calidad.json vigente",
+   "urgencia": 2,
+   "horas_para_salir": 27.7,
+   "motivo": "renderizada hace 3.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -187,7 +181,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 58.6,
+   "horas_para_salir": 56.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -196,25 +190,16 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 66.4,
+   "horas_para_salir": 64.7,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 157.4,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 82.6,
+   "horas_para_salir": 80.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -223,7 +208,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 106.6,
+   "horas_para_salir": 104.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -232,7 +217,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 112.6,
+   "horas_para_salir": 110.9,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -241,7 +226,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 130.6,
+   "horas_para_salir": 128.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -250,16 +235,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 154.6,
+   "horas_para_salir": 152.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
+  },
+  {
+   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
+   "urgencia": 0,
+   "horas_para_salir": 155.7,
+   "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
+   "regla": "ninguna"
   },
   {
    "pieza": "813_gestion_integral_7d_traer_datos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 178.6,
+   "horas_para_salir": 176.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -267,11 +261,11 @@
  "piezas": {
   "paradas": 12,
   "por_tipo": {
-   "rechazada": 4,
-   "sin_nota": 2,
+   "rechazada": 5,
+   "sin_nota": 1,
    "sin_render": 6
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -608,11 +602,11 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-11T02:03:54Z",
+  "R1:render_piezas.yml": "2026-12-11T03:45:01Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
-  "R8:guionista_gemini.yml": "2026-12-11T00:22:47Z",
-  "R2:calidad_api.yml": "2026-12-09T06:48:48Z",
+  "R8:guionista_gemini.yml": "2026-12-11T03:45:01Z",
+  "R2:calidad_api.yml": "2026-12-11T03:45:01Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
  }
