@@ -891,6 +891,8 @@ def _prompt(n, v9=None):
     if v9:
         esquema.update(_prompt_v9_campos())
     manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
+    # el §8 (v9) es la documentación de la mejora: lo que el modelo necesita ya va en `_bloque_v9`; así `PROMPT_V9 = False` devuelve el prompt de antes tal cual
+    manual_humor = manual_humor.split("\n## 8. v9")[0].rstrip() + "\n"
     return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
