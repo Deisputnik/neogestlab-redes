@@ -1,34 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio sólido: apertura en frío correcta (título grande desde el fotograma 0 sobre la escena del lío), técnica limpia (63.7s, -14.3 LUFS, pico -1.49 dBFS, sin silencios), marca y cierre correctos (isotipo 2026 en insignia y tarjeta, sin plano de casa al cierre). Gancho en segundo cero cumple y hay varios golpes con mecanismo de humor negro reconocible, con remate de Neo que deja a Rosa en evidencia con cifra exacta. Enseñanza con tono de refrán, sin la palabra prohibida. Texto del post con estructura correcta (situación/destinatario/pregunta con cifra, hashtags, cierre de prueba gratuita) y voces ElevenLabs (reparto completo, válido).",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido y dentro del formato vigente: apertura en frío correcta (título grande desde el fotograma 0 sobre la escena del lío, sin plano de casa al abrir), técnica limpia (63.7s, 1080x1920, -14.3 LUFS, pico -1.49 dBFS, sin silencios), marca e insignia correctas y tarjeta de cierre con isotipo 2026 sin plano de casa al final. Gancho en segundo cero cumple (acusación de deuda/culpa en 6 palabras que solo se resuelve en el remate). Tres golpes con mecanismo de humor negro reconocible (frialdad ante la muerte, desvergüenza administrativa, remate con cifra exacta que deja a Rosa en evidencia), por encima del mínimo de dos risas claras exigido por V8. Caso real cr02 citado y anonimizado, coletilla del Pintas correcta, final entero en voz con pregunta existencial y \"Sin datos suficientes.\", sin nombrar a Jambo, sin política de partidos (sátira social permitida sobre reventa de citas sanitarias). Palabra prohibida ausente en vídeo y en texto del post. Texto del post con estructura correcta (situación/destinatario/pregunta, 3 hashtags, cierre de prueba gratuita) y voces ElevenLabs de reparto completo, válidas.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¿Quién me debe la cita, Rosa?', son 6 palabras en mitad del lío que plantean una acusación de deuda/culpa que solo se resuelve en el remate de Neo (quién debe realmente las llamadas tarifadas)."
+    "por_que": "La primera frase, «¿Quién me debe la cita, Rosa?», son 6 palabras en mitad del lío que plantean una acusación de deuda/culpa (quién debe la cita) que solo se resuelve en el remate de Neo, donde se revela que es Rosa quien debe catorce llamadas tarifadas."
   },
   "risas_detectadas": [
     {
       "frase": "¡Sindy Entes te lo avisa! O te curas solo o llegas al nicho.",
-      "mecanismo": "Humor negro: frialdad de trámite ante un plazo mortal, dicho como aviso administrativo."
+      "mecanismo": "Humor negro: frialdad de trámite/aviso administrativo ante un plazo mortal (verdad que nadie quería oír, dicha con tono seco)."
     },
     {
       "frase": "¿Queréis médico a las nueve? Eso lo arreglamos la semana que viene.",
-      "mecanismo": "Desvergüenza con lógica fría: Concha trata la urgencia médica como un trámite burocrático que puede esperar, sin inmutarse."
-    },
-    {
-      "frase": "Turnos de Concha, precio de amigo. Dame algo, por mis hijos.",
-      "mecanismo": "El que saca tajada del desastre: el Pintas se cuela como intermediario de un mercado negro de citas básicas."
+      "mecanismo": "Lógica absurda defendida en serio: Concha trata una urgencia médica como un trámite burocrático aplazable, con total aplomo."
     },
     {
       "frase": "Dato: el sistema bloqueó el número por spam. Nadie tiene cita y Rosa debe catorce llamadas tarifadas.",
-      "mecanismo": "Remate con cifra exacta al final que deja a Rosa en evidencia: sin médico y encima con recargo en la factura."
+      "mecanismo": "Remate con literalidad y cifra exacta al final que deja a Rosa en evidencia: sin médico para nadie y encima con recargo en su propia factura."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-11T11:51:46Z",
+  "fecha": "2026-12-11T12:14:09Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-11T12:12:22+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-11T12:12:22+00:00"
+  "render": "2026-12-11T12:12:22+00:00"
 }
