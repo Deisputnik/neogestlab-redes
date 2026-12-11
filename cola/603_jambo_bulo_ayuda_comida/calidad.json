@@ -1,7 +1,7 @@
 {
   "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio 87 \"Trescientos para cenar\": apertura en frío correcta (título de 8 palabras desde el fotograma 0, luego golpe, sin casa al cierre), gancho en forma de pregunta sobre dinero perdido que solo se resuelve en el remate, al menos cuatro golpes con mecanismo reconocible (verdad incómoda de Sindy, ironía de Rosa sobre fuentes dudosas, confesión absurda de Felipe, desvergüenza del Pintas) y remate de Neo que deja a Felipe en evidencia con cifra exacta en dos tiempos. Caso real cr29 anonimizado, sin marcas ni nombres propios en voz, pregunta existencial completa con respuesta fija \"Sin datos suficientes.\", escena de risa única y dentro del rango (escena 5), coletillas correctas (Pintas \"Dame algo, por mis hijos\" y \"Manda huevos\" de Sindy, ambas con chiste, más la muletilla de calle exceptuada del Pintas). Técnica correcta: 1080x1920, 59.9s, -13.88 LUFS, pico -1.3dB, silencio máximo 0.57s. Marca e insignia coinciden con el logo oficial 2026 en todos los fotogramas y en el cierre, sin plano de casa al final. Voces ElevenLabs reparto completo. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, sin \"moraleja\" escrita ni embudos prohibidos. Mismo contenido ya evaluado y aprobado previamente con 93 (solo cambió la subida del asset, no guion ni audio); se confirma el mismo veredicto.",
+  "comentario": "Episodio 87 \"Trescientos para cenar\": apertura en frío correcta (título \"EL BULO DE LA AYUDA QUE PIDE TU TARJETA\" desde el fotograma 0, luego golpe, casa después según guion). Gancho en forma de pregunta con dinero concreto (\"¿Dónde están mis trescientos euros, Sindy?\") que solo se resuelve con el remate de Neo, no es un anuncio de buena noticia. Al menos cuatro golpes con mecanismo reconocible (verdad incómoda de Sindy, ironía de Rosa sobre fuentes dudosas, confesión absurda de Felipe, desvergüenza final del Pintas), remate de Neo que deja a Felipe en evidencia con cifra exacta en dos tiempos (\"eran un bulo... pagó cincuenta euros\"). Caso real cr29 anonimizado, sin marcas ni nombres propios en voz, pregunta existencial completa con respuesta fija \"Sin datos suficientes\". Coletillas correctas: la obligatoria del Pintas (\"Dame algo, por mis hijos\") y \"Manda huevos\" de Sindy, ambas integradas en el chiste, más la muletilla de calle exceptuada (\"Qué pasa, loco\"/\"Pero qué dices, loco\") que no cuenta como coletilla. Transcripción de control_audio coincide con el guion. Técnica correcta: 1080x1920, 59.9s, -13.88 LUFS, pico -1.3dB, silencio máximo 0.57s. Marca e insignia coinciden con el logo oficial 2026 en todos los fotogramas inspeccionados y en el cierre, sin plano de casa al final. Voces ElevenLabs reparto completo. Post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, sin \"moraleja\" escrita ni embudos prohibidos.",
   "risas_detectadas": [
     {
       "frase": "¡Manda huevos! Nadie te pide la tarjeta para regalar comida.",
@@ -9,7 +9,7 @@
     },
     {
       "frase": "De fuente fiable, seguro. Te lo dijo un vídeo gritando.",
-      "mecanismo": "ironía seca sobre las fuentes de desinformación habituales, verdad incómoda"
+      "mecanismo": "ironía seca sobre las fuentes de desinformación habituales"
     },
     {
       "frase": "¡Qué pasa, loco! Te lo gestiono. Dame algo, por mis hijos.",
@@ -26,10 +26,10 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¿Dónde están mis trescientos euros, Sindy?» (6 palabras), está en mitad del lío, gira sobre dinero concreto y plantea una pregunta real (¿era de verdad la ayuda? ¿qué pasó con ese dinero?) que solo se contesta con el remate de Neo, que revela que era un bulo y que Felipe pagó 50 euros. No anuncia la buena noticia (eso fallaba en la versión anterior rechazada), sino que reclama algo perdido y abre el misterio."
+    "por_que": "La primera frase, «¿Dónde están mis trescientos euros, Sindy?» (6 palabras), está en mitad del lío, gira sobre dinero concreto y plantea una pregunta real (¿era de verdad la ayuda? ¿qué pasó con ese dinero?) que solo se contesta con el remate de Neo, que revela que era un bulo y que Felipe pagó 50 euros. No anuncia una buena noticia, sino que abre el misterio del dinero perdido."
   },
   "motivos": [],
-  "fecha": "2026-12-11T00:23:35Z",
+  "fecha": "2026-12-11T00:25:05Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-11T00:22:20+00:00"
 }
