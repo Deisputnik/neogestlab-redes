@@ -189,5 +189,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T15:12:06Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La escena 4 de Jambo es una réplica compuesta únicamente por muletillas y coletillas ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') sin aportar contenido ni avance al juego cómico, lo que contraviene la regla R3 contra réplicas de relleno."
+    ],
+    "arreglo_sugerido": "Reescribir la escena 4 para que Jambo intente sacar tajada concreta del paquete (ejemplo: 'Te vendo la custodia del paquete por dos pavos o lo subasto en el rellano, colega. Dame algo, por mis hijos.').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Sindy Entes, el felpudo es suelo público. Se lo queda el primero.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Eso me da dolor de corasón! La caja custodiada vale dies pavos.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Esa caja retenida paga peaje de almacenaje en descansillo por metro.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Dato: la caja contiene plantillas usadas. Rosa cobró diez euros por retener goma vieja.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-11T15:14:39.473244Z"
+  }
 }

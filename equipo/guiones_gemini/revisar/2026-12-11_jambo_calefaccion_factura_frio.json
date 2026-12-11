@@ -167,5 +167,31 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T15:12:06Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El remate de Neo no responde a la pregunta del gancho (quién ha trucado la calefacción) ni recoge el objeto/palabra del gancho con un giro inesperado, solo informa de la multa.",
+      "RISA: Los golpes no tienen un mecanismo sólido: el de Sindy (escena 3) es una queja, no un golpe con mecanismo. El de Felipe (escena 5) es una explicación de trama, no un chiste.",
+      "RISA: El Jambo (escena 4) es relleno puro: no aporta al lío y su diálogo es solo coletillas.",
+      "RISA: No cumple la prueba de la risa (punto 4 manual): leído en voz alta no provoca dos sonrisas claras.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho para que la pregunta sea sobre el culpable directo. En el giro, Felipe debe usar el 'nombre de estrategia' para justificarse (ej: 'es autoconsumo solidario'). El remate de Neo debe conectar el termostato del gancho con la estafa: 'Dato: el termostato marca 0 porque Felipe desvió el agua a su cuarto. La factura de 900 euros es tuya por pagárselo'. Eliminar la aparición del Jambo que no aporta nada y convertir su intervención en un golpe real sobre cómo se aprovecha de la situación.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Ese termostato no manda: Felipe tiene su cuarto a treinta grados con puente.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Has pinchado la caldera vecinal, pedazo de sinvergüenza!",
+          "mecanismo": "Verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-11T15:13:33.573626Z"
+  }
 }

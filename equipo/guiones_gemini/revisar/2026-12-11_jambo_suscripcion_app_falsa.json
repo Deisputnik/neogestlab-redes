@@ -166,5 +166,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T15:12:06Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El guion incumple la prueba de la risa. Las réplicas de Felipe y el segundo comentario de Jambo no tienen mecanismo de humor; son frases de relleno sin impacto cómico. El remate de Neo es puramente informativo, no deja en evidencia con un dato sarcástico tras tres tiempos de construcción.",
+      "RISA: El gancho (R1) es una declaración ('¡Cuarenta euros menos!') y no una pregunta abierta de 4-7 palabras. No cumple con la fórmula de acusación/misterio necesaria para enganchar en el segundo cero.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a: '¿Quién ha vaciado nuestra cuenta corriente?' (6 palabras). Convertir los golpes vacíos de Felipe y Jambo en mecanismos de humor (ej: comparar la suscripción con un robo a mano armada legal). El remate de Neo debe ser agresivo: 'Dato: tres compras de grillos. Una a tu nombre, dos a tu madre. La estafa eres tú'.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila, Rosa Melano. Comer cada dos días está de moda.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Cómeme los huevos! ¡La cuenta bancaria estaba vinculada a tu móvil viejo!",
+          "mecanismo": "Recuperación (callback)"
+        },
+        {
+          "frase": "Eran peleas de grillos por streaming clandestino.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T15:14:50.376887Z"
+  }
 }

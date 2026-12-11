@@ -167,5 +167,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T15:12:06Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho ('¡Trágate ese potaje verde, Felipe!') es una orden/queja suelta, no plantea un misterio o acusación en 4-7 palabras con dinero, culpa o plazo que abra una pregunta hasta el final.",
+      "RISA: R3 la réplica de Jambo en la escena 4 ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es relleno compuesto únicamente de muletillas y coletilla suelta sin petición ligada al lío.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Arrancar el gancho en el segundo cero con acusación y dinero/salud, por ejemplo Felipe: '¡Tres días con diarrea! ¿Quién compró esto?'. En la escena 4, hacer que el Pintas intente sacar tajada vendiendo antidiarreicos o defendiendo la lata antes de colar su coletilla.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Eso brilla en la oscuridad, Rosa! Parece desecho radiactivo.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Legumbres bien curadas en barrica de plástico, colega.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "Dato: el potaje tiene tres años vencido. Rosa compró la lata al Pintas por veinte céntimos.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T15:13:52.895117Z"
+  }
 }
