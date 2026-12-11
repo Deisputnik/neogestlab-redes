@@ -1,0 +1,170 @@
+{
+  "slug": "jambo-suscripcion-app-falsa",
+  "set": "cocina3d",
+  "hora": 11,
+  "moraleja": "La prueba gratis siempre se cobra con creces.",
+  "recuerdo": "Como cuando el Pintas nos cobraba por ver series.",
+  "titulo_fijo": "CUANDO TE COBRAN LA SUSCRIPCIÓN OLVIDADA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién autorizó el cobro mensual desconocido?",
+  "giro": "El Pintas metió la tarjeta familiar para ver combates clandestinos.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Toca el dolor común de suscripciones ocultas que nadie sabe cancelar.",
+  "ambito": "compras",
+  "chiste_base": "Llega un cargo mensual recurrente y todos se culpan hasta descubrir una estafa cutre.",
+  "resumen": "Rosa descubre un cargo bancario recurrente que nadie admite hasta que Neo rastrea el origen.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cuarenta euros menos en la cuenta corriente!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Tranquila, Rosa Melano. Comer cada dos días está de moda.",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Sindy minimiza pasar hambre llamándolo tendencia saludable."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Eso es un ciberataque ruso. Con Neogest Lab no pasaría.",
+      "por_que_hace_gracia": "Felipe inventa conspiraciones internacionales para tapar un simple descuido."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas entra repitiendo muletillas para esquivar culpas y pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "giro": true,
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡Cómeme los huevos! ¡La cuenta bancaria estaba vinculada a tu móvil viejo!",
+      "por_que_hace_gracia": "Rosa descubre que el Pintas lleva meses usando su tarjeta olvidada.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Eran peleas de grillos por streaming clandestino.",
+      "por_que_hace_gracia": "El Pintas confiesa con total frescura el delirante destino de los fondos robados."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Nos ha sangrado todo el trimestre! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy resume el desfalco doméstico exigiendo la intervención de la IA."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cuenta corriente financió streaming de grillos. La suscripción quedó cancelada para siempre.",
+      "por_que_hace_gracia": "Neo remata detallando la estupidez contratada durante un año entero."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "La prueba gratis siempre se cobra con creces.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 141,
+  "titulo_capitulo": "Suscripción canina",
+  "avance_siguiente": "Siguiente: la entrega urgente que terminó en la basura del vecino.",
+  "origen_revelado": "Rosa acumula recibos bajo el colchón por desconfianza patológica.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "asociación de consumidores",
+    "resumen": "Pruebas gratuitas online que renuevan automáticamente sin aviso claro al usuario."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "suscripciones",
+    "texto": "¿Si me doy de baja de la vida me cobran el mes entero?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de revisar extractos o de enterarte cuando ya no hay saldo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tranquila, Rosa Melano. Comer cada dos días está de moda.",
+      "por_que_incomoda": "Trata la desnutrición por falta de ingresos como un estilo de vida."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la cuenta corriente financió streaming de grillos.",
+      "por_que_incomoda": "Pagar servicios absurdos mientras falta para lo básico en el hogar."
+    }
+  ],
+  "siembra": {
+    "palabra": "cuenta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila los extractos bancarios del Pintas a diario."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T15:12:06Z",
+  "corregido_en_ronda": 1
+}

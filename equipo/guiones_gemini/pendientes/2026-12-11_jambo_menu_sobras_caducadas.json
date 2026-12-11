@@ -1,0 +1,171 @@
+{
+  "slug": "jambo-menu-sobras-caducadas",
+  "set": "cocina2",
+  "hora": 14,
+  "moraleja": "Lo caducado en la mesa, al baño regresa.",
+  "recuerdo": "Como la merluza gourmet que nos coló el Pintas.",
+  "titulo_fijo": "CUANDO TU JEFA COCINA CON LO CADUCADO",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Qué ingredientes sospechosos lleva el guiso familiar?",
+  "giro": "El Pintas cambió las etiquetas de fecha para vender comida vieja.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Toca la tacañería culinaria extrema y el miedo a la intoxicación casera.",
+  "ambito": "casa",
+  "chiste_base": "Rosa presume de aprovechar sobras verdes y descubren que son deshechos del cubo.",
+  "resumen": "Rosa sirve un potaje sospechoso diciendo que es ahorro hasta que Neo delata el origen.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¡Trágate ese potaje verde, Felipe!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Eso brilla en la oscuridad, Rosa! Parece desecho radiactivo.",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe compara el plato casero con residuos químicos peligrosos."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "Concha Quetón no prueba eso caliente. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha aplica su morosidad habitual incluso a la hora de comer potaje."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas dispara sus dos muletillas para esquivar reproches y mangar comida."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡El bote para este potaje caducó antes de nacer yo misma!",
+      "por_que_hace_gracia": "Sindy descubre que el ingrediente del potaje lleva décadas vencido.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "rie",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Legumbres bien curadas en barrica de plástico, colega.",
+      "por_que_hace_gracia": "El Pintas defiende la comida podrida como producto gourmet artesanal."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "¡Nos está envenenando por ahorrar gas! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Felipe exagera la situación acusando a Rosa de intento de homicidio doméstico."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el potaje tiene tres años vencido. Rosa compró la lata al Pintas por veinte céntimos.",
+      "por_que_hace_gracia": "Neo expone la tacañería mortal de Rosa comprando comida desahuciada."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Lo caducado en la mesa, al baño regresa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 143,
+  "titulo_capitulo": "Potaje con solera",
+  "avance_siguiente": "Siguiente: el contador de agua trucado que inundó el rellano.",
+  "origen_revelado": "Concha Quetón sobrevive a base de muestras gratis desde los años noventa.",
+  "caso_real": {
+    "caso_id": "cr12",
+    "tipo_fuente": "estudio de consumidores",
+    "resumen": "Venta de alimentos próximos a caducar con etiquetado deficiente o manipulado."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "alimentacion",
+    "texto": "¿Si un yogur caduca en domingo sigue valiendo el lunes?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de tirar las sobras o de servirlas hasta que cobren vida?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Eso brilla en la oscuridad, Rosa! Parece desecho radiactivo.",
+      "por_que_incomoda": "Normalizar comer alimentos en descomposición para no gastar dinero."
+    },
+    {
+      "escena": 8,
+      "frase": "Rosa compró la lata al Pintas por veinte céntimos.",
+      "por_que_incomoda": "Arriesgar la salud de toda una casa por el valor miserable de unas monedas."
+    }
+  ],
+  "siembra": {
+    "palabra": "potaje"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe revisa la despensa de Rosa antes de sentarse a cenar."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T15:12:06Z",
+  "corregido_en_ronda": 1
+}

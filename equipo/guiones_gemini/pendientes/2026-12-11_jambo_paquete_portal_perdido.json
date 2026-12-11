@@ -1,0 +1,193 @@
+{
+  "slug": "jambo-paquete-portal-perdido",
+  "set": "portal",
+  "hora": 13,
+  "moraleja": "Paquete sin firmar, paquete que va a volar.",
+  "recuerdo": "Peor que la carta certificada que quemó Rosa.",
+  "titulo_fijo": "CUANDO EL REPARTIDOR DEJA TU CAJA A CUALQUIERA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién se ha quedado con el envío entregado?",
+  "giro": "El padre de Rosa cobró rescate por custodiar el paquete ajeno.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Estructura viral de paquetes dejados en el felpudo que desaparecen misteriosamente.",
+  "ambito": "compras",
+  "chiste_base": "Un repartidor suelta un paquete en el portal y los vecinos montan un negocio de rehenes.",
+  "resumen": "Sindy busca un paquete entregado pero retenido en el portal por una comisión absurda.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¿Quién tiene mi caja entregada hoy?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Sindy Entes, el felpudo es suelo público. Se lo queda el primero.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe inventa leyes absurdas sobre apropiación de paquetes ajenos."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Eso me da dolor de corasón! La caja custodiada vale dies pavos.",
+      "por_que_hace_gracia": "El padre usa su salud fingida para cobrar peaje por guardar paquetes.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas encadena sus muletillas callejeras para pedir rescate por la caja."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "giro": true,
+      "set": "portal",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "Esa caja retenida paga peaje de almacenaje en descansillo por metro.",
+      "por_que_hace_gracia": "Rosa disfraza el robo vecinal de tasa administrativa legítima.",
+      "risa": true,
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Yo abro esa caja precintada gratis, jefa.",
+      "por_que_hace_gracia": "El Pintas ofrece desvalijar el paquete retenido sin coste alguno."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Eran mis plantillas ortopédicas usadas! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy revela el contenido asqueroso del paquete tan codiciado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la caja contiene plantillas usadas. Rosa cobró diez euros por retener goma vieja.",
+      "por_que_hace_gracia": "Neo deja en ridículo a Rosa demostrando que cobró por basura médica."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Paquete sin firmar, paquete que va a volar.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 142,
+  "titulo_capitulo": "Peaje en el felpudo",
+  "avance_siguiente": "Siguiente: el menú de sobras que Rosa vendió como alta cocina.",
+  "origen_revelado": "El padre de Rosa siempre finge infartos cuando le piden dinero.",
+  "caso_real": {
+    "caso_id": "cr19",
+    "tipo_fuente": "asociación de usuarios",
+    "resumen": "Paquetes de compras online abandonados en zonas comunes sin firma del receptor."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "paqueteria",
+    "texto": "¿Si me envuelvo en plástico de burbujas viajo gratis?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que bajan por el paquete en pijama o de los que cobran por guardarlo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Sindy Entes, el felpudo es suelo público. Se lo queda el primero.",
+      "por_que_incomoda": "Acepta la falta de respeto a la propiedad privada como ley de supervivencia."
+    },
+    {
+      "escena": 8,
+      "frase": "Rosa cobró diez euros por retener goma vieja.",
+      "por_que_incomoda": "La mezquindad extrema de cobrar por custodiar deshechos ajenos."
+    }
+  ],
+  "siembra": {
+    "palabra": "caja"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido dejar cajas en el rellano sin permiso de Rosa."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T15:12:06Z",
+  "corregido_en_ronda": 1
+}

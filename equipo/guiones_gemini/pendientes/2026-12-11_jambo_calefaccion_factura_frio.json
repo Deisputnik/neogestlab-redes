@@ -1,0 +1,171 @@
+{
+  "slug": "jambo-calefaccion-factura-frio",
+  "set": "salon3d",
+  "hora": 20,
+  "moraleja": "Quien apaga el radiador, congela la convivencia.",
+  "recuerdo": "Como la derrama del mes pasado, pero con sabañones.",
+  "titulo_fijo": "CUANDO TU JEFA APAGA LA CALEFACCIÓN",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha trucado la calefacción central?",
+  "giro": "Felipe puenteó la caldera comunitaria para calentar solo su habitación.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de frío en invierno, conflicto de gastos y recibo abusivo.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Rosa congela a la familia para no pagar calefacción y Felipe calienta su cuarto robando a la comunidad.",
+  "resumen": "Rosa apaga la calefacción para ahorrar, pero Felipe hace un empalme que dispara el gasto del edificio.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe, suelta ese termostato ahora mismo!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Rosa, estamos a ocho grados bajo cero! ¡Lo vi en Tok Tok!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe justifica morirse de frío citando vídeos de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Aquí el frío te conserva la cara. Al menos no gastas crema.",
+      "por_que_hace_gracia": "Sindy normaliza la miseria diciendo que congelarse ahorra cosméticos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el frío para soltar sus muletillas y pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "Ese termostato no manda: Felipe tiene su cuarto a treinta grados con puente.",
+      "por_que_hace_gracia": "Se descubre que Felipe no pasa frío porque puenteó los tubos comunitarios.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Menudo horno tienes montado ahí dentro, socio.",
+      "por_que_hace_gracia": "El Pintas alucina con el calor tropical del cuarto pirateado de Felipe."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Has pinchado la caldera vecinal, pedazo de sinvergüenza! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Sindy estalla al descubrir la estafa vecinal y pide auxilio a la IA."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el termostato marcaba cero. Felipe puenteó la general. Rosa debe novecientos euros de multa.",
+      "por_que_hace_gracia": "Neo desvela con frialdad matemática que el ahorro de Rosa acaba en multa descomunal."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien apaga el radiador, congela la convivencia.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 140,
+  "titulo_capitulo": "Invierno bajo cero",
+  "avance_siguiente": "Siguiente: la suscripción misteriosa que cobra por respirar en el pasillo.",
+  "origen_revelado": "Rosa heredó el miedo a gastar de su padre ausente.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "La subida del recibo del gas y calefacción genera disputas y fraudes en comunidades."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "calefaccion",
+    "texto": "¿Si me congelo de pie ahorro espacio en el pasillo?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que apagan la calefacción o de los que roban calor al vecino?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí el frío te conserva la cara. Al menos no gastas crema.",
+      "por_que_incomoda": "Asume la pobreza energética extrema con total indiferencia cotidiana."
+    },
+    {
+      "escena": 8,
+      "frase": "Rosa debe novecientos euros de multa.",
+      "por_que_incomoda": "La ruina económica sobrevenida tratada con total frialdad burocrática."
+    }
+  ],
+  "siembra": {
+    "palabra": "termostato"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe novecientos euros de sanción por la caldera."
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T15:12:06Z",
+  "corregido_en_ronda": 1
+}
