@@ -1,0 +1,67 @@
+name: Prueba · Gemini como evaluador de Calidad (EXPERIMENTAL, solo rama de prueba)
+
+# PRUEBA NO DEFINITIVA (11/12/2026). Existe SOLO en la rama claude/prueba-calidad-gemini; no está en main y no debe fusionarse.
+# Reevalúa con Gemini (gratis) ~20 piezas ya evaluadas por Calidad (API) y compara notas (herramientas/calidad_gemini_prueba.py).
+# No escribe calidad.json ni nada en el repo, no publica y no toca la cola. Permisos mínimos: solo lectura. Resultado: log, resumen
+# de la ejecución y artefacto «calidad-gemini-prueba». Claves: mismos secretos que guionista_gemini.yml.
+on:
+  push:
+    branches: ["claude/prueba-calidad-gemini"]
+    paths: ["herramientas/calidad_gemini_prueba.py", ".github/workflows/prueba_calidad_gemini.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prueba-calidad-gemini
+  cancel-in-progress: true
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ffmpeg (si falta)
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffprobe -version | head -1
+      - name: Comprobar claves de Gemini (solo números de hueco)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: python3 herramientas/gemini_claves.py
+      - name: Evaluar con Gemini y comparar con Calidad (API)
+        env:
+          CALIDAD_GEMINI_SALIDA: ${{ runner.temp }}/calidad_gemini
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: python3 herramientas/calidad_gemini_prueba.py
+      - name: Subir resultado
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: calidad-gemini-prueba
+          path: ${{ runner.temp }}/calidad_gemini/
+          if-no-files-found: warn
