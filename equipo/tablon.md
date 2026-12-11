@@ -1733,3 +1733,5 @@ Puntos clave:
 2026-12-11 02:06 UTC · Calidad (API) · evaluadas 1 piezas: 613_jambo_devolucion_vestido_etiqueta_boda rechazada (70): Bloqueo técnico de voz (control_audio.json "aprobado": false): la síntesis no coincide con el guion. Faltan en la transcripción real las palabras 'pero que dices loco' (repetición de Jambo Reseco tras el giro de Felipe) y, sobre todo, 'sin datos suficientes', que es la RESPUESTA FIJA de Neo a la pre · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-11 03:45 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
 2026-12-11 03:46 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
+2026-12-11 03:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
+2026-12-11 03:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
