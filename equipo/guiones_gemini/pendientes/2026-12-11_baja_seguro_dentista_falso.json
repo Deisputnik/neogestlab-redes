@@ -1,0 +1,164 @@
+{
+  "slug": "baja-seguro-dentista-falso",
+  "set": "salon3d",
+  "hora": 16,
+  "moraleja": "Cancelar seguros por llamada siempre acaba saliendo caro.",
+  "recuerdo": "Igualito que cuando diste de baja la gotera.",
+  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO DENTAL",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Lograrán quitarse la cuota del seguro sin pagar penalización?",
+  "giro": "La póliza que intentaban cancelar era de enterramiento.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "La pesadilla universal de intentar darse de baja de un servicio que nadie usa.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Alguien intenta cancelar su póliza dental gritando al teléfono y descubre que lleva años pagando un nicho.",
+  "resumen": "Felipe intenta anular un seguro caro por teléfono pero Neo descubre que estaba pagando un ataúd por error.",
+  "capitulo": 147,
+  "titulo_capitulo": "Baja en el más allá",
+  "avance_siguiente": "Siguiente: el vecino que pide una taza de azúcar con intereses bancarios.",
+  "origen_revelado": "Felipe confiesa que siempre dice que sí a las teleoperadoras para parecer cotizado.",
+  "caso_real": {
+    "caso_id": "cr23",
+    "tipo_fuente": "asociación de usuarios de seguros",
+    "resumen": "Dificultades y trabas administrativas para comunicar la no renovación de pólizas un mes antes del vencimiento legal."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "seguros y muelas",
+    "texto": "¿Si me empastan una muela de madera tengo seguro de incendios?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿A quién le cuesta más cancelar una suscripción en tu casa?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Sin dientes se traga igual de rápido y gastas menos.",
+      "por_que_incomoda": "Normaliza la desnutrición y la pérdida de salud bucal por miseria."
+    },
+    {
+      "escena": 7,
+      "frase": "Estar muerto bajo tierra sale más barato que este alquiler.",
+      "por_que_incomoda": "Plantea el fallecimiento y entierro como ahorro frente a la vivienda."
+    }
+  ],
+  "siembra": {
+    "palabra": "póliza"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe le echa en cara a Rosa que casi le entierra viva."
+    }
+  ],
+  "premisa_una_frase": "Felipe cree estar cancelando una póliza dental abusiva y descubre que contrató un entierro completo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Ochenta euros por la póliza dental!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "t": "Sin dientes se traga igual de rápido y gastas menos.",
+      "por_que_hace_gracia": "Consuelo macabro sobre perder la dentadura para gastar menos en comida."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco!",
+      "por_que_hace_gracia": "Aparece de la nada gritando su saludo callejero ante el conflicto."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "set": "cocina2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "Felipe Lotas, cancela eso o ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Uso de la coletilla agresiva ante el despilfarro doméstico del marido."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Insiste con su mangoneo habitual en medio de la bronca familiar."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Esa póliza cubre ataúd de pino y fúnebre!",
+      "por_que_hace_gracia": "El giro desvela que el seguro médico era en realidad un entierro pagado."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "t": "Estar muerto bajo tierra sale más barato que este alquiler.",
+      "por_que_hace_gracia": "Justificación cínica de ver las ventajas económicas de estar bajo tierra."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Esto es cosa de Neogest Lab. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Mete la marca con naturalidad burocrática para sacarse el muerto de encima."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la póliza es funeraria. Felipe contrató corona de flores pensando que era limpieza dental.",
+      "por_que_hace_gracia": "La IA aclara la tremenda confusión entre una corona floral y un tratamiento dental."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cancelar seguros por llamada siempre acaba saliendo caro.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T20:16:12Z",
+  "corregido_en_ronda": 2
+}

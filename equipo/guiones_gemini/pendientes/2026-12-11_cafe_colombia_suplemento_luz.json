@@ -1,0 +1,163 @@
+{
+  "slug": "cafe-colombia-suplemento-luz",
+  "set": "cocina3d",
+  "hora": 8,
+  "moraleja": "Ahorrar en grano acaba costando el triple en disgustos.",
+  "recuerdo": "Como cuando el café de Concha sabía a calcetín.",
+  "titulo_fijo": "CUANDO TU HERMANO COBRA SUPLEMENTO POR USAR LA CAFETERA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién está cobrando suplemento por usar la cafetera?",
+  "giro": "El café caro lo había regalado un amigo de Bogotá.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "La tacañería doméstica llevada al extremo en el café matutino.",
+  "ambito": "casa",
+  "chiste_base": "Alguien pone candado a la cafetera eléctrica alegando que el café importado gasta más potencia.",
+  "resumen": "Rosa quiere cobrar peaje por encender la cafetera pero Neo revela que el café era un regalo traído de Colombia.",
+  "capitulo": 148,
+  "titulo_capitulo": "Taza con peaje",
+  "avance_siguiente": "Siguiente: el contrato de alquiler para la sombra del patio interior.",
+  "origen_revelado": "Rosa heredó una cafetera italiana abollada que no suelta ni bajo fianza.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "estudio sobre consumo eléctrico en el hogar",
+    "resumen": "Hogares que aplican normas absurdas de racionamiento de electrodomésticos por temor a picos tarifarios ficticios."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "café y madrugones",
+    "texto": "¿Si el café quita el sueño adónde va ese sueño?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién es el más tacaño de tu casa cuando llega la hora del café?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tranquilos, el infarto del madrugón calienta el cuerpo gratis.",
+      "por_que_incomoda": "Presenta un problema cardiovascular grave como sustituto del desayuno."
+    },
+    {
+      "escena": 7,
+      "frase": "Estar muerto del asco te ahorra pagar desayunos.",
+      "por_que_incomoda": "Equipara el desánimo vital crónico con la economía familiar."
+    }
+  ],
+  "siembra": {
+    "palabra": "cafetera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe pulsar el botón de vapor de la cafetera."
+    }
+  ],
+  "premisa_una_frase": "Rosa cobra suplemento por usar la cafetera alegando un gasto enorme de luz familiar.",
+  "guino_pais": "CO",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Dos euros por pulsar la cafetera hoy!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "risa": true,
+      "t": "Tranquilos, el infarto del madrugón calienta el cuerpo gratis.",
+      "por_que_hace_gracia": "Plantea un fallo cardíaco como ventaja para no gastar calefacción ni luz."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco!",
+      "por_que_hace_gracia": "Entra escandalizado como si el café fuera asunto de estado."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Sindy Entes no paga suplemento por este trago.",
+      "por_que_hace_gracia": "Rebeldía directa contra el impuesto absurdo del desayuno matinal."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Vuelve a la carga pidiendo limosna con su descaro característico."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Esa cafetera tiene café de Colombia que fue un regalo!",
+      "por_que_hace_gracia": "Descubre que el café supuestamente costoso no les costó ni un solo céntimo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Estar muerto del asco te ahorra pagar desayunos.",
+      "por_que_hace_gracia": "Humor negro lapidario sobre preferir perecer antes que abonar la taza."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Nos cobra grano fino! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Indignación total al enterarse del engaño masivo con el desayuno."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cafetera no consume vatios extra. Rosa cobraba dos euros por grano regalado.",
+      "por_que_hace_gracia": "Neo desenmascara que Rosa acapara el paquete bueno mientras cobra por achicoria."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en grano acaba costando el triple en disgustos.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T20:16:12Z",
+  "corregido_en_ronda": 2
+}

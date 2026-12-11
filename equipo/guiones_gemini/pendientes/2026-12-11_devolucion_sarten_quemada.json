@@ -1,0 +1,164 @@
+{
+  "slug": "devolucion-sarten-quemada",
+  "set": "cocina3d",
+  "hora": 11,
+  "moraleja": "Quien estrena raspando la sartén, paga dos veces.",
+  "recuerdo": "Como la freidora de grasa que casi nos comemos.",
+  "titulo_fijo": "CUANDO QUIERES DEVOLVER UNA SARTÉN TOTALMENTE QUEMADA",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Lograrán colar la sartén carbonizada en la tienda?",
+  "giro": "El ticket de compra no era de sartén sino de carbón.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón viral de intentar devolver en tienda algo destrozado con descaro absoluto.",
+  "ambito": "compras",
+  "chiste_base": "Una mujer intenta devolver una sartén negra de quemada diciendo que venía con ese acabado de fábrica.",
+  "resumen": "Rosa quiere devolver una sartén achicharrada como fallo de fábrica pero Neo demuestra que la quemó Felipe cocinando.",
+  "capitulo": 146,
+  "titulo_capitulo": "Garantía chamuscada",
+  "avance_siguiente": "Siguiente: el misterio del router del pasillo que cobra peaje por megabyte.",
+  "origen_revelado": "Rosa guarda tickets viejos en latas de galletas porque su padre le enseñó a no fiarse.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de consumo",
+    "resumen": "Compradores que intentan ejercer el derecho de desistimiento con productos usados y deteriorados fuera de los supuestos legales."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "devoluciones y sartenes",
+    "texto": "¿Si devuelvo una tortilla quemada me devuelven la gallina?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de los que devuelven todo con cara dura o te da vergüenza reclamar?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tranquila, tragar plástico quemado quita el hambre hasta mañana.",
+      "por_que_incomoda": "Normaliza ingerir toxinas venenosas para no gastar en comida."
+    },
+    {
+      "escena": 7,
+      "frase": "Morir por intoxicación ahorra la cena de tres semanas. Lo vi en Tok Tok.",
+      "por_que_incomoda": "Celebra la muerte por veneno doméstico como ahorro en alimentación."
+    }
+  ],
+  "siembra": {
+    "palabra": "ticket"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La sartén negra de Rosa guardada en el horno para disimular."
+    }
+  ],
+  "premisa_una_frase": "Rosa intenta devolver una sartén que quedó carbonizada tras un experimento culinario de Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Tengo el ticket de esta sartén carbonizada!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "risa": true,
+      "t": "Tranquila, tragar plástico quemado quita el hambre hasta mañana.",
+      "por_que_hace_gracia": "Propone comer veneno puro como remedio milagroso para ahorrar gastos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco!",
+      "por_que_hace_gracia": "Entra acelerado soltando sus coletillas callejeras sin venir a cuento."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Rosa Melano, esa sartén parece asfalto fresco.",
+      "por_que_hace_gracia": "Verdad gráfica y directa sobre el estado deplorable del cacharro."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aprovecha la tensión para colar su clásica petición de dinero."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Ese ticket no es de sartén sino de carbón!",
+      "por_que_hace_gracia": "Descubre que el justificante no es de cocina sino de carbón barato."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "t": "Morir por intoxicación ahorra la cena de tres semanas. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Mezcla la coletilla tonta con una justificación siniestra sobre el veneno."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Nos van a multar! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Pánico histérico al descubrirse el engaño burdo de la devolución."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el ticket venció ayer. La sartén tiene cinco mil calorías de plástico quemado.",
+      "por_que_hace_gracia": "Neo remata con precisión demoledora la inutilidad del objeto y el timo fallido."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien estrena raspando la sartén, paga dos veces.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T20:16:12Z",
+  "corregido_en_ronda": 2
+}
