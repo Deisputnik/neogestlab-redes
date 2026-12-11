@@ -238,6 +238,12 @@ SABIAS_CASA_POS, SABIAS_CASA_DUR = 1, 0.7      # la casa justo tras la frase, 0,
 SABIAS_PERSONAJES = {"sindy", "felipe", "neo", "rosa", "padre", "conchaqueton", "jambo"}
 SABIAS_COLETILLA_FELIPE = "lo vi en tok tok"
 HORA_SABIAS_QUE = "11:30"
+
+
+def es_sabias_que(pid):
+    """El «¿Sabías que?» se reconoce por el nombre de su carpeta (`NNN_sabias_que_<slug>`, como el piloto 903): una sola definición para el montaje,
+    la reprogramación y el relevo de huecos."""
+    return "sabias_que" in str(pid).lower()
 PATRON_GANCHO_SABIAS = re.compile(r"^\W*¿\s*sab[ií]as que\b", re.I)
 PATRON_DATO_NEO = re.compile(r"^\W*dato\s*:", re.I)
 

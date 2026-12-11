@@ -185,7 +185,7 @@ class Planificar(unittest.TestCase):
         self.r.pieza("544_jambo_c", madrid_iso(dia(0), "19:40"))                       # ocupa el 19:40 de hoy
         self.r.pieza("rec541_gancho0_x", madrid_iso(dia(0), "21:05"), con_eps=False, tipo="recorte")   # a 25 min de 21:30: no vale para un capítulo
         c = {x["pieza"]: x["a"] for x in self.plan(claves={})}
-        self.assertEqual(M.madrid(c["540_jambo_a"]).strftime("%d %H:%M"), "02 12:40")   # 21:30 de hoy cae a 25 min de un recorte; 19:40 está ocupado
+        self.assertEqual(M.madrid(c["540_jambo_a"]).strftime("%d %H:%M"), "02 08:30")   # 21:30 de hoy cae a 25 min de un recorte; 19:40 está ocupado; el 11:30 es del ¿Sabías que? y el 13:40 de las promos
         self.assertGreater(c["543_jambo_b"], c["540_jambo_a"])                          # orden relativo: 543 sigue detrás de 540
         fija = RP.fecha(self.r.post("544_jambo_c")["cuando"])
         for t in c.values():
@@ -194,9 +194,9 @@ class Planificar(unittest.TestCase):
     def test_hueco_libre_tope_diario_de_capitulos(self):
         occ = {f"p{i}": (M.madrid_a_utc(dia(3), h).astimezone(UTC), False) for i, h in enumerate(["09:00", "11:00", "13:00", "15:00", "17:00", "19:00"])}
         self.assertFalse(RP.hueco_libre(M.madrid_a_utc(dia(3), "21:30").astimezone(UTC), occ, self.cfg))   # ya hay 6 ese día
-        self.assertTrue(RP.hueco_libre(M.madrid_a_utc(dia(4), "12:40").astimezone(UTC), occ, self.cfg))
-        occ["rec"] = (M.madrid_a_utc(dia(4), "12:20").astimezone(UTC), True)
-        self.assertFalse(RP.hueco_libre(M.madrid_a_utc(dia(4), "12:40").astimezone(UTC), occ, self.cfg))   # recorte a 20 min < 40
+        self.assertTrue(RP.hueco_libre(M.madrid_a_utc(dia(4), "08:30").astimezone(UTC), occ, self.cfg))
+        occ["rec"] = (M.madrid_a_utc(dia(4), "08:10").astimezone(UTC), True)
+        self.assertFalse(RP.hueco_libre(M.madrid_a_utc(dia(4), "08:30").astimezone(UTC), occ, self.cfg))   # recorte a 20 min < 40
 
     def test_a_menos_de_2h_se_mueve_a_mas_de_2h_no(self):
         self.r.pieza("550_jambo_a", (AHORA + dt.timedelta(minutes=90)).isoformat())
@@ -231,7 +231,7 @@ class Planificar(unittest.TestCase):
     def test_mas_episodios_que_voz_se_reparten_sin_pasarse_de_la_cuota(self):
         # 6 episodios sin voz en 2 días con 10 peticiones de voz diseñada hoy + 20 mañana (3 por episodio): caben 3 hoy... y el resto, tras el reinicio
         cl = VC.cargar_claves(gasto(10, 0, 0), AHORA)
-        horas = [(0, "19:40"), (0, "21:30"), (1, "12:40"), (1, "14:30"), (1, "16:30"), (1, "19:40"), (1, "21:30"), (2, "12:40")]
+        horas = [(0, "19:40"), (0, "21:30"), (1, "08:30"), (1, "16:30"), (1, "19:40"), (1, "21:30"), (2, "08:30"), (2, "16:30")]
         for i, (d, h) in enumerate(horas):
             self.r.pieza(f"{560 + i}_jambo_p", madrid_iso(dia(d), h))
         piezas = RP.leer_piezas(self.r.cola)
@@ -285,7 +285,7 @@ class Planificar(unittest.TestCase):
         d = dt.date(2026, 11, 30)
         self.r.pieza("540_jambo_suscripcion_gimnasio", madrid_iso(d, "14:30"), _espera_voz="gemini sin cuota hoy: faltan 1 de 9 réplicas", _espera_voz_primera="2026-11-29T20:56:21+00:00")
         self.r.pieza("543_jambo_suscripciones_fantasma", madrid_iso(d, "21:30"), _espera_voz="gemini: faltan 6 de 7 réplicas", _espera_voz_primera="2026-11-30T10:26:15+00:00")
-        for i, (dd, h) in enumerate([(1, "12:40"), (1, "14:30"), (1, "16:30"), (1, "19:40"), (1, "21:30"), (2, "12:40"), (2, "14:30"), (2, "16:30")]):
+        for i, (dd, h) in enumerate([(1, "08:30"), (1, "16:30"), (1, "19:40"), (1, "21:30"), (2, "08:30"), (2, "16:30"), (2, "19:40"), (2, "21:30")]):
             self.r.pieza(f"{546 + i}_jambo_otro", madrid_iso(d + dt.timedelta(days=dd), h), video_externo="https://x/v.mp4")
         cl = VC.cargar_claves(gasto(20, 20, 17, fecha="2026-11-30"), ahora)
         piezas = RP.leer_piezas(self.r.cola)

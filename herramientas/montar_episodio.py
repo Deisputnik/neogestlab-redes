@@ -34,9 +34,11 @@ DESCARTADOS = os.path.join(GUIONES, "descartados")
 COLA = os.path.join(RAIZ, "cola")
 UTC = dt.timezone.utc
 
-# Huecos de salida (hora de Madrid), orden del dueño 29/11/2026. Mínimo 100 min entre piezas del mismo canal (DIRECTIVA §3).
-HUECOS = ["12:40", "14:30", "16:30", "19:40", "21:30"]
-HUECOS_SABIAS_QUE = [FS.HORA_SABIAS_QUE]   # 10/12/2026: el «¿Sabías que?» sale a las 11:30 (DIRECTIVA §3, plan.json → parrilla_diaria); sin pieza aprobada ese hueco lo ocupa el siguiente Jambo aprobado (relevo.py)
+# Huecos de salida (hora de Madrid). Parrilla vigente (orden del dueño 10/12/2026, DIRECTIVA §3 y plan.json → parrilla_diaria):
+# 08:30 Jambo · 11:30 ¿Sabías que? · 13:40 promo de app · 16:30 / 19:40 / 21:30 Jambo. Mínimo 100 min entre piezas del mismo canal.
+HUECOS = ["08:30", "16:30", "19:40", "21:30"]   # episodios de El Jambo: nunca el 11:30 (es del «¿Sabías que?») ni el 13:40 (es de las promos)
+HUECOS_SABIAS_QUE = [FS.HORA_SABIAS_QUE]   # 10/12/2026: el «¿Sabías que?» sale a las 11:30; sin pieza aprobada ese hueco lo ocupa el siguiente Jambo aprobado (relevo.py), nunca al revés
+HUECO_PROMO = "13:40"                      # promos de app: las programa el Creador/promos, no este montaje; se declara aquí para que ningún episodio lo ocupe
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
@@ -122,6 +124,11 @@ def madrid_a_utc(dia, hhmm):
             if madrid(cand.astimezone(UTC)).utcoffset() == cand.utcoffset():
                 return cand
         return ingenuo.replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
+
+
+def huecos_de(pid):
+    """Huecos de salida que le corresponden a una pieza: el 11:30 para el «¿Sabías que?», los 4 de Jambo para el resto de episodios."""
+    return HUECOS_SABIAS_QUE if FS.es_sabias_que(pid) else HUECOS
 
 
 def ocupados():

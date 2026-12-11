@@ -81,7 +81,7 @@ CFG_DEFECTO = {
     "tarjeta_s": 1.6,                    # cierre de marca mínimo: el recorte acaba en el remate
     "cola_risa_s": 1.3,
     "redes_max_dia": {"youtube": 2, "facebook": 2, "tiktok": 4},   # 0 = esa red no recibe recortes (Instagram siempre)
-    "huecos_capitulos": ["12:40", "14:30", "16:30", "19:40", "21:30"],   # horas (Madrid) a las que monta_episodio.py programa los capítulos
+    "huecos_capitulos": ["08:30", "11:30", "16:30", "19:40", "21:30"],   # horas (Madrid) de episodios (parrilla 10/12/2026: 4 Jambo = montar_episodio.HUECOS + el «¿Sabías que?» de las 11:30); el 13:40 de las promos llega por la parrilla de plan.json
 }
 
 # ---------------------------------------------------------------- E/S y configuración

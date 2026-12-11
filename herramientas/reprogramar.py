@@ -6,12 +6,14 @@ esperaban voz de Gemini). Ahora el Controlador (R12) mueve esos episodios al sig
 
 QUÉ MUEVE (solo episodios de El Jambo con eps.json; nunca promos de app ni recortes):
 - A) sin vídeo (esperando voz o sin renderizar, con menos de MAX_INTENTOS_RENDER fallos), no aprobados ni con visto bueno del dueño, y con la hora
-  ya pasada o a menos de `antelacion_min` (2 h): al siguiente hueco libre (HUECOS de montar_episodio.py) que cumpla:
+  ya pasada o a menos de `antelacion_min` (2 h): al siguiente hueco libre de su formato (montar_episodio.huecos_de: los 4 huecos de Jambo
+  08:30/16:30/19:40/21:30 para El Jambo y el 11:30 para el «¿Sabías que?»; el 13:40 es de las promos y nunca se ofrece a un episodio) que cumpla:
     · a ≥ `margen_min` de ahora (render + Calidad + ciclo) y a ≥ `min_entre_piezas` de cualquier capítulo o promo (cola/ y publicados/),
     · a ≥ `separacion_recorte_min` de cualquier recorte (los recortes nunca caen en la hora de un capítulo),
     · con menos de `tope_dia_canal` capítulos/promos ese día (DIRECTIVA §3: máx. 6 por canal y día; los recortes tienen su propio tope),
     · y, si se conoce la cuota, sin dejar a ningún episodio fuera de la capacidad de voz (voz_capacidad.PlanVoz).
-  Orden relativo: las piezas movidas conservan su orden (cada una va a un hueco posterior al de la anterior).
+  Orden relativo: las piezas movidas conservan su orden DENTRO DE SU FORMATO (cada una va a un hueco posterior al de la anterior del mismo formato:
+  un Jambo movido a las 16:30 no empuja un día entero al «¿Sabías que?» de las 11:30, ni al revés).
 - B) programación consciente de la cuota de voz: un episodio sin voz cuya hora cae dentro de `horizonte_rebalanceo_h` y no cabe en la capacidad
   de voz real (peticiones libres por clave y voces que cada clave puede servir) se mueve al primer hueco libre en que sí cabe. Nunca se adelanta.
   montar_episodio.py usa el mismo PlanVoz al asignar `cuando` a episodios nuevos.
@@ -32,7 +34,8 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import montar_episodio as M   # noqa: E402  (HUECOS, madrid, madrid_a_utc: una sola definición de los huecos de capítulo)
+import montar_episodio as M   # noqa: E402  (HUECOS, huecos_de, madrid, madrid_a_utc: una sola definición de los huecos de capítulo)
+import formato_serie as FS    # noqa: E402
 import voz_capacidad as VC    # noqa: E402
 
 UTC = dt.timezone.utc
@@ -103,7 +106,7 @@ def tiene_video(post):
 
 def es_episodio(pid, post, hay_eps):
     """Episodio de El Jambo con eps.json (nunca recortes ni promos de app: esas no se reprograman aquí)."""
-    return bool(hay_eps) and ("jambo" in str(pid).lower() or "sabias_que" in str(pid).lower()) and (post or {}).get("tipo") != "recorte"   # 10/12/2026: «¿Sabías que?» también es un episodio con voz
+    return bool(hay_eps) and ("jambo" in str(pid).lower() or FS.es_sabias_que(pid)) and (post or {}).get("tipo") != "recorte"   # 10/12/2026: «¿Sabías que?» también es un episodio con voz
 
 
 def antiguedad_dias(post, ahora):
@@ -201,11 +204,11 @@ def hueco_libre(t, occ, cfg, ignorar=None):
     return n_dia < cfg["tope_dia_canal"]
 
 
-def huecos_desde(desde, cfg):
-    """Instantes de salida de capítulo (HUECOS, Madrid) ≥ desde, en orden, hasta `busqueda_max_dias` días."""
+def huecos_desde(desde, cfg, huecos=None):
+    """Instantes de salida (Madrid) ≥ desde, en orden, hasta `busqueda_max_dias` días. `huecos` = horas «HH:MM» del formato (por defecto, las de Jambo)."""
     dia = dia_madrid(desde)
     for _ in range(int(cfg["busqueda_max_dias"]) + 2):
-        for h in M.HUECOS:
+        for h in (huecos or M.HUECOS):
             t = M.madrid_a_utc(dia, h).astimezone(UTC)
             if t >= desde:
                 yield t
@@ -213,10 +216,10 @@ def huecos_desde(desde, cfg):
 
 
 def buscar_hueco(pid, desde, occ, cfg, plan=None, demanda=None):
-    """Primer hueco libre ≥ desde (que además quepa en la voz si hay plan). Devuelve (t, con_voz_verificada) o (None, False).
+    """Primer hueco libre ≥ desde en los huecos de su formato (que además quepa en la voz si hay plan). Devuelve (t, con_voz_verificada) o (None, False).
     Si ninguno cabe en la voz dentro de la búsqueda, devuelve (primer hueco libre, False): la pieza no se pierde."""
     primero = None
-    for t in huecos_desde(desde, cfg):
+    for t in huecos_desde(desde, cfg, M.huecos_de(pid)):
         if not hueco_libre(t, occ, cfg, ignorar=pid):
             continue
         if primero is None:
@@ -254,13 +257,15 @@ def planificar(piezas, ahora, cfg=None, claves=None, voces=None, voces_listas=()
         plan.anadir(pid, nuevo, dem[pid])
 
     # A) a punto de pasar o ya pasadas: al siguiente hueco libre, conservando el orden relativo
-    piso = None
+    pisos = {}   # último hueco asignado por formato (Jambo / ¿Sabías que?): el orden relativo se conserva dentro de cada formato
     limite = ahora + dt.timedelta(minutes=cfg["antelacion_min"])
     margen = ahora + dt.timedelta(minutes=cfg["margen_min"])
     for p in sorted(pend, key=lambda x: (fecha(x["post"]["cuando"]), x["pid"])):
         t = fecha(p["post"]["cuando"])
         if t >= limite:
             continue
+        formato = FS.es_sabias_que(p["pid"])
+        piso = pisos.get(formato)
         desde = max(margen, piso + dt.timedelta(minutes=1) if piso else margen)
         estado = "espera voz" if p["post"].get("_espera_voz") else "sin vídeo"
         nuevo, ver = buscar_hueco(p["pid"], desde, occ, cfg, plan, dem[p["pid"]])
@@ -269,7 +274,7 @@ def planificar(piezas, ahora, cfg=None, claves=None, voces=None, voces_listas=()
         horas = (ahora - t).total_seconds() / 3600
         cuando_txt = f"su hora pasó hace {horas:.1f} h" if horas > 0 else f"sale en {-horas:.1f} h"
         mover(p, nuevo, f"{estado}: {cuando_txt}" + ("" if ver or not plan.activo else " (sin hueco con voz verificada en la búsqueda)"), ver)
-        piso = nuevo
+        pisos[formato] = nuevo
 
     # B) fuera de la capacidad de voz dentro del horizonte: primer hueco libre posterior en que sí cabe (nunca se adelanta)
     horizonte = ahora + dt.timedelta(hours=cfg["horizonte_rebalanceo_h"])

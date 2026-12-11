@@ -9,6 +9,12 @@ adelanta a ese hueco la siguiente pieza APROBADA (puede_publicar: nota ≥ 90 o 
 Solo cambia el campo «cuando» de post.json (guarda el original en «cuando_original»). Nunca toca una pieza
 rechazada ni sin vídeo, respeta el máximo diario y los 100 min entre piezas.
 
+Parrilla con «¿Sabías que?» (orden del dueño 10/12/2026): el hueco de las 11:30 es del «¿Sabías que?» (carpeta NNN_sabias_que_<slug>):
+  · 11:30 sin pieza: lo ocupa primero un «¿Sabías que?» aprobado con vídeo (aunque esté programado otro día) y, si no hay ninguno,
+    el siguiente Jambo/promo aprobado (el respaldo de siempre). Un Jambo nunca le quita el 11:30 a un «¿Sabías que?» aprobado.
+  · El resto de huecos (08:30, 13:40, 16:30, 19:40, 21:30) solo se rellenan con piezas que NO sean «¿Sabías que?»: ese formato es de 1 al día,
+    a las 11:30 (y como mucho uno por día: si hoy ya hay uno publicado o programado, no se adelanta otro).
+
 Uso: python3 herramientas/relevo.py [--simular]
 """
 import datetime as dt
@@ -19,6 +25,8 @@ import sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import formato_serie as FS   # noqa: E402  (HORA_SABIAS_QUE, es_sabias_que: una sola definición)
 UTC = dt.timezone.utc
 try:
     from zoneinfo import ZoneInfo
@@ -94,6 +102,18 @@ def publicadas_hoy(ahora):
     return ts
 
 
+def sabias_hoy(ahora, cola):
+    """¿Hay ya un «¿Sabías que?» publicado hoy o aprobado y programado hoy? (máx. 1 al día)"""
+    hoy = ahora.astimezone(MADRID).date()
+    for f in glob.glob(os.path.join(RAIZ, "publicados", "*", "resultado.json")):
+        if not FS.es_sabias_que(os.path.basename(os.path.dirname(f))):
+            continue
+        t = _fecha((_j(f) or {}).get("publicado")) if isinstance(_j(f), dict) else None
+        if t and t.astimezone(MADRID).date() == hoy:
+            return True
+    return any(FS.es_sabias_que(os.path.basename(d)) and aprobada(d) and c.astimezone(MADRID).date() == hoy for c, d, p in cola)
+
+
 def cola_reels():
     out = []
     for d in sorted(glob.glob(os.path.join(RAIZ, "cola", "*", ""))):
@@ -132,15 +152,20 @@ def planificar(ahora=None):
             break
         if any(abs((t - hueco).total_seconds()) / 60 <= CUBRE_MIN for t in ocupados):
             continue
-        # candidata: la aprobada con vídeo más próxima, que no esté ya hoy
+        # candidata: la aprobada con vídeo más próxima, que no esté ya hoy. El 11:30 es del «¿Sabías que?» (si no hay ninguno aprobado, el
+        # siguiente Jambo/promo); el resto de huecos nunca se rellenan con un «¿Sabías que?».
+        es_sabias = hueco.astimezone(MADRID).strftime("%H:%M") == FS.HORA_SABIAS_QUE
         cand = None
-        for c, d, p in cola:
-            if d in movidas or not listo(p) or not aprobada(d):
-                continue
-            if c.astimezone(MADRID).date() == hoy and c <= ahora + dt.timedelta(minutes=ANTELACION_MIN):
-                continue  # ya sale en breve por sí sola
-            cand = (c, d, p)
-            break
+        for quiere_sabias in ((True, False) if es_sabias and not sabias_hoy(ahora, cola) else (False,)):
+            for c, d, p in cola:
+                if d in movidas or not listo(p) or not aprobada(d) or FS.es_sabias_que(os.path.basename(d)) != quiere_sabias:
+                    continue
+                if c.astimezone(MADRID).date() == hoy and c <= ahora + dt.timedelta(minutes=ANTELACION_MIN):
+                    continue  # ya sale en breve por sí sola
+                cand = (c, d, p)
+                break
+            if cand:
+                break
         if not cand:
             continue
         nuevo = max(hueco, ahora + dt.timedelta(minutes=MARGEN_MIN))
