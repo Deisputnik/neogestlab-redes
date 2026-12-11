@@ -103,11 +103,31 @@ jobs:
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: python3 herramientas/guionista_gemini.py 4
 
+      # 11/12/2026: «¿Sabías que?» (orden del dueño 10/12/2026; equipo/serie_jambo.md §19): 1 guion al día para el hueco de las 11:30. El Reloj lanza
+      # al Guionista varias veces al día y el propio script se encarga de que salga SOLO UNO: si hoy ya hay un guion «¿Sabías que?» (en pendientes/ o ya
+      # montado/descartado) o no queda ningún hecho verificado libre en equipo/sabias_que_hechos.json, termina limpio SIN llamar a Gemini (sin gasto de API)
+      # y, sin hechos, lo anota una vez al día en equipo/tablon.md. Si falla no bloquea el resto (continue-on-error): el Jambo ya está guardado por el paso anterior.
+      - name: Pedir 1 «¿Sabías que?» (máx. 1 al día, solo con hechos verificados libres)
+        if: inputs.sondear != '1'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: python3 herramientas/guionista_gemini.py --formato sabias_que
+
       - name: Guardar y subir
         run: |
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
-          git add equipo/guiones_gemini/ equipo/tablon.md
+          git add equipo/guiones_gemini/ equipo/tablon.md equipo/sabias_que_hechos.json equipo/preguntas_existenciales.json
           if git diff --cached --quiet; then
             echo "Sin cambios que commitear"
             exit 0

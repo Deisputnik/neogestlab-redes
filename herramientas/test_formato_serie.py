@@ -328,6 +328,34 @@ class SabiasQue(unittest.TestCase):
         self.assertFalse(os.path.isdir(pend) and os.listdir(pend))
         self.assertNotIn("usado_en", json.load(open(banco, encoding="utf-8"))["hechos"][0])
 
+    def test_generador_como_maximo_uno_al_dia_y_sin_gastar_api_de_mas(self):
+        """El Reloj lanza al Guionista 4 veces al día: la segunda pasada no pide nada aunque queden hechos libres."""
+        banco = self.banco([copy.deepcopy(HECHO), {**copy.deepcopy(HECHO), "id": "t_otro", "dato": "Otro dato libre y verificado con seis palabras largas."}])
+        pend = os.path.join(self.tmp, "pendientes"); tablon = os.path.join(self.tmp, "tablon.md")
+        llamadas = []
+        def falso(prompt):
+            llamadas.append(prompt)
+            return guion_sabias()
+        with mock.patch.object(gg, "HECHOS", banco), mock.patch.object(gg, "PENDIENTES", pend), mock.patch.object(gg, "TABLON", tablon), \
+                mock.patch.object(gg, "_marcar_pregunta"):
+            self.assertEqual(gg.generar_sabias_que(falso), 0)
+            self.assertEqual(gg.generar_sabias_que(falso), 0)      # misma jornada, con el guion aún en pendientes/
+            nombre = os.listdir(pend)[0]
+            os.makedirs(os.path.join(self.tmp, "procesados"))
+            os.replace(os.path.join(pend, nombre), os.path.join(self.tmp, "procesados", nombre))   # el montaje lo mueve a procesados/
+            self.assertEqual(gg.generar_sabias_que(falso), 0)      # y tampoco entonces
+        self.assertEqual(len(llamadas), 1)
+        self.assertEqual(len(FS.hechos_libres(FS.cargar_hechos(banco))), 1)   # el segundo hecho sigue libre para mañana
+
+    def test_generador_sin_hechos_anota_el_tablon_una_sola_vez_al_dia(self):
+        llamada = mock.Mock()
+        pend = os.path.join(self.tmp, "pendientes"); tablon = os.path.join(self.tmp, "tablon.md")
+        with mock.patch.object(gg, "HECHOS", self.banco([])), mock.patch.object(gg, "PENDIENTES", pend), mock.patch.object(gg, "TABLON", tablon):
+            for _ in range(4):
+                self.assertEqual(gg.generar_sabias_que(llamada), 0)
+        llamada.assert_not_called()
+        self.assertEqual(open(tablon, encoding="utf-8").read().count("no hay hechos verificados libres"), 1)
+
     def test_main_con_formato_desconocido(self):
         self.assertEqual(gg.main(["--formato", "otro"]), 2)
 

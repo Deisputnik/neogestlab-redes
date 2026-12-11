@@ -16,6 +16,7 @@ Variable de entorno: GEMINI_API_KEY (secreto del repo; cuenta darbish, capa grat
 Google AI Studio) y, opcional, GEMINI_API_KEY_2..10 (rotan al dar 429; herramientas/gemini_claves.py). Uso: python3 herramientas/guionista_gemini.py [n_guiones]
 """
 import datetime
+import glob
 import io
 import json
 import os
@@ -1700,17 +1701,45 @@ def _prompt_correccion_sabias_que(hecho, ep, motivos):
             + "\n- ".join(motivos) + "\n\nGuion rechazado:\n" + json.dumps(ep, ensure_ascii=False, indent=1))
 
 
+def _sabias_de_hoy():
+    """Nombre del guion «¿Sabías que?» ya generado hoy (en pendientes/ o en la carpeta hermana a la que pasa al montarse o descartarse), o None.
+    El Reloj lanza al Guionista varias veces al día: el formato es de 1 al día, así que las demás pasadas no piden nada ni gastan API."""
+    hoy = datetime.date.today().isoformat()
+    base = os.path.dirname(PENDIENTES)
+    for carpeta in [PENDIENTES] + sorted(glob.glob(os.path.join(base, "*", ""))):
+        for f in sorted(glob.glob(os.path.join(carpeta, f"{hoy}_sabias_que_*.json"))):
+            return os.path.basename(f)
+    return None
+
+
+def _anotar_tablon_una_vez_al_dia(linea):
+    """Añade la línea al tablón salvo que hoy ya haya otra igual (menos la hora): las pasadas repetidas del día no llenan el tablón."""
+    marca = linea.split(" UTC · ", 1)[-1]
+    hoy = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    try:
+        previas = [l for l in open(TABLON, encoding="utf-8").read().splitlines()[-40:] if l.startswith(hoy) and marca in l]
+    except OSError:
+        previas = []
+    if not previas:
+        with open(TABLON, "a", encoding="utf-8") as f:
+            f.write(linea + "\n")
+    print(linea)
+
+
 def generar_sabias_que(llamar=None):
     """Pide a Gemini UN guion «¿Sabías que?» sobre un hecho verificado libre y lo deja en pendientes/ con formato:"sabias_que".
-    Sin hecho verificado libre no se pide nada (cero invención). `llamar` = función(prompt)->JSON (los tests pasan un falso)."""
+    Como máximo 1 al día (el workflow del Guionista lo intenta en cada pasada) y solo con hecho verificado libre: sin él, o si hoy ya hay uno, no se
+    pide nada ni se gasta API (cero invención). `llamar` = función(prompt)->JSON (los tests pasan un falso)."""
     llamar = llamar or _llamar_gemini
+    ya = _sabias_de_hoy()
+    if ya:
+        print(f"Hoy ya hay un guion «¿Sabías que?» ({ya}): formato de 1 al día, no se pide otro ni se gasta API.")
+        return 0
     libres = _hechos_libres()
     if not libres:
         linea = (f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · Guionista Gemini · formato ¿Sabías que?: no hay hechos verificados libres en "
                  "equipo/sabias_que_hechos.json: no se genera pieza (cero invención); el hueco de las 11:30 lo cubre el siguiente Jambo aprobado")
-        with open(TABLON, "a", encoding="utf-8") as f:
-            f.write(linea + "\n")
-        print(linea)
+        _anotar_tablon_una_vez_al_dia(linea)
         return 0
     os.makedirs(PENDIENTES, exist_ok=True)
     esperando = [f for f in os.listdir(PENDIENTES) if f.endswith(".json") and "sabias_que" in f]
