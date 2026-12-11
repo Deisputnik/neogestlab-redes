@@ -1,11 +1,82 @@
 {
- "_nota": "10/12/2026 · Voz de la promo del Secretario (v6 con ElevenLabs en vez de Piper). Guion según claude/redes/video-secretario-v6-entregado: gancho, conversación ficticia (Marta Ruiz, Pablo), novedades y cierre fijo. Voz Martin Osborne (promos). Tope: unos 700 caracteres.",
+ "_nota": "11/12/2026 · Voz de la promo del Secretario v8 (retrato de mujer): S = Lydia, U = Martin Osborne. ≈520 caracteres.",
  "scenes": [
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "Hola. Soy tu Secretario. Te escucho, te respondo con voz y te pido permiso antes de enviar nada."}},
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "Hoy tienes un correo de Marta Ruiz y una cita con Pablo a las cinco."}},
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "He preparado la respuesta: se lo mandas mañana. ¿Quieres que la envíe?"}},
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "Enviado."}},
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "Ahora con rostro de persona real, varios personajes y siete voces en español para elegir."}},
-  {"voice": {"provider": "elevenlabs", "voiceId": "D7dkYvH17OKLgp4SLulf", "text": "Solicita información gratuita. By Neogest Lab."}}
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Hola, soy tu Secretario. Te escucho, te respondo con voz y te pido permiso antes de enviar nada."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Secretario, ¿qué tengo para hoy?"
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Tienes un correo de Marta Ruiz pidiendo presupuesto y una cita a las cinco con Pablo."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Contesta a Marta que se lo mando mañana."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Te propongo este correo para Marta. ¿Lo envío?"
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Sí, envíalo."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Enviado. Y ahora, las novedades de esta versión."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Un rostro de persona real, que te habla a ti."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Cambia de personaje con un solo toque."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Y elige entre siete voces en español."
+   }
+  },
+  {
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "SDVJaMLoJa7wc3s2sn7d",
+    "text": "Secretario, de Neogest Lab. Solicita información gratuita."
+   }
+  }
  ]
 }
