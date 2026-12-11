@@ -73,6 +73,8 @@ def _es_v7(ep):
 # --- v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): prueba de la risa (equipo/manual_humor.md §4) ANTES de gastar
 # voz y render. El corte de fecha y es_v8 son los de calidad_api.py (mismo mecanismo `generado`/`_generado` que el corte v7).
 import calidad_api as _ca
+import hilo_guion as _hg   # 11/12/2026 (v9): gancho e hilo (comprobaciones mecánicas compartidas con el Guionista)
+import guino_pais as _gp   # 11/12/2026 (v9): guiño de país determinista por capítulo y personas reales prohibidas
 
 V8_CORTE = _ca.V8_CORTE
 MIN_GOLPES_CON_MECANISMO = 4
@@ -112,8 +114,20 @@ def _comprobaciones_v7(ep):
     return _vg.comprobaciones_guion(ep)
 
 
+def _comprobaciones_v9(ep):
+    """Guiones v9 (11/12/2026), solo añade: gancho e hilo mecánicos (hilo_guion), guiño de país (guino_pais) y premisa en una frase. Las personas reales se
+    comprueban en TODO borrador (aún sin voz ni render): solo endurece."""
+    m = list(_gp.comprobar_personas_reales(ep)) if not _hg.es_v9(ep) else []
+    if not _hg.es_v9(ep):
+        return m
+    pr = ep.get("premisa_una_frase")
+    if not isinstance(pr, str) or not 8 <= _hg.palabras(pr) <= 35:
+        m.append("HILO: falta premisa_una_frase (8-35 palabras): sin premisa no hay hilo que comprobar")
+    return m + _hg.comprobar(ep) + _gp.comprobar(ep)
+
+
 def _comprobaciones_mecanicas(ep):
-    motivos = list(_comprobaciones_v7(ep)) + _comprobaciones_risa(ep)
+    motivos = list(_comprobaciones_v7(ep)) + _comprobaciones_risa(ep) + _comprobaciones_v9(ep)
     motor = str(ep.get("motor", "")).lower()
     if motor in MOTORES_DESCARTADOS:
         motivos.append(
@@ -225,9 +239,24 @@ def _prompt_autocritica(ep):
         "de partidos (siglas, partidos, cargos, personas reales, consignas); la satira social de actualidad (vivienda, crispacion, bulos, extremos como "
         "actitud) esta permitida si apunta a actitudes y negocios y el golpe vale para quien vota una cosa y para quien vota la contraria: no la marques "
         "como tema vetado.\n\n"
+        "CRITERIO HILO · TEST DEL HILO (orden del dueno 11/12/2026: 'los guiones a veces pierden el sentido y el hilo'; motivo con prefijo 'HILO:'; se SUMA a todo lo "
+        "anterior): (1) resume el guion en UNA frase, la premisa ('quien quiere o a quien le cobran que, que se lo impide, de que trata todo'); (2) para CADA "
+        "escena de gancho, golpe y remate (numerala como en el JSON, desde 1) di si hace avanzar esa premisa (responde a la anterior, la escala, descubre algo o "
+        "la cierra) o si es una frase suelta, un tema nuevo o relleno; (3) el GIRO tiene que salir de la premisa (algo sembrado antes), no de la nada; (4) el REMATE "
+        "de Neo tiene que cerrar ESE hilo y no otro; (5) ninguna escena salta de tema respecto a la contigua y en el ultimo tercio no entran personajes ni temas "
+        "nuevos. Devuelve 'premisa', 'hilo_escenas' ([{\"escena\": n, \"avanza\": true/false, \"como\": \"...\"}] con TODAS las escenas de gancho, golpe y remate), "
+        "'giro_deriva_premisa', 'remate_cierra_hilo' y 'salta_de_tema' (true si alguna escena salta de tema). No aprobes por inercia: si una escena se puede quitar "
+        "sin que se note, 'avanza' es false.\n\n"
+        "CRITERIO GUINO DE PAIS Y PERSONAS REALES (orden del dueno 11/12/2026; motivos 'GUINO:' y 'PERSONA REAL:'): 'evoca_persona_real' = true si algun personaje, voz, "
+        "gesto, atrezo o frase pretende ser o evocar de forma reconocible a una persona real (politicos, presidentes, famosos), con nombre o sin el; "
+        "'guino_problema' = true SOLO si el guion lleva guino_pais y el guino tiene un estereotipo o burla de un pais o de su gente, caricatura de acento o jerga ajena, "
+        "politica, un hecho o costumbre del pais afirmado como cierto (solo se permite una persona concreta y cotidiana: un primo, una amiga), o rompe el hilo / ocupa el "
+        "remate de Neo, el titulo o el cierre. Si no hay guino_pais, 'guino_problema' es false.\n\n"
         "Responde SOLO con un JSON de una linea con esta forma exacta:\n"
         '{"riesgo_rechazo": true/false, "motivos": ["..."], '
-        '"arreglo_sugerido": "...", "golpes_con_mecanismo": [{"frase": "...", "mecanismo": "..."}], "gancho_pregunta_abierta": true/false}\n'
+        '"arreglo_sugerido": "...", "golpes_con_mecanismo": [{"frase": "...", "mecanismo": "..."}], "gancho_pregunta_abierta": true/false, '
+        '"premisa": "...", "hilo_escenas": [{"escena": 1, "avanza": true, "como": "..."}], "giro_deriva_premisa": true/false, "remate_cierra_hilo": true/false, '
+        '"salta_de_tema": true/false, "evoca_persona_real": true/false, "guino_problema": true/false}\n'
         "riesgo_rechazo=true solo si de verdad crees que Calidad lo "
         "rechazaria tal cual esta. Si esta bien, riesgo_rechazo=false y "
         "motivos=[]."
@@ -263,6 +292,70 @@ def _risa_del_veredicto(veredicto):
     return motivos, resumen
 
 
+def _hilo_del_veredicto(veredicto, ep):
+    """Test del hilo contado por el código sobre lo que devuelve el modelo (11/12/2026): (motivos, resumen). Suspende si UNA escena no avanza la premisa,
+    si el giro no sale de la premisa, si el remate no cierra ese hilo, si el guion salta de tema, si evoca a una persona real o si el guiño de país rompe las
+    reglas. Si el modelo no devuelve los campos no se añade nada (manda su riesgo_rechazo): solo endurece."""
+    motivos, resumen = [], {}
+    n = len(ep.get("escenas") or [])
+    hilo = veredicto.get("hilo_escenas")
+    if isinstance(hilo, list):
+        malas = []
+        for h in hilo:
+            if isinstance(h, dict) and h.get("avanza") is False and isinstance(h.get("escena"), int) and 1 <= h["escena"] <= max(n, 1):
+                malas.append(h["escena"])
+        resumen["escenas_que_no_avanzan"] = sorted(set(malas))
+        if malas:
+            motivos.append("HILO: la escena %s no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior" % ", ".join(str(x) for x in sorted(set(malas))))
+    if veredicto.get("premisa"):
+        resumen["premisa"] = str(veredicto.get("premisa"))[:300]
+    if veredicto.get("giro_deriva_premisa") is False:
+        resumen["giro_deriva_premisa"] = False
+        motivos.append("HILO: el giro no sale de la premisa (no esta sembrado o aparece de la nada)")
+    if veredicto.get("remate_cierra_hilo") is False:
+        resumen["remate_cierra_hilo"] = False
+        motivos.append("HILO: el remate de Neo no cierra el hilo de la premisa")
+    if veredicto.get("salta_de_tema") is True:
+        resumen["salta_de_tema"] = True
+        motivos.append("HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo")
+    if veredicto.get("evoca_persona_real") is True:
+        resumen["evoca_persona_real"] = True
+        motivos.append("PERSONA REAL: algun personaje, voz, gesto o frase evoca de forma reconocible a una persona real (politico, presidente, famoso)")
+    if veredicto.get("guino_problema") is True and ep.get("guino_pais"):
+        resumen["guino_problema"] = True
+        motivos.append("GUINO: el guiño de pais tiene estereotipo, burla, hechos sobre el pais o rompe el hilo / ocupa el remate, el titulo o el cierre")
+    return motivos, resumen
+
+
+def evaluar(ep, api_key=None, llamar=None):
+    """Autocrítica de UN guion en memoria (sin tocar ficheros): comprobaciones mecánicas + veredicto del modelo + prueba de la risa + test del hilo.
+    Devuelve (riesgo, motivos, extra) con extra = campos que se guardan en `_autocritica_calidad` (arreglo_sugerido, fuente, risa, hilo).
+    `llamar` = función(prompt) -> texto o dict con el veredicto (los tests y la prueba A/B pasan la suya); por defecto Gemini con `api_key`."""
+    motivos = list(_comprobaciones_mecanicas(ep))
+    veredicto = None
+    if llamar is not None:
+        r = llamar(_prompt_autocritica(ep))
+        veredicto = r if isinstance(r, dict) else _parsear_veredicto(r)
+    elif api_key:
+        veredicto = _parsear_veredicto(_llamar_gemini(_prompt_autocritica(ep), api_key))
+    riesgo = bool(motivos)
+    risa = hilo = None
+    if veredicto:
+        riesgo = riesgo or bool(veredicto.get("riesgo_rechazo"))
+        motivos.extend(veredicto.get("motivos") or [])
+        risa_motivos, risa = _risa_del_veredicto(veredicto)
+        if risa_motivos:
+            riesgo = True
+            motivos.extend(risa_motivos)
+        hilo_motivos, hilo = _hilo_del_veredicto(veredicto, ep)   # 11/12/2026: test del hilo (solo suma motivos)
+        if hilo_motivos:
+            riesgo = True
+            motivos.extend(hilo_motivos)
+    extra = {"arreglo_sugerido": (veredicto or {}).get("arreglo_sugerido", ""), "fuente": "gemini" if veredicto else "mecanica",
+             **({"risa": risa} if risa else {}), **({"hilo": hilo} if hilo else {})}
+    return riesgo, motivos, extra
+
+
 def procesar_uno(ruta, api_key):
     with open(ruta, encoding="utf-8") as f:
         ep = json.load(f)
@@ -272,30 +365,15 @@ def procesar_uno(ruta, api_key):
     if ep.get("formato") == "sabias_que":   # 10/12/2026: el «¿Sabías que?» tiene su propio validador (formato_serie.py) y su dato ya viene verificado; esta crítica es la del Jambo (giro, gancho de pregunta abierta)
         return None
 
-    motivos = list(_comprobaciones_mecanicas(ep))
-
-    veredicto = None
-    if api_key:
-        veredicto = _parsear_veredicto(
-            _llamar_gemini(_prompt_autocritica(ep), api_key)
-        )
-
-    riesgo = bool(motivos)
-    risa = None
-    if veredicto:
-        riesgo = riesgo or bool(veredicto.get("riesgo_rechazo"))
-        motivos.extend(veredicto.get("motivos") or [])
-        risa_motivos, risa = _risa_del_veredicto(veredicto)
-        if risa_motivos:
-            riesgo = True
-            motivos.extend(risa_motivos)
+    riesgo, motivos, extra = evaluar(ep, api_key)
 
     ep["_autocritica_calidad"] = {
         "riesgo_rechazo": riesgo,
         "motivos": motivos,
-        "arreglo_sugerido": (veredicto or {}).get("arreglo_sugerido", ""),
-        "fuente": "gemini" if veredicto else "mecanica",
-        **({"risa": risa} if risa else {}),
+        "arreglo_sugerido": extra["arreglo_sugerido"],
+        "fuente": extra["fuente"],
+        **({"risa": extra["risa"]} if "risa" in extra else {}),
+        **({"hilo": extra["hilo"]} if "hilo" in extra else {}),
         "fecha": datetime.datetime.utcnow().isoformat() + "Z",
     }
 

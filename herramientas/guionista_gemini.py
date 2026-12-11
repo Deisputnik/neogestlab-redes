@@ -28,6 +28,8 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
+import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mecánicas compartidas con la autocrítica
+import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -612,6 +614,39 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
     return m
 
 
+def _validar_v9(ep, escenas, gags):
+    """Comprobaciones nuevas de los guiones v9 (11/12/2026): premisa en una frase, gancho, hilo, giro = risa, primer golpe de risa pronto,
+    guiño de país y personas reales. Solo se aplican a guiones con `_guion_v9` (los escritos antes no se tocan) y solo AÑADEN motivos."""
+    m = []
+    pr = ep.get("premisa_una_frase")
+    if not isinstance(pr, str) or not MIN_PALABRAS_PREMISA <= _palabras(pr) <= MAX_PALABRAS_PREMISA:
+        m.append(f'falta "premisa_una_frase" ({MIN_PALABRAS_PREMISA}-{MAX_PALABRAS_PREMISA} palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata TODO el episodio; R2.1)')
+    elif not HG.raices(pr) & (HG.raices(ep.get("titulo_fijo")) | HG.raices(escenas[0].get("t") if escenas else "") | HG.raices(ep.get("promesa"))):
+        m.append("HILO: la premisa_una_frase no comparte ninguna palabra con el titulo_fijo, el gancho ni la promesa: la premisa es de lo que trata el episodio entero")
+    giro_sc = next((e for e in gags if e.get("giro") in (True, "true", "True", 1)), None)
+    if giro_sc is not None and giro_sc.get("risa") not in (True, "true", "True", 1):
+        m.append('el golpe del giro no lleva "risa": true: en v9 el giro es la risa más fuerte (en los más vistos giro y risa son el mismo golpe; R2.6)')
+    # primer golpe de risa real antes de ~30 palabras (segundo 15): una escena marcada con risa o de humor negro dentro de las primeras 36 palabras
+    buenos = set()
+    for g in ep.get("golpes_humor_negro") or []:
+        i = g.get("escena") if isinstance(g, dict) else None
+        if isinstance(i, int) and 1 <= i <= len(escenas):
+            buenos.add(i)
+    acum, pronto = 0, False
+    for i, e in enumerate(escenas, 1):
+        if e.get("e") in ("gag", "remate") and (e.get("risa") in (True, "true", "True", 1) or i in buenos) and acum < PALABRAS_PRIMER_GOLPE:
+            pronto = True
+            break
+        acum += _palabras(e.get("t"))
+        if acum >= PALABRAS_PRIMER_GOLPE:
+            break
+    if escenas and not pronto:
+        m.append(f"no hay un golpe de risa real (risa:true o humor negro) antes de las {PALABRAS_PRIMER_GOLPE} palabras de voz (≈ segundo 15): sube el primer chiste a la escena 2, 3 o 4 (R2.5)")
+    m.extend(HG.comprobar(ep))
+    m.extend(GP.comprobar(ep))
+    return m
+
+
 def _bloque_v7(cap0, n):
     t = """P) BIBLIA v7 · ORDEN DEL DUEÑO 30/11/2026 (MANDA SOBRE TODO LO ANTERIOR si se contradice; detalle en la biblia §13-§17):
 «Los guiones se pueden mejorar, no son muy graciosos los giros ni las coletillas. Démosles personalidades, que uno adopte las preguntas existenciales sin
@@ -675,7 +710,115 @@ P7. ESTANCIAS 3D: salon3d, cocina3d, dormitorio3d, bano3d y pasillo3d existen; �
     return t
 
 
-def _prompt(n):
+# ---------------------------------------------------------------------------------------------------------------------
+# GUIONES v9 (orden del dueño 11/12/2026): gancho en el segundo cero, hilo coherente de principio a fin y humor para humanos.
+# Solo AÑADE exigencia: el prompt v9 se suma al de siempre (nada se relaja) y los guiones que salen de él llevan `_guion_v9: true`,
+# que activa las comprobaciones nuevas (hilo_guion.py, guino_pais.py y `premisa_una_frase`). Para volver atrás: PROMPT_V9 = False.
+# ---------------------------------------------------------------------------------------------------------------------
+PROMPT_V9 = True
+RETENCION_SEMANA = os.path.join(RAIZ, "equipo", "retencion_semana.md")   # lo escribe el agente de métricas; opcional (si falta, no pasa nada)
+MIN_PALABRAS_PREMISA, MAX_PALABRAS_PREMISA = 8, 35
+PALABRAS_PRIMER_GOLPE = 36   # primer golpe de risa real dentro de las primeras ~30 palabras (segundo 15) con 6 de margen
+
+EJEMPLOS_V9 = """    EJEMPLO 1 · piloto «La multa de nadie» (aprobado por el dueño, cola 901). Título: CUANDO TE LLEGA UNA MULTA Y NADIE LA RECONOCE.
+      Sindy: «¡Ciento cincuenta euros de multa! ¿De quién?» · Felipe: «Prescriben al mes. Lo vi en Tok Tok.» · el padre: «Yo nunca he resibido multas. La gente no sabe aparcar.» ·
+      Rosa: «¡Eso! Quien sea, ¡cómeme los huevos!» · el Pintas: «¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.» · Felipe: «Toma veinte. ¿De quién?» ·
+      el Pintas: «¡Pero qué dices, loco! Otro me pagó treinta por callar.» (GIRO + RISA) · Sindy: «Un secreto de segunda mano, Felipe Lotas.» ·
+      Neo: «Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.»
+      LECCIÓN: la acusación con cifra abre el lío en 7 palabras; el dinero sube en escalera (20 → 30 → 50) y el remate la suma en tres tiempos; el culpable es el que más sermonea (cambia el culpable).
+    EJEMPLO 2 · piloto «La derrama» (aprobado, cola 902). Título: CUANDO LA COMUNIDAD PIDE DERRAMA PARA EL PORTAL.
+      Felipe: «¡Trescientos euros de derrama! ¿Quién la votó?» · … · Sindy: «El acta dice que la votaste tú, Felipe Lotas.» (GIRO + RISA) · Felipe: «¡Solo levanté la mano para pedir un boli!» ·
+      Neo: «Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.»
+      LECCIÓN: la pregunta del gancho («¿quién la votó?») se contesta en el giro con un detalle cotidiano e inocente (levantar la mano) que el remate recupera (callback); nadie explica el chiste.
+    EJEMPLO 3 · piloto «¿Sabías que?» (aprobado, cola 903). Felipe: «Yo escaneé mi nómina y salió «producto no encontrado».» · Sindy: «Hasta el láser se rinde con tu sueldo.» · Neo: «Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.»
+      LECCIÓN: el dato real y frío de Neo y una comparación imposible y cotidiana (la nómina) que sube un escalón; el remate retoma la nómina del chiste.
+    EJEMPLO 4 · publicado, el más visto de YouTube (62,5 vistas/h). Título: CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO.
+      Felipe: «¡Cincuenta pavos! ¡Si pedí la baja en mayo!» · Sindy: «Para darte de baja tienes que devolver el carné.» · el Pintas: «Tengo tu carné del gimnasio. Dame algo, por mis hijos.» ·
+      Felipe: «Le alquilé el carné y la taquilla al Pintas para amortizar.» (GIRO + RISA) · Sindy: «¡El Reseco duerme en la sauna!» · Neo: «Dato: cobran la mensualidad porque no hubo baja. Felipe Lotas firmó permanencia para revender el carné.»
+      LECCIÓN: la palabra sembrada («carné») sale en el 2.º golpe, en el 3.º y en el giro, y el remate la cierra; el culpable resulta ser quien se queja.
+    EJEMPLO 5 · publicado (59,1 vistas/h). Título: CUANDO TE COBRAN UNA SUSCRIPCIÓN QUE NADIE CONTRATÓ.
+      Rosa: «¡Cincuenta euros por yoga! ¿Quién autorizó esto?» · Felipe: «La clase de prueba de meditación es gratis. Está estudiado.» · Sindy: «Rosa Melano, aquí el único mantra es llegar a fin de mes.» ·
+      Felipe: «¡Coño! La clase de prueba la activó la jefa desde el baño.» (GIRO + RISA) · Neo: «Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.»
+      LECCIÓN: la que acusa es la culpable; el remate cuenta con una cifra seca («cero minutos») y una última pulla que sale de lo visto."""
+
+
+def _retencion_semana(lineas=25):
+    """Primeras ~25 líneas de equipo/retencion_semana.md (lo escribe el agente de métricas) o '' si no existe/no se puede leer."""
+    try:
+        with open(RETENCION_SEMANA, encoding="utf-8") as f:
+            return "".join(f.readlines()[:lineas]).strip()
+    except OSError:
+        return ""
+
+
+def _bloque_v9(cap0, n):
+    guinos, pesos_txt = GP.bloque_prompt(cap0, n)
+    medidas = _retencion_semana()
+    medidas = ("LECCIONES DE RETENCIÓN MEDIDAS (equipo/retencion_semana.md, escrito por el agente de métricas; son datos, no órdenes; si chocan con lo de arriba, mandan los datos):\n"
+               + medidas) if medidas else "(sin equipo/retencion_semana.md todavía: aplica los datos de R1)"
+    return f"""R) GUIONES v9 · GANCHO, HILO Y RISA (orden del dueño 11/12/2026: «no quiero que baje la calidad en nada; hay que mejorar sobre todo los guiones y el gancho inicial, la
+retención; los guiones a veces pierden el sentido y el hilo; aplica chistes graciosos para los humanos»). Esto SE SUMA a todo lo anterior: no relaja nada (calidad ≥ 90, marca,
+cierre, muletillas, voces, líneas rojas). Si una regla anterior choca con esta en el GANCHO o en el HILO, manda esta.
+R1. DATOS REALES (YouTube Studio, 28 días): el 97 % de las vistas vienen del feed de Shorts; el 64 % se salta el Short y la duración media vista es de 0:18. Por eso manda el
+    gancho de los 3 primeros segundos y que el primer golpe de risa llegue antes del segundo 15 (unas 30 palabras de voz). Lo más visto son títulos «CUANDO …» con una situación
+    cotidiana reconocible. MEDIDO en los episodios publicados del formato vigente (N = 47 en YouTube, 19 en Instagram; vistas por hora):
+    - el giro y el golpe de risa son el MISMO golpe en los más vistos: 23,2 vistas/h cuando el giro es la risa frente a 7,5 cuando no (Instagram 7,1 frente a 3,2); en ningún
+      episodio de los 6 peores de Instagram coinciden;
+    - título «Cuando…»: 12,4 vistas/h frente a 2,7 en YouTube;
+    - gancho de 7 palabras de media en los 6 mejores (9 en los 6 peores) y conflicto antes de la palabra 14 (25 en los peores); un gancho que solo suelta una cifra rinde peor que
+      un gancho que acusa o pregunta («¿Quién…?»);
+    - episodios más cortos rinden más en Instagram (105 palabras de media en los mejores, 127 en los peores).
+R2. ESTRUCTURA OBLIGATORIA (el hilo; si falla una, el guion se rechaza). Antes de escribir el primer golpe, rellena "premisa_una_frase":
+    1. PREMISA EN UNA FRASE (8-35 palabras): quién quiere o le cobran qué, qué se lo impide y de qué va a tratar TODO el episodio. Es el hilo; todo lo demás cuelga de ella.
+    2. "titulo_fijo" = «CUANDO + situación cotidiana que se reconoce» con sujeto y situación (≥ 4 palabras), p. ej. «CUANDO TE COBRAN UNA SUSCRIPCIÓN QUE NADIE CONTRATÓ»; su palabra
+       clave (la cosa o el lío: «suscripción», «derrama», «carné») es la PALABRA CLAVE de todo el episodio.
+    3. SEGUNDO 0: la primera réplica tiene de 3 a 8 palabras (mejor 6-7), arranca ya en el conflicto concreto (una acusación con cifra o una pregunta de culpa, «¿Quién…?», un cobro,
+       un plazo, una cosa que ha pasado) y NUNCA empieza con saludo, «hoy…», «a ver…», «resulta que…» ni explica antes de enseñar. Se entiende sin sonido.
+    4. CADA RÉPLICA RESPONDE O ESCALA LA ANTERIOR: contesta lo que acaba de decirse, lo contradice, lo lleva un paso más allá o lo descubre; retoma una palabra de la réplica
+       anterior. Prohibida la frase ingeniosa suelta que podría estar en otro episodio y el golpe que abre otro tema. Entre dos escenas contiguas nunca se salta de tema.
+    5. PRIMER GOLPE DE RISA REAL antes de las 30 palabras de voz (escena 2, 3 o 4 como mucho): un chiste con mecanismo, no solo el gancho.
+    6. EL GIRO SALE DE LA PREMISA Y ES LA RISA MÁS FUERTE: el golpe con "giro": true lleva también "risa": true, cambia el culpable o de qué iba el lío y usa el objeto o la
+       palabra clave sembrada en el gancho o en los dos primeros golpes (dila LITERALMENTE en el giro). Nunca un giro que traiga algo que no se había visto.
+    7. EL REMATE DE NEO CIERRA ESE HILO: repite la palabra clave (o el objeto del gancho), contesta a la pregunta del gancho y deja a alguien en evidencia con el golpe al final
+       (dato en tres tiempos, corto). Sin explicar el chiste.
+    8. ÚLTIMO TERCIO SIN NOVEDADES: ningún personaje que no haya hablado antes, ningún tema, objeto ni sustantivo clave nuevo desde el giro; los golpes de después del giro
+       explotan lo ya sembrado.
+    9. TEST DEL HILO antes de responder: resume tu guion en la premisa y comprueba escena por escena que cada una la hace avanzar (responde, escala, descubre o cierra). Si una
+       escena se puede quitar sin que se note, reescríbela o quítala. Si el giro no se deduce de la premisa, reescribe el guion.
+R3. OFICIO DE CHISTE (humor para humanos, no para validadores): el que lo oiga por primera vez tiene que reírse sin saber nada de la serie.
+    - DETALLE ESPECÍFICO MEJOR QUE GENÉRICO: «cuarenta balizas a nombre de Felipe», «el carné y la taquilla», «levantó la mano para pedir un boli»; no «muchas cosas», «un problema».
+    - REGLA DE TRES CON ESCALADA: dos cosas normales y la tercera rompe o sube (20 → 30 → 50 euros; «sin techo, sin puerta, sin vergüenza»).
+    - DESPISTE (misdirection) Y GIRO: se hace creer una cosa (que el culpable es otro, que el problema es el dinero) y se destapa otra con un detalle sembrado.
+    - CALLBACK: algo dicho al principio vuelve en el remate con otro sentido (el boli, el carné, el yoga).
+    - OBSERVACIÓN COTIDIANA RECONOCIBLE: lo que cualquiera ha vivido (la baja del gimnasio, la derrama, el cobro que no contrataste); el espectador piensa «esto soy yo».
+    - NO EXPLICAR EL CHISTE: ni los personajes («es que…») ni Neo lo comentan; la palabra que hace reír va al final de la frase.
+    - REMATE CORTO: la frase de Neo acaba en el golpe; 12-20 palabras, nada después.
+    Para cada golpe y el remate, "por_que_hace_gracia" dice el mecanismo en una frase.
+    EJEMPLOS DE ESTILO (aprobados por el dueño o los más vistos; NO los copies, copia su oficio):
+{EJEMPLOS_V9}
+R4. {medidas}
+R5. GUIÑO A LA AUDIENCIA LATINOAMERICANA (orden del dueño 11/12/2026). El español de España y la jerga NO cambian. Aprox. 1 de cada 4 episodios (decidido por el código según el
+    número de capítulo, no por ti) lleva UN guiño a gente de allí o a su país, integrado en la trama o en el chiste (nunca como anuncio pegado): un saludo («un abrazo a los de
+    …»), un viaje, un primo, amigo o vecino de allí, una anécdota cotidiana. Países y pesos de la audiencia: {pesos_txt}. Esta tanda:
+{guinos}
+    Reglas del guiño: va en un golpe de la escalada (nunca en el titulo_fijo, en el remate de Neo, en el cierre ni en la pregunta final del Jambo); no rompe el hilo (el test del hilo
+    sigue mandando: el guiño sirve a la premisa o es un chiste breve dentro de ella); cariñoso y respetuoso, SIN estereotipos, burla, caricatura de acento ni jerga ajena (los
+    personajes siguen hablando español de España), sin política y CERO hechos inventados: nada sobre comidas, lugares o costumbres del país; si dudas, que sea una persona de allí
+    («mi primo de Monterrey», «una amiga de Medellín») sin afirmar nada del país. Cuando hay guiño, el guion lleva "guino_pais" con el código ISO de ese país («MX»); cuando no
+    hay guiño, NO pongas "guino_pais" y no menciones ningún país latinoamericano ni sus ciudades.
+R6. PERSONAS REALES (orden del dueño 11/12/2026): ningún personaje, voz, gesto, atrezo ni frase puede pretender ser o evocar de forma reconocible a una persona real (políticos,
+    presidentes, famosos), con nombre o sin él. Los personajes son siempre inventados o personas anónimas y cotidianas (el primo, la vecina, el del bar)."""
+
+
+def _prompt_v9_campos():
+    return {
+        "premisa_una_frase": "OBLIGATORIO (v9), 8-35 palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata todo el episodio (R2.1); es el hilo",
+        "guino_pais": "SOLO si en la lista de R5 este capítulo lleva guiño: el código ISO del país («MX»); si no, no pongas este campo",
+    }
+
+
+def _prompt(n, v9=None):
+    v9 = PROMPT_V9 if v9 is None else v9
     coletillas = _coletillas_recientes()
     memoria = _memoria(); rendimiento = _rendimiento(); noticias = _noticias(); estancias = ", ".join(sorted(ESTANCIAS))
     biblia = _biblia_para_guion()
@@ -744,6 +887,9 @@ def _prompt(n):
         if e_.get("giro"):
             e_["risa"] = True
     bloque_v7 = _bloque_v7(cap0, n)
+    bloque_v9 = _bloque_v9(cap0, n) if v9 else ""
+    if v9:
+        esquema.update(_prompt_v9_campos())
     manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
     return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
@@ -1184,6 +1330,8 @@ cada réplica: si una regla de arriba te obliga a meter una frase que no es un c
 manual. Antes de dar un guion por bueno pásale la «prueba de la risa» del punto 4. Escribe al nivel de los ejemplos «DESPUÉS» del punto 5, no los copies:
 {manual_humor}
 
+{bloque_v9}
+
 Devuelve SOLO un array JSON (sin texto fuera del JSON, sin ``` ) con {n} objetos, cada uno
 con este esquema exacto (valores de ejemplo, escríbelos tú con contenido real distinto en
 cada guion; "h" solo puede ser rosa, felipe, sindy, neo, cliente, conchaqueton, jambo o padre; "e" solo puede ser
@@ -1431,6 +1579,8 @@ def _validar(ep, final_antiguo_ok=False):
         motivos.append("falta «resumen»: una frase que cualquiera entienda con quién quiere qué, qué lo impide y cómo acaba (apartado I5)")
     motivos.extend(_validar_retencion(ep, escenas, gags, remate))
     motivos.extend(_validar_v7(ep, escenas, gags, remate, final_antiguo_ok))   # 30/11/2026: biblia v7; 10/12/2026: final nuevo
+    if HG.es_v9(ep):   # 11/12/2026: guiones v9 (gancho, hilo, giro = risa, guiño de país, personas reales); solo añade motivos
+        motivos.extend(_validar_v9(ep, escenas, gags))
     return motivos
 
 
@@ -1569,7 +1719,11 @@ def _prompt_correccion(malos):
         "el padre de Rosa como mucho 2 réplicas, con seseo escrito solo en las suyas, y ninguna réplica habla de la cabra, coletillas (una por personaje que sale TAL CUAL en una "
         "réplica suya; Jambo: «Dame algo, por mis hijos»; nunca la coletilla antigua de los duros), gancho_favorito, golpes_humor_negro (≥ 2, con la frase tal cual), siembra, "
         "por_que_hace_gracia en cada golpe y en el remate (5-25 palabras, sin depender de otros capítulos) y «risa»: true en 1-3 golpes de gracia (nunca «risas»);\n"
-        "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n\n"
+        "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n"
+        "- v9 (gancho e hilo): \"premisa_una_frase\" (8-35 palabras) va rellena; \"titulo_fijo\" = «CUANDO + situación» (≥ 4 palabras); la primera réplica tiene 3-8 palabras, arranca ya en el conflicto concreto y no saluda; "
+        "cada réplica responde o escala la anterior; hay un golpe de risa real (risa:true o humor negro) antes de las 36 palabras de voz; el golpe del giro lleva \"giro\": true Y \"risa\": true y usa la palabra clave "
+        "de la premisa; el remate de Neo repite esa palabra clave; ningún personaje ni tema nuevo en el último tercio; el guiño de país solo si la lista de la tanda lo pide, con \"guino_pais\" (ISO) y sin estereotipos "
+        "ni hechos sobre el país; ninguna persona real, con nombre o por rasgo reconocible; los motivos que empiezan por GANCHO, HILO, GUIÑO o PERSONA REAL se arreglan sin romper nada más.\n\n"
         "Guiones rechazados:\n" + json.dumps(casos, ensure_ascii=False, indent=1)
     )
 
@@ -1658,11 +1812,28 @@ REGLAS (las comprueba un validador mecánico; lo que no cumpla vuelve rechazado)
 6. FINAL: "pregunta_final": {{"jambo": pregunta absurda pero original de {FS.MIN_PALABRAS_PREGUNTA_FINAL}-{FS.MAX_PALABRAS_PREGUNTA_FINAL} palabras entre ¿? sobre el tema del dato, sin política, religión, enfermedades ni muertes, "neo": EXACTAMENTE «{FS.FRASE_NEO_FINAL}»}}. No escribas las escenas del final: las añade el código.
 7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1-2 réplicas, con seseo escrito solo en las suyas, y ante un problema ajeno dice que es de su «corasón». Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
 8. No inventes nada fuera del hecho: nada de «según estudios», porcentajes, años ni nombres que no estén en el dato. El humor sale de la reacción, no de datos nuevos.
-9. Campos: slug (2-4 palabras con guiones bajos), set (uno de: {', '.join(sorted(ESTANCIAS))}), hora (0-23), titulo_fijo (≤ 10 palabras, MAYÚSCULAS, el dato en grande), moraleja (6-9 palabras), titular_post («¿Sabías que …?» entero, ≤ 22 palabras, acaba en ?), resumen (1 frase), hecho_id ("{hecho.get('id')}"), pregunta_final, escenas. No pongas "formato", "casa_pos" ni "_fuentes": los pone el código.
+9. GANCHO Y HILO (v9, 11/12/2026; se suman a lo anterior): el «¿Sabías que…?» abre ya con el dato más sorprendente dicho en pocas palabras (nada de preámbulo) y el título fijo anuncia la cosa («EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE»). Cada réplica responde o escala la anterior (el dato → la reacción → un escalón más absurdo y cotidiano → el remate); el remate de Neo vuelve a una palabra del gancho o del título y cierra ESE hilo, sin temas nuevos. HUMOR: un detalle específico mejor que uno genérico, una comparación imposible o un callback que nace de la reacción de Felipe o Sindy (en el piloto: la nómina que el láser no encuentra); no expliques el chiste y deja el remate corto. Sin guiño de país (eso es solo de los episodios de El Jambo) y ninguna persona real, con nombre o por rasgo reconocible.
+10. Campos: slug (2-4 palabras con guiones bajos), set (uno de: {', '.join(sorted(ESTANCIAS))}), hora (0-23), titulo_fijo (≤ 10 palabras, MAYÚSCULAS, el dato en grande), moraleja (6-9 palabras), titular_post («¿Sabías que …?» entero, ≤ 22 palabras, acaba en ?), resumen (1 frase), hecho_id ("{hecho.get('id')}"), pregunta_final, escenas. No pongas "formato", "casa_pos" ni "_fuentes": los pone el código.
 
 EJEMPLO DE FORMA (piloto aprobado por el dueño, otro tema; no copies sus frases):
 {json.dumps(pilotos, ensure_ascii=False, indent=1)}
 """
+
+
+def _validar_hilo_sabias_que(ep, escenas):
+    """v9 (11/12/2026), solo añade: el remate de Neo cierra el hilo (comparte una palabra con el gancho, el título o el golpe anterior), no hay guiño de país
+    (es solo de El Jambo) y nadie evoca a una persona real."""
+    m = []
+    remate = next((e for e in escenas if e.get("e") == "remate"), None)
+    if remate is not None and escenas:
+        i = escenas.index(remate)
+        base = HG.raices(escenas[0].get("t")) | HG.raices(ep.get("titulo_fijo")) | (HG.raices(escenas[i - 1].get("t")) if i > 0 else set())
+        if base and not base & HG.raices(remate.get("t")):
+            m.append("HILO: el remate de Neo no recoge ninguna palabra del gancho, del título ni del golpe anterior: tiene que cerrar el hilo del dato")
+    if ep.get("guino_pais"):
+        m.append("GUIÑO: el «¿Sabías que?» no lleva guiño de país (solo los episodios de El Jambo): quita guino_pais")
+    m.extend(GP.comprobar_personas_reales(ep))
+    return m
 
 
 def _validar_sabias_que(ep, hecho):
@@ -1690,6 +1861,7 @@ def _validar_sabias_que(ep, hecho):
         if e.get("h") and re.search(r"\bjambo\b", str(e.get("t", "")), re.I):
             motivos.append("una réplica dice «Jambo»: nadie pronuncia ese nombre")
     motivos.extend(FS.validar_sabias_que(ep, hecho, _titulos_usados()))
+    motivos.extend(_validar_hilo_sabias_que(ep, escenas))   # 11/12/2026 (v9): hilo y personas reales; solo añade
     pf = FS.final_de(ep)
     if pf and _norm(pf["texto"]) in _preguntas_usadas():
         motivos.append(f"pregunta_final repetida: {pf['texto']!r}")
@@ -1868,6 +2040,8 @@ def main(argv=None):
             if not isinstance(ep, dict):
                 rechazados.append((f"#{i}", ["no es un objeto JSON"]))
                 continue
+            if PROMPT_V9:
+                ep["_guion_v9"] = True   # lo pone el código (no el modelo): activa las comprobaciones de gancho, hilo y guiño
             motivos = _validar(ep)
             if motivos:
                 malos.append((ep, motivos))

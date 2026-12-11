@@ -1,0 +1,42 @@
+name: Prueba A/B ciega de guiones v9 (sin tocar producción)
+
+# Genera guiones con el prompt NUEVO (v9) y con el ANTERIOR, los mezcla sin etiquetas y los evalúa con el mismo evaluador
+# (autocrítica con test del hilo + comprobaciones mecánicas). NO escribe en cola/, pendientes/ ni publicados/, NO renderiza,
+# NO gasta voz, solo Gemini gratis. La salida va como artefacto «prueba-guiones-v9» y al resumen de la ejecución.
+# Se lanza al subir a la rama claude/prueba-guiones-v9 (nunca desde main) o a mano. Creado el 11/12/2026 (orden del dueño: mejorar guiones, gancho e hilo).
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/prueba-guiones-v9"]
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar y evaluar A/B
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: python3 herramientas/prueba_guiones_v9.py --n 6 --lote 3 --salida /tmp/prueba_v9 --max-llamadas 45
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba-guiones-v9
+          path: /tmp/prueba_v9/
+          if-no-files-found: ignore
