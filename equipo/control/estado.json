@@ -1,32 +1,38 @@
 {
- "hora_utc": "2026-12-10 22:30 UTC",
+ "hora_utc": "2026-12-11 00:22 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-10T14:10:28Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-11T00:22:47Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "1 guiones"
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-10T15:10:32Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-11T00:22:47Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "619_jambo_reserva_cena_suplemento_silla"
+    "0 guiones"
    ],
-   "resultado": "montado"
-  },
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-10T15:37:19Z",
    "regla": "R12",
@@ -117,6 +123,29 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T00:22:47Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T00:22:47Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -127,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -3.8,
+   "horas_para_salir": -5.7,
    "motivo": "V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca",
    "regla": "R4"
   },
@@ -136,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 9.0,
+   "horas_para_salir": 7.1,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -145,16 +174,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 12.0,
+   "horas_para_salir": 10.1,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "902_piloto_b_la_derrama",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 31.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 62.2,
+   "horas_para_salir": 60.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -163,16 +201,25 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 70.0,
+   "horas_para_salir": 68.1,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "603_jambo_bulo_ayuda_comida",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 138.3,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 86.2,
+   "horas_para_salir": 84.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -181,7 +228,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 110.2,
+   "horas_para_salir": 108.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -190,7 +237,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 116.2,
+   "horas_para_salir": 114.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -199,7 +246,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 134.2,
+   "horas_para_salir": 132.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -208,7 +255,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 158.2,
+   "horas_para_salir": 156.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -217,18 +264,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 182.2,
+   "horas_para_salir": 180.3,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 11,
+  "paradas": 13,
   "por_tipo": {
    "rechazada": 5,
+   "sin_nota": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -237,7 +285,7 @@
   "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 19,
+  "neo_futuros": 18,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -565,10 +613,10 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-10T15:37:19Z",
+  "R1:render_piezas.yml": "2026-12-11T00:22:47Z",
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
-  "R8:guionista_gemini.yml": "2026-12-10T22:10:36Z",
+  "R8:guionista_gemini.yml": "2026-12-11T00:22:47Z",
   "R2:calidad_api.yml": "2026-12-09T06:48:48Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
