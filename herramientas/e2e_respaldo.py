@@ -38,6 +38,10 @@ def preparar(tmp, pids):
         c = os.path.join(cola, pid, "calidad.json")
         originales[pid] = {k: json.load(open(c)).get(k) for k in ("nota", "aprobado", "revisor")}
         os.remove(c)                       # copia sin calidad.json → pendiente de evaluar
+        pj = os.path.join(cola, pid, "post.json")   # una pieza pendiente en producción lleva `video_externo`; estas ya lo consumieron (`_video_externo_usado`): se restaura SOLO en la copia
+        post = json.load(open(pj))
+        post["video_externo"] = post.get("video_externo") or post.get("_video_externo_usado")
+        json.dump(post, open(pj, "w"), ensure_ascii=False)
     return cola, originales
 
 
@@ -99,6 +103,7 @@ def main():
         "fase2: aviso menciona ANTHROPIC_API_KEY": bool(f2["registro_log_linea"]) and "ANTHROPIC_API_KEY" in f2["registro_log_linea"],
         "fase2: 0 llamadas a Gemini (rechazo mecánico)": len(f2["llamadas_gemini"]) == 0,
     }
+    out["gemini_veredictos_reales"] = sum(1 for x in PIDS[1:] if p[x]["ahora"] is not None)   # informativo: depende de la cuota/503 de Gemini en ese momento
     out["comprobaciones"] = comprobaciones
     os.makedirs(SALIDA, exist_ok=True)
     json.dump(out, open(os.path.join(SALIDA, "e2e.json"), "w"), ensure_ascii=False, indent=2)
