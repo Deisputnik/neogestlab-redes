@@ -148,5 +148,35 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T12:15:55Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho no plantea una pregunta o misterio en el segundo cero, sino que anuncia lo que pasa ('¡He regalado mi wifi a todo el edificio!')",
+      "RISA: R2 faltan golpes con mecanismo cómico (solo 3 identificados, varias réplicas son quejas planas o coletillas)",
+      "RISA: R5 la enseñanza ('Dar acceso gratis a internet arruina tu propia red') suena a folleto/instrucción y no a refrán de bar con mala leche",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Arrancar en el segundo cero con una acusación/misterio con culpa o cifra ('¿Quién le debe trescientos euros de wifi al bar?'), reescribir las réplicas de Sindy y Rosa usando mecanismos cómicos (desvergüenza, comparación imposible o regla de tres) para alcanzar 4 golpes con mecanismo, y transformar la enseñanza en un refrán de bar ('El wifi regalado siempre lo paga el mismo tonto').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Pero qué dices, loco! Conecté diez móviles para minar.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "¡Si este wifi es del bar Pepe y cambiaron la clave!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: robar el wifi del bar provocó trescientos euros de deuda. Felipe, pagas tú.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T12:16:50.511988Z"
+  }
 }

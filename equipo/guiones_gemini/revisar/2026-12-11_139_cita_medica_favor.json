@@ -145,5 +145,29 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T12:12:41Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R1) El gancho no plantea una pregunta abierta con dinero, culpa o plazo en 4-7 palabras; es un anuncio explicativo ('¡Sindy! Conseguí una cita médica prioritaria para hoy.').",
+      "RISA: (R2) Menos de cuatro golpes tienen mecanismo cómico reconocible de la lista §2.3; predominan quejas y avisos sin remate al final.",
+      "RISA: (R3) La réplica de Concha es prácticamente sólo su coletilla de relleno.",
+      "RISA: (R4) El remate de Neo no ejecuta el dato demoledor en tres tiempos ni remata con la contundencia requerida.",
+      "RISA: (R5) La enseñanza ('Vender turnos de salud retrata a quien especula') suena a sentencia moral de folleto y no a refrán de bar con mala leche.",
+      "RISA: solo 1 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir en frío con acusación y cifra (ej. Felipe: '¡Cincuenta euros por pasar delante del médico!'). Meter 4 mecanismos claros: Concha justificando el morro como consultoría ('No es reventa, es gestión de colas'), Sindy soltando la verdad incómoda, Jambo sacando tajada del volante y Neo cerrando en 3 tiempos ('Dato: la cita costó cero euros en la web. Es para vacunar de la rabia. El paciente se llama Toby'). Cambiar la enseñanza por un refrán con mala leche.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Dato: Concha vendió la cita del perro por veinte euros. Felipe, pagas tú.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T12:17:13.383447Z"
+  }
 }

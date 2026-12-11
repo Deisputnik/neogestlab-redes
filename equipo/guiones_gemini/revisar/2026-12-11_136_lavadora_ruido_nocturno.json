@@ -152,5 +152,34 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T12:15:55Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R1) El gancho '¡Felipe, apaga la lavadora a estas horas!' es una orden/queja directa y no plantea una pregunta abierta o misterio con dinero, culpa o plazo que solo se responda en el remate.",
+      "RISA: (R2) Hay menos de cuatro golpes con mecanismo reconocible del manual (las réplicas de Jambo en escenas 5 y 7 y de Rosa en escena 8 son exclamaciones de enfado o relleno de muletilla).",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir el gancho en el segundo cero con acusación o misterio sobre la rotura/dinero (ej: '¿Quién ha metido cincuenta kilos de escombros en la lavadora?'), eliminar las réplicas repetitivas de Jambo ('¡Qué pasa, loco!') para concentrar la escalada en el morro de Felipe ahorrando agua con piedras y darle a Rosa o Sindy un golpe con mecanismo (eufemismo traducido o desvergüenza).",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Ahorras dos céntimos y despiertas a todo el bloque entero!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Metí adoquines en la lavadora para gastar menos agua!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: meter adoquines en la lavadora destruye el tambor. La avería vale cuatrocientos euros. Pagas tú.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "fecha": "2026-12-11T12:16:33.606858Z"
+  }
 }
