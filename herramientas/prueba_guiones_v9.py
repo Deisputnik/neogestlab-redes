@@ -27,7 +27,7 @@ import diagnostico_guiones as DG
 
 ESPERA_ENTRE_LLAMADAS = 4   # s: el plan gratuito limita peticiones por minuto
 LLAMADAS = {"n": 0, "max": 45}
-RONDAS = 2
+RONDAS = 1   # una sola ronda de corrección: con 503/429 del plan gratuito, más rondas solo alargan la prueba
 
 
 def _preparar_claves():
@@ -50,9 +50,9 @@ def llamar(prompt):
 def generar_brazo(nombre, v9, n, lote, cap_inicio):
     """Genera `n` guiones válidos con el prompt v9 o el anterior. Devuelve (aceptados, informe). Mismo bucle de corrección que producción, sin efectos secundarios."""
     G._siguiente_capitulo = lambda: cap_inicio   # mismos capítulos (y mismo plan de guiños) para los dos brazos
-    aceptados, informe = [], {"pedidos": 0, "primera_pasada_ok": 0, "primera_pasada_total": 0, "rechazos_primera_pasada": [], "tandas": 0}
+    aceptados, informe = [], {"pedidos": 0, "primera_pasada_ok": 0, "primera_pasada_total": 0, "rechazos_primera_pasada": [], "tandas": 0, "borradores": []}
     tandas = 0
-    while len(aceptados) < n and tandas < 3:
+    while len(aceptados) < n and tandas < 2:
         tandas += 1
         informe["tandas"] = tandas
         guiones = llamar(G._prompt(lote, v9=v9))
@@ -71,6 +71,7 @@ def generar_brazo(nombre, v9, n, lote, cap_inicio):
                     ep["_guion_v9"] = True
                 motivos = G._validar(ep)
                 if ronda == 0:
+                    informe["borradores"].append(json.loads(json.dumps(ep)))   # el borrador tal como lo escribió el modelo, antes de corregir
                     informe["primera_pasada_total"] += 1
                     informe["primera_pasada_ok"] += not motivos
                     if motivos:
@@ -113,12 +114,12 @@ def _para_el_modelo(ep):
 
 def evaluar(ep):
     ciego = _para_el_modelo(ep)
+    viejo = G._validar(json.loads(json.dumps(ciego)))      # el validador de antes (sin reglas v9), antes de poner el caso_id de prueba
     cr = ciego.get("caso_real")
     if isinstance(cr, dict) and cr.get("resumen") and not cr.get("caso_id"):
         cr["caso_id"] = "prueba"   # el caso_id lo asigna después la producción; aquí no debe tapar lo que se quiere medir (igual en A y B)
     riesgo, motivos, extra = AC.evaluar(ciego, llamar=lambda p: llamar(p))
     mec_v9 = HG.comprobar({**ciego, "_guion_v9": True})   # gancho + hilo mecánicos v9 aplicados a TODOS por igual (sin premisa ni guiño)
-    viejo = G._validar(json.loads(json.dumps(ciego)))      # el validador de antes (sin reglas v9)
     est = DG.estructura(ciego) or {}
     hilo = extra.get("hilo") or {}
     risa = extra.get("risa") or {}
@@ -131,6 +132,39 @@ def evaluar(ep):
         "remate_cierra_hilo": hilo.get("remate_cierra_hilo", True) if hilo else None, "salta_de_tema": hilo.get("salta_de_tema", False) if hilo else None,
         "estructura": est,
     }
+
+
+def _elegibles(aceptados, borradores, n):
+    """Guiones que evalúa el modelo: los aceptados y, si faltan, borradores de primera pasada que pasan el validador ANTIGUO (el mismo listón mínimo para A y B)."""
+    usados = {json.dumps(e, sort_keys=True) for e in aceptados}
+    out = list(aceptados)
+    extra = [b for b in borradores if isinstance(b, dict) and json.dumps(b, sort_keys=True) not in usados]
+    random.shuffle(extra)
+    for b in extra:
+        if len(out) >= n:
+            break
+        c = json.loads(json.dumps(b))
+        c.pop("_guion_v9", None)
+        if not G._validar(c):
+            out.append(b)
+    return out[:n]
+
+
+def mecanico_borradores(informes):
+    """Medidas mecánicas sobre TODOS los borradores de primera pasada de cada brazo (sin modelo evaluador; mismo rasero para A y B)."""
+    out = {}
+    for b in ("A", "B"):
+        filas = []
+        for ep in informes[b]["borradores"]:
+            if not isinstance(ep, dict):
+                continue
+            c = _para_el_modelo(ep)
+            antiguo = not G._validar(json.loads(json.dumps(c)))
+            mec = HG.comprobar({**c, "_guion_v9": True})
+            est = DG.estructura(c) or {}
+            filas.append({"antiguo": antiguo, "gancho_hilo": not mec, "est": est})
+        out[b] = filas
+    return out
 
 
 def _media(xs):
@@ -170,6 +204,22 @@ def resumen_md(res, informes):
     return "\n".join(L) + "\n"
 
 
+def resumen_mecanico_md(mec):
+    L = ["", "## Sobre todos los borradores de primera pasada (mecánico, sin modelo evaluador)", "",
+         "| medida | A (anterior) | B (v9) |", "|---|---|---|"]
+    def fila(nombre, f):
+        L.append(f"| {nombre} | {f('A')} | {f('B')} |")
+    fila("borradores", lambda b: len(mec[b]))
+    fila("pasan el validador antiguo", lambda b: _tasa([r["antiguo"] for r in mec[b]]))
+    fila("pasan gancho+hilo mecánico v9", lambda b: _tasa([r["gancho_hilo"] for r in mec[b]]))
+    fila("palabras del gancho (media)", lambda b: _media([r["est"].get("gancho_palabras") for r in mec[b]]))
+    fila("palabras hasta el conflicto (media)", lambda b: _media([r["est"].get("palabras_hasta_conflicto") for r in mec[b]]))
+    fila("giro = golpe de risa", lambda b: _tasa([r["est"].get("giro_es_risa") for r in mec[b]]))
+    fila("título «Cuando…»", lambda b: _tasa([r["est"].get("titulo_cuando") for r in mec[b]]))
+    fila("palabras de voz (media)", lambda b: _media([r["est"].get("palabras") for r in mec[b]]))
+    return "\n".join(L) + "\n"
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     def opt(nombre, defecto):
@@ -190,6 +240,9 @@ def main(argv=None):
         brazos[nombre], informes[nombre] = generar_brazo(nombre, v9, n, lote, cap_inicio)
         with open(os.path.join(salida, f"bruto_{nombre}.json"), "w", encoding="utf-8") as f:
             json.dump(brazos[nombre], f, ensure_ascii=False, indent=1)
+        with open(os.path.join(salida, f"borradores_{nombre}.json"), "w", encoding="utf-8") as f:
+            json.dump(informes[nombre]["borradores"], f, ensure_ascii=False, indent=1)
+        brazos[nombre] = _elegibles(brazos[nombre], informes[nombre]["borradores"], n)
     todos = [(b, ep) for b in ("A", "B") for ep in brazos.get(b, [])]
     random.shuffle(todos)
     clave, ciego, res = {}, [], []
@@ -206,8 +259,12 @@ def main(argv=None):
     with open(os.path.join(salida, "clave.json"), "w", encoding="utf-8") as f:
         json.dump(clave, f, ensure_ascii=False, indent=1)
     with open(os.path.join(salida, "evaluacion.json"), "w", encoding="utf-8") as f:
-        json.dump({"informes_generacion": informes, "evaluacion": res, "llamadas": LLAMADAS["n"]}, f, ensure_ascii=False, indent=1)
+        json.dump({"informes_generacion": {k: {a: b for a, b in v.items() if a != "borradores"} for k, v in informes.items()}, "evaluacion": res, "llamadas": LLAMADAS["n"]}, f, ensure_ascii=False, indent=1)
     md = resumen_md(res, informes) if res else "Sin guiones que evaluar.\n"
+    mec = mecanico_borradores(informes)
+    md += resumen_mecanico_md(mec)
+    with open(os.path.join(salida, "mecanico.json"), "w", encoding="utf-8") as f:
+        json.dump(mec, f, ensure_ascii=False, indent=1)
     with open(os.path.join(salida, "resumen.md"), "w", encoding="utf-8") as f:
         f.write(md)
     # guiones completos legibles de B (los mejores por la autocrítica) para que el dueño los juzgue

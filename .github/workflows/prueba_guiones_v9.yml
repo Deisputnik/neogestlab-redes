@@ -33,7 +33,7 @@ jobs:
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
-        run: python3 herramientas/prueba_guiones_v9.py --n 6 --lote 3 --salida /tmp/prueba_v9 --max-llamadas 45
+        run: python3 herramientas/prueba_guiones_v9.py --n 6 --lote 3 --salida /tmp/prueba_v9 --max-llamadas 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
