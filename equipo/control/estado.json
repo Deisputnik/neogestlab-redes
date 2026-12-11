@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-11 07:10 UTC",
+ "hora_utc": "2026-12-11 08:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-11T07:10:32Z",
+   "hora": "2026-12-11T08:10:32Z",
    "regla": "R2",
    "accion": "lanzar calidad_api.yml",
    "piezas": [
@@ -17,18 +17,10 @@
   "R6: 3 guiones en pendientes/ pero ya hay 18 episodios Neo con `cuando` futuro (objetivo 10)",
   "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-10T22:10:36Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-11T00:22:47Z",
    "regla": "R1",
@@ -124,6 +116,15 @@
     "902_piloto_b_la_derrama"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T08:10:32Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "902_piloto_b_la_derrama"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -133,8 +134,8 @@
    "pieza": "901_piloto_a_la_multa_de_nadie",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.3,
+   "urgencia": 3,
+   "horas_para_salir": -0.7,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "R4"
   },
@@ -143,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.3,
+   "horas_para_salir": 2.3,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "ninguna"
   },
@@ -152,8 +153,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 24.3,
-   "motivo": "renderizada hace 6.8 h sin calidad.json vigente",
+   "horas_para_salir": 23.3,
+   "motivo": "renderizada hace 7.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -161,7 +162,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 53.5,
+   "horas_para_salir": 52.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -170,7 +171,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 61.3,
+   "horas_para_salir": 60.3,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -179,7 +180,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 77.5,
+   "horas_para_salir": 76.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -188,7 +189,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 101.5,
+   "horas_para_salir": 100.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -197,7 +198,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 107.5,
+   "horas_para_salir": 106.5,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -206,7 +207,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 125.5,
+   "horas_para_salir": 124.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -215,7 +216,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 149.5,
+   "horas_para_salir": 148.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -224,7 +225,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 152.3,
+   "horas_para_salir": 151.3,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -233,7 +234,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 173.5,
+   "horas_para_salir": 172.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -524,7 +525,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-11 08:00 UTC",
+  "reinicio_utc": "2026-12-12 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
@@ -586,7 +587,7 @@
   "R4:ciclo.yml": "2026-12-09T22:08:23Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
   "R8:guionista_gemini.yml": "2026-12-11T06:10:32Z",
-  "R2:calidad_api.yml": "2026-12-11T07:10:32Z",
+  "R2:calidad_api.yml": "2026-12-11T08:10:32Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
  }
