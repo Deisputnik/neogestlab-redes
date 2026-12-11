@@ -2,7 +2,16 @@
  "hora_utc": "2026-12-11 10:38 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
+ "acciones": [],
+ "notas": [
+  "R6: 3 guiones en pendientes/ pero ya hay 18 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 88 min (mínimo 120))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-11T10:38:13Z",
    "regla": "R1",
