@@ -1,34 +1,39 @@
 {
- "hora_utc": "2026-12-11 10:10 UTC",
+ "hora_utc": "2026-12-11 10:38 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 3 guiones en pendientes/ pero ya hay 18 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-11T00:22:47Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-11T10:38:13Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "0 guiones"
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-11T02:03:54Z",
-   "regla": "R9",
-   "accion": "expirar cola/589_jambo_factura_gas_caldera",
+   "hora": "2026-12-11T10:38:13Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
    "piezas": [
-    "589_jambo_factura_gas_caldera"
+    "903_piloto_c_sabias_que_chicles"
    ],
-   "resultado": "borrada: rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h"
-  },
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R6: 3 guiones en pendientes/ pero ya hay 18 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 88 min (mínimo 120))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-11T02:03:54Z",
    "regla": "R1",
@@ -110,6 +115,29 @@
     "3 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T10:38:13Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "808_gestoria7d_trimestre_encima",
+    "807_gps_andaluz_novedades_v2",
+    "810_patinete_al_dia_dias_seguro",
+    "811_secretario_hablas_organiza_dia",
+    "812_factura7d_verifactu_numero_saltado",
+    "813_gestion_integral_7d_traer_datos"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-11T10:38:13Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "903_piloto_c_sabias_que_chicles"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -119,8 +147,8 @@
    "pieza": "903_piloto_c_sabias_que_chicles",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.3,
+   "urgencia": 3,
+   "horas_para_salir": -0.1,
    "motivo": "Aprobado por el dueño tras ver el piloto v3 (10/12/2026). No se reevalúa.",
    "regla": "R4"
   },
@@ -129,8 +157,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 21.3,
-   "motivo": "renderizada hace 9.8 h sin calidad.json vigente",
+   "horas_para_salir": 20.9,
+   "motivo": "renderizada hace 10.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -138,7 +166,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 50.5,
+   "horas_para_salir": 50.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -147,7 +175,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 58.3,
+   "horas_para_salir": 57.9,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -156,7 +184,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 74.5,
+   "horas_para_salir": 74.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -165,7 +193,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 98.5,
+   "horas_para_salir": 98.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -174,7 +202,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 104.5,
+   "horas_para_salir": 104.0,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -183,7 +211,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 122.5,
+   "horas_para_salir": 122.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -192,7 +220,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 146.5,
+   "horas_para_salir": 146.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -201,7 +229,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 149.3,
+   "horas_para_salir": 148.9,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -210,7 +238,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 170.5,
+   "horas_para_salir": 170.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -559,8 +587,8 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-11T03:45:01Z",
-  "R4:ciclo.yml": "2026-12-09T22:08:23Z",
+  "R1:render_piezas.yml": "2026-12-11T10:38:13Z",
+  "R4:ciclo.yml": "2026-12-11T10:38:13Z",
   "R7:render_episodios.yml": "2026-12-10T15:37:19Z",
   "R8:guionista_gemini.yml": "2026-12-11T08:12:59Z",
   "R2:calidad_api.yml": "2026-12-11T08:10:32Z",
