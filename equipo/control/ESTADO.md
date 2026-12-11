@@ -1,23 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-11 08:12 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-11 08:13 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 903_piloto_c_sabias_que_chicles | rechazada | Creador | 2.3 | ninguna |
 | 902_piloto_b_la_derrama | sin_nota | Calidad | 23.3 | R2 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 52.5 | R1 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 52.4 | R1 |
 | 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 60.3 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 76.5 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 100.5 | R1 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 106.5 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 124.5 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 148.5 | R1 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 76.4 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 100.4 | R1 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 106.4 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 124.4 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 148.4 | R1 |
 | 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 151.3 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 172.5 | R1 |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 172.4 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-11T08:12:59Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-11T00:22:47Z · R8 · lanzar guionista_gemini.yml · lanzado
