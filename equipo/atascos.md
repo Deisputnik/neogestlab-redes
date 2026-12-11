@@ -1,16 +1,15 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-11 12:12 UTC · 11 piezas paradas.
+Actualizado: 2026-12-11 13:10 UTC · 10 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 2, Rescate de guion 3, Supervisor 6
+Por rol: Calidad 1, Rescate de guion 3, Supervisor 6
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| sale en < 24 h | 902_piloto_b_la_derrama | 2026-12-12T08:30:00+01:00 | sin_nota | Calidad | renderizada hace 11.8 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
-| sale en < 24 h | 614_jambo_reventa_cita_previa_medico | 2026-12-12T12:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
+| sale en < 24 h | 902_piloto_b_la_derrama | 2026-12-12T08:30:00+01:00 | sin_nota | Calidad | renderizada hace 12.8 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 808_gestoria7d_trimestre_encima | 2026-12-13T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | sale en < 72 h | 609_jambo_armario_empotrado_alquiler | 2026-12-13T21:30:00+01:00 | rechazada | Rescate de guion | Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo entre el gag de Felipe ('¡Tiene suite interior!') y la réplica de Sindy ('¿Un perchero doblado...'), se nota como un bache de ritmo en mitad | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR: recortar o solapar ligeramente el hueco de audio entre el segundo 12.7 y 13.4 (ajustar el montaje/mezcla de herramientas/montar_episodio.py o los tiempos del TTS en esa uni\u00f3n) para dejar el silencio por debajo de 0.6 s, y volver a render_episodio |
-| más adelante | 807_gps_andaluz_novedades_v2 | 2026-12-14T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
+| sale en < 72 h | 807_gps_andaluz_novedades_v2 | 2026-12-14T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | más adelante | 810_patinete_al_dia_dias_seguro | 2026-12-15T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
 | más adelante | 617_jambo_streaming_clave_compartida | 2026-12-15T19:40:00+01:00 | rechazada | Rescate de guion | BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' (bloqueos: 'voz distinta del guion: faltan [...]'). No es jerga que Whisper ignore (illo/pa/tac | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR/pipeline de voces: regenerar el audio de la escena 4 (Jambo Reseco, set terraza) para que incluya completa la frase '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' y volver a renderizar el episodio (herramientas/montar_episodio.py + r |
 | más adelante | 811_secretario_hablas_organiza_dia | 2026-12-16T13:40:00+01:00 | sin_render | Supervisor | episodio sin vídeo todavía (sin render) | lo renderiza render_piezas.yml (lo lanza el Controlador) |
