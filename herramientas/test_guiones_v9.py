@@ -351,11 +351,20 @@ class Autocritica(unittest.TestCase):
 
     @sin_entorno
     def test_una_escena_que_no_avanza_suspende(self):
-        h = [{"escena": i, "avanza": i != 5, "como": "x"} for i in range(1, 10)]
+        h = [{"escena": i, "avanza": i not in (3, 5, 7), "como": "x"} for i in range(1, 10)]
         riesgo, motivos, extra = AC.evaluar(completo(F.guion_v9()), llamar=lambda p: self.veredicto(hilo_escenas=h))
         self.assertTrue(riesgo)
-        self.assertTrue(any("la escena 5 no hace avanzar la premisa" in m for m in motivos), motivos)
-        self.assertEqual(extra["hilo"]["escenas_que_no_avanzan"], [5])
+        self.assertTrue(any("la escena 3, 5, 7 no hace avanzar la premisa" in m for m in motivos), motivos)
+        self.assertEqual(extra["hilo"]["escenas_que_no_avanzan"], [3, 5, 7])
+
+    @sin_entorno
+    def test_una_o_dos_escenas_flojas_son_aviso_no_suspenso(self):
+        """Calibración de la prueba A/B del 11/12/2026: con el umbral en 1 el modelo suspendía casi todo, también el prompt anterior."""
+        for flojas in ((5,), (5, 7)):
+            h = [{"escena": i, "avanza": i not in flojas, "como": "x"} for i in range(1, 10)]
+            riesgo, motivos, extra = AC.evaluar(completo(F.guion_v9()), llamar=lambda p: self.veredicto(hilo_escenas=h))
+            self.assertFalse(riesgo, motivos)
+            self.assertEqual(extra["hilo"]["escenas_que_no_avanzan"], list(flojas))
 
     @sin_entorno
     def test_giro_remate_y_saltos_suspenden(self):

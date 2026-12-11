@@ -95,3 +95,27 @@ Tras leer los guiones v8: «no me terminan de gustar, al leerlos no me produce g
 5. **Actualidad y bulos.** Cada guion parte de un bulo que circula o de una noticia social de la semana, con su caso en `equipo/casos_reales.md` (cr28-cr33 son el modelo). Si el caso real está sin verificar, en voz solo se habla del mensaje de la ficción.
 6. **Mensaje social.** Lo lleva la enseñanza final y apunta arriba (al que abusa, especula o miente), nunca al que lo sufre: «Te cierran la ventanilla y lo llaman modernizar.» «Antes se heredaba un piso; ahora, un pasillo.»
 
+
+## 8. v9 · Gancho, hilo y humor para humanos (orden del dueño 11/12/2026)
+Orden: «no quiero que baje la calidad en nada; hay que mejorar sobre todo los guiones y el gancho inicial, la retención; los guiones a veces pierden el sentido y el hilo; aplica chistes graciosos para los humanos». **Solo se añade: ninguna comprobación anterior se quita ni se afloja.** Los guiones v9 llevan `_guion_v9: true` (lo pone el código); los anteriores no se tocan.
+
+**Lo medido (28 días; episodios con formato actual; N pequeño, correlaciones, no causas):** el 97 % de las vistas vienen del feed de Shorts, el 64 % hace swipe y el tiempo medio es 0:18. `herramientas/diagnostico_guiones.py` lo reproduce.
+1. Giro = primer golpe de risa marcado: YouTube 23,2 vistas/h (11 piezas) frente a 7,5 (36); Instagram 7,1 frente a 3,2. 5 de las 6 mejores de cada red lo tienen.
+2. Título «Cuando…»: YouTube 12,4 vistas/h (41) frente a 2,7 (6).
+3. Gancho corto: las 6 mejores de YouTube, 7,3 palabras; las 6 peores, 9,0 (dos de 13).
+4. Conflicto pronto: 14 palabras hasta el primer conflicto en las mejores de YouTube frente a 25 en las peores; 2 de las 6 peores no lo tienen.
+5. Gancho con cifra: YouTube 6,9 vistas/h frente a 13,2 sin cifra (el gancho con pregunta: 14,2 frente a 9,6, solo en YouTube).
+6. Duración: Instagram penaliza lo largo (mejores 105 palabras, peores 127; ρ = -0,74); en YouTube es débil.
+7. No discriminaron: que el remate retome la premisa (45/47), el número de escenas ni la posición del giro (~47-52 %).
+Decisión: **el giro no se adelanta** (las mejores lo tienen hacia el 41-52 %); se exige una primera risa real en las primeras 36 palabras (≈ segundo 15) y que el giro sea la risa más grande.
+
+**Qué se aplica (código en `guionista_gemini.py`, `hilo_guion.py`, `autocritica_gemini.py`):**
+- **Gancho:** primera réplica de 3-8 palabras, sin saludo ni preámbulo, con un conflicto concreto (cifra, objeto, acusación) y no una queja suelta; `titulo_fijo` «Cuando…» o «El/La…» de ≥ 4 palabras.
+- **Hilo:** el guion se escribe a partir de `premisa_una_frase` (8-35 palabras); cada réplica responde o escala la anterior; el giro sale de lo sembrado; el remate de Neo cierra ese mismo hilo; en el último tercio no entra personaje nuevo. Test del hilo en la autocrítica (el modelo numera qué escenas avanzan; suspende con ≥ 3 que no avanzan, giro que no sale de la premisa, remate que no cierra o salto de tema; 1-2 escenas flojas quedan de aviso: umbral calibrado con la prueba A/B del 11/12/2026).
+- **Oficio de humor (en el prompt, con los 3 pilotes aprobados 901-903 y 2 publicados con una lección cada uno):** detalle concreto, regla de tres con escalada, despiste y giro, callback, observación cotidiana, no explicar el chiste, remate corto.
+- **Guiño a la audiencia latinoamericana (orden del 11/12/2026):** la audiencia es sobre todo latinoamericana (México 20,7 %, Argentina 10 %, Chile, Colombia; España solo 5,5 %). Se mantiene el español de España y su jerga. Aproximadamente 1 de cada 4 episodios de El Jambo (no «¿Sabías que?» ni promos; decide el capítulo, no el modelo: `herramientas/guino_pais.py`) lleva UN guiño, nunca el mismo país en dos seguidos, con pesos de `equipo/audiencia_paises.json` si existe (por defecto México 20,7, Argentina 10, Chile 6,5, Colombia 6,4). Solo una persona inventada y cotidiana (un primo de Monterrey, una amiga de Medellín), integrada en el chiste; sin estereotipos, política, acento ajeno ni hechos sobre el país; nunca en el remate de Neo, el `titulo_fijo`, la pregunta final ni el cierre. Campo `guino_pais` (código ISO) y coherencia comprobada por código.
+- **Personas reales prohibidas:** ningún personaje, voz, gesto, atrezo o frase que sea o evoque de forma reconocible a una persona real (políticos, presidentes, famosos), con nombre o sin él. Lista mecánica de nombres y rasgos en `guino_pais.PATRON_PERSONAS_REALES` (amplía la lista, no la recortes) y criterio en la autocrítica. Vale también para «¿Sabías que?».
+- **Lecciones de retención medidas:** si existe `equipo/retencion_semana.md`, el Guionista copia sus primeras ~25 líneas al prompt; si no existe, sigue sin él.
+- «¿Sabías que?»: gancho, hilo y humor con la misma exigencia, sin guiño de país.
+
+**Qué no se sabe:** el efecto real sobre la retención (hará falta medirlo en las próximas semanas con `retencion_semana.md`); la prueba A/B del 11/12/2026 se quedó corta por la cuota diaria de Gemini (ver el informe de la sesión). **Cómo deshacerlo:** `PROMPT_V9 = False` en `herramientas/guionista_gemini.py` (los guiones nuevos dejan de llevar `_guion_v9` y vuelven al prompt y validación anteriores) o `git revert` del commit «Guiones v9».

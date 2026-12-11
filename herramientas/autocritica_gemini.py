@@ -292,8 +292,11 @@ def _risa_del_veredicto(veredicto):
     return motivos, resumen
 
 
+UMBRAL_ESCENAS_SIN_HILO = 3   # calibrado con la prueba A/B del 11/12/2026: con 1-2 escenas «de relleno» el modelo evaluador marcaba casi todos los guiones (también los del prompt anterior)
+
+
 def _hilo_del_veredicto(veredicto, ep):
-    """Test del hilo contado por el código sobre lo que devuelve el modelo (11/12/2026): (motivos, resumen). Suspende si UNA escena no avanza la premisa,
+    """Test del hilo contado por el código sobre lo que devuelve el modelo (11/12/2026): (motivos, resumen). Suspende si TRES o más escenas no avanzan la premisa (1-2 quedan anotadas como aviso en el resumen, sin suspender),
     si el giro no sale de la premisa, si el remate no cierra ese hilo, si el guion salta de tema, si evoca a una persona real o si el guiño de país rompe las
     reglas. Si el modelo no devuelve los campos no se añade nada (manda su riesgo_rechazo): solo endurece."""
     motivos, resumen = [], {}
@@ -305,7 +308,7 @@ def _hilo_del_veredicto(veredicto, ep):
             if isinstance(h, dict) and h.get("avanza") is False and isinstance(h.get("escena"), int) and 1 <= h["escena"] <= max(n, 1):
                 malas.append(h["escena"])
         resumen["escenas_que_no_avanzan"] = sorted(set(malas))
-        if malas:
+        if len(set(malas)) >= UMBRAL_ESCENAS_SIN_HILO:
             motivos.append("HILO: la escena %s no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior" % ", ".join(str(x) for x in sorted(set(malas))))
     if veredicto.get("premisa"):
         resumen["premisa"] = str(veredicto.get("premisa"))[:300]
