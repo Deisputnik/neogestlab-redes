@@ -160,5 +160,41 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T20:16:12Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El guion tiene demasiadas coletillas y frases que no aportan mecanismo de humor (especialmente las intervenciones de Jambo y Felipe).",
+      "HILO: Las escenas 3 y 5 (Jambo) son relleno puro, no hacen avanzar la trama de la devolución y pueden eliminarse sin alterar la historia.",
+      "RISA: El remate de Neo es confuso: si el ticket es de carbón y venció ayer, no explica por qué la sartén es de Rosa, mezclando dos juegos cómicos distintos.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
+    ],
+    "arreglo_sugerido": "Simplificar el hilo: eliminar las intervenciones de relleno de Jambo. Centrar el giro únicamente en que el ticket es de otra compra (ej: un ticket de otra tienda o de otro producto años atrás). El remate de Neo debe ser la estocada final sobre la mentira de Rosa usando el dato del ticket, no sobre calorías.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila, tragar plástico quemado quita el hambre hasta mañana.",
+          "mecanismo": "Logica absurda defendida en serio"
+        },
+        {
+          "frase": "Rosa Melano, esa sartén parece asfalto fresco.",
+          "mecanismo": "Verdad que nadie queria oir"
+        },
+        {
+          "frase": "Morir por intoxicacion ahorra la cena de tres semanas.",
+          "mecanismo": "Comparacion imposible"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3,
+        5
+      ],
+      "premisa": "Rosa intenta devolver una sartén calcinada alegando defecto de fábrica, pero el ticket demuestra que es un fraude."
+    },
+    "fecha": "2026-12-11T20:18:08.926038Z"
+  }
 }

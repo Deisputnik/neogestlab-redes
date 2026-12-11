@@ -160,5 +160,45 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T20:16:12Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La escena 8 es exclusivamente la llamada a Neo ('Esto es cosa de Neogest Lab. ¡Que lo resuelva el Neo!'), incumpliendo R3 que prohíbe réplicas que sean solo relleno o solo 'Que lo resuelva el Neo'.",
+      "RISA: Las escenas 3 y 5 de Jambo contienen únicamente muletillas y coletillas aisladas sin aportar un golpe cómico con mecanismo.",
+      "RISA: Solo se detectan 3 golpes con mecanismo cómico (mínimo 4 exigidos en guion por el manual v8).",
+      "RISA: El gancho ('¡Ochenta euros por la póliza dental!') es una queja de importe y no plantea una pregunta o misterio abierto que solo se responda al final.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
+      "HILO: la escena 3, 5, 8 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior"
+    ],
+    "arreglo_sugerido": "1) Reescribir el gancho para plantear un misterio con pregunta abierta (ej. '¿Quién ha pagado un seguro dental de ataúd?'). 2) Dar a Jambo una réplica con mecanismo de comedia (ej. el que saca tajada de las muertes o coberturas). 3) Integrar el pie a Neo de Rosa al final de una réplica con chiste en lugar de dejar la escena 8 como puro relleno.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Sin dientes se traga igual de rápido y gastas menos.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Esa póliza cubre ataúd de pino y fúnebre!",
+          "mecanismo": "despiste y giro"
+        },
+        {
+          "frase": "Estar muerto bajo tierra sale más barato que este alquiler.",
+          "mecanismo": "lógica absurda defendida en serio"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3,
+        5,
+        8
+      ],
+      "premisa": "Felipe cree estar cancelando una póliza dental abusiva y descubre que contrató un entierro completo."
+    },
+    "fecha": "2026-12-11T20:16:46.653580Z"
+  }
 }

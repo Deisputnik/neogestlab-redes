@@ -159,5 +159,44 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T20:16:12Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El guion tiene demasiados rellenos con el Jambo, que solo aporta peticiones de limosna sin integrar el chiste.",
+      "HILO: Las escenas 3, 4 y 5 son relleno puro; no avanzan la premisa de la cafetera.",
+      "APERTURA: La escena 1 tiene una pregunta en el título fijo ('¿Quién está cobrando...?' en la promesa/título), pero el título_fijo debe ser la situación (ej. 'CUANDO LA CAFETERA TIENE SUPLEMENTO')."
+    ],
+    "arreglo_sugerido": "Simplificar el hilo: Rosa impone el peaje, Sindy lo cuestiona, el Pintas intenta colarse, Felipe revela el origen gratis del café y Neo remata desenmascarando a Rosa. Eliminar las intervenciones de Jambo que no añaden datos al conflicto (escenas 3 y 5). Ajustar el título fijo a una afirmación de situación.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquilos, el infarto del madrugón calienta el cuerpo gratis.",
+          "mecanismo": "Comparación imposible"
+        },
+        {
+          "frase": "Sindy Entes no paga suplemento por este trago.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Esa cafetera tiene café de Colombia que fue un regalo!",
+          "mecanismo": "Recuperación"
+        },
+        {
+          "frase": "Estar muerto del asco te ahorra pagar desayunos.",
+          "mecanismo": "Verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3,
+        5
+      ],
+      "premisa": "Rosa cobra un suplemento ilegal por usar la cafetera familiar alegando gasto eléctrico, ocultando que el café es un regalo."
+    },
+    "fecha": "2026-12-11T20:16:57.390856Z"
+  }
 }
