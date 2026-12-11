@@ -53,7 +53,7 @@ _RE_PAIS = {k: re.compile(r"(?<![a-záéíóúñ])(" + v[1] + r")(?![a-záéíó
 
 # Nunca, en ninguna forma: caricatura de acento o jerga ajena, tópicos negativos y burla (el español de los personajes no cambia)
 PATRON_ESTEREOTIPO = re.compile(
-    r"(narco\w*|c[aá]rtel(es)?|sicari\w+|mojad\w+|sudac\w+|panchit\w+|\b(wey|g[uü]ey|[oó]rale|[aá]ndale|"
+    r"(narco\w*|c[aá]rtel(es)?|sicari\w+|mojad\w+|sudac\w+|panchit\w+|\b(tango|mariachi\w*|sombrero\w*|tequila|mezcal|gaucho\w*|arepa\w*|cumbia|pisco|pi[ñn]ata\w*|wey|g[uü]ey|[oó]rale|[aá]ndale|"
     r"che|boludo\w*|pibe\w*|parce\w*|weón|weon|huev[oó]n|chamo\w*|pana\b|vos sos|vos ten[eé]s|ven[ií] ac[aá])\b)", re.I)
 # afirmaciones sobre el país o su gente (hechos, costumbres, generalizaciones): solo se permiten PERSONAS concretas y cotidianas
 PATRON_AFIRMACION = re.compile(

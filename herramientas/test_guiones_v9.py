@@ -236,7 +236,9 @@ class Guinos(unittest.TestCase):
                  "En México todos tienen un garaje con congelador.",
                  "Los mexicanos siempre alquilan el garaje. Mi primo de Monterrey también.",
                  "Mi primo de Monterrey es un narco del congelador.",
-                 "Ese garaje es de mi primo de Monterrey, che, boludo."]
+                 "Ese garaje es de mi primo de Monterrey, che, boludo.",
+                 "Esa suscripción era para bailar tango en Buenos Aires.",     # hallado en la prueba A/B del 11/12/2026: el tópico de postal también cuenta
+                 "El garaje lo alquila mi primo de Monterrey, el del mariachi."]
         for t in malos:
             g = F.guion_v9(CAP_MX, ("MX", t))
             self.assertTrue(any("GUIÑO" in x for x in GP.comprobar(g)), t)
