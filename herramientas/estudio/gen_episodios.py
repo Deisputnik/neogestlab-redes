@@ -364,8 +364,8 @@ async def main():
                 if isinstance(a_, dict) and "f0" in a_: c_["anim"] = {"t0": round(0.05 + a_["f0"] * dur, 2), "t1": round(0.05 + a_["f1"] * dur, 2), "x1": a_["x1"]}
             if isinstance(e.get("cabra"), dict):   # 10/12/2026: la cabra cruza el fondo (engine.js drawStage); solo imagen, sin voz ni subtítulo. f0/f1 = fracciones de la escena
                 cb = e["cabra"]; d_ = sc["duration"]
-                dur_ = min(1.5, (cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_)   # 10/12/2026: la cabra cruza rápido (≤1,5 s)
-                sc["cabra"] = {"t0": round(cb.get("f0", 0.04) * d_ + max(0.0, ((cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_ - dur_) / 2), 2), "dur": round(dur_, 2), "dir": cb.get("dir", 1)}
+                t0_, dur_ = FS.cabra_tiempos(cb, d_)   # 11/12/2026: pase fugaz de FS.CABRA_DUR (0,5 s; antes ≤ 1,5 s), centrado en la ventana f0-f1
+                sc["cabra"] = {"t0": t0_, "dur": dur_, "dir": cb.get("dir", 1)}
                 if cb.get("adorno"): sc["cabra"]["adorno"] = cb["adorno"]
             scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta

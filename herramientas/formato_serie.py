@@ -8,7 +8,7 @@ la guardia de versión (`version_guion.py`) y el rescate de guion. Una sola defi
    se queda sin sesión). Sustituye a la pregunta existencial de Sindy. Campo del guion: `pregunta_final {id, tema, texto, respuesta_neo}` (los
    pilotos la guardan como `{jambo, neo}`: se leen las dos formas). Las dos escenas `pregunta` las añade el montaje (`escenas_final`).
 2. PADRE DE ROSA: voz Gaspar, seseo escrito solo en sus réplicas, 1-2 réplicas por episodio, Rosa habla escondida detrás de él.
-3. LA CABRA: cruza el fondo sin motivo, ≤ 1,5 s, por delante, con un adorno distinto cada vez, 1-3 cruces por episodio, determinista según el id.
+3. LA CABRA: cruza el fondo sin motivo, en un pase fugaz de CABRA_DUR = 0,5 s (orden del dueño 11/12/2026), por delante, con un adorno distinto cada vez, 1-3 cruces por episodio, determinista según el id.
 4. «¿SABÍAS QUE?»: estructura, banco de hechos verificados y comprobación de cifras (el generador NO inventa datos: sin hecho verificado no hay pieza).
 """
 import copy
@@ -187,8 +187,20 @@ def validar_padre(escenas):
 # La misma lista y el mismo orden que ADORNOS_CABRA de render/estudio/src/studio/characters.js (lo comprueba test_formato_serie.py)
 ADORNOS_CABRA = ["fiesta", "gafas_cadena", "tutu", "cono_obra", "chistera", "flotador", "flores", "capa", "corona", "auriculares"]
 CABRA_MIN, CABRA_MAX = 1, 3
-CABRA_F0, CABRA_F1 = 0.04, 0.96   # como los pilotos: el motor la limita a 1,5 s (gen_episodios.py)
-CABRA_MIN_PALABRAS = 4            # la escena tiene que durar lo bastante para que se vea cruzar (≈ 2 s)
+CABRA_F0, CABRA_F1 = 0.04, 0.96   # como los pilotos: ventana de la escena donde cabe el pase; el pase dura CABRA_DUR y va centrado en ella
+# 11/12/2026 (orden del dueño: «tan rápida que casi ni se vea, pero se vea»): el pase pasa de ≤ 1,5 s a 0,5 s. A 30 fps son 15 fotogramas de recorrido
+# (la cabra mide ≈ 0,37 de la anchura y entra y sale por los lados: ≈ 15 fotogramas con alguna parte a la vista, a ≈ 95 px por fotograma). Revertir: CABRA_DUR = 1.5.
+CABRA_DUR = 0.5
+CABRA_MIN_PALABRAS = 4            # 4 palabras ≈ 1,6-2 s de escena: de sobra para un pase de 0,5 s centrado (con 1,5 s hacía falta ≈ 2 s). No se baja: cambiaría el reparto determinista por id
+
+
+def cabra_tiempos(cabra, dur_escena):
+    """(t0, dur) en segundos del pase de la cabra dentro de una escena de `dur_escena` s, a partir de su `cabra {f0, f1}`. El pase dura CABRA_DUR
+    (o toda la ventana f0-f1 si fuera más corta) y va centrado en la ventana. Lo usa `estudio/gen_episodios.py`."""
+    f0, f1 = cabra.get("f0", CABRA_F0), cabra.get("f1", CABRA_F1)
+    ventana = (f1 - f0) * dur_escena
+    dur = min(CABRA_DUR, ventana)
+    return round(f0 * dur_escena + max(0.0, (ventana - dur) / 2), 2), round(dur, 2)
 PATRON_CABRA = re.compile(r"\bcabr(a|as|ita|itas)\b", re.I)
 
 

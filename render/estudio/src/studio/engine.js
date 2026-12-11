@@ -831,9 +831,9 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.restore();
     if (c.intro) introChars.push(c);
   });
-  // La cabra (10/12/2026): campo opcional scene.cabra = {t0, dur, dir}. Cruza el fondo de lado a lado, POR DELANTE de los personajes (11/12: detrás quedaba oculta tras las piernas y no se veía el adorno), sin voz ni subtítulo.
+  // La cabra (10/12/2026): campo opcional scene.cabra = {t0, dur, dir}. Cruza el fondo de lado a lado, POR DELANTE de los personajes (11/12: detrás quedaba oculta tras las piernas y no se veía el adorno), sin voz ni subtítulo. 11/12: `dur` (0,5 s desde gen_episodios) gobierna TODA la velocidad (x = f(p), p = (lt - t0) / dur); el mínimo baja de 0,5 a 0,3 s para no recortar el pase fugaz.
   if (scene.cabra) {
-    const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.5, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
+    const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.3, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
     if (p > -0.001 && p < 1.001) {
       const h = H * 0.23, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
       drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);

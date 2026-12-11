@@ -177,6 +177,24 @@ class CabraAutomatica(unittest.TestCase):
         self.assertEqual(FS.cabra_auto("999_otra", c), [])   # ya tiene cabra: no se toca
         self.assertEqual(c, antes)
 
+    def test_pase_fugaz_de_medio_segundo(self):
+        """11/12/2026 (orden del dueño): «casi ni se vea, pero se vea». Pase de 0,5 s = 15 fotogramas a 30 fps, centrado en la ventana f0-f1."""
+        self.assertEqual(FS.CABRA_DUR, 0.5)
+        self.assertTrue(0.4 <= FS.CABRA_DUR <= 0.6)
+        self.assertGreaterEqual(round(FS.CABRA_DUR * 30), 12)   # fotogramas suficientes para que se vea
+        for d in (1.2, 2.0, 3.5, 6.0):   # la duración ya no depende de la escena (antes min(1,5; ventana))
+            t0, dur = FS.cabra_tiempos({"f0": FS.CABRA_F0, "f1": FS.CABRA_F1}, d)
+            self.assertEqual(dur, 0.5)
+            self.assertGreaterEqual(t0, FS.CABRA_F0 * d - 0.01)
+            self.assertLessEqual(t0 + dur, FS.CABRA_F1 * d + 0.01)   # el pase cabe en la ventana y va centrado
+            self.assertAlmostEqual(t0 - FS.CABRA_F0 * d, FS.CABRA_F1 * d - (t0 + dur), delta=0.02)
+        self.assertEqual(FS.cabra_tiempos({"f0": 0.0, "f1": 0.2}, 1.0), (0.0, 0.2))   # ventana más corta que el pase: usa la ventana
+
+    def test_toda_escena_candidata_cabe_el_pase(self):
+        """Con CABRA_MIN_PALABRAS palabras (≈ 1,6 s como mínimo) la ventana f0-f1 (92 % de la escena) es mucho mayor que el pase: ninguna escena queda sin hueco."""
+        escena_min = FS.CABRA_MIN_PALABRAS / 2.5   # ≈ 2,5 palabras por segundo
+        self.assertGreater((FS.CABRA_F1 - FS.CABRA_F0) * escena_min, 2 * FS.CABRA_DUR)
+
     def test_los_pilotos_conservan_su_cabra(self):
         esc = json.load(open(os.path.join(RAIZ, "cola", "903_piloto_c_sabias_que_chicles", "eps.json"), encoding="utf-8"))[0]["escenas"] \
             if os.path.isdir(os.path.join(RAIZ, "cola", "903_piloto_c_sabias_que_chicles")) else None
