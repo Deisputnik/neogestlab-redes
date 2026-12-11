@@ -1736,3 +1736,4 @@ Puntos clave:
 2026-12-11 03:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
 2026-12-11 03:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
 2026-12-11 03:53 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 0 guardados, 4 rechazados por el validador (rebajas-etiqueta-trampa: caso_real sin "resumen" de una frase (8-35 palabras); factura-luz-lectura-estimada: caso_real sin "resumen" de una frase (8-35 palabras), 4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno; estudio-terraza-alquiler: caso_real sin "resumen" de una frase (8-35 palabras)) · pendientes en equipo/guiones_gemini/pendientes/
+2026-12-11 04:23 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
