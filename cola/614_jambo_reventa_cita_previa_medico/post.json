@@ -43,7 +43,7 @@
   "capitulo": 110,
   "titulo_capitulo": "La cola del ambulatorio",
   "gancho_favorito": "¿Eres de los que madrugan para pedir cita o de los que esperan a que se cure solo?",
-  "renderizado": "2026-12-10T20:28:42+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 710 caracteres)",
@@ -52,14 +52,9 @@
   },
   "voz_neo": "elevenlabs",
   "_calidad_previa": {
-    "nota": 86,
-    "fecha": "2026-12-10T19:13:35Z",
-    "motivos": [
-      "Bloque V8 bloqueante (guion generado 2026-12-09T22:29:40Z, tras el corte del 04/12): gancho_segundo_cero.cumple=false. El gancho sigue siendo, sin ningún cambio respecto a la versión ya rechazada el 2026-12-10, '¿Quién m",
-      "La réplica de Felipe 'Pedir cita ya cuesta dinero. ¡Que lo resuelva el Neo!' sigue siendo relleno de pánico pegado a la coletilla de resolución del Neo, sin mecanismo cómico propio (R3): no cuenta como risa ni aporta al ",
-      "Aviso técnico menor (no bloqueante): control_audio reporta diferencia de pronunciación en '¿Queréis médico a las nueve?' transcrita como algo cercano a '¿Edico a las nueve?' en una toma anterior; conviene revisar esa tom",
-      "El resto de la pieza es correcto: técnico 1080x1920/66.6s, −14.28 LUFS, pico −1.47 dBFS (dentro de norma), apertura en frío con título fijo desde el fotograma 0, casa/cocina de fondo tras el golpe, marca 2026 correcta en"
-    ]
+    "nota": 91,
+    "fecha": "2026-12-10T21:12:04Z",
+    "motivos": []
   },
   "_rescates": [
     {
@@ -69,9 +64,10 @@
     {
       "fecha": "2026-12-10T20:10:58Z",
       "motivo": "Ajuste tras rechazo del validador: se mantiene la palabra «cita» sembrada en el gancho junto con la acusación directa y la cifra/deuda."
+    },
+    {
+      "fecha": "2026-12-11T11:10:39Z",
+      "motivo": "Quitar grafía de acento prohibida (\"pal\") y acortar a 14 palabras máx; cambiar cierre tipo folleto por enseñanza de refrán con mala leche"
     }
-  ],
-  "_duracion_s": 66,
-  "asset": "614_jambo_reventa_cita_previa_medico.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/614_jambo_reventa_cita_previa_medico.mp4"
+  ]
 }
