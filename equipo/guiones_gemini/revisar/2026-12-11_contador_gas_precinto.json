@@ -152,5 +152,43 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T06:14:27Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La escena 4 ('¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.') es una réplica de relleno compuesta solo por saludo y coletilla, vulnerando la regla R3 que prohíbe réplicas que sean únicamente una coletilla."
+    ],
+    "arreglo_sugerido": "Reescribir la escena 4 para que la primera intervención del Pintas aporte un chiste o petición concreta sobre el lío del gas (por ejemplo, pedir un empalme pirata) antes de rematar con su coletilla, evitando dejar réplicas aisladas de mero relleno.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Pff! Culpa del frío. El contador gira con rabia.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Gira porque le pegaste un imán de propaganda, enterado.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Hostia! Si explota el bloque, que sea fuera de horario.",
+          "mecanismo": "Frialdad de trámite ante el desastre"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Vendo calor robado bien barato.",
+          "mecanismo": "El que saca tajada"
+        },
+        {
+          "frase": "Ese imán frena lecturas trucadas. Lo vi en Tok Tok.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el imán alteró el contador. Consumo disparado. Habéis pagado la sauna del presidente, Rosa.",
+          "mecanismo": "Literalidad y remate en tres tiempos"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-11T06:17:09.588307Z"
+  }
 }

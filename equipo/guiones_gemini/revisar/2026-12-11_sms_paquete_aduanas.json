@@ -143,5 +143,30 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-11T06:14:27Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: El guion falla en el mecanismo de los golpes. El golpe de Felipe sobre los sellos oficiales es una afirmación plana, no un mecanismo de humor. El de Jambo sobre las cajas no tiene mecanismo. Solo hay dos golpes válidos (Sindy y Neo), insuficientes para los cuatro exigidos.",
+      "RISA: El remate de Neo, aunque es un dato, no termina de cerrar el juego cómico con un golpe de evidencia contundente en tres tiempos, parece más una explicación informativa.",
+      "RISA: Falta la prueba de la sonrisa; el diálogo carece de la ironía corrosiva exigida en la v8, resultando en una discusión demasiado funcional.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
+    ],
+    "arreglo_sugerido": "Simplificar el juego cómico: centrarlo en la ironía de que Felipe, el cuñado 'listillo', cae en el bulo más básico mientras intenta dar lecciones de seguridad. Reescribir los golpes de Felipe y Jambo usando 'Lógica absurda defendida en serio' y 'Desvergüenza con nombre de estrategia'. Hacer que el remate de Neo sea un golpe triple: 1. No había paquete. 2. Felipe pagó con sus ahorros de la semana. 3. Los estafadores ahora tienen sus datos y su cuenta a cero.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tu primo es casi abogado como yo soy casi dentista.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: no había paquete. Con tu tarjeta pagan masajes en Manila, Rosa.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "fecha": "2026-12-11T06:17:25.844807Z"
+  }
 }

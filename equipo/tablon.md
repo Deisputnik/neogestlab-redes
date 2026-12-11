@@ -1740,3 +1740,4 @@ Puntos clave:
 2026-12-11 06:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 6 sin render todavía) · nada
 2026-12-11 06:14 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 2026-12-11 06:16 UTC · Guionista Gemini · formato ¿Sabías que? sobre primer_cajero_automatico: 1 guion en equipo/guiones_gemini/pendientes/2026-12-11_sabias_que_primer_cajero_automatico.json
+- 2026-12-11 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 2 movido(s) a revisar por riesgo de rechazo.
