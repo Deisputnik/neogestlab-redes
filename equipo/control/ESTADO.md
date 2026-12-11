@@ -1,26 +1,24 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-11 03:45 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
+Última pasada: 2026-12-11 03:51 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 901_piloto_a_la_multa_de_nadie | rechazada | Creador | 3.7 | ninguna |
-| 903_piloto_c_sabias_que_chicles | rechazada | Creador | 6.7 | ninguna |
-| 902_piloto_b_la_derrama | sin_nota | Calidad | 27.7 | R2 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 56.9 | R1 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 64.7 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 80.9 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 104.9 | R1 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 110.9 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 128.9 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 152.9 | R1 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 155.7 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 176.9 | R1 |
+| 901_piloto_a_la_multa_de_nadie | rechazada | Creador | 3.6 | ninguna |
+| 903_piloto_c_sabias_que_chicles | rechazada | Creador | 6.6 | ninguna |
+| 902_piloto_b_la_derrama | sin_nota | Calidad | 27.6 | R2 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 56.8 | R1 |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 64.6 | ninguna |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 80.8 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 104.8 | R1 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 110.8 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 128.8 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 152.8 | R1 |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 155.6 | ninguna |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 176.8 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-11T03:45:01Z · R1 · lanzar render_piezas.yml · lanzado
-- 2026-12-11T03:45:01Z · R2 · lanzar calidad_api.yml · lanzado
-- 2026-12-11T03:45:01Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-10T18:10:28Z · R10 · lanzar aprendizaje.yml · lanzado
