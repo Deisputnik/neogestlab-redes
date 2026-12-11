@@ -1,19 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-11 20:12 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
+Última pasada: 2026-12-11 21:10 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 902_piloto_b_la_derrama | sin_nota | Calidad | 11.3 | R2 |
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 40.5 | R1 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 48.3 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 64.5 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 88.5 | R1 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 94.5 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 112.5 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 136.5 | R1 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 139.3 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 160.5 | R1 |
+| 902_piloto_b_la_derrama | sin_nota | Calidad | 10.3 | R2 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 39.5 | R1 |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 47.3 | ninguna |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 63.5 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 87.5 | R1 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 93.5 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 111.5 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 135.5 | R1 |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 138.3 | ninguna |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 159.5 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -49,7 +49,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-12 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 2.16 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 2.12 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
