@@ -1,0 +1,156 @@
+{
+  "slug": "136_lavadora_ruido_nocturno",
+  "set": "cocina3d",
+  "hora": 2,
+  "moraleja": "Ahorrar dos céntimos de luz suele salir carísimo",
+  "recuerdo": "Como la vez que Rosa embargó la paga de Felipe",
+  "titulo_fijo": "CUANDO PONES LA LAVADORA EN HORA DE SUEÑO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha metido piedras en la lavadora a medianoche?",
+  "giro": "Felipe metió adoquines en el tambor creyendo que así gastaba menos agua",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón virales #72 de broncas nocturnas de vecinos con hora en el rótulo",
+  "ambito": "casa",
+  "chiste_base": "Rosa pone la lavadora de madrugada para ahorrar en la tarifa nocturna y despierta al bloque, hasta que la centrifugadora salta por el invento de Felipe.",
+  "resumen": "Rosa pone la lavadora a las dos de la mañana para ahorrar y Neo descubre que Felipe metió piedras dentro para ahorrar agua.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, apaga la lavadora a estas horas!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Cállate, Rosa! Lo vi en Tok Tok de madrugada.",
+      "por_que_hace_gracia": "Felipe defiende con seguridad de cuñado poner electrodomésticos ruidosos a las dos de la mañana."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, para rodamientos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el caos nocturno para pedir dinero con su muletilla de calle."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Ahorras dos céntimos y despiertas a todo el bloque entero!",
+      "por_que_hace_gracia": "Sindy dice la verdad directa sobre el ahorro ridículo frente al trastorno causado."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Pero qué dices, loco! El tambor da giros de gratis.",
+      "por_que_hace_gracia": "Jambo apoya el disparate nocturno creyendo que la electricidad regalada exime de culpa."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "giro": true,
+      "risa": true,
+      "t": "¡Metí adoquines en la lavadora para gastar menos agua!",
+      "por_que_hace_gracia": "Giro absurdo sembrado: la lavadora casi explota porque Felipe puso piedras dentro para ahorrar agua."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Qué pasa, loco! Esos pedruscos van a destrozar el piso.",
+      "por_que_hace_gracia": "Jambo anticipa el desastre del electrodoméstico fuera de control."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Esa centrifuga retumba más que la bomba del barrio!",
+      "por_que_hace_gracia": "Rosa exagera con desesperación el estruendo de la máquina descontrolada."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: meter adoquines en la lavadora destruye el tambor. La avería vale cuatrocientos euros. Pagas tú.",
+      "por_que_hace_gracia": "Neo desglosa con frialdad matemática que el supuesto ahorro destruyó el aparato."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar dos céntimos de luz suele salir carísimo",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 136,
+  "titulo_capitulo": "Ruido a medianoche",
+  "avance_siguiente": "Siguiente: el paquete retenido en el portal por cobro de custodia vecinal.",
+  "origen_revelado": "Rosa recuerda que su padre siempre ponía la radio a mil vatios de noche.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "informe de asociación de consumidores sobre consumo nocturno",
+    "resumen": "Poner electrodomésticos en horario nocturno para ahorrar luz genera ruidos y averías por mal uso."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "lavadora",
+    "texto": "¿Si centrifugas un billete manchado se lava o te lo embarga el banco?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres más de Rosa que protesta o de Felipe que inventa trucos?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Ahorras dos céntimos y despiertas a todo el bloque entero!",
+      "por_que_incomoda": "Resalta la frialdad con la que se tolera la falta de descanso ajeno por miseria económica."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: meter adoquines en la lavadora destruye el tambor. La avería vale cuatrocientos euros. Pagas tú.",
+      "por_que_incomoda": "Trata la ruina económica doméstica con total indiferencia administrativa."
+    }
+  ],
+  "siembra": {
+    "palabra": "lavadora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe cuatrocientos euros por la lavadora rota con piedras"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T12:15:55Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "138_wifi_invitado_bloqueo",
+  "set": "salon3d",
+  "hora": 18,
+  "moraleja": "Dar acceso gratis a internet arruina tu propia red",
+  "recuerdo": "Como cuando el Pintas vendía la contraseña en el descansillo",
+  "titulo_fijo": "CUANDO LE DAS EL WIFI AL VECINO Y TE EXPULSA",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Por qué Felipe se ha quedado sin señal de wifi?",
+  "giro": "Felipe no era el dueño del wifi: llevaba dos años robándolo al bar",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Aplica la fórmula de conflicto doméstico virales por velocidad de internet y vecinos gorrones",
+  "ambito": "casa",
+  "chiste_base": "Felipe presume de compartir su fibra por caridad y se queda sin red porque el Pintas saturó la línea.",
+  "resumen": "Felipe presume de regalarnos el wifi y Neo demuestra que llevaba años robándoselo al bar del portal.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡He regalado mi wifi a todo el edificio!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Por eso la tele carga lento, pedazo de listo!",
+      "por_que_hace_gracia": "Sindy denuncia que la supuesta generosidad arruinó la señal de televisión."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, para gigas.",
+      "por_que_hace_gracia": "El Pintas pide limosna para seguir usando la conexión compartida."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranqui, vecina! Lo vi en Tok Tok y funciona.",
+      "por_que_hace_gracia": "Felipe defiende su experimento citando su muletilla de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Pero qué dices, loco! Conecté diez móviles para minar.",
+      "por_que_hace_gracia": "Jambo confiesa haber colapsado el ancho de banda con una granja casera."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "giro": true,
+      "risa": true,
+      "t": "¡Si este wifi es del bar Pepe y cambiaron la clave!",
+      "por_que_hace_gracia": "Giro absoluto: la red que regalaba Felipe era en realidad del bar de abajo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "miedo",
+      "t": "¡Qué pasa, loco! Se nos acabó la red gratis.",
+      "por_que_hace_gracia": "Jambo lamenta la pérdida del suministro ilegal de datos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Felipe, devuélveme la conexión que no puedo ver las telenovelas!",
+      "por_que_hace_gracia": "Rosa reclama indignada la pérdida de señal para ver sus series favoritas."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: robar el wifi del bar provocó trescientos euros de deuda. Felipe, pagas tú.",
+      "por_que_hace_gracia": "Neo desvela secamente la factura pendiente que le han endosado a Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Dar acceso gratis a internet arruina tu propia red",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 138,
+  "titulo_capitulo": "La clave robada",
+  "avance_siguiente": "Siguiente: la cita médica especial revendida en el pasillo por Concha.",
+  "origen_revelado": "Felipe admite que aprendió informática mirando por la ventana de una academia.",
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "estudio sobre redes abiertas y ciberseguridad doméstica",
+    "resumen": "Usuarios que comparten wifi comunitario provocando colapsos de red y vulnerabilidades de datos."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "wifi",
+    "texto": "¿Si el wifi es aéreo, por qué la factura llega por cable?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres más de Felipe que presume de lo ajeno o del Pintas que mina datos?",
+  "golpes_humor_negro": [
+    {
+      "escena": 5,
+      "frase": "¡Pero qué dices, loco! Conecté diez móviles para minar.",
+      "por_que_incomoda": "Muestra la absoluta falta de escrúpulos al chupar recursos de los demás con excusas familiares."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: robar el wifi del bar provocó trescientos euros de deuda. Felipe, pagas tú.",
+      "por_que_incomoda": "Pone de manifiesto la ruina que provocan las estafas pequeñas entre vecinos humildes."
+    }
+  ],
+  "siembra": {
+    "palabra": "wifi"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe trescientos euros al bar por robar su wifi dos años"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T12:15:55Z",
+  "corregido_en_ronda": 2
+}

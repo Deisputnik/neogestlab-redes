@@ -1,0 +1,149 @@
+{
+  "slug": "139_cita_medica_favor",
+  "set": "pasillo3d",
+  "hora": 10,
+  "moraleja": "Vender turnos de salud retrata a quien especula",
+  "recuerdo": "Como la vez que Concha acaparó las citas del médico de cabecera",
+  "titulo_fijo": "CUANDO PIDES CITA MÉDICA Y TE MANDAN A JUNIO",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿De dónde ha sacado Felipe una cita médica tan rápida?",
+  "giro": "El pase prioritario que vendió Concha era para la clínica del perro",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Aplica el patrón de sátira social de actualidad sobre el colapso de citas previas y reventa",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Felipe compra un pase VIP de cita médica a Concha para no esperar a junio y Neo descubre que era para la clínica veterinaria.",
+  "resumen": "Felipe paga a Concha por una cita médica urgente y Neo prueba que el pase era para vacunar al perro.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Sindy! Conseguí una cita médica prioritaria para hoy.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Manda huevos! La sanidad oficial daba para el año que viene.",
+      "por_que_hace_gracia": "Sindy constata con sorna el milagro sospechoso de conseguir cita rápida."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, para jarabe.",
+      "por_que_hace_gracia": "El Pintas intenta colar sus achaques para que le financien medicinas."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "salon2",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "t": "Eso lo arreglamos la semana que viene cobrando una señal.",
+      "por_que_hace_gracia": "Concha justifica su reventa de turnos amparándose en su coletilla."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Pero qué dices, loco! Véndeme una cita a mí.",
+      "por_que_hace_gracia": "Jambo intenta especular también con la compraventa de turnos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Si esta cita es para el perro en el veterinario!",
+      "por_que_hace_gracia": "Giro sembrado: la cita vendida era en realidad una consulta canina."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Felipe va a ladrar en consulta.",
+      "por_que_hace_gracia": "Jambo se burla del error de Felipe al acudir a la veterinaria."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Concha vendió la cita del perro por veinte euros. Felipe, pagas tú.",
+      "por_que_hace_gracia": "Neo confirma la estafa ridícula dejando la cuenta a cargo de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Vender turnos de salud retrata a quien especula",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 139,
+  "titulo_capitulo": "Cita con el doctor",
+  "avance_siguiente": "Siguiente: el recibo del gas triplicado por culpa de la chimenea casera.",
+  "origen_revelado": "Felipe confiesa que de pequeño lo llevaron al veterinario por error.",
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "denuncia de consumidores sobre escasez de citas en la administración",
+    "resumen": "Mercado negro y especulación con la reventa de citas previas gratuitas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "citas",
+    "texto": "¿Una tos fingida se cura con jarabe o con una inspección?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres más de Felipe que paga por saltarse la cola o de Concha que revende citas?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Manda huevos! La sanidad oficial daba para el año que viene.",
+      "por_que_incomoda": "Trata con indiferencia cotidiana la desesperante espera en los servicios públicos."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: Concha vendió la cita del perro por veinte euros. Felipe, pagas tú.",
+      "por_que_incomoda": "Evidencia la crueldad de hacer negocio con la necesidad básica de ir al médico."
+    }
+  ],
+  "siembra": {
+    "palabra": "cita"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe no le perdona a Concha que le vendiera un turno para el veterinario"
+    }
+  ],
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-11T12:12:41Z",
+  "corregido_en_ronda": 1
+}
