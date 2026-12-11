@@ -24,7 +24,7 @@ jobs:
         run: |
           puede=""; n=0
           for d in cola/*/; do
-            [ -f "$d/spec.json" ] && ! grep -q '"video_externo": "https' "$d/post.json" && ! grep -q '"renderizado"' "$d/post.json" || continue
+            [ -f "$d/spec.json" ] && ! grep -q '"video_externo": "https' "$d/post.json" && ! python3 -c 'import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get("renderizado") else 1)' "$d/post.json" || continue
             if grep -q '"_espera_voz"' "$d/post.json"; then   # en espera de voz: solo si ya hay clave y caracteres
               [ -n "$puede" ] || { node render/eleven_gasto.mjs puede promos 300 >/dev/null 2>&1 && puede=si || puede=no; }
               [ "$puede" = si ] || continue
