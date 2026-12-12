@@ -1,31 +1,15 @@
 {
- "hora_utc": "2026-12-12 15:10 UTC",
+ "hora_utc": "2026-12-12 16:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T15:10:25Z",
-   "regla": "R9",
-   "accion": "expirar cola/599_jambo_wifi_comunitario_antena_balcon",
-   "piezas": [
-    "599_jambo_wifi_comunitario_antena_balcon"
-   ],
-   "resultado": "borrada: episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)"
-  },
-  {
-   "hora": "2026-12-12T15:10:25Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R6: 5 guiones en pendientes/ pero ya hay 13 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 913 min (mínimo 1200))"
+  "R13: ya hay 10 rehechos en cola (objetivo 10)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 973 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -135,35 +119,81 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.3,
+   "horas_para_salir": 3.3,
    "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "rec554_ex0_grupo_whatsapp_vecinos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 17.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec550_ex0_deberes_mates_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.0,
+   "horas_para_salir": 19.0,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "rec590_gp0_cobro_misterioso_plataforma",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 30.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec601_gp0_embargo_bocadillo_nomina",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 40.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec596_ex0_fianza_habitacion_balcon",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 41.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec569_gp0_baliza_v16_coche",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 42.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 7,
   "por_tipo": {
-   "rechazada": 2
+   "rechazada": 2,
+   "sin_render": 5
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 22
+  "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 14,
+  "neo_futuros": 13,
   "guiones_pendientes": 5,
   "montadas": []
  },
