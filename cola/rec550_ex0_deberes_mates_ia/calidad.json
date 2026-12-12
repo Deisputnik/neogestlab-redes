@@ -2,15 +2,12 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "HILO: el golpe del giro (escena 6, 'si aquí no hay números, son frases con faltas gravísimas') no se entiende sin el contexto eliminado del recorte (escenas 1-5, donde se ve que Felipe cree que el ejercicio es de matemáticas e inventa operaciones). El salto directo del gancho (t=0-2.9s) al golpe (t=34.4s) deja al espectador sin la pista necesaria para que el giro 'sorpresa, era de lengua no de mates' tenga gracia o sentido: parece una frase suelta y aleatoria.",
-    "El remate de Neo (escena 9) repite casi literalmente el gancho ('el niño suspende si...') sin aportar un dato nuevo que cierre el misterio de forma clara para quien solo ve este tramo de 16 s: no queda claro para un espectador nuevo qué fue exactamente lo que confundió Felipe.",
-    "La enseñanza final queda escrita en pantalla como cartela de folleto ('Hacer deberes ajenos no aprueba ningún examen') sin apoyo de contexto previo, reforzando la sensación de resumen incompleto más que de chiste cerrado."
+    "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin contexto'): el recorte salta de la escena 0 (gancho: 'el niño suspende si no inventamos') directamente a la escena 6 (golpe: 'si aquí no hay números, son frases con faltas gravísimas'), eliminando las escenas 1-5 donde se establece que Felipe cree que el ejercicio es de matemáticas e inventa operaciones (raíz cuadrada, sumas...). Sin ese contexto, la frase del golpe no tiene anclaje: quien no ha visto el episodio completo no entiende qué está contrastando ese chiste ('no hay números' ¿de qué?, ¿por qué esperaba números?). El golpe suena a frase suelta y aleatoria, no a giro con gracia.",
+    "El remate de Neo (escena 9, 'el niño suspende si Felipe sigue dictando faltas en lugar de sumar') repite casi literalmente el gancho sin aportar el dato que cierre el misterio para quien solo ve estos 16 s: no queda claro qué confundió exactamente Felipe (que el ejercicio de lengua lo tomó por uno de matemáticas).",
+    "Este es el mismo recorte (mismas escenas 0, 6, 9, 10) ya rechazado en el calidad.json anterior por el mismo motivo exacto; no se ha elegido otro golpe ni se ha añadido un tramo intermedio que dé el contexto mínimo, tal como pedía el 'como_arreglarlo' previo."
   ],
-  "como_arreglarlo": "REHECHOS: usar la fórmula expres_directo pero eligiendo otro golpe de giro (o añadiendo un tramo breve intermedio) que SÍ se entienda sin ver el resto del episodio; el tramo elegido debe dejar claro, solo con lo que se ve y oye en esos segundos, que Felipe confundió un ejercicio de lengua con uno de matemáticas, antes de saltar al remate de Neo.",
-  "fecha": "2026-12-12T11:35:01Z",
+  "como_arreglarlo": "REHECHOS: usar la fórmula expres_directo pero eligiendo otro golpe de giro, o añadiendo un tramo breve intermedio (por ejemplo parte de las escenas 2-5, donde Felipe habla de 'raíz cuadrada' o 'matrícula de honor'), que deje claro SOLO con lo que se ve y oye en estos segundos que Felipe creía que el ejercicio era de matemáticas, antes de saltar al golpe ('no hay números, son frases con faltas') y al remate de Neo. El remate debería además nombrar explícitamente la confusión (lengua vs. matemáticas) para que cierre el chiste sin necesitar el episodio completo.",
+  "fecha": "2026-12-12T12:15:12Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 78,
-  "caducado": "2026-12-12T12:14:14+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-12T12:14:14+00:00"
+  "render": "2026-12-12T12:14:14+00:00"
 }
