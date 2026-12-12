@@ -1,11 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 07:11 UTC · semáforo: ÁMBAR · reserva: OK (18 aprobadas)
+Última pasada: 2026-12-12 07:12 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.3 | ninguna |
 | 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 53.5 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_nota | Calidad | 125.5 | R2 |
+| 813_gestion_integral_7d_traer_datos | sin_nota | Calidad | 149.5 | R2 |
 | 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.5 | ninguna |
 | 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.3 | ninguna |
 
