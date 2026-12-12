@@ -37,7 +37,7 @@ jobs:
           PY
           f1=$(awk -v d="$DESDE" 'BEGIN{printf "%.2f", d-0.03}')
           ffmpeg -y -loglevel error -i orig.mp4 -filter_complex "[0:v]trim=0:$DESDE,setpts=PTS-STARTPTS[v1];[0:v]trim=$HASTA,setpts=PTS-STARTPTS[v2];[v1][v2]concat=n=2:v=1:a=0[v];[0:a]atrim=0:$DESDE,asetpts=PTS-STARTPTS,afade=t=out:st=$f1:d=0.03[a1];[0:a]atrim=$HASTA,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.03[a2];[a1][a2]concat=n=2:v=0:a=1[a]" -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -movflags +faststart "$PIEZA.mp4"
-          ffprobe -v error -show_entries format=duration -of csv=p=0 orig.mp4 "$PIEZA.mp4"
+          for f in orig.mp4 "$PIEZA.mp4"; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
           ffmpeg -hide_banner -i "$PIEZA.mp4" -af silencedetect=noise=-45dB:d=0.3 -vn -f null - 2>&1 | grep -E "silence_" || true
           gh release upload render "$PIEZA.mp4" -R "$GITHUB_REPOSITORY" --clobber
           if gh release view cola -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -qx "$PIEZA.mp4"; then
