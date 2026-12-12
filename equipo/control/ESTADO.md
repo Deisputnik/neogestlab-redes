@@ -1,10 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 11:17 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-12 11:19 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec560_gp0_paquete_firmado_portal | sin_render | Supervisor | 22.9 | R4 |
+| rec565_ex0_decimo_gordo_compartido_lavadora | sin_render | Supervisor | 5.8 | R4 |
+| rec560_gp0_paquete_firmado_portal | sin_render | Supervisor | 8.2 | R4 |
+| rec588_gp0_permanencia_trampa_baja_imposible | sin_render | Supervisor | 11.2 | R4 |
+| rec602_ex0_tupper_con_pasaporte | sin_render | Supervisor | 21.2 | R4 |
+| rec550_ex0_deberes_mates_ia | sin_render | Supervisor | 23.8 | R4 |
+| rec562_gp0_termostato_grados_congelados | sin_render | Supervisor | 29.8 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
