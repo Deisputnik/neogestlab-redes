@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Bloqueo A5 (duración): el vídeo dura 47.0 s, por encima del límite de 25-45 s para promos de app (estandar_calidad.md, serie APPS NEOGEST LAB). En la pasada anterior ya eran 45.5 s y se señaló como motivo de rechazo; en vez de corregirse a la baja, ha subido a 47 s.",
+    "El badge 'EJEMPLO · datos de demostración' sí cubre ahora el radar fijo ficticio de la SE-30 (visible en t=23.5s), lo que corrige el bloqueo B4 de la pasada anterior: el dato ficticio queda rotulado como ejemplo, no se presenta como real. Esto ya no es motivo de rechazo.",
+    "No se ha podido verificar si la zona de bajas emisiones ficticia 'Cartuja Norte' aparece en el tramo final del vídeo (los fotogramas inspeccionados tras el bloque de avisos no la muestran); si aparece sin el mismo rótulo de ejemplo, sería un B4 adicional. Revisar ese tramo al re-renderizar."
+  ],
+  "como_arreglarlo": "CREADOR: recortar el vídeo a 45 s o menos (ajustar duraciones de escenas en el spec, especialmente las de 5.5 s de 'Avisos por voz' y del bloque final, que tienen margen); mantener el badge 'EJEMPLO · datos de demostración' visible mientras se muestren el radar ficticio de la SE-30 y, si aparece, la zona 'Cartuja Norte'; volver a pasar por inspeccionar_video tras el recorte.",
+  "fecha": "2026-12-12T06:45:01Z",
+  "revisor": "Calidad (API)"
+}
