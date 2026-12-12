@@ -1,13 +1,12 @@
 {
- "hora_utc": "2026-12-12 07:13 UTC",
+ "hora_utc": "2026-12-12 07:15 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 435 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 438 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -129,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 37.3,
+   "horas_para_salir": 37.2,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -141,24 +140,6 @@
    "horas_para_salir": 53.4,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
-  },
-  {
-   "pieza": "812_factura7d_verifactu_numero_saltado",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 125.4,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "813_gestion_integral_7d_traer_datos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 149.4,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "617_jambo_streaming_clave_compartida",
@@ -174,19 +155,18 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 128.3,
+   "horas_para_salir": 128.2,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 4,
   "por_tipo": {
    "rechazada": 3,
-   "sin_nota": 2,
    "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
