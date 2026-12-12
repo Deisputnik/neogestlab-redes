@@ -1,23 +1,14 @@
 {
- "hora_utc": "2026-12-12 17:10 UTC",
+ "hora_utc": "2026-12-12 18:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T17:10:26Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "5 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 13 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R6: 6 guiones en pendientes/ pero ya hay 13 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 9 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1033 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1093 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -127,16 +118,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 2.3,
+   "horas_para_salir": 1.3,
    "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "rec550_ex0_deberes_mates_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.0,
+   "horas_para_salir": 17.0,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
   }
@@ -146,17 +137,17 @@
   "por_tipo": {
    "rechazada": 2
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 20
+  "aprobadas": 19
  },
  "cola": {
   "neo_futuros": 13,
-  "guiones_pendientes": 5,
+  "guiones_pendientes": 6,
   "montadas": []
  },
  "expiradas": [
