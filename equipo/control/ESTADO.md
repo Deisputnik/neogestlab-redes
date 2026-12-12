@@ -1,17 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 11:10 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-12 11:13 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec558_ex0_cuenta_cena_partes_iguales | sin_render | Supervisor | 3.3 | R4 |
-| rec567_gp0_decimo_loteria_compartido | sin_render | Supervisor | 5.9 | R4 |
-| rec578_gp0_piso_turistico_tercero | sin_render | Supervisor | 10.3 | R4 |
+| rec567_gp0_decimo_loteria_compartido | sin_nota | Calidad | 5.9 | R2 |
 | rec570_ex0_whatsapp_comunidad_trastos | sin_render | Supervisor | 21.3 | R4 |
-| rec560_gp0_paquete_firmado_portal | sin_render | Supervisor | 23.0 | R4 |
+| rec560_gp0_paquete_firmado_portal | sin_render | Supervisor | 22.9 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-12T11:10:24Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T03:43:45Z · R1 · lanzar render_piezas.yml · lanzado
