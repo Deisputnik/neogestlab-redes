@@ -176,5 +176,37 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T20:17:56Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "No pagar esa factura es legal. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Rosa Melano, en agosto la casa estuvo totalmente vacía.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Cómeme los huevos! ¡Aquí se paga todo a partes iguales!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa exige cobrar a todos una factura abusiva de luz de agosto aunque la casa estuvo desierta, hasta que se destapa que es una estimación ficticia."
+    },
+    "fecha": "2026-12-12T20:18:47.669940Z"
+  }
 }
