@@ -1,25 +1,25 @@
 {
- "hora_utc": "2026-12-12 06:57 UTC",
+ "hora_utc": "2026-12-12 07:09 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 5 min (mínimo 25))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 420 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-12T00:37:12Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-12T07:09:33Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "902_piloto_b_la_derrama"
+    "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 432 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-12T00:37:12Z",
    "regla": "R8",
@@ -120,6 +120,15 @@
     "813_gestion_integral_7d_traer_datos"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-12T07:09:33Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "813_gestion_integral_7d_traer_datos"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -130,7 +139,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 37.5,
+   "horas_para_salir": 37.3,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -139,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 53.7,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 53.5,
+   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -148,8 +157,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 77.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 77.5,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -157,8 +166,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 101.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 101.5,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -166,7 +175,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 83.7,
+   "horas_para_salir": 83.5,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -175,7 +184,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 128.5,
+   "horas_para_salir": 128.3,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -184,7 +193,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 149.7,
+   "horas_para_salir": 149.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   }
@@ -533,7 +542,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-12T06:10:26Z",
+  "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-11T10:38:13Z",
   "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
   "R8:guionista_gemini.yml": "2026-12-12T05:46:35Z",
