@@ -1,6 +1,6 @@
 # Biblia de Neogest Lab
 
-Versión del 10-12-2026 · By Neogest Lab
+Versión del 12-12-2026 · By Neogest Lab
 
 ## 0. Cómo usar esta biblia
 
@@ -569,7 +569,7 @@ Ficha completa de cada uno: `equipo/personajes/<nombre>.md`; manda sobre cualqui
 - **Padre de Rosa** (10-12-2026, pilotos aprobados; ficha `equipo/personajes/padre.md`). Unos 60 años, algo subido de peso, pelo corto y blanco; caprichoso, aficionado al dinero, no predica con el ejemplo. **Ante cualquier problema ajeno dice que es un problema de «su corasón»**, aunque sea de dinero. Voz Gaspar `nMvZRihyU408YNgNXHuX` y seseo escrito solo en sus réplicas (resibía, corasón, vesino). Rosa habla escondida detrás de él. 1-2 réplicas por episodio: la serie no gira en torno a ellos. Sin nombre propio.
 - **Concha Quetón es una mujer** (corregido el 10-12-2026: se dibujaba como hombre con gafas y tenía voz de mujer): moño, pestañas, blusa, sin corbata.
 - **Felipe:** coletilla «Lo vi en Tok Tok» (10-12-2026; «de buena tinta» y «eso lo vi yo en un vídeo» retiradas).
-- **La cabra (10-12-2026):** cruza el fondo sin motivo, muy rápido (≤ 1,5 s), por delante de los personajes y siempre con un adorno bizarro distinto; nadie la comenta; 1-3 cruces por episodio.
+- **La cabra (10-12-2026):** cruza el fondo sin motivo, con un pase fugaz de 0,5 s (orden del 11-12-2026: «casi ni se vea, pero se vea»), por delante de los personajes y siempre con un adorno bizarro distinto; nadie la comenta; 1-3 cruces por episodio.
 - Sindy y Neo: Neo cierra siempre con «Sin créditos de uso.»; la identidad de Sindy sigue pendiente de que el dueño la dé.
 
 ### Voces y música (§6, §10)
