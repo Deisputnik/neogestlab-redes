@@ -1,13 +1,14 @@
 {
- "hora_utc": "2026-12-12 06:30 UTC",
+ "hora_utc": "2026-12-12 06:31 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 392 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 394 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -130,7 +131,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 1.0,
-   "motivo": "renderizada hace 30.1 h sin calidad.json vigente",
+   "motivo": "renderizada hace 30.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -138,7 +139,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 30.2,
+   "horas_para_salir": 30.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -156,7 +157,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 54.2,
+   "horas_para_salir": 54.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -165,7 +166,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 78.2,
+   "horas_para_salir": 78.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -174,7 +175,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 84.2,
+   "horas_para_salir": 84.1,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -183,7 +184,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 102.2,
+   "horas_para_salir": 102.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -192,7 +193,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 126.2,
+   "horas_para_salir": 126.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -210,7 +211,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 150.2,
+   "horas_para_salir": 150.1,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
