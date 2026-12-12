@@ -1877,3 +1877,4 @@ Puntos clave:
 2026-12-12 20:10 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (29 al día, 0 sin render todavía) · nada
 2026-12-12 20:17 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 2 guardados, 2 rechazados por el validador (baja-gimnasio-permanencia-cuota: coletillas.felipe no sale en ninguna réplica de ese personaje: 'Lo vi en Tok Tok'; paquete-equivocado-aduana-ropa: escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa) · pendientes en equipo/guiones_gemini/pendientes/
 - 2026-12-12 Autocritica Guionista-Calidad: 2 borrador(es) revisado(s), 0 movido(s) a revisar por riesgo de rechazo.
+2026-12-12 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (29 al día, 0 sin render todavía) · nada
