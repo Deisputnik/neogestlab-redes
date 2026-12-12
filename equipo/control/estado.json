@@ -1,14 +1,13 @@
 {
- "hora_utc": "2026-12-12 06:32 UTC",
+ "hora_utc": "2026-12-12 06:35 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 1 min (mínimo 25))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 395 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 398 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -126,15 +125,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "902_piloto_b_la_derrama",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 1.0,
-   "motivo": "renderizada hace 30.2 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "808_gestoria7d_trimestre_encima",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -148,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 38.0,
+   "horas_para_salir": 37.9,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -202,7 +192,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 129.0,
+   "horas_para_salir": 128.9,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -217,13 +207,12 @@
   }
  ],
  "piezas": {
-  "paradas": 10,
+  "paradas": 9,
   "por_tipo": {
    "rechazada": 3,
-   "sin_nota": 1,
    "sin_render": 6
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
