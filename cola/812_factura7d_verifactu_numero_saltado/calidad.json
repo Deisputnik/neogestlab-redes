@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 92,
   "comentario": "Rescate del 10/12 (build.mjs ajusta duración de escena a la voz) corrige el bloqueo A1 anterior: todos los huecos detectados están en 0,68-0,82 s, muy por debajo de 1,5 s. Vídeo 1080x1920, 31,8 s (dentro de 25-45 s para promo de app). LUFS -15,22 / pico -1,06 dB, dentro de márgenes aceptables (no hay distorsión ni voz ininteligible). Gancho ANTES/DESPUÉS correcto desde el fotograma 0 con texto legible; cambio de plano y texto animado cada pocos segundos. Afirmaciones (numeración correlativa serie/año, huella SHA-256 encadenada, «Verificar integridad») respaldadas por _fuentes citadas (código verificado por lectura, 08/12/2026); prohibido_afirmar respetado (no AEAT, no certificada, sin tickets F2/F3 gratis, alta pide cuenta por lo que no se dice «sin tarjeta/sin datos» en el cuerpo). Precio y condiciones coherentes con el texto. Marca: insignia N de circuitos en todos los fotogramas inspeccionados y tarjeta de cierre con logo 2026, «By Neogest Lab» y «Enlace en el perfil», sin URL — coincide con la referencia oficial. Voz ElevenLabs (Martin Osborne), motor correcto para promo de app. Post con estructura de 3 líneas (situación/destinatario/pregunta con cifra), cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, aviso de IA, 4 hashtags, sin embudo ni reparto completo. YouTube con «#Shorts» y título ≤ límite. No suena a anuncio ni a IA (sin muletillas tipo «descubre/revoluciona»).",
   "motivos": [],
   "fecha": "2026-12-12T06:55:33Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2026-12-12T07:10:46+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-12T07:10:46+00:00"
 }
