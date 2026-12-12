@@ -1,11 +1,12 @@
 {
   "aprobado": false,
-  "nota": 86,
+  "nota": 72,
   "motivos": [
-    "El tramo 'expres_directo' salta directamente del gancho (0-3.18s) al remate de Neo (24.48-38.62s), omitiendo la escena 4 ('¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!'), que es el ÚNICO golpe marcado risa:true del episodio y el giro real de la historia. El recorte se queda con el planteamiento y la explicación fría de Neo, pero pierde el momento cómico en sí (Rosa pillada en directo reconociendo su propio sillón tras haber acusado a todo el bloque). El remate de Neo ('el sillón es de Rosa...') funciona como informe, pero sin haber visto el golpe previo pierde el efecto de evidenciar a alguien en vivo: es una explicación del chiste más que el chiste.",
-    "La fórmula pide gancho → golpe del giro → remate; aquí falta el tramo del golpe del giro como escena propia, quedando en gancho → remate directo, lo que debilita la retención y la gracia que se le pide a un recorte de impacto en el segundo cero."
+    "HILO: el recorte salta de la escena 0 (gancho: Rosa grita por el sillón) directo a la escena 5 (Sindy: «la jefa tira su basura y culpa al bloque») sin incluir la escena 4 (Rosa: «¡Si ese sillón de flores era el mío de la terraza!»), que es EL GOLPE DEL GIRO marcado con risa:true en recorte.json. El espectador nunca ve ni oye a Rosa reconocer el sillón: Sindy acusa a 'la jefa' de algo que no se ha mostrado, y el remate de Neo («el sillón es de Rosa... olvidó la foto») explica un giro que el propio recorte nunca enseñó.",
+    "Esto incumple la exigencia explícita del rehecho expres_directo: 'el golpe del avance tiene que entenderse sin contexto y no destripar un remate que no sea el propio golpe'. Aquí pasa justo lo contrario: el remate destripa/explica un golpe que no está, en vez de rematar un golpe que sí se vio.",
+    "Quien no conozca el episodio original no entiende por qué Rosa es la culpable ni de qué se ríe Sindy: el chiste no se sostiene solo, falla el criterio de coherencia (apartado 9 del manual de humor / COHERENCIA GENERAL DE LA HISTORIA)."
   ],
-  "como_arreglarlo": "REHECHOS: regenerar el tramo 'expres' incluyendo el segmento de la escena 4 (t0=19.4, t1=23.0, 'rosa', giro=true, risa=true: '¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!') entre el gancho y el remate, para que la versión exprés conserve el golpe de risa marcado en el guion original y no se quede solo con la explicación de Neo. Usar la fórmula expres_directo con segmentos_s = [[0, 3.18], [19.4, 23.0], [24.48, 38.62]] o equivalente, respetando los límites de 15-25 s.",
-  "fecha": "2026-12-12T11:11:24Z",
+  "como_arreglarlo": "REHECHOS: regenerar el tramo expres con herramientas/rehechos.py incluyendo la escena 4 (Rosa: «¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!») entre el gancho y la reacción de Sindy, para que el giro se vea antes del remate de Neo. La fórmula es expres_directo: gancho → golpe del giro → remate; falta justo el golpe del giro en el corte de escenas [0,5,6,7], debe ser [0,4,5,6] o [0,4,6] como mínimo.",
+  "fecha": "2026-12-12T11:13:03Z",
   "revisor": "Calidad (API)"
 }
