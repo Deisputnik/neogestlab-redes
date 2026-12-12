@@ -1,0 +1,148 @@
+{
+  "slug": "sombra-patio-alquiler",
+  "set": "salon3d",
+  "hora": 15,
+  "premisa_una_frase": "Rosa quiere cobrarle a Felipe por la sombra del patio interior y Neo destapa que la sombra la da el toldo ilegal del Pintas.",
+  "titulo_fijo": "CUANDO TU CASERA TE COBRA LA SOMBRA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién va a pagar el alquiler de la sombra?",
+  "giro": "La sombra que cobra Rosa no es suya, la da el toldo del Pintas",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón de abuso en la vivienda cotidiana con apertura en frío de acusación con dinero.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una casera cobra suplemento por la sombra del patio y resulta que la sombra es de la lona del vecino.",
+  "resumen": "Rosa intenta cobrarle a Felipe por estar a la sombra del patio, pero la inteligencia artificial demuestra que la sombra la genera el vecino.",
+  "moraleja": "Quien te cobra el aire suele vender humo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe, son veinte euros por esa sombra!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "t": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado.",
+      "por_que_hace_gracia": "Respuesta indignada señalando el disparate de tasar económicamente no sufrir un golpe de calor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Entrada oportunista del gorrón encadenando sus muletillas para mangar calderilla en la discusión."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "set": "terraza",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "t": "La sombra gasta espacio térmico comunitario. Hay que pagarla.",
+      "por_que_hace_gracia": "Usa una justificación técnica ficticia para cobrar algo que es gratuito por naturaleza."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "rie",
+      "t": "¡Qué pasa, loco! Por un euro os dejo mi sombrilla rota.",
+      "por_que_hace_gracia": "El pícaro intenta subarrendar su chatarra compitiendo con el negocio usurero de la casera."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! Esa sombra no es tuya, Rosa. Cae del toldo del Pintas.",
+      "por_que_hace_gracia": "Giro donde se descubre que la dueña cobra por un beneficio generado por una chapuza ajena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Nos cobra el sol ajeno! ¡Que lo resuelva el Neo ya!",
+      "por_que_hace_gracia": "Cierre de la escalada pidiendo intervención racional ante la estafa doméstica."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la sombra es del toldo ilegal. Rosa debe veinte euros a la comunidad por lista.",
+      "por_que_hace_gracia": "Neo desmonta el cobro con la ley comunitaria y condena a la cobradora a pagar."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien te cobra el aire suele vender humo.",
+      "emo": "ironia"
+    }
+  ],
+  "capitulo": 149,
+  "titulo_capitulo": "Sombra con peaje",
+  "avance_siguiente": "Siguiente: el paquete que llegó abierto y con piedras dentro.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "nota de prensa de una asociacion de consumidores",
+    "resumen": "Alquileres de huecos imposibles y cobros abusivos por zonas comunes en pisos compartidos."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "sombra",
+    "texto": "¿Si me pongo a la sombra de una deuda desaparece?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres más de cobrar por respirar como Rosa o de buscar sombra gratis?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado.",
+      "por_que_incomoda": "Cobrar dinero a un vecino por evitar un golpe de calor mortal."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la sombra es del toldo ilegal. Rosa debe veinte euros a la comunidad por lista.",
+      "por_que_incomoda": "La mezquindad vecinal de estafar dinero inventando costes sobre la propiedad común."
+    }
+  ],
+  "siembra": {
+    "palabra": "sombra"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe abrir toldos en el patio sin pagar tasa municipal inventada."
+    }
+  ],
+  "recuerdo": "Como cuando alquilaste el armario por cuatrocientos euros.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T03:47:40Z",
+  "corregido_en_ronda": 1
+}
