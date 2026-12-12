@@ -1,16 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 76,
-  "motivos": [
-    "Bloqueo A5 (duración): 47,0 s medidos por ffprobe. El límite para promos de app es 25-45 s (estándar v6/v11). Ya señalado en las dos pasadas anteriores (45,5 s y 47,0 s) y no corregido: sigue fuera de rango.",
-    "Bloqueo B4 persiste sin corregir (tercera pasada con el mismo motivo): en t=23,5s se ve 'Radar fijo · lí... SE-30', '50 m' y límite 80 en la señal, dentro del bloque 'Avisos por voz'. _datos_demo confiesa que ese radar y su límite son 'ficticios verosímiles, no oficiales' (Overpass no respondía). El badge 'EJEMPLO · datos de demostración' está arriba de la tarjeta como rótulo general de la escena, pero el dato del radar (vía real SE-30 + límite concreto 80 + distancia 50 m) se presenta con el mismo aspecto gráfico que el resto de capturas reales de la app, pudiendo confundirse con un radar real de esa autovía. No basta el badge genérico cuando el dato inventado lleva nombre de vía real y cifra concreta de límite."
-  ],
-  "como_arreglarlo": "CREADOR/EDITOR: 1) Recortar a 45 s como máximo (las escenas de 'Avisos por voz' y 'Música' duran 5,5 s y 4,5 s respectivamente; acortar textos o tiempos de permanencia ahí). 2) Cambiar el dato ficticio del radar: quitar el nombre de vía real 'SE-30' y/o el límite concreto '80' del dato inventado (usar una vía genérica sin nombre o un límite que no se muestre como cifra exacta), o repetir el rótulo EJEMPLO pegado literalmente a la tarjeta del radar (no solo arriba de la escena) para que quede inequívoco que ese dato concreto es ficticio. Regenerar esa escena del spec con build.mjs y volver a montar con render/estudio antes de reenviar a Calidad.",
-  "fecha": "2026-12-12T07:11:57Z",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Ambos bloqueos de la pasada anterior quedan corregidos: duración ahora en 44,13 s (dentro de 25-45 s) y la escena de 'Avisos por voz' ya no muestra el dato ficticio del radar con vía real 'SE-30' ni límite '80' ni distancia '50 m'; en su lugar se usa la captura real de la pantalla de Capas y avisos ('Radares fijos y de tramo, con su límite (OpenStreetMap)'), genérica y sin cifra inventada, con el badge 'EJEMPLO · datos de demostración' pegado a la tarjeta. Audio correcto (-14,98 LUFS, pico -1,13 dBFS), sin silencios largos (máx. 0,88 s). Formato ANTES/DESPUÉS claro desde el segundo 0 con cifra y pregunta en el gancho. Marca: insignia 'N' de circuitos en todos los fotogramas y tarjeta de cierre con logo 2026 completo, 'By Neogest Lab' y 'Enlace en el perfil', sin URL en pantalla; coincide con la referencia oficial. Texto del post cumple estructura (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, aviso de voz IA y hashtags en rango; Facebook lleva el enlace fuera del texto. Voz ElevenLabs, motor correcto para promo de app. Funciones citadas coinciden con _fuentes y _datos_demo deja claro qué es real y qué es ejemplo.",
+  "motivos": [],
+  "fecha": "2026-12-12T07:32:35Z",
   "revisor": "Calidad (API)",
-  "render": "2026-12-12T06:47:12+00:00",
-  "aprobado_anterior": false,
-  "nota_anterior": 76,
-  "caducado": "2026-12-12T07:16:35+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-12T07:16:35+00:00"
+  "render": "2026-12-12T07:16:35+00:00"
 }
