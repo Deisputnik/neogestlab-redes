@@ -1,17 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 06:52 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
+Última pasada: 2026-12-12 06:56 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 808_gestoria7d_trimestre_encima | sin_nota | Calidad | 29.8 | R2 |
 | 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.6 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_nota | Calidad | 53.8 | R2 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.8 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 101.8 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 125.8 | R1 |
+| 807_gps_andaluz_novedades_v2 | sin_nota | Calidad | 53.7 | R2 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.7 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 101.7 | R1 |
 | 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.6 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.8 | R1 |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.7 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)

@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-12 06:52 UTC",
+ "hora_utc": "2026-12-12 06:56 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 415 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 419 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -126,15 +126,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "808_gestoria7d_trimestre_encima",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 29.8,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
@@ -148,8 +139,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 53.8,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 53.7,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -157,7 +148,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 83.8,
+   "horas_para_salir": 83.7,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -166,16 +157,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 101.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
-   "pieza": "812_factura7d_verifactu_numero_saltado",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 125.8,
+   "horas_para_salir": 101.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
@@ -193,19 +175,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 149.8,
+   "horas_para_salir": 149.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 6,
   "por_tipo": {
    "rechazada": 3,
-   "sin_nota": 2,
-   "sin_render": 3
+   "sin_nota": 1,
+   "sin_render": 2
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
