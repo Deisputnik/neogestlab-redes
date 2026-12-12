@@ -1,15 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 09:50 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-12 09:56 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 617_jambo_streaming_clave_compartida | sin_nota | Calidad | 80.8 | R2 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | sin_nota | Calidad | 125.7 | R2 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 34.7 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | sin_nota | Calidad | 34.6 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-12T09:50:50Z · R2 · lanzar calidad_api.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T01:57:04Z · R2 · lanzar calidad_api.yml · lanzado

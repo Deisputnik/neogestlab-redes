@@ -1,23 +1,12 @@
 {
- "hora_utc": "2026-12-12 09:50 UTC",
+ "hora_utc": "2026-12-12 09:56 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T09:50:50Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "617_jambo_streaming_clave_compartida",
-    "613_jambo_devolucion_vestido_etiqueta_boda"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 16 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R6: 5 guiones en pendientes/ pero ya hay 17 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 593 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 599 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -131,40 +120,21 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "617_jambo_streaming_clave_compartida",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 80.8,
-   "motivo": "renderizada hace 35.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 125.7,
-   "motivo": "renderizada hace 31.8 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "609_jambo_armario_empotrado_alquiler",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 1,
-   "horas_para_salir": 34.7,
-   "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
-   "regla": "ninguna"
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 34.6,
+   "motivo": "renderizada hace 37.5 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 2
+   "sin_nota": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -173,7 +143,7 @@
   "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 16,
+  "neo_futuros": 17,
   "guiones_pendientes": 5,
   "montadas": []
  },
