@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-12 22:01 UTC",
+ "hora_utc": "2026-12-12 23:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 10)"
+  "R13: ya hay 7 rehechos en cola (objetivo 10)"
  ],
  "historial": [
   {
@@ -111,7 +112,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -2.5,
+   "horas_para_salir": -3.7,
    "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
    "regla": "R4"
   },
@@ -120,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.1,
+   "horas_para_salir": 11.9,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
   }
