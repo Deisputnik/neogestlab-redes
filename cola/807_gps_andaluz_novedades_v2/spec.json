@@ -85,25 +85,25 @@
           "text": "Guía turístico andaluz",
           "style": "subtitle",
           "y": 0.38,
-          "start": 0.4
+          "start": 0.3
         },
         {
           "text": "«Mira, miarma, a tu derecha: la *iglesia de San Buenaventura*, en el casco antiguo de Sevilla»",
           "style": "subtitle",
           "y": 0.48,
-          "start": 1.6
+          "start": 1.3
         },
         {
           "text": "Datos de Wikipedia · Ajustes → Viaje",
           "style": "subtitle",
           "y": 0.72,
-          "start": 3.6
+          "start": 2.9
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Con GPS Andaluz, sí: a tu derecha, la iglesia de San Buenaventura, en el casco antiguo de Sevilla."
+        "text": "Con GPS Andaluz, sí: a tu derecha, la iglesia de San Buenaventura, en Sevilla."
       },
       "background": {
         "type": "video",
@@ -135,13 +135,13 @@
           "text": "Sin cuenta ni instalar nada",
           "style": "subtitle",
           "y": 0.66,
-          "start": 2.8
+          "start": 2.7
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Comparte el viaje en directo: tu familia ve por dónde vas y a qué hora llegas."
+        "text": "Comparte tu viaje en directo: tu familia ve por dónde vas y cuándo llegas."
       },
       "background": {
         "type": "video",
@@ -178,24 +178,24 @@
           "text": "Avisos de otros conductores: *policía, atasco, peligro…*",
           "style": "subtitle",
           "y": 0.57,
-          "start": 3.0
+          "start": 2.9
         },
         {
           "text": "«Sigue ahí» · «Ya no está»",
           "style": "subtitle",
           "y": 0.73,
-          "start": 4.3
+          "start": 4.2
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Avisos por voz de radares con su límite, accidentes, obras, retenciones y de otros conductores."
+        "text": "Avisos por voz de radares con su límite, accidentes, obras, retenciones y otros conductores."
       },
       "background": {
         "type": "video",
-        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_radar.mp4",
-        "trimStart": 0.3,
+        "url": "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/gps_v2_capas.mp4",
+        "trimStart": 2.2,
         "dim": 0.42
       }
     },
@@ -221,19 +221,19 @@
           "text": "Recuerda *dónde aparcaste*",
           "style": "subtitle",
           "y": 0.72,
-          "start": 1.8
+          "start": 1.6
         },
         {
           "text": "Avisa si tu ruta entra en una *zona de bajas emisiones*",
           "style": "subtitle",
           "y": 0.81,
-          "start": 3.4
+          "start": 3.0
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Te recuerda descansar a las dos horas, dónde aparcaste y si entras en una zona de bajas emisiones."
+        "text": "Te recuerda descansar a las dos horas, dónde aparcaste y las zonas de bajas emisiones."
       },
       "background": {
         "type": "video",
@@ -259,25 +259,25 @@
           "text": "Baja sola cuando *habla el GPS*",
           "style": "subtitle",
           "y": 0.43,
-          "start": 1.4
+          "start": 1.3
         },
         {
           "text": "Voces andaluzas: nueva *MATEO 2*",
           "style": "subtitle",
           "y": 0.55,
-          "start": 2.8
+          "start": 2.5
         },
         {
           "text": "Satélite, relieve y noche",
           "style": "subtitle",
           "y": 0.67,
-          "start": 4.1
+          "start": 3.7
         }
       ],
       "voice": {
         "provider": "elevenlabs",
         "voiceId": "D7dkYvH17OKLgp4SLulf",
-        "text": "Música con radios en directo que baja sola cuando habla el GPS, voces andaluzas y mapas nuevos."
+        "text": "Radios en directo que bajan solas cuando habla el GPS, voces andaluzas y mapas nuevos."
       },
       "background": {
         "type": "video",
