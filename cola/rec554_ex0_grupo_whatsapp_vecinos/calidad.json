@@ -1,8 +1,9 @@
 {
   "aprobado": true,
   "nota": 92,
-  "comentario": "Rehecho expres_directo correcto: 20.23 s, 1080x1920, -14.04 LUFS, pico -1.34 dBFS, sin silencios ni cortes a media palabra perceptibles. Estructura gancho (pregunta en segundo 0: \"¿Quién ha cortado la luz?\") → golpe del giro (candado/llave de Rosa, se entiende sin contexto) → remate de Neo con dato en tres tiempos que deja a Rosa en evidencia por hipócrita, cerrando con la enseñanza y tarjeta de marca (isotipo 2026, \"By Neogest Lab\", \"Episodio completo en el perfil\"). Sin plano de casa ni promo de 3 s, como corresponde a la fórmula exprés. Post con cierre de prueba gratuita, aviso de IA, atribución musical y 4 hashtags; título de YouTube dentro de límite.",
+  "comentario": "Rehecho expres_directo correcto: 20.23 s, 1080x1920, -14.04 LUFS, pico -1.34 dBFS, sin silencios ni cortes a media palabra perceptibles. Estructura gancho (pregunta en segundo 0: \"¿Quién ha cortado la luz?\", título fijo en pantalla desde el fotograma 0) → golpe del giro (candado/llave de Rosa, se entiende sin contexto y no destripa ningún remate ajeno) → remate de Neo con dato en tres tiempos (\"Culpable: la admin\") que deja a Rosa en evidencia por hipócrita, cerrando con la enseñanza y tarjeta de marca (isotipo 2026 coincide con la referencia oficial, \"By Neogest Lab\", \"Episodio completo en el perfil\"). Sin plano de casa ni promo de 3 s, como corresponde a la fórmula exprés. El bloqueo de control_audio.json es un falso positivo: compara contra el guion íntegro de 10 escenas cuando el recorte solo usa las escenas 0, 5, 8 y 9 (recorte.escenas); la transcripción real coincide con esas 4 escenas, salvo una pronunciación ambigua de \"diez y cinco\" que Whisper oye como \"15\" pero no rompe la comprensión del remate. Post con cierre de prueba gratuita, aviso de IA, atribución musical y 4 hashtags; título de YouTube dentro de límite con #Shorts. Coherencia general de la historia cumplida.",
   "motivos": [],
-  "fecha": "2026-12-12T16:11:30Z",
-  "revisor": "Calidad (API)"
+  "fecha": "2026-12-12T16:15:32Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-12T16:13:23+00:00"
 }
