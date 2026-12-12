@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-12 07:15 UTC",
+ "hora_utc": "2026-12-12 07:16 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 438 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 439 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -134,12 +135,12 @@
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 53.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "617_jambo_streaming_clave_compartida",
@@ -164,7 +165,7 @@
   "paradas": 4,
   "por_tipo": {
    "rechazada": 3,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
