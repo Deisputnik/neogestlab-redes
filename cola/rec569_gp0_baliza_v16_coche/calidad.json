@@ -1,7 +1,7 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Rehecho «golpe_primero» correcto: abre con el golpe del giro (las balizas de Felipe a su propio nombre) con título fijo desde el fotograma 0, y sigue el episodio íntegro hasta el remate de Neo y la promo de 3 s sin casa al cierre. Técnico en regla (1080x1920, 67.3 s dentro de 47-80 s, -14.37 LUFS, pico -1.79 dBFS, sin silencios ni cortes perceptibles). Marca e insignia coinciden con el logo oficial 2026 en todos los fotogramas, incluida la tarjeta de cierre. El golpe repetido al principio se entiende sin contexto (acusación concreta: las balizas vienen a nombre de Felipe) y no destripa el remate de Neo (el cálculo del precio real y de las balizas vendidas), cumpliendo la coherencia exigida para rehechos. Historia resumible en una frase causal: Felipe asusta a la casa con una multa falsa para vender balizas que resultan estar a su nombre. Guion de versión antigua (pregunta de Sindy + «Sin datos suficientes»), por lo que V8 no bloquea; aun así hay mecanismos de humor reconocibles (regla de tres con Rosa, verdad incómoda de Sindy, desvergüenza del Pintas, remate de Neo en tres tiempos). Post con estructura de 3 líneas, cierre de prueba gratuita, aviso de IA y música, 3 hashtags, sin «moraleja», título de YouTube ≤45 caracteres con #Shorts.",
+  "comentario": "Rehecho «golpe_primero» correcto: abre con el golpe del giro (las balizas de Felipe a su propio nombre, escena 5) con título fijo «CUANDO TU CUÑADO SE SABE TODAS LAS MULTAS» desde el fotograma 0, y continúa con el episodio íntegro desde el principio hasta el remate de Neo y la promo de 3 s sin casa al cierre. Técnico en regla: 1080x1920, 67.3 s (dentro de 47-80 s), -14.37 LUFS, pico -1.79 dBFS, sin silencios ni cortes perceptibles en la unión del avance ni en el resto. Marca e insignia coinciden con el logo oficial 2026 en todos los fotogramas inspeccionados, incluida la tarjeta de cierre («N» de circuitos, rótulo NEOGESTLAB, lema, «By Neogest Lab» y «Pide tu prueba gratuita»). El bloqueo de control_audio.json es un falso positivo: la frase «marcada como sobrante» es la repetición esperada del avance (golpe_primero), no un error de voz; el guion y la transcripción coinciden palabra por palabra en el resto. El golpe del avance se entiende sin contexto (acusación concreta y cerrada: las balizas de miedo resultan estar a nombre de quien asusta) y no destripa el remate de Neo, que añade el cálculo de precio real y balizas vendidas, cumpliendo la coherencia exigida para rehechos. Historia resumible en una frase causal: Felipe asusta a la casa con una multa falsa para vender balizas que resultan estar a su propio nombre. Guion de versión antigua (pregunta de Sindy + «Sin datos suficientes»), por lo que V8 no bloquea; hay mecanismos de humor reconocibles (desvergüenza de Rosa, verdad incómoda de Sindy, giro revelador, remate de Neo en tres tiempos con cifra exacta). Post con estructura de 3 líneas, cierre de prueba gratuita, aviso de IA y música, hashtags dentro de rango, sin «moraleja», título de YouTube ≤45 caracteres con #Shorts.",
   "risas_detectadas": [
     {
       "frase": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
@@ -20,11 +20,12 @@
       "mecanismo": "Remate en tres tiempos con cifra exacta que deja a Felipe en evidencia."
     }
   ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "El avance abre con el golpe del giro ya resuelto («las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas») con título fijo en pantalla, planteando de inmediato quién vende el miedo; la pregunta de fondo (si Felipe mentía para lucrarse) solo se confirma con el remate de Neo al final del episodio íntegro."
+  },
   "motivos": [],
-  "fecha": "2026-12-12T16:15:40Z",
+  "fecha": "2026-12-12T18:13:03Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-12T18:12:04+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-12T18:12:04+00:00"
+  "render": "2026-12-12T18:12:04+00:00"
 }
