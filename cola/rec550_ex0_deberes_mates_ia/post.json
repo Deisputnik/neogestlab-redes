@@ -1,0 +1,71 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando el cuñado ayuda con los deberes\nMándaselo a tu familia, la del grupo de WhatsApp.\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.\n#familia #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-13T12:10:00+01:00",
+  "formula": "Rehecho de El Jambo que sabe · expres_directo",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "El cuñado ayuda con los deberes #Shorts",
+    "descripcion": "Cuando el cuñado ayuda con los deberes\nVersión exprés del episodio. Episodio completo en el canal.\nHumor negro de ficción: Felipe intenta hacer los deberes del colegio inventando números y Neo descubre que la tarea era de lengua. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "familia",
+      "grupodewhatsapp"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "Cuando el cuñado ayuda con los deberes\nCompártelo con tu familia, la del grupo de WhatsApp 😂\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook",
+    "omitir": true
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec550_ex0_deberes_mates_ia.mp4"
+  },
+  "recorte": {
+    "episodio": "550_jambo_deberes_mates_ia",
+    "tramo": "expres",
+    "clave": "550_jambo_deberes_mates_ia:expres:0",
+    "escenas": [
+      0,
+      6,
+      9,
+      10
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec550_ex0_deberes_mates_ia.mp4",
+  "renderizado": false,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "550_jambo_deberes_mates_ia",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 30.1,
+    "vistas_original": 1004,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "_duracion_s": 16.66
+}

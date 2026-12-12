@@ -1,0 +1,212 @@
+{
+  "slug": "558_decimo_gordo_compartido_lavadora",
+  "set": "salon2",
+  "hora": 20,
+  "moraleja": "Firmar participaciones evita perder premios en la lavadora.",
+  "recuerdo": "553_jambo_menu_nevera_vacia",
+  "titulo_fijo": "CUANDO COMPARTES EL DÉCIMO SIN PAPELES",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Dónde está el décimo de Lotería que compraron?",
+  "giro": "El décimo no lo tenía escondido Felipe, terminó metido en la lavadora por error.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Toca el tema navideño del décimo compartido y las discusiones sobre dónde guardarlo.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Compráis un décimo entre todos sin firmar nada y acaba destruido en la lavadora antes del sorteo.",
+  "resumen": "El grupo trae un décimo compartido sin papeles y Neo descubre que terminó destruido en la lavadora de Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Tenemos el décimo del Gordo de tres millones!",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ],
+      "plano": "general",
+      "v": "¡Tenemos el décimo del Gordo de tres millones!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "terraza",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "t": "El frío es una actitud, pero enseña ese boleto ya.",
+      "por_que_hace_gracia": "Rosa exige burocracia estricta para un billete de veinte euros.",
+      "v": "El frío es una actitud, pero enseña ese boleto ya.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Yo ya lo sabía, pero llegué tarde a la ventanilla!",
+      "por_que_hace_gracia": "Felipe presume de haber coordinado la compra aunque falló.",
+      "v": "¡Yo ya lo sabía, pero llegué tarde a la ventanilla!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "Chacho, dame algo, por mis hijos, para la celebración previa.",
+      "por_que_hace_gracia": "El personaje desconfía del premio y pide su parte por adelantado.",
+      "v": "Chacho, dame algo, por mis hijos, para la celebración previa.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Guardé ese décimo en el bolsillo del pantalón sucio!",
+      "por_que_hace_gracia": "Felipe confiesa haber dejado la fortuna familiar en la colada.",
+      "v": "¡Guardé ese décimo en el bolsillo del pantalón sucio!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Que alguien lo diga: ya lo digo yo, la habéis liado.",
+      "por_que_hace_gracia": "Sindy intuye la tragedia del décimo y llama a la IA.",
+      "v": "Que alguien lo diga: ya lo digo yo, la habéis liado.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Como hayáis perdido el dinero os muelo a palos!",
+      "por_que_hace_gracia": "Rosa reacciona ante la inminente pérdida del décimo.",
+      "v": "¡Como hayáis perdido el dinero os muelo a palos!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Procedo con calma. El décimo del Gordo terminó destruido dentro de la lavadora.",
+      "por_que_hace_gracia": "Neo confirma la destrucción del billete de lotería en la lavadora.",
+      "v": "Procedo con calma. El décimo del Gordo terminó destruido dentro de la lavadora.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Firmar participaciones evita perder premios en la lavadora.",
+      "emo": "normal",
+      "v": "Firmar participaciones evita perder premios en la lavadora.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si el dinero no da la felicidad, por qué nos la quita cuando se va a fin de mes?",
+      "t": "¿Si el dinero no da la felicidad, por qué nos la quita cuando se va a fin de mes?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 4,
+  "titulo_capitulo": "El Pintas pasa por aquí",
+  "avance_siguiente": "Siguiente: Concha lo paga la semana que viene",
+  "origen_revelado": "Jambo: los cromos firmados",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "recomendación legal sobre Lotería de Navidad compartida",
+    "resumen": "Los problemas legales por no fotocopiar o firmar los décimos compartidos entre amigos antes del sorteo."
+  },
+  "pregunta_existencial": {
+    "id": "q036",
+    "tema": "dinero",
+    "texto": "¿Si el dinero no da la felicidad, por qué nos la quita cuando se va a fin de mes?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "rosa": "El frío es una actitud.",
+    "felipe": "Yo ya lo sabía, pero llegué tarde.",
+    "sindy": "Que alguien lo diga: ya lo digo yo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "gancho_favorito": "¿Quién es el espabilado de tu grupo que siempre pide adelanto?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Chacho, dame algo, por mis hijos, para la celebración previa.",
+      "por_que_incomoda": "Refleja cómo la ilusión de ganar la lotería oculta necesidades extremas."
+    },
+    {
+      "escena": 8,
+      "frase": "Procedo con calma. El décimo del Gordo terminó destruido dentro de la lavadora.",
+      "por_que_incomoda": "Trata la pérdida de una suerte millonaria con frialdad robótica."
+    }
+  ],
+  "siembra": {
+    "palabra": "décimo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Concha debe cinco euros del décimo destruido en la lavadora."
+    }
+  ],
+  "coletillas_nuevas": {
+    "rosa": "El frío es una actitud.",
+    "felipe": "Yo ya lo sabía, pero llegué tarde.",
+    "sindy": "Que alguien lo diga: ya lo digo yo.",
+    "jambo": "Dame algo, por mis hijos",
+    "neo": "Procedo con calma."
+  },
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-01T06:11:09Z"
+}

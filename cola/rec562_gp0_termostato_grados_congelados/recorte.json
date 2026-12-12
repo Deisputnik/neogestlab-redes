@@ -1,0 +1,142 @@
+{
+  "episodio": "562_jambo_termostato_grados_congelados",
+  "tramo": "golpe_primero",
+  "clave": "562_jambo_termostato_grados_congelados:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 21.5,
+  "fin_s": 62.5,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "562_jambo_termostato_grados_congelados",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 30.7,
+    "vistas_original": 916,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      21.5,
+      27.86
+    ],
+    [
+      0.0,
+      62.5
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.1,
+    "pico_dbfs": -1.3,
+    "duracion_s": 68.87,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 6.37
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T11:14:45+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Quince grados y la factura sube! ¿Quién?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.9
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.",
+      "risa": false,
+      "t0": 3.56,
+      "t1": 7.7
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Yo ya no tirito, Felipe: vibro. Me llaman al móvil y ni lo noto.",
+      "risa": false,
+      "t0": 9.8,
+      "t1": 14.14
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Abro la nevera pa calentarme. Dame algo, por mis hijos.",
+      "risa": true,
+      "t0": 15.9,
+      "t1": 19.92
+    },
+    {
+      "idx": 4,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto.",
+      "risa": true,
+      "t0": 21.58,
+      "t1": 26.56
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "No me consta ningún radiador. Y si existe, es una herencia recibida.",
+      "risa": false,
+      "t0": 29.16,
+      "t1": 33.76
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Calefacción privada tiene Rosa Melano! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 34.66,
+      "t1": 38.22
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una.",
+      "risa": true,
+      "t0": 38.96,
+      "t1": 46.46
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien manda pasar frío duerme con la estufa.",
+      "risa": false,
+      "t0": 48.62,
+      "t1": 50.88
+    },
+    {
+      "idx": 9,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
+      "risa": false,
+      "t0": 51.58,
+      "t1": 56.48
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 57.28,
+      "t1": 58.56
+    }
+  ]
+}

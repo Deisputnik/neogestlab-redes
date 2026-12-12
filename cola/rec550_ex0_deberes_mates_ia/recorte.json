@@ -1,0 +1,146 @@
+{
+  "episodio": "550_jambo_deberes_mates_ia",
+  "tramo": "expres",
+  "clave": "550_jambo_deberes_mates_ia:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 58.5,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "550_jambo_deberes_mates_ia",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 30.1,
+    "vistas_original": 1004,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.9
+    ],
+    [
+      34.38,
+      38.32
+    ],
+    [
+      50.22,
+      58.5
+    ]
+  ],
+  "golpe": 6,
+  "medidas": {
+    "lufs": -13.6,
+    "pico_dbfs": -1.6,
+    "duracion_s": 16.66,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 15.133
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T11:14:45+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¡Rosa, el niño suspende si no inventamos!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.68
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Joder, Felipe! Aquí nadie suspende por tonto, ponle un siete bien grande.",
+      "risa": false,
+      "t0": 4.58,
+      "t1": 8.84
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Espera! Si sumo la raíz cuadrada nos da matrícula de honor seguro.",
+      "risa": false,
+      "t0": 9.5,
+      "t1": 12.88
+    },
+    {
+      "idx": 3,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Menudo cerebro de corcho! Pregunta a Neo, el invento de Neogest Lab.",
+      "risa": false,
+      "t0": 15.73,
+      "t1": 19.12
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Chacho… la regla de tres marea. Pásame tabaco.",
+      "risa": false,
+      "t0": 20.2,
+      "t1": 27.38
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Rosa Melano no cría burros! Felipe, deja de marear las cuentas.",
+      "risa": false,
+      "t0": 28.6,
+      "t1": 32.7
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Coño! Si aquí no hay números, son frases con faltas gravísimas.",
+      "risa": false,
+      "t0": 34.46,
+      "t1": 38.1
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Madre mía! Felipe ha sumado letras creyendo que eran multiplicaciones raras.",
+      "risa": true,
+      "t0": 38.9,
+      "t1": 44.0
+    },
+    {
+      "idx": 8,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Qué vergüenza de cuñado! Que Neo nos aclare este lío ya.",
+      "risa": false,
+      "t0": 45.92,
+      "t1": 49.64
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Rosa, el niño suspende si Felipe sigue dictando faltas en lugar de sumar.",
+      "risa": false,
+      "t0": 50.3,
+      "t1": 54.62
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Hacer deberes ajenos no aprueba ningún examen",
+      "risa": false,
+      "t0": 54.62,
+      "t1": 58.28
+    }
+  ]
+}
