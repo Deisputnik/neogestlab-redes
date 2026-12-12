@@ -23,8 +23,8 @@
   "cola_risa_s": 1.3,
   "redes_max_dia": {
     "youtube": 1,
-    "facebook": 1,
-    "tiktok": 2
+    "facebook": 2,
+    "tiktok": 5
   },
   "huecos_capitulos": [
     "08:30",
@@ -43,5 +43,6 @@
       "tiktok": 4
     }
   },
-  "_cambio_2026_12_09": "activo true->false (orden del dueño 09/12/2026: 3 vídeos al día en total; los recortes son vídeos extra y gastan render). Para deshacerlo: activo true."
+  "_cambio_2026_12_09": "activo true->false (orden del dueño 09/12/2026: 3 vídeos al día en total; los recortes son vídeos extra y gastan render). Para deshacerlo: activo true.",
+  "_cambio_2026_12_12": "redes_max_dia facebook 1->2 y tiktok 2->5 (orden del dueño 12/12/2026: ~5 rehechos más al día; los rehechos son piezas de tipo «recorte» con la clave `rehecho` y usan estos topes de red). `activo` sigue false: la versión exprés de los recortes antiguos NO se genera (los rehechos tienen su propio interruptor en rehechos.json)."
 }

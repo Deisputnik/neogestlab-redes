@@ -119,3 +119,13 @@ Decisión: **el giro no se adelanta** (las mejores lo tienen hacia el 41-52 %); 
 - «¿Sabías que?»: gancho, hilo y humor con la misma exigencia, sin guiño de país.
 
 **Qué no se sabe:** el efecto real sobre la retención (hará falta medirlo en las próximas semanas con `retencion_semana.md`); la prueba A/B del 11/12/2026 se quedó corta por la cuota diaria de Gemini (ver el informe de la sesión). **Cómo deshacerlo:** `PROMPT_V9 = False` en `herramientas/guionista_gemini.py` (los guiones nuevos dejan de llevar `_guion_v9` y vuelven al prompt y validación anteriores) o `git revert` del commit «Guiones v9».
+
+## 9. Coherencia general de la historia (orden del dueño 12/12/2026)
+Orden: «es importante los guiones con coherencia y humor; la historia no tiene una coherencia general». **Solo se añade, nada se afloja.** Prueba de cada guion (apartado P2 del prompt del Guionista y criterio de Calidad):
+1. **Resumen sin «y luego»:** la historia cabe en UNA frase causal. Si hacen falta «y luego…» o dos temas, se reescribe.
+2. **Un solo conflicto** de principio a fin (el del gancho): cada réplica lo responde, lo complica o lo agrava; ninguna escena existe solo para un chiste suelto.
+3. **Lo sembrado se cobra:** lo dicho en las 3 primeras escenas vuelve en el giro o en el remate; el giro es consecuencia absurda de algo ya dicho, nunca un hecho nuevo.
+4. **El humor viene de la situación** (querer algo, hacer algo para conseguirlo, que salga mal, con escalada de tres), no de insultos ni de frases intercambiables entre episodios.
+5. **El remate de Neo cierra ESA historia** con un dato frío y un cálculo; no abre otro tema ni explica el chiste.
+Calidad rechaza (nota < 90, motivo «HILO: …») si la historia no se resume, si 3 o más escenas no avanzan el conflicto, si el giro no sale de lo sembrado, si el remate abre otro tema o si los chistes son frases sueltas; 1-2 escenas flojas son aviso. En los rehechos (`directiva §9 quater`) un episodio cuyo hilo no pasa `hilo_guion.comprobar_hilo` solo se rehace en versión exprés, nunca entero.
+

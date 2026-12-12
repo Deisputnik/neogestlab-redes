@@ -1327,6 +1327,19 @@ O) ANTES DE ESCRIBIR, MIRA QUÉ HA FUNCIONADO Y POR QUÉ (orden del dueño 27/11
 
 {bloque_v7}
 
+P2) COHERENCIA GENERAL DE LA HISTORIA Y HUMOR (orden del dueño 12/12/2026: «es importante los guiones con coherencia y humor; la historia no tiene una coherencia general»).
+   SE SUMA a todo lo anterior y no relaja nada. Antes de dar por bueno el guion, pasa esta prueba y reescribe si suspende:
+   P2.1. RESUMEN SIN «Y LUEGO»: la historia entera cabe en UNA frase causal («Felipe pide la baja del gimnasio, no puede devolver el carné porque se lo
+         alquiló al Pintas, y por eso le siguen cobrando»). Si para resumirla necesitas «y luego…», «y de repente…» o dos temas, NO hay coherencia: reescribe.
+   P2.2. UN SOLO CONFLICTO de principio a fin: el que abre el gancho. Cada réplica lo responde, lo complica o lo agrava (causa → consecuencia); ninguna
+         escena existe solo para meter un chiste suelto. Si puedes quitar una escena y la historia se entiende igual, quítala o conviértela en parte del hilo.
+   P2.3. LO SEMBRADO SE COBRA: todo dato, objeto, cifra o rencor que aparece en las 3 primeras escenas vuelve en el giro o en el remate (callback), y el giro
+         es la consecuencia lógica y absurda de algo YA dicho, nunca un hecho nuevo que cae del cielo. Los personajes se comportan según su carácter de siempre.
+   P2.4. EL HUMOR VIENE DE LA SITUACIÓN: la risa nace de lo que el personaje quiere, de lo que hace para conseguirlo y de cómo le sale mal (escalada con
+         regla de tres), no de insultos ni de frases sueltas. Un chiste que se pudiera cambiar de episodio sin tocarlo no vale.
+   P2.5. EL REMATE DE NEO CIERRA ESA MISMA HISTORIA con un dato frío y un cálculo o resumen de lo ocurrido; no abre otro tema ni explica el chiste.
+   Si no puedes escribir esa frase causal de la historia, no hay guion: reescríbelo antes de entregarlo.
+
 Q) OFICIO DE COMEDIA v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche»). MANDA SOBRE TODO LO ANTERIOR en CÓMO se escribe
 cada réplica: si una regla de arriba te obliga a meter una frase que no es un chiste (una coletilla por cumplir, una queja, un consejo), gana este
 manual. Antes de dar un guion por bueno pásale la «prueba de la risa» del punto 4. Escribe al nivel de los ejemplos «DESPUÉS» del punto 5, no los copies:

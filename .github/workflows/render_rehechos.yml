@@ -1,0 +1,100 @@
+name: Render · rehechos de El Jambo (ffmpeg, sin Gemini ni ElevenLabs)
+
+# 12/12/2026 (orden del dueño): los vídeos que no funcionan se rehacen con una fórmula nueva reaprovechando el vídeo original y se publican como piezas EXTRA
+# (unas 5 al día, sin tocar la parrilla de capítulos). herramientas/rehechos.py elige los episodios con peor retención (datos/retencion.json), les aplica
+# golpe_primero o expres_directo (Whisper local + ffmpeg), sube el mp4 a la release «render» y crea cola/rec<NNN>_<gp|ex>…/ (tipo «recorte» con la clave
+# `rehecho`); desde ahí es una pieza más: el ciclo la descarga y masteriza, Calidad la evalúa (≥ 90, con el criterio de coherencia) y publicar_gh.py la publica.
+# Lo lanza el Controlador (R13) cuando quedan pocos rehechos en cola. Interruptor y topes: equipo/control/rehechos.json. Coste: 0.
+on:
+  workflow_dispatch:
+    inputs:
+      max: { description: "Máximo de rehechos en esta pasada (vacío = el de rehechos.json)", required: false, default: "" }
+      simular: { description: "Solo enseñar los huecos y episodios, sin generar nada", type: boolean, default: false }
+
+permissions: { contents: write }
+
+concurrency: { group: render-rehechos, cancel-in-progress: false }
+
+jobs:
+  recortes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ¿Toca generar? (interruptor, fecha_fin y recortes en cola)
+        id: toca
+        run: |
+          res=$(python3 - <<'EOF'
+          import sys
+          sys.path.insert(0, "herramientas")
+          import datetime as dt, rehechos
+          ok, motivo = rehechos.toca_generar(dt.datetime.now(dt.timezone.utc))
+          print(("1" if ok else "0") + "|" + motivo)
+          EOF
+          )
+          echo "n=${res%%|*}" >> "$GITHUB_OUTPUT"
+          echo "::notice::Rehechos: ${res#*|}"
+
+      - uses: actions/setup-python@v5
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        with:
+          python-version: "3.11"
+
+      - name: Herramientas (ffmpeg, Pillow, Whisper local)
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        run: |
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          if ! command -v ffmpeg >/dev/null; then
+            ok=no
+            for i in 1 2 3; do
+              if sudo timeout 180 apt-get $APT update -qq && sudo timeout 180 apt-get $APT install -y -qq ffmpeg > /dev/null; then ok=si; break; fi
+              echo "apt intento $i fallido; reintento en 10 s"; sleep 10
+            done
+            [ "$ok" = si ] || { echo "No se pudo instalar ffmpeg"; exit 1; }
+          fi
+          pip install --quiet pillow numpy faster-whisper
+
+      - name: Caché del modelo Whisper
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: rehechos-whisper-v1
+          restore-keys: |
+            recortes-whisper-
+            rehechos-whisper-
+            voz-v2-
+
+      - name: Generar rehechos
+        if: steps.toca.outputs.n == '1' || inputs.max != ''
+        run: python3 herramientas/rehechos.py generar ${{ inputs.max != '' && format('--max={0}', inputs.max) || '' }} ${{ inputs.simular && '--simular' || '' }}
+
+      - name: Guardar (solo cola/rec*/ y equipo/rehechos/)
+        if: ${{ !cancelled() && !inputs.simular && (steps.toca.outputs.n == '1' || inputs.max != '') }}
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add -A -- equipo/rehechos
+          for d in cola/rec*/; do [ -d "$d" ] && git add -A -- "$d"; done
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Rehechos de El Jambo: piezas nuevas [skip ci]"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          RAMA="rescate/rehechos-${GITHUB_RUN_ID:-$(date -u +%s)}"
+          if git push -q origin "HEAD:${RAMA}"; then
+            echo "::error::No se pudo actualizar main tras 5 intentos. Los rehechos están a salvo en la rama ${RAMA}."
+          else
+            echo "::error::No se pudo actualizar main ni guardar la rama de rescate."
+          fi
+          exit 1

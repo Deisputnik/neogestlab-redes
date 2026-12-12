@@ -447,6 +447,22 @@ def _lista_motivos(m):
     return [str(x).strip() for x in m if str(x).strip()]
 
 
+# 12/12/2026 (orden del dueño): REHECHOS (herramientas/rehechos.py). Un vídeo que no funcionaba se rehace con otra fórmula reaprovechando el vídeo
+# original ya aprobado y publicado (ffmpeg, sin voces nuevas). Es de tipo «recorte» con la clave `rehecho` en post.json; este bloque MANDA sobre BLOQUE_RECORTE.
+BLOQUE_REHECHO = (
+    "ESTA PIEZA ES UN REHECHO (post.json → tipo «recorte» con la clave `rehecho`; recorte.json = tramos y fórmula). Es OTRA VERSIÓN de un episodio de "
+    "El Jambo ya publicado y aprobado que no retuvo, montada con ffmpeg sobre su vídeo final (sin voces nuevas). `rehecho.formula` dice cuál: "
+    "«golpe_primero» = abre con el golpe del giro (2-6 s, con el título fijo en pantalla desde el fotograma 0) y sigue con el episodio ÍNTEGRO desde el "
+    "principio hasta su promo final de 3 s (duración total en `rehecho.duracion_s`, normalmente 47-80 s); «expres_directo» = versión exprés de 15-25 s "
+    "(gancho → golpe → remate, sin casa ni promo, tarjeta corta de marca). Aplica a «golpe_primero» las reglas de episodio (final con la pregunta absurda del "
+    "Jambo y «Sin créditos de uso.» si el original lo traía, promo de 3 s al final) SALVO que el golpe repetido al principio y al medio es LO ESPERADO y no es "
+    "repetición ni fallo de ritmo; a «expres_directo» aplica el bloque de recortes. En ambos: audio −14 LUFS ±1 y pico real ≤ −1 dBFS, sin cortes en media palabra "
+    "(ni en la unión del avance ni en las demás), sin silencios largos, 1080x1920, texto del post en 3 líneas + 3-5 hashtags + cierre «Pide tu prueba gratuita: sin "
+    "tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música, sin «moraleja» y con título de YouTube ≤ 45 caracteres. SE EXIGE ADEMÁS la coherencia "
+    "general de la historia (criterio «COHERENCIA GENERAL DE LA HISTORIA Y HUMOR» del prompt de sistema): el golpe del avance tiene que entenderse sin contexto y "
+    "no destripar un remate que no sea el propio golpe. El listón de 90 se mantiene.\n\n"
+)
+
 # 30/11/2026 (recortes de El Jambo, herramientas/recortes.py): un recorte NO es un episodio. Este bloque va en el contexto de las piezas de
 # tipo «recorte» y manda sobre las reglas de episodio (duración 45-70 s, remate, promo final de 3 s...).
 # 04/12/2026 (PR 77, recortes exprés): el recorte ya no es UN tramo «Así empieza» sino la versión exprés (gancho → golpe del giro → remate de
@@ -525,7 +541,7 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps=None):
     extra = ""
     if post.get("tipo") == "recorte":
         rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
-        extra = BLOQUE_RECORTE + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
+        extra = (BLOQUE_REHECHO if post.get("rehecho") else BLOQUE_RECORTE) + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
     if _es_jambo(pid, post) and not vg.es_v7(guion) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
         cal_anterior = {**cal_anterior, "motivos": [m for m in cal_anterior["motivos"] if m not in vg.motivos_v(cal_anterior["motivos"])],
                         "_nota": "motivos V1-V7 retirados: no aplican a un guion antiguo; reevalúa de cero"}
@@ -774,6 +790,7 @@ MARCA_VIGENTE = (
     "RECREACIONES (Recepcionista 24h): el rótulo «Recreación · voces sintéticas» se exige mientras suena la llamada recreada (las voces "
     "del asistente y de quien llama), no en la locución del narrador que la presenta o la cierra. Ves pocos fotogramas sueltos: solo "
     "puedes rechazar por el rótulo si falta en un fotograma en el que claramente se está dentro de la llamada. "
+    "COHERENCIA GENERAL DE LA HISTORIA Y HUMOR (orden del dueño 12/12/2026: «los guiones con coherencia y humor; la historia no tiene una coherencia general»; se SUMA a todo lo demás y aplica a episodios de El Jambo, «¿Sabías que?» y rehechos con la fórmula «golpe_primero»): cuenta la historia en UNA frase causal con lo que ves y oyes. Nota < 90 («HILO: …» en motivos, con la escena o el minuto concreto) si: (a) no se puede resumir sin «y luego» ni sin dos temas distintos; (b) tres o más escenas no avanzan, complican ni agravan el conflicto del gancho; (c) el giro es un hecho nuevo que no sale de lo sembrado en las primeras escenas; (d) el remate de Neo no cierra esa misma historia o abre otro tema; (e) los chistes son frases sueltas que valdrían en cualquier otro episodio y no nacen de la situación. Una o dos escenas flojas son solo aviso (no rechazo). Si falla, como_arreglarlo = «GUIONISTA: reescribir el guion con una historia resumible en una frase causal (apartado P2 del prompt de guionista_gemini.py)»; en un rehecho, «REHECHOS: usar la fórmula expres_directo». "
     "COHERENCIA: no rechaces por marca o por cierre una pieza que lleva la misma insignia y la misma tarjeta que otras ya aprobadas. "
     "VOZ DE LAS PROMOS DE APP (orden del dueño 23/11/2026: «en las aplicaciones usamos Eleven siempre»): toda promo, demo o recreación "
     "de una app (cualquier pieza que NO sea un episodio de El Jambo) renderizada desde el 24/11/2026 debe llevar en post.json "

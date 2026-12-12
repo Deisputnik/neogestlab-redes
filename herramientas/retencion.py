@@ -55,10 +55,10 @@ ISO_NOMBRES = {"MX": "México", "AR": "Argentina", "CO": "Colombia", "CL": "Chil
                "EC": "Ecuador", "DO": "Rep. Dominicana", "HN": "Honduras", "GT": "Guatemala", "SV": "El Salvador", "BO": "Bolivia", "PY": "Paraguay",
                "NI": "Nicaragua", "CR": "Costa Rica", "UY": "Uruguay", "PA": "Panamá", "BR": "Brasil", "CU": "Cuba"}
 RASGOS = ["tipo", "franja_duracion", "n_escenas", "palabras_gancho", "franja_giro", "cabra", "escenario", "protagonista", "ambito", "gancho_tipo",
-          "guino_pais", "franja_hora"]
+          "guino_pais", "franja_hora", "formula_rehecho"]
 NOMBRE_RASGO = {"tipo": "tipo de pieza", "franja_duracion": "duración", "n_escenas": "nº de escenas", "palabras_gancho": "palabras del gancho",
                 "franja_giro": "momento del giro", "cabra": "cabra", "escenario": "escenario", "protagonista": "protagonista", "ambito": "ámbito",
-                "gancho_tipo": "tipo de gancho", "guino_pais": "guiño a un país", "franja_hora": "franja horaria"}
+                "gancho_tipo": "tipo de gancho", "guino_pais": "guiño a un país", "franja_hora": "franja horaria", "formula_rehecho": "fórmula del rehecho"}
 
 
 # ------------------------------------------------------------------ piezas, exclusiones y rasgos del guion
@@ -169,6 +169,7 @@ def cargar_piezas(raiz=None, ahora=None):
         rz["franja_duracion"] = r["franja_duracion"] or rz.get("franja_duracion")
         if r.get("tipo_forzado"):
             rz["tipo"] = r["tipo_forzado"]
+        rz["formula_rehecho"] = (post.get("rehecho") or {}).get("formula")   # 12/12/2026: rehechos (herramientas/rehechos.py); None = original
         rz["t_giro_s"], rz["n_escenas_num"], rz["palabras_gancho_num"] = r["t_giro_s"], r["n_escenas_num"], r["palabras_gancho_num"]
         pz["titulo_yt"] = (res.get("youtube") or {}).get("titulo")
         pz["m"] = {}

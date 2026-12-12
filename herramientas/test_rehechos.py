@@ -1,0 +1,66 @@
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rehechos as RH  # noqa: E402
+import recortes as R  # noqa: E402
+
+CFG = {"umbral_se_queda_pct": 36.7, "min_vistas": 300, "formulas": {"golpe_primero": {}, "expres_directo": {}},
+       "cola_risa_s": 1.3, "duracion_total_s": [15.0, 25.0], "tarjeta_s": 1.6}
+
+
+def pieza(slug, se, vistas=900, ids=None):
+    return {"slug": slug, "m": {"se_queda_pct": se, "vistas": vistas}, "ids": ids or {}}
+
+
+class Seleccion(unittest.TestCase):
+    def test_peor_primero_y_filtros(self):
+        piezas = [pieza("558_jambo_a", 17.9), pieza("560_jambo_b", 26.8), pieza("561_jambo_c", 50.0), pieza("562_jambo_d", 20.0, vistas=100),
+                  pieza("rec547_gancho0_x", 24.0), pieza("563_jambo_e", 25.0), pieza("564_jambo_f", 22.0, ids={"tiktok": RH.TIKTOK_PROMOCIONADO})]
+        assets = {s + ".mp4" for s in ("558_jambo_a", "560_jambo_b", "561_jambo_c", "562_jambo_d", "rec547_gancho0_x", "564_jambo_f")}
+        out = RH.elegir_flops(piezas, CFG, {"560_jambo_b": {}}, assets)
+        self.assertEqual([s for s, _, _ in out], ["558_jambo_a"])   # 560 ya hecho, 561 retiene, 562 pocas vistas, rec no es episodio, 563 sin vídeo, 564 promocionado
+
+    def test_formulas_alternan_y_el_hilo_flojo_fuerza_expres(self):
+        self.assertEqual(RH.formula_para({}, CFG, True), "golpe_primero")
+        self.assertEqual(RH.formula_para({"a": {"formula": "golpe_primero"}}, CFG, True), "expres_directo")
+        self.assertEqual(RH.formula_para({}, CFG, False), "expres_directo")
+        self.assertEqual(RH.formula_para({"a": {"formula": "expres_directo"}, "b": {"formula": "expres_directo"}}, CFG, False), "expres_directo")
+
+
+class Teaser(unittest.TestCase):
+    def esc(self):
+        t = 0.0
+        out = []
+        for i, (e, giro, dur) in enumerate([("gancho", False, 3), ("gag", False, 4), ("gag", True, 4.5), ("gag", False, 4), ("remate", False, 5), ("cierre", False, 4)]):
+            out.append({"idx": i, "e": e, "h": "x", "texto": "t", "risa": giro, "giro": giro, "t0": t, "t1": t + dur})
+            t += dur + 0.5
+        return out
+
+    def test_teaser_es_el_giro_con_corte_limpio(self):
+        esc = self.esc()
+        g, ini, fin = RH.teaser_golpe(esc, 40.0, CFG)
+        self.assertEqual(g, 2)
+        self.assertTrue(RH.TEASER_MIN_S <= fin - ini <= RH.TEASER_MAX_S)
+        self.assertLessEqual(ini, esc[2]["t0"])
+        self.assertGreaterEqual(fin, esc[2]["t1"])
+
+    def test_sin_remate_no_hay_teaser(self):
+        esc = [e for e in self.esc() if e["e"] != "remate"]
+        self.assertIsNone(RH.teaser_golpe(esc, 40.0, CFG))
+
+
+class Interruptor(unittest.TestCase):
+    def test_publicacion_permitida_con_cfg_explicito_ignora_rehechos(self):
+        self.assertFalse(R.publicacion_permitida({"activo": False}))
+        self.assertTrue(R.publicacion_permitida({"activo": True}))
+
+    def test_toca_generar_apagado(self):
+        import datetime as dt
+        ok, _ = RH.toca_generar(dt.datetime(2026, 12, 12, tzinfo=dt.timezone.utc), dict(CFG, activo=False, tope_dia=5, horizonte_dias=2), [])
+        self.assertFalse(ok)
+
+
+if __name__ == "__main__":
+    unittest.main()

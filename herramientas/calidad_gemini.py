@@ -108,7 +108,7 @@ TOLERANCIA_S = 0.5
 
 def categoria(pid, post):
     if (post or {}).get("tipo") == "recorte":
-        return "recorte"
+        return "rehecho" if (post or {}).get("rehecho") else "recorte"   # 12/12/2026: rehechos (herramientas/rehechos.py), con su propio rango de duración por fórmula
     if vg.es_episodio_jambo(pid, post):
         return "jambo"
     if (post or {}).get("app") or (post or {}).get("app_slug"):
@@ -184,11 +184,11 @@ def reglas_texto(pid, post, guion, eps, control_audio):
         if any(p.search(t) for p in PATRONES_EMBUDO):
             motivos.append(f"MECÁNICO embudo prohibido «comenta X y te envío» / «palabra clave» ({donde})")
             break
-    if cat in ("jambo", "recorte", "promo"):
+    if cat in ("jambo", "recorte", "rehecho", "promo"):
         texto = str(post.get("texto") or "").lower()
         if not any(c in texto for c in CIERRES):
             motivos.append("MECÁNICO falta el cierre obligatorio en el texto del post: «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso»")
-    if cat == "recorte":
+    if cat in ("recorte", "rehecho"):
         tit = str((post.get("youtube") or {}).get("titulo") or "")
         base = tit.replace(" #Shorts", "").replace("#Shorts", "").strip()
         if len(base) > 45:
@@ -205,15 +205,22 @@ def reglas_video(pid, post, datos):
     motivos = []
     cat = categoria(pid, post)
     dur = datos.get("duracion_s")
-    if cat in DURACION and isinstance(dur, (int, float)):
-        lo, hi = DURACION[cat]
+    rango = DURACION.get(cat)
+    if cat == "rehecho":   # el rango lo fija la fórmula (equipo/control/rehechos.json → formulas.<f>.duracion_s, copiado a post.json → rehecho.duracion_s)
+        try:
+            rango = tuple(float(x) for x in (post.get("rehecho") or {}).get("duracion_s"))
+            assert len(rango) == 2
+        except Exception:
+            rango = (15.0, 80.0)
+    if rango and isinstance(dur, (int, float)):
+        lo, hi = rango
         if dur < lo - TOLERANCIA_S or dur > hi + TOLERANCIA_S:
             motivos.append(f"MECÁNICO duración {dur:.1f} s fuera de {lo:g}-{hi:g} s ({cat})")
     au = datos.get("audio") or {}
     lufs, pico = au.get("lufs_medido"), au.get("pico_real_medido_db")
     # LUFS/pico solo en episodios y recortes (salen del render ya a −14 LUFS): las promos de app llegan a Calidad antes de la masterización del ciclo
     # (720 mide −15,5 LUFS y pico 0 dBFS y Calidad la aprobó con 92), así que aquí darían falsos rechazos.
-    if cat in ("jambo", "recorte"):
+    if cat in ("jambo", "recorte", "rehecho"):
         if isinstance(lufs, (int, float)) and lufs == lufs and not (-15.0 <= lufs <= -13.0):
             motivos.append(f"MECÁNICO volumen {lufs:.1f} LUFS fuera de −14 ±1")
         if isinstance(pico, (int, float)) and pico == pico and pico > -0.95:

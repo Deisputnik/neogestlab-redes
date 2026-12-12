@@ -16,6 +16,7 @@ TABLA DE REGLAS
 | R7    | cola/<id>/ con eps.json y sin video_externo (< 3 intentos fallidos, y sin `_espera_voz`: las piezas en espera de voz no se relanzan en bucle, las reevalúa el cron del workflow; EXCEPTO las que esperan a Gemini y ya tienen voces completas en la release «voces») | lanzar render_episodios.yml (si última ≥ 20 min y ninguna en cola/curso); las montadas en esta pasada esperan a la siguiente (aún sin commit) | cooldown 20 min |
 | R8    | menos de 8 guiones en equipo/guiones_gemini/pendientes/                | lanzar guionista_gemini.yml (Gemini gratis; si última ≥ 120 min y ninguna en cola/curso) | cooldown 120 min |
 | R9    | EXPIRACIÓN (solo motivos reales, 1/12/2026): pieza rechazada por Calidad con `cuando` pasado hace > 6 h; episodio con eps.json sin vídeo y `_intentos_render` ≥ 3 (render fallido para siempre) con `cuando` pasado hace > 12 h; episodio de El Jambo sin vídeo con más de `antiguedad_max_dias` (4, equipo/control/reprogramar.json) desde su primera hora. Un episodio sin vídeo o en espera de voz que NO esté en esos casos ya no se borra: lo mueve R12 | borrar cola/<id>/ y anotarlo en estado.json («expiradas»); así no bloquea. Nunca borra aprobadas ni con `aprobado_por` | cada pasada |
+| R13   | rehechos activos (equipo/control/rehechos.json) y menos de ~1 día de rehechos en cola/ (12/12/2026) | lanzar render_rehechos.yml (ffmpeg, sin Gemini ni ElevenLabs) | — |
 | R12   | REPROGRAMAR (1/12/2026, herramientas/reprogramar.py): episodio de El Jambo sin vídeo (en espera de voz o sin renderizar) con la hora pasada o a < 2 h; o que no cabe en la capacidad de voz real (cuota por clave y voces que sirve cada clave, voz_capacidad.py) dentro de las próximas 48 h | mover `cuando` al siguiente hueco libre (separación con capítulos y recortes, tope por día, orden relativo); anotarlo en post.json, equipo/control/reprogramaciones.json y ESTADO.md | cada pasada, ANTES de R6 |
 | R11   | recortes de El Jambo activos (equipo/control/recortes.json), sin pasar `fecha_fin`, y menos de ~6 recortes futuros en cola/ | lanzar render_recortes.yml (ffmpeg y Whisper local: sin Gemini ni ElevenLabs; corta tramos de episodios YA publicados y crea cola/rec*/ con su `cuando` repartido) | cooldown 120 min |
 | R10   | ya son las 06:30 UTC (o más tarde) | lanzar aprendizaje.yml (aprendizaje.py + actualidad.py: métricas por red y titulares de la semana; sin coste de API) | cooldown 20 h (una vez al día, a las 06:30 UTC o en la primera pasada posterior) |
@@ -440,6 +441,17 @@ def main(argv):
             ctx.notas.append("R11: " + motivo_rec)
     except Exception as e:
         ctx.notas.append(f"R11 recortes no disponible: {str(e)[:120]}")
+
+    # R13 (12/12/2026, orden del dueño): rehechos de los vídeos que no funcionan (herramientas/rehechos.py). Piezas EXTRA, aisladas: un fallo aquí solo deja una nota.
+    try:
+        import rehechos
+        toca_reh, motivo_reh = rehechos.toca_generar(ahora)
+        if toca_reh:
+            lanzar_workflow(ctx, "R13", "render_rehechos.yml", 120, ["rehechos: " + motivo_reh], 120)
+        else:
+            ctx.notas.append("R13: " + motivo_reh)
+    except Exception as e:
+        ctx.notas.append(f"R13 rehechos no disponible: {str(e)[:120]}")
 
     # R10: aprendizaje + actualidad una vez al día (cooldown 20 h: si ya corrió hoy, ni se lanza ni gasta nada)
     if toca_aprendizaje(ahora):

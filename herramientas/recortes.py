@@ -143,9 +143,23 @@ def fecha(s):
         return None
 
 
+REHECHOS_CTL = os.path.join(RAIZ, "equipo", "control", "rehechos.json")
+
+
+def rehechos_activo():
+    """12/12/2026 (orden del dueño): interruptor de los REHECHOS (equipo/control/rehechos.json → activo). Son piezas de tipo «recorte» con la clave
+    `rehecho` en su post.json: viajan por el mismo camino (ciclo, Calidad, publicador, TikTok) y con su propio tope, además de los capítulos."""
+    d = leer_json(REHECHOS_CTL, {})
+    return bool(isinstance(d, dict) and d.get("activo", False))
+
+
 def publicacion_permitida(cfg=None):
-    """El interruptor del dueño: con `activo` false no se genera, no se descarga y no se publica ningún recorte."""
-    return bool((cfg or cargar_config()).get("activo", True))
+    """El interruptor del dueño: con `activo` false no se genera, no se descarga y no se publica ningún recorte. Con `cfg` explícito manda solo
+    ese `activo` (la generación de la versión exprés). Sin `cfg` (descargar, evaluar y publicar piezas ya en cola) también vale que estén
+    activos los rehechos, que son recortes con otra fórmula."""
+    if cfg is not None:
+        return bool(cfg.get("activo", True))
+    return bool(cargar_config().get("activo", True)) or rehechos_activo()
 
 
 def dentro_de_fechas(cfg, ahora):
