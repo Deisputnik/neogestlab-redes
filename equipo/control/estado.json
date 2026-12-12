@@ -1,48 +1,33 @@
 {
- "hora_utc": "2026-12-12 14:10 UTC",
+ "hora_utc": "2026-12-12 15:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-12T14:10:22Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-12T15:10:25Z",
+   "regla": "R9",
+   "accion": "expirar cola/599_jambo_wifi_comunitario_antena_balcon",
    "piezas": [
-    "5 guiones"
+    "599_jambo_wifi_comunitario_antena_balcon"
+   ],
+   "resultado": "borrada: episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)"
+  },
+  {
+   "hora": "2026-12-12T15:10:25Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 5 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 15 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R6: 5 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 853 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 913 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-12T04:11:23Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-12T04:11:23Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "902_piloto_b_la_derrama"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-12T05:46:35Z",
    "regla": "R8",
@@ -122,6 +107,24 @@
     "5 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-12T15:10:25Z",
+   "regla": "R9",
+   "accion": "expirar cola/599_jambo_wifi_comunitario_antena_balcon",
+   "piezas": [
+    "599_jambo_wifi_comunitario_antena_balcon"
+   ],
+   "resultado": "borrada: episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)"
+  },
+  {
+   "hora": "2026-12-12T15:10:25Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 5 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -132,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 5.3,
+   "horas_para_salir": 4.3,
    "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
    "regla": "ninguna"
   },
@@ -141,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.0,
+   "horas_para_salir": 20.0,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
   }
@@ -160,17 +163,11 @@
   "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 15,
+  "neo_futuros": 14,
   "guiones_pendientes": 5,
   "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-12-03T18:41:22Z",
-   "pieza": "551_jambo_paquete_vecino_misterioso",
-   "motivo": "rechazada por Calidad (nota 88) y su hora pasó hace 6.0 h",
-   "borrada": true
-  },
   {
    "hora": "2026-12-03T21:09:16Z",
    "pieza": "rec550_golpe5_deberes_mates_ia",
@@ -283,6 +280,12 @@
    "hora": "2026-12-11T02:03:54Z",
    "pieza": "589_jambo_factura_gas_caldera",
    "motivo": "rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-12T15:10:25Z",
+   "pieza": "599_jambo_wifi_comunitario_antena_balcon",
+   "motivo": "episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)",
    "borrada": true
   }
  ],
@@ -494,6 +497,7 @@
   "R8:guionista_gemini.yml": "2026-12-12T14:10:22Z",
   "R2:calidad_api.yml": "2026-12-12T12:10:25Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
-  "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
+  "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
+  "R13:render_rehechos.yml": "2026-12-12T15:10:25Z"
  }
 }
