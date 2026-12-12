@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-12 07:12 UTC",
+ "hora_utc": "2026-12-12 07:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -7,7 +7,7 @@
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 434 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 435 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -138,8 +138,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 53.5,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 53.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
   {
@@ -147,7 +147,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 125.5,
+   "horas_para_salir": 125.4,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -156,7 +156,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 149.5,
+   "horas_para_salir": 149.4,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -165,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 83.5,
+   "horas_para_salir": 83.4,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
