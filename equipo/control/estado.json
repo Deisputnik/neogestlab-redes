@@ -1,13 +1,13 @@
 {
- "hora_utc": "2026-12-12 06:44 UTC",
+ "hora_utc": "2026-12-12 06:46 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 7 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 10 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 406 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 409 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -125,20 +125,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "808_gestoria7d_trimestre_encima",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 29.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 37.8,
+   "horas_para_salir": 37.7,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -148,15 +139,6 @@
    "rol": "Supervisor",
    "urgencia": 1,
    "horas_para_salir": 53.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
-  },
-  {
-   "pieza": "810_patinete_al_dia_dias_seguro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 77.9,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
@@ -192,7 +174,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 128.8,
+   "horas_para_salir": 128.7,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -207,12 +189,12 @@
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 7,
   "por_tipo": {
    "rechazada": 3,
-   "sin_render": 6
+   "sin_render": 4
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
