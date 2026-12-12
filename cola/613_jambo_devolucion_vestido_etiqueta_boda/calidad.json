@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 109 \"Etiqueta con solera\": técnica correcta (1080x1920, 65.6 s, -14.41 LUFS, pico -2.39 dB, sin silencios, marca e isotipo 2026 correctos en todos los fotogramas y tarjeta de cierre sin plano de casa). El fallo de síntesis que había bajado la nota previa a 70 (ausencia de \"Sin datos suficientes.\" en el audio) queda resuelto: control_audio.json está aprobado y whisper transcribe la frase completa del remate de Neo y de la respuesta a la pregunta existencial; el rescate del 2026-12-12 documenta que fue un falso positivo de calibración del set, no un fallo real de voz. Cumple V1-V7 (guion v7): caso real cr10 anonimizado, final entero en voz, una sola escena de risa marcada y respetada, coletilla del Pintas, sin nombrar a Jambo en voz ni sustancias ni política de partidos. Cumple V8: gancho en el segundo cero con orden y plazo que abre pregunta resuelta en el remate, al menos dos risas con mecanismo claro (verdad incómoda de Sindy, lógica absurda de Felipe que es también el giro), remate de Neo con cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia. Post con estructura de 3 líneas, cierre de prueba gratuita, enlace en comentario en Facebook, sin \"moraleja\" ni embudo prohibido.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡No toques esa etiqueta! ¡Mañana devuelvo el vestido!', es una orden gritada en mitad del lío con un plazo concreto (mañana) y la trampa de la devolución ya en marcha; deja abierta la pregunta de si Rosa logrará devolver el traje tras usarlo, que solo se resuelve en el remate de Neo con la cifra de los 200 euros."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Marquesa con plástico en el sobaco. Si sudas un poco, pita la alarma.",
+      "mecanismo": "verdad incómoda con imagen gráfica: Sindy desmonta el postureo de Rosa con un detalle físico ridículo y una consecuencia absurda pero lógica"
+    },
+    {
+      "frase": "¡Tarde! Corté la etiqueta pensando que era un cupón de descuento.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe arruina el plan por una confusión estúpida que presenta como razonable, y es además el giro del episodio"
+    },
+    {
+      "frase": "Dato: el ticket excluía ropa de fiesta. Sin etiqueta ni forro, Rosa, debéis doscientos euros netos.",
+      "mecanismo": "remate con cifra exacta en tres tiempos que deja a Rosa y Felipe en evidencia, revelando que la trampa ya era inviable antes del destrozo"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-12T09:52:29Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-11T02:03:35+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 117 aprobado. Técnica correcta (1080x1920, 61,1 s, -13,98 LUFS, pico -1,28 dBFS, sin silencios). Apertura en frío con título grande desde el fotograma 0. El bloqueo mecánico anterior (frase del Pintas ausente) estaba causado por un falso positivo del VAD de Whisper: la relectura sin VAD y la inspección directa del audio confirman que '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' suena completa (~t=13,5-19,5s), reforzando el giro antes del remate. Gancho en segundo cero con acusación y dinero/culpa, dos risas claras con mecanismo reconocible, remate de Neo con cifra exacta que deja a Felipe en evidencia, enseñanza sin la palabra 'moraleja', marca y cierre correctos (isotipo 2026, tarjeta con prueba gratuita), texto del post con la estructura exigida (situación/destinatario/pregunta con cifra, hashtags, cierre fijo, FB con enlace en comentario).",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase en voz, '¿Quién ha vendido mi clave, Felipe?' (6 palabras), arranca en mitad del lío con una acusación directa de culpa ligada a dinero (la clave vendida), y solo se contesta del todo con el remate de Neo (la cifra exacta y quién la vendió). No es queja ni saludo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Cobro la entrada porque Neo me dijo que era seguro!",
+      "mecanismo": "Desvergüenza / lógica absurda defendida en serio: Felipe culpa a la tecnología para lavarse las manos de su propio chanchullo con la clave vendida."
+    },
+    {
+      "frase": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
+      "mecanismo": "Literalidad y cifra exacta: el remate de Neo da un dato frío y concreto que destapa el negocio clandestino, con la cifra como golpe final de la frase."
+    },
+    {
+      "frase": "¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.",
+      "mecanismo": "El que saca tajada del desastre: el Pintas confiesa sin pudor, en pleno escándalo, el precio exacto de su negocio clandestino con la cuenta ajena."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-12T09:52:28Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-10T22:11:50+00:00"
+}
