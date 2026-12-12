@@ -1,0 +1,171 @@
+{
+  "slug": "154_sms_paquete_aduanas",
+  "set": "salon3d",
+  "hora": 17,
+  "capitulo": 154,
+  "titulo_capitulo": "Aduana en el felpudo",
+  "titulo_fijo": "CUANDO TE LLEGA EL SMS DEL PAQUETE FALSO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "premisa_una_frase": "Felipe paga dos euros por desatascar un paquete en la aduana y resulta ser una caja suya que él mismo envió.",
+  "promesa": "¿Qué misterio contiene el paquete retenido de Felipe?",
+  "giro": "El paquete sospechoso lo envió el propio Felipe hace un año para vacilar.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la estructura viral de estafas cotidianas por SMS con remate en tres tiempos.",
+  "ambito": "compras",
+  "chiste_base": "Un hombre paga tasas aduaneras por una entrega urgente y descubre que se está pagando a sí mismo por recibir su propia basura.",
+  "resumen": "Felipe paga tasas de aduana por un SMS falso y Neo revela que el paquete contenía su propia ropa vieja.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Rosa! ¡Han retenido mi paquete en aduanas!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Hostia! ¿Aduana? ¡Si no sales ni al descansillo, Felipe Lotas!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Contrasta la pretensión internacional con la absoluta vagancia doméstica del personaje."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Pagar dos euros por SMS es regalarle la cuenta a un desconocido.",
+      "p": [
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Expone con frialdad matemática la ingenuidad de caer en fraudes de dos euros."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "set": "portal",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo libero furgones. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener idea de logística."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Es trámite legal. Lo vi en Tok Tok.",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho aduanero."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo!",
+      "por_que_hace_gracia": "El giro descubre que el estafado se había enviado el paquete a sí mismo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Paga portes para enviarse porquería! ¡Que lo resuelva el Neo!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Destaca el absurdo de pagar aranceles por autoenviarse chatarra."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
+      "por_que_hace_gracia": "Desglosa en tres tiempos secos la estupidez económica del protagonista respondiendo a la incógnita del paquete."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien busca envíos ajenos acaba pagando los suyos.",
+      "emo": "normal"
+    }
+  ],
+  "moraleja": "Quien busca envíos ajenos acaba pagando los suyos.",
+  "recuerdo": "Como la devolución trucada con peso falso del paquete anterior.",
+  "avance_siguiente": "Siguiente: el mercadeo negro de turnos para la cita médica del ambulatorio.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Mensajes fraudulentos de paquetería exigen micropagos para liberar supuestos envíos retenidos y robar datos."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "aduanas y paquetes",
+    "texto": "¿Si me mando una carta vacía pago impuestos por el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que caen en cualquier SMS o de los que nunca abren nada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Pagar dos euros por SMS es regalarle la cuenta a un desconocido.",
+      "por_que_incomoda": "Resume cómo familias vulnerables pierden sus ahorros por descuidos digitales cotidianos."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
+      "por_que_incomoda": "Evidencia la miseria de pagar tasas por recuperar pertenencias viejas y olvidadas."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe aún no ha recogido su caja de ropa del portal."
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T17:15:32Z",
+  "corregido_en_ronda": 1
+}
