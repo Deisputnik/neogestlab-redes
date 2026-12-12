@@ -167,5 +167,44 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho no plantea una pregunta abierta en el segundo cero (solo anuncia lo que pasa: '¡Han retenido mi paquete en aduanas!'), carece de misterio, culpa o cifra que abra la incógnita.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho en 4-7 palabras abriendo el conflicto con dinero o culpa directa, por ejemplo: '¡Rosa! ¿Quién me cobra dos euros de aduana?' para que plantee la pregunta que se resuelve al final.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hostia! ¿Aduana? ¡Si no sales ni al descansillo, Felipe Lotas!",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Yo libero furgones. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Es trámite legal. Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo!",
+          "mecanismo": "giro y desverguenza"
+        },
+        {
+          "frase": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Felipe paga dos euros por desatascar un supuesto paquete aduanero retenido que resulta ser ropa vieja que él mismo se envió."
+    },
+    "fecha": "2026-12-12T17:16:49.910595Z"
+  }
 }
