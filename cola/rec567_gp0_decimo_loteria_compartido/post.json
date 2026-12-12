@@ -1,0 +1,78 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando compartes el décimo sin foto ni firma\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-12T18:05:00+01:00",
+  "formula": "Rehecho de El Jambo que sabe · golpe_primero",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "Cuando compartes el décimo (completo) #Shorts",
+    "descripcion": "Cuando compartes el décimo sin foto ni firma\nEpisodio completo con avance del golpe del giro.\nHumor negro de ficción: El grupo busca el décimo premiado y Neo demuestra por extractos bancarios quién puso realmente las pelas. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "Cuando compartes el décimo sin foto ni firma\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec567_gp0_decimo_loteria_compartido.mp4",
+    "omitir": true
+  },
+  "recorte": {
+    "episodio": "567_jambo_decimo_loteria_compartido",
+    "tramo": "golpe_primero",
+    "clave": "567_jambo_decimo_loteria_compartido:rehecho:golpe_primero",
+    "escenas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec567_gp0_decimo_loteria_compartido.mp4",
+  "renderizado": false,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "567_jambo_decimo_loteria_compartido",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 23.5,
+    "vistas_original": 957,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "_duracion_s": 54.23
+}

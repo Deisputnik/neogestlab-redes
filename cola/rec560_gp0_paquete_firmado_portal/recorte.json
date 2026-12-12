@@ -1,0 +1,133 @@
+{
+  "episodio": "560_jambo_paquete_firmado_portal",
+  "tramo": "golpe_primero",
+  "clave": "560_jambo_paquete_firmado_portal:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 30.88,
+  "fin_s": 48.8,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "560_jambo_paquete_firmado_portal",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 26.8,
+    "vistas_original": 928,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      30.88,
+      34.1
+    ],
+    [
+      0.0,
+      48.8
+    ]
+  ],
+  "golpe": 7,
+  "medidas": {
+    "lufs": -13.7,
+    "pico_dbfs": -1.1,
+    "duracion_s": 52.03,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 3.23
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T11:05:16+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Pone «entregado»! ¿Quién ha firmado?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.12
+    },
+    {
+      "idx": 1,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Firmo yo, colega. Soy el punto de recogida del barrio.",
+      "risa": false,
+      "t0": 3.0,
+      "t1": 6.52
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
+      "risa": false,
+      "t0": 8.8,
+      "t1": 11.92
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Guardar son dos euros. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 12.86,
+      "t1": 16.1
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo.",
+      "risa": false,
+      "t0": 18.1,
+      "t1": 22.24
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "risa": false,
+      "t0": 22.98,
+      "t1": 27.2
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¿Y mi paquete de hoy? Era un abrigo.",
+      "risa": false,
+      "t0": 27.2,
+      "t1": 30.26
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!",
+      "risa": false,
+      "t0": 30.96,
+      "t1": 33.88
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
+      "risa": false,
+      "t0": 34.66,
+      "t1": 41.6
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien firma por ti, estrena por ti.",
+      "risa": false,
+      "t0": 42.56,
+      "t1": 44.72
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "episodio": "558_jambo_cuenta_cena_partes_iguales",
+  "tramo": "expres",
+  "clave": "558_jambo_cuenta_cena_partes_iguales:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 53.04,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "558_jambo_cuenta_cena_partes_iguales",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 17.9,
+    "vistas_original": 846,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      4.04
+    ],
+    [
+      29.02,
+      35.32
+    ],
+    [
+      42.58,
+      53.04
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -2.0,
+    "duracion_s": 22.33,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 20.8
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T11:05:16+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Hostia, Rosa! ¿Doscientos euros por cuatro tristes tapas?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.82
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡No seas rata! ¡Entre amigos no se cuenta! Dividimos entre cuatro y listo.",
+      "risa": false,
+      "t0": 5.7,
+      "t1": 10.32
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Eso! ¡Las tapas van con la caña! Si no pagas, sube el impuesto.",
+      "risa": false,
+      "t0": 10.66,
+      "t1": 14.26
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo… yo solo miraba la carta. No tengo pasta.",
+      "risa": false,
+      "t0": 16.76,
+      "t1": 22.98
+    },
+    {
+      "idx": 4,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Calla, el Reseco! Igual que las cuatro teles. ¡Cada uno paga lo suyo!",
+      "risa": false,
+      "t0": 24.08,
+      "t1": 28.4
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia, Rosa! ¡Llevas dos cajas de marisco! ¡Dijiste que solo tomaste agua!",
+      "risa": true,
+      "t0": 29.1,
+      "t1": 34.02
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Pues claro, coño! El hambre mantiene el tipo en este barrio.",
+      "risa": false,
+      "t0": 35.7,
+      "t1": 38.82
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Qué jeta! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 39.4,
+      "t1": 42.04
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "El recibo suma ciento sesenta euros de Rosa. Pidió marisco y copas. Entre los tres pagáis cuarenta.",
+      "risa": false,
+      "t0": 42.66,
+      "t1": 49.24
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "A partes iguales siempre paga quien menos come.",
+      "risa": false,
+      "t0": 50.22,
+      "t1": 52.82
+    }
+  ]
+}
