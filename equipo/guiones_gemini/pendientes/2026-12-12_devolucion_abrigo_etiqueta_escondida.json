@@ -1,0 +1,223 @@
+{
+  "slug": "devolucion-abrigo-etiqueta-escondida",
+  "set": "dormitorio3d",
+  "hora": 11,
+  "moraleja": "Estrenar gratis deja manchas que no cubre la garantía",
+  "recuerdo": "Rosa intentando devolver una freidora llena de grasa",
+  "titulo_fijo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Aceptará la tienda la devolución del abrigo?",
+  "giro": "El abrigo tiene manchas de salsa de una boda a la que fue Rosa",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "La picaresca de devolver ropa cara tras un evento es un meme recurrente de gran impacto.",
+  "ambito": "compras",
+  "chiste_base": "Una persona intenta devolver ropa de fiesta en el día límite → la etiqueta sigue puesta pero huele a banquete.",
+  "resumen": "Rosa intenta devolver un abrigo caro antes de que venza el plazo, pero Neo delata que lo usó en un banquete.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Mañana vence el plazo para devolver este abrigo!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "t": "Sindy Entes huele gambas en esa solapa, querida.",
+      "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un detalle sensorial indiscutible."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo etiquetas a diez pelas.",
+      "por_que_hace_gracia": "El timador de barrio ofrece soluciones ilegales ridículas por calderilla."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "t": "Con colonia encima cuela. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Consejo cutre de cuñado para maquillar una prenda claramente usada."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide propina por sus consejos ilegales de mercadillo."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "No me hagáis pasar vergüensa, sufro de mi corasón.",
+      "por_que_hace_gracia": "El padre dramatiza achaques de salud para escaquearse del lío familiar.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Este trapo vale una fortuna.",
+      "por_que_hace_gracia": "Intenta sobrevalorar la prenda usada con su desfachatez habitual."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "t": "¡Solo me puse el abrigo en el banquete!",
+      "por_que_hace_gracia": "Admite con descaro que usó la prenda para aparentar estatus antes de devolverla.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Perdemos la fianza! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "La indignación por la pérdida del dinero ajeno frente al postureo consumista."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el abrigo tiene manchas y el ticket venció ayer.",
+      "por_que_hace_gracia": "Doble golpe de realidad: la prenda está dañada y el plazo legal ya había terminado."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Estrenar gratis deja manchas que no cubre la garantía",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 160,
+  "titulo_capitulo": "Etiqueta en el banquete",
+  "avance_siguiente": "Siguiente: el requerimiento por ruidos que destapó una carpintería en el baño.",
+  "origen_revelado": "Rosa conserva todas las bolsas de tiendas caras para usarlas como equipaje.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de arbitraje de consumo",
+    "resumen": "Límites legales del derecho de desistimiento en compras online cuando las prendas presentan evidencias de uso indebido."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "ropa y garantías",
+    "texto": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que estrenan con etiqueta escondida o de los que guardan el ticket?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Sindy Entes huele gambas en esa solapa, querida.",
+      "por_que_incomoda": "Expone con crueldad la cutrez de fingir lujo cuando hueles a marisco rancio."
+    },
+    {
+      "escena": 9,
+      "frase": "¡Perdemos la fianza! ¡Que lo resuelva Neo!",
+      "por_que_incomoda": "Muestra la desesperación financiera por perder dinero en engaños de poca monta."
+    }
+  ],
+  "siembra": {
+    "palabra": "abrigo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El abrigo manchado de Rosa colgado en el perchero"
+    }
+  ],
+  "premisa_una_frase": "Rosa intenta devolver un abrigo lujoso antes de que expire el plazo, pero Neo demuestra que lo manchó en un banquete.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T18:17:23Z",
+  "corregido_en_ronda": 2
+}
