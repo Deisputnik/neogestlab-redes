@@ -3,26 +3,56 @@
   "activo": true,
   "tope_dia": 5,
   "fecha_fin": null,
-  "separacion_min": 100,
-  "separacion_capitulo_min": 40,
+  "separacion_min": 60,
+  "separacion_capitulo_min": 20,
   "hora_inicio": "09:30",
-  "hora_fin": "22:30",
+  "hora_fin": "23:30",
   "horizonte_dias": 2,
   "antelacion_min": 90,
   "min_horas_tras_capitulo": 24,
   "desde_render": "2026-11-13",
   "por_episodio_max": 1,
   "max_por_ejecucion": 5,
-  "duracion_total_s": [15.0, 25.0],
+  "duracion_total_s": [
+    15.0,
+    25.0
+  ],
   "tarjeta_s": 1.6,
   "cola_risa_s": 1.3,
-  "redes_max_dia": {"youtube": 1, "facebook": 2, "tiktok": 5},
-  "huecos_capitulos": ["08:30", "11:30", "13:40", "16:30", "19:40", "21:30"],
+  "redes_max_dia": {
+    "youtube": 1,
+    "facebook": 2,
+    "tiktok": 5
+  },
+  "huecos_capitulos": [
+    "08:30",
+    "11:30",
+    "13:40",
+    "16:30",
+    "19:40",
+    "21:30"
+  ],
   "umbral_se_queda_pct": 36.7,
   "min_vistas": 300,
   "formulas": {
-    "golpe_primero": {"duracion_s": [47.0, 80.0], "descripcion": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."},
-    "expres_directo": {"duracion_s": [15.0, 25.0], "descripcion": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."}
+    "golpe_primero": {
+      "duracion_s": [
+        47.0,
+        80.0
+      ],
+      "descripcion": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+    },
+    "expres_directo": {
+      "duracion_s": [
+        15.0,
+        25.0
+      ],
+      "descripcion": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+    }
   },
-  "veredicto": {"min_piezas_por_formula": 4, "margen_pts": 3.0}
+  "veredicto": {
+    "min_piezas_por_formula": 4,
+    "margen_pts": 3.0
+  },
+  "_cambio_2026_12_12b": "Orden del dueño: 5 rehechos CADA día, también hoy. separacion_min 100→60, separacion_capitulo_min 40→20 y hora_fin 22:30→23:30 para que quepan 5 entre los capítulos."
 }
