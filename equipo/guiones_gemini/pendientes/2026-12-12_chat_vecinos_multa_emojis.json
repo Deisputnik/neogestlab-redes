@@ -1,0 +1,158 @@
+{
+  "slug": "chat-vecinos-multa-emojis",
+  "set": "portal",
+  "hora": 11,
+  "moraleja": "Quien multa a vecinos, termina pagando el pato.",
+  "recuerdo": "Igual que cuando montasteis el grupo clandestino de morosos.",
+  "titulo_fijo": "CUANDO TU VECINA COBRA MULTAS POR EL CHAT",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Conseguirá Rosa cobrar multas falsas a los vecinos del bloque?",
+  "giro": "El enlace del cobro vecinal iba directo a la cuenta de Rosa.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Explotar la rabia cotidiana de los grupos de WhatsApp comunitarios con humor inteligente.",
+  "ambito": "barrio",
+  "chiste_base": "Una administradora casera sanciona con cinco euros a quien mande imágenes al chat vecinal hasta que descubren su cuenta personal.",
+  "resumen": "Rosa pone multas por enviar fotos al chat vecinal y Neo demuestra que ella cobra las sanciones en su cuenta.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cinco euros por abrir ese enlace!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Hostia, Rosa! ¡Solo era un perro saludando!",
+      "por_que_hace_gracia": "Indignación cómica ante una penalización absurda por un meme inofensivo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Felipe Lotas, pagar por respirar es tu afición favorita.",
+      "por_que_hace_gracia": "Burla directa a la pasividad del cuñado frente a los abusos económicos de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo memes sin recargo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El pícaro intenta comercializar imágenes gratuitas en el descansillo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
+      "por_que_hace_gracia": "Se revela la estafa descarada de la vecina apropiándose del dinero comunal."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar en el portal es mío.",
+      "por_que_hace_gracia": "Al gorrón le molesta que le hagan competencia desleal en sus timos caseros."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Invocación a la inteligencia artificial tras pillar con las manos en la masa a la jefa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "por_que_hace_gracia": "Neo expone que la supuesta sancionadora se autofacturó sin pestañear."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien multa a vecinos, termina pagando el pato.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 151,
+  "titulo_capitulo": "Administradora de pacotilla",
+  "avance_siguiente": "Siguiente: el recibo del gas que subió trescientos euros por una estufa apagada.",
+  "origen_revelado": "Felipe lleva diez años pagando la cuota comunitaria con billetes arrugados.",
+  "caso_real": {
+    "caso_id": "cr14",
+    "tipo_fuente": "resolución de la agencia de protección de datos",
+    "resumen": "La inclusión no consentida en chats de comunidad y el cobro de supuestas penalizaciones vecinales carece de cobertura legal."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "mensajería",
+    "texto": "¿Si mando un mensaje en silencio gasta menos datos?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Aguantas en el grupo de vecinos o te sales dando un portazo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Felipe Lotas, pagar por respirar es tu afición favorita.",
+      "por_que_incomoda": "Retrata la indefensión de quien asume cualquier coste arbitrario por no confrontar."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "por_que_incomoda": "Frialdad total ante la extorsión doméstica disfrazada de autoridad administrativa."
+    }
+  ],
+  "siembra": {
+    "palabra": "enlace"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Rosa debe devolver cuarenta euros a los vecinos del chat."
+    }
+  ],
+  "premisa_una_frase": "Rosa multa a los vecinos por mandar mensajes al chat del bloque hasta que descubren su cuenta personal en el cobro.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T08:15:44Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "factura-luz-lectura-estimada",
+  "set": "cocina3d",
+  "hora": 21,
+  "moraleja": "Lectura estimada suele ser estafa duplicada.",
+  "recuerdo": "Peor que la factura trucada con extras inútiles de diciembre.",
+  "titulo_fijo": "CUANDO LLEGA LA FACTURA ESTIMADA DE LA LUZ",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién provocó ese recibo gigante en la casa?",
+  "giro": "El recibo cobraba el consumo del mes en que todos estaban fuera.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Toca la frustración universal con las compañías eléctricas y las lecturas estimadas abusivas.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una familia se echa la culpa por un recibo de luz desorbitado y la factura cobraba días en que el piso estaba precintado.",
+  "resumen": "Rosa culpa a todos por un recibo enorme de luz y Neo aclara que la compañía facturó aire durante las vacaciones.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Trescientos euros de recibo! ¡Apagad todo!",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Tranquila, que aquí el frío nos iguala a todos.",
+      "por_que_hace_gracia": "Humor negro frío aceptando congelarse en casa como solución financiera normal."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "t": "Eso es el consumo fantasma. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "El cuñado repite términos pseudocientíficos de vídeos de internet para sonar sabio."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Yo pongo velas de cementerio. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón ofrece iluminación siniestra sacada gratis de cualquier sitio."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! Sindy Entes lee que este recibo cobró el mes de agosto, vacíos.",
+      "por_que_hace_gracia": "Descubren que les cobran el récord de gasto cuando nadie pisaba la vivienda."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+      "por_que_hace_gracia": "El intruso confiesa sin pudor haberse metido en la casa vacía a gastar luz ajena."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "¡El Pintas de okupa con aire! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El cuñado colapsa al darse cuenta de quién disfrutó la factura."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: ese recibo cobró una lectura estimada. Nadie gastó trescientos euros de luz.",
+      "por_que_hace_gracia": "Neo aclara la factura respondiendo directamente al recibo y gasto iniciales."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Lectura estimada suele ser estafa duplicada.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 152,
+  "titulo_capitulo": "Vatios fantasmas",
+  "avance_siguiente": "Siguiente: el recargo familiar por sentarse cerca del pan en el restaurante.",
+  "origen_revelado": "Sindy aprendió a leer facturas de luz para evitar que le cortaran los plomos.",
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "informe de asociación de consumidores",
+    "resumen": "Las distribuidoras aplican lecturas estimadas erróneas cargando meses completos sin verificar el contador real."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "electricidad",
+    "texto": "¿Si desenchufo la nevera el hielo guarda el dinero?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Apagas la luz por miedo al recibo o la dejas encendida por orgullo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tranquila, que aquí el frío nos iguala a todos.",
+      "por_que_incomoda": "Asumir la precariedad térmica como una ley natural inevitable y justa."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+      "por_que_incomoda": "Allanar una vivienda ajena tratado como una simple anécdota veraniega sin consecuencias."
+    }
+  ],
+  "siembra": {
+    "palabra": "recibo"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe vigila que el Pintas no se cuele en las habitaciones en verano."
+    }
+  ],
+  "premisa_una_frase": "Rosa exige pagar trescientos euros de recibo a la familia y resulta ser una estimación de vacaciones.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T08:15:44Z",
+  "corregido_en_ronda": 2
+}
