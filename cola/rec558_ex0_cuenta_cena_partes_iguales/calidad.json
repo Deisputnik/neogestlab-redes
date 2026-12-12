@@ -1,8 +1,9 @@
 {
   "aprobado": true,
   "nota": 92,
-  "comentario": "Rehecho «expres_directo» de 558_jambo_cuenta_cena_partes_iguales: 22,33 s (dentro de 15-25 s), 1080x1920, -14,34 LUFS y pico -2,01 dBFS (cumple ≤ -1 dBFS). Sigue la fórmula gancho (cuenta de 200€) → golpe del giro (Felipe descubre las cajas de marisco de Rosa) → remate de Neo con desglose y enseñanza («A partes iguales siempre paga quien menos come»), sin casa ni promo de 3 s, como corresponde a este tramo. El golpe se entiende sin contexto y el remate cierra esa misma historia (coherencia general correcta). Marca: insignia 2026 correcta en todos los fotogramas y tarjeta de cierre con el logo oficial, «By Neogest Lab» y «Episodio completo en el perfil», sin URL en pantalla. Texto del post en 3 líneas con la pregunta que se contesta con un nombre, 4 hashtags, cierre de prueba gratuita y avisos de IA/música. YouTube con título de 34 caracteres + #Shorts.",
+  "comentario": "Rehecho «expres_directo» de 558_jambo_cuenta_cena_partes_iguales: 22,33 s (dentro de 15-25 s), 1080x1920, -14,34 LUFS y pico -2,01 dBFS (cumple ≤ -1 dBFS), sin silencios largos. Sigue la fórmula gancho (cuenta de 200€) → golpe del giro (Felipe descubre las cajas de marisco de Rosa, que decía haber tomado solo agua) → remate de Neo con desglose (160€ de Rosa, 40€ cada uno) y enseñanza («A partes iguales siempre paga quien menos come»), sin casa ni promo de 3 s, como corresponde a este tramo. El golpe se entiende sin contexto y el remate cierra esa misma historia (coherencia general correcta, nada se destripa fuera del propio golpe). El «bloqueo» de control_audio.json es un falso positivo: compara la transcripción contra el guion.json completo (10 escenas) en vez de contra las 4 escenas que usa este recorte (0, 5, 8, 9); la transcripción de Whisper coincide palabra por palabra con esas 4 frases. Marca: insignia 2026 correcta en todos los fotogramas inspeccionados y tarjeta de cierre con el logo oficial, «By Neogest Lab» y «Episodio completo en el perfil», sin URL en pantalla. Texto del post en 3 líneas con la pregunta que se contesta con un nombre, 4 hashtags, cierre de prueba gratuita y avisos de IA/música. YouTube con título de 34 caracteres + #Shorts.",
   "motivos": [],
-  "fecha": "2026-12-12T11:11:15Z",
-  "revisor": "Calidad (API)"
+  "fecha": "2026-12-12T11:34:58Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-12T11:11:34+00:00"
 }
