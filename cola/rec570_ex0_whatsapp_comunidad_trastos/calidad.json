@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 86,
+  "motivos": [
+    "El tramo 'expres_directo' salta directamente del gancho (0-3.18s) al remate de Neo (24.48-38.62s), omitiendo la escena 4 ('¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!'), que es el ÚNICO golpe marcado risa:true del episodio y el giro real de la historia. El recorte se queda con el planteamiento y la explicación fría de Neo, pero pierde el momento cómico en sí (Rosa pillada en directo reconociendo su propio sillón tras haber acusado a todo el bloque). El remate de Neo ('el sillón es de Rosa...') funciona como informe, pero sin haber visto el golpe previo pierde el efecto de evidenciar a alguien en vivo: es una explicación del chiste más que el chiste.",
+    "La fórmula pide gancho → golpe del giro → remate; aquí falta el tramo del golpe del giro como escena propia, quedando en gancho → remate directo, lo que debilita la retención y la gracia que se le pide a un recorte de impacto en el segundo cero."
+  ],
+  "como_arreglarlo": "REHECHOS: regenerar el tramo 'expres' incluyendo el segmento de la escena 4 (t0=19.4, t1=23.0, 'rosa', giro=true, risa=true: '¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!') entre el gancho y el remate, para que la versión exprés conserve el golpe de risa marcado en el guion original y no se quede solo con la explicación de Neo. Usar la fórmula expres_directo con segmentos_s = [[0, 3.18], [19.4, 23.0], [24.48, 38.62]] o equivalente, respetando los límites de 15-25 s.",
+  "fecha": "2026-12-12T11:11:24Z",
+  "revisor": "Calidad (API)"
+}
