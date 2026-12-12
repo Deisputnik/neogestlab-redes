@@ -10,8 +10,8 @@
   "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
   "_fuentes": [
     "Ficha Producto del Centro (código de la app por MCP, 14/11/2026) y comprobación del 08/12/2026 por lectura de código (Base44, solo lectura, app 6ac607e743d526b624cc6fda): «Traer mis datos» (src/lib/importacionDatos.js y menú /importar: proveedores, artículos, descuentos, stock inicial y facturas pendientes) y «Tarifas y descuentos» (menú /tarifas: precios por tarifa de cliente, descuentos de venta y de compra, probador de precio). Cadena presupuesto → pedido → albarán → factura y enlace de pago: equipo/hechos_verificados.json → gestion-integral-7d.",
-    "prohibido_afirmar respetado: sin Verifactu, sin contabilidad ni impuestos, sin integraciones con ERP o contabilidad externa (se habla de importar un archivo que subes tú), sin precios ni medios de pago concretos, prueba de 7 días no citada. Tomas reales de Neogest Studio (toma-presupuesto, toma-factura: entorno «Neogest Lab · Pruebas», datos ficticios).",
-    "Para Centro: «Traer mis datos» y «Tarifas y descuentos» constan en la ficha Producto pero no en equipo/hechos_verificados.json; añadirlos si Calidad lo exige. No se ha podido fechar qué mejoras de la app son las más recientes."
+    "prohibido_afirmar respetado: sin Verifactu, sin contabilidad ni impuestos, sin integraciones con ERP o contabilidad externa (se habla de importar un archivo que subes tú), sin medios de pago concretos. Precio y prueba de la pieza (19 €/usuario/mes en mensual, 15 € en anual, prueba de 7 días sin tarjeta): equipo/hechos_verificados.json → gestion-integral-7d, «Precios para promociones» (orden del dueño 08/12/2026; código de la app src/lib/planes.js: precioMensual 19, precioAnual 15, DIAS_PRUEBA = 7). Tomas reales de Neogest Studio (toma-presupuesto, toma-factura: entorno «Neogest Lab · Pruebas», datos ficticios).",
+    "«Traer mis datos» (/importar) y «Tarifas y descuentos» (/tarifas) constan ya en equipo/hechos_verificados.json → gestion-integral-7d (código de la app, 08/12/2026). No se ha podido fechar qué mejoras de la app son las más recientes."
   ],
   "monetizacion": {
     "objetivo": "solicitud",
@@ -48,12 +48,12 @@
   "voz_render": "elevenlabs (frases ya generadas, 0 caracteres nuevos)",
   "_master_ciclo": "2026-12-08T05:26:07+00:00: LUFS -15.1 / pico -1.0 -> loudnorm -14 / -1,5",
   "_calidad_previa": {
-    "nota": 78,
-    "fecha": "2026-12-08T06:10:26Z",
+    "nota": 82,
+    "fecha": "2026-12-12T06:55:40Z",
     "motivos": [
-      "Bloqueo A1 (huecos de voz en promo con locución declarada en todas las escenas): silencedetect a -45dB sigue mostrando los mismos huecos por encima del límite de 1,5s que en la revisión anterior: 1,87s (12,68-14,55s, jus",
-      "El vídeo subido (42,5s, renderizado 2026-12-08T05:26:13Z) es prácticamente idéntico en temporización al que ya se rechazó: no se aprecia que se haya reeditado el ritmo de las escenas 3-7 para cerrar esos huecos.",
-      "Resto correcto: 1080x1920, LUFS -14,67 y pico -1,24 dBFS dentro de tolerancia, isotipo 2026 y 'By Neogest Lab' correctos en insignia y cierre, ANTES/DESPUÉS presente, afirmaciones (Traer mis datos, Tarifas y descuentos, "
+      "Bloqueo 1 / A3: el guion y el texto del post afirman precio concreto («Desde 15 €/usuario/mes en plan anual, 19 € en mensual») y plazo de prueba concreto («7 días de prueba sin tarjeta», también en el nombre coloquial y ",
+      "Nota aparte, positiva: el Bloqueo A1 de huecos de voz >1,5s que causó el rechazo anterior (nota 78) parece corregido tras el rescate del 10/12 (build.mjs ajusta duración de escena a la voz): silencedetect ahora solo mues",
+      "'Traer mis datos' y 'Tarifas y descuentos' constan en la ficha Producto pero la propia _fuentes del post.json avisa que no están en equipo/hechos_verificados.json: para Centro, pide confirmarlo si Calidad lo exige (lo ex"
     ]
   },
   "_rescates": [

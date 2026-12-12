@@ -9,7 +9,7 @@
   "portada_ms": 0,
   "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
   "_fuentes": [
-    "equipo/hechos_verificados.json → apps.neogest-secretario (código de la app por MCP, 6/12/2026): chat y voz, aprobaciones de acciones, bandeja con triaje, contactos y leads, agenda, login con MFA, nada sale sin confirmar, en lanzamiento con demostración guiada de 30 minutos (sin prueba gratuita). prohibido_afirmar respetado: no envía mensajes solo, no WhatsApp/Gmail sin conectarlos, no prueba gratuita, no verificado con clientes, sin cifras de ahorro. Cierre «Solicita información gratuita» (hechos y encargo repaso 06/12, punto 10). Sin precios en la pieza.",
+    "equipo/hechos_verificados.json → apps.neogest-secretario (código de la app por MCP, 6/12/2026): chat y voz, aprobaciones de acciones, bandeja con triaje, contactos y leads, agenda, login con MFA, nada sale sin confirmar, en lanzamiento con demostración guiada de 30 minutos (sin prueba gratuita). prohibido_afirmar respetado: no envía mensajes solo, no WhatsApp/Gmail sin conectarlos, no prueba gratuita, no verificado con clientes, sin cifras de ahorro. Cierre «Solicita información gratuita» (hechos y encargo repaso 06/12, punto 10). Precios de la pieza (Esencial desde 79 €/mes, 69 €/mes en anual, alta 290 €, más IVA): equipo/hechos_verificados.json → apps.neogest-secretario, «Precios para promociones» (orden del dueño 08/12/2026; precios ya aprobados por el dueño el 06/12/2026).",
     "Aviso para Calidad/Centro: la promo ya publicada 720_secretario_promo cierra con «Pide tu prueba gratuita» y cita precios, lo que contradice prohibido_afirmar («una prueba gratuita»); esta pieza usa el cierre correcto."
   ],
   "monetizacion": {
@@ -47,12 +47,12 @@
   "voz_render": "elevenlabs (frases ya generadas, 0 caracteres nuevos)",
   "_master_ciclo": "2026-12-12T06:57:30+00:00: LUFS -16.1 / pico -1.0 -> loudnorm -14 / -1,5",
   "_calidad_previa": {
-    "nota": 82,
-    "fecha": "2026-12-08T05:25:05Z",
+    "nota": 70,
+    "fecha": "2026-12-12T06:55:39Z",
     "motivos": [
-      "Bloqueo A1 persiste sin cambios: el vídeo entregado es el mismo render que ya se rechazó. Lleva locución ElevenLabs pero mantiene 4 huecos sin voz por encima de 1,5 s: 2.21 s (12.55-14.76), 1.68 s (23.67-25.35), 2.54 s (",
-      "Ritmo con baches: esos silencios coinciden con los cambios de bloque (bandeja/triaje → presentación de Secretario, 'nada sale sin confirmar' → precio, precio → 'en lanzamiento'), lo que corta la retención justo en las tr",
-      "LUFS ya corregido: ahora mide -14.99 LUFS y pico -1.05 dBFS, dentro del estándar; esto ya no es un motivo de rechazo (se retira de los motivos respecto a la pasada anterior)."
+      "Bloqueo 1 / A3: post.json cita expresamente en _fuentes «Sin precios en la pieza», pero el vídeo SÍ muestra precios durante más de 7 segundos (fotogramas t=27.2s «Desde 79 €/mes + IVA» / «69 €/mes en anual · alta 290 €» ",
+      "LUFS medido -16.23, por debajo del rango -14±1 que exige el estándar para promos; el pico sí está correcto (-0.99 dBFS). Aunque la directiva dice que normalmente lo corrige la máquina, aquí se aleja más de 2 LU del objet",
+      "El resto de la pieza (silencios ya corregidos a ≤0.81 s, marca, cierre, texto del post, cierre 'Solicita información gratuita', duración 36 s) cumple el estándar v8/v9 de promos de apps."
     ]
   },
   "_rescates": [
