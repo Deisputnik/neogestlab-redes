@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 05:46 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-12 05:47 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -16,7 +16,7 @@
 | 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 150.9 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-12T05:46:35Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T00:37:12Z · R1 · lanzar render_piezas.yml · lanzado
