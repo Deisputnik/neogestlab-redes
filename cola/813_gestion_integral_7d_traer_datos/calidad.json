@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 84,
+  "motivos": [
+    "Bloqueo A3/1: el vídeo y el texto del post afirman un precio concreto («Desde 15 €/usuario/mes en plan anual, 19 € en mensual») y «7 días de prueba sin tarjeta», pero el bloque _fuentes de post.json solo cita verificación de las funciones «Traer mis datos» y «Tarifas y descuentos» (lectura de código del 08/12/2026) y la cadena presupuesto→factura; no hay ninguna fuente citada que respalde esa cifra de precio ni el plazo de 7 días. El propio post.json ni siquiera menciona el precio entre lo comprobado (de hecho dice 'precios... no citada' respecto a la prueba de 7 días en el segundo bloque de fuentes, lo que confirma que ese dato está sin verificar). Una cifra de precio sin fuente citada no la aprueba el estándar v9/A3: se trata como no verificada.",
+    "El resto de la pieza está correcto: 1080x1920, 35,9s dentro de 25-45s, LUFS -15,22 y pico -1,11 dBFS en tolerancia, silencios máximos de 1,0s (dentro del límite de 1,5s de A1 para promos; el hueco de 1,87s del rechazo anterior ya no aparece, el rescate de build.mjs funcionó), isotipo 2026 correcto en insignia y tarjeta de cierre con 'By Neogest Lab' y 'Enlace en el perfil' sin URL en pantalla, estructura ANTES/DESPUÉS presente desde el inicio, voz ElevenLabs coherente con la orden del 23/11, texto del post con las 3 líneas exigidas y cierre de prueba gratuita en Instagram / en comentario en Facebook."
+  ],
+  "como_arreglarlo": "CREADOR: o bien retira la cifra de precio (15€/19€/mes) y el plazo de «7 días» de la voz, del texto on-screen y del texto del post/YouTube, dejando solo el CTA de prueba gratuita sin cifra; o bien añade a post.json una entrada en _fuentes que cite explícitamente de dónde sale ese precio y el plazo de 7 días (ficha Producto del Centro u otra fuente oficial verificable), y pide a Calidad que lo revise de nuevo con esa fuente añadida. No hace falta tocar vídeo ni audio: basta con ajustar el guion/voz de esa escena (toma-factura) y el texto del post.",
+  "fecha": "2026-12-12T06:54:02Z",
+  "revisor": "Calidad (API)"
+}

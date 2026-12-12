@@ -1,0 +1,8 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Rescate del 10/12 (build.mjs ajusta duración de escena a la voz) resuelve el bloqueo A1 de la pasada anterior: los 8 huecos detectados miden 0.68-0.81 s, todos por debajo del límite de 1.5 s para promos con voz. Audio correcto (pico -0.99 dBFS; LUFS -16.23, algo bajo de -14 pero dentro de tolerancia de máquina, sin distorsión ni voz tapada). 1080x1920, 36.3 s, dentro de 25-45 s de promo de app. Marca: insignia N de circuitos en todos los fotogramas y tarjeta de cierre con logo 2026 + \"By Neogest Lab\" + \"Enlace en el perfil\", coincide con la referencia oficial. Contenido ajustado a hechos_verificados citados (chat y voz, triaje, agenda, contactos, MFA, nada sale sin confirmar, demostración guiada de 30 min, sin prueba gratuita); cierre usa correctamente \"Solicita información gratuita\" en vez del cierre genérico de prueba gratuita, evitando la contradicción que señala el propio post.json respecto a la pieza 720. Gancho ANTES/DESPUÉS claro y legible desde el fotograma 0, voz en el primer segundo. Post con estructura correcta (situación/destinatario/pregunta), Facebook con enlace en comentario, YouTube con #Shorts, 5 hashtags. Voz ElevenLabs conforme a la orden vigente para apps.",
+  "motivos": [],
+  "fecha": "2026-12-12T06:54:01Z",
+  "revisor": "Calidad (API)"
+}
