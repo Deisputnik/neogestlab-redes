@@ -1,28 +1,25 @@
 {
- "hora_utc": "2026-12-12 09:10 UTC",
+ "hora_utc": "2026-12-12 09:50 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 553 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-12T01:57:04Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
+   "hora": "2026-12-12T09:50:50Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "808_gestoria7d_trimestre_encima",
-    "807_gps_andaluz_novedades_v2",
-    "810_patinete_al_dia_dias_seguro",
-    "811_secretario_hablas_organiza_dia",
-    "812_factura7d_verifactu_numero_saltado",
-    "813_gestion_integral_7d_traer_datos"
+    "617_jambo_streaming_clave_compartida",
+    "613_jambo_devolucion_vestido_etiqueta_boda"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 5 guiones en pendientes/ pero ya hay 16 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 593 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-12T01:57:04Z",
    "regla": "R2",
@@ -118,45 +115,56 @@
     "4 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-12T09:50:50Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "617_jambo_streaming_clave_compartida",
+    "613_jambo_devolucion_vestido_etiqueta_boda"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "617_jambo_streaming_clave_compartida",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 80.8,
+   "motivo": "renderizada hace 35.7 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 125.7,
+   "motivo": "renderizada hace 31.8 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 35.3,
+   "horas_para_salir": 34.7,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "617_jambo_streaming_clave_compartida",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 0,
-   "horas_para_salir": 81.5,
-   "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "613_jambo_devolucion_vestido_etiqueta_boda",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 0,
-   "horas_para_salir": 126.3,
-   "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   }
  ],
  "piezas": {
   "paradas": 3,
   "por_tipo": {
-   "rechazada": 3
+   "rechazada": 1,
+   "sin_nota": 2
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -165,7 +173,7 @@
   "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 14,
+  "neo_futuros": 16,
   "guiones_pendientes": 5,
   "montadas": []
  },
@@ -497,7 +505,7 @@
   "R4:ciclo.yml": "2026-12-11T10:38:13Z",
   "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
   "R8:guionista_gemini.yml": "2026-12-12T08:10:21Z",
-  "R2:calidad_api.yml": "2026-12-12T04:11:23Z",
+  "R2:calidad_api.yml": "2026-12-12T09:50:50Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
  }
