@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 91,
   "comentario": "Promo de Gestión Integral 7D con ANTES/DESPUÉS claro (gancho con pregunta ≤8 palabras, problema reconocible de pasar datos a mano → solución con «Traer mis datos», tarifas por cliente, cadena presupuesto-pedido-albarán-factura). Formato correcto: 1080x1920, 35.9s (dentro de 25-45s de promo app), -15.2 LUFS y pico -1.11 dB (marginal, no supone distorsión ni fallo claro de mezcla), silencios máximos ~1.0s (< 1.5s de A1, corregido tras el rescate del 10/12 de build.mjs). Marca: isotipo 2026 correcto en insignia superior y en tarjeta de cierre, coincide con la referencia oficial; cierre con «By Neogest Lab» y «Enlace en el perfil», sin URL en pantalla. A diferencia de la pasada anterior (nota 82, Bloqueo A3 por precio y plazo de prueba sin fuente clara), esta vez post.json cita explícitamente lectura de código fuente de la app (src/lib/importacionDatos.js, menú /tarifas, src/lib/planes.js: precioMensual 19, precioAnual 15, DIAS_PRUEBA=7) como verificación directa, lo que resuelve A3 para precio, prueba de 7 días y las dos funciones mostradas. Demo marcada «datos ficticios» en pantalla, sin datos reales de terceros. Pie del post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, aviso de IA, hashtags en rango. Voz ElevenLabs según orden vigente para apps.",
   "motivos": [],
   "fecha": "2026-12-12T07:10:34Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 91,
+  "caducado": "2026-12-12T07:11:56+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-12T07:11:56+00:00"
 }
