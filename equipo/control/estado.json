@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-12 21:58 UTC",
+ "hora_utc": "2026-12-12 21:59 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T21:58:37Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec560_gp0_paquete_firmado_portal"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
