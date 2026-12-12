@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-12 06:47 UTC",
+ "hora_utc": "2026-12-12 06:52 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 410 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 415 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -130,8 +130,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 29.9,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 29.8,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -139,7 +139,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 37.7,
+   "horas_para_salir": 37.6,
    "motivo": "Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo ",
    "regla": "ninguna"
   },
@@ -148,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 53.9,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 53.8,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -157,7 +157,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 83.9,
+   "horas_para_salir": 83.8,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pe",
    "regla": "ninguna"
   },
@@ -166,8 +166,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 101.9,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 101.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
   {
@@ -175,8 +175,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 125.9,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 125.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
   {
@@ -184,7 +184,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 128.7,
+   "horas_para_salir": 128.6,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
   },
@@ -193,8 +193,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 149.9,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 149.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   }
  ],

@@ -1,17 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 06:47 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
+Última pasada: 2026-12-12 06:52 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 808_gestoria7d_trimestre_encima | sin_nota | Calidad | 29.9 | R2 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.7 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_nota | Calidad | 53.9 | R2 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.9 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 101.9 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 125.9 | R1 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.7 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.9 | R1 |
+| 808_gestoria7d_trimestre_encima | sin_nota | Calidad | 29.8 | R2 |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.6 | ninguna |
+| 807_gps_andaluz_novedades_v2 | sin_nota | Calidad | 53.8 | R2 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.8 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 101.8 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 125.8 | R1 |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.6 | ninguna |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.8 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -47,7 +47,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-12 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.72 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.71 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
