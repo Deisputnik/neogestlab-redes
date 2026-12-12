@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 06:36 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-12 06:44 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 30.1 | R1 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.9 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 54.1 | R1 |
-| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 78.1 | R1 |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 84.1 | ninguna |
-| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 102.1 | R1 |
-| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 126.1 | R1 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.9 | ninguna |
-| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 150.1 | R1 |
+| 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 29.9 | R1 |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.8 | ninguna |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 53.9 | R1 |
+| 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 77.9 | R1 |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.9 | ninguna |
+| 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 101.9 | R1 |
+| 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 125.9 | R1 |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 128.8 | ninguna |
+| 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.9 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
