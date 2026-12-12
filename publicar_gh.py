@@ -1952,9 +1952,15 @@ def reintentar_redes(cfg):
 def publicar_pendientes(cfg):
     ahora = datetime.now(timezone.utc)
     sin_cdn = None  # si las imágenes no son públicas, carruseles e historias esperan sin gastar intentos
+    # 12/12/2026 (orden del dueño: los rehechos van INDEPENDIENTES del flujo normal): en cada pasada sale como mucho un reel del flujo normal
+    # (capítulo, promo, «¿Sabías que?»…) Y, además, como mucho un rehecho. Un rehecho nunca ocupa el sitio del reel normal ni espera detrás de él.
+    reel_normal_hecho = rehecho_hecho = False
     for cuando, carpeta, post in capitulos_primero(carpetas_cola()):
         if cuando > ahora or not (post.get("renderizado") or post.get("tipo") in ("carrusel", "imagen", "historia")):
             continue
+        if post.get("tipo") not in ("carrusel", "imagen", "historia"):
+            if (post.get("rehecho") and rehecho_hecho) or (not post.get("rehecho") and reel_normal_hecho):
+                continue
         if post.get("tipo") == "recorte" and not recortes_activos():
             continue   # interruptor apagado: el recorte espera en cola/ (caduca a las 36 h como cualquier pieza)
         nombre = os.path.basename(carpeta)
@@ -2025,7 +2031,12 @@ def publicar_pendientes(cfg):
                 continue   # un recorte que falla NO corta la pasada: los capítulos que quedan por mirar siguen su camino
         finally:
             shutil.rmtree(trabajo, ignore_errors=True)
-        break  # como máximo un reel por pasada
+        if post.get("rehecho"):   # un reel normal y un rehecho por pasada, cada uno en su carril (12/12/2026)
+            rehecho_hecho = True
+        else:
+            reel_normal_hecho = True
+        if reel_normal_hecho and rehecho_hecho:
+            break
 
 
 def añadir_utm_a_enlaces(texto, medio, campaña):
