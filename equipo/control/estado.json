@@ -1,24 +1,26 @@
 {
- "hora_utc": "2026-12-12 10:34 UTC",
+ "hora_utc": "2026-12-12 11:10 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 17 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 84 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 637 min (mínimo 1200))"
- ],
- "historial": [
+ "semaforo": "ÁMBAR",
+ "acciones": [
   {
-   "hora": "2026-12-12T01:57:04Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-12T11:10:24Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "902_piloto_b_la_derrama"
+    "5 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 5 guiones en pendientes/ pero ya hay 17 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 6 min (mínimo 120))",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 673 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-12T03:43:45Z",
    "regla": "R1",
@@ -115,15 +117,72 @@
     "613_jambo_devolucion_vestido_etiqueta_boda"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-12T11:10:24Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "5 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "rec558_ex0_cuenta_cena_partes_iguales",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 3.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec567_gp0_decimo_loteria_compartido",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 5.9,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec578_gp0_piso_turistico_tercero",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 10.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec570_ex0_whatsapp_comunidad_trastos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 21.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec560_gp0_paquete_firmado_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 23.0,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 5,
+  "por_tipo": {
+   "sin_render": 5
+  },
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -463,7 +522,7 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-11T10:38:13Z",
   "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
-  "R8:guionista_gemini.yml": "2026-12-12T08:10:21Z",
+  "R8:guionista_gemini.yml": "2026-12-12T11:10:24Z",
   "R2:calidad_api.yml": "2026-12-12T09:50:50Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"

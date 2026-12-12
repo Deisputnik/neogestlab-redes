@@ -10,7 +10,7 @@
   h1 { font-size:22px; margin:0 0 4px; }
   h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
   .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
-  .luz { width:44px; height:44px; border-radius:50%; background:#2ecc71; box-shadow:0 0 18px #2ecc71; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#f0a500; box-shadow:0 0 18px #f0a500; }
   .sub { color:#9aa0ad; font-size:13px; }
   table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
@@ -23,20 +23,20 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-12-12 10:34 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-12-12 11:10 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
-      <div style="font-size:18px;font-weight:700">VERDE</div>
+      <div style="font-size:18px;font-weight:700">ÁMBAR</div>
       <div class="sub">Reserva: OK · aprobadas con vídeo: 23 ·
-      piezas paradas: 0 ·
+      piezas paradas: 5 ·
       sin solución automática: 0</div>
     </div>
   </div>
 
   <h2>Capacidad de voz de Gemini (hoy / mañana)</h2>
-  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-13 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.56 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
+  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-13 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.53 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
 
   <h2>Reprogramadas (en vez de expirar)</h2>
   <table>
@@ -47,16 +47,16 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td colspan="7" class="vacio">(ninguna)</td></tr>
+    <tr><td>rec558_ex0_cuenta_cena_partes_iguales</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>3.3</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>rec567_gp0_decimo_loteria_compartido</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>5.9</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>rec578_gp0_piso_turistico_tercero</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>10.3</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>rec570_ex0_whatsapp_comunidad_trastos</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>21.3</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr><tr><td>rec560_gp0_paquete_firmado_portal</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>23.0</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>(ninguno)</li></ul>
+  <ul><li>sin_render: 5</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>
     <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
-    <tr><td>2026-12-12T09:50:50Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>617_jambo_streaming_clave_compartida, 613_jambo_devolucion_vestido_etiqueta_boda</td><td>lanzado</td></tr><tr><td>2026-12-12T08:10:21Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T07:09:33Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T06:10:26Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T05:46:35Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T04:11:23Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>902_piloto_b_la_derrama</td><td>lanzado</td></tr><tr><td>2026-12-12T04:11:23Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T03:43:45Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T03:43:45Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T01:57:04Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>902_piloto_b_la_derrama</td><td>lanzado</td></tr>
+    <tr><td>2026-12-12T11:10:24Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>5 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T09:50:50Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>617_jambo_streaming_clave_compartida, 613_jambo_devolucion_vestido_etiqueta_boda</td><td>lanzado</td></tr><tr><td>2026-12-12T08:10:21Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T07:09:33Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T06:10:26Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T05:46:35Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T04:11:23Z</td><td>R2</td><td>lanzar calidad_api.yml</td><td>902_piloto_b_la_derrama</td><td>lanzado</td></tr><tr><td>2026-12-12T04:11:23Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-12T03:43:45Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>4 guiones</td><td>lanzado</td></tr><tr><td>2026-12-12T03:43:45Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr>
   </table>
 
   <h2>Sin solución automática</h2>
