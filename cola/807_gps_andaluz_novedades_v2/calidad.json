@@ -2,11 +2,10 @@
   "aprobado": false,
   "nota": 78,
   "motivos": [
-    "Bloqueo A5 (duración): el vídeo dura 47.0 s, por encima del límite de 25-45 s para promos de app (estandar_calidad.md, serie APPS NEOGEST LAB). En la pasada anterior ya eran 45.5 s y se señaló como motivo de rechazo; en vez de corregirse a la baja, ha subido a 47 s.",
-    "El badge 'EJEMPLO · datos de demostración' sí cubre ahora el radar fijo ficticio de la SE-30 (visible en t=23.5s), lo que corrige el bloqueo B4 de la pasada anterior: el dato ficticio queda rotulado como ejemplo, no se presenta como real. Esto ya no es motivo de rechazo.",
-    "No se ha podido verificar si la zona de bajas emisiones ficticia 'Cartuja Norte' aparece en el tramo final del vídeo (los fotogramas inspeccionados tras el bloque de avisos no la muestran); si aparece sin el mismo rótulo de ejemplo, sería un B4 adicional. Revisar ese tramo al re-renderizar."
+    "Bloqueo A5 (duración): el vídeo dura 47,0 s. El límite para promos de app es 25-45 s (estándar v6/v11). Ya se señaló en la pasada anterior con 45,5 s y no se corrigió: ha empeorado en vez de arreglarse.",
+    "Bloqueo B4 persiste (no corregido desde la pasada anterior, nota 70): en el fotograma t=23,5s se muestra 'Radar fijo · lí... SE-30', '50 m' y el límite de velocidad 80 en la señal, dentro del bloque 'Avisos por voz'. Aunque lleva el rótulo 'EJEMPLO · datos de demostración', _datos_demo confiesa expresamente que ese radar fijo y su límite son 'ficticios verosímiles, no oficiales' (el servicio Overpass no respondía). Presentar un dato inventado de localización/velocidad de un radar real de la SE-30 bajo la función verificada 'avisos de radares' sigue siendo un dato concreto que puede confundirse con real, incluso con el rótulo EJEMPLO: el rótulo no es garantía suficiente cuando se trata de una vía real (SE-30) con un límite concreto (80) inventado."
   ],
-  "como_arreglarlo": "CREADOR: recortar el vídeo a 45 s o menos (ajustar duraciones de escenas en el spec, especialmente las de 5.5 s de 'Avisos por voz' y del bloque final, que tienen margen); mantener el badge 'EJEMPLO · datos de demostración' visible mientras se muestren el radar ficticio de la SE-30 y, si aparece, la zona 'Cartuja Norte'; volver a pasar por inspeccionar_video tras el recorte.",
-  "fecha": "2026-12-12T06:45:01Z",
+  "como_arreglarlo": "CREADOR/EDITOR: 1) Recortar el vídeo a 45 s como máximo (quitar o acortar alguna escena del tramo 'Avisos por voz' o 'Música', que son las más largas, 5,5 s y 4,5 s). 2) Sustituir el radar ficticio de la SE-30 por un ejemplo claramente no localizable (sin nombre de vía real ni límite concreto que coincida con uno real), o usar un caso con coordenadas/vía inventada que no corresponda a una carretera real con ese límite, dejando el rótulo EJEMPLO también sobre el propio dato del radar (no solo como badge general de la escena). Revisar _datos_demo y regenerar esa escena del spec con build.mjs antes de volver a montar.",
+  "fecha": "2026-12-12T06:46:14Z",
   "revisor": "Calidad (API)"
 }
