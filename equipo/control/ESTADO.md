@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 07:35 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-12 08:10 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 36.9 | ninguna |
-| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.1 | ninguna |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 127.9 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 36.3 | ninguna |
+| 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 82.5 | ninguna |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 127.3 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-12T08:10:21Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-12T00:37:12Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-12T01:57:04Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-12T01:57:04Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-12T03:43:45Z · R1 · lanzar render_piezas.yml · lanzado
@@ -22,6 +21,7 @@
 - 2026-12-12T05:46:35Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-12T06:10:26Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-12T07:09:33Z · R1 · lanzar render_piezas.yml · lanzado
+- 2026-12-12T08:10:21Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-09T06:08:48Z · 582_jambo_neo_quita_trabajo · rechazada por Calidad (nota 88) y su hora pasó hace 9.6 h
@@ -39,10 +39,10 @@
 - 2026-12-10T15:37:19Z · 613_jambo_devolucion_vestido_etiqueta_boda · 2026-12-10T14:30:00+01:00 -> 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-12 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Hoy (hasta el reinicio de cuota, 2026-12-13 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.68 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.66 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
