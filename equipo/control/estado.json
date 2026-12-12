@@ -1,26 +1,14 @@
 {
- "hora_utc": "2026-12-12 12:10 UTC",
+ "hora_utc": "2026-12-12 13:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T12:10:25Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "rec560_gp0_paquete_firmado_portal",
-    "rec578_gp0_piso_turistico_tercero",
-    "rec588_gp0_permanencia_trampa_baja_imposible"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 5 guiones en pendientes/ pero ya hay 16 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 100 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 7 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 733 min (mínimo 1200))"
+  "R13: ya hay 6 rehechos en cola (objetivo 10)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 793 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -132,48 +120,29 @@
  "atascos": [
   {
    "pieza": "rec560_gp0_paquete_firmado_portal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.3,
-   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec578_gp0_piso_turistico_tercero",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 9.3,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec588_gp0_permanencia_trampa_baja_imposible",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 10.3,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 6.3,
+   "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
+   "regla": "ninguna"
   },
   {
    "pieza": "rec550_ex0_deberes_mates_ia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 23.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 22.0,
+   "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 3,
-   "sin_render": 1
+   "rechazada": 2
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
