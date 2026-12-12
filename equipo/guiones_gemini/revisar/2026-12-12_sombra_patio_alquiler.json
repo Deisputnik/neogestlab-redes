@@ -144,5 +144,45 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T03:47:40Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La réplica de Jambo en la escena 3 ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es exclusivamente una sucesión de muletillas y coletilla sin vincularse al lío ni contener mecanismo cómico, vulnerando R3."
+    ],
+    "arreglo_sugerido": "Reescribir la escena 3 para que Jambo intervenga con una petición concreta ligada a la disputa de la sombra (por ejemplo, cobrando peaje por cruzar la sombra) antes de pedir por sus hijos, evitando que sea una réplica de puro relleno.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Cobras por no morir deshidratado.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "La sombra gasta espacio térmico comunitario. Hay que pagarla.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "Por un euro os dejo mi sombrilla rota.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Esa sombra no es tuya, Rosa. Cae del toldo del Pintas.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Dato: la sombra es del toldo ilegal. Rosa debe veinte euros a la comunidad por lista.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3
+      ],
+      "premisa": "Rosa quiere cobrarle a Felipe por la sombra del patio interior y Neo destapa que la sombra la da el toldo ilegal del Pintas."
+    },
+    "fecha": "2026-12-12T03:50:13.210397Z"
+  }
 }
