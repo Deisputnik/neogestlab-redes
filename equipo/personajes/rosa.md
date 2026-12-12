@@ -18,6 +18,9 @@ Las parejas que ha tenido no le han funcionado. Para ella el amor es una tara me
 - El padre ya tiene personalidad y voz en la serie (ver `equipo/personajes/padre.md`): sin nombre propio, pelo corto y blanco, voz Gaspar con seseo.
 - Rosa habla siempre escondida detrás de su padre: detrás es valiente; si él se mueve, deja de serlo (~25 años). Tiene que dar ternura al público.
 
+## Lo que quiere de verdad (12/12/2026)
+En el fondo querría ser más feliz y vivir su vida. Su padre la frena y la coarta porque la quiere de chacha para él y le tiene miedo a quedarse solo en la vida. Con él al lado es valiente; sin él, se encoge. Ternura, nunca burla.
+
 ## Por qué sigue así
 Está en la comodidad: con el tema de la vivienda, ahora mismo no puede permitirse irse.
 

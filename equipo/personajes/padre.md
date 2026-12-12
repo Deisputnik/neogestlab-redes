@@ -11,6 +11,9 @@ Hombre de unos 60 años, algo subido de peso (el humor no va por su peso), **pel
 - **Ante cualquier problema ajeno, aunque sea de dinero, lo achaca a «su corasón»** («¡Eso es un problema de mi corasón!»). Sin coletilla de «eurillos» (eliminada).
 - Pasado (solo explica su forma de ser; NO se cuenta): sus padres eran banqueros y le dieron todo; tuvo hijos y los abandonó. Lo que el dueño dijo textualmente y no se interpreta: «le enferma de lo que le gusta».
 
+## Lo que hace con Rosa (12/12/2026)
+La frena y la coarta a propósito: la quiere de chacha para él (asistenta para todo) y le tiene miedo a quedarse solo en la vida. Nunca lo dice ni lo reconoce: se nota en lo que hace (la interrumpe, la aparta de quien se le acerca, la manda a por cosas).
+
 ## Cómo habla y cómo suena
 - **Voz: Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`, español de España, ronco y gruñón). Es de la biblioteca compartida de ElevenLabs: `herramientas/pilotos_voces.py` la añade a la cuenta del flujo si hace falta.
 - **Seseo escrito en el texto, solo el padre:** «s» donde iría «z» o «c» suave (resibía, corasón, vesino, vergüensa). El resto del reparto escribe normal.
