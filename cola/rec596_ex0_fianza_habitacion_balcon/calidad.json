@@ -1,0 +1,18 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Rehecho expres_directo correcto: 22.48 s, 1080x1920, -14.13 LUFS, pico -1.78 dBFS, sin silencios. Estructura gancho (título fijo desde fotograma 0: \"CUANDO TE COBRAN FIANZA POR DORMIR DE PIE\") → golpe del giro (Felipe: \"¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!\") → remate de Neo en tres tiempos con cifra (balcón de un metro, 600€ retenidos, fianza gastada en pipas) → enseñanza (\"Piso compartido: quien pide fianza nunca devuelve nada.\"), sin casa ni promo de 3s, tarjeta corta de marca con logo 2026 y \"By Neogest Lab\" correcta (coincide con la referencia oficial). El golpe se entiende sin contexto (doble cobro de fianza) y no destripa el remate: el remate añade información nueva (cifra exacta, destino del dinero), cumple la coherencia exigida. Historia resumible en una frase causal sin \"y luego\". Texto del post con las 3 líneas, cierre de prueba gratuita, aviso de IA y música, 3 hashtags, sin \"moraleja\". Título de YouTube dentro de límite. Sin cortes a media palabra perceptibles.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!",
+      "mecanismo": "Giro sembrado: revela que el mismo espacio ya había sido cobrado dos veces, desvergüenza con doble cobro."
+    },
+    {
+      "frase": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+      "mecanismo": "Remate en tres tiempos con cifra exacta que deja a Rosa en evidencia como usurera por un espacio ridículo."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-12T16:11:37Z",
+  "revisor": "Calidad (API)"
+}

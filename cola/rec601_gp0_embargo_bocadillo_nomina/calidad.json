@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Rehecho golpe_primero técnicamente correcto (1080x1920, 59.67s dentro de 47-80s, -14.7 LUFS, pico -1.45 dBFS, sin silencios ni cortes a media palabra, marca y cierre correctos con isotipo 2026). El avance (golpe del giro con título fijo desde el fotograma 0) se entiende sin contexto como acusación concreta («¡Ese embargo lo imprimió la propia Rosa en su casa!») sin destripar el remate final, que añade el detalle fino (el dinero fue para café). La historia se resume en una frase causal: Concha denuncia un embargo de 50€ que en realidad fabricó Rosa para quedarse el dinero. Hay risas reales con mecanismo: lógica absurda en serio de Felipe, eufemismo oficialista de Rosa, desvergüenza del Pintas con su coletilla obligatoria, remate de Neo en tres tiempos que deja a Rosa en evidencia y enseñanza de refrán de bar. Guion de formato antiguo (final con pregunta de Sindy + «Sin datos suficientes»): no se exige la pregunta absurda del Jambo ni V1-V7 ni el tope V8.",
+  "risas_detectadas": [
+    {
+      "frase": "Eso es un embargo judicial. Está estudiado.",
+      "mecanismo": "lógica absurda defendida en serio (Felipe diagnostica sin saber nada)"
+    },
+    {
+      "frase": "Es una retención limpia para gastos comunes.",
+      "mecanismo": "eufemismo traducido / lenguaje oficialista para justificar un cobro ilegal"
+    },
+    {
+      "frase": "¡Ese embargo lo imprimió la propia Rosa en su casa!",
+      "mecanismo": "verdad que nadie quería oír / giro que destapa al culpable"
+    },
+    {
+      "frase": "Dato: a Concha le faltan cincuenta euros porque Rosa los quitó para comprar café.",
+      "mecanismo": "remate en tres tiempos que deja a Rosa en evidencia con cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "El avance abre con la acusación del giro («¡Ese embargo lo imprimió la propia Rosa en su casa!») sobre el título fijo, planteando quién está detrás del embargo falso; la pregunta solo se resuelve con el remate de Neo que revela el destino del dinero (café). No es queja suelta ni saludo."
+  },
+  "motivos": [],
+  "fecha": "2026-12-12T16:11:46Z",
+  "revisor": "Calidad (API)"
+}

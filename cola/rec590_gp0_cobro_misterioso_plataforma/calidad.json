@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Rehecho «golpe_primero» correcto: abre en el fotograma 0 con el golpe del giro («¡Coño! La clase de prueba la activó la jefa desde el baño») con el título fijo en pantalla, sigue con el episodio íntegro desde el gancho («¡Cincuenta euros por yoga! ¿Quién autorizó esto?»), pasa por la casa con el capítulo rotulado («CAPÍTULO 62: Paz mental a plazos»), y cierra con el remate de Neo, la pregunta absurda de Sindy («Sin datos suficientes») y la promo de marca de 3 s con el logo 2026 completo (coincide con la referencia oficial) y «By Neogest Lab / Pide tu prueba gratuita / Sin tarjeta · sin datos bancarios · sin compromiso». Técnico correcto: 1080x1920, 57,8 s (dentro de 47-80 s), -14,85 LUFS, pico -1,5 dBFS, sin silencios ni cortes a media palabra detectados. El golpe repetido al principio se entiende sin contexto (alguien activa algo «desde el baño») y no destripa el remate de Neo, que es un dato distinto (Rosa pagó 50 € y no usó el servicio): cumple la coherencia exigida. Historia resumible en una frase causal (Rosa grita por un cobro que ella misma activó para relajarse, y Neo lo destapa), con giro que sale de lo sembrado y remate que cierra ese mismo hilo. Hay al menos dos golpes con mecanismo reconocible: la verdad cruda de Sindy («aquí el único mantra es llegar a fin de mes») y el remate de Neo en tres tiempos que deja a Rosa en evidencia. Texto del post en 3 líneas, hashtags, cierre de prueba gratuita y avisos correctos; sin «moraleja» escrita ni dicha.",
+  "risas_detectadas": [
+    {
+      "frase": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+      "mecanismo": "verdad que nadie quería oír: contrapone la espiritualidad de pago con la pura supervivencia económica del barrio"
+    },
+    {
+      "frase": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
+      "mecanismo": "remate en tres tiempos que deja a Rosa en evidencia con un dato frío y un golpe final"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "El rehecho abre en el fotograma 0 con una afirmación intrigante («...activó la jefa desde el baño») que plantea quién y por qué, resuelta solo con el remate de Neo; además el gancho original del episodio («¡Cincuenta euros por yoga! ¿Quién autorizó esto?») también cumple la fórmula de acusación con dinero y pregunta."
+  },
+  "motivos": [],
+  "fecha": "2026-12-12T16:11:47Z",
+  "revisor": "Calidad (API)"
+}
