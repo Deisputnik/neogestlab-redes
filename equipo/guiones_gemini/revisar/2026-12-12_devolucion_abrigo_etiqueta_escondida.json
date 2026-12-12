@@ -219,5 +219,53 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T18:17:23Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho supera las 7 palabras y anuncia lo que pasa sin plantear una pregunta abierta",
+      "HILO: la escena 9 habla de 'perder la fianza', lo que descoloca la historia de la devolución de un abrigo",
+      "RISA: hay varias escenas de relleno (escenas 5 y 7 de Jambo repitiendo saludo y coletilla)",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
+      "HILO: la escena 5, 7, 9 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
+      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras planteando un misterio o acusación ('¿Quién manchó este abrigo de trescientos euros?'). Eliminar las réplicas repetitivas de Jambo en escenas 5 y 7, y ajustar la escena 9 de Sindy para que se refiera al dinero del abrigo y no a una fianza.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Sindy Entes huele gambas en esa solapa, querida.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Con colonia encima cuela. Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "No me hagáis pasar vergüensa, sufro de mi corasón.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Solo me puse el abrigo en el banquete!",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: el abrigo tiene manchas y el ticket venció ayer.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        5,
+        7,
+        9
+      ],
+      "premisa": "Rosa intenta devolver un abrigo caro a punto de vencer el plazo, pero lo usó en un banquete y Neo revela que está dañado y caducado.",
+      "salta_de_tema": true
+    },
+    "fecha": "2026-12-12T18:19:04.881774Z"
+  }
 }
