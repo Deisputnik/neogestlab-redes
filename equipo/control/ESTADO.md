@@ -1,17 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 13:10 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-12 14:10 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec560_gp0_paquete_firmado_portal | rechazada | Creador | 6.3 | ninguna |
-| rec550_ex0_deberes_mates_ia | rechazada | Creador | 22.0 | ninguna |
+| rec560_gp0_paquete_firmado_portal | rechazada | Creador | 5.3 | ninguna |
+| rec550_ex0_deberes_mates_ia | rechazada | Creador | 21.0 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-12T14:10:22Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-12T03:43:45Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-12T04:11:23Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-12T04:11:23Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-12T05:46:35Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -21,6 +20,7 @@
 - 2026-12-12T09:50:50Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-12T11:10:24Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-12T12:10:25Z · R2 · lanzar calidad_api.yml · lanzado
+- 2026-12-12T14:10:22Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-09T06:08:48Z · 582_jambo_neo_quita_trabajo · rechazada por Calidad (nota 88) y su hora pasó hace 9.6 h
@@ -41,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-13 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.45 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 1.41 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

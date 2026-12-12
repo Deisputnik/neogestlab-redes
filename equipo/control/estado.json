@@ -1,25 +1,25 @@
 {
- "hora_utc": "2026-12-12 13:10 UTC",
+ "hora_utc": "2026-12-12 14:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R6: 5 guiones en pendientes/ pero ya hay 16 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 100 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 793 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-12T03:43:45Z",
+   "hora": "2026-12-12T14:10:22Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "4 guiones"
+    "5 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6: 5 guiones en pendientes/ pero ya hay 15 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 6 rehechos en cola (objetivo 10)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 853 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-12T04:11:23Z",
    "regla": "R1",
@@ -113,6 +113,15 @@
     "rec588_gp0_permanencia_trampa_baja_imposible"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-12T14:10:22Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "5 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -123,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 6.3,
+   "horas_para_salir": 5.3,
    "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
    "regla": "ninguna"
   },
@@ -132,7 +141,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 22.0,
+   "horas_para_salir": 21.0,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
   }
@@ -148,10 +157,10 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 23
+  "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 16,
+  "neo_futuros": 15,
   "guiones_pendientes": 5,
   "montadas": []
  },
@@ -482,7 +491,7 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-11T10:38:13Z",
   "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
-  "R8:guionista_gemini.yml": "2026-12-12T11:10:24Z",
+  "R8:guionista_gemini.yml": "2026-12-12T14:10:22Z",
   "R2:calidad_api.yml": "2026-12-12T12:10:25Z",
   "R10:aprendizaje.yml": "2026-12-10T18:10:28Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z"
