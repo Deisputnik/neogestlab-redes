@@ -1,14 +1,15 @@
 {
- "hora_utc": "2026-12-12 11:20 UTC",
+ "hora_utc": "2026-12-12 11:23 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 5 guiones en pendientes/ pero ya hay 17 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 683 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 685 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,6 +123,24 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "rec565_ex0_decimo_gordo_compartido_lavadora",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 5.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec560_gp0_paquete_firmado_portal",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 8.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "rec550_ex0_deberes_mates_ia",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -141,11 +160,12 @@
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 4,
   "por_tipo": {
+   "sin_nota": 2,
    "sin_render": 2
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

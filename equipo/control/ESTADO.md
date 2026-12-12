@@ -1,9 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 11:20 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-12 11:23 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
+| rec565_ex0_decimo_gordo_compartido_lavadora | sin_nota | Calidad | 5.7 | R2 |
+| rec560_gp0_paquete_firmado_portal | sin_nota | Calidad | 8.1 | R2 |
 | rec550_ex0_deberes_mates_ia | sin_render | Supervisor | 23.8 | R4 |
 | rec562_gp0_termostato_grados_congelados | sin_render | Supervisor | 29.7 | R4 |
 
