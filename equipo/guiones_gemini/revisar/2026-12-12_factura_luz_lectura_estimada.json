@@ -156,5 +156,41 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:15:44Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho no plantea una pregunta abierta ni misterio que solo se responda al final; es una queja y orden de apagar ('¡Trescientos euros de recibo! ¡Apagad todo!') en lugar de acusación o misterio con '¿quién?'.",
+      "RISA: el remate de Neo es meramente informativo ('Dato: ese recibo cobró una lectura estimada. Nadie gastó trescientos euros de luz.'), no deja a nadie en evidencia ni está construido en tres tiempos con el golpe cómico al final.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho para que plantee el misterio en 4-7 palabras (ej: '¡Trescientos euros de luz en agosto! ¿Quién?'). Reescribir el remate de Neo en tres tiempos dejando en evidencia al Pintas o a la compañía (ej: 'Dato: la lectura fue estimada. El contador no se movió en agosto. El Pintas durmió con el aire apagado creyendo que enfriaba.').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tranquila, que aquí el frío nos iguala a todos.",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "Eso es el consumo fantasma. Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Yo pongo velas de cementerio. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa culpa a la familia por un recibo de luz desorbitado y el Pintas confiesa haberse colado en agosto antes de saber si el gasto era real."
+    },
+    "fecha": "2026-12-12T08:18:00.484222Z"
+  }
 }

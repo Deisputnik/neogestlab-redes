@@ -156,5 +156,47 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R1) El gancho ('¡Cien pavos! ¡La tienda me come los huevos!') es una queja suelta y no plantea una pregunta o misterio con dinero/plazo que solo se responda al final.",
+      "RISA: (R3) La réplica de Felipe en la escena 7 ('¡Manda huevos! ¡Que lo resuelva el Neo!') es relleno prohibido: consiste únicamente en una queja/coletilla y la invocación a Neo sin ningún mecanismo ni golpe.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho inicial para plantear una pregunta o misterio concreto (ej: '¿Quién me ha pringado cien pavos de fianza?') y en la escena 7 sustituir la réplica vacía de Felipe por una lógica absurda que lleve pegado a Neo (ej: '¡La grasa conserva el teflón de fábrica! ¡Que lo resuelva el Neo!').",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Rosa Melano, esa freidora tiene más aceite que una churrería.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "El precinto lo quité con vapor. Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Yo te limpio el precinto. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Coño! ¡Si el precinto guarda tres torreznos fosilizados en el fondo!",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Esos torreznos eran míos.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        7
+      ],
+      "premisa": "Rosa intenta devolver una freidora llena de grasa tras trece días de uso para recuperar cien euros alegando tara, pero los restos de comida la delatan."
+    },
+    "fecha": "2026-12-12T08:18:28.187414Z"
+  }
 }

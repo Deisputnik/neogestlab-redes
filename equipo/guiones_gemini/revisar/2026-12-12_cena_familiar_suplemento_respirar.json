@@ -157,5 +157,43 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: (R1) El gancho '¡Cuarenta euros por cabeza en el menú!' es una exclamación que anuncia la cifra sin plantear una pregunta abierta con culpa o misterio, y crea incoherencia narrativa porque Rosa es la que añade el sobrecoste pero entra quejándose del precio.",
+      "RISA: (R3) La réplica de Concha Quetón en la escena 3 es solo una coletilla de relleno con frío que no aporta al conflicto del menú.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abre el gancho con Felipe o Sindy acusando a Rosa con una pregunta en 4-7 palabras (ej.: '¿Por qué pagamos cuarenta por cabeza, Rosa?'), elimina o reescribe la réplica de Concha para que participe activamente del timo del menú en vez de soltar solo su coletilla, y mantén el giro y remate de Neo que funcionan bien.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hostia! ¡Mi compadre de El Salvador me dijo que allí no cobran por sentarse!",
+          "mecanismo": "comparación imposible"
+        },
+        {
+          "frase": "¡Coño! El menú oficial marcaba quince euros con postre incluido.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar peaje familiar es delito, tronco.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: menú real, quince euros. Rosa añadió veinticinco por su gestión familiar.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3
+      ],
+      "premisa": "Rosa infla a cuarenta euros un menú familiar que cuesta quince y Neo la desenmascara con el ticket original."
+    },
+    "fecha": "2026-12-12T08:16:50.694545Z"
+  }
 }
