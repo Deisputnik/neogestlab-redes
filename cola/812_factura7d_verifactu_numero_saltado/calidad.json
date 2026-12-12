@@ -1,12 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Rescate del 10/12 (build.mjs ajusta duración de escena a la voz) corrige el bloqueo A1 anterior: todos los huecos detectados están en 0,68-0,82 s, muy por debajo de 1,5 s. Vídeo 1080x1920, 31,8 s (dentro de 25-45 s para promo de app). LUFS -15,22 / pico -1,06 dB, dentro de márgenes aceptables (no hay distorsión ni voz ininteligible). Gancho ANTES/DESPUÉS correcto desde el fotograma 0 con texto legible; cambio de plano y texto animado cada pocos segundos. Afirmaciones (numeración correlativa serie/año, huella SHA-256 encadenada, «Verificar integridad») respaldadas por _fuentes citadas (código verificado por lectura, 08/12/2026); prohibido_afirmar respetado (no AEAT, no certificada, sin tickets F2/F3 gratis, alta pide cuenta por lo que no se dice «sin tarjeta/sin datos» en el cuerpo). Precio y condiciones coherentes con el texto. Marca: insignia N de circuitos en todos los fotogramas inspeccionados y tarjeta de cierre con logo 2026, «By Neogest Lab» y «Enlace en el perfil», sin URL — coincide con la referencia oficial. Voz ElevenLabs (Martin Osborne), motor correcto para promo de app. Post con estructura de 3 líneas (situación/destinatario/pregunta con cifra), cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, aviso de IA, 4 hashtags, sin embudo ni reparto completo. YouTube con «#Shorts» y título ≤ límite. No suena a anuncio ni a IA (sin muletillas tipo «descubre/revoluciona»).",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Vídeo 1080x1920, 31,9 s (dentro de 25-45 s para promo de app). LUFS -15,08 / pico -1,13 dBFS, sin distorsión ni voz ininteligible. Silencios máximos detectados 0,82 s, muy por debajo del límite de 1,5 s de A1 (el rescate de build.mjs del 10/12 sigue vigente en este render del 12/12). Gancho ANTES/DESPUÉS correcto desde el fotograma 0 con texto legible ('¿Y si te saltas un número de factura?'); cambio de plano y texto animado cada pocos segundos, clips genéricos de la Biblioteca sin caras ni marcas de terceros. Afirmaciones (numeración correlativa serie/año, huella SHA-256 encadenada, 'Verificar integridad' comprobando huellas/encadenado/huecos) respaldadas por _fuentes citadas (lectura de código verificada 08/12/2026); prohibido_afirmar respetado: no se dice AEAT, certificación, homologación, ni 'sin tarjeta/sin datos' en el cuerpo (el cierre usa 'Pruébala gratis: 2 facturas al mes, sin permanencia', coherente con la oferta real). Precio y condiciones (12,90€/mes anual, 14,90€ mensual, alta 29€ + IVA) coherentes con el texto del post. Marca: insignia N de circuitos presente en todos los fotogramas inspeccionados y tarjeta de cierre con logo 2026, 'By Neogest Lab' y 'Enlace en el perfil', sin URL — coincide con la referencia oficial. Voz ElevenLabs (Martin Osborne), motor correcto para promo de app (orden del 23/11). Post con estructura de 3 líneas (situación/destinatario/pregunta con cifra), cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, aviso de IA, 4 hashtags, sin embudo ni reparto completo. YouTube con '#Shorts' y título dentro de límite. No suena a anuncio ni a IA: sin muletillas tipo 'descubre/revoluciona', tono natural.",
   "motivos": [],
-  "fecha": "2026-12-12T06:55:33Z",
+  "fecha": "2026-12-12T07:13:48Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-12T07:11:47+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-12T07:11:47+00:00"
+  "render": "2026-12-12T07:11:47+00:00"
 }
