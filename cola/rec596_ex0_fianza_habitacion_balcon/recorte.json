@@ -1,0 +1,137 @@
+{
+  "episodio": "596_jambo_fianza_habitacion_balcon",
+  "tramo": "expres",
+  "clave": "596_jambo_fianza_habitacion_balcon:expres:0",
+  "lo": 0,
+  "hi": 7,
+  "ini_s": 0.0,
+  "fin_s": 43.68,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "596_jambo_fianza_habitacion_balcon",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 34.2,
+    "vistas_original": 1034,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.46
+    ],
+    [
+      19.96,
+      25.08
+    ],
+    [
+      30.35,
+      43.68
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.8,
+    "duracion_s": 22.48,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 20.9
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T15:11:18+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¡Seiscientos euros por la esterilla del balcón!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.24
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Felipe Lotas! Es fianza legal de convivencia. Respirar mi aire cuesta dinero.",
+      "risa": false,
+      "t0": 2.78,
+      "t1": 8.42
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Aquí si llueve te ahogas. Con tres dientes veo que esto es intemperie.",
+      "risa": false,
+      "t0": 11.82,
+      "t1": 15.94
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo, el suelo está caro. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 16.74,
+      "t1": 19.4
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Un momento! ¡El Pintas me cobró fianza por esa esterilla ayer!",
+      "risa": true,
+      "t0": 20.04,
+      "t1": 23.78
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Dos fianzas por dormir de pie! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 26.28,
+      "t1": 30.28
+    },
+    {
+      "idx": 6,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el balcón mide un metro. Rosa Melano retiene seiscientos euros. El Pintas gastó la fianza en pipas.",
+      "risa": true,
+      "t0": 30.4,
+      "t1": 37.84
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Piso compartido: quien pide fianza nunca devuelve nada.",
+      "risa": false,
+      "t0": 39.64,
+      "t1": 43.46
+    },
+    {
+      "idx": 8,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿Hasta dónde se lavan la cara los calvos?",
+      "risa": false,
+      "t0": 44.74,
+      "t1": 46.48
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 47.34,
+      "t1": 48.58
+    }
+  ]
+}

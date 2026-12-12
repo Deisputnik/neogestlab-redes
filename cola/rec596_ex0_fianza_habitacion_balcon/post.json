@@ -1,0 +1,71 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando te cobran fianza por dormir de pie\nMándaselo a quien lleva las cuentas de tu casa.\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.\n#economiadomestica #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-14T10:30:00+01:00",
+  "formula": "Rehecho de El Jambo que sabe · expres_directo",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "Te cobran fianza por dormir de pie #Shorts",
+    "descripcion": "Cuando te cobran fianza por dormir de pie\nVersión exprés del episodio. Episodio completo en el canal.\nHumor negro de ficción: Rosa exige una fianza por una esquina del balcón y Neo destapa que el Pintas ya había cobrado dos meses a Felipe. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "ahorro",
+      "facturas"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "Cuando te cobran fianza por dormir de pie\nCompártelo con quien lleva las cuentas de tu casa 😂\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook",
+    "omitir": true
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec596_ex0_fianza_habitacion_balcon.mp4"
+  },
+  "recorte": {
+    "episodio": "596_jambo_fianza_habitacion_balcon",
+    "tramo": "expres",
+    "clave": "596_jambo_fianza_habitacion_balcon:expres:0",
+    "escenas": [
+      0,
+      4,
+      6,
+      7
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec596_ex0_fianza_habitacion_balcon.mp4",
+  "renderizado": false,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "596_jambo_fianza_habitacion_balcon",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 34.2,
+    "vistas_original": 1034,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "_duracion_s": 22.48
+}
