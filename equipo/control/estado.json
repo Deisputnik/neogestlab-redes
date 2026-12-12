@@ -1,15 +1,14 @@
 {
- "hora_utc": "2026-12-12 11:13 UTC",
+ "hora_utc": "2026-12-12 11:14 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 5 guiones en pendientes/ pero ya hay 17 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 9 min (mínimo 120))",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 676 min (mínimo 1200))"
+  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 677 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -123,24 +122,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec567_gp0_decimo_loteria_compartido",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 5.9,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec570_ex0_whatsapp_comunidad_trastos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 21.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
    "pieza": "rec560_gp0_paquete_firmado_portal",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -151,12 +132,11 @@
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 1,
   "por_tipo": {
-   "sin_nota": 1,
-   "sin_render": 2
+   "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

@@ -1,11 +1,9 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 11:13 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-12 11:14 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec567_gp0_decimo_loteria_compartido | sin_nota | Calidad | 5.9 | R2 |
-| rec570_ex0_whatsapp_comunidad_trastos | sin_render | Supervisor | 21.3 | R4 |
 | rec560_gp0_paquete_firmado_portal | sin_render | Supervisor | 22.9 | R4 |
 
 ## Acciones de esta pasada
