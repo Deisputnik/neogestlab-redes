@@ -1,23 +1,13 @@
 {
- "hora_utc": "2026-12-12 07:09 UTC",
+ "hora_utc": "2026-12-12 07:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-12T07:09:33Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "813_gestion_integral_7d_traer_datos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 432 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 433 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -145,12 +135,12 @@
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 1,
    "horas_para_salir": 53.5,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
   },
   {
    "pieza": "810_patinete_al_dia_dias_seguro",
@@ -202,8 +192,8 @@
   "paradas": 7,
   "por_tipo": {
    "rechazada": 3,
-   "sin_nota": 3,
-   "sin_render": 1
+   "sin_nota": 2,
+   "sin_render": 2
   },
   "con_accion_auto": 4,
   "sin_solucion_auto": 0

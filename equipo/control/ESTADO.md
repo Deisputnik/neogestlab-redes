@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 07:09 UTC · semáforo: ÁMBAR · reserva: OK (18 aprobadas)
+Última pasada: 2026-12-12 07:10 UTC · semáforo: ÁMBAR · reserva: OK (18 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 37.3 | ninguna |
-| 807_gps_andaluz_novedades_v2 | sin_nota | Calidad | 53.5 | R2 |
+| 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 53.5 | R1 |
 | 810_patinete_al_dia_dias_seguro | sin_nota | Calidad | 77.5 | R2 |
 | 811_secretario_hablas_organiza_dia | sin_nota | Calidad | 101.5 | R2 |
 | 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 83.5 | ninguna |
@@ -13,7 +13,7 @@
 | 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 149.5 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-12T07:09:33Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T00:37:12Z · R8 · lanzar guionista_gemini.yml · lanzado
