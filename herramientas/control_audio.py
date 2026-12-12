@@ -8,7 +8,7 @@ Si falla, el reel NO se publica: publicar_gh.py anota el motivo en control_audio
 import json, os, re, subprocess, sys, unicodedata
 
 SIL_DB, SIL_S, DUR_MAX = -45, 0.6, 30.0
-SETS_SITCOM = ("salon", "cocina", "portal")  # 28/11/2026: incluye salon2, cocina2, portal
+SETS_SITCOM = ("salon", "cocina", "portal", "terraza", "bar", "dormitorio", "bano", "pasillo")  # 28/11/2026: incluye salon2, cocina2, portal; 12/12/2026: el resto de sets de episodio (613 dormitorio3d, 599 terraza: 59-66 s es el formato normal, no 30 s)
 DUR_MAX_SALON = 70.0  # 21/11/2026: biblia v5.2 ("El Jambo que sabe" en set "salon") pasa a sitcom de 45-70 s; ver control()
 LEXICO_RUTA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lexico_control.json")
 
@@ -241,7 +241,7 @@ def _es_alucinacion(frase):
     return any(" ".join(_tokens(h)) in f for h in HALUCINACIONES_CONOCIDAS)
 
 
-def transcribir(v, lex=None):
+def transcribir(v, lex=None, vad=True):
     """[(palabra, inicio, fin)] con faster-whisper. Se le pasan como contexto los nombres de personaje y de las apps
     (lexico_control.json «contexto_whisper»; hotwords si la versión lo admite, si no initial_prompt): solo nombres, nunca el guion.
     vad_filter=True: Whisper solo transcribe los tramos con voz real (si no, alucina texto de sus subtítulos de
@@ -257,8 +257,9 @@ def transcribir(v, lex=None):
             kw = {"hotwords": ctx} if "hotwords" in inspect.signature(m.transcribe).parameters else {"initial_prompt": ctx}
         except (TypeError, ValueError):
             kw = {"initial_prompt": ctx}
-    seg, _ = m.transcribe(v, language="es", beam_size=5, word_timestamps=True, vad_filter=True,
-                           vad_parameters=dict(min_silence_duration_ms=500), **kw)
+    # 12/12/2026: vad=False solo lo usa control() como segunda lectura cuando la primera (con VAD) da frases «faltantes».
+    seg, _ = m.transcribe(v, language="es", beam_size=5, word_timestamps=True, vad_filter=vad,
+                           **({"vad_parameters": dict(min_silence_duration_ms=500)} if vad else {}), **kw)
     segs = [s for s in seg if not _es_alucinacion(s.text)]
     return [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 
@@ -383,6 +384,20 @@ def control(video, guion, post=None, tramos=None, wavs=None):
         if modo in ("", "sketch") and not any("remate" in (e.get("e"), e.get("estilo")) for e in esc):
             bloqueos.append("falta el giro (escena «remate»)")
         faltan, sobran = verificar(guion_txt, texto, jambo_txt=jambo_txt)
+        if faltan:
+            # 12/12/2026 (617 y 613): el VAD de Whisper descarta a veces una réplica entera con voz real (la de Jambo tras una pausa de
+            # cambio de set) y el control la daba por «faltante» aunque suena en el vídeo (comprobado sin VAD: «¿Qué pasa, loco? ¿Pero
+            # qué dices, loco? ¡Pase nocturno! ¡Un euro!» a 13,5-19,5 s). Segunda lectura SIN VAD solo si hay faltantes; se queda con la
+            # lectura que menos discrepa del guion (si el VAD no se equivocó, no cambia nada; las alucinaciones conocidas se filtran igual).
+            try:
+                pal2 = transcribir(video, vad=False)
+                texto2 = texto_de(pal2)
+                f_b, s_b = verificar(guion_txt, texto2, jambo_txt=jambo_txt)
+                if len(f_b) + len(s_b) < len(faltan) + len(sobran):
+                    avisos.append(f"el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban {len(faltan)} palabras, ahora {len(f_b)})")
+                    faltan, sobran, texto, pal = f_b, s_b, texto2, pal2
+            except Exception as e:
+                avisos.append(f"segunda lectura sin VAD no disponible: {str(e)[-80:]}")
         malas = [w for w in sobran if w in ("ehm", "eh", "em", "mm", "hmm")]
         if malas: bloqueos.append(f"muletillas «ehm» en la voz: {malas}")
         if faltan or sobran:

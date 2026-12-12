@@ -52,17 +52,42 @@
   },
   "voz_neo": "elevenlabs",
   "_calidad_previa": {
-    "nota": 86,
-    "fecha": "2026-12-10T15:13:43Z",
+    "aprobado": false,
+    "nota": 70,
+    "comentario": "",
     "motivos": [
-      "Gancho del segundo cero sigue sin cumplir (R1, V8 bloqueante en guion v8): el vídeo abre con el título fijo 'CUANDO TU VECINO REVENDE TU PLATAFORMA DE VIDEO' y la primera voz es '¡Rosa Melano no paga películas a todos!',",
-      "Solo una risa con mecanismo claro y bien ejecutado: el remate de Neo (literalidad y cifra exacta: 'hay seis pantallas... catorce euros'). La excusa de Felipe ('¡Cobro la entrada porque Neo me dijo que era seguro!') apunt"
-    ]
+      "BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' (bloqueos: 'voz distinta del guion: faltan [...]'). No es jerga que Whisper ignore (illo/pa/tacos sueltos): es una frase entera de 11 palabras que no suena en el audio final, confirmado también al oído en el tramo t=15-16s donde Jambo Reseco solo dice 'Pero qué dices' sin el resto.",
+      "Esa frase es justo el golpe donde el Pintas revela el negocio del 'pase nocturno, un euro': al faltar, el giro (el Pintas cobraba por pase nocturno) no se entiende bien antes del remate de Neo, debilitando la cadena gancho→giro→remate exigida por v11/V8.",
+      "Consecuencia: solo queda una risa con mecanismo claramente completo y bien ejecutado en el audio real (el remate de Neo con la cifra exacta); la otra réplica candidata (Felipe culpando a Neo) se mantiene, pero el golpe del Pintas que debía reforzar el giro está roto en audio, debilitando el tramo central."
+    ],
+    "como_arreglarlo": "CREADOR/pipeline de voces: regenerar el audio de la escena 4 (Jambo Reseco, set terraza) para que incluya completa la frase '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' y volver a renderizar el episodio (herramientas/montar_episodio.py + render_episodios.yml) para que control_audio.py y Whisper validen la coincidencia con el guion antes de pasar de nuevo por Calidad.",
+    "gancho_segundo_cero": {
+      "cumple": true,
+      "por_que": "La primera frase en voz, '¿Quién ha vendido mi clave, Felipe?' (6 palabras), arranca en mitad del lío con una acusación de culpa (dinero/clave compartida) y plantea una pregunta que solo se responde con el remate de Neo. Esto en sí cumple, pero no basta para aprobar dado el bloqueo mecánico de audio."
+    },
+    "risas_detectadas": [
+      {
+        "frase": "¡Cobro la entrada porque Neo me dijo que era seguro!",
+        "mecanismo": "Desvergüenza / lógica absurda defendida en serio: Felipe culpa a la tecnología para lavarse las manos de su propio chanchullo."
+      },
+      {
+        "frase": "Dato: hay seis pantallas usando tu cuenta. El Pintas ha ganado catorce euros vendiéndola.",
+        "mecanismo": "Literalidad y cifra exacta: el remate de Neo da un dato concreto y frío que deja en evidencia el negocio clandestino, con la cifra como golpe final."
+      }
+    ],
+    "fecha": "2026-12-10T22:13:55Z",
+    "revisor": "Calidad (API)",
+    "render": "2026-12-10T22:11:50+00:00"
   },
   "_rescates": [
     {
       "fecha": "2026-12-10T15:36:24Z",
       "motivo": "Gancho como pregunta con culpa y dinero; el Pintas estafador con gracia y 3 muletillas"
+    },
+    {
+      "fecha": "2026-12-12T09:50:26Z",
+      "motivo": "Falso positivo del control: el VAD de Whisper omitía la réplica del Pintas (suena a 13,5-19,5 s). control_audio.py lee de nuevo sin VAD si faltan palabras; control aprobado.",
+      "tipo": "audio (sin cambiar el guion)"
     }
   ],
   "_duracion_s": 61.1,

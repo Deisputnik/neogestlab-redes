@@ -1,0 +1,43 @@
+name: Recortar un hueco de silencio de un episodio (12/12/2026)
+
+# Un episodio rechazado por un silencio > 0,6 s dentro de la voz (p. ej. la pausa del cambio de set) se arregla recortando unas décimas de
+# audio Y vídeo a la vez, sin tocar el guion ni gastar voz. Baja el mp4 de la release «render», recorta [desde, hasta] (segundos), comprueba
+# el silencio resultante y lo sube con --clobber a «render» y, si ya estaba, a «cola». Después hay que regenerar control_audio.json y borrar
+# calidad.json (la pieza vuelve a Calidad). Primer uso: 609_jambo_armario_empotrado_alquiler (12,85-13,10 s: hueco de 0,72 a 0,47 s).
+on:
+  workflow_dispatch:
+    inputs:
+      pieza: { description: "Carpeta de cola/ (p. ej. 609_jambo_armario_empotrado_alquiler)", required: true }
+      desde: { description: "Inicio del tramo a quitar, en segundos (dentro del silencio)", required: true }
+      hasta: { description: "Fin del tramo a quitar, en segundos (dentro del silencio)", required: true }
+
+permissions: { contents: read }
+concurrency: { group: recortar-hueco, cancel-in-progress: false }
+
+jobs:
+  recortar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: "${{ github.token }}", PIEZA: "${{ inputs.pieza }}", DESDE: "${{ inputs.desde }}", HASTA: "${{ inputs.hasta }}" }
+    steps:
+      - name: Recortar y subir
+        run: |
+          set -euo pipefail
+          [[ "$PIEZA" =~ ^[0-9]{3}_[a-z0-9_]+$ ]] || { echo "nombre de pieza no válido"; exit 1; }
+          [[ "$DESDE" =~ ^[0-9]+(\.[0-9]+)?$ && "$HASTA" =~ ^[0-9]+(\.[0-9]+)?$ ]] || { echo "tiempos no válidos"; exit 1; }
+          mkdir -p t && cd t
+          gh release download render -R "$GITHUB_REPOSITORY" -p "$PIEZA.mp4" -O orig.mp4
+          python3 - <<'PY'
+          import os
+          d, h = float(os.environ["DESDE"]), float(os.environ["HASTA"])
+          assert 0 < d < h and h - d <= 0.5, "el tramo a quitar debe ser corto (<= 0,5 s)"
+          PY
+          f1=$(awk -v d="$DESDE" 'BEGIN{printf "%.2f", d-0.03}')
+          ffmpeg -y -loglevel error -i orig.mp4 -filter_complex "[0:v]trim=0:$DESDE,setpts=PTS-STARTPTS[v1];[0:v]trim=$HASTA,setpts=PTS-STARTPTS[v2];[v1][v2]concat=n=2:v=1:a=0[v];[0:a]atrim=0:$DESDE,asetpts=PTS-STARTPTS,afade=t=out:st=$f1:d=0.03[a1];[0:a]atrim=$HASTA,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.03[a2];[a1][a2]concat=n=2:v=0:a=1[a]" -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -movflags +faststart "$PIEZA.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 orig.mp4 "$PIEZA.mp4"
+          ffmpeg -hide_banner -i "$PIEZA.mp4" -af silencedetect=noise=-45dB:d=0.3 -vn -f null - 2>&1 | grep -E "silence_" || true
+          gh release upload render "$PIEZA.mp4" -R "$GITHUB_REPOSITORY" --clobber
+          if gh release view cola -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -qx "$PIEZA.mp4"; then
+            gh release upload cola "$PIEZA.mp4" -R "$GITHUB_REPOSITORY" --clobber
+          fi
+          echo "Subido $PIEZA.mp4"
