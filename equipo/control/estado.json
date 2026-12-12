@@ -1,13 +1,14 @@
 {
- "hora_utc": "2026-12-12 06:46 UTC",
+ "hora_utc": "2026-12-12 06:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 10 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 409 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 410 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -125,6 +126,15 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "808_gestoria7d_trimestre_encima",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 29.9,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
@@ -135,12 +145,12 @@
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 53.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "617_jambo_streaming_clave_compartida",
@@ -189,18 +199,19 @@
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 8,
   "por_tipo": {
    "rechazada": 3,
-   "sin_render": 4
+   "sin_nota": 2,
+   "sin_render": 3
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 15
+  "aprobadas": 17
  },
  "cola": {
   "neo_futuros": 14,
