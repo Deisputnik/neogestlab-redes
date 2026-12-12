@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-12 06:46 UTC · aprobadas con vídeo en cola: 17 · estado: OK
+Actualizado: 2026-12-12 06:57 UTC · aprobadas con vídeo en cola: 18 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 902_piloto_b_la_derrama · sale 2026-12-12 08:30
@@ -19,3 +19,4 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 618_jambo_plaza_garaje_trastero_clandestino · sale 2026-12-15 21:30
 - 619_jambo_reserva_cena_suplemento_silla · sale 2026-12-16 16:30
 - 603_jambo_bulo_ayuda_comida · sale 2026-12-16 19:40
+- 812_factura7d_verifactu_numero_saltado · sale 2026-12-17 13:40

@@ -1,8 +1,12 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 93,
   "comentario": "Promo de Patinete al Día (reel de app, no episodio de El Jambo). El defecto de la nota previa (78, hueco sin voz de 4,28 s tras el ANTES/DESPUÉS) está corregido por el rescate del 10/12 («la escena dura lo que dura su voz»): los silencios detectados ahora son de 0,62-0,85 s, todos por debajo del margen de 1,5 s de promo con voz (A1 cumplido). Formato ANTES/DESPUÉS correcto (B1), gancho con la pregunta «¿Cuántos días le quedan a tu seguro?» legible desde el fotograma 0 y oída en el primer segundo. Datos coherentes con hechos_verificados citados en _fuentes (cuenta atrás, checklist de 4 pasos, Mis vencimientos ordenado y con color, datos solo en el navegador, aviso de que no es oficial ni de la DGT); los importes de multas y la fecha del 22/1/2027 que se leen en pantalla son parte de la propia captura real de la app, con su propio aviso legal visible, no una afirmación añadida por el guion. Voz ElevenLabs (Martin Osborne), coincide con post.json y con la orden del 23/11. Marca correcta: insignia «N» de circuitos en todos los fotogramas y tarjeta de cierre con logo 2026, «By Neogest Lab» y «Enlace en el perfil», sin URL en pantalla (bloqueo 10/11 cumplidos). Texto del post con la estructura de 3 líneas (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, aviso de IA y datos de ejemplo, 4 hashtags; sin «comenta X», sin reparto, sin moraleja. LUFS -15,38 y pico -1,02 dB están dentro de tolerancia técnica razonable (la máquina los corrige salvo fallo claro). No hay bloqueos activos; nota por debajo de máxima por el pico de audio al límite y por depender de un plano genérico (flow-1) en vez del plano propio de patinete aún pendiente, que no afecta a la aprobación pero deja margen de mejora.",
   "motivos": [],
   "fecha": "2026-12-12T06:46:15Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 93,
+  "caducado": "2026-12-12T06:57:26+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-12T06:57:26+00:00"
 }
