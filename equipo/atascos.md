@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-12 07:16 UTC · 4 piezas paradas.
+Actualizado: 2026-12-12 07:35 UTC · 3 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 1, Rescate de guion 3
+Por rol: Rescate de guion 3
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
 | sale en < 72 h | 609_jambo_armario_empotrado_alquiler | 2026-12-13T21:30:00+01:00 | rechazada | Rescate de guion | Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo entre el gag de Felipe ('¡Tiene suite interior!') y la réplica de Sindy ('¿Un perchero doblado...'), se nota como un bache de ritmo en mitad | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR: recortar o solapar ligeramente el hueco de audio entre el segundo 12.7 y 13.4 (ajustar el montaje/mezcla de herramientas/montar_episodio.py o los tiempos del TTS en esa uni\u00f3n) para dejar el silencio por debajo de 0.6 s, y volver a render_episodio |
-| sale en < 72 h | 807_gps_andaluz_novedades_v2 | 2026-12-14T13:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | más adelante | 617_jambo_streaming_clave_compartida | 2026-12-15T19:40:00+01:00 | rechazada | Rescate de guion | BLOQUEO MECÁNICO (control_audio.json, aprobado=false): falta en voz la réplica completa del Pintas '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' (bloqueos: 'voz distinta del guion: faltan [...]'). No es jerga que Whisper ignore (illo/pa/tac | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR/pipeline de voces: regenerar el audio de la escena 4 (Jambo Reseco, set terraza) para que incluya completa la frase '¡Qué pasa, loco! ¡Pero qué dices, loco! Pase nocturno, un euro.' y volver a renderizar el episodio (herramientas/montar_episodio.py + r |
 | más adelante | 613_jambo_devolucion_vestido_etiqueta_boda | 2026-12-17T16:30:00+01:00 | rechazada | Rescate de guion | Bloqueo técnico de voz (control_audio.json "aprobado": false): la síntesis no coincide con el guion. Faltan en la transcripción real las palabras 'pero que dices loco' (repetición de Jambo Reseco tras el giro de Felipe) y, sobre todo, 'sin datos suficientes',  | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR: regenerar/rehacer solo el audio del tramo final (pregunta existencial + respuesta de Neo 'Sin datos suficientes.') con ElevenLabs y volver a renderizar con el estudio (render.mjs --final), verificando después con control_audio.py que whisper transcrib |
