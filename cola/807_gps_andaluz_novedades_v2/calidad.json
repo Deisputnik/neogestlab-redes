@@ -7,5 +7,9 @@
   ],
   "como_arreglarlo": "CREADOR/EDITOR: 1) Recortar el vídeo a 45 s como máximo (quitar o acortar alguna escena del tramo 'Avisos por voz' o 'Música', que son las más largas, 5,5 s y 4,5 s). 2) Sustituir el radar ficticio de la SE-30 por un ejemplo claramente no localizable (sin nombre de vía real ni límite concreto que coincida con uno real), o usar un caso con coordenadas/vía inventada que no corresponda a una carretera real con ese límite, dejando el rótulo EJEMPLO también sobre el propio dato del radar (no solo como badge general de la escena). Revisar _datos_demo y regenerar esa escena del spec con build.mjs antes de volver a montar.",
   "fecha": "2026-12-12T06:46:14Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": false,
+  "nota_anterior": 78,
+  "caducado": "2026-12-12T06:47:12+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-12T06:47:12+00:00"
 }
