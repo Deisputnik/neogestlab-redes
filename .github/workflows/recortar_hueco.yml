@@ -20,6 +20,9 @@ jobs:
     timeout-minutes: 20
     env: { GH_TOKEN: "${{ github.token }}", PIEZA: "${{ inputs.pieza }}", DESDE: "${{ inputs.desde }}", HASTA: "${{ inputs.hasta }}" }
     steps:
+      - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: bash herramientas/instalar_apt.sh ffmpeg
       - name: Recortar y subir
         run: |
           set -euo pipefail
