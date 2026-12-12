@@ -1,12 +1,12 @@
 {
   "aprobado": false,
-  "nota": 72,
+  "nota": 76,
   "motivos": [
-    "Bloqueo A5 (duración): el vídeo dura 47,0 s. El límite para promos de app es 25-45 s (estándar v6/DIRECTIVA §3). Ya señalado en las dos pasadas anteriores (45,5 s y 47,0 s) y sigue sin corregirse.",
-    "Bloqueo B4 persiste sin corregir por tercera vez: en t=23,5s se muestra 'Radar fijo · lí... SE-30', '50 m' y límite '80' en la señal, dentro de 'Avisos por voz'. _datos_demo confirma que ese radar y su límite son 'ficticios verosímiles, no oficiales' porque Overpass no respondía. El badge genérico 'EJEMPLO · datos de demostración' no es suficiente cuando el dato es localizable sobre una vía real (SE-30) con ubicación y límite de velocidad concretos inventados, presentado bajo la función verificada de avisos de radares."
+    "Bloqueo A5 (duración): 47,0 s medidos por ffprobe. El límite para promos de app es 25-45 s (estándar v6/v11). Ya señalado en las dos pasadas anteriores (45,5 s y 47,0 s) y no corregido: sigue fuera de rango.",
+    "Bloqueo B4 persiste sin corregir (tercera pasada con el mismo motivo): en t=23,5s se ve 'Radar fijo · lí... SE-30', '50 m' y límite 80 en la señal, dentro del bloque 'Avisos por voz'. _datos_demo confiesa que ese radar y su límite son 'ficticios verosímiles, no oficiales' (Overpass no respondía). El badge 'EJEMPLO · datos de demostración' está arriba de la tarjeta como rótulo general de la escena, pero el dato del radar (vía real SE-30 + límite concreto 80 + distancia 50 m) se presenta con el mismo aspecto gráfico que el resto de capturas reales de la app, pudiendo confundirse con un radar real de esa autovía. No basta el badge genérico cuando el dato inventado lleva nombre de vía real y cifra concreta de límite."
   ],
-  "como_arreglarlo": "CREADOR/EDITOR: 1) Recortar a 45 s máximo (la escena 'Avisos por voz' dura 5,5 s y 'Música' 4,5 s; son las más largas, recórtalas o fusiona dos escenas). 2) Sustituir el radar ficticio de la SE-30 por un dato que NO sea localizable sobre una vía real: usa una vía inventada (ej. 'Carretera de acceso A-xx' ficticia) o elimina el nombre de vía y el límite concreto, dejando solo el icono y el texto genérico 'Radar fijo · 50 m' sin nombre de carretera real ni cifra de límite que coincida con una vía existente. Regenerar esa escena del spec con build.mjs y volver a montar con build.mjs (huecos de voz <1,5s, según _rescates).",
-  "fecha": "2026-12-12T07:10:33Z",
+  "como_arreglarlo": "CREADOR/EDITOR: 1) Recortar a 45 s como máximo (las escenas de 'Avisos por voz' y 'Música' duran 5,5 s y 4,5 s respectivamente; acortar textos o tiempos de permanencia ahí). 2) Cambiar el dato ficticio del radar: quitar el nombre de vía real 'SE-30' y/o el límite concreto '80' del dato inventado (usar una vía genérica sin nombre o un límite que no se muestre como cifra exacta), o repetir el rótulo EJEMPLO pegado literalmente a la tarjeta del radar (no solo arriba de la escena) para que quede inequívoco que ese dato concreto es ficticio. Regenerar esa escena del spec con build.mjs y volver a montar con render/estudio antes de reenviar a Calidad.",
+  "fecha": "2026-12-12T07:11:57Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-12T06:47:12+00:00"
 }
