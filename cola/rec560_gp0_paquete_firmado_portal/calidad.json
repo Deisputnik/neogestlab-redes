@@ -1,34 +1,13 @@
 {
   "aprobado": false,
-  "nota": 84,
+  "nota": 78,
   "motivos": [
-    "Corte defectuoso en la unión del tramo de avance (30.88-34.1s) con el inicio del episodio completo (0.0-48.8s): control_audio.json registra que Whisper transcribe 'Poneos o entregado, ¿quién ha firmado?' en el arranque, en vez de '¡Pone «entregado»! ¿Quién ha firmado?'. Esa palabra fusionada/deformada ('Poneos') no es jerga ni un problema de reconocimiento de Whisper (el resto de la pieza se transcribe con fidelidad): es la huella de un empalme que corta o solapa el final del golpe-avance con el arranque de la voz del gancho, perdiendo o distorsionando la primera palabra real del episodio.",
-    "El propio control_audio.json marca 'aprobado: false' con ese bloqueo explícito ('voz distinta del guion... rehacer esas frases'), y el criterio de rehechos exige expresamente 'sin cortes en media palabra... ni en la unión del avance ni en las demás'."
+    "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unión del avance con el inicio del episodio. Whisper transcribe '...hasta por mirar. Poneos o entregado, ¿quién ha firmado?' en vez de '...hasta por mirar.' [corte] '¡Pone entregado! ¿Quién ha firmado?': la primera palabra del gancho queda deformada/pegada a la última del avance ('pone' → 'poneos'), es decir, un corte en media palabra en la unión del avance, expresamente prohibido por el criterio de rehechos.",
+    "GANCHO MAL ELEGIDO: la fórmula golpe_primero exige abrir con EL golpe del giro (2-6 s). El fragmento elegido (idx7, 'Que lo resuelva el Neo, que este cobra hasta por mirar') es una frase de remisión/coletilla de Sindy reaccionando a que Felipe también fue estafado, no el golpe del giro en sí (que es idx5, el recibo-servilleta de Rosa, o el remate de Neo sobre el abrigo puesto). Sin el contexto previo (que Felipe pagaba al Pintas y el recibo era una servilleta), la frase del avance no se entiende sola ni plantea con claridad el misterio del episodio: es confusa como gancho autónomo.",
+    "El propio bloqueo técnico hace que la pieza no pueda considerarse lista para publicar aunque el resto (duración 52s dentro de 47-80, LUFS -13.82, pico -1.14 dBFS, marca e isotipo correctos, texto del post correcto, sin moraleja) esté en orden."
   ],
-  "como_arreglarlo": "REHECHOS: volver a renderizar con herramientas/rehechos.py ajustando el corte de la unión entre el segmento del avance (30.88-34.1s) y el inicio del episodio (0.0-48.8s) para que no se solape ni recorte la primera palabra del gancho ('¡Pone «entregado»!'); añadir un pequeño margen de silencio o ajustar el fundido de 40ms para que la voz de Sindy empiece limpia y Whisper la transcriba igual que el guion. Repasar también que no quede corte equivalente en la cola del propio avance (fin del golpe idx7).",
-  "gancho_segundo_cero": {
-    "cumple": true,
-    "por_que": "El avance abre con el golpe idx7 ('¡Que lo resuelva el Neo, que este cobra hasta por mirar!'), una frase corta en mitad del lío que acusa con sorna sin decir aún qué ha pasado realmente; deja una pregunta (qué ha hecho el Pintas, qué pasó con el abrigo) que solo se resuelve en el remate de Neo más adelante, y no destripa el remate real (el abrigo puesto)."
-  },
-  "risas_detectadas": [
-    {
-      "frase": "Firmo yo, colega. Soy el punto de recogida del barrio.",
-      "mecanismo": "desvergüenza con nombre de estrategia (el Pintas se inventa un cargo para justificar el abuso)"
-    },
-    {
-      "frase": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
-      "mecanismo": "verdad que nadie quería oír, contraste entre la pretensión y la realidad del personaje"
-    },
-    {
-      "frase": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
-      "mecanismo": "giro de evidencia + literalidad y cifra exacta del detalle (la servilleta con la frase escrita) que desmonta la mentira de Felipe"
-    },
-    {
-      "frase": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
-      "mecanismo": "remate en tres tiempos con cifra exacta que deja al Pintas en evidencia (literalidad y cifra exacta)"
-    }
-  ],
-  "fecha": "2026-12-12T12:11:33Z",
+  "como_arreglarlo": "CREADOR/REHECHOS: regenerar el corte del avance (herramientas/rehechos.py) eligiendo como golpe_primero el fragmento del giro real (idx5, «Ese recibo es una servilleta del bar, Felipe Lotas. Y pone gracias, primo») o el remate de Neo (idx8), que sí se sostienen solos sin destripar el remate; y revisar el punto de corte/fundido en la unión entre el fragmento del avance (segmento 30.88-34.1) y el inicio del episodio (segmento 0.0-48.8) para que no se solape audio de una frase con la siguiente (ajustar los tiempos de segmentos_s o añadir un fundido de audio limpio en vez de un corte seco que arrastra la 's' de 'mirar' sobre la 'P' de 'Pone'). Volver a pasar control_audio.py tras el ajuste.",
+  "fecha": "2026-12-12T12:13:11Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-12T11:22:53+00:00"
 }

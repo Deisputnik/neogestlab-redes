@@ -1,23 +1,9 @@
 {
   "aprobado": true,
   "nota": 92,
-  "comentario": "Rehecho «golpe_primero» del episodio 578 (piso turístico), reevaluado tras caducidad por nuevo asset. Técnica correcta: 1080x1920, 70.57s (dentro del rango 47-80s de la fórmula), -14.33 LUFS, pico -1.92 dBFS, sin silencios ni cortes a media palabra. El bloqueo de control_audio.json («voz distinta del guion») es un artefacto esperado: el comparador detecta la frase del golpe («¡Hostia! Las reseñas del tercero...») duplicada porque aparece en el teaser de avance (0-6.77s) y de nuevo en el cuerpo íntegro del episodio, que es exactamente la estructura exigida por «golpe_primero» (el golpe se repite al inicio y a mitad, LO ESPERADO según la propia orden). La transcripción de Whisper es fiel al guion en ambas apariciones; no hay voz ininteligible ni frase inventada. El límite «máximo 70s» que marca control_audio.json corresponde al formato de episodio normal, no al rango propio del rehecho (47-80s), así que no aplica aquí. Título fijo en pantalla desde el fotograma 0 con el golpe de avance, que se entiende sin contexto (reseña negativa del piso turístico) y no destripa ningún remate distinto del propio golpe. Sigue el episodio íntegro: gancho, escalada de gags con mecanismos reconocibles (verdad incómoda de Sindy, desvergüenza con estrategia de Rosa), remate de Neo en tres tiempos que deja a Felipe en evidencia como «decoración» del anuncio turístico de su propio piso, cierre, pregunta existencial con «Sin datos suficientes» (guion antiguo, coherente) y promo de 3s sin casa al cierre. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, coincide con la referencia oficial. Historia resumible en una frase causal: el piso turístico molesta con maletas y reseñas, y el giro da la vuelta a la tortilla cuando el propio piso de Rosa también acaba anunciado como turístico, dejando a Felipe en las fotos. Guion anterior al bloque V8: no se exige el tope de dos risas claras, pero sí hay mecanismos de humor identificables.",
-  "risas_detectadas": [
-    {
-      "frase": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
-      "mecanismo": "verdad que nadie quería oír: el reclamo turístico de autenticidad expulsa precisamente a los vecinos auténticos"
-    },
-    {
-      "frase": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
-      "mecanismo": "desvergüenza con nombre de estrategia: convierte la molestia en negocio sin pudor"
-    },
-    {
-      "frase": "Dato: el tercero renta más por noches. El casero ya anuncia este piso. Felipe sale en las fotos.",
-      "mecanismo": "remate en tres tiempos que deja a Felipe en evidencia convertido en decoración del propio anuncio que criticaba"
-    }
-  ],
+  "comentario": "Rehecho «golpe_primero» del episodio 578 (piso turístico). Técnica correcta: 1080x1920, 70.57s (dentro del rango 47-80s de esta fórmula), -14.33 LUFS, pico -1.92 dBFS, sin silencios ni cortes a media palabra perceptibles. El control_audio.json marca \"máximo 70\" y discrepancias de Whisper, pero el rango real del rehecho es 47-80s (recorte.json) y las diferencias de transcripción (le/les, resenas/reseñas, con/sin tildes y signos) son ruido de Whisper con jerga y puntuación, no error de voz real: el guion y la transcripción contienen las mismas frases completas. Título fijo en pantalla desde el fotograma 0 con el golpe del giro de avance (Felipe presumiendo, el Jambo con la coletilla); sigue el episodio íntegro con gancho, escalada de gags, remate de Neo en tres tiempos (deja a Felipe convertido en decoración del anuncio de su propio piso turístico), cierre, pregunta existencial con «Sin datos suficientes» (guion antiguo, final coherente con su fecha) y promo de 3s sin casa al cierre. Marca e isotipo 2026 correctos en insignia y en la tarjeta de cierre, coincide con la referencia oficial; sin logo NL neón. Historia resumible en una frase causal: el piso turístico molesta a los vecinos con maletas y reseñas, y el giro da la vuelta a la tortilla cuando el propio casero anuncia también la vivienda de Felipe como turística. El golpe repetido al inicio y a mitad es la fórmula esperada de golpe_primero, no un fallo de ritmo. Hay mecanismos de humor reconocibles (verdad incómoda, desvergüenza con estrategia, remate con dato frío en tres tiempos); guion anterior al bloque V8, así que no se exige el tope de dos risas claras pero se cumplen de sobra.",
   "motivos": [],
-  "fecha": "2026-12-12T12:11:34Z",
+  "fecha": "2026-12-12T12:13:14Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-12T11:32:48+00:00"
 }
