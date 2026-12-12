@@ -1,11 +1,10 @@
 {
- "hora_utc": "2026-12-12 07:10 UTC",
+ "hora_utc": "2026-12-12 07:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R6: 4 guiones en pendientes/ pero ya hay 14 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 433 min (mínimo 1200))"
  ],
@@ -143,24 +142,6 @@
    "regla": "R1"
   },
   {
-   "pieza": "810_patinete_al_dia_dias_seguro",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 77.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "811_secretario_hablas_organiza_dia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 101.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "617_jambo_streaming_clave_compartida",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
@@ -177,25 +158,15 @@
    "horas_para_salir": 128.3,
    "motivo": "Bloqueo técnico de voz (control_audio.json \"aprobado\": false): la síntesis no coincide con el guion. Faltan en la transc",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "813_gestion_integral_7d_traer_datos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 149.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 4,
   "por_tipo": {
    "rechazada": 3,
-   "sin_nota": 2,
-   "sin_render": 2
+   "sin_render": 1
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
