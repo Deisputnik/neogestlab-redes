@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-12 03:44 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-12 03:45 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 902_piloto_b_la_derrama | sin_nota | Calidad | 3.8 | R2 |
+| 902_piloto_b_la_derrama | sin_nota | Calidad | 3.7 | R2 |
 | 808_gestoria7d_trimestre_encima | sin_render | Supervisor | 32.9 | R1 |
-| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 40.8 | ninguna |
+| 609_jambo_armario_empotrado_alquiler | rechazada | Rescate de guion | 40.7 | ninguna |
 | 807_gps_andaluz_novedades_v2 | sin_render | Supervisor | 56.9 | R1 |
 | 810_patinete_al_dia_dias_seguro | sin_render | Supervisor | 80.9 | R1 |
 | 617_jambo_streaming_clave_compartida | rechazada | Rescate de guion | 86.9 | ninguna |
 | 811_secretario_hablas_organiza_dia | sin_render | Supervisor | 104.9 | R1 |
 | 812_factura7d_verifactu_numero_saltado | sin_render | Supervisor | 128.9 | R1 |
-| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 131.8 | ninguna |
+| 613_jambo_devolucion_vestido_etiqueta_boda | rechazada | Rescate de guion | 131.7 | ninguna |
 | 813_gestion_integral_7d_traer_datos | sin_render | Supervisor | 152.9 | R1 |
 
 ## Acciones de esta pasada
