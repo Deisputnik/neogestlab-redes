@@ -11,7 +11,7 @@ on:
       desde: { description: "Inicio del tramo a quitar, en segundos (dentro del silencio)", required: true }
       hasta: { description: "Fin del tramo a quitar, en segundos (dentro del silencio)", required: true }
 
-permissions: { contents: read }
+permissions: { contents: write }
 concurrency: { group: recortar-hueco, cancel-in-progress: false }
 
 jobs:
