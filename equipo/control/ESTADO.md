@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 08:12 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
+Última pasada: 2026-12-13 08:13 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec550_ex0_deberes_mates_ia | rechazada | Creador | 3.0 | ninguna |
+| rec550_ex0_deberes_mates_ia | rechazada | Creador | 2.9 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
