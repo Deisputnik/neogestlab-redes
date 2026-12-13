@@ -1,25 +1,24 @@
 {
- "hora_utc": "2026-12-13 00:36 UTC",
+ "hora_utc": "2026-12-13 02:19 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-13T02:19:51Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec560_gp0_paquete_firmado_portal",
+   "piezas": [
+    "rec560_gp0_paquete_firmado_portal"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h"
+  }
+ ],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-12T09:50:50Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "617_jambo_streaming_clave_compartida",
-    "613_jambo_devolucion_vestido_etiqueta_boda"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-12T11:10:24Z",
    "regla": "R8",
@@ -102,36 +101,36 @@
     "rec560_gp0_paquete_firmado_portal"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-13T02:19:51Z",
+   "regla": "R9",
+   "accion": "expirar cola/rec560_gp0_paquete_firmado_portal",
+   "piezas": [
+    "rec560_gp0_paquete_firmado_portal"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec560_gp0_paquete_firmado_portal",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 3,
-   "horas_para_salir": -5.1,
-   "motivo": "BLOQUEO TÉCNICO (control_audio.json ya generado por el ciclo, aprobado=false): corte/empalme defectuoso justo en la unió",
-   "regla": "R4"
-  },
-  {
    "pieza": "rec550_ex0_deberes_mates_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 10.6,
+   "horas_para_salir": 8.8,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 2
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -145,12 +144,6 @@
   "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-12-03T21:09:16Z",
-   "pieza": "rec550_golpe5_deberes_mates_ia",
-   "motivo": "rechazada por Calidad (nota 84) y su hora pasó hace 6.7 h",
-   "borrada": true
-  },
   {
    "hora": "2026-12-03T22:09:12Z",
    "pieza": "555_jambo_deberes_colegio_ia",
@@ -263,6 +256,12 @@
    "hora": "2026-12-12T15:10:25Z",
    "pieza": "599_jambo_wifi_comunitario_antena_balcon",
    "motivo": "episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-13T02:19:51Z",
+   "pieza": "rec560_gp0_paquete_firmado_portal",
+   "motivo": "rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h",
    "borrada": true
   }
  ],
