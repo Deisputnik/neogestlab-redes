@@ -1,14 +1,12 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-13 22:13 UTC · aprobadas con vídeo en cola: 18 · estado: OK
+Actualizado: 2026-12-13 22:15 UTC · aprobadas con vídeo en cola: 18 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 621_jambo_devolucion_router_cable_cortado · sale 2026-12-14 08:30
-- 625_sabias_que_primer_cajero_automatico · sale 2026-12-14 11:30
 - 622_jambo_resguardo_tinte_bata_reclamacion · sale 2026-12-14 16:30
 - 620_jambo_paquete_vecino_custodia · sale 2026-12-14 19:40
 - 612_jambo_sms_embargo_falso · sale 2026-12-14 21:30
 - 623_jambo_alquiler_sofa_por_horas · sale 2026-12-15 08:30
-- 630_sabias_que_primer_sms_navidad · sale 2026-12-15 11:30
 - 810_patinete_al_dia_dias_seguro · sale 2026-12-15 13:40
 - 616_jambo_habitacion_balcon_alquiler · sale 2026-12-15 16:30
 - 617_jambo_streaming_clave_compartida · sale 2026-12-15 19:40
@@ -20,4 +18,5 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 627_jambo_chat_vecinos_multa_emojis · sale 2026-12-17 08:30
 - 812_factura7d_verifactu_numero_saltado · sale 2026-12-17 13:40
 - 613_jambo_devolucion_vestido_etiqueta_boda · sale 2026-12-17 16:30
+- 628_jambo_factura_luz_estimada_verano · sale 2026-12-17 19:40
 - 813_gestion_integral_7d_traer_datos · sale 2026-12-18 13:40
