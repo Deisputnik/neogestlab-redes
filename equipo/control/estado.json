@@ -2,20 +2,10 @@
  "hora_utc": "2026-12-13 22:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T22:11:14Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "631_jambo_lavadora_visita_fantasma"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6 DESCARTADO 2026-12-13_172_baja_gimnasio_toalla.json: duplicado: ya hay un episodio con el título «CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO»",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -186,9 +176,7 @@
  "cola": {
   "neo_futuros": 16,
   "guiones_pendientes": 0,
-  "montadas": [
-   "631_jambo_lavadora_visita_fantasma"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {

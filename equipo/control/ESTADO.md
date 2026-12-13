@@ -12,7 +12,7 @@
 | 631_jambo_lavadora_visita_fantasma | sin_render | Supervisor | 105.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-13T22:11:14Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T20:10:11Z · R2 · lanzar calidad_api.yml · lanzado
