@@ -217,5 +217,42 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho anuncia lo que pasa en lugar de abrir una pregunta o acusación con misterio que se resuelva al final",
+      "RISA: la réplica de Jambo en la escena 5 es solo acumulación de coletillas sin petición ligada al router",
+      "RISA: el remate de Neo solo constata que ya se cobró en vez de dejar en evidencia en tres tiempos",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Abrir con acusación directa en pregunta ('¿Quién ha cortado los cables del router?'), hacer que Jambo pida el trozo de cable para empeñarlo antes de soltar su coletilla, y reescribir el remate de Neo en tres tiempos exponiendo a Felipe (ej: 'Dato: el router costaba cincuenta euros. El cable, dos. Los calzones de Felipe eran de tres euros.')",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "La caja vacía pesa igual. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Felipe cortó los cables del router para tender calzones!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Buen tendedero con cables, tronco.",
+          "mecanismo": "comparación imposible"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        4,
+        5
+      ],
+      "premisa": "Rosa quiere evitar la penalización de cincuenta euros por devolver un router al que le faltan los cables."
+    },
+    "fecha": "2026-12-13T11:30:28.703815Z"
+  }
 }

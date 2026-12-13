@@ -218,5 +218,43 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: R1 el gancho ('¡La bombona de butano está vacía otra vez!') es un anuncio/queja suelta de 8 palabras y no plantea una pregunta abierta con culpa o misterio",
+      "RISA: R3 la escena 5 de Jambo es solo muletilla y coletilla sin una petición ligada al conflicto",
+      "GUINO: el guiño a Bolivia es un saludo abstracto a todo un país y no una persona concreta y cotidiana integrada en el chiste",
+      "HILO: la escena 4 ('Saludos a Bolivia...') salta de tema y no hace avanzar el conflicto de la bombona",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
+      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo",
+      "GUINO: el guiño de pais tiene estereotipo, burla, hechos sobre el pais o rompe el hilo / ocupa el remate, el titulo o el cierre"
+    ],
+    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras con acusación directa (ej.: '¿Quién se ha fundido la bombona?'). Eliminar el saludo inconexo de Rosa e integrar a Bolivia con una persona concreta (ej.: un primo de La Paz). Hacer que Jambo pida sopa caliente o butano antes de su coletilla para que no sea relleno, y afilar el remate de Neo con tres tiempos y cifras exactas.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El gas pesa menos en invierno. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+          "mecanismo": "verdad que nadie quería oír"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        4,
+        5
+      ],
+      "premisa": "Rosa descubre la bombona vacía y busca al culpable hasta enterarse de que Felipe gastó el butano común invitando a sopa.",
+      "salta_de_tema": true,
+      "guino_problema": true
+    },
+    "fecha": "2026-12-13T11:28:57.373216Z"
+  }
 }

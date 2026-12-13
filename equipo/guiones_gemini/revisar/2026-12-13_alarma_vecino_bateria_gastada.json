@@ -217,5 +217,40 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: el gancho es una queja suelta de 8 palabras y no plantea una pregunta abierta con culpa, dinero o misterio que se resuelva al final.",
+      "RISA: la réplica 5 del Pintas es solo muletilla y coletilla sin pedir nada ligado al conflicto de la alarma.",
+      "HILO: el remate de Neo introduce un hecho no sembrado (que Rosa rompió el buzón entero) en lugar de rematar en tres tiempos sobre el coste o el ridículo de la alarma.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
+      "HILO: el remate de Neo no cierra el hilo de la premisa"
+    ],
+    "arreglo_sugerido": "Abre con acusación en 5-6 palabras ('¿Quién paga la alarma que no calla?'). Haz que el Pintas pida algo del lío (ej. cobrar por desconectarla) antes de su coletilla. Siembra que Rosa está reventando los buzones para acallar el ruido y remata con Neo calculando el coste del reloj frente al destrozo del portal.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Es un sensor militar antirobo. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Parecía una alarma cara, tronco.",
+          "mecanismo": "lógica absurda defendida en serio"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        5,
+        9
+      ],
+      "premisa": "Rosa busca culpables para multar por un pitido incesante en el portal que resulta ser un reloj barato de Felipe.",
+      "remate_cierra_hilo": false
+    },
+    "fecha": "2026-12-13T11:28:20.096115Z"
+  }
 }
