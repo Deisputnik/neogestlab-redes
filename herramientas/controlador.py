@@ -194,6 +194,15 @@ def toca_aprendizaje(ahora):
     return (ahora.hour, ahora.minute) >= HORA_APRENDIZAJE
 
 
+def _con_padre(ruta):
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            g = json.load(fh)
+        return any(isinstance(e, dict) and e.get("h") == "padre" for e in (g.get("escenas") or []))
+    except Exception:
+        return False
+
+
 def guiones_pendientes():
     try:
         return sorted(f for f in os.listdir(PENDIENTES) if f.endswith(".json"))
@@ -396,8 +405,12 @@ def main(argv):
     montadas = []
     pend = guiones_pendientes()
     neo = neo_en_cola(ahora)
-    if pend and neo < OBJETIVO_NEO:
-        montadas = montar(ctx, OBJETIVO_NEO - neo)
+    # 13/12/2026 (orden del dueño: «en todos aparecen el padre, la cabra…»): los guiones con padre se montan aunque la cola esté llena (hasta 4 por pasada);
+    # montar_episodio.py los coge primero y prioridad_padre.py les da los primeros huecos en cuanto tienen vídeo.
+    n_padre = sum(1 for f in pend if _con_padre(os.path.join(PENDIENTES, f)))
+    k_montar = max(OBJETIVO_NEO - neo, min(n_padre, 4))
+    if pend and k_montar > 0:
+        montadas = montar(ctx, k_montar)
         for m in montadas:
             ctx.acciones.append({"hora": iso(ahora), "regla": "R6", "accion": "montar_episodio.py", "piezas": [m],
                                  "resultado": "montado" if real else "montaría"})

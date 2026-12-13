@@ -658,6 +658,13 @@ def mover(origen, destino_dir, extra=None, dry=False):
     shutil.move(origen, os.path.join(destino_dir, os.path.basename(origen)))
 
 
+def guion_con_padre(g):
+    """True si algún golpe del guion lo dice el padre de Rosa (h == «padre»)."""
+    if not isinstance(g, dict):
+        return False
+    return any(isinstance(e, dict) and e.get("h") == "padre" for e in (g.get("escenas") or []))
+
+
 def main(argv):
     dry = "--dry-run" in argv
     tope = None
@@ -673,6 +680,9 @@ def main(argv):
             args.append(a)
         i += 1
     ficheros = [os.path.abspath(a) for a in args] or sorted(glob.glob(os.path.join(PENDIENTES, "*.json")))
+    if not args:
+        # 13/12/2026: los guiones con el padre de Rosa se montan ANTES que los antiguos sin padre (orden estable: dentro de cada grupo, por antigüedad)
+        ficheros.sort(key=lambda f: 0 if guion_con_padre(leer(f)) else 1)
     if not ficheros:
         print("montar_episodio: no hay guiones en pendientes/")
         return 0
