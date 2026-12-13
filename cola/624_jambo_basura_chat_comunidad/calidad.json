@@ -2,18 +2,19 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "V8 R1 (gancho en segundo cero): la primera frase en voz es '¡Subieron una foto de nuestra basura al chat!', un anuncio/queja del conflicto, no una pregunta que solo se contesta al final. No cumple la fórmula del manual de humor §2.1 (dinero/culpa/plazo con pregunta implícita). El tope por este fallo es 89 aunque haya risas claras, según el bloqueo V8 del guion generado el 2026-12-11 (posterior al corte del 04/12 14:00 UTC).",
-    "Resto de la pieza correcto: técnica, duración, marca, apertura en frío, giro, remate y enseñanza cumplen el estándar."
+    "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al chat!', que anuncia un hecho ya ocurrido (un enfado/queja), no plantea una pregunta de dinero, culpa o plazo que solo se conteste en el remate de Neo. Es exactamente el mismo fallo señalado en el calidad.json anterior (nota 86); el vídeo renderizado el 2026-12-13T21:45:36Z no cambió esta línea. El guion sí trae un campo 'promesa' adecuado ('¿Quién dejó la bolsa apestando en el descansillo?') pero no se usa como primera réplica hablada.",
+    "Tope aplicado por bloqueo V8 (guion generado 2026-12-11, posterior al corte 2026-12-04T14:00 UTC): sin gancho_segundo_cero.cumple=true la nota máxima es 89, y con este fallo repetido no sube de 86.",
+    "Resto correcto: 1080x1920, 58 s, -14.4 LUFS, pico -1.44 dB, sin silencios largos, apertura en frío con titulo_fijo, giro de Felipe autoincriminándose, remate de Neo en tres tiempos, enseñanza sin la palabra 'moraleja', marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa, coletilla del Pintas presente, texto del post con estructura correcta y cierre de prueba gratuita."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (campo 'promesa'/primera escena) para que sea una frase de 4-7 palabras en mitad del lío con dinero, culpa o plazo que plantee una pregunta que solo se responda en el remate de Neo (p. ej. algo como '¿Quién coló la bolsa que nos delata?' en vez de anunciar el hecho consumado). No hace falta tocar el resto del guion ni regrabar voces de otros personajes: basta remontar/regrabar la línea 1 y volver a renderizar.",
+  "como_arreglarlo": "GUIONISTA: reescribir y volver a grabar/renderizar SOLO la primera réplica (escena 'gancho', personaje Rosa) para que sea una frase de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que plantee una pregunta implícita que solo se responda en el remate de Neo (usar el campo 'promesa' ya escrito, '¿Quién dejó la bolsa apestando en el descansillo?', o una variante similar como primera línea hablada en vez de '¡Subieron una foto de nuestra basura al chat!'). No hace falta tocar el resto de escenas, voces de otros personajes ni el montaje posterior: basta remontar/regrabar la línea 1 (y el titulo_fijo/texto en pantalla del segundo 0 si se reescribe) y volver a renderizar.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase ('¡Subieron una foto de nuestra basura al chat!') informa de un hecho ya ocurrido, no plantea una pregunta que solo se conteste al final; es un anuncio de conflicto, no una incógnita con dinero/culpa/plazo como exige el manual de humor §2.1."
+    "por_que": "La primera frase hablada ('¡Subieron una foto de nuestra basura al chat!') informa de un hecho ya consumado y es una queja/anuncio, no una pregunta con dinero, culpa o plazo que solo se conteste al final. No cambia respecto a la versión ya rechazada."
   },
   "risas_detectadas": [
     {
       "frase": "Tranquilos todos. Negarlo todo siempre funciona. Lo vi en Tok Tok.",
-      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe aplica un manual de negación político-mediática a una acusación doméstica de basura, con remate en la fuente absurda ('Tok Tok')."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe aplica un manual de negación político-mediática a una acusación doméstica de basura, rematando con la fuente absurda ('Tok Tok')."
     },
     {
       "frase": "¡Subí la foto para culpar al perro del tercero!",
@@ -24,10 +25,7 @@
       "mecanismo": "Remate con dato frío en tres tiempos que deja a Felipe en evidencia tras su numerito de negación."
     }
   ],
-  "fecha": "2026-12-13T21:43:56Z",
+  "fecha": "2026-12-13T22:02:24Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-13T21:45:36+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T21:45:36+00:00"
+  "render": "2026-12-13T21:45:36+00:00"
 }
