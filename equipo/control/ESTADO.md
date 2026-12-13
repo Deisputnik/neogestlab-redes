@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 16:10 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
+Última pasada: 2026-12-13 16:28 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec550_ex0_deberes_mates_ia | rechazada | Creador | -5.0 | R4 |
-| 620_jambo_paquete_vecino_custodia | sin_render | Supervisor | 15.3 | R7 |
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 21.9 | ninguna |
+| rec550_ex0_deberes_mates_ia | rechazada | Creador | -5.3 | R4 |
+| 620_jambo_paquete_vecino_custodia | sin_render | Supervisor | 15.0 | R7 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 21.6 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-13T16:10:15Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T15:10:25Z · R9 · expirar cola/599_jambo_wifi_comunitario_antena_balcon · borrada: episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)
@@ -42,7 +42,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-14 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 0.33 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 0.31 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
 - Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
