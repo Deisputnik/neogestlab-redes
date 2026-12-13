@@ -55,7 +55,7 @@
       "e": "gag",
       "h": "padre",
       "emo": "miedo",
-      "t": "¡Tanta penalisasión va a matar mi corasón!",
+      "t": "¡Tanta penalisasión! ¡Eso es un problema de mi corasón!",
       "p": [
         "padre",
         "rosa"
@@ -129,7 +129,6 @@
       "e": "gag",
       "h": "jambo",
       "emo": "cansado",
-      "risa": true,
       "p": [
         "jambo"
       ],
@@ -180,7 +179,7 @@
   "pregunta_final": {
     "id": "",
     "tema": "telecomunicaciones",
-    "texto": "¿Si devuelvo el router vacío me devuelven las llamadas?",
+    "texto": "¿Si devuelvo el router con pinzas me cobran también la ropa?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
@@ -192,7 +191,7 @@
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "¡Tanta penalisasión va a matar mi corasón!",
+      "frase": "¡Tanta penalisasión! ¡Eso es un problema de mi corasón!",
       "por_que_incomoda": "El chantaje emocional con la propia muerte para no pagar un recibo."
     },
     {
@@ -218,16 +217,46 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "el capítulo 168 ya está usado por otro guion: usa el número que te toca (biblia §15)",
-      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
-      "escena 7: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T18:52:10Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-13T19:01:56Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Tú manda la caja vacía, que pesa igual. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Si te mueres, Neogest Lab cobra igual. ¡Cómeme los huevos!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Pásame ese cable para empeñarlo. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Felipe cortó los cables del router para tender calzones!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Con la fibra secan volando y sin pinzas! Que pague Neo.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el router costaba cincuenta euros. Los cables, dos. Los calzones de Felipe eran de tres euros.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa intenta evitar la penalización por devolver el router incompleto y descubren que Felipe cortó los cables para usarlos de tendedero."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-13T19:01:56Z"
 }

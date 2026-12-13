@@ -6,7 +6,7 @@
   "titulo_capitulo": "Trescientos euros del aire",
   "premisa_una_frase": "Felipe cree que le ingresarán trescientos euros por un enlace de internet, pero Neo demuestra que pagó comisión por un timo evidente.",
   "titulo_fijo": "CUANDO TE CREES LA AYUDA DE INTERNET",
-  "gancho_tipo": "pregunta_acusatoria",
+  "gancho_tipo": "pregunta_abierta",
   "promesa": "¿Cobrará Felipe la supuesta ayuda de trescientos euros?",
   "giro": "Felipe no cobró la ayuda: pagó cincuenta euros de gestión al timador.",
   "marca": false,
@@ -24,12 +24,14 @@
   "pregunta_final": {
     "id": "",
     "tema": "dinero",
-    "texto": "¿Si el dinero vuela por qué no tiene plumas?",
+    "texto": "¿Por qué el dinero nunca llama antes de irse de casa?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok."
+    "felipe": "Lo vi en Tok Tok.",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
   },
   "gancho_favorito": "¿Eres de los que caen en los bulos o de los que desconfían de todo?",
   "golpes_humor_negro": [
@@ -39,8 +41,8 @@
       "por_que_incomoda": "Acepta la precariedad extrema gastando lo básico de semanas en un capricho efímero."
     },
     {
-      "escena": 4,
-      "frase": "En este bloque el dinero público entra y desaparece.",
+      "escena": 5,
+      "frase": "¡Cómeme los huevos! Aquí el dinero público entra y desaparece.",
       "por_que_incomoda": "Frialdad al constatar que las ayudas nunca llegan a la gente vulnerable del barrio."
     }
   ],
@@ -70,6 +72,7 @@
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
+      "risa": true,
       "por_que_hace_gracia": "Verdad cortante sobre la futilidad de las promesas mágicas de dinero.",
       "p": [
         "sindy",
@@ -92,16 +95,52 @@
     },
     {
       "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "set": "salon2",
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre de Rosa dramatiza un problema ajeno con su corazón por un simple enlace.",
+      "t": "¿Pinchas un enlase así? ¡Eso es un problema de mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "set": "salon2",
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa se crece con su padre al lado soltando su exabrupto ante el dinero público.",
+      "t": "¡Cómeme los huevos! Aquí el dinero público entra y desaparece.",
       "p": [
         "rosa",
-        "felipe"
+        "padre"
       ],
-      "plano": "medio",
-      "por_que_hace_gracia": "Rosa desconfía de cualquier subsidio que no pase por su control.",
-      "t": "En este bloque el dinero público entra y desaparece."
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -153,19 +192,6 @@
       "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Te presto cincuenta al doble."
     },
     {
-      "e": "gag",
-      "h": "rosa",
-      "emo": "seco",
-      "risa": true,
-      "por_que_hace_gracia": "Rosa adopta tono frío de ventanilla oficial y le cobra intereses por su timo.",
-      "p": [
-        "rosa",
-        "felipe"
-      ],
-      "plano": "primerplano",
-      "t": "Ventanilla doméstica: debe cincuenta euros más veinte por tramitar su timo."
-    },
-    {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
@@ -188,22 +214,20 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok."
+    "felipe": "Lo vi en Tok Tok.",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "falta \"gancho_tipo\" (conflicto_en_marcha, afirmacion_imposible, amenaza_con_plazo o pregunta_abierta)",
-      "el capítulo 165 ya está usado por otro guion: usa el número que te toca (biblia §15)",
-      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
-      "escena 9: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
-      "PADRE: al capítulo 165 le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-13T18:53:25Z"
+    "fecha": "2026-12-13T19:02:52Z"
   }
 }

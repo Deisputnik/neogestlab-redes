@@ -7,7 +7,7 @@
   "premisa_una_frase": "Rosa acusa a Concha de subir la calefacción y disparar la factura del gas, pero Neo prueba que el termostato alto era de Rosa.",
   "titulo_fijo": "CUANDO LA CALEFACCIÓN SUBE Y NADIE ADMITE",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Quién encendió la calefacción inflando la factura del gas?",
+  "promesa": "¿Quién tocó el termostato inflando la factura del gas?",
   "giro": "El radiador de Concha estaba helado: Rosa puso el termostato a tope.",
   "marca": false,
   "nombre_completo_dicho": "conchaqueton",
@@ -24,12 +24,14 @@
   "pregunta_final": {
     "id": "",
     "tema": "frio",
-    "texto": "¿Si el frío pela por qué no salgo afeitado a la calle?",
+    "texto": "¿Si el gas está tan caro por qué no criamos dragones?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene."
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
   },
   "gancho_favorito": "¿Eres de los que apagan el radiador o de los que van en manga corta en enero?",
   "golpes_humor_negro": [
@@ -39,8 +41,8 @@
       "por_que_incomoda": "Naturaliza la pobreza energética extrema como rutina tolerable entre vecinos."
     },
     {
-      "escena": 4,
-      "frase": "El frío conserva la carne, pero aquí nos está momificando gratis.",
+      "escena": 3,
+      "frase": "El frío conserva la carne, pero aquí nos momifica gratis.",
       "por_que_incomoda": "Compara a los inquilinos con cadáveres por negarse a gastar en calefacción básica."
     }
   ],
@@ -61,10 +63,22 @@
       "emo": "enfado",
       "p": [
         "rosa",
-        "conchaqueton"
+        "padre"
       ],
       "plano": "general",
-      "t": "¿Quién puso el gas a doscientos euros?"
+      "t": "¿Quién tocó el termostato? ¡Van doscientos euros!",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -80,28 +94,16 @@
     },
     {
       "e": "gag",
-      "h": "felipe",
-      "emo": "chulea",
-      "set": "salon2",
-      "p": [
-        "felipe",
-        "sindy"
-      ],
-      "plano": "medio",
-      "por_que_hace_gracia": "Consejo disparatado de supervivencia invernal que solo empeora el drama.",
-      "t": "Abriendo la nevera sale calor residual. Lo vi en Tok Tok."
-    },
-    {
-      "e": "gag",
       "h": "sindy",
       "emo": "ironia",
+      "set": "salon2",
       "por_que_hace_gracia": "Frialdad cáustica sobre la congelación cotidiana de los inquilinos.",
       "p": [
         "sindy",
         "felipe"
       ],
       "plano": "primerplano",
-      "t": "El frío conserva la carne, pero aquí nos está momificando gratis."
+      "t": "El frío conserva la carne, pero aquí nos momifica gratis."
     },
     {
       "e": "gag",
@@ -113,20 +115,69 @@
         "conchaqueton"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Pide limosna en mitad del frío amenazando con quemar los muebles del piso.",
-      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, o quemo los muebles."
+      "por_que_hace_gracia": "Pide limosna en mitad del frío amenazando con quemar muebles.",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, o quemo muebles."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre de Rosa convierte el frío ajeno en drama cardíaco propio.",
+      "t": "¡Qué desgrasia, Concha! ¡Eso es un problema de mi corasón!",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "risa": true,
+      "por_que_hace_gracia": "Con su padre al lado, Rosa se crece insultando para acusar a Concha.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "primerplano",
+      "t": "¡Cómeme los huevos! ¡Concha dejó el radiador puesto!",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "llora",
-      "por_que_hace_gracia": "Salida clásica con la coletilla fija para retrasar el pago inevitable.",
+      "por_que_hace_gracia": "Salida clásica con la coletilla fija para retrasar el arreglo del radiador.",
       "p": [
         "conchaqueton",
         "rosa"
       ],
       "plano": "medio",
-      "t": "Mi radiador no calienta. Eso lo arreglamos la semana que viene."
+      "t": "¡No calienta! Eso lo arreglamos la semana que viene."
     },
     {
       "e": "gag",
@@ -146,25 +197,13 @@
       "e": "gag",
       "h": "jambo",
       "emo": "pregunta",
-      "por_que_hace_gracia": "Intenta vender carbón aprovechando que Rosa tiene su habitación como una sauna.",
+      "por_que_hace_gracia": "Intenta vender carbón aprovechando que Rosa tiene su cuarto como una sauna.",
       "p": [
         "jambo",
         "rosa"
       ],
       "plano": "medio",
       "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¿Me compras carbón?"
-    },
-    {
-      "e": "gag",
-      "h": "rosa",
-      "emo": "grita",
-      "por_que_hace_gracia": "Rosa recurre a su coletilla grosera para no admitir su despilfarro.",
-      "p": [
-        "rosa",
-        "felipe"
-      ],
-      "plano": "primerplano",
-      "t": "¡Cómeme los huevos! ¡Mi habitación necesita clima tropical!"
     },
     {
       "e": "remate",
@@ -175,8 +214,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Neo desmonta la acusación con grados y culpas exactas.",
-      "t": "Dato: la factura del gas subió por Rosa. Su termostato marcaba treinta grados."
+      "por_que_hace_gracia": "Neo desmonta la acusación señalando quién disparó el gas.",
+      "t": "Dato: Rosa subió el termostato y disparó la factura del gas."
     },
     {
       "e": "cierre",
@@ -189,21 +228,22 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene."
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "el capítulo 166 ya está usado por otro guion: usa el número que te toca (biblia §15)",
-      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
-      "giro sin sembrar: «termostato» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro",
-      "PADRE: al capítulo 166 le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"
+      "no tienen ninguna réplica: felipe (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno",
+      "escena 6: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-13T18:51:15Z"
+    "fecha": "2026-12-13T18:59:32Z"
   }
 }

@@ -55,7 +55,7 @@
       "e": "gag",
       "h": "padre",
       "emo": "miedo",
-      "t": "¡Perder esa bata descompone mi corasón!",
+      "t": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
       "p": [
         "padre",
         "rosa"
@@ -179,7 +179,7 @@
   "pregunta_final": {
     "id": "",
     "tema": "tintoreria",
-    "texto": "¿Si lavo dinero sucio encoge la condena?",
+    "texto": "¿Si pierdo el ticket de la vida me devuelven los años?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
@@ -217,15 +217,42 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "el capítulo 167 ya está usado por otro guion: usa el número que te toca (biblia §15)",
-      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T18:50:42Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-13T18:58:12Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Dame esa bata perdida. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Felipe quemó el resguardo de la bata para un cigarro!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: la tintorería devolvió la bata y exige doce euros por el resguardo roto.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa exige cien euros por perder una bata pero nadie encuentra el resguardo oficial para poder cobrar."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-13T18:58:12Z"
 }
