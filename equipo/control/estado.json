@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-13 21:41 UTC",
+ "hora_utc": "2026-12-13 21:44 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R6: 6 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R6: 6 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -109,7 +109,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.4,
+   "horas_para_salir": 16.3,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -138,7 +138,7 @@
   "aprobadas": 15
  },
  "cola": {
-  "neo_futuros": 12,
+  "neo_futuros": 11,
   "guiones_pendientes": 6,
   "montadas": []
  },
