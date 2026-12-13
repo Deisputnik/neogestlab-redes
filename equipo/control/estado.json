@@ -1,22 +1,12 @@
 {
- "hora_utc": "2026-12-13 21:23 UTC",
+ "hora_utc": "2026-12-13 21:24 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T21:23:37Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "624_jambo_basura_chat_comunidad"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6 DESCARTADO 2026-12-13_radiador_cerrado_factura_gas.json: pre_entrega con ERRORES: ERROR  624_jambo_radiador_cerrado_factura_gas: RECUERDO falta el campo «recuerdo» en guion.json (episodio anterior ya ",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R6: 6 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
   {
@@ -145,14 +135,12 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 16
+  "aprobadas": 15
  },
  "cola": {
   "neo_futuros": 12,
   "guiones_pendientes": 6,
-  "montadas": [
-   "624_jambo_basura_chat_comunidad"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
