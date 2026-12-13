@@ -1,7 +1,7 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Formato «¿Sabías que?» correcto: gancho con titulo_fijo desde el fotograma 0, dato verificado con 2 fuentes citadas (Barclays, Guinness World Records) que coincide con _comprobado, casa breve tras el gancho, Felipe y Sindy reaccionan, cierre con pregunta del Jambo y «Sin créditos de uso.». Técnica: 47.9 s, 1080x1920, -14.78 LUFS, pico -1.56 dB, sin silencios largos. Marca: isotipo 2026 correcto en insignia (todos los fotogramas) y en la tarjeta de cierre, coincide con la referencia oficial. Post: cierre de prueba gratuita en Instagram, enlace en comentario en Facebook, estructura de 3 líneas + hashtags, sin «moraleja» escrita ni dicha, sin embudo de «comenta X». Voz ElevenLabs (voz_eleven) conforme a la orden vigente. Humor correcto pero flojo: hay 2-3 golpes con mecanismo reconocible (exageración/ironía sobre la pobreza, comparación en el remate de Neo) que sostienen el aprobado, aunque ninguno es un golpe fuerte de carcajada.",
+  "comentario": "Formato «¿Sabías que?» correcto: gancho con titulo_fijo «EL PRIMER CAJERO AUTOMÁTICO DIO DIEZ LIBRAS» visible desde el fotograma 0, dato verificado (primer cajero automático, Enfield 1967, Reg Varney) con 2 fuentes citadas (Barclays, Guinness World Records) que coincide con _comprobado y con lo dicho en voz. Casa breve tras el gancho, Felipe y Sindy reaccionan con un par de golpes de ironía reconocibles, cierre con pregunta del Jambo y «Sin créditos de uso.». Técnica: 47.9 s, 1080x1920, -14.78 LUFS, pico -1.56 dBFS, sin silencios largos, sin discrepancias de contenido en whisper (solo variantes fonéticas de nombre propio, no bloquean). Marca: isotipo 2026 correcto en insignia en todos los fotogramas inspeccionados y en la tarjeta de cierre, coincide con la referencia oficial; tarjeta con «By Neogest Lab» y cierre de prueba gratuita, sin URL en pantalla. Post: estructura de 3 líneas + avance_siguiente + hashtags, cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, sin «moraleja» escrita ni dicha, sin embudo de «comenta X». Voz ElevenLabs (voz_eleven) conforme a la orden vigente. Humor correcto pero moderado: 3 golpes con mecanismo reconocible (verdad incómoda sobre la falta de saldo, literalidad del remate de Neo) sostienen el aprobado sin ser carcajada fuerte; formato «¿Sabías que?» no exige el gancho V8 de dinero/culpa/plazo propio de la sitcom de caso real.",
   "risas_detectadas": [
     {
       "frase": "A mí el mío me traga la tarjeta y me da las gracias.",
@@ -13,18 +13,15 @@
     },
     {
       "frase": "En aquel estreno salió dinero, no como en tu cuenta corriente.",
-      "mecanismo": "comparación con el remate de Neo, literalidad fría que deja en evidencia a Felipe"
+      "mecanismo": "comparación en el remate de Neo, literalidad fría que deja en evidencia a Felipe"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La pieza es formato «¿Sabías que?», no episodio de caso real: el gancho es una pregunta de curiosidad («¿Sabías que un actor estrenó el primer cajero?») y no plantea dinero/culpa/plazo que solo se resuelva al final, como exige V8 para la sitcom. Cumple sin embargo el gancho propio de su formato (dato llamativo desde el fotograma 0 con titulo_fijo)."
+    "por_que": "La pieza es formato «¿Sabías que?», no episodio de caso real de la sitcom: el gancho es una pregunta de curiosidad («¿Sabías que un actor estrenó el primer cajero?») y no plantea dinero/culpa/plazo que solo se resuelva al final, como exige V8 para El Jambo propiamente dicho. Sí cumple el gancho propio de su formato: dato llamativo con titulo_fijo legible desde el fotograma 0."
   },
   "motivos": [],
-  "fecha": "2026-12-13T22:10:13Z",
+  "fecha": "2026-12-13T23:02:27Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-13T22:14:16+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T22:14:16+00:00"
+  "render": "2026-12-13T22:14:16+00:00"
 }
