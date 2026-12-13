@@ -1,0 +1,197 @@
+{
+  "slug": "radiador-cerrado-factura-gas",
+  "set": "pasillo3d",
+  "hora": 21,
+  "capitulo": 166,
+  "titulo_capitulo": "Calor a partes iguales",
+  "premisa_una_frase": "Rosa acusa a Concha de subir la calefacción y disparar la factura del gas, pero Neo prueba que el termostato alto era de Rosa.",
+  "titulo_fijo": "CUANDO LA CALEFACCIÓN SUBE Y NADIE ADMITE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién encendió la calefacción inflando la factura del gas?",
+  "giro": "El radiador de Concha estaba helado: Rosa puso el termostato a tope.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Conflicto de convivencia invernal sobre el termostato que resuena con fuerza.",
+  "ambito": "casa",
+  "chiste_base": "Una compañera de piso acusa a la otra de derrochar calefacción, pero quien más se queja tenía su radiador tapado con un nórdico ardiendo.",
+  "resumen": "Rosa riñe a Concha por una subida enorme en el gas y Neo demuestra que fue Rosa quien no apagó el radiador.",
+  "avance_siguiente": "Siguiente: la fianza del microondas que nadie sabe quién rompió.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "estudio de asociación de consumidores sobre tarifas invernales",
+    "resumen": "Disputas domésticas por consumos de gas disparados debido a errores de lectura o radiadores descompensados."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "frio",
+    "texto": "¿Si el frío pela por qué no salgo afeitado a la calle?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que apagan el radiador o de los que van en manga corta en enero?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tengo los dedos morados. En esta casa respirar vapor sale a cuenta.",
+      "por_que_incomoda": "Naturaliza la pobreza energética extrema como rutina tolerable entre vecinos."
+    },
+    {
+      "escena": 4,
+      "frase": "El frío conserva la carne, pero aquí nos está momificando gratis.",
+      "por_que_incomoda": "Compara a los inquilinos con cadáveres por negarse a gastar en calefacción básica."
+    }
+  ],
+  "siembra": {
+    "palabra": "termostato"
+  },
+  "recuerdo": null,
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido tocar el termostato del pasillo sin permiso de Rosa."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "conchaqueton"
+      ],
+      "plano": "general",
+      "t": "¡Doscientos euros de gas por tocar el termostato!"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "por_que_hace_gracia": "Humor negro de resignación con la frialdad corporal como escudo.",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Tengo los dedos morados. En esta casa respirar vapor sale a cuenta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Consejo disparatado de supervivencia invernal que solo empeora el drama.",
+      "t": "Abriendo la nevera sale calor residual. Lo vi en Tok Tok."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "por_que_hace_gracia": "Frialdad cáustica sobre la congelación cotidiana de los inquilinos.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "El frío conserva la carne, pero aquí nos está momificando gratis."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "set": "pasillo3d",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Entrada oportunista del pícaro soltando sus frases fijas de pedigüeño.",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "por_que_hace_gracia": "Salida clásica con la coletilla fija para retrasar el pago inevitable.",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Mi radiador no calienta. Eso lo arreglamos la semana que viene."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "por_que_hace_gracia": "Se revela que la acusadora mantenía su cuarto como una sauna privada.",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "¡Concha Quetón está helada! El termostato a tope lo tiene Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "pregunta",
+      "por_que_hace_gracia": "El pícaro intenta vender combustible sucio en mitad de la pelea.",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Qué pasa, loco! ¿Alguien me compra este saco de carbón?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "por_que_hace_gracia": "Rosa recurre a su coletilla grosera para no admitir su despilfarro.",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Cómeme los huevos! ¡Mi habitación necesita clima tropical!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Neo desmonta la acusación con grados y culpas exactas.",
+      "t": "Dato: la factura del gas subió por Rosa. Su termostato marcaba treinta grados."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien predica pasar frío suele esconder su estufa.",
+      "emo": "normal"
+    }
+  ],
+  "moraleja": "Quien predica pasar frío suele esconder su estufa",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T09:13:48Z",
+  "corregido_en_ronda": 1
+}
