@@ -1,6 +1,6 @@
 # Procedimientos para crear, rehacer y cerrar apps de Neogest Lab
 
-Desglosado de la Biblia el 13-12-2026 para aligerarla: el texto es el mismo, sin cambios. **Se lee solo al crear o rehacer una app o al cerrar un trabajo.** La Biblia (`claude/BIBLIA-NEOGEST-LAB.md`) sigue mandando; aquí solo está el detalle.
+Categoría 8b de la Biblia (desglosada el 13-12-2026, texto sin cambios). **Se lee solo al crear o rehacer una app o al cerrar un trabajo.** El índice (`claude/BIBLIA-NEOGEST-LAB.md`) sigue mandando; aquí solo está el detalle.
 
 ## Procedimiento para crear o rehacer una app (orden del dueño, 9-12-2026; validado con SaniFacil)
 Es el procedimiento correcto para toda app nueva o rehecha. Quien dirige planifica y delega; no construye.
