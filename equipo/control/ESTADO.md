@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 22:10 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-13 22:11 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -9,12 +9,12 @@
 | 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.3 | ninguna |
 | 628_jambo_factura_luz_estimada_verano | sin_render | Supervisor | 92.5 | R4 |
 | 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.3 | R4 |
+| 631_jambo_lavadora_visita_fantasma | sin_render | Supervisor | 105.3 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-13T22:11:14Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-13T19:16:16Z · R6 · montar_episodio.py · montado
 - 2026-12-13T20:10:11Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-13T21:10:23Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-13T21:23:37Z · R6 · montar_episodio.py · montado
@@ -24,6 +24,7 @@
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
+- 2026-12-13T22:11:14Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-10T04:39:06Z · 585_jambo_fin_de_mes_dia_doce · rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
@@ -45,7 +46,7 @@
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 0.08 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
+- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)

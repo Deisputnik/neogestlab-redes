@@ -1,22 +1,24 @@
 {
- "hora_utc": "2026-12-13 22:10 UTC",
+ "hora_utc": "2026-12-13 22:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-13T22:11:14Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "631_jambo_lavadora_visita_fantasma"
+   ],
+   "resultado": "montado"
+  }
+ ],
  "notas": [
+  "R6 DESCARTADO 2026-12-13_172_baja_gimnasio_toalla.json: duplicado: ya hay un episodio con el título «CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO»",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-13T19:16:16Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "623_jambo_alquiler_sofa_por_horas"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-13T20:10:11Z",
    "regla": "R2",
@@ -98,6 +100,15 @@
     "630_sabias_que_primer_sms_navidad"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-13T22:11:14Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "631_jambo_lavadora_visita_fantasma"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -147,15 +158,24 @@
    "horas_para_salir": 94.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
+  },
+  {
+   "pieza": "631_jambo_lavadora_visita_fantasma",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 105.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 6,
   "por_tipo": {
    "rechazada": 2,
-   "sin_render": 3
+   "sin_render": 4
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -164,9 +184,11 @@
   "aprobadas": 15
  },
  "cola": {
-  "neo_futuros": 15,
+  "neo_futuros": 16,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "631_jambo_lavadora_visita_fantasma"
+  ]
  },
  "expiradas": [
   {
@@ -486,8 +508,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 0,
-   "peticiones_pendientes": 0,
+   "episodios_con_voz_pendiente": 1,
+   "peticiones_pendientes": 4.0,
    "fuera_de_capacidad": []
   }
  },
