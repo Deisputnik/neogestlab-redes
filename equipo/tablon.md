@@ -1901,3 +1901,4 @@ Puntos clave:
 2026-12-13 11:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (24 al día, 0 sin render todavía) · nada
 2026-12-13 11:27 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 - 2026-12-13 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 4 movido(s) a revisar por riesgo de rechazo.
+2026-12-13 12:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (23 al día, 0 sin render todavía) · nada
