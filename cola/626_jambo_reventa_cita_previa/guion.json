@@ -1,0 +1,263 @@
+{
+  "slug": "155_reventa_cita_previa",
+  "set": "cocina2",
+  "hora": 11,
+  "capitulo": 155,
+  "titulo_capitulo": "Turno con sobreprecio",
+  "titulo_fijo": "CUANDO NO HAY CITA PREVIA NI DE MADRUGADA",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "premisa_una_frase": "Rosa intenta revender un turno del médico a Felipe alegando que conseguir cita previa ya cotiza en bolsa.",
+  "promesa": "¿Tendrá Felipe una cita previa real o una estafa vecinal?",
+  "giro": "La cita previa que vende Rosa era para la revisión del perro de Concha.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Toca la frustración universal con el colapso de las citas previas administrativas y sanitarias.",
+  "ambito": "barrio",
+  "chiste_base": "Una vecina revende un turno urgente del ambulatorio y resulta ser la cita del veterinario para desparasitar pulgas.",
+  "resumen": "Rosa intenta cobrarle a Felipe por cederle una cita previa y Neo descubre que era para desparasitar un caniche.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Veinte euros por mi cita previa!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "v": "¡Veinte euros por mi cita previa!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Usa terminología bursátil para protestar por un trapicheo sanitario de cocina.",
+      "v": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+      "p": [
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Constata con humor negro que la espera administrativa supera cualquier plazo vital.",
+      "v": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "set": "calle",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Vendo turnos. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Comercializa turnos de papel higiénico como si fueran entradas VIP de concierto.",
+      "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Vendo turnos. Dame algo, por mis hijos.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "Esto en Neogest Lab lo avisan antes. ¡Cedo los veinte!",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Paga el chantaje resignado tras acordarse de que existen herramientas serias.",
+      "v": "Esto en Neogest Lab lo avisan antes. ¡Cedo los veinte!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!",
+      "por_que_hace_gracia": "Destapa que la codiciada consulta facultativa es en realidad una desparasitación canina.",
+      "v": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Me manda al veterinario por ahorrar! ¡Que lo resuelva el Neo!",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El paciente se da cuenta de que iba a ser atendido en una báscula para animales.",
+      "v": "¡Me manda al veterinario por ahorrar! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "fiesta"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+      "por_que_hace_gracia": "Remate frío en tres tiempos que certifica el ridículo de la transacción.",
+      "v": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comprar turnos ajenos solo adelanta la propia estafa.",
+      "emo": "normal",
+      "v": "Comprar turnos ajenos solo adelanta la propia estafa.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si pido turno para quejarme me dan número para esperar la queja?",
+      "t": "¿Si pido turno para quejarme me dan número para esperar la queja?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "moraleja": "Comprar turnos ajenos solo adelanta la propia estafa.",
+  "recuerdo": "Como la factura de luz negociada por teléfono que traía sorpresas.",
+  "avance_siguiente": "Siguiente: el contador de luz trucado con un cable hacia la lavadora del rellano.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr02",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Mercado negro y colapso para obtener citas previas obligatorias en trámites de servicios esenciales y prestaciones."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "citas previas",
+    "texto": "¿Si pido turno para quejarme me dan número para esperar la queja?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Pagarías a un intermediario para que te adelante la cita médica?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+      "por_que_incomoda": "Normaliza que la lista de espera hospitalaria supera la propia esperanza de vida."
+    },
+    {
+      "escena": 8,
+      "frase": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+      "por_que_incomoda": "Trata el desvío de recursos sanitarios hacia tratamientos veterinarios con fría indiferencia burocrática."
+    }
+  ],
+  "siembra": {
+    "palabra": "cita previa"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa tiene prohibido reservar citas públicas con datos ajenos."
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Qué pasa, loco! ¡Qué pasa, loco! Vendo turnos. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!",
+          "mecanismo": "despiste y giro"
+        },
+        {
+          "frase": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa revende a Felipe una cita previa por veinte euros alegando colapso administrativo, pero la cita resulta ser para desparasitar a un caniche."
+    },
+    "fecha": "2026-12-12T17:17:30.780443Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-12T17:15:32Z"
+}

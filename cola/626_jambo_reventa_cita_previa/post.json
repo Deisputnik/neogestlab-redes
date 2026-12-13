@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando no hay cita previa ni de madrugada\nMándaselo al vecino que ya sabes.\n¿Tendrá Felipe una cita previa real o una estafa vecinal? Contesta con una palabra.\nSiguiente: el contador de luz trucado con un cable hacia la lavadora del rellano. Sigue @neogestlab para no perdértelo.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-16T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr02 (equipo/casos_reales.md): nota de prensa de una asociación de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr02 (equipo/casos_reales.md), anonimizado: Mercado negro y colapso para obtener citas previas obligatorias en trámites de servicios esenciales y prestaciones. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si pido turno para quejarme me dan número para esperar la queja?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: el contador de luz trucado con un cable hacia la lavadora del rellano.",
+  "youtube": {
+    "titulo": "Cuando no hay cita previa ni de madrugada 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa intenta cobrarle a Felipe por cederle una cita previa y Neo descubre que era para desparasitar un caniche. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando no hay cita previa ni de madrugada\nCompártelo con el vecino que ya sabes 😂\n¿Tendrá Felipe una cita previa real o una estafa vecinal? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 155,
+  "titulo_capitulo": "Turno con sobreprecio",
+  "gancho_favorito": "¿Pagarías a un intermediario para que te adelante la cita médica?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

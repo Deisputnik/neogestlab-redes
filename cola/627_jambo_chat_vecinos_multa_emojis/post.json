@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando tu vecina cobra multas por el chat\nMándaselo al vecino que ya sabes.\n¿Conseguirá Rosa cobrar multas falsas a los vecinos del bloque? Contesta con una palabra.\nSiguiente: el recibo del gas que subió trescientos euros por una estufa apagada. Sigue @neogestlab para no perdértelo.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-17T08:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr14 (equipo/casos_reales.md): resolución de la agencia de protección de datos"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr14 (equipo/casos_reales.md), anonimizado: La inclusión no consentida en chats de comunidad y el cobro de supuestas penalizaciones vecinales carece de cobertura legal. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si mando un mensaje en silencio gasta menos datos?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: el recibo del gas que subió trescientos euros por una estufa apagada.",
+  "youtube": {
+    "titulo": "Cuando tu vecina cobra multas por el chat 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa pone multas por enviar fotos al chat vecinal y Neo demuestra que ella cobra las sanciones en su cuenta. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando tu vecina cobra multas por el chat\nCompártelo con el vecino que ya sabes 😂\n¿Conseguirá Rosa cobrar multas falsas a los vecinos del bloque? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 151,
+  "titulo_capitulo": "Administradora de pacotilla",
+  "gancho_favorito": "¿Aguantas en el grupo de vecinos o te sales dando un portazo?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}

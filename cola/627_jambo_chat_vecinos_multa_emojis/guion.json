@@ -25,14 +25,27 @@
         "rosa",
         "felipe"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Cinco euros por abrir ese enlace!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "enfado",
       "t": "¡Hostia, Rosa! ¡Solo era un perro saludando!",
-      "por_que_hace_gracia": "Indignación cómica ante una penalización absurda por un meme inofensivo."
+      "por_que_hace_gracia": "Indignación cómica ante una penalización absurda por un meme inofensivo.",
+      "v": "¡Hostia, Rosa! ¡Solo era un perro saludando!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
@@ -44,7 +57,9 @@
         "felipe"
       ],
       "t": "Felipe Lotas, pagar por respirar es tu afición favorita.",
-      "por_que_hace_gracia": "Burla directa a la pasividad del cuñado frente a los abusos económicos de Rosa."
+      "por_que_hace_gracia": "Burla directa a la pasividad del cuñado frente a los abusos económicos de Rosa.",
+      "v": "Felipe Lotas, pagar por respirar es tu afición favorita.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,7 +70,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Vendo memes sin recargo. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El pícaro intenta comercializar imágenes gratuitas en el descansillo."
+      "por_que_hace_gracia": "El pícaro intenta comercializar imágenes gratuitas en el descansillo.",
+      "v": "¡Qué pasa, loco! Vendo memes sin recargo. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -64,7 +81,17 @@
       "giro": true,
       "risa": true,
       "t": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
-      "por_que_hace_gracia": "Se revela la estafa descarada de la vecina apropiándose del dinero comunal."
+      "por_que_hace_gracia": "Se revela la estafa descarada de la vecina apropiándose del dinero comunal.",
+      "v": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -75,7 +102,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar en el portal es mío.",
-      "por_que_hace_gracia": "Al gorrón le molesta que le hagan competencia desleal en sus timos caseros."
+      "por_que_hace_gracia": "Al gorrón le molesta que le hagan competencia desleal en sus timos caseros.",
+      "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar en el portal es mío.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -86,7 +115,9 @@
         "felipe"
       ],
       "t": "Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Invocación a la inteligencia artificial tras pillar con las manos en la masa a la jefa."
+      "por_que_hace_gracia": "Invocación a la inteligencia artificial tras pillar con las manos en la masa a la jefa.",
+      "v": "Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -98,13 +129,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
-      "por_que_hace_gracia": "Neo expone que la supuesta sancionadora se autofacturó sin pestañear."
+      "por_que_hace_gracia": "Neo expone que la supuesta sancionadora se autofacturó sin pestañear.",
+      "v": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien multa a vecinos, termina pagando el pato.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien multa a vecinos, termina pagando el pato.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si mando un mensaje en silencio gasta menos datos?",
+      "t": "¿Si mando un mensaje en silencio gasta menos datos?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 151,
@@ -152,8 +216,6 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-12T08:15:44Z",
   "corregido_en_ronda": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -186,5 +248,7 @@
       "premisa": "Rosa cobra multas inventadas a los vecinos por mandar mensajes al chat comunitario hasta que descubren su cuenta personal en el enlace."
     },
     "fecha": "2026-12-12T08:17:32.210993Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-12T08:15:44Z"
 }

@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "626_jambo_reventa_cita_previa",
+    "set": "cocina2",
+    "hora": 11,
+    "moraleja": "Comprar turnos ajenos solo adelanta la propia estafa.",
+    "titulo_fijo": "CUANDO NO HAY CITA PREVIA NI DE MADRUGADA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Veinte euros por mi cita previa!",
+        "t": "¡Veinte euros por mi cita previa!",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+        "t": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+        "t": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Vendo turnos. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Vendo turnos. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "set": "calle",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Esto en Neogest Lab lo avisan antes. ¡Cedo los veinte!",
+        "t": "Esto en Neogest Lab lo avisan antes. ¡Cedo los veinte!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "enfado",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!",
+        "t": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Me manda al veterinario por ahorrar! ¡Que lo resuelva el Neo!",
+        "t": "¡Me manda al veterinario por ahorrar! ¡Que lo resuelva el Neo!",
+        "p": [
+          "felipe",
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+        "t": "Dato: la cita previa era canina. Felipe pagó veinte euros por pastillas contra las pulgas.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Comprar turnos ajenos solo adelanta la propia estafa.",
+        "t": "Comprar turnos ajenos solo adelanta la propia estafa.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si pido turno para quejarme me dan número para esperar la queja?",
+        "t": "¿Si pido turno para quejarme me dan número para esperar la queja?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 155,
+    "titulo_capitulo": "Turno con sobreprecio"
+  }
+]

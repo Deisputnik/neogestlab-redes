@@ -1,0 +1,274 @@
+{
+  "slug": "factura-luz-estimada-verano",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "El recibo estimado siempre engorda el bolsillo ajeno.",
+  "recuerdo": "Como la estufa que Concha apagaba pero seguía cobrando.",
+  "titulo_fijo": "CUANDO TE LLEGA EL RECIBO DE LUZ ESTIMADO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién consumió la luz si estaban de vacaciones?",
+  "giro": "La eléctrica facturó un consumo estimado ficticio de agosto.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón de bronca doméstica por recibos abusivos con cifra en segundo cero.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Llega una factura enorme de luz de verano cuando la casa estuvo vacía y la jefa ya exige cobrarla a todos.",
+  "resumen": "Rosa intenta cobrar una factura abusiva de luz de agosto a todos hasta que Neo descubre que era una estimación ficticia.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cuatrocientos euros de luz en agosto! ¡Pagad!",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "v": "¡Cuatrocientos euros de luz en agosto! ¡Pagad!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "No pagar esa factura es legal. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado que cree que ignorar deudas las invalida por completo.",
+      "v": "No pagar esa factura es legal. Lo vi en Tok Tok.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "risa": true,
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Gorrón oportunista vendiendo chatarra inútil ante la amenaza inminente de un corte de luz.",
+      "v": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "t": "Rosa Melano, en agosto la casa estuvo totalmente vacía.",
+      "por_que_hace_gracia": "Verdad inapelable que desvela que nadie consumió electricidad durante las vacaciones.",
+      "v": "Rosa Melano, en agosto la casa estuvo totalmente vacía.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! En verano no se paga.",
+      "por_que_hace_gracia": "Razonamiento callejero que declara el verano exento de obligaciones fiscales.",
+      "v": "¡Pero qué dices, loco! En verano no se paga.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡El recibo de agosto es una estimación inventada!",
+      "por_que_hace_gracia": "Descubrimiento de que la eléctrica cobró consumo ficticio y la administradora quería lucrárselo.",
+      "v": "¡El recibo de agosto es una estimación inventada!"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! La jefa ya cobró esa pasta.",
+      "por_que_hace_gracia": "El gorrón aireando las sospechas de estafa interna con total desparpajo.",
+      "v": "¡Qué pasa, loco! La jefa ya cobró esa pasta.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "cono_obra"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Cómeme los huevos! ¡Aquí se paga todo a partes iguales!",
+      "por_que_hace_gracia": "Respuesta visceral de Rosa intentando mantener el cobro a pesar del engaño destapado.",
+      "v": "¡Cómeme los huevos! ¡Aquí se paga todo a partes iguales!",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: en agosto estuvisteis de vacaciones. La factura es cero y la estimación mentira.",
+      "por_que_hace_gracia": "Neo desglosa la verdad contable desmontando el intento de cobro con precisión helada.",
+      "v": "Dato: en agosto estuvisteis de vacaciones. La factura es cero y la estimación mentira.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El recibo estimado siempre engorda el bolsillo ajeno.",
+      "emo": "normal",
+      "v": "El recibo estimado siempre engorda el bolsillo ajeno.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si apago la luz de la nevera, el yogur duerme?",
+      "t": "¿Si apago la luz de la nevera, el yogur duerme?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 161,
+  "titulo_capitulo": "Vatios de verano",
+  "avance_siguiente": "Siguiente episodio: la permanencia oculta en la toalla regalada del gimnasio.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr03",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "La compañía eléctrica factura consumos desorbitados mediante estimaciones erróneas durante meses en que la vivienda permaneció totalmente deshabitada."
+  },
+  "pregunta_final": {
+    "id": "pf161",
+    "tema": "consumo de luz",
+    "texto": "¿Si apago la luz de la nevera, el yogur duerme?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que reclaman a la compañía o de los que cobran por adelantado como Rosa?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
+      "por_que_incomoda": "Retrata la miseria cotidiana de vender objetos inútiles para sobrevivir en un barrio empobrecido."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: en agosto estuvisteis de vacaciones. La factura es cero y la estimación mentira.",
+      "por_que_incomoda": "Aceptar con fría naturalidad que la administradora estafa a sus propios allegados sin remordimiento."
+    }
+  ],
+  "siembra": {
+    "palabra": "agosto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa todavía no ha devuelto el dinero de la estimación de agosto."
+    }
+  ],
+  "premisa_una_frase": "Rosa exige pagar a medias una factura de luz desorbitada de agosto que nadie consumió porque estaban todos fuera.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "No pagar esa factura es legal. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Rosa Melano, en agosto la casa estuvo totalmente vacía.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Cómeme los huevos! ¡Aquí se paga todo a partes iguales!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa exige cobrar a todos una factura abusiva de luz de agosto aunque la casa estuvo desierta, hasta que se destapa que es una estimación ficticia."
+    },
+    "fecha": "2026-12-12T20:18:47.669940Z"
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-12T20:17:56Z"
+}
