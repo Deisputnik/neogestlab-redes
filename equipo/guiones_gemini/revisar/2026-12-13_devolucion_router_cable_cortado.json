@@ -20,7 +20,7 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "grita",
-      "t": "¡Nos cobran cincuenta euros por los cables!",
+      "t": "¿Quién ha cortado los cables del router?",
       "p": [
         "rosa",
         "padre"
@@ -43,13 +43,13 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "La caja vacía pesa igual. Lo vi en Tok Tok.",
+      "t": "Tú manda la caja vacía, que pesa igual. Lo vi en Tok Tok.",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe propone engañar a la mensajería pesando aire."
+      "por_que_hace_gracia": "Felipe intenta estafar a la compañía enviando una caja vacía porque lo vio en redes."
     },
     {
       "e": "gag",
@@ -80,13 +80,13 @@
       "h": "rosa",
       "emo": "ironia",
       "set": "salon3d",
-      "t": "Neogest Lab nos avisó del plazo. ¡Cómeme los huevos!",
+      "t": "Si te mueres, Neogest Lab cobra igual. ¡Cómeme los huevos!",
       "p": [
         "rosa",
         "padre"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Rosa mezcla el aviso técnico de la empresa con su agresividad habitual.",
+      "por_que_hace_gracia": "Rosa responde al drama mortal de su padre recordándole que la deuda no perdona.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -108,8 +108,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Aparece repitiendo su frase compulsivamente para mendigar en plena bronca familiar."
+      "t": "¡Qué pasa, loco! Pásame ese cable para empeñarlo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo interrumpe la bronca para pedir el cable cortado y empeñarlo antes de mendigar."
     },
     {
       "e": "gag",
@@ -129,24 +129,25 @@
       "e": "gag",
       "h": "jambo",
       "emo": "cansado",
+      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! Buen tendedero con cables, tronco.",
-      "por_que_hace_gracia": "Elogia la chapuza de tender ropa en cables de fibra con total naturalidad."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Calzones con máxima cobertura, tronco!",
+      "por_que_hace_gracia": "Jambo aplaude la chapuza técnica imaginando los calzones con mejor cobertura que la casa."
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "enfado",
-      "t": "Secaban rápido. Que lo resuelva el Neo.",
+      "t": "¡Con la fibra secan volando y sin pinzas! Que pague Neo.",
       "p": [
         "felipe",
         "neo"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe defiende su estupidez técnica con orgullo doméstico."
+      "por_que_hace_gracia": "Felipe defiende su chapuza asegurando que la fibra óptica seca más rápido sin pinzas."
     },
     {
       "e": "remate",
@@ -157,8 +158,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: Rosa Melano ya pagó cincuenta euros por los cables destrozados.",
-      "por_que_hace_gracia": "Neo constata que el banco ya ejecutó el cobro íntegro sin contemplaciones."
+      "t": "Dato: el router costaba cincuenta euros. Los cables, dos. Los calzones de Felipe eran de tres euros.",
+      "por_que_hace_gracia": "Neo desglosa los costes en tres tiempos y deja en ridículo a Felipe por sus calzones."
     },
     {
       "e": "cierre",
@@ -217,42 +218,16 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: el gancho anuncia lo que pasa en lugar de abrir una pregunta o acusación con misterio que se resuelva al final",
-      "RISA: la réplica de Jambo en la escena 5 es solo acumulación de coletillas sin petición ligada al router",
-      "RISA: el remate de Neo solo constata que ya se cobró en vez de dejar en evidencia en tres tiempos",
-      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "el capítulo 168 ya está usado por otro guion: usa el número que te toca (biblia §15)",
+      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
+      "escena 7: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
     ],
-    "arreglo_sugerido": "Abrir con acusación directa en pregunta ('¿Quién ha cortado los cables del router?'), hacer que Jambo pida el trozo de cable para empeñarlo antes de soltar su coletilla, y reescribir el remate de Neo en tres tiempos exponiendo a Felipe (ej: 'Dato: el router costaba cincuenta euros. El cable, dos. Los calzones de Felipe eran de tres euros.')",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "La caja vacía pesa igual. Lo vi en Tok Tok.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Felipe cortó los cables del router para tender calzones!",
-          "mecanismo": "verdad que nadie quería oír"
-        },
-        {
-          "frase": "¡Pero qué dices, loco! Buen tendedero con cables, tronco.",
-          "mecanismo": "comparación imposible"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        4,
-        5
-      ],
-      "premisa": "Rosa quiere evitar la penalización de cincuenta euros por devolver un router al que le faltan los cables."
-    },
-    "fecha": "2026-12-13T11:30:28.703815Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-13T18:52:10Z"
   }
 }

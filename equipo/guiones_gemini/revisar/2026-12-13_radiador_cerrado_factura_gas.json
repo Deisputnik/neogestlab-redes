@@ -64,7 +64,7 @@
         "conchaqueton"
       ],
       "plano": "general",
-      "t": "¡Doscientos euros de gas por tocar el termostato!"
+      "t": "¿Quién puso el gas a doscientos euros?"
     },
     {
       "e": "gag",
@@ -113,8 +113,8 @@
         "conchaqueton"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Entrada oportunista del pícaro soltando sus frases fijas de pedigüeño.",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos."
+      "por_que_hace_gracia": "Pide limosna en mitad del frío amenazando con quemar los muebles del piso.",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, o quemo los muebles."
     },
     {
       "e": "gag",
@@ -146,13 +146,13 @@
       "e": "gag",
       "h": "jambo",
       "emo": "pregunta",
-      "por_que_hace_gracia": "El pícaro intenta vender combustible sucio en mitad de la pelea.",
+      "por_que_hace_gracia": "Intenta vender carbón aprovechando que Rosa tiene su habitación como una sauna.",
       "p": [
         "jambo",
         "rosa"
       ],
       "plano": "medio",
-      "t": "¡Qué pasa, loco! ¿Alguien me compra este saco de carbón?"
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¿Me compras carbón?"
     },
     {
       "e": "gag",
@@ -193,43 +193,17 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: R3 (la escena 5 de Jambo es exclusivamente relleno de coletillas y muletillas sin chiste ni petición derivada del conflicto)",
-      "RISA: R1 (el gancho de Rosa tiene 8 palabras y no plantea una pregunta abierta con misterio o acusación que solo se resuelva al final, sino una exclamación anunciando el lío)",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "el capítulo 166 ya está usado por otro guion: usa el número que te toca (biblia §15)",
+      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
+      "giro sin sembrar: «termostato» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro",
+      "PADRE: al capítulo 166 le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"
     ],
-    "arreglo_sugerido": "Ajustar el gancho a 4-7 palabras con pregunta abierta (ej: '¿Quién puso el gas a doscientos euros?') y reescribir la escena 5 para que Jambo no suelte solo coletillas vacías, vinculando su petición al frío o fusionándola con su intento de venta de carbón.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "Abriendo la nevera sale calor residual. Lo vi en Tok Tok.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "El frío conserva la carne, pero aquí nos está momificando gratis.",
-          "mecanismo": "comparación imposible"
-        },
-        {
-          "frase": "¿Alguien me compra este saco de carbón?",
-          "mecanismo": "el que saca tajada"
-        },
-        {
-          "frase": "¡Cómeme los huevos! ¡Mi habitación necesita clima tropical!",
-          "mecanismo": "desvergüenza con nombre de estrategia"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        5
-      ],
-      "premisa": "Rosa acusa a Concha de disparar la factura del gas manipulando el termostato, pero se descubre que era la propia Rosa quien lo tenía al máximo."
-    },
-    "fecha": "2026-12-13T09:16:57.026382Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-13T18:51:15Z"
   }
 }

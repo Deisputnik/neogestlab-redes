@@ -6,7 +6,7 @@
   "titulo_capitulo": "Trescientos euros del aire",
   "premisa_una_frase": "Felipe cree que le ingresarán trescientos euros por un enlace de internet, pero Neo demuestra que pagó comisión por un timo evidente.",
   "titulo_fijo": "CUANDO TE CREES LA AYUDA DE INTERNET",
-  "gancho_tipo": "afirmacion_imposible",
+  "gancho_tipo": "pregunta_acusatoria",
   "promesa": "¿Cobrará Felipe la supuesta ayuda de trescientos euros?",
   "giro": "Felipe no cobró la ayuda: pagó cincuenta euros de gestión al timador.",
   "marca": false,
@@ -58,13 +58,13 @@
     {
       "e": "gancho",
       "h": "felipe",
-      "emo": "chulea",
+      "emo": "enfado",
       "p": [
         "felipe",
         "sindy"
       ],
       "plano": "general",
-      "t": "¡Nos ingresan trescientos pavos gratis hoy mismo!"
+      "t": "¿Por qué dudas de mis trescientos euros?"
     },
     {
       "e": "gag",
@@ -106,13 +106,13 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Gorroneo automático con muletilla de calle pidiendo parte del botín ficticio.",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos."
+      "por_que_hace_gracia": "Intenta revender turnos para un enlace gratuito antes de pedir dinero por sus hijos.",
+      "t": "¡Qué pasa, loco! Vendo turnos para ese enlace. Dame algo, por mis hijos."
     },
     {
       "e": "gag",
@@ -144,25 +144,26 @@
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
-      "por_que_hace_gracia": "Ofrece un préstamo usurero a la víctima con descaro callejero.",
+      "por_que_hace_gracia": "Ofrece un préstamo usurero a la víctima aprovechando su desesperación.",
       "p": [
         "jambo",
         "felipe"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Te presto diez euros al treinta por ciento."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Te presto cincuenta al doble."
     },
     {
       "e": "gag",
       "h": "rosa",
-      "emo": "grita",
-      "por_que_hace_gracia": "Bronca furibunda de Rosa exigiendo el reembolso del dinero estafado.",
+      "emo": "seco",
+      "risa": true,
+      "por_que_hace_gracia": "Rosa adopta tono frío de ventanilla oficial y le cobra intereses por su timo.",
       "p": [
         "rosa",
         "felipe"
       ],
       "plano": "primerplano",
-      "t": "¡Eres un inútil! ¡Paga tú los cincuenta que faltan!"
+      "t": "Ventanilla doméstica: debe cincuenta euros más veinte por tramitar su timo."
     },
     {
       "e": "remate",
@@ -174,7 +175,7 @@
       ],
       "plano": "primerplano",
       "por_que_hace_gracia": "Neo expone en tres tiempos la pérdida neta del crédulo.",
-      "t": "Dato: la ayuda prometía trescientos euros. El enlace costó cincuenta. Saldo negativo."
+      "t": "Dato: prometían trescientos euros. El enlace costó cincuenta. Saldo negativo."
     },
     {
       "e": "cierre",
@@ -191,45 +192,18 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: la réplica 5 de Jambo ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es relleno y solo coletilla sin una petición cómica vinculada al conflicto del enlace.",
-      "RISA: el gancho ('¡Nos ingresan trescientos pavos gratis hoy mismo!') es una afirmación que anuncia lo que pasa en lugar de una pregunta o misterio con dinero o culpa en el segundo cero.",
-      "RISA: la réplica 9 de Rosa ('¡Eres un inútil! ¡Paga tú los cincuenta que faltan!') es una queja/insulto sin mecanismo de comedia.",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "falta \"gancho_tipo\" (conflicto_en_marcha, afirmacion_imposible, amenaza_con_plazo o pregunta_abierta)",
+      "el capítulo 165 ya está usado por otro guion: usa el número que te toca (biblia §15)",
+      "pregunta_final repetida: ya se usó en otro guion o está marcada como usada; inventa otra original",
+      "escena 9: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
+      "PADRE: al capítulo 165 le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"
     ],
-    "arreglo_sugerido": "Reformular el gancho como pregunta acusatoria de Felipe o Sindy sobre los 300 euros. Reescribir la escena 5 de Jambo para que intente vender algo absurdo o cobrar comisión por el enlace antes de soltar la coletilla. Cambiar la réplica 9 de Rosa por desvergüenza o tono de ventanilla de Hacienda en vez de insultar.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "Con trescientos pavos como jamón. Que pase hambre el mes que viene.",
-          "mecanismo": "verdad que nadie quería oír"
-        },
-        {
-          "frase": "Solo pinché un enlace oficial. Lo vi en Tok Tok.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Qué pasa, loco! Te presto diez euros al treinta por ciento.",
-          "mecanismo": "el que saca tajada"
-        },
-        {
-          "frase": "Dato: la ayuda prometía trescientos euros. El enlace costó cincuenta. Saldo negativo.",
-          "mecanismo": "literalidad y cifra exacta"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        5,
-        9
-      ],
-      "premisa": "Felipe cree que va a cobrar una ayuda pública por internet pero cae en un timo que le cuesta cincuenta euros."
-    },
-    "fecha": "2026-12-13T09:15:27.020265Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-13T18:53:25Z"
   }
 }
