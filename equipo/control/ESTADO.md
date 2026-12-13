@@ -1,16 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 19:12 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
+Última pasada: 2026-12-13 19:16 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 18.9 | ninguna |
+| 621_jambo_devolucion_router_cable_cortado | sin_nota | Calidad | 12.2 | R2 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 18.8 | ninguna |
+| 622_jambo_resguardo_tinte_bata_reclamacion | sin_nota | Calidad | 20.2 | R2 |
+| 623_jambo_alquiler_sofa_por_horas | sin_render | Supervisor | 36.2 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-13T19:16:16Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-13T09:35:52Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-13T09:35:52Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-13T16:10:15Z · R6 · montar_episodio.py · montado
 - 2026-12-13T17:10:21Z · R9 · expirar cola/rec550_ex0_deberes_mates_ia · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h
@@ -20,6 +22,7 @@
 - 2026-12-13T19:03:36Z · R6 · montar_episodio.py · montado
 - 2026-12-13T19:03:36Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-13T19:10:53Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-13T19:16:16Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-10T04:39:06Z · 585_jambo_fin_de_mes_dia_doce · rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
@@ -41,7 +44,7 @@
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 0.2 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
+- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)
