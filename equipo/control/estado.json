@@ -1,65 +1,10 @@
 {
- "hora_utc": "2026-12-13 22:00 UTC",
+ "hora_utc": "2026-12-13 22:02 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "625_sabias_que_primer_cajero_automatico"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "626_jambo_reventa_cita_previa"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "627_jambo_chat_vecinos_multa_emojis"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "628_jambo_factura_luz_estimada_verano"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "629_jambo_oferta_fibra_router_permanencia"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "630_sabias_que_primer_sms_navidad"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 19 min (mínimo 25))",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -172,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.1,
+   "horas_para_salir": 16.0,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -187,12 +132,12 @@
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
    "urgencia": 1,
    "horas_para_salir": 57.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
+   "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
+   "regla": "ninguna"
   },
   {
    "pieza": "626_jambo_reventa_cita_previa",
@@ -217,7 +162,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.7,
+   "horas_para_salir": 92.6,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -234,11 +179,10 @@
  "piezas": {
   "paradas": 8,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 1,
+   "rechazada": 2,
    "sin_render": 6
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -247,16 +191,9 @@
   "aprobadas": 15
  },
  "cola": {
-  "neo_futuros": 17,
+  "neo_futuros": 15,
   "guiones_pendientes": 0,
-  "montadas": [
-   "625_sabias_que_primer_cajero_automatico",
-   "626_jambo_reventa_cita_previa",
-   "627_jambo_chat_vecinos_multa_emojis",
-   "628_jambo_factura_luz_estimada_verano",
-   "629_jambo_oferta_fibra_router_permanencia",
-   "630_sabias_que_primer_sms_navidad"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {

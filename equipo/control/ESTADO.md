@@ -1,25 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 22:00 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-13 22:02 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 625_sabias_que_primer_cajero_automatico | sin_render | Supervisor | 12.5 | R7 |
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.1 | ninguna |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.0 | ninguna |
 | 630_sabias_que_primer_sms_navidad | sin_render | Supervisor | 36.5 | R7 |
-| 624_jambo_basura_chat_comunidad | sin_nota | Calidad | 57.5 | R2 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.5 | ninguna |
 | 626_jambo_reventa_cita_previa | sin_render | Supervisor | 70.5 | R7 |
 | 627_jambo_chat_vecinos_multa_emojis | sin_render | Supervisor | 81.5 | R7 |
-| 628_jambo_factura_luz_estimada_verano | sin_render | Supervisor | 92.7 | R7 |
+| 628_jambo_factura_luz_estimada_verano | sin_render | Supervisor | 92.6 | R7 |
 | 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T19:16:16Z · R6 · montar_episodio.py · montado
