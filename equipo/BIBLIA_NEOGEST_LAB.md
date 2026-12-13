@@ -636,6 +636,8 @@ Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neo
 
 Todos los documentos `claude/…` están en el proyecto de claude.ai «Neogest Lab Corporativo».
 
+Desglosados de la Biblia el 13-12-2026 para aligerarla: procedimientos de apps (procedimiento, buenas prácticas y lista legal) en `claude/BIBLIA-PROCEDIMIENTOS-APPS.md` (repo: `equipo/BIBLIA_PROCEDIMIENTOS_APPS.md`), que se lee solo al crear, rehacer o cerrar una app; historial retirado en `equipo/archivo/BIBLIA_archivo_2026-12-13.md`.
+
 | Recurso | Enlace |
 |---|---|
 | Logo 2026 | https://media.base44.com/images/public/6ae5244d4e2b32702f0a3cd6/711454aae_neogestlab-logo-2026.webp |
