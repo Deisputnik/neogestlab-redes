@@ -185,8 +185,8 @@ def validar_padre(escenas):
 
 # 13/12/2026 (orden del dueño: «solo he visto 1 o 2 nuevos con la cabra, el padre…»): hasta hoy el padre era «opcional» en el prompt y el modelo nunca lo usaba
 # (0 de 17 episodios en cola). Ahora lo decide el CÓDIGO por número de capítulo, como el guiño de país: 1 de cada PADRE_FRECUENCIA episodios de El Jambo lleva
-# al padre (1-2 réplicas) y, con él, un momento del arco de Rosa. Revertir: PADRE_FRECUENCIA = 0 (vuelve a ser opcional y sin comprobación).
-PADRE_FRECUENCIA = 2
+# al padre (1-2 réplicas) y, con él, un momento del arco de Rosa (la frecuencia se fija abajo: hoy, todos). Revertir: PADRE_FRECUENCIA = 0 (vuelve a ser opcional y sin comprobación).
+PADRE_FRECUENCIA = 1   # 13/12/2026 (2.ª orden del dueño: «en todos aparecen el padre, la cabra, los nuevos roles»): 1 = todos los episodios de El Jambo; 2 = uno de cada dos
 
 
 def toca_padre(capitulo):
@@ -212,10 +212,10 @@ def comprobar_padre_capitulo(ep, escenas):
         return []
     suyas = [e for e in escenas if isinstance(e, dict) and e.get("h") == PADRE]
     if t and not suyas:
-        return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código, 1 de cada {PADRE_FRECUENCIA}): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» "
+        return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» "
                 "ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"]
     if not t and (suyas or con_padre(escenas)):
-        return [f"PADRE: al capítulo {cap} no le toca el padre (1 de cada {PADRE_FRECUENCIA}, decidido por código): quita sus réplicas y que no salga en escena"]
+        return [f"PADRE: al capítulo {cap} no le toca el padre (decidido por código): quita sus réplicas y que no salga en escena"]
     return []
 
 

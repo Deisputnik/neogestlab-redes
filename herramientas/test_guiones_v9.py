@@ -39,7 +39,8 @@ def sustituir(g, indice, texto):
 class Gancho(unittest.TestCase):
     def test_el_guion_de_ejemplo_pasa_todo(self):
         self.assertEqual(HG.comprobar(F.guion_v9()), [])
-        with mock.patch.object(GP, "AUDIENCIA", SIN_ARCHIVO), mock.patch.object(GP, "_guiones_con_capitulo", return_value=[]):
+        with mock.patch.object(GP, "AUDIENCIA", SIN_ARCHIVO), mock.patch.object(GP, "_guiones_con_capitulo", return_value=[]), \
+                mock.patch.object(FSE, "PADRE_FRECUENCIA", 0):   # 13/12/2026: el padre es obligatorio por código; este test no lo mide
             self.assertEqual(G._validar(F.guion_v9()), [])
 
     def test_gancho_con_saludo_o_preambulo(self):
@@ -420,13 +421,18 @@ if __name__ == "__main__":
 
 class PadreCadaDos(unittest.TestCase):
     """13/12/2026: el padre de Rosa lo decide el código por capítulo (1 de cada 2), no el modelo."""
+    def test_hoy_todos_llevan_padre(self):
+        self.assertTrue(all(FSE.toca_padre(c) for c in range(900, 960)))
+
     def test_decide_el_codigo_y_es_estable(self):
+      with mock.patch.object(FSE, "PADRE_FRECUENCIA", 2):
         v = [FSE.toca_padre(c) for c in range(900, 960)]
         self.assertEqual(v, [FSE.toca_padre(c) for c in range(900, 960)])
         self.assertTrue(20 <= sum(v) <= 40)
         self.assertIsNone(FSE.toca_padre(None)); self.assertIsNone(FSE.toca_padre("x")); self.assertIsNone(FSE.toca_padre(True))
 
     def test_capitulo_con_padre_sin_padre_se_rechaza_y_al_reves(self):
+      with mock.patch.object(FSE, "PADRE_FRECUENCIA", 2):
         con = next(c for c in range(900, 960) if FSE.toca_padre(c)); sin = next(c for c in range(900, 960) if not FSE.toca_padre(c))
         esc_sin = [{"h": "rosa", "t": "Hola"}, {"h": "felipe", "t": "Eh"}]
         esc_con = esc_sin + [{"h": "padre", "e": "gag", "t": "Eso es un problema de mi corasón."}]
