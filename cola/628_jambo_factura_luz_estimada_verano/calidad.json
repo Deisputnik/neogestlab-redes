@@ -1,22 +1,30 @@
 {
   "aprobado": true,
-  "nota": 91,
-  "comentario": "Episodio 161 «Vatios de verano»: técnica correcta (1080x1920, 59.3s, -14.28 LUFS, pico -1.43dB, sin silencios), apertura en frío con título desde fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa, cierre con prueba gratuita. Caso real cr03 citado y anonimizado sin cifras añadidas. Cumple gancho del segundo cero y pasa el umbral de dos risas claras con mecanismo reconocible, por lo que no aplica el tope de 89 de V8.",
+  "nota": 93,
+  "comentario": "Episodio 161 \"Vatios de verano\": apertura en frío correcta (título \"CUANDO TE LLEGA EL RECIBO DE LUZ ESTIMADO\" desde el fotograma 0, cifra en el primer segundo), gancho en el segundo cero cumplido, cuatro risas con mecanismo claro y reconocible, humor negro sobre facturación abusiva basado en caso real cr03, giro sembrado y remate de Neo que cierra el hilo. Técnico correcto: 1080x1920, 59.3s, -14.28 LUFS, pico -1.43 dB, sin silencios, marca 2026 correcta en insignia y cierre sin plano de casa. Texto del post con estructura de 3 líneas, cierre de prueba gratuita, hashtags correctos, sin \"moraleja\" escrita ni embudo prohibido.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Cuatrocientos euros de luz en agosto! ¡Pagad!» (7 palabras), surge en mitad del lío con una cifra de dinero y una orden de pago inmediata; la pregunta implícita (¿quién consumió realmente esa luz y por qué hay que pagar ya?) solo se resuelve en el giro/remate cuando se descubre que era una estimación ficticia."
+    "por_que": "La primera frase '¡Cuatrocientos euros de luz en agosto! ¡Pagad!' (6 palabras) está en mitad del lío, con cifra concreta y una orden de pago que implica culpa/plazo, y plantea la pregunta de quién consumió realmente esa luz, que solo se resuelve con el giro y el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "No pagar esa factura es legal. Lo vi en Tok Tok.",
-      "mecanismo": "Lógica absurda defendida en serio: el cuñado enterado cree que ver algo en redes invalida una deuda real."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe como cuñado enterado que cree que ignorar una deuda la invalida."
     },
     {
       "frase": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
-      "mecanismo": "El que saca tajada del desastre: el gorrón convierte la amenaza de un corte de luz en oportunidad de venta ambulante, rematado con su coletilla obligatoria."
+      "mecanismo": "El que saca tajada del desastre: el Pintas aprovecha el corte de luz para vender chatarra, con su coletilla obligatoria integrada en el chiste."
+    },
+    {
+      "frase": "Rosa Melano, en agosto la casa estuvo totalmente vacía.",
+      "mecanismo": "Verdad que nadie quería oír: Sindy destapa que nadie pudo consumir esa luz."
+    },
+    {
+      "frase": "¡El recibo de agosto es una estimación inventada!",
+      "mecanismo": "Recuperación/giro: revela que la factura abusiva que Rosa quería cobrar a todos era ficticia, cambiando el culpable de la historia."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-13T22:11:49Z",
+  "fecha": "2026-12-13T22:13:09Z",
   "revisor": "Calidad (API)"
 }
