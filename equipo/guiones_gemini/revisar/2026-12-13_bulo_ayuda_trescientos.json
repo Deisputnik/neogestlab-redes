@@ -191,5 +191,45 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: la réplica 5 de Jambo ('¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.') es relleno y solo coletilla sin una petición cómica vinculada al conflicto del enlace.",
+      "RISA: el gancho ('¡Nos ingresan trescientos pavos gratis hoy mismo!') es una afirmación que anuncia lo que pasa en lugar de una pregunta o misterio con dinero o culpa en el segundo cero.",
+      "RISA: la réplica 9 de Rosa ('¡Eres un inútil! ¡Paga tú los cincuenta que faltan!') es una queja/insulto sin mecanismo de comedia.",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+    ],
+    "arreglo_sugerido": "Reformular el gancho como pregunta acusatoria de Felipe o Sindy sobre los 300 euros. Reescribir la escena 5 de Jambo para que intente vender algo absurdo o cobrar comisión por el enlace antes de soltar la coletilla. Cambiar la réplica 9 de Rosa por desvergüenza o tono de ventanilla de Hacienda en vez de insultar.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con trescientos pavos como jamón. Que pase hambre el mes que viene.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Solo pinché un enlace oficial. Lo vi en Tok Tok.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Te presto diez euros al treinta por ciento.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: la ayuda prometía trescientos euros. El enlace costó cincuenta. Saldo negativo.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        5,
+        9
+      ],
+      "premisa": "Felipe cree que va a cobrar una ayuda pública por internet pero cae en un timo que le cuesta cincuenta euros."
+    },
+    "fecha": "2026-12-13T09:15:27.020265Z"
+  }
 }
