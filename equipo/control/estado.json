@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-13 02:19 UTC",
+ "hora_utc": "2026-12-13 02:20 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T02:19:51Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec560_gp0_paquete_firmado_portal",
-   "piezas": [
-    "rec560_gp0_paquete_firmado_portal"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 12 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",

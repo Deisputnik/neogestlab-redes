@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 02:19 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
+Última pasada: 2026-12-13 02:20 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,7 +7,7 @@
 | rec550_ex0_deberes_mates_ia | rechazada | Creador | 8.8 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-13T02:19:51Z · R9 · expirar cola/rec560_gp0_paquete_firmado_portal · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-12T11:10:24Z · R8 · lanzar guionista_gemini.yml · lanzado
