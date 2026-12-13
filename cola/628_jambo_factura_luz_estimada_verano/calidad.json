@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 161 «Vatios de verano»: técnica correcta (1080x1920, 59.3s, -14.28 LUFS, pico -1.43dB, sin silencios), apertura en frío con título desde fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa, cierre con prueba gratuita. Caso real cr03 citado y anonimizado sin cifras añadidas. Cumple gancho del segundo cero y pasa el umbral de dos risas claras con mecanismo reconocible, por lo que no aplica el tope de 89 de V8.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Cuatrocientos euros de luz en agosto! ¡Pagad!» (7 palabras), surge en mitad del lío con una cifra de dinero y una orden de pago inmediata; la pregunta implícita (¿quién consumió realmente esa luz y por qué hay que pagar ya?) solo se resuelve en el giro/remate cuando se descubre que era una estimación ficticia."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "No pagar esa factura es legal. Lo vi en Tok Tok.",
+      "mecanismo": "Lógica absurda defendida en serio: el cuñado enterado cree que ver algo en redes invalida una deuda real."
+    },
+    {
+      "frase": "¡Qué pasa, loco! Vendo linternas. Dame algo, por mis hijos.",
+      "mecanismo": "El que saca tajada del desastre: el gorrón convierte la amenaza de un corte de luz en oportunidad de venta ambulante, rematado con su coletilla obligatoria."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T22:11:49Z",
+  "revisor": "Calidad (API)"
+}

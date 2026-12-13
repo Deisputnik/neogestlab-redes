@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 163 'Fibra con trampa' cumple formato técnico (65.3s, 1080x1920, pico -1.36dB, sin silencios largos), apertura en frío correcta con título desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa al final. Gancho en segundo cero cumple (dinero + lío concreto). Hay al menos dos risas claras con mecanismo reconocible (confesión desvergonzada del Pintas robando un router, sentencia falsa de Felipe citando 'Tok Tok' como autoridad, y el giro de Felipe confesando que firmó paquetes extra por quitarse al comercial de encima). Historia coherente en una frase causal: una oferta de router gratis por teléfono acaba subiendo la factura porque Felipe firmó paquetes prémium para colgar rápido al comercial; el giro sale de lo sembrado (Felipe atendiendo la llamada) y el remate de Neo cierra ese mismo hilo. Coletilla del Pintas presente y es parte del chiste. Sin palabra 'moraleja' en vídeo ni post. Texto del post con estructura correcta (situación, destinatario, pregunta con palabra, hashtags, cierre de prueba gratuita) y cierre de Facebook con el enlace en comentario, no en texto.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' plantea en 6 palabras un conflicto de dinero y contradicción (prometieron gratis, cobran) que solo se resuelve al final cuando Neo revela que Felipe firmó paquetes prémium por teléfono."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Qué pasa, loco! Robé un router. Dame algo, por mis hijos.",
+      "mecanismo": "desvergüenza con nombre de estrategia: el Pintas confiesa un robo como si fuera un favor y acto seguido pide algo a cambio"
+    },
+    {
+      "frase": "Las grabaciones de voz no valen. Lo vi en Tok Tok.",
+      "mecanismo": "sentencia falsa defendida en serio citando una fuente ridícula como autoridad (lógica absurda defendida en serio)"
+    },
+    {
+      "frase": "¡Firmé todo por teléfono para quedarme el router gratis!",
+      "mecanismo": "confesión culpable que gira el foco del problema hacia la propia torpeza/vagancia del personaje"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T22:11:52Z",
+  "revisor": "Calidad (API)"
+}
