@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: apertura en frío correcta, técnica impecable (-14.56 LUFS, pico -1.27 dB, sin silencios, 59.9s), marca 2026 correcta en insignia y cierre. Guion v7 con comprobación mecánica completa (caso real cr02 citado y anonimizado, coletilla del Pintas, escena de risa en el giro). Cumple V8: gancho en segundo cero con cifra y pregunta abierta, y al menos tres risas claras con mecanismo reconocible (literalidad bursátil, comparación imposible con humor negro, y el giro del caniche). Enseñanza final es refrán con mala leche, no folleto. Historia coherente en una frase causal: Rosa revende un turno que resulta ser cita veterinaria; el remate de Neo cierra ese mismo hilo.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Veinte euros por mi cita previa!' (5 palabras) plantea en mitad del lío, con cifra de dinero, la pregunta de si la cita es real o una estafa; se contesta solo al final con el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder, Rosa Melano! ¡El ambulatorio no lleva corretaje!",
+      "mecanismo": "literalidad/comparación imposible: usa terminología bursátil (corretaje) para un trapicheo sanitario de cocina"
+    },
+    {
+      "frase": "Aquí es más fácil pillar herencia ajena que hueco con el doctor.",
+      "mecanismo": "comparación imposible con humor negro: equipara la espera médica con heredar de un extraño"
+    },
+    {
+      "frase": "¡Pero qué dices, loco! ¡Esa cita previa es para lavar al caniche!",
+      "mecanismo": "giro/recuperación: destapa que la codiciada cita médica era en realidad veterinaria"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T22:08:39Z",
+  "revisor": "Calidad (API)"
+}

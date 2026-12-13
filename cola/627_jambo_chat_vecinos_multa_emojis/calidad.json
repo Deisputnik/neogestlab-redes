@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 151 «Administradora de pacotilla»: técnica correcta (1080x1920, 59,6 s, -14,31 LUFS, pico -1,17 dBFS, sin silencios), apertura en frío con título ≤10 palabras desde el fotograma 0, marca e isotipo 2026 correctos en insignia y cierre (sin plano de casa al cierre). Historia coherente en una frase causal (Rosa impone multas falsas al chat vecinal y Neo destapa que se las cobra a sí misma); todas las escenas escalan el mismo conflicto, el giro (el alias bancario de Rosa) sale de lo sembrado en el gancho, y el remate de Neo cierra ese mismo hilo con cifra exacta. Gancho en segundo cero válido. Dos risas claras con mecanismo más el remate (ver risas_detectadas). Enseñanza con forma de refrán de bar, sin folleto ni \"moraleja\". Registro vulgar correcto en todo el reparto salvo Neo. Post con estructura de 3 líneas, prueba gratuita, hashtags en rango, sin embudo prohibido, enlace en comentario de Facebook. Voz ElevenLabs reparto completo, válida.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Cinco euros por abrir ese enlace!» (6 palabras), arranca en mitad del lío, con una cifra de dinero de por medio, y plantea la pregunta de quién cobra esa multa y por qué, que solo se resuelve con el giro y el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
+      "mecanismo": "verdad que nadie quería oír / revelación que deja en evidencia a quien sanciona a los demás por el mismo delito que comete ella"
+    },
+    {
+      "frase": "Felipe Lotas, pagar por respirar es tu afición favorita.",
+      "mecanismo": "comparación imposible / verdad incómoda con exageración sobre la pasividad de Felipe ante los abusos de Rosa"
+    },
+    {
+      "frase": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "mecanismo": "literalidad y cifra exacta en tres tiempos, con el golpe (que se cobra a sí misma) al final de la frase"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T22:08:51Z",
+  "revisor": "Calidad (API)"
+}

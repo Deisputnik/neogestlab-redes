@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Formato «¿Sabías que?» correcto: dato verificado contra las dos fuentes citadas en post.json (Barclays y Guinness World Records), coincide exactamente año, lugar, importe y nombre del actor. Técnica en regla: 47.9 s, 1080x1920, pico -1.56 dBFS, LUFS -14.78, sin silencios largos. Apertura en frío con titulo_fijo desde el fotograma 0, casa a los 0.7s tras el gancho (casa_pos=1), cierre con pregunta absurda del Jambo y «Sin créditos de uso.» de Neo, tarjeta final con el logo 2026 completo, «By Neogest Lab» y «Pide tu prueba gratuita», sin URL en pantalla. Texto del post con la estructura exigida (situación/destinatario/pregunta con palabra), 3 hashtags, avisos de IA y música, sin «moraleja» ni embudos de comentario. Voz ElevenLabs (reparto completo), remate de Neo con contraste seco («salió dinero, no como en tu cuenta corriente») y un par de golpes con mecanismo de ironía/literalidad. No se le exige el bloque V8 de risa/gancho porque es un recorte tipo «¿Sabías que?», no un episodio de caso real de El Jambo.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "No aplica el criterio estricto de episodio de caso real (es formato ¿Sabías que?), pero el gancho «¿Sabías que un actor estrenó el primer cajero?» se lee y oye desde el fotograma 0 con el titulo_fijo en pantalla, cumpliendo el requisito propio de este formato (gancho ¿Sabías que...? en menos de 3s)."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Hoy metes la tarjeta y el cajero te mira con mucha pena.",
+      "mecanismo": "personificación/ironía: el cajero como alguien que compadece al usuario sin saldo"
+    },
+    {
+      "frase": "En aquel estreno salió dinero, no como en tu cuenta corriente.",
+      "mecanismo": "remate con contraste seco (literalidad de Neo), deja en evidencia a Felipe"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T22:08:36Z",
+  "revisor": "Calidad (API)"
+}
