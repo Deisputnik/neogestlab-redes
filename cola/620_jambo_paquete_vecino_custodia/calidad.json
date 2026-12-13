@@ -1,38 +1,35 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio sólido: apertura en frío correcta (título sobre la escena del lío desde el fotograma 0), gancho con pregunta real planteada en 5 palabras, al menos cuatro golpes con mecanismo de humor reconocible y giro sembrado que el remate de Neo cierra con cifra exacta. Técnica impecable (1080x1920, 56.2s, -14.11 LUFS, pico -1.34dB, sin silencios), marca y cierre con isotipo 2026 correctos, bloqueos V1-V7 todos presentes (caso real cr19, final en voz con pregunta absurda, risas marcadas en escenas 6 y 8 coincidentes con el guion, coletilla del Pintas, sin sustancias ni política), e historia resumible en una frase causal sin cabos sueltos.",
+  "comentario": "Episodio sólido y coherente: apertura en frío correcta (título \"CUANDO EL VECINO TE SECUESTRA EL PAQUETE\" sobre la escena del lío desde el fotograma 0), gancho de 5 palabras que plantea una pregunta (quién tiene las botas/paquete) que solo se contesta en el remate. Al menos cuatro golpes con mecanismo de humor reconocible (el que saca tajada, lógica absurda con fuente ridícula, desvergüenza con jerga de Hacienda, giro de las botas puestas) y remate de Neo con cifra exacta que deja en evidencia al vecino. Historia resumible en una frase causal, sin escenas sueltas: el conflicto del paquete retenido se agrava y se resuelve en el mismo hilo. Técnica impecable (1080x1920, 56.2s, -14.11 LUFS, pico -1.34dB, sin silencios), marca y tarjeta de cierre con isotipo 2026 correctos, sin casa al cierre. Bloqueos V1-V7 todos presentes (caso real cr19, final en voz con pregunta absurda y \"Sin créditos de uso.\", risas marcadas en escenas 6 y 8 coincidentes con el guion y con los golpes más fuertes, coletilla del Pintas, sin sustancias ni política de partidos). Bloque V8 cumplido: gancho en segundo cero y más de dos risas claras con mecanismo.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Exijo saber quién tiene mis botas!' (5 palabras), arranca en mitad del lío con una acusación concreta y plantea una pregunta (quién tiene las botas / qué pasó con el paquete) que solo se contesta en el remate de Neo."
+    "por_que": "La primera frase, '¡Exijo saber quién tiene mis botas!' (5 palabras), arranca en mitad del lío con una acusación concreta sobre un paquete retenido y plantea una pregunta (quién tiene las botas/qué pasó con el paquete) que solo se contesta en el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "Custodia de felpudo. Dame algo, por mis hijos.",
-      "mecanismo": "el que saca tajada del desastre: el Pintas cobra por 'custodiar' correspondencia ajena que ha secuestrado"
+      "mecanismo": "el que saca tajada del desastre: el Pintas cobra una comisión por 'custodiar' correspondencia ajena que ha secuestrado"
     },
     {
       "frase": "El derecho de depósito vence hoy. Lo vi en Tok Tok.",
-      "mecanismo": "lógica absurda defendida en serio: Felipe inventa una ley mercantil falsa con fuente ridícula"
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa una ley mercantil falsa con una fuente ridícula como autoridad"
     },
     {
       "frase": "Yo por custodiar cajas ajenas cobro retención de nocturnidad.",
-      "mecanismo": "desvergüenza con nombre de estrategia: Rosa usa jerga de Hacienda para justificar un abuso cotidiano"
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa disfraza un abuso cotidiano con jerga de Hacienda"
     },
     {
       "frase": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
-      "mecanismo": "recuperación/giro: revela que el Pintas ya se ha puesto el calzado que supuestamente custodiaba"
+      "mecanismo": "recuperación/giro: revela que el Pintas ya se ha estrenado el calzado que supuestamente custodiaba, cambiando el sentido de todo lo anterior"
     },
     {
       "frase": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
-      "mecanismo": "literalidad y cifra exacta: Neo remata dejando en evidencia la estafa absurda con un dato frío"
+      "mecanismo": "literalidad y cifra exacta: Neo remata dejando en evidencia la estafa absurda con un dato frío en tres tiempos"
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-13T17:15:42Z",
+  "fecha": "2026-12-13T18:13:17Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-13T18:11:56+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T18:11:56+00:00"
+  "render": "2026-12-13T18:11:56+00:00"
 }
