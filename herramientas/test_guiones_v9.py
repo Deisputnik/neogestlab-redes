@@ -7,6 +7,7 @@ import os
 import sys
 import tempfile
 import unittest
+import formato_serie as FSE
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -194,7 +195,8 @@ class Guinos(unittest.TestCase):
     def test_guion_con_guino_correcto(self):
         g = F.guion_v9(CAP_MX, ("MX", "Ese garaje es de mi primo de Monterrey. Seguro."))
         self.assertEqual(GP.comprobar(g), [])
-        self.assertEqual(G._validar(g), [])
+        with mock.patch.object(FSE, "PADRE_FRECUENCIA", 0):   # 13/12/2026: 907 toca padre; este test solo mira el guiño
+            self.assertEqual(G._validar(g), [])
 
     @sin_entorno
     def test_guino_sin_campo_o_campo_sin_guino(self):
@@ -414,3 +416,32 @@ class Autocritica(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PadreCadaDos(unittest.TestCase):
+    """13/12/2026: el padre de Rosa lo decide el código por capítulo (1 de cada 2), no el modelo."""
+    def test_decide_el_codigo_y_es_estable(self):
+        v = [FSE.toca_padre(c) for c in range(900, 960)]
+        self.assertEqual(v, [FSE.toca_padre(c) for c in range(900, 960)])
+        self.assertTrue(20 <= sum(v) <= 40)
+        self.assertIsNone(FSE.toca_padre(None)); self.assertIsNone(FSE.toca_padre("x")); self.assertIsNone(FSE.toca_padre(True))
+
+    def test_capitulo_con_padre_sin_padre_se_rechaza_y_al_reves(self):
+        con = next(c for c in range(900, 960) if FSE.toca_padre(c)); sin = next(c for c in range(900, 960) if not FSE.toca_padre(c))
+        esc_sin = [{"h": "rosa", "t": "Hola"}, {"h": "felipe", "t": "Eh"}]
+        esc_con = esc_sin + [{"h": "padre", "e": "gag", "t": "Eso es un problema de mi corasón."}]
+        self.assertTrue(any("le toca el padre" in x for x in FSE.comprobar_padre_capitulo({"capitulo": con}, esc_sin)))
+        self.assertEqual(FSE.comprobar_padre_capitulo({"capitulo": con}, esc_con), [])
+        self.assertTrue(any("no le toca el padre" in x for x in FSE.comprobar_padre_capitulo({"capitulo": sin}, esc_con)))
+        self.assertEqual(FSE.comprobar_padre_capitulo({"capitulo": sin}, esc_sin), [])
+
+    def test_apagado_con_frecuencia_cero(self):
+        with mock.patch.object(FSE, "PADRE_FRECUENCIA", 0):
+            self.assertEqual(FSE.comprobar_padre_capitulo({"capitulo": 900}, [{"h": "rosa", "t": "x"}]), [])
+
+    def test_el_prompt_lista_los_capitulos(self):
+        with mock.patch.object(GP, "AUDIENCIA", SIN_ARCHIVO), mock.patch.object(GP, "_guiones_con_capitulo", return_value=[]), \
+                mock.patch.object(G, "_siguiente_capitulo", return_value=905):
+            p = G._prompt(3)
+        self.assertIn("R7. EL PADRE DE ROSA", p)
+        self.assertIn("capítulo 905: CON EL PADRE", p)

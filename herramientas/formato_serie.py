@@ -183,6 +183,42 @@ def validar_padre(escenas):
     return m
 
 
+# 13/12/2026 (orden del dueño: «solo he visto 1 o 2 nuevos con la cabra, el padre…»): hasta hoy el padre era «opcional» en el prompt y el modelo nunca lo usaba
+# (0 de 17 episodios en cola). Ahora lo decide el CÓDIGO por número de capítulo, como el guiño de país: 1 de cada PADRE_FRECUENCIA episodios de El Jambo lleva
+# al padre (1-2 réplicas) y, con él, un momento del arco de Rosa. Revertir: PADRE_FRECUENCIA = 0 (vuelve a ser opcional y sin comprobación).
+PADRE_FRECUENCIA = 2
+
+
+def toca_padre(capitulo):
+    """¿Este capítulo de El Jambo lleva al padre de Rosa? Por hash del número de capítulo (no por azar del modelo). None si no hay número válido."""
+    if not PADRE_FRECUENCIA:
+        return None
+    if isinstance(capitulo, bool) or not isinstance(capitulo, int):
+        return None
+    return _h(f"padre-toca:{capitulo}") % PADRE_FRECUENCIA == 0
+
+
+def bloque_padre_prompt(capitulo0, n):
+    """Filas del prompt: capítulo a capítulo, a quién le toca el padre (decidido por código)."""
+    return "\n".join(f"    - capítulo {c}: " + ("CON EL PADRE (1-2 réplicas suyas + momento del arco de Rosa)" if toca_padre(c) else "SIN el padre (no escribas réplicas suyas ni lo pongas en escena)")
+                     for c in range(capitulo0, capitulo0 + n))
+
+
+def comprobar_padre_capitulo(ep, escenas):
+    """Motivos si el guion no hace lo que el código decidió para ese capítulo (con padre / sin padre). Solo guiones de El Jambo v9."""
+    cap = ep.get("capitulo")
+    t = toca_padre(cap)
+    if t is None:
+        return []
+    suyas = [e for e in escenas if isinstance(e, dict) and e.get("h") == PADRE]
+    if t and not suyas:
+        return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código, 1 de cada {PADRE_FRECUENCIA}): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» "
+                "ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"]
+    if not t and (suyas or con_padre(escenas)):
+        return [f"PADRE: al capítulo {cap} no le toca el padre (1 de cada {PADRE_FRECUENCIA}, decidido por código): quita sus réplicas y que no salga en escena"]
+    return []
+
+
 # ------------------------------------------------------------------------------------------------ 3. LA CABRA
 # La misma lista y el mismo orden que ADORNOS_CABRA de render/estudio/src/studio/characters.js (lo comprueba test_formato_serie.py)
 ADORNOS_CABRA = ["fiesta", "gafas_cadena", "tutu", "cono_obra", "chistera", "flotador", "flores", "capa", "corona", "auriculares"]
