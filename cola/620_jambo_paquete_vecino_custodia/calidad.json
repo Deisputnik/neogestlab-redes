@@ -1,0 +1,34 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio sólido: apertura en frío correcta (título sobre la escena del lío desde el fotograma 0), gancho con pregunta real planteada en 5 palabras, al menos cuatro golpes con mecanismo de humor reconocible y giro sembrado que el remate de Neo cierra con cifra exacta. Técnica impecable (1080x1920, 56.2s, -14.11 LUFS, pico -1.34dB, sin silencios), marca y cierre con isotipo 2026 correctos, bloqueos V1-V7 todos presentes (caso real cr19, final en voz con pregunta absurda, risas marcadas en escenas 6 y 8 coincidentes con el guion, coletilla del Pintas, sin sustancias ni política), e historia resumible en una frase causal sin cabos sueltos.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Exijo saber quién tiene mis botas!' (5 palabras), arranca en mitad del lío con una acusación concreta y plantea una pregunta (quién tiene las botas / qué pasó con el paquete) que solo se contesta en el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Custodia de felpudo. Dame algo, por mis hijos.",
+      "mecanismo": "el que saca tajada del desastre: el Pintas cobra por 'custodiar' correspondencia ajena que ha secuestrado"
+    },
+    {
+      "frase": "El derecho de depósito vence hoy. Lo vi en Tok Tok.",
+      "mecanismo": "lógica absurda defendida en serio: Felipe inventa una ley mercantil falsa con fuente ridícula"
+    },
+    {
+      "frase": "Yo por custodiar cajas ajenas cobro retención de nocturnidad.",
+      "mecanismo": "desvergüenza con nombre de estrategia: Rosa usa jerga de Hacienda para justificar un abuso cotidiano"
+    },
+    {
+      "frase": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
+      "mecanismo": "recuperación/giro: revela que el Pintas ya se ha puesto el calzado que supuestamente custodiaba"
+    },
+    {
+      "frase": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
+      "mecanismo": "literalidad y cifra exacta: Neo remata dejando en evidencia la estafa absurda con un dato frío"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T17:15:42Z",
+  "revisor": "Calidad (API)"
+}
