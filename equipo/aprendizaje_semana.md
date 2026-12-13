@@ -1,59 +1,59 @@
 # Aprendizaje de la semana (qué funciona en cada red y por qué)
-Generado: 13/12/2026 19:03 UTC · 181 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
+Generado: 13/12/2026 22:21 UTC · 183 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
 Métrica: vistas por hora desde la publicación (piezas de menos de 6 h no cuentan; favorece a las recientes porque el alcance se concentra al principio). Con N pequeño es orientativo, nunca una regla.
-Fuentes: instagram: ok (29 piezas, estadisticas.json de 2026-12-13T16:12:14+00:00) · youtube: ok Data API (125 vídeos) · youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay retención ni % visto de YouTube · facebook: ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (reactions)","type":"OAuthException","code":100,"fbtrace_id · tiktok: ok Zernio (121 de 128 posts unidos a piezas)
+Fuentes: instagram: ok (29 piezas, estadisticas.json de 2026-12-13T22:17:29+00:00) · youtube: ok Data API (127 vídeos) · youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload); sin él no hay retención ni % visto de YouTube · facebook: ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {"error":{"message":"(#100) Tried accessing nonexisting field (reactions)","type":"OAuthException","code":100,"fbtrace_id · tiktok: ok Zernio (121 de 128 posts unidos a piezas)
 
-## Instagram · N=27 · media 5.98 vistas/h · 23.8 % visto de media
+## Instagram · N=26 · media 6.37 vistas/h · 24.8 % visto de media
 Ganadores (rasgo → vistas/h):
-- franja_duracion = <45s: N=4, 13.24 vistas/h (2.21× la media), 43.3 % visto, 0.0 comentarios de media · N pequeño (<8)
-- franja_hora = mañana(8-12): N=7, 10.54 vistas/h (1.76× la media), 28.2 % visto, 0.0 comentarios de media · N pequeño (<8)
-- nombre_completo_dicho = rosa: N=5, 9.8 vistas/h (1.64× la media), 26.6 % visto, 0.0 comentarios de media · N pequeño (<8)
+- franja_duracion = <45s: N=4, 10.84 vistas/h (1.7× la media), 43.1 % visto, 0.0 comentarios de media · N pequeño (<8)
+- gancho_tipo = amenaza_con_plazo: N=4, 10.51 vistas/h (1.65× la media), 17.5 % visto, 0.0 comentarios de media · N pequeño (<8)
+- ambito = compras: N=4, 10.23 vistas/h (1.61× la media), 19.7 % visto, 0.0 comentarios de media · N pequeño (<8)
 Perdedores:
-- ambito = trabajo: N=2, 1.9 vistas/h (0.32× la media), 17.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- escenario = cocina2: N=2, 2.44 vistas/h (0.41× la media), 16.9 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- protagonista = rosa: N=4, 2.74 vistas/h (0.46× la media), 16.4 % visto, 0.0 comentarios de media · N pequeño (<8)
-Mejores piezas: «CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CH» 18.97/h · «CUANDO DICEN DE DIVIDIR LA CUENTA IGUAL» 17.41/h
-Peores piezas: «CUANDO EL BANCO DEL BARRIO YA ES UNA APL» 1.01/h · «CUANDO EL DÉCIMO COMPARTIDO ENTRA EN LA » 1.35/h
+- escenario = cocina2: N=2, 2.29 vistas/h (0.36× la media), 16.9 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- protagonista = rosa: N=3, 3.05 vistas/h (0.48× la media), 18.1 % visto, 0.0 comentarios de media · N pequeño (<8)
+- nombre_completo_dicho = conchaqueton: N=6, 3.36 vistas/h (0.53× la media), 21.9 % visto, 0.0 comentarios de media · N pequeño (<8)
+Mejores piezas: «CUANDO DARTE DE BAJA DEL GIMNASIO ES UN » 23.21/h · «CUANDO DICEN DE DIVIDIR LA CUENTA IGUAL» 15.61/h
+Peores piezas: «CUANDO EL DÉCIMO COMPARTIDO ENTRA EN LA » 1.3/h · «EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE» 1.89/h
 
-## Youtube · N=123 · media 5.66 vistas/h
+## Youtube · N=125 · media 6.22 vistas/h
 Ganadores (rasgo → vistas/h):
-- escenario = salon3d: N=8, 20.58 vistas/h (3.63× la media), 0.0 comentarios de media · N aceptable
-- ambito = compras: N=7, 18.64 vistas/h (3.29× la media), 0.0 comentarios de media · N pequeño (<8)
-- gancho_tipo = amenaza_con_plazo: N=7, 18.65 vistas/h (3.29× la media), 0.0 comentarios de media · N pequeño (<8)
+- ambito = compras: N=8, 30.77 vistas/h (4.95× la media), 0.12 comentarios de media · N aceptable
+- gancho_tipo = amenaza_con_plazo: N=8, 30.62 vistas/h (4.92× la media), 0.12 comentarios de media · N aceptable
+- nombre_completo_dicho = sindy: N=10, 21.26 vistas/h (3.42× la media), 0.1 comentarios de media · N aceptable
 Perdedores:
-- tipo = promo_o_otro: N=23, 0.09 vistas/h (0.02× la media), 0.0 comentarios de media · N aceptable
 - franja_hora = madrugada(0-7): N=4, 0.18 vistas/h (0.03× la media), 0.0 comentarios de media · N pequeño (<8)
-- escenario = salon: N=11, 0.32 vistas/h (0.06× la media), 0.0 comentarios de media · N aceptable
-Mejores piezas: «CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CH» 98.68/h · «CUANDO INTENTAS COLAR UN PAQUETE VACÍO» 62.82/h
+- tipo = promo_o_otro: N=24, 0.24 vistas/h (0.04× la media), 0.0 comentarios de media · N aceptable
+- escenario = salon: N=11, 0.32 vistas/h (0.05× la media), 0.0 comentarios de media · N aceptable
+Mejores piezas: «CUANDO DARTE DE BAJA DEL GIMNASIO ES UN » 113.96/h · «CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CH» 85.32/h
 Peores piezas: «POV: preguntan el precio de un tinte a l» 0.0/h · «¿Y si el móvil leyera tus recetas? 📷» 0.0/h
 
 ## Facebook
 Sin piezas con métricas suficientes todavía.
 
-## Tiktok · N=121 · media 0.38 vistas/h · 4.6 % visto de media
+## Tiktok · N=121 · media 0.35 vistas/h · 4.6 % visto de media
 Ganadores (rasgo → vistas/h):
-- ambito = compras: N=7, 2.99 vistas/h (7.97× la media), 5.0 % visto, 0.0 comentarios de media · N pequeño (<8)
-- coletilla = False: N=8, 1.54 vistas/h (4.11× la media), 17.0 % visto, 0.0 comentarios de media · N aceptable
-- nombre_completo_dicho = rosa: N=14, 1.51 vistas/h (4.01× la media), 10.0 % visto, 0.0 comentarios de media · N aceptable
+- ambito = compras: N=7, 2.74 vistas/h (7.79× la media), 5.0 % visto, 0.0 comentarios de media · N pequeño (<8)
+- coletilla = False: N=8, 1.52 vistas/h (4.31× la media), 17.0 % visto, 0.0 comentarios de media · N aceptable
+- nombre_completo_dicho = rosa: N=14, 1.39 vistas/h (3.94× la media), 10.0 % visto, 0.0 comentarios de media · N aceptable
 Perdedores:
 - escenario = bar: N=2, 0.01 vistas/h (0.02× la media), 16.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
 - escenario = terraza: N=2, 0.01 vistas/h (0.04× la media), 0.0 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- tipo = promo_o_otro: N=23, 0.12 vistas/h (0.33× la media), 2.2 % visto, 0.0 comentarios de media · N aceptable
-Mejores piezas: «CUANDO EL CHOLLO DE INTERNET LLEGA EN TA» 12.17/h · «CUANDO INTENTAS COLAR UN PAQUETE VACÍO» 5.89/h
+- tipo = promo_o_otro: N=23, 0.12 vistas/h (0.35× la media), 2.2 % visto, 0.0 comentarios de media · N aceptable
+Mejores piezas: «CUANDO EL CHOLLO DE INTERNET LLEGA EN TA» 11.97/h · «CUANDO INTENTAS COLAR UN PAQUETE VACÍO» 4.52/h
 Peores piezas: «La respuesta de Neo: «Hacer deberes ajen» 0.0/h · «Así empieza: cuando te cambian la clave » 0.0/h
 
 ## Por qué y recomendaciones para el Guionista (redactado por gemini-3.5-flash con los números reales)
 ### POR QUÉ
-* **Instagram (hipótesis, N=27):** El rendimiento sube notablemente con formatos dinámicos y cotidianos. La duración `<45s` (N=4, vph=13.24, pct_visto=43.3) y el ámbito `dinero_de_casa` (N=5, vph=9.14) superan la media de la red (vph_medio=5.98). En cambio, temáticas de `trabajo` (N=2, vph=1.9, muy poco fiable) y escenarios como `cocina2` (N=2, vph=2.44, muy poco fiable) pierden tracción.
-* **Instagram (hipótesis, N=27):** Mencionar verbalmente el nombre `rosa` en el guion engancha mejor (N=5, vph=9.8, pct_visto=26.6) que darle el rol de protagonista principal (N=4, vph=2.74) o usar menciones como `conchaqueton` (N=7, vph=3.35).
-* **YouTube (hipótesis, N=123):** Las tramas ambientadas en `salon3d` (N=8, vph=20.58) y `cocina3d` (N=6, vph=17.95) multiplican la media del canal (vph_medio=5.66), favorecidas por el interés en el ámbito `compras` (N=7, vph=18.64) y el gancho de `amenaza_con_plazo` (N=7, vph=18.65).
-* **YouTube (hipótesis, N=123):** El público rechaza de pleno el contenido publicitario o de formato distinto (`promo_o_otro` con N=23, vph=0.09) y las escenas en el `salon` tradicional (N=11, vph=0.32). La mención a `Rosa Melano` muestra datos deficientes (N=2, vph=0.8, muy poco fiable).
-* **TikTok (hipótesis, N=121):** El algoritmo premia las situaciones de `compras` (N=7, vph=2.99, pct_visto=5.0) y los vídeos sin coletilla fija (`coletilla` False con N=8, vph=1.54 y pct_visto=17.0), situándose muy por encima de la media de la plataforma (vph_medio=0.38).
-* **TikTok (hipótesis, N=121):** Las historias ambientadas en `salon` (N=8, vph=0.13) o tipo `promo_o_otro` (N=23, vph=0.12) hunden la retención, mientras que `bar` (N=2, vph=0.01, muy poco fiable) y `terraza` (N=2, vph=0.01, muy poco fiable) caen a niveles mínimos.
+* **Hipótesis (Instagram):** El formato breve (<45s, N=4) logra una mayor retención audiencia con un 43,1% de porcentaje visto medio y un VPH de 10,84 (frente al 6,37 medio de la red), probablemente porque el consumo en Instagram premia los ganchos inmediatos como "amenaza_con_plazo" (N=4, VPH 10,51) y temáticas cotidianas como "compras" (N=4, VPH 10,23).
+* **Hipótesis (Instagram):** Publicar en la franja "noche(18-23)" (N=8) reduce el rendimiento a un VPH de 3,53, mientras que el escenario "cocina2" (N=2, VPH 2,29) penaliza la visualización, aunque este último dato es muy poco fiable por su muestra.
+* **Hipótesis (YouTube):** Las temáticas de "compras" (N=8, VPH 30,77) junto al gancho "amenaza_con_plazo" (N=8, VPH 30,62) disparan el interés algorítmico muy por encima del VPH medio de la red (6,22), impulsados en gran medida por la tracción del personaje "sindy" (N=10, VPH 21,26).
+* **Hipótesis (YouTube):** Los vídeos clasificados como "promo_o_otro" (N=24) desconectan por completo a la audiencia generando un VPH residual de 0,24. Asimismo, la mención a "Rosa Melano" registra un VPH muy bajo de 0,8, pero con un N=2 es un dato muy poco fiable.
+* **Hipótesis (TikTok):** El contenido enfocado en "compras" (N=7, VPH 2,74) y protagonizado por "rosa" (N=14, VPH 1,39) destaca sobre la media general de la red (VPH medio 0,35), probablemente por ser situaciones de humor de barrio con las que el usuario conecta rápido al hacer *scroll*.
+* **Hipótesis (TikTok):** La falta de un gancho narrativo claro en "promo_o_otro" (N=23, VPH 0,12) provoca la pérdida inmediata de atención. Por su parte, los escenarios "bar" (N=2, VPH 0,01) y "terraza" (N=2, VPH 0,01) muestran métricas mínimas, pero al ser N=2 son datos muy poco fiables.
 ---
 ### RECOMENDACIONES
-1. **Escribir más sobre «compras» y «dinero de casa»:** Centra las tramas de los nuevos sketches en líos con pedidos, devoluciones y gastos domésticos. El ámbito `compras` destaca como ganador absoluto en YouTube (vph=18.64, N=7) y TikTok (vph=2.99, N=7), mientras que `dinero_de_casa` lidera en Instagram (vph=9.14, N=5).
-2. **Escribir menos sketch de tipo promocional o temática laboral:** Elimina los guiones de tipo `promo_o_otro`, ya que destruyen el tráfico tanto en YouTube (vph=0.09, N=23) como en TikTok (vph=0.12, N=23). Evita también ubicar las historias en el ámbito de `trabajo` (vph=1.9 en Instagram, N=2, muy poco fiable).
-3. **Estructurar los ganchos iniciales como «amenaza con plazo» y suprimir coletillas repetitivas:** En los primeros tres segundos de vídeo, plantea una cuenta atrás o un peligro inminente (este formato de gancho logra vph=18.65 en YouTube, N=7). Asimismo, elimina las coletillas prefabricadas al final del guion (`coletilla` False alcanza vph=1.54 y un pct_visto de 17.0 en TikTok, N=8).
-4. **Acortar la extensión de los diálogos a menos de 45 segundos para Instagram:** Escribe diálogos más concisos y sin paja. La franja `<45s` es la más eficiente en Instagram, registrando un pct_visto del 43.3% y un vph de 13.24 (N=4), frente a la media general de la red (vph_medio=5.98).
-5. **Mudar las tramas a los escenarios «salon3d» y «cocina3d»:** Sitúa la acción de las secuencias dentro de los decorados `salon3d` (vph=20.58 en YouTube, N=8) y `cocina3d` (vph=17.95 en YouTube, N=6; vph=1.4 en TikTok, N=6). Desecha por completo las escenas en el `salon` tradicional (vph=0.32 en YouTube, N=11; vph=0.13 en TikTok, N=8).
+1. **Escribir más tramas centradas en "compras" y "dinero de casa" usando el gancho "amenaza con plazo":** Es la temática ganadora transversalmente. En YouTube logra un VPH de 30,77 (N=8), en TikTok un VPH de 2,74 (N=7) y en Instagram un VPH de 10,23 (N=4). Se debe estructurar el inicio del guion proponiendo un conflicto con cuenta atrás o límite de tiempo ("amenaza_con_plazo"), fórmula que consigue un VPH de 30,62 en YouTube (N=8) y 10,51 en Instagram (N=4).
+2. **Priorizar a "sindy" para piezas de YouTube y dar peso a "rosa" en TikTok:** Concentrar los guiones del personaje "sindy" para los vídeos dirigidos a YouTube, donde obtiene un VPH de 21,26 (N=10) y encabeza los mejores vídeos (como el del gimnasio con VPH 113,96). Reservar y potenciar la presencia de "rosa" en los sketches pensados para TikTok, donde su personaje promedia un VPH de 1,39 (N=14) y firmó el mejor vídeo de la red (chollo de ropa con VPH 11,97 y 2338 vistas).
+3. **Condensar los guiones para Instagram en menos de 45 segundos:** Escribir escenas más ágiles y directas sin rodeos iniciales para publicar en Instagram. La franja de duración "<45s" alcanza un porcentaje visto medio del 43,1% (frente al 24,8% general) y un VPH de 10,84 (N=4), tal como demuestra el éxito de la pieza sobre dividir la cuenta a partes iguales (54,6% de porcentaje visto y VPH de 15,61).
+4. **Eliminar la escritura de bocetos puramente promocionales ("promo_o_otro"):** Cesar la redacción de guiones de corte comercial o promocional sin estructura de comedia, ya que hunden las métricas de canal situándose en VPH 0,24 en YouTube (N=24) y VPH 0,12 en TikTok (N=23), muy lejos de los promedios de esas plataformas (6,22 y 0,35 respectivamente).
+5. **Ubicarse en escenarios virtuales "salon3d" y "cocina3d" en lugar de "salon" tradicional:** Especificar en la acotación de espacio del guion el uso de entornos 3D. El "salon3d" funciona notablemente mejor en YouTube con un VPH de 18,57 (N=8) y "cocina3d" destaca en TikTok con un VPH de 1,15 (N=6), mientras que el "salon" plano tradicional cae a VPH 0,32 en YouTube (N=11) y VPH 0,13 en TikTok (N=8).

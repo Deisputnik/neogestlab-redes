@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 13/12/2026 19:06 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 181 publicadas (excluidas: 0).
+Generado 13/12/2026 22:22 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 183 publicadas (excluidas: 0).
 Métrica de gancho: % que se queda viendo (Studio). Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - duración = «≤35 s»: % que se queda viendo (Studio) 33.0% frente a 39.2% en el resto (-6.2; N=12 vs 35; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -24,7 +24,7 @@ LECCIONES (cada una con su N y su fiabilidad):
 
 
 ## Estado de las fuentes
-- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
+- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
 - youtube_studio: respaldo: foto del 2026-12-11, 47 piezas unidas por título
 - FALTA para ver la curva de retención real: el alcance https://www.googleapis.com/auth/yt-analytics.readonly en el token YOUTUBE_REFRESH_TOKEN (guía: equipo/youtube_analytics_alcance.md)
 ## Mejores y peores piezas por gancho
@@ -34,5 +34,15 @@ Peores: «CUANDO DICEN DE DIVIDIR LA CUENTA IGUAL» 17.9 · «CUANDO COMPARTES E
 Aún no hay piezas con `guino_pais`: la comprobación está lista y se activará sola cuando las haya.
 ## Audiencia por país (% de vistas): México 23.6 · Argentina 10.9 · Colombia 7.0 · Chile 6.7 · España 5.1 · Perú 5.1 · EE. UU. 4.1 · Venezuela 4.0
 ## Canal: foto de Studio 2026-12-11: feed de Shorts 97.6 % de las vistas; se quedan viendo 36.7 % y saltan 63.3 %
-## Por qué y qué probar (texto de Gemini descartado (cifras que no están en los datos: 50); solo estadística)
-Solo estadística: lo anterior es asociación, no causa.
+## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
+### POR QUÉ
+* **Conexión con los personajes**: Es probable que el personaje de Rosa genere mucha más empatía o gracia inmediata en el barrio (45.4% de retención con N=8 frente a 37.4% en el resto), mientras que las tramas lideradas por Sindy sufren para retener al público (38.0% con N=22 frente a 41.3%).
+* **Duración y densidad de montaje**: Hipotetizamos que los vídeos de corte muy corto no dan tiempo a desarrollar la gracia y provocan fugas; la duración ≤35 s cae a un 33.0% de retención (N=12 frente al 39.2%), mientras que formatos más largos como 51-60 s (40.2%, N=17) o >60 s (40.8%, N=13) funcionan mejor. Esto se apoya en un ritmo picado de ≥12 escenas, que ayuda a retener (41.9%, N=13 frente a 36.8%).
+* **Impacto del gancho inicial**: Es posible que arrancar con una «afirmación imposible» despierte más curiosidad absurda (42.3% de retención, N=11 frente al 37.8%), mientras que formular una «pregunta abierta» resulta pasivo y hace deslizar el Short (36.4%, N=12 frente al 40.7%).
+* **Timing de la resolución/giro**: Es probable que situar el momento del giro tan temprano, entre los 15-30 s, resuelva el conflicto demasiado pronto y pierda el interés de la audiencia (36.7% de retención, N=21 frente al 43.2% en el resto).
+* **Interés de la temática**: Planteamos la hipótesis de que el ámbito «dinero de casa» resulta menos atractivo o demasiado cotidiano para la comedia de la serie, cayendo a un 34.4% de retención (N=9 frente al 41.3% del resto).
+---
+### QUÉ PROBAR ESTA SEMANA
+* **Gancho de entrada**: Diseñar los primeros segundos exclusivamente con una «afirmación imposible» (buscando replicar el 42.3% de retención) y prohibir las «preguntas abiertas» en el arranque.
+* **Ritmo y estructura de montaje**: Escribir guiones más largos para franjas de 51-60 s o >60 s (evitando drásticamente el formato ≤35 s) y estructurar la escaleta con al menos ≥12 escenas para mantener la dinamización visual.
+* **Protagonismo y giro**: Escribir la pieza principal de la semana con Rosa como protagonista, evitando la temática «dinero de casa» y asegurando que el momento del giro no caiga en el tramo de 15-30 s para no desinflar la retención a mitad del vídeo.
