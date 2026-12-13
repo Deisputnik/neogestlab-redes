@@ -1,0 +1,206 @@
+{
+  "slug": "172-baja-gimnasio-toalla",
+  "set": "salon3d",
+  "hora": 17,
+  "moraleja": "El regalo del banco siempre te cuesta el doble.",
+  "recuerdo": "Como la bombilla del rellano que parpadeaba sola.",
+  "titulo_fijo": "CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Por qué no admiten la baja del gimnasio?",
+  "giro": "Felipe no puede darse de baja porque vendió la toalla obligatoria del contrato.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explota la queja viral sobre trabas burocráticas y permanencias ocultas en gimnasios de barrio.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Te regalan una toalla para engancharte y luego te cobran cien euros si la pierdes.",
+  "resumen": "Felipe quiere cancelar su suscripción deportiva pero le cobran penalización por no devolver la toalla de regalo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Cien euros de penalización por la toalla!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Rosa Melano no paga caprichos. ¡Devuélvela ya, pedazo de inútil!",
+      "por_que_hace_gracia": "Insulto seco y directo de Rosa que marca distancia ante la ruina ajena.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡A mí me sube la tenssión! ¡Es mi corasón!",
+      "por_que_hace_gracia": "El padre dramatiza un problema ajeno vinculando una cuota de gimnasio a su propia tensión.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Papá tiene razón! Y tú, Felipe, ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Uso de la coletilla agresiva para zanjar la discusión escudándose en su padre.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "El contrato del gimnasio exige entregar esa toalla roja.",
+      "por_que_hace_gracia": "Literalidad contractual ridícula: una toalla barata bloquea un trámite bancario."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El pícaro de barrio aprovecha el desconcierto ajeno para exigir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Vendí la toalla al Pintas para pagar la cuota!",
+      "por_que_hace_gracia": "Giro absurdo: vendió el objeto necesario para pagar el inicio de lo que ahora cancela."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Esto es cosa de Neo, el invento de Neogest Lab. ¡Resuélvelo!",
+      "por_que_hace_gracia": "Invocación frustrada al sistema inteligente ante la chapuza financiera de su cuñado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: no admiten la baja sin la toalla. Felipe pagó noventa euros por sudar sentado.",
+      "por_que_hace_gracia": "Contraste numérico implacable que resume la pérdida económica en un gasto inútil."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El regalo del banco siempre te cuesta el doble.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 172,
+  "titulo_capitulo": "Sudar sin toalla",
+  "avance_siguiente": "Siguiente: el precio inflado de la batidora en las rebajas del barrio.",
+  "origen_revelado": "Felipe admite que se apuntó al gimnasio solo para ducharse con agua caliente gratis.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "denuncia de asociación de consumidores",
+    "resumen": "Permanencias ocultas y penalizaciones desorbitadas por no devolver regalos promocionales al cancelar suscripciones."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "gimnasio",
+    "texto": "¿Si una toalla se lava sola, el gimnasio se queda seco?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que van al gimnasio o de los que pagan por mirar?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Rosa Melano no paga caprichos. ¡Devuélvela ya, pedazo de inútil!",
+      "por_que_incomoda": "Insultar y humillar a la pareja cuando se encuentra en la ruina absoluta."
+    },
+    {
+      "escena": 7,
+      "frase": "¡Vendí la toalla al Pintas para pagar la cuota!",
+      "por_que_incomoda": "Tener que malvender objetos personales para costear un gasto absurdo que te arruina."
+    }
+  ],
+  "siembra": {
+    "palabra": "toalla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe le guarda rencor al Pintas por manchar de grasa la toalla roja."
+    }
+  ],
+  "premisa_una_frase": "Felipe intenta darse de baja del gimnasio pero le cobran una penalización porque malvendió la toalla de bienvenida.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T22:10:58Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "171-lavadora-visita-fantasma",
+  "set": "cocina3d",
+  "hora": 11,
+  "moraleja": "Quien firma ausencias vacías, paga las averías.",
+  "recuerdo": "Como la fianza del router devuelto con cables pelados.",
+  "titulo_fijo": "CUANDO EL TÉCNICO DICE QUE ESTABAS AUSENTE",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién firmó la ausencia falsa del técnico?",
+  "giro": "Felipe firmó el parte como ausente para que el técnico no hiciera ruido.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de bronca doméstica por servicio técnico fantasma y apertura directa en conflicto.",
+  "ambito": "casa",
+  "chiste_base": "El técnico deja un aviso de ausente mientras toda la familia estaba dentro esperando.",
+  "resumen": "Rosa reclama por la lavadora rota pero el seguro no paga porque Felipe firmó un justificante de ausencia.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Ponen ausente! ¿Quién no abrió al técnico?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "ironia",
+      "t": "¡Yo estaba! Mi novia me chilló y no oí.",
+      "por_que_hace_gracia": "Lógica absurda de culpar una bronca ajena para justificar no enterarse del timbre."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Huelo a charco podrido! ¡Eso es mi corasón!",
+      "por_que_hace_gracia": "Egoísmo del padre que convierte una colada sucia en un drama cardíaco propio.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cállate ya, Felipe! Si no friegas, ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Desvergüenza agresiva de Rosa refugiada tras su padre para no asumir la avería.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "El parte oficial dice que el técnico vino ayer.",
+      "por_que_hace_gracia": "Verdad documental fría que desmonta las excusas previas de los demás."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón caradura que encadena sus muletillas para mendigar monedas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Firmé ausente para que el técnico no molestara!",
+      "por_que_hace_gracia": "Estupidez máxima del cuñado que confirma por escrito su propia ausencia."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Felipe Lotas firmó eso! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Indignación directa destapando el autosabotaje familiar con nombre y apellido."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el técnico cobró cincuenta euros por darte por ausente. Felipe roncaba en el sofá.",
+      "por_que_hace_gracia": "Dato en tres tiempos que evidencia que la incompetencia doméstica cuesta dinero real."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien firma ausencias vacías, paga las averías.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 171,
+  "titulo_capitulo": "La visita fantasma",
+  "avance_siguiente": "Siguiente: la permanencia oculta en la toalla del gimnasio municipal.",
+  "origen_revelado": "Rosa lava la ropa interior de su padre a mano para que no se enfade.",
+  "caso_real": {
+    "caso_id": "cr22",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Avisos de reparación en garantía que se cierran en falso alegando ausencia del usuario para cobrar visita."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "lavadora",
+    "texto": "¿Si una lavadora centrifuga ropa sucia, el agua se marea?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que esperan al técnico o de los que nunca están?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Yo estaba! Mi novia me chilló y no oí.",
+      "por_que_incomoda": "Normalizar la violencia verbal de pareja como si fuera una distracción rutinaria más."
+    },
+    {
+      "escena": 7,
+      "frase": "¡Firmé ausente para que el técnico no molestara!",
+      "por_que_incomoda": "Firmar un documento perjudicial a sabiendas solo por pereza extrema."
+    }
+  ],
+  "siembra": {
+    "palabra": "ausente"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe cincuenta euros del parte falso del técnico."
+    }
+  ],
+  "premisa_una_frase": "Rosa exige saber por qué el técnico no arregló la lavadora y descubren que Felipe firmó que la casa estaba vacía.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T22:10:58Z",
+  "corregido_en_ronda": 2
+}
