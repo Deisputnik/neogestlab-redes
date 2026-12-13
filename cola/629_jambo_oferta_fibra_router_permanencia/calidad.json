@@ -2,20 +2,22 @@
   "aprobado": false,
   "nota": 86,
   "motivos": [
-    "GANCHO: la primera frase ('¡Ochenta euros! ¡Prometieron un router gratis!') es una queja con cifra que anuncia el conflicto, no una pregunta que se conteste al final (R1 del manual de humor, bloque V8); no cumple gancho_segundo_cero.",
-    "RISAS: no hay dos frases con mecanismo de chiste claro reconocible por alguien que no conoce la serie. 'Robé un router. Dame algo, por mis hijos' es sobre todo la coletilla obligatoria del Pintas, no un chiste adicional con remate propio. El giro de Felipe ('¡Firmé todo por teléfono...!') es una confesión narrativa, no está escrito como chiste con la palabra graciosa al final. Las demás réplicas (Rosa, Sindy, Felipe 'Lo vi en Tok Tok') son sentencias o pullas sin mecanismo cómico desarrollado (sin remate, sin regla de tres, sin comparación imposible, etc.).",
-    "Por V8 bloqueante (guion generado tras el corte 2026-12-04T14:00Z): sin dos risas claras con mecanismo y sin gancho en el segundo cero, la nota máxima es 89 aunque el resto esté correcto (técnica, marca, formato, apertura en frío y bloques V1-V7 cumplen)."
+    "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una queja-anuncio del conflicto con cifra, no una acusación/misterio que plantee una pregunta que solo se conteste en el remate. Es la misma línea que ya se rechazó en la versión anterior; el guion no se ha reescrito en este punto.",
+    "RISAS (R2, bloque V8 bloqueante): solo se identifica UNA frase con mecanismo cómico reconocible ('Las grabaciones de voz no valen. Lo vi en Tok Tok', de Felipe: verdad falsa con cita de autoridad ridícula). El resto son flojas o sin remate cómico: la réplica del Pintas mezcla la coletilla obligatoria con una confesión sin chiste propio ('Robé un router. Dame algo, por mis hijos'); 'Yo me engancho al wifi gratis' no tiene remate marcado; el giro de Felipe ('¡Firmé todo por teléfono...!') es una confesión narrativa sin la palabra graciosa al final; el remate de Neo informa el cálculo (80€/mes, Telepremium) pero no deja a alguien en evidencia con un golpe cómico claro, es expositivo.",
+    "Por V8 bloqueante (guion generado 2026-12-12T20:17:57Z, tras el corte 2026-12-04T14:00Z): sin dos risas claras con mecanismo y sin gancho en el segundo cero, la nota máxima es 89 aunque el resto (técnica, LUFS -14.22/pico -1.28dB, 65.38s, apertura en frío, marca, bloques V1-V7 con comprobación mecánica OK) esté correcto."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho como una acusación o misterio con dinero/culpa/plazo de 4-7 palabras que deje una pregunta abierta hasta el remate (no una queja-anuncio tipo '¡Ochenta euros!'). Reescribir al menos dos golpes para que cada uno sea un chiste con mecanismo reconocible del manual_humor.md §2.3 (lógica absurda defendida en serio, verdad que nadie quería oír, comparación imposible, eufemismo traducido, regla de tres, recuperación...), con la palabra graciosa al final de la frase, no solo sentencias o acusaciones sin remate cómico. Pasar de nuevo por autocrítica antes de volver a render/voz.",
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho como acusación/misterio de 4-7 palabras con dinero, culpa o plazo que deje una incógnita abierta hasta el remate (no la queja-cifra actual, que ya se señaló en el ciclo anterior y sigue sin cambiar). Reescribir al menos un golpe más (además del de Felipe/Tok Tok) como chiste completo con mecanismo del manual_humor.md §2.3 y la palabra graciosa al final de la frase; convertir el remate de Neo en un golpe de tres tiempos que deje a alguien en evidencia en vez de solo informar el cálculo. Pasar de nuevo por autocrítica antes de gastar otro render/voz.",
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "La primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' expone la queja y la cifra del conflicto pero no plantea una pregunta o incógnita (quién, por qué, cómo se resuelve) que solo se conteste en el remate; es un anuncio del lío, no una acusación con pregunta abierta como exige R1."
+    "por_que": "La primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' expone la queja y la cifra del conflicto, pero no plantea una pregunta o incógnita (quién, por qué, cómo se resuelve) que solo se conteste en el remate; es un anuncio del lío, no una acusación con pregunta abierta como exige R1. Es literalmente la misma frase ya rechazada en el ciclo anterior por el mismo motivo."
   },
-  "risas_detectadas": [],
-  "fecha": "2026-12-13T22:13:10Z",
+  "risas_detectadas": [
+    {
+      "frase": "Las grabaciones de voz no valen. Lo vi en Tok Tok.",
+      "mecanismo": "Verdad falsa defendida en serio citando una fuente de autoridad ridícula (una red social de vídeos cortos) como si fuera jurisprudencia; lógica absurda defendida con total seguridad."
+    }
+  ],
+  "fecha": "2026-12-13T23:07:19Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": false,
-  "nota_anterior": 86,
-  "caducado": "2026-12-13T23:01:01+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T23:01:01+00:00"
+  "render": "2026-12-13T23:01:01+00:00"
 }
