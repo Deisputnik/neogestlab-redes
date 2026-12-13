@@ -19,7 +19,7 @@
   "motor": "estudio-actions",
   "motor_voz": "voz_eleven",
   "texto": "Cuando la tintorería te pierde la bata\nMándaselo a quien siempre firma sin leer.\n¿Quién extravió el resguardo de la tintorería? Contesta con una palabra.\nSiguiente: la fianza del router devuelto con cables pelados. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
-  "cuando": "2026-12-14T19:40:00+01:00",
+  "cuando": "2026-12-14T16:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
   "_fuentes": [
     "caso_real cr11 (equipo/casos_reales.md): nota informativa de arbitraje de consumo"
@@ -43,14 +43,17 @@
   "capitulo": 167,
   "titulo_capitulo": "Humo en la tintorería",
   "gancho_favorito": "¿Eres de reclamar indemnizaciones inventadas como Rosa o de quemar pruebas como Felipe?",
-  "renderizado": false,
+  "renderizado": "2026-12-13T19:16:01+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/622_jambo_resguardo_tinte_bata_reclamacion.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/622_jambo_resguardo_tinte_bata_reclamacion_corto.mp4"
   },
   "_duracion_s": 57.4,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2026-12-14T19:40:00+01:00",
+  "prioridad_padre": true,
+  "asset": "622_jambo_resguardo_tinte_bata_reclamacion.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/622_jambo_resguardo_tinte_bata_reclamacion.mp4"
 }

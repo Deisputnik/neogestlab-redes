@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 91,
   "comentario": "Episodio técnicamente correcto (1080x1920, 66.1s, -14.23 LUFS, pico -1.17 dBFS, sin silencios), apertura en frío válida desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Bloqueos V1-V7 (guion v7) cumplidos: caso real cr01 anonimizado y citado, final entero en voz con pregunta absurda de Jambo y «Sin créditos de uso.», golpes con por_que_hace_gracia razonado, una sola escena marcada risa:true, capítulo con titulo_capitulo/avance_siguiente/comentario_fijado/gancho_favorito, sin coletilla antigua ni nombres reales ni sustancias ni política de partidos. V8 cumple el mínimo (ver risas_detectadas y gancho_segundo_cero). Post.json con cierre de prueba gratuita, pie en 3 líneas, hashtags correctos, sin embudo prohibido, voz ElevenLabs declarada (reparto completo, coherente con motor_voz y _reparto_voz_motivo).",
   "gancho_segundo_cero": {
@@ -22,5 +22,9 @@
   ],
   "motivos": [],
   "fecha": "2026-12-13T19:12:21Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 91,
+  "caducado": "2026-12-13T19:15:12+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-13T19:15:12+00:00"
 }
