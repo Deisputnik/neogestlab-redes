@@ -28,15 +28,7 @@ ANTELACION_MIN = 180      # solo se tocan huecos a ≥ 3 h de ahora (como R12)
 PATRON_JAMBO = re.compile(r"^\d+_jambo_")
 
 
-def con_padre(carpeta):
-    eps = R._j(os.path.join(carpeta, "eps.json"))
-    if not isinstance(eps, list):
-        return False
-    for ep in eps:
-        for e in (ep.get("escenas") or []) if isinstance(ep, dict) else []:
-            if isinstance(e, dict) and (e.get("h") == "padre" or "padre" in (e.get("p") or [])):
-                return True
-    return False
+con_padre = R.con_padre   # una sola definición (relevo.py)
 
 
 def candidatos(ahora, raiz=RAIZ):

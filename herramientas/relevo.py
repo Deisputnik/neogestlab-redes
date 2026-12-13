@@ -128,6 +128,14 @@ def cola_reels():
     return sorted(out, key=lambda x: x[0])
 
 
+def con_padre(carpeta):
+    """13/12/2026: episodio NUEVO (lleva al padre de Rosa en eps.json). Los nuevos tienen prioridad total sobre la reserva antigua."""
+    eps = _j(os.path.join(carpeta, "eps.json"))
+    if not isinstance(eps, list):
+        return False
+    return any(isinstance(e, dict) and e.get("h") == "padre" for ep in eps if isinstance(ep, dict) for e in (ep.get("escenas") or []))
+
+
 def listo(post):
     """Tiene vídeo: renderizado o vídeo externo ya subido."""
     return bool(post.get("renderizado") or post.get("video_externo"))
@@ -157,7 +165,7 @@ def planificar(ahora=None):
         es_sabias = hueco.astimezone(MADRID).strftime("%H:%M") == FS.HORA_SABIAS_QUE
         cand = None
         for quiere_sabias in ((True, False) if es_sabias and not sabias_hoy(ahora, cola) else (False,)):
-            for c, d, p in cola:
+            for c, d, p in sorted(cola, key=lambda x: (0 if con_padre(x[1]) else 1, x[0])):   # 13/12/2026: primero los nuevos (con padre)
                 if d in movidas or not listo(p) or not aprobada(d) or FS.es_sabias_que(os.path.basename(d)) != quiere_sabias:
                     continue
                 if c.astimezone(MADRID).date() == hoy and c <= ahora + dt.timedelta(minutes=ANTELACION_MIN):

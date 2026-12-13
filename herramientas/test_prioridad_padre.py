@@ -58,3 +58,13 @@ class Prioridad(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RelevoPrefiereNuevos(unittest.TestCase):
+    def test_con_padre_detecta_nuevo(self):
+        import relevo
+        with tempfile.TemporaryDirectory() as r:
+            mk(r, "620_jambo_c", "2026-12-18T16:30:00+01:00", padre=True)
+            mk(r, "610_jambo_a", "2026-12-14T16:30:00+01:00")
+            self.assertTrue(relevo.con_padre(os.path.join(r, "cola", "620_jambo_c")))
+            self.assertFalse(relevo.con_padre(os.path.join(r, "cola", "610_jambo_a")))

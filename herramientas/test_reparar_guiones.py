@@ -24,7 +24,7 @@ class Reparar(unittest.TestCase):
 
     def test_candidatos_nuevos_primero_y_filtra(self):
         escribe(self.rev, "2026-12-13_b.json"); escribe(self.rev, "2026-12-12_a.json")
-        escribe(self.rev, "2026-12-11_viejo.json"); escribe(self.rev, "2026-12-13_ya.json", _reparaciones=2)
+        escribe(self.rev, "2026-12-11_viejo.json"); escribe(self.rev, "2026-12-13_ya.json", _reparaciones=3)
         escribe(self.rev, "2026-12-13_sq.json", formato="sabias_que"); escribe(self.rev, "2026-12-13_v8.json", _guion_v9=False)
         self.assertEqual([os.path.basename(r) for r in R.candidatos(self.rev)], ["2026-12-13_b.json", "2026-12-12_a.json"])
 
