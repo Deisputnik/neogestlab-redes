@@ -1,9 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-13 18:27 UTC · 1 piezas paradas.
+Actualizado: 2026-12-13 19:11 UTC · 3 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 1
+Por rol: Creador 1, Supervisor 2
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
 | sale en < 24 h | rec604_ex0_decimo_lavadora_loteria | 2026-12-14T15:05:00+01:00 | rechazada | Creador | HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de la escena 0 a la 4 y omite la escena 3 (el Pintas reclamando su euro): sin ella no hay ninguna razón previa para que la firma del Pintas en e | REHECHOS: usar la fórmula expres_directo pero añadiendo la escena 3 (el Pintas: "Yo puse un euro. Dame algo, por mis hijos.") entre el gancho y el golpe del giro, tal como ya señaló el propio Creador en _nota_creador, para que "tiene la firma del Pintas" tenga |
+| sale en < 24 h | 621_jambo_devolucion_router_cable_cortado | 2026-12-14T16:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
+| sale en < 24 h | 622_jambo_resguardo_tinte_bata_reclamacion | 2026-12-14T19:40:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
