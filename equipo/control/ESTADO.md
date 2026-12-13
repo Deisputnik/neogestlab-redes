@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 22:13 UTC · semáforo: ÁMBAR · reserva: OK (19 aprobadas)
+Última pasada: 2026-12-13 22:15 UTC · semáforo: ÁMBAR · reserva: OK (18 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 625_sabias_que_primer_cajero_automatico | sin_nota | Calidad | 12.3 | R2 |
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 15.9 | ninguna |
-| 630_sabias_que_primer_sms_navidad | sin_nota | Calidad | 36.3 | R2 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.3 | R4 |
-| 631_jambo_lavadora_visita_fantasma | sin_render | Supervisor | 105.3 | R7 |
+| 625_sabias_que_primer_cajero_automatico | sin_nota | Calidad | 12.2 | R2 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 15.8 | ninguna |
+| 630_sabias_que_primer_sms_navidad | sin_nota | Calidad | 36.2 | R2 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.2 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.2 | R4 |
+| 631_jambo_lavadora_visita_fantasma | sin_render | Supervisor | 105.2 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
