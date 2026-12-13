@@ -1,28 +1,29 @@
 {
   "aprobado": false,
-  "nota": 89,
+  "nota": 86,
   "motivos": [
-    "V8 BLOQUEANTE (guion v8, generado 2026-12-11, tras el corte del 04/12 14:00 UTC): gancho_segundo_cero.cumple=false. La primera frase, '¡Subieron una foto de nuestra basura al chat!', anuncia el lío (informa lo que pasa) pero no plantea una pregunta o incógnita que solo se resuelva al final: no hay cifra, plazo ni acusación dirigida, solo una queja/aviso. El estándar exige que esa frase de 4-7 palabras deje abierta la pregunta que el remate contesta; aquí el remate (Felipe multado por tirar la basura y presumir de civismo) no responde a ninguna pregunta formulada en el gancho, sino que simplemente resuelve una acúsación genérica ya anunciada de salida. Por el tope mecánico del bloque V8, la nota máxima es 89 aunque el resto de la pieza (técnica, marca, V1-V7, risas) cumpla."
+    "V8 R1 (gancho en segundo cero): la primera frase en voz es '¡Subieron una foto de nuestra basura al chat!', un anuncio/queja del conflicto, no una pregunta que solo se contesta al final. No cumple la fórmula del manual de humor §2.1 (dinero/culpa/plazo con pregunta implícita). El tope por este fallo es 89 aunque haya risas claras, según el bloqueo V8 del guion generado el 2026-12-11 (posterior al corte del 04/12 14:00 UTC).",
+    "Resto de la pieza correcto: técnica, duración, marca, apertura en frío, giro, remate y enseñanza cumplen el estándar."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir solo la primera r\\u00e9plica del gancho (sin tocar el resto del hilo, que funciona) para que en 4-7 palabras plantee una pregunta o incertidumbre concreta con culpa, dinero o plazo -por ejemplo algo del tipo '\\u00bfQui\\u00e9n colg\\u00f3 la foto de la basura?' o '\\u00a1Nos van a multar por la basura!'- que solo quede respondida en el remate de Neo (biblia v8, manual_humor.md \\u00a72.1 y \\u00a74). Tras el cambio de texto, regenerar voz de esa l\\u00ednea y remontar/renderizar de nuevo para que Calidad revise la pieza completa.",
+  "como_arreglarlo": "GUIONISTA: reescribir solo la primera réplica del gancho (campo 'promesa'/primera escena) para que sea una frase de 4-7 palabras en mitad del lío con dinero, culpa o plazo que plantee una pregunta que solo se responda en el remate de Neo (p. ej. algo como '¿Quién coló la bolsa que nos delata?' en vez de anunciar el hecho consumado). No hace falta tocar el resto del guion ni regrabar voces de otros personajes: basta remontar/regrabar la línea 1 y volver a renderizar.",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La primera frase ('¡Subieron una foto de nuestra basura al chat!') informa de un hecho ya ocurrido, no plantea una pregunta que solo se conteste al final; es un anuncio de conflicto, no una incógnita con dinero/culpa/plazo como exige el manual de humor §2.1."
+  },
   "risas_detectadas": [
     {
       "frase": "Tranquilos todos. Negarlo todo siempre funciona. Lo vi en Tok Tok.",
-      "mecanismo": "Desvergüenza con nombre de estrategia / lógica de manual de político aplicada a una bolsa de basura (manual_humor §2.3)."
-    },
-    {
-      "frase": "¡Sindy Entes, di que esa merluza podrida es tuya!",
-      "mecanismo": "El que saca tajada del desastre: endosa sin pestañear la culpa del desperdicio más asqueroso a otra persona."
+      "mecanismo": "Desvergüenza con nombre de estrategia: Felipe aplica un manual de negación político-mediática a una acusación doméstica de basura, con remate en la fuente absurda ('Tok Tok')."
     },
     {
       "frase": "¡Subí la foto para culpar al perro del tercero!",
-      "mecanismo": "Recuperación/giro: autodelación cómica, el acusador resulta ser el culpable por su propia torpeza al querer inculpar a otro."
+      "mecanismo": "Recuperación/autoincriminación: el giro revela que el propio acusador se delata al confesar su plan, invirtiendo de golpe quién es el culpable."
+    },
+    {
+      "frase": "Dato: la foto muestra a Felipe tirando la basura. Multa de cincuenta euros.",
+      "mecanismo": "Remate con dato frío en tres tiempos que deja a Felipe en evidencia tras su numerito de negación."
     }
   ],
-  "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "La primera frase ('¡Subieron una foto de nuestra basura al chat!') es un anuncio/queja del conflicto, no una pregunta ni una incertidumbre con dinero, culpa o plazo que solo se resuelva en el remate; no deja una incógnita concreta abierta, solo informa de lo que ya está pasando."
-  },
-  "fecha": "2026-12-13T21:42:24Z",
+  "fecha": "2026-12-13T21:43:56Z",
   "revisor": "Calidad (API)"
 }
