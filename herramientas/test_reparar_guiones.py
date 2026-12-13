@@ -31,7 +31,7 @@ class Reparar(unittest.TestCase):
     def test_reparado_pasa_a_pendientes_y_sale_de_revisar(self):
         ruta = escribe(self.rev, "2026-12-13_b.json")
         nuevo = {"slug": "otro", "escenas": [{"e": "gancho", "h": "padre", "t": "¿Quién?"}]}
-        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [nuevo], evaluar=lambda ep: (False, [], {"arreglo_sugerido": "", "fuente": "t"}), validar=lambda ep: [])
+        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [nuevo], evaluar=lambda ep: (False, [], {"arreglo_sugerido": "", "fuente": "t"}), validar=lambda ep: [], capitulos_usados=lambda: set(), siguiente_capitulo=lambda: 999)
         self.assertEqual(res, "reparado")
         self.assertFalse(os.path.exists(ruta))
         d = json.load(open(os.path.join(self.pen, "2026-12-13_b.json")))
@@ -42,7 +42,7 @@ class Reparar(unittest.TestCase):
 
     def test_si_sigue_mal_se_queda_en_revisar_con_contador(self):
         ruta = escribe(self.rev, "2026-12-13_b.json")
-        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], evaluar=lambda ep: (True, ["RISA: x"], {}), validar=lambda ep: [])
+        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], evaluar=lambda ep: (True, ["RISA: x"], {}), validar=lambda ep: [], capitulos_usados=lambda: set(), siguiente_capitulo=lambda: 999)
         self.assertEqual(res, "sigue_mal")
         d = json.load(open(ruta))
         self.assertEqual(d["_reparaciones"], 1)
@@ -52,7 +52,7 @@ class Reparar(unittest.TestCase):
     def test_el_validador_tumba_sin_llamar_a_la_autocritica(self):
         ruta = escribe(self.rev, "2026-12-13_b.json")
         def no_debe_llamarse(ep): raise AssertionError("no")
-        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], evaluar=no_debe_llamarse, validar=lambda ep: ["PADRE: falta"])
+        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], evaluar=no_debe_llamarse, validar=lambda ep: ["PADRE: falta"], capitulos_usados=lambda: set(), siguiente_capitulo=lambda: 999)
         self.assertEqual(res, "sigue_mal")
 
     def test_sin_respuesta_cuenta_intento(self):
@@ -64,6 +64,30 @@ class Reparar(unittest.TestCase):
         ruta = escribe(self.rev, "2026-12-13_b.json"); visto = []
         R.reparar_uno(ruta, llamar_gemini=lambda p: visto.append(p) or None)
         self.assertIn("RISA: gancho", visto[0]); self.assertIn("ARREGLO SUGERIDO", visto[0]); self.assertNotIn("_autocritica_calidad", visto[0])
+
+
+    def test_el_original_no_cuenta_como_otro_guion_y_se_restaura_si_falla(self):
+        ruta = escribe(self.rev, "2026-12-13_b.json")
+        vistos = []
+        def validar(ep):
+            vistos.append(sorted(os.listdir(self.rev)))   # durante la validación el original está apartado
+            return ["X"]
+        R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], validar=validar, capitulos_usados=lambda: set(), siguiente_capitulo=lambda: 999)
+        self.assertEqual(vistos[0], ["2026-12-13_b.json.reparando"])
+        self.assertTrue(os.path.exists(ruta))
+
+    def test_capitulo_tomado_por_otro_guion_recibe_el_siguiente(self):
+        ruta = escribe(self.rev, "2026-12-13_b.json")
+        R.reparar_uno(ruta, llamar_gemini=lambda p: [{"escenas": []}], evaluar=lambda ep: (False, [], {}), validar=lambda ep: [],
+                      capitulos_usados=lambda: {170}, siguiente_capitulo=lambda: 175)
+        self.assertEqual(json.load(open(os.path.join(self.pen, "2026-12-13_b.json")))["capitulo"], 175)
+
+    def test_pregunta_propia_no_cuenta_como_repetida(self):
+        ruta = escribe(self.rev, "2026-12-13_b.json", pregunta_final={"texto": "¿Quién soy?"})
+        pf = {"escenas": [], "pregunta_final": {"texto": "¿quién  soy?"}}
+        res = R.reparar_uno(ruta, llamar_gemini=lambda p: [pf], evaluar=lambda ep: (False, [], {}),
+                            validar=lambda ep: ["pregunta_final repetida: x"], capitulos_usados=lambda: set(), siguiente_capitulo=lambda: 999)
+        self.assertEqual(res, "reparado")
 
 
 class MontajePadre(unittest.TestCase):

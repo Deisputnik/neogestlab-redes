@@ -26,7 +26,7 @@ GUIONES = os.path.join(RAIZ, "equipo", "guiones_gemini")
 REVISAR = os.path.join(GUIONES, "revisar")
 PENDIENTES = os.path.join(GUIONES, "pendientes")
 MAX_POR_PASADA = 4
-MAX_INTENTOS = 2
+MAX_INTENTOS = 3
 DESDE = "2026-12-12"          # los borradores anteriores están caducados (otros capítulos ya los sustituyeron)
 CAMPOS_SOLO_REVISION = ("_autocritica_calidad", "corregido_en_ronda", "fuente", "generado", "_reparaciones", "_reparado_de_revisar")
 
@@ -58,14 +58,18 @@ def _motivos_para_gemini(ep):
     motivos = list(ac.get("motivos") or [])
     if ac.get("arreglo_sugerido"):
         motivos.append("ARREGLO SUGERIDO POR LA AUTOCRÍTICA: " + str(ac["arreglo_sugerido"]))
+    motivos.append("MANTÉN al padre de Rosa: el guion DEBE llevar 1-2 réplicas con \"h\": \"padre\" en golpes de la escalada (nunca gancho, remate ni cierre), "
+                   "con seseo y «¡Eso es un problema de mi corasón!»; no las quites al reescribir. Mantén también el capítulo y el resto de la idea.")
     return motivos
 
 
-def reparar_uno(ruta, llamar_gemini=None, evaluar=None, validar=None):
+def reparar_uno(ruta, llamar_gemini=None, evaluar=None, validar=None, capitulos_usados=None, siguiente_capitulo=None):
     """Devuelve «reparado», «sigue_mal» o «sin_respuesta» y deja los ficheros en su sitio."""
     llamar_gemini = llamar_gemini or G._llamar_gemini
     evaluar = evaluar or (lambda ep: AC.evaluar(ep, os.environ.get("GEMINI_API_KEY", "").strip()))
     validar = validar or G._validar
+    capitulos_usados = capitulos_usados or G._capitulos_usados
+    siguiente_capitulo = siguiente_capitulo or G._siguiente_capitulo
     with open(ruta, encoding="utf-8") as fh:
         original = json.load(fh)
     intentos = int(original.get("_reparaciones") or 0) + 1
@@ -80,13 +84,24 @@ def reparar_uno(ruta, llamar_gemini=None, evaluar=None, validar=None):
         return "sin_respuesta"
     ep = r
     ep["_guion_v9"] = True
-    for k in ("slug", "set", "capitulo"):      # no se cambian
+    for k in ("slug", "set"):      # no se cambian
         if original.get(k) is not None:
             ep[k] = original[k]
-    fallos = list(validar(ep))
-    riesgo, motivos_ac, extra = (False, [], {"arreglo_sugerido": "", "fuente": "validador"})
-    if not fallos:
-        riesgo, motivos_ac, extra = evaluar(ep)
+    # El borrador original sigue en revisar/ y el validador lo cuenta como «otro guion» (su capítulo y su pregunta figuran como usados POR ÉL MISMO):
+    # se aparta mientras se valida y se restaura si no pasa. Si el capítulo lo ha tomado entre tanto OTRO guion, se le da el siguiente libre.
+    apartado = ruta + ".reparando"
+    os.replace(ruta, apartado)
+    try:
+        ep["capitulo"] = original.get("capitulo")
+        if ep["capitulo"] in capitulos_usados():
+            ep["capitulo"] = siguiente_capitulo()
+        fallos = [m for m in validar(ep) if not (_misma_pregunta(ep, original) and "pregunta_final repetida" in m)]
+        riesgo, motivos_ac, extra = (False, [], {"arreglo_sugerido": "", "fuente": "validador"})
+        if not fallos:
+            riesgo, motivos_ac, extra = evaluar(ep)
+    except Exception:
+        os.replace(apartado, ruta)
+        raise
     ahora = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     ep["fuente"] = "gemini"
     ep["generado"] = original.get("generado") or ahora
@@ -95,13 +110,21 @@ def reparar_uno(ruta, llamar_gemini=None, evaluar=None, validar=None):
                                   "arreglo_sugerido": extra.get("arreglo_sugerido", ""), "fuente": extra.get("fuente", ""), "fecha": ahora,
                                   **({"risa": extra["risa"]} if "risa" in extra else {}), **({"hilo": extra["hilo"]} if "hilo" in extra else {})}
     if fallos or riesgo:
+        os.replace(apartado, ruta)
         _guardar(ruta, ep)
         return "sigue_mal"
     ep["_reparado_de_revisar"] = ahora
     os.makedirs(PENDIENTES, exist_ok=True)
     _guardar(os.path.join(PENDIENTES, os.path.basename(ruta)), ep)
-    os.remove(ruta)
+    os.remove(apartado)
     return "reparado"
+
+
+def _misma_pregunta(ep, original):
+    def texto(g):
+        pf = g.get("pregunta_final") or g.get("pregunta_existencial") or {}
+        return " ".join(str(pf.get("texto") or "").lower().split())
+    return texto(ep) != "" and texto(ep) == texto(original)
 
 
 def _guardar(ruta, ep):

@@ -700,6 +700,12 @@ P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
       iría «z» o «c» suave (resibía, corasón, vesino, vergüensa); el resto del reparto escribe normal. Rosa habla ESCONDIDA detrás de él (si él está en escena,
       la pareja va junta: el código la dibuja asomando por su hombro). Sin coletilla propia y sin nombre.
     - FELIPE: coletilla «Lo vi en Tok Tok» (sustituye a «de buena tinta»; solo cuando sea el chiste, como las demás).
+      PERSONALIDAD DE FELIPE (orden del dueño 13/12/2026; sale en el chiste cuando encaje, no en cada réplica): es buenísima persona y NO SABE DECIR QUE NO: a todo
+      responde «sí» («Claro, sí, sí, ahora mismo») y así se mete en los líos de los demás. Siempre le toman el pelo y él no se entera o lo perdona. Tiene una NOVIA
+      asiática que le GRITA delante de la gente (puede salir solo mencionada, «mi novia me ha gritado en el súper», o como voz que se oye; ternura, nunca burla de su
+      origen, su acento ni su aspecto: el ridículo es de Felipe por no plantarse, no de ella). Se tira GASES todo el rato (chiste de olor: los demás se apartan, Neo lo mide;
+      nada explícito ni asqueroso, sin onomatopeyas). Encuentra en la BASURA cosas que no sirven para nada, pero para él sí sirven (un enchufe roto, un zapato suelto, medio
+      paraguas): tiene algo de Diógenes y lo guarda todo «por si acaso». Conserva su coletilla y su aire de enterado: sentencia con seguridad, pero luego dice que sí a lo contrario.
     - CONCHA QUETÓN es una MUJER (femenino en todo lo que digan de ella y ella de sí misma; voz de señora mayor).
     - LA CABRA cruza el fondo sola: NO la escribas ni la nombres en ninguna réplica; nadie la comenta ni reacciona (la reparte el código, 1-3 cruces).
 P7. ESTANCIAS 3D: salon3d, cocina3d, dormitorio3d, bano3d y pasillo3d existen; úsalos en al menos uno de cada dos guiones (como "set" inicial o en el cambio de

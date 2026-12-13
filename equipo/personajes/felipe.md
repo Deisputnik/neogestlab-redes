@@ -12,3 +12,10 @@ Se presenta en el Capítulo 2 (ver `equipo/arco_diciembre.md`). Cada trozo es un
 
 ## Coletilla (orden del dueño 10/12/2026)
 **«Lo vi en Tok Tok.»** Sustituye a «Eso lo vi yo en un vídeo.» y a «eso lo sé yo de buena tinta» (retiradas; la voz leía «guanatinta»).
+
+## Personalidad (orden del dueño 13/12/2026)
+- **No sabe decir que no.** A todo responde «sí» y así acaba metido en los líos de los demás. Es muy buena persona y peca de bueno: **siempre le toman el pelo.**
+- **Tiene novia asiática y ella siempre le grita delante de la gente.** Puede salir solo mencionada o como voz que se oye. El ridículo es de Felipe por no plantarse; nunca se hace burla del origen, el acento o el aspecto de ella.
+- **Se tira gases todo el rato.** Chiste de olor: los demás se apartan; nada explícito ni asqueroso.
+- **Encuentra cosas en la basura que no sirven para nada, pero para él sí sirven.** Tiene algo de Diógenes: lo guarda todo «por si acaso».
+- Convive con lo anterior: sigue siendo el enterado que sentencia («Lo vi en Tok Tok») y luego dice que sí a lo contrario.
