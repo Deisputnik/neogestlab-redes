@@ -1,21 +1,10 @@
 {
- "hora_utc": "2026-12-13 19:10 UTC",
+ "hora_utc": "2026-12-13 19:12 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T19:10:53Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -121,33 +110,14 @@
    "horas_para_salir": 18.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "621_jambo_devolucion_router_cable_cortado",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 20.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "622_jambo_resguardo_tinte_bata_reclamacion",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 23.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_render": 2
+   "rechazada": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

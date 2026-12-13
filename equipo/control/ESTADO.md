@@ -1,15 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 19:10 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
+Última pasada: 2026-12-13 19:12 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 18.9 | ninguna |
-| 621_jambo_devolucion_router_cable_cortado | sin_render | Supervisor | 20.3 | R4 |
-| 622_jambo_resguardo_tinte_bata_reclamacion | sin_render | Supervisor | 23.5 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-13T19:10:53Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T09:35:52Z · R4 · lanzar ciclo.yml · lanzado
