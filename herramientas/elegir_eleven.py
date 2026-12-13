@@ -27,16 +27,19 @@ def suscripcion(clave):
 
 
 def voces_requeridas():
-    req = dict(NEO)
+    """({personaje: id}, {id: id de la copia en la otra cuenta}). La copia («id_otra_cuenta») vale si la cuenta no ve el id principal."""
+    req, alt = dict(NEO), {}
     try:
         v = json.load(open(os.path.join(RAIZ, "equipo", "voz_gemini.json"), encoding="utf-8"))["eleven_principal"]["voces"]
         for nombre, x in v.items():
             vid = x.get("id") if isinstance(x, dict) else x
             if vid:
                 req[nombre] = vid
+                if isinstance(x, dict) and x.get("id_otra_cuenta"):
+                    alt[vid] = x["id_otra_cuenta"]
     except Exception:
         pass
-    return req
+    return req, alt
 
 
 def ve_la_voz(clave, vid):
@@ -50,15 +53,23 @@ def ve_la_voz(clave, vid):
 
 def main():
     a, b = os.environ.get("ELEVEN_KEY_A", "").strip(), os.environ.get("ELEVEN_KEY_B", "").strip()
-    req = voces_requeridas()
+    req, alt = voces_requeridas()
     cand = []
     for n, k in (("secreto ELEVENLABS_API_KEY_2", b), ("secreto ELEVENLABS_API_KEY", a)):
         if not k:
             continue
         s = suscripcion(k)
         rest = (int(s["character_limit"]) - int(s["character_count"])) if s else None
-        faltan = sorted(nom for nom, vid in req.items() if not ve_la_voz(k, vid)) if s else sorted(req)
-        cand.append({"n": n, "k": k, "rest": rest, "faltan": faltan, "s": s or {}})
+        faltan, mapa = [], {}
+        for nom, vid in sorted(req.items()):
+            if not s or ve_la_voz(k, vid):
+                if not s:
+                    faltan.append(nom)
+            elif vid in alt and ve_la_voz(k, alt[vid]):
+                mapa[vid] = alt[vid]
+            else:
+                faltan.append(nom)
+        cand.append({"n": n, "k": k, "rest": rest, "faltan": faltan, "mapa": mapa, "s": s or {}})
     if not cand:
         print("Sin claves de ElevenLabs: las piezas con voz esperan."); return
     for c in cand:
@@ -66,7 +77,7 @@ def main():
         print(f"Plan {c['n']}: tier={s.get('tier')} estado={s.get('status')} límite={s.get('character_limit')} "
               f"usado={s.get('character_count')} restante={c['rest']} reinicio_unix={s.get('next_character_count_reset_unix')} "
               f"voces_clonadas_límite={s.get('voice_limit')} pro_límite={s.get('professional_voice_limit')} "
-              f"voces_que_no_ve={c['faltan'] or 'ninguna'}")
+              f"voces_que_no_ve={c['faltan'] or 'ninguna'} voces_con_copia={sorted(c['mapa'].values()) or 'ninguna'}")
     vivos = [c for c in cand if c["rest"] is not None]
     util = [c for c in vivos if c["rest"] >= MIN]
     completas = [c for c in (util or vivos) if not c["faltan"]]
@@ -85,6 +96,7 @@ def main():
     print("::add-mask::" + elegido["k"])
     with open(os.environ["GITHUB_ENV"], "a") as f:
         f.write("ELEVENLABS_API_KEY=" + elegido["k"] + "\n")
+        f.write("ELEVEN_VOZ_MAPA=" + json.dumps(elegido["mapa"]) + "\n")
 
 
 main()

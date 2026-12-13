@@ -33,7 +33,8 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
   mkdirSync(CACHE, { recursive: true });
   const vr = await fetch("https://api.elevenlabs.io/v1/voices", { headers: { "xi-api-key": EL } }).then((r) => r.json());   // lista de voces: gratis
   const byName = Object.fromEntries((vr.voices || []).map((v) => [v.name.split(" ")[0].toLowerCase(), v.voice_id]));
-  const idDe = (v) => byName[String(v.voiceId || "liam").toLowerCase()] || v.voiceId;
+  let MAPA = {}; try { MAPA = JSON.parse(process.env.ELEVEN_VOZ_MAPA || "{}"); } catch {}   // 13/12/2026: id de la voz clonada del Jambo en la cuenta elegida (herramientas/elegir_eleven.py)
+  const idDe = (v) => MAPA[v.voiceId] || byName[String(v.voiceId || "liam").toLowerCase()] || v.voiceId;
   const ajustes = (v) => ({ text: v.text.replace(/\*/g, ""), model: v.model || "eleven_multilingual_v2", stability: v.stability ?? 0.4, style: v.style ?? 0.35, speed: v.speed ?? 1 });
   const clave = (v) => createHash("sha1").update(JSON.stringify([idDe(v), ajustes(v)])).digest("hex");
   const nuevos = pendEL.filter((s) => !existsSync(`${CACHE}/${clave(s.voice)}.json`));
