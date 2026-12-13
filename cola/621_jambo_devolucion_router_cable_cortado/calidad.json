@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 91,
-  "comentario": "Episodio técnicamente correcto (1080x1920, 66.1s, -14.23 LUFS, pico -1.17 dBFS, sin silencios), apertura en frío válida desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Bloqueos V1-V7 (guion v7) cumplidos: caso real cr01 anonimizado y citado, final entero en voz con pregunta absurda de Jambo y «Sin créditos de uso.», golpes con por_que_hace_gracia razonado, una sola escena marcada risa:true, capítulo con titulo_capitulo/avance_siguiente/comentario_fijado/gancho_favorito, sin coletilla antigua ni nombres reales ni sustancias ni política de partidos. V8 cumple el mínimo (ver risas_detectadas y gancho_segundo_cero). Post.json con cierre de prueba gratuita, pie en 3 líneas, hashtags correctos, sin embudo prohibido, voz ElevenLabs declarada (reparto completo, coherente con motor_voz y _reparto_voz_motivo).",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio técnicamente correcto: 1080x1920, 66.1s, -14.23 LUFS, pico -1.17 dBFS, sin silencios. Apertura en frío válida desde el fotograma 0 con título fijo; cierre con tarjeta del logo 2026 correcto («NEOGESTLAB», lema y «By Neogest Lab» + «Pide tu prueba gratuita»), sin plano de casa al cierre. Bloqueos V1-V7 (guion v7) cumplidos: caso real cr01 citado y anonimizado sin marcas ni organismos; final entero en voz con pregunta absurda del Jambo («¿Si devuelvo el router con pinzas me cobran también la ropa?») y «Sin créditos de uso.»; golpes con por_que_hace_gracia razonado; una sola escena marcada risa:true (el giro de Sindy); capítulo con titulo_capitulo, avance_siguiente, comentario_fijado y gancho_favorito; sin coletilla antigua, sin nombrar a Jambo, sin sustancias ni política de partidos. V8 cumple: gancho en segundo cero válido (acusación de culpa en mitad del lío) y al menos tres risas con mecanismo reconocible (estafa de la caja vacía, hipérbole del infarto por la penalización, giro final de los cables convertidos en tendedero). Historia coherente en una frase causal (Rosa quiere evitar la penalización de un router incompleto y descubre que Felipe usó los cables como cuerda de tender), giro sembrado desde el gancho, remate de Neo cierra ese mismo hilo con datos. Post.json con cierre de prueba gratuita, pie en 3 líneas, hashtags correctos, sin embudo prohibido, voz ElevenLabs coherente con motor_voz y _reparto_voz_motivo. Aviso menor de Whisper («mis»/«mes») es jerga/pronunciación, no bloqueante.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¿Quién ha cortado los cables del router?», aparece en mitad del lío (con el padre y Rosa ya alterados) y plantea una acusación de culpa concreta que solo se resuelve al final con el giro de Sindy; no es un saludo ni una queja suelta, aunque no lleve cifra explícita."
+    "por_que": "La primera frase, «¿Quién ha cortado los cables del router?», se dice en mitad del lío (padre y Rosa ya alterados) y plantea una acusación de culpa que solo se resuelve al final con el giro de Sindy; no es saludo ni queja suelta."
   },
   "risas_detectadas": [
     {
       "frase": "Tú manda la caja vacía, que pesa igual. Lo vi en Tok Tok.",
-      "mecanismo": "Desvergüenza con lógica de estafa defendida en serio: Felipe propone un fraude como si fuera un truco práctico aprendido en redes."
+      "mecanismo": "Desvergüenza con lógica de estafa defendida en serio: Felipe propone un fraude a la compañía como si fuera un truco práctico sacado de redes sociales."
     },
     {
       "frase": "¡Tanta penalisasión! ¡Eso es un problema de mi corasón!",
-      "mecanismo": "Comparación imposible/exageración: convierte un cobro administrativo menor en una emergencia cardíaca."
+      "mecanismo": "Comparación imposible/exageración: convierte un cobro administrativo menor en una emergencia cardíaca inminente."
     },
     {
       "frase": "¡Felipe cortó los cables del router para tender calzones!",
-      "mecanismo": "Giro por literalidad: el cable de alta tecnología termina degradado a cuerda de tender ropa interior, revelación que resuelve la pregunta del gancho."
+      "mecanismo": "Giro por literalidad: el cable de fibra de alta tecnología termina degradado a cuerda de tender ropa interior, revelación que resuelve la pregunta del gancho."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-13T19:12:21Z",
+  "fecha": "2026-12-13T20:11:32Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2026-12-13T19:15:12+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T19:15:12+00:00"
+  "render": "2026-12-13T19:15:12+00:00"
 }

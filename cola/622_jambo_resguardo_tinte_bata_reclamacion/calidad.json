@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 167 \"Humo en la tintorería\": apertura en frío correcta (título en fotograma 0, 7 palabras), audio dentro de parámetros (-14.62 LUFS, pico -1.37 dB, sin silencios), 57.4s dentro de 45-70s, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin plano de casa. Cumple V8: gancho plantea pregunta que se resuelve con el giro, y hay al menos tres golpes con mecanismo de humor reconocible (lógica absurda de Felipe, revelación de Sindy, el que saca tajada del Pintas). Registro vulgar de barrio correcto, Neo como único culto. Caso real cr11 citado y anonimizado sin cifras inventadas añadidas. Texto del post con estructura correcta (situación/destinatario/pregunta), cierre fijo de prueba gratuita y hashtags en rango.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 167 \"Humo en la tintorería\": técnica correcta (1080x1920, 57.4s, -14.62 LUFS, pico -1.37 dB, sin silencios). Apertura en frío con título de 7 palabras desde el fotograma 0. Marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin plano de casa al cierre. Cumple V8: gancho con cifra y acusación de culpa que solo se resuelve con el giro (Felipe quemó el resguardo), tres risas con mecanismo reconocible (lógica absurda de Felipe citando \"Tok Tok\", exageración del padre sobre su \"corasón\", y el giro-revelación de Sindy), remate de Neo que cierra la historia con una cifra concreta (los 12 euros por el resguardo roto) dejando a los personajes en evidencia. Historia coherente: un solo conflicto (quién perdió el resguardo) que escala y se cobra en el giro y el remate, sin temas sueltos. Caso real cr11 citado y anonimizado sin cifras inventadas. Registro vulgar correcto, Neo único culto, coletilla del Pintas presente. Texto del post con estructura de 3 líneas, cierre de prueba gratuita y hashtags en rango.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¿Quién perdió el resguardo de cien euros?', son 7 palabras dichas en mitad del lío familiar, con cifra de dinero (cien euros) y una acusación de culpa (quién perdió), y la pregunta solo se resuelve en el giro cuando se revela que fue Felipe quien quemó el resguardo."
+    "por_que": "La primera frase, '¿Quién perdió el resguardo de cien euros?', son 7 palabras dichas en mitad del lío familiar, con cifra de dinero y una acusación de culpa (quién perdió), y la pregunta solo se resuelve cuando el giro revela que Felipe quemó el resguardo para liar un cigarro."
   },
   "risas_detectadas": [
     {
       "frase": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una norma comercial falsa y la presenta con total seguridad, apelando a una fuente ridícula."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una norma comercial falsa y la respalda con una fuente ridícula (un vídeo de Tok Tok), con total seguridad."
+    },
+    {
+      "frase": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
+      "mecanismo": "Comparación imposible / exageración defendida en serio: el padre convierte la pérdida de una prenda en una amenaza cardíaca, con falta de ortofonía incluida."
     },
     {
       "frase": "¡Felipe quemó el resguardo de la bata para un cigarro!",
-      "mecanismo": "Verdad que nadie quería oír / giro: se destapa que el documento imprescindible para la reclamación fue destruido por una cutrez, resolviendo la pregunta del gancho con un dato absurdo."
-    },
-    {
-      "frase": "Dame esa bata perdida. Dame algo, por mis hijos.",
-      "mecanismo": "El que saca tajada del desastre: el Pintas aprovecha la pelea familiar ajena para colarse pidiendo limosna, con su coletilla obligatoria como remate del chiste."
+      "mecanismo": "Verdad que nadie quería oír / giro: se destapa que el documento imprescindible para la reclamación fue destruido por una cutrez, resolviendo la pregunta del gancho."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-13T19:12:08Z",
+  "fecha": "2026-12-13T20:11:31Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-13T19:16:01+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T19:16:01+00:00"
+  "render": "2026-12-13T19:16:01+00:00"
 }
