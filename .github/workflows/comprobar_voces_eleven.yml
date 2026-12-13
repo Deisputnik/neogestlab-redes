@@ -1,0 +1,34 @@
+name: Comprobar voces de ElevenLabs en la cuenta del repo
+
+# 13/12/2026: comprueba (gratis, sin generar audio) que los IDs de voz de equipo/voz_gemini.json existen en la cuenta de la clave del repo.
+on:
+  workflow_dispatch:
+
+permissions: { contents: read }
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs
+        run: python3 herramientas/elegir_eleven.py
+      - name: Comprobar voces
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          clave = os.environ["ELEVENLABS_API_KEY"]
+          voces = json.load(open("equipo/voz_gemini.json"))["eleven_principal"]["voces"]
+          for nombre, v in voces.items():
+              vid = v.get("id") if isinstance(v, dict) else v
+              try:
+                  r = urllib.request.Request(f"https://api.elevenlabs.io/v1/voices/{vid}", headers={"xi-api-key": clave})
+                  d = json.load(urllib.request.urlopen(r, timeout=20))
+                  print(f"{nombre}: OK {vid} ({d.get('name')}, {d.get('category')})")
+              except urllib.error.HTTPError as e:
+                  print(f"{nombre}: NO DISPONIBLE {vid} (HTTP {e.code})")
+              except Exception as e:
+                  print(f"{nombre}: error {type(e).__name__}")
+          PY
