@@ -8,10 +8,10 @@
 | 624_jambo_basura_chat_comunidad | sin_render | Supervisor | 58.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-13T21:23:20Z · R6 · montar_episodio.py · montado
-- 2026-12-13T21:23:20Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-13T21:23:37Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
+- 2026-12-13T17:10:21Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-13T17:10:21Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-13T19:03:36Z · R6 · montar_episodio.py · montado
 - 2026-12-13T19:03:36Z · R6 · montar_episodio.py · montado
@@ -20,8 +20,7 @@
 - 2026-12-13T19:16:16Z · R6 · montar_episodio.py · montado
 - 2026-12-13T20:10:11Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-13T21:10:23Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-13T21:23:20Z · R6 · montar_episodio.py · montado
-- 2026-12-13T21:23:20Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-13T21:23:37Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-10T04:39:06Z · 585_jambo_fin_de_mes_dia_doce · rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
