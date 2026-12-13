@@ -29,7 +29,6 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok.",
     "padre": "¡Eso es un problema de mi corasón!",
     "rosa": "¡Cómeme los huevos!"
   },
@@ -85,13 +84,13 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "por_que_hace_gracia": "Cita su fuente habitual de desinformación con solemnidad ridícula.",
+      "por_que_hace_gracia": "Confunde un enlace trampa con un trámite oficial del gobierno.",
       "p": [
         "felipe",
         "sindy"
       ],
       "plano": "medio",
-      "t": "Solo pinché un enlace oficial. Lo vi en Tok Tok."
+      "t": "Pinché el enlace oficial y ya viene el ingreso."
     },
     {
       "e": "gag",
@@ -214,20 +213,46 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok.",
     "padre": "¡Eso es un problema de mi corasón!",
     "rosa": "¡Cómeme los huevos!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
+      "RISA: La enseñanza ('Quien promete dinero fácil se queda con tus datos') suena a folleto institucional de ciberseguridad y advertencia técnica en lugar de un refrán de bar con mala leche."
     ],
-    "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T19:02:52Z"
+    "arreglo_sugerido": "Cambiar la enseñanza final por un refrán de taberna afilado (ejemplo: 'Nadie te regala trescientos sin limpiarte la cartera') y afilar el remate de Neo para que el tercer tiempo deje en ridículo explícito a Felipe (ejemplo: 'Dato: prometían trescientos euros. El enlace cobró cincuenta. Felipe ha financiado al estafador.').",
+    "fuente": "gemini",
+    "fecha": "2026-12-13T21:15:40Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con trescientos pavos como jamón. Que pase hambre el mes que viene.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo turnos para ese enlace. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Te presto cincuenta al doble.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: prometían trescientos euros. El enlace costó cincuenta. Saldo negativo.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        5
+      ],
+      "premisa": "Felipe presume de haber conseguido una ayuda pública por un enlace de internet, pero descubre que le han estafado cincuenta euros."
+    }
   }
 }

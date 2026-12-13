@@ -5,7 +5,7 @@
   "moraleja": "Ahorrar en gas pasando frío congela cualquier amistad.",
   "recuerdo": "La cerradura del buzón sigue rota con cinta adhesiva.",
   "titulo_fijo": "CUANDO COMPARTES LA BOMBONA DE BUTANO",
-  "gancho_tipo": "afirmacion_imposible",
+  "gancho_tipo": "pregunta_abierta",
   "promesa": "¿Quién gastó la bombona de la estufa común?",
   "giro": "Felipe usó la bombona para calentar el caldo a escondidas.",
   "marca": false,
@@ -20,7 +20,7 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "grita",
-      "t": "¡La bombona de butano está vacía otra vez!",
+      "t": "¿Quién se ha fundido la bombona?",
       "p": [
         "rosa",
         "padre"
@@ -43,25 +43,26 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "El gas pesa menos en invierno. Lo vi en Tok Tok.",
+      "risa": true,
+      "t": "El gas se encoge con el frío. Lo vi en Tok Tok.",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe justifica la falta de gas con una ley física absurda."
+      "por_que_hace_gracia": "Felipe justifica que falte gas inventándose una ley física absurda de internet."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "miedo",
-      "t": "¡Estar sin estufa aprieta las venas de mi corasón!",
+      "t": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
       "p": [
         "padre",
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "El padre vincula la hipotermia doméstica con su órgano favorito.",
+      "por_que_hace_gracia": "El padre vincula el frío doméstico con un infarto inminente para dar pena.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -80,13 +81,13 @@
       "h": "rosa",
       "emo": "enfado",
       "set": "salon2",
-      "t": "Saludos a Bolivia que tienen frío. ¡Cómeme los huevos!",
+      "t": "¡Mi primo de Bolivia ya habría traído gas! ¡Cómeme los huevos!",
       "p": [
         "rosa",
         "padre"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Rosa suelta un saludo cordial a Bolivia y acto seguido arremete con su insulto.",
+      "por_que_hace_gracia": "Rosa compara la inutilidad de casa con un familiar lejano antes de insultar.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -108,8 +109,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Aprovecha la falta de calefacción para repetir saludos y mangar dinero."
+      "t": "¡Qué pasa, loco! ¡Ponme sopa caliente o butano! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo exige sopa o gas aprovechando la crisis antes de pedir dinero."
     },
     {
       "e": "gag",
@@ -129,24 +130,25 @@
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
+      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! Caldo con gas ajeno, tronco.",
-      "por_que_hace_gracia": "Condena la generosidad cuando se hace con recursos robados a la familia."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldo para ella y yo helado!",
+      "por_que_hace_gracia": "Jambo se indigna por quedarse sin sopa y helado por un ligue ajeno."
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "llora",
-      "t": "¡Gasté el gas de la comida! Que lo resuelva el Neo.",
+      "t": "¡Helé la casa por un ligue y ni probé el caldo!",
       "p": [
         "felipe",
         "neo"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe confiesa su desastre culinario lloriqueando para eludir la culpa."
+      "por_que_hace_gracia": "Felipe confiesa haber congelado la casa para nada y ni haber cenado."
     },
     {
       "e": "remate",
@@ -157,8 +159,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: la bombona de butano sigue vacía. Rosa Melano pagará el gas del cortejo.",
-      "por_que_hace_gracia": "Neo confirma que el gasto absurdo de Felipe recaerá sobre el bolsillo familiar."
+      "t": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+      "por_que_hace_gracia": "Neo resume el desastre en tres cifras secas que dejan en ridículo a Felipe."
     },
     {
       "e": "cierre",
@@ -191,13 +193,13 @@
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "¡Estar sin estufa aprieta las venas de mi corasón!",
-      "por_que_incomoda": "El anciano utiliza su fallo cardíaco inminente para no afrontar el corte del suministro."
+      "frase": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "El anciano utiliza su fallo cardíaco inminente para dramatizar el corte del suministro."
     },
     {
       "escena": 8,
-      "frase": "¡Gasté el gas de la comida! Que lo resuelva el Neo.",
-      "por_que_incomoda": "Dejar a la familia sin comida caliente por una fantasía amorosa absurda."
+      "frase": "¡Helé la casa por un ligue y ni probé el caldo!",
+      "por_que_incomoda": "Dejar a toda la familia tiritando sin calefacción por una cita fallida."
     }
   ],
   "siembra": {
@@ -218,43 +220,15 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: R1 el gancho ('¡La bombona de butano está vacía otra vez!') es un anuncio/queja suelta de 8 palabras y no plantea una pregunta abierta con culpa o misterio",
-      "RISA: R3 la escena 5 de Jambo es solo muletilla y coletilla sin una petición ligada al conflicto",
-      "GUINO: el guiño a Bolivia es un saludo abstracto a todo un país y no una persona concreta y cotidiana integrada en el chiste",
-      "HILO: la escena 4 ('Saludos a Bolivia...') salta de tema y no hace avanzar el conflicto de la bombona",
-      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
-      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo",
-      "GUINO: el guiño de pais tiene estereotipo, burla, hechos sobre el pais o rompe el hilo / ocupa el remate, el titulo o el cierre"
+      "escena 2: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
+      "escena 7: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
     ],
-    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras con acusación directa (ej.: '¿Quién se ha fundido la bombona?'). Eliminar el saludo inconexo de Rosa e integrar a Bolivia con una persona concreta (ej.: un primo de La Paz). Hacer que Jambo pida sopa caliente o butano antes de su coletilla para que no sea relleno, y afilar el remate de Neo con tres tiempos y cifras exactas.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "El gas pesa menos en invierno. Lo vi en Tok Tok.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
-          "mecanismo": "verdad que nadie quería oír"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        4,
-        5
-      ],
-      "premisa": "Rosa descubre la bombona vacía y busca al culpable hasta enterarse de que Felipe gastó el butano común invitando a sopa.",
-      "salta_de_tema": true,
-      "guino_problema": true
-    },
-    "fecha": "2026-12-13T11:28:57.373216Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-13T21:16:53Z"
   }
 }

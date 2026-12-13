@@ -29,7 +29,6 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene.",
     "padre": "¡Eso es un problema de mi corasón!",
     "rosa": "¡Cómeme los huevos!"
   },
@@ -96,6 +95,7 @@
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
+      "risa": true,
       "set": "salon2",
       "por_que_hace_gracia": "Frialdad cáustica sobre la congelación cotidiana de los inquilinos.",
       "p": [
@@ -146,7 +146,6 @@
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
-      "risa": true,
       "por_que_hace_gracia": "Con su padre al lado, Rosa se crece insultando para acusar a Concha.",
       "p": [
         "rosa",
@@ -169,15 +168,15 @@
     },
     {
       "e": "gag",
-      "h": "conchaqueton",
-      "emo": "llora",
-      "por_que_hace_gracia": "Salida clásica con la coletilla fija para retrasar el arreglo del radiador.",
+      "h": "felipe",
+      "emo": "ironia",
+      "por_que_hace_gracia": "Felipe desmonta con sarcasmo la acusación de Rosa señalando el abrigo de Concha.",
       "p": [
-        "conchaqueton",
+        "felipe",
         "rosa"
       ],
       "plano": "medio",
-      "t": "¡No calienta! Eso lo arreglamos la semana que viene."
+      "t": "¡Claro, y Concha lleva bufanda dentro por puro vicio estético!"
     },
     {
       "e": "gag",
@@ -228,22 +227,43 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene.",
     "padre": "¡Eso es un problema de mi corasón!",
     "rosa": "¡Cómeme los huevos!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T09:13:48Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "no tienen ninguna réplica: felipe (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
-      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno",
-      "escena 6: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T18:59:32Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-13T21:14:49Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "En esta casa respirar vapor sale a cuenta.",
+          "mecanismo": "eufemismo traducido"
+        },
+        {
+          "frase": "El frío conserva la carne, pero aquí nos momifica gratis.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "Dame algo, por mis hijos, o quemo muebles.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Claro, y Concha lleva bufanda dentro por puro vicio estético!",
+          "mecanismo": "verdad que nadie queria oir"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa acusa a Concha de subir la calefacción y disparar la factura del gas, pero Neo prueba que el termostato alto era de Rosa."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-13T21:14:49Z"
 }
