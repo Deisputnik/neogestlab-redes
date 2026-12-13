@@ -1,0 +1,208 @@
+[
+  {
+    "slug": "622_jambo_resguardo_tinte_bata_reclamacion",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "Reclamar sin resguardo regala el dinero ajeno.",
+    "titulo_fijo": "CUANDO LA TINTORERÍA TE PIERDE LA BATA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Quién perdió el resguardo de cien euros?",
+        "t": "¿Quién perdió el resguardo de cien euros?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
+        "t": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
+        "t": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "miedo",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Papá tiene taquicardia. ¡Felipe Lotas, cómeme los huevos!",
+        "t": "Papá tiene taquicardia. ¡Felipe Lotas, cómeme los huevos!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "set": "cocina2",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "fiesta"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame esa bata perdida. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Dame esa bata perdida. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Felipe quemó el resguardo de la bata para un cigarro!",
+        "t": "¡Felipe quemó el resguardo de la bata para un cigarro!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "plano": "medio",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Yo le presté el mechero. ¡Qué pasa, loco!",
+        "t": "¡Pero qué dices, loco! Yo le presté el mechero. ¡Qué pasa, loco!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Humo de cien euros. Que lo resuelva el Neo.",
+        "t": "Humo de cien euros. Que lo resuelva el Neo.",
+        "p": [
+          "sindy",
+          "neo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la tintorería devolvió la bata y exige doce euros por el resguardo roto.",
+        "t": "Dato: la tintorería devolvió la bata y exige doce euros por el resguardo roto.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Reclamar sin resguardo regala el dinero ajeno.",
+        "t": "Reclamar sin resguardo regala el dinero ajeno.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si pierdo el ticket de la vida me devuelven los años?",
+        "t": "¿Si pierdo el ticket de la vida me devuelven los años?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 167,
+    "titulo_capitulo": "Humo en la tintorería"
+  }
+]

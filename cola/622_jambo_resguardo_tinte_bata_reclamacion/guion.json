@@ -37,7 +37,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¿Quién perdió el resguardo de cien euros?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -49,7 +51,9 @@
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe inventa una ley comercial absurda con total seguridad."
+      "por_que_hace_gracia": "Felipe inventa una ley comercial absurda con total seguridad.",
+      "v": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -73,7 +77,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Sin bata me muero! ¡Eso es un problema de mi corasón!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -98,6 +104,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "Papá tiene taquicardia. ¡Felipe Lotas, cómeme los huevos!",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
       }
     },
     {
@@ -109,7 +123,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Dame esa bata perdida. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El mendigo aprovecha la pelea familiar para pedir la bata perdida y limosna."
+      "por_que_hace_gracia": "El mendigo aprovecha la pelea familiar para pedir la bata perdida y limosna.",
+      "v": "¡Qué pasa, loco! Dame esa bata perdida. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -123,7 +139,8 @@
         "felipe"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Se descubre que el justificante imprescindible fue destruido por una cutrez."
+      "por_que_hace_gracia": "Se descubre que el justificante imprescindible fue destruido por una cutrez.",
+      "v": "¡Felipe quemó el resguardo de la bata para un cigarro!"
     },
     {
       "e": "gag",
@@ -134,7 +151,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Yo le presté el mechero. ¡Qué pasa, loco!",
-      "por_que_hace_gracia": "Confiesa haber facilitado el fuego para quemar la única prueba del dinero."
+      "por_que_hace_gracia": "Confiesa haber facilitado el fuego para quemar la única prueba del dinero.",
+      "v": "¡Pero qué dices, loco! Yo le presté el mechero. ¡Qué pasa, loco!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -146,7 +165,9 @@
         "neo"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Sindy resume con total crudeza que han quemado su propio dinero."
+      "por_que_hace_gracia": "Sindy resume con total crudeza que han quemado su propio dinero.",
+      "v": "Humo de cien euros. Que lo resuelva el Neo.",
+      "risa": false
     },
     {
       "e": "remate",
@@ -158,13 +179,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la tintorería devolvió la bata y exige doce euros por el resguardo roto.",
-      "por_que_hace_gracia": "Neo revela que no hay indemnización sino una deuda pendiente de pago."
+      "por_que_hace_gracia": "Neo revela que no hay indemnización sino una deuda pendiente de pago.",
+      "v": "Dato: la tintorería devolvió la bata y exige doce euros por el resguardo roto.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Reclamar sin resguardo regala el dinero ajeno.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Reclamar sin resguardo regala el dinero ajeno.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si pierdo el ticket de la vida me devuelven los años?",
+      "t": "¿Si pierdo el ticket de la vida me devuelven los años?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 167,
@@ -215,8 +269,6 @@
     "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-13T11:27:12Z",
   "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -254,5 +306,7 @@
       "premisa": "Rosa exige cien euros por perder una bata pero nadie encuentra el resguardo oficial para poder cobrar."
     }
   },
-  "_reparado_de_revisar": "2026-12-13T18:58:12Z"
+  "_reparado_de_revisar": "2026-12-13T18:58:12Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-13T11:27:12Z"
 }

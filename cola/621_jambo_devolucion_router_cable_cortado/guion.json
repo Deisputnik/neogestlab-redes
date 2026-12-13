@@ -37,7 +37,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¿Quién ha cortado los cables del router?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -49,7 +51,9 @@
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe intenta estafar a la compañía enviando una caja vacía porque lo vio en redes."
+      "por_que_hace_gracia": "Felipe intenta estafar a la compañía enviando una caja vacía porque lo vio en redes.",
+      "v": "Tú manda la caja vacía, que pesa igual. Lo vi en Tok Tok.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -73,7 +77,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Tanta penalisasión! ¡Eso es un problema de mi corasón!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -98,6 +104,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "Si te mueres, Neogest Lab cobra igual. ¡Cómeme los huevos!",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
       }
     },
     {
@@ -109,7 +123,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Pásame ese cable para empeñarlo. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Jambo interrumpe la bronca para pedir el cable cortado y empeñarlo antes de mendigar."
+      "por_que_hace_gracia": "Jambo interrumpe la bronca para pedir el cable cortado y empeñarlo antes de mendigar.",
+      "v": "¡Qué pasa, loco! Pásame ese cable para empeñarlo. Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -123,7 +139,14 @@
         "felipe"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Se descubre que el cable tecnológico fue degradado a tendedero grasiento."
+      "por_que_hace_gracia": "Se descubre que el cable tecnológico fue degradado a tendedero grasiento.",
+      "v": "¡Felipe cortó los cables del router para tender calzones!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
@@ -134,7 +157,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Calzones con máxima cobertura, tronco!",
-      "por_que_hace_gracia": "Jambo aplaude la chapuza técnica imaginando los calzones con mejor cobertura que la casa."
+      "por_que_hace_gracia": "Jambo aplaude la chapuza técnica imaginando los calzones con mejor cobertura que la casa.",
+      "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Calzones con máxima cobertura, tronco!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -146,7 +171,15 @@
         "neo"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe defiende su chapuza asegurando que la fibra óptica seca más rápido sin pinzas."
+      "por_que_hace_gracia": "Felipe defiende su chapuza asegurando que la fibra óptica seca más rápido sin pinzas.",
+      "v": "¡Con la fibra secan volando y sin pinzas! Que pague Neo.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "remate",
@@ -158,13 +191,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el router costaba cincuenta euros. Los cables, dos. Los calzones de Felipe eran de tres euros.",
-      "por_que_hace_gracia": "Neo desglosa los costes en tres tiempos y deja en ridículo a Felipe por sus calzones."
+      "por_que_hace_gracia": "Neo desglosa los costes en tres tiempos y deja en ridículo a Felipe por sus calzones.",
+      "v": "Dato: el router costaba cincuenta euros. Los cables, dos. Los calzones de Felipe eran de tres euros.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Router sin cables te deja tieso y sin blanca.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Router sin cables te deja tieso y sin blanca.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si devuelvo el router con pinzas me cobran también la ropa?",
+      "t": "¿Si devuelvo el router con pinzas me cobran también la ropa?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 168,
@@ -215,8 +281,6 @@
     "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-13T11:27:12Z",
   "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -258,5 +322,7 @@
       "premisa": "Rosa intenta evitar la penalización por devolver el router incompleto y descubren que Felipe cortó los cables para usarlos de tendedero."
     }
   },
-  "_reparado_de_revisar": "2026-12-13T19:01:56Z"
+  "_reparado_de_revisar": "2026-12-13T19:01:56Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-13T11:27:12Z"
 }
