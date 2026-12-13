@@ -79,7 +79,6 @@
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
-      "risa": true,
       "set": "salon3d",
       "t": "¡Abro los buzones a martillazos hasta callarla! ¡Cómeme los huevos!",
       "p": [
@@ -184,6 +183,7 @@
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
+    "padre": "¡Eso es un problema de mi corasón!",
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
@@ -212,20 +212,21 @@
   ],
   "_guion_v9": true,
   "coletillas_nuevas": {
+    "padre": "¡Eso es un problema de mi corasón!",
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "escena 4: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-13T21:17:42Z"
+    "fecha": "2026-12-13T21:24:29Z"
   }
 }

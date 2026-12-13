@@ -7,8 +7,8 @@
   "titulo_fijo": "CUANDO USAS ALGO PARA DEVOLVERLO EL DÍA CATORCE",
   "bucle_visual": "",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Logrará Rosa devolver la freidora usada sin pagar?",
-  "giro": "La freidora no venía con tara de fábrica sino con torreznos dentro.",
+  "promesa": "¿Rosa recuperará cien pavos por su freidora usada?",
+  "giro": "La freidora no tenía defecto sino restos fósiles de torreznos quemados.",
   "marca": false,
   "nombre_completo_dicho": "rosa",
   "por_que_funcionara": "Aplica el patrón viral de devolver compras online tras usarlas al límite con humor negro.",
@@ -20,31 +20,55 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Cien pavos! ¡La tienda me come los huevos!",
+      "t": "¿Quién me niega cien pavos por la freidora?",
       "p": [
         "rosa",
-        "sindy"
+        "padre"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
-      "t": "Rosa Melano, esa freidora tiene más aceite que una churrería.",
-      "por_que_hace_gracia": "Compara el supuesto defecto de fábrica con la suciedad evidente del uso intensivo."
+      "risa": true,
+      "t": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "por_que_hace_gracia": "Compara el supuesto defecto de fábrica con la suciedad evidente por uso intensivo."
     },
     {
       "e": "gag",
-      "h": "felipe",
-      "emo": "chulea",
-      "set": "cocina3d",
+      "h": "padre",
+      "emo": "miedo",
       "p": [
-        "felipe",
-        "sindy"
+        "padre",
+        "rosa"
       ],
-      "t": "El precinto lo quité con vapor. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "El cuñado defiende una trampa chapucera con total orgullo."
+      "t": "¡No cosines con tanta grasa! ¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El padre exagera el riesgo médico con seseo ante la comida sucia.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -54,7 +78,7 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Yo te limpio el precinto. Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
       "por_que_hace_gracia": "El buscavidas ofrece un servicio inútil a cambio de dinero inmediato."
     },
     {
@@ -63,7 +87,7 @@
       "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Coño! ¡Si el precinto guarda tres torreznos fosilizados en el fondo!",
+      "t": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
       "por_que_hace_gracia": "Descubrimiento gráfico que desmonta la mentira de que el aparato era nuevo."
     },
     {
@@ -74,7 +98,7 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Esos torreznos eran míos.",
+      "t": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
       "por_que_hace_gracia": "El gorrón reclama como propia la comida grasienta abandonada en el electrodoméstico."
     },
     {
@@ -85,8 +109,8 @@
         "felipe",
         "rosa"
       ],
-      "t": "¡Manda huevos! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "El cuñado se rinde y pasa la patata caliente a la inteligencia artificial."
+      "t": "¡La grasa conserva el teflón de fábrica! Lo vi en Tok Tok. ¡Neo!",
+      "por_que_hace_gracia": "El cuñado defiende una justificación absurda de redes antes de pasar la consulta."
     },
     {
       "e": "remate",
@@ -97,8 +121,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: cien pavos denegados. Trece cenas fritas. El precinto caducó ayer.",
-      "por_que_hace_gracia": "Neo desglosa con fría precisión cronológica la estafa casera de Rosa respondiendo al inicio."
+      "t": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+      "por_que_hace_gracia": "Neo desglosa con fría precisión cronológica la estafa respondiendo a la pregunta inicial."
     },
     {
       "e": "cierre",
@@ -124,23 +148,24 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que devuelven la ropa sudada o de los que pagan callados?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "Rosa Melano, esa freidora tiene más aceite que una churrería.",
+      "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
       "por_que_incomoda": "Normalizar freír sin parar mientras se finge pobreza extrema ante el comercio."
     },
     {
       "escena": 5,
-      "frase": "¡Coño! ¡Si el precinto guarda tres torreznos fosilizados en el fondo!",
+      "frase": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
       "por_que_incomoda": "Aceptar con indiferencia comer restos grasientos guardados en un aparato que devuelves."
     }
   ],
   "siembra": {
-    "palabra": "precinto"
+    "palabra": "freidora"
   },
   "memoria_nueva": [
     {
@@ -152,51 +177,20 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: (R1) El gancho ('¡Cien pavos! ¡La tienda me come los huevos!') es una queja suelta y no plantea una pregunta o misterio con dinero/plazo que solo se responda al final.",
-      "RISA: (R3) La réplica de Felipe en la escena 7 ('¡Manda huevos! ¡Que lo resuelva el Neo!') es relleno prohibido: consiste únicamente en una queja/coletilla y la invocación a Neo sin ningún mecanismo ni golpe.",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "HILO: entra un personaje nuevo en el último tercio (felipe): el final se juega con los que ya estaban"
     ],
-    "arreglo_sugerido": "Reescribir el gancho inicial para plantear una pregunta o misterio concreto (ej: '¿Quién me ha pringado cien pavos de fianza?') y en la escena 7 sustituir la réplica vacía de Felipe por una lógica absurda que lleve pegado a Neo (ej: '¡La grasa conserva el teflón de fábrica! ¡Que lo resuelva el Neo!').",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "Rosa Melano, esa freidora tiene más aceite que una churrería.",
-          "mecanismo": "comparacion imposible"
-        },
-        {
-          "frase": "El precinto lo quité con vapor. Lo vi en Tok Tok.",
-          "mecanismo": "logica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Qué pasa, loco! Yo te limpio el precinto. Dame algo, por mis hijos.",
-          "mecanismo": "el que saca tajada"
-        },
-        {
-          "frase": "¡Coño! ¡Si el precinto guarda tres torreznos fosilizados en el fondo!",
-          "mecanismo": "verdad que nadie queria oir"
-        },
-        {
-          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Esos torreznos eran míos.",
-          "mecanismo": "desverguenza con nombre de estrategia"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        7
-      ],
-      "premisa": "Rosa intenta devolver una freidora llena de grasa tras trece días de uso para recuperar cien euros alegando tara, pero los restos de comida la delatan."
-    },
-    "fecha": "2026-12-12T08:18:28.187414Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-13T21:25:53Z"
   }
 }

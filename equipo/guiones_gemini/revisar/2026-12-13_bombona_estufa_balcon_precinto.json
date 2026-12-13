@@ -43,7 +43,6 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "risa": true,
       "t": "El gas se encoge con el frío. Lo vi en Tok Tok.",
       "p": [
         "felipe",
@@ -81,7 +80,7 @@
       "h": "rosa",
       "emo": "enfado",
       "set": "salon2",
-      "t": "¡Mi primo de Bolivia ya habría traído gas! ¡Cómeme los huevos!",
+      "t": "¡Mi primo de Bolivia ya traería gas! ¡Cómeme los huevos!",
       "p": [
         "rosa",
         "padre"
@@ -109,8 +108,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Ponme sopa caliente o butano! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Jambo exige sopa o gas aprovechando la crisis antes de pedir dinero."
+      "t": "¡Qué pasa, loco! ¡Ponme sopa caliente! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo exige sopa caliente aprovechando la bronca antes de pedir limosna."
     },
     {
       "e": "gag",
@@ -130,13 +129,12 @@
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
-      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldo para ella y yo helado!",
-      "por_que_hace_gracia": "Jambo se indigna por quedarse sin sopa y helado por un ligue ajeno."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldito para ella y yo tiritando!",
+      "por_que_hace_gracia": "Jambo se indigna por quedarse tiritando mientras una vecina tomaba caldo gratis."
     },
     {
       "e": "gag",
@@ -187,7 +185,8 @@
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que vigilan la bombona con rotulador o de los que invitan con gas ajeno?",
   "golpes_humor_negro": [
@@ -216,19 +215,19 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "escena 2: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
-      "escena 7: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-13T21:16:53Z"
+    "fecha": "2026-12-13T21:23:54Z"
   }
 }
