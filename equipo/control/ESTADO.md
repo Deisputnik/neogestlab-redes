@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 21:37 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-13 21:41 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.5 | ninguna |
-| 624_jambo_basura_chat_comunidad | sin_render | Supervisor | 57.9 | R7 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.4 | ninguna |
+| 624_jambo_basura_chat_comunidad | sin_render | Supervisor | 57.8 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -42,7 +42,7 @@
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 0.1 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)
-- Episodios en cola con voz pendiente: 1 (4.0 peticiones); fuera de capacidad a su hora: ninguno
+- Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
 - (ninguna)
