@@ -1,0 +1,221 @@
+{
+  "slug": "devolucion-router-cable-cortado",
+  "set": "cocina2",
+  "hora": 11,
+  "moraleja": "Router sin cables te deja tieso y sin blanca.",
+  "recuerdo": "Los doce euros de la bata siguen sin pagarse.",
+  "titulo_fijo": "CUANDO DEVUELVES EL ROUTER SIN CABLES",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién cortó los cables del router de la compañía?",
+  "giro": "Felipe usó el cable del router como tendedero en el patio.",
+  "marca": true,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Sitúa el dolor de las penalizaciones telefónicas absurdas por devolver aparatos incompletos.",
+  "ambito": "compras",
+  "chiste_base": "Una familia intenta evitar una penalización de cincuenta euros por un router sin cables que usaron de cuerda de tender.",
+  "resumen": "Rosa intenta devolver un módem incompleto a la compañía y descubren que Felipe destrozó los cables para tender ropa.",
+  "premisa_una_frase": "Rosa quiere evitar una penalización de cincuenta euros entregando un router al que le faltan los cables.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Nos cobran cincuenta euros por los cables!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "La caja vacía pesa igual. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe propone engañar a la mensajería pesando aire."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "t": "¡Tanta penalisasión va a matar mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre dramatiza un cobro telefónico como si fuera un infarto inminente.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "set": "salon3d",
+      "t": "Neogest Lab nos avisó del plazo. ¡Cómeme los huevos!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa mezcla el aviso técnico de la empresa con su agresividad habitual.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aparece repitiendo su frase compulsivamente para mendigar en plena bronca familiar."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Felipe cortó los cables del router para tender calzones!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Se descubre que el cable tecnológico fue degradado a tendedero grasiento."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Buen tendedero con cables, tronco.",
+      "por_que_hace_gracia": "Elogia la chapuza de tender ropa en cables de fibra con total naturalidad."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "Secaban rápido. Que lo resuelva el Neo.",
+      "p": [
+        "felipe",
+        "neo"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe defiende su estupidez técnica con orgullo doméstico."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Rosa Melano ya pagó cincuenta euros por los cables destrozados.",
+      "por_que_hace_gracia": "Neo constata que el banco ya ejecutó el cobro íntegro sin contemplaciones."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Router sin cables te deja tieso y sin blanca.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 168,
+  "titulo_capitulo": "Fibra en el tendedero",
+  "avance_siguiente": "Siguiente: el ventilador trucado que recalentó el rellano.",
+  "origen_revelado": "Rosa aprendió a esconder recibos bancarios para evitar que su padre gritara.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "reclamación ante la secretaría de telecomunicaciones",
+    "resumen": "Una operadora cobra cincuenta euros de penalización al recibir el equipo sin sus cables originales."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "telecomunicaciones",
+    "texto": "¿Si devuelvo el router vacío me devuelven las llamadas?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que guardan cajas vacías o de los que usan cables como cuerda?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Tanta penalisasión va a matar mi corasón!",
+      "por_que_incomoda": "El chantaje emocional con la propia muerte para no pagar un recibo."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Felipe cortó los cables del router para tender calzones!",
+      "por_que_incomoda": "La degradación de la intimidad doméstica ante la falta de recursos para un tendedero."
+    }
+  ],
+  "siembra": {
+    "palabra": "cables"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El cable del router quedó atado a la barandilla."
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T11:27:12Z",
+  "corregido_en_ronda": 1
+}

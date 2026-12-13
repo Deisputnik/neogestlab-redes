@@ -1,0 +1,221 @@
+{
+  "slug": "alarma-vecino-bateria-gastada",
+  "set": "portal",
+  "hora": 22,
+  "moraleja": "Gastar pilas viejas crea alarmas que nadie apaga.",
+  "recuerdo": "El cable amarillo sigue atado en la ventana.",
+  "titulo_fijo": "CUANDO LA ALARMA DEL VECINO NO PARA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién instaló la alarma que pita en el portal?",
+  "giro": "La alarma era el reloj de Felipe atascado en el buzón.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Retiene por el conflicto vecinal nocturno que desquicia a toda la comunidad de pisos.",
+  "ambito": "barrio",
+  "chiste_base": "Los vecinos creen que hay una alarma antirrobo sonando sin parar y resulta ser el despertador de plástico de Felipe atascado.",
+  "resumen": "Rosa acusa a los vecinos de poner alarmas ilegales hasta que descubren el despertador viejo de Felipe en los buzones.",
+  "premisa_una_frase": "Rosa quiere multar al vecindario por una alarma incesante pero el ruido sale de un trasto de Felipe.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Esa alarma lleva tres horas pitando sin parar!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Es un sensor militar antirobo. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe atribuye tecnología bélica a un pitido agudo de juguete."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "t": "¡Ese pitido descompone el ritmo de mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre asegura que un zumbido exterior altera sus pulsaciones.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "set": "salon3d",
+      "t": "¡Multa a toda la comunidad! ¡Cómeme los huevos!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa planea sancionar a inocentes usando la intimidación.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Interrumpe la disputa vecinal repitiendo saludos para pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡La alarma es el reloj de Felipe en el buzón!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El sofisticado sistema de seguridad era una chuchería de bazar olvidada."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Parecía una alarma cara, tronco.",
+      "por_que_hace_gracia": "Insiste en tasar como caro un despertador infantil de dos euros."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Sindy Entes no duerme por tu chatarra. Que lo resuelva el Neo.",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Sindy sentencia a Felipe por arruinar el descanso de todo el bloque."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: esa alarma era de un reloj barato. Rosa Melano rompió el buzón entero.",
+      "por_que_hace_gracia": "Neo demuestra que la histeria de Rosa causó destrozos inútiles en el portal."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Gastar pilas viejas crea alarmas que nadie apaga.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 169,
+  "titulo_capitulo": "El reloj del buzón",
+  "avance_siguiente": "Siguiente: la bombona de gas compartida con el tercero izquierda.",
+  "origen_revelado": "Rosa rompía cerraduras de casa para vigilar si su padre guardaba dinero.",
+  "caso_real": {
+    "caso_id": "cr20",
+    "tipo_fuente": "informe municipal de mediación comunitaria",
+    "resumen": "Una disputa vecinal por ruidos nocturnos termina con daños en zonas comunes por buscar el origen de un pitido."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "ruido",
+    "texto": "¿Si el reloj no duerme cuenta como jornada laboral?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de llamar a la policía por ruidos o de romper cosas para callarlas?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Ese pitido descompone el ritmo de mi corasón!",
+      "por_que_incomoda": "Usar la arritmia para manipular a los hijos ante un ruido molesto."
+    },
+    {
+      "escena": 8,
+      "frase": "Sindy Entes no duerme por tu chatarra. Que lo resuelva el Neo.",
+      "por_que_incomoda": "La resignación de los trabajadores pobres que no pueden ni descansar por la noche."
+    }
+  ],
+  "siembra": {
+    "palabra": "alarma"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa tiene que pagar la cerradura de los buzones rotos."
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T11:27:12Z",
+  "corregido_en_ronda": 1
+}

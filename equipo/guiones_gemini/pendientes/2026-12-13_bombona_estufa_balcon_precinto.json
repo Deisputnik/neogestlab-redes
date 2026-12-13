@@ -1,0 +1,222 @@
+{
+  "slug": "bombona-estufa-balcon-precinto",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Ahorrar en gas pasando frío congela cualquier amistad.",
+  "recuerdo": "La cerradura del buzón sigue rota con cinta adhesiva.",
+  "titulo_fijo": "CUANDO COMPARTES LA BOMBONA DE BUTANO",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Quién gastó la bombona de la estufa común?",
+  "giro": "Felipe usó la bombona para calentar el caldo a escondidas.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Combina la penuria invernal del butano con la trampa de favores vecinales no pagados.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Unos vecinos comparten una bombona de gas con marcas de rotulador y descubren que uno la gastó invitando caldos a una morosa.",
+  "resumen": "Rosa descubre que la estufa comunitaria está vacía porque Felipe usó la bombona para invitar a sopa a Concha Quetón.",
+  "premisa_una_frase": "Rosa exige dinero por una bombona gastada y se descubre que Felipe regaló el calor.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡La bombona de butano está vacía otra vez!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "El gas pesa menos en invierno. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe justifica la falta de gas con una ley física absurda."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "t": "¡Estar sin estufa aprieta las venas de mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre vincula la hipotermia doméstica con su órgano favorito.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "salon2",
+      "t": "Saludos a Bolivia que tienen frío. ¡Cómeme los huevos!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa suelta un saludo cordial a Bolivia y acto seguido arremete con su insulto.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aprovecha la falta de calefacción para repetir saludos y mangar dinero."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Se descubre que el calor que falta en casa se regaló para ligar torpemente."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Caldo con gas ajeno, tronco.",
+      "por_que_hace_gracia": "Condena la generosidad cuando se hace con recursos robados a la familia."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "llora",
+      "t": "¡Gasté el gas de la comida! Que lo resuelva el Neo.",
+      "p": [
+        "felipe",
+        "neo"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe confiesa su desastre culinario lloriqueando para eludir la culpa."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la bombona de butano sigue vacía. Rosa Melano pagará el gas del cortejo.",
+      "por_que_hace_gracia": "Neo confirma que el gasto absurdo de Felipe recaerá sobre el bolsillo familiar."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en gas pasando frío congela cualquier amistad.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 170,
+  "titulo_capitulo": "Caldo con butano ajeno",
+  "avance_siguiente": "Siguiente: el candado del trastero cerrado por fuera.",
+  "origen_revelado": "Rosa racionaba las mantas para que su padre no invitara a cenar a extraños.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota técnica sobre gasto energético en hogares vulnerables",
+    "resumen": "Disputas por el prorrateo de suministros básicos no canalizados en viviendas compartidas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "calefaccion",
+    "texto": "¿Si respiro hondo gasto el calor que pagó otro?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que vigilan la bombona con rotulador o de los que invitan con gas ajeno?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Estar sin estufa aprieta las venas de mi corasón!",
+      "por_que_incomoda": "El anciano utiliza su fallo cardíaco inminente para no afrontar el corte del suministro."
+    },
+    {
+      "escena": 8,
+      "frase": "¡Gasté el gas de la comida! Que lo resuelva el Neo.",
+      "por_que_incomoda": "Dejar a la familia sin comida caliente por una fantasía amorosa absurda."
+    }
+  ],
+  "siembra": {
+    "palabra": "bombona"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe catorce euros de butano a la caja común."
+    }
+  ],
+  "guino_pais": "BO",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T11:27:12Z",
+  "corregido_en_ronda": 1
+}
