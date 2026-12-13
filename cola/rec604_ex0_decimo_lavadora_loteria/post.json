@@ -25,7 +25,7 @@
   "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
   "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
   "youtube": {
-    "titulo": "El décimo compartido entra en la lavadora #Shorts",
+    "titulo": "El décimo en la lavadora #Shorts",
     "descripcion": "Cuando el décimo compartido entra en la lavadora\nVersión exprés del episodio. Episodio completo en el canal.\nHumor negro de ficción: Discuten por un décimo de Lotería deshecho en la lavadora y Neo descubre que el boleto real lo tenía Concha seco. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
     "etiquetas": [
       "humornegro",
@@ -52,7 +52,7 @@
       8
     ]
   },
-  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).\n2026-12-13T16:10:32Z Creador (API): Arreglado (texto/metadata): título de YouTube acortado de 51 a 33 caracteres totales — «El décimo en la lavadora #Shorts» (incluyendo \" #Shorts\", cumple el máximo de 45 para recortes/rehechos). No he tocado el resto del bloque youtube (descripción, etiquetas, comentario_fijado) porque ya cumplían formato.\n\nPendiente de vídeo/render (NO arreglado aquí, requiere tocar el recorte): el motivo de HILO/coherencia del golpe pide incluir la escena 3 (el Pintas reclamando su euro) en el recorte de ffmpeg para anclar mejor «tiene la firma del Pintas» antes del remate de Neo. Eso implica regenerar el vídeo con herramientas/rehechos.py (cambiar `recorte.escenas` de [0,4,7,8] a incluir la 3) y volver a pasar por Calidad; no es corregible solo con post.json. Calidad ya indicó que no es bloqueante por sí solo (aviso, no bloqueo), así que queda a criterio de si se rehace el recorte o se republica solo con el título corregido.",
   "renderizado": "2026-12-13T10:11:25+00:00",
   "rehecho": {
     "formula": "expres_directo",
