@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "620_jambo_paquete_vecino_custodia",
+    "set": "pasillo3d",
+    "hora": 12,
+    "moraleja": "Confiar el correo al vecino sale muy caro.",
+    "titulo_fijo": "CUANDO EL VECINO TE SECUESTRA EL PAQUETE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¡Exijo saber quién tiene mis botas!",
+        "t": "¡Exijo saber quién tiene mis botas!",
+        "p": [
+          "sindy",
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Custodia de felpudo. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Custodia de felpudo. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El derecho de depósito vence hoy. Lo vi en Tok Tok.",
+        "t": "El derecho de depósito vence hoy. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "set": "salon3d",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! El paquete está guardado bajo llave.",
+        "t": "¡Pero qué dices, loco! El paquete está guardado bajo llave.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Yo por custodiar cajas ajenas cobro retención de nocturnidad.",
+        "t": "Yo por custodiar cajas ajenas cobro retención de nocturnidad.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
+        "t": "¡Qué pasa, loco! Adentro venían mis botas de piel.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Lleva mis zapatillas puestas! ¡Que lo resuelva Neo!",
+        "t": "¡Lleva mis zapatillas puestas! ¡Que lo resuelva Neo!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
+        "t": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
+        "p": [
+          "neo",
+          "sindy"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Confiar el correo al vecino sale muy caro.",
+        "t": "Confiar el correo al vecino sale muy caro.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si me abro una carta de despido, me cobran la entrega urgente?",
+        "t": "¿Si me abro una carta de despido, me cobran la entrega urgente?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 145,
+    "titulo_capitulo": "Peaje en el felpudo"
+  }
+]
