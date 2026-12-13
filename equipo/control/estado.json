@@ -1,33 +1,26 @@
 {
- "hora_utc": "2026-12-13 19:16 UTC",
+ "hora_utc": "2026-12-13 20:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-13T19:16:16Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-13T20:10:11Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "623_jambo_alquiler_sofa_por_horas"
+    "621_jambo_devolucion_router_cable_cortado",
+    "622_jambo_resguardo_tinte_bata_reclamacion"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 6 min (mínimo 25))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 66 min (mínimo 120))",
+  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-13T09:35:52Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-13T16:10:15Z",
    "regla": "R6",
@@ -108,6 +101,16 @@
     "623_jambo_alquiler_sofa_por_horas"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-13T20:10:11Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "621_jambo_devolucion_router_cable_cortado",
+    "622_jambo_resguardo_tinte_bata_reclamacion"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,8 +121,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 12.2,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 11.3,
+   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -127,7 +130,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 18.8,
+   "horas_para_salir": 17.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -136,8 +139,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 20.2,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 19.3,
+   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -145,7 +148,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 36.2,
+   "horas_para_salir": 35.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -168,9 +171,7 @@
  "cola": {
   "neo_futuros": 10,
   "guiones_pendientes": 7,
-  "montadas": [
-   "623_jambo_alquiler_sofa_por_horas"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -500,7 +501,7 @@
   "R4:ciclo.yml": "2026-12-13T09:35:52Z",
   "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
   "R8:guionista_gemini.yml": "2026-12-13T17:10:21Z",
-  "R2:calidad_api.yml": "2026-12-12T12:10:25Z",
+  "R2:calidad_api.yml": "2026-12-13T20:10:11Z",
   "R10:aprendizaje.yml": "2026-12-13T19:03:36Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-13T19:10:53Z"
