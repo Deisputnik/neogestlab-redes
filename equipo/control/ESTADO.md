@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 11:24 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
+Última pasada: 2026-12-13 11:27 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec550_ex0_deberes_mates_ia | rechazada | Creador | -0.2 | R4 |
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 26.7 | ninguna |
+| rec550_ex0_deberes_mates_ia | rechazada | Creador | -0.3 | R4 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 26.6 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)

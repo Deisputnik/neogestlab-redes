@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-13 11:24 UTC",
+ "hora_utc": "2026-12-13 11:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 15 min (mínimo 20))",
+  "R6: 12 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"
  ],
@@ -109,7 +109,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -0.2,
+   "horas_para_salir": -0.3,
    "motivo": "HILO (criterio de coherencia general + exigencia propia de este rehecho 'el golpe del avance tiene que entenderse sin co",
    "regla": "R4"
   },
@@ -118,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 26.7,
+   "horas_para_salir": 26.6,
    "motivo": "Título de YouTube sigue superando el límite: «El décimo compartido entra en la lavadora #Shorts» tiene 51 caracteres (in",
    "regla": "ninguna"
   }
@@ -138,7 +138,7 @@
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 8,
+  "guiones_pendientes": 12,
   "montadas": []
  },
  "expiradas": [
