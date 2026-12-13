@@ -1,7 +1,11 @@
 {
-  "aprobado": true,
-  "nota": 91,
-  "comentario": "Formato «¿Sabías que?» correcto: gancho con titulo_fijo desde el fotograma 0, dato verificado con 2 fuentes citadas (Barclays, Guinness World Records) que coincide con _comprobado, casa breve tras el gancho, Felipe y Sindy reaccionan, cierre con pregunta del Jambo y «Sin créditos de uso.». Técnica: 47.9 s, 1080x1920, -14.78 LUFS, pico -1.56 dB, sin silencios largos. Marca: isotipo 2026 correcto en insignia (todos los fotogramas) y en la tarjeta de cierre, coincide con la referencia oficial. Post: cierre de prueba gratuita en Instagram, enlace en comentario en Facebook, estructura de 3 líneas + hashtags, sin «moraleja» escrita ni dicha, sin embudo de «comenta X». Voz ElevenLabs (voz_eleven) conforme a la orden vigente. Humor correcto pero flojo: hay 2-3 golpes con mecanismo reconocible (exageración/ironía sobre la pobreza, comparación en el remate de Neo) que sostienen el aprobado, aunque ninguno es un golpe fuerte de carcajada.",
+  "aprobado": false,
+  "nota": 92,
+  "comentario": "Formato «¿Sabías que?» correcto: dato verificado contra las dos fuentes citadas en post.json (Barclays y Guinness World Records), coincide exactamente año, lugar, importe y nombre del actor. Técnica en regla: 47.9 s, 1080x1920, pico -1.56 dBFS, LUFS -14.78, sin silencios largos. Apertura en frío con titulo_fijo desde el fotograma 0, casa a los 0.7s tras el gancho (casa_pos=1), cierre con pregunta absurda del Jambo y «Sin créditos de uso.» de Neo, tarjeta final con el logo 2026 completo, «By Neogest Lab» y «Pide tu prueba gratuita», sin URL en pantalla. Texto del post con la estructura exigida (situación/destinatario/pregunta con palabra), 3 hashtags, avisos de IA y música, sin «moraleja» ni embudos de comentario. Voz ElevenLabs (reparto completo), remate de Neo con contraste seco («salió dinero, no como en tu cuenta corriente») y un par de golpes con mecanismo de ironía/literalidad. No se le exige el bloque V8 de risa/gancho porque es un recorte tipo «¿Sabías que?», no un episodio de caso real de El Jambo.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "No aplica el criterio estricto de episodio de caso real (es formato ¿Sabías que?), pero el gancho «¿Sabías que un actor estrenó el primer cajero?» se lee y oye desde el fotograma 0 con el titulo_fijo en pantalla, cumpliendo el requisito propio de este formato (gancho ¿Sabías que...? en menos de 3s)."
+  },
   "risas_detectadas": [
     {
       "frase": "A mí el mío me traga la tarjeta y me da las gracias.",
@@ -21,6 +25,10 @@
     "por_que": "La pieza es formato «¿Sabías que?», no episodio de caso real: el gancho es una pregunta de curiosidad («¿Sabías que un actor estrenó el primer cajero?») y no plantea dinero/culpa/plazo que solo se resuelva al final, como exige V8 para la sitcom. Cumple sin embargo el gancho propio de su formato (dato llamativo desde el fotograma 0 con titulo_fijo)."
   },
   "motivos": [],
-  "fecha": "2026-12-13T22:10:13Z",
-  "revisor": "Calidad (API)"
+  "fecha": "2026-12-13T22:08:36Z",
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2026-12-13T22:12:07+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-13T22:12:07+00:00"
 }
