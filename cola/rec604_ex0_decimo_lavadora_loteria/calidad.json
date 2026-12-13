@@ -1,0 +1,13 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de la escena 0 a la 4 y omite la escena 3 (el Pintas reclamando su euro): sin ella no hay ninguna razón previa para que la firma del Pintas en el décimo sea relevante ni sorprendente; aparece de la nada.",
+    "HILO: el remate de Neo introduce un dato nuevo no sembrado en el recorte ('Concha guardaba el verdadero en el abrigo'): la reacción de Concha (escena 1, su coletilla) no está incluida en los segmentos elegidos, así que el giro del remate no sale de nada mostrado en esta versión exprés.",
+    "El control_audio.json marcado 'aprobado: false' es un falso positivo (compara contra el guion íntegro, no contra las escenas 0,4,7,8 del recorte real); la transcripción de Whisper sí coincide con esas 4 escenas, así que no se cuenta como motivo de rechazo, pero se deja constancia para que no se use tal cual."
+  ],
+  "como_arreglarlo": "REHECHOS: usar la fórmula expres_directo pero añadiendo la escena 3 (el Pintas: \"Yo puse un euro. Dame algo, por mis hijos.\") entre el gancho y el golpe del giro, tal como ya señaló el propio Creador en _nota_creador, para que \"tiene la firma del Pintas\" tenga un antecedente claro; además incluir o sustituir la reacción de Concha (escena 1) para que el dato del abrigo en el remate de Neo esté sembrado y no salga de la nada. Regenerar con herramientas/rehechos.py y volver a pasar por Calidad.",
+  "fecha": "2026-12-13T16:13:13Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-13T10:11:25+00:00"
+}
