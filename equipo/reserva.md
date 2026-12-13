@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-13 21:23 UTC · aprobadas con vídeo en cola: 15 · estado: OK
+Actualizado: 2026-12-13 21:44 UTC · aprobadas con vídeo en cola: 15 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 621_jambo_devolucion_router_cable_cortado · sale 2026-12-14 08:30
