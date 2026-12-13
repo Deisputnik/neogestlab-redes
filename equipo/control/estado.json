@@ -1,41 +1,12 @@
 {
- "hora_utc": "2026-12-13 17:10 UTC",
+ "hora_utc": "2026-12-13 18:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T17:10:21Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec550_ex0_deberes_mates_ia",
-   "piezas": [
-    "rec550_ex0_deberes_mates_ia"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h"
-  },
-  {
-   "hora": "2026-12-13T17:10:21Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "7 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-13T17:10:21Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R6: 7 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R6: 8 guiones en pendientes/ pero ya hay 10 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1103 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1163 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -133,41 +104,31 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "620_jambo_paquete_vecino_custodia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 14.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "rec604_ex0_decimo_lavadora_loteria",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.9,
+   "horas_para_salir": 19.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_render": 1
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 14
+  "aprobadas": 13
  },
  "cola": {
   "neo_futuros": 10,
-  "guiones_pendientes": 7,
+  "guiones_pendientes": 8,
   "montadas": []
  },
  "expiradas": [
@@ -488,8 +449,8 @@
    "jambo": 1.0
   },
   "pendientes": {
-   "episodios_con_voz_pendiente": 1,
-   "peticiones_pendientes": 4.0,
+   "episodios_con_voz_pendiente": 0,
+   "peticiones_pendientes": 0,
    "fuera_de_capacidad": []
   }
  },
