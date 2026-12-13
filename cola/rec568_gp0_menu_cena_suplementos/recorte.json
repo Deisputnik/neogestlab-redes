@@ -1,0 +1,151 @@
+{
+  "episodio": "568_jambo_menu_cena_suplementos",
+  "tramo": "golpe_primero",
+  "clave": "568_jambo_menu_cena_suplementos:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 11,
+  "ini_s": 24.98,
+  "fin_s": 64.8,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "568_jambo_menu_cena_suplementos",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 36.6,
+    "vistas_original": 924,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      24.98,
+      31.34
+    ],
+    [
+      0.0,
+      64.8
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.5,
+    "pico_dbfs": -1.1,
+    "duracion_s": 71.17,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 6.37
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-13T09:36:33+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Sesenta euros! ¡El menú era de veinte!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.14
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Son suplementos, Sindy Entes. Pan, silla y mantel. Lo fino se paga.",
+      "risa": false,
+      "t0": 3.0,
+      "t1": 7.92
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "En los sitios buenos cobran hasta el aire. Eso es categoría.",
+      "risa": false,
+      "t0": 10.18,
+      "t1": 13.46
+    },
+    {
+      "idx": 3,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Pues que me cobren el pan por diente. Pago tres.",
+      "risa": true,
+      "t0": 14.22,
+      "t1": 16.66
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Ceno de lo que sobra. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 19.44,
+      "t1": 22.72
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
+      "risa": true,
+      "t0": 25.06,
+      "t1": 30.16
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Yo no ceno gratis: yo gestiono. Y gestionar da hambre.",
+      "risa": false,
+      "t0": 31.54,
+      "t1": 35.02
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Que lo resuelva el Neo, que esta nos cobra hasta el brindis!",
+      "risa": false,
+      "t0": 35.9,
+      "t1": 39.0
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte.",
+      "risa": true,
+      "t0": 39.84,
+      "t1": 48.66
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien organiza la cena nunca paga la suya.",
+      "risa": false,
+      "t0": 50.6,
+      "t1": 53.38
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿Si pido el pan y no lo toco, puedo exigir que me descuenten el desgaste visual?",
+      "risa": false,
+      "t0": 54.08,
+      "t1": 58.66
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 59.32,
+      "t1": 60.82
+    }
+  ]
+}
