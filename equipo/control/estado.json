@@ -1,27 +1,8 @@
 {
- "hora_utc": "2026-12-13 09:35 UTC",
+ "hora_utc": "2026-12-13 09:36 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-13T09:35:52Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec550_ex0_deberes_mates_ia"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-13T09:35:52Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R6: 8 guiones en pendientes/ pero ya hay 11 episodios Neo con `cuando` futuro (objetivo 10)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
