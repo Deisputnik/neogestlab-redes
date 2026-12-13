@@ -59,7 +59,9 @@ MONTAR = os.path.join(RAIZ, "herramientas", "montar_episodio.py")
 # (≈ 165 episodios/mes con 23.000): tener 10 en lugar de 5 por delante no gasta más al mes (solo adelanta el pago ~5 episodios = 670 caracteres, 2,9 %
 # del tope), porque los episodios con `cuando` futuro no se expiran (R9 solo expira los de hora pasada). 10 = 2 días de colchón; más de ~13 haría
 # que el lote no cupiera en una pasada de 14 peticiones y mantendría voces pagadas varios días sin salir.
-OBJETIVO_NEO = 10
+# 13/12/2026: 10 -> 18 (orden del dueño: «a trabajar en capítulos nuevos», 6 al día): con la cuenta nueva de ElevenLabs (121.002 créditos) y la de darbishf, el saldo
+# de voz ya no limita; 18 = 3 días de colchón a 6 capítulos nuevos diarios.
+OBJETIVO_NEO = 18
 MIN_GUIONES = 8           # R8: guiones esperando en pendientes/
 MAX_INTENTOS_RENDER = 3   # tras 3 fallos de render una pieza deja de relanzarse (la expira R9)
 EXPIRA_RECHAZADA_H = 6
