@@ -1,12 +1,14 @@
 {
   "aprobado": false,
-  "nota": 93,
-  "comentario": "Formato «¿Sabías que?» correcto: gancho con titulo_fijo desde el fotograma 0, dato verificado (primer SMS, 1992, Neil Papworth) con 4 fuentes citadas en post.json y guion, reacciones de Felipe y Sindy con contraste gracioso (banco vs. historia del SMS), remate de Neo que cierra el mismo hilo con golpe seco («decía Merry Christmas, los tuyos dicen descubierto»), enseñanza sin la palabra prohibida, cierre con pregunta absurda del Jambo y «Sin créditos de uso». Técnica correcta: 50,9 s, 1080x1920, -14,5 LUFS, pico -1,29 dB, sin silencios largos. Marca: insignia 2026 en todos los fotogramas y tarjeta de cierre coincide con el logo oficial de referencia. Texto del post con estructura y cierre de prueba gratuita, hashtags correctos, sin embudo prohibido. Voz ElevenLabs válida para El Jambo. Historia con una sola idea resumible en una frase causal.",
-  "motivos": [],
-  "fecha": "2026-12-13T22:08:39Z",
+  "nota": 87,
+  "motivos": [
+    "GANCHO V8 (bloqueante, guion generado 2026-12-13, posterior al corte del 04/12/2026 14:00 UTC): la primera frase «¿Sabías que el primer SMS decía Merry Christmas?» es una pregunta de curiosidad neutra, no plantea una acusación o misterio con dinero, culpa o plazo en mitad del lío como exige el manual_humor.md §2.1 y el estándar V8 (R1). No hay nada en juego que se resuelva al final; es un dato que se contesta solo con 'sí, así fue'. Por el tope de la política de risa (nota máxima 89 sin gancho en el segundo cero), el episodio no puede aprobarse aunque el resto (técnica, marca, dato verificado con fuentes, cierre, texto del post) esté correcto."
+  ],
+  "como_arreglarlo": "GUIONISTA: reescribir el gancho del guion (campo escena 'gancho') para que la primera frase, de 4-7 palabras, plantee una pregunta o tensión concreta con dinero, culpa o plazo que solo se resuelva en el remate de Neo, en vez de anunciar directamente la curiosidad histórica («¿Sabías que...?» puede mantenerse como marco del formato, pero la frase debe generar intriga del tipo «¿quién pagó esto?» o «¿cuánto costó?» ligada al hilo de la familia, antes de dar el dato). Revisar con autocritica_gemini.py antes de volver a renderizar voz.",
+  "fecha": "2026-12-13T22:10:16Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-13T22:12:37+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-13T22:12:37+00:00"
+  "aprobado_anterior": false,
+  "nota_anterior": 87,
+  "caducado": "2026-12-13T22:14:40+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-13T22:14:40+00:00"
 }
