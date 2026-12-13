@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-13 22:07 UTC",
+ "hora_utc": "2026-12-13 22:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -104,20 +104,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "625_sabias_que_primer_cajero_automatico",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 12.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
    "pieza": "rec604_ex0_decimo_lavadora_loteria",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.0,
+   "horas_para_salir": 15.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -126,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 36.4,
+   "horas_para_salir": 36.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -135,27 +126,9 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 57.4,
+   "horas_para_salir": 57.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "626_jambo_reventa_cita_previa",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 70.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "627_jambo_chat_vecinos_multa_emojis",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 81.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "628_jambo_factura_luz_estimada_verano",
@@ -171,18 +144,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 94.4,
+   "horas_para_salir": 94.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 5,
   "por_tipo": {
    "rechazada": 2,
-   "sin_render": 6
+   "sin_render": 3
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

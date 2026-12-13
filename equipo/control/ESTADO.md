@@ -1,17 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 22:07 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-13 22:10 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 625_sabias_que_primer_cajero_automatico | sin_render | Supervisor | 12.4 | R4 |
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.0 | ninguna |
-| 630_sabias_que_primer_sms_navidad | sin_render | Supervisor | 36.4 | R4 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.4 | ninguna |
-| 626_jambo_reventa_cita_previa | sin_render | Supervisor | 70.4 | R4 |
-| 627_jambo_chat_vecinos_multa_emojis | sin_render | Supervisor | 81.4 | R4 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 15.9 | ninguna |
+| 630_sabias_que_primer_sms_navidad | sin_render | Supervisor | 36.3 | R4 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 57.3 | ninguna |
 | 628_jambo_factura_luz_estimada_verano | sin_render | Supervisor | 92.5 | R4 |
-| 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.4 | R4 |
+| 629_jambo_oferta_fibra_router_permanencia | sin_render | Supervisor | 94.3 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
