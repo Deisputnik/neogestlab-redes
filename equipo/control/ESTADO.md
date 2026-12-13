@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-13 21:44 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-13 21:45 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 16.3 | ninguna |
-| 624_jambo_basura_chat_comunidad | sin_render | Supervisor | 57.8 | R4 |
+| 624_jambo_basura_chat_comunidad | sin_nota | Calidad | 57.7 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
