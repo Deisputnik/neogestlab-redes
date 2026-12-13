@@ -1,25 +1,23 @@
 {
- "hora_utc": "2026-12-13 22:15 UTC",
+ "hora_utc": "2026-12-13 23:01 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-13T23:01:24Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "631_jambo_lavadora_visita_fantasma"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-13T20:10:11Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "621_jambo_devolucion_router_cable_cortado",
-    "622_jambo_resguardo_tinte_bata_reclamacion"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-13T21:10:23Z",
    "regla": "R8",
@@ -100,6 +98,15 @@
     "631_jambo_lavadora_visita_fantasma"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-13T23:01:24Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "631_jambo_lavadora_visita_fantasma"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,8 +117,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 12.2,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 11.5,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -119,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.8,
+   "horas_para_salir": 15.1,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -128,8 +135,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 36.2,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 35.5,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -137,46 +144,73 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 57.2,
+   "horas_para_salir": 56.5,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
   {
+   "pieza": "626_jambo_reventa_cita_previa",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 69.5,
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "627_jambo_chat_vecinos_multa_emojis",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 80.5,
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "628_jambo_factura_luz_estimada_verano",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 91.6,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "629_jambo_oferta_fibra_router_permanencia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 94.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 93.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "631_jambo_lavadora_visita_fantasma",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 105.2,
+   "horas_para_salir": 104.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 9,
   "por_tipo": {
    "rechazada": 2,
-   "sin_nota": 2,
-   "sin_render": 2
+   "sin_nota": 6,
+   "sin_render": 1
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 18
+  "aprobadas": 16
  },
  "cola": {
-  "neo_futuros": 15,
+  "neo_futuros": 12,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -506,7 +540,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-13T09:35:52Z",
-  "R7:render_episodios.yml": "2026-12-11T11:46:18Z",
+  "R7:render_episodios.yml": "2026-12-13T23:01:24Z",
   "R8:guionista_gemini.yml": "2026-12-13T21:10:23Z",
   "R2:calidad_api.yml": "2026-12-13T20:10:11Z",
   "R10:aprendizaje.yml": "2026-12-13T19:03:36Z",
