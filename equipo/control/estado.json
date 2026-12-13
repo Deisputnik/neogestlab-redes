@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-13 22:11 UTC",
+ "hora_utc": "2026-12-13 22:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -105,6 +106,15 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "625_sabias_que_primer_cajero_automatico",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 12.3,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "rec604_ex0_decimo_lavadora_loteria",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -115,12 +125,12 @@
   },
   {
    "pieza": "630_sabias_que_primer_sms_navidad",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 36.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
@@ -130,15 +140,6 @@
    "horas_para_salir": 57.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "628_jambo_factura_luz_estimada_verano",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 92.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "629_jambo_oferta_fibra_router_permanencia",
@@ -163,7 +164,8 @@
   "paradas": 6,
   "por_tipo": {
    "rechazada": 2,
-   "sin_render": 4
+   "sin_nota": 2,
+   "sin_render": 2
   },
   "con_accion_auto": 4,
   "sin_solucion_auto": 0
@@ -171,10 +173,10 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 15
+  "aprobadas": 19
  },
  "cola": {
-  "neo_futuros": 16,
+  "neo_futuros": 15,
   "guiones_pendientes": 0,
   "montadas": []
  },
