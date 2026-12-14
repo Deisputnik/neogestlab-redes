@@ -79,14 +79,27 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Cien euros de subsidio! ¿Quién metió los papeles?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
-      "por_que_hace_gracia": "Un cuarentón cree que su inmadurez afectiva califica legalmente como discapacidad subvencionable."
+      "por_que_hace_gracia": "Un cuarentón cree que su inmadurez afectiva califica legalmente como discapacidad subvencionable.",
+      "v": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
@@ -94,7 +107,11 @@
       "emo": "ironia",
       "t": "A tu edad este subsidio es una herencia sin muertos.",
       "risa": true,
-      "por_que_hace_gracia": "Sindy sentencia con frialdad la miseria de vivir esperando ayudas públicas."
+      "por_que_hace_gracia": "Sindy sentencia con frialdad la miseria de vivir esperando ayudas públicas.",
+      "v": "A tu edad este subsidio es una herencia sin muertos.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -118,6 +135,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "corona"
       }
     },
     {
@@ -141,7 +166,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Papá, no palmes antes de cobrar el subsidio! Felipe, ¡Cómeme los huevos!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -152,7 +179,15 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tramito ese subsidio. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón aprovecha el pánico familiar para pedir dinero fingiendo tramitar el subsidio."
+      "por_que_hace_gracia": "El gorrón aprovecha el pánico familiar para pedir dinero fingiendo tramitar el subsidio.",
+      "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Tramito ese subsidio. Dame algo, por mis hijos.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -161,7 +196,11 @@
       "giro": true,
       "risa": true,
       "t": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
-      "por_que_hace_gracia": "Giro absurdo donde un adulto barbudo consta en la subvención como bebé del gorrón."
+      "por_que_hace_gracia": "Giro absurdo donde un adulto barbudo consta en la subvención como bebé del gorrón.",
+      "v": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -172,7 +211,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
-      "por_que_hace_gracia": "El estafador justifica su timo con un absurdo infantil antes de pedir ayuda a Neo."
+      "por_que_hace_gracia": "El estafador justifica su timo con un absurdo infantil antes de pedir ayuda a Neo.",
+      "v": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -184,13 +225,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
-      "por_que_hace_gracia": "Cierre matemático y seco destapando la disparidad de edad y la multa inminente."
+      "por_que_hace_gracia": "Cierre matemático y seco destapando la disparidad de edad y la multa inminente.",
+      "v": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si me adopta una empresa puedo cobrar finiquito de comunión?",
+      "t": "¿Si me adopta una empresa puedo cobrar finiquito de comunión?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "_guion_v9": true,
@@ -198,8 +272,6 @@
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-14T00:16:15Z",
   "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -241,5 +313,7 @@
       "premisa": "Rosa busca cobrar un subsidio por dependientes en casa, pero el Pintas se le adelantó registrando al cuarentón de Felipe como su propio hijo."
     }
   },
-  "_reparado_de_revisar": "2026-12-14T00:24:24Z"
+  "_reparado_de_revisar": "2026-12-14T00:24:24Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-14T00:16:15Z"
 }

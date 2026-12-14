@@ -21,7 +21,8 @@
         "felipe"
       ],
       "emo": "sorpresa",
-      "risa": false
+      "risa": false,
+      "v": "¿Sabías que el velcro nació de un perro?"
     },
     {
       "e": "gag",
@@ -32,7 +33,8 @@
         "sindy"
       ],
       "emo": "chulea",
-      "risa": false
+      "risa": false,
+      "v": "Sí, un chucho que pegaba zapatillas con la lengua. Lo vi en Tok Tok."
     },
     {
       "e": "gag",
@@ -43,7 +45,14 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Dato: En mil novecientos cincuenta y cinco, George de Mestral patentó el velcro copiando bardanas de su perro.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
@@ -54,7 +63,8 @@
         "felipe"
       ],
       "emo": "ironia",
-      "risa": true
+      "risa": true,
+      "v": "El suizo copió los ganchitos del perro y tú ni quitas los pelos del sofá."
     },
     {
       "e": "gag",
@@ -65,7 +75,14 @@
         "sindy"
       ],
       "emo": "grita",
-      "risa": true
+      "risa": true,
+      "v": "¡Mis calcetines sucios también se pegan al sofá y no me dan un premio!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "remate",
@@ -76,7 +93,8 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Lo tuyo no es velcro de perro, Felipe. Es falta de lavadora."
     },
     {
       "e": "cierre",
@@ -87,7 +105,34 @@
         "felipe"
       ],
       "emo": "normal",
-      "risa": false
+      "risa": false,
+      "v": "Si algo se te pega, míralo con lupa."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si me visto entero de velcro, puedo dormir pegado al techo?",
+      "t": "¿Si me visto entero de velcro, puedo dormir pegado al techo?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "formato": "sabias_que",
@@ -100,6 +145,6 @@
     "APS News"
   ],
   "hecho_dato": "En 1941, el ingeniero suizo George de Mestral volvió de una excursión de caza por la montaña con su perro lleno de bardanas pegadas. Las miró al microscopio, copió sus ganchitos y patentó el velcro en 1955.",
-  "fuente": "gemini",
-  "generado": "2026-12-14T00:17:02Z"
+  "_fuente": "gemini",
+  "_generado": "2026-12-14T00:17:02Z"
 }

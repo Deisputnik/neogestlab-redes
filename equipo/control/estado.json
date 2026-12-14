@@ -1,40 +1,40 @@
 {
- "hora_utc": "2026-12-14 00:13 UTC",
+ "hora_utc": "2026-12-14 01:20 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "632_jambo_ayuda_infancia_hijo_prestado"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "634_sabias_que_velcro_de_perro"
+   ],
+   "resultado": "montado"
+  }
+ ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "625_sabias_que_primer_cajero_automatico"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "626_jambo_reventa_cita_previa"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "627_jambo_chat_vecinos_multa_emojis"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-13T22:00:09Z",
    "regla": "R6",
@@ -97,6 +97,33 @@
     "rehechos: 4 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "632_jambo_ayuda_infancia_hijo_prestado"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T01:20:25Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "634_sabias_que_velcro_de_perro"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -107,25 +134,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 13.9,
+   "horas_para_salir": 12.7,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
   {
-   "pieza": "631_jambo_lavadora_visita_fantasma",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 18.4,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "pieza": "634_sabias_que_velcro_de_perro",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 57.2,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 63.3,
+   "horas_para_salir": 62.2,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -134,7 +161,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 87.3,
+   "horas_para_salir": 86.2,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -143,18 +170,36 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 103.3,
+   "horas_para_salir": 102.2,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "632_jambo_ayuda_infancia_hijo_prestado",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 110.2,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "633_jambo_radiadores_precintados_calefaccion",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 113.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 7,
   "por_tipo": {
    "rechazada": 4,
-   "sin_nota": 1
+   "sin_render": 3
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -163,9 +208,13 @@
   "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 13,
+  "neo_futuros": 17,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "632_jambo_ayuda_infancia_hijo_prestado",
+   "633_jambo_radiadores_precintados_calefaccion",
+   "634_sabias_que_velcro_de_perro"
+  ]
  },
  "expiradas": [
   {

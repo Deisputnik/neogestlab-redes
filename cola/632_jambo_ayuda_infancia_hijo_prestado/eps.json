@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "632_jambo_ayuda_infancia_hijo_prestado",
+    "set": "salon2",
+    "hora": 17,
+    "moraleja": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+    "titulo_fijo": "CUANDO TODOS QUIEREN COBRAR LA AYUDA POR HIJO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Cien euros de subsidio! ¿Quién metió los papeles?",
+        "t": "¡Cien euros de subsidio! ¿Quién metió los papeles?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
+        "t": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "A tu edad este subsidio es una herencia sin muertos.",
+        "t": "A tu edad este subsidio es una herencia sin muertos.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+        "t": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "set": "portal",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "corona"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Papá, no palmes antes de cobrar el subsidio! Felipe, ¡Cómeme los huevos!",
+        "t": "¡Papá, no palmes antes de cobrar el subsidio! Felipe, ¡Cómeme los huevos!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Tramito ese subsidio. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tramito ese subsidio. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
+        "t": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "sorpresa",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
+        "t": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
+        "t": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+        "t": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si me adopta una empresa puedo cobrar finiquito de comunión?",
+        "t": "¿Si me adopta una empresa puedo cobrar finiquito de comunión?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 173,
+    "titulo_capitulo": "Familia por subsidio"
+  }
+]
