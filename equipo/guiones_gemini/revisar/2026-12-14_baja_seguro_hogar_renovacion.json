@@ -4,18 +4,18 @@
   "hora": 11,
   "moraleja": "Avisar fuera de plazo renueva las peores condenas.",
   "recuerdo": "Como la permanencia oculta en el contrato de fibra.",
-  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO DEL HOGAR",
+  "titulo_fijo": "CUANDO LOS CLIENTES QUEDAN ATRAPADOS EN LA PÓLIZA",
   "bucle_visual": "",
   "gancho_tipo": "pregunta_abierta",
-  "promesa": "¿Quién regaló trescientos euros renovando la póliza?",
-  "giro": "Felipe fechó la carta de baja de la póliza en 2027.",
+  "promesa": "¿Quién renovó la póliza por tres mil euros?",
+  "giro": "Felipe renovó la póliza noventa años por error.",
   "marca": false,
   "nombre_completo_dicho": "sindy",
-  "por_que_funcionara": "La trampa del mes de preaviso en seguros es una queja masiva y dolorosa.",
+  "por_que_funcionara": "La trampa del preaviso y la renovación automática en seguros indigna a todo el mundo.",
   "ambito": "dinero_de_casa",
-  "chiste_base": "Un cliente intenta cancelar el seguro de hogar un día antes del cobro y descubre que la ley exige treinta días naturales.",
-  "resumen": "Rosa intenta ahorrarse la cuota anual del seguro de casa, pero la compañía cobra el recibo porque Felipe fechó mal el aviso.",
-  "premisa_una_frase": "Rosa intenta anular la póliza del hogar para ahorrarse trescientos euros, pero el preaviso venció por un error absurdo de Felipe.",
+  "chiste_base": "Un cliente intenta cancelar el seguro de hogar tarde y descubre que Felipe lo renovó noventa años.",
+  "resumen": "Rosa reclama un cobro absurdo en el seguro de casa y descubre que Felipe renovó la póliza noventa años.",
+  "premisa_una_frase": "Rosa intenta anular la póliza del hogar para ahorrar dinero, pero Felipe falla el trámite y la aseguradora les cobra una condena.",
   "capitulo": 174,
   "titulo_capitulo": "La póliza eterna",
   "avance_siguiente": "Siguiente: los martillazos de madrugada que escondían una obra ilegal.",
@@ -28,24 +28,24 @@
   "pregunta_final": {
     "id": "",
     "tema": "seguros",
-    "texto": "¿Si aseguro mis errores me pagan indemnización por ser tan tonto?",
+    "texto": "¿Si aseguro mis errores me indemnizan por ser tan tonto?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Lo vi en Tok Tok"
   },
-  "gancho_favorito": "¿Quién regaló trescientos euros de la póliza?",
+  "gancho_favorito": "¿Cómo nos cobran tres mil de póliza?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "Si arde la casa cobramos más que trabajando.",
-      "por_que_incomoda": "Presenta la destrucción del propio hogar como una ganancia económica preferible al trabajo."
+      "frase": "Cubre tu muerte, pero el recibo te mata antes.",
+      "por_que_incomoda": "Presenta el recibo del seguro como algo más letal que el propio siniestro."
     },
     {
-      "escena": 5,
-      "frase": "¡Eso es un problema de mi corasón! ¡Asesíname antes de pagar!",
-      "por_que_incomoda": "Ofrece su propio homicidio voluntario para evitar el cobro de la prima del seguro."
+      "escena": 3,
+      "frase": "¡Eso es un problema de mi corasón! La pólisa me entierra.",
+      "por_que_incomoda": "Asocia una cláusula abusiva del seguro directamente con un infarto mortal."
     }
   ],
   "siembra": {
@@ -63,7 +63,7 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¿Quién regaló trescientos euros de la póliza?",
+      "t": "¿Cómo nos cobran tres mil de póliza?",
       "p": [
         "rosa",
         "padre"
@@ -87,31 +87,8 @@
       "h": "sindy",
       "emo": "ironia",
       "risa": true,
-      "t": "Si arde la casa cobramos más que trabajando.",
-      "por_que_hace_gracia": "Humor negro al sugerir incendiar su propia casa para cobrar del seguro más que trabajando."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "chulea",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, o traigo gasolina.",
-      "por_que_hace_gracia": "El gorrón aprovecha la idea del incendio para chantajearles con gasolina si no recibe limosna."
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "chulea",
-      "set": "salon3d",
-      "p": [
-        "felipe",
-        "padre"
-      ],
-      "t": "Mi primo de Buenos Aires dice que las pólizas caducan solas.",
-      "por_que_hace_gracia": "Felipe justifica su dejadez citando el disparate de un primo suyo en Buenos Aires."
+      "t": "Cubre tu muerte, pero el recibo te mata antes.",
+      "por_que_hace_gracia": "Ironía oscura sobre una póliza que supuestamente protege pero te arruina antes del siniestro."
     },
     {
       "e": "gag",
@@ -121,8 +98,8 @@
         "padre",
         "rosa"
       ],
-      "t": "¡Eso es un problema de mi corasón! ¡Asesíname antes de pagar!",
-      "por_que_hace_gracia": "El padre dramatiza un infarto y pide ser asesinado antes que pagar el recibo.",
+      "t": "¡Eso es un problema de mi corasón! La pólisa me entierra.",
+      "por_que_hace_gracia": "El padre toma literal el susto de Sindy y teme que la póliza lo entierre.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -139,13 +116,25 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "enfado",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! Si mueres hoy no cobro.",
-      "por_que_hace_gracia": "El gorrón frena el dramatismo del padre porque vivo aún puede darle monedas."
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, antes del embargo.",
+      "por_que_hace_gracia": "El gorrón aprovecha la ruina inminente para pedir limosna antes de que llegue el embargo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "padre"
+      ],
+      "t": "No habrá embargo. Mi primo de Buenos Aires nunca avisa bajas.",
+      "por_que_hace_gracia": "Felipe justifica su negligencia copiando el consejo absurdo de un primo suyo en Buenos Aires."
     },
     {
       "e": "gag",
@@ -153,8 +142,8 @@
       "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Hostia! Felipe fechó esa póliza en dos mil veintisiete.",
-      "por_que_hace_gracia": "Descubren que Felipe fechó la cancelación en el futuro y por eso les cobraron."
+      "t": "¡Hostia! Felipe renovó la póliza noventa años por error.",
+      "por_que_hace_gracia": "Giro absurdo al descubrir que el error de Felipe multiplicó la condena a noventa años."
     },
     {
       "e": "gag",
@@ -164,8 +153,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¿Anulaste la póliza desde el futuro?",
-      "por_que_hace_gracia": "Se burla del disparate absurdo de intentar anular un seguro viajando al futuro."
+      "t": "¡Pero qué dices, loco! ¿Durará la casa noventa años?",
+      "por_que_hace_gracia": "El gorrón pone en evidencia lo ridículo de asegurar una casa durante noventa años."
     },
     {
       "e": "gag",
@@ -175,8 +164,19 @@
         "felipe",
         "rosa"
       ],
-      "t": "Quería ahorrarme un año. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe defiende su torpeza creyendo haber descubierto un truco temporal en redes sociales."
+      "t": "Así congelo el precio siempre. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe defiende su metedura de pata creyendo haber descubierto un truco de ahorro en redes."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "enfado",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Ni las hipotecas duran tanto.",
+      "por_que_hace_gracia": "El gorrón remata la exageración comparando la duración de la póliza con las hipotecas."
     },
     {
       "e": "remate",
@@ -187,8 +187,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el preaviso venció ayer. Felipe fechó en dos mil veintisiete. Póliza renovada noventa años.",
-      "por_que_hace_gracia": "Neo deja en evidencia a Felipe confirmando el cobro y multiplicando la condena contractual."
+      "t": "Dato: venció el plazo y Felipe firmó noventa años. Tres mil de póliza.",
+      "por_que_hace_gracia": "Neo responde la duda inicial confirmando el cobro absurdo por culpa del error de Felipe."
     },
     {
       "e": "cierre",
@@ -204,46 +204,40 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: El guion cumple las casillas pero no genera risa. El gancho no es una pregunta abierta de conflicto, sino una afirmación de Felipe/Rosa. El golpe del padre sobre 'asesinarme' es desproporcionado y no humor negro, sino histrionismo que rompe el tono de comedia de barrio. Las escenas 3, 5 y 6 son relleno o reiteración.",
-      "HILO: La escena 3 (Pintas) y 5 (Padre) no avanzan la premisa, son chistes aislados que saltan de tema.",
-      "APERTURA: El titulo fijo no cumple el formato de situacion de colectivo, es una frase de accion.",
-      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
-      "HILO: la escena 3, 5, 6, 8 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
+      "RISA: El guion tiene demasiados golpes y personajes, diluyendo el juego cómico único y convirtiéndolo en un intercambio de frases. Los golpes no tienen mecanismos definidos de forma rigurosa, se sienten como quejas.",
+      "HILO: La escena 4 (Jambo) y 8 (Felipe sobre Tok Tok) son irrelevantes para la premisa de la póliza y no avanzan el conflicto, rompiendo la tensión.",
+      "APERTURA: El titulo_fijo no cumple con la restricción de situar el problema colectivo sin hacer preguntas de producto.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "HILO: la escena 4, 8, 9 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
       "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo"
     ],
-    "arreglo_sugerido": "Simplificar el conflicto: el gancho debe ser una queja sobre el cobro (ej: '¡Tres mil euros por un seguro que ni uso!'). Los golpes deben escalar la estafa (la póliza de 90 años) con humor negro de trámite. Eliminar el histrionismo del padre. Usar a Sindy para la verdad incómoda y a Neo para el dato que deja en evidencia. Mantener la sátira social sobre las cláusulas abusivas.",
+    "arreglo_sugerido": "Simplificar el conflicto: Rosa intenta cancelar el seguro y el padre revela que Felipe ha contratado una póliza de 90 años 'para asegurar el legado'. Eliminar a Jambo como personaje satélite de limosna, centrarse en la interacción Rosa-Felipe-Padre. Unificar el juego cómico en la 'inutilidad de la gestión de Felipe'.",
     "fuente": "gemini",
-    "fecha": "2026-12-14T02:18:18Z",
+    "fecha": "2026-12-14T06:21:06Z",
     "risa": {
       "golpes_con_mecanismo": [
         {
-          "frase": "Si arde la casa cobramos más que trabajando.",
+          "frase": "Cubre tu muerte, pero el recibo te mata antes.",
           "mecanismo": "Verdad que nadie quería oír"
         },
         {
-          "frase": "Felipe fechó esa póliza en dos mil veintisiete.",
+          "frase": "Felipe renovó la póliza noventa años por error.",
           "mecanismo": "Lógica absurda defendida en serio"
-        },
-        {
-          "frase": "Dato: el preaviso venció ayer. Felipe fechó en dos mil veintisiete. Póliza renovada noventa años.",
-          "mecanismo": "Literalidad y cifra exacta"
         }
       ],
-      "gancho_pregunta_abierta": false
+      "gancho_pregunta_abierta": true
     },
     "hilo": {
       "escenas_que_no_avanzan": [
-        3,
-        5,
-        6,
-        8
+        4,
+        8,
+        9
       ],
-      "premisa": "Rosa intenta anular el seguro del hogar para ahorrar, pero Felipe gestionó mal la fecha y la compañía renueva la póliza automáticamente.",
+      "premisa": "Rosa intenta anular una póliza de hogar y descubre que Felipe la renovó por 90 años en un intento absurdo de congelar el precio.",
       "salta_de_tema": true
     }
   }

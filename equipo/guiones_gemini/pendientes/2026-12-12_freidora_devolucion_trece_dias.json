@@ -72,10 +72,24 @@
     },
     {
       "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "cocina3d",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "El cuñado justifica la suciedad extrema usando un consejo absurdo de redes sociales."
+    },
+    {
+      "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "p": [
-        "jambo"
+        "jambo",
+        "felipe"
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
@@ -85,6 +99,12 @@
       "e": "gag",
       "h": "sindy",
       "emo": "sorpresa",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
       "giro": true,
       "risa": true,
       "t": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
@@ -95,7 +115,8 @@
       "h": "jambo",
       "emo": "grita",
       "p": [
-        "jambo"
+        "jambo",
+        "sindy"
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
@@ -103,14 +124,27 @@
     },
     {
       "e": "gag",
-      "h": "felipe",
+      "h": "rosa",
       "emo": "enfado",
       "p": [
-        "felipe",
-        "rosa"
+        "rosa",
+        "padre"
       ],
-      "t": "¡La grasa conserva el teflón de fábrica! Lo vi en Tok Tok. ¡Neo!",
-      "por_que_hace_gracia": "El cuñado defiende una justificación absurda de redes antes de pasar la consulta."
+      "plano": "medio",
+      "t": "¡Esos restos venían de fábrica! ¡Que decida Neo ahora!",
+      "por_que_hace_gracia": "Rosa mantiene su estafa incluso ante pruebas comestibles pegadas dentro del aparato.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "remate",
@@ -159,7 +193,7 @@
       "por_que_incomoda": "Normalizar freír sin parar mientras se finge pobreza extrema ante el comercio."
     },
     {
-      "escena": 5,
+      "escena": 6,
       "frase": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
       "por_que_incomoda": "Aceptar con indiferencia comer restos grasientos guardados en un aparato que devuelves."
     }
@@ -182,15 +216,42 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
-      "HILO: entra un personaje nuevo en el último tercio (felipe): el final se juega con los que ya estaban"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T21:25:53Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-14T06:26:19Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa intenta devolver una freidora llena de grasa tras usarla trece días para recuperar cien euros pero los torreznos cocinados la delatan."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T06:26:19Z"
 }
