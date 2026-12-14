@@ -17,7 +17,7 @@
     "archivo": "estudio"
   },
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "¿Sabías que el velcro se inventó gracias a unas bardanas pegadas a un perro?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
   "cuando": "2026-12-16T11:30:00+01:00",
   "formula": "El Jambo que sabe v7 · ¿Sabías que?",
@@ -46,5 +46,13 @@
   "gancho_favorito": "¿Sabías que el velcro nació de un perro?",
   "titulo_fijo": "EL VELCRO NACIÓ DE UN PERRO LLENO DE BARDANAS",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 538 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/634_sabias_que_velcro_de_perro.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/634_sabias_que_velcro_de_perro_corto.mp4"
+  },
+  "_duracion_s": 47.6,
+  "voz_neo": "elevenlabs"
 }
