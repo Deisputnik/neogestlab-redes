@@ -1,19 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 19:46 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
+Última pasada: 2026-12-14 19:51 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -5.7 | R4 |
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 46.9 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 91.7 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 115.7 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 131.7 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 139.7 | ninguna |
-| 642_jambo_paquete_abierto_devolucion_rota | sin_render | Supervisor | 142.9 | R7 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -5.8 | R4 |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 46.8 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 91.6 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 115.6 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 131.6 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 139.6 | ninguna |
+| 642_jambo_paquete_abierto_devolucion_rota | sin_render | Supervisor | 142.8 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-14T19:46:42Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-14T13:10:36Z · R6 · montar_episodio.py · montado
@@ -46,7 +46,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-15 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 114113 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.18 días al ciclo siguiente · caben ≈ 163 capítulos enteros (≈ 5.4 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 113480 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.17 días al ciclo siguiente · caben ≈ 162 capítulos enteros (≈ 5.4 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
