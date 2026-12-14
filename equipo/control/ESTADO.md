@@ -1,20 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 06:45 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-14 06:49 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 7.3 | ninguna |
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 13.7 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 59.9 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 83.9 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 104.7 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 107.9 | ninguna |
+| 635_jambo_bombona_estufa_balcon_precinto | sin_nota | Calidad | 13.7 | R2 |
+| 636_jambo_ruido_vecino_taller_patio | sin_nota | Calidad | 24.7 | R2 |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 32.7 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 72.7 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 96.7 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 109.7 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 120.7 | ninguna |
 | 637_jambo_factura_luz_lectura_estimada | sin_render | Supervisor | 128.7 | R7 |
-| 638_jambo_freidora_devolucion_trece_dias | sin_render | Supervisor | 131.9 | R7 |
+| 638_jambo_freidora_devolucion_trece_dias | sin_render | Supervisor | 131.8 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-14T06:45:35Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-14T01:20:56Z · R7 · lanzar render_episodios.yml · lanzado
