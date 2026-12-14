@@ -1,0 +1,207 @@
+{
+  "slug": "paquete-abierto-devolucion-rota",
+  "set": "portal",
+  "hora": 12,
+  "moraleja": "Quien estrena paquete ajeno siempre paga el roto.",
+  "recuerdo": "Como cuando el abrigo caro volvió lleno de salsa.",
+  "titulo_fijo": "CUANDO DEVUELVES UN PAQUETE QUE YA HAS USADO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién reventó la batidora antes de devolverla?",
+  "giro": "El padre de Rosa usó la batidora para preparar purés clandestinos.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explota la picaresca española de las devoluciones por internet en compras cotidianas.",
+  "ambito": "compras",
+  "chiste_base": "Una familia intenta devolver un electrodoméstico dentro de plazo diciendo que venía roto tras quemar el motor.",
+  "resumen": "Rosa intenta devolver una batidora quemada diciendo que llegó rota pero Neo descubre que su padre trituró pienso con ella.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Esta batidora vino rota de fábrica, inútil!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Di que explotó sola. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Aconseja mentir con un fraude descarado basándose en vídeos de internet."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "¡El humo negro me asfixia el corasón, hija!",
+      "por_que_hace_gracia": "Achaca el humo del motor quemado a una dolencia cardíaca repentina.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "seco",
+      "set": "cocina3d",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "t": "Limpia la cuchilla. Rosa Melano no paga portes.",
+      "por_que_hace_gracia": "Ordena ocultar el delito con prepotencia llamándose a sí misma por el nombre.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tengo cajas precintadas.",
+      "por_que_hace_gracia": "Ofrece servicios de embalaje falso como si fuera una empresa de logística."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Huele a plástico chamuscado y a juicio rápido.",
+      "por_que_hace_gracia": "Describe el olor a estafa con total frialdad penal."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide limosna tras ofrecer material falso para una trampa."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Coño! ¡La batidora tiene restos de lentejas dentro!",
+      "por_que_hace_gracia": "Descubre la prueba irrefutable de que el aparato fue usado sin piedad."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "rie",
+      "t": "¡El abuelo hizo puré! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Destapa al culpable doméstico riéndose del desastre."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la batidora fundió por triturar pienso. Trece usos. Rechazaron la devolución.",
+      "por_que_hace_gracia": "Sentencia con frialdad informática la picaresca culinaria de la casa."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien estrena paquete ajeno siempre paga el roto.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 180,
+  "titulo_capitulo": "Puré bajo fianza",
+  "avance_siguiente": "Siguiente: el aire acondicionado que enfriaba el descansillo del bloque.",
+  "origen_revelado": "El padre admite que lleva cuarenta años rompiendo batidoras ajenas.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de arbitraje de consumo",
+    "resumen": "El derecho de desistimiento de catorce días excluye bienes usados que sufran depreciación o manipulación indebida."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "garantías",
+    "texto": "¿Si devuelvo una caja vacía me reembolsan el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que devuelven todo usado o de los que pagan la novatada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Limpia la cuchilla. Rosa Melano no paga portes.",
+      "por_que_incomoda": "Muestra el desprecio a asumir costes destrozando pruebas materiales."
+    },
+    {
+      "escena": 6,
+      "frase": "Huele a plástico chamuscado y a juicio rápido.",
+      "por_que_incomoda": "Resume la precariedad legal y moral con la que se actúa a diario."
+    }
+  ],
+  "siembra": {
+    "palabra": "batidora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La batidora calcinada quedó en el portal como pisapapeles."
+    }
+  ],
+  "premisa_una_frase": "Rosa intenta colar la devolución de una batidora destrozada dentro del plazo legal pero Neo prueba el mal uso culinario del padre.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T18:20:45Z",
+  "corregido_en_ronda": 1
+}
