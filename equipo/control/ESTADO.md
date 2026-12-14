@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 16:19 UTC · semáforo: ÁMBAR · reserva: OK (25 aprobadas)
+Última pasada: 2026-12-14 16:20 UTC · semáforo: ÁMBAR · reserva: OK (25 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -2.2 | R4 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -2.3 | R4 |
 | 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 50.3 | ninguna |
 | 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 95.2 | ninguna |
 | 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 119.2 | ninguna |
@@ -12,7 +12,7 @@
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 143.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-14T16:19:25Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-14T09:10:26Z · R6 · montar_episodio.py · montado
