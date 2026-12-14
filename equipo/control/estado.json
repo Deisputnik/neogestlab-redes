@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-14 07:10 UTC",
+ "hora_utc": "2026-12-14 08:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -109,7 +109,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 6.9,
+   "horas_para_salir": 5.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -118,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 32.3,
+   "horas_para_salir": 36.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -127,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 72.3,
+   "horas_para_salir": 82.5,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -136,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 96.3,
+   "horas_para_salir": 106.5,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -145,7 +145,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 109.3,
+   "horas_para_salir": 127.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -154,7 +154,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 120.3,
+   "horas_para_salir": 130.5,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
@@ -170,10 +170,10 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 23
+  "aprobadas": 25
  },
  "cola": {
-  "neo_futuros": 18,
+  "neo_futuros": 17,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -443,7 +443,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-14 08:00 UTC",
+  "reinicio_utc": "2026-12-15 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,

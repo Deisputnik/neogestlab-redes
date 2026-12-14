@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 07:10 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-14 08:10 UTC · semáforo: ÁMBAR · reserva: OK (25 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 6.9 | ninguna |
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 32.3 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 72.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 96.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 109.3 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 120.3 | ninguna |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 5.9 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 36.3 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 82.5 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 106.5 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 127.3 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 130.5 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -42,10 +42,10 @@
 - 2026-12-10T15:37:19Z · 613_jambo_devolucion_vestido_etiqueta_boda · 2026-12-10T14:30:00+01:00 -> 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-14 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Hoy (hasta el reinicio de cuota, 2026-12-15 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 116279 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.7 días al ciclo siguiente · caben ≈ 166 capítulos enteros (≈ 5.4 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 116279 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.66 días al ciclo siguiente · caben ≈ 166 capítulos enteros (≈ 5.4 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
