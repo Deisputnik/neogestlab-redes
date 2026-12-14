@@ -1,0 +1,100 @@
+name: Laboratorio de Vídeo · render (aislado del flujo de publicación)
+run-name: Lab ${{ inputs.job }}
+
+# Orden del dueño 14/12/2026: app privada «Laboratorio de Vídeo» (Base44) para crear vídeos con su propio guion/prompt, pedir cambios y guardar fórmulas,
+# AL MARGEN del flujo existente. Este workflow solo se lanza a mano (workflow_dispatch, desde la app o desde Actions): sin cron, sin bucles y sin auto-relanzado.
+# No toca cola/, plan.json, parrilla, Calidad ni los secretos del flujo salvo para LEER las claves de Gemini (guion, gratis) y de ElevenLabs (solo si el render es «definitivo»).
+# No hace commit ni push: todo va a la release «laboratorio» (público, se limpia a los 30 días). Detalle: laboratorio/LEEME.md.
+on:
+  workflow_dispatch:
+    inputs:
+      job:     { description: "Id del vídeo (a-z, 0-9, _ o -; 4-40 caracteres)", required: true }
+      payload: { description: "JSON: modo (prompt|guion|cambio|spec), texto, base, spec, preset, definitivo", required: true }
+
+permissions: { contents: write }
+concurrency: { group: laboratorio, cancel-in-progress: false }
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      JOB: ${{ inputs.job }}
+      PAYLOAD: ${{ inputs.payload }}
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+      GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+      GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+      GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+      GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Validar entradas
+        run: |
+          [[ "$JOB" =~ ^[a-z0-9_-]{4,40}$ ]] || { echo "Id de vídeo no válido"; exit 1; }
+          printf '%s' "$PAYLOAD" > /tmp/payload.json
+          python3 - <<'PY'
+          import json, re, sys
+          p = json.load(open('/tmp/payload.json'))
+          assert p.get('modo') in ('prompt', 'guion', 'cambio', 'spec'), 'modo no válido'
+          assert not p.get('base') or re.fullmatch(r'[a-z0-9_-]{4,40}', p['base']), 'base no válida'
+          print('payload ok:', p['modo'], 'definitivo' if p.get('definitivo') else 'borrador')
+          open('/tmp/definitivo', 'w').write('1' if p.get('definitivo') else '0')
+          PY
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Herramientas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat >/dev/null
+          pip install -q edge-tts
+      - name: Cuenta de ElevenLabs (solo si el render es definitivo)
+        continue-on-error: true
+        run: |
+          [ "$(cat /tmp/definitivo)" = 1 ] || { echo "borrador: no se toca ElevenLabs"; exit 0; }
+          python3 herramientas/elegir_eleven.py
+      - name: Asegurar la release «laboratorio»
+        run: |
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create laboratorio -R "$GITHUB_REPOSITORY" -t laboratorio \
+            -n "Laboratorio de Vídeo: vídeos de prueba (se borran a los 30 días). No forman parte del flujo de publicación."
+      - name: Versión base (si es un cambio)
+        run: |
+          B=$(python3 -c "import json;print(json.load(open('/tmp/payload.json')).get('base') or '')")
+          [ -z "$B" ] || gh release download laboratorio -p "$B.spec.json" -O /tmp/base.spec.json -R "$GITHUB_REPOSITORY" || echo "sin base"
+      - name: Guion y render
+        run: |
+          set -o pipefail
+          { python3 laboratorio/guion.py /tmp/payload.json /tmp/spec.json /tmp/base.spec.json \
+            && LAB_DEFINITIVO=$(cat /tmp/definitivo) node laboratorio/render_lab.mjs "$JOB" /tmp/spec.json /tmp/payload.json ; } 2>&1 | tee /tmp/lab.log
+      - name: Dejar constancia si falló antes del render
+        if: ${{ failure() }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          log = open('/tmp/lab.log', errors='ignore').read() if os.path.exists('/tmp/lab.log') else 'fallo antes de empezar'
+          m = re.findall(r'(ESPERA_VOZ: [^\n]*|SystemExit: [^\n]*|No se pudo[^\n]*|Cambio sin[^\n]*|El guion[^\n]*|FALLO [^\n]*|Error[^\n]*)', log)
+          job = os.environ['JOB']
+          repo = os.environ['GITHUB_REPOSITORY']
+          ya = subprocess.run(['gh', 'release', 'view', 'laboratorio', '-R', repo, '--json', 'assets', '--jq', '.assets[].name'], capture_output=True, text=True).stdout.split()
+          if f'{job}.estado.json' in ya:
+              raise SystemExit(0)   # el render ya dejó su propio estado con el detalle del error
+          json.dump({'ok': False, 'job': job, 'error': (m[-1] if m else log[-300:])[:400]}, open(f'/tmp/{job}.estado.json', 'w'), ensure_ascii=False)
+          subprocess.run(['gh', 'release', 'upload', 'laboratorio', f'/tmp/{job}.estado.json', '--clobber', '-R', os.environ['GITHUB_REPOSITORY']])
+          PY
+      - name: Limpiar vídeos de más de 30 días
+        if: ${{ always() }}
+        continue-on-error: true
+        run: |
+          LIM=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" --json assets --jq ".assets[] | select(.createdAt < \"$LIM\") | .name" \
+            | while read -r n; do gh release delete-asset laboratorio "$n" -y -R "$GITHUB_REPOSITORY"; done
