@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio sólido: apertura en frío correcta (gancho con cifra y pregunta desde el fotograma 0), escalada de tres golpes con mecanismo reconocible, giro que sale de lo sembrado (el padre precinta el radiador para cobrar), remate de Neo con dato frío en tres tiempos y enseñanza de bar. Técnica impecable (1080x1920, 67.7s, -14.07 LUFS, pico -1.25dB, sin silencios), marca y cierre con isotipo 2026 correctos en todos los fotogramas, sin casa al cierre. Voces ElevenLabs justificadas por nota del reparto. Texto del post con estructura v8 (situación, destinatario, pregunta con cifra, hashtags, cierre de prueba gratuita). Historia resumible en una frase causal: cumple coherencia general.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Ocho grados en casa! ¿Quién arrancó el precinto?', está en mitad del lío, lleva una cifra concreta (ocho grados) y una acusación de culpa (quién lo hizo), y esa pregunta solo se contesta al final con el giro del padre y el remate de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Pff! El frío endurece el cuerpo. Lo vi en Tok Tok.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica pasar frío en casa como una disciplina de superación aprendida en redes sociales."
+    },
+    {
+      "frase": "Aquí este frío conserva tu cadáver sin pagar el entierro.",
+      "mecanismo": "Humor negro con frialdad de trámite: equipara la vivienda familiar con una morgue gratuita, tratando la muerte con total indiferencia administrativa."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T01:27:44Z",
+  "revisor": "Calidad (API)"
+}

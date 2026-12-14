@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Formato \"¿Sabías que?\" correcto: gancho desde fotograma 0, dato con 4 fuentes citadas que coinciden con _comprobado, casa de 0.7s tras la primera frase, cierre con pregunta del Jambo y \"Sin créditos de uso.\". Técnicamente limpio (LUFS -14.06, pico -1.2dB, 47.6s, sin silencios). Marca e isotipo 2026 correctos en insignia y tarjeta de cierre. Hay al menos dos golpes con mecanismo reconocible (comparación/verdad incómoda de Sindy, absurdo defendido en serio de Felipe) y el remate de Neo deja a Felipe en evidencia con un dato, cerrando el mismo hilo (la suciedad de Felipe vs. el velcro). Post con estructura de 3 líneas, cierre fijo de prueba gratuita, 3 hashtags, sin embudo.",
+  "risas_detectadas": [
+    {
+      "frase": "Sí, un chucho que pegaba zapatillas con la lengua. Lo vi en Tok Tok.",
+      "mecanismo": "desinformación de redes contada con total seriedad (lógica absurda defendida en serio)"
+    },
+    {
+      "frase": "El suizo copió los ganchitos del perro y tú ni quitas los pelos del sofá.",
+      "mecanismo": "verdad incómoda / comparación que deja a Felipe en evidencia"
+    },
+    {
+      "frase": "¡Mis calcetines sucios también se pegan al sofá y no me dan un premio!",
+      "mecanismo": "lógica absurda defendida en serio, remate con la palabra clave al final"
+    },
+    {
+      "frase": "Lo tuyo no es velcro de perro, Felipe. Es falta de lavadora.",
+      "mecanismo": "remate de Neo: dato frío que deja a alguien en evidencia, golpe al final"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¿Sabías que el velcro nació de un perro?' se dice desde el fotograma 0 con el titular en pantalla; plantea una pregunta curiosa que engancha de inmediato y se resuelve con el dato de Neo y el remate final sobre Felipe, en línea con el formato específico de '¿Sabías que?' (no se le exige el gancho de dinero/culpa/plazo de los episodios de caso real)."
+  },
+  "motivos": [],
+  "fecha": "2026-12-14T01:27:41Z",
+  "revisor": "Calidad (API)"
+}

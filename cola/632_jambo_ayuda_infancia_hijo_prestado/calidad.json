@@ -1,0 +1,22 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte exprés ni una promo de app: es un episodio completo y debe recortarse a 70 s como máximo.",
+    "RISAS: solo se puede confirmar con mecanismo claro UNA risa (escena 3, Sindy: 'A tu edad este subsidio es una herencia sin muertos' — verdad cruda dicha con frialdad). La escena 7 (segunda marcada risa:true) no llega completa en el guion aportado y no se puede verificar que tenga un mecanismo de chiste reconocible y no una frase enfadada o de relleno; con el vídeo no se puede comprobar el texto exacto de esa réplica al no tener transcripción (control_audio.json viene null). Sin la certeza de DOS risas claras, aplica el tope V8 de nota máxima 89.",
+    "El resto de bloqueos técnicos (LUFS, pico, apertura en frío, marca, cierre) están correctos y no son motivo de rechazo por sí solos."
+  ],
+  "como_arreglarlo": "CREADOR/MONTAJE: recortar el episodio a 45-70 s (ahora mismo monta 76.9 s) ajustando el montaje con montar_episodio.py, sin tocar guion ni voz. CALIDAD/GUIONISTA: confirmar y, si hace falta, reescribir la réplica de la escena 7 marcada risa:true para que sea un chiste con mecanismo claro de equipo/manual_humor.md §2.3 (no una frase enfadada ni relleno), y adjuntar control_audio.json con la transcripción para poder verificar literalmente las dos risas antes de volver a pasar por Calidad.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase en voz es '¡Cien euros de subsidio! ¿Quién metió los papeles?': 8 palabras, en mitad del lío, con cifra de dinero y una acusación de culpa sin resolver, que solo se contesta con el giro y el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "A tu edad este subsidio es una herencia sin muertos.",
+      "mecanismo": "Verdad cruda dicha con frialdad / humor negro: compara cobrar una ayuda pública con desear la muerte de un familiar para heredar, dicho como sentencia seca por Sindy."
+    }
+  ],
+  "fecha": "2026-12-14T01:27:45Z",
+  "revisor": "Calidad (API)"
+}
