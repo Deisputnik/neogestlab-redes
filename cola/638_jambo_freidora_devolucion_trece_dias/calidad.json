@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio de la serie El Jambo (guion v7/v8), caso real cr10 (devoluciones tras 14 días). Técnica correcta: 1080x1920, 62.4s, LUFS -14.3, pico -2.36dB, sin silencios largos, apertura en frío con título en fotograma 0 y sin plano de casa al cierre, marca e isotipo 2026 correctos en insignia y tarjeta final. Gancho en segundo cero cumple (queja de Rosa con dinero de por medio que se resuelve en el remate). Hay varias risas con mecanismo reconocible. Coletilla del Pintas presente y es el chiste. Historia con hilo coherente: lo sembrado (grasa visible, torreznos) se cobra en el giro, y el remate de Neo cierra la misma historia con datos concretos. Post con estructura correcta, cierre de prueba gratuita y hashtags en regla. Voces Eleven completas y justificadas.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién me niega cien pavos por la freidora?', está en mitad del lío, con dinero concreto de por medio, y plantea una pregunta (¿recupera el dinero o no?) que solo se resuelve con el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "mecanismo": "comparación imposible/hiperbólica que expone la suciedad real tras la excusa del defecto de fábrica"
+    },
+    {
+      "frase": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+      "mecanismo": "giro con descubrimiento literal y grotesco (regla de tres: fósiles, quemados, pegados) que desmonta la mentira de Rosa"
+    },
+    {
+      "frase": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+      "mecanismo": "desvergüenza / el que saca tajada del desastre: el Pintas reclama como propia la suciedad que incrimina a Rosa"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T06:52:12Z",
+  "revisor": "Calidad (API)"
+}

@@ -1,30 +1,23 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio 175 \"Radial en el patio\": técnica correcta (1080x1920, 68.3s, -14.6 LUFS, pico -1.39dB, sin silencios), apertura en frío con título desde fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin casa al final. Guion v7 completo: caso real cr20 anonimizado, pregunta final entera en voz con \"Sin créditos de uso.\", coletilla del Pintas, escenas de risa marcadas. V8 cumplido: gancho en segundo cero con pregunta que solo se resuelve en el giro (de quién es la radial / quién autorizó la obra), y al menos dos risas claras con mecanismo reconocible de humor negro (muelas/dentista, corazón/entierro). Texto del post con estructura correcta (situación, destinatario, pregunta con cifra/palabra), cierre de prueba gratuita y hashtags en rango. Sin \"moraleja\" dicha ni escrita.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 175 &quot;Radial en el patio&quot;: técnica correcta (1080x1920, 68.3s, -14.6 LUFS, pico -1.39dB, sin silencios). Apertura en frío desde el fotograma 0 con titulo_fijo sobre la escena del lío (Rosa gritando por la radial, padre al fondo); cierre con tarjeta de marca e isotipo 2026 correcto (insignia e isotipo coinciden con la referencia oficial), sin plano de casa al cierre. Guion v7 completo: caso real cr20 (ordenanzas de ruido/mediación vecinal) anonimizado sin marcas ni organismos; pregunta final entera en voz (&quot;¿Si los decibelios no se comen por qué me quitan el hambre?&quot;) con &quot;Sin créditos de uso.&quot; de Neo; coletilla única del Pintas (&quot;Dame algo, por mis hijos&quot;) sin relleno de coletillas extra; escenas de risa marcadas (2 y 7, dentro de 1-3); sin Jambo nombrado en voz, sin sustancias, sin política de partidos. V8 cumplido: gancho en segundo cero con pregunta que solo se resuelve en el giro (quién autorizó la obra / resulta ser el padre de Rosa), y dos risas claras con mecanismo de humor negro reconocible. Coherencia narrativa: la historia se resume en una frase causal (Rosa moviliza al vecindario contra una radial clandestina sin saber que la usa su propio padre), el giro sale de lo sembrado (la pregunta de Felipe sobre la puerta que vibra), y el remate de Neo cierra esa misma historia con un dato frío. Enseñanza de 9 palabras sin sonar a folleto, sin la palabra &quot;moraleja&quot;. Texto del post con estructura correcta (situación/destinatario/pregunta con palabra), cierre de prueba gratuita, 3 hashtags, voz ElevenLabs conforme a la orden de voces vigente.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase '¡Esa radial no para! ¿Quién autorizó esta obra?' (8 palabras) está en mitad del lío, con una acusación concreta, y plantea una pregunta (quién es el responsable de la radial/obra) que solo se resuelve en el giro, cuando se descubre que la usa el propio padre de Rosa."
+    "por_que": "La primera frase '¡Esa radial no para! ¿Quién autorizó esta obra?' (8 palabras) está en mitad del lío, con una acusación concreta sobre una obra y una radial, y plantea una pregunta (quién autorizó/usa la radial) que solo se resuelve en el giro, cuando se descubre que la usa el propio padre de Rosa."
   },
   "risas_detectadas": [
     {
       "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
-      "mecanismo": "Humor negro: una pérdida traumática (dientes) se presenta con frialdad como una ventaja económica (ahorro en dentista)."
+      "mecanismo": "Humor negro: una pérdida traumática y dolorosa (perder dientes) se celebra con frialdad como una ventaja económica, invirtiendo lo esperado."
     },
     {
       "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
-      "mecanismo": "Eufemismo/comparación imposible: prefiere el ruido insoportable a enfrentar el silencio que le recuerda su propia muerte, dicho con resignación cómica."
-    },
-    {
-      "frase": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
-      "mecanismo": "Lógica absurda señalada: Felipe expone con cara seria la contradicción física que destapa la coartada, sembrando el giro."
+      "mecanismo": "Comparación imposible/eufemismo traducido: el personaje prefiere el ruido insoportable de una obra a enfrentarse al silencio que le recuerda su propia muerte, dicho con resignación cómica."
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-14T06:16:32Z",
+  "fecha": "2026-12-14T06:52:16Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-14T06:48:47+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-14T06:48:47+00:00"
+  "render": "2026-12-14T06:48:47+00:00"
 }
