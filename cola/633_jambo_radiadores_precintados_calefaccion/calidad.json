@@ -1,26 +1,26 @@
 {
   "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio sólido: apertura en frío correcta (gancho con cifra y pregunta desde el fotograma 0), escalada de tres golpes con mecanismo reconocible, giro que sale de lo sembrado (el padre precinta el radiador para cobrar), remate de Neo con dato frío en tres tiempos y enseñanza de bar. Técnica impecable (1080x1920, 67.7s, -14.07 LUFS, pico -1.25dB, sin silencios), marca y cierre con isotipo 2026 correctos en todos los fotogramas, sin casa al cierre. Voces ElevenLabs justificadas por nota del reparto. Texto del post con estructura v8 (situación, destinatario, pregunta con cifra, hashtags, cierre de prueba gratuita). Historia resumible en una frase causal: cumple coherencia general.",
+  "nota": 88,
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¡Ocho grados en casa! ¿Quién arrancó el precinto?', está en mitad del lío, lleva una cifra concreta (ocho grados) y una acusación de culpa (quién lo hizo), y esa pregunta solo se contesta al final con el giro del padre y el remate de Neo."
+    "por_que": "La primera frase, '¡Ocho grados en casa! ¿Quién arrancó el precinto?', está en mitad del lío, con cifra concreta (ocho grados) y acusación de culpa (quién lo hizo); esa pregunta solo se contesta al final con el giro del padre y el remate de Neo."
   },
   "risas_detectadas": [
     {
       "frase": "¡Pff! El frío endurece el cuerpo. Lo vi en Tok Tok.",
-      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica pasar frío en casa como una disciplina de superación aprendida en redes sociales."
+      "mecanismo": "Lógica absurda defendida en serio: Felipe justifica pasar frío en casa como disciplina aprendida en redes sociales."
     },
     {
       "frase": "Aquí este frío conserva tu cadáver sin pagar el entierro.",
-      "mecanismo": "Humor negro con frialdad de trámite: equipara la vivienda familiar con una morgue gratuita, tratando la muerte con total indiferencia administrativa."
+      "mecanismo": "Humor negro con frialdad de trámite: equipara la vivienda con una morgue gratuita, tratando la muerte con indiferencia administrativa."
     }
   ],
-  "motivos": [],
-  "fecha": "2026-12-14T01:27:44Z",
+  "motivos": [
+    "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me, anda, vuelva] (rehacer esas frases)'. La transcripción real dice '¡Papá me anda en casa!' en vez de '¡Papá manda en casa!' y 'El hado no vuelva muerto' en vez de 'Helado no huelo a muerto'. No son jerga ignorada por Whisper (illo/pa/tacos): son palabras distintas que cambian o rompen el sentido de la frase, señal de síntesis de voz defectuosa en esas dos líneas concretas.",
+    "Por este fallo mecánico la pieza no puede aprobarse aunque el resto (técnica, gancho, risas, coherencia, marca) esté correcto."
+  ],
+  "como_arreglarlo": "CREADOR: regenerar solo el audio de las dos frases señaladas por control_audio.py ('¡Papá manda en casa! Felipe, si tienes frío, ¡cómeme los huevos!' y '¡Eso es un problema de mi corasón! Helado no huelo a muerto.') con ElevenLabs, verificar con control_audio.py que la transcripción coincide con el guion, y volver a montar el episodio con montar_episodio.py sin tocar el resto del vídeo (ya aprobado en técnica, humor y marca).",
+  "fecha": "2026-12-14T02:30:29Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-14T02:14:16+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-14T02:14:16+00:00"
+  "render": "2026-12-14T02:14:16+00:00"
 }
