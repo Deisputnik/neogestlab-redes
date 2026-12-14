@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 import formato_serie as FS  # noqa: E402
 import guionista_gemini as G  # noqa: E402
 import montar_episodio as M  # noqa: E402
+import protagonista as PR  # noqa: E402
 
 PERSONAJES = {"rosa", "felipe", "sindy", "neo", "jambo", "padre", "conchaqueton", "cliente"}
 ALIAS = {"concha": "conchaqueton", "concha quetón": "conchaqueton", "conchaquetón": "conchaqueton", "el padre": "padre", "padre de rosa": "padre",
@@ -118,6 +119,10 @@ def episodio_nuevo(p, job, avisos):
         prompt = G._prompt_sabias_que(hecho) + "\n\nAJUSTES DEL DUEÑO (no cambian ninguna regla de arriba):\n" + ajustes(p) + \
             "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas()
     else:
+        prot = str(pre.get("protagonista") or "").strip().lower()
+        if prot in PR.ROTACION:   # el protagonista lo fija el código por número de capítulo (biblia, 14/12/2026): se elige un número cuya rotación sea el pedido
+            n_fijo = 900 + ((PR.ROTACION.index(prot) - 900) % len(PR.ROTACION))
+            G._siguiente_capitulo = lambda n=n_fijo: n
         prompt = G._prompt(1) + bloque_encargo(p)
     g = pedir(prompt)
     g["escenas"] = limpiar_escenas(g.get("escenas") or [])
@@ -130,6 +135,10 @@ def episodio_nuevo(p, job, avisos):
         G._normalizar_estancias(g, g["escenas"])
     except Exception as e:  # noqa: BLE001
         avisos.append(f"estancias: {e}")
+    if not sabias:
+        g["_guion_v9"] = True                         # lo pone el código, como el guionista del flujo: activa las comprobaciones de gancho, hilo y protagonista
+        if PR.PROTAGONISTA_ACTIVO:
+            g["_guion_v10"] = True
     g.setdefault("set", pre.get("set") or "salon3d")
     g.setdefault("hora", 19)
     g.setdefault("moraleja", "Quien mucho promete, poco cumple.")
