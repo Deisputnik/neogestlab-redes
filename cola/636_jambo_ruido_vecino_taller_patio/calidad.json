@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 175 \"Radial en el patio\": técnica correcta (1080x1920, 68.3s, -14.6 LUFS, pico -1.39dB, sin silencios), apertura en frío con título desde fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre sin casa al final. Guion v7 completo: caso real cr20 anonimizado, pregunta final entera en voz con \"Sin créditos de uso.\", coletilla del Pintas, escenas de risa marcadas. V8 cumplido: gancho en segundo cero con pregunta que solo se resuelve en el giro (de quién es la radial / quién autorizó la obra), y al menos dos risas claras con mecanismo reconocible de humor negro (muelas/dentista, corazón/entierro). Texto del post con estructura correcta (situación, destinatario, pregunta con cifra/palabra), cierre de prueba gratuita y hashtags en rango. Sin \"moraleja\" dicha ni escrita.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¡Esa radial no para! ¿Quién autorizó esta obra?' (8 palabras) está en mitad del lío, con una acusación concreta, y plantea una pregunta (quién es el responsable de la radial/obra) que solo se resuelve en el giro, cuando se descubre que la usa el propio padre de Rosa."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "mecanismo": "Humor negro: una pérdida traumática (dientes) se presenta con frialdad como una ventaja económica (ahorro en dentista)."
+    },
+    {
+      "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "mecanismo": "Eufemismo/comparación imposible: prefiere el ruido insoportable a enfrentar el silencio que le recuerda su propia muerte, dicho con resignación cómica."
+    },
+    {
+      "frase": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+      "mecanismo": "Lógica absurda señalada: Felipe expone con cara seria la contradicción física que destapa la coartada, sembrando el giro."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T06:16:32Z",
+  "revisor": "Calidad (API)"
+}
