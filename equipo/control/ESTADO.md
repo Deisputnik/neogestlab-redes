@@ -1,25 +1,23 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 13:10 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
+Última pasada: 2026-12-14 14:10 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 0.9 | R4 |
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 42.3 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 79.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 103.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 125.5 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 127.3 | ninguna |
-| 640_jambo_sms_aduanas_paquete_falso | sin_render | Supervisor | 138.3 | R7 |
-| 641_jambo_tanda_ahorro_comunal | sin_render | Supervisor | 146.3 | R7 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -0.1 | R4 |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 41.3 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 78.3 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 102.3 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 124.5 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 126.3 | ninguna |
+| 640_jambo_sms_aduanas_paquete_falso | sin_render | Supervisor | 137.3 | R7 |
+| 641_jambo_tanda_ahorro_comunal | sin_render | Supervisor | 145.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-14T13:10:36Z · R6 · montar_episodio.py · montado
-- 2026-12-14T13:10:36Z · R6 · montar_episodio.py · montado
+- 2026-12-14T14:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-14T14:10:28Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-14T06:10:34Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-14T06:41:48Z · R6 · montar_episodio.py · montado
 - 2026-12-14T06:41:48Z · R6 · montar_episodio.py · montado
 - 2026-12-14T06:45:35Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-14T09:10:26Z · R6 · montar_episodio.py · montado
@@ -28,6 +26,8 @@
 - 2026-12-14T11:10:33Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-14T13:10:36Z · R6 · montar_episodio.py · montado
 - 2026-12-14T13:10:36Z · R6 · montar_episodio.py · montado
+- 2026-12-14T14:10:28Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-14T14:10:28Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-10T04:39:06Z · 585_jambo_fin_de_mes_dia_doce · rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
@@ -48,7 +48,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-15 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 115638 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.45 días al ciclo siguiente · caben ≈ 165 capítulos enteros (≈ 5.4 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 115638 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.41 días al ciclo siguiente · caben ≈ 165 capítulos enteros (≈ 5.4 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
