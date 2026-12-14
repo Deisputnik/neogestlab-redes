@@ -36,14 +36,21 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Esta batidora vino rota de fábrica, inútil!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "Di que explotó sola. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Aconseja mentir con un fraude descarado basándose en vídeos de internet."
+      "por_que_hace_gracia": "Aconseja mentir con un fraude descarado basándose en vídeos de internet.",
+      "v": "Di que explotó sola. Lo vi en Tok Tok.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -66,7 +73,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡El humo negro me asfixia el corasón, hija!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -90,6 +99,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "Limpia la cuchilla. Rosa Melano no paga portes.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
       }
     },
     {
@@ -103,21 +120,33 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tengo cajas precintadas.",
-      "por_que_hace_gracia": "Ofrece servicios de embalaje falso como si fuera una empresa de logística."
+      "por_que_hace_gracia": "Ofrece servicios de embalaje falso como si fuera una empresa de logística.",
+      "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Tengo cajas precintadas.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "Huele a plástico chamuscado y a juicio rápido.",
-      "por_que_hace_gracia": "Describe el olor a estafa con total frialdad penal."
+      "por_que_hace_gracia": "Describe el olor a estafa con total frialdad penal.",
+      "v": "Huele a plástico chamuscado y a juicio rápido.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Pide limosna tras ofrecer material falso para una trampa."
+      "por_que_hace_gracia": "Pide limosna tras ofrecer material falso para una trampa.",
+      "v": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -126,14 +155,29 @@
       "giro": true,
       "risa": true,
       "t": "¡Coño! ¡La batidora tiene restos de lentejas dentro!",
-      "por_que_hace_gracia": "Descubre la prueba irrefutable de que el aparato fue usado sin piedad."
+      "por_que_hace_gracia": "Descubre la prueba irrefutable de que el aparato fue usado sin piedad.",
+      "v": "¡Coño! ¡La batidora tiene restos de lentejas dentro!",
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "rie",
       "t": "¡El abuelo hizo puré! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Destapa al culpable doméstico riéndose del desastre."
+      "por_que_hace_gracia": "Destapa al culpable doméstico riéndose del desastre.",
+      "v": "¡El abuelo hizo puré! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -145,13 +189,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la batidora fundió por triturar pienso. Trece usos. Rechazaron la devolución.",
-      "por_que_hace_gracia": "Sentencia con frialdad informática la picaresca culinaria de la casa."
+      "por_que_hace_gracia": "Sentencia con frialdad informática la picaresca culinaria de la casa.",
+      "v": "Dato: la batidora fundió por triturar pienso. Trece usos. Rechazaron la devolución.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien estrena paquete ajeno siempre paga el roto.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien estrena paquete ajeno siempre paga el roto.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si devuelvo una caja vacía me reembolsan el aire?",
+      "t": "¿Si devuelvo una caja vacía me reembolsan el aire?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 180,
@@ -201,8 +278,6 @@
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Lo vi en Tok Tok"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-14T18:20:45Z",
   "corregido_en_ronda": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -235,5 +310,7 @@
       "premisa": "Rosa intenta colar la devolución de una batidora destrozada dentro del plazo legal pero Neo prueba el mal uso culinario del padre."
     },
     "fecha": "2026-12-14T18:28:31.712503Z"
-  }
+  },
+  "_fuente": "gemini",
+  "_generado": "2026-12-14T18:20:45Z"
 }

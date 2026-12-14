@@ -1,41 +1,42 @@
 {
- "hora_utc": "2026-12-14 18:10 UTC",
+ "hora_utc": "2026-12-14 19:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "642_jambo_paquete_abierto_devolucion_rota"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
+  "R6 DESCARTADO 2026-12-14_reserva_cena_suplemento_silla.json: duplicado: ya existe un episodio «reserva_cena_suplemento_silla» (cola, publicados, revision, errores, descartados o usados)",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1189 min (mínimo 1200))"
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-14T09:10:26Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 3 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-14T11:10:33Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-14T11:10:33Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 1 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-14T13:10:36Z",
    "regla": "R6",
@@ -99,6 +100,33 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "642_jambo_paquete_abierto_devolucion_rota"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T19:10:29Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -109,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.1,
+   "horas_para_salir": -5.1,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "R4"
   },
@@ -118,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 48.5,
+   "horas_para_salir": 47.5,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -127,7 +155,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 93.3,
+   "horas_para_salir": 92.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -136,7 +164,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 117.3,
+   "horas_para_salir": 116.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -145,7 +173,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 133.3,
+   "horas_para_salir": 132.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -154,17 +182,27 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 141.3,
+   "horas_para_salir": 140.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "642_jambo_paquete_abierto_devolucion_rota",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 143.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 7,
   "por_tipo": {
-   "rechazada": 6
+   "rechazada": 6,
+   "sin_render": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -175,7 +213,9 @@
  "cola": {
   "neo_futuros": 18,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "642_jambo_paquete_abierto_devolucion_rota"
+  ]
  },
  "expiradas": [
   {
@@ -506,8 +546,8 @@
   "R7:render_episodios.yml": "2026-12-14T06:45:35Z",
   "R8:guionista_gemini.yml": "2026-12-14T17:10:31Z",
   "R2:calidad_api.yml": "2026-12-14T15:10:33Z",
-  "R10:aprendizaje.yml": "2026-12-13T19:03:36Z",
+  "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-14T16:19:25Z"
+  "R13:render_rehechos.yml": "2026-12-14T19:10:29Z"
  }
 }
