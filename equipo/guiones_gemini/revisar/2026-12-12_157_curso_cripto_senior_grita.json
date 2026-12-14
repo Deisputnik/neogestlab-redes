@@ -21,12 +21,12 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¿Quién gastó cien pavos en esa inversión?",
+      "t": "¡No me da la vida con esa inversión!",
       "p": [
         "rosa",
         "padre"
       ],
-      "plano": "general",
+      "plano": "medio",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -79,10 +79,23 @@
     },
     {
       "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "O sea, qué fuerte, ese gurú pide calderilla aquí abajo.",
+      "por_que_hace_gracia": "Sindy descubre al supuesto mentor millonario mendigando en las escaleras."
+    },
+    {
+      "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "p": [
-        "jambo"
+        "jambo",
+        "sindy"
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
@@ -90,15 +103,41 @@
     },
     {
       "e": "gag",
+      "h": "felipe",
+      "emo": "pregunta",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¿Ese gurú de la pantalla eres tú pidiendo dinero?",
+      "por_que_hace_gracia": "Felipe empieza a sospechar la triste realidad sobre su flamante mentor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Pero qué dices, loco! ¡Esa inversión soy yo grabando con filtro!",
+      "por_que_hace_gracia": "Confiesa abiertamente que vendió humo tecnológico aplicando filtros desde el descansillo."
+    },
+    {
+      "e": "gag",
       "h": "rosa",
-      "emo": "ironia",
+      "emo": "enfado",
       "p": [
         "rosa",
         "padre"
       ],
       "plano": "medio",
-      "t": "¡Mira al gurú del dinero pidiendo calderilla para un bocadillo!",
-      "por_que_hace_gracia": "Evidencia el absurdo de buscar sabiduría financiera en un indigente del portal.",
+      "t": "¡Qué vergüenza, pagaste cien pavos por oír al vecino!",
+      "por_que_hace_gracia": "Rosa remata la humillación señalando el despropósito económico de su marido.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -113,41 +152,15 @@
       }
     },
     {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "grita",
-      "giro": true,
-      "risa": true,
-      "p": [
-        "jambo",
-        "felipe"
-      ],
-      "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Esa inversión soy yo grabando con filtro!",
-      "por_que_hace_gracia": "Revela que el supuesto magnate internacional es el vecino usando efectos de móvil."
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "llora",
-      "p": [
-        "felipe",
-        "rosa"
-      ],
-      "plano": "primerplano",
-      "t": "¡Maldita sea! ¡Pagué cien pavos por escuchar mis propios gritos!",
-      "por_que_hace_gracia": "Llora al comprender que financió al estafador que duerme debajo de su escalera."
-    },
-    {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
       "p": [
         "neo",
-        "rosa"
+        "felipe"
       ],
       "plano": "primerplano",
-      "t": "Dato: la inversión no existía, compraste humo empaquetado por tu vecino del rellano.",
+      "t": "Dato: esa inversión es humo empaquetado por tu vecino del rellano.",
       "por_que_hace_gracia": "Neo certifica con frialdad científica que el curso millonario era una estafa vecinal."
     },
     {
@@ -173,20 +186,22 @@
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
-    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me da la vida",
     "felipe": "Lo vi en Tok Tok",
-    "padre": "¡Eso es un problema de mi corasón!"
+    "padre": "¡Eso es un problema de mi corasón!",
+    "sindy": "O sea, qué fuerte",
+    "jambo": "Dame algo, por mis hijos"
   },
   "gancho_favorito": "¿Crees en los gurús de internet o sospechas de quien grita con corbata?",
   "golpes_humor_negro": [
     {
-      "escena": 3,
+      "escena": 2,
       "frase": "¡Eso es un problema de mi corasón! ¡Te comiste mi pensión!",
       "por_que_incomoda": "El anciano enfermo sufre por ver dilapidada su pensión en estafas."
     },
     {
       "escena": 8,
-      "frase": "Dato: la inversión no existía, compraste humo empaquetado por tu vecino del rellano.",
+      "frase": "Dato: esa inversión es humo empaquetado por tu vecino del rellano.",
       "por_que_incomoda": "Evidencia con crueldad que la familia financió la miseria de su propio vecino."
     }
   ],
@@ -201,21 +216,25 @@
   ],
   "_guion_v9": true,
   "coletillas_nuevas": {
-    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me da la vida",
     "felipe": "Lo vi en Tok Tok",
-    "padre": "¡Eso es un problema de mi corasón!"
+    "padre": "¡Eso es un problema de mi corasón!",
+    "sindy": "O sea, qué fuerte",
+    "jambo": "Dame algo, por mis hijos"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
       "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
-      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)"
+      "5 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno",
+      "humor negro flojo: hacen falta al menos 2 golpes distintos en golpes/remate, con la frase tal cual en esa escena y «por_que_incomoda» (lo que queda al quitarle la gracia)",
+      "escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T08:36:32Z"
+    "fecha": "2026-12-14T11:26:32Z"
   }
 }

@@ -8,11 +8,11 @@
   "bucle_visual": "",
   "gancho_tipo": "conflicto_en_marcha",
   "premisa_una_frase": "Felipe paga dos euros por desatascar un paquete en la aduana y resulta ser una caja suya que él mismo envió.",
-  "promesa": "¿Qué misterio contiene el paquete retenido de Felipe?",
-  "giro": "El paquete sospechoso lo envió el propio Felipe hace un año para vacilar.",
+  "promesa": "¿Quién reclama dinero por el paquete de Felipe retenido?",
+  "giro": "El paquete aduanero lo envió el propio Felipe para fardar de compras.",
   "marca": false,
   "nombre_completo_dicho": "felipe",
-  "por_que_funcionara": "Aplica la estructura viral de estafas cotidianas por SMS con remate en tres tiempos.",
+  "por_que_funcionara": "Abre con incógnita monetaria directa y escala el absurdo de las estafas cotidianas con remate circular.",
   "ambito": "compras",
   "chiste_base": "Un hombre paga tasas aduaneras por una entrega urgente y descubre que se está pagando a sí mismo por recibir su propia basura.",
   "resumen": "Felipe paga tasas de aduana por un SMS falso y Neo revela que el paquete contenía su propia ropa vieja.",
@@ -21,7 +21,7 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "sorpresa",
-      "t": "¡Rosa! ¡Han retenido mi paquete en aduanas!",
+      "t": "¿Quién me cobra dos euros de aduana?",
       "p": [
         "felipe",
         "rosa"
@@ -32,24 +32,50 @@
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Hostia! ¿Aduana? ¡Si no sales ni al descansillo, Felipe Lotas!",
+      "t": "¡Pagaste el timo del SMS, memo! ¡Felipe Lotas!",
       "p": [
-        "felipe",
-        "rosa"
+        "rosa",
+        "padre"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Contrasta la pretensión internacional con la absoluta vagancia doméstica del personaje."
+      "por_que_hace_gracia": "Señala la ingenuidad de caer en una estafa digital obvia y barata.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "ironia",
-      "t": "Pagar dos euros por SMS es regalarle la cuenta a un desconocido.",
+      "h": "padre",
+      "emo": "miedo",
+      "risa": true,
+      "t": "¡Ese timo me hase daño! ¡Eso es un problema de mi corasón!",
       "p": [
-        "sindy"
+        "padre",
+        "rosa"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Expone con frialdad matemática la ingenuidad de caer en fraudes de dos euros."
+      "por_que_hace_gracia": "El suegro dramatiza el cobro con seseo y achaque cardíaco desmedido.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -60,19 +86,19 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo libero furgones. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener idea de logística."
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo rescato furgonetas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener ni furgoneta ni permiso."
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "Es trámite legal. Lo vi en Tok Tok.",
+      "t": "Pagué la tasa aduanera por internet. Lo vi en Tok Tok.",
       "p": [
         "felipe"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho aduanero."
+      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho tributario."
     },
     {
       "e": "gag",
@@ -85,20 +111,32 @@
         "felipe"
       ],
       "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo!",
-      "por_que_hace_gracia": "El giro descubre que el estafado se había enviado el paquete a sí mismo."
+      "t": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo, zoquete!",
+      "por_que_hace_gracia": "Descubre que el timado pagó por liberarse a sí mismo un envío ridículo."
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "grita",
-      "t": "¡Paga portes para enviarse porquería! ¡Que lo resuelva el Neo!",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Pagaste para recibir tus propios calzoncillos sucios del año pasado!",
       "p": [
-        "sindy",
-        "felipe"
+        "rosa",
+        "padre"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Destaca el absurdo de pagar aranceles por autoenviarse chatarra."
+      "por_que_hace_gracia": "Remata la vergüenza doméstica revelando el contenido patético de la caja.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "remate",
@@ -109,8 +147,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
-      "por_que_hace_gracia": "Desglosa en tres tiempos secos la estupidez económica del protagonista respondiendo a la incógnita del paquete."
+      "t": "Resuelto: nadie te robaba aduanas. Pagaste dos euros por abrir tu propio paquete olvidado.",
+      "por_que_hace_gracia": "Desglosa con frialdad matemática la tontería de pagar por pertenencias propias."
     },
     {
       "e": "cierre",
@@ -136,19 +174,20 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que caen en cualquier SMS o de los que nunca abren nada?",
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "Pagar dos euros por SMS es regalarle la cuenta a un desconocido.",
-      "por_que_incomoda": "Resume cómo familias vulnerables pierden sus ahorros por descuidos digitales cotidianos."
+      "frase": "¡Ese timo me hase daño! ¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Exagera la angustia de salud de un anciano ante un fraude digital menor."
     },
     {
-      "escena": 8,
-      "frase": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
-      "por_que_incomoda": "Evidencia la miseria de pagar tasas por recuperar pertenencias viejas y olvidadas."
+      "escena": 7,
+      "frase": "¡Pagaste para recibir tus propios calzoncillos sucios del año pasado!",
+      "por_que_incomoda": "Expone la miseria higiénica y económica de pagar por ropa sucia propia."
     }
   ],
   "siembra": {
@@ -163,48 +202,20 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: el gancho no plantea una pregunta abierta en el segundo cero (solo anuncia lo que pasa: '¡Han retenido mi paquete en aduanas!'), carece de misterio, culpa o cifra que abra la incógnita.",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "giro sin sembrar: «paquete» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro"
     ],
-    "arreglo_sugerido": "Reescribir el gancho en 4-7 palabras abriendo el conflicto con dinero o culpa directa, por ejemplo: '¡Rosa! ¿Quién me cobra dos euros de aduana?' para que plantee la pregunta que se resuelve al final.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "¡Hostia! ¿Aduana? ¡Si no sales ni al descansillo, Felipe Lotas!",
-          "mecanismo": "verdad que nadie queria oir"
-        },
-        {
-          "frase": "Yo libero furgones. Dame algo, por mis hijos.",
-          "mecanismo": "el que saca tajada"
-        },
-        {
-          "frase": "Es trámite legal. Lo vi en Tok Tok.",
-          "mecanismo": "logica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo!",
-          "mecanismo": "giro y desverguenza"
-        },
-        {
-          "frase": "Dato: el paquete no venía de fuera. Felipe pagó dos euros por su propia ropa sucia.",
-          "mecanismo": "literalidad y cifra exacta"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [],
-      "premisa": "Felipe paga dos euros por desatascar un supuesto paquete aduanero retenido que resulta ser ropa vieja que él mismo se envió."
-    },
-    "fecha": "2026-12-12T17:16:49.910595Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T11:32:37Z"
   }
 }
