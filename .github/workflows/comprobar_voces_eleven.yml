@@ -10,7 +10,7 @@ jobs:
   comprobar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    env: { ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}" }
+    env: { ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}", ELEVEN_KEY_C: "${{ secrets.ELEVENLABS_API_KEY_3 }}" }
     steps:
       - uses: actions/checkout@v4
       - name: Elegir cuenta de ElevenLabs

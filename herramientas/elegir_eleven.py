@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Elige qué cuenta de ElevenLabs usa este job y exporta ELEVENLABS_API_KEY a $GITHUB_ENV.
 
-Entorno: ELEVEN_KEY_A (secreto ELEVENLABS_API_KEY) y ELEVEN_KEY_B (secreto ELEVENLABS_API_KEY_2); cada uno puede ser
+Entorno: ELEVEN_KEY_A (secreto ELEVENLABS_API_KEY), ELEVEN_KEY_B (ELEVENLABS_API_KEY_2) y ELEVEN_KEY_C (ELEVENLABS_API_KEY_3, opcional: una tercera cuenta); cada uno puede ser
 de cualquiera de las dos cuentas (ajreparcion, darbishf). Regla (orden del dueño 08/12/2026: usar las dos cuentas): la
 que tenga más saldo restante según la API, que de paso gasta antes lo que más pesa; si falla la API de una, la otra. Si
 solo hay una clave, se usa esa. La clave no se imprime nunca (add-mask). Sin ninguna clave utilizable no exporta nada y la pieza espera.
@@ -27,7 +27,7 @@ def suscripcion(clave):
 
 
 def voces_requeridas():
-    """({personaje: id}, {id: id de la copia en la otra cuenta}). La copia («id_otra_cuenta») vale si la cuenta no ve el id principal."""
+    """({personaje: id}, {id: [ids de sus copias en otras cuentas]}). La copia («id_otra_cuenta») vale si la cuenta no ve el id principal."""
     req, alt = dict(NEO), {}
     try:
         v = json.load(open(os.path.join(RAIZ, "equipo", "voz_gemini.json"), encoding="utf-8"))["eleven_principal"]["voces"]
@@ -36,7 +36,8 @@ def voces_requeridas():
             if vid:
                 req[nombre] = vid
                 if isinstance(x, dict) and x.get("id_otra_cuenta"):
-                    alt[vid] = x["id_otra_cuenta"]
+                    o = x["id_otra_cuenta"]
+                    alt[vid] = o if isinstance(o, list) else [o]   # una copia por cada otra cuenta donde se clonó
     except Exception:
         pass
     return req, alt
@@ -52,10 +53,10 @@ def ve_la_voz(clave, vid):
 
 
 def main():
-    a, b = os.environ.get("ELEVEN_KEY_A", "").strip(), os.environ.get("ELEVEN_KEY_B", "").strip()
+    a, b, c3 = (os.environ.get(x, "").strip() for x in ("ELEVEN_KEY_A", "ELEVEN_KEY_B", "ELEVEN_KEY_C"))
     req, alt = voces_requeridas()
     cand = []
-    for n, k in (("secreto ELEVENLABS_API_KEY_2", b), ("secreto ELEVENLABS_API_KEY", a)):
+    for n, k in (("secreto ELEVENLABS_API_KEY_3", c3), ("secreto ELEVENLABS_API_KEY_2", b), ("secreto ELEVENLABS_API_KEY", a)):
         if not k:
             continue
         s = suscripcion(k)
@@ -65,8 +66,8 @@ def main():
             if not s or ve_la_voz(k, vid):
                 if not s:
                     faltan.append(nom)
-            elif vid in alt and ve_la_voz(k, alt[vid]):
-                mapa[vid] = alt[vid]
+            elif vid in alt and any(ve_la_voz(k, c) for c in alt[vid]):
+                mapa[vid] = next(c for c in alt[vid] if ve_la_voz(k, c))
             else:
                 faltan.append(nom)
         cand.append({"n": n, "k": k, "rest": rest, "faltan": faltan, "mapa": mapa, "s": s or {}})

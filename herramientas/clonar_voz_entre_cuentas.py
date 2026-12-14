@@ -5,7 +5,7 @@ ElevenLabs no permite exportar ni mover una voz clonada entre cuentas, pero sí 
 (GET /v1/voices/{id} -> samples; GET /v1/voices/{id}/samples/{sample}/audio) y volver a clonar con ellas en la otra cuenta
 (POST /v1/voices/add). Es la voz del propio dueño (autorizó el clonado). No imprime nunca las claves; solo el id nuevo.
 
-Entorno: ELEVEN_KEY_A, ELEVEN_KEY_B (secretos de las dos cuentas), VOZ_ID (id de la voz origen), NOMBRE (nombre de la copia).
+Entorno: ELEVEN_KEY_A, ELEVEN_KEY_B, ELEVEN_KEY_C (secretos de las cuentas), VOZ_ID (id de la voz origen), NOMBRE (nombre de la copia).
 Con SOLO_MIRAR=1 no crea nada: solo lista las muestras que hay."""
 import json, os, sys, uuid, urllib.request, urllib.error
 
@@ -32,7 +32,7 @@ def ve_voz(clave):
 
 
 def main():
-    claves = [c for c in (os.environ.get("ELEVEN_KEY_A", "").strip(), os.environ.get("ELEVEN_KEY_B", "").strip()) if c]
+    claves = [c for c in (os.environ.get(x, "").strip() for x in ("ELEVEN_KEY_A", "ELEVEN_KEY_B", "ELEVEN_KEY_C")) if c]
     origen = [c for c in claves if ve_voz(c)]
     destino = [c for c in claves if not ve_voz(c)]
     if not origen:

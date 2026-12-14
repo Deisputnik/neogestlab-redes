@@ -21,6 +21,7 @@ jobs:
     env:
       ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
       OUT: /tmp/pilotos/out
     steps:
       - uses: actions/checkout@v4
