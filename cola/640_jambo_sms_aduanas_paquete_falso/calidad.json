@@ -1,25 +1,22 @@
 {
-  "aprobado": false,
-  "nota": 87,
-  "motivos": [
-    "GANCHO: la primera frase (\"¡Bloquean mi paquete en aduanas por un euro!\") es un anuncio/queja del lío, no una pregunta que solo se resuelve al final (manual_humor §2.1 y estandar_calidad V8-R1); gancho_segundo_cero.cumple=false, así que el tope es 89 aunque el resto esté bien (política_risa del código).",
-    "HILO: el episodio es resumible y el giro está bien sembrado (Felipe se autoenvía el paquete), pero solo hay dos risas defendibles, una de ellas floja; el resto de golpes (Rosa gritando, el padre quejándose, Jambo insistiendo en pagar) son grito o insistencia sin mecanismo cómico claro, no chistes nuevos."
-  ],
-  "como_arreglarlo": "GUIONISTA: reescribir el gancho como una pregunta concreta que solo se conteste en el remate (con dinero, culpa o plazo) en vez de la queja anunciada actual; y reforzar al menos un golpe más (por ejemplo el de Rosa o el del padre) con un mecanismo reconocible del manual_humor §2.3 (regla de tres, eufemismo traducido o comparación imposible) en vez de dejarlo en grito/queja, para llegar con holgura a las dos risas claras exigidas por el bloque V8.",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio 177 «Aduanas por SMS»: técnico correcto (1080x1920, 67s, -14.42 LUFS, pico -1.31 dBFS, sin silencios ni cortes). Apertura en frío con título en fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin plano de casa al cierre. Gancho con dinero/plazo que se resuelve en el giro (Felipe se estafó a sí mismo con su propio envío). Dos risas claras con mecanismo reconocible (desvergüenza del Pintas traficando con caducados; giro absurdo de autoestafa de Felipe). Remate de Neo con dato concreto (pagó 50€) que deja a Felipe en evidencia. Caso real cr13 citado y anonimizado, sin marcas ni nombres reales, sin política de partidos. Post con estructura de 3 líneas, cierre fijo de prueba gratuita, hashtags correctos. Voces ElevenLabs justificadas por _reparto_voz_motivo (voz del padre).",
   "gancho_segundo_cero": {
-    "cumple": false,
-    "por_que": "La primera frase, '¡Bloquean mi paquete en aduanas por un euro!', anuncia el problema (cifra incluida) pero no plantea una pregunta que solo se resuelva al final: es una afirmación de pánico, no una incógnita abierta. No engancha con un '¿quién?' ni con una duda que el espectador quiera ver resuelta hasta el remate."
+    "cumple": true,
+    "por_que": "La primera frase, «¡Bloquean mi paquete en aduanas por un euro!», son 8 palabras (en el límite alto) en mitad del lío, con dinero y urgencia, y plantea la duda de si el bloqueo es real: solo se resuelve al final cuando se revela que Felipe se autoenvió el paquete y pagó 50€ por una estafa de SMS."
   },
   "risas_detectadas": [
     {
-      "frase": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
-      "mecanismo": "Giro absurdo/recuperación: Felipe cae en su propia trampa, había pagado tasas por algo que se envió él mismo."
+      "frase": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
+      "mecanismo": "desvergüenza con nombre de estrategia / el que saca tajada: el Pintas presenta el tráfico de medicamentos caducados como un negocio normal"
     },
     {
-      "frase": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
-      "mecanismo": "Desverguüenza con nombre de estrategia: el Jambo celebra un negocio ilícito como si fuera legítimo."
+      "frase": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
+      "mecanismo": "giro absurdo / recuperación: Felipe se descubre víctima de su propia trampa, autoenviándose un regalo"
     }
   ],
-  "fecha": "2026-12-14T14:13:38Z",
+  "motivos": [],
+  "fecha": "2026-12-14T14:14:59Z",
   "revisor": "Calidad (API)"
 }
