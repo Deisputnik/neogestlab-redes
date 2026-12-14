@@ -210,5 +210,37 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T18:20:45Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y cumple con los estándares v8 y v9: gancho claro, conflicto único, giro derivado de lo sembrado y remate de Neo con dato preciso. Como mejora menor, se podría ajustar la réplica de Sindy (escena 4) para que el guiño a Venezuela se sienta aún más integrado en el conflicto de los precios, pero no es crítico.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Es tasa de desgaste. Lo vi en Tok Tok.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Tengo una amiga en Venezuela que cena sentada.",
+          "mecanismo": "Comparación imposible"
+        },
+        {
+          "frase": "¡El Don Juan arruinado! ¡Que lo resuelva el Neo!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: el ticket sumó pan y silla. Felipe autorizó el suplemento con una sonrisa.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa protesta por cobros abusivos en un restaurante pero Neo descubre que Felipe los aceptó voluntariamente por intentar impresionar a una cita."
+    },
+    "fecha": "2026-12-14T18:28:46.433532Z"
+  }
 }
