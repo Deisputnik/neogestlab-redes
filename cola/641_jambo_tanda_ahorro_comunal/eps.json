@@ -1,0 +1,193 @@
+[
+  {
+    "slug": "641_jambo_tanda_ahorro_comunal",
+    "set": "salon2",
+    "hora": 19,
+    "moraleja": "Confiar el bote al pícaro arruina la tanda.",
+    "titulo_fijo": "CUANDO ORGANIZAN UNA TANDA DE AHORRO EN CASA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¡Faltan doscientos euros de la tanda común!",
+        "t": "¡Faltan doscientos euros de la tanda común!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Robé la pensión de mi madre para esa tanda!",
+        "t": "¡Qué pasa, loco! ¡Robé la pensión de mi madre para esa tanda!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Tranquilidad! En México las tandas son sagradas. Me lo contó un socio.",
+        "t": "¡Tranquilidad! En México las tandas son sagradas. Me lo contó un socio.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Me da un soponsio al corasón! Rosita, guarda la bolsa.",
+        "t": "¡Me da un soponsio al corasón! Rosita, guarda la bolsa.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "set": "cocina3d",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Ese anciano corre más que un galgo.",
+        "t": "¡Pero qué dices, loco! Ese anciano corre más que un galgo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Dejad a mi padre! A quien reclame el bote, ¡cómeme los huevos!",
+        "t": "¡Dejad a mi padre! A quien reclame el bote, ¡cómeme los huevos!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Ese sobre de la tanda asoma del bolsillo del abuelo!",
+        "t": "¡Ese sobre de la tanda asoma del bolsillo del abuelo!",
+        "p": [
+          "sindy",
+          "padre"
+        ],
+        "emo": "ironia",
+        "plano": "medio",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Custodio sobres por comisión. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Custodio sobres por comisión. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flores"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la tanda sumaba doscientos euros. El padre de Rosa los cobró para comprar cupones.",
+        "t": "Dato: la tanda sumaba doscientos euros. El padre de Rosa los cobró para comprar cupones.",
+        "p": [
+          "neo",
+          "padre"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Confiar el bote al pícaro arruina la tanda.",
+        "t": "Confiar el bote al pícaro arruina la tanda.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si guardo billetes en el congelador, el dinero se congela legalmente?",
+        "t": "¿Si guardo billetes en el congelador, el dinero se congela legalmente?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 178,
+    "titulo_capitulo": "El bote de la tanda"
+  }
+]
