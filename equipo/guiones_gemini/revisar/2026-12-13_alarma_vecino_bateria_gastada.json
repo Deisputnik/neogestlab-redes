@@ -80,7 +80,7 @@
       "h": "rosa",
       "emo": "grita",
       "set": "salon3d",
-      "t": "¡Abro los buzones a martillazos hasta callarla! ¡Cómeme los huevos!",
+      "t": "¡Abro los buzones a martillazos hasta callarla!",
       "p": [
         "rosa",
         "padre"
@@ -185,7 +185,6 @@
   "coletillas": {
     "padre": "¡Eso es un problema de mi corasón!",
     "jambo": "Dame algo, por mis hijos",
-    "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
   },
   "gancho_favorito": "¿Eres de llamar a la policía por ruidos o de romper cosas para callarlas?",
@@ -214,19 +213,41 @@
   "coletillas_nuevas": {
     "padre": "¡Eso es un problema de mi corasón!",
     "jambo": "Dame algo, por mis hijos",
-    "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
+      "RISA: El guion carece de suficientes golpes con mecanismo de comedia real; gran parte es exposición de queja y relleno.",
+      "RISA: Las réplicas de Sindy y el Jambo son genéricas o de relleno, no mecanismos de humor v8.",
+      "HILO: La escena 4 es gratuita (romper buzones), no avanza la premisa, solo escala el conflicto de forma exagerada sin chiste.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia"
     ],
-    "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T21:24:29Z"
+    "arreglo_sugerido": "Simplificar el conflicto: centrarse en la absurdez de que Felipe cree que es un sistema militar cuando es un juguete de 2 euros. Reescribir los golpes de Sindy y Jambo para que cada uno aporte un mecanismo v8 (ej. Sindy: regla de tres, Jambo: desvergüenza comercial) y eliminar la destrucción física de los buzones por ser un arrebato sin chiste. El remate de Neo debe ser la única voz de razón con el cálculo de ahorro.",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:19:41Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Es un sensor militar antirrobo. Lo vi en Tok Tok.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "La alarma valía dos euros, los buzones trescientos; paga Rosa Melano por lista.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        4,
+        8
+      ],
+      "premisa": "Rosa intenta silenciar una alarma comunitaria que resulta ser un juguete de Felipe."
+    }
   }
 }

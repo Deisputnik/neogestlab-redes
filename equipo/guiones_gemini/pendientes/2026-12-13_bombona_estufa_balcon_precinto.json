@@ -43,13 +43,13 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "El gas se encoge con el frío. Lo vi en Tok Tok.",
+      "t": "El gas se encoge con el frío. ¡Pasa cada invierno!",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Felipe justifica que falte gas inventándose una ley física absurda de internet."
+      "por_que_hace_gracia": "Felipe justifica que falte gas inventándose una ley física invernal absurda."
     },
     {
       "e": "gag",
@@ -185,7 +185,6 @@
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
-    "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que vigilan la bombona con rotulador o de los que invitan con gas ajeno?",
@@ -215,19 +214,42 @@
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
     "rosa": "¡Cómeme los huevos!",
-    "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-13T11:27:12Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-13T21:23:54Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:19:03Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa exige explicaciones por la bombona vacía y se descubre que Felipe regaló el calor calentando caldo para ligar."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T02:19:03Z"
 }

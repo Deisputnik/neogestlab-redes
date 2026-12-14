@@ -160,7 +160,6 @@
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
-      "risa": true,
       "p": [
         "jambo"
       ],
@@ -205,14 +204,47 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "escena 8: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+      "RISA: El guion cumple las casillas pero no genera risa. El gancho no es una pregunta abierta de conflicto, sino una afirmación de Felipe/Rosa. El golpe del padre sobre 'asesinarme' es desproporcionado y no humor negro, sino histrionismo que rompe el tono de comedia de barrio. Las escenas 3, 5 y 6 son relleno o reiteración.",
+      "HILO: La escena 3 (Pintas) y 5 (Padre) no avanzan la premisa, son chistes aislados que saltan de tema.",
+      "APERTURA: El titulo fijo no cumple el formato de situacion de colectivo, es una frase de accion.",
+      "RISA: solo 3 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
+      "HILO: la escena 3, 5, 6, 8 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
+      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo"
     ],
-    "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-14T00:22:50Z"
+    "arreglo_sugerido": "Simplificar el conflicto: el gancho debe ser una queja sobre el cobro (ej: '¡Tres mil euros por un seguro que ni uso!'). Los golpes deben escalar la estafa (la póliza de 90 años) con humor negro de trámite. Eliminar el histrionismo del padre. Usar a Sindy para la verdad incómoda y a Neo para el dato que deja en evidencia. Mantener la sátira social sobre las cláusulas abusivas.",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:18:18Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Si arde la casa cobramos más que trabajando.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Felipe fechó esa póliza en dos mil veintisiete.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el preaviso venció ayer. Felipe fechó en dos mil veintisiete. Póliza renovada noventa años.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": false
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "premisa": "Rosa intenta anular el seguro del hogar para ahorrar, pero Felipe gestionó mal la fecha y la compañía renueva la póliza automáticamente.",
+      "salta_de_tema": true
+    }
   }
 }

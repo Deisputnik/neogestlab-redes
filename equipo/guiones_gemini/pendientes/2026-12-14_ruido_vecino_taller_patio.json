@@ -154,7 +154,6 @@
       "e": "gag",
       "h": "jambo",
       "emo": "ironia",
-      "risa": true,
       "p": [
         "jambo"
       ],
@@ -187,14 +186,38 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "escena 8: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-14T00:21:03Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:16:47Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, mientras encubre que la usa su propio padre en casa."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T02:16:47Z"
 }
