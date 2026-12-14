@@ -9,7 +9,7 @@
   "gancho_tipo": "conflicto_en_marcha",
   "premisa_una_frase": "Felipe paga dos euros por desatascar un paquete en la aduana y resulta ser una caja suya que él mismo envió.",
   "promesa": "¿Quién reclama dinero por el paquete de Felipe retenido?",
-  "giro": "El paquete aduanero lo envió el propio Felipe para fardar de compras.",
+  "giro": "El paquete lo envió el propio Felipe para fardar de sus compras.",
   "marca": false,
   "nombre_completo_dicho": "felipe",
   "por_que_funcionara": "Abre con incógnita monetaria directa y escala el absurdo de las estafas cotidianas con remate circular.",
@@ -21,23 +21,13 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "sorpresa",
-      "t": "¿Quién me cobra por este paquete retenido?",
-      "p": [
-        "felipe",
-        "rosa"
-      ],
-      "plano": "general"
+      "t": "¿Quién me cobra por este paquete retenido?"
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "¡Es la estafa de paquetería digital, alma de cántaro!",
-      "p": [
-        "sindy",
-        "felipe"
-      ],
-      "plano": "medio",
       "por_que_hace_gracia": "Sindy se burla de la ingenuidad tecnológica del vecino al caer en la estafa."
     },
     {
@@ -46,12 +36,11 @@
       "emo": "miedo",
       "risa": true,
       "t": "¡Ese timo me hase daño! ¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El suegro dramatiza el cobro con seseo y achaque cardíaco desmedido.",
       "p": [
         "padre",
         "rosa"
       ],
-      "plano": "primerplano",
-      "por_que_hace_gracia": "El suegro dramatiza el cobro con seseo y achaque cardíaco desmedido.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -69,50 +58,35 @@
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
-      "set": "portal",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
       "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener furgoneta ni permiso."
     },
     {
       "e": "gag",
       "h": "felipe",
-      "emo": "chulea",
-      "t": "Pagué la tasa aduanera por internet. Lo vi en Tok Tok.",
-      "p": [
-        "felipe"
-      ],
-      "plano": "primerplano",
+      "emo": "enfado",
+      "t": "¡Pero qué dices, loco! Lo vi en Tok Tok.",
       "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "grita",
+      "emo": "rie",
       "giro": true,
       "risa": true,
-      "p": [
-        "jambo",
-        "felipe"
-      ],
-      "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Si el paquete lo enviaste tú mismo!",
+      "t": "¡Qué pasa, loco! ¡Si el paquete lo enviaste tú mismo!",
       "por_que_hace_gracia": "Descubre que el timado pagó por liberarse a sí mismo un envío propio."
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Pagaste para recibir tus propios calzoncillos sucios del año pasado!",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El padre interrumpe el absurdo con su dolencia física crónica.",
       "p": [
-        "rosa",
-        "padre"
+        "padre",
+        "rosa"
       ],
-      "plano": "medio",
-      "por_que_hace_gracia": "Remata la vergüenza doméstica revelando el contenido patético de la caja.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -130,22 +104,11 @@
       "e": "remate",
       "h": "neo",
       "emo": "seco",
-      "p": [
-        "neo",
-        "rosa"
-      ],
-      "plano": "primerplano",
-      "t": "Resuelto: nadie robaba el paquete aduanero. Pagaste por recibir tu propia ropa vieja.",
+      "t": "Nadie robaba el paquete. Pagaste por recibir tu propia ropa vieja.",
       "por_que_hace_gracia": "Desglosa con frialdad matemática la tontería de pagar por pertenencias propias."
-    },
-    {
-      "e": "cierre",
-      "h": "neo",
-      "t": "Quien busca envíos ajenos acaba pagando los suyos.",
-      "emo": "normal"
     }
   ],
-  "moraleja": "Quien busca envíos ajenos acaba pagando los suyos.",
+  "moraleja": "Quien busca envíos ajenos paga sus paquetes.",
   "recuerdo": "Como la devolución trucada con peso falso del paquete anterior.",
   "avance_siguiente": "Siguiente: el mercadeo negro de turnos para la cita médica del ambulatorio.",
   "origen_revelado": null,
@@ -165,7 +128,7 @@
     "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!"
   },
-  "gancho_favorito": "¿Eres de los que caen en cualquier SMS o de los que nunca abren nada?",
+  "gancho_favorito": "¿Eres de los que caen en cualquier SMS?",
   "golpes_humor_negro": [
     {
       "escena": 3,
@@ -174,8 +137,8 @@
     },
     {
       "escena": 7,
-      "frase": "¡Pagaste para recibir tus propios calzoncillos sucios del año pasado!",
-      "por_que_incomoda": "Expone la miseria higiénica y económica de pagar por ropa sucia propia."
+      "frase": "¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Usa la enfermedad cardíaca como muleta cómica constante."
     }
   ],
   "siembra": {
@@ -184,25 +147,24 @@
   "memoria_nueva": [
     {
       "tipo": "rencor",
-      "texto": "Felipe aún no ha recogido su caja de ropa del portal."
+      "texto": "Felipe aún no ha recogido su caja de ropa."
     }
   ],
   "_guion_v9": true,
-  "coletillas_nuevas": {
-    "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok",
-    "padre": "¡Eso es un problema de mi corasón!"
-  },
+  "coletillas_nuevas": {},
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "HILO: entra un personaje nuevo en el último tercio (rosa): el final se juega con los que ya estaban"
+      "73 palabras de voz en total (deben ser entre 80 y 116 para durar 45-70 s)",
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "no tienen ninguna réplica: rosa (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "el Pintas dice 2 veces su muletilla de calle y tiene que repetirla mucho (≥ 3): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T15:32:57Z"
+    "fecha": "2026-12-14T17:31:44Z"
   }
 }
