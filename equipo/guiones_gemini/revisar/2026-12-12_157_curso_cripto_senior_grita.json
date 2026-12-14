@@ -8,20 +8,20 @@
   "bucle_visual": "",
   "gancho_tipo": "pregunta_abierta",
   "premisa_una_frase": "Felipe gasta el dinero común en un curso de inversión por internet impartido por un falso gurú.",
-  "promesa": "¿Hará millonaria a la casa el nuevo curso de inversión?",
-  "giro": "El gurú de la inversión es el vecino grabando con filtro desde el portal.",
+  "promesa": "¿Hará millonaria a la casa la inversión?",
+  "giro": "El gurú usa filtros y vive aquí.",
   "marca": false,
   "nombre_completo_dicho": "jambo",
   "por_que_funcionara": "Parodia la proliferación de estafas formativas piramidales y gurús vociferantes en redes sociales.",
   "ambito": "familia",
-  "chiste_base": "Un hombre compra una formación exclusiva para hacerse rico y el instructor resulta ser el vecino gorrón emitiendo desde el descansillo.",
-  "resumen": "Felipe paga cien euros por un curso online de éxito y Neo demuestra que el maestro era el gorrón del portal usando un filtro.",
+  "chiste_base": "Un hombre compra una formación exclusiva y el instructor es el vecino.",
+  "resumen": "Felipe paga por un curso y Neo revela al vecino.",
   "escenas": [
     {
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡No me da la vida con esa inversión!",
+      "t": "¿Perdiste dinero en esa absurda inversión?",
       "p": [
         "rosa",
         "padre"
@@ -44,26 +44,23 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "¡Yo! Compré mentalidad millonaria. Lo vi en Tok Tok.",
+      "t": "¡Lo vi en Tok Tok! ¡Seré millonario!",
       "p": [
         "felipe",
         "rosa"
       ],
-      "plano": "medio",
-      "por_que_hace_gracia": "Presume de comprar mentalidad millonaria tras arruinar la economía doméstica."
+      "por_que_hace_gracia": "El personaje ignora la realidad financiera por confiar en redes."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "grita",
-      "risa": true,
-      "t": "¡Eso es un problema de mi corasón! ¡Te comiste mi pensión!",
+      "t": "¡Eso es un problema de mi corasón!",
       "p": [
         "padre",
         "rosa"
       ],
-      "plano": "medio",
-      "por_que_hace_gracia": "El abuelo vincula su fallo cardíaco al robo descarado de su pensión.",
+      "por_que_hace_gracia": "El abuelo vincula el gasto a un infarto inminente.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -79,130 +76,106 @@
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "sorpresa",
+      "h": "padre",
+      "emo": "llora",
+      "t": "¡Te comiste mi pensión, mi corasón sufre!",
       "p": [
-        "sindy",
-        "jambo"
+        "padre",
+        "rosa"
       ],
-      "plano": "medio",
-      "t": "O sea, qué fuerte, ese gurú pide calderilla aquí abajo.",
-      "por_que_hace_gracia": "Sindy descubre al supuesto mentor millonario mendigando en las escaleras."
+      "por_que_hace_gracia": "Uso de humor negro sobre la supervivencia del pensionista.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
-      "p": [
-        "jambo",
-        "sindy"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Pide limosna urgente usando saludos callejeros tras fingir ser instructor financiero."
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "pregunta",
-      "p": [
-        "felipe",
-        "jambo"
-      ],
-      "plano": "medio",
-      "t": "¿Ese gurú de la pantalla eres tú pidiendo dinero?",
-      "por_que_hace_gracia": "Felipe empieza a sospechar la triste realidad sobre su flamante mentor."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "grita",
-      "giro": true,
-      "risa": true,
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
       "p": [
         "jambo",
         "felipe"
       ],
-      "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Esa inversión soy yo grabando con filtro!",
-      "por_que_hace_gracia": "Confiesa abiertamente que vendió humo tecnológico aplicando filtros desde el descansillo."
+      "por_que_hace_gracia": "El gurú cambia su tono autoritario por mendicidad pura."
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "enfado",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¡Pero qué dices, loco! ¿Vives en mi rellano?",
       "p": [
-        "rosa",
-        "padre"
+        "felipe",
+        "jambo"
       ],
-      "plano": "medio",
-      "t": "¡Qué vergüenza, pagaste cien pavos por oír al vecino!",
-      "por_que_hace_gracia": "Rosa remata la humillación señalando el despropósito económico de su marido.",
-      "cast": {
-        "padre": {
-          "x": 0.46,
-          "flip": true
-        },
-        "rosa": {
-          "x": 0.63,
-          "flip": true,
-          "scale": 0.94,
-          "detras": true
-        }
-      }
+      "por_que_hace_gracia": "Descoloca al personaje encontrar a su maestro en casa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "rie",
+      "giro": true,
+      "risa": true,
+      "t": "¡Pero qué dices, loco! ¡Esa inversión es filtro!",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Confiesa la estafa tecnológica con cinismo absoluto."
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
+      "t": "Tu inversión es solo un filtro digital.",
       "p": [
         "neo",
         "felipe"
       ],
-      "plano": "primerplano",
-      "t": "Dato: esa inversión es humo empaquetado por tu vecino del rellano.",
-      "por_que_hace_gracia": "Neo certifica con frialdad científica que el curso millonario era una estafa vecinal."
-    },
-    {
-      "e": "cierre",
-      "h": "neo",
-      "t": "Comprar consejos de rico suele engordar al estafador.",
-      "emo": "normal"
+      "por_que_hace_gracia": "Cierra el conflicto señalando la falsedad de la inversión."
     }
   ],
-  "moraleja": "Comprar consejos de rico suele engordar al estafador.",
-  "recuerdo": "Como la falsa ayuda de trescientos euros gestionada en una web pirata.",
-  "avance_siguiente": "Siguiente: el recargo de Rosa por encender la televisión en horario infantil.",
+  "moraleja": "La inversión digital siempre suele ser falsa.",
+  "recuerdo": "Como la falsa ayuda gestionada en web.",
+  "avance_siguiente": "Siguiente: el recargo por usar luz.",
   "origen_revelado": null,
   "caso_real": {
     "caso_id": "cr27",
-    "tipo_fuente": "nota de prensa de una asociación de consumidores",
-    "resumen": "Proliferación en redes sociales de cursos fraudulentos que prometen rentabilidad exprés monetizando el descontento."
+    "tipo_fuente": "nota de prensa",
+    "resumen": "Cursos fraudulentos."
   },
   "pregunta_final": {
     "id": "",
-    "tema": "cursos de dinero",
-    "texto": "¿Si me hago rico en sueños tengo que declarar las pesadillas?",
+    "tema": "dinero",
+    "texto": "¿Si me hago rico en sueños, tributo?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
     "rosa": "No me da la vida",
     "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!",
-    "sindy": "O sea, qué fuerte",
     "jambo": "Dame algo, por mis hijos"
   },
-  "gancho_favorito": "¿Crees en los gurús de internet o sospechas de quien grita con corbata?",
+  "gancho_favorito": "La inversión",
   "golpes_humor_negro": [
     {
-      "escena": 2,
-      "frase": "¡Eso es un problema de mi corasón! ¡Te comiste mi pensión!",
-      "por_que_incomoda": "El anciano enfermo sufre por ver dilapidada su pensión en estafas."
+      "escena": 3,
+      "frase": "¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Salud delicada."
     },
     {
-      "escena": 8,
-      "frase": "Dato: esa inversión es humo empaquetado por tu vecino del rellano.",
-      "por_que_incomoda": "Evidencia con crueldad que la familia financió la miseria de su propio vecino."
+      "escena": 4,
+      "frase": "¡Te comiste mi pensión, mi corasón sufre!",
+      "por_que_incomoda": "Abandono de mayores."
     }
   ],
   "siembra": {
@@ -211,30 +184,31 @@
   "memoria_nueva": [
     {
       "tipo": "rencor",
-      "texto": "Felipe reclama al vecino sus cien euros de mentalidad financiera."
+      "texto": "Felipe odia al gurú."
     }
   ],
   "_guion_v9": true,
-  "coletillas_nuevas": {
-    "rosa": "No me da la vida",
-    "felipe": "Lo vi en Tok Tok",
-    "padre": "¡Eso es un problema de mi corasón!",
-    "sindy": "O sea, qué fuerte",
-    "jambo": "Dame algo, por mis hijos"
-  },
+  "coletillas_nuevas": {},
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
+      "58 palabras de voz en total (deben ser entre 80 y 116 para durar 45-70 s)",
       "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
-      "5 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno",
-      "humor negro flojo: hacen falta al menos 2 golpes distintos en golpes/remate, con la frase tal cual en esa escena y «por_que_incomoda» (lo que queda al quitarle la gracia)",
-      "escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "el giro está en el golpe 6 de 6: va entre el 3.º y el penúltimo (ni al principio ni pegado al remate)",
+      "dos réplicas seguidas de padre: alterna personajes (F3)",
+      "caso_real sin \"resumen\" de una frase (8-35 palabras)",
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno",
+      "coletillas.rosa no sale en ninguna réplica de ese personaje: 'No me da la vida'",
+      "el Pintas dice 2 veces su muletilla de calle y tiene que repetirla mucho (≥ 3): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)",
+      "falta \"gancho_favorito\": pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (sin «comenta X y te envío»)",
+      "humor negro flojo: hacen falta al menos 2 golpes distintos en golpes/remate, con la frase tal cual en esa escena y «por_que_incomoda» (lo que queda al quitarle la gracia)"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T11:26:32Z"
+    "fecha": "2026-12-14T14:27:49Z"
   }
 }
