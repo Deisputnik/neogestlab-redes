@@ -536,8 +536,8 @@ function drawCharacterBase(ctx, who, o) {
 }
 
 // ---------- DIBUJO MEJORADO (opcional, 14/12/2026; solo si el spec trae calidad_dibujo = "mejorada", que hoy pide únicamente el Laboratorio de Vídeo) ----------
-// El personaje se dibuja igual en un buffer aparte y encima se le da luz: tono cálido por la izquierda, sombra fría por la derecha y abajo, y un borde de luz fino
-// en el lado de la luz. No cambia el diseño ni el movimiento; sin la opción activada, drawCharacter es exactamente el de siempre.
+// El personaje se dibuja igual en un buffer aparte y encima se le da luz: tono cálido por la izquierda, sombra fría por la derecha y abajo.
+// No cambia el diseño ni el movimiento; sin la opción activada, drawCharacter es exactamente el de siempre.
 let CALIDAD = false;
 export function configurarCalidad(modo) { CALIDAD = modo === "mejorada"; }
 const buf = {};
@@ -556,20 +556,12 @@ export function drawCharacter(ctx, who, o) {
   g.save();
   g.globalCompositeOperation = "source-atop";
   const lat = g.createLinearGradient(ox - 0.55 * h, 0, ox + 0.55 * h, 0);
-  lat.addColorStop(0, "rgba(255,236,200,0.20)"); lat.addColorStop(0.45, "rgba(255,236,200,0)"); lat.addColorStop(0.7, "rgba(18,24,64,0.10)"); lat.addColorStop(1, "rgba(18,24,64,0.30)");
+  lat.addColorStop(0, "rgba(255,232,190,0.30)"); lat.addColorStop(0.45, "rgba(255,236,200,0)"); lat.addColorStop(0.7, "rgba(18,24,64,0.12)"); lat.addColorStop(1, "rgba(18,24,64,0.38)");
   g.fillStyle = lat; g.fillRect(0, 0, w, hh);
   const ver = g.createLinearGradient(0, oy - 1.1 * h, 0, oy);
   ver.addColorStop(0, "rgba(255,255,255,0.06)"); ver.addColorStop(0.6, "rgba(0,0,0,0)"); ver.addColorStop(1, "rgba(10,14,40,0.22)");
   g.fillStyle = ver; g.fillRect(0, 0, w, hh);
   g.restore();
-  // borde de luz: silueta menos la misma silueta desplazada, solo sobre lo ya dibujado
-  const sil = lienzo("b", w, hh), s = sil.getContext("2d");
-  const d = Math.max(2, Math.round(h * 0.012));
-  s.clearRect(0, 0, w, hh);
-  s.globalCompositeOperation = "source-over"; s.drawImage(cv, 0, 0);
-  s.globalCompositeOperation = "source-in"; s.fillStyle = "rgba(255,244,214,0.55)"; s.fillRect(0, 0, w, hh);
-  s.globalCompositeOperation = "destination-out"; s.drawImage(cv, d, d);
-  g.save(); g.globalCompositeOperation = "source-atop"; g.drawImage(sil, 0, 0); g.restore();
   ctx.drawImage(cv, o.x - ox, o.y - oy);
 }
 
