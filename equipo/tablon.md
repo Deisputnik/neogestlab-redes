@@ -1975,3 +1975,4 @@ Puntos clave:
 1. GANCHO (V8 bloqueante): la primera frase hablada del episodio ("¡Ochenta euros! ¡Prometieron un router gratis!") es una línea del guion/voz ya grabada y renderizada, no un campo de post.json. Reescribirla exige toc · 632_jambo_ayuda_infancia_hijo_prestado sin arreglo de texto: Los dos motivos de rechazo de esta pieza son de vídeo/guion, no de texto o metadata de post.json:
 
 1. DURACIÓN (76.9 s, por encima de 45-70 s): requiere recortar el episodio con montar_episodio.py y volver a renderizar con render_episodios.yml. Es edición de vídeo, fuera del alcance de este rol (sol · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
+2026-12-14 10:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (33 al día, 1 sin render todavía) · nada
