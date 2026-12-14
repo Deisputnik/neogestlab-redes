@@ -187,6 +187,15 @@ def hecho_del_dueno(p):
     return {"id": "lab", "dato": p["texto"].strip()[:1500], "fuentes": []}
 
 
+def registrar_nuevos(p):
+    """Los personajes nuevos del dueño pasan a ser «válidos» para el guionista y los validadores del flujo, SOLO dentro de este proceso (no se modifica ningún archivo)."""
+    ids = {q["slug"] for q in nuevos(p)}
+    if ids:
+        G.PERSONAJES_VALIDOS.update(ids)
+        PERSONAJES.update(ids)
+        FS.SABIAS_PERSONAJES.update(ids)
+
+
 def aplicar_personajes(g, p, avisos):
     """Pausados: se quitan del reparto y se descartan sus réplicas. Nuevos: se comprueba que el id es el pedido."""
     pau = pausados(p)
@@ -304,6 +313,7 @@ def main():
     p = leer(sys.argv[1])
     salida = sys.argv[2]
     job = os.environ.get("JOB", "lab0000")
+    registrar_nuevos(p)
     avisos = []
     base = leer(sys.argv[3]) if len(sys.argv) > 3 and os.path.exists(sys.argv[3]) else None
     modo = p["modo"]
