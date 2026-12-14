@@ -32,7 +32,7 @@ Instagram, YouTube (NeogestLab) y Facebook (página «Neogestlab»), todas @neog
 
 ### Plan de empresa y costes
 - Plan de empresa (1-11-2026): https://claude.ai/artifact/UY7ei2TERF1y4YXtv8JTV6
-- Coste fijo: 158 €/mes (Claude + Base44) más ElevenLabs Starter, la única herramienta de pago (voces y tope de caracteres: secciones 7 y 10).
+- Coste fijo: 158 €/mes (Claude + Base44) más ElevenLabs, la única herramienta de pago (dos cuentas; voces y cifras: sección 7).
 - Ads: tope 30 €/mes desde el mes 3. Umbral de rentabilidad: 9 usuarios de pago de 7D.
 
 ### Dedicación y entorno del dueño

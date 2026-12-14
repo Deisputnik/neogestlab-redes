@@ -1,6 +1,6 @@
 # Biblia de Neogest Lab: índice
 
-Versión del 13-12-2026 · By Neogest Lab
+Versión del 14-12-2026 · By Neogest Lab
 
 Esta es la **biblia índice**. El contenido está repartido por categorías en documentos aparte, para que cada tarea lea solo lo que necesita. **Lee esta página, elige la categoría y abre solo ese documento.**
 
