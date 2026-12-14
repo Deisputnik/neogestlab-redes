@@ -141,7 +141,10 @@ def contexto_promo(preset):
     app = ((cargar_json(ruta) or {}).get("apps") or {}).get(slug) if os.path.exists(ruta) else None
     if not app:
         raise SystemExit(f"Promo: la app «{slug}» no está en equipo/hechos_verificados.json (elige una de la lista)")
-    cierre = app.get("cta") or "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso. Enlace en el perfil."
+    cta = str(app.get("cta") or "").strip()
+    if not cta or cta.lower().startswith("prueba gratuita"):   # cierre obligatorio de la directiva §3
+        cta = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+    cierre = cta.rstrip(". ") + ". Enlace en el perfil."
     return (
         f"\n\nFORMATO PROMO DE APP «{app.get('nombre')}» (reglas del dueño, obligatorias):\n"
         "- Duración 25-45 s; el gancho (segundo cero) es una situación real de un autónomo o pyme o lo que NO hacen las demás apps (IA, cámara, lectura de documentos); nunca un saludo ni funciones básicas.\n"
