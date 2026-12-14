@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-14 00:09 UTC",
+ "hora_utc": "2026-12-14 00:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
   {
@@ -113,11 +112,20 @@
    "regla": "ninguna"
   },
   {
+   "pieza": "631_jambo_lavadora_visita_fantasma",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 18.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 55.3,
+   "horas_para_salir": 63.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -126,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 79.3,
+   "horas_para_salir": 87.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -135,26 +143,27 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 92.3,
+   "horas_para_salir": 103.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 5,
   "por_tipo": {
-   "rechazada": 4
+   "rechazada": 4,
+   "sin_nota": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 16
+  "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 14,
+  "neo_futuros": 13,
   "guiones_pendientes": 0,
   "montadas": []
  },
