@@ -1,23 +1,23 @@
 {
   "aprobado": true,
-  "nota": 92,
-  "comentario": "Episodio 177 «Aduanas por SMS»: técnico correcto (1080x1920, 67s, -14.42 LUFS, pico -1.31 dBFS, sin silencios ni cortes). Apertura en frío con título en fotograma 0 sobre la escena del lío, marca e isotipo 2026 correctos en insignia y tarjeta de cierre, sin plano de casa al cierre. Gancho con dinero y urgencia que plantea una duda que solo se resuelve en el remate (autoestafa de Felipe). Dos risas claras con mecanismo reconocible (desvergüenza/tajada del Pintas con medicinas caducadas; giro absurdo de autoestafa de Felipe), cumpliendo el tope V8. Remate de Neo con dato concreto (pagó 50€ por su propia caja) que deja a Felipe en evidencia. Caso real cr13 citado y anonimizado, sin marcas ni nombres reales ni política de partidos. Historia con hilo coherente: un solo conflicto (SMS falso), lo sembrado se cobra en el giro, el remate cierra esa misma historia. Post con estructura de 3 líneas, cierre fijo de prueba gratuita, pregunta con cifra, hashtags correctos, sin «moraleja». Voces ElevenLabs justificadas por _reparto_voz_motivo (voz del padre, Gaspar).",
+  "nota": 93,
+  "comentario": "Episodio 177 «Aduanas por SMS»: técnico correcto (1080x1920, 67s, -14.42 LUFS, pico -1.31 dBFS, sin silencios ni cortes; whisper coincide con el guion). Apertura en frío con título grande desde el fotograma 0, marca e isotipo 2026 correctos en insignia y tarjeta de cierre (coincide con la referencia oficial), sin plano de casa al cierre. Gancho con dinero y urgencia que se resuelve en el giro. Dos risas claras con mecanismo reconocible (desvergüenza/tráfico del Pintas; giro absurdo de autoestafa de Felipe). Remate de Neo con dato concreto (pagó 50€ por su propia caja) que deja a Felipe en evidencia, en tres tiempos. Enseñanza/moraleja interna no verbalizada con esa palabra. Historia coherente en una sola frase causal (Felipe cae en un SMS falso de aduanas y acaba pagando por su propio envío-sorpresa), sin escenas que se vayan de tema; lo sembrado (el paquete) se cobra en el giro y el remate cierra la misma historia. Caso real cr13 citado y anonimizado, sin marcas ni nombres reales ni política de partidos; coletilla del Pintas presente y correcta, sin coletilla antigua. Pregunta final absurda y original en voz, con «Sin créditos de uso.». Post con estructura de 3 líneas, cierre fijo de prueba gratuita, atribución musical, avisos de IA/ficción, hashtags correctos, enlace de Facebook en comentario. Voces ElevenLabs justificadas por _reparto_voz_motivo (voz del padre).",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Bloquean mi paquete en aduanas por un euro!», son 8 palabras en mitad del lío, con dinero y urgencia, y plantea la duda de si el bloqueo es real: solo se resuelve al final cuando se revela que Felipe se autoenvió el paquete y pagó 50€ por una estafa de SMS."
+    "por_que": "La primera frase, «¡Bloquean mi paquete en aduanas por un euro!», son 8 palabras en mitad del lío, con dinero y urgencia, y plantea la duda de si el bloqueo es real o una excusa: solo se resuelve al final, cuando el remate de Neo revela que el paquete era un autoenvío de Felipe y pagó 50€ por una estafa de SMS."
   },
   "risas_detectadas": [
     {
       "frase": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
-      "mecanismo": "desvergüenza con nombre de estrategia / el que saca tajada: el Pintas presenta el tráfico de medicamentos caducados como un negocio normal"
+      "mecanismo": "desvergüenza con nombre de estrategia / el que saca tajada: el Pintas presenta el tráfico de medicamentos caducados como un negocio normal y lo dice con total naturalidad"
     },
     {
       "frase": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
-      "mecanismo": "giro absurdo / recuperación: Felipe se descubre víctima de su propia trampa, autoenviándose un regalo"
+      "mecanismo": "giro absurdo / recuperación (callback): Felipe se descubre víctima de su propia trampa, autoenviándose un regalo, lo que resignifica todo el lío anterior"
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-14T15:11:50Z",
+  "fecha": "2026-12-14T15:13:45Z",
   "revisor": "Calidad (API)",
   "render": "2026-12-14T14:17:31+00:00"
 }
