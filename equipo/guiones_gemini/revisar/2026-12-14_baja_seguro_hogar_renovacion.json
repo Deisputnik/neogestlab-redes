@@ -6,9 +6,9 @@
   "recuerdo": "Como la permanencia oculta en el contrato de fibra.",
   "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO DEL HOGAR",
   "bucle_visual": "",
-  "gancho_tipo": "amenaza_con_plazo",
-  "promesa": "¿Por qué cobran la renovación del seguro sin permiso?",
-  "giro": "La carta de baja la selló Felipe con fecha del año que viene.",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién regaló trescientos euros renovando la póliza?",
+  "giro": "Felipe fechó la carta de baja de la póliza en 2027.",
   "marca": false,
   "nombre_completo_dicho": "sindy",
   "por_que_funcionara": "La trampa del mes de preaviso en seguros es una queja masiva y dolorosa.",
@@ -35,16 +35,16 @@
     "jambo": "Dame algo, por mis hijos",
     "felipe": "Lo vi en Tok Tok"
   },
-  "gancho_favorito": "¿Quién es el genio que olvida cancelar los contratos a tiempo?",
+  "gancho_favorito": "¿Quién regaló trescientos euros de la póliza?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "Tranquila. Si se quema la casa cobramos más que trabajando.",
+      "frase": "Si arde la casa cobramos más que trabajando.",
       "por_que_incomoda": "Presenta la destrucción del propio hogar como una ganancia económica preferible al trabajo."
     },
     {
-      "escena": 4,
-      "frase": "¡Es mi corasón! Asesiname antes de pagar ese dinero.",
+      "escena": 5,
+      "frase": "¡Eso es un problema de mi corasón! ¡Asesíname antes de pagar!",
       "por_que_incomoda": "Ofrece su propio homicidio voluntario para evitar el cobro de la prima del seguro."
     }
   ],
@@ -63,7 +63,7 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Cobrada la póliza! ¡Trescientos euros del seguro hoy!",
+      "t": "¿Quién regaló trescientos euros de la póliza?",
       "p": [
         "rosa",
         "padre"
@@ -86,8 +86,20 @@
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
-      "t": "Tranquila. Si se quema la casa cobramos más que trabajando.",
-      "por_que_hace_gracia": "Humor negro asumiendo que un incendio indemnizado compensa la ruina diaria."
+      "risa": true,
+      "t": "Si arde la casa cobramos más que trabajando.",
+      "por_que_hace_gracia": "Humor negro al sugerir incendiar su propia casa para cobrar del seguro más que trabajando."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, o traigo gasolina.",
+      "por_que_hace_gracia": "El gorrón aprovecha la idea del incendio para chantajearles con gasolina si no recibe limosna."
     },
     {
       "e": "gag",
@@ -98,8 +110,8 @@
         "felipe",
         "padre"
       ],
-      "t": "En Buenos Aires la póliza caduca sola. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe cita un bulo porteño para excusar que no envió la cancelación a tiempo."
+      "t": "Mi primo de Buenos Aires dice que las pólizas caducan solas.",
+      "por_que_hace_gracia": "Felipe justifica su dejadez citando el disparate de un primo suyo en Buenos Aires."
     },
     {
       "e": "gag",
@@ -109,8 +121,8 @@
         "padre",
         "rosa"
       ],
-      "t": "¡Es mi corasón! Asesiname antes de pagar ese dinero.",
-      "por_que_hace_gracia": "El padre dramatiza un ataque cardíaco y propone ser asesinado antes que pagar.",
+      "t": "¡Eso es un problema de mi corasón! ¡Asesíname antes de pagar!",
+      "por_que_hace_gracia": "El padre dramatiza un infarto y pide ser asesinado antes que pagar el recibo.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -127,13 +139,13 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
+      "emo": "enfado",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón entra pidiendo limosna en pleno pánico bancario familiar."
+      "t": "¡Pero qué dices, loco! Si mueres hoy no cobro.",
+      "por_que_hace_gracia": "El gorrón frena el dramatismo del padre porque vivo aún puede darle monedas."
     },
     {
       "e": "gag",
@@ -141,19 +153,31 @@
       "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Hostia! Felipe mandó cancelar la póliza con la fecha mal.",
-      "por_que_hace_gracia": "Descubren que avisaron fuera de plazo por culpa de la torpeza de Felipe."
+      "t": "¡Hostia! Felipe fechó esa póliza en dos mil veintisiete.",
+      "por_que_hace_gracia": "Descubren que Felipe fechó la cancelación en el futuro y por eso les cobraron."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
+      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "El Pintas exige la intervención del asistente para esquivar el pago."
+      "t": "¡Pero qué dices, loco! ¿Anulaste la póliza desde el futuro?",
+      "por_que_hace_gracia": "Se burla del disparate absurdo de intentar anular un seguro viajando al futuro."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "t": "Quería ahorrarme un año. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe defiende su torpeza creyendo haber descubierto un truco temporal en redes sociales."
     },
     {
       "e": "remate",
@@ -164,8 +188,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el preaviso venció ayer. La póliza se renueva automáticamente. Cobro confirmado.",
-      "por_que_hace_gracia": "Neo confirma en tres tiempos que la negligencia les costó trescientos euros exactos."
+      "t": "Dato: el preaviso venció ayer. Felipe fechó en dos mil veintisiete. Póliza renovada noventa años.",
+      "por_que_hace_gracia": "Neo deja en evidencia a Felipe confirmando el cobro y multiplicando la condena contractual."
     },
     {
       "e": "cierre",
@@ -181,5 +205,14 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "escena 8: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T00:22:50Z"
+  }
 }

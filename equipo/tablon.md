@@ -1946,3 +1946,4 @@ Puntos clave:
 2026-12-14 00:14 UTC · Calidad (API) · evaluadas 1 piezas: 631_jambo_lavadora_visita_fantasma aprobada (91): Técnico correcto: 1080x1920, 57.2s (dentro de 45-70s), -14.36 LUFS, pico -1.27dB, sin silencios largos, marca e insignia 2026 válidas en todos los fotogramas, cierre con tarjeta oficial sin plano de casa. Apertura en frío cumplida: título «CUANDO EL TÉCNICO DICE QUE ESTABAS AUSENTE» desde el fotogra · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-14 00:16 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 4 guardados, 0 rechazados por el validador · pendientes en equipo/guiones_gemini/pendientes/
 2026-12-14 00:17 UTC · Guionista Gemini · formato ¿Sabías que? sobre velcro_bardanas_perro: 1 guion en equipo/guiones_gemini/pendientes/2026-12-14_sabias_que_velcro_de_perro.json
+- 2026-12-14 Autocritica Guionista-Calidad: 4 borrador(es) revisado(s), 4 movido(s) a revisar por riesgo de rechazo.

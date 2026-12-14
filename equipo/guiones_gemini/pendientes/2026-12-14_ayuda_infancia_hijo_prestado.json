@@ -7,7 +7,7 @@
   "titulo_fijo": "CUANDO TODOS QUIEREN COBRAR LA AYUDA POR HIJO",
   "bucle_visual": "",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Quién ha solicitado la ayuda por hijo a nombre de Felipe?",
+  "promesa": "¿Quién cobró la ayuda por hijo usando a Felipe?",
   "giro": "El Pintas inscribió a Felipe como su propio hijo para cobrar.",
   "marca": false,
   "nombre_completo_dicho": "rosa",
@@ -44,8 +44,8 @@
     },
     {
       "escena": 4,
-      "frase": "¡Es mi corasón! Metedme en una caja de cartón bajo tierra.",
-      "por_que_incomoda": "Propone un entierro en basura para evitar el gasto de un funeral digno."
+      "frase": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+      "por_que_incomoda": "Propone un entierro en una caja para evitar el gasto de un funeral digno."
     }
   ],
   "siembra": {
@@ -105,8 +105,8 @@
         "padre",
         "rosa"
       ],
-      "t": "¡Es mi corasón! Metedme en una caja de cartón bajo tierra.",
-      "por_que_hace_gracia": "El padre dramatiza su funeral miserable para no poner dinero común.",
+      "t": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+      "por_que_hace_gracia": "El padre dramatiza su funeral miserable con seseo para no poner dinero común.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -128,8 +128,8 @@
         "rosa",
         "padre"
       ],
-      "t": "¡Tranquilo papá! Yo gestiono esto. Felipe, ¡cómeme los huevos!",
-      "por_que_hace_gracia": "Rosa protege ciegamente a su padre dictatorial soltando su exabrupto favorito.",
+      "t": "¡Papá, no palmes antes de cobrar el subsidio! Felipe, ¡Cómeme los huevos!",
+      "por_que_hace_gracia": "Rosa protege a su padre para cobrar la ayuda y suelta su exabrupto favorito.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -151,8 +151,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón reclama limosna usando doblemente su muletilla de calle."
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tramito ese subsidio. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón aprovecha el pánico familiar para pedir dinero fingiendo tramitar el subsidio."
     },
     {
       "e": "gag",
@@ -171,8 +171,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "El estafador pillado pide auxilio tecnológico para salvar su timo."
+      "t": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
+      "por_que_hace_gracia": "El estafador justifica su timo con un absurdo infantil antes de pedir ayuda a Neo."
     },
     {
       "e": "remate",
@@ -200,5 +200,46 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T00:24:24Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "A tu edad este subsidio es una herencia sin muertos.",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Eso es un problema de mi corasón! Metedme en una caja bajo tierra.",
+          "mecanismo": "Desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
+          "mecanismo": "El que saca tajada del desastre"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Le di biberón de cerveza y coló. ¡Ayuda, Neo!",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa busca cobrar un subsidio por dependientes en casa, pero el Pintas se le adelantó registrando al cuarentón de Felipe como su propio hijo."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T00:24:24Z"
 }

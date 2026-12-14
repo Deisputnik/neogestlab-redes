@@ -10,12 +10,12 @@
   "promesa": "¿De quién es la radial que retumba en el patio?",
   "giro": "La máquina la alquiló el padre de Rosa para picar azulejos.",
   "marca": false,
-  "nombre_completo_dicho": "conchaqueton",
+  "nombre_completo_dicho": "",
   "por_que_funcionara": "Conflictos por ruidos insoportables y obras sin licencia entre vecinos de comunidad.",
   "ambito": "barrio",
   "chiste_base": "Una vecina recoge firmas histérica contra ruidos insoportables de obra hasta descubrir que la radial opera en su propio sótano.",
   "resumen": "Rosa intenta multar al vecindario por ruidos ilegales en el patio, pero la maquinaria la estaba usando su padre.",
-  "premisa_una_frase": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, sin saber que la máquina funciona en su propia casa.",
+  "premisa_una_frase": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, mientras encubre que la usa su propio padre en casa.",
   "capitulo": 175,
   "titulo_capitulo": "Radial en el patio",
   "avance_siguiente": "Siguiente: la fianza del balcón alquilado como suite de lujo.",
@@ -32,20 +32,19 @@
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
-    "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene"
+    "jambo": "Dame algo, por mis hijos"
   },
   "gancho_favorito": "¿Quién es el vecino ruidoso que no te deja dormir la siesta?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "Con este temblor se caen las muelas solas. Ahorro odontológico.",
+      "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
       "por_que_incomoda": "Trata la pérdida traumática de dentadura por vibración como una ventaja financiera."
     },
     {
-      "escena": 4,
-      "frase": "¡Es mi corasón! Si caigo al foso me ahorro el entierro.",
-      "por_que_incomoda": "Calcula fallecer al caer por un patio para ahorrarse los gastos de entierro."
+      "escena": 5,
+      "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "por_que_incomoda": "Prefiere causar estruendo insoportable antes que quedarse en silencio y pensar en su propia muerte."
     }
   ],
   "siembra": {
@@ -85,15 +84,27 @@
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
-      "t": "Con este temblor se caen las muelas solas. Ahorro odontológico.",
-      "por_que_hace_gracia": "Humor negro celebrando que las vibraciones sustituyen al dentista que no puede pagar."
+      "risa": true,
+      "t": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "por_que_hace_gracia": "Humor negro celebrando que las vibraciones de la radial sustituyen al dentista que no puede pagar."
     },
     {
       "e": "gag",
-      "h": "conchaqueton",
-      "emo": "cansado",
-      "t": "Tengo frío en los huesos. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "La vecina friolera aplaza como siempre cualquier solución o queja."
+      "h": "felipe",
+      "emo": "pregunta",
+      "t": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+      "por_que_hace_gracia": "Felipe señala la contradicción física en la coartada de Rosa sobre el origen del ruido."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+      "por_que_hace_gracia": "Aprovecha las sospechas vecinales para venderle tapones a quien supuestamente denuncia el ruido."
     },
     {
       "e": "gag",
@@ -104,8 +115,8 @@
         "padre",
         "rosa"
       ],
-      "t": "¡Es mi corasón! Si caigo al foso me ahorro el entierro.",
-      "por_que_hace_gracia": "El padre dramatiza un colapso cardíaco y sepelio barato antes que apagar la obra.",
+      "t": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "por_que_hace_gracia": "El padre justifica mantener el estruendo ilegal con un problema cardíaco y humor macabro.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -122,13 +133,13 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "chulea",
+      "emo": "sorpresa",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha el estruendo vecinal para pedir limosna insistentemente."
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+      "por_que_hace_gracia": "El Pintas aprovecha la mención del funeral para pedir limosna de forma oportunista y descarada."
     },
     {
       "e": "gag",
@@ -136,19 +147,20 @@
       "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Hostia! La radial vibra en nuestro pasillo conectada a tu padre.",
-      "por_que_hace_gracia": "Descubren que la obra la hace el abuelo usando la electricidad de la vecina."
+      "t": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+      "por_que_hace_gracia": "Expone de golpe la hipocresía de Rosa: su padre pica su salón mientras ella denuncia."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "grita",
+      "emo": "ironia",
+      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Remata la confusión general invocando el rescate lógico de Neo."
+      "t": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+      "por_que_hace_gracia": "Remata la hipocresía invitando a Rosa a imponerse la multa que pedía para los vecinos."
     },
     {
       "e": "remate",
@@ -159,8 +171,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: la radial clandestina es del padre de Rosa. Ruido denunciado por ella misma.",
-      "por_que_hace_gracia": "Neo expone en tres tiempos la hipocresía de la denuncia y señala al responsable."
+      "t": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+      "por_que_hace_gracia": "Neo resume con frialdad el absurdo: Rosa movilizó al edificio contra las obras de su padre."
     },
     {
       "e": "cierre",
@@ -171,10 +183,18 @@
   ],
   "_guion_v9": true,
   "coletillas_nuevas": {
-    "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene"
+    "jambo": "Dame algo, por mis hijos"
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "escena 8: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T00:21:03Z"
+  }
 }

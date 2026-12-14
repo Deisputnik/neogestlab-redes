@@ -44,7 +44,7 @@
     },
     {
       "escena": 5,
-      "frase": "¡Es mi corasón! Helado en el foso no huelo a muerto.",
+      "frase": "¡Eso es un problema de mi corasón! Helado no huelo a muerto.",
       "por_que_incomoda": "Banaliza la muerte por hipotermia para justificar el impago de la calefacción."
     }
   ],
@@ -128,7 +128,7 @@
         "padre",
         "rosa"
       ],
-      "t": "¡Es mi corasón! Helado en el foso no huelo a muerto.",
+      "t": "¡Eso es un problema de mi corasón! Helado no huelo a muerto.",
       "por_que_hace_gracia": "El abuelo prefiere morir congelado antes que abonar un euro de gastos comunes.",
       "cast": {
         "padre": {
@@ -151,8 +151,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón entra repitiendo muletilla para mendigar en mitad del conflicto térmico."
+      "t": "¡Qué pasa, loco! Vendo llave pirata del radiador. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón aprovecha la congelación familiar para vender una llave pirata del radiador y mendigar."
     },
     {
       "e": "gag",
@@ -171,8 +171,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "Muletilla de calle exigiendo resolución tras destaparse la trampa doméstica."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Me cobra peaje por acercarme al radiador!",
+      "por_que_hace_gracia": "Denuncia indignado que el abuelo le cobre peaje solo por arrimarse a buscar calor."
     },
     {
       "e": "remate",
@@ -200,5 +200,38 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-14T00:16:15Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Como mejora opcional, el golpe de Felipe sobre 'Tok Tok' podría ser más punzante si citara un bulo específico sobre la calefacción en lugar de la red social, para reforzar el mensaje social.",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T00:21:46Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Aquí este frío conserva tu cadáver sin pagar el entierro.",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Eso es un problema de mi corasón! Helado no huelo a muerto.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Hostia! El precinto del radiador tiene la firma de tu padre.",
+          "mecanismo": "recuperación"
+        },
+        {
+          "frase": "Dato: el precinto no ahorra la cuota fija de calefacción. Neumonías previstas: cuatro.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa busca quién ha precintado el radiador central del salón, pero descubre que su padre lo hizo para cobrar un peaje ilegal por el calor."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T00:21:46Z"
 }
