@@ -104,10 +104,33 @@ def ajustes(p):
     for slug in sorted(pausados(p)):
         lineas.append(f"- El personaje «{slug}» está PAUSADO: NO sale en este episodio, no habla, no aparece en «p» ni en «cast» y nadie lo nombra como presente.")
     for q in nuevos(p):
-        lineas.append(f"- Sale un personaje NUEVO con id «{q['slug']}» ({_txt(q.get('nombre'), 60) or q['slug']}): úsalo en «h» y «p» con ese id exacto.")
+        lineas.append(f"- Sale un personaje NUEVO con id «{q['slug']}» ({_txt(q.get('nombre'), 60) or q['slug']}): úsalo en «h» y «p» con ese id exacto. "
+                      f"Las réplicas del texto del dueño marcadas «{(_txt(q.get('nombre'), 60) or q['slug']).upper()}:» o «{q['slug'].upper()}:» las dice ÉL (h = «{q['slug']}»), nunca Neo ni otro.")
     if pre.get("instrucciones"):
         lineas.append(f"- Instrucciones de estilo del dueño: {pre['instrucciones']}")
     return "\n".join(lineas) or "- (sin ajustes extra)"
+
+
+def etiquetas_nuevos(texto, p):
+    """«TÍA MARGA:» al inicio de línea pasa a «TIAMARGA:» (el id del personaje nuevo) para que el guionista no la confunda con otro."""
+    import unicodedata
+    def norm(x):
+        return "".join(c for c in unicodedata.normalize("NFD", x) if unicodedata.category(c) != "Mn").lower()
+    for q in nuevos(p):
+        nombre = _txt(q.get("nombre"), 60)
+        if not nombre:
+            continue
+        pat = re.compile(r"(?im)^(\s*)" + r"\s*".join(re.escape(c) for c in nombre.replace(" ", "")) + r"\s*:")
+        # coincide con el nombre sin importar espacios ni mayúsculas; las tildes se comparan tal cual y, si no, vía norma
+        texto = pat.sub(lambda m: f"{m.group(1)}{q['slug'].upper()}:", texto)
+        lineas = []
+        for ln in texto.split("\n"):
+            m = re.match(r"^(\s*)([^:\n]{2,40}):", ln)
+            if m and norm(m.group(2)).replace(" ", "") == norm(nombre).replace(" ", ""):
+                ln = f"{m.group(1)}{q['slug'].upper()}:" + ln[m.end():]
+            lineas.append(ln)
+        texto = "\n".join(lineas)
+    return texto
 
 
 def bloque_encargo(p):
@@ -125,7 +148,7 @@ def bloque_encargo(p):
         "\n\n=== ENCARGO DEL DUEÑO PARA ESTE EPISODIO (PRIORIDAD MÁXIMA sobre los temas libres y los casos reales de arriba) ===\n"
         "Devuelve UN solo guion (lista con 1 elemento) en el esquema indicado.\n" + cuerpo + "\nAjustes:\n" + extra +
         "\n\n=== FICHAS DE LOS PERSONAJES (roles, coletillas, voz, origen) ===\n" + fichas(p) +
-        "\n\n=== TEXTO DEL DUEÑO ===\n" + p["texto"].strip()[:30000] + "\n=== FIN ===\n")
+        "\n\n=== TEXTO DEL DUEÑO ===\n" + etiquetas_nuevos(p["texto"].strip()[:30000], p) + "\n=== FIN ===\n")
 
 
 def pedir(prompt):
