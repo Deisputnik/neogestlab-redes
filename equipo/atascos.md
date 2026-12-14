@@ -1,8 +1,8 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-14 08:12 UTC · 6 piezas paradas.
+Actualizado: 2026-12-14 10:11 UTC · 7 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Creador 1, Rescate de guion 5
+Por rol: Creador 1, Rescate de guion 5, Supervisor 1
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
@@ -12,3 +12,4 @@ Por rol: Creador 1, Rescate de guion 5
 | más adelante | 627_jambo_chat_vecinos_multa_emojis | 2026-12-18T19:40:00+01:00 | rechazada | Rescate de guion | BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' en vez de 'Esto de Neogest Lab lo destapa rápido' (bloqueo mecánico: faltan ['neogestlab'], sobran ['neo','y','slab']). No es jerga que Whis | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR: regenerar solo el audio de la frase de Sindy '¡Coño! ... Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!' con ElevenLabs forzando la pronunciación correcta de 'Neogest Lab' (o reescribir la frase para evitar que el TTS fragmente la mar |
 | más adelante | 629_jambo_oferta_fibra_router_permanencia | 2026-12-19T16:30:00+01:00 | rechazada | Rescate de guion | GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una queja-anuncio del conflicto con cifra, no una acusación/misterio que plantee una pregunta que solo se conteste en el remate. Es la misma línea | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. GUIONISTA: reescribir el gancho como acusación/misterio de 4-7 palabras con dinero, culpa o plazo que deje una incógnita abierta hasta el remate (no la queja-cifra actual, que ya se señaló en el ciclo anterior y sigue sin cambiar). Reescribir al menos un golpe |
 | más adelante | 632_jambo_ayuda_infancia_hijo_prestado | 2026-12-19T19:40:00+01:00 | rechazada | Rescate de guion | DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte exprés ni una promo de app: es un episodio completo y debe recortarse a 70 s como máximo. Este motivo ya se señaló en el calidad.json anter | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR/MONTAJE: recortar el episodio a 45-70 s (ahora mismo 76.9 s) con montar_episodio.py, sin tocar guion ni voz, y volver a renderizar con render_episodios.yml. CALIDAD/GUIONISTA: confirmar de forma inequ\u00edvoca (o reescribir si hace falta) la r\u00e9pl |
+| más adelante | 639_jambo_devolucion_abrigo_etiqueta_escondida | 2026-12-19T21:30:00+01:00 | sin_render | Supervisor | pendiente de render del ciclo | si pasa de 1 h, lanzar ciclo.yml |
