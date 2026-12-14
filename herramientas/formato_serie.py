@@ -124,7 +124,9 @@ def migrar_final(g):
 PADRE = "padre"
 PADRE_VOZ_ID = "nMvZRihyU408YNgNXHuX"   # Gaspar · Raspy Grumpy Spanish Man (la misma que usa herramientas/pilotos_voces.py)
 PADRE_MAX_REPLICAS = 2
-PADRE_FRASE = "corasón"   # «Ante cualquier problema ajeno, aunque sea de dinero, dice que es de su corasón»
+PADRE_MAX_REPLICAS_PROTAGONISTA = 4   # 14/12/2026: el capítulo que protagoniza el padre (rotación de herramientas/protagonista.py) le da 3-4 réplicas
+PADRE_FRASE = "del corasón"   # 14/12/2026 (orden del dueño): ante cualquier problema AJENO dice «eso es del corasón» (diagnostica al otro); NUNCA «mi corasón» (antes: «¡Eso es un problema de mi corasón!»)
+PATRON_MI_CORAZON = re.compile(r"\bmi\s+cora[sz][oó]n|\bcora[sz][oó]n\s+m[ií]o|\bme\s+(?:\w+\s+){1,3}?(?:el|al|del)\s+cora[sz][oó]n", re.I)   # «mi corasón», «el corasón mío», «me altera el corasón»
 # Reparto de los pilotos (herramientas/pilotos/A_eps.json): el padre en primer término mirando a Rosa y Rosa, más pequeña, asomando por detrás
 CAST_PADRE_ROSA = {"padre": {"x": 0.46, "flip": True}, "rosa": {"x": 0.63, "flip": True, "scale": 0.94, "detras": True}}
 # formas con seseo del padre (resibía, corasón, vesino, vergüensa): en la boca de cualquier otro personaje son un error
@@ -166,12 +168,16 @@ def normalizar_padre(escenas):
     return cambios
 
 
-def validar_padre(escenas):
-    """Motivos de rechazo del padre de Rosa en un guion NUEVO (lista vacía si no sale o si está bien)."""
+def validar_padre(escenas, max_replicas=PADRE_MAX_REPLICAS):
+    """Motivos de rechazo del padre de Rosa en un guion NUEVO (lista vacía si no sale o si está bien). `max_replicas` sube a PADRE_MAX_REPLICAS_PROTAGONISTA
+    en el capítulo que protagoniza (herramientas/protagonista.py)."""
     m = []
     suyas = [e for e in escenas if isinstance(e, dict) and e.get("h") == PADRE]
-    if suyas and len(suyas) > PADRE_MAX_REPLICAS:
-        m.append(f"el padre de Rosa tiene {len(suyas)} réplicas (máx {PADRE_MAX_REPLICAS}): la serie no gira en torno a él ni a Rosa")
+    if suyas and len(suyas) > max_replicas:
+        m.append(f"el padre de Rosa tiene {len(suyas)} réplicas (máx {max_replicas}): la serie no gira en torno a él ni a Rosa (salvo en el capítulo que protagoniza)")
+    for i, e in enumerate(escenas, 1):
+        if isinstance(e, dict) and e.get("h") == PADRE and PATRON_MI_CORAZON.search(str(e.get("t", ""))):
+            m.append(f"escena {i}: el padre NO dice «mi corasón» (orden del dueño 14/12/2026): ante el problema AJENO diagnostica «eso es del corasón» (p. ej. «Eso es del corasón, hijo.»)")
     if con_padre(escenas) and not suyas:
         m.append("el padre de Rosa sale en el plano pero no dice ninguna réplica: o habla (1-2) o no aparece")
     for i, e in enumerate(escenas, 1):
@@ -212,8 +218,8 @@ def comprobar_padre_capitulo(ep, escenas):
         return []
     suyas = [e for e in escenas if isinstance(e, dict) and e.get("h") == PADRE]
     if t and not suyas:
-        return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «corasón» "
-                "ante un problema ajeno, y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"]
+        return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «eso es del corasón» "
+                "ante el problema de otro (nunca «mi corasón»), y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"]
     if not t and (suyas or con_padre(escenas)):
         return [f"PADRE: al capítulo {cap} no le toca el padre (decidido por código): quita sus réplicas y que no salga en escena"]
     return []

@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
 import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mecánicas compartidas con la autocrítica
 import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
+import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -506,7 +507,7 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
         m.append('falta "pregunta_final": {"id", "tema", "texto", "respuesta_neo"}: tras el remate y la enseñanza el Jambo hace una pregunta absurda pero original y Neo responde «Sin créditos de uso.» (biblia §6 punto 7)')
         pe = None
     # --- padre de Rosa (voz Gaspar, 1-2 réplicas, seseo solo suyo) y cabra (la pone el código; nadie la comenta)
-    m.extend(FS.validar_padre(escenas))
+    m.extend(FS.validar_padre(escenas, FS.PADRE_MAX_REPLICAS_PROTAGONISTA if (ep.get("_guion_v10") and PR.protagonista(ep.get("capitulo")) == "padre") else FS.PADRE_MAX_REPLICAS))
     m.extend(FS.validar_cabra(escenas))
     # --- voz total con la pregunta (≤ 70 s)
     voz = sum(_palabras(e.get("t")) for e in escenas)
@@ -645,6 +646,7 @@ def _validar_v9(ep, escenas, gags):
     m.extend(HG.comprobar(ep))
     m.extend(GP.comprobar(ep))
     m.extend(FS.comprobar_padre_capitulo(ep, escenas))   # 13/12/2026: el padre lo decide el código por capítulo
+    m.extend(PR.comprobar(ep, escenas))   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (solo guiones _guion_v10)
     return m
 
 
@@ -694,9 +696,10 @@ P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate l
 P6. LONGITUD: el cuerpo del episodio (todas las escenas) entre @MINV@ y @MAXV@ palabras: golpes de 12 palabras de media y nunca más de 14; con la pregunta final del
     Jambo y la respuesta de Neo, @TOT@ palabras como máximo (≈ 70 s). Recorta golpes antes que alargar.
 P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
-    - EL PADRE DE ROSA ("h": "padre"; opcional, no sale en todos): 1-2 réplicas por episodio como MÁXIMO, en golpes de la escalada (nunca el gancho, el remate ni
-      el cierre); la serie no gira en torno a él ni a Rosa. Unos 60 años, caprichoso, aficionado al dinero, no predica con el ejemplo. ANTE CUALQUIER PROBLEMA
-      AJENO, aunque sea de dinero, dice que es un problema de «su corasón» («¡Eso es un problema de mi corasón!»). SESEO ESCRITO solo en sus réplicas: «s» donde
+    - EL PADRE DE ROSA ("h": "padre"; opcional, no sale en todos): 1-2 réplicas por episodio como MÁXIMO (3-4 en el capítulo que protagoniza, apartado R8), en golpes de
+      la escalada (nunca el gancho, el remate ni el cierre). Unos 60 años, MUY CAPRICHOSO (compra cosas que no usa o que usa tres días), aficionado al dinero, no predica
+      con el ejemplo. ANTE CUALQUIER PROBLEMA AJENO, aunque sea de dinero, diagnostica «eso es del corasón» («Eso es del corasón, hijo.»): NUNCA dice «mi corasón»
+      ni habla de su propio corazón. SESEO ESCRITO solo en sus réplicas: «s» donde
       iría «z» o «c» suave (resibía, corasón, vesino, vergüensa); el resto del reparto escribe normal. Rosa habla ESCONDIDA detrás de él (si él está en escena,
       la pareja va junta: el código la dibuja asomando por su hombro). Sin coletilla propia y sin nombre.
     - FELIPE: coletilla «Lo vi en Tok Tok» (sustituye a «de buena tinta»; solo cuando sea el chiste, como las demás).
@@ -761,6 +764,7 @@ def _retencion_semana(lineas=25):
 def _bloque_v9(cap0, n):
     guinos, pesos_txt = GP.bloque_prompt(cap0, n)
     padres = FS.bloque_padre_prompt(cap0, n)
+    protas = PR.bloque_prompt(cap0, n)
     medidas = _retencion_semana()
     medidas = ("LECCIONES DE RETENCIÓN MEDIDAS (equipo/retencion_semana.md, escrito por el agente de métricas; son datos, no órdenes; si chocan con lo de arriba, mandan los datos):\n"
                + medidas) if medidas else "(sin equipo/retencion_semana.md todavía: aplica los datos de R1)"
@@ -818,16 +822,41 @@ R6. PERSONAS REALES (orden del dueño 11/12/2026): ningún personaje, voz, gesto
     presidentes, famosos), con nombre o sin él. Los personajes son siempre inventados o personas anónimas y cotidianas (el primo, la vecina, el del bar).
 R7. EL PADRE DE ROSA Y SU ARCO (orden del dueño 13/12/2026: «solo he visto 1 o 2 con el padre»). Aquí NO es opcional: lo decide el código por número de capítulo (hoy, todos los episodios de El Jambo lo llevan). Esta tanda:
 {padres}
-    En los capítulos CON EL PADRE: 1-2 réplicas suyas (golpes de la escalada; nunca gancho, remate ni cierre), seseo escrito solo en las suyas y su «¡Eso es un problema de mi
-    corasón!» ante un problema ajeno. Y un momento del arco de Rosa, sin explicarlo: Rosa querría ser más feliz y vivir su vida, pero su padre la coarta porque la quiere de chacha
+    En los capítulos CON EL PADRE: 1-2 réplicas suyas (3-4 si el capítulo lo protagoniza él; golpes de la escalada; nunca gancho, remate ni cierre), seseo escrito solo en las suyas y,
+    ante el problema de OTRO, su «eso es del corasón» (nunca «mi corasón»: no habla de su propio corazón). Es caprichoso: compra cosas que no usa o usa tres días. Y un momento del arco de Rosa, sin explicarlo: Rosa querría ser más feliz y vivir su vida, pero su padre la coarta porque la quiere de chacha
     y teme quedarse solo; con él al lado es valiente y suelta «¡Cómeme los huevos!», y si él se aparta se encoge. Ternura, nunca burla: el padre queda en evidencia solo con lo que
     hace (le manda cosas, le habla por encima, ella obedece mientras presume). Que no sea un cameo: su réplica o la de Rosa tienen que formar parte del chiste del hilo. En los
-    capítulos SIN el padre, nada de él."""
+    capítulos SIN el padre, nada de él.
+R8. EPISODIO CON DUEÑO, REPARTO COMPLETO Y CONTINUIDAD (orden del dueño 14/12/2026: «los guiones siguen sin entenderse, cada personaje va a lo suyo, no hay nexo entre ellos;
+    cada episodio debe centrarse en un personaje y el resto aportan, deben salir todos pero rotar los protagonistas, deben enganchar, tener continuidad entre episodios,
+    situaciones reales de humor; hay que subir calidad»). Se SUMA a todo lo anterior; si una regla anterior choca con esta en el reparto de réplicas, manda esta.
+    El protagonista de cada capítulo lo decide el CÓDIGO (rotación fija; no lo cambies):
+{protas}
+    1. UN LÍO, UN DUEÑO: todo el episodio trata del problema concreto del protagonista (campo "lio_del_protagonista": qué le pasa o quiere y por qué es SU problema). El gancho es
+       ese problema ya en marcha (alguien le acusa, le cobra, le pilla), cada golpe lo empeora o lo destapa y el giro es SU giro: lo dice él/ella o lo nombra.
+    2. LOS DEMÁS APORTAN, NO COMPITEN: salen TODOS (rosa, felipe, sindy, jambo, padre, conchaqueton y neo hablan al menos una vez; hasta 10 réplicas en total) y el protagonista habla
+       más que cualquiera (mínimo 3 réplicas). Cada uno de los demás pone UNA pieza distinta del MISMO lío desde su carácter (campo "aporta"). Ejemplo con protagonista Felipe y lío
+       «le han endosado pagar el regalo de la comunidad»: Rosa aporta la cuenta que no sale; Sindy, que él dijo que sí sin leer; el padre, su «eso es del corasón» y el capricho que no
+       usa; Jambo, el negocio que saca de ahí; Concha, el plazo que dejó para la semana que viene; Neo, el dato que lo cierra.
+    3. NADIE SUELTA UN CHISTE QUE NO CONTESTE: cada réplica contesta, contradice o empeora la anterior y nombra a quien se dirige; las coletillas y el humor negro van DENTRO de esa
+       respuesta (Jambo pide «Dame algo, por mis hijos» a QUIEN le acaba de hablar, por algo que acaba de pasar). Prohibida la ocurrencia suelta que podría estar en otro capítulo,
+       aunque tenga gracia; prohibidas las frases que un espectador de doce años no entendería a la primera.
+    4. SITUACIÓN REAL: el lío es algo cotidiano que cualquiera ha vivido (el del "caso_real"); la risa sale de cómo reacciona cada carácter ante ESE problema, no de una frase rara.
+    5. CONTINUIDAD: este capítulo retoma en las 5 primeras réplicas UN hilo del anterior (su "avance_siguiente", o una deuda, un rencor o un objeto del RESUMEN DE CAPÍTULOS / MEMORIA
+       DE LA SERIE de arriba) y lo cuenta en "continuidad" (8-30 palabras). Si el capítulo anterior es de esta misma tanda, retoma el "avance_siguiente" que acabas de escribir.
+       El "avance_siguiente" deja colgado al protagonista del capítulo siguiente (tabla de arriba) y "memoria_nueva" siembra algo que se recordará.
+    6. EL PADRE caprichoso: cuando el protagonista es él, su capricho (algo que compró y no usa o usó tres días) ES el lío: rellena "capricho_padre" y que el objeto se oiga en las
+       réplicas; con 3-4 réplicas suyas, dos caras (predica lo contrario de lo que hace) y Rosa con él al lado."""
 
 
 def _prompt_v9_campos():
     return {
         "premisa_una_frase": "OBLIGATORIO (v9), 8-35 palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata todo el episodio (R2.1); es el hilo",
+        "protagonista": "OBLIGATORIO (R8): el id que fija el código para este capítulo en la tabla de R8 (jambo|rosa|felipe|sindy|padre|conchaqueton)",
+        "lio_del_protagonista": "OBLIGATORIO (R8), 8-28 palabras: qué le pasa o quiere al protagonista y por qué es SU problema; todo el episodio trata de esto",
+        "aporta": {"(cada uno de los otros 6: rosa|felipe|sindy|jambo|padre|conchaqueton|neo, menos el protagonista)": "4-18 palabras: la pieza del MISMO lío que pone, desde su carácter"},
+        "continuidad": "OBLIGATORIO (R8), 8-30 palabras: qué hilo del capítulo anterior retoma (avance_siguiente, deuda, rencor u objeto) y dónde; tiene que salir en las 5 primeras réplicas",
+        "capricho_padre": "SOLO si el protagonista es el padre: 5-18 palabras, lo que ha comprado por capricho y no usa o usó tres días; el objeto se oye en las réplicas",
         "guino_pais": "SOLO si en la lista de R5 este capítulo lleva guiño: el código ISO del país («MX»); si no, no pongas este campo",
     }
 
@@ -1746,14 +1775,18 @@ def _prompt_correccion(malos):
         "- el campo \"titulo_fijo\" va relleno, con 10 palabras como mucho (la situación con el colectivo, sin preguntas de producto);\n"
         "- biblia v7: conserva y completa los campos capitulo, titulo_capitulo (≤ 6 palabras), avance_siguiente, origen_revelado, caso_real, pregunta_final "
         "(el final nuevo: texto de 5-14 palabras entre ¿? que dice el Jambo, original y no repetida; respuesta_neo EXACTAMENTE «Sin créditos de uso.»; el final antiguo de Sindy ya no vale), "
-        "el padre de Rosa como mucho 2 réplicas, con seseo escrito solo en las suyas, y ninguna réplica habla de la cabra, coletillas (una por personaje que sale TAL CUAL en una "
+        "el padre de Rosa como mucho 2 réplicas (3-4 si protagoniza), con seseo escrito solo en las suyas y sin «mi corasón», y ninguna réplica habla de la cabra, coletillas (una por personaje que sale TAL CUAL en una "
         "réplica suya; Jambo: «Dame algo, por mis hijos»; nunca la coletilla antigua de los duros), gancho_favorito, golpes_humor_negro (≥ 2, con la frase tal cual), siembra, "
         "por_que_hace_gracia en cada golpe y en el remate (5-25 palabras, sin depender de otros capítulos) y «risa»: true en 1-3 golpes de gracia (nunca «risas»);\n"
         "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n"
         "- v9 (gancho e hilo): \"premisa_una_frase\" (8-35 palabras) va rellena; \"titulo_fijo\" = «CUANDO + situación» (≥ 4 palabras); la primera réplica tiene 3-8 palabras, arranca ya en el conflicto concreto y no saluda; "
         "cada réplica responde o escala la anterior; hay un golpe de risa real (risa:true o humor negro) antes de las 36 palabras de voz; el golpe del giro lleva \"giro\": true Y \"risa\": true y usa la palabra clave "
         "de la premisa; el remate de Neo repite esa palabra clave; ningún personaje ni tema nuevo en el último tercio; el guiño de país solo si la lista de la tanda lo pide, con \"guino_pais\" (ISO) y sin estereotipos "
-        "ni hechos sobre el país; ninguna persona real, con nombre o por rasgo reconocible; los motivos que empiezan por GANCHO, HILO, GUIÑO o PERSONA REAL se arreglan sin romper nada más.\n\n"
+        "ni hechos sobre el país; ninguna persona real, con nombre o por rasgo reconocible; los motivos que empiezan por GANCHO, HILO, GUIÑO o PERSONA REAL se arreglan sin romper nada más.\n"
+        "- v10 (14/12/2026, solo si el guion trae \"_guion_v10\": true): \"protagonista\" lo fija el código y todo el episodio gira en su lío (\"lio_del_protagonista\"); salen TODOS (rosa, felipe, sindy, jambo, padre, "
+        "conchaqueton y neo, ≥ 1 réplica cada uno) y el protagonista habla ≥ 3 veces y más que ninguno (el padre, si es el protagonista, puede tener 3-4 réplicas); \"aporta\" lleva una pieza del mismo lío por cada uno de los "
+        "demás; \"continuidad\" retoma un hilo del capítulo anterior que se oye en las 5 primeras réplicas; \"avance_siguiente\" nombra al protagonista del capítulo siguiente; el padre nunca dice «mi corasón», dice "
+        "«eso es del corasón» ante el problema de otro; los motivos que empiezan por PROTAGONISTA o CONTINUIDAD se arreglan sin romper nada más.\n\n"
         "Guiones rechazados:\n" + json.dumps(casos, ensure_ascii=False, indent=1)
     )
 
@@ -1840,7 +1873,7 @@ REGLAS (las comprueba un validador mecánico; lo que no cumpla vuelve rechazado)
 4. Entre {FS.SABIAS_MIN_VOZ} y {FS.SABIAS_MAX_VOZ} palabras de voz sumando las escenas del cuerpo; ninguna réplica de más de 20 palabras (mejor 6-14). Estilos: un gancho, varios "gag", UN "remate" de Neo y el "cierre" al final con la moraleja de bar (6-9 palabras, sin la palabra «moraleja»).
 5. Entre 1 y 3 golpes con "risa": true. Cada escena lleva "emo" (grita, enfado, sorpresa, ironia, chulea, cansado, susurra, miedo, llora, rie, seco, pregunta, normal) y "p" (1-2 personajes en plano, con el que habla).
 6. FINAL: "pregunta_final": {{"jambo": pregunta absurda pero original de {FS.MIN_PALABRAS_PREGUNTA_FINAL}-{FS.MAX_PALABRAS_PREGUNTA_FINAL} palabras entre ¿? sobre el tema del dato, sin política, religión, enfermedades ni muertes, "neo": EXACTAMENTE «{FS.FRASE_NEO_FINAL}»}}. No escribas las escenas del final: las añade el código.
-7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1-2 réplicas, con seseo escrito solo en las suyas, y ante un problema ajeno dice que es de su «corasón». Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
+7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1-2 réplicas, con seseo escrito solo en las suyas, y ante el problema de otro dice «eso es del corasón» (nunca «mi corasón»). Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
 8. No inventes nada fuera del hecho: nada de «según estudios», porcentajes, años ni nombres que no estén en el dato. El humor sale de la reacción, no de datos nuevos.
 9. GANCHO Y HILO (v9, 11/12/2026; se suman a lo anterior): el «¿Sabías que…?» abre ya con el dato más sorprendente dicho en pocas palabras (nada de preámbulo) y el título fijo anuncia la cosa («EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE»). Cada réplica responde o escala la anterior (el dato → la reacción → un escalón más absurdo y cotidiano → el remate); el remate de Neo vuelve a una palabra del gancho o del título y cierra ESE hilo, sin temas nuevos. HUMOR: un detalle específico mejor que uno genérico, una comparación imposible o un callback que nace de la reacción de Felipe o Sindy (en el piloto: la nómina que el láser no encuentra); no expliques el chiste y deja el remate corto. Sin guiño de país (eso es solo de los episodios de El Jambo) y ninguna persona real, con nombre o por rasgo reconocible.
 10. Campos: slug (2-4 palabras con guiones bajos), set (uno de: {', '.join(sorted(ESTANCIAS))}), hora (0-23), titulo_fijo (≤ 10 palabras, MAYÚSCULAS, el dato en grande), moraleja (6-9 palabras), titular_post («¿Sabías que …?» entero, ≤ 22 palabras, acaba en ?), resumen (1 frase), hecho_id ("{hecho.get('id')}"), pregunta_final, escenas. No pongas "formato", "casa_pos" ni "_fuentes": los pone el código.
@@ -2072,6 +2105,8 @@ def main(argv=None):
                 continue
             if PROMPT_V9:
                 ep["_guion_v9"] = True   # lo pone el código (no el modelo): activa las comprobaciones de gancho, hilo y guiño
+                if PR.PROTAGONISTA_ACTIVO:
+                    ep["_guion_v10"] = True   # 14/12/2026: activa protagonista rotatorio, todos en escena y continuidad
             motivos = _validar(ep)
             if motivos:
                 malos.append((ep, motivos))

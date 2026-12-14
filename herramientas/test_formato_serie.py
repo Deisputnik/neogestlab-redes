@@ -89,7 +89,7 @@ class PadreDeRosa(unittest.TestCase):
     def setUp(self):
         aislar(self)
 
-    def _con_padre(self, n=1, texto="Eso es un problema de mi corazón, hija."):
+    def _con_padre(self, n=1, texto="Eso es del corazón, hija."):
         ep = ejemplo()
         cand = [i for i, e in enumerate(ep["escenas"]) if e["e"] == "gag" and e["h"] not in ("jambo", "neo")]
         idx = []
@@ -126,6 +126,19 @@ class PadreDeRosa(unittest.TestCase):
         otro = next(e for e in ep["escenas"] if e["h"] == "felipe")
         otro["t"] = "Mi corasón no aguanta esto."
         self.assertTrue(any("seseo" in m for m in FS.validar_padre(ep["escenas"])))
+
+    def test_el_padre_no_dice_mi_corazon_sino_del_corazon_ajeno(self):
+        # 14/12/2026 (orden del dueño): «el padre no debe decir "eso es mi corazón"»: diagnostica el problema AJENO
+        for malo in ("Eso es un problema de mi corasón.", "Me altera el corasón, hija.", "Mi corazón no aguanta esto.", "Ay, el corasón mío."):
+            self.assertTrue(any("mi corasón" in m for m in FS.validar_padre(self._con_padre(texto=malo)["escenas"])), malo)
+        for bueno in ("Eso es del corazón, hija.", "Lo tuyo es del corasón, hijo.", "Eso es del corasón, Felipe."):
+            self.assertEqual([m for m in FS.validar_padre(self._con_padre(texto=bueno)["escenas"]) if "corasón" in m], [], bueno)
+        self.assertEqual(FS.PADRE_FRASE, "del corasón")
+
+    def test_el_padre_protagonista_puede_tener_hasta_cuatro_replicas(self):
+        esc = self._con_padre(3)["escenas"]
+        self.assertTrue(any("réplicas" in m for m in FS.validar_padre(esc)))
+        self.assertEqual([m for m in FS.validar_padre(esc, FS.PADRE_MAX_REPLICAS_PROTAGONISTA) if "réplicas" in m], [])
 
     def test_maximo_dos_replicas_y_el_guion_pasa_con_el_padre(self):
         ep = self._con_padre(2)

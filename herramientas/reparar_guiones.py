@@ -59,7 +59,7 @@ def _motivos_para_gemini(ep):
     if ac.get("arreglo_sugerido"):
         motivos.append("ARREGLO SUGERIDO POR LA AUTOCRÍTICA: " + str(ac["arreglo_sugerido"]))
     motivos.append("MANTÉN al padre de Rosa: el guion DEBE llevar 1-2 réplicas con \"h\": \"padre\" en golpes de la escalada (nunca gancho, remate ni cierre), "
-                   "con seseo y «¡Eso es un problema de mi corasón!»; no las quites al reescribir. Mantén también el capítulo y el resto de la idea.")
+                   "con seseo y, ante el problema de otro, «eso es del corasón» (nunca «mi corasón»); no las quites al reescribir. Mantén también el capítulo y el resto de la idea.")
     return motivos
 
 
@@ -84,6 +84,8 @@ def reparar_uno(ruta, llamar_gemini=None, evaluar=None, validar=None, capitulos_
         return "sin_respuesta"
     ep = r
     ep["_guion_v9"] = True
+    if original.get("_guion_v10"):   # 14/12/2026: solo los guiones escritos con protagonista rotatorio siguen exigiéndolo al repararlos
+        ep["_guion_v10"] = True
     for k in ("slug", "set"):      # no se cambian
         if original.get(k) is not None:
             ep[k] = original[k]

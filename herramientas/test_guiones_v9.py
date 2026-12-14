@@ -105,7 +105,7 @@ class Hilo(unittest.TestCase):
     def test_personaje_nuevo_en_el_ultimo_tercio(self):
         g = F.guion_v9()
         g["escenas"][7]["h"] = "padre"
-        g["escenas"][7]["t"] = "¡Eso es un problema de mi corasón! ¡Felipe vende helados con la luz!"
+        g["escenas"][7]["t"] = "¡Eso es del corasón! ¡Felipe vende helados con la luz!"
         self.assertTrue(any("personaje nuevo" in x for x in HG.comprobar_hilo(g)))
 
     def test_premisa_obligatoria_y_ligada_al_titulo(self):
@@ -435,7 +435,7 @@ class PadreCadaDos(unittest.TestCase):
       with mock.patch.object(FSE, "PADRE_FRECUENCIA", 2):
         con = next(c for c in range(900, 960) if FSE.toca_padre(c)); sin = next(c for c in range(900, 960) if not FSE.toca_padre(c))
         esc_sin = [{"h": "rosa", "t": "Hola"}, {"h": "felipe", "t": "Eh"}]
-        esc_con = esc_sin + [{"h": "padre", "e": "gag", "t": "Eso es un problema de mi corasón."}]
+        esc_con = esc_sin + [{"h": "padre", "e": "gag", "t": "Eso es del corasón, hijo."}]
         self.assertTrue(any("le toca el padre" in x for x in FSE.comprobar_padre_capitulo({"capitulo": con}, esc_sin)))
         self.assertEqual(FSE.comprobar_padre_capitulo({"capitulo": con}, esc_con), [])
         self.assertTrue(any("no le toca el padre" in x for x in FSE.comprobar_padre_capitulo({"capitulo": sin}, esc_con)))
