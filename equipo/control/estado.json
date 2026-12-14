@@ -1,40 +1,23 @@
 {
- "hora_utc": "2026-12-14 06:41 UTC",
+ "hora_utc": "2026-12-14 06:45 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-14T06:41:48Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-14T06:45:35Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
-    "637_jambo_factura_luz_lectura_estimada"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-14T06:41:48Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
+    "637_jambo_factura_luz_lectura_estimada",
     "638_jambo_freidora_devolucion_trece_dias"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-14T01:20:25Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "634_sabias_que_velcro_de_perro"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-14T01:20:56Z",
    "regla": "R7",
@@ -117,6 +100,16 @@
     "638_jambo_freidora_devolucion_trece_dias"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-14T06:45:35Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "637_jambo_factura_luz_lectura_estimada",
+    "638_jambo_freidora_devolucion_trece_dias"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -127,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.4,
+   "horas_para_salir": 7.3,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
   },
@@ -136,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 13.8,
+   "horas_para_salir": 13.7,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -145,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 60.0,
+   "horas_para_salir": 59.9,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -154,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 84.0,
+   "horas_para_salir": 83.9,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -163,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 104.8,
+   "horas_para_salir": 104.7,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -172,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 108.0,
+   "horas_para_salir": 107.9,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -181,7 +174,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 128.8,
+   "horas_para_salir": 128.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -190,7 +183,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 132.0,
+   "horas_para_salir": 131.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -212,10 +205,7 @@
  "cola": {
   "neo_futuros": 18,
   "guiones_pendientes": 0,
-  "montadas": [
-   "637_jambo_factura_luz_lectura_estimada",
-   "638_jambo_freidora_devolucion_trece_dias"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -543,7 +533,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-13T09:35:52Z",
-  "R7:render_episodios.yml": "2026-12-14T01:20:56Z",
+  "R7:render_episodios.yml": "2026-12-14T06:45:35Z",
   "R8:guionista_gemini.yml": "2026-12-14T06:10:34Z",
   "R2:calidad_api.yml": "2026-12-13T20:10:11Z",
   "R10:aprendizaje.yml": "2026-12-13T19:03:36Z",
