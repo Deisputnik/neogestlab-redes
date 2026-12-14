@@ -1,30 +1,32 @@
 {
- "hora_utc": "2026-12-14 01:21 UTC",
+ "hora_utc": "2026-12-14 02:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-14T02:11:43Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T02:11:43Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 4 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "629_jambo_oferta_fibra_router_permanencia"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-13T22:00:09Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "630_sabias_que_primer_sms_navidad"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-13T22:11:14Z",
    "regla": "R6",
@@ -98,6 +100,24 @@
     "634_sabias_que_velcro_de_perro"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T02:11:43Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T02:11:43Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 4 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,25 +128,16 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 12.7,
+   "horas_para_salir": 11.9,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "634_sabias_que_velcro_de_perro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 57.1,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 62.1,
+   "horas_para_salir": 61.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -135,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 86.1,
+   "horas_para_salir": 85.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -144,7 +155,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 102.1,
+   "horas_para_salir": 101.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -153,27 +164,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 110.1,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "633_jambo_radiadores_precintados_calefaccion",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 113.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 109.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 5,
   "por_tipo": {
    "rechazada": 4,
-   "sin_render": 3
+   "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -182,7 +184,7 @@
   "aprobadas": 20
  },
  "cola": {
-  "neo_futuros": 16,
+  "neo_futuros": 15,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -513,10 +515,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-13T09:35:52Z",
   "R7:render_episodios.yml": "2026-12-14T01:20:56Z",
-  "R8:guionista_gemini.yml": "2026-12-14T00:09:21Z",
+  "R8:guionista_gemini.yml": "2026-12-14T02:11:43Z",
   "R2:calidad_api.yml": "2026-12-13T20:10:11Z",
   "R10:aprendizaje.yml": "2026-12-13T19:03:36Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-14T00:09:21Z"
+  "R13:render_rehechos.yml": "2026-12-14T02:11:43Z"
  }
 }
