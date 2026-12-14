@@ -1,0 +1,22 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Episodio 160 aprobado. Técnica correcta (1080x1920, 60.9s, -14.47 LUFS, pico -2.04 dBFS, sin silencios largos). Apertura en frío limpia: título \"CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE\" desde el fotograma 0, sin casa al cierre, marca 2026 correcta en insignia y tarjeta final. Gancho en el segundo cero cumple (pregunta con cifra que solo se contesta en el giro). Hay dos risas claras con mecanismo reconocible (Sindy y el Pintas). Historia coherente: un solo conflicto (devolver el abrigo manchado antes del plazo), escalada de intentos de tapar la prueba, giro que nace de lo sembrado (la mancha) y remate de Neo que cierra el mismo hilo. Registro correcto: Neo culto, resto vulgar de barrio. Coletilla del Pintas presente y es el chiste. Post con estructura de 3 líneas, cierre fijo y hashtags en regla.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién manchó este abrigo de trescientos euros?', son 7 palabras en mitad del lío, con cifra concreta (300€) y plantea una pregunta (quién y cómo se manchó) que solo se resuelve con el giro de Rosa al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Huele a fritanga barata en la solapa, querida.",
+      "mecanismo": "verdad que nadie quería oír: destapa la trampa con un detalle sensorial concreto (olor a comida barata) que contrasta con el abrigo caro"
+    },
+    {
+      "frase": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+      "mecanismo": "desvergüenza con nombre de estrategia / el que saca tajada: ofrece un servicio ilegal de lavandería por céntimos con total descaro"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T10:17:35Z",
+  "revisor": "Calidad (API)"
+}
