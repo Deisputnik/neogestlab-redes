@@ -323,6 +323,10 @@ def main():
         limpiar_escenas(ep["escenas"])   # edición a mano: el guion ya viene montado (con su final), se pasa tal cual
     if not str(ep["slug"])[:3].isdigit():
         ep["slug"] = f"{numero(job)}_{ep['slug']}"
+    if (p.get("preset") or {}).get("calidad") == "mejorada":   # dibujo mejorado (luz, borde de luz, sombra): solo el laboratorio lo pide; el flujo no
+        ep["calidad_dibujo"] = "mejorada"
+    else:
+        ep.pop("calidad_dibujo", None)
     with open(salida, "w", encoding="utf-8") as f:
         json.dump([ep], f, ensure_ascii=False, indent=2)
     with open(salida + ".avisos.json", "w", encoding="utf-8") as f:
