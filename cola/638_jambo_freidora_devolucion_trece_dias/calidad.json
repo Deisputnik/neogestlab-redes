@@ -1,10 +1,10 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
-  "comentario": "Episodio de la serie El Jambo (guion v7/v8), caso real cr10 (devoluciones tras 14 días). Técnica correcta: 1080x1920, 62.4s, LUFS -14.3, pico -2.36dB, sin silencios largos, apertura en frío con título en fotograma 0 y sin plano de casa al cierre, marca e isotipo 2026 correctos en insignia y tarjeta final. Gancho en segundo cero cumple (queja de Rosa con dinero de por medio que se resuelve en el remate). Hay varias risas con mecanismo reconocible. Coletilla del Pintas presente y es el chiste. Historia con hilo coherente: lo sembrado (grasa visible, torreznos) se cobra en el giro, y el remate de Neo cierra la misma historia con datos concretos. Post con estructura correcta, cierre de prueba gratuita y hashtags en regla. Voces Eleven completas y justificadas.",
+  "comentario": "Episodio 150 de El Jambo (guion v7/v8), caso real cr10 (devoluciones tras 14 días, anonimizado sin cifras añadidas). Técnica: 1080x1920, 62.4s, LUFS -14.3, pico -2.36dB, sin silencios largos. Apertura en frío correcta: título en fotograma 0 sobre la escena del lío, sin plano de casa al cierre, isotipo 2026 correcto en insignia (todas las escenas) y en la tarjeta final completa (logo+rótulo+lema, By Neogest Lab, prueba gratuita). Bloqueos V1-V7 superados por comprobación mecánica: caso real citado, final en voz con pregunta absurda y 'Sin créditos de uso.', coletilla del Pintas como chiste, Jambo no nombrado en voz, sin sustancias ni política de partidos. Gancho segundo cero cumple: '¿Quién me niega cien pavos por la freidora?' en mitad del lío con dinero concreto, pregunta que solo se resuelve en el remate. Risas con mecanismo claro (tres frases cumplen, por encima del mínimo de dos). Coherencia general: la historia se resume en una frase causal (Rosa intenta devolver una freidora sucia alegando defecto de fábrica y Neo demuestra que llevaba trece cenas de uso); lo sembrado (grasa visible desde el inicio) se cobra en el giro de los torreznos fósiles; el remate de Neo cierra la misma historia con datos en tres tiempos. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en regla, sin embudos prohibidos. Voces ElevenLabs completas y justificadas por el padre (Gaspar, voz exclusiva de Eleven).",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, '¿Quién me niega cien pavos por la freidora?', está en mitad del lío, con dinero concreto de por medio, y plantea una pregunta (¿recupera el dinero o no?) que solo se resuelve con el remate de Neo al final."
+    "por_que": "La primera frase, '¿Quién me niega cien pavos por la freidora?', arranca en mitad del lío (una discusión ya en marcha), con una cifra de dinero concreta de por medio, y plantea una pregunta (¿consigue Rosa el reembolso?) que solo se contesta con el remate de Neo al final ('Denegados cien pavos... cocinó trece cenas antes de devolverla')."
   },
   "risas_detectadas": [
     {
@@ -21,10 +21,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-14T06:52:12Z",
+  "fecha": "2026-12-14T07:14:01Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-14T07:12:20+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-14T07:12:20+00:00"
+  "render": "2026-12-14T07:12:20+00:00"
 }
