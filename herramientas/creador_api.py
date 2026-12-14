@@ -17,7 +17,7 @@ Lo que SÍ es mecánico y viable por API directa, y es lo que hace este script:
     campos están fuera del esquema que la herramienta `escribir_post` acepta, así que el
     modelo no puede tocarlos aunque lo intente.
 
-Variables de entorno: ANTHROPIC_API_KEY (secreto del repo).
+Variables de entorno: GEMINI_API_KEY (y _2.._10). Desde el 14/12/2026 usa Gemini (herramientas/cliente_gemini.py), no Anthropic.
 Uso: python3 herramientas/creador_api.py
 """
 import datetime
@@ -249,21 +249,17 @@ def _linea_tablon(resultados, total_candidatas):
 
 
 def main():
-    try:
-        import anthropic
-    except ImportError:
-        print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
-        sys.exit(1)
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
-        sys.exit(1)
+    import cliente_gemini   # 14/12/2026: la API de Anthropic está sin acceso; el mismo agente habla con Gemini (gratis)
 
     reevaluar = invalidar_veredictos_obsoletos()   # arregladas en una pasada anterior: no se vuelven a mandar al modelo
     candidatas = piezas_rechazadas_por_texto()
     resultados = []
     if candidatas:
-        cliente = anthropic.Anthropic(api_key=api_key)
+        try:
+            cliente = cliente_gemini.crear()
+        except cliente_gemini.ErrorGemini as e:
+            print(str(e), file=sys.stderr)
+            sys.exit(1)
         sistema = _sistema()
         for cand in candidatas[:MAX_PIEZAS]:
             try:

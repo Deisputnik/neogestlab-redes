@@ -66,7 +66,7 @@ def leer_modo(ruta=None):
 
 
 PATRON_PERMANENTE = re.compile(
-    r"credit balance|billing|insufficient (funds|credit|quota)|payment|suspend|deactivat|disabled|has been (banned|closed|restricted)|"
+    r"credit balance|usage limits|billing|insufficient (funds|credit|quota)|payment|suspend|deactivat|disabled|has been (banned|closed|restricted)|"
     r"account (is )?(closed|banned|restricted)|organization (is )?(disabled|restricted)|invalid x-api-key|invalid api key|authentication", re.I)
 ESTADOS_TRANSITORIOS = (408, 409, 429, 500, 502, 503, 504, 529)
 

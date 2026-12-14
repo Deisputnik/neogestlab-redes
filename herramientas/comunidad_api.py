@@ -59,16 +59,13 @@ def _leer(ruta):
 
 
 def _llamar_api(rol_md, hechos_verificados, pendientes):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import cliente_gemini   # 14/12/2026: la API de Anthropic está sin acceso; el mismo agente habla con Gemini (gratis)
     try:
-        import anthropic
-    except ImportError:
-        print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
+        cliente = cliente_gemini.crear()
+    except cliente_gemini.ErrorGemini as e:
+        print(str(e), file=sys.stderr)
         sys.exit(1)
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
-        sys.exit(1)
-    cliente = anthropic.Anthropic(api_key=api_key)
 
     sistema = (
         "Eres el rol COMUNIDAD del equipo de redes de Neogest Lab, SOLO para Facebook y "

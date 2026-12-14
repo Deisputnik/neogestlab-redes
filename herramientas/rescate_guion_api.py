@@ -7,7 +7,7 @@ Aquí se reescriben SOLO esas réplicas con Sonnet; `rescate_guion.py` aplica el
 y deja la pieza lista para renderizar (render_episodios.yml la recoge sola).
 
 Seguridad de coste: MAX_PIEZAS por pasada, MAX_TURNOS por pieza y MAX_RESCATES por pieza (3; después la ve una persona). Sin piezas candidatas no se llama a la API.
-Variables de entorno: ANTHROPIC_API_KEY. Uso: python3 herramientas/rescate_guion_api.py
+Variables de entorno: GEMINI_API_KEY (y _2.._10). Desde el 14/12/2026 usa Gemini (herramientas/cliente_gemini.py), no Anthropic. Uso: python3 herramientas/rescate_guion_api.py
 """
 import datetime
 import json
@@ -134,19 +134,16 @@ def linea_tablon(resultados, total):
 
 
 def main():
-    try:
-        import anthropic
-    except ImportError:
-        print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
-        return 1
+    import cliente_gemini   # 14/12/2026: la API de Anthropic está sin acceso; el mismo agente habla con Gemini (gratis)
     cands = candidatas()
     resultados = []
     if cands:
-        clave = os.environ.get("ANTHROPIC_API_KEY")
-        if not clave:
-            print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
+        try:
+            cliente = cliente_gemini.crear()
+        except cliente_gemini.ErrorGemini as e:
+            print(str(e), file=sys.stderr)
             return 1
-        cliente, sis = anthropic.Anthropic(api_key=clave), sistema()
+        sis = sistema()
         for c in cands[:MAX_PIEZAS]:
             try:
                 resultados.append(rescatar(cliente, sis, c))
