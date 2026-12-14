@@ -117,7 +117,11 @@ jobs:
               export NEO_VOZ=gemini     # borrador: todo el reparto con voces gratuitas (edge-tts); ElevenLabs no se toca
               FINAL=
             fi
-            python3 herramientas/estudio/gen_episodios.py /tmp/eps.json /tmp/epout
+            if [ "$D" = 1 ]; then
+              python3 herramientas/estudio/gen_episodios.py /tmp/eps.json /tmp/epout
+            else
+              python3 laboratorio/gen_borrador.py /tmp/eps.json /tmp/epout   # borrador: añade voz gratis para el padre (solo ElevenLabs en el flujo)
+            fi
             N=$(python3 -c "import json;print(json.load(open('/tmp/eps.json'))[0]['slug'][:3])")
             node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
             python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
