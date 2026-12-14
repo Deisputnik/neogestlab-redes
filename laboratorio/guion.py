@@ -125,6 +125,15 @@ def normalizar(data, preset, definitivo):
     return {"brand": {"watermark": bool((preset.get("marca") or {}).get("firma", True))}, "scenes": escenas}
 
 
+RAW = "https://raw.githubusercontent.com/Deisputnik/neogestlab-redes/main/render/fondos/"
+# Capturas reales de pantalla que el repo ya tiene por app (las promos del flujo las usan de fondo: render/fondos/). Sin captura de esa app, degradado
+# (el dueño puede pegar sus propias URLs en «Fondos» de los ajustes).
+FONDOS_APP = {
+    "gps-andaluz": [RAW + f for f in ("gps_v2_navegar.mp4", "gps_v2_radar.mp4", "gps_v2_guia.mp4", "gps_v2_musica_voces.mp4", "gps_v2_capas.mp4", "gps_v2_compartir.mp4", "gps_v2_descanso_zbe.mp4")],
+    "patinete-al-dia": [RAW + "patinete_captura.mp4"],
+}
+
+
 def contexto_promo(preset):
     """Formato «Promo de app» (equipo/DIRECTIVA_VIGENTE.md §3 y cierre obligatorio): ANTES/DESPUÉS, solo funciones verificadas y cierre con la prueba gratuita."""
     slug = str(preset.get("app") or "").strip()
@@ -155,6 +164,10 @@ def main():
     extra = (preset.get("instrucciones") or "").strip()
     fondos = [u for u in (preset.get("fondos") or []) if isinstance(u, str)]
     promo = contexto_promo(preset) if preset.get("formato") == "promo" and modo != "spec" else ""
+    if preset.get("formato") == "promo" and not [u for u in (preset.get("fondos") or []) if isinstance(u, str)]:
+        preset["fondos"] = FONDOS_APP.get(str(preset.get("app") or ""), [])   # capturas reales de la app si el repo las tiene
+        if preset["fondos"]:
+            preset.setdefault("oscurecer", 0.35)
     ctx = promo + f"Duración objetivo: {dur_obj} s. Ritmo: {preset.get('ritmo', 'normal')}. Fondos disponibles: {fondos or 'ninguno (usa degradado)'}. {('Instrucciones fijas del usuario: ' + extra) if extra else ''}"
     try:
         if modo == "spec":
