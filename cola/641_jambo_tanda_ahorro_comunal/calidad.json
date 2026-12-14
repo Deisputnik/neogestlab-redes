@@ -1,10 +1,10 @@
 {
-  "aprobado": false,
-  "nota": 92,
-  "comentario": "Episodio con gancho en mitad del lío (doscientos euros desaparecidos de la tanda), escalada de golpes con mecanismo claro y giro que resuelve la pregunta planteada (el padre de Rosa fingiendo achaques para quedarse el bote). Remate de Neo seco y en tres tiempos, cierre con tarjeta de marca 2026 correcta (sin plano de casa al cierre), apertura en frío con título fijo desde el fotograma 0 y casa por fuera tras el primer golpe según formato vigente. Audio dentro de parámetros (-14.14 LUFS, pico -1.31 dB), sin silencios largos, 66.1 s dentro de rango. Bloques V1-V7 (guion v7) completos: caso real cr08 citado y anonimizado, pregunta final entera en voz, risas marcadas en escenas 2 y 7 con por_que_hace_gracia razonado, sin coletilla antigua ni nombre de Jambo en voz, sin sustancias ni política de partidos. Post con estructura de 3 líneas, cierre de prueba gratuita correcto, hashtags en rango, sin embudo prohibido.",
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio con gancho en mitad del lío (doscientos euros desaparecidos de la tanda común), escalada de golpes con mecanismo cómico reconocible y giro que resuelve la pregunta planteada (el padre de Rosa fingiendo un colapso para quedarse el bote y comprar cupones/lotería). Remate de Neo seco y en tres tiempos, cierre con tarjeta de marca 2026 correcta (coincide con la referencia oficial) y sin plano de casa al cierre. Apertura en frío correcta: título fijo desde el fotograma 0 y casa por fuera tras el primer golpe. Audio dentro de parámetros (-14.14 LUFS, pico -1.31 dB), sin silencios largos, 66.1 s dentro de rango 45-70. Bloques V1-V7 (guion v7) completos: caso real cr08 citado y anonimizado, pregunta final entera en voz con el formato nuevo (Jambo pregunta absurda + Neo 'Sin créditos de uso'), risas marcadas en escenas 2 y 7 con por_que_hace_gracia razonado, sin coletilla antigua ni nombre de Jambo en voz, sin sustancias ni política de partidos. V8 (bloqueante, guion desde el corte 04/12): gancho en segundo cero cumple y hay tres risas claras con mecanismo reconocible, por encima del mínimo de dos. Historia con coherencia general: se resume en una frase causal (falta el bote de la tanda y se descubre que el padre de Rosa lo robó fingiendo enfermedad), cada escena escala el mismo conflicto sin abrir temas nuevos, y el giro nace de lo sembrado (el sobre asomando del bolsillo). Post con estructura de 3 líneas, cierre de prueba gratuita correcto, hashtags en rango, sin embudo prohibido ni 'moraleja' escrita. Aviso menor no bloqueante: control_audio detecta pronunciación deformada en la coletilla obligatoria del Pintas ('Dame algo. Por mí, digos.' en vez de 'Dame algo, por mis hijos'), que no invalida el episodio pero conviene vigilar si se reutiliza el clip.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¡Faltan doscientos euros de la tanda común!», son 6 palabras en mitad del lío con dinero de por medio; plantea la pregunta de quién se quedó el bote, que solo se resuelve en el giro (escena 7) y el remate de Neo."
+    "por_que": "La primera frase, «¡Faltan doscientos euros de la tanda común!», son 6 palabras en mitad del lío con dinero de por medio; plantea la pregunta de quién se quedó el bote, que solo se resuelve en el giro (escena 7, el sobre en el bolsillo del padre) y en el remate de Neo."
   },
   "risas_detectadas": [
     {
@@ -21,10 +21,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2026-12-14T14:15:08Z",
+  "fecha": "2026-12-14T15:12:01Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-14T14:18:53+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-14T14:18:53+00:00"
+  "render": "2026-12-14T14:18:53+00:00"
 }
