@@ -10,3 +10,9 @@ Nació la noche de la nevada grande y sus padres decían que la niña «salió y
 
 ## Revelación gradual
 Se presenta en el Capítulo 5 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 5: Ramón (la bolsa) y la nevada, en una réplica. Cap. 12: flashback de 4 s del autobús que se va. Cap. 19: cumpleaños con velas apagadas. Cap. 26: Ramón se desinfla. Objeto recurrente: Ramón.
+
+## Personalidad (resumen de la ficha, 14/12/2026)
+- **Siempre tiene frío** y se queja de él en casi cualquier réplica; lleva el frío por dentro y se calienta cuando la invitan.
+- **Lo deja todo «para la semana que viene»** («Eso lo arreglamos la semana que viene»): pide plazos y favores imposibles, y siempre acaba pagando, con retraso.
+- Le habla a **Ramón**, su bolsa de agua caliente, le pide opinión y a veces le echa la culpa.
+- Tierna, un poco dramática y agradecida; su primer amigo fue el Pintas (le fio un café). Mujer, voz de señora mayor.

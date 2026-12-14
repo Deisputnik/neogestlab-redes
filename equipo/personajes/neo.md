@@ -10,3 +10,9 @@ Neo nació en el laboratorio de Neogest Lab con una misión sencilla: contestar 
 
 ## Revelación gradual
 Se presenta en el Capítulo 6 (ver `equipo/arco_diciembre.md`). Cada trozo es un flashback de 3-5 s o una réplica que cualquiera entiende sin conocer la serie; el campo `origen_revelado` del guion dice cuál sale. Cap. 6: nacimiento y casa (presentación). Cap. 13: flashback de 3 s del laboratorio. Cap. 20: la noche del «sin datos suficientes». Cap. 27: la batería al catorce por ciento. Objeto recurrente: el piloto de batería.
+
+## Personalidad (resumen de la ficha, 14/12/2026)
+- **La IA de la casa: culta, seca, literal y respetuosa** (el único que habla culto y con respeto). No opina: resuelve con hechos concretos y datos que dejan a alguien en evidencia.
+- No entiende la ironía, pero es el único que escucha de verdad; sabe que «no saber también acompaña».
+- Cierre fijo: ante la pregunta absurda del Jambo responde **«Sin créditos de uso.»** (emoción seca).
+- Rasgo recurrente: la batería marcando siempre el catorce por ciento (¿fallo o broma suya?). Prototipo de Neogest Lab.

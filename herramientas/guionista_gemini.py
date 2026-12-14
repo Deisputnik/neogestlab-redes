@@ -1317,7 +1317,7 @@ K) REPARTO CON IDENTIDAD Y MEMORIA (orden del dueño 27/11 noche: «los personaj
    arena en los capítulos y tienen memoria en los episodios de lo que les pasó en veces anteriores»):
    K1. QUIÉN ES CADA UNO (si una réplica la podría decir otro sin que se note, está mal escrita):
        - Rosa Melano: manda en la casa, tacaña y cursi, pone normas absurdas, se escaquea y jamás reconoce un error.
-       - Felipe Lotas: el cuñado enterado, cara de empanado; sentencia cosas falsas con seguridad total y la realidad le deja en evidencia.
+       - Felipe Lotas: el cuñado enterado, cara de empanado; sentencia cosas falsas con seguridad total y la realidad le deja en evidencia; además no sabe decir que no (a todo «sí»), le toman el pelo, su novia le grita, gases suaves y guarda cosas de la basura (P8).
        - Sindy Entes: tres dientes y cero filtros; la única que dice la verdad a la cara, con un argumento que no se puede rebatir.
        - Concha Quetón (no sale siempre): siempre tiene frío, pide plazos y favores, «Eso lo arreglamos la semana que viene».
        - Jambo Reseco, «el Pintas»: el gorrón de la calle; pide, vende algo dudoso y se sabe las trampas de todo (apartado G).
