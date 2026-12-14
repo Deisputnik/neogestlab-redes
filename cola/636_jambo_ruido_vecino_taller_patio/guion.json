@@ -78,7 +78,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Esa radial no para! ¿Quién autorizó esta obra?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -86,14 +88,29 @@
       "emo": "ironia",
       "risa": true,
       "t": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
-      "por_que_hace_gracia": "Humor negro celebrando que las vibraciones de la radial sustituyen al dentista que no puede pagar."
+      "por_que_hace_gracia": "Humor negro celebrando que las vibraciones de la radial sustituyen al dentista que no puede pagar.",
+      "v": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "pregunta",
       "t": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
-      "por_que_hace_gracia": "Felipe señala la contradicción física en la coartada de Rosa sobre el origen del ruido."
+      "por_que_hace_gracia": "Felipe señala la contradicción física en la coartada de Rosa sobre el origen del ruido.",
+      "v": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -104,7 +121,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
-      "por_que_hace_gracia": "Aprovecha las sospechas vecinales para venderle tapones a quien supuestamente denuncia el ruido."
+      "por_que_hace_gracia": "Aprovecha las sospechas vecinales para venderle tapones a quien supuestamente denuncia el ruido.",
+      "v": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -128,6 +147,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
       }
     },
     {
@@ -139,7 +166,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
-      "por_que_hace_gracia": "El Pintas aprovecha la mención del funeral para pedir limosna de forma oportunista y descarada."
+      "por_que_hace_gracia": "El Pintas aprovecha la mención del funeral para pedir limosna de forma oportunista y descarada.",
+      "v": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -148,7 +177,17 @@
       "giro": true,
       "risa": true,
       "t": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
-      "por_que_hace_gracia": "Expone de golpe la hipocresía de Rosa: su padre pica su salón mientras ella denuncia."
+      "por_que_hace_gracia": "Expone de golpe la hipocresía de Rosa: su padre pica su salón mientras ella denuncia.",
+      "v": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
@@ -159,7 +198,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
-      "por_que_hace_gracia": "Remata la hipocresía invitando a Rosa a imponerse la multa que pedía para los vecinos."
+      "por_que_hace_gracia": "Remata la hipocresía invitando a Rosa a imponerse la multa que pedía para los vecinos.",
+      "v": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+      "risa": false
     },
     {
       "e": "remate",
@@ -171,21 +212,52 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
-      "por_que_hace_gracia": "Neo resume con frialdad el absurdo: Rosa movilizó al edificio contra las obras de su padre."
+      "por_que_hace_gracia": "Neo resume con frialdad el absurdo: Rosa movilizó al edificio contra las obras de su padre.",
+      "v": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+      "t": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-14T00:16:15Z",
   "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -219,5 +291,7 @@
       "premisa": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, mientras encubre que la usa su propio padre en casa."
     }
   },
-  "_reparado_de_revisar": "2026-12-14T02:16:47Z"
+  "_reparado_de_revisar": "2026-12-14T02:16:47Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-14T00:16:15Z"
 }

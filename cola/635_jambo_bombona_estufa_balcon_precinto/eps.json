@@ -1,0 +1,220 @@
+[
+  {
+    "slug": "635_jambo_bombona_estufa_balcon_precinto",
+    "set": "cocina3d",
+    "hora": 14,
+    "moraleja": "Ahorrar en gas pasando frío congela cualquier amistad.",
+    "titulo_fijo": "CUANDO COMPARTES LA BOMBONA DE BUTANO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Quién se ha fundido la bombona?",
+        "t": "¿Quién se ha fundido la bombona?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+        "t": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+        "t": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "miedo",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Mi primo de Bolivia ya traería gas! ¡Cómeme los huevos!",
+        "t": "¡Mi primo de Bolivia ya traería gas! ¡Cómeme los huevos!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "set": "salon2",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Ponme sopa caliente! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Ponme sopa caliente! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+        "t": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flores"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldito para ella y yo tiritando!",
+        "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldito para ella y yo tiritando!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Helé la casa por un ligue y ni probé el caldo!",
+        "t": "¡Helé la casa por un ligue y ni probé el caldo!",
+        "p": [
+          "felipe",
+          "neo"
+        ],
+        "emo": "llora",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "auriculares"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+        "t": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Ahorrar en gas pasando frío congela cualquier amistad.",
+        "t": "Ahorrar en gas pasando frío congela cualquier amistad.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si respiro hondo gasto el calor que pagó otro?",
+        "t": "¿Si respiro hondo gasto el calor que pagó otro?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 170,
+    "titulo_capitulo": "Caldo con butano ajeno"
+  }
+]

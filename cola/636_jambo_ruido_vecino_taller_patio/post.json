@@ -1,0 +1,48 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando el vecino monta un taller en el patio\nMándaselo al vecino que ya sabes.\n¿De quién es la radial que retumba en el patio? Contesta con una palabra.\nSiguiente: la fianza del balcón alquilado como suite de lujo. Sigue @neogestlab para no perdértelo.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-19T08:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr20 (equipo/casos_reales.md): informe municipal sobre ordenanzas de ruido y mediación vecinal"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr20 (equipo/casos_reales.md), anonimizado: Denuncias ciudadanas por ruidos de obras fuera de horario y peritajes acústicos en comunidades de propietarios. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si los decibelios no se comen por qué me quitan el hambre?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: la fianza del balcón alquilado como suite de lujo.",
+  "youtube": {
+    "titulo": "Cuando el vecino monta un taller en el patio 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa intenta multar al vecindario por ruidos ilegales en el patio, pero la maquinaria la estaba usando su padre. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando el vecino monta un taller en el patio\nCompártelo con el vecino que ya sabes 😂\n¿De quién es la radial que retumba en el patio? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 175,
+  "titulo_capitulo": "Radial en el patio",
+  "gancho_favorito": "¿Quién es el vecino ruidoso que no te deja dormir la siesta?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}
