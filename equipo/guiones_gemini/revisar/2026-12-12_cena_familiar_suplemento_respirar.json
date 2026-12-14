@@ -20,7 +20,7 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "enfado",
-      "t": "¿Por qué nos cobras cuarenta del menú?",
+      "t": "¿Por qué nos cobras cuarenta por este menú?",
       "p": [
         "felipe",
         "rosa"
@@ -53,14 +53,61 @@
     },
     {
       "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón interrumpe la bronca de la mesa para pedir limosna sin disimulo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "set": "cocina2",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡Madre mía! El ticket del menú marca solo quince euros.",
+      "por_que_hace_gracia": "Descubren a escondidas en la cocina que la organizadora inflaba descaradamente el menú."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "t": "¡En El Salvador un menú limpio no se le infla al pariente!",
+      "por_que_hace_gracia": "El cuñado compara indignado la honradez de su tierra con el atraco en la mesa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Ese menú es un robo total!",
+      "por_que_hace_gracia": "Un pedigüeño da lecciones de decencia moral sobre no engañar con el menú."
+    },
+    {
+      "e": "gag",
       "h": "rosa",
       "emo": "chulea",
       "p": [
         "rosa",
         "padre"
       ],
-      "t": "¡Cobro suplemento por respirar en esta mesa!",
-      "por_que_hace_gracia": "Rosa defiende con cinismo cobrar dinero extra por el aire a sus propios parientes.",
+      "t": "¡Exijo un suplemento de dinero por aguantar a esta familia!",
+      "por_que_hace_gracia": "Rosa defiende con cinismo cobrar extra a sus parientes por aguantar la cena.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -75,52 +122,6 @@
       }
     },
     {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "susurra",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón del barrio interrumpe la bronca familiar para pedir limosna sin venir a cuento."
-    },
-    {
-      "e": "gag",
-      "h": "sindy",
-      "emo": "sorpresa",
-      "giro": true,
-      "risa": true,
-      "p": [
-        "sindy",
-        "felipe"
-      ],
-      "t": "¡Hostia! La factura del menú marcaba quince euros por persona.",
-      "por_que_hace_gracia": "Descubren a escondidas en la cocina que la organizadora inflaba descaradamente el precio del menú."
-    },
-    {
-      "e": "gag",
-      "h": "felipe",
-      "emo": "enfado",
-      "p": [
-        "sindy",
-        "felipe"
-      ],
-      "t": "¡En El Salvador el menú cuesta tres dólares netos!",
-      "por_que_hace_gracia": "El cuñado compara indignado la honradez de su tierra con el atraco en la mesa familiar."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "ironia",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Estafar con el menú es pecado!",
-      "por_que_hace_gracia": "Un pedigüeño callejero dando lecciones de decencia moral sobre no timar a la familia."
-    },
-    {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
@@ -129,8 +130,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el menú cuesta quince. Rosa infló la cuenta veinticinco euros por cabeza.",
-      "por_que_hace_gracia": "Neo desglosa con frialdad contable la estafa matemática que Rosa organizó contra todos."
+      "t": "Dato: el menú cuesta quince, pero Rosa cobró cuarenta para quedarse veinticinco.",
+      "por_que_hace_gracia": "Neo desglosa con frialdad contable la estafa exacta que perpetró Rosa."
     },
     {
       "e": "cierre",
@@ -167,7 +168,7 @@
     },
     {
       "escena": 8,
-      "frase": "Dato: el menú cuesta quince. Rosa infló la cuenta veinticinco euros por cabeza.",
+      "frase": "Dato: el menú cuesta quince, pero Rosa cobró cuarenta para quedarse veinticinco.",
       "por_que_incomoda": "Estafar económicamente a los propios familiares en una comida festiva sin el menor remordimiento."
     }
   ],
@@ -189,14 +190,14 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación"
+      "HILO: entra un personaje nuevo en el último tercio (rosa): el final se juega con los que ya estaban"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T11:25:20Z"
+    "fecha": "2026-12-14T15:31:14Z"
   }
 }

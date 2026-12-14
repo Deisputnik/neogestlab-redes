@@ -21,7 +21,7 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "sorpresa",
-      "t": "¿Quién me cobra dos euros de aduana?",
+      "t": "¿Quién me cobra por este paquete retenido?",
       "p": [
         "felipe",
         "rosa"
@@ -30,27 +30,15 @@
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Pagaste el timo del SMS, memo! ¡Felipe Lotas!",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Es la estafa de paquetería digital, alma de cántaro!",
       "p": [
-        "rosa",
-        "padre"
+        "sindy",
+        "felipe"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Señala la ingenuidad de caer en una estafa digital obvia y barata.",
-      "cast": {
-        "padre": {
-          "x": 0.46,
-          "flip": true
-        },
-        "rosa": {
-          "x": 0.63,
-          "flip": true,
-          "scale": 0.94,
-          "detras": true
-        }
-      }
+      "por_que_hace_gracia": "Sindy se burla de la ingenuidad tecnológica del vecino al caer en la estafa."
     },
     {
       "e": "gag",
@@ -86,8 +74,8 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo rescato furgonetas. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener ni furgoneta ni permiso."
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener furgoneta ni permiso."
     },
     {
       "e": "gag",
@@ -98,7 +86,7 @@
         "felipe"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho tributario."
+      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho."
     },
     {
       "e": "gag",
@@ -111,8 +99,8 @@
         "felipe"
       ],
       "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Si el remitente del paquete eres tú mismo, zoquete!",
-      "por_que_hace_gracia": "Descubre que el timado pagó por liberarse a sí mismo un envío ridículo."
+      "t": "¡Pero qué dices, loco! ¡Si el paquete lo enviaste tú mismo!",
+      "por_que_hace_gracia": "Descubre que el timado pagó por liberarse a sí mismo un envío propio."
     },
     {
       "e": "gag",
@@ -147,7 +135,7 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Resuelto: nadie te robaba aduanas. Pagaste dos euros por abrir tu propio paquete olvidado.",
+      "t": "Resuelto: nadie robaba el paquete aduanero. Pagaste por recibir tu propia ropa vieja.",
       "por_que_hace_gracia": "Desglosa con frialdad matemática la tontería de pagar por pertenencias propias."
     },
     {
@@ -167,7 +155,7 @@
     "resumen": "Mensajes fraudulentos de paquetería exigen micropagos para liberar supuestos envíos retenidos y robar datos."
   },
   "pregunta_final": {
-    "id": "",
+    "id": "pf154",
     "tema": "aduanas y paquetes",
     "texto": "¿Si me mando una carta vacía pago impuestos por el aire?",
     "respuesta_neo": "Sin créditos de uso."
@@ -207,15 +195,14 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
-      "giro sin sembrar: «paquete» debe salir en el gancho o en los dos primeros golpes Y en el golpe del giro"
+      "HILO: entra un personaje nuevo en el último tercio (rosa): el final se juega con los que ya estaban"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T11:32:37Z"
+    "fecha": "2026-12-14T15:32:57Z"
   }
 }
