@@ -26,7 +26,7 @@ estado = {
     "voz": {"eleven_caracteres": int(chars[-1]) if chars and definitivo == "1" else 0, "definitivo": definitivo == "1"},
     "atribucion": "Música de la serie: biblioteca del estudio (Pixabay «comedia»), la misma del flujo.",
     "duracion": round(dur, 2), "escenas": len(ep.get("escenas") or []), "titulo": titulo.capitalize(),
-    "post": {"texto": f"{titulo.capitalize()}. {ep.get('moraleja', '')}".strip(), "hashtags": ["#ElJamboQueSabe", "#HumorNegro", "#Neogestlab", "#Humor"]},
+    "post": {"texto": f"{titulo.capitalize()}. {ep.get('moraleja', '')}".strip(), "hashtags": (["#sabiasque", "#curiosidades", "#serieeljambo", "#Neogestlab"] if ep.get("casa_pos") == 1 else ["#ElJamboQueSabe", "#HumorNegro", "#Neogestlab", "#Humor"])},
     "mp4": f"{job}.mp4",
 }
 json.dump(estado, open(f"/tmp/{job}.estado.json", "w"), ensure_ascii=False, indent=2)

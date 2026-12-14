@@ -125,6 +125,26 @@ def normalizar(data, preset, definitivo):
     return {"brand": {"watermark": bool((preset.get("marca") or {}).get("firma", True))}, "scenes": escenas}
 
 
+def contexto_promo(preset):
+    """Formato «Promo de app» (equipo/DIRECTIVA_VIGENTE.md §3 y cierre obligatorio): ANTES/DESPUÉS, solo funciones verificadas y cierre con la prueba gratuita."""
+    slug = str(preset.get("app") or "").strip()
+    ruta = os.path.join(AQUI, "..", "equipo", "hechos_verificados.json")
+    app = ((cargar_json(ruta) or {}).get("apps") or {}).get(slug) if os.path.exists(ruta) else None
+    if not app:
+        raise SystemExit(f"Promo: la app «{slug}» no está en equipo/hechos_verificados.json (elige una de la lista)")
+    cierre = app.get("cta") or "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso. Enlace en el perfil."
+    return (
+        f"\n\nFORMATO PROMO DE APP «{app.get('nombre')}» (reglas del dueño, obligatorias):\n"
+        "- Duración 25-45 s; el gancho (segundo cero) es una situación real de un autónomo o pyme o lo que NO hacen las demás apps (IA, cámara, lectura de documentos); nunca un saludo ni funciones básicas.\n"
+        "- Estructura ANTES/DESPUÉS con bucle de retención: problema real → pregunta → la app lo resuelve en pantalla con datos ficticios → resultado.\n"
+        "- Silencios ≤ 1,5 s. Ninguna app se presenta para un solo sector. Nunca la URL en pantalla: «Enlace en el perfil».\n"
+        f"- SOLO puedes afirmar estas funciones verificadas (nada más, ninguna cifra ni precio inventados):\n  * " + "\n  * ".join(str(x) for x in app.get("hechos_verificados") or []) + "\n"
+        f"- PROHIBIDO afirmar: {app.get('prohibido_afirmar') or '(nada extra)'}\n"
+        f"- La ÚLTIMA escena (≤ 3 s) dice y escribe exactamente: «{cierre}»\n"
+        "- Prohibido «comenta X y te envío» y «palabra clave → DM».\n"
+        f"- Público: {app.get('publico') or 'autónomos y pymes'}.\n")
+
+
 def main():
     payload = cargar_json(sys.argv[1])
     salida = sys.argv[2]
@@ -134,7 +154,8 @@ def main():
     dur_obj = int(preset.get("duracion") or 30)
     extra = (preset.get("instrucciones") or "").strip()
     fondos = [u for u in (preset.get("fondos") or []) if isinstance(u, str)]
-    ctx = f"Duración objetivo: {dur_obj} s. Ritmo: {preset.get('ritmo', 'normal')}. Fondos disponibles: {fondos or 'ninguno (usa degradado)'}. {('Instrucciones fijas del usuario: ' + extra) if extra else ''}"
+    promo = contexto_promo(preset) if preset.get("formato") == "promo" and modo != "spec" else ""
+    ctx = promo + f"Duración objetivo: {dur_obj} s. Ritmo: {preset.get('ritmo', 'normal')}. Fondos disponibles: {fondos or 'ninguno (usa degradado)'}. {('Instrucciones fijas del usuario: ' + extra) if extra else ''}"
     try:
         if modo == "spec":
             data = payload.get("spec") or {}

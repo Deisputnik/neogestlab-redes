@@ -41,7 +41,7 @@ def fichas():
     return "\n\n".join(out)
 
 
-def bloque_encargo(p):
+def ajustes(p):
     pre = p.get("preset") or {}
     lineas = []
     prot = (pre.get("protagonista") or "").strip().lower()
@@ -53,7 +53,11 @@ def bloque_encargo(p):
         lineas.append("- En este episodio NO sale el padre de Rosa.")
     if pre.get("instrucciones"):
         lineas.append(f"- Instrucciones de estilo del dueño: {pre['instrucciones']}")
-    extra = "\n".join(lineas) or "- (sin ajustes extra)"
+    return "\n".join(lineas) or "- (sin ajustes extra)"
+
+
+def bloque_encargo(p):
+    extra = ajustes(p)
     if p["modo"] == "guion":
         cuerpo = (
             "El dueño YA HA ESCRITO el guion del capítulo (abajo). RESPETA SUS FRASES: no las reescribas ni cambies su sentido; solo puedes partir una réplica muy larga o "
@@ -101,31 +105,51 @@ def numero(job):
     return 800 + int(hashlib.sha1(job.encode()).hexdigest(), 16) % 100
 
 
+def hecho_del_dueno(p):
+    """«¿Sabías que?»: lo que escribe el dueño ES el dato (él responde de que es verdad). El prompt del flujo solo deja a Neo decir cifras de este dato."""
+    return {"id": "lab", "dato": p["texto"].strip()[:1500], "fuentes": []}
+
+
 def episodio_nuevo(p, job, avisos):
-    g = pedir(G._prompt(1) + bloque_encargo(p))
+    pre = p.get("preset") or {}
+    sabias = pre.get("formato") == "sabias_que"
+    hecho = hecho_del_dueno(p) if sabias else None
+    if sabias:
+        prompt = G._prompt_sabias_que(hecho) + "\n\nAJUSTES DEL DUEÑO (no cambian ninguna regla de arriba):\n" + ajustes(p) + \
+            "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas()
+    else:
+        prompt = G._prompt(1) + bloque_encargo(p)
+    g = pedir(prompt)
     g["escenas"] = limpiar_escenas(g.get("escenas") or [])
     if not g["escenas"]:
         raise SystemExit("ERROR: el guion devuelto no trae escenas.")
+    if sabias:
+        FS.aplicar_formato_sabias_que(g, hecho)      # formato, casa justo tras la frase (0,7 s) y dato: lo pone el código, no el modelo
     G._normalizar_escenas(g["escenas"])
     try:
         G._normalizar_estancias(g, g["escenas"])
     except Exception as e:  # noqa: BLE001
         avisos.append(f"estancias: {e}")
-    FS.normalizar_padre(g["escenas"])
-    g.setdefault("set", (p.get("preset") or {}).get("set") or "salon3d")
+    g.setdefault("set", pre.get("set") or "salon3d")
     g.setdefault("hora", 19)
     g.setdefault("moraleja", "Quien mucho promete, poco cumple.")
     g.setdefault("titulo_fijo", (p.get("titulo") or g.get("slug") or "El Jambo que sabe").upper()[:70])
     try:
-        for m in G._validar(copy.deepcopy(g)) or []:
+        for m in (G._validar_sabias_que(copy.deepcopy(g), hecho) if sabias else G._validar(copy.deepcopy(g))) or []:
             avisos.append(str(m)[:200])
     except Exception as e:  # noqa: BLE001
         avisos.append(f"validador del flujo no aplicable: {str(e)[:120]}")
-    gg = M.construir_guion(g, g["escenas"])
+    escenas, prob = M.preparar(g)                     # misma normalización de escenas que el montaje del flujo
+    avisos.extend(prob)
+    FS.normalizar_padre(escenas)
+    gg = M.construir_guion(g, escenas)                # añade el final de la serie (Jambo pregunta absurda, Neo «Sin créditos de uso.»)
     slug = f"{numero(job)}_{re.sub(r'[^a-z0-9]+', '-', str(g.get('slug') or 'lab').lower()).strip('-')[:30] or 'lab'}"
-    ep = M.construir_eps(gg, gg["escenas"], slug)[0]
-    ep.pop("capitulo", None)           # el laboratorio no gasta números de capítulo de la serie ni pinta «CAPÍTULO N»
+    ep = M.construir_eps(gg, gg["escenas"], slug)[0]   # trae casa_pos/casa_dur si es «¿Sabías que?»
+    ep.pop("capitulo", None)           # el laboratorio no gasta números de capítulo de la serie: solo si el dueño lo pide en el ajuste
     ep.pop("titulo_capitulo", None)
+    if not sabias and str(pre.get("capitulo") or "").strip().isdigit():
+        ep["capitulo"] = int(pre["capitulo"])
+        ep["titulo_capitulo"] = (str(pre.get("titulo_capitulo") or "").strip() or ep.get("titulo_fijo") or "").capitalize()[:80]
     return ep
 
 
@@ -167,10 +191,7 @@ def main():
         limpiar_escenas(ep["escenas"])
         FS.normalizar_padre(ep["escenas"])
     else:
-        limpiar_escenas(ep["escenas"])
-        for e in ep["escenas"]:       # en edición a mano `t` sigue a `v` si el dueño solo tocó la voz
-            if e.get("t_manual") is None and e.get("v"):
-                e["t"] = e["t"] if e.get("t") and e["t"] != e["v"] else e["v"]
+        limpiar_escenas(ep["escenas"])   # edición a mano: el guion ya viene montado (con su final), se pasa tal cual
     if not str(ep["slug"])[:3].isdigit():
         ep["slug"] = f"{numero(job)}_{ep['slug']}"
     with open(salida, "w", encoding="utf-8") as f:
