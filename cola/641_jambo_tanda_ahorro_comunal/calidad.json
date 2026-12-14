@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio con hilo coherente (tanda de ahorro → falta el bote → se descubre que el padre de Rosa finge estar enfermo para quedarse el dinero y comprarse cupones → remate de Neo lo destapa). Gancho con cifra y pregunta abierta en el segundo 0, al menos cuatro golpes con mecanismo reconocible, giro sembrado (el sobre asomando) y pagado en el remate, caso real citado y anonimizado sin marcas ni nombres propios en voz. Técnica y marca correctas: 1080x1920, 66.1s, -14.14 LUFS, pico -1.31 dB, sin silencios, apertura en frío con título desde el fotograma 0 y casa tras el primer golpe, isotipo 2026 correcto en insignia y tarjeta de cierre sin plano de casa. V1-V7 (bloqueantes en v7) y bloque V8 de risa/gancho superados.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¡Faltan doscientos euros de la tanda común!') son 6 palabras, dicha en mitad del lío, con una cifra de dinero concreta, y plantea la pregunta de quién se quedó el bote, que solo se contesta con el giro y el remate final de Neo."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Qué pasa, loco! ¡Robé la pensión de mi madre para esa tanda!",
+      "mecanismo": "Desvergüenza: el Jambo confiesa sin ningún pudor un delito contra su propia madre, como si fuera un logro, justo tras el drama del gancho."
+    },
+    {
+      "frase": "¡Me da un soponsio al corasón! Rosita, guarda la bolsa.",
+      "mecanismo": "Lógica absurda defendida en serio: el padre finge un infarto en el acto para que su hija esconda el dinero, mezclando salud y botín con total naturalidad."
+    },
+    {
+      "frase": "¡Ese sobre de la tanda asoma del bolsillo del abuelo!",
+      "mecanismo": "Recuperación/giro: pilla en directo al 'enfermo' con el sobre entero asomando, volviendo cómico el fingimiento anterior del soponcio."
+    },
+    {
+      "frase": "Custodio sobres por comisión. Dame algo, por mis hijos.",
+      "mecanismo": "Desvergüenza con nombre de estrategia: el Pintas disfraza de 'cargo oficial' el sacar tajada del lío ajeno."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T14:13:35Z",
+  "revisor": "Calidad (API)"
+}
