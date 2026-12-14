@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-14 00:11 UTC",
+ "hora_utc": "2026-12-14 00:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -116,7 +116,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.5,
+   "horas_para_salir": 18.4,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
