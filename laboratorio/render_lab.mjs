@@ -19,7 +19,7 @@ catch { ex('gh', ['release', 'create', 'laboratorio', '-R', REPO, '-t', 'laborat
 
 try {
   // 1) voces
-  const rv = spawnSync('node', [`${here}/voz_lab.mjs`, specFile, `${W}/voces`], { encoding: 'utf8', env: { ...process.env, LAB_DEFINITIVO: definitivo ? '1' : '0', LAB_RITMO: preset.ritmo || 'normal' } });
+  const rv = spawnSync('node', [`${here}/voz_lab.mjs`, specFile, `${W}/voces`], { encoding: 'utf8', env: { ...process.env, LAB_DEFINITIVO: definitivo ? '1' : '0', LAB_RITMO: preset.ritmo || 'normal', MAX_ELEVEN_CHARS: String(Math.min(8000, Math.max(500, +preset.tope_eleven || 2500))) } });
   if (rv.stdout) console.log(rv.stdout);
   if (rv.status !== 0) throw new Error((/ESPERA_VOZ: ([^\n]*)/.exec(rv.stderr || '') || [, (rv.stderr || 'fallo de voz').slice(-300)])[1]);
   const vz = JSON.parse(rv.stdout.trim().split('\n').pop()); estado.voz = vz;

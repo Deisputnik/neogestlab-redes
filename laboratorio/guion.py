@@ -32,6 +32,7 @@ Devuelves SOLO un JSON con esta forma exacta:
    "voice": {"text": "frase que dice la voz"}}]}
 Reglas:
 - Escena 1 = gancho: el texto en pantalla del segundo cero tiene como máximo 8 palabras y no hay saludo ni presentación.
+- Un capítulo largo se reparte en tantas escenas como haga falta (de 3 a 5 segundos cada una, máximo 60); no resumas ni recortes un guion que te den.
 - Una idea por escena. La voz de cada escena es una o dos frases cortas (unas 2,5 palabras por segundo). `duration` es una estimación de lo que dura esa frase.
 - En `text` puedes resaltar palabras con *asteriscos*. `y` va de 0.15 a 0.75 (fracción de la altura). `start` en segundos dentro de la escena.
 - NO inventes funciones, cifras, precios, nombres ni datos que no estén en lo que te da el usuario. Si falta algo, no lo afirmes.
@@ -50,7 +51,7 @@ def cargar_json(ruta):
         return json.load(f)
 
 
-def gemini_json(usuario, max_tokens=6000):
+def gemini_json(usuario, max_tokens=16000):
     import cliente_gemini as CG
     cl = CG.crear()
     r = cl.messages.create(model="x", max_tokens=max_tokens, system=SISTEMA, messages=[{"role": "user", "content": usuario}])
@@ -63,7 +64,7 @@ def reparto_por_frases(texto, preset):
     """Sin Gemini: una escena por frase. La primera, con su texto como gancho (recortado a 8 palabras)."""
     frases = [f.strip() for f in re.split(r"(?<=[.!?¿?…])\s+|\n+", texto) if f.strip()]
     escenas = []
-    for i, f in enumerate(frases[:14]):
+    for i, f in enumerate(frases[:60]):
         corto = " ".join(f.split()[:8]).rstrip(",;:")
         escenas.append({"duration": max(2.5, n_palabras(f) / PALABRAS_SEG + 0.4),
                         "background": {"type": "gradient"},
