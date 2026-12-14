@@ -4,7 +4,7 @@
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 70 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1079 min (mínimo 1200))"
@@ -171,7 +171,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 25
+  "aprobadas": 24
  },
  "cola": {
   "neo_futuros": 18,
