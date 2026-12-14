@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T22:22:14+00:00",
+ "generado": "2026-12-14T19:12:54+00:00",
  "modo": "foto de YouTube Studio del 2026-12-11 (respaldo)",
  "metrica": "se_queda_pct",
  "fuentes": {
@@ -8,7 +8,7 @@
  },
  "faltan": "el alcance https://www.googleapis.com/auth/yt-analytics.readonly en el token YOUTUBE_REFRESH_TOKEN (guía: equipo/youtube_analytics_alcance.md)",
  "excluidas": 0,
- "nota_llm": "redactado por gemini-3.5-flash con las cifras reales",
+ "nota_llm": "sin LLM (HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experien): solo estadística",
  "reglas": [
   "- duración = «≤35 s»: % que se queda viendo (Studio) 33.0% frente a 39.2% en el resto (-6.2; N=12 vs 35; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
   "- protagonista = «rosa»: % que se queda viendo (Studio) 45.4% frente a 37.4% en el resto (+8.0; N=8 vs 27; N aceptable; dentro del ruido) → repetirlo.",
