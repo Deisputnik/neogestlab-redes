@@ -1,0 +1,208 @@
+[
+  {
+    "slug": "638_jambo_freidora_devolucion_trece_dias",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "Quien estrena con trampa, paga la grasa.",
+    "titulo_fijo": "CUANDO USAS ALGO PARA DEVOLVERLO EL DÍA CATORCE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Quién me niega cien pavos por la freidora?",
+        "t": "¿Quién me niega cien pavos por la freidora?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+        "t": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡No cosines con tanta grasa! ¡Eso es un problema de mi corasón!",
+        "t": "¡No cosines con tanta grasa! ¡Eso es un problema de mi corasón!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "miedo",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+        "t": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "set": "cocina3d",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+        "p": [
+          "jambo",
+          "felipe"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+        "t": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "set": "salon3d",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+        "t": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+        "p": [
+          "jambo",
+          "sindy"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Esos restos venían de fábrica! ¡Que decida Neo ahora!",
+        "t": "¡Esos restos venían de fábrica! ¡Que decida Neo ahora!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+        "t": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien estrena con trampa, paga la grasa.",
+        "t": "Quien estrena con trampa, paga la grasa.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si meto la freidora vacía engorda el aire?",
+        "t": "¿Si meto la freidora vacía engorda el aire?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 150,
+    "titulo_capitulo": "Devolución con grasa"
+  }
+]

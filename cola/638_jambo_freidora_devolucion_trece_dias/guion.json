@@ -37,7 +37,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¿Quién me niega cien pavos por la freidora?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -45,7 +47,11 @@
       "emo": "ironia",
       "risa": true,
       "t": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
-      "por_que_hace_gracia": "Compara el supuesto defecto de fábrica con la suciedad evidente por uso intensivo."
+      "por_que_hace_gracia": "Compara el supuesto defecto de fábrica con la suciedad evidente por uso intensivo.",
+      "v": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -68,7 +74,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡No cosines con tanta grasa! ¡Eso es un problema de mi corasón!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -81,7 +89,9 @@
       ],
       "plano": "medio",
       "t": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "El cuñado justifica la suciedad extrema usando un consejo absurdo de redes sociales."
+      "por_que_hace_gracia": "El cuñado justifica la suciedad extrema usando un consejo absurdo de redes sociales.",
+      "v": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -93,7 +103,15 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El buscavidas ofrece un servicio inútil a cambio de dinero inmediato."
+      "por_que_hace_gracia": "El buscavidas ofrece un servicio inútil a cambio de dinero inmediato.",
+      "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "fiesta"
+      }
     },
     {
       "e": "gag",
@@ -108,7 +126,8 @@
       "giro": true,
       "risa": true,
       "t": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
-      "por_que_hace_gracia": "Descubrimiento gráfico que desmonta la mentira de que el aparato era nuevo."
+      "por_que_hace_gracia": "Descubrimiento gráfico que desmonta la mentira de que el aparato era nuevo.",
+      "v": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!"
     },
     {
       "e": "gag",
@@ -120,7 +139,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
-      "por_que_hace_gracia": "El gorrón reclama como propia la comida grasienta abandonada en el electrodoméstico."
+      "por_que_hace_gracia": "El gorrón reclama como propia la comida grasienta abandonada en el electrodoméstico.",
+      "v": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -144,7 +165,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Esos restos venían de fábrica! ¡Que decida Neo ahora!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -156,13 +179,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
-      "por_que_hace_gracia": "Neo desglosa con fría precisión cronológica la estafa respondiendo a la pregunta inicial."
+      "por_que_hace_gracia": "Neo desglosa con fría precisión cronológica la estafa respondiendo a la pregunta inicial.",
+      "v": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Quien estrena con trampa, paga la grasa.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Quien estrena con trampa, paga la grasa.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si meto la freidora vacía engorda el aire?",
+      "t": "¿Si meto la freidora vacía engorda el aire?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 150,
@@ -214,8 +270,6 @@
     "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-12T08:13:36Z",
   "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -253,5 +307,7 @@
       "premisa": "Rosa intenta devolver una freidora llena de grasa tras usarla trece días para recuperar cien euros pero los torreznos cocinados la delatan."
     }
   },
-  "_reparado_de_revisar": "2026-12-14T06:26:19Z"
+  "_reparado_de_revisar": "2026-12-14T06:26:19Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-12T08:13:36Z"
 }

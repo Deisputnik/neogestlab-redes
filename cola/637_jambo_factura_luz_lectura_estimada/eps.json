@@ -1,0 +1,201 @@
+[
+  {
+    "slug": "637_jambo_factura_luz_lectura_estimada",
+    "set": "cocina3d",
+    "hora": 21,
+    "moraleja": "Lectura estimada suele ser estafa duplicada.",
+    "titulo_fijo": "CUANDO LLEGA LA FACTURA ESTIMADA DE LA LUZ",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Trescientos euros de recibo en agosto! ¿Quién?",
+        "t": "¡Trescientos euros de recibo en agosto! ¿Quién?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Yo no fui; a oscuras la miseria nos iguala.",
+        "t": "Yo no fui; a oscuras la miseria nos iguala.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Hasiendo cuentas me muero. ¡Eso es un problema de mi corasón!",
+        "t": "Hasiendo cuentas me muero. ¡Eso es un problema de mi corasón!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "miedo",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Es consumo fantasma, no del corazón. Lo vi en Tok Tok.",
+        "t": "Es consumo fantasma, no del corazón. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "set": "salon3d",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Yo pongo velas de cementerio. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Yo pongo velas de cementerio. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Coño! Sindy Entes lee que este recibo cobró agosto estando vacíos.",
+        "t": "¡Coño! Sindy Entes lee que este recibo cobró agosto estando vacíos.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "sorpresa",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+        "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡El Pintas de okupa! ¡Que lo resuelva el Neo!",
+        "t": "¡El Pintas de okupa! ¡Que lo resuelva el Neo!",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el recibo fue estimado. El contador ni giró. El Pintas durmió bajo el aire apagado creyendo que enfriaba.",
+        "t": "Dato: el recibo fue estimado. El contador ni giró. El Pintas durmió bajo el aire apagado creyendo que enfriaba.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Lectura estimada suele ser estafa duplicada.",
+        "t": "Lectura estimada suele ser estafa duplicada.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si desenchufo la nevera el hielo guarda el dinero?",
+        "t": "¿Si desenchufo la nevera el hielo guarda el dinero?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 152,
+    "titulo_capitulo": "Vatios fantasmas"
+  }
+]

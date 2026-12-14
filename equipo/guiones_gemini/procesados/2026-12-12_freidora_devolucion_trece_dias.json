@@ -1,0 +1,259 @@
+{
+  "slug": "freidora-devolucion-trece-dias",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien estrena con trampa, paga la grasa.",
+  "recuerdo": "Como la sartén quemada que colaste la semana pasada.",
+  "titulo_fijo": "CUANDO USAS ALGO PARA DEVOLVERLO EL DÍA CATORCE",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Rosa recuperará cien pavos por su freidora usada?",
+  "giro": "La freidora no tenía defecto sino restos fósiles de torreznos quemados.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón viral de devolver compras online tras usarlas al límite con humor negro.",
+  "ambito": "compras",
+  "chiste_base": "Una mujer usa una freidora a diario durante trece días y exige devolución alegando defecto de fábrica hasta que aparecen los restos.",
+  "resumen": "Rosa intenta devolver una freidora llena de grasa diciendo que vino rota y Neo demuestra que cocinó trece cenas en ella.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¿Quién me niega cien pavos por la freidora?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "t": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "por_que_hace_gracia": "Compara el supuesto defecto de fábrica con la suciedad evidente por uso intensivo."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡No cosines con tanta grasa! ¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El padre exagera el riesgo médico con seseo ante la comida sucia.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "cocina3d",
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "El cuñado justifica la suciedad extrema usando un consejo absurdo de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El buscavidas ofrece un servicio inútil a cambio de dinero inmediato."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "giro": true,
+      "risa": true,
+      "t": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+      "por_que_hace_gracia": "Descubrimiento gráfico que desmonta la mentira de que el aparato era nuevo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+      "por_que_hace_gracia": "El gorrón reclama como propia la comida grasienta abandonada en el electrodoméstico."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "¡Esos restos venían de fábrica! ¡Que decida Neo ahora!",
+      "por_que_hace_gracia": "Rosa mantiene su estafa incluso ante pruebas comestibles pegadas dentro del aparato.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+      "por_que_hace_gracia": "Neo desglosa con fría precisión cronológica la estafa respondiendo a la pregunta inicial."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien estrena con trampa, paga la grasa.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 150,
+  "titulo_capitulo": "Devolución con grasa",
+  "avance_siguiente": "Siguiente: las multas que Rosa cobra en el chat vecinal por poner fotos.",
+  "origen_revelado": "Rosa guarda todas las cajas vacías debajo de la cama para revenderlas.",
+  "caso_real": {
+    "caso_id": "cr10",
+    "tipo_fuente": "nota informativa de consumo",
+    "resumen": "El plazo de catorce días para devoluciones online exige entregar los artículos sin deterioro por uso indebido."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "electrodomésticos",
+    "texto": "¿Si meto la freidora vacía engorda el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
+  },
+  "gancho_favorito": "¿Eres de los que devuelven la ropa sudada o de los que pagan callados?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "por_que_incomoda": "Normalizar freír sin parar mientras se finge pobreza extrema ante el comercio."
+    },
+    {
+      "escena": 6,
+      "frase": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+      "por_que_incomoda": "Aceptar con indiferencia comer restos grasientos guardados en un aparato que devuelves."
+    }
+  ],
+  "siembra": {
+    "palabra": "freidora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa culpa a Felipe de haber dejado torreznos en la freidora."
+    }
+  ],
+  "premisa_una_frase": "Rosa intenta devolver una freidora usada en el último día de plazo y la comida que dejó dentro la delata.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-12T08:13:36Z",
+  "_reparaciones": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T06:26:19Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+          "mecanismo": "comparacion imposible"
+        },
+        {
+          "frase": "¡La grasa protege la freidora nueva! Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! ¡Qué pasa, loco! Yo la limpio. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: denegados cien pavos. Esa freidora cocinó trece cenas antes de devolverla.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa intenta devolver una freidora llena de grasa tras usarla trece días para recuperar cien euros pero los torreznos cocinados la delatan."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T06:26:19Z",
+  "_montado_como": "638_jambo_freidora_devolucion_trece_dias",
+  "_montado": "2026-12-14T06:41Z"
+}
