@@ -1,16 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 14:15 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-14 14:19 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | -0.2 | R4 |
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 41.2 | ninguna |
-| 616_jambo_habitacion_balcon_alquiler | sin_render | Supervisor | 65.2 | R7 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 78.2 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 102.2 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 124.4 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 126.2 | ninguna |
+| 640_jambo_sms_aduanas_paquete_falso | sin_nota | Calidad | 41.2 | R2 |
+| 641_jambo_tanda_ahorro_comunal | sin_nota | Calidad | 49.2 | R2 |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 52.3 | ninguna |
+| 616_jambo_habitacion_balcon_alquiler | sin_render | Supervisor | 76.3 | R7 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 97.2 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 121.2 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 137.2 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 145.2 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -46,7 +48,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-15 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 114265 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.41 días al ciclo siguiente · caben ≈ 163 capítulos enteros (≈ 5.4 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 114265 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 30.4 días al ciclo siguiente · caben ≈ 163 capítulos enteros (≈ 5.4 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
