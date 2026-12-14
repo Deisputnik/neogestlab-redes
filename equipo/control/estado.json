@@ -1,20 +1,8 @@
 {
- "hora_utc": "2026-12-14 01:20 UTC",
+ "hora_utc": "2026-12-14 01:21 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-14T01:20:56Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "632_jambo_ayuda_infancia_hijo_prestado",
-    "633_jambo_radiadores_precintados_calefaccion",
-    "634_sabias_que_velcro_de_perro"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -129,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 57.2,
+   "horas_para_salir": 57.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -138,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 62.2,
+   "horas_para_salir": 62.1,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -147,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 86.2,
+   "horas_para_salir": 86.1,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -156,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 102.2,
+   "horas_para_salir": 102.1,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -165,7 +153,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 110.2,
+   "horas_para_salir": 110.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },

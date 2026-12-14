@@ -1,19 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 01:20 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-14 01:21 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 12.7 | ninguna |
-| 634_sabias_que_velcro_de_perro | sin_render | Supervisor | 57.2 | R7 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 62.2 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 86.2 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 102.2 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | sin_render | Supervisor | 110.2 | R7 |
+| 634_sabias_que_velcro_de_perro | sin_render | Supervisor | 57.1 | R7 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 62.1 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 86.1 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 102.1 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | sin_render | Supervisor | 110.1 | R7 |
 | 633_jambo_radiadores_precintados_calefaccion | sin_render | Supervisor | 113.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-14T01:20:56Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
