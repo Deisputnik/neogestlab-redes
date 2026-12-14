@@ -36,7 +36,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¿Quién manchó este abrigo de trescientos euros?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -44,7 +46,17 @@
       "emo": "ironia",
       "risa": true,
       "t": "Huele a fritanga barata en la solapa, querida.",
-      "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un olor a comida barata en ropa cara."
+      "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un olor a comida barata en ropa cara.",
+      "v": "Huele a fritanga barata en la solapa, querida.",
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
     },
     {
       "e": "gag",
@@ -56,7 +68,9 @@
         "jambo"
       ],
       "t": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "El cuñado propone un remedio casero absurdo para estafar a la tienda."
+      "por_que_hace_gracia": "El cuñado propone un remedio casero absurdo para estafar a la tienda.",
+      "v": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -67,7 +81,15 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
-      "por_que_hace_gracia": "Ofrece servicios ilegales de lavandería por unos céntimos con total descaro."
+      "por_que_hace_gracia": "Ofrece servicios ilegales de lavandería por unos céntimos con total descaro.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "cono_obra"
+      }
     },
     {
       "e": "gag",
@@ -91,7 +113,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -116,6 +140,13 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flores"
       }
     },
     {
@@ -127,7 +158,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Aprovecha la confesión del fraude para pedir limosna sin ninguna vergüenza."
+      "por_que_hace_gracia": "Aprovecha la confesión del fraude para pedir limosna sin ninguna vergüenza.",
+      "v": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -138,7 +171,9 @@
         "felipe"
       ],
       "t": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
-      "por_que_hace_gracia": "El pánico a que los descubran devolviendo prendas usadas genera tensión cómica."
+      "por_que_hace_gracia": "El pánico a que los descubran devolviendo prendas usadas genera tensión cómica.",
+      "v": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+      "risa": false
     },
     {
       "e": "remate",
@@ -150,13 +185,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
-      "por_que_hace_gracia": "El asistente sentencia el fracaso total de la picaresca con datos objetivos."
+      "por_que_hace_gracia": "El asistente sentencia el fracaso total de la picaresca con datos objetivos.",
+      "v": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Estrenar gratis deja manchas que no cubre la garantía",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Estrenar gratis deja manchas que no cubre la garantía",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+      "t": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 160,
@@ -208,8 +276,6 @@
     "felipe": "Lo vi en Tok Tok",
     "padre": "¡Eso es un problema de mi corasón!"
   },
-  "fuente": "gemini",
-  "generado": "2026-12-12T18:17:23Z",
   "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -251,5 +317,7 @@
       "premisa": "Rosa intenta devolver un abrigo caro tras haberlo usado y manchado en un banquete."
     }
   },
-  "_reparado_de_revisar": "2026-12-14T08:33:47Z"
+  "_reparado_de_revisar": "2026-12-14T08:33:47Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-12T18:17:23Z"
 }
