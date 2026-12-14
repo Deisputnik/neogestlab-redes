@@ -1,12 +1,11 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-14 02:12 UTC · aprobadas con vídeo en cola: 22 · estado: OK
+Actualizado: 2026-12-14 02:28 UTC · aprobadas con vídeo en cola: 20 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 621_jambo_devolucion_router_cable_cortado · sale 2026-12-14 08:30
 - 625_sabias_que_primer_cajero_automatico · sale 2026-12-14 11:30
 - 622_jambo_resguardo_tinte_bata_reclamacion · sale 2026-12-14 16:30
 - 631_jambo_lavadora_visita_fantasma · sale 2026-12-14 19:40
-- 633_jambo_radiadores_precintados_calefaccion · sale 2026-12-14 21:30
 - 620_jambo_paquete_vecino_custodia · sale 2026-12-15 08:30
 - 630_sabias_que_primer_sms_navidad · sale 2026-12-15 11:30
 - 810_patinete_al_dia_dias_seguro · sale 2026-12-15 13:40
@@ -14,7 +13,6 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 623_jambo_alquiler_sofa_por_horas · sale 2026-12-15 19:40
 - 616_jambo_habitacion_balcon_alquiler · sale 2026-12-15 21:30
 - 617_jambo_streaming_clave_compartida · sale 2026-12-16 08:30
-- 634_sabias_que_velcro_de_perro · sale 2026-12-16 11:30
 - 811_secretario_hablas_organiza_dia · sale 2026-12-16 13:40
 - 618_jambo_plaza_garaje_trastero_clandestino · sale 2026-12-16 16:30
 - 619_jambo_reserva_cena_suplemento_silla · sale 2026-12-16 21:30
