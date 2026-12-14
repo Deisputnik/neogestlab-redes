@@ -1,24 +1,12 @@
 {
- "hora_utc": "2026-12-14 15:10 UTC",
+ "hora_utc": "2026-12-14 16:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-14T15:10:33Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "640_jambo_sms_aduanas_paquete_falso",
-    "641_jambo_tanda_ahorro_comunal"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1009 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1069 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,52 +110,25 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -1.1,
+   "horas_para_salir": -2.1,
    "motivo": "HILO: el golpe del giro (escena 4, 'tiene la firma del Pintas') no se entiende sin contexto porque el recorte salta de l",
    "regla": "R4"
-  },
-  {
-   "pieza": "640_jambo_sms_aduanas_paquete_falso",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 40.3,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "641_jambo_tanda_ahorro_comunal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 48.3,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "633_jambo_radiadores_precintados_calefaccion",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 51.5,
+   "horas_para_salir": 50.5,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "616_jambo_habitacion_balcon_alquiler",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 75.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 96.3,
+   "horas_para_salir": 95.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -176,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 120.3,
+   "horas_para_salir": 119.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -185,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 136.3,
+   "horas_para_salir": 135.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -194,28 +155,26 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 144.3,
+   "horas_para_salir": 143.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 6,
   "por_tipo": {
-   "rechazada": 6,
-   "sin_nota": 2,
-   "sin_render": 1
+   "rechazada": 6
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 24
+  "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 17,
+  "neo_futuros": 18,
   "guiones_pendientes": 0,
   "montadas": []
  },
