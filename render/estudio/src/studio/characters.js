@@ -25,6 +25,21 @@ export const CHARACTERS = {
   padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#f1f1f4", belly: 1.32, papada: true, mofletes: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
+// Personajes NUEVOS del Laboratorio de Vídeo (14/12/2026): solo se registran si el spec trae `personajes_extra`; sin él, nada cambia en el flujo.
+// aspecto = {piel, camisa, pelo, pantalon, zapatos, gafas, calvo, mujer, barriga, bigote, corbata}; siempre humanos, con los colores elegidos.
+export function registrarPersonajes(extra) {
+  const hex = (v, d) => (typeof v === "string" && /^#[0-9a-fA-F]{6}$/.test(v) ? v : d);
+  for (const [slug, d] of Object.entries(extra || {})) {
+    if (CHARACTERS[slug]) continue;   // nunca se pisa un personaje de la serie
+    const a = d.aspecto || {};
+    CHARACTERS[slug] = {
+      label: `${d.nombre || slug} (nuevo)`, kind: "human",
+      pants: hex(a.pantalon, "#3a4252"), shoes: hex(a.zapatos, "#2a211c"), skin: hex(a.piel, "#e6b08a"), shirt: hex(a.camisa, "#5a7fa0"),
+      tie: a.corbata ? hex(a.corbata, "#2f7d5c") : null, hair: hex(a.pelo, "#3b2a1c"),
+      belly: Math.min(1.5, Math.max(0.7, Number(a.barriga) || 1)), bald: !!a.calvo, glasses: !!a.gafas, mustache: !!a.bigote, lashes: !!a.mujer,
+    };
+  }
+}
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));

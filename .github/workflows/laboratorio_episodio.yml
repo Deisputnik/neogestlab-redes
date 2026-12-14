@@ -110,6 +110,9 @@ jobs:
             python3 laboratorio/episodio.py /tmp/payload.json /tmp/eps.json /tmp/base.spec.json
             mkdir -p /tmp/epout
             D=$(cat /tmp/definitivo)
+            if [ "$D" = 1 ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('/tmp/eps.json'))[0].get('personajes_extra') else 1)"; then
+              echo "ERROR: los personajes nuevos aún no tienen voz de ElevenLabs: haz el borrador, o quita el personaje nuevo para el definitivo."; exit 1
+            fi
             if [ "$D" = 1 ]; then
               export REPARTO_VOZ=eleven ELEVEN_TIPO=episodios ELEVEN_GASTO_FILE=/tmp/lab_eleven_gasto.json ELEVEN_CACHE=/tmp/neogest-render/eleven-cache-lab
               FINAL=--final
@@ -123,6 +126,8 @@ jobs:
               python3 laboratorio/gen_borrador.py /tmp/eps.json /tmp/epout   # borrador: añade voz gratis para el padre (solo ElevenLabs en el flujo)
             fi
             N=$(python3 -c "import json;print(json.load(open('/tmp/eps.json'))[0]['slug'][:3])")
+            # personajes NUEVOS del dueño: el motor los dibuja solo si el spec trae `personajes_extra` (el flujo nunca lo trae)
+            python3 laboratorio/inyectar_extra.py /tmp/eps.json /tmp/epout/$N.json
             node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
             python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
           } 2>&1 | tee /tmp/lab.log

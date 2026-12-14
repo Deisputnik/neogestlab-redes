@@ -14,6 +14,18 @@ sys.argv = [RUTA] + sys.argv[1:]
 
 # voz del borrador del padre: hombre mayor, grave y algo lento (distinta de Felipe y de Jambo). Provisional; el definitivo usa su voz clonada.
 PARCHE = 'VOZ.setdefault("padre", ("es-ES-AlvaroNeural", -10, -16))\n'
+
+# personajes NUEVOS del dueño (laboratorio): voz gratuita según el tipo elegido y nombre para la etiqueta
+VOCES_NUEVAS = {"hombre": ("es-ES-AlvaroNeural", 0, 0), "hombre_grave": ("es-ES-AlvaroNeural", -8, -14),
+                "mujer": ("es-ES-ElviraNeural", 0, 0), "mujer_joven": ("es-ES-XimenaNeural", 4, 2), "mujer_mayor": ("es-ES-ElviraNeural", -8, -4)}
+try:
+    import json
+    for ep in json.load(open(sys.argv[1], encoding="utf-8")):
+        for slug, d in (ep.get("personajes_extra") or {}).items():
+            v = VOCES_NUEVAS.get(str(d.get("voz")), VOCES_NUEVAS["hombre"])
+            PARCHE += f'VOZ.setdefault({slug!r}, {v!r})\nNOMBRES.setdefault({slug!r}, {str(d.get("nombre") or slug)!r})\n'
+except Exception as e:  # noqa: BLE001
+    print("gen_borrador: sin personajes nuevos:", str(e)[:100])
 fuente = open(RUTA, encoding="utf-8").read()
 LLAMADA = "asyncio.run(main())"
 assert fuente.count(LLAMADA) == 1, "gen_episodios.py ha cambiado: revisar laboratorio/gen_borrador.py"

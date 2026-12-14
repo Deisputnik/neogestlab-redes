@@ -32,13 +32,62 @@ def leer(p):
         return json.load(f)
 
 
-def fichas():
+def _txt(v, n=1500):
+    if isinstance(v, (list, tuple)):
+        v = " · ".join(str(x).strip() for x in v if str(x).strip())
+    return re.sub(r"\s+", " ", str(v or "")).strip()[:n]
+
+
+def personajes_dueno(p):
+    """Lista de controles del dueño (pantalla «Personajes»): {slug, activo, rol, comportamiento, coletillas, nuevo, nombre, aspecto, voz}."""
+    out = []
+    for q in (p.get("personajes") or [])[:12]:
+        if isinstance(q, dict) and re.fullmatch(r"[a-z][a-z0-9_]{1,24}", str(q.get("slug") or "")):
+            out.append(q)
+    return out
+
+
+def pausados(p):
+    return {q["slug"] for q in personajes_dueno(p) if q.get("activo") is False}
+
+
+def nuevos(p):
+    return [q for q in personajes_dueno(p) if q.get("nuevo") and q.get("activo") is not False]
+
+
+def fichas(p=None):
     d = os.path.join(RAIZ, "equipo", "personajes")
+    ctl = {q["slug"]: q for q in personajes_dueno(p or {})}
+    # el archivo de Concha se llama concha.md pero el personaje del motor es «conchaqueton»
+    alias = {"concha": "conchaqueton"}
     out = []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        if f.endswith(".md"):
-            with open(os.path.join(d, f), encoding="utf-8") as fh:
-                out.append(f"### FICHA DE {f[:-3].upper()}\n{fh.read()[:3500]}")
+        if not f.endswith(".md"):
+            continue
+        base = f[:-3]
+        slug = alias.get(base, base)
+        q = ctl.get(slug) or ctl.get(base)
+        if q and q.get("activo") is False:
+            continue                                   # personaje pausado: no se le da ficha, no sale
+        with open(os.path.join(d, f), encoding="utf-8") as fh:
+            txt = f"### FICHA DE {base.upper()}\n{fh.read()[:3500]}"
+        if q and not q.get("nuevo"):
+            extra = []
+            for k, et in (("rol", "Rol"), ("comportamiento", "Comportamiento"), ("coletillas", "Coletillas")):
+                v = _txt(q.get(k))
+                if v:
+                    extra.append(f"- {et}: {v}")
+            if extra:
+                txt += ("\n\n## AJUSTES DEL DUEÑO PARA ESTE EPISODIO (PRIORIDAD sobre lo anterior; lo que no se toca sigue como en la ficha)\n" + "\n".join(extra))
+        out.append(txt)
+    for q in nuevos(p or {}):
+        lin = [f"### PERSONAJE NUEVO DEL DUEÑO (id en el guion, campo «h» y «p»: «{q['slug']}»)", f"Nombre: {_txt(q.get('nombre'), 60) or q['slug']}"]
+        for k, et in (("rol", "Rol"), ("comportamiento", "Comportamiento"), ("coletillas", "Coletillas")):
+            v = _txt(q.get(k))
+            if v:
+                lin.append(f"{et}: {v}")
+        lin.append("Es del reparto SOLO en este episodio. Úsalo con ese id exacto y respeta su rol y sus coletillas.")
+        out.append("\n".join(lin))
     return "\n\n".join(out)
 
 
@@ -52,6 +101,10 @@ def ajustes(p):
         lineas.append(f"- El episodio EMPIEZA en la estancia «{pre['set']}».")
     if pre.get("padre") is False:
         lineas.append("- En este episodio NO sale el padre de Rosa.")
+    for slug in sorted(pausados(p)):
+        lineas.append(f"- El personaje «{slug}» está PAUSADO: NO sale en este episodio, no habla, no aparece en «p» ni en «cast» y nadie lo nombra como presente.")
+    for q in nuevos(p):
+        lineas.append(f"- Sale un personaje NUEVO con id «{q['slug']}» ({_txt(q.get('nombre'), 60) or q['slug']}): úsalo en «h» y «p» con ese id exacto.")
     if pre.get("instrucciones"):
         lineas.append(f"- Instrucciones de estilo del dueño: {pre['instrucciones']}")
     return "\n".join(lineas) or "- (sin ajustes extra)"
@@ -71,7 +124,7 @@ def bloque_encargo(p):
     return (
         "\n\n=== ENCARGO DEL DUEÑO PARA ESTE EPISODIO (PRIORIDAD MÁXIMA sobre los temas libres y los casos reales de arriba) ===\n"
         "Devuelve UN solo guion (lista con 1 elemento) en el esquema indicado.\n" + cuerpo + "\nAjustes:\n" + extra +
-        "\n\n=== FICHAS DE LOS PERSONAJES (roles, coletillas, voz, origen) ===\n" + fichas() +
+        "\n\n=== FICHAS DE LOS PERSONAJES (roles, coletillas, voz, origen) ===\n" + fichas(p) +
         "\n\n=== TEXTO DEL DUEÑO ===\n" + p["texto"].strip()[:30000] + "\n=== FIN ===\n")
 
 
@@ -111,13 +164,45 @@ def hecho_del_dueno(p):
     return {"id": "lab", "dato": p["texto"].strip()[:1500], "fuentes": []}
 
 
+def aplicar_personajes(g, p, avisos):
+    """Pausados: se quitan del reparto y se descartan sus réplicas. Nuevos: se comprueba que el id es el pedido."""
+    pau = pausados(p)
+    ids_nuevos = {q["slug"] for q in nuevos(p)}
+    if not pau:
+        return
+    keep = []
+    for i, e in enumerate(g.get("escenas") or [], 1):
+        if not isinstance(e, dict):
+            continue
+        if e.get("h") in pau:
+            avisos.append(f"escena {i}: la dice «{e['h']}», que está pausado; se descarta la réplica")
+            continue
+        if isinstance(e.get("p"), list):
+            e["p"] = [x for x in e["p"] if x not in pau]
+        if isinstance(e.get("cast"), dict):
+            e["cast"] = {k: v for k, v in e["cast"].items() if k not in pau}
+        keep.append(e)
+    if len(keep) < 3:
+        raise SystemExit("ERROR: con los personajes pausados el guion se queda sin escenas; reactiva a alguno o cambia la idea.")
+    g["escenas"] = keep
+
+
+def extra_en_spec(p):
+    """Datos de dibujo y voz de los personajes nuevos, para el motor (solo si el dueño añade alguno)."""
+    out = {}
+    for q in nuevos(p):
+        a = q.get("aspecto") if isinstance(q.get("aspecto"), dict) else {}
+        out[q["slug"]] = {"nombre": _txt(q.get("nombre"), 40) or q["slug"], "aspecto": {k: a[k] for k in ("piel", "camisa", "pelo", "pantalon", "zapatos", "gafas", "calvo", "mujer", "barriga", "bigote", "corbata") if k in a}, "voz": str(q.get("voz") or "hombre")}
+    return out
+
+
 def episodio_nuevo(p, job, avisos):
     pre = p.get("preset") or {}
     sabias = pre.get("formato") == "sabias_que"
     hecho = hecho_del_dueno(p) if sabias else None
     if sabias:
         prompt = G._prompt_sabias_que(hecho) + "\n\nAJUSTES DEL DUEÑO (no cambian ninguna regla de arriba):\n" + ajustes(p) + \
-            "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas()
+            "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas(p)
     else:
         prot = str(pre.get("protagonista") or "").strip().lower()
         if prot in PR.ROTACION:   # el protagonista lo fija el código por número de capítulo (biblia, 14/12/2026): se elige un número cuya rotación sea el pedido
@@ -128,6 +213,7 @@ def episodio_nuevo(p, job, avisos):
     g["escenas"] = limpiar_escenas(g.get("escenas") or [])
     if not g["escenas"]:
         raise SystemExit("ERROR: el guion devuelto no trae escenas.")
+    aplicar_personajes(g, p, avisos)
     if sabias:
         FS.aplicar_formato_sabias_que(g, hecho)      # formato, casa justo tras la frase (0,7 s) y dato: lo pone el código, no el modelo
     G._normalizar_escenas(g["escenas"])
@@ -156,6 +242,11 @@ def episodio_nuevo(p, job, avisos):
     ep = M.construir_eps(gg, gg["escenas"], slug)[0]   # trae casa_pos/casa_dur si es «¿Sabías que?»
     ep.pop("capitulo", None)           # el laboratorio no gasta números de capítulo de la serie: solo si el dueño lo pide en el ajuste
     ep.pop("titulo_capitulo", None)
+    ex = extra_en_spec(p)
+    if ex:
+        ep["personajes_extra"] = ex
+    if pausados(p):
+        ep["personajes_pausados"] = sorted(pausados(p))
     if not sabias and str(pre.get("capitulo") or "").strip().isdigit():
         ep["capitulo"] = int(pre["capitulo"])
         ep["titulo_capitulo"] = (str(pre.get("titulo_capitulo") or "").strip() or ep.get("titulo_fijo") or "").capitalize()[:80]
@@ -169,7 +260,7 @@ def episodio_cambio(p, base, avisos):
         "devuelve el episodio COMPLETO en el MISMO formato JSON (mismas claves: slug, set, hora, moraleja, titulo_fijo, escenas[{e,h,v,t,p,emo,plano,risa,cast,set,cabra…}]). "
         "Respeta los roles y coletillas de cada personaje, el final (Jambo pregunta absurda y Neo «Sin créditos de uso.») y no toques lo que no se pide. En cada escena `t` es el "
         "subtítulo y `v` lo que dice la voz (normalmente iguales). Si cambias quién habla, cambia también `p`.\n\n=== BIBLIA DE LA SERIE ===\n" + G._biblia_para_guion()[:9000] +
-        "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas() + "\n\n=== EPISODIO ACTUAL ===\n" + json.dumps(base, ensure_ascii=False) + "\n\n=== CAMBIO PEDIDO ===\n" + cambio + "\n")
+        "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas(p) + "\n\n=== EPISODIO ACTUAL ===\n" + json.dumps(base, ensure_ascii=False) + "\n\n=== CAMBIO PEDIDO ===\n" + cambio + "\n")
     r = G._llamar_gemini(prompt)
     if isinstance(r, list) and r:
         r = r[0]
@@ -177,6 +268,12 @@ def episodio_cambio(p, base, avisos):
         raise SystemExit("ERROR: Gemini no devolvió el episodio retocado (sin cuota o sin clave). Reintenta en unos minutos.")
     ep = {**base, **{k: v for k, v in r.items() if k in ("set", "hora", "moraleja", "titulo_fijo", "escenas", "casa_dur", "musica")}}
     ep["slug"] = base["slug"]
+    aplicar_personajes(ep, p, avisos)
+    ex = extra_en_spec(p)
+    if ex:
+        ep["personajes_extra"] = ex
+    if pausados(p):
+        ep["personajes_pausados"] = sorted(pausados(p))
     return ep
 
 
