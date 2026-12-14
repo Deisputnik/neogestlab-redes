@@ -1,0 +1,204 @@
+{
+  "slug": "ayuda-infancia-hijo-prestado",
+  "set": "salon2",
+  "hora": 17,
+  "moraleja": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+  "recuerdo": "Peor que cuando Felipe firmó el justificante de ausencia.",
+  "titulo_fijo": "CUANDO TODOS QUIEREN COBRAR LA AYUDA POR HIJO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha solicitado la ayuda por hijo a nombre de Felipe?",
+  "giro": "El Pintas inscribió a Felipe como su propio hijo para cobrar.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el interés viral por subsidios, bulos de pagas y trampas con la administración.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un pícaro empadrona a su compañero de piso como hijo dependiente para cobrar una prestación social de menores.",
+  "resumen": "Rosa intenta cobrar una ayuda social por tener dependientes en casa, pero descubren que el Pintas ya registró a Felipe.",
+  "premisa_una_frase": "Rosa intenta cobrar un subsidio público por cuidar a la familia, pero el Pintas ya inscribió a Felipe como su hijo adoptivo.",
+  "capitulo": 173,
+  "titulo_capitulo": "Familia por subsidio",
+  "avance_siguiente": "Siguiente: el seguro del hogar que cobró la póliza de una casa derribada.",
+  "origen_revelado": "Rosa sacrifica su vida privada cocinando y lavando para su padre insaciable.",
+  "caso_real": {
+    "caso_id": "cr32",
+    "tipo_fuente": "artículo de verificación sobre el complemento de ayuda para la infancia",
+    "resumen": "Desinformaciones y bulos sobre supuestas pagas universales por hijo sin requisitos de renta ni edad."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "subsidios",
+    "texto": "¿Si me adopta una empresa puedo cobrar finiquito de comunión?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Quién tiene más morro pidiendo pagas del estado en tu familia?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "A tu edad este subsidio es una herencia sin muertos.",
+      "por_que_incomoda": "Compara cobrar una ayuda estatal con desear el fallecimiento familiar para heredar."
+    },
+    {
+      "escena": 4,
+      "frase": "¡Es mi corasón! Metedme en una caja de cartón bajo tierra.",
+      "por_que_incomoda": "Propone un entierro en basura para evitar el gasto de un funeral digno."
+    }
+  ],
+  "siembra": {
+    "palabra": "subsidio"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe le debe la partida de nacimiento al Pintas."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cien euros de subsidio! ¿Quién metió los papeles?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Hombre! Soy dependiente emocional. Me lo merezco.",
+      "por_que_hace_gracia": "Un cuarentón cree que su inmadurez afectiva califica legalmente como discapacidad subvencionable."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "A tu edad este subsidio es una herencia sin muertos.",
+      "risa": true,
+      "por_que_hace_gracia": "Sindy sentencia con frialdad la miseria de vivir esperando ayudas públicas."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "set": "portal",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Es mi corasón! Metedme en una caja de cartón bajo tierra.",
+      "por_que_hace_gracia": "El padre dramatiza su funeral miserable para no poner dinero común.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "t": "¡Tranquilo papá! Yo gestiono esto. Felipe, ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Rosa protege ciegamente a su padre dictatorial soltando su exabrupto favorito.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón reclama limosna usando doblemente su muletilla de calle."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Hostia! El Pintas cobró el subsidio inscribiendo al tonto de Felipe.",
+      "por_que_hace_gracia": "Giro absurdo donde un adulto barbudo consta en la subvención como bebé del gorrón."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El estafador pillado pide auxilio tecnológico para salvar su timo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el subsidio requiere un menor. Felipe tiene cuarenta. Fraude detectado: devuelven todo.",
+      "por_que_hace_gracia": "Cierre matemático y seco destapando la disparidad de edad y la multa inminente."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Pedir ayudas falsas solo multiplica las deudas verdaderas.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T00:16:15Z",
+  "corregido_en_ronda": 2
+}

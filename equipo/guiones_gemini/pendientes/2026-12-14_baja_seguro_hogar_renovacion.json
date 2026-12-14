@@ -1,0 +1,185 @@
+{
+  "slug": "baja-seguro-hogar-renovacion",
+  "set": "cocina2",
+  "hora": 11,
+  "moraleja": "Avisar fuera de plazo renueva las peores condenas.",
+  "recuerdo": "Como la permanencia oculta en el contrato de fibra.",
+  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO DEL HOGAR",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Por qué cobran la renovación del seguro sin permiso?",
+  "giro": "La carta de baja la selló Felipe con fecha del año que viene.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "La trampa del mes de preaviso en seguros es una queja masiva y dolorosa.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un cliente intenta cancelar el seguro de hogar un día antes del cobro y descubre que la ley exige treinta días naturales.",
+  "resumen": "Rosa intenta ahorrarse la cuota anual del seguro de casa, pero la compañía cobra el recibo porque Felipe fechó mal el aviso.",
+  "premisa_una_frase": "Rosa intenta anular la póliza del hogar para ahorrarse trescientos euros, pero el preaviso venció por un error absurdo de Felipe.",
+  "capitulo": 174,
+  "titulo_capitulo": "La póliza eterna",
+  "avance_siguiente": "Siguiente: los martillazos de madrugada que escondían una obra ilegal.",
+  "origen_revelado": "Rosa prefiere gestionar seguros ruinosos antes que admitir ante su padre que no tienen un duro.",
+  "caso_real": {
+    "caso_id": "cr23",
+    "tipo_fuente": "guía de derechos del asegurado de consumo",
+    "resumen": "Obligación legal de notificar la no renovación de un seguro con al menos un mes de antelación para evitar prórrogas automáticas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "seguros",
+    "texto": "¿Si aseguro mis errores me pagan indemnización por ser tan tonto?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Quién es el genio que olvida cancelar los contratos a tiempo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Tranquila. Si se quema la casa cobramos más que trabajando.",
+      "por_que_incomoda": "Presenta la destrucción del propio hogar como una ganancia económica preferible al trabajo."
+    },
+    {
+      "escena": 4,
+      "frase": "¡Es mi corasón! Asesiname antes de pagar ese dinero.",
+      "por_que_incomoda": "Ofrece su propio homicidio voluntario para evitar el cobro de la prima del seguro."
+    }
+  ],
+  "siembra": {
+    "palabra": "póliza"
+  },
+  "guino_pais": "AR",
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa vigila los plazos de cancelación bancaria de Felipe."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Cobrada la póliza! ¡Trescientos euros del seguro hoy!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Tranquila. Si se quema la casa cobramos más que trabajando.",
+      "por_que_hace_gracia": "Humor negro asumiendo que un incendio indemnizado compensa la ruina diaria."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "padre"
+      ],
+      "t": "En Buenos Aires la póliza caduca sola. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe cita un bulo porteño para excusar que no envió la cancelación a tiempo."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "llora",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Es mi corasón! Asesiname antes de pagar ese dinero.",
+      "por_que_hace_gracia": "El padre dramatiza un ataque cardíaco y propone ser asesinado antes que pagar.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón entra pidiendo limosna en pleno pánico bancario familiar."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Hostia! Felipe mandó cancelar la póliza con la fecha mal.",
+      "por_que_hace_gracia": "Descubren que avisaron fuera de plazo por culpa de la torpeza de Felipe."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El Pintas exige la intervención del asistente para esquivar el pago."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el preaviso venció ayer. La póliza se renueva automáticamente. Cobro confirmado.",
+      "por_que_hace_gracia": "Neo confirma en tres tiempos que la negligencia les costó trescientos euros exactos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Avisar fuera de plazo renueva las peores condenas.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T00:16:15Z",
+  "corregido_en_ronda": 2
+}

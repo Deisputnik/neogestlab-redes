@@ -1,0 +1,204 @@
+{
+  "slug": "radiadores-precintados-calefaccion",
+  "set": "salon3d",
+  "hora": 20,
+  "moraleja": "Quien precinta el calor ajeno siempre acaba temblando.",
+  "recuerdo": "Como la factura estimada de agosto, pero helada.",
+  "titulo_fijo": "CUANDO PRECINTAN LOS RADIADORES POR NO PAGAR CALEFACCIÓN",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha precintado el radiador central del piso?",
+  "giro": "El radiador lo precintó el padre para no pagar la cuota.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de pasar frío en casa y recibos abusivos con gancho directo.",
+  "ambito": "barrio",
+  "chiste_base": "Una familia pasa frío polar para ahorrar calefacción comunitaria mientras el abuelo cobra por abrir la llave de paso.",
+  "resumen": "Rosa acusa a todos de encender la calefacción central, pero su padre precintó el radiador para cobrarles por calentarse.",
+  "premisa_una_frase": "Rosa exige dinero por la calefacción central precintada del salón, pero descubre que su propio padre cobra peaje por el calor.",
+  "capitulo": 172,
+  "titulo_capitulo": "Calor bajo llave",
+  "avance_siguiente": "Siguiente: la ayuda por hijo que cobró quien no tiene descendencia.",
+  "origen_revelado": "Rosa sigue cuidando a su padre por miedo a la soledad.",
+  "caso_real": {
+    "caso_id": "cr17",
+    "tipo_fuente": "nota informativa sobre repartidores de costes de calefacción",
+    "resumen": "Disputas vecinales por el reparto fijo de calefacción central y radiadores cerrados con consumos cruzados."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "calefaccion",
+    "texto": "¿Si respiro aire caliente me cobran suplemento de calor humano?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que pasan frío para ahorrar o de los que roban calor?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Aquí este frío conserva tu cadáver sin pagar el entierro.",
+      "por_que_incomoda": "Trata la congelación en la vivienda y el ahorro del sepelio con absoluta frialdad."
+    },
+    {
+      "escena": 5,
+      "frase": "¡Es mi corasón! Helado en el foso no huelo a muerto.",
+      "por_que_incomoda": "Banaliza la muerte por hipotermia para justificar el impago de la calefacción."
+    }
+  ],
+  "siembra": {
+    "palabra": "precinto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido tocar las llaves de la calefacción sin permiso de Rosa."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Ocho grados en casa! ¿Quién arrancó el precinto?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Pff! El frío endurece el cuerpo. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Defiende congelarse en casa como terapia de superación personal aprendida en redes."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Aquí este frío conserva tu cadáver sin pagar el entierro.",
+      "risa": true,
+      "por_que_hace_gracia": "Humor negro seco equiparando la vivienda familiar con una morgue municipal gratuita."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "cocina3d",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "t": "¡Papá manda en casa! Felipe, si tienes frío, ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Rosa insulta agresivamente mientras sigue pegada a la falda protectora de su padre.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Es mi corasón! Helado en el foso no huelo a muerto.",
+      "por_que_hace_gracia": "El abuelo prefiere morir congelado antes que abonar un euro de gastos comunes.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón entra repitiendo muletilla para mendigar en mitad del conflicto térmico."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Hostia! El precinto del radiador tiene la firma de tu padre.",
+      "por_que_hace_gracia": "Destapa que el precinto para no pagar lo puso el abuelo egoísta."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Muletilla de calle exigiendo resolución tras destaparse la trampa doméstica."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el precinto no ahorra la cuota fija de calefacción. Neumonías previstas: cuatro.",
+      "por_que_hace_gracia": "Remate frío en tres tiempos demostrando que pasar frío no reduce la factura comunitaria."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien precinta el calor ajeno siempre acaba temblando.",
+      "emo": "normal"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T00:16:15Z",
+  "corregido_en_ronda": 2
+}
