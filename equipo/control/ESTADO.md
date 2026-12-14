@@ -1,18 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 02:11 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-14 02:15 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 11.9 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 61.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 85.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 101.3 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | sin_render | Supervisor | 109.3 | R4 |
+| rec604_ex0_decimo_lavadora_loteria | rechazada | Creador | 11.8 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | sin_nota | Calidad | 18.2 | R2 |
+| 634_sabias_que_velcro_de_perro | sin_nota | Calidad | 56.2 | R2 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 64.4 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 88.4 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 109.2 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | sin_render | Supervisor | 112.4 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-14T02:11:43Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-14T02:11:43Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T22:11:14Z · R6 · montar_episodio.py · montado
