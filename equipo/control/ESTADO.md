@@ -13,12 +13,9 @@
 | 633_jambo_radiadores_precintados_calefaccion | sin_render | Supervisor | 113.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
-- 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
-- 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
+- 2026-12-14T01:20:56Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
 - 2026-12-13T22:11:14Z · R6 · montar_episodio.py · montado
@@ -28,6 +25,7 @@
 - 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
 - 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
 - 2026-12-14T01:20:25Z · R6 · montar_episodio.py · montado
+- 2026-12-14T01:20:56Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-10T04:39:06Z · 585_jambo_fin_de_mes_dia_doce · rechazada por Calidad (nota 85) y su hora pasó hace 8.2 h
