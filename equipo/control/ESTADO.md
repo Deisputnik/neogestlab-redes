@@ -10,8 +10,7 @@
 | 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 92.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-14T00:09:21Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-14T00:09:21Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-13T22:00:09Z · R6 · montar_episodio.py · montado
