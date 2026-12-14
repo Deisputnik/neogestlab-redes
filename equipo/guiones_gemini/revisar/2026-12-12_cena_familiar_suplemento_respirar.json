@@ -7,10 +7,10 @@
   "titulo_fijo": "CUANDO EL MENÚ FAMILIAR LLEVA SUPLEMENTO POR RESPIRAR",
   "bucle_visual": "",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Quién infló la cuenta de la comida familiar con suplementos raros?",
+  "promesa": "¿Quién infló la cuenta de la comida familiar con suplementos?",
   "giro": "El restaurante no cobraba el suplemento, lo añadía Rosa en el ticket.",
   "marca": false,
-  "nombre_completo_dicho": "conchaqueton",
+  "nombre_completo_dicho": "",
   "por_que_funcionara": "Refleja la crispación real de las comidas familiares y la picaresca de inflar cuentas con extras.",
   "ambito": "familia",
   "chiste_base": "En una comida familiar aparecen cargos por cubierto y agua del grifo que resultan ser comisiones añadidas por la organizadora.",
@@ -18,33 +18,38 @@
   "escenas": [
     {
       "e": "gancho",
-      "h": "rosa",
+      "h": "felipe",
       "emo": "enfado",
-      "t": "¡Cuarenta euros por cabeza en el menú!",
+      "t": "¿Por qué nos cobras cuarenta del menú?",
       "p": [
-        "rosa",
-        "felipe"
+        "felipe",
+        "rosa"
       ],
       "plano": "medio"
     },
     {
       "e": "gag",
-      "h": "felipe",
-      "emo": "sorpresa",
-      "t": "¡Hostia! ¡Mi compadre de El Salvador me dijo que allí no cobran por sentarse!",
-      "por_que_hace_gracia": "Guiño cariñoso a la hospitalidad salvadoreña contrastada con la tacañería de barrio."
-    },
-    {
-      "e": "gag",
-      "h": "conchaqueton",
-      "emo": "cansado",
-      "set": "cocina2",
+      "h": "padre",
+      "emo": "grita",
+      "risa": true,
       "p": [
-        "conchaqueton",
-        "sindy"
+        "padre",
+        "rosa"
       ],
-      "t": "Concha Quetón tiene los dedos helados. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "La morosa profesional congela su deuda excusándose en su frío perpetuo."
+      "t": "¡El menú me da asúcar! ¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El abuelo convierte una disputa sobre la cuenta en un drama médico personal con seseo.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -54,28 +59,44 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Yo traigo pan duro del bar. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El caradura intenta colar sobras recogidas en el bar como catering oficial."
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón del barrio interrumpe la bronca familiar para intentar sacar su propia propina."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "t": "¡Cobro suplemento por respirar en la mesa familiar!",
+      "por_que_hace_gracia": "Rosa defiende con arrogancia inventarse tarifas absurdas para sangrar a sus propios parientes.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
       "h": "sindy",
-      "emo": "ironia",
+      "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Coño! El menú oficial marcaba quince euros con postre incluido.",
-      "por_que_hace_gracia": "Destape flagrante del margen usurero que Rosa pretendía sacar a sus propios parientes."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "grita",
       "p": [
-        "jambo"
+        "sindy",
+        "rosa"
       ],
-      "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar peaje familiar es delito, tronco.",
-      "por_que_hace_gracia": "El timador de barrio invoca pomposamente leyes inexistentes sobre la familia."
+      "t": "¡Hostia! El menú oficial marcaba quince euros con postre incluido.",
+      "por_que_hace_gracia": "Destape flagrante de la estafa cometida por la organizadora del almuerzo familiar."
     },
     {
       "e": "gag",
@@ -85,8 +106,19 @@
         "felipe",
         "rosa"
       ],
-      "t": "¡Nos cobra comisión de gestión! ¡Que lo resuelva el Neo!",
-      "por_que_hace_gracia": "El cuñado descubre que su propia familia le aplica tarifas de agencia usurera."
+      "t": "¡En El Salvador mi compadre come por tres dólares sin comisiones!",
+      "por_que_hace_gracia": "El cuñado compara indignado la honradez centroamericana con el timo descarado de su cuñada."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Estafar a tus parientes es pecado!",
+      "por_que_hace_gracia": "Un delincuente habitual dando lecciones de ética y moral sobre el dinero en familia."
     },
     {
       "e": "remate",
@@ -97,20 +129,20 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: menú real, quince euros. Rosa añadió veinticinco por su gestión familiar.",
-      "por_que_hace_gracia": "Neo desmenuza fríamente el robo descarado de la jefa hacia su propia familia."
+      "t": "Dato: menú real, quince euros. Rosa infló la cuenta veinticinco euros.",
+      "por_que_hace_gracia": "Neo desmenuza con precisión matemática el robo sistemático que Rosa ejecutó contra su clan."
     },
     {
       "e": "cierre",
       "h": "neo",
-      "t": "Quien cobra el aire, convida con hambre.",
-      "emo": "normal"
+      "emo": "normal",
+      "t": "Quien cobra el aire, convida con hambre."
     }
   ],
   "capitulo": 153,
   "titulo_capitulo": "El banquete del recargo",
   "avance_siguiente": "Siguiente: el contrato ilegal de subarriendo para la caseta del perro.",
-  "origen_revelado": "Concha lleva quince años aplazando el pago del menú de bautizo de Felipe.",
+  "origen_revelado": "El padre de Rosa lleva años fingiendo arritmias para no pagar su parte del almuerzo.",
   "caso_real": {
     "caso_id": "cr18",
     "tipo_fuente": "campaña de inspección de hostelería",
@@ -124,18 +156,18 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene"
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que revisan la cuenta al céntimo o de los que ponen veinte y huyen?",
   "golpes_humor_negro": [
     {
-      "escena": 3,
-      "frase": "Concha Quetón tiene los dedos helados. Eso lo arreglamos la semana que viene.",
-      "por_que_incomoda": "Utilizar el deterioro físico de la vejez y la pobreza como escudo para eludir deudas."
+      "escena": 2,
+      "frase": "¡El menú me da asúcar! ¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Exhibir patologías cardíacas graves como excusa melodramática durante una discusión doméstica."
     },
     {
       "escena": 8,
-      "frase": "Dato: menú real, quince euros. Rosa añadió veinticinco por su gestión familiar.",
+      "frase": "Dato: menú real, quince euros. Rosa infló la cuenta veinticinco euros.",
       "por_que_incomoda": "Estafar económicamente a los propios familiares en una comida festiva sin el menor remordimiento."
     }
   ],
@@ -153,47 +185,18 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "conchaqueton": "Eso lo arreglamos la semana que viene"
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T08:13:36Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: (R1) El gancho '¡Cuarenta euros por cabeza en el menú!' es una exclamación que anuncia la cifra sin plantear una pregunta abierta con culpa o misterio, y crea incoherencia narrativa porque Rosa es la que añade el sobrecoste pero entra quejándose del precio.",
-      "RISA: (R3) La réplica de Concha Quetón en la escena 3 es solo una coletilla de relleno con frío que no aporta al conflicto del menú.",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación"
     ],
-    "arreglo_sugerido": "Abre el gancho con Felipe o Sindy acusando a Rosa con una pregunta en 4-7 palabras (ej.: '¿Por qué pagamos cuarenta por cabeza, Rosa?'), elimina o reescribe la réplica de Concha para que participe activamente del timo del menú en vez de soltar solo su coletilla, y mantén el giro y remate de Neo que funcionan bien.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "¡Hostia! ¡Mi compadre de El Salvador me dijo que allí no cobran por sentarse!",
-          "mecanismo": "comparación imposible"
-        },
-        {
-          "frase": "¡Coño! El menú oficial marcaba quince euros con postre incluido.",
-          "mecanismo": "verdad que nadie quería oír"
-        },
-        {
-          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar peaje familiar es delito, tronco.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "Dato: menú real, quince euros. Rosa añadió veinticinco por su gestión familiar.",
-          "mecanismo": "literalidad y cifra exacta"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [
-        3
-      ],
-      "premisa": "Rosa infla a cuarenta euros un menú familiar que cuesta quince y Neo la desenmascara con el ticket original."
-    },
-    "fecha": "2026-12-12T08:16:50.694545Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T08:34:56Z"
   }
 }

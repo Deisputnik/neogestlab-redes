@@ -43,19 +43,8 @@
       "h": "felipe",
       "emo": "ironia",
       "risa": true,
-      "t": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado.",
+      "t": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado en verano.",
       "por_que_hace_gracia": "Respuesta indignada señalando el disparate de tasar económicamente no sufrir un golpe de calor."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "chulea",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Cobro peaje por cruzar la sombra. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El pícaro monta un peaje oportunista en la disputa ajena para sacar limosna."
     },
     {
       "e": "gag",
@@ -82,34 +71,28 @@
     },
     {
       "e": "gag",
-      "h": "rosa",
-      "emo": "grita",
-      "set": "terraza",
+      "h": "jambo",
+      "emo": "chulea",
       "p": [
-        "rosa",
-        "padre"
+        "jambo"
       ],
-      "t": "¡La sombra gasta espacio térmico! ¡Aquí paga hasta Dios!",
-      "por_que_hace_gracia": "Rosa escala la avaricia inventando conceptos físicos disparatados para justificar la estafa.",
-      "cast": {
-        "padre": {
-          "x": 0.46,
-          "flip": true
-        },
-        "rosa": {
-          "x": 0.63,
-          "flip": true,
-          "scale": 0.94,
-          "detras": true
-        }
-      }
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Alquilo hueco bajo mi gorra. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El pícaro monta un peaje oportunista en la disputa ajena para sacar limosna."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "O sea, qué fuerte, pagar sombra cuando ni te da el sol directo.",
+      "por_que_hace_gracia": "Sindy aporta su superficialidad al conflicto quejándose de la luz indirecta."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "rie",
-      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Alquilo cartones frescos.",
-      "por_que_hace_gracia": "El gorrón ofrece chatarra como alternativa de bajo coste al monopolio térmico de la casera."
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cartones con sombra fina.",
+      "por_que_hace_gracia": "El gorrón ofrece chatarra como alternativa barata al monopolio térmico de la casera."
     },
     {
       "e": "gag",
@@ -118,14 +101,14 @@
       "giro": true,
       "risa": true,
       "t": "¡Esa sombra no es de Rosa! Cae del toldo roto del Pintas.",
-      "por_que_hace_gracia": "Se destapa que la casera cobra por una sombra que produce la lona ilegal de un tercero."
+      "por_que_hace_gracia": "Se destapa que la casera cobra por una sombra que produce la lona ajena."
     },
     {
       "e": "gag",
       "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Pues le cobro al Pintas por proyectar en mi suelo!",
-      "por_que_hace_gracia": "Rosa redobla su mezquindad buscando cobrar a quien proyecta la sombra si no pagan los inquilinos.",
+      "emo": "grita",
+      "t": "¡Pues le cobraré al Pintas por proyectar su lona en mi suelo!",
+      "por_que_hace_gracia": "Rosa redobla su mezquindad buscando cobrar a quien proyecta la sombra si no pagan inquilinos.",
       "p": [
         "rosa",
         "padre"
@@ -152,8 +135,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "La sombra es comunitaria. Rosa pagará la multa por intentar cobrarla.",
-      "por_que_hace_gracia": "Neo zanja el abuso aplicando la norma vecinal y revirtiendo la sanción económica a la estafadora."
+      "t": "Esa sombra es comunitaria. Rosa pagará la multa por estafar a todos.",
+      "por_que_hace_gracia": "Neo zanja el abuso aplicando la norma comunitaria y revirtiendo la sanción económica a Rosa."
     },
     {
       "e": "cierre",
@@ -179,18 +162,20 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "padre": "¡Eso es un problema de mi corasón!"
+    "padre": "¡Eso es un problema de mi corasón!",
+    "felipe": "¡Rosa Melano, manda huevos!",
+    "sindy": "O sea, qué fuerte"
   },
   "gancho_favorito": "¿Eres más de cobrar por respirar como Rosa o de buscar sombra gratis?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado.",
+      "frase": "¡Rosa Melano, manda huevos! Cobras por no morir deshidratado en verano.",
       "por_que_incomoda": "Cobrar dinero a un vecino por evitar un golpe de calor mortal."
     },
     {
       "escena": 8,
-      "frase": "¡Pues le cobro al Pintas por proyectar en mi suelo!",
+      "frase": "¡Pues le cobraré al Pintas por proyectar su lona en mi suelo!",
       "por_que_incomoda": "La codicia desmedida de querer lucrarse incluso penalizando al vecino insolvente."
     }
   ],
@@ -207,18 +192,21 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "padre": "¡Eso es un problema de mi corasón!"
+    "padre": "¡Eso es un problema de mi corasón!",
+    "felipe": "¡Rosa Melano, manda huevos!",
+    "sindy": "O sea, qué fuerte"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T03:47:40Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-14T06:22:28Z"
+    "fecha": "2026-12-14T08:29:39Z"
   }
 }

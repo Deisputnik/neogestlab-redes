@@ -6,52 +6,76 @@
   "titulo_capitulo": "Maestro del sermón",
   "titulo_fijo": "CUANDO TU CUÑADO COMPRA EL CURSO DEL QUE GRITA",
   "bucle_visual": "",
-  "gancho_tipo": "afirmacion_imposible",
-  "premisa_una_frase": "Felipe gasta el fondo de la comunidad en un curso de riqueza por internet impartido por un gurú que vive en el trastero.",
+  "gancho_tipo": "pregunta_abierta",
+  "premisa_una_frase": "Felipe gasta el dinero común en un curso de inversión por internet impartido por un falso gurú.",
   "promesa": "¿Hará millonaria a la casa el nuevo curso de inversión?",
-  "giro": "El gurú de la inversión es el Pintas grabando con filtro desde el portal.",
+  "giro": "El gurú de la inversión es el vecino grabando con filtro desde el portal.",
   "marca": false,
   "nombre_completo_dicho": "jambo",
   "por_que_funcionara": "Parodia la proliferación de estafas formativas piramidales y gurús vociferantes en redes sociales.",
   "ambito": "familia",
   "chiste_base": "Un hombre compra una formación exclusiva para hacerse rico y el instructor resulta ser el vecino gorrón emitiendo desde el descansillo.",
-  "resumen": "Felipe paga cien euros por un curso online de éxito y Neo demuestra que el maestro era el Pintas usando un filtro.",
+  "resumen": "Felipe paga cien euros por un curso online de éxito y Neo demuestra que el maestro era el gorrón del portal usando un filtro.",
   "escenas": [
     {
       "e": "gancho",
-      "h": "felipe",
-      "emo": "chulea",
-      "t": "¡Pagué cien pavos por esta inversión!",
-      "p": [
-        "felipe",
-        "rosa"
-      ],
-      "plano": "general"
-    },
-    {
-      "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Hostia! ¡Inversión tú, que debes tres meses de pan!",
+      "t": "¿Quién gastó cien pavos en esa inversión?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Yo! Compré mentalidad millonaria. Lo vi en Tok Tok.",
       "p": [
         "felipe",
         "rosa"
       ],
       "plano": "medio",
-      "por_que_hace_gracia": "Choca la pose de magnate financiero con la deuda impagada en la panadería de la esquina."
+      "por_que_hace_gracia": "Presume de comprar mentalidad millonaria tras arruinar la economía doméstica."
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "ironia",
-      "set": "cocina3d",
+      "h": "padre",
+      "emo": "grita",
+      "risa": true,
+      "t": "¡Eso es un problema de mi corasón! ¡Te comiste mi pensión!",
       "p": [
-        "sindy",
+        "padre",
         "rosa"
       ],
       "plano": "medio",
-      "t": "El que grita en vídeos solo tiene deudas y micrófono prestado.",
-      "por_que_hace_gracia": "Define con frialdad y exactitud el modelo de negocio de los falsos gurús digitales."
+      "por_que_hace_gracia": "El abuelo vincula su fallo cardíaco al robo descarado de su pensión.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -61,19 +85,32 @@
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Riqueza fácil. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Vende coaching de abundancia mientras pide limosna para el almuerzo."
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide limosna urgente usando saludos callejeros tras fingir ser instructor financiero."
     },
     {
       "e": "gag",
-      "h": "felipe",
-      "emo": "chulea",
-      "t": "El mentor vive del aire puro. Lo vi en Tok Tok.",
+      "h": "rosa",
+      "emo": "ironia",
       "p": [
-        "felipe"
+        "rosa",
+        "padre"
       ],
-      "plano": "primerplano",
-      "por_que_hace_gracia": "Cree que la iluminación financiera consiste en no tener propiedades ni oficio conocido."
+      "plano": "medio",
+      "t": "¡Mira al gurú del dinero pidiendo calderilla para un bocadillo!",
+      "por_que_hace_gracia": "Evidencia el absurdo de buscar sabiduría financiera en un indigente del portal.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -86,20 +123,20 @@
         "felipe"
       ],
       "plano": "medio",
-      "t": "¡Pero qué dices, loco! ¡Mi curso de inversión soy yo con filtro!",
-      "por_que_hace_gracia": "El propio gorrón confiesa que él montó el curso fraudulento usando un filtro de vídeo."
+      "t": "¡Pero qué dices, loco! ¡Esa inversión soy yo grabando con filtro!",
+      "por_que_hace_gracia": "Revela que el supuesto magnate internacional es el vecino usando efectos de móvil."
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "grita",
-      "t": "¡Le pagas la comida a este farsante! ¡Que lo resuelva el Neo!",
+      "h": "felipe",
+      "emo": "llora",
       "p": [
-        "sindy",
-        "felipe"
+        "felipe",
+        "rosa"
       ],
-      "plano": "medio",
-      "por_que_hace_gracia": "Sindy estalla al ver que los ahorros domésticos fueron directos al vecino timador."
+      "plano": "primerplano",
+      "t": "¡Maldita sea! ¡Pagué cien pavos por escuchar mis propios gritos!",
+      "por_que_hace_gracia": "Llora al comprender que financió al estafador que duerme debajo de su escalera."
     },
     {
       "e": "remate",
@@ -110,8 +147,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: la inversión no existía. Felipe pagó cien euros para financiarle pipas al vecino.",
-      "por_que_hace_gracia": "Neo desglosa en tres tiempos la desproporción entre la ambición bursátil y el gasto final en frutos secos."
+      "t": "Dato: la inversión no existía, compraste humo empaquetado por tu vecino del rellano.",
+      "por_que_hace_gracia": "Neo certifica con frialdad científica que el curso millonario era una estafa vecinal."
     },
     {
       "e": "cierre",
@@ -137,19 +174,20 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Crees en los gurús de internet o sospechas de quien grita con corbata?",
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "El que grita en vídeos solo tiene deudas y micrófono prestado.",
-      "por_que_incomoda": "Resume cómo la precariedad empuja a estafar a personas aún más desesperadas."
+      "frase": "¡Eso es un problema de mi corasón! ¡Te comiste mi pensión!",
+      "por_que_incomoda": "El anciano enfermo sufre por ver dilapidada su pensión en estafas."
     },
     {
       "escena": 8,
-      "frase": "Dato: la inversión no existía. Felipe pagó cien euros para financiarle pipas al vecino.",
-      "por_que_incomoda": "Pone de manifiesto que los ahorros de un mes acaban convertidos en aperitivos de descarte."
+      "frase": "Dato: la inversión no existía, compraste humo empaquetado por tu vecino del rellano.",
+      "por_que_incomoda": "Evidencia con crueldad que la familia financió la miseria de su propio vecino."
     }
   ],
   "siembra": {
@@ -158,54 +196,26 @@
   "memoria_nueva": [
     {
       "tipo": "rencor",
-      "texto": "Felipe reclama al Pintas sus cien euros de mentalidad financiera."
+      "texto": "Felipe reclama al vecino sus cien euros de mentalidad financiera."
     }
   ],
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T17:15:32Z",
-  "corregido_en_ronda": 1,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "RISA: El gancho de la escena 1 ('¡Pagué cien pavos por esta inversión!') anuncia el hecho en lugar de plantear una pregunta o misterio abierto con dinero o culpa que solo se responda al final (R1).",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "no tienen ninguna réplica: sindy (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)"
     ],
-    "arreglo_sugerido": "Reescribir la escena 1 con una pregunta/acusación en 4-7 palabras, como: '¿Quién gastó cien pavos en mi tarjeta?' o '¿Por qué me cobras cien euros por un vídeo?', para generar el misterio de retención desde el segundo cero.",
-    "fuente": "gemini",
-    "risa": {
-      "golpes_con_mecanismo": [
-        {
-          "frase": "¡Hostia! ¡Inversión tú, que debes tres meses de pan!",
-          "mecanismo": "verdad que nadie quería oír"
-        },
-        {
-          "frase": "El que grita en vídeos solo tiene deudas y micrófono prestado.",
-          "mecanismo": "eufemismo traducido"
-        },
-        {
-          "frase": "El mentor vive del aire puro. Lo vi en Tok Tok.",
-          "mecanismo": "lógica absurda defendida en serio"
-        },
-        {
-          "frase": "¡Pero qué dices, loco! ¡Mi curso de inversión soy yo con filtro!",
-          "mecanismo": "desvergüenza con nombre de estrategia"
-        },
-        {
-          "frase": "Dato: la inversión no existía. Felipe pagó cien euros para financiarle pipas al vecino.",
-          "mecanismo": "literalidad y cifra exacta"
-        }
-      ],
-      "gancho_pregunta_abierta": false
-    },
-    "hilo": {
-      "escenas_que_no_avanzan": [],
-      "premisa": "Felipe paga cien euros por un curso de riqueza por internet que resulta ser una estafa del Pintas usando un filtro."
-    },
-    "fecha": "2026-12-12T17:18:29.530521Z"
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T08:36:32Z"
   }
 }

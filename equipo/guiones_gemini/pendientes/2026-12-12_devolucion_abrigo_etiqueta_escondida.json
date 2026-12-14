@@ -5,7 +5,7 @@
   "moraleja": "Estrenar gratis deja manchas que no cubre la garantía",
   "recuerdo": "Rosa intentando devolver una freidora llena de grasa",
   "titulo_fijo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
-  "gancho_tipo": "amenaza_con_plazo",
+  "gancho_tipo": "pregunta_abierta",
   "promesa": "¿Aceptará la tienda la devolución del abrigo?",
   "giro": "El abrigo tiene manchas de salsa de una boda a la que fue Rosa",
   "marca": false,
@@ -18,8 +18,8 @@
     {
       "e": "gancho",
       "h": "rosa",
-      "emo": "enfado",
-      "t": "¡Mañana vence el plazo para devolver este abrigo!",
+      "emo": "pregunta",
+      "t": "¿Quién manchó este abrigo de trescientos euros?",
       "p": [
         "rosa",
         "padre"
@@ -43,19 +43,8 @@
       "h": "sindy",
       "emo": "ironia",
       "risa": true,
-      "t": "Sindy Entes huele gambas en esa solapa, querida.",
-      "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un detalle sensorial indiscutible."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "chulea",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Vendo etiquetas a diez pelas.",
-      "por_que_hace_gracia": "El timador de barrio ofrece soluciones ilegales ridículas por calderilla."
+      "t": "Huele a fritanga barata en la solapa, querida.",
+      "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un olor a comida barata en ropa cara."
     },
     {
       "e": "gag",
@@ -66,19 +55,19 @@
         "felipe",
         "jambo"
       ],
-      "t": "Con colonia encima cuela. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Consejo cutre de cuñado para maquillar una prenda claramente usada."
+      "t": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "El cuñado propone un remedio casero absurdo para estafar a la tienda."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "susurra",
+      "emo": "chulea",
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "Pide propina por sus consejos ilegales de mercadillo."
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+      "por_que_hace_gracia": "Ofrece servicios ilegales de lavandería por unos céntimos con total descaro."
     },
     {
       "e": "gag",
@@ -89,8 +78,8 @@
         "rosa"
       ],
       "plano": "medio",
-      "t": "No me hagáis pasar vergüensa, sufro de mi corasón.",
-      "por_que_hace_gracia": "El padre dramatiza achaques de salud para escaquearse del lío familiar.",
+      "t": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+      "por_que_hace_gracia": "Usa sus problemas cardíacos para desvincularse de la estafa familiar con la ropa.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -103,17 +92,6 @@
           "detras": true
         }
       }
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "chulea",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! Este trapo vale una fortuna.",
-      "por_que_hace_gracia": "Intenta sobrevalorar la prenda usada con su desfachatez habitual."
     },
     {
       "e": "gag",
@@ -125,8 +103,8 @@
         "rosa",
         "padre"
       ],
-      "t": "¡Solo me puse el abrigo en el banquete!",
-      "por_que_hace_gracia": "Admite con descaro que usó la prenda para aparentar estatus antes de devolverla.",
+      "t": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+      "por_que_hace_gracia": "Confiesa que usó el abrigo para aparentar en una boda antes de devolverlo.",
       "cast": {
         "padre": {
           "x": 0.46,
@@ -142,14 +120,25 @@
     },
     {
       "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Aprovecha la confesión del fraude para pedir limosna sin ninguna vergüenza."
+    },
+    {
+      "e": "gag",
       "h": "sindy",
       "emo": "enfado",
       "p": [
         "sindy",
         "felipe"
       ],
-      "t": "¡Perdemos la fianza! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "La indignación por la pérdida del dinero ajeno frente al postureo consumista."
+      "t": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+      "por_que_hace_gracia": "El pánico a que los descubran devolviendo prendas usadas genera tensión cómica."
     },
     {
       "e": "remate",
@@ -160,8 +149,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el abrigo tiene manchas y el ticket venció ayer.",
-      "por_que_hace_gracia": "Doble golpe de realidad: la prenda está dañada y el plazo legal ya había terminado."
+      "t": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+      "por_que_hace_gracia": "El asistente sentencia el fracaso total de la picaresca con datos objetivos."
     },
     {
       "e": "cierre",
@@ -187,18 +176,19 @@
   },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "gancho_favorito": "¿Eres de los que estrenan con etiqueta escondida o de los que guardan el ticket?",
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "Sindy Entes huele gambas en esa solapa, querida.",
-      "por_que_incomoda": "Expone con crueldad la cutrez de fingir lujo cuando hueles a marisco rancio."
+      "frase": "Huele a fritanga barata en la solapa, querida.",
+      "por_que_incomoda": "Expone con crueldad la cutrez de fingir lujo cuando hueles a comida barata."
     },
     {
-      "escena": 9,
-      "frase": "¡Perdemos la fianza! ¡Que lo resuelva Neo!",
+      "escena": 8,
+      "frase": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
       "por_que_incomoda": "Muestra la desesperación financiera por perder dinero en engaños de poca monta."
     }
   ],
@@ -215,57 +205,51 @@
   "_guion_v9": true,
   "coletillas_nuevas": {
     "jambo": "Dame algo, por mis hijos",
-    "felipe": "Lo vi en Tok Tok"
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
   },
   "fuente": "gemini",
   "generado": "2026-12-12T18:17:23Z",
-  "corregido_en_ronda": 2,
+  "_reparaciones": 1,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "RISA: el gancho supera las 7 palabras y anuncia lo que pasa sin plantear una pregunta abierta",
-      "HILO: la escena 9 habla de 'perder la fianza', lo que descoloca la historia de la devolución de un abrigo",
-      "RISA: hay varias escenas de relleno (escenas 5 y 7 de Jambo repitiendo saludo y coletilla)",
-      "RISA: el gancho no plantea una pregunta abierta que solo se conteste al final",
-      "HILO: la escena 5, 7, 9 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
-      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo"
-    ],
-    "arreglo_sugerido": "Reescribir el gancho a 4-7 palabras planteando un misterio o acusación ('¿Quién manchó este abrigo de trescientos euros?'). Eliminar las réplicas repetitivas de Jambo en escenas 5 y 7, y ajustar la escena 9 de Sindy para que se refiera al dinero del abrigo y no a una fianza.",
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
     "fuente": "gemini",
+    "fecha": "2026-12-14T08:33:47Z",
     "risa": {
       "golpes_con_mecanismo": [
         {
-          "frase": "Sindy Entes huele gambas en esa solapa, querida.",
+          "frase": "Huele a fritanga barata en la solapa, querida.",
           "mecanismo": "verdad que nadie queria oir"
         },
         {
-          "frase": "Con colonia encima cuela. Lo vi en Tok Tok.",
+          "frase": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
           "mecanismo": "logica absurda defendida en serio"
         },
         {
-          "frase": "No me hagáis pasar vergüensa, sufro de mi corasón.",
+          "frase": "Borro manchas por dos pelas.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
           "mecanismo": "desverguenza con nombre de estrategia"
         },
         {
-          "frase": "¡Solo me puse el abrigo en el banquete!",
+          "frase": "¡El abrigo lo manché con salsa en el banquete del domingo!",
           "mecanismo": "desverguenza con nombre de estrategia"
         },
         {
-          "frase": "Dato: el abrigo tiene manchas y el ticket venció ayer.",
+          "frase": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
           "mecanismo": "literalidad y cifra exacta"
         }
       ],
-      "gancho_pregunta_abierta": false
+      "gancho_pregunta_abierta": true
     },
     "hilo": {
-      "escenas_que_no_avanzan": [
-        5,
-        7,
-        9
-      ],
-      "premisa": "Rosa intenta devolver un abrigo caro a punto de vencer el plazo, pero lo usó en un banquete y Neo revela que está dañado y caducado.",
-      "salta_de_tema": true
-    },
-    "fecha": "2026-12-12T18:19:04.881774Z"
-  }
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa intenta devolver un abrigo caro tras haberlo usado y manchado en un banquete."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T08:33:47Z"
 }
