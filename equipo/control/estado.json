@@ -1,21 +1,10 @@
 {
- "hora_utc": "2026-12-14 20:10 UTC",
+ "hora_utc": "2026-12-14 21:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-14T20:10:53Z",
-   "regla": "R9",
-   "accion": "expirar cola/rec604_ex0_decimo_lavadora_loteria",
-   "piezas": [
-    "rec604_ex0_decimo_lavadora_loteria"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 37 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 97 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -115,20 +104,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "642_jambo_paquete_abierto_devolucion_rota",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 46.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "633_jambo_radiadores_precintados_calefaccion",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 48.3,
+   "horas_para_salir": 47.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -137,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 94.5,
+   "horas_para_salir": 93.5,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -146,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 118.5,
+   "horas_para_salir": 117.5,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -155,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 139.3,
+   "horas_para_salir": 138.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -164,24 +144,23 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 142.5,
+   "horas_para_salir": 141.5,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 5,
   "por_tipo": {
-   "rechazada": 5,
-   "sin_nota": 1
+   "rechazada": 5
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 24
+  "aprobadas": 23
  },
  "cola": {
   "neo_futuros": 17,
