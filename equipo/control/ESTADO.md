@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-14 19:51 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-14 19:54 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,7 +10,6 @@
 | 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 115.6 | ninguna |
 | 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 131.6 | ninguna |
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 139.6 | ninguna |
-| 642_jambo_paquete_abierto_devolucion_rota | sin_render | Supervisor | 142.8 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)

@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-14 19:51 UTC",
+ "hora_utc": "2026-12-14 19:54 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 18 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 21 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -156,24 +156,14 @@
    "horas_para_salir": 139.6,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "642_jambo_paquete_abierto_devolucion_rota",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 142.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 6,
   "por_tipo": {
-   "rechazada": 6,
-   "sin_render": 1
+   "rechazada": 6
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
