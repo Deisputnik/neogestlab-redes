@@ -1,15 +1,10 @@
 {
- "hora_utc": "2026-12-14 21:10 UTC",
+ "hora_utc": "2026-12-14 22:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 97 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-14T14:10:28Z",
+   "hora": "2026-12-14T22:10:25Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -18,14 +13,19 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-14T14:10:28Z",
+   "hora": "2026-12-14T22:10:25Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
-    "rehechos: 1 rehechos en cola de un objetivo de 10"
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-14T15:10:33Z",
    "regla": "R2",
@@ -98,6 +98,24 @@
     "rec604_ex0_decimo_lavadora_loteria"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h"
+  },
+  {
+   "hora": "2026-12-14T22:10:25Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-14T22:10:25Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 47.3,
+   "horas_para_salir": 46.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -117,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 93.5,
+   "horas_para_salir": 92.5,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -126,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 117.5,
+   "horas_para_salir": 116.5,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -135,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 138.3,
+   "horas_para_salir": 137.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -144,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 141.5,
+   "horas_para_salir": 140.5,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
@@ -160,7 +178,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 23
+  "aprobadas": 24
  },
  "cola": {
   "neo_futuros": 17,
@@ -494,10 +512,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-14T19:46:42Z",
   "R7:render_episodios.yml": "2026-12-14T06:45:35Z",
-  "R8:guionista_gemini.yml": "2026-12-14T17:10:31Z",
+  "R8:guionista_gemini.yml": "2026-12-14T22:10:25Z",
   "R2:calidad_api.yml": "2026-12-14T15:10:33Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-14T19:10:29Z"
+  "R13:render_rehechos.yml": "2026-12-14T22:10:25Z"
  }
 }
