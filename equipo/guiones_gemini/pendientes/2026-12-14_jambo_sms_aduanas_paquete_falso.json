@@ -1,0 +1,208 @@
+{
+  "slug": "jambo-sms-aduanas-paquete-falso",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Hacer clic al aviso falso vacía la cartera.",
+  "recuerdo": "Comprar turnos ajenos solo adelanta la propia estafa.",
+  "titulo_fijo": "CUANDO LLEGA EL SMS FALSO DEL PAQUETE",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién cayó en la trampa del mensaje de aduanas?",
+  "giro": "Felipe pagó las tasas falsas esperando un paquete que se mandó él mismo.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Explota la estafa telefónica recurrente de paquetería y phishing bancario (cr13).",
+  "ambito": "compras",
+  "chiste_base": "Pagar tasas de aduana por un SMS urgente de un paquete que no existe.",
+  "resumen": "Felipe paga tasas por un SMS de paquetería falso y Neo revela que se autoenvió una caja vacía.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Bloquean mi paquete en aduanas por un euro!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Paga el euro, rata! Que no paren ese paquete.",
+      "por_que_hace_gracia": "Rosa prefiere soltar dinero ajeno antes que investigar si el envío existe.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
+      "por_que_hace_gracia": "El gorrón celebra traficar con medicamentos vencidos como si fuera un negocio lícito."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Tanta retensión me altera el corasón! Rosa Melano, resuélvelo.",
+      "por_que_hace_gracia": "El padre achaca el estrés de las aduanas a sus supuestos achaques para mandar a Rosa.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "Ese mensaje pide tu tarjeta, ignorante. Te van a desplumar.",
+      "por_que_hace_gracia": "Advertencia directa sobre la clásica trampa de robo bancario por SMS."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Si pagas tasas, te llega el envío.",
+      "por_que_hace_gracia": "El buscavidas aconseja pagar a ciegas fiándose de un fraude burdo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "p": [
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "giro": true,
+      "risa": true,
+      "t": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
+      "por_que_hace_gracia": "Giro absurdo: se envió una sorpresa a sí mismo y cayó en su propia trampa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo cajas usadas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el desastre para colocar cajas de cartón usadas."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el SMS era falso. Felipe pagó cincuenta euros por el paquete de su propia caja.",
+      "por_que_hace_gracia": "Neo remata con frialdad contable demostrando la inutilidad del autoengaño."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Hacer clic al aviso falso vacía la cartera.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 177,
+  "titulo_capitulo": "Aduanas por SMS",
+  "avance_siguiente": "Siguiente: la tanda de ahorro que desapareció del portal.",
+  "origen_revelado": "Felipe confiesa que jamás recibe cartas que no sean avisos de cobro.",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "alerta de ciberseguridad ciudadana",
+    "resumen": "Estafa por mensaje de texto suplantando paquetería para robar credenciales bancarias mediante falsas tasas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "paquetes imaginarios",
+    "texto": "¿Si el paquete está vacío, la aduana pesa el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Eres de los que caen en cualquier SMS o de los que nunca esperan nada?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
+      "por_que_incomoda": "Banaliza el tráfico ilegal y la venta de fármacos inservibles a enfermos."
+    },
+    {
+      "escena": 5,
+      "frase": "Ese mensaje pide tu tarjeta, ignorante. Te van a desplumar.",
+      "por_que_incomoda": "Trata con indiferencia el robo electrónico sistemático a personas desinformadas."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: el SMS era falso. Felipe pagó cincuenta euros por el paquete de su propia caja.",
+      "por_que_incomoda": "Constata la humillación económica de pagar por nada a costa de la soledad."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe vigila los SMS de aduanas sospechando de estafas en cada envío."
+    }
+  ],
+  "premisa_una_frase": "Felipe recibe un SMS de aduanas por un paquete sospechoso, paga tasas fraudulentas y Neo descubre su propio autoenvío.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T12:16:20Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "jambo-tanda-ahorro-comunal",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Confiar el bote al pícaro arruina la tanda.",
+  "recuerdo": "El recibo estimado siempre engorda el bolsillo ajeno.",
+  "titulo_fijo": "CUANDO ORGANIZAN UNA TANDA DE AHORRO EN CASA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién se quedó el bote acumulado de la tanda?",
+  "giro": "El padre de Rosa cobró el primer turno de la tanda y lo invirtió en lotería.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Conecta con el mecanismo tradicional de ahorro informal y tandas populares.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Hacer una tanda comunitaria para ahorrar y que el organizador cobre el primer turno y desaparezca.",
+  "resumen": "Organizan una tanda de dinero en casa y descubren que el padre de Rosa se quedó el bote.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Faltan doscientos euros de la tanda común!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "¡Qué pasa, loco! ¡Robé la pensión de mi madre para esa tanda!",
+      "por_que_hace_gracia": "El gorrón confiesa sin pudor haber desvalijado a su propia madre para apostar en la colecta."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Tranquilidad! En México las tandas son sagradas. Me lo contó un socio.",
+      "por_que_hace_gracia": "Presume de conocimiento internacional sobre métodos informales de dinero para disimular pérdidas."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "set": "cocina3d",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Me da un soponsio al corasón! Rosita, guarda la bolsa.",
+      "por_que_hace_gracia": "Finge otro colapso cardíaco para que su hija le oculte el dinero de la colecta.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Ese anciano corre más que un galgo.",
+      "por_que_hace_gracia": "Destapa con crudeza la farsa física del viejo cuando hay dinero de por medio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "¡Dejad a mi padre! A quien reclame el bote, ¡cómeme los huevos!",
+      "por_que_hace_gracia": "Usa su insulto habitual para proteger el expolio familiar.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "p": [
+        "sindy",
+        "padre"
+      ],
+      "plano": "medio",
+      "giro": true,
+      "risa": true,
+      "t": "¡Ese sobre de la tanda asoma del bolsillo del abuelo!",
+      "por_que_hace_gracia": "Pillada en directo al supuesto enfermo con todo el dinero común."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Custodio sobres por comisión. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas inventa un servicio de seguridad exprés para pillar tajada."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "padre"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la tanda sumaba doscientos euros. El padre de Rosa los cobró para comprar cupones.",
+      "por_que_hace_gracia": "Neo confirma con exactitud que el patriarca timó a todos para apostar."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Confiar el bote al pícaro arruina la tanda.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 178,
+  "titulo_capitulo": "El bote de la tanda",
+  "avance_siguiente": "Siguiente: el sensor de humo que cobraba por toser.",
+  "origen_revelado": "El padre de Rosa admite que nunca confió en bancos ni libretas de ahorro.",
+  "caso_real": {
+    "caso_id": "cr08",
+    "tipo_fuente": "informe sobre finanzas informales de consumo",
+    "resumen": "Conflictos y pérdidas económicas en acuerdos de ahorro comunitario informal sin garantías legales."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "ahorro en botes",
+    "texto": "¿Si guardo billetes en el congelador, el dinero se congela legalmente?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que confían en la tanda o escondes el dinero bajo el colchón?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Qué pasa, loco! ¡Robé la pensión de mi madre para esa tanda!",
+      "por_que_incomoda": "Muestra la desesperación de quitar la pensión a una anciana para apuestas."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: la tanda sumaba doscientos euros. El padre de Rosa los cobró para comprar cupones.",
+      "por_que_incomoda": "Muestra el egoísmo de gastar el sustento de la familia en juego compulsivo."
+    }
+  ],
+  "siembra": {
+    "palabra": "tanda"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El padre de Rosa debe doscientos euros del bote común a los vecinos."
+    }
+  ],
+  "premisa_una_frase": "Sindy denuncia la desaparición del dinero común de la tanda familiar y descubren que el padre de Rosa lo usó en apuestas.",
+  "guino_pais": "MX",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T12:16:20Z",
+  "corregido_en_ronda": 2
+}

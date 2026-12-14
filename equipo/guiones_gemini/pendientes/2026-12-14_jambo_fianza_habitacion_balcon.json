@@ -1,0 +1,221 @@
+{
+  "slug": "jambo-fianza-habitacion-balcon",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Alquilar el balcón siempre congela la fianza.",
+  "recuerdo": "Cobrar por el sofá sale caro al inquilino.",
+  "titulo_fijo": "CUANDO ALQUILAS EL BALCÓN COMO SUITE",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién estafó con la fianza del balcón?",
+  "giro": "El Pintas subarrendó el balcón a un tercero cobrando fianza doble.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón viral de crisis de vivienda y habitaciones abusivas (cr25).",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Alquilar un balcón como estudio con vistas exteriores y cobrar fianza por el aire.",
+  "resumen": "Rosa intenta cobrar fianza por el balcón y descubren que el Pintas lo subarrendó.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Exijo cuatrocientos euros por el balcón!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "risa": true,
+      "t": "¡Qué pasa, loco! ¡Metí a un viejo a dormir en el balcón!",
+      "por_que_hace_gracia": "Se mete en el negocio ajeno hacinando a ancianos a la intemperie por dinero."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Tanta discusion me daña el corasón! Rosita, cobra el balcón.",
+      "por_que_hace_gracia": "Usa su falso problema de salud para mandar a su hija a cobrar abusos ajenos.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Illo! Tiene vistas y aire libre. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Lógica absurda de cuñado defendiendo una terraza helada como lujo inmobiliario."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Ese frío cura el asma gratis.",
+      "por_que_hace_gracia": "Justifica la intemperie helada como terapia médica gratuita."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "Dormir al raso no es suite, Felipe Lotas. Es neumonía.",
+      "por_que_hace_gracia": "Verdad cruda sobre la precariedad de alquilar terrazas sin techo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "giro": true,
+      "risa": true,
+      "t": "¡Qué pasa, loco! Subarrendé el balcón. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas revende un balcón ajeno y encima pide limosna por el negocio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "¡Devuelve mi pasta o cómeme los huevos! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Rosa mezcla su coletilla agresiva con la llamada desesperada a la IA.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el balcón mide dos metros. El Pintas cobró fianza doble a un repartidor.",
+      "por_que_hace_gracia": "Neo expone en tres tiempos la estafa milimétrica del caradura."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Alquilar el balcón siempre congela la fianza.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 176,
+  "titulo_capitulo": "Balcón con suite",
+  "avance_siguiente": "Siguiente: el paquete fantasma retenido en aduanas.",
+  "origen_revelado": "Rosa limpia el balcón mientras su padre cuenta billetes arrugados.",
+  "caso_real": {
+    "caso_id": "cr25",
+    "tipo_fuente": "nota de prensa de portal inmobiliario",
+    "resumen": "Alquilar habitaciones y terrazas improvisadas en pisos compartidos como supuestos estudios independientes."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "alquiler de balcones",
+    "texto": "¿Si llueve en el balcón, el inquilino paga fianza de agua?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres de los que alquilan el balcón o de los que duermen al raso?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Qué pasa, loco! ¡Metí a un viejo a dormir en el balcón!",
+      "por_que_incomoda": "Muestra la crueldad de hacinar a ancianos en terrazas a la intemperie por dinero."
+    },
+    {
+      "escena": 6,
+      "frase": "Dormir al raso no es suite, Felipe Lotas. Es neumonía.",
+      "por_que_incomoda": "Normaliza que la gente pague por dormir a la intemperie por falta de techo."
+    },
+    {
+      "escena": 9,
+      "frase": "Dato: el balcón mide dos metros. El Pintas cobró fianza doble a un repartidor.",
+      "por_que_incomoda": "Muestra con frialdad matemática la explotación al eslabón más precario."
+    }
+  ],
+  "siembra": {
+    "palabra": "balcón"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa prohíbe asomarse al balcón sin abonar peaje de vistas."
+    }
+  ],
+  "premisa_una_frase": "Rosa intenta cobrar una fianza abusiva por alquilar el balcón exterior pero descubren que el Pintas ya lo subarrendó.",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T12:16:20Z",
+  "corregido_en_ronda": 2
+}
