@@ -1,19 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-15 05:40 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
+Última pasada: 2026-12-15 05:43 UTC · semáforo: ÁMBAR · reserva: OK (23 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 38.8 | ninguna |
 | 643_sabias_que_primer_banner_internet | sin_render | Supervisor | 52.8 | R7 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 85.0 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 109.0 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 84.9 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 108.9 | ninguna |
 | 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 129.8 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 133.0 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 132.9 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-15T05:40:34Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-15T05:40:34Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-14T19:10:29Z · R10 · lanzar aprendizaje.yml · lanzado
