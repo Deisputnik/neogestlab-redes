@@ -6,8 +6,8 @@
   "recuerdo": "Rosa reclama deudas del puré triturado con la batidora en el capítulo anterior.",
   "titulo_fijo": "CUANDO BLOQUEAN EL TERMOSTATO PARA NO GASTAR",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Quién ha bloqueado la calefacción a catorce grados?",
-  "giro": "El candado digital del termostato está en el móvil de Rosa.",
+  "promesa": "¿Por qué Rosa bloqueó el termostato a catorce grados?",
+  "giro": "El bloqueo del termostato va en el móvil de Rosa.",
   "marca": false,
   "nombre_completo_dicho": "rosa",
   "por_que_funcionara": "Aplica el patrón viral de broncas domésticas por el frío en invierno y el gasto del recibo.",
@@ -18,8 +18,8 @@
     {
       "e": "gancho",
       "h": "rosa",
-      "emo": "sorpresa",
-      "t": "¡Nadie toca el termostato del piso!",
+      "emo": "enfado",
+      "t": "¡Bloqueo el termostato hasta pagar la batidora!",
       "p": [
         "rosa",
         "padre"
@@ -41,16 +41,17 @@
     {
       "e": "gag",
       "h": "felipe",
-      "emo": "enfado",
-      "t": "¡Tengo los pies helados, Rosa! Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe exagera su frío citando tutoriales de internet con cara de empanado."
+      "emo": "miedo",
+      "risa": true,
+      "t": "¡Catorce grados congela neuronas! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe exagera el peligro físico del frío amparándose en una fuente absurda de internet."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "ironia",
-      "t": "El frío resibido en los pies es del corasón, Felipe.",
-      "por_que_hace_gracia": "El padre atribuye el frío a un achaque sentimental sin tener sentido alguno.",
+      "t": "Quedarse sin sirculasión no es frío, eso es del corasón.",
+      "por_que_hace_gracia": "El padre transforma un síntoma evidente de hipotermia en una dolencia sentimental absurda.",
       "p": [
         "padre",
         "rosa"
@@ -72,27 +73,27 @@
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡En mi barrio esto se arregla rompiendo la caldera!",
-      "por_que_hace_gracia": "Sindy propone una solución radical de barrio para acabar con el frío."
+      "t": "¡Si es del corazón, quemo tu puerta para calentarnos!",
+      "por_que_hace_gracia": "Sindy responde al diagnóstico absurdo escalando a destruir la puerta de la culpable."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "set": "cocina2",
       "emo": "chulea",
+      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas irrumpe en la cocina pidiendo limosna y calentando el ambiente."
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendí el mando.",
+      "por_que_hace_gracia": "El Pintas rompe la tensión confesando que saboteó la pelea vendiendo el mando."
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "cansado",
-      "t": "Eso lo arreglamos la semana que viene con mantas gordas.",
-      "por_que_hace_gracia": "Concha aplaza la solución del frío helador como si fuera un recibo más."
+      "t": "Sin mando ya esperamos a agosto, que hace calor gratis.",
+      "por_que_hace_gracia": "Concha racionaliza la miseria de pasar frío aplazando la solución hasta pleno verano."
     },
     {
       "e": "gag",
@@ -100,8 +101,8 @@
       "emo": "grita",
       "giro": true,
       "risa": true,
-      "t": "¡El candado del termostato está en mi propio móvil!",
-      "por_que_hace_gracia": "Rosa admite sin querer que ella misma bloqueó la calefacción del piso.",
+      "t": "¡El bloqueo del termostato va en mi propio móvil!",
+      "por_que_hace_gracia": "Rosa deja en ridículo el robo del mando al confesar su control digital.",
       "p": [
         "rosa",
         "padre"
@@ -122,16 +123,16 @@
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "cansado",
-      "t": "¡Qué pasa, loco! Fíame un radiador para la cocina.",
-      "por_que_hace_gracia": "El Pintas aprovecha el lío para pedir un radiador prestado gratis."
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Desbloquéalo o te robo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha la revelación para chantajear a Rosa usando su típica súplica."
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Cómeme los huevos! ¡Que lo resuelva el listo de Neo!",
-      "por_que_hace_gracia": "Rosa reacciona atacando verbalmente cuando la pillan en evidencia.",
+      "t": "¡Cómeme los huevos! ¡Nadie toca mi móvil, que decida Neo!",
+      "por_que_hace_gracia": "Rosa pierde los nervios y llama a Neo para defender su propio abuso.",
       "p": [
         "rosa",
         "padre"
@@ -159,7 +160,7 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el termostato a catorce grados solo calienta la habitación de Rosa.",
-      "por_que_hace_gracia": "Neo expone con cifras frías la hipocresía de la jefa del piso."
+      "por_que_hace_gracia": "Neo desmonta con datos fríos la hipocresía egoísta de la jefa del piso."
     },
     {
       "e": "cierre",
@@ -192,8 +193,8 @@
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "El frío resibido en los pies es del corasón, Felipe.",
-      "por_que_incomoda": "Acepta como normal pasar frío en casa achacándolo a fallos de salud."
+      "frase": "Quedarse sin sirculasión no es frío, eso es del corasón.",
+      "por_que_incomoda": "Acepta como normal pasar frío extremo achacándolo a un fallo cardíaco."
     },
     {
       "escena": 10,
@@ -214,14 +215,14 @@
   "protagonista": "rosa",
   "lio_del_protagonista": "Rosa quiere controlar el gasto de la casa bloqueando el termostato pero la pillan calentando solo su cuarto.",
   "aporta": {
-    "felipe": "Se queja del frío y cita teorías absurdas de internet.",
-    "sindy": "Aporta una solución violenta de barrio para romper la caldera.",
-    "jambo": "Pide un radiador prestado con morro.",
-    "padre": "Diagnostica que pasar frío es un fallo del corazón.",
-    "conchaqueton": "Pide aplazar el frío para la semana que viene.",
+    "felipe": "Alerta de que el frío congela neuronas según internet.",
+    "sindy": "Amenaza con quemar la puerta de Rosa para entrar en calor.",
+    "jambo": "Revela que vendió el mando del termostato y luego chantajea por el móvil.",
+    "padre": "Diagnostica que quedarse sin circulación por frío es un problema del corazón.",
+    "conchaqueton": "Propone aguantar sin calefacción hasta agosto para aprovechar el calor gratis.",
     "neo": "Demuestra que solo el dormitorio de Rosa estaba caliente."
   },
-  "continuidad": "Rosa exige saldar las deudas de la batidora quemada antes de tocar el termostato.",
+  "continuidad": "Rosa exige saldar las deudas de la batidora quemada antes de desbloquear el termostato.",
   "_guion_v9": true,
   "_guion_v10": true,
   "coletillas_nuevas": {
@@ -231,5 +232,16 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-15T05:47:20Z",
-  "corregido_en_ronda": 1
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "escena 2: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
+      "escena 5: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-15T05:53:36Z"
+  }
 }
