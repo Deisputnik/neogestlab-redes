@@ -34,21 +34,25 @@ export function registrarPersonajes(extra) {
   for (const [slug, d] of Object.entries(extra || {})) {
     if (CHARACTERS[slug]) continue;   // nunca se pisa un personaje de la serie
     const a = d.aspecto || {};
-    const peinado = op(a.peinado, ["normal", "calvo", "entradas", "mono", "largo", "cresta", "afro", "coleta", "trenzas", "flequillo", "rizos"], a.calvo ? "calvo" : "normal");
-    const gafasTipo = op(a.gafasTipo, ["ninguna", "normales", "redondas", "sol"], a.gafas ? "normales" : "ninguna");
+    // Cara desde una foto (Laboratorio, 15/12/2026): laboratorio/cara_dibujo.py deja /caras/<slug>.png (cabeza ya dibujada, con pelo, barba y gafas de la foto);
+    // la cabeza procedural queda calva y lisa debajo y la imagen la tapa. Solo si el dibujo existe en el motor; sin él, el personaje se dibuja como siempre.
+    const conCara = typeof a.cara_url === "string" && a.cara_url.startsWith("https://") && /^[a-z0-9_]{2,30}$/.test(slug);
+    const peinado = conCara ? "calvo" : op(a.peinado, ["normal", "calvo", "entradas", "mono", "largo", "cresta", "afro", "coleta", "trenzas", "flequillo", "rizos"], a.calvo ? "calvo" : "normal");
+    const gafasTipo = conCara ? "ninguna" : op(a.gafasTipo, ["ninguna", "normales", "redondas", "sol"], a.gafas ? "normales" : "ninguna");
     CHARACTERS[slug] = {
       label: `${d.nombre || slug} (nuevo)`, kind: "human",
       pants: hex(a.pantalon, "#3a4252"), shoes: hex(a.zapatos, "#2a211c"), skin: hex(a.piel, "#e6b08a"), shirt: hex(a.camisa, "#5a7fa0"),
       tie: a.corbata ? hex(a.corbata, "#2f7d5c") : null, hair: hex(a.pelo, "#3b2a1c"),
       belly: Math.min(1.5, Math.max(0.7, Number(a.barriga) || 1)), bald: peinado === "calvo", entradas: peinado === "entradas", bun: peinado === "mono",
-      glasses: false, mustache: !!a.bigote, lashes: !!a.mujer, suit: !!a.traje, mofletes: !!a.mofletes, papada: !!a.papada, gapTeeth: !!a.dientesFaltan,
+      glasses: false, mustache: conCara ? false : !!a.bigote, lashes: !!a.mujer, suit: !!a.traje, mofletes: !!a.mofletes, papada: !!a.papada, gapTeeth: !!a.dientesFaltan,
       chaleco: a.chaleco ? hex(a.chaleco, "#6b4a2f") : undefined,
       // rasgos extra del editor completo (15/12/2026): solo los leen drawHuman y humanEyes de los personajes nuevos
       nuevo: {
+        cara: conCara ? `/caras/${slug}.png` : "",
         peinado, gafasTipo, gafasColor: hex(a.gafasColor, "#161824"),
-        barba: op(a.barba, ["ninguna", "corta", "larga", "perilla"], "ninguna"), barbaColor: hex(a.barbaColor, hex(a.pelo, "#3b2a1c")),
+        barba: conCara ? "ninguna" : op(a.barba, ["ninguna", "corta", "larga", "perilla"], "ninguna"), barbaColor: hex(a.barbaColor, hex(a.pelo, "#3b2a1c")),
         sombrero: op(a.sombrero, ["ninguno", "gorra", "sombrero", "gorro", "chistera", "boina", "casco", "corona", "pamela", "bandana"], "ninguno"), sombreroColor: hex(a.sombreroColor, "#8a2f2f"),
-        manchas: op(a.manchas, ["ninguna", "pecas", "blancas_nariz", "lunares", "cicatriz"], "ninguna"), manchasColor: hex(a.manchasColor, ""),
+        manchas: conCara ? "ninguna" : op(a.manchas, ["ninguna", "pecas", "blancas_nariz", "lunares", "cicatriz"], "ninguna"), manchasColor: hex(a.manchasColor, ""),
         cejas: op(a.cejas, ["normales", "gruesas", "finas"], "normales"), estampado: op(a.estampado, ["ninguno", "rayas", "lunares"], "ninguno"),
         estampadoColor: hex(a.estampadoColor, "#ffffff"), ojos: num(a.ojos, 0.8, 1.6, 1), nariz: num(a.nariz, 0.8, 2.2, 1), narizColor: hex(a.narizColor, ""),
         iris: hex(a.iris, "#14161c"), ojeras: !!a.ojeras,
@@ -62,6 +66,26 @@ export function registrarPersonajes(extra) {
       },
     };
   }
+}
+
+// Caras desde foto: se precargan antes de renderizar (render.js las espera). Si una no carga, ese personaje se dibuja con su cabeza procedural.
+const carasImg = new Map(); // ruta -> { img, promesa }
+export function precargarCaras() {
+  const jobs = [];
+  for (const c of Object.values(CHARACTERS)) {
+    const ruta = c.nuevo && c.nuevo.cara;
+    if (!ruta || carasImg.has(ruta)) continue;
+    const e = { img: null, promesa: null };
+    e.promesa = new Promise((res) => {
+      const im = new Image();
+      im.onload = () => { e.img = im; res(im); };
+      im.onerror = () => { console.error("Cara de foto sin cargar:", ruta); res(null); };
+      im.src = ruta;
+    });
+    carasImg.set(ruta, e);
+    jobs.push(e.promesa);
+  }
+  return Promise.all(jobs);
 }
 
 // ---------- rasgos extra de los personajes nuevos (siempre dentro de la cabeza, sigue su inclinación) ----------
@@ -557,7 +581,12 @@ function drawHuman(ctx, c, u, st) {
   }
   if (c.mofletes) { ctx.fillStyle = "rgba(215,105,95,0.30)"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.ellipse(k * 12.5 * u, -53 * u, 5 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
   if (c.nuevo) rasgosBarba(ctx, u, c.nuevo, c);
-  humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
+  const caraFoto = c.nuevo && c.nuevo.cara && carasImg.get(c.nuevo.cara)?.img;
+  if (caraFoto) {
+    // el recorte mide 2 veces el ancho de la cara (laboratorio/cara_lib.py · ESCALA) y la cara queda centrada: 76 u de lado, centro en (0, -60 u)
+    ctx.drawImage(caraFoto, -38 * u, -98 * u, 76 * u, 76 * u);
+    if (st.forma.open > 0.06) humanMouth(ctx, u, expr, st.forma, false, c.gapTeeth);   // la boca del dibujo está cerrada: al hablar se abre la del motor encima
+  } else humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
   if (c.papada) {
     // papada: doble pliegue bajo la barbilla (la cabeza se inclina sobre el cuello, así que va con la cabeza)
     ctx.strokeStyle = "rgba(60,30,20,0.55)"; ctx.lineWidth = 1.5 * u; ctx.lineCap = "round";

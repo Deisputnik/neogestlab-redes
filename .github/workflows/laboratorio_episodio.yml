@@ -73,7 +73,7 @@ jobs:
       - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
         run: |
           bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
-          pip install -q edge-tts opencv-python-headless pillow numpy   # opencv: fotos de decorado -> dibujo (laboratorio/decorados_foto.py)
+          pip install -q edge-tts "opencv-python-headless<5" pillow numpy   # opencv: fotos de decorado -> dibujo (laboratorio/decorados_foto.py)
           CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
           echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
           if [ "${{ steps.motor.outputs.cache-hit }}" = "true" ] && [ -d render/estudio/node_modules/three ] && [ -f render/estudio/dist/index.html ]; then
@@ -131,12 +131,14 @@ jobs:
             python3 laboratorio/inyectar_extra.py /tmp/eps.json /tmp/epout/$N.json
             # decorados con FOTO del dueño: se convierten a dibujo y se dejan en el motor compilado (se borran al acabar)
             python3 laboratorio/decorados_foto.py /tmp/eps.json
+            # caras de FOTO como cabeza de personajes nuevos (aspecto.cara_url): dibujo en dist/caras/<slug>.png (se borra al acabar)
+            python3 laboratorio/cara_dibujo.py /tmp/eps.json
             node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
             python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
           } 2>&1 | tee /tmp/lab.log
-      - name: Quitar los decorados con foto del motor (para que no entren en la caché)
+      - name: Quitar los decorados y caras con foto del motor (para que no entren en la caché)
         if: ${{ always() }}
-        run: rm -f render/estudio/dist/decorados3d/foto_*.png
+        run: rm -f render/estudio/dist/decorados3d/foto_*.png && rm -rf render/estudio/dist/caras
       - name: Dejar constancia si falló
         if: ${{ failure() }}
         run: |
