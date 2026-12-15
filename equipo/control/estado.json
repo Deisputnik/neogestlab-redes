@@ -1,41 +1,23 @@
 {
- "hora_utc": "2026-12-15 08:38 UTC",
+ "hora_utc": "2026-12-15 09:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-15T08:38:48Z",
+   "hora": "2026-12-15T09:10:37Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "644_jambo_concha_recibo_agua_retraso"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-15T08:38:48Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "645_jambo_gimnasio_felipe_permanencia"
+    "646_jambo_padre_maquina_churros_capricho"
    ],
    "resultado": "montado"
   }
  ],
  "notas": [
-  "R6 DESCARTADO 2026-12-15_padre_maquina_churros_capricho.json: el padre de Rosa tiene 3 réplicas (máx 2): la serie no gira en torno a él ni a Rosa (salvo en el capítulo que protagoniza)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-14T22:10:25Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-15T02:50:03Z",
    "regla": "R8",
@@ -116,6 +98,15 @@
     "645_jambo_gimnasio_felipe_permanencia"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-15T09:10:37Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "646_jambo_padre_maquina_churros_capricho"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -126,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 6.9,
+   "horas_para_salir": 6.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -135,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 35.9,
+   "horas_para_salir": 35.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -144,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 82.0,
+   "horas_para_salir": 81.5,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -153,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 106.0,
+   "horas_para_salir": 105.5,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -162,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 126.9,
+   "horas_para_salir": 126.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -171,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 130.0,
+   "horas_para_salir": 129.5,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -180,18 +171,27 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 131.9,
+   "horas_para_salir": 131.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "646_jambo_padre_maquina_churros_capricho",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 142.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 8,
   "por_tipo": {
    "rechazada": 5,
-   "sin_render": 2
+   "sin_render": 3
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -200,11 +200,10 @@
   "aprobadas": 23
  },
  "cola": {
-  "neo_futuros": 18,
+  "neo_futuros": 19,
   "guiones_pendientes": 0,
   "montadas": [
-   "644_jambo_concha_recibo_agua_retraso",
-   "645_jambo_gimnasio_felipe_permanencia"
+   "646_jambo_padre_maquina_churros_capricho"
   ]
  },
  "expiradas": [
