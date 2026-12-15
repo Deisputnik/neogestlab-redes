@@ -1,0 +1,45 @@
+name: Laboratorio de Vídeo · prueba de voz de una línea (gratis)
+run-name: Voz ${{ inputs.id }}
+
+# Prueba de voz del Laboratorio de Vídeo (15/12/2026): genera con edge-tts (gratis) el audio de UNA línea con las mismas reglas del borrador, para oírlo antes de renderizar.
+# Solo workflow_dispatch desde la app; no commit, no cola/, no plan.json, no ElevenLabs. Salida: voz_<id>.mp3 en la release «laboratorio» (se borra a las 24 h).
+on:
+  workflow_dispatch:
+    inputs:
+      id:      { description: "Id de la prueba (a-z, 0-9; 6-24 caracteres)", required: true }
+      payload: { description: "JSON: texto, h, emo, vz, voz_personaje", required: true }
+
+permissions: { contents: write }
+concurrency: { group: "laboratorio-voz-${{ inputs.id }}", cancel-in-progress: false }
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ID: ${{ inputs.id }}
+      PAYLOAD: ${{ inputs.payload }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Validar entradas
+        run: |
+          [[ "$ID" =~ ^[a-z0-9]{6,24}$ ]] || { echo "Id no válido"; exit 1; }
+          python3 -c "import json,os; p=json.loads(os.environ['PAYLOAD']); assert str(p.get('texto','')).strip(), 'sin texto'"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Herramientas (edge-tts, ffmpeg)
+        run: |
+          pip install -q edge-tts
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+      - name: Generar la voz
+        run: python3 laboratorio/voz_prueba.py "/tmp/voz_$ID.mp3"
+      - name: Subir a la release «laboratorio» y limpiar pruebas viejas
+        run: |
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create laboratorio -R "$GITHUB_REPOSITORY" -t laboratorio \
+            -n "Salidas del Laboratorio de Vídeo (privado). Se borran solas." || true
+          gh release upload laboratorio "/tmp/voz_$ID.mp3" --clobber -R "$GITHUB_REPOSITORY"
+          LIM=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" --json assets --jq ".assets[] | select((.name|startswith(\"voz_\")) and .createdAt < \"$LIM\") | .name" \
+            | while read -r n; do gh release delete-asset laboratorio "$n" -y -R "$GITHUB_REPOSITORY"; done || true
