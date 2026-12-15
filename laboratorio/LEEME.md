@@ -43,3 +43,9 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - `laboratorio/episodio.py::aplicar_decorados` valida los sets; `laboratorio/decorados_foto.py` descarga la foto (solo https y host base44), la recorta a 9:16 y la convierte a dibujo (OpenCV, gratis) en `render/estudio/dist/decorados3d/foto_<slug>_dia|noche.png`; un paso final borra esos PNG para que no entren en la caché.
 - `gen_borrador.py` y `gen_definitivo.py` (nuevo) inyectan en memoria `parche_decorados.py` (admite `foto_*` y sube a 8 los cambios de estancia) sin tocar `herramientas/estudio/gen_episodios.py`.
 - `isSet3d` del motor acepta `foto_<id>`. Probado con render real (labfoto00001).
+
+## Prueba de voz por línea y cambios en bloque (15/12/2026)
+- Botón «Oír» en cada escena: la app (`pedirVoz`) lanza `.github/workflows/laboratorio_voz.yml` (edge-tts gratis, ~40 s, workflow aparte que NO comparte cola con los renders) y `laboratorio/voz_prueba.py` genera la línea con la MISMA función de voz del borrador (`gen_episodios.py` sin modificar: voz del personaje o la elegida para la línea, emoción y ritmo por frases). El mp3 `voz_<id>.mp3` va a la release «laboratorio» y se borra a las 24 h; el id es un hash de (texto, personaje, emoción, voz), así que repetir la misma línea suena al instante.
+- Solo suena la voz gratuita del borrador; la definitiva (ElevenLabs) no se puede oír sin gastar cuota.
+- Panel «Cambiar en todas las escenas» (solo app): sustituir un personaje por otro, y poner voz, emoción o decorado en todas; no toca el final fijo de Jambo y Neo.
+- `laboratorio/voces_lab.py`: tabla única de voces gratuitas (la usan gen_borrador.py y voz_prueba.py).
