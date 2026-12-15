@@ -1,0 +1,52 @@
+name: Laboratorio de Vídeo · publicar en una red (botón de la app)
+run-name: Pub ${{ inputs.accion }} ${{ inputs.job }} ${{ inputs.red }} ${{ inputs.token }}
+
+# Botón «Publicar» del Laboratorio de Vídeo (orden del dueño 15/12/2026): una red por botón, con vista previa del texto y los hashtags.
+# preparar = propone el texto de cada red con las reglas de DIRECTIVA_VIGENTE §3; publicar = sube el vídeo a UNA red con las mismas funciones del flujo
+# (publicar_gh, youtube, facebook, Zernio para TikTok). Solo workflow_dispatch desde la app; sin cron, sin commit, sin tocar cola/, plan.json ni estados del flujo.
+on:
+  workflow_dispatch:
+    inputs:
+      job:    { description: "Id del vídeo del laboratorio", required: true }
+      accion: { description: "preparar | publicar", required: true }
+      red:    { description: "instagram | tiktok | youtube | facebook (solo al publicar)", required: false, default: "" }
+      token:  { description: "Marca única de esta petición (la app espera el resultado con ella)", required: true }
+      textos: { description: "JSON con el texto editado (solo al publicar)", required: false, default: "" }
+
+permissions: { contents: write }
+concurrency: { group: "laboratorio-publicar-${{ inputs.job }}-${{ inputs.red }}", cancel-in-progress: false }
+
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      JOB: ${{ inputs.job }}
+      ACCION: ${{ inputs.accion }}
+      RED: ${{ inputs.red }}
+      TOKEN: ${{ inputs.token }}
+      TEXTOS: ${{ inputs.textos }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar o publicar
+        run: |
+          set -euo pipefail
+          case "$ACCION" in
+            preparar) python3 laboratorio/publicar_redes.py preparar "$JOB" "$TOKEN" ;;
+            publicar)
+              printf '%s' "$TEXTOS" > /tmp/textos.json
+              python3 laboratorio/publicar_redes.py publicar "$JOB" "$RED" "$TOKEN" /tmp/textos.json ;;
+            *) echo "acción no válida"; exit 1 ;;
+          esac
