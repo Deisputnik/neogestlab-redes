@@ -1,21 +1,22 @@
 {
- "hora_utc": "2026-12-15 11:26 UTC",
+ "hora_utc": "2026-12-15 12:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-15T12:10:47Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-15T03:47:57Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "643_sabias_que_primer_banner_internet"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-15T05:40:34Z",
    "regla": "R8",
@@ -96,6 +97,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-15T12:10:47Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -106,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 52.1,
+   "horas_para_salir": 51.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -115,7 +125,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 92.1,
+   "horas_para_salir": 91.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -124,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 116.1,
+   "horas_para_salir": 115.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -133,7 +143,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 129.1,
+   "horas_para_salir": 128.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -142,7 +152,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 140.1,
+   "horas_para_salir": 139.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
@@ -496,6 +506,6 @@
   "R2:calidad_api.yml": "2026-12-14T15:10:33Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-15T10:10:24Z"
+  "R13:render_rehechos.yml": "2026-12-15T12:10:47Z"
  }
 }
