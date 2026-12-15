@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio bien estructurado con apertura en frío impecable, gancho de acusación directa en el segundo cero y marca/tarjeta de cierre 2026 correcta. Cumple con el estándar V8 de humor y estructura v7.",
+  "risas_detectadas": [
+    {
+      "frase": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del conflicto exigiendo el pago del recibo con una acusación directa de 6 palabras."
+  },
+  "fecha": "2026-12-15T09:16:14Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

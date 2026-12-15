@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio de El Jambo de 65,1 s que cumple perfectamente todos los requisitos: apertura en frío con título fijo de 8 palabras, corte a la fachada de la casa a los 16 s, audio a −14 LUFS (pico −1,35 dBFS), logo oficial 2026 en marca de agua y tarjeta final de cierre, voces ElevenLabs justificadas y pie de post con la estructura requerida (líneas 1 a 3, hashtags, prueba gratuita y sin la palabra prohibida 'moraleja').",
+  "risas_detectadas": [
+    {
+      "frase": "Eso es del corasón, Felipe. Sudar no trae nada bueno.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¡Hostia! Dijiste sí a todo para ligar con recepción.",
+      "mecanismo": "verdad que nadie quería oír"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero en mitad del lío financiero con una frase directa de 7 palabras sobre el coste de la suscripción."
+  },
+  "fecha": "2026-12-15T09:16:58Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
