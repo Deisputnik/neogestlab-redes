@@ -1,12 +1,12 @@
 {
-  "aprobado": false,
-  "nota": 93,
+  "aprobado": true,
+  "nota": 91,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio muy sólido de El Jambo. Cumple con la apertura en frío, gancho de lío en 7 palabras, dos risas claras con mecanismo, tarjeta de cierre con logo oficial 2026 y parámetros técnicos de audio impecables.",
+  "comentario": "Episodio conforme a normas v7/v8. Buena apertura en frío, enganche claro, dos risas válidas y marca oficial correcta.",
   "risas_detectadas": [
     {
-      "frase": "¡Venga ya! Esa churrera la tiraron de la feria.",
+      "frase": "Esa churrera la tiraron de la feria.",
       "mecanismo": "verdad que nadie quería oír"
     },
     {
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del conflicto señalando la culpa del padre por un trasto que bloquea el portal en 7 palabras."
+    "por_que": "Arranca en mitad del conflicto señalando el trasto que bloquea el portal."
   },
-  "fecha": "2026-12-15T10:21:45Z",
+  "fecha": "2026-12-15T11:19:10Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-15T11:14:21+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-15T11:14:21+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-15T11:14:21+00:00"
+  }
 }
