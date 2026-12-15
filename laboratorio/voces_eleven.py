@@ -2,7 +2,7 @@
 Lee las voces que ven las cuentas de ElevenLabs del repo (claves en variables de entorno; NUNCA se imprimen ni se guardan) y escribe un JSON solo con datos públicos de cada voz:
 id, nombre, categoría, etiquetas (género, acento, edad, uso), descripción y la url del audio de muestra (gratis, no gasta saldo).
 Uso: voces_eleven.py <salida.json>. Sin ninguna clave utilizable escribe una lista vacía con el motivo."""
-import json, os, sys, urllib.request
+import datetime, json, os, sys, urllib.request
 
 CLAVES = ("ELEVEN_KEY_A", "ELEVEN_KEY_B", "ELEVEN_KEY_C")
 
@@ -49,7 +49,7 @@ def main():
                                         "muestra": str(v.get("preview_url") or ""), "cuentas": []})
             x["cuentas"].append(i + 1)
     voces = sorted(por_id.values(), key=lambda v: (v["categoria"], v["nombre"].lower()))
-    json.dump({"voces": voces, "motivo": motivo, "n": len(voces)}, open(salida, "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump({"voces": voces, "motivo": motivo, "n": len(voces), "generado": datetime.datetime.now(datetime.timezone.utc).isoformat()}, open(salida, "w", encoding="utf-8"), ensure_ascii=False)
     print(f"{len(voces)} voces" + (f" ({'; '.join(motivo)})" if motivo else ""))
 
 
