@@ -73,7 +73,7 @@
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
-      "t": "¡Si es del corazón, quemo tu puerta para calentarnos!",
+      "t": "¡Si es del corazón, quemo tu puerta para calentarnos ahora!",
       "por_que_hace_gracia": "Sindy responde al diagnóstico absurdo escalando a destruir la puerta de la culpable."
     },
     {
@@ -191,12 +191,12 @@
   "gancho_favorito": "¿Eres más de Rosa que manda o de Felipe que pasa frío?",
   "golpes_humor_negro": [
     {
-      "escena": 3,
+      "escena": 2,
       "frase": "Quedarse sin sirculasión no es frío, eso es del corasón.",
       "por_que_incomoda": "Acepta como normal pasar frío extremo achacándolo a un fallo cardíaco."
     },
     {
-      "escena": 10,
+      "escena": 9,
       "frase": "Dato: el termostato a catorce grados solo calienta la habitación de Rosa.",
       "por_que_incomoda": "Muestra con frialdad cómo quien manda se calienta a costa del sufrimiento ajeno."
     }
@@ -231,14 +231,16 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-15T05:47:20Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "humor negro flojo: hacen falta al menos 2 golpes distintos en golpes/remate, con la frase tal cual en esa escena y «por_que_incomoda» (lo que queda al quitarle la gracia)",
+      "escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-15T09:20:57Z"
+    "fecha": "2026-12-15T11:26:50Z"
   }
 }
