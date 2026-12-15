@@ -53,6 +53,9 @@ async def tts(text, who, path, accion="habla", emo=None):
 """
 except Exception as e:  # noqa: BLE001
     print("gen_borrador: sin voces por línea:", str(e)[:100])
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parche_decorados  # decorados con foto y más cambios de estancia (en memoria)
+PARCHE += parche_decorados.parche(sys.argv[1])
 fuente = open(RUTA, encoding="utf-8").read()
 LLAMADA = "asyncio.run(main())"
 assert fuente.count(LLAMADA) == 1, "gen_episodios.py ha cambiado: revisar laboratorio/gen_borrador.py"

@@ -349,6 +349,33 @@ EMOCIONES = {"normal", "grita", "enfado", "sorpresa", "ironia", "chulea", "cansa
 SETS_VALIDOS = {"salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d", "salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon", "cocina"}
 VOCES_LINEA = {"hombre", "hombre_grave", "mujer", "mujer_joven", "mujer_mayor", "mx_hombre", "mx_mujer", "ar_hombre", "ar_mujer", "co_hombre", "co_mujer", "cl_hombre", "cl_mujer"}
 
+FOTO_RE = re.compile(r"^foto_[a-z0-9]{3,20}$")
+
+
+def aplicar_decorados(ep, p, avisos):
+    """Decorados elegidos por el dueño: los de siempre (SETS_VALIDOS) o sus fotos `foto_<id>` (payload `decorados` = [{slug, url}], las pone la app).
+    Lo desconocido no rompe nada: la escena sigue en el decorado anterior. Deja en ep["decorados_foto"] solo las fotos que el episodio usa."""
+    fotos = {}
+    for d in (p.get("decorados") or [])[:30]:
+        if isinstance(d, dict) and re.fullmatch(r"[a-z0-9]{3,20}", str(d.get("slug") or "")) and str(d.get("url") or "").startswith("https://"):
+            fotos[d["slug"]] = d["url"]
+
+    def valido(x):
+        return x in SETS_VALIDOS or bool(FOTO_RE.match(str(x))) and str(x)[5:] in fotos
+    for i, e in enumerate(ep.get("escenas") or [], 1):
+        if e.get("set") and not valido(e["set"]):
+            avisos.append(f"escena {i}: el decorado «{e['set']}» no existe; sigue el anterior")
+            e.pop("set")
+    if ep.get("set") and not valido(ep["set"]):
+        avisos.append(f"el decorado inicial «{ep['set']}» no existe; se usa el salón")
+        ep["set"] = "salon3d"
+    usados = {ep.get("set")} | {e.get("set") for e in ep.get("escenas") or []}
+    usadas = {x[5:]: fotos[x[5:]] for x in usados if isinstance(x, str) and FOTO_RE.match(x) and x[5:] in fotos}
+    if usadas:
+        ep["decorados_foto"] = usadas
+    else:
+        ep.pop("decorados_foto", None)
+
 
 def episodio_literal(p, job, avisos):
     """TEXTO EXACTO (sin Gemini): las líneas del dueño son las escenas, palabra por palabra. Cada línea trae quién la dice (h), la emoción y, si quiere, la voz (vz).
@@ -367,7 +394,8 @@ def episodio_literal(p, job, avisos):
         h = str(l.get("h") or "").strip().lower()
         h = ALIAS.get(h, h)
         vz = str(l.get("vz") or "").strip()
-        lineas.append({"h": h, "v": v, "t": str(l.get("t") or v).strip(), "emo": str(l.get("emo") or "normal").lower() if str(l.get("emo") or "normal").lower() in EMOCIONES else "normal",
+        st = str(l.get("set") or "").strip()
+        lineas.append({"set": st if (st in SETS_VALIDOS or FOTO_RE.match(st)) else "", "h": h, "v": v, "t": str(l.get("t") or v).strip(), "emo": str(l.get("emo") or "normal").lower() if str(l.get("emo") or "normal").lower() in EMOCIONES else "normal",
                        "vz": vz if vz in VOCES_LINEA else ""})
     if not lineas:
         raise SystemExit("ERROR: no hay ninguna línea con texto.")
@@ -391,9 +419,14 @@ def episodio_literal(p, job, avisos):
     avisos.extend(prob)
     slug = f"{numero(job)}_{g['slug']}"
     ep = M.construir_eps(g, escenas, slug)[0]
-    for e, l in zip(ep["escenas"], lineas):      # la voz elegida viaja en la propia escena (construir_eps solo deja pasar sus claves de siempre)
+    for e, l in zip(ep["escenas"], lineas):      # la voz y el decorado elegidos viajan en la propia escena (construir_eps solo deja pasar sus claves de siempre)
         if l["vz"]:
             e["vz"] = l["vz"]
+        if l["set"]:
+            e["set"] = l["set"]
+    if lineas[0]["set"]:                         # el decorado de la primera línea es el del episodio (sin plano de casa de transición al empezar)
+        ep["set"] = lineas[0]["set"]
+        ep["escenas"][0].pop("set", None)
     ep.pop("capitulo", None)
     ep.pop("titulo_capitulo", None)
     if serie:
@@ -528,6 +561,7 @@ def main():
         FS.normalizar_padre(ep["escenas"])
     else:
         limpiar_escenas(ep["escenas"])   # edición a mano: el guion ya viene montado (con su final), se pasa tal cual
+    aplicar_decorados(ep, p, avisos)
     vl = [{"h": e.get("h"), "v": e.get("v") or e.get("t") or "", "vz": e["vz"]} for e in ep["escenas"] if e.get("vz") in VOCES_LINEA]
     if vl:                                  # voces elegidas a mano por línea: solo las dice el borrador (voces gratuitas); el definitivo usa ElevenLabs
         ep["voces_linea"] = vl

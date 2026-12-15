@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       job:     { description: "Id del vídeo (a-z, 0-9, _ o -; 4-40 caracteres)", required: true }
-      payload: { description: "JSON: modo (prompt|guion|literal|cambio|spec), texto, lineas, base, spec, preset, definitivo", required: true }
+      payload: { description: "JSON: modo (prompt|guion|literal|cambio|spec), texto, lineas, base, spec, preset, definitivo, decorados", required: true }
 
 permissions: { contents: write }
 concurrency: { group: laboratorio-episodio, cancel-in-progress: false }
@@ -73,7 +73,7 @@ jobs:
       - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
         run: |
           bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
-          pip install -q edge-tts
+          pip install -q edge-tts opencv-python-headless pillow numpy   # opencv: fotos de decorado -> dibujo (laboratorio/decorados_foto.py)
           CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
           echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
           if [ "${{ steps.motor.outputs.cache-hit }}" = "true" ] && [ -d render/estudio/node_modules/three ] && [ -f render/estudio/dist/index.html ]; then
@@ -121,16 +121,21 @@ jobs:
               FINAL=
             fi
             if [ "$D" = 1 ]; then
-              python3 herramientas/estudio/gen_episodios.py /tmp/eps.json /tmp/epout
+              python3 laboratorio/gen_definitivo.py /tmp/eps.json /tmp/epout   # = gen_episodios.py sin modificar + decorados elegidos por el dueño
             else
               python3 laboratorio/gen_borrador.py /tmp/eps.json /tmp/epout   # borrador: añade voz gratis para el padre (solo ElevenLabs en el flujo)
             fi
             N=$(python3 -c "import json;print(json.load(open('/tmp/eps.json'))[0]['slug'][:3])")
             # personajes NUEVOS del dueño: el motor los dibuja solo si el spec trae `personajes_extra` (el flujo nunca lo trae)
             python3 laboratorio/inyectar_extra.py /tmp/eps.json /tmp/epout/$N.json
+            # decorados con FOTO del dueño: se convierten a dibujo y se dejan en el motor compilado (se borran al acabar)
+            python3 laboratorio/decorados_foto.py /tmp/eps.json
             node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
             python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
           } 2>&1 | tee /tmp/lab.log
+      - name: Quitar los decorados con foto del motor (para que no entren en la caché)
+        if: ${{ always() }}
+        run: rm -f render/estudio/dist/decorados3d/foto_*.png
       - name: Dejar constancia si falló
         if: ${{ failure() }}
         run: |
