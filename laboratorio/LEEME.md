@@ -21,3 +21,9 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - Roles «en prueba»: los ajustes de un personaje de la serie valen para todos los capítulos nuevos hasta «Dejar cambios» o «Revertir».
 - Series propias: `episodio.py` ya acepta `serie` (tipo «propia») en el payload; falta la pantalla de series en la app (entidad LabSerie, proyectos y personajes por serie).
 - En modo `spec` el aspecto/voz de personajes nuevos se refresca desde el payload.
+
+### Series propias y mini-biblia (15/12/2026)
+- Pantalla **Series** de la app: cada serie (temática, tono, directrices, cierre fijo, hashtags) tiene sus propios vídeos, personajes y fórmulas; el selector de arriba cambia la serie activa. «El Jambo que sabe» es la de siempre y no se toca.
+- El payload lleva `serie` (`tipo: "propia"`) y `personajes`: el guion lo escribe Gemini solo con el reparto de esa serie; el cierre fijo se rueda como escena `remate` con su reparto (la escena `cierre` es la de Felipe + Neo de El Jambo).
+- `estado.json` lleva `serie` y los hashtags de la serie; `publicar_redes.py` los usa en lugar de los de El Jambo.
+- **Mini-biblia**: botón «Biblia» en Series (copiar o descargar .md) con lo vigente: temática, reglas, reparto, cambios en prueba y directrices comunes. Para llevarla a la biblia general se sube a los documentos del proyecto.
