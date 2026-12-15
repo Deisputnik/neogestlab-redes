@@ -1,16 +1,16 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-15 08:38 UTC · aprobadas con vídeo en cola: 23 · estado: OK
+Actualizado: 2026-12-15 09:10 UTC · aprobadas con vídeo en cola: 23 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 630_sabias_que_primer_sms_navidad · sale 2026-12-15 11:30
 - 810_patinete_al_dia_dias_seguro · sale 2026-12-15 13:40
-- 638_jambo_freidora_devolucion_trece_dias · sale 2026-12-15 19:40
-- 639_jambo_devolucion_abrigo_etiqueta_escondida · sale 2026-12-15 21:30
-- 640_jambo_sms_aduanas_paquete_falso · sale 2026-12-16 08:30
+- 638_jambo_freidora_devolucion_trece_dias · sale 2026-12-15 16:30
+- 639_jambo_devolucion_abrigo_etiqueta_escondida · sale 2026-12-15 19:40
+- 640_jambo_sms_aduanas_paquete_falso · sale 2026-12-15 21:30
+- 641_jambo_tanda_ahorro_comunal · sale 2026-12-16 08:30
 - 634_sabias_que_velcro_de_perro · sale 2026-12-16 11:30
 - 811_secretario_hablas_organiza_dia · sale 2026-12-16 13:40
-- 641_jambo_tanda_ahorro_comunal · sale 2026-12-16 16:30
-- 642_jambo_paquete_abierto_devolucion_rota · sale 2026-12-16 19:40
+- 642_jambo_paquete_abierto_devolucion_rota · sale 2026-12-16 16:30
 - 620_jambo_paquete_vecino_custodia · sale 2026-12-17 08:30
 - 643_sabias_que_primer_banner_internet · sale 2026-12-17 11:30
 - 812_factura7d_verifactu_numero_saltado · sale 2026-12-17 13:40
