@@ -2040,3 +2040,4 @@ Puntos clave:
 2026-12-15 07:57 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (29 al día, 0 sin render todavía) · nada
 2026-12-15 07:57 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (29 al día, 0 sin render todavía) · nada
 2026-12-15 08:04 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 3 guardados, 1 rechazados por el validador (sindy-termostato-bulo: 4 coletillas: como mucho 3 por episodio (la del Pintas y dos más); una coletilla que no es el chiste es relleno, GUIÑO: a este capítulo (183) le toca el guiño de Honduras (HN), no Guatemala) · pendientes en equipo/guiones_gemini/pendientes/
+2026-12-15 08:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
