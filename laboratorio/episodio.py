@@ -219,12 +219,18 @@ def aplicar_personajes(g, p, avisos):
     g["escenas"] = keep
 
 
+# Rasgos del editor completo de personajes nuevos (el motor valida cada valor: render/estudio/src/studio/characters.js · registrarPersonajes)
+CLAVES_ASPECTO = ("piel", "camisa", "pelo", "pantalon", "zapatos", "gafas", "calvo", "mujer", "barriga", "bigote", "corbata", "traje", "chaleco", "peinado", "barba", "barbaColor",
+                  "sombrero", "sombreroColor", "gafasTipo", "gafasColor", "manchas", "manchasColor", "cejas", "estampado", "estampadoColor", "ojos", "nariz", "narizColor", "iris",
+                  "ojeras", "mofletes", "papada", "dientesFaltan")
+
+
 def extra_en_spec(p):
     """Datos de dibujo y voz de los personajes nuevos, para el motor (solo si el dueño añade alguno)."""
     out = {}
     for q in nuevos(p):
         a = q.get("aspecto") if isinstance(q.get("aspecto"), dict) else {}
-        out[q["slug"]] = {"nombre": _txt(q.get("nombre"), 40) or q["slug"], "aspecto": {k: a[k] for k in ("piel", "camisa", "pelo", "pantalon", "zapatos", "gafas", "calvo", "mujer", "barriga", "bigote", "corbata") if k in a}, "voz": str(q.get("voz") or "hombre")}
+        out[q["slug"]] = {"nombre": _txt(q.get("nombre"), 40) or q["slug"], "aspecto": {k: a[k] for k in CLAVES_ASPECTO if k in a and isinstance(a[k], (str, int, float, bool))}, "voz": str(q.get("voz") or "hombre")}
     return out
 
 

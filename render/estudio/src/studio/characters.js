@@ -29,15 +29,108 @@ export const CHARACTERS = {
 // aspecto = {piel, camisa, pelo, pantalon, zapatos, gafas, calvo, mujer, barriga, bigote, corbata}; siempre humanos, con los colores elegidos.
 export function registrarPersonajes(extra) {
   const hex = (v, d) => (typeof v === "string" && /^#[0-9a-fA-F]{6}$/.test(v) ? v : d);
+  const op = (v, lista, d) => (lista.includes(v) ? v : d);
+  const num = (v, lo, hi, d) => { const x = Number(v); return Number.isFinite(x) ? Math.min(hi, Math.max(lo, x)) : d; };
   for (const [slug, d] of Object.entries(extra || {})) {
     if (CHARACTERS[slug]) continue;   // nunca se pisa un personaje de la serie
     const a = d.aspecto || {};
+    const peinado = op(a.peinado, ["normal", "calvo", "entradas", "mono", "largo", "cresta", "afro"], a.calvo ? "calvo" : "normal");
+    const gafasTipo = op(a.gafasTipo, ["ninguna", "normales", "redondas", "sol"], a.gafas ? "normales" : "ninguna");
     CHARACTERS[slug] = {
       label: `${d.nombre || slug} (nuevo)`, kind: "human",
       pants: hex(a.pantalon, "#3a4252"), shoes: hex(a.zapatos, "#2a211c"), skin: hex(a.piel, "#e6b08a"), shirt: hex(a.camisa, "#5a7fa0"),
       tie: a.corbata ? hex(a.corbata, "#2f7d5c") : null, hair: hex(a.pelo, "#3b2a1c"),
-      belly: Math.min(1.5, Math.max(0.7, Number(a.barriga) || 1)), bald: !!a.calvo, glasses: !!a.gafas, mustache: !!a.bigote, lashes: !!a.mujer,
+      belly: Math.min(1.5, Math.max(0.7, Number(a.barriga) || 1)), bald: peinado === "calvo", entradas: peinado === "entradas", bun: peinado === "mono",
+      glasses: false, mustache: !!a.bigote, lashes: !!a.mujer, suit: !!a.traje, mofletes: !!a.mofletes, papada: !!a.papada, gapTeeth: !!a.dientesFaltan,
+      chaleco: a.chaleco ? hex(a.chaleco, "#6b4a2f") : undefined,
+      // rasgos extra del editor completo (15/12/2026): solo los leen drawHuman y humanEyes de los personajes nuevos
+      nuevo: {
+        peinado, gafasTipo, gafasColor: hex(a.gafasColor, "#161824"),
+        barba: op(a.barba, ["ninguna", "corta", "larga", "perilla"], "ninguna"), barbaColor: hex(a.barbaColor, hex(a.pelo, "#3b2a1c")),
+        sombrero: op(a.sombrero, ["ninguno", "gorra", "sombrero", "gorro", "chistera"], "ninguno"), sombreroColor: hex(a.sombreroColor, "#8a2f2f"),
+        manchas: op(a.manchas, ["ninguna", "pecas", "blancas_nariz", "lunares", "cicatriz"], "ninguna"), manchasColor: hex(a.manchasColor, ""),
+        cejas: op(a.cejas, ["normales", "gruesas", "finas"], "normales"), estampado: op(a.estampado, ["ninguno", "rayas", "lunares"], "ninguno"),
+        estampadoColor: hex(a.estampadoColor, "#ffffff"), ojos: num(a.ojos, 0.8, 1.6, 1), nariz: num(a.nariz, 0.8, 2.2, 1), narizColor: hex(a.narizColor, ""),
+        iris: hex(a.iris, "#14161c"), ojeras: !!a.ojeras,
+      },
     };
+  }
+}
+
+// ---------- rasgos extra de los personajes nuevos (siempre dentro de la cabeza, sigue su inclinación) ----------
+function rasgosAtras(ctx, u, n, c) {   // pelo que va por DETRÁS de la cabeza
+  ctx.lineJoin = "round"; ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.6 * u;
+  if (n.peinado === "afro") { ctx.beginPath(); ctx.ellipse(0, -69 * u, 28 * u, 27 * u, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  if (n.peinado === "largo") {
+    [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 18 * u, -76 * u); ctx.quadraticCurveTo(k * 28 * u, -52 * u, k * 23 * u, -34 * u); ctx.lineTo(k * 12 * u, -38 * u); ctx.lineTo(k * 14 * u, -60 * u); ctx.closePath(); ctx.fill(); ctx.stroke(); });
+  }
+}
+function rasgosBarba(ctx, u, n, c) {   // barba: se pinta antes de la boca para que la boca quede encima
+  if (n.barba === "ninguna") return;
+  ctx.fillStyle = n.barbaColor; ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u; ctx.lineJoin = "round";
+  if (n.barba === "larga") {
+    ctx.beginPath(); ctx.moveTo(-19 * u, -60 * u); ctx.bezierCurveTo(-22 * u, -38 * u, -10 * u, -30 * u, 0, -30 * u); ctx.bezierCurveTo(10 * u, -30 * u, 22 * u, -38 * u, 19 * u, -60 * u);
+    ctx.bezierCurveTo(14 * u, -53 * u, 8 * u, -52 * u, 0, -53.5 * u); ctx.bezierCurveTo(-8 * u, -52 * u, -14 * u, -53 * u, -19 * u, -60 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+  } else if (n.barba === "perilla") {
+    ctx.beginPath(); ctx.moveTo(-5 * u, -45 * u); ctx.quadraticCurveTo(0, -43 * u, 5 * u, -45 * u); ctx.quadraticCurveTo(6 * u, -35 * u, 0, -34 * u); ctx.quadraticCurveTo(-6 * u, -35 * u, -5 * u, -45 * u); ctx.fill(); ctx.stroke();
+  } else {   // corta: barba de unos días
+    ctx.fillStyle = n.barbaColor; ctx.globalAlpha = 0.6;
+    for (let i = 0; i < 34; i++) { const ang = Math.PI * (0.06 + 0.88 * ((i * 7) % 34) / 33), r = 12.5 + ((i * 5) % 7); ctx.beginPath(); ctx.arc(Math.cos(ang) * r * u * 1.05, (-62 + Math.sin(ang) * r * 1.12) * u, 0.7 * u, 0, Math.PI * 2); ctx.fill(); }
+    ctx.globalAlpha = 1;
+  }
+}
+function rasgosCara(ctx, u, n, c) {   // manchas, ojeras y gafas: encima de la cara, debajo de la boca
+  if (n.ojeras) { ctx.strokeStyle = "rgba(70,40,95,0.7)"; ctx.lineWidth = 1.6 * u; [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58.6 * u, 4.6 * u, 0.25, Math.PI - 0.25); ctx.stroke(); }); }
+  if (n.manchas === "pecas") {
+    ctx.fillStyle = n.manchasColor || "rgba(150,85,45,0.75)";
+    [[-9, -56], [-6, -54], [-3, -57.5], [3, -57.5], [6, -54], [9, -56], [-12, -53], [12, -53], [-1.5, -53.5], [1.5, -53.5], [-7.5, -52], [7.5, -52]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x * u, y * u, 0.8 * u, 0, Math.PI * 2); ctx.fill(); });
+  } else if (n.manchas === "blancas_nariz") {   // manchas blancas repartidas por la nariz y las mejillas
+    ctx.fillStyle = n.manchasColor || "rgba(255,250,240,0.92)";
+    [[0, -59, 1.9, 1.4], [-2.2, -55.6, 1.6, 1.2], [2.4, -55.2, 1.7, 1.2], [-6.5, -57, 2.2, 1.5], [6.8, -56.6, 2, 1.4], [-10, -53.5, 1.8, 1.3], [10.5, -53.2, 1.9, 1.3], [0.3, -52.5, 1.3, 1]].forEach(([x, y, rx, ry]) => { ctx.beginPath(); ctx.ellipse(x * u, y * u, rx * u, ry * u, 0.4, 0, Math.PI * 2); ctx.fill(); });
+  } else if (n.manchas === "lunares") {
+    ctx.fillStyle = n.manchasColor || "#3a2418"; ctx.beginPath(); ctx.arc(9.5 * u, -50.5 * u, 1.3 * u, 0, Math.PI * 2); ctx.fill(); ctx.beginPath(); ctx.arc(-11 * u, -58 * u, 0.9 * u, 0, Math.PI * 2); ctx.fill();
+  } else if (n.manchas === "cicatriz") {
+    ctx.strokeStyle = n.manchasColor || "rgba(140,50,50,0.85)"; ctx.lineWidth = 1.5 * u; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(-14 * u, -62 * u); ctx.lineTo(-9 * u, -50 * u); ctx.stroke(); ctx.lineWidth = 0.9 * u;
+    [[-13, -59, -10, -60], [-12, -56, -9, -57], [-11, -53, -8, -54]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
+  }
+  if (n.gafasTipo !== "ninguna") {
+    ctx.lineWidth = 1.7 * u; ctx.strokeStyle = n.gafasColor; ctx.lineJoin = "round";
+    [-1, 1].forEach((s) => {
+      ctx.beginPath();
+      if (n.gafasTipo === "redondas") ctx.arc(s * 8 * u, -64 * u, 6.2 * u, 0, Math.PI * 2); else rr(ctx, s * 8 * u - 6.4 * u, -69.5 * u, 12.8 * u, 10.5 * u, 3 * u);
+      if (n.gafasTipo === "sol") { ctx.fillStyle = "rgba(10,12,20,0.92)"; ctx.fill(); }
+      ctx.stroke();
+      if (n.gafasTipo === "sol") { ctx.strokeStyle = "rgba(255,255,255,0.45)"; ctx.lineWidth = 1 * u; ctx.beginPath(); ctx.moveTo(s * 8 * u - 4 * u, -67.5 * u); ctx.lineTo(s * 8 * u - 1.6 * u, -65.2 * u); ctx.stroke(); ctx.strokeStyle = n.gafasColor; ctx.lineWidth = 1.7 * u; }
+    });
+    ctx.beginPath(); ctx.moveTo(-1.8 * u, -64.5 * u); ctx.lineTo(1.8 * u, -64.5 * u); ctx.stroke();
+    [-1, 1].forEach((s) => { ctx.beginPath(); ctx.moveTo(s * 14.4 * u, -64 * u); ctx.lineTo(s * 19 * u, -62 * u); ctx.stroke(); });
+  }
+}
+function rasgosArriba(ctx, u, n, c) {   // cresta y sombrero: lo último que se pinta de la cabeza
+  ctx.lineJoin = "round"; ctx.strokeStyle = INK; ctx.lineWidth = 1.7 * u;
+  if (n.peinado === "cresta") {
+    ctx.fillStyle = c.hair; ctx.beginPath(); ctx.moveTo(-9 * u, -80 * u);
+    [[-8, -95], [-4, -84], [-1, -99], [2, -85], [5, -97], [8, -81]].forEach(([x, y]) => ctx.lineTo(x * u, y * u));
+    ctx.lineTo(9 * u, -80 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  const col = n.sombreroColor;
+  if (n.sombrero === "gorra") {
+    ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-19.5 * u, -68 * u); ctx.bezierCurveTo(-20 * u, -93 * u, 20 * u, -93 * u, 19.5 * u, -68 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(8 * u, -69 * u); ctx.lineTo(31 * u, -66 * u); ctx.lineTo(30 * u, -62.5 * u); ctx.lineTo(8 * u, -65 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, -86.5 * u, 1.6 * u, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.7)"; ctx.fill();
+  } else if (n.sombrero === "sombrero") {
+    ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(0, -73 * u, 31 * u, 6.5 * u, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    rr(ctx, -14 * u, -96 * u, 28 * u, 25 * u, 9 * u); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "rgba(0,0,0,0.35)"; ctx.fillRect(-14 * u, -78 * u, 28 * u, 5 * u);
+  } else if (n.sombrero === "gorro") {
+    ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-20.5 * u, -66 * u); ctx.bezierCurveTo(-23 * u, -96 * u, 23 * u, -96 * u, 20.5 * u, -66 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    rr(ctx, -21 * u, -73 * u, 42 * u, 8 * u, 3 * u); ctx.fillStyle = "rgba(255,255,255,0.28)"; ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, -93.5 * u, 5.2 * u, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); ctx.stroke();
+  } else if (n.sombrero === "chistera") {
+    ctx.fillStyle = col; ctx.beginPath(); ctx.ellipse(0, -72 * u, 25 * u, 5.5 * u, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    rr(ctx, -12.5 * u, -108 * u, 25 * u, 36 * u, 3 * u); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.fillRect(-12.5 * u, -81 * u, 25 * u, 5 * u);
   }
 }
 export const EXPRESSIONS = [["neutral", "Neutral"], ["feliz", "Feliz"], ["enfadado", "Enfadado"], ["sorprendido", "Sorprendido"], ["cansado", "Cansado"], ["chulo", "Chulo"], ["triste", "Triste"]];
@@ -64,19 +157,19 @@ function fillStroke(ctx, fill, lw) {
 const blinkAmount = (t, seed) => parpadeo(t, seed);
 
 // ---------- ojos y boca humanos ----------
-function humanEyes(ctx, u, expr, blink, lookX) {
-  const ey = -64 * u;
+function humanEyes(ctx, u, expr, blink, lookX, n) {
+  const ey = -64 * u, ko = n ? n.ojos : 1, iris = n ? n.iris : INK, grosor = n ? { gruesas: 4.2, finas: 1.3, normales: 2.4 }[n.cejas] : 2.4;
   [-1, 1].forEach((s) => {
     const ex = s * 8 * u;
     const open = (expr === "cansado" ? 0.45 : expr === "sorprendido" ? 1.3 : expr === "chulo" ? 0.6 : 1) * (1 - blink);
     ctx.save();
     ctx.beginPath();
-    ctx.ellipse(ex, ey, 4.6 * u, Math.max(0.4, 5.4 * u * open), 0, 0, Math.PI * 2);
+    ctx.ellipse(ex, ey, 4.6 * u * ko, Math.max(0.4, 5.4 * u * ko * open), 0, 0, Math.PI * 2);
     fillStroke(ctx, "#ffffff", 1.4 * u);
     if (open > 0.15) {
       ctx.beginPath();
-      ctx.arc(ex + lookX * 1.6 * u, ey + 0.6 * u, 2.3 * u * Math.min(1, open + 0.2), 0, Math.PI * 2);
-      ctx.fillStyle = INK;
+      ctx.arc(ex + lookX * 1.6 * u, ey + 0.6 * u, 2.3 * u * ko * Math.min(1, open + 0.2), 0, Math.PI * 2);
+      ctx.fillStyle = iris;
       ctx.fill();
       ctx.beginPath();
       ctx.arc(ex + lookX * 1.6 * u + 0.8 * u, ey - 0.4 * u, 0.7 * u, 0, Math.PI * 2);
@@ -91,7 +184,7 @@ function humanEyes(ctx, u, expr, blink, lookX) {
     ctx.translate(ex, by);
     ctx.rotate(s * tilt);
     ctx.lineCap = "round";
-    ctx.lineWidth = 2.4 * u;
+    ctx.lineWidth = grosor * u;
     ctx.strokeStyle = INK;
     ctx.beginPath();
     ctx.moveTo(-4.5 * u, 0);
@@ -221,6 +314,12 @@ function drawHuman(ctx, c, u, st) {
   ctx.lineTo(22 * u * b, 0);
   ctx.closePath();
   fillStroke(ctx, c.suit ? "#3a3e4b" : (c.chaleco || c.shirt), 2 * u);
+  if (c.nuevo && c.nuevo.estampado !== "ninguno") {
+    ctx.save(); ctx.clip(); ctx.fillStyle = c.nuevo.estampadoColor; ctx.globalAlpha = 0.55;
+    if (c.nuevo.estampado === "rayas") for (let y = -40; y < 0; y += 7) ctx.fillRect(-30 * u * b, y * u, 60 * u * b, 3 * u);
+    else for (let y = -37; y < 0; y += 8) for (let x = -20; x <= 20; x += 8) { ctx.beginPath(); ctx.arc((x + ((y / 8) % 2 ? 4 : 0)) * u * b, y * u, 1.6 * u, 0, Math.PI * 2); ctx.fill(); }
+    ctx.restore();
+  }
   if (c.chaleco) {
     // chaleco de punto abierto en uve sobre el polo, con botones y costuras
     ctx.beginPath(); ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -14 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath();
@@ -264,6 +363,7 @@ function drawHuman(ctx, c, u, st) {
   ctx.save();
   ctx.translate(0, st.talk ? -Math.abs(Math.sin(t * 9)) * st.forma.open * 1.5 * u : 0);
   ctx.translate(0, -47 * u); ctx.rotate(st.headRot); ctx.translate(0, 47 * u); // la cabeza se inclina sobre el cuello
+  if (c.nuevo) rasgosAtras(ctx, u, c.nuevo, c);
   // orejas
   [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 19 * u, -60 * u, 3.5 * u, 5 * u, 0, 0, Math.PI * 2); fillStroke(ctx, c.skin, 1.6 * u); });
   ctx.beginPath();
@@ -310,7 +410,9 @@ function drawHuman(ctx, c, u, st) {
   ctx.beginPath();
   ctx.ellipse(0, -56 * u, 3.2 * u, 2.6 * u, 0, 0, Math.PI * 2);
   ctx.fillStyle = "rgba(200,110,90,0.55)"; ctx.fill();
-  humanEyes(ctx, u, expr, blink, lookX);
+  if (c.nuevo && (c.nuevo.nariz !== 1 || c.nuevo.narizColor)) { ctx.beginPath(); ctx.ellipse(0, -56 * u, 3.2 * u * c.nuevo.nariz, 2.6 * u * c.nuevo.nariz, 0, 0, Math.PI * 2); ctx.fillStyle = c.nuevo.narizColor || "rgba(200,110,90,0.8)"; ctx.fill(); ctx.lineWidth = 1.1 * u; ctx.strokeStyle = INK; ctx.stroke(); }
+  humanEyes(ctx, u, expr, blink, lookX, c.nuevo);
+  if (c.nuevo) rasgosCara(ctx, u, c.nuevo, c);
   if (c.glasses) {
     ctx.lineWidth = 1.6 * u; ctx.strokeStyle = INK;
     [-1, 1].forEach((s) => { rr(ctx, s * 8 * u - 6 * u, -69 * u, 12 * u, 10 * u, 3 * u); ctx.stroke(); });
@@ -352,6 +454,7 @@ function drawHuman(ctx, c, u, st) {
     }
   }
   if (c.mofletes) { ctx.fillStyle = "rgba(215,105,95,0.30)"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.ellipse(k * 12.5 * u, -53 * u, 5 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
+  if (c.nuevo) rasgosBarba(ctx, u, c.nuevo, c);
   humanMouth(ctx, u, expr, st.forma, c.mustache, c.gapTeeth);
   if (c.papada) {
     // papada: doble pliegue bajo la barbilla (la cabeza se inclina sobre el cuello, así que va con la cabeza)
@@ -363,6 +466,7 @@ function drawHuman(ctx, c, u, st) {
   if (expr === "sorprendido") { ctx.beginPath(); ctx.moveTo(20 * u, -80 * u); ctx.quadraticCurveTo(24 * u, -74 * u, 20 * u, -70 * u); ctx.quadraticCurveTo(16 * u, -74 * u, 20 * u, -80 * u); fillStroke(ctx, "#9fd8f5", 1.1 * u); }
   if (expr === "triste") { ctx.beginPath(); ctx.ellipse(10 * u, -54 * u + ((t * 9) % 7) * u, 1.4 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#9fd8f5"; ctx.fill(); }
   if (expr === "cansado") { ctx.strokeStyle = "rgba(90,60,120,0.5)"; ctx.lineWidth = 1.4 * u; [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58 * u, 4 * u, 0.2, Math.PI - 0.2); ctx.stroke(); }); }
+  if (c.nuevo) rasgosArriba(ctx, u, c.nuevo, c);
   ctx.restore();
   if (c.scruffy) {
     const fx = Math.cos(t * 2.3) * 27 * u + Math.sin(t * 5.1) * 4 * u, fy = -84 * u + Math.sin(t * 3.7) * 9 * u;
