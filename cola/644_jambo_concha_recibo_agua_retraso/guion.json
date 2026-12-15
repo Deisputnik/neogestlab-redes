@@ -37,7 +37,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Concha, paga el recibo del agua!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -49,7 +51,9 @@
       ],
       "plano": "medio",
       "t": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Usa las cartas guardadas como excusa para escaquearse de la deuda."
+      "por_que_hace_gracia": "Usa las cartas guardadas como excusa para escaquearse de la deuda.",
+      "v": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -74,6 +78,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "Ahorrar agua es sano pal corasón, hija.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flores"
       }
     },
     {
@@ -86,7 +98,9 @@
       ],
       "plano": "medio",
       "t": "¡Estás dejando temblando la cuenta comunitaria!",
-      "por_que_hace_gracia": "Sindy ataca directo el agujero financiero del bloque."
+      "por_que_hace_gracia": "Sindy ataca directo el agujero financiero del bloque.",
+      "v": "¡Estás dejando temblando la cuenta comunitaria!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -98,7 +112,9 @@
       ],
       "plano": "medio",
       "t": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe inventa una protección jurídica absurda para sentirse enterado."
+      "por_que_hace_gracia": "Felipe inventa una protección jurídica absurda para sentirse enterado.",
+      "v": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -110,7 +126,9 @@
       ],
       "plano": "medio",
       "t": "Tengo los huesos helados y la manta puesta.",
-      "por_que_hace_gracia": "Concha insiste en su frío crónico para no pagar la cuota."
+      "por_que_hace_gracia": "Concha insiste en su frío crónico para no pagar la cuota.",
+      "v": "Tengo los huesos helados y la manta puesta.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -121,7 +139,15 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece ayuda pidiendo limosna."
+      "por_que_hace_gracia": "El Pintas ofrece ayuda pidiendo limosna.",
+      "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
+      }
     },
     {
       "e": "gag",
@@ -135,7 +161,8 @@
       ],
       "plano": "medio",
       "t": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!",
-      "por_que_hace_gracia": "Concha confiesa haber gastado el dinero común en su manta."
+      "por_que_hace_gracia": "Concha confiesa haber gastado el dinero común en su manta.",
+      "v": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!"
     },
     {
       "e": "gag",
@@ -147,7 +174,15 @@
       ],
       "plano": "medio",
       "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
-      "por_que_hace_gracia": "El Pintas reacciona intentando vender cubos para el agua."
+      "por_que_hace_gracia": "El Pintas reacciona intentando vender cubos para el agua.",
+      "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "remate",
@@ -159,13 +194,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
-      "por_que_hace_gracia": "Neo deja en evidencia el fraude con plazos y cifras implacables."
+      "por_que_hace_gracia": "Neo deja en evidencia el fraude con plazos y cifras implacables.",
+      "v": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Aplazar una deuda no la mata, solo la engorda.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Aplazar una deuda no la mata, solo la engorda.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+      "t": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 185,
@@ -229,7 +297,7 @@
     "felipe": "Lo vi en Tok Tok",
     "conchaqueton": "Eso lo arreglamos la semana que viene."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-15T08:04:02Z",
-  "corregido_en_ronda": 1
+  "corregido_en_ronda": 1,
+  "_fuente": "gemini",
+  "_generado": "2026-12-15T08:04:02Z"
 }

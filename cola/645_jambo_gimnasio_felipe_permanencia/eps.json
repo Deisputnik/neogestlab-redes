@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "645_jambo_gimnasio_felipe_permanencia",
+    "set": "salon3d",
+    "hora": 11,
+    "moraleja": "Quien firma sonriendo, paga llorando todo el año.",
+    "titulo_fijo": "CUANDO TE QUIERES DAR DE BAJA DEL GIMNASIO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¡Rosa, la suscripción del carné me arruina!",
+        "t": "¡Rosa, la suscripción del carné me arruina!",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "grita",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Manda huevos! Te dije que cancelaras esa tarjeta, Felipe.",
+        "t": "¡Manda huevos! Te dije que cancelaras esa tarjeta, Felipe.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Eso es del corasón, Felipe. Sudar no trae nada bueno.",
+        "t": "Eso es del corasón, Felipe. Sudar no trae nada bueno.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Yo intenté borrarme pero el contrato tiene permanencia eterna!",
+        "t": "¡Yo intenté borrarme pero el contrato tiene permanencia eterna!",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "miedo",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Hostia! Dijiste sí a todo para ligar con recepción.",
+        "t": "¡Hostia! Dijiste sí a todo para ligar con recepción.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "plano": "medio",
+        "set": "cocina3d",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Tengo los dedos helados. Eso lo arreglamos la semana que viene.",
+        "t": "Tengo los dedos helados. Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton",
+          "felipe"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Pero no puedo cancelar el carné porque se lo alquilé!",
+        "t": "¡Pero no puedo cancelar el carné porque se lo alquilé!",
+        "p": [
+          "felipe",
+          "jambo"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo toallas de Venezuela.",
+        "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo toallas de Venezuela.",
+        "p": [
+          "jambo",
+          "felipe"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el carné costó cien euros. Felipe no fue jamás. El Pintas se duchó gratis.",
+        "t": "Dato: el carné costó cien euros. Felipe no fue jamás. El Pintas se duchó gratis.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien firma sonriendo, paga llorando todo el año.",
+        "t": "Quien firma sonriendo, paga llorando todo el año.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si sudo dentro de la ducha gasto agua o la fabrico?",
+        "t": "¿Si sudo dentro de la ducha gasto agua o la fabrico?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 182,
+    "titulo_capitulo": "Felipe paga la sauna"
+  }
+]
