@@ -358,7 +358,12 @@ def validar(g, escenas, titulos, slugs, difs):
         if not str(g.get("titulo_capitulo") or "").strip() or len(str(g["titulo_capitulo"]).split()) > 6:
             m.append("guion v7 sin titulo_capitulo (≤ 6 palabras)")
         est = duracion_estimada(escenas, pe)
-        m.extend(FS.validar_padre(escenas) + FS.validar_cabra(escenas))
+        try:   # 15/12/2026: el capítulo que protagoniza el padre admite 3-4 réplicas (mismo criterio que el Guionista)
+            import protagonista as PR
+            tope_padre = FS.PADRE_MAX_REPLICAS_PROTAGONISTA if (g.get("_guion_v10") and PR.protagonista(g.get("capitulo")) == "padre") else FS.PADRE_MAX_REPLICAS
+        except Exception:
+            tope_padre = FS.PADRE_MAX_REPLICAS
+        m.extend(FS.validar_padre(escenas, tope_padre) + FS.validar_cabra(escenas))
         if est > 72:
             m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
     for e in escenas:
