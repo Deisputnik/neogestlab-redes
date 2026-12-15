@@ -13,8 +13,8 @@ def esc(h, t, e="gag", **k):
     return {"h": h, "t": t, "e": e, **k}
 
 
-def guion(cap=644):
-    """Capítulo con Felipe de protagonista (644 % 6 == 2): lo cumple todo."""
+def guion(cap=641):
+    """Capítulo con Felipe de protagonista (641 % 10 == 1): lo cumple todo."""
     escenas = [
         esc("sindy", "¡Doscientos euros del regalo de la comunidad! ¿Quién paga?", "gancho"),
         esc("felipe", "Yo pago, claro, sí, sí. ¿Pero qué regalo era?"),
@@ -38,10 +38,15 @@ def guion(cap=644):
 
 class Protagonista(unittest.TestCase):
     def test_rotacion_reparte_a_los_seis_y_es_estable(self):
-        seis = [PR.protagonista(c) for c in range(643, 649)]
-        self.assertEqual(sorted(seis), sorted(PR.ROTACION))
-        self.assertEqual(PR.protagonista(644), PR.protagonista(644 + 6))
-        self.assertEqual(PR.siguiente(643), PR.protagonista(644))
+        diez = [PR.protagonista(c) for c in range(640, 650)]
+        self.assertEqual(sorted(diez), sorted(PR.ROTACION))
+        self.assertEqual(PR.protagonista(641), PR.protagonista(641 + 10))
+        self.assertEqual(PR.siguiente(640), PR.protagonista(641))
+        # 15/12/2026: Rosa y el padre protagonizan 1 de cada 10 (el resto, 2 de cada 10); nunca el mismo dos seguidos
+        self.assertEqual(diez.count("rosa"), 1)
+        self.assertEqual(diez.count("padre"), 1)
+        self.assertTrue(all(diez.count(q) == 2 for q in ("jambo", "felipe", "sindy", "conchaqueton")))
+        self.assertTrue(all(PR.protagonista(c) != PR.protagonista(c + 1) for c in range(640, 700)))
         self.assertIsNone(PR.protagonista(None))
         self.assertIsNone(PR.protagonista(True))
 
@@ -106,7 +111,6 @@ class Protagonista(unittest.TestCase):
         self.assertTrue(any("tiene que dejar colgado a Sindy" in m for m in PR.comprobar(ep, escenas)))
 
     def test_capricho_del_padre_cuando_protagoniza(self):
-        ep, escenas = guion(645 + 0)   # 645 % 6 == 3 → sindy; buscamos el del padre
         cap = next(c for c in range(640, 660) if PR.protagonista(c) == "padre")
         ep, escenas = guion(cap)
         ep["protagonista"] = "padre"
@@ -127,6 +131,26 @@ class Protagonista(unittest.TestCase):
             self.assertIsNone(PR.protagonista(644))
         finally:
             PR.PROTAGONISTA_ACTIVO = True
+
+
+class RosaYPadreNoMandan(unittest.TestCase):
+    """15/12/2026: Rosa y el padre salen, pero no mandan cuando no les toca."""
+
+    def test_rosa_mas_de_dos_replicas_en_capitulo_ajeno(self):
+        ep, escenas = guion()
+        for e in escenas:
+            if e["h"] in ("sindy", "jambo"):
+                e["h"] = "rosa"
+        self.assertTrue(any("Rosa tiene" in m for m in PR.comprobar(ep, escenas)))
+
+    def test_tope_de_replicas_del_padre_segun_protagonista(self):
+        por = {}
+        for c in range(640, 650):
+            por[PR.protagonista(c)] = PR.tope_replicas_padre({"_guion_v10": True, "capitulo": c})
+        self.assertEqual(por["padre"], 4)
+        self.assertEqual(por["rosa"], 2)
+        self.assertTrue(all(por[q] == 1 for q in ("jambo", "felipe", "sindy", "conchaqueton")))
+        self.assertEqual(PR.tope_replicas_padre({"capitulo": 641}), 2)   # guion que no es v10: el tope clásico
 
 
 if __name__ == "__main__":

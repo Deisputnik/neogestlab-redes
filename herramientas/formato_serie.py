@@ -219,7 +219,7 @@ def comprobar_padre_capitulo(ep, escenas):
     suyas = [e for e in escenas if isinstance(e, dict) and e.get("h") == PADRE]
     if t and not suyas:
         return [f"PADRE: al capítulo {cap} le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «eso es del corasón» "
-                "ante el problema de otro (nunca «mi corasón»), y que Rosa, con él al lado, se crezca con su «¡Cómeme los huevos!» (nunca el gancho, el remate ni el cierre)"]
+                "ante el problema de otro (nunca «mi corasón»); sale, pero no manda: 1 réplica (2 si protagoniza Rosa, 3-4 si protagoniza él), nunca el gancho, el remate ni el cierre"]
     if not t and (suyas or con_padre(escenas)):
         return [f"PADRE: al capítulo {cap} no le toca el padre (decidido por código): quita sus réplicas y que no salga en escena"]
     return []
