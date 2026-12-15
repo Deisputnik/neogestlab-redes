@@ -15,9 +15,11 @@ sys.argv = [RUTA] + sys.argv[1:]
 # voz del borrador del padre: hombre mayor, grave y algo lento (distinta de Felipe y de Jambo). Provisional; el definitivo usa su voz clonada.
 PARCHE = 'VOZ.setdefault("padre", ("es-ES-AlvaroNeural", -10, -16))\n'
 
-# personajes NUEVOS del dueño (laboratorio): voz gratuita según el tipo elegido y nombre para la etiqueta
+# voces gratuitas elegibles (España, México, Argentina, Colombia, Chile): sirven para personajes nuevos y para una línea concreta
 VOCES_NUEVAS = {"hombre": ("es-ES-AlvaroNeural", 0, 0), "hombre_grave": ("es-ES-AlvaroNeural", -8, -14),
-                "mujer": ("es-ES-ElviraNeural", 0, 0), "mujer_joven": ("es-ES-XimenaNeural", 4, 2), "mujer_mayor": ("es-ES-ElviraNeural", -8, -4)}
+                "mujer": ("es-ES-ElviraNeural", 0, 0), "mujer_joven": ("es-ES-XimenaNeural", 4, 2), "mujer_mayor": ("es-ES-ElviraNeural", -8, -4),
+                "mx_hombre": ("es-MX-JorgeNeural", 0, 0), "mx_mujer": ("es-MX-DaliaNeural", 0, 0), "ar_hombre": ("es-AR-TomasNeural", 0, 0), "ar_mujer": ("es-AR-ElenaNeural", 0, 0),
+                "co_hombre": ("es-CO-GonzaloNeural", 0, 0), "co_mujer": ("es-CO-SalomeNeural", 0, 0), "cl_hombre": ("es-CL-LorenzoNeural", 0, 0), "cl_mujer": ("es-CL-CatalinaNeural", 0, 0)}
 try:
     import json
     for ep in json.load(open(sys.argv[1], encoding="utf-8")):
@@ -27,9 +29,7 @@ try:
 except Exception as e:  # noqa: BLE001
     print("gen_borrador: sin personajes nuevos:", str(e)[:100])
 # voces elegidas por el dueño para una línea concreta (ep["voces_linea"] = [{h, v, vz}]): solo en el borrador, con voces edge-tts gratuitas
-VOCES_LINEA = {**VOCES_NUEVAS,
-               "mx_hombre": ("es-MX-JorgeNeural", 0, 0), "mx_mujer": ("es-MX-DaliaNeural", 0, 0), "ar_hombre": ("es-AR-TomasNeural", 0, 0), "ar_mujer": ("es-AR-ElenaNeural", 0, 0),
-               "co_hombre": ("es-CO-GonzaloNeural", 0, 0), "co_mujer": ("es-CO-SalomeNeural", 0, 0), "cl_hombre": ("es-CL-LorenzoNeural", 0, 0), "cl_mujer": ("es-CL-CatalinaNeural", 0, 0)}
+VOCES_LINEA = dict(VOCES_NUEVAS)
 try:
     OV = {}
     for ep in json.load(open(sys.argv[1], encoding="utf-8")):

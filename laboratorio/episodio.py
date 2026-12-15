@@ -41,7 +41,7 @@ def _txt(v, n=1500):
 def personajes_dueno(p):
     """Lista de controles del dueño (pantalla «Personajes»): {slug, activo, rol, comportamiento, coletillas, nuevo, nombre, aspecto, voz}."""
     out = []
-    for q in (p.get("personajes") or [])[:12]:
+    for q in (p.get("personajes") or [])[:20]:
         if isinstance(q, dict) and re.fullmatch(r"[a-z][a-z0-9_]{1,24}", str(q.get("slug") or "")):
             out.append(q)
     return out
@@ -251,12 +251,36 @@ def serie_propia(p):
     return s if isinstance(s, dict) and s.get("tipo") == "propia" else None
 
 
+# Personajes de «El Jambo que sabe» disponibles en CUALQUIER serie propia (ya están dibujados y tienen su voz; en la pantalla Personajes de la serie se pueden pausar o ajustar solo allí).
+# Descripciones breves sacadas de sus fichas (equipo/personajes/*.md); los ajustes del dueño en la serie se suman encima.
+ORIGINALES_SERIE = {
+    "jambo": ("Jambo Reseco, «el Pintas»", "el chungo de poca confianza, con mucho morro; va por la vida diciendo «dame algo, por mis hijos»"),
+    "rosa": ("Rosa Melano", "mujer muy guapa que parece segura y no lo está, con complejos inexistentes; coletilla «¡Cómeme los huevos!»; suele ir con su padre"),
+    "felipe": ("Felipe Lotas", "el empleado cansado que cree saber de todo («eso se arregla con una patada») y quiere que alguien le diga «tenías razón»"),
+    "sindy": ("Sindy Entes", "la empleada que dice lo que piensa a la cara, bajito, pero lo oye todo el bloque; sonríe aunque le falten dientes"),
+    "padre": ("Padre de Rosa", "hombre de unos 60 años, pelo corto y blanco, caprichoso y aficionado al dinero; da consejos que él no aplica; acompaña siempre a Rosa"),
+    "conchaqueton": ("Concha Quetón", "mujer mayor, clienta morosa y tierna; lo deja todo «para la semana que viene» y le cuenta su día a una bolsa de agua caliente llamada Ramón"),
+    "neo": ("Neo", "la IA de la casa; paciente y seca, contesta con frases breves de máquina"),
+}
+
+
+def originales_activos(p):
+    pau = pausados(p)
+    return [k for k in ORIGINALES_SERIE if k not in pau]
+
+
 def reparto_serie(p):
-    return [q["slug"] for q in nuevos(p)]
+    return originales_activos(p) + [q["slug"] for q in nuevos(p)]
 
 
 def cabecera_serie(p, serie):
     cast = []
+    ctl = {q["slug"]: q for q in personajes_dueno(p)}
+    for k in originales_activos(p):
+        nombre, desc = ORIGINALES_SERIE[k]
+        q = ctl.get(k) or {}
+        ajuste = "".join(f" {et}: {_txt(q.get(c), 800)}." for c, et in (("rol", "Rol en esta serie"), ("comportamiento", "Comportamiento"), ("coletillas", "Coletillas")) if _txt(q.get(c)))
+        cast.append(f"- id «{k}» · {nombre} (personaje de siempre, con su dibujo y su voz): {desc}.{ajuste}")
     for q in nuevos(p):
         cast.append(f"- id «{q['slug']}» · {_txt(q.get('nombre'), 60) or q['slug']}. Rol: {_txt(q.get('rol'), 600) or '(libre)'}. Comportamiento: {_txt(q.get('comportamiento'), 800) or '(libre)'}. Coletillas: {_txt(q.get('coletillas'), 300) or '(ninguna)'}")
     return (
@@ -264,7 +288,7 @@ def cabecera_serie(p, serie):
         f"TEMÁTICA DE LA SERIE: {_txt(serie.get('tematica'), 1500) or '(libre)'}\n"
         f"TONO: {_txt(serie.get('tono'), 600) or 'cercano y con humor'}\n"
         f"REGLAS DE LA SERIE: {_txt(serie.get('reglas'), 1500) or '(ninguna extra)'}\n"
-        "REPARTO (usa SOLO estos ids en «h» y «p»; ningún otro personaje existe en esta serie):\n" + "\n".join(cast) + "\n"
+        "REPARTO (usa SOLO estos ids en «h» y «p»; ningún otro personaje existe en esta serie; los de siempre se adaptan a la temática y el tono de ESTA serie, sin traer el universo de «El Jambo que sabe»):\n" + "\n".join(cast) + "\n"
         "Respeta el rol, el comportamiento y las coletillas de cada uno. Sin marcas ajenas, sin personas reales, sin datos ni cifras inventados.\n")
 
 
@@ -294,7 +318,7 @@ def episodio_serie(p, job, avisos):
     if not ids:
         raise SystemExit("ERROR: esta serie no tiene personajes activos. Crea o reactiva a alguno en «Personajes» de la serie.")
     g = pedir(prompt_serie(p, serie))
-    g["escenas"] = limpiar_escenas(g.get("escenas") or [], set(ids), ids[0])
+    g["escenas"] = limpiar_escenas(g.get("escenas") or [], set(ids), ([q["slug"] for q in nuevos(p)] or ids)[0])
     if not g["escenas"]:
         raise SystemExit("ERROR: el guion devuelto no trae escenas.")
     G._normalizar_escenas(g["escenas"])
