@@ -54,3 +54,8 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - En la app: Personajes → crear/editar → «Voz de ElevenLabs (montaje final)». La lista sale de `laboratorio_voces_eleven.yml` (gratis; deja `voces_eleven.json` en la release `laboratorio`).
 - Se guarda como `voz_eleven` en LabPersonaje → `personajes_extra[slug].voz_eleven` → `parche_decorados.py` la mete en `RE_CFG["voces"]` solo en el definitivo. `eleven_cuenta_extra.py` cambia de cuenta si la elegida no ve esa voz.
 - Decorados de foto elegidos en Ajustes (`preset.set = foto_<slug>`) se imponen en `episodio.py` tras normalizar.
+
+## Cara desde una foto (15/12/2026)
+- App: Personajes → crear/editar → «Cara desde una foto». La foto se sube a Base44 (enlace público), `laboratorio_cara.yml` (OpenCV, gratis) mide piel, pelo, peinado, barba, bigote y gafas con `cara_lib.py` y rellena el editor de aspecto; deja `cara_<id>.json/.png` en la release (se borran a las 24 h).
+- Opcional «Usar esta cara dibujada como cabeza»: guarda `aspecto.cara_url`. En el render, `cara_dibujo.py` (tras `decorados_foto.py`) deja `dist/caras/<slug>.png`; `characters.js` (`registrarPersonajes`/`precargarCaras`/`drawHuman`) pinta esa cabeza y abre la boca del motor al hablar. Solo personajes de `personajes_extra`: el flujo no se toca.
+- OpenCV fijado a <5 (la 5 no trae cascadas Haar). Probado con render real (job pruebacara01).
