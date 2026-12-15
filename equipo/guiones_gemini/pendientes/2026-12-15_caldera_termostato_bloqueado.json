@@ -1,0 +1,235 @@
+{
+  "slug": "caldera-termostato-bloqueado",
+  "set": "salon2",
+  "hora": 20,
+  "moraleja": "Quien congela a la familia termina pagando el abrigo.",
+  "recuerdo": "Rosa reclama deudas del puré triturado con la batidora en el capítulo anterior.",
+  "titulo_fijo": "CUANDO BLOQUEAN EL TERMOSTATO PARA NO GASTAR",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha bloqueado la calefacción a catorce grados?",
+  "giro": "El candado digital del termostato está en el móvil de Rosa.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el patrón viral de broncas domésticas por el frío en invierno y el gasto del recibo.",
+  "ambito": "casa",
+  "chiste_base": "Un vecino bloquea el termostato común a catorce grados para ahorrar y acusa a los demás de ser frioleros, hasta que se descubre que solo su habitación tiene calefacción.",
+  "resumen": "Rosa bloquea la calefacción para ahorrar luz y Neo destapa que solo su cuarto estaba caliente.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Nadie toca el termostato del piso!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Tengo los pies helados, Rosa! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe exagera su frío citando tutoriales de internet con cara de empanado."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "ironia",
+      "t": "El frío resibido en los pies es del corasón, Felipe.",
+      "por_que_hace_gracia": "El padre atribuye el frío a un achaque sentimental sin tener sentido alguno.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡En mi barrio esto se arregla rompiendo la caldera!",
+      "por_que_hace_gracia": "Sindy propone una solución radical de barrio para acabar con el frío."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "set": "cocina2",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas irrumpe en la cocina pidiendo limosna y calentando el ambiente."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene con mantas gordas.",
+      "por_que_hace_gracia": "Concha aplaza la solución del frío helador como si fuera un recibo más."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡El candado del termostato está en mi propio móvil!",
+      "por_que_hace_gracia": "Rosa admite sin querer que ella misma bloqueó la calefacción del piso.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Qué pasa, loco! Fíame un radiador para la cocina.",
+      "por_que_hace_gracia": "El Pintas aprovecha el lío para pedir un radiador prestado gratis."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Cómeme los huevos! ¡Que lo resuelva el listo de Neo!",
+      "por_que_hace_gracia": "Rosa reacciona atacando verbalmente cuando la pillan en evidencia.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el termostato a catorce grados solo calienta la habitación de Rosa.",
+      "por_que_hace_gracia": "Neo expone con cifras frías la hipocresía de la jefa del piso."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien congela a la familia termina pagando el abrigo.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 181,
+  "titulo_capitulo": "Rosa manda en la caldera",
+  "avance_siguiente": "Siguiente: la suscripción al gimnasio que Felipe aceptó sin saber decir que no.",
+  "origen_revelado": "Rosa esconde la llave del contador porque su padre le enseñó a ahorrar a base de sustos.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Subida de tarifas de gas en invierno y desacuerdos por la regulación del termostato en viviendas compartidas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "termostato",
+    "texto": "¿Si pongo el termostato bajo cero congelo mis deudas?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres más de Rosa que manda o de Felipe que pasa frío?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "El frío resibido en los pies es del corasón, Felipe.",
+      "por_que_incomoda": "Acepta como normal pasar frío en casa achacándolo a fallos de salud."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: el termostato a catorce grados solo calienta la habitación de Rosa.",
+      "por_que_incomoda": "Muestra con frialdad cómo quien manda se calienta a costa del sufrimiento ajeno."
+    }
+  ],
+  "siembra": {
+    "palabra": "termostato"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Rosa tiene prohibido tocar el diferencial del termostato."
+    }
+  ],
+  "premisa_una_frase": "Rosa bloquea el termostato a catorce grados para ahorrar luz y acusa a los demás de ser frioleros.",
+  "protagonista": "rosa",
+  "lio_del_protagonista": "Rosa quiere controlar el gasto de la casa bloqueando el termostato pero la pillan calentando solo su cuarto.",
+  "aporta": {
+    "felipe": "Se queja del frío y cita teorías absurdas de internet.",
+    "sindy": "Aporta una solución violenta de barrio para romper la caldera.",
+    "jambo": "Pide un radiador prestado con morro.",
+    "padre": "Diagnostica que pasar frío es un fallo del corazón.",
+    "conchaqueton": "Pide aplazar el frío para la semana que viene.",
+    "neo": "Demuestra que solo el dormitorio de Rosa estaba caliente."
+  },
+  "continuidad": "Rosa exige saldar las deudas de la batidora quemada antes de tocar el termostato.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-15T05:47:20Z",
+  "corregido_en_ronda": 1
+}
