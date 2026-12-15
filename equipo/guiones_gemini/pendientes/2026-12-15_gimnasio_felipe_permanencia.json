@@ -1,0 +1,234 @@
+{
+  "slug": "gimnasio-felipe-permanencia",
+  "set": "salon3d",
+  "hora": 11,
+  "moraleja": "Quien firma sonriendo, paga llorando todo el año.",
+  "recuerdo": "Como la batidora quemada de la otra semana.",
+  "titulo_fijo": "CUANDO TE QUIERES DAR DE BAJA DEL GIMNASIO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Logrará Felipe librarse de pagar el carné del gimnasio?",
+  "giro": "Felipe no fue a entrenar sino a cobrar por alquilar su carné.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el gancho de trámite imposible con dinero de casa que mejor retiene en Instagram.",
+  "ambito": "salud_y_citas",
+  "chiste_base": "Felipe intenta darse de baja de un gimnasio al que nunca fue y se descubre que realquilaba el pase.",
+  "resumen": "Felipe quiere cancelar el gimnasio para no pagar más, pero la cuota sigue porque prestó su carné al Pintas.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Rosa, la suscripción del carné me arruina!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Manda huevos! Te dije que cancelaras esa tarjeta, Felipe.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa le echa la culpa con desprecio por no cumplir un trámite básico.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "seco",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Eso es del corasón, Felipe. Sudar no trae nada bueno.",
+      "por_que_hace_gracia": "El padre diagnostica problemas coronarios ante cualquier gasto ajeno.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡Yo intenté borrarme pero el contrato tiene permanencia eterna!",
+      "por_que_hace_gracia": "Felipe se victimiza por no saber cancelar un contrato sencillo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "cocina3d",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Hostia! Dijiste sí a todo para ligar con recepción.",
+      "por_que_hace_gracia": "Sindy expone la debilidad de Felipe de no saber decir que no."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "Tengo los dedos helados. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha pospone el lío ajeno mientras se congela de frío."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha cualquier lío para pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "felipe",
+        "jambo"
+      ],
+      "plano": "medio",
+      "t": "¡Pero no puedo cancelar el carné porque se lo alquilé!",
+      "por_que_hace_gracia": "Se revela que no se puede dar de baja porque subarrendó el acceso."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo toallas de Venezuela.",
+      "por_que_hace_gracia": "El Pintas salta al verse descubierto e intenta vender toallas ajenas."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el carné costó cien euros. Felipe no fue jamás. El Pintas se duchó gratis.",
+      "por_que_hace_gracia": "Neo expone en tres tiempos y con cifras frías el timo del carné."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien firma sonriendo, paga llorando todo el año.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 182,
+  "titulo_capitulo": "Felipe paga la sauna",
+  "avance_siguiente": "Sindy descubre quién gasta el agua caliente del bloque de noche.",
+  "origen_revelado": "Felipe admite que nunca ha sabido rechazar a nadie.",
+  "caso_real": {
+    "caso_id": "cr16",
+    "tipo_fuente": "nota de prensa de una asociacion de consumidores",
+    "resumen": "Permanencias abusivas y trabas para darse de baja de gimnasios en promociones anuales."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "gimnasios",
+    "texto": "¿Si sudo dentro de la ducha gasto agua o la fabrico?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que firman sin leer o de los que nunca pagan?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Eso es del corasón, Felipe. Sudar no trae nada bueno.",
+      "por_que_incomoda": "Muestra desprecio absoluto por la salud ajena equiparándola con la ruina económica."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: el carné costó cien euros. Felipe no fue jamás. El Pintas se duchó gratis.",
+      "por_que_incomoda": "Resume fríamente la pérdida patrimonial asumida por la incapacidad de decir no."
+    }
+  ],
+  "siembra": {
+    "palabra": "carné"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe le debe doce meses de cuotas al gimnasio por el carné perdido."
+    }
+  ],
+  "premisa_una_frase": "Felipe quiere cancelar el gimnasio para no arruinarse, pero no puede porque le alquiló el carné al Pintas.",
+  "protagonista": "felipe",
+  "lio_del_protagonista": "Felipe no sabe decir que no y le siguen cobrando la cuota de un gimnasio donde duerme otro.",
+  "aporta": {
+    "rosa": "Le exige cuentas y le insulta por perder dinero.",
+    "padre": "Le receta no esforzarse y dice que sudar es del corazón.",
+    "sindy": "Destapa que Felipe firmó todo por quedar bien en recepción.",
+    "jambo": "Aprovecha para intentar vender toallas ajenas y pide dinero.",
+    "conchaqueton": "Pospone ayudarle porque tiene los dedos helados.",
+    "neo": "Calcula el dinero tirado frente a los usos reales del carné."
+  },
+  "continuidad": "Retoma el avance anterior sobre la suscripción que Felipe aceptó sin saber decir que no.",
+  "guino_pais": "VE",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-15T08:04:48Z",
+  "corregido_en_ronda": 2
+}
