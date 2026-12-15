@@ -316,6 +316,8 @@ def episodio_serie(p, job, avisos):
     ep = M.construir_eps(g, escenas, slug)[0]
     ep.pop("capitulo", None)
     ep.pop("titulo_capitulo", None)
+    ep["serie_nombre"] = _txt(serie.get("nombre"), 60)
+    ep["serie_hashtags"] = re.findall(r"#\w+", str(serie.get("hashtags") or ""))[:6]
     return ep
 
 

@@ -126,7 +126,8 @@ def preparar(job, token):
     base_tags = list(post.get("hashtags") or [])
     if episodio:
         sabias = any(str(h).lower() == "#sabiasque" for h in base_tags)
-        base_tags = ETIQUETAS["sabias" if sabias else "jambo"]
+        if not est.get("serie"):  # las series propias llevan sus propios hashtags
+            base_tags = ETIQUETAS["sabias" if sabias else "jambo"]
     elif not base_tags:
         base_tags = ETIQUETAS["app"]
     if episodio:
