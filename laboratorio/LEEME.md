@@ -49,3 +49,8 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - Solo suena la voz gratuita del borrador; la definitiva (ElevenLabs) no se puede oír sin gastar cuota.
 - Panel «Cambiar en todas las escenas» (solo app): sustituir un personaje por otro, y poner voz, emoción o decorado en todas; no toca el final fijo de Jambo y Neo.
 - `laboratorio/voces_lab.py`: tabla única de voces gratuitas (la usan gen_borrador.py y voz_prueba.py).
+
+## Voz de ElevenLabs por personaje nuevo (15/12/2026)
+- En la app: Personajes → crear/editar → «Voz de ElevenLabs (montaje final)». La lista sale de `laboratorio_voces_eleven.yml` (gratis; deja `voces_eleven.json` en la release `laboratorio`).
+- Se guarda como `voz_eleven` en LabPersonaje → `personajes_extra[slug].voz_eleven` → `parche_decorados.py` la mete en `RE_CFG["voces"]` solo en el definitivo. `eleven_cuenta_extra.py` cambia de cuenta si la elegida no ve esa voz.
+- Decorados de foto elegidos en Ajustes (`preset.set = foto_<slug>`) se imponen en `episodio.py` tras normalizar.
