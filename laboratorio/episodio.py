@@ -2,7 +2,7 @@
 """Laboratorio de Vídeo · modo EPISODIO (El Jambo que sabe) — del encargo del dueño al eps.json, sin tocar cola/ ni nada del flujo.
 
 Uso: python3 laboratorio/episodio.py <payload.json> <eps_salida.json> [<base.spec.json>]
-payload: modo (guion|prompt|cambio|spec), texto, spec (episodio editado a mano), titulo, preset{protagonista, set, padre, instrucciones}.
+payload: modo (guion|prompt|literal|cambio|spec), texto, spec (episodio editado a mano), titulo, preset{protagonista, set, padre, instrucciones}.
 
 Gemini NO adivina los roles: se reutiliza el prompt del guionista del flujo (herramientas/guionista_gemini.py: biblia de la serie, manual de humor,
 reglas de formato, coletillas) y se le añaden las fichas de cada personaje (equipo/personajes/*.md) y el encargo concreto. Solo se LEE: no se
@@ -321,6 +321,66 @@ def episodio_serie(p, job, avisos):
     return ep
 
 
+EMOCIONES = {"normal", "grita", "enfado", "sorpresa", "ironia", "chulea", "cansado", "susurra", "miedo", "llora", "rie", "seco", "pregunta"}
+SETS_VALIDOS = {"salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d", "salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon", "cocina"}
+VOCES_LINEA = {"hombre", "hombre_grave", "mujer", "mujer_joven", "mujer_mayor", "mx_hombre", "mx_mujer", "ar_hombre", "ar_mujer", "co_hombre", "co_mujer", "cl_hombre", "cl_mujer"}
+
+
+def episodio_literal(p, job, avisos):
+    """TEXTO EXACTO (sin Gemini): las líneas del dueño son las escenas, palabra por palabra. Cada línea trae quién la dice (h), la emoción y, si quiere, la voz (vz).
+    Nada se reescribe, se recorta ni se filtra: lo que no cuadra (un personaje que no existe) se avisa y la línea pasa a quien se indique en «h» de la anterior."""
+    serie = serie_propia(p)
+    permitidos = set(reparto_serie(p)) if serie else None
+    if serie and not permitidos:
+        raise SystemExit("ERROR: esta serie no tiene personajes activos. Crea o reactiva a alguno en «Personajes» de la serie.")
+    lineas = []
+    for l in (p.get("lineas") or [])[:80]:
+        if not isinstance(l, dict):
+            continue
+        v = str(l.get("v") or l.get("t") or "").strip()
+        if not v:
+            continue
+        h = str(l.get("h") or "").strip().lower()
+        h = ALIAS.get(h, h)
+        vz = str(l.get("vz") or "").strip()
+        lineas.append({"h": h, "v": v, "t": str(l.get("t") or v).strip(), "emo": str(l.get("emo") or "normal").lower() if str(l.get("emo") or "normal").lower() in EMOCIONES else "normal",
+                       "vz": vz if vz in VOCES_LINEA else ""})
+    if not lineas:
+        raise SystemExit("ERROR: no hay ninguna línea con texto.")
+    valido = permitidos if permitidos else PERSONAJES
+    for i, l in enumerate(lineas, 1):
+        if l["h"] not in valido:
+            avisos.append(f"línea {i}: «{l['h']}» no está en el reparto; la dice {sorted(valido)[0]}")
+            l["h"] = sorted(valido)[0]
+    esc = []
+    for i, l in enumerate(lineas):
+        otro = next((x["h"] for x in reversed(lineas[:i]) if x["h"] != l["h"]), None) or next((x["h"] for x in lineas[i + 1:] if x["h"] != l["h"]), None)
+        esc.append({"e": "gancho" if i == 0 else ("remate" if i == len(lineas) - 1 else "gag"), "h": l["h"], "v": l["v"], "t": l["t"], "emo": l["emo"],
+                    "p": [l["h"]] + ([otro] if otro else []), "risa": False})
+    pre = p.get("preset") or {}
+    titulo = _txt(p.get("titulo"), 70) or _txt(lineas[0]["t"], 60)
+    g = {"slug": re.sub(r"[^a-z0-9]+", "-", titulo.lower()).strip("-")[:30] or "texto", "set": pre.get("set") if pre.get("set") in SETS_VALIDOS else ((serie or {}).get("set") or "salon3d"),
+         "hora": 19, "moraleja": _txt(p.get("moraleja"), 120), "titulo_fijo": titulo.upper(), "escenas": esc}
+    if g["set"] not in SETS_VALIDOS:
+        g["set"] = "salon3d"
+    escenas, prob = M.preparar(g)
+    avisos.extend(prob)
+    slug = f"{numero(job)}_{g['slug']}"
+    ep = M.construir_eps(g, escenas, slug)[0]
+    for e, l in zip(ep["escenas"], lineas):      # la voz elegida viaja en la propia escena (construir_eps solo deja pasar sus claves de siempre)
+        if l["vz"]:
+            e["vz"] = l["vz"]
+    ep.pop("capitulo", None)
+    ep.pop("titulo_capitulo", None)
+    if serie:
+        ep["serie_nombre"] = _txt(serie.get("nombre"), 60)
+        ep["serie_hashtags"] = re.findall(r"#\w+", str(serie.get("hashtags") or ""))[:6]
+    ex = extra_en_spec(p)
+    if ex:
+        ep["personajes_extra"] = ex
+    return ep
+
+
 def episodio_nuevo(p, job, avisos):
     if serie_propia(p):
         ep = episodio_serie(p, job, avisos)
@@ -435,6 +495,8 @@ def main():
         if not base:
             raise SystemExit("ERROR: falta la versión base para aplicar el cambio.")
         ep = episodio_cambio(p, base, avisos)
+    elif modo == "literal":
+        ep = episodio_literal(p, job, avisos)
     else:
         ep = episodio_nuevo(p, job, avisos)
     if modo != "spec":
@@ -442,6 +504,13 @@ def main():
         FS.normalizar_padre(ep["escenas"])
     else:
         limpiar_escenas(ep["escenas"])   # edición a mano: el guion ya viene montado (con su final), se pasa tal cual
+    vl = [{"h": e.get("h"), "v": e.get("v") or e.get("t") or "", "vz": e["vz"]} for e in ep["escenas"] if e.get("vz") in VOCES_LINEA]
+    if vl:                                  # voces elegidas a mano por línea: solo las dice el borrador (voces gratuitas); el definitivo usa ElevenLabs
+        ep["voces_linea"] = vl
+        if p.get("definitivo"):
+            avisos.append("Las voces elegidas por línea solo suenan en el borrador; el definitivo usa las voces de ElevenLabs.")
+    else:
+        ep.pop("voces_linea", None)
     if not str(ep["slug"])[:3].isdigit():
         ep["slug"] = f"{numero(job)}_{ep['slug']}"
     if (p.get("preset") or {}).get("calidad") == "mejorada":   # dibujo mejorado (luz, borde de luz, sombra): solo el laboratorio lo pide; el flujo no

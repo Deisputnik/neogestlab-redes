@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       job:     { description: "Id del vídeo (a-z, 0-9, _ o -; 4-40 caracteres)", required: true }
-      payload: { description: "JSON: modo (prompt|guion|cambio|spec), texto, base, spec, preset, definitivo", required: true }
+      payload: { description: "JSON: modo (prompt|guion|literal|cambio|spec), texto, lineas, base, spec, preset, definitivo", required: true }
 
 permissions: { contents: write }
 concurrency: { group: laboratorio-episodio, cancel-in-progress: false }
@@ -45,7 +45,7 @@ jobs:
           python3 - <<'PY'
           import json, re
           p = json.load(open('/tmp/payload.json'))
-          assert p.get('modo') in ('prompt', 'guion', 'cambio', 'spec'), 'modo no válido'
+          assert p.get('modo') in ('prompt', 'guion', 'literal', 'cambio', 'spec'), 'modo no válido'
           assert not p.get('base') or re.fullmatch(r'[a-z0-9_-]{4,40}', p['base']), 'base no válida'
           print('payload ok:', p['modo'], 'definitivo' if p.get('definitivo') else 'borrador')
           open('/tmp/definitivo', 'w').write('1' if p.get('definitivo') else '0')

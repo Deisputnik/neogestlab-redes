@@ -26,6 +26,33 @@ try:
             PARCHE += f'VOZ.setdefault({slug!r}, {v!r})\nNOMBRES.setdefault({slug!r}, {str(d.get("nombre") or slug)!r})\n'
 except Exception as e:  # noqa: BLE001
     print("gen_borrador: sin personajes nuevos:", str(e)[:100])
+# voces elegidas por el dueño para una línea concreta (ep["voces_linea"] = [{h, v, vz}]): solo en el borrador, con voces edge-tts gratuitas
+VOCES_LINEA = {**VOCES_NUEVAS,
+               "mx_hombre": ("es-MX-JorgeNeural", 0, 0), "mx_mujer": ("es-MX-DaliaNeural", 0, 0), "ar_hombre": ("es-AR-TomasNeural", 0, 0), "ar_mujer": ("es-AR-ElenaNeural", 0, 0),
+               "co_hombre": ("es-CO-GonzaloNeural", 0, 0), "co_mujer": ("es-CO-SalomeNeural", 0, 0), "cl_hombre": ("es-CL-LorenzoNeural", 0, 0), "cl_mujer": ("es-CL-CatalinaNeural", 0, 0)}
+try:
+    OV = {}
+    for ep in json.load(open(sys.argv[1], encoding="utf-8")):
+        for o in ep.get("voces_linea") or []:
+            if o.get("vz") in VOCES_LINEA:
+                OV[(o.get("h"), "".join(ch for ch in str(o.get("v")).lower() if ch.isalnum()))] = VOCES_LINEA[o["vz"]]
+    if OV:
+        PARCHE += f"""
+_OV = {OV!r}
+_tts_original = tts
+async def tts(text, who, path, accion="habla", emo=None):
+    k = (who, "".join(ch for ch in str(text).lower() if ch.isalnum()))
+    if k not in _OV:
+        return await _tts_original(text, who, path, accion, emo)
+    antes = VOZ.get(who); VOZ[who] = _OV[k]
+    try:
+        return await _tts_original(text, who, path, accion, emo)
+    finally:
+        if antes is None: VOZ.pop(who, None)
+        else: VOZ[who] = antes
+"""
+except Exception as e:  # noqa: BLE001
+    print("gen_borrador: sin voces por línea:", str(e)[:100])
 fuente = open(RUTA, encoding="utf-8").read()
 LLAMADA = "asyncio.run(main())"
 assert fuente.count(LLAMADA) == 1, "gen_episodios.py ha cambiado: revisar laboratorio/gen_borrador.py"
