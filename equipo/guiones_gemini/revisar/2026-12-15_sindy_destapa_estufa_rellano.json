@@ -43,8 +43,8 @@
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
-      "t": "¡Sindy, no exageres que el seguro de Felipe ya venció!",
-      "por_que_hace_gracia": "Rosa trata de desviar la atención hacia los gastos ajenos para no ser investigada.",
+      "t": "¡El seguro de Felipe venció, no me mires a mí!",
+      "por_que_hace_gracia": "Rosa desvía la sospecha acusando a Felipe de moroso en la comunidad.",
       "p": [
         "rosa",
         "padre"
@@ -66,15 +66,23 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "¡Lo vi en Tok Tok: la luz del portal es libre!",
-      "por_que_hace_gracia": "Felipe justifica el fraude vecinal basándose en consejos absurdos de internet."
+      "risa": true,
+      "t": "¡La luz comunitaria es gratis, lo vi en Tok Tok!",
+      "por_que_hace_gracia": "Felipe justifica el fraude vecinal creyendo ciegamente un consejo absurdo de internet."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Alguien está robando corriente para calentar su casa!",
+      "por_que_hace_gracia": "Sindy escala la acusación señalando el uso clandestino de la energía del edificio."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "pregunta",
-      "t": "Eso de enganchar los cables es del corasón.",
-      "por_que_hace_gracia": "El padre relaciona cualquier manipulación eléctrica con fallos cardíacos.",
+      "t": "Robar coriente del descansillo eso es del corasón.",
+      "por_que_hace_gracia": "El padre achaca el robo de electricidad comunitaria a un problema cardíaco.",
       "p": [
         "padre",
         "rosa"
@@ -96,22 +104,8 @@
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
-      "set": "salon2",
-      "p": [
-        "jambo",
-        "sindy"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! En México enganchan cables. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece soluciones ilegales mientras pide limosna al vecindario."
-    },
-    {
-      "e": "gag",
-      "h": "conchaqueton",
-      "emo": "cansado",
-      "set": "portal",
-      "t": "Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha intenta postergar la resolución del empalme ilícito."
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El vagabundo interrumpe la bronca vecinal pidiendo dinero entre gritos exagerados."
     },
     {
       "e": "gag",
@@ -119,34 +113,29 @@
       "emo": "sorpresa",
       "giro": true,
       "risa": true,
-      "t": "¡Seguí el cable pirata hasta el brasero de Rosa!",
-      "por_que_hace_gracia": "Sindy descubre con pruebas que la vecina indignada era quien robaba corriente."
+      "t": "¡El cable pirata va directo al brasero de Rosa!",
+      "por_que_hace_gracia": "Sindy descubre que la vecina indignada era quien estaba enganchada a la luz."
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "grita",
-      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco!",
-      "por_que_hace_gracia": "El Pintas celebra con escándalo el hallazgo de la estufa robada."
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Acomódate el cable gratis en mi piso.",
+      "por_que_hace_gracia": "El caradura propone aprovechar el enchufe ilegal para beneficiarse él mismo."
     },
     {
       "e": "gag",
-      "h": "sindy",
-      "emo": "enfado",
-      "t": "¡Rosa es la ladrona! ¡Que lo resuelva Neo!",
-      "por_que_hace_gracia": "Sindy exige dictamen inmediato a la inteligencia artificial."
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha demuestra su absoluta desidia posponiendo un delito vecinal evidente."
     },
     {
       "e": "remate",
       "h": "neo",
       "emo": "seco",
-      "p": [
-        "neo",
-        "rosa"
-      ],
-      "plano": "primerplano",
-      "t": "Dato: el cable pirata consumió cuarenta kilovatios. Rosa robaba la luz del descansillo.",
-      "por_que_hace_gracia": "Neo cuantifica con frialdad el fraude energético cometido por la acusadora."
+      "t": "El cable pirata consumía energía para Rosa mientras acusaba a Felipe.",
+      "por_que_hace_gracia": "Neo resume de forma fría e irrefutable la hipocresía de la infractora."
     },
     {
       "e": "cierre",
@@ -165,7 +154,7 @@
     "resumen": "Disputa vecinal por consumo eléctrico derivado irregularmente desde zonas comunes a una vivienda particular."
   },
   "pregunta_final": {
-    "id": "",
+    "id": "pf187",
     "tema": "electricidad",
     "texto": "¿Si enchufo la plancha al timbre suena caliente?",
     "respuesta_neo": "Sin créditos de uso."
@@ -179,12 +168,12 @@
   "golpes_humor_negro": [
     {
       "escena": 3,
-      "frase": "¡Lo vi en Tok Tok: la luz del portal es libre!",
+      "frase": "¡La luz comunitaria es gratis, lo vi en Tok Tok!",
       "por_que_incomoda": "Fingir rectitud intachable mientras se comete fraude a costa de vecinos precarios."
     },
     {
       "escena": 10,
-      "frase": "Dato: el cable pirata consumió cuarenta kilovatios. Rosa robaba la luz del descansillo.",
+      "frase": "El cable pirata consumía energía para Rosa mientras acusaba a Felipe.",
       "por_que_incomoda": "La evidencia técnica de que los vecinos con menos recursos pagaron el lujo ajeno."
     }
   ],
@@ -206,5 +195,16 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-15T18:16:42Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "HILO: entra un personaje nuevo en el último tercio (conchaqueton): el final se juega con los que ya estaban",
+      "GUIÑO: guino_pais es MX pero el guion no menciona México (persona, ciudad o país) en ninguna réplica"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-15T18:20:51Z"
+  }
 }
