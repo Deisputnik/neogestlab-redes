@@ -37,3 +37,9 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - Toda serie propia dispone de TODOS los personajes de siempre (`ORIGINALES_SERIE` en `episodio.py`: Jambo, Rosa, Felipe, Sindy, Padre, Concha, Neo, con su dibujo y su voz) más los nuevos que cree el dueño en esa serie. Pausar o cambiar el rol de uno de siempre dentro de una serie viaja en `personajes` (con `nuevo: false`) y solo afecta a esa serie.
 - Voces gratuitas del borrador para personajes nuevos y por línea: España (5), México, Argentina, Colombia y Chile (`VOCES_NUEVAS` en `gen_borrador.py`).
 - Prueba: `labser00005` (Rosa, Felipe y Jambo + Manolo nuevo con voz mexicana, Sindy pausada): sin avisos, 36,9 s.
+
+## Decorados con foto y decorado por escena (15/12/2026)
+- La app sube la foto a Base44 (URL pública) y la guarda en `LabDecorado`; el payload lleva `decorados: [{slug,url}]` y cada escena/línea puede llevar `set` (`salon3d`, `cocina3d`… o `foto_<slug>`).
+- `laboratorio/episodio.py::aplicar_decorados` valida los sets; `laboratorio/decorados_foto.py` descarga la foto (solo https y host base44), la recorta a 9:16 y la convierte a dibujo (OpenCV, gratis) en `render/estudio/dist/decorados3d/foto_<slug>_dia|noche.png`; un paso final borra esos PNG para que no entren en la caché.
+- `gen_borrador.py` y `gen_definitivo.py` (nuevo) inyectan en memoria `parche_decorados.py` (admite `foto_*` y sube a 8 los cambios de estancia) sin tocar `herramientas/estudio/gen_episodios.py`.
+- `isSet3d` del motor acepta `foto_<id>`. Probado con render real (labfoto00001).
