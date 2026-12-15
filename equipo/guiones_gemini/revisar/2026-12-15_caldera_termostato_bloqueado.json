@@ -19,7 +19,7 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Bloqueo el termostato hasta pagar la batidora!",
+      "t": "¡Paga la batidora o bloqueo el termostato!",
       "p": [
         "rosa",
         "padre"
@@ -42,7 +42,6 @@
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
-      "risa": true,
       "t": "¡Catorce grados congela neuronas! Lo vi en Tok Tok.",
       "por_que_hace_gracia": "Felipe exagera el peligro físico del frío amparándose en una fuente absurda de internet."
     },
@@ -50,6 +49,7 @@
       "e": "gag",
       "h": "padre",
       "emo": "ironia",
+      "risa": true,
       "t": "Quedarse sin sirculasión no es frío, eso es del corasón.",
       "por_que_hace_gracia": "El padre transforma un síntoma evidente de hipotermia en una dolencia sentimental absurda.",
       "p": [
@@ -80,13 +80,12 @@
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
-      "risa": true,
       "p": [
         "jambo"
       ],
       "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendí el mando.",
-      "por_que_hace_gracia": "El Pintas rompe la tensión confesando que saboteó la pelea vendiendo el mando."
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas rompe la tensión en el pasillo solicitando dinero con sus muletillas."
     },
     {
       "e": "gag",
@@ -102,7 +101,7 @@
       "giro": true,
       "risa": true,
       "t": "¡El bloqueo del termostato va en mi propio móvil!",
-      "por_que_hace_gracia": "Rosa deja en ridículo el robo del mando al confesar su control digital.",
+      "por_que_hace_gracia": "Rosa revela que controla el termostato de forma digital y sin necesidad de mando.",
       "p": [
         "rosa",
         "padre"
@@ -124,15 +123,15 @@
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
-      "t": "¡Qué pasa, loco! Desbloquéalo o te robo. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha la revelación para chantajear a Rosa usando su típica súplica."
+      "t": "¡Qué pasa, loco! Desbloquéalo ya o te vendo el coche.",
+      "por_que_hace_gracia": "El Pintas aprovecha la revelación para amenazar a Rosa con vender sus pertenencias."
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
       "t": "¡Cómeme los huevos! ¡Nadie toca mi móvil, que decida Neo!",
-      "por_que_hace_gracia": "Rosa pierde los nervios y llama a Neo para defender su propio abuso.",
+      "por_que_hace_gracia": "Rosa pierde los nervios y apela a Neo para defender su privilegio.",
       "p": [
         "rosa",
         "padre"
@@ -217,7 +216,7 @@
   "aporta": {
     "felipe": "Alerta de que el frío congela neuronas según internet.",
     "sindy": "Amenaza con quemar la puerta de Rosa para entrar en calor.",
-    "jambo": "Revela que vendió el mando del termostato y luego chantajea por el móvil.",
+    "jambo": "Interrumpe pidiendo dinero y luego chantajea amenazando con vender el coche.",
     "padre": "Diagnostica que quedarse sin circulación por frío es un problema del corazón.",
     "conchaqueton": "Propone aguantar sin calefacción hasta agosto para aprovechar el calor gratis.",
     "neo": "Demuestra que solo el dormitorio de Rosa estaba caliente."
@@ -232,16 +231,14 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-15T05:47:20Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
-      "escena 2: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa",
-      "escena 5: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación"
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-15T05:53:36Z"
+    "fecha": "2026-12-15T09:20:57Z"
   }
 }
