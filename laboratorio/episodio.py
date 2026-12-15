@@ -97,7 +97,7 @@ def ajustes(p):
     prot = (pre.get("protagonista") or "").strip().lower()
     if prot:
         lineas.append(f"- El episodio se centra en el personaje «{prot}»: es quien lleva el conflicto; los demás aportan su rol y sus coletillas.")
-    if pre.get("set"):
+    if pre.get("set") and not str(pre["set"]).startswith("foto_"):   # un decorado de foto no lo conoce el guionista: se impone después, en el código
         lineas.append(f"- El episodio EMPIEZA en la estancia «{pre['set']}».")
     if pre.get("padre") is False:
         lineas.append("- En este episodio NO sale el padre de Rosa.")
@@ -427,6 +427,8 @@ def episodio_literal(p, job, avisos):
             e["vz"] = l["vz"]
         if l["set"]:
             e["set"] = l["set"]
+    if FOTO_RE.match(str(pre.get("set") or "")):
+        ep["set"] = pre["set"]                   # estancia de foto elegida en Ajustes (aplicar_decorados la valida con los decorados del payload)
     if lineas[0]["set"]:                         # el decorado de la primera línea es el del episodio (sin plano de casa de transición al empezar)
         ep["set"] = lineas[0]["set"]
         ep["escenas"][0].pop("set", None)
@@ -476,7 +478,8 @@ def episodio_nuevo(p, job, avisos):
         g["_guion_v9"] = True                         # lo pone el código, como el guionista del flujo: activa las comprobaciones de gancho, hilo y protagonista
         if PR.PROTAGONISTA_ACTIVO:
             g["_guion_v10"] = True
-    g.setdefault("set", pre.get("set") or "salon3d")
+    foto_set = pre.get("set") if FOTO_RE.match(str(pre.get("set") or "")) else ""
+    g.setdefault("set", (pre.get("set") if not foto_set else "") or "salon3d")
     g.setdefault("hora", 19)
     g.setdefault("moraleja", "Quien mucho promete, poco cumple.")
     g.setdefault("titulo_fijo", (p.get("titulo") or g.get("slug") or "El Jambo que sabe").upper()[:70])
@@ -491,6 +494,8 @@ def episodio_nuevo(p, job, avisos):
     gg = M.construir_guion(g, escenas)                # añade el final de la serie (Jambo pregunta absurda, Neo «Sin créditos de uso.»)
     slug = f"{numero(job)}_{re.sub(r'[^a-z0-9]+', '-', str(g.get('slug') or 'lab').lower()).strip('-')[:30] or 'lab'}"
     ep = M.construir_eps(gg, gg["escenas"], slug)[0]   # trae casa_pos/casa_dur si es «¿Sabías que?»
+    if foto_set:
+        ep["set"] = foto_set                          # estancia de foto elegida en Ajustes (la valida aplicar_decorados)
     ep.pop("capitulo", None)           # el laboratorio no gasta números de capítulo de la serie: solo si el dueño lo pide en el ajuste
     ep.pop("titulo_capitulo", None)
     ex = extra_en_spec(p)
