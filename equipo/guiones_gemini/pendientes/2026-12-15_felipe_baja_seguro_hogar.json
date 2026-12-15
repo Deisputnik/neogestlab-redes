@@ -1,0 +1,213 @@
+{
+  "slug": "felipe-baja-seguro-hogar",
+  "set": "salon3d",
+  "hora": 11,
+  "capitulo": 186,
+  "titulo_capitulo": "La póliza de Felipe",
+  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO DEL HOGAR",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Logrará Felipe cancelar la póliza antes del cobro?",
+  "giro": "Felipe renovó el seguro al decir que sí a todo por teléfono.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica la fórmula viral de conflicto con cobros bancarios y el dolor cotidiano de renovaciones automáticas.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un hombre intenta cancelar un seguro que no usa pero por no saber decir que no termina contratando cobertura contra meteoritos.",
+  "resumen": "Felipe intenta cancelar el seguro del piso pero descubren que aceptó renovarlo con extras por teléfono.",
+  "premisa_una_frase": "Felipe intenta cancelar el seguro de la casa para ahorrar pero aceptó por teléfono una renovación con coberturas absurdas.",
+  "protagonista": "felipe",
+  "lio_del_protagonista": "Felipe tiene que dar de baja el seguro antes de medianoche pero le da vergüenza decir que no al comercial.",
+  "aporta": {
+    "rosa": "Le exige el recibo cancelado o le descuenta el gasto de la comida.",
+    "sindy": "Destapa que Felipe dijo que sí a todo por teléfono sin enterarse.",
+    "padre": "Dice que los disgustos bancarios son del corazón y pide café.",
+    "jambo": "Ofrece falsificar la baja a cambio de calderilla para sus hijos.",
+    "conchaqueton": "Dice que los pagos del seguro pueden esperar a la semana que viene.",
+    "neo": "Demuestra con la grabación que Felipe contrató asistencia telefónica."
+  },
+  "continuidad": "Rosa le exige a Felipe que pague el agua comunitaria atrasada.",
+  "guino_pais": "NI",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Rosa, me cobraron el seguro hoy mismo!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Felipe, debes el agua comunal y encima compras pólizas!",
+      "por_que_hace_gracia": "Rosa recrimina a Felipe por acumular gastos innecesarios mientras debe servicios básicos.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "pregunta",
+      "t": "Eso de los cobros de seguros es del corasón.",
+      "por_que_hace_gracia": "El padre atribuye cualquier trámite financiero a patologías cardíacas.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "set": "portal",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "¡Qué pasa, loco! En Nicaragua no pagan seguros. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha la conversación para pedir limosna comparando leyes internacionales."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "set": "salon3d",
+      "t": "¡Tengo tanto miedo que no sé cancelar nada!",
+      "por_que_hace_gracia": "Felipe muestra su timidez patológica ante cualquier llamada telefónica comercial."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha propone posponer gestiones urgentes con absoluta calma."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Dices que sí a todo por pura cobardía!",
+      "por_que_hace_gracia": "Sindy sintetiza el defecto principal del protagonista sin contemplaciones."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Ayer renové el seguro porque dije sí a todo!",
+      "por_que_hace_gracia": "Giro donde el cobarde admite haber empeorado su problema por no saber decir no."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco!",
+      "por_que_hace_gracia": "El Pintas reacciona con asombro callejero ante la torpeza de Felipe."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Felipe aceptó el seguro por teléfono. Pagará trescientos euros sin cancelar la póliza.",
+      "por_que_hace_gracia": "Neo confirma la cifra exacta del castigo económico derivado de la timidez."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Decir que sí por vergüenza sale muy caro.",
+      "emo": "normal"
+    }
+  ],
+  "moraleja": "Decir que sí por vergüenza sale muy caro",
+  "recuerdo": "Concha recuerda la manta que compró con el agua comunal",
+  "avance_siguiente": "Sindy descubre quién gasta la luz comunitaria de noche.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr23",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Una usuaria intenta dar de baja una póliza fuera de plazo tras aceptar ofertas comerciales no deseadas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "seguros",
+    "texto": "¿Si aseguro una deuda me pagan el doble?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que cancelan a tiempo o dices sí a todo como Felipe?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Felipe, debes el agua comunal y encima compras pólizas!",
+      "por_que_incomoda": "La presión continua por pequeñas deudas domésticas entre convivientes."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: Felipe aceptó el seguro por teléfono. Pagará trescientos euros sin cancelar la póliza.",
+      "por_que_incomoda": "La fría confirmación del perjuicio patrimonial infligido a un ciudadano vulnerable."
+    }
+  ],
+  "siembra": {
+    "palabra": "seguro"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe trescientos euros por renovar el seguro del hogar con extras."
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-15T18:16:42Z",
+  "corregido_en_ronda": 2
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "sindy-destapa-estufa-rellano",
+  "set": "portal",
+  "hora": 19,
+  "capitulo": 187,
+  "titulo_capitulo": "El enchufe fantasma",
+  "titulo_fijo": "CUANDO UN VECINO SE ENGANCHA A LA LUZ COMUNITARIA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha pinchado el enchufe del descansillo?",
+  "giro": "Sindy destapa que el cable va directo a la estufa de Rosa.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Explota el conflicto vecinal clásico de consumo eléctrico comunitario con giro acusatorio.",
+  "ambito": "barrio",
+  "chiste_base": "Una vecina denuncia que sube la luz comunitaria por ladrones y descubren que su propia estufa está conectada al portal.",
+  "resumen": "Sindy descubre un enchufe sospechoso en el rellano y demuestra que Rosa alimenta su estufa con la luz del bloque.",
+  "premisa_una_frase": "Sindy denuncia un consumo abusivo en la luz comunitaria y descubre que Rosa tiene enchufada su estufa al portal.",
+  "protagonista": "sindy",
+  "lio_del_protagonista": "Sindy no soporta que le cobren de más en el recibo de escalera y destapa la trampa cueste lo que cueste.",
+  "aporta": {
+    "rosa": "Acusa a los demás de derrochadores y amenaza con llamar a la policía.",
+    "felipe": "Dice que vio en internet que la luz del portal es gratis por ley.",
+    "padre": "Dice que pasar frío en el rellano afecta directamente al corazón.",
+    "jambo": "Ofrece desviar el cable hacia su cuarto a cambio de tabaco.",
+    "conchaqueton": "Pide aplazar la reunión vecinal porque sus dedos están congelados.",
+    "neo": "Mide los vatios exactos consumidos por el calefactor."
+  },
+  "continuidad": "Rosa le recrimina a Felipe que el seguro aún sigue cobrándose.",
+  "guino_pais": "MX",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Hay un cable pirata en el descansillo!",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Sindy, no exageres que el seguro de Felipe ya venció!",
+      "por_que_hace_gracia": "Rosa trata de desviar la atención hacia los gastos ajenos para no ser investigada.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Lo vi en Tok Tok: la luz del portal es libre!",
+      "por_que_hace_gracia": "Felipe justifica el fraude vecinal basándose en consejos absurdos de internet."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "pregunta",
+      "t": "Eso de enganchar los cables es del corasón.",
+      "por_que_hace_gracia": "El padre relaciona cualquier manipulación eléctrica con fallos cardíacos.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "set": "salon2",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! En México enganchan cables. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece soluciones ilegales mientras pide limosna al vecindario."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "portal",
+      "t": "Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha intenta postergar la resolución del empalme ilícito."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Seguí el cable pirata hasta el brasero de Rosa!",
+      "por_que_hace_gracia": "Sindy descubre con pruebas que la vecina indignada era quien robaba corriente."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco!",
+      "por_que_hace_gracia": "El Pintas celebra con escándalo el hallazgo de la estufa robada."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Rosa es la ladrona! ¡Que lo resuelva Neo!",
+      "por_que_hace_gracia": "Sindy exige dictamen inmediato a la inteligencia artificial."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el cable pirata consumió cuarenta kilovatios. Rosa robaba la luz del descansillo.",
+      "por_que_hace_gracia": "Neo cuantifica con frialdad el fraude energético cometido por la acusadora."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien más grita suele tener el enchufe puesto.",
+      "emo": "normal"
+    }
+  ],
+  "moraleja": "Quien más grita suele tener el enchufe puesto",
+  "recuerdo": "Sindy recuerda la póliza ridícula de meteoritos de Felipe",
+  "avance_siguiente": "Concha esconde las cartas del banco bajo su manta de lana.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "nota informativa de administradores de fincas",
+    "resumen": "Disputa vecinal por consumo eléctrico derivado irregularmente desde zonas comunes a una vivienda particular."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "electricidad",
+    "texto": "¿Si enchufo la plancha al timbre suena caliente?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que vigilan el contador o de los que enganchan la estufa?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Lo vi en Tok Tok: la luz del portal es libre!",
+      "por_que_incomoda": "Fingir rectitud intachable mientras se comete fraude a costa de vecinos precarios."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: el cable pirata consumió cuarenta kilovatios. Rosa robaba la luz del descansillo.",
+      "por_que_incomoda": "La evidencia técnica de que los vecinos con menos recursos pagaron el lujo ajeno."
+    }
+  ],
+  "siembra": {
+    "palabra": "cable"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Sindy le guarda rencor a Rosa por pagarle la calefacción con el fondo comunal."
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-15T18:16:42Z",
+  "corregido_en_ronda": 2
+}
