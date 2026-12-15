@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "646_jambo_padre_maquina_churros_capricho",
+    "set": "cocina3d",
+    "hora": 17,
+    "moraleja": "Comprar por capricho vacía el bolsillo de todos.",
+    "titulo_fijo": "CUANDO COMPRAS UN TRASTO QUE NO VAS A USAR",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Papá, este trasto bloquea todo el portal!",
+        "t": "¡Papá, este trasto bloquea todo el portal!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "sorpresa",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Trague grasa de Argentina, eso es del corasón, hija.",
+        "t": "Trague grasa de Argentina, eso es del corasón, hija.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "auriculares"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Venga ya! Esa churrera la tiraron de la feria.",
+        "t": "¡Venga ya! Esa churrera la tiraron de la feria.",
+        "p": [
+          "sindy",
+          "padre"
+        ],
+        "emo": "ironia",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡La churrera es una inversión de futuro, malpensada!",
+        "t": "¡La churrera es una inversión de futuro, malpensada!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El negocio del churro no quiebra. Lo vi en Tok Tok.",
+        "t": "El negocio del churro no quiebra. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "set": "salon3d",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Si calienta me sirve. Eso lo arreglamos la semana que viene.",
+        "t": "Si calienta me sirve. Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton",
+          "felipe"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Esta churrera nesesita tressientos voltios para ensender la lus!",
+        "t": "¡Esta churrera nesesita tressientos voltios para ensender la lus!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Compra churros.",
+        "t": "¡Qué pasa, loco! Compra churros.",
+        "p": [
+          "jambo",
+          "padre"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
+        "t": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
+        "p": [
+          "neo",
+          "padre"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Comprar por capricho vacía el bolsillo de todos.",
+        "t": "Comprar por capricho vacía el bolsillo de todos.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si metes aceite hirviendo en la lavadora sale ropa frita?",
+        "t": "¿Si metes aceite hirviendo en la lavadora sale ropa frita?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 184,
+    "titulo_capitulo": "Churros de alta tensión"
+  }
+]

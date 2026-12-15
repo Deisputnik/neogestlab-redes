@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "644_jambo_concha_recibo_agua_retraso",
+    "set": "portal",
+    "hora": 19,
+    "moraleja": "Aplazar una deuda no la mata, solo la engorda.",
+    "titulo_fijo": "CUANDO APLAZAS LOS PAGOS HASTA QUE TE CORTAN TODO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Concha, paga el recibo del agua!",
+        "t": "¡Concha, paga el recibo del agua!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+        "t": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton",
+          "rosa"
+        ],
+        "emo": "llora",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Ahorrar agua es sano pal corasón, hija.",
+        "t": "Ahorrar agua es sano pal corasón, hija.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "set": "salon2",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flores"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Estás dejando temblando la cuenta comunitaria!",
+        "t": "¡Estás dejando temblando la cuenta comunitaria!",
+        "p": [
+          "sindy",
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+        "t": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "conchaqueton"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Tengo los huesos helados y la manta puesta.",
+        "t": "Tengo los huesos helados y la manta puesta.",
+        "p": [
+          "conchaqueton",
+          "felipe"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "auriculares"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!",
+        "t": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!",
+        "p": [
+          "conchaqueton",
+          "sindy"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
+        "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
+        "p": [
+          "jambo",
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "tutu"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+        "t": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+        "p": [
+          "neo",
+          "conchaqueton"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Aplazar una deuda no la mata, solo la engorda.",
+        "t": "Aplazar una deuda no la mata, solo la engorda.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+        "t": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 185,
+    "titulo_capitulo": "La manta comunitaria"
+  }
+]

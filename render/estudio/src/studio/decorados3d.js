@@ -10,7 +10,8 @@ export const SETS_3D = [
   ["pasillo3d", "Pasillo 3D (puerta de entrada y consola)"],
   ["portal3d", "Portal 3D (buzones, puerta de cristal y escalera)"],
 ];
-export const isSet3d = (set) => SETS_3D.some(([id]) => id === set);
+// Decorados con FOTO del Laboratorio de Vídeo (15/12/2026): `foto_<id>`; laboratorio/decorados_foto.py deja su PNG de dibujo (_dia/_noche) en dist/decorados3d/ antes del render. El flujo nunca los usa.
+export const isSet3d = (set) => SETS_3D.some(([id]) => id === set) || /^foto_[a-z0-9]{3,20}$/.test(String(set || ""));
 
 // Día o noche del decorado (30/11/2026). Orden: bg.luz explícita ("noche"/"dia", la pone el guion) > hora de salida en Madrid
 // (noche de 20:00 a 06:59) > bg.night (el generador lo activa desde las 21 h). Sin hora ni night: día.

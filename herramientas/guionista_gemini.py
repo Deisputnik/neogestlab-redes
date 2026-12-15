@@ -507,7 +507,7 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
         m.append('falta "pregunta_final": {"id", "tema", "texto", "respuesta_neo"}: tras el remate y la enseñanza el Jambo hace una pregunta absurda pero original y Neo responde «Sin créditos de uso.» (biblia §6 punto 7)')
         pe = None
     # --- padre de Rosa (voz Gaspar, 1-2 réplicas, seseo solo suyo) y cabra (la pone el código; nadie la comenta)
-    m.extend(FS.validar_padre(escenas, FS.PADRE_MAX_REPLICAS_PROTAGONISTA if (ep.get("_guion_v10") and PR.protagonista(ep.get("capitulo")) == "padre") else FS.PADRE_MAX_REPLICAS))
+    m.extend(FS.validar_padre(escenas, PR.tope_replicas_padre(ep)))
     m.extend(FS.validar_cabra(escenas))
     # --- voz total con la pregunta (≤ 70 s)
     voz = sum(_palabras(e.get("t")) for e in escenas)
@@ -696,7 +696,7 @@ P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate l
 P6. LONGITUD: el cuerpo del episodio (todas las escenas) entre @MINV@ y @MAXV@ palabras: golpes de 12 palabras de media y nunca más de 14; con la pregunta final del
     Jambo y la respuesta de Neo, @TOT@ palabras como máximo (≈ 70 s). Recorta golpes antes que alargar.
 P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
-    - EL PADRE DE ROSA ("h": "padre"; opcional, no sale en todos): 1-2 réplicas por episodio como MÁXIMO (3-4 en el capítulo que protagoniza, apartado R8), en golpes de
+    - EL PADRE DE ROSA ("h": "padre"; opcional, no sale en todos): 1 réplica por episodio (2 si protagoniza Rosa, 3-4 si protagoniza él, apartado R8; sale, pero NO manda), en golpes de
       la escalada (nunca el gancho, el remate ni el cierre). Unos 60 años, MUY CAPRICHOSO (compra cosas que no usa o que usa tres días), aficionado al dinero, no predica
       con el ejemplo. ANTE CUALQUIER PROBLEMA AJENO, aunque sea de dinero, diagnostica «eso es del corasón» («Eso es del corasón, hijo.»): NUNCA dice «mi corasón»
       ni habla de su propio corazón. SESEO ESCRITO solo en sus réplicas: «s» donde
@@ -822,8 +822,8 @@ R6. PERSONAS REALES (orden del dueño 11/12/2026): ningún personaje, voz, gesto
     presidentes, famosos), con nombre o sin él. Los personajes son siempre inventados o personas anónimas y cotidianas (el primo, la vecina, el del bar).
 R7. EL PADRE DE ROSA Y SU ARCO (orden del dueño 13/12/2026: «solo he visto 1 o 2 con el padre»). Aquí NO es opcional: lo decide el código por número de capítulo (hoy, todos los episodios de El Jambo lo llevan). Esta tanda:
 {padres}
-    En los capítulos CON EL PADRE: 1-2 réplicas suyas (3-4 si el capítulo lo protagoniza él; golpes de la escalada; nunca gancho, remate ni cierre), seseo escrito solo en las suyas y,
-    ante el problema de OTRO, su «eso es del corasón» (nunca «mi corasón»: no habla de su propio corazón). Es caprichoso: compra cosas que no usa o usa tres días. Y un momento del arco de Rosa, sin explicarlo: Rosa querría ser más feliz y vivir su vida, pero su padre la coarta porque la quiere de chacha
+    En los capítulos CON EL PADRE: 1 réplica suya (2 si protagoniza Rosa, 3-4 si lo protagoniza él; golpes de la escalada; nunca gancho, remate ni cierre), seseo escrito solo en las suyas y,
+    ante el problema de OTRO, su «eso es del corasón» (nunca «mi corasón»: no habla de su propio corazón). Es caprichoso: compra cosas que no usa o usa tres días. Y, SOLO si el capítulo lo protagonizan Rosa o él, un momento del arco de Rosa, sin explicarlo (en los demás, Rosa solo dice lo que pide el lío del protagonista): Rosa querría ser más feliz y vivir su vida, pero su padre la coarta porque la quiere de chacha
     y teme quedarse solo; con él al lado es valiente y suelta «¡Cómeme los huevos!», y si él se aparta se encoge. Ternura, nunca burla: el padre queda en evidencia solo con lo que
     hace (le manda cosas, le habla por encima, ella obedece mientras presume). Que no sea un cameo: su réplica o la de Rosa tienen que formar parte del chiste del hilo. En los
     capítulos SIN el padre, nada de él.
@@ -1873,7 +1873,7 @@ REGLAS (las comprueba un validador mecánico; lo que no cumpla vuelve rechazado)
 4. Entre {FS.SABIAS_MIN_VOZ} y {FS.SABIAS_MAX_VOZ} palabras de voz sumando las escenas del cuerpo; ninguna réplica de más de 20 palabras (mejor 6-14). Estilos: un gancho, varios "gag", UN "remate" de Neo y el "cierre" al final con la moraleja de bar (6-9 palabras, sin la palabra «moraleja»).
 5. Entre 1 y 3 golpes con "risa": true. Cada escena lleva "emo" (grita, enfado, sorpresa, ironia, chulea, cansado, susurra, miedo, llora, rie, seco, pregunta, normal) y "p" (1-2 personajes en plano, con el que habla).
 6. FINAL: "pregunta_final": {{"jambo": pregunta absurda pero original de {FS.MIN_PALABRAS_PREGUNTA_FINAL}-{FS.MAX_PALABRAS_PREGUNTA_FINAL} palabras entre ¿? sobre el tema del dato, sin política, religión, enfermedades ni muertes, "neo": EXACTAMENTE «{FS.FRASE_NEO_FINAL}»}}. No escribas las escenas del final: las añade el código.
-7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1-2 réplicas, con seseo escrito solo en las suyas, y ante el problema de otro dice «eso es del corasón» (nunca «mi corasón»). Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
+7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1 réplica (más solo si protagoniza), con seseo escrito solo en las suyas, y ante el problema de otro dice «eso es del corasón» (nunca «mi corasón»). Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
 8. No inventes nada fuera del hecho: nada de «según estudios», porcentajes, años ni nombres que no estén en el dato. El humor sale de la reacción, no de datos nuevos.
 9. GANCHO Y HILO (v9, 11/12/2026; se suman a lo anterior): el «¿Sabías que…?» abre ya con el dato más sorprendente dicho en pocas palabras (nada de preámbulo) y el título fijo anuncia la cosa («EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE»). Cada réplica responde o escala la anterior (el dato → la reacción → un escalón más absurdo y cotidiano → el remate); el remate de Neo vuelve a una palabra del gancho o del título y cierra ESE hilo, sin temas nuevos. HUMOR: un detalle específico mejor que uno genérico, una comparación imposible o un callback que nace de la reacción de Felipe o Sindy (en el piloto: la nómina que el láser no encuentra); no expliques el chiste y deja el remate corto. Sin guiño de país (eso es solo de los episodios de El Jambo) y ninguna persona real, con nombre o por rasgo reconocible.
 10. Campos: slug (2-4 palabras con guiones bajos), set (uno de: {', '.join(sorted(ESTANCIAS))}), hora (0-23), titulo_fijo (≤ 10 palabras, MAYÚSCULAS, el dato en grande), moraleja (6-9 palabras), titular_post («¿Sabías que …?» entero, ≤ 22 palabras, acaba en ?), resumen (1 frase), hecho_id ("{hecho.get('id')}"), pregunta_final, escenas. No pongas "formato", "casa_pos" ni "_fuentes": los pone el código.

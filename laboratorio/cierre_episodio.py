@@ -29,6 +29,12 @@ estado = {
     "post": {"texto": f"{titulo.capitalize()}. {ep.get('moraleja', '')}".strip(), "hashtags": (["#sabiasque", "#curiosidades", "#serieeljambo", "#Neogestlab"] if ep.get("casa_pos") == 1 else ["#ElJamboQueSabe", "#HumorNegro", "#Neogestlab", "#Humor"])},
     "mp4": f"{job}.mp4",
 }
+if ep.get("serie_nombre"):  # serie propia del laboratorio: su nombre y sus hashtags, no los de El Jambo
+    estado["serie"] = ep["serie_nombre"]
+    etq = list(ep.get("serie_hashtags") or [])
+    if not any(h.lower() == "#neogestlab" for h in etq):
+        etq.append("#Neogestlab")
+    estado["post"]["hashtags"] = etq
 json.dump(estado, open(f"/tmp/{job}.estado.json", "w"), ensure_ascii=False, indent=2)
 json.dump(ep, open(f"/tmp/{job}.spec.json", "w"), ensure_ascii=False)
 os.replace(mp4, f"/tmp/{job}.mp4") if os.path.abspath(mp4) != f"/tmp/{job}.mp4" else None

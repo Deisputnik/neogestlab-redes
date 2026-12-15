@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       job:     { description: "Id del vídeo (a-z, 0-9, _ o -; 4-40 caracteres)", required: true }
-      payload: { description: "JSON: modo (prompt|guion|cambio|spec), texto, base, spec, preset, definitivo", required: true }
+      payload: { description: "JSON: modo (prompt|guion|literal|cambio|spec), texto, lineas, base, spec, preset, definitivo, decorados", required: true }
 
 permissions: { contents: write }
 concurrency: { group: laboratorio-episodio, cancel-in-progress: false }
@@ -45,7 +45,7 @@ jobs:
           python3 - <<'PY'
           import json, re
           p = json.load(open('/tmp/payload.json'))
-          assert p.get('modo') in ('prompt', 'guion', 'cambio', 'spec'), 'modo no válido'
+          assert p.get('modo') in ('prompt', 'guion', 'literal', 'cambio', 'spec'), 'modo no válido'
           assert not p.get('base') or re.fullmatch(r'[a-z0-9_-]{4,40}', p['base']), 'base no válida'
           print('payload ok:', p['modo'], 'definitivo' if p.get('definitivo') else 'borrador')
           open('/tmp/definitivo', 'w').write('1' if p.get('definitivo') else '0')
@@ -73,7 +73,7 @@ jobs:
       - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
         run: |
           bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
-          pip install -q edge-tts
+          pip install -q edge-tts "opencv-python-headless<5" pillow numpy   # opencv: fotos de decorado -> dibujo (laboratorio/decorados_foto.py)
           CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
           echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
           if [ "${{ steps.motor.outputs.cache-hit }}" = "true" ] && [ -d render/estudio/node_modules/three ] && [ -f render/estudio/dist/index.html ]; then
@@ -110,9 +110,10 @@ jobs:
             python3 laboratorio/episodio.py /tmp/payload.json /tmp/eps.json /tmp/base.spec.json
             mkdir -p /tmp/epout
             D=$(cat /tmp/definitivo)
-            if [ "$D" = 1 ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('/tmp/eps.json'))[0].get('personajes_extra') else 1)"; then
-              echo "ERROR: los personajes nuevos aún no tienen voz de ElevenLabs: haz el borrador, o quita el personaje nuevo para el definitivo."; exit 1
+            if [ "$D" = 1 ] && python3 -c "import json,sys;x=json.load(open('/tmp/eps.json'))[0].get('personajes_extra') or {};sys.exit(0 if any(not d.get('voz_eleven') for d in x.values()) else 1)"; then
+              echo "ERROR: algún personaje nuevo aún no tiene voz de ElevenLabs elegida: elígela en Personajes, o haz el borrador."; exit 1
             fi
+            [ "$D" != 1 ] || python3 laboratorio/eleven_cuenta_extra.py /tmp/eps.json
             if [ "$D" = 1 ]; then
               export REPARTO_VOZ=eleven ELEVEN_TIPO=episodios ELEVEN_GASTO_FILE=/tmp/lab_eleven_gasto.json ELEVEN_CACHE=/tmp/neogest-render/eleven-cache-lab
               FINAL=--final
@@ -121,16 +122,23 @@ jobs:
               FINAL=
             fi
             if [ "$D" = 1 ]; then
-              python3 herramientas/estudio/gen_episodios.py /tmp/eps.json /tmp/epout
+              python3 laboratorio/gen_definitivo.py /tmp/eps.json /tmp/epout   # = gen_episodios.py sin modificar + decorados elegidos por el dueño
             else
               python3 laboratorio/gen_borrador.py /tmp/eps.json /tmp/epout   # borrador: añade voz gratis para el padre (solo ElevenLabs en el flujo)
             fi
             N=$(python3 -c "import json;print(json.load(open('/tmp/eps.json'))[0]['slug'][:3])")
             # personajes NUEVOS del dueño: el motor los dibuja solo si el spec trae `personajes_extra` (el flujo nunca lo trae)
             python3 laboratorio/inyectar_extra.py /tmp/eps.json /tmp/epout/$N.json
+            # decorados con FOTO del dueño: se convierten a dibujo y se dejan en el motor compilado (se borran al acabar)
+            python3 laboratorio/decorados_foto.py /tmp/eps.json
+            # caras de FOTO como cabeza de personajes nuevos (aspecto.cara_url): dibujo en dist/caras/<slug>.png (se borra al acabar)
+            python3 laboratorio/cara_dibujo.py /tmp/eps.json
             node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
             python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
           } 2>&1 | tee /tmp/lab.log
+      - name: Quitar los decorados y caras con foto del motor (para que no entren en la caché)
+        if: ${{ always() }}
+        run: rm -f render/estudio/dist/decorados3d/foto_*.png && rm -rf render/estudio/dist/caras
       - name: Dejar constancia si falló
         if: ${{ failure() }}
         run: |

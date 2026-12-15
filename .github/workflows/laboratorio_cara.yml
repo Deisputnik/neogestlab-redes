@@ -1,0 +1,44 @@
+name: Laboratorio de Vídeo · análisis de una foto de cara (gratis)
+run-name: Cara ${{ inputs.id }}
+
+# Foto de cara -> rasgos del editor de aspecto + cabeza dibujada (OpenCV, gratis). Solo workflow_dispatch desde la app; no commit, no cola/, no plan.json, no ElevenLabs.
+# Salida: cara_<id>.json y cara_<id>.png en la release «laboratorio» (se borran a las 24 h).
+on:
+  workflow_dispatch:
+    inputs:
+      id:      { description: "Id de la prueba (a-z, 0-9; 6-24 caracteres)", required: true }
+      payload: { description: "JSON: url de la foto (Base44)", required: true }
+
+permissions: { contents: write }
+concurrency: { group: "laboratorio-cara-${{ inputs.id }}", cancel-in-progress: false }
+
+jobs:
+  cara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ID: ${{ inputs.id }}
+      PAYLOAD: ${{ inputs.payload }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Validar entradas
+        run: |
+          [[ "$ID" =~ ^[a-z0-9]{6,24}$ ]] || { echo "Id no válido"; exit 1; }
+          python3 -c "import json,os; p=json.loads(os.environ['PAYLOAD']); assert str(p.get('url','')).startswith('https://'), 'sin url'"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Herramientas (OpenCV, Pillow)
+        run: pip install -q "opencv-python-headless<5" pillow numpy
+      - name: Analizar la foto
+        run: python3 laboratorio/cara_analisis.py "/tmp/cara_$ID.json" "/tmp/cara_$ID.png"
+      - name: Subir a la release «laboratorio» y limpiar pruebas viejas
+        run: |
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create laboratorio -R "$GITHUB_REPOSITORY" -t laboratorio \
+            -n "Salidas del Laboratorio de Vídeo (privado). Se borran solas." || true
+          gh release upload laboratorio "/tmp/cara_$ID.png" --clobber -R "$GITHUB_REPOSITORY"
+          gh release upload laboratorio "/tmp/cara_$ID.json" --clobber -R "$GITHUB_REPOSITORY"
+          LIM=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" --json assets --jq ".assets[] | select((.name|startswith(\"cara_\")) and .createdAt < \"$LIM\") | .name" \
+            | while read -r n; do gh release delete-asset laboratorio "$n" -y -R "$GITHUB_REPOSITORY"; done || true

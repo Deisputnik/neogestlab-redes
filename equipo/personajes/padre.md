@@ -18,7 +18,7 @@ La frena y la coarta a propósito: la quiere de chacha para él (asistenta para 
 ## Cómo habla y cómo suena
 - **Voz: Gaspar · Raspy Grumpy Spanish Man** (`nMvZRihyU408YNgNXHuX`, español de España, ronco y gruñón). Es de la biblioteca compartida de ElevenLabs: `herramientas/pilotos_voces.py` la añade a la cuenta del flujo si hace falta.
 - **Seseo escrito en el texto, solo el padre:** «s» donde iría «z» o «c» suave (resibía, corasón, vesino, vergüensa). El resto del reparto escribe normal.
-- Emociones habituales: `ironia`, `dolido`. Aporta 1-2 réplicas por episodio; solo en el capítulo que protagoniza (rotación de `herramientas/protagonista.py`, uno de cada seis) tiene 3-4.
+- Emociones habituales: `ironia`, `dolido`. Aporta 1-2 réplicas por episodio; solo en el capítulo que protagoniza (rotación de `herramientas/protagonista.py`, uno de cada diez desde el 15/12/2026) tiene 3-4; fuera de él, 1 réplica (2 si protagoniza Rosa).
 
 ## En los guiones
 - Con Rosa: ella (`detras`) habla escondida tras su padre y es valiente mientras él está; si él se aleja (`anim`: se va con la mano en el pecho), se queda sola en plano y deja de serlo.
