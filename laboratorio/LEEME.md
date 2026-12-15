@@ -32,3 +32,8 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - Modo `literal` (en la app: «Mi texto exacto (sin IA)», solo en formato capítulo): las líneas del dueño son las escenas palabra por palabra; Gemini no interviene. Payload: `lineas: [{h, v, t, emo, vz}]`. No se añade ningún final: acaba cuando acaban las líneas.
 - `vz` = voz elegida para esa línea (hombre, hombre_grave, mujer, mujer_joven, mujer_mayor y México/Argentina/Colombia/Chile). Solo suena en el borrador (edge-tts, gratis): `laboratorio/gen_borrador.py` la aplica a esa línea. El editor de escenas de un vídeo ya hecho también permite cambiarla por línea. Con voces elegidas el «definitivo» (ElevenLabs) queda desactivado.
 - Probado el 15/12/2026 con las 13 voces en un episodio de 14 escenas (2 min 14 s en total, 88 s de render).
+
+## Series propias con todos los personajes (15/12/2026)
+- Toda serie propia dispone de TODOS los personajes de siempre (`ORIGINALES_SERIE` en `episodio.py`: Jambo, Rosa, Felipe, Sindy, Padre, Concha, Neo, con su dibujo y su voz) más los nuevos que cree el dueño en esa serie. Pausar o cambiar el rol de uno de siempre dentro de una serie viaja en `personajes` (con `nuevo: false`) y solo afecta a esa serie.
+- Voces gratuitas del borrador para personajes nuevos y por línea: España (5), México, Argentina, Colombia y Chile (`VOCES_NUEVAS` en `gen_borrador.py`).
+- Prueba: `labser00005` (Rosa, Felipe y Jambo + Manolo nuevo con voz mexicana, Sindy pausada): sin avisos, 36,9 s.
