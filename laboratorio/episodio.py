@@ -233,7 +233,7 @@ def aplicar_personajes(g, p, avisos):
 CLAVES_ASPECTO = ("piel", "camisa", "pelo", "pantalon", "zapatos", "gafas", "calvo", "mujer", "barriga", "bigote", "corbata", "traje", "chaleco", "peinado", "barba", "barbaColor",
                   "sombrero", "sombreroColor", "gafasTipo", "gafasColor", "manchas", "manchasColor", "cejas", "estampado", "estampadoColor", "ojos", "nariz", "narizColor", "iris",
                   "ojeras", "mofletes", "papada", "dientesFaltan", "parpados", "ojosRojos", "parche", "pendientes", "pendientesColor", "lazo", "lazoColor", "auriculares", "mascarilla",
-                  "cuello", "cuelloColor", "ropaExtra", "ropaExtraColor", "orejas", "cabeza", "altura")
+                  "cuello", "cuelloColor", "ropaExtra", "ropaExtraColor", "orejas", "cabeza", "altura", "cara_url")
 
 
 def extra_en_spec(p):
