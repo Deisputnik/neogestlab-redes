@@ -27,3 +27,8 @@ App privada de Base44 «Laboratorio de Vídeo» + este motor. **Aislado del fluj
 - El payload lleva `serie` (`tipo: "propia"`) y `personajes`: el guion lo escribe Gemini solo con el reparto de esa serie; el cierre fijo se rueda como escena `remate` con su reparto (la escena `cierre` es la de Felipe + Neo de El Jambo).
 - `estado.json` lleva `serie` y los hashtags de la serie; `publicar_redes.py` los usa en lugar de los de El Jambo.
 - **Mini-biblia**: botón «Biblia» en Series (copiar o descargar .md) con lo vigente: temática, reglas, reparto, cambios en prueba y directrices comunes. Para llevarla a la biblia general se sube a los documentos del proyecto.
+
+### Texto exacto sin IA y voz por línea (15/12/2026)
+- Modo `literal` (en la app: «Mi texto exacto (sin IA)», solo en formato capítulo): las líneas del dueño son las escenas palabra por palabra; Gemini no interviene. Payload: `lineas: [{h, v, t, emo, vz}]`. No se añade ningún final: acaba cuando acaban las líneas.
+- `vz` = voz elegida para esa línea (hombre, hombre_grave, mujer, mujer_joven, mujer_mayor y México/Argentina/Colombia/Chile). Solo suena en el borrador (edge-tts, gratis): `laboratorio/gen_borrador.py` la aplica a esa línea. El editor de escenas de un vídeo ya hecho también permite cambiarla por línea. Con voces elegidas el «definitivo» (ElevenLabs) queda desactivado.
+- Probado el 15/12/2026 con las 13 voces en un episodio de 14 escenas (2 min 14 s en total, 88 s de render).
