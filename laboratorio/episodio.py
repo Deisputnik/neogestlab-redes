@@ -222,7 +222,8 @@ def aplicar_personajes(g, p, avisos):
 # Rasgos del editor completo de personajes nuevos (el motor valida cada valor: render/estudio/src/studio/characters.js · registrarPersonajes)
 CLAVES_ASPECTO = ("piel", "camisa", "pelo", "pantalon", "zapatos", "gafas", "calvo", "mujer", "barriga", "bigote", "corbata", "traje", "chaleco", "peinado", "barba", "barbaColor",
                   "sombrero", "sombreroColor", "gafasTipo", "gafasColor", "manchas", "manchasColor", "cejas", "estampado", "estampadoColor", "ojos", "nariz", "narizColor", "iris",
-                  "ojeras", "mofletes", "papada", "dientesFaltan")
+                  "ojeras", "mofletes", "papada", "dientesFaltan", "parpados", "ojosRojos", "parche", "pendientes", "pendientesColor", "lazo", "lazoColor", "auriculares", "mascarilla",
+                  "cuello", "cuelloColor", "ropaExtra", "ropaExtraColor", "orejas", "cabeza", "altura")
 
 
 def extra_en_spec(p):
