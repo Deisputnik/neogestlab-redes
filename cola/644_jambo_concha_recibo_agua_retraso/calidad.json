@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio bien estructurado con apertura en frío impecable, gancho de acusación directa en el segundo cero y marca/tarjeta de cierre 2026 correcta. Cumple con el estándar V8 de humor y estructura v7.",
+  "comentario": "Episodio de El Jambo impecable. Cumple con la apertura en frío, gancho de acusación directa en el segundo cero, ritmo de corte visual, tarjeta de cierre oficial 2026, audio dentro de parámetros (-13.82 LUFS, pico -1.38 dBFS) y estructura V8 con risas claras y mecanismo identificado.",
   "risas_detectadas": [
     {
       "frase": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del conflicto exigiendo el pago del recibo con una acusación directa de 6 palabras."
+    "por_que": "Arranca en mitad del conflicto con una acusación directa de 6 palabras exigiendo el pago del recibo del agua."
   },
-  "fecha": "2026-12-15T09:16:14Z",
+  "fecha": "2026-12-15T10:15:19Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-15T10:11:48+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-15T10:11:48+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-15T10:11:48+00:00"
+  }
 }
