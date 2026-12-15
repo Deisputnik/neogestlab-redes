@@ -302,10 +302,10 @@ def episodio_serie(p, job, avisos):
         G._normalizar_estancias(g, g["escenas"])
     except Exception as e:  # noqa: BLE001
         avisos.append(f"estancias: {e}")
-    cierre = _txt(serie.get("cierre"), 200)
+    cierre = _txt(serie.get("cierre"), 200)  # escena "remate" (con el reparto de la serie); "cierre" es la de El Jambo (Felipe + Neo)
     if cierre:
         h = serie.get("cierre_h") if serie.get("cierre_h") in ids else g["escenas"][-1]["h"]
-        g["escenas"].append({"e": "cierre", "h": h, "t": cierre, "v": cierre, "p": [h], "emo": "normal", "risa": False})
+        g["escenas"].append({"e": "remate", "h": h, "t": cierre, "v": cierre, "p": [h], "emo": "normal", "risa": False})
     g.setdefault("set", (serie.get("set") or "salon3d"))
     g["hora"] = int(g.get("hora") or 19)
     g["moraleja"] = _txt(g.get("moraleja"), 120)
