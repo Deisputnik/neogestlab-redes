@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Herramientas (OpenCV, Pillow)
-        run: pip install -q opencv-python-headless pillow numpy
+        run: pip install -q "opencv-python-headless<5" pillow numpy
       - name: Analizar la foto
         run: python3 laboratorio/cara_analisis.py "/tmp/cara_$ID.json" "/tmp/cara_$ID.png"
       - name: Subir a la release «laboratorio» y limpiar pruebas viejas
