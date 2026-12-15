@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-15 07:57 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
+Última pasada: 2026-12-15 08:00 UTC · semáforo: ÁMBAR · reserva: OK (24 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -11,8 +11,7 @@
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 130.7 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-15T07:57:47Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-15T07:57:47Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-14T20:10:53Z · R9 · expirar cola/rec604_ex0_decimo_lavadora_loteria · borrada: rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -42,7 +41,7 @@
 - 2026-12-10T15:37:19Z · 613_jambo_devolucion_vestido_etiqueta_boda · 2026-12-10T14:30:00+01:00 -> 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-15 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Hoy (hasta el reinicio de cuota, 2026-12-16 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
 - Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 112894 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 29.67 días al ciclo siguiente · caben ≈ 161 capítulos enteros (≈ 5.4 al día)
