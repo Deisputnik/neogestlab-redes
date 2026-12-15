@@ -242,6 +242,9 @@ def extra_en_spec(p):
     for q in nuevos(p):
         a = q.get("aspecto") if isinstance(q.get("aspecto"), dict) else {}
         out[q["slug"]] = {"nombre": _txt(q.get("nombre"), 40) or q["slug"], "aspecto": {k: a[k] for k in CLAVES_ASPECTO if k in a and isinstance(a[k], (str, int, float, bool))}, "voz": str(q.get("voz") or "hombre")}
+        ve = str(q.get("voz_eleven") or "").strip()   # voz de ElevenLabs elegida por el dueño para el montaje final (id de voz)
+        if re.fullmatch(r"[A-Za-z0-9]{15,30}", ve):
+            out[q["slug"]]["voz_eleven"] = ve
     return out
 
 

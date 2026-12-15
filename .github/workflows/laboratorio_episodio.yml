@@ -110,9 +110,10 @@ jobs:
             python3 laboratorio/episodio.py /tmp/payload.json /tmp/eps.json /tmp/base.spec.json
             mkdir -p /tmp/epout
             D=$(cat /tmp/definitivo)
-            if [ "$D" = 1 ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('/tmp/eps.json'))[0].get('personajes_extra') else 1)"; then
-              echo "ERROR: los personajes nuevos aún no tienen voz de ElevenLabs: haz el borrador, o quita el personaje nuevo para el definitivo."; exit 1
+            if [ "$D" = 1 ] && python3 -c "import json,sys;x=json.load(open('/tmp/eps.json'))[0].get('personajes_extra') or {};sys.exit(0 if any(not d.get('voz_eleven') for d in x.values()) else 1)"; then
+              echo "ERROR: algún personaje nuevo aún no tiene voz de ElevenLabs elegida: elígela en Personajes, o haz el borrador."; exit 1
             fi
+            [ "$D" != 1 ] || python3 laboratorio/eleven_cuenta_extra.py /tmp/eps.json
             if [ "$D" = 1 ]; then
               export REPARTO_VOZ=eleven ELEVEN_TIPO=episodios ELEVEN_GASTO_FILE=/tmp/lab_eleven_gasto.json ELEVEN_CACHE=/tmp/neogest-render/eleven-cache-lab
               FINAL=--final

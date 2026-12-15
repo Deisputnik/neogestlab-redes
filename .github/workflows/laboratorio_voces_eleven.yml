@@ -1,0 +1,33 @@
+name: Laboratorio de Vídeo · lista de voces de ElevenLabs (gratis)
+run-name: Voces ElevenLabs
+
+# Laboratorio de Vídeo (15/12/2026): lista las voces que ven las cuentas de ElevenLabs para que el dueño elija la de cada personaje nuevo (definitivo).
+# Solo workflow_dispatch desde la app; no gasta saldo (solo lee la lista), no toca cola/, plan.json ni el flujo. Salida: voces_eleven.json en la release «laboratorio».
+on:
+  workflow_dispatch:
+
+permissions: { contents: write }
+concurrency: { group: "laboratorio-voces-eleven", cancel-in-progress: true }
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Enmascarar claves
+        run: |
+          for v in "$ELEVEN_KEY_A" "$ELEVEN_KEY_B" "$ELEVEN_KEY_C"; do [ -z "$v" ] || echo "::add-mask::$v"; done
+      - name: Listar voces
+        run: python3 laboratorio/voces_eleven.py /tmp/voces_eleven.json
+      - name: Subir a la release «laboratorio»
+        run: |
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create laboratorio -R "$GITHUB_REPOSITORY" -t laboratorio \
+            -n "Salidas del Laboratorio de Vídeo (privado). Se borran solas." || true
+          gh release upload laboratorio /tmp/voces_eleven.json --clobber -R "$GITHUB_REPOSITORY"
