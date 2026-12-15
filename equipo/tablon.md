@@ -2070,3 +2070,5 @@ Puntos clave:
 2026-12-15 18:16 UTC · Guionista Gemini · pedidos 4 guiones para El Jambo · 2 guardados, 1 rechazados por el validador (concha-cartas-banco-retraso: no hay un golpe de risa real (risa:true o humor negro) antes de las 36 palabras de voz (≈ segundo 15): sube el primer chiste a la escena 2, 3 o 4 (R2.5), GUIÑO: este capítulo (188) no lleva guiño de país (1 de cada 4, decidido por código): quita guino_pais y la mención) · pendientes en equipo/guiones_gemini/pendientes/
 - 2026-12-15 Autocritica Guionista-Calidad: 2 borrador(es) revisado(s), 2 movido(s) a revisar por riesgo de rechazo.
 2026-12-15 19:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
+2026-12-15 20:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (27 al día, 0 sin render todavía) · nada
+2026-12-15 20:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (27 al día, 0 sin render todavía) · nada
