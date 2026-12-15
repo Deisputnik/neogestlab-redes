@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente entrega de la serie '¿Sabías que?'. Cumple perfectamente con la estructura del formato: gancho claro desde el segundo cero con título en pantalla, hecho histórico verificado con múltiples fuentes citadas (AT&T en HotWired, 1994), réplicas fluidas con humor negro/cotidiano de barrio, cierre con la pregunta absurda del Jambo y 'Sin créditos de uso', y parámetros de audio/marca 2026 totalmente en norma.",
+  "comentario": "Pieza excelente de la serie '¿Sabías que?'. Hecho histórico bien documentado y verificado (primer banner de AT&T en 1994 en HotWired), apertura en frío impecable con título visible desde el fotograma 0, remate cómico con la dinámica habitual y cierre técnico impecable con marca e isotipo oficial 2026.",
   "risas_detectadas": [
     {
       "frase": "Lo harás, dice. Ni mi encargado me vacila con tanta fe.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre desde el segundo cero con el título en pantalla 'EL PRIMER BANNER DE INTERNET DECÍA LO HARÁS' y la primera frase de Sindy cuestionando la orden publicitaria."
+    "por_que": "Comienza en el segundo cero con el rótulo 'EL PRIMER BANNER DE INTERNET DECÍA LO HARÁS' y la frase directa de Sindy en mitad del conflicto."
   },
-  "fecha": "2026-12-15T05:46:43Z",
+  "fecha": "2026-12-15T06:12:53Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-15T06:11:55+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-15T06:11:55+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-15T06:11:55+00:00"
+  }
 }
