@@ -49,7 +49,6 @@
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
-      "risa": true,
       "set": "salon2",
       "p": [
         "sindy",
@@ -200,14 +199,38 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T11:15:42Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
-    "riesgo_rechazo": true,
-    "motivos": [
-      "escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
-    ],
+    "riesgo_rechazo": false,
+    "motivos": [],
     "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-16T11:24:01Z"
-  }
+    "fuente": "gemini",
+    "fecha": "2026-12-16T12:20:21Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+          "mecanismo": "logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+          "mecanismo": "verdad que nadie queria oir"
+        },
+        {
+          "frase": "¡Puse el seguro de esa freidora a nombre del suegro!",
+          "mecanismo": "desverguenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+          "mecanismo": "el que saca tajada"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Felipe contrata por teléfono un seguro inútil para una freidora por no saber decir no a un comercial y termina poniéndolo a nombre de su suegro."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-16T12:20:21Z"
 }
