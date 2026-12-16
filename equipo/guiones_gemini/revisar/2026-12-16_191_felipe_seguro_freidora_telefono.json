@@ -5,9 +5,9 @@
   "moraleja": "Decir sí por teléfono sale más caro que colgar.",
   "recuerdo": "629 · Concha protestó por el router que Felipe aceptó por teléfono.",
   "titulo_fijo": "CUANDO DICES QUE SÍ A TODO POR TELÉFONO",
-  "gancho_tipo": "amenaza_con_plazo",
+  "gancho_tipo": "pregunta_abierta",
   "promesa": "¿Quién ha contratado un seguro de freidora por teléfono?",
-  "giro": "Felipe dijo sí al seguro de la freidora por miedo a discutir.",
+  "giro": "Felipe puso el seguro de la freidora a nombre del suegro.",
   "marca": false,
   "nombre_completo_dicho": "rosa",
   "por_que_funcionara": "Aplica el gancho comprobado de cargos telefónicos no solicitados y cuñados atrapados.",
@@ -19,14 +19,14 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Cuarenta euros al mes por esta freidora!",
+      "t": "¿Quién contrató el seguro de esta freidora?",
       "p": [
         "rosa",
         "padre"
       ],
       "plano": "general",
       "cast": {
-        "padre": {
+        "felipe": {
           "x": 0.46,
           "flip": true
         },
@@ -42,27 +42,21 @@
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
-      "t": "¡Me llamaron por teléfono y contraté! Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe confiesa su incompetencia al teléfono excusándose en redes sociales."
+      "t": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe culpa a una red social de su propia incapacidad para negarse ante un comercial."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
+      "risa": true,
       "set": "salon2",
       "p": [
         "sindy",
-        "jambo"
+        "padre"
       ],
-      "t": "Felipe asegura trastos viejos porque le da vergüenza colgar.",
-      "por_que_hace_gracia": "Sindy resume el defecto de Felipe al no cortar a los comerciales."
-    },
-    {
-      "e": "gag",
-      "h": "jambo",
-      "emo": "chulea",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas aprovecha la confusión para solicitar su peaje habitual."
+      "t": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+      "por_que_hace_gracia": "Sindy ridiculiza la extrema cobardía social de Felipe frente a vendedores agresivos."
     },
     {
       "e": "gag",
@@ -72,14 +66,14 @@
         "padre",
         "rosa"
       ],
-      "t": "Firmar pólisas por teléfono es del corasón.",
-      "por_que_hace_gracia": "El padre defiende el timo telefónico como un acto de buena fe.",
+      "t": "Pagar por grasias ajenas, eso es del corasón.",
+      "por_que_hace_gracia": "El padre canoniza ser víctima de una estafa telefónica como un acto de caridad.",
       "cast": {
         "padre": {
           "x": 0.46,
           "flip": true
         },
-        "rosa": {
+        "jambo": {
           "x": 0.63,
           "flip": true,
           "scale": 0.94,
@@ -89,33 +83,40 @@
     },
     {
       "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
+      "por_que_hace_gracia": "El Pintas propone resolver el conflicto legal endosando recibos bancarios a fallecidos."
+    },
+    {
+      "e": "gag",
       "h": "felipe",
       "emo": "grita",
       "giro": true,
       "risa": true,
-      "t": "¡Dije sí a la freidora por miedo a discutir!",
-      "por_que_hace_gracia": "Felipe admite que contrató el seguro de la freidora únicamente por sumisión."
+      "t": "¡Puse el seguro de esa freidora a nombre del suegro!",
+      "por_que_hace_gracia": "Felipe desvela que cargó el timo telefónico a su suegro para esquivar la discusión."
     },
     {
       "e": "gag",
       "h": "conchaqueton",
-      "emo": "llora",
-      "t": "Me cobraron la manta. Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha compara la estafa de Felipe con sus propias deudas telefónicas."
+      "emo": "sorpresa",
+      "t": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha reacciona al cobro absurdo posponiendo el drama financiero con total tranquilidad."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
-      "t": "¡Qué pasa, loco! Te anulo la freidora por diez pavos.",
-      "por_que_hace_gracia": "El Pintas se ofrece a gestor telefónico pirata a cambio de propina."
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+      "por_que_hace_gracia": "El Pintas ofrece una falsificación de baja contractual a cambio de limosna callejera."
     },
     {
       "e": "gag",
       "h": "felipe",
-      "emo": "miedo",
-      "t": "¡El comercial me obligó a decir sí a todo!",
-      "por_que_hace_gracia": "Felipe culpa al vendedor de su propia incapacidad verbal."
+      "emo": "llora",
+      "t": "¡El comercial me lloró para que dijera sí a todo!",
+      "por_que_hace_gracia": "Felipe justifica su ruina admitiendo que un operador fingió llanto para engañarlo."
     },
     {
       "e": "remate",
@@ -123,11 +124,11 @@
       "emo": "seco",
       "p": [
         "neo",
-        "rosa"
+        "felipe"
       ],
       "plano": "primerplano",
-      "t": "Dato: Felipe aseguró la freidora por teléfono. Siete veces dijo sí. Cuarenta euros menos.",
-      "por_que_hace_gracia": "Neo expone con números secos el coste de la cobardía de Felipe."
+      "t": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
+      "por_que_hace_gracia": "Neo sentencia con frialdad matemática el coste económico de la sumisión telefónica."
     },
     {
       "e": "cierre",
@@ -148,7 +149,7 @@
   "pregunta_final": {
     "id": "",
     "tema": "telecomunicaciones",
-    "texto": "¿Si digo que sí dormido por teléfono me pueden cobrar un crucero?",
+    "texto": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
@@ -160,13 +161,13 @@
   "golpes_humor_negro": [
     {
       "escena": 2,
-      "frase": "¡Me llamaron por teléfono y contraté! Lo vi en Tok Tok.",
+      "frase": "¡Acepté por no colgar! Lo vi en Tok Tok.",
       "por_que_incomoda": "Muestra la indefensión de consumidores manipulados en llamadas comerciales."
     },
     {
-      "escena": 10,
-      "frase": "Dato: Felipe aseguró la freidora por teléfono. Siete veces dijo sí. Cuarenta euros menos.",
-      "por_que_incomoda": "Retrata la pérdida directa de liquidez de una familia vulnerada por cobros engañosos."
+      "escena": 6,
+      "frase": "¡Puse el seguro de esa freidora a nombre del suegro!",
+      "por_que_incomoda": "Retrata el desvío fraudulento de deudas hacia un anciano para salvarse uno mismo."
     }
   ],
   "siembra": {
@@ -178,16 +179,16 @@
       "texto": "Rosa guarda el contrato de la freidora asegurada por Felipe en el cajón de sus fallos."
     }
   ],
-  "premisa_una_frase": "Felipe acepta un seguro de freidora por teléfono al responder sí a todo y Neo demuestra que el aparato está roto.",
+  "premisa_una_frase": "Felipe contrata por teléfono un seguro inútil para la freidora averiada y la pone a nombre de su suegro.",
   "protagonista": "felipe",
   "lio_del_protagonista": "Felipe ha firmado un cobro mensual no deseado porque le da vergüenza colgar al comercial.",
   "aporta": {
     "rosa": "Descubre el cargo en la cuenta y exige explicaciones.",
     "sindy": "Destapa que Felipe dijo que sí por pura cobardía.",
-    "jambo": "Ofrece su cuenta vacía para esquivar los recibos a cambio de una tajada.",
-    "padre": "Justifica pagar seguros innecesarios como un exceso de empatía.",
-    "conchaqueton": "Recuerda que ella aplaza sus propios seguros contratados por error.",
-    "neo": "Calcula el coste acumulado de las afirmaciones telefónicas de Felipe."
+    "jambo": "Ofrece anular la póliza ilegalmente a cambio de una limosna.",
+    "padre": "Justifica pagar el seguro como un gesto de compasión.",
+    "conchaqueton": "Resta importancia al timo prometiendo solucionarlo la semana siguiente.",
+    "neo": "Calcula el dinero dilapidado por la debilidad de Felipe."
   },
   "continuidad": "Felipe retoma la bronca por haber aceptado contrataciones de palabra en el capítulo anterior.",
   "_guion_v9": true,
@@ -199,5 +200,14 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T11:15:42Z",
-  "corregido_en_ronda": 1
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "escena 3: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-16T11:24:01Z"
+  }
 }
