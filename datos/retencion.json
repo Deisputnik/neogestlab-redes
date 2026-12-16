@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-15T02:55:39+00:00",
+ "generado": "2026-12-16T02:41:08+00:00",
  "modo": "foto de YouTube Studio del 2026-12-11 (respaldo)",
  "metrica": "se_queda_pct",
  "fuentes": {
-  "youtube_analytics": "FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md",
+  "youtube_analytics": "FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md",
   "youtube_studio": "respaldo: foto del 2026-12-11, 47 piezas unidas por título"
  },
  "faltan": "el alcance https://www.googleapis.com/auth/yt-analytics.readonly en el token YOUTUBE_REFRESH_TOKEN (guía: equipo/youtube_analytics_alcance.md)",
