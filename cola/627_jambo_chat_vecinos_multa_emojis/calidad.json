@@ -1,12 +1,11 @@
 {
   "aprobado": false,
-  "nota": 78,
+  "nota": 75,
   "motivos": [
-    "Fallo de pronunciación y discrepancia de audio en control_audio.json: la locución pronuncia 'Neo y Slab' en lugar de 'Neogest Lab' en la frase de Sindy ('Esto de Neogest Lab lo destapa rápido').",
-    "control_audio.json reporta aprobado=false debido al bloqueo de voz."
+    "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest Lab'."
   ],
-  "como_arreglarlo": "CREADOR / TÉCNICO: Regenerar el audio de la réplica de Sindy para corregir la pronunciación de 'Neogest Lab' y volver a renderizar el episodio.",
-  "comentario": "La pieza tiene buen gancho y estructura cómica con giro claro, pero no se puede aprobar debido al fallo de pronunciación en la voz del personaje que desvirtúa el nombre de la marca.",
+  "como_arreglarlo": "CREADOR / RENDER: Regenerar el audio de la réplica de Sindy para que pronuncie adecuadamente 'Neogest Lab' y volver a renderizar el episodio.",
+  "comentario": "La pieza presenta un gancho potente y buen ritmo humorístico, pero se rechaza debido a un error de pronunciación sintética en la marca Neogest Lab que invalida el control de audio.",
   "risas_detectadas": [
     {
       "frase": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
@@ -19,9 +18,9 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del lío en el segundo 0 exigiendo 5 euros por abrir un enlace, planteando un conflicto económico inmediato."
+    "por_que": "Arranca en el segundo cero exigiendo dinero por un conflicto concreto."
   },
-  "fecha": "2026-12-16T11:11:27Z",
+  "fecha": "2026-12-16T11:12:28Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-13T22:17:19+00:00",
   "respaldo": {
