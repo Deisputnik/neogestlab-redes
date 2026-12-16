@@ -12,7 +12,7 @@
 | 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 136.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-16T23:15:01Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
