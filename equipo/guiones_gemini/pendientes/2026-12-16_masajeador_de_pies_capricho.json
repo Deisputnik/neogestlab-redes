@@ -1,0 +1,241 @@
+{
+  "slug": "masajeador-de-pies-capricho",
+  "set": "salon3d",
+  "hora": 16,
+  "moraleja": "Comprar por capricho siempre lo paga otro.",
+  "recuerdo": "El padre de Rosa ya atascó la cocina con la churrera industrial el mes pasado.",
+  "titulo_fijo": "CUANDO TU PADRE SE COMPRA UN CAPRICHO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha comprado el aparato que quemó la tarjeta?",
+  "giro": "El padre usó la tarjeta de Rosa mientras dormía.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aprovecha el tirón de los caprichos innecesarios que arruinan la factura familiar.",
+  "ambito": "casa",
+  "chiste_base": "Un padre caprichoso compra un masajeador de pies gigante que consume más que un hospital.",
+  "resumen": "El padre de Rosa compra un aparato gigante de pies que hace saltar los plomos y culpa a su hija tras robarle la tarjeta.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Padre! ¡Este trasto quemó la tarjeta!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "sorpresa",
+      "t": "Eso es del corasón, hija. Compré salud para los pies.",
+      "por_que_hace_gracia": "El padre minimiza el apagón diciendo que el masajeador cura el corazón.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Lo vi en Tok Tok. Masajear los pies consume un kilovatio.",
+      "por_que_hace_gracia": "Felipe sienta cátedra sobre electricidad sin tener idea de instalaciones."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "t": "¡Te gastaste la pensión en un capricho inservible!",
+      "por_que_hace_gracia": "Sindy destapa la falta de cabeza del padre para manejar el dinero."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "set": "cocina2",
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ],
+      "t": "Eso lo arreglamos la semana que viene. Hace frío sin luz.",
+      "por_que_hace_gracia": "Concha se queja del frío recurrente mientras propone aplazar la solución."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo velas. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas ofrece un servicio improvisado tras el apagón."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡El padre usó la tarjeta de Rosa mientras dormía!",
+      "por_que_hace_gracia": "El giro demuestra que el padre le robó la tarjeta para darse el capricho.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Arreglo los plomos por poco dinero.",
+      "por_que_hace_gracia": "El Pintas insiste en hacer un arreglo chapucero en el portal."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¡Rosa Melano debe pagar el masajeador de su padre!",
+      "por_que_hace_gracia": "El padre exige que su hija asuma la compra que le hizo a escondidas.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el trasto del padre quemó la tarjeta y la potencia del bloque.",
+      "por_que_hace_gracia": "Neo cuantifica los daños vinculando la tarjeta al apagón general."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comprar por capricho siempre lo paga otro.",
+      "emo": "seco"
+    }
+  ],
+  "capitulo": 189,
+  "titulo_capitulo": "El capricho del padre",
+  "avance_siguiente": "Siguiente: el Pintas monta un puesto de candados usados en el portal.",
+  "origen_revelado": "El padre de Rosa utiliza la tarjeta de su hija para comprar caprichos por internet.",
+  "caso_real": {
+    "caso_id": "cr12",
+    "tipo_fuente": "estudio de una asociación de consumidores",
+    "resumen": "Compras de aparatos eléctricos de gran consumo realizadas por capricho sin revisar la potencia."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "aparatos de luz",
+    "texto": "¿Si me doy un masaje a oscuras gasto la mitad?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿En tu casa quién es el que compra trastos que nadie necesita?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Te gastaste la pensión en un capricho inservible!",
+      "por_que_incomoda": "Resalta el malgasto de ingresos mínimos en objetos absurdos."
+    },
+    {
+      "escena": 7,
+      "frase": "¡El padre usó la tarjeta de Rosa mientras dormía!",
+      "por_que_incomoda": "Muestra la falta absoluta de respeto financiero dentro de la propia familia."
+    }
+  ],
+  "siembra": {
+    "palabra": "tarjeta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "El masajeador de pies quemó la caja general de plomos."
+    }
+  ],
+  "premisa_una_frase": "El padre de Rosa compra un masajeador con la tarjeta de su hija y quema la luz de todo el bloque.",
+  "protagonista": "padre",
+  "lio_del_protagonista": "El padre compra un capricho costoso que no necesita y le echa el marrón del apagón a Rosa.",
+  "capricho_padre": "Un masajeador de pies industrial con calefacción que consume como un hospital.",
+  "aporta": {
+    "rosa": "Descubre que le han robado la tarjeta de crédito para pagarlo.",
+    "felipe": "Ofrece explicaciones ridículas sobre la potencia eléctrica de la casa.",
+    "conchaqueton": "Se queja del frío generado por el corte general de luz.",
+    "sindy": "Denuncia el egoísmo del padre y sus ganas de masajes.",
+    "jambo": "Intenta cobrar dinero por un amago de reparación de plomos.",
+    "neo": "Da el coste exacto del trasto y el tiempo que duró activo."
+  },
+  "continuidad": "Engancha con el final del episodio 188 donde el padre prometía solucionar sus dolencias.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-16T01:38:39Z",
+  "corregido_en_ronda": 2
+}
