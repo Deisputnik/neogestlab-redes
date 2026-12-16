@@ -1,0 +1,203 @@
+{
+  "slug": "191_felipe_seguro_freidora_telefono",
+  "set": "cocina2",
+  "hora": 16,
+  "moraleja": "Decir sí por teléfono sale más caro que colgar.",
+  "recuerdo": "629 · Concha protestó por el router que Felipe aceptó por teléfono.",
+  "titulo_fijo": "CUANDO DICES QUE SÍ A TODO POR TELÉFONO",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién ha contratado un seguro de freidora por teléfono?",
+  "giro": "Felipe dijo sí al seguro de la freidora por miedo a discutir.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica el gancho comprobado de cargos telefónicos no solicitados y cuñados atrapados.",
+  "ambito": "compras",
+  "chiste_base": "Un hombre acepta todos los servicios adicionales por teléfono por no saber decir que no al comercial.",
+  "resumen": "Felipe contrata un seguro absurdo de freidora por teléfono al decir sí a todo y Neo redacta la cancelación.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Cuarenta euros al mes por esta freidora!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡Me llamaron por teléfono y contraté! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe confiesa su incompetencia al teléfono excusándose en redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "t": "Felipe asegura trastos viejos porque le da vergüenza colgar.",
+      "por_que_hace_gracia": "Sindy resume el defecto de Felipe al no cortar a los comerciales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha la confusión para solicitar su peaje habitual."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "Firmar pólisas por teléfono es del corasón.",
+      "por_que_hace_gracia": "El padre defiende el timo telefónico como un acto de buena fe.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡Dije sí a la freidora por miedo a discutir!",
+      "por_que_hace_gracia": "Felipe admite que contrató el seguro de la freidora únicamente por sumisión."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "Me cobraron la manta. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha compara la estafa de Felipe con sus propias deudas telefónicas."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Te anulo la freidora por diez pavos.",
+      "por_que_hace_gracia": "El Pintas se ofrece a gestor telefónico pirata a cambio de propina."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡El comercial me obligó a decir sí a todo!",
+      "por_que_hace_gracia": "Felipe culpa al vendedor de su propia incapacidad verbal."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: Felipe aseguró la freidora por teléfono. Siete veces dijo sí. Cuarenta euros menos.",
+      "por_que_hace_gracia": "Neo expone con números secos el coste de la cobardía de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Decir sí por teléfono sale más caro que colgar.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 191,
+  "titulo_capitulo": "El sí por respuesta",
+  "avance_siguiente": "Sindy Entes descubrirá el origen del misterioso ruido que asusta al bloque.",
+  "origen_revelado": "Felipe confiesa que lleva diez años pagando una suscripción de enciclopedias por pena.",
+  "caso_real": {
+    "caso_id": "cr21",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Contrataciones verbales por teléfono con servicios adicionales no solicitados."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "telecomunicaciones",
+    "texto": "¿Si digo que sí dormido por teléfono me pueden cobrar un crucero?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de los que cuelgan a los dos segundos o de los que aseguran el tostador por educación?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "¡Me llamaron por teléfono y contraté! Lo vi en Tok Tok.",
+      "por_que_incomoda": "Muestra la indefensión de consumidores manipulados en llamadas comerciales."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: Felipe aseguró la freidora por teléfono. Siete veces dijo sí. Cuarenta euros menos.",
+      "por_que_incomoda": "Retrata la pérdida directa de liquidez de una familia vulnerada por cobros engañosos."
+    }
+  ],
+  "siembra": {
+    "palabra": "freidora"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Rosa guarda el contrato de la freidora asegurada por Felipe en el cajón de sus fallos."
+    }
+  ],
+  "premisa_una_frase": "Felipe acepta un seguro de freidora por teléfono al responder sí a todo y Neo demuestra que el aparato está roto.",
+  "protagonista": "felipe",
+  "lio_del_protagonista": "Felipe ha firmado un cobro mensual no deseado porque le da vergüenza colgar al comercial.",
+  "aporta": {
+    "rosa": "Descubre el cargo en la cuenta y exige explicaciones.",
+    "sindy": "Destapa que Felipe dijo que sí por pura cobardía.",
+    "jambo": "Ofrece su cuenta vacía para esquivar los recibos a cambio de una tajada.",
+    "padre": "Justifica pagar seguros innecesarios como un exceso de empatía.",
+    "conchaqueton": "Recuerda que ella aplaza sus propios seguros contratados por error.",
+    "neo": "Calcula el coste acumulado de las afirmaciones telefónicas de Felipe."
+  },
+  "continuidad": "Felipe retoma la bronca por haber aceptado contrataciones de palabra en el capítulo anterior.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-16T11:15:42Z",
+  "corregido_en_ronda": 1
+}
