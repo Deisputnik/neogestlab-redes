@@ -1,16 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-16 04:55 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
+Última pasada: 2026-12-16 05:01 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 34.6 | ninguna |
-| 648_sabias_que_primera_webcam_cafetera | sin_nota | Calidad | 53.6 | R2 |
-| 647_jambo_cartas_banco_sin_abrir | sin_nota | Calidad | 130.6 | R2 |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 74.6 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 98.6 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 111.6 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 122.6 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 34.5 | ninguna |
+| 648_sabias_que_primera_webcam_cafetera | sin_nota | Calidad | 53.5 | R2 |
+| 647_jambo_cartas_banco_sin_abrir | sin_nota | Calidad | 130.5 | R2 |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 74.5 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 98.5 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 111.5 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 122.5 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
