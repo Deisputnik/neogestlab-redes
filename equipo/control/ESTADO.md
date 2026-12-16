@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-16 17:31 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-16 17:32 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -14,13 +14,9 @@
 | 652_jambo_rosa_menu_dieta_casqueria | sin_render | Supervisor | 142.0 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
-- 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
-- 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
-- 2026-12-16T17:31:36Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-16T17:32:33Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-16T11:10:30Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-16T12:10:45Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-16T12:53:20Z · R6 · montar_episodio.py · montado
 - 2026-12-16T14:10:40Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -30,6 +26,7 @@
 - 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
 - 2026-12-16T17:31:36Z · R6 · montar_episodio.py · montado
 - 2026-12-16T17:31:36Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-16T17:32:33Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-11T02:03:54Z · 589_jambo_factura_gas_caldera · rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h
