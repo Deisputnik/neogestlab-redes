@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio muy sólido. Apertura en frío clara en el fotograma 0 con título adecuado. El gancho plantea el conflicto inmediatamente y los golpes de humor tienen mecanismos bien definidos. Audio en norma y tarjeta de cierre oficial 2026 correcta.",
+  "comentario": "Episodio muy sólido y bien ejecutado. Apertura en frío clara en el fotograma 0 con título de situación adecuado. El gancho plantea el conflicto de inmediato y los golpes de humor cuentan con mecanismos bien definidos. Parámetros de audio y tarjeta de cierre oficial 2026 plenamente conformes.",
   "risas_detectadas": [
     {
       "frase": "Pagar por grasias ajenas, eso es del corasón.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del lío con una acusación concreta en 6 palabras desde el fotograma 0 ('¿Quién contrató el seguro de esta freidora?')."
+    "por_que": "Arranca en mitad del lío en el fotograma 0 con una acusación directa y concreta en 6 palabras ('¿Quién contrató el seguro de esta freidora?')."
   },
-  "fecha": "2026-12-16T14:18:02Z",
+  "fecha": "2026-12-16T15:13:47Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T15:11:52+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-16T15:11:52+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-16T15:11:52+00:00"
+  }
 }
