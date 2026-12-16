@@ -1,20 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-16 17:32 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-16 17:33 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 27.0 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 26.9 | ninguna |
 | 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 73.1 | ninguna |
 | 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 97.1 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 118.0 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 117.9 | ninguna |
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 121.1 | ninguna |
-| 650_jambo_concha_derrama_ramon_estufas | sin_render | Supervisor | 123.0 | R7 |
-| 651_jambo_taller_fusible_estafa | sin_render | Supervisor | 134.0 | R7 |
-| 652_jambo_rosa_menu_dieta_casqueria | sin_render | Supervisor | 142.0 | R7 |
+| 650_jambo_concha_derrama_ramon_estufas | sin_render | Supervisor | 122.9 | R7 |
+| 651_jambo_taller_fusible_estafa | sin_render | Supervisor | 133.9 | R7 |
+| 652_jambo_rosa_menu_dieta_casqueria | sin_render | Supervisor | 141.9 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-16T17:32:33Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-16T12:10:45Z · R13 · lanzar render_rehechos.yml · lanzado

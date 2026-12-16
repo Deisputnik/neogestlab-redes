@@ -1,23 +1,11 @@
 {
- "hora_utc": "2026-12-16 17:32 UTC",
+ "hora_utc": "2026-12-16 17:33 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-16T17:32:33Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "650_jambo_concha_derrama_ramon_estufas",
-    "651_jambo_taller_fusible_estafa",
-    "652_jambo_rosa_menu_dieta_casqueria"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 892 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 893 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -121,7 +109,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 27.0,
+   "horas_para_salir": 26.9,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -148,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 118.0,
+   "horas_para_salir": 117.9,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -166,7 +154,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 123.0,
+   "horas_para_salir": 122.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -175,7 +163,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 134.0,
+   "horas_para_salir": 133.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -184,7 +172,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 142.0,
+   "horas_para_salir": 141.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
