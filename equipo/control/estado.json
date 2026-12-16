@@ -1,24 +1,23 @@
 {
- "hora_utc": "2026-12-16 18:09 UTC",
+ "hora_utc": "2026-12-16 19:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 31 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-16T12:10:45Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
+   "hora": "2026-12-16T19:10:19Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "651_jambo_taller_fusible_estafa"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 93 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-16T12:53:20Z",
    "regla": "R6",
@@ -101,44 +100,44 @@
     "652_jambo_rosa_menu_dieta_casqueria"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-16T19:10:19Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "651_jambo_taller_fusible_estafa"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "650_jambo_concha_derrama_ramon_estufas",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 26.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "652_jambo_rosa_menu_dieta_casqueria",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 37.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "633_jambo_radiadores_precintados_calefaccion",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 45.3,
+   "horas_para_salir": 44.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "651_jambo_taller_fusible_estafa",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 140.3,
+   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 85.3,
+   "horas_para_salir": 84.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -147,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 109.3,
+   "horas_para_salir": 108.3,
    "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
@@ -156,7 +155,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 122.3,
+   "horas_para_salir": 121.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -165,34 +164,24 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 133.3,
+   "horas_para_salir": 132.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "651_jambo_taller_fusible_estafa",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 141.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 6,
   "por_tipo": {
    "rechazada": 5,
-   "sin_nota": 2,
-   "sin_render": 1
+   "sin_nota": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 22
+  "aprobadas": 20
  },
  "cola": {
   "neo_futuros": 17,
@@ -527,7 +516,7 @@
   "R4:ciclo.yml": "2026-12-14T19:46:42Z",
   "R7:render_episodios.yml": "2026-12-16T17:32:33Z",
   "R8:guionista_gemini.yml": "2026-12-16T17:10:31Z",
-  "R2:calidad_api.yml": "2026-12-16T11:10:30Z",
+  "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-16T17:31:36Z"
