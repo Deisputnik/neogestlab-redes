@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "649_jambo_felipe_seguro_freidora_telefono",
+    "set": "cocina2",
+    "hora": 16,
+    "moraleja": "Decir sí por teléfono sale más caro que colgar.",
+    "titulo_fijo": "CUANDO DICES QUE SÍ A TODO POR TELÉFONO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Quién contrató el seguro de esta freidora?",
+        "t": "¿Quién contrató el seguro de esta freidora?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "felipe": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+        "t": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "miedo",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+        "t": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+        "p": [
+          "sindy",
+          "padre"
+        ],
+        "emo": "ironia",
+        "set": "salon2",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Pagar por grasias ajenas, eso es del corasón.",
+        "t": "Pagar por grasias ajenas, eso es del corasón.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "jambo": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Puse el seguro de esa freidora a nombre del suegro!",
+        "t": "¡Puse el seguro de esa freidora a nombre del suegro!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
+        "t": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡El comercial me lloró para que dijera sí a todo!",
+        "t": "¡El comercial me lloró para que dijera sí a todo!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "llora",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
+        "t": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Decir sí por teléfono sale más caro que colgar.",
+        "t": "Decir sí por teléfono sale más caro que colgar.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
+        "t": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 191,
+    "titulo_capitulo": "El sí por respuesta"
+  }
+]

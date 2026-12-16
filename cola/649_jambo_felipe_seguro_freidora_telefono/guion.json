@@ -36,14 +36,21 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¿Quién contrató el seguro de esta freidora?",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
       "t": "¡Acepté por no colgar! Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe culpa a una red social de su propia incapacidad para negarse ante un comercial."
+      "por_que_hace_gracia": "Felipe culpa a una red social de su propia incapacidad para negarse ante un comercial.",
+      "v": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -55,7 +62,15 @@
         "padre"
       ],
       "t": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
-      "por_que_hace_gracia": "Sindy ridiculiza la extrema cobardía social de Felipe frente a vendedores agresivos."
+      "por_que_hace_gracia": "Sindy ridiculiza la extrema cobardía social de Felipe frente a vendedores agresivos.",
+      "v": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
@@ -78,14 +93,21 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "Pagar por grasias ajenas, eso es del corasón.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
-      "por_que_hace_gracia": "El Pintas propone resolver el conflicto legal endosando recibos bancarios a fallecidos."
+      "por_que_hace_gracia": "El Pintas propone resolver el conflicto legal endosando recibos bancarios a fallecidos.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -94,28 +116,53 @@
       "giro": true,
       "risa": true,
       "t": "¡Puse el seguro de esa freidora a nombre del suegro!",
-      "por_que_hace_gracia": "Felipe desvela que cargó el timo telefónico a su suegro para esquivar la discusión."
+      "por_que_hace_gracia": "Felipe desvela que cargó el timo telefónico a su suegro para esquivar la discusión.",
+      "v": "¡Puse el seguro de esa freidora a nombre del suegro!",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "sorpresa",
       "t": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha reacciona al cobro absurdo posponiendo el drama financiero con total tranquilidad."
+      "por_que_hace_gracia": "Concha reacciona al cobro absurdo posponiendo el drama financiero con total tranquilidad.",
+      "v": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "t": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
-      "por_que_hace_gracia": "El Pintas ofrece una falsificación de baja contractual a cambio de limosna callejera."
+      "por_que_hace_gracia": "El Pintas ofrece una falsificación de baja contractual a cambio de limosna callejera.",
+      "v": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "llora",
       "t": "¡El comercial me lloró para que dijera sí a todo!",
-      "por_que_hace_gracia": "Felipe justifica su ruina admitiendo que un operador fingió llanto para engañarlo."
+      "por_que_hace_gracia": "Felipe justifica su ruina admitiendo que un operador fingió llanto para engañarlo.",
+      "v": "¡El comercial me lloró para que dijera sí a todo!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -127,13 +174,46 @@
       ],
       "plano": "primerplano",
       "t": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
-      "por_que_hace_gracia": "Neo sentencia con frialdad matemática el coste económico de la sumisión telefónica."
+      "por_que_hace_gracia": "Neo sentencia con frialdad matemática el coste económico de la sumisión telefónica.",
+      "v": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "Decir sí por teléfono sale más caro que colgar.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "Decir sí por teléfono sale más caro que colgar.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
+      "t": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 191,
@@ -197,8 +277,6 @@
     "conchaqueton": "Eso lo arreglamos la semana que viene.",
     "felipe": "Lo vi en Tok Tok."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-16T11:15:42Z",
   "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": false,
@@ -232,5 +310,7 @@
       "premisa": "Felipe contrata por teléfono un seguro inútil para una freidora por no saber decir no a un comercial y termina poniéndolo a nombre de su suegro."
     }
   },
-  "_reparado_de_revisar": "2026-12-16T12:20:21Z"
+  "_reparado_de_revisar": "2026-12-16T12:20:21Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-16T11:15:42Z"
 }
