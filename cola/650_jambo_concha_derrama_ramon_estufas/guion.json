@@ -25,14 +25,21 @@
         "conchaqueton",
         "rosa"
       ],
-      "plano": "general"
+      "plano": "general",
+      "v": "¡La derrama del tejado no se paga hoy!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
       "t": "¡Igual que la mentira del congelador que desenchufaste ayer!",
-      "por_que_hace_gracia": "Sindy le echa en cara las trampas recientes en mitad de la reunión."
+      "por_que_hace_gracia": "Sindy le echa en cara las trampas recientes en mitad de la reunión.",
+      "v": "¡Igual que la mentira del congelador que desenchufaste ayer!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -56,6 +63,13 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "¡Concha Quetón, el tejado se cae a pedazos!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
       }
     },
     {
@@ -63,7 +77,12 @@
       "h": "felipe",
       "emo": "chulea",
       "t": "Con mandar un burofax se frena. Está estudiado.",
-      "por_que_hace_gracia": "Felipe sugiere solucionar filtraciones de agua mandando cartas oficiales."
+      "por_que_hace_gracia": "Felipe sugiere solucionar filtraciones de agua mandando cartas oficiales.",
+      "v": "Con mandar un burofax se frena. Está estudiado.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -86,14 +105,21 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "Eso de la derrama en el techo es del corasón.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "cansado",
       "t": "Eso lo arreglamos la semana que viene.",
-      "por_que_hace_gracia": "Concha recurre a su aplazamiento clásico frente al cobrador."
+      "por_que_hace_gracia": "Concha recurre a su aplazamiento clásico frente al cobrador.",
+      "v": "Eso lo arreglamos la semana que viene.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
@@ -104,7 +130,9 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo tejas.",
-      "por_que_hace_gracia": "El Pintas intenta colocar tejas robadas para la obra comunitaria."
+      "por_que_hace_gracia": "El Pintas intenta colocar tejas robadas para la obra comunitaria.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo tejas.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -114,14 +142,23 @@
       "giro": true,
       "risa": true,
       "t": "¡Gasté toda la derrama en tres estufas de caliente!",
-      "por_que_hace_gracia": "Concha confiesa haber desviado el fondo común para calentarse los pies."
+      "por_que_hace_gracia": "Concha confiesa haber desviado el fondo común para calentarse los pies.",
+      "v": "¡Gasté toda la derrama en tres estufas de caliente!",
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas pide limosna aprovechando que Concha confiesa el gasto."
+      "por_que_hace_gracia": "El Pintas pide limosna aprovechando que Concha confiesa el gasto.",
+      "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
@@ -133,13 +170,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: la derrama eran cincuenta euros. Concha compró estufas y tiene frío.",
-      "por_que_hace_gracia": "Neo revela el desastre financiero de gastar más para terminar pasando el mismo frío."
+      "por_que_hace_gracia": "Neo revela el desastre financiero de gastar más para terminar pasando el mismo frío.",
+      "v": "Dato: la derrama eran cincuenta euros. Concha compró estufas y tiene frío.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "El aplazamiento no mata la deuda, solo la abriga.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "El aplazamiento no mata la deuda, solo la abriga.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si caliento la casa con deudas, sube la temperatura?",
+      "t": "¿Si caliento la casa con deudas, sube la temperatura?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 193,
@@ -203,7 +273,7 @@
     "conchaqueton": "Eso lo arreglamos la semana que viene.",
     "felipe": "Está estudiado."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-16T17:17:07Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-16T17:17:07Z"
 }

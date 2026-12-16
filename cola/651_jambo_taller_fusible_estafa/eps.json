@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "651_jambo_taller_fusible_estafa",
+    "set": "portal",
+    "hora": 19,
+    "moraleja": "Quien paga por lo suyo, paga dos veces.",
+    "titulo_fijo": "CUANDO EL VECINO MONTA UN TALLER PIRATA EN EL PARQUE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Te vendo este fusible baratito!",
+        "t": "¡Qué pasa, loco! ¡Te vendo este fusible baratito!",
+        "p": [
+          "jambo",
+          "felipe"
+        ],
+        "emo": "chulea",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Aún huelo la casquería podrida de ese congelador.",
+        "t": "Aún huelo la casquería podrida de ese congelador.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Eso del fallo eléctrico del portal es del corasón.",
+        "t": "Eso del fallo eléctrico del portal es del corasón.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Ese cable pelado va a achicharrar a todo el bloque!",
+        "t": "¡Ese cable pelado va a achicharrar a todo el bloque!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "enfado",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Eso lo arreglamos la semana que viene.",
+        "t": "Eso lo arreglamos la semana que viene.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "cansado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡El Pintas vendió a Felipe nuestro propio fusible!",
+        "t": "¡El Pintas vendió a Felipe nuestro propio fusible!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "set": "cocina2",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! El servicio técnico cobra pasta.",
+        "t": "¡Pero qué dices, loco! El servicio técnico cobra pasta.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡He pagado dinero por recuperar mi propia pieza!",
+        "t": "¡He pagado dinero por recuperar mi propia pieza!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "tutu"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el fusible era de la cocina. Felipe pagó por lo suyo.",
+        "t": "Dato: el fusible era de la cocina. Felipe pagó por lo suyo.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien paga por lo suyo, paga dos veces.",
+        "t": "Quien paga por lo suyo, paga dos veces.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si te venden tu propio cable, la mano de obra es tuya?",
+        "t": "¿Si te venden tu propio cable, la mano de obra es tuya?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 195,
+    "titulo_capitulo": "El negocio del Pintas"
+  }
+]

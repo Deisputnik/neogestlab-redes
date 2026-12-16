@@ -37,14 +37,27 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡No me des más casquería de esa podrida!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "cansado",
       "t": "¡Apaga esa estufa de butano que huele raro!",
-      "por_que_hace_gracia": "Concha interrumpe la bronca culinaria protestando por el tufo a gas."
+      "por_que_hace_gracia": "Concha interrumpe la bronca culinaria protestando por el tufo a gas.",
+      "v": "¡Apaga esa estufa de butano que huele raro!",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
@@ -67,7 +80,9 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "Eso del olor a tripa es del corasón.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -91,14 +106,20 @@
           "scale": 0.94,
           "detras": true
         }
-      }
+      },
+      "v": "¡Cómeme los huevos! ¡Prefiero pasar hambre a comer tripas!"
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
       "t": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
-      "por_que_hace_gracia": "Felipe sienta cátedra nutricional citando vídeos de redes sociales."
+      "por_que_hace_gracia": "Felipe sienta cátedra nutricional citando vídeos de redes sociales.",
+      "v": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -109,7 +130,15 @@
       ],
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Tráeme casquería.",
-      "por_que_hace_gracia": "El Pintas se apunta a comer oreja regalada mezclando sus muletillas."
+      "por_que_hace_gracia": "El Pintas se apunta a comer oreja regalada mezclando sus muletillas.",
+      "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Tráeme casquería.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -123,7 +152,8 @@
       "giro": true,
       "risa": true,
       "t": "¡El padre de Rosa Melano compró casquería pura!",
-      "por_que_hace_gracia": "Sindy destapa la compra masiva de vísceras infectas almacenadas en la cocina."
+      "por_que_hace_gracia": "Sindy destapa la compra masiva de vísceras infectas almacenadas en la cocina.",
+      "v": "¡El padre de Rosa Melano compró casquería pura!"
     },
     {
       "e": "gag",
@@ -146,6 +176,14 @@
           "scale": 0.94,
           "detras": true
         }
+      },
+      "v": "¡Que el trasto de Neo resuelva este desastre!",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "chistera"
       }
     },
     {
@@ -153,7 +191,12 @@
       "h": "jambo",
       "emo": "susurra",
       "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas pide limosna para compensar el mal trago de la cena."
+      "por_que_hace_gracia": "El Pintas pide limosna para compensar el mal trago de la cena.",
+      "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
@@ -165,13 +208,46 @@
       ],
       "plano": "primerplano",
       "t": "Dato: el padre compró casquería barata y el congelador reventó.",
-      "por_que_hace_gracia": "Neo demuestra la ruina matemática del ahorro absurdo del padre."
+      "por_que_hace_gracia": "Neo demuestra la ruina matemática del ahorro absurdo del padre.",
+      "v": "Dato: el padre compró casquería barata y el congelador reventó.",
+      "risa": false
     },
     {
       "e": "cierre",
       "h": "neo",
       "t": "El ahorro por capricho siempre sale caro al estómago.",
-      "emo": "normal"
+      "emo": "normal",
+      "v": "El ahorro por capricho siempre sale caro al estómago.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿La verdura cara sienta peor que la oreja gratis?",
+      "t": "¿La verdura cara sienta peor que la oreja gratis?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "capitulo": 194,
@@ -235,7 +311,7 @@
     "rosa": "¡Cómeme los huevos!",
     "felipe": "Lo vi en Tok Tok."
   },
-  "fuente": "gemini",
-  "generado": "2026-12-16T17:17:07Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-16T17:17:07Z"
 }
