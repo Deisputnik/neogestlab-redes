@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio muy sólido. Apertura en frío clara en el fotograma 0 con título adecuado. El gancho plantea el conflicto inmediatamente y los golpes de humor tienen mecanismos bien definidos. Audio en norma y tarjeta de cierre oficial 2026 correcta.",
+  "risas_detectadas": [
+    {
+      "frase": "Pagar por grasias ajenas, eso es del corasón.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¡Puse el seguro de esa freidora a nombre del suegro!",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío con una acusación concreta en 6 palabras desde el fotograma 0 ('¿Quién contrató el seguro de esta freidora?')."
+  },
+  "fecha": "2026-12-16T14:18:02Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
