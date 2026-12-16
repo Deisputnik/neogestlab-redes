@@ -1,12 +1,11 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-16 15:11 UTC · 6 piezas paradas.
+Actualizado: 2026-12-16 16:12 UTC · 5 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Por rol: Calidad 1, Rescate de guion 5
+Por rol: Rescate de guion 5
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
-| sale en < 72 h | 649_jambo_felipe_seguro_freidora_telefono | 2026-12-17T19:40:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
 | sale en < 72 h | 633_jambo_radiadores_precintados_calefaccion | 2026-12-17T21:30:00+01:00 | rechazada | Rescate de guion | BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me, anda, vuelva] (rehacer esas frases)'. La transcripción real dice '¡Papá me anda en casa!' en vez de '¡Papá manda en casa!' y 'El hado no vu | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR: regenerar solo el audio de las dos frases señaladas por control_audio.py ('¡Papá manda en casa! Felipe, si tienes frío, ¡cómeme los huevos!' y '¡Eso es un problema de mi corasón! Helado no huelo a muerto.') con ElevenLabs, verificar con control_audio. |
 | más adelante | 624_jambo_basura_chat_comunidad | 2026-12-19T19:40:00+01:00 | rechazada | Rescate de guion | V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al chat!', que anuncia un hecho ya ocurrido (un enfado/queja), no plantea una pregunta de dinero, culpa o plazo que solo se conteste en el rem | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. GUIONISTA: reescribir y volver a grabar/renderizar SOLO la primera réplica (escena 'gancho', personaje Rosa) para que sea una frase de 4-7 palabras en mitad del lío, con dinero, culpa o plazo, que plantee una pregunta implícita que solo se responda en el remat |
 | más adelante | 627_jambo_chat_vecinos_multa_emojis | 2026-12-20T19:40:00+01:00 | rechazada | Rescate de guion | Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest Lab'. | lo reescribe solo rescate_guion_api.yml (reloj); a mano: herramientas/rescate_guion.py cambios <id> cambios.json. CREADOR / RENDER: Regenerar el audio de la réplica de Sindy para que pronuncie adecuadamente 'Neogest Lab' y volver a renderizar el episodio. |
