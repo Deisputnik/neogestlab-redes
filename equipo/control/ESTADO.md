@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-16 19:10 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-16 19:12 UTC · semáforo: ÁMBAR · reserva: OK (22 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 44.3 | ninguna |
-| 651_jambo_taller_fusible_estafa | sin_nota | Calidad | 140.3 | R2 |
 | 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 84.3 | ninguna |
 | 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 108.3 | ninguna |
 | 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 121.3 | ninguna |
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 132.3 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 140.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-16T19:10:19Z · R2 · lanzar calidad_api.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-16T12:53:20Z · R6 · montar_episodio.py · montado

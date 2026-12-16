@@ -1,21 +1,12 @@
 {
- "hora_utc": "2026-12-16 19:10 UTC",
+ "hora_utc": "2026-12-16 19:12 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-16T19:10:19Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "651_jambo_taller_fusible_estafa"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 62 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 93 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 95 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -124,15 +115,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "651_jambo_taller_fusible_estafa",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 140.3,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
@@ -167,21 +149,29 @@
    "horas_para_salir": 132.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "651_jambo_taller_fusible_estafa",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
+   "urgencia": 0,
+   "horas_para_salir": 140.3,
+   "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
   "paradas": 6,
   "por_tipo": {
-   "rechazada": 5,
-   "sin_nota": 1
+   "rechazada": 6
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 20
+  "aprobadas": 22
  },
  "cola": {
   "neo_futuros": 17,
