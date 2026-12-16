@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio de El Jambo impecable. Apertura en frío correcta, gancho en el primer segundo, reparto coral con giros cómicos sólidos, niveles de audio en norma (-14.97 LUFS, pico -1.4 dBFS), formato del post ajustado a biblia v11 y marca oficial 2026 bien integrada.",
+  "comentario": "Episodio de El Jambo plenamente verificado tras el renderizado final. Cumple con la apertura en frío (fotograma 0 con título de situación), ritmo ágil, reparto coral bien distribuido, diálogos vulgares de barrio con Neo como contrapunto culto y giro cómico sobre el presupuesto en casquería. Niveles de audio perfectos (-14.97 LUFS, pico -1.4 dBFS) y cierre estático 2026 oficial en regla.",
   "risas_detectadas": [
     {
       "frase": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad de la discusión con una acusación directa de 7 palabras sobre la casquería podrida que plantea el conflicto culinario."
+    "por_que": "Arranca en mitad de la discusión culinaria con una acusación directa de 7 palabras sobre la casquería podrida que plantea el conflicto familiar."
   },
-  "fecha": "2026-12-16T17:44:43Z",
+  "fecha": "2026-12-16T18:11:55Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T18:08:47+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-16T18:08:47+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-16T18:08:47+00:00"
+  }
 }

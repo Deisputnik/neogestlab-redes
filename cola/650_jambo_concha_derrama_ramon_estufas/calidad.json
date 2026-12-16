@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio de El Jambo impecable. Apertura en frío perfecta con título claro, conflicto directo de dinero en el segundo cero, escalada de humor con mecanismos reconocibles, giro coherente y cierre limpio con la tarjeta oficial de marca 2026 y audio dentro de norma.",
+  "comentario": "Episodio de El Jambo impecable tras re-render. Apertura en frío correcta con título claro, conflicto directo de dinero en el segundo cero, escalada de humor con mecanismos reconocibles, giro coherente y cierre limpio con la tarjeta oficial de marca 2026 y audio dentro de norma.",
   "risas_detectadas": [
     {
       "frase": "Con mandar un burofax se frena. Está estudiado.",
@@ -11,20 +11,17 @@
     },
     {
       "frase": "¡Gasté toda la derrama en tres estufas de caliente!",
-      "mecanismo": "desvergüenza y giro absurdo"
+      "mecanismo": "desvergüenza con nombre de estrategia"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
     "por_que": "Arranca en mitad del lío con '¡La derrama del tejado no se paga hoy!' (7 palabras) planteando el conflicto del dinero y la deuda desde el primer segundo."
   },
-  "fecha": "2026-12-16T17:39:44Z",
+  "fecha": "2026-12-16T18:11:22Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T18:07:42+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-16T18:07:42+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-16T18:07:42+00:00"
+  }
 }
