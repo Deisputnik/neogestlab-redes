@@ -33,7 +33,7 @@
         "e": "gancho",
         "h": "felipe",
         "emo": "miedo",
-        "t": "¡Rosa, la póliza del seguro me arruina!"
+        "t": "¡La póliza del seguro me arruina hoy!"
       },
       {
         "e": "gag",
@@ -41,43 +41,21 @@
         "emo": "enfado",
         "risa": true,
         "t": "¡Primero paga el agua comunitaria pendiente que debes desde ayer!",
-        "por_que_hace_gracia": "La prioridad absurda de deudas vecinales frente al pánico."
-      },
-      {
-        "e": "gag",
-        "h": "felipe",
-        "emo": "grita",
-        "t": "¡Es que me cobran trescientos euros por renovar el contrato!",
-        "por_que_hace_gracia": "El susto bancario repentino escalando la conversación."
+        "por_que_hace_gracia": "Priorizar deudas caseras ridículas ante un pánico financiero grave de un seguro."
       },
       {
         "e": "gag",
         "h": "padre",
         "emo": "susurra",
         "t": "Ese dolor de cabesa con el banco eso es del corasón.",
-        "por_que_hace_gracia": "Diagnóstico médico absurdo ante problemas financieros."
-      },
-      {
-        "e": "gag",
-        "h": "jambo",
-        "emo": "chulea",
-        "set": "pasillo3d",
-        "t": "¡Qué pasa, loco! Dame algo, por mis hijos, ¡pero qué dices, loco!",
-        "por_que_hace_gracia": "Interrupción inoportuna demandando dinero en mitad del caos."
+        "por_que_hace_gracia": "Diagnóstico médico absurdo en seseo ante un problema bancario urgente."
       },
       {
         "e": "gag",
         "h": "felipe",
         "emo": "grita",
-        "t": "¡El comercial telefónico no me dejaba colgar la llamada hoy!",
-        "por_que_hace_gracia": "La incapacidad vergonzosa de decir que no al vendedor."
-      },
-      {
-        "e": "gag",
-        "h": "conchaqueton",
-        "emo": "cansado",
-        "t": "Eso lo arreglamos la semana que viene con una reclamación oficial.",
-        "por_que_hace_gracia": "Postergación sistemática de responsabilidades urgentes."
+        "t": "¡Es que me cobran trescientos euros por renovar el contrato!",
+        "por_que_hace_gracia": "El pánico real por cobros automáticos inflados por teléfono."
       },
       {
         "e": "gag",
@@ -89,23 +67,45 @@
       {
         "e": "gag",
         "h": "jambo",
+        "set": "pasillo3d",
+        "emo": "chulea",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos, ¡pero qué dices, loco!",
+        "por_que_hace_gracia": "El Jambo pidiendo limosna con sus muletillas en medio del lío."
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "emo": "grita",
+        "t": "¡El comercial telefónico no me dejaba colgar la llamada hoy!",
+        "por_que_hace_gracia": "La incapacidad vergonzosa de colgar una llamada de ventas agresiva."
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "emo": "cansado",
+        "t": "Eso lo arreglamos la semana que viene con una reclamación oficial.",
+        "por_que_hace_gracia": "La recomendación inútil de aplazar un cobro que vence hoy."
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
         "emo": "sorpresa",
         "giro": true,
         "risa": true,
         "t": "¡Pero qué dices, loco! ¡El seguro cubre meteoritos en Nicaragua!",
-        "por_que_hace_gracia": "Revelación del contenido ridículo de la póliza contratada."
+        "por_que_hace_gracia": "Revelación absurda de la póliza contratada que cubre catástrofes lejanas."
       },
       {
         "e": "remate",
         "h": "neo",
         "emo": "seco",
         "t": "Tu seguro en Nicaragua contra meteoritos cuesta trescientos euros hoy.",
-        "por_que_hace_gracia": "Sentencia fría que confirma la ruina absurda."
+        "por_que_hace_gracia": "La confirmación fría del robot sobre el gasto inútil del seguro."
       }
     ],
     "moraleja": "Revisa siempre la letra pequeña antes de firmar.",
     "recuerdo": "Concha recuerda la manta que compró ayer.",
-    "avance_siguiente": "Sindy Entes descubre una deuda secreta en la factura de la luz.",
+    "avance_siguiente": "Mañana Sindy Entes descubre una deuda secreta en su factura de la luz.",
     "origen_revelado": null,
     "caso_real": {
       "caso_id": "cr23",
@@ -132,7 +132,7 @@
       {
         "escena": 10,
         "frase": "Tu seguro en Nicaragua contra meteoritos cuesta trescientos euros hoy.",
-        "por_que_incomoda": "La frialdad ante el fraude cobrado."
+        "por_que_incomoda": "La frialdad ante el cobro de un seguro inútil."
       }
     ],
     "siembra": {
@@ -161,7 +161,7 @@
   "coletillas_nuevas": {},
   "fuente": "gemini",
   "generado": "2026-12-15T18:16:42Z",
-  "_reparaciones": 2,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
@@ -199,6 +199,6 @@
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-15T22:53:49Z"
+    "fecha": "2026-12-16T01:48:06Z"
   }
 }

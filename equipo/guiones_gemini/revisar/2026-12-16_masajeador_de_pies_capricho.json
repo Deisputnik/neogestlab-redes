@@ -6,20 +6,20 @@
   "recuerdo": "El padre de Rosa ya atascó la cocina con la churrera industrial el mes pasado.",
   "titulo_fijo": "CUANDO TU PADRE SE COMPRA UN CAPRICHO",
   "gancho_tipo": "conflicto_en_marcha",
-  "promesa": "¿Quién ha comprado el aparato que quemó la tarjeta?",
-  "giro": "El padre usó la tarjeta de Rosa mientras dormía.",
+  "promesa": "¿Quién robó la tarjeta para comprar el masajeador?",
+  "giro": "El padre robó la tarjeta de Rosa para el masajeador.",
   "marca": false,
   "nombre_completo_dicho": "rosa",
   "por_que_funcionara": "Aprovecha el tirón de los caprichos innecesarios que arruinan la factura familiar.",
   "ambito": "casa",
   "chiste_base": "Un padre caprichoso compra un masajeador de pies gigante que consume más que un hospital.",
-  "resumen": "El padre de Rosa compra un aparato gigante de pies que hace saltar los plomos y culpa a su hija tras robarle la tarjeta.",
+  "resumen": "El padre de Rosa compra un masajeador gigante de pies que hace saltar los plomos y culpa a su hija tras robarle la tarjeta.",
   "escenas": [
     {
       "e": "gancho",
       "h": "rosa",
       "emo": "enfado",
-      "t": "¡Padre! ¡Este trasto quemó la tarjeta!",
+      "t": "¡Cinco mil euros de luz por este masajeador!",
       "p": [
         "rosa",
         "padre"
@@ -42,8 +42,8 @@
       "e": "gag",
       "h": "padre",
       "emo": "sorpresa",
-      "t": "Eso es del corasón, hija. Compré salud para los pies.",
-      "por_que_hace_gracia": "El padre minimiza el apagón diciendo que el masajeador cura el corazón.",
+      "t": "Eso es del corasón, la envidia os siesa los pies.",
+      "por_que_hace_gracia": "El padre justifica su gasto absurdo inventando propiedades curativas.",
       "p": [
         "padre",
         "rosa"
@@ -65,39 +65,23 @@
       "e": "gag",
       "h": "felipe",
       "emo": "chulea",
-      "t": "Lo vi en Tok Tok. Masajear los pies consume un kilovatio.",
-      "por_que_hace_gracia": "Felipe sienta cátedra sobre electricidad sin tener idea de instalaciones."
+      "t": "Lo vi en Tok Tok, los pies gastan diez kilovatios.",
+      "por_que_hace_gracia": "Felipe opina de electricidad usando datos falsos de redes sociales."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "risa": true,
-      "t": "¡Te gastaste la pensión en un capricho inservible!",
-      "por_que_hace_gracia": "Sindy destapa la falta de cabeza del padre para manejar el dinero."
-    },
-    {
-      "e": "gag",
-      "h": "conchaqueton",
-      "emo": "cansado",
-      "set": "cocina2",
-      "p": [
-        "conchaqueton",
-        "jambo"
-      ],
-      "t": "Eso lo arreglamos la semana que viene. Hace frío sin luz.",
-      "por_que_hace_gracia": "Concha se queja del frío recurrente mientras propone aplazar la solución."
+      "t": "¡Gastaste cinco mil euros robados en achicharrar el edificio entero!",
+      "por_que_hace_gracia": "Sindy echa en cara la destrucción del cuadro eléctrico del bloque."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "grita",
-      "p": [
-        "jambo"
-      ],
-      "plano": "primerplano",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo velas. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El Pintas ofrece un servicio improvisado tras el apagón."
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas aprovecha el apagón para pedir dinero desesperadamente."
     },
     {
       "e": "gag",
@@ -105,8 +89,8 @@
       "emo": "chulea",
       "giro": true,
       "risa": true,
-      "t": "¡El padre usó la tarjeta de Rosa mientras dormía!",
-      "por_que_hace_gracia": "El giro demuestra que el padre le robó la tarjeta para darse el capricho.",
+      "t": "¡El masajeador vale cada séntimo que saqué de tu bolso!",
+      "por_que_hace_gracia": "El giro revela que el padre le robó la tarjeta a su hija.",
       "p": [
         "padre",
         "rosa"
@@ -126,17 +110,24 @@
     },
     {
       "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene, hace frío sin luz.",
+      "por_que_hace_gracia": "Concha pospone el problema pese a estar congelándose en la oscuridad."
+    },
+    {
+      "e": "gag",
       "h": "jambo",
       "emo": "susurra",
-      "t": "¡Qué pasa, loco! Arreglo los plomos por poco dinero.",
-      "por_que_hace_gracia": "El Pintas insiste en hacer un arreglo chapucero en el portal."
+      "t": "¡Qué pasa, loco! Arreglo los plomos por diez euros en mano.",
+      "por_que_hace_gracia": "El Pintas ofrece un servicio técnico ilegal a precio de saldo."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "grita",
-      "t": "¡Rosa Melano debe pagar el masajeador de su padre!",
-      "por_que_hace_gracia": "El padre exige que su hija asuma la compra que le hizo a escondidas.",
+      "t": "¡Silensio todos, los pies sanos no tienen prisio!",
+      "por_que_hace_gracia": "El padre exige silencio absoluto para disfrutar su masajeador robado.",
       "p": [
         "padre",
         "rosa"
@@ -163,8 +154,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "Dato: el trasto del padre quemó la tarjeta y la potencia del bloque.",
-      "por_que_hace_gracia": "Neo cuantifica los daños vinculando la tarjeta al apagón general."
+      "t": "El masajeador consume cuatro mil vatios y el bloque aguanta dos mil.",
+      "por_que_hace_gracia": "Neo desmonta la locura del padre demostrando que el trasto duplicaba la potencia máxima."
     },
     {
       "e": "cierre",
@@ -185,7 +176,7 @@
   "pregunta_final": {
     "id": "",
     "tema": "aparatos de luz",
-    "texto": "¿Si me doy un masaje a oscuras gasto la mitad?",
+    "texto": "¿Si me doy un masaje a oscuras la luz sale gratis?",
     "respuesta_neo": "Sin créditos de uso."
   },
   "coletillas": {
@@ -197,17 +188,17 @@
   "golpes_humor_negro": [
     {
       "escena": 4,
-      "frase": "¡Te gastaste la pensión en un capricho inservible!",
-      "por_que_incomoda": "Resalta el malgasto de ingresos mínimos en objetos absurdos."
+      "frase": "¡Gastaste cinco mil euros robados en achicharrar el edificio entero!",
+      "por_que_incomoda": "Resalta el peligro de arruinar a la comunidad por un antojo personal."
     },
     {
-      "escena": 7,
-      "frase": "¡El padre usó la tarjeta de Rosa mientras dormía!",
-      "por_que_incomoda": "Muestra la falta absoluta de respeto financiero dentro de la propia familia."
+      "escena": 6,
+      "frase": "¡El masajeador vale cada séntimo que saqué de tu bolso!",
+      "por_que_incomoda": "Muestra el descaro del padre al confesar que le robó dinero a su propia hija."
     }
   ],
   "siembra": {
-    "palabra": "tarjeta"
+    "palabra": "masajeador"
   },
   "memoria_nueva": [
     {
@@ -215,7 +206,7 @@
       "texto": "El masajeador de pies quemó la caja general de plomos."
     }
   ],
-  "premisa_una_frase": "El padre de Rosa compra un masajeador con la tarjeta de su hija y quema la luz de todo el bloque.",
+  "premisa_una_frase": "El padre de Rosa roba su tarjeta para comprar un masajeador que deja sin luz a todo el bloque.",
   "protagonista": "padre",
   "lio_del_protagonista": "El padre compra un capricho costoso que no necesita y le echa el marrón del apagón a Rosa.",
   "capricho_padre": "Un masajeador de pies industrial con calefacción que consume como un hospital.",
@@ -237,5 +228,15 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T01:38:39Z",
-  "corregido_en_ronda": 2
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "CONTINUIDAD: el hilo de «continuidad» no sale en las 5 primeras réplicas (ninguna palabra en común): retómalo DENTRO del guion, con el objeto, la deuda o el personaje concretos del capítulo anterior"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-16T01:47:05Z"
+  }
 }

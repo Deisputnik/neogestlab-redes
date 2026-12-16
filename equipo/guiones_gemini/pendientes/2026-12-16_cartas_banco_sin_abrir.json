@@ -204,5 +204,37 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T01:38:39Z",
-  "corregido_en_ronda": 2
+  "corregido_en_ronda": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido. Como mejora opcional, reducir las réplicas del Pintas y Rosa en la escena 7 para que el giro de la bolsa de agua caliente (Ramón) tenga más impacto inmediato.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "¡Debes cuatro recibos por aplazar todo siempre!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Eso lo arreglamos la semana que viene. Tenéis razón.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Pero si metí los billetes del recibo en Ramón!",
+          "mecanismo": "Recuperación"
+        },
+        {
+          "frase": "Dato: el recibo del agua suma doscientos euros arruinados.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Concha se queda sin agua por no pagar y descubre que el dinero estaba guardado en su bolsa de agua caliente."
+    },
+    "fecha": "2026-12-16T01:42:50.680954Z"
+  }
 }
