@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 16/12/2026 02:41 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 200 publicadas (excluidas: 0).
+Generado 16/12/2026 17:39 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 204 publicadas (excluidas: 0).
 Métrica de gancho: % que se queda viendo (Studio). Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - duración = «≤35 s»: % que se queda viendo (Studio) 33.0% frente a 39.2% en el resto (-6.2; N=12 vs 35; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -24,7 +24,7 @@ LECCIONES (cada una con su N y su fiabilidad):
 
 
 ## Estado de las fuentes
-- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
+- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
 - youtube_studio: respaldo: foto del 2026-12-11, 47 piezas unidas por título
 - FALTA para ver la curva de retención real: el alcance https://www.googleapis.com/auth/yt-analytics.readonly en el token YOUTUBE_REFRESH_TOKEN (guía: equipo/youtube_analytics_alcance.md)
 ## Mejores y peores piezas por gancho

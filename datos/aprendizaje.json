@@ -1,418 +1,518 @@
 {
- "generado": "2026-12-16T02:40:43+00:00",
+ "generado": "2026-12-16T17:38:00+00:00",
  "ventana_dias": 60,
  "min_edad_h": 6,
  "fuentes": {
-  "instagram": "ok (30 piezas, estadisticas.json de 2026-12-16T01:35:33+00:00)",
-  "youtube": "ok Data API (140 vídeos)",
-  "youtube_analytics": "FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl); sin él no hay retención ni % visto de YouTube",
+  "instagram": "ok (30 piezas, estadisticas.json de 2026-12-16T14:11:47+00:00)",
+  "youtube": "ok Data API (144 vídeos)",
+  "youtube_analytics": "FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay retención ni % visto de YouTube",
   "facebook": "ok (0 vídeos): SIN vistas ni tiempo medio (el token no tiene pages_read_engagement/read_insights o Meta retiró esas métricas) · errores: Facebook HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (reactions)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id",
-  "tiktok": "ok Zernio (131 de 138 posts unidos a piezas)"
+  "tiktok": "ok Zernio (135 de 142 posts unidos a piezas)"
  },
  "nota_llm": "sin LLM (HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please ch): solo estadística",
  "analisis": {
   "instagram": {
    "n": 29,
-   "vph_medio": 4.24,
-   "vistas_medias": 152.9,
-   "pct_visto_medio": 24.1,
+   "vph_medio": 4.14,
+   "vistas_medias": 157.5,
+   "pct_visto_medio": 24.7,
    "comentarios_medios": 0.0,
    "grupos": [
     {
      "rasgo": "tipo",
      "valor": "jambo",
-     "n": 26,
-     "vph": 4.54,
-     "pct_visto": 24.1,
+     "n": 27,
+     "vph": 4.35,
+     "pct_visto": 24.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.07,
+     "relacion_vph": 1.05,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "tipo",
      "valor": "promo_o_otro",
-     "n": 3,
-     "vph": 1.59,
+     "n": 2,
+     "vph": 1.31,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.37,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 0.32,
+     "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "protagonista",
      "valor": "sindy",
-     "n": 16,
-     "vph": 3.7,
-     "pct_visto": 27.8,
+     "n": 15,
+     "vph": 4.1,
+     "pct_visto": 28.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.87,
+     "relacion_vph": 0.99,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "jambo",
-     "n": 7,
-     "vph": 7.12,
-     "pct_visto": 18.3,
+     "n": 9,
+     "vph": 5.46,
+     "pct_visto": 20.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.68,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 1.32,
+     "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "rosa",
      "n": 2,
-     "vph": 3.14,
+     "vph": 2.31,
      "pct_visto": 18.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.74,
+     "relacion_vph": 0.56,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "protagonista",
      "valor": "conchaqueton",
      "n": 1,
-     "vph": 2.85,
+     "vph": 2.09,
      "pct_visto": 16.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.67,
+     "relacion_vph": 0.51,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
-     "valor": "barrio",
-     "n": 4,
-     "vph": 2.83,
-     "pct_visto": 23.7,
-     "comentarios": 0.0,
-     "relacion_vph": 0.67,
-     "fiabilidad": "N pequeño (<8)"
-    },
-    {
-     "rasgo": "ambito",
      "valor": "compras",
-     "n": 6,
-     "vph": 7.55,
-     "pct_visto": 19.0,
+     "n": 7,
+     "vph": 4.77,
+     "pct_visto": 20.2,
      "comentarios": 0.0,
-     "relacion_vph": 1.78,
+     "relacion_vph": 1.15,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "dinero_de_casa",
-     "n": 6,
-     "vph": 3.52,
-     "pct_visto": 31.8,
+     "n": 7,
+     "vph": 4.21,
+     "pct_visto": 31.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.83,
+     "relacion_vph": 1.02,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "casa",
      "n": 3,
-     "vph": 2.72,
+     "vph": 2.05,
      "pct_visto": 24.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.64,
+     "relacion_vph": 0.5,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "trabajo",
      "n": 2,
-     "vph": 4.63,
+     "vph": 3.57,
      "pct_visto": 19.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.09,
+     "relacion_vph": 0.86,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "barrio",
+     "n": 2,
+     "vph": 2.72,
+     "pct_visto": 28.2,
+     "comentarios": 0.0,
+     "relacion_vph": 0.66,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
      "valor": "ocio_y_viajes",
      "n": 2,
-     "vph": 3.68,
+     "vph": 2.59,
      "pct_visto": 18.6,
      "comentarios": 0.0,
-     "relacion_vph": 0.87,
+     "relacion_vph": 0.63,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
      "valor": "salud_y_citas",
      "n": 1,
-     "vph": 3.46,
+     "vph": 2.89,
      "pct_visto": 23.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.82,
+     "relacion_vph": 0.7,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "gancho_tipo",
-     "valor": "pregunta_abierta",
-     "n": 10,
-     "vph": 4.26,
-     "pct_visto": 30.0,
-     "comentarios": 0.0,
-     "relacion_vph": 1.01,
-     "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "gancho_tipo",
      "valor": "amenaza_con_plazo",
-     "n": 3,
-     "vph": 4.62,
-     "pct_visto": 18.5,
+     "n": 4,
+     "vph": 5.16,
+     "pct_visto": 20.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.09,
+     "relacion_vph": 1.25,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "afirmacion_imposible",
      "n": 3,
-     "vph": 2.75,
+     "vph": 2.07,
      "pct_visto": 14.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.65,
+     "relacion_vph": 0.5,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "conflicto_en_marcha",
-     "n": 8,
-     "vph": 5.15,
-     "pct_visto": 21.7,
+     "n": 9,
+     "vph": 4.51,
+     "pct_visto": 22.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.22,
+     "relacion_vph": 1.09,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "gancho_tipo",
+     "valor": "pregunta_abierta",
+     "n": 8,
+     "vph": 2.79,
+     "pct_visto": 32.7,
+     "comentarios": 0.0,
+     "relacion_vph": 0.67,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
-     "valor": "portal",
-     "n": 3,
-     "vph": 3.36,
-     "pct_visto": 18.8,
-     "comentarios": 0.0,
-     "relacion_vph": 0.79,
-     "fiabilidad": "N pequeño (<8)"
-    },
-    {
-     "rasgo": "escenario",
      "valor": "cocina3d",
-     "n": 5,
-     "vph": 3.65,
-     "pct_visto": 21.7,
+     "n": 6,
+     "vph": 3.67,
+     "pct_visto": 22.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.86,
+     "relacion_vph": 0.89,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "salon3d",
      "n": 8,
-     "vph": 3.83,
-     "pct_visto": 28.2,
+     "vph": 4.85,
+     "pct_visto": 29.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.9,
+     "relacion_vph": 1.17,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "salon2",
-     "n": 2,
-     "vph": 5.39,
-     "pct_visto": 31.1,
+     "n": 3,
+     "vph": 7.84,
+     "pct_visto": 30.1,
      "comentarios": 0.0,
-     "relacion_vph": 1.27,
-     "fiabilidad": "muy poco fiable (N<3)"
+     "relacion_vph": 1.89,
+     "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "bar",
      "n": 4,
-     "vph": 5.75,
-     "pct_visto": 24.7,
+     "vph": 3.74,
+     "pct_visto": 24.6,
      "comentarios": 0.0,
-     "relacion_vph": 1.36,
+     "relacion_vph": 0.9,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "cocina2",
      "n": 1,
-     "vph": 2.87,
+     "vph": 2.12,
      "pct_visto": 18.6,
      "comentarios": 0.0,
-     "relacion_vph": 0.68,
+     "relacion_vph": 0.51,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "escenario",
+     "valor": "portal",
+     "n": 2,
+     "vph": 2.77,
+     "pct_visto": 16.6,
+     "comentarios": 0.0,
+     "relacion_vph": 0.67,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "dormitorio3d",
      "n": 1,
-     "vph": 16.07,
-     "pct_visto": 18.5,
+     "vph": 5.35,
+     "pct_visto": 18.4,
      "comentarios": 0.0,
-     "relacion_vph": 3.79,
+     "relacion_vph": 1.29,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "terraza",
      "n": 1,
-     "vph": 2.97,
+     "vph": 2.15,
      "pct_visto": 13.9,
      "comentarios": 0.0,
-     "relacion_vph": 0.7,
+     "relacion_vph": 0.52,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "pasillo3d",
      "n": 1,
-     "vph": 3.46,
+     "vph": 2.89,
      "pct_visto": 23.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.82,
+     "relacion_vph": 0.7,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_hora",
-     "valor": "noche(18-23)",
-     "n": 11,
-     "vph": 4.44,
-     "pct_visto": 25.2,
+     "valor": "mañana(8-12)",
+     "n": 13,
+     "vph": 4.8,
+     "pct_visto": 24.6,
      "comentarios": 0.0,
-     "relacion_vph": 1.05,
+     "relacion_vph": 1.16,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
-     "valor": "mañana(8-12)",
-     "n": 11,
-     "vph": 3.6,
-     "pct_visto": 24.3,
+     "valor": "noche(18-23)",
+     "n": 9,
+     "vph": 3.97,
+     "pct_visto": 26.8,
      "comentarios": 0.0,
-     "relacion_vph": 0.85,
+     "relacion_vph": 0.96,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "tarde(13-17)",
      "n": 6,
-     "vph": 5.17,
+     "vph": 3.16,
      "pct_visto": 20.8,
      "comentarios": 0.0,
-     "relacion_vph": 1.22,
+     "relacion_vph": 0.76,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "franja_hora",
      "valor": "madrugada(0-7)",
      "n": 1,
-     "vph": 3.46,
+     "vph": 2.89,
      "pct_visto": 23.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.82,
+     "relacion_vph": 0.7,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_duracion",
      "valor": "45-60s",
      "n": 13,
-     "vph": 3.77,
-     "pct_visto": 20.0,
+     "vph": 4.16,
+     "pct_visto": 20.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.89,
+     "relacion_vph": 1.01,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_duracion",
      "valor": ">60s",
-     "n": 10,
-     "vph": 6.16,
-     "pct_visto": 24.4,
+     "n": 11,
+     "vph": 5.21,
+     "pct_visto": 25.8,
      "comentarios": 0.0,
-     "relacion_vph": 1.45,
+     "relacion_vph": 1.26,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_duracion",
      "valor": "<45s",
      "n": 3,
-     "vph": 2.52,
+     "vph": 1.97,
      "pct_visto": 40.5,
      "comentarios": 0.0,
-     "relacion_vph": 0.6,
+     "relacion_vph": 0.48,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "coletilla",
      "valor": "True",
-     "n": 19,
-     "vph": 4.85,
-     "pct_visto": 20.9,
+     "n": 20,
+     "vph": 4.03,
+     "pct_visto": 21.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.15,
+     "relacion_vph": 0.98,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "coletilla",
      "valor": "False",
      "n": 4,
-     "vph": 3.03,
+     "vph": 2.25,
      "pct_visto": 40.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.71,
+     "relacion_vph": 0.54,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "rosa",
+     "n": 9,
+     "vph": 3.21,
+     "pct_visto": 32.9,
+     "comentarios": 0.0,
+     "relacion_vph": 0.78,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "felipe",
+     "n": 6,
+     "vph": 2.35,
+     "pct_visto": 18.6,
+     "comentarios": 0.0,
+     "relacion_vph": 0.57,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "sindy",
      "n": 5,
-     "vph": 7.39,
-     "pct_visto": 20.8,
+     "vph": 6.66,
+     "pct_visto": 21.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.74,
-     "fiabilidad": "N pequeño (<8)"
-    },
-    {
-     "rasgo": "nombre_completo_dicho",
-     "valor": "rosa",
-     "n": 8,
-     "vph": 3.77,
-     "pct_visto": 33.6,
-     "comentarios": 0.0,
-     "relacion_vph": 0.89,
-     "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "nombre_completo_dicho",
-     "valor": "felipe",
-     "n": 7,
-     "vph": 2.89,
-     "pct_visto": 18.0,
-     "comentarios": 0.0,
-     "relacion_vph": 0.68,
+     "relacion_vph": 1.61,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "jambo",
      "n": 1,
-     "vph": 6.42,
+     "vph": 5.05,
      "pct_visto": 22.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.51,
+     "relacion_vph": 1.22,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "conchaqueton",
      "n": 2,
-     "vph": 3.52,
+     "vph": 2.47,
+     "pct_visto": 17.1,
+     "comentarios": 0.0,
+     "relacion_vph": 0.6,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "90",
+     "n": 1,
+     "vph": 2.17,
+     "pct_visto": 14.1,
+     "comentarios": 0.0,
+     "relacion_vph": 0.53,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "91",
+     "n": 1,
+     "vph": 1.96,
+     "pct_visto": 14.2,
+     "comentarios": 0.0,
+     "relacion_vph": 0.47,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "93",
+     "n": 1,
+     "vph": 2.22,
+     "pct_visto": 13.6,
+     "comentarios": 0.0,
+     "relacion_vph": 0.54,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "94",
+     "n": 1,
+     "vph": 6.63,
+     "pct_visto": 22.8,
+     "comentarios": 0.0,
+     "relacion_vph": 1.6,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "96",
+     "n": 1,
+     "vph": 5.05,
+     "pct_visto": 22.7,
+     "comentarios": 0.0,
+     "relacion_vph": 1.22,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "168",
+     "n": 1,
+     "vph": 2.12,
+     "pct_visto": 18.6,
+     "comentarios": 0.0,
+     "relacion_vph": 0.51,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "167",
+     "n": 1,
+     "vph": 2.59,
+     "pct_visto": 25.9,
+     "comentarios": 0.0,
+     "relacion_vph": 0.63,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "171",
+     "n": 1,
+     "vph": 2.31,
+     "pct_visto": 20.4,
+     "comentarios": 0.0,
+     "relacion_vph": 0.56,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "170",
+     "n": 1,
+     "vph": 2.84,
+     "pct_visto": 18.1,
+     "comentarios": 0.0,
+     "relacion_vph": 0.69,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "175",
+     "n": 1,
+     "vph": 3.44,
      "pct_visto": 17.1,
      "comentarios": 0.0,
      "relacion_vph": 0.83,
@@ -420,274 +520,174 @@
     },
     {
      "rasgo": "capitulo",
-     "valor": "92",
-     "n": 1,
-     "vph": 2.04,
-     "pct_visto": 23.3,
-     "comentarios": 0.0,
-     "relacion_vph": 0.48,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "90",
-     "n": 1,
-     "vph": 2.66,
-     "pct_visto": 14.1,
-     "comentarios": 0.0,
-     "relacion_vph": 0.63,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "91",
-     "n": 1,
-     "vph": 2.43,
-     "pct_visto": 14.2,
-     "comentarios": 0.0,
-     "relacion_vph": 0.57,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "93",
-     "n": 1,
-     "vph": 2.84,
-     "pct_visto": 13.6,
-     "comentarios": 0.0,
-     "relacion_vph": 0.67,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "94",
-     "n": 1,
-     "vph": 8.33,
-     "pct_visto": 22.8,
-     "comentarios": 0.0,
-     "relacion_vph": 1.96,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "96",
-     "n": 1,
-     "vph": 6.42,
-     "pct_visto": 22.7,
-     "comentarios": 0.0,
-     "relacion_vph": 1.51,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "168",
-     "n": 1,
-     "vph": 2.87,
-     "pct_visto": 18.6,
-     "comentarios": 0.0,
-     "relacion_vph": 0.68,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "167",
-     "n": 1,
-     "vph": 3.63,
-     "pct_visto": 25.9,
-     "comentarios": 0.0,
-     "relacion_vph": 0.86,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "171",
-     "n": 1,
-     "vph": 3.31,
-     "pct_visto": 20.4,
-     "comentarios": 0.0,
-     "relacion_vph": 0.78,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "170",
-     "n": 1,
-     "vph": 4.2,
-     "pct_visto": 18.1,
-     "comentarios": 0.0,
-     "relacion_vph": 0.99,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "175",
-     "n": 1,
-     "vph": 5.19,
-     "pct_visto": 17.2,
-     "comentarios": 0.0,
-     "relacion_vph": 1.22,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
      "valor": "152",
      "n": 1,
-     "vph": 6.1,
+     "vph": 3.39,
      "pct_visto": 15.9,
-     "comentarios": 0.0,
-     "relacion_vph": 1.44,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "150",
-     "n": 1,
-     "vph": 11.75,
-     "pct_visto": 14.1,
-     "comentarios": 0.0,
-     "relacion_vph": 2.77,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "160",
-     "n": 1,
-     "vph": 16.07,
-     "pct_visto": 18.5,
-     "comentarios": 0.0,
-     "relacion_vph": 3.79,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "1",
-     "n": 1,
-     "vph": 2.3,
-     "pct_visto": 84.5,
-     "comentarios": 0.0,
-     "relacion_vph": 0.54,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "13",
-     "n": 1,
-     "vph": 4.39,
-     "pct_visto": 23.3,
-     "comentarios": 0.0,
-     "relacion_vph": 1.04,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "14",
-     "n": 1,
-     "vph": 2.97,
-     "pct_visto": 13.9,
-     "comentarios": 0.0,
-     "relacion_vph": 0.7,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "23",
-     "n": 1,
-     "vph": 1.63,
-     "pct_visto": 14.9,
-     "comentarios": 0.0,
-     "relacion_vph": 0.38,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "37",
-     "n": 1,
-     "vph": 3.46,
-     "pct_visto": 23.3,
      "comentarios": 0.0,
      "relacion_vph": 0.82,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
-     "valor": "62",
+     "valor": "150",
      "n": 1,
-     "vph": 2.98,
-     "pct_visto": 16.0,
+     "vph": 4.84,
+     "pct_visto": 14.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.7,
+     "relacion_vph": 1.17,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
-     "valor": "58",
+     "valor": "160",
      "n": 1,
-     "vph": 3.11,
-     "pct_visto": 42.0,
+     "vph": 5.35,
+     "pct_visto": 18.4,
+     "comentarios": 0.0,
+     "relacion_vph": 1.29,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "177",
+     "n": 1,
+     "vph": 9.69,
+     "pct_visto": 27.4,
+     "comentarios": 0.0,
+     "relacion_vph": 2.34,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "178",
+     "n": 1,
+     "vph": 14.88,
+     "pct_visto": 28.0,
+     "comentarios": 0.0,
+     "relacion_vph": 3.6,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "1",
+     "n": 1,
+     "vph": 1.82,
+     "pct_visto": 84.5,
+     "comentarios": 0.0,
+     "relacion_vph": 0.44,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "13",
+     "n": 1,
+     "vph": 3.04,
+     "pct_visto": 23.3,
      "comentarios": 0.0,
      "relacion_vph": 0.73,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
-     "valor": "73",
+     "valor": "14",
      "n": 1,
-     "vph": 2.85,
+     "vph": 2.15,
+     "pct_visto": 13.9,
+     "comentarios": 0.0,
+     "relacion_vph": 0.52,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "37",
+     "n": 1,
+     "vph": 2.89,
+     "pct_visto": 23.3,
+     "comentarios": 0.0,
+     "relacion_vph": 0.7,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "62",
+     "n": 1,
+     "vph": 2.31,
      "pct_visto": 16.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.67,
+     "relacion_vph": 0.56,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "58",
+     "n": 1,
+     "vph": 2.27,
+     "pct_visto": 42.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.55,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "73",
+     "n": 1,
+     "vph": 2.09,
+     "pct_visto": 16.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.51,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "76",
      "n": 1,
-     "vph": 2.0,
+     "vph": 1.63,
      "pct_visto": 40.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.47,
+     "relacion_vph": 0.39,
      "fiabilidad": "muy poco fiable (N<3)"
     }
    ],
    "ganadores": [
     {
-     "rasgo": "ambito",
-     "valor": "compras",
-     "n": 6,
-     "vph": 7.55,
-     "pct_visto": 19.0,
+     "rasgo": "escenario",
+     "valor": "salon2",
+     "n": 3,
+     "vph": 7.84,
+     "pct_visto": 30.1,
      "comentarios": 0.0,
-     "relacion_vph": 1.78,
+     "relacion_vph": 1.89,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "sindy",
      "n": 5,
-     "vph": 7.39,
-     "pct_visto": 20.8,
+     "vph": 6.66,
+     "pct_visto": 21.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.74,
+     "relacion_vph": 1.61,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "protagonista",
      "valor": "jambo",
-     "n": 7,
-     "vph": 7.12,
-     "pct_visto": 18.3,
+     "n": 9,
+     "vph": 5.46,
+     "pct_visto": 20.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.68,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 1.32,
+     "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_duracion",
      "valor": ">60s",
-     "n": 10,
-     "vph": 6.16,
-     "pct_visto": 24.4,
+     "n": 11,
+     "vph": 5.21,
+     "pct_visto": 25.8,
      "comentarios": 0.0,
-     "relacion_vph": 1.45,
+     "relacion_vph": 1.26,
      "fiabilidad": "N aceptable"
     }
    ],
@@ -695,141 +695,141 @@
     {
      "rasgo": "tipo",
      "valor": "promo_o_otro",
-     "n": 3,
-     "vph": 1.59,
+     "n": 2,
+     "vph": 1.31,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.37,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 0.32,
+     "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_duracion",
      "valor": "<45s",
      "n": 3,
-     "vph": 2.52,
+     "vph": 1.97,
      "pct_visto": 40.5,
      "comentarios": 0.0,
-     "relacion_vph": 0.6,
-     "fiabilidad": "N pequeño (<8)"
-    },
-    {
-     "rasgo": "ambito",
-     "valor": "casa",
-     "n": 3,
-     "vph": 2.72,
-     "pct_visto": 24.7,
-     "comentarios": 0.0,
-     "relacion_vph": 0.64,
+     "relacion_vph": 0.48,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "afirmacion_imposible",
      "n": 3,
-     "vph": 2.75,
+     "vph": 2.07,
      "pct_visto": 14.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.65,
+     "relacion_vph": 0.5,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "ambito",
+     "valor": "casa",
+     "n": 3,
+     "vph": 2.05,
+     "pct_visto": 24.7,
+     "comentarios": 0.0,
+     "relacion_vph": 0.5,
      "fiabilidad": "N pequeño (<8)"
     }
    ],
    "mejores": [
     {
-     "slug": "639_jambo_devolucion_abrigo_etiqueta_escondida",
-     "titulo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
-     "vph": 16.07,
-     "vistas": 120,
-     "pct_visto": 18.5,
-     "comentarios": 0,
-     "rasgos": {
-      "protagonista": "jambo",
-      "ambito": "compras",
-      "gancho_tipo": "pregunta_abierta",
-      "franja_hora": "noche(18-23)",
-      "franja_duracion": ">60s"
-     }
-    },
-    {
-     "slug": "638_jambo_freidora_devolucion_trece_dias",
-     "titulo": "CUANDO USAS ALGO PARA DEVOLVERLO EL DÍA CATORCE",
-     "vph": 11.75,
-     "vistas": 123,
-     "pct_visto": 14.1,
-     "comentarios": 0,
-     "rasgos": {
-      "protagonista": "jambo",
-      "ambito": "compras",
-      "gancho_tipo": "conflicto_en_marcha",
-      "franja_hora": "tarde(13-17)",
-      "franja_duracion": ">60s"
-     }
-    },
-    {
-     "slug": "630_sabias_que_primer_sms_navidad",
-     "titulo": "EL PRIMER SMS DE LA HISTORIA DECÍA MERRY CHRISTMAS",
-     "vph": 9.37,
-     "vistas": 145,
-     "pct_visto": 31.3,
+     "slug": "634_sabias_que_velcro_de_perro",
+     "titulo": "EL VELCRO NACIÓ DE UN PERRO LLENO DE BARDANAS",
+     "vph": 20.8,
+     "vistas": 134,
+     "pct_visto": 24.5,
      "comentarios": 0,
      "rasgos": {
       "protagonista": "sindy",
       "franja_hora": "mañana(8-12)",
       "franja_duracion": "45-60s"
      }
+    },
+    {
+     "slug": "641_jambo_tanda_ahorro_comunal",
+     "titulo": "CUANDO ORGANIZAN UNA TANDA DE AHORRO EN CASA",
+     "vph": 14.88,
+     "vistas": 146,
+     "pct_visto": 28.0,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "jambo",
+      "ambito": "dinero_de_casa",
+      "gancho_tipo": "conflicto_en_marcha",
+      "franja_hora": "mañana(8-12)",
+      "franja_duracion": ">60s"
+     }
+    },
+    {
+     "slug": "640_jambo_sms_aduanas_paquete_falso",
+     "titulo": "CUANDO LLEGA EL SMS FALSO DEL PAQUETE",
+     "vph": 9.69,
+     "vistas": 198,
+     "pct_visto": 27.4,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "jambo",
+      "ambito": "compras",
+      "gancho_tipo": "amenaza_con_plazo",
+      "franja_hora": "noche(18-23)",
+      "franja_duracion": ">60s"
+     }
     }
    ],
    "peores": [
     {
-     "slug": "808_gestoria7d_trimestre_encima",
-     "titulo": "El trimestre se te echa encima.",
-     "vph": 0.79,
-     "vistas": 61,
+     "slug": "810_patinete_al_dia_dias_seguro",
+     "titulo": "¿Cuántos días le quedan al seguro de tu patinete?",
+     "vph": 1.12,
+     "vistas": 32,
      "pct_visto": null,
      "comentarios": 0,
      "rasgos": {
-      "franja_hora": "noche(18-23)"
-     }
-    },
-    {
-     "slug": "rec578_gp0_piso_turistico_tercero",
-     "titulo": "CUANDO EN TU BLOQUE PONEN UN PISO TURÍSTICO",
-     "vph": 1.63,
-     "vistas": 125,
-     "pct_visto": 14.9,
-     "comentarios": 0,
-     "rasgos": {
-      "protagonista": "sindy",
-      "ambito": "barrio",
-      "gancho_tipo": "pregunta_abierta",
-      "franja_hora": "noche(18-23)",
-      "franja_duracion": ">60s"
+      "franja_hora": "tarde(13-17)"
      }
     },
     {
      "slug": "807_gps_andaluz_novedades_v2",
      "titulo": "¿Tu GPS te cuenta la historia de Sevilla?",
-     "vph": 1.85,
+     "vph": 1.49,
      "vistas": 114,
      "pct_visto": null,
      "comentarios": 0,
      "rasgos": {
       "franja_hora": "tarde(13-17)"
      }
+    },
+    {
+     "slug": "rec602_ex0_tupper_con_pasaporte",
+     "titulo": "CUANDO TE COMES EL TUPPER DEL VECINO",
+     "vph": 1.63,
+     "vistas": 131,
+     "pct_visto": 40.2,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "sindy",
+      "ambito": "casa",
+      "gancho_tipo": "pregunta_abierta",
+      "franja_hora": "mañana(8-12)",
+      "franja_duracion": "<45s"
+     }
     }
    ]
   },
   "youtube": {
-   "n": 139,
-   "vph_medio": 5.04,
-   "vistas_medias": 533.1,
+   "n": 142,
+   "vph_medio": 4.2,
+   "vistas_medias": 528.8,
    "pct_visto_medio": null,
-   "comentarios_medios": 0.09,
+   "comentarios_medios": 0.08,
    "grupos": [
     {
      "rasgo": "tipo",
      "valor": "promo_o_otro",
      "n": 25,
-     "vph": 0.11,
+     "vph": 0.1,
      "pct_visto": null,
      "comentarios": 0.0,
      "relacion_vph": 0.02,
@@ -838,10 +838,10 @@
     {
      "rasgo": "tipo",
      "valor": "jambo",
-     "n": 114,
-     "vph": 6.12,
+     "n": 117,
+     "vph": 5.07,
      "pct_visto": null,
-     "comentarios": 0.11,
+     "comentarios": 0.1,
      "relacion_vph": 1.21,
      "fiabilidad": "N aceptable"
     },
@@ -849,320 +849,320 @@
      "rasgo": "protagonista",
      "valor": "felipe",
      "n": 8,
-     "vph": 4.31,
+     "vph": 3.84,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.86,
+     "relacion_vph": 0.91,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "sindy",
-     "n": 42,
-     "vph": 6.96,
+     "n": 43,
+     "vph": 7.69,
      "pct_visto": null,
      "comentarios": 0.19,
-     "relacion_vph": 1.38,
+     "relacion_vph": 1.83,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "rosa",
      "n": 22,
-     "vph": 3.54,
+     "vph": 3.08,
      "pct_visto": null,
      "comentarios": 0.09,
-     "relacion_vph": 0.7,
+     "relacion_vph": 0.73,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "jambo",
-     "n": 9,
-     "vph": 29.05,
+     "n": 11,
+     "vph": 12.17,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 5.76,
+     "relacion_vph": 2.9,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "conchaqueton",
      "n": 1,
-     "vph": 5.79,
+     "vph": 5.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.15,
+     "relacion_vph": 1.26,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
      "valor": "familia",
      "n": 5,
-     "vph": 2.81,
+     "vph": 2.62,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.56,
+     "relacion_vph": 0.63,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "ocio_y_viajes",
      "n": 4,
-     "vph": 2.21,
+     "vph": 2.07,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.44,
+     "relacion_vph": 0.49,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "casa",
      "n": 11,
-     "vph": 8.89,
+     "vph": 7.59,
      "pct_visto": null,
      "comentarios": 0.73,
-     "relacion_vph": 1.76,
+     "relacion_vph": 1.81,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "dinero_de_casa",
-     "n": 15,
-     "vph": 5.76,
+     "n": 16,
+     "vph": 4.58,
      "pct_visto": null,
-     "comentarios": 0.13,
-     "relacion_vph": 1.14,
+     "comentarios": 0.12,
+     "relacion_vph": 1.09,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "barrio",
      "n": 10,
-     "vph": 7.4,
+     "vph": 5.88,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.47,
+     "relacion_vph": 1.4,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "salud_y_citas",
      "n": 6,
-     "vph": 6.19,
+     "vph": 5.53,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.23,
+     "relacion_vph": 1.32,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
      "valor": "compras",
-     "n": 12,
-     "vph": 21.6,
+     "n": 13,
+     "vph": 10.83,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 4.29,
+     "relacion_vph": 2.58,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "trabajo",
      "n": 3,
-     "vph": 8.16,
+     "vph": 6.75,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.62,
+     "relacion_vph": 1.61,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "pregunta_abierta",
      "n": 27,
-     "vph": 12.51,
+     "vph": 7.67,
      "pct_visto": null,
      "comentarios": 0.15,
-     "relacion_vph": 2.48,
+     "relacion_vph": 1.83,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "afirmacion_imposible",
      "n": 15,
-     "vph": 4.24,
+     "vph": 3.82,
      "pct_visto": null,
      "comentarios": 0.27,
-     "relacion_vph": 0.84,
+     "relacion_vph": 0.91,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "conflicto_en_marcha",
-     "n": 19,
-     "vph": 6.62,
+     "n": 20,
+     "vph": 5.2,
      "pct_visto": null,
-     "comentarios": 0.11,
-     "relacion_vph": 1.31,
+     "comentarios": 0.1,
+     "relacion_vph": 1.24,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "amenaza_con_plazo",
-     "n": 9,
-     "vph": 8.48,
+     "n": 10,
+     "vph": 6.44,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.68,
+     "relacion_vph": 1.53,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "salon",
      "n": 11,
-     "vph": 0.29,
+     "vph": 0.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.06,
+     "relacion_vph": 0.07,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "salon2",
-     "n": 22,
-     "vph": 5.15,
+     "n": 23,
+     "vph": 4.45,
      "pct_visto": null,
-     "comentarios": 0.27,
-     "relacion_vph": 1.02,
+     "comentarios": 0.26,
+     "relacion_vph": 1.06,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "portal",
      "n": 9,
-     "vph": 8.46,
+     "vph": 6.71,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.68,
+     "relacion_vph": 1.6,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "cocina2",
      "n": 8,
-     "vph": 4.95,
+     "vph": 4.37,
      "pct_visto": null,
      "comentarios": 0.5,
-     "relacion_vph": 0.98,
+     "relacion_vph": 1.04,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "bar",
      "n": 5,
-     "vph": 12.79,
+     "vph": 9.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.54,
+     "relacion_vph": 2.21,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "salon3d",
-     "n": 11,
-     "vph": 9.67,
+     "n": 12,
+     "vph": 14.18,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.92,
+     "relacion_vph": 3.38,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "cocina3d",
-     "n": 9,
-     "vph": 10.11,
+     "n": 10,
+     "vph": 7.25,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.01,
+     "relacion_vph": 1.73,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "terraza",
      "n": 3,
-     "vph": 2.98,
+     "vph": 2.78,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.59,
+     "relacion_vph": 0.66,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "pasillo3d",
      "n": 1,
-     "vph": 7.04,
+     "vph": 6.33,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.4,
+     "relacion_vph": 1.51,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "bano3d",
      "n": 1,
-     "vph": 8.03,
+     "vph": 7.17,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.59,
+     "relacion_vph": 1.71,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "dormitorio3d",
      "n": 1,
-     "vph": 144.54,
+     "vph": 48.17,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 28.69,
+     "relacion_vph": 11.48,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "portal3d",
      "n": 1,
-     "vph": 9.74,
+     "vph": 8.36,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.93,
+     "relacion_vph": 1.99,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_hora",
      "valor": "tarde(13-17)",
      "n": 49,
-     "vph": 3.93,
+     "vph": 3.33,
      "pct_visto": null,
      "comentarios": 0.12,
-     "relacion_vph": 0.78,
+     "relacion_vph": 0.79,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "mañana(8-12)",
-     "n": 38,
-     "vph": 4.04,
+     "n": 40,
+     "vph": 5.29,
      "pct_visto": null,
      "comentarios": 0.05,
-     "relacion_vph": 0.8,
+     "relacion_vph": 1.26,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "noche(18-23)",
-     "n": 48,
-     "vph": 7.36,
+     "n": 49,
+     "vph": 4.5,
      "pct_visto": null,
      "comentarios": 0.08,
-     "relacion_vph": 1.46,
+     "relacion_vph": 1.07,
      "fiabilidad": "N aceptable"
     },
     {
@@ -1172,164 +1172,114 @@
      "vph": 0.16,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.03,
+     "relacion_vph": 0.04,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "franja_duracion",
      "valor": "45-60s",
-     "n": 42,
-     "vph": 8.07,
+     "n": 43,
+     "vph": 8.44,
      "pct_visto": null,
      "comentarios": 0.14,
-     "relacion_vph": 1.6,
+     "relacion_vph": 2.01,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_duracion",
      "valor": ">60s",
-     "n": 27,
-     "vph": 12.16,
+     "n": 29,
+     "vph": 6.92,
      "pct_visto": null,
-     "comentarios": 0.15,
-     "relacion_vph": 2.41,
+     "comentarios": 0.14,
+     "relacion_vph": 1.65,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "coletilla",
      "valor": "True",
-     "n": 44,
-     "vph": 11.57,
+     "n": 46,
+     "vph": 7.49,
      "pct_visto": null,
-     "comentarios": 0.05,
-     "relacion_vph": 2.3,
+     "comentarios": 0.04,
+     "relacion_vph": 1.79,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "coletilla",
      "valor": "False",
      "n": 9,
-     "vph": 3.62,
+     "vph": 3.41,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.72,
+     "relacion_vph": 0.81,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "Rosa Melano",
      "n": 2,
-     "vph": 0.7,
+     "vph": 0.67,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.14,
+     "relacion_vph": 0.16,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "felipe",
      "n": 22,
-     "vph": 7.02,
+     "vph": 5.95,
      "pct_visto": null,
      "comentarios": 0.27,
-     "relacion_vph": 1.39,
+     "relacion_vph": 1.42,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "conchaqueton",
      "n": 11,
-     "vph": 7.09,
+     "vph": 5.84,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.41,
+     "relacion_vph": 1.39,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "sindy",
-     "n": 12,
-     "vph": 17.16,
+     "n": 13,
+     "vph": 7.82,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.41,
+     "relacion_vph": 1.86,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "rosa",
-     "n": 16,
-     "vph": 6.92,
+     "n": 17,
+     "vph": 5.64,
      "pct_visto": null,
-     "comentarios": 0.25,
-     "relacion_vph": 1.37,
+     "comentarios": 0.24,
+     "relacion_vph": 1.34,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "jambo",
      "n": 2,
-     "vph": 9.49,
+     "vph": 7.72,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.88,
+     "relacion_vph": 1.84,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "1",
      "n": 1,
-     "vph": 3.58,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.71,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "2",
-     "n": 1,
-     "vph": 4.03,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.8,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "3",
-     "n": 1,
-     "vph": 1.16,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.23,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "4",
-     "n": 1,
-     "vph": 3.18,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.63,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "12",
-     "n": 1,
-     "vph": 3.49,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.69,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "13",
-     "n": 1,
-     "vph": 4.08,
+     "vph": 3.39,
      "pct_visto": null,
      "comentarios": 0.0,
      "relacion_vph": 0.81,
@@ -1337,199 +1287,69 @@
     },
     {
      "rasgo": "capitulo",
-     "valor": "14",
-     "n": 2,
-     "vph": 2.06,
+     "valor": "2",
+     "n": 1,
+     "vph": 3.8,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.41,
+     "relacion_vph": 0.91,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "3",
+     "n": 1,
+     "vph": 1.1,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.26,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "4",
+     "n": 1,
+     "vph": 3.02,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.72,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "12",
+     "n": 1,
+     "vph": 3.31,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.79,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "13",
+     "n": 1,
+     "vph": 3.83,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.91,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "14",
+     "n": 2,
+     "vph": 1.92,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.46,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "21",
      "n": 1,
-     "vph": 4.67,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.93,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "15",
-     "n": 1,
-     "vph": 4.8,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.95,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "17",
-     "n": 1,
-     "vph": 4.88,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.97,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "20",
-     "n": 1,
-     "vph": 3.96,
-     "pct_visto": null,
-     "comentarios": 2.0,
-     "relacion_vph": 0.79,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "22",
-     "n": 1,
-     "vph": 5.04,
-     "pct_visto": null,
-     "comentarios": 4.0,
-     "relacion_vph": 1.0,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "23",
-     "n": 1,
-     "vph": 2.69,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.53,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "24",
-     "n": 1,
-     "vph": 5.12,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.02,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "25",
-     "n": 1,
-     "vph": 3.96,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.79,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "26",
-     "n": 1,
-     "vph": 3.7,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.74,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "29",
-     "n": 1,
-     "vph": 2.27,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.45,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "31",
-     "n": 1,
-     "vph": 18.29,
-     "pct_visto": null,
-     "comentarios": 2.0,
-     "relacion_vph": 3.63,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "33",
-     "n": 1,
-     "vph": 3.8,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.76,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "37",
-     "n": 1,
-     "vph": 7.04,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.4,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "62",
-     "n": 1,
-     "vph": 7.65,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.52,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "66",
-     "n": 1,
-     "vph": 5.45,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.08,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "69",
-     "n": 1,
-     "vph": 8.03,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.59,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "65",
-     "n": 1,
-     "vph": 2.75,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 0.55,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "60",
-     "n": 1,
-     "vph": 9.58,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 1.9,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
-     "valor": "58",
-     "n": 1,
-     "vph": 5.22,
+     "vph": 4.35,
      "pct_visto": null,
      "comentarios": 0.0,
      "relacion_vph": 1.04,
@@ -1537,139 +1357,329 @@
     },
     {
      "rasgo": "capitulo",
-     "valor": "59",
+     "valor": "15",
      "n": 1,
-     "vph": 9.6,
+     "vph": 4.5,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.9,
+     "relacion_vph": 1.07,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "17",
+     "n": 1,
+     "vph": 4.55,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.08,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "20",
+     "n": 1,
+     "vph": 3.74,
+     "pct_visto": null,
+     "comentarios": 2.0,
+     "relacion_vph": 0.89,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "22",
+     "n": 1,
+     "vph": 4.69,
+     "pct_visto": null,
+     "comentarios": 4.0,
+     "relacion_vph": 1.12,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "23",
+     "n": 1,
+     "vph": 2.49,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.59,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "24",
+     "n": 1,
+     "vph": 4.73,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.13,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "25",
+     "n": 1,
+     "vph": 3.72,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.89,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "26",
+     "n": 1,
+     "vph": 3.48,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.83,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "29",
+     "n": 1,
+     "vph": 2.09,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.5,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "31",
+     "n": 1,
+     "vph": 16.86,
+     "pct_visto": null,
+     "comentarios": 2.0,
+     "relacion_vph": 4.02,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "33",
+     "n": 1,
+     "vph": 3.5,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.83,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "37",
+     "n": 1,
+     "vph": 6.33,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.51,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "62",
+     "n": 1,
+     "vph": 6.86,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.64,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "66",
+     "n": 1,
+     "vph": 5.07,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.21,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "69",
+     "n": 1,
+     "vph": 7.17,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.71,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "65",
+     "n": 1,
+     "vph": 2.41,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.58,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "60",
+     "n": 1,
+     "vph": 8.4,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.0,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "58",
+     "n": 1,
+     "vph": 4.85,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 1.16,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "59",
+     "n": 1,
+     "vph": 8.38,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.0,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "67",
      "n": 1,
-     "vph": 10.83,
+     "vph": 9.44,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.15,
+     "relacion_vph": 2.25,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "73",
      "n": 1,
-     "vph": 5.79,
+     "vph": 5.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.15,
+     "relacion_vph": 1.26,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "76",
      "n": 1,
-     "vph": 5.49,
+     "vph": 5.01,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.09,
+     "relacion_vph": 1.19,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "88",
      "n": 1,
-     "vph": 5.34,
+     "vph": 4.87,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.06,
+     "relacion_vph": 1.16,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "89",
      "n": 1,
-     "vph": 7.37,
+     "vph": 6.24,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.46,
+     "relacion_vph": 1.49,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "92",
      "n": 1,
-     "vph": 12.87,
+     "vph": 10.83,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.55,
+     "relacion_vph": 2.58,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "90",
      "n": 1,
-     "vph": 15.41,
+     "vph": 12.58,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.06,
+     "relacion_vph": 3.0,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "91",
      "n": 1,
-     "vph": 15.33,
+     "vph": 12.41,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.04,
+     "relacion_vph": 2.96,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "93",
      "n": 1,
-     "vph": 17.88,
+     "vph": 13.97,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.55,
+     "relacion_vph": 3.33,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "94",
      "n": 1,
-     "vph": 16.57,
+     "vph": 13.21,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.29,
+     "relacion_vph": 3.15,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "96",
      "n": 1,
-     "vph": 15.93,
+     "vph": 12.55,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.16,
+     "relacion_vph": 2.99,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "110",
      "n": 1,
-     "vph": 11.23,
+     "vph": 9.57,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.23,
+     "relacion_vph": 2.28,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "111",
      "n": 1,
-     "vph": 10.5,
+     "vph": 8.92,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.13,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "168",
+     "n": 1,
+     "vph": 8.74,
      "pct_visto": null,
      "comentarios": 0.0,
      "relacion_vph": 2.08,
@@ -1677,124 +1687,134 @@
     },
     {
      "rasgo": "capitulo",
-     "valor": "168",
-     "n": 1,
-     "vph": 10.92,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 2.17,
-     "fiabilidad": "muy poco fiable (N<3)"
-    },
-    {
-     "rasgo": "capitulo",
      "valor": "167",
      "n": 1,
-     "vph": 23.94,
+     "vph": 18.56,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 4.75,
+     "relacion_vph": 4.42,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "171",
      "n": 1,
-     "vph": 19.67,
+     "vph": 14.81,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 3.9,
+     "relacion_vph": 3.53,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "170",
      "n": 1,
-     "vph": 28.45,
+     "vph": 20.13,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 5.65,
+     "relacion_vph": 4.8,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "175",
      "n": 1,
-     "vph": 32.32,
+     "vph": 21.62,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 6.41,
+     "relacion_vph": 5.15,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "152",
      "n": 1,
-     "vph": 0.64,
+     "vph": 0.65,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.13,
+     "relacion_vph": 0.16,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "150",
      "n": 1,
-     "vph": 9.94,
+     "vph": 5.31,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 1.97,
+     "relacion_vph": 1.27,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "160",
      "n": 1,
-     "vph": 144.54,
+     "vph": 48.17,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 28.69,
+     "relacion_vph": 11.48,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "177",
+     "n": 1,
+     "vph": 0.0,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.0,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "178",
+     "n": 1,
+     "vph": 1.02,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 0.24,
      "fiabilidad": "muy poco fiable (N<3)"
     }
    ],
    "ganadores": [
     {
-     "rasgo": "protagonista",
-     "valor": "jambo",
-     "n": 9,
-     "vph": 29.05,
+     "rasgo": "escenario",
+     "valor": "salon3d",
+     "n": 12,
+     "vph": 14.18,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 5.76,
+     "relacion_vph": 3.38,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "protagonista",
+     "valor": "jambo",
+     "n": 11,
+     "vph": 12.17,
+     "pct_visto": null,
+     "comentarios": 0.0,
+     "relacion_vph": 2.9,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "compras",
-     "n": 12,
-     "vph": 21.6,
+     "n": 13,
+     "vph": 10.83,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 4.29,
-     "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "nombre_completo_dicho",
-     "valor": "sindy",
-     "n": 12,
-     "vph": 17.16,
-     "pct_visto": null,
-     "comentarios": 0.0,
-     "relacion_vph": 3.41,
+     "relacion_vph": 2.58,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "bar",
      "n": 5,
-     "vph": 12.79,
+     "vph": 9.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 2.54,
+     "relacion_vph": 2.21,
      "fiabilidad": "N pequeño (<8)"
     }
    ],
@@ -1803,7 +1823,7 @@
      "rasgo": "tipo",
      "valor": "promo_o_otro",
      "n": 25,
-     "vph": 0.11,
+     "vph": 0.1,
      "pct_visto": null,
      "comentarios": 0.0,
      "relacion_vph": 0.02,
@@ -1816,36 +1836,49 @@
      "vph": 0.16,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.03,
+     "relacion_vph": 0.04,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "salon",
      "n": 11,
-     "vph": 0.29,
+     "vph": 0.28,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.06,
+     "relacion_vph": 0.07,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "Rosa Melano",
      "n": 2,
-     "vph": 0.7,
+     "vph": 0.67,
      "pct_visto": null,
      "comentarios": 0.0,
-     "relacion_vph": 0.14,
+     "relacion_vph": 0.16,
      "fiabilidad": "muy poco fiable (N<3)"
     }
    ],
    "mejores": [
     {
+     "slug": "634_sabias_que_velcro_de_perro",
+     "titulo": "EL VELCRO NACIÓ DE UN PERRO LLENO DE BARDANAS",
+     "vph": 84.27,
+     "vistas": 543,
+     "pct_visto": null,
+     "comentarios": 0,
+     "rasgos": {
+      "protagonista": "sindy",
+      "franja_hora": "mañana(8-12)",
+      "franja_duracion": "45-60s"
+     }
+    },
+    {
      "slug": "639_jambo_devolucion_abrigo_etiqueta_escondida",
      "titulo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
-     "vph": 144.54,
-     "vistas": 1079,
+     "vph": 48.17,
+     "vistas": 1080,
      "pct_visto": null,
      "comentarios": 0,
      "rasgos": {
@@ -1859,8 +1892,8 @@
     {
      "slug": "630_sabias_que_primer_sms_navidad",
      "titulo": "EL PRIMER SMS DE LA HISTORIA DECÍA MERRY CHRISTMAS",
-     "vph": 38.84,
-     "vistas": 601,
+     "vph": 25.6,
+     "vistas": 779,
      "pct_visto": null,
      "comentarios": 0,
      "rasgos": {
@@ -1868,24 +1901,24 @@
       "franja_hora": "mañana(8-12)",
       "franja_duracion": "45-60s"
      }
-    },
+    }
+   ],
+   "peores": [
     {
-     "slug": "636_jambo_ruido_vecino_taller_patio",
-     "titulo": "CUANDO EL VECINO MONTA UN TALLER EN EL PATIO",
-     "vph": 32.32,
-     "vistas": 953,
+     "slug": "640_jambo_sms_aduanas_paquete_falso",
+     "titulo": "CUANDO LLEGA EL SMS FALSO DEL PAQUETE",
+     "vph": 0.0,
+     "vistas": 0,
      "pct_visto": null,
      "comentarios": 0,
      "rasgos": {
       "protagonista": "jambo",
-      "ambito": "barrio",
-      "gancho_tipo": "pregunta_abierta",
+      "ambito": "compras",
+      "gancho_tipo": "amenaza_con_plazo",
       "franja_hora": "noche(18-23)",
       "franja_duracion": ">60s"
      }
-    }
-   ],
-   "peores": [
+    },
     {
      "slug": "406_peluqueria_web_asistente_reel",
      "titulo": "POV: preguntan el precio de un tinte a las 23:00 y nadie coge el teléfono.",
@@ -1907,17 +1940,6 @@
      "rasgos": {
       "franja_hora": "noche(18-23)"
      }
-    },
-    {
-     "slug": "108_cobrar_facturas_reel",
-     "titulo": "Factura enviada. ¿Y el cobro?",
-     "vph": 0.0,
-     "vistas": 0,
-     "pct_visto": null,
-     "comentarios": 0,
-     "rasgos": {
-      "franja_hora": "mañana(8-12)"
-     }
     }
    ]
   },
@@ -1925,10 +1947,10 @@
    "n": 0
   },
   "tiktok": {
-   "n": 130,
-   "vph_medio": 0.37,
-   "vistas_medias": 59.9,
-   "pct_visto_medio": 5.2,
+   "n": 134,
+   "vph_medio": 0.34,
+   "vistas_medias": 58.7,
+   "pct_visto_medio": 5.4,
    "comentarios_medios": 0.0,
    "grupos": [
     {
@@ -1938,124 +1960,124 @@
      "vph": 0.1,
      "pct_visto": 2.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.29,
+     "relacion_vph": 0.3,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "tipo",
      "valor": "jambo",
-     "n": 106,
-     "vph": 0.43,
-     "pct_visto": 5.9,
+     "n": 110,
+     "vph": 0.39,
+     "pct_visto": 6.1,
      "comentarios": 0.0,
-     "relacion_vph": 1.16,
+     "relacion_vph": 1.15,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "rosa",
      "n": 21,
-     "vph": 0.75,
+     "vph": 0.68,
      "pct_visto": 4.3,
      "comentarios": 0.0,
-     "relacion_vph": 2.03,
+     "relacion_vph": 2.01,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "felipe",
      "n": 7,
-     "vph": 0.13,
+     "vph": 0.11,
      "pct_visto": 1.5,
      "comentarios": 0.0,
-     "relacion_vph": 0.35,
+     "relacion_vph": 0.33,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "protagonista",
      "valor": "sindy",
-     "n": 35,
-     "vph": 0.33,
-     "pct_visto": 9.7,
+     "n": 37,
+     "vph": 0.23,
+     "pct_visto": 9.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.9,
+     "relacion_vph": 0.69,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "jambo",
-     "n": 7,
-     "vph": 1.99,
-     "pct_visto": 5.6,
+     "n": 9,
+     "vph": 1.8,
+     "pct_visto": 9.6,
      "comentarios": 0.0,
-     "relacion_vph": 5.42,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 5.32,
+     "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "conchaqueton",
      "n": 1,
-     "vph": 0.41,
+     "vph": 0.37,
      "pct_visto": 6.2,
      "comentarios": 0.0,
-     "relacion_vph": 1.11,
+     "relacion_vph": 1.1,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "ambito",
      "valor": "familia",
      "n": 5,
-     "vph": 0.17,
+     "vph": 0.16,
      "pct_visto": 3.7,
-     "comentarios": 0.0,
-     "relacion_vph": 0.45,
-     "fiabilidad": "N pequeño (<8)"
-    },
-    {
-     "rasgo": "ambito",
-     "valor": "ocio_y_viajes",
-     "n": 3,
-     "vph": 0.17,
-     "pct_visto": 11.9,
      "comentarios": 0.0,
      "relacion_vph": 0.46,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "ambito",
+     "valor": "ocio_y_viajes",
+     "n": 3,
+     "vph": 0.16,
+     "pct_visto": 11.9,
+     "comentarios": 0.0,
+     "relacion_vph": 0.48,
+     "fiabilidad": "N pequeño (<8)"
+    },
+    {
+     "rasgo": "ambito",
      "valor": "casa",
      "n": 10,
-     "vph": 0.49,
+     "vph": 0.4,
      "pct_visto": 8.3,
      "comentarios": 0.0,
-     "relacion_vph": 1.33,
+     "relacion_vph": 1.19,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "dinero_de_casa",
-     "n": 15,
-     "vph": 0.49,
-     "pct_visto": 10.0,
+     "n": 16,
+     "vph": 0.8,
+     "pct_visto": 10.3,
      "comentarios": 0.0,
-     "relacion_vph": 1.34,
+     "relacion_vph": 2.35,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "barrio",
      "n": 10,
-     "vph": 0.35,
+     "vph": 0.25,
      "pct_visto": 7.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.94,
+     "relacion_vph": 0.74,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "salud_y_citas",
      "n": 6,
-     "vph": 0.25,
+     "vph": 0.23,
      "pct_visto": 7.6,
      "comentarios": 0.0,
      "relacion_vph": 0.68,
@@ -2064,62 +2086,62 @@
     {
      "rasgo": "ambito",
      "valor": "compras",
-     "n": 10,
-     "vph": 1.7,
-     "pct_visto": 4.7,
+     "n": 12,
+     "vph": 1.15,
+     "pct_visto": 6.7,
      "comentarios": 0.0,
-     "relacion_vph": 4.63,
+     "relacion_vph": 3.4,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "trabajo",
      "n": 2,
-     "vph": 0.44,
-     "pct_visto": 5.7,
+     "vph": 0.4,
+     "pct_visto": 5.6,
      "comentarios": 0.0,
-     "relacion_vph": 1.21,
+     "relacion_vph": 1.17,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "pregunta_abierta",
      "n": 27,
-     "vph": 0.42,
-     "pct_visto": 8.4,
+     "vph": 0.32,
+     "pct_visto": 9.6,
      "comentarios": 0.0,
-     "relacion_vph": 1.14,
+     "relacion_vph": 0.95,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "afirmacion_imposible",
      "n": 14,
-     "vph": 0.81,
-     "pct_visto": 6.4,
+     "vph": 0.76,
+     "pct_visto": 6.3,
      "comentarios": 0.0,
-     "relacion_vph": 2.2,
+     "relacion_vph": 2.25,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "conflicto_en_marcha",
-     "n": 17,
-     "vph": 0.71,
-     "pct_visto": 6.8,
+     "n": 18,
+     "vph": 0.87,
+     "pct_visto": 7.2,
      "comentarios": 0.0,
-     "relacion_vph": 1.94,
+     "relacion_vph": 2.56,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "gancho_tipo",
      "valor": "amenaza_con_plazo",
-     "n": 7,
-     "vph": 0.35,
-     "pct_visto": 4.6,
+     "n": 9,
+     "vph": 0.26,
+     "pct_visto": 3.6,
      "comentarios": 0.0,
-     "relacion_vph": 0.95,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 0.77,
+     "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
@@ -2128,67 +2150,67 @@
      "vph": 0.11,
      "pct_visto": 0.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.31,
+     "relacion_vph": 0.33,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "salon2",
-     "n": 21,
-     "vph": 0.65,
-     "pct_visto": 4.7,
+     "n": 23,
+     "vph": 0.9,
+     "pct_visto": 5.0,
      "comentarios": 0.0,
-     "relacion_vph": 1.78,
+     "relacion_vph": 2.67,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "portal",
      "n": 9,
-     "vph": 0.4,
+     "vph": 0.3,
      "pct_visto": 6.9,
      "comentarios": 0.0,
-     "relacion_vph": 1.1,
+     "relacion_vph": 0.89,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "cocina2",
      "n": 7,
-     "vph": 0.27,
-     "pct_visto": 10.1,
+     "vph": 0.24,
+     "pct_visto": 10.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.72,
+     "relacion_vph": 0.71,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "bar",
      "n": 3,
-     "vph": 1.43,
+     "vph": 0.73,
      "pct_visto": 18.1,
      "comentarios": 0.0,
-     "relacion_vph": 3.89,
+     "relacion_vph": 2.16,
      "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "escenario",
      "valor": "salon3d",
-     "n": 8,
-     "vph": 0.67,
-     "pct_visto": 14.8,
+     "n": 9,
+     "vph": 0.33,
+     "pct_visto": 13.1,
      "comentarios": 0.0,
-     "relacion_vph": 1.82,
+     "relacion_vph": 0.97,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "escenario",
      "valor": "cocina3d",
-     "n": 9,
-     "vph": 1.18,
-     "pct_visto": 6.4,
+     "n": 10,
+     "vph": 0.74,
+     "pct_visto": 5.7,
      "comentarios": 0.0,
-     "relacion_vph": 3.21,
+     "relacion_vph": 2.19,
      "fiabilidad": "N aceptable"
     },
     {
@@ -2205,70 +2227,70 @@
      "rasgo": "escenario",
      "valor": "pasillo3d",
      "n": 1,
-     "vph": 0.36,
+     "vph": 0.32,
      "pct_visto": 16.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.98,
+     "relacion_vph": 0.96,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "bano3d",
      "n": 1,
-     "vph": 0.57,
+     "vph": 0.51,
      "pct_visto": 5.3,
      "comentarios": 0.0,
-     "relacion_vph": 1.56,
+     "relacion_vph": 1.52,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "dormitorio3d",
      "n": 1,
-     "vph": 0.27,
-     "pct_visto": 0.0,
+     "vph": 0.09,
+     "pct_visto": 33.3,
      "comentarios": 0.0,
-     "relacion_vph": 0.73,
+     "relacion_vph": 0.26,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "escenario",
      "valor": "portal3d",
      "n": 1,
-     "vph": 0.78,
+     "vph": 0.67,
      "pct_visto": 1.3,
      "comentarios": 0.0,
-     "relacion_vph": 2.13,
+     "relacion_vph": 1.98,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_hora",
      "valor": "tarde(13-17)",
-     "n": 46,
-     "vph": 0.32,
-     "pct_visto": 4.2,
+     "n": 47,
+     "vph": 0.23,
+     "pct_visto": 4.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.86,
+     "relacion_vph": 0.69,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "mañana(8-12)",
-     "n": 36,
-     "vph": 0.33,
+     "n": 38,
+     "vph": 0.41,
      "pct_visto": 6.7,
      "comentarios": 0.0,
-     "relacion_vph": 0.89,
+     "relacion_vph": 1.2,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_hora",
      "valor": "noche(18-23)",
-     "n": 47,
-     "vph": 0.45,
-     "pct_visto": 4.9,
+     "n": 48,
+     "vph": 0.39,
+     "pct_visto": 5.5,
      "comentarios": 0.0,
-     "relacion_vph": 1.22,
+     "relacion_vph": 1.14,
      "fiabilidad": "N aceptable"
     },
     {
@@ -2278,97 +2300,97 @@
      "vph": 0.3,
      "pct_visto": 6.6,
      "comentarios": 0.0,
-     "relacion_vph": 0.83,
+     "relacion_vph": 0.88,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "franja_duracion",
      "valor": "45-60s",
-     "n": 38,
-     "vph": 0.72,
-     "pct_visto": 8.7,
+     "n": 39,
+     "vph": 0.57,
+     "pct_visto": 8.5,
      "comentarios": 0.0,
-     "relacion_vph": 1.96,
+     "relacion_vph": 1.68,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "franja_duracion",
      "valor": ">60s",
-     "n": 23,
-     "vph": 0.59,
-     "pct_visto": 6.6,
+     "n": 26,
+     "vph": 0.63,
+     "pct_visto": 7.6,
      "comentarios": 0.0,
-     "relacion_vph": 1.6,
+     "relacion_vph": 1.88,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "coletilla",
      "valor": "True",
-     "n": 40,
-     "vph": 0.62,
-     "pct_visto": 7.1,
+     "n": 43,
+     "vph": 0.59,
+     "pct_visto": 7.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.68,
+     "relacion_vph": 1.75,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "coletilla",
      "valor": "False",
      "n": 8,
-     "vph": 1.2,
+     "vph": 1.13,
      "pct_visto": 17.0,
      "comentarios": 0.0,
-     "relacion_vph": 3.26,
+     "relacion_vph": 3.34,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "Rosa Melano",
      "n": 2,
-     "vph": 0.31,
+     "vph": 0.3,
      "pct_visto": 1.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.85,
+     "relacion_vph": 0.89,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "felipe",
      "n": 20,
-     "vph": 0.31,
+     "vph": 0.25,
      "pct_visto": 9.2,
      "comentarios": 0.0,
-     "relacion_vph": 0.85,
+     "relacion_vph": 0.73,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "conchaqueton",
      "n": 11,
-     "vph": 0.44,
+     "vph": 0.35,
      "pct_visto": 4.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.19,
+     "relacion_vph": 1.03,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "sindy",
-     "n": 11,
-     "vph": 0.61,
-     "pct_visto": 6.7,
+     "n": 13,
+     "vph": 0.95,
+     "pct_visto": 9.4,
      "comentarios": 0.0,
-     "relacion_vph": 1.65,
+     "relacion_vph": 2.81,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "nombre_completo_dicho",
      "valor": "rosa",
-     "n": 15,
-     "vph": 1.04,
-     "pct_visto": 9.5,
+     "n": 16,
+     "vph": 0.82,
+     "pct_visto": 8.9,
      "comentarios": 0.0,
-     "relacion_vph": 2.84,
+     "relacion_vph": 2.42,
      "fiabilidad": "N aceptable"
     },
     {
@@ -2475,10 +2497,10 @@
      "rasgo": "capitulo",
      "valor": "17",
      "n": 1,
-     "vph": 0.39,
+     "vph": 0.36,
      "pct_visto": 16.5,
      "comentarios": 0.0,
-     "relacion_vph": 1.06,
+     "relacion_vph": 1.07,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -2495,17 +2517,17 @@
      "rasgo": "capitulo",
      "valor": "22",
      "n": 1,
-     "vph": 0.29,
+     "vph": 0.27,
      "pct_visto": 11.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.79,
+     "relacion_vph": 0.8,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "23",
      "n": 1,
-     "vph": 0.01,
+     "vph": 0.0,
      "pct_visto": 0.0,
      "comentarios": 0.0,
      "relacion_vph": 0.01,
@@ -2555,7 +2577,7 @@
      "rasgo": "capitulo",
      "valor": "31",
      "n": 1,
-     "vph": 0.34,
+     "vph": 0.31,
      "pct_visto": 8.1,
      "comentarios": 0.0,
      "relacion_vph": 0.92,
@@ -2565,7 +2587,7 @@
      "rasgo": "capitulo",
      "valor": "33",
      "n": 1,
-     "vph": 0.47,
+     "vph": 0.43,
      "pct_visto": 4.6,
      "comentarios": 0.0,
      "relacion_vph": 1.27,
@@ -2575,60 +2597,60 @@
      "rasgo": "capitulo",
      "valor": "37",
      "n": 1,
-     "vph": 0.36,
+     "vph": 0.32,
      "pct_visto": 16.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.98,
+     "relacion_vph": 0.96,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "62",
      "n": 1,
-     "vph": 0.5,
+     "vph": 0.45,
      "pct_visto": 6.1,
      "comentarios": 0.0,
-     "relacion_vph": 1.36,
+     "relacion_vph": 1.32,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "66",
      "n": 1,
-     "vph": 0.41,
+     "vph": 0.38,
      "pct_visto": 16.5,
      "comentarios": 0.0,
-     "relacion_vph": 1.11,
+     "relacion_vph": 1.12,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "69",
      "n": 1,
-     "vph": 0.57,
+     "vph": 0.51,
      "pct_visto": 5.3,
      "comentarios": 0.0,
-     "relacion_vph": 1.56,
+     "relacion_vph": 1.52,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "65",
      "n": 1,
-     "vph": 0.48,
-     "pct_visto": 5.1,
+     "vph": 0.42,
+     "pct_visto": 5.0,
      "comentarios": 0.0,
-     "relacion_vph": 1.31,
+     "relacion_vph": 1.25,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "60",
      "n": 1,
-     "vph": 0.6,
+     "vph": 0.53,
      "pct_visto": 0.0,
      "comentarios": 0.0,
-     "relacion_vph": 1.64,
+     "relacion_vph": 1.56,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -2645,90 +2667,100 @@
      "rasgo": "capitulo",
      "valor": "59",
      "n": 1,
-     "vph": 0.54,
+     "vph": 0.47,
      "pct_visto": 0.0,
      "comentarios": 0.0,
-     "relacion_vph": 1.48,
+     "relacion_vph": 1.4,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "67",
      "n": 1,
-     "vph": 0.52,
+     "vph": 0.46,
      "pct_visto": 11.9,
      "comentarios": 0.0,
-     "relacion_vph": 1.42,
+     "relacion_vph": 1.35,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "73",
      "n": 1,
-     "vph": 0.41,
+     "vph": 0.37,
      "pct_visto": 6.2,
      "comentarios": 0.0,
-     "relacion_vph": 1.11,
+     "relacion_vph": 1.1,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "76",
      "n": 1,
-     "vph": 0.44,
+     "vph": 0.4,
      "pct_visto": 7.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.2,
+     "relacion_vph": 1.19,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "88",
      "n": 1,
-     "vph": 0.44,
+     "vph": 0.4,
      "pct_visto": 4.8,
      "comentarios": 0.0,
-     "relacion_vph": 1.21,
+     "relacion_vph": 1.19,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "89",
      "n": 1,
-     "vph": 0.63,
+     "vph": 0.53,
      "pct_visto": 1.7,
      "comentarios": 0.0,
-     "relacion_vph": 1.72,
+     "relacion_vph": 1.58,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "92",
      "n": 1,
-     "vph": 0.05,
+     "vph": 0.04,
      "pct_visto": 0.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.14,
+     "relacion_vph": 0.13,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "90",
      "n": 1,
-     "vph": 0.99,
+     "vph": 0.81,
      "pct_visto": 4.2,
      "comentarios": 0.0,
-     "relacion_vph": 2.71,
+     "relacion_vph": 2.4,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "91",
      "n": 1,
-     "vph": 0.02,
+     "vph": 0.01,
      "pct_visto": 50.0,
      "comentarios": 0.0,
      "relacion_vph": 0.04,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "94",
+     "n": 1,
+     "vph": 0.0,
+     "pct_visto": 0.0,
+     "comentarios": 0.0,
+     "relacion_vph": 0.0,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
@@ -2745,80 +2777,100 @@
      "rasgo": "capitulo",
      "valor": "111",
      "n": 1,
-     "vph": 0.6,
+     "vph": 0.51,
      "pct_visto": 0.0,
      "comentarios": 0.0,
-     "relacion_vph": 1.65,
+     "relacion_vph": 1.52,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "167",
      "n": 1,
-     "vph": 1.65,
+     "vph": 1.18,
      "pct_visto": 9.2,
      "comentarios": 0.0,
-     "relacion_vph": 4.51,
+     "relacion_vph": 3.5,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "171",
      "n": 1,
-     "vph": 1.83,
+     "vph": 1.27,
      "pct_visto": 8.6,
      "comentarios": 0.0,
-     "relacion_vph": 4.98,
+     "relacion_vph": 3.77,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "170",
      "n": 1,
-     "vph": 2.19,
-     "pct_visto": 10.4,
+     "vph": 1.51,
+     "pct_visto": 10.3,
      "comentarios": 0.0,
-     "relacion_vph": 5.98,
+     "relacion_vph": 4.46,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "175",
      "n": 1,
-     "vph": 2.51,
+     "vph": 1.66,
      "pct_visto": 6.4,
      "comentarios": 0.0,
-     "relacion_vph": 6.84,
+     "relacion_vph": 4.93,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "152",
      "n": 1,
-     "vph": 4.12,
+     "vph": 2.29,
      "pct_visto": 10.1,
      "comentarios": 0.0,
-     "relacion_vph": 11.24,
+     "relacion_vph": 6.77,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "150",
      "n": 1,
-     "vph": 3.15,
-     "pct_visto": 2.8,
+     "vph": 1.3,
+     "pct_visto": 2.6,
      "comentarios": 0.0,
-     "relacion_vph": 8.6,
+     "relacion_vph": 3.84,
      "fiabilidad": "muy poco fiable (N<3)"
     },
     {
      "rasgo": "capitulo",
      "valor": "160",
      "n": 1,
-     "vph": 0.27,
+     "vph": 0.09,
+     "pct_visto": 33.3,
+     "comentarios": 0.0,
+     "relacion_vph": 0.26,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "177",
+     "n": 1,
+     "vph": 0.2,
      "pct_visto": 0.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.73,
+     "relacion_vph": 0.58,
+     "fiabilidad": "muy poco fiable (N<3)"
+    },
+    {
+     "rasgo": "capitulo",
+     "valor": "178",
+     "n": 1,
+     "vph": 7.95,
+     "pct_visto": 14.8,
+     "comentarios": 0.0,
+     "relacion_vph": 23.53,
      "fiabilidad": "muy poco fiable (N<3)"
     }
    ],
@@ -2826,41 +2878,41 @@
     {
      "rasgo": "protagonista",
      "valor": "jambo",
-     "n": 7,
-     "vph": 1.99,
-     "pct_visto": 5.6,
+     "n": 9,
+     "vph": 1.8,
+     "pct_visto": 9.6,
      "comentarios": 0.0,
-     "relacion_vph": 5.42,
-     "fiabilidad": "N pequeño (<8)"
+     "relacion_vph": 5.32,
+     "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "ambito",
      "valor": "compras",
-     "n": 10,
-     "vph": 1.7,
-     "pct_visto": 4.7,
+     "n": 12,
+     "vph": 1.15,
+     "pct_visto": 6.7,
      "comentarios": 0.0,
-     "relacion_vph": 4.63,
+     "relacion_vph": 3.4,
      "fiabilidad": "N aceptable"
-    },
-    {
-     "rasgo": "escenario",
-     "valor": "bar",
-     "n": 3,
-     "vph": 1.43,
-     "pct_visto": 18.1,
-     "comentarios": 0.0,
-     "relacion_vph": 3.89,
-     "fiabilidad": "N pequeño (<8)"
     },
     {
      "rasgo": "coletilla",
      "valor": "False",
      "n": 8,
-     "vph": 1.2,
+     "vph": 1.13,
      "pct_visto": 17.0,
      "comentarios": 0.0,
-     "relacion_vph": 3.26,
+     "relacion_vph": 3.34,
+     "fiabilidad": "N aceptable"
+    },
+    {
+     "rasgo": "nombre_completo_dicho",
+     "valor": "sindy",
+     "n": 13,
+     "vph": 0.95,
+     "pct_visto": 9.4,
+     "comentarios": 0.0,
+     "relacion_vph": 2.81,
      "fiabilidad": "N aceptable"
     }
    ],
@@ -2882,7 +2934,7 @@
      "vph": 0.1,
      "pct_visto": 2.0,
      "comentarios": 0.0,
-     "relacion_vph": 0.29,
+     "relacion_vph": 0.3,
      "fiabilidad": "N aceptable"
     },
     {
@@ -2892,17 +2944,17 @@
      "vph": 0.11,
      "pct_visto": 0.1,
      "comentarios": 0.0,
-     "relacion_vph": 0.31,
+     "relacion_vph": 0.33,
      "fiabilidad": "N aceptable"
     },
     {
      "rasgo": "protagonista",
      "valor": "felipe",
      "n": 7,
-     "vph": 0.13,
+     "vph": 0.11,
      "pct_visto": 1.5,
      "comentarios": 0.0,
-     "relacion_vph": 0.35,
+     "relacion_vph": 0.33,
      "fiabilidad": "N pequeño (<8)"
     }
    ],
@@ -2910,7 +2962,7 @@
     {
      "slug": "546_jambo_devolucion_paquete_ropa",
      "titulo": "CUANDO EL CHOLLO DE INTERNET LLEGA EN TALLA BEBÉ",
-     "vph": 9.44,
+     "vph": 8.9,
      "vistas": 2338,
      "pct_visto": 2.6,
      "comentarios": 0,
@@ -2923,22 +2975,24 @@
      }
     },
     {
-     "slug": "630_sabias_que_primer_sms_navidad",
-     "titulo": "EL PRIMER SMS DE LA HISTORIA DECÍA MERRY CHRISTMAS",
-     "vph": 4.27,
-     "vistas": 66,
-     "pct_visto": 20.9,
+     "slug": "641_jambo_tanda_ahorro_comunal",
+     "titulo": "CUANDO ORGANIZAN UNA TANDA DE AHORRO EN CASA",
+     "vph": 7.95,
+     "vistas": 78,
+     "pct_visto": 14.8,
      "comentarios": 0,
      "rasgos": {
-      "protagonista": "sindy",
+      "protagonista": "jambo",
+      "ambito": "dinero_de_casa",
+      "gancho_tipo": "conflicto_en_marcha",
       "franja_hora": "mañana(8-12)",
-      "franja_duracion": "45-60s"
+      "franja_duracion": ">60s"
      }
     },
     {
      "slug": "637_jambo_factura_luz_lectura_estimada",
      "titulo": "CUANDO LLEGA LA FACTURA ESTIMADA DE LA LUZ",
-     "vph": 4.12,
+     "vph": 2.29,
      "vistas": 77,
      "pct_visto": 10.1,
      "comentarios": 0,
@@ -6285,9 +6339,9 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 8.02,
+     "ver_medio_s": 7.88,
      "duracion_s": 24.101,
-     "pct_visto": 13.8,
+     "pct_visto": 13.6,
      "retencion_curva": null
     }
    }
@@ -6677,7 +6731,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 5.68,
+     "ver_medio_s": 4.94,
      "duracion_s": 24.6,
      "pct_visto": 16.7,
      "retencion_curva": null
@@ -7265,7 +7319,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 4.37,
+     "ver_medio_s": 4.0,
      "duracion_s": 23.201,
      "pct_visto": 0,
      "retencion_curva": null
@@ -7363,7 +7417,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 11.23,
+     "ver_medio_s": 10.53,
      "duracion_s": 23.301,
      "pct_visto": 16.5,
      "retencion_curva": null
@@ -7740,7 +7794,7 @@
    },
    "metricas": {
     "youtube": {
-     "vistas": 3211,
+     "vistas": 3212,
      "me_gusta": 39,
      "comentarios": 2,
      "compartidos": null,
@@ -8051,7 +8105,7 @@
      "guardados": 0,
      "ver_medio_s": 8.51,
      "duracion_s": 25,
-     "pct_visto": 5.1,
+     "pct_visto": 5.0,
      "retencion_curva": null
     }
    }
@@ -8474,17 +8528,6 @@
     "nombre_completo_dicho": "sindy"
    },
    "metricas": {
-    "instagram": {
-     "vistas": 162,
-     "me_gusta": 6,
-     "comentarios": 0,
-     "compartidos": 0,
-     "guardados": 0,
-     "ver_medio_s": 13.302,
-     "duracion_s": 57.2,
-     "pct_visto": 23.3,
-     "alcance": 149
-    },
     "youtube": {
      "vistas": 1023,
      "me_gusta": 11,
@@ -8715,7 +8758,7 @@
      "alcance": 450
     },
     "youtube": {
-     "vistas": 969,
+     "vistas": 970,
      "me_gusta": 10,
      "comentarios": 0,
      "compartidos": null,
@@ -8723,6 +8766,17 @@
      "ver_medio_s": null,
      "duracion_s": 61.0,
      "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 26.501,
+     "pct_visto": 0,
+     "retencion_curva": null
     }
    }
   },
@@ -8911,7 +8965,7 @@
      "alcance": 112
     },
     "youtube": {
-     "vistas": 464,
+     "vistas": 502,
      "me_gusta": 8,
      "comentarios": 0,
      "compartidos": null,
@@ -8960,8 +9014,8 @@
      "alcance": 116
     },
     "youtube": {
-     "vistas": 897,
-     "me_gusta": 11,
+     "vistas": 973,
+     "me_gusta": 13,
      "comentarios": 0,
      "compartidos": null,
      "guardados": null,
@@ -9020,7 +9074,7 @@
      "alcance": 104
     },
     "youtube": {
-     "vistas": 81,
+     "vistas": 83,
      "me_gusta": 1,
      "comentarios": 0,
      "compartidos": null,
@@ -9058,18 +9112,18 @@
    },
    "metricas": {
     "instagram": {
-     "vistas": 145,
+     "vistas": 147,
      "me_gusta": 2,
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 15.957,
+     "ver_medio_s": 15.768,
      "duracion_s": 50.9,
-     "pct_visto": 31.3,
-     "alcance": 127
+     "pct_visto": 31.0,
+     "alcance": 130
     },
     "youtube": {
-     "vistas": 601,
+     "vistas": 779,
      "me_gusta": 6,
      "comentarios": 0,
      "compartidos": null,
@@ -9129,8 +9183,8 @@
      "alcance": 111
     },
     "youtube": {
-     "vistas": 678,
-     "me_gusta": 15,
+     "vistas": 732,
+     "me_gusta": 16,
      "comentarios": 0,
      "compartidos": null,
      "guardados": null,
@@ -9147,6 +9201,66 @@
      "ver_medio_s": 6.69,
      "duracion_s": 24.301,
      "pct_visto": 8.6,
+     "retencion_curva": null
+    }
+   }
+  },
+  {
+   "slug": "634_sabias_que_velcro_de_perro",
+   "publicado": "2026-12-16T11:11:24+00:00",
+   "titulo": "EL VELCRO NACIÓ DE UN PERRO LLENO DE BARDANAS",
+   "ids": {
+    "instagram": "18151746385602852",
+    "youtube": "PGW0YYEHN6o",
+    "facebook": "1835215771509581"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": null,
+    "protagonista": "sindy",
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": "salon3d",
+    "hora_publicacion": 12,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": 47.6,
+    "franja_duracion": "45-60s",
+    "pregunta_existencial": true,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 134,
+     "me_gusta": 2,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 11.667,
+     "duracion_s": 47.6,
+     "pct_visto": 24.5,
+     "alcance": 120
+    },
+    "youtube": {
+     "vistas": 543,
+     "me_gusta": 7,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 48.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": null,
+     "duracion_s": 23.7,
+     "pct_visto": 0,
      "retencion_curva": null
     }
    }
@@ -9189,7 +9303,7 @@
      "alcance": 121
     },
     "youtube": {
-     "vistas": 895,
+     "vistas": 934,
      "me_gusta": 5,
      "comentarios": 0,
      "compartidos": null,
@@ -9199,14 +9313,14 @@
      "pct_visto": null
     },
     "tiktok": {
-     "vistas": 69,
+     "vistas": 70,
      "me_gusta": 10,
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 1,
-     "ver_medio_s": 7.89,
+     "ver_medio_s": 8.06,
      "duracion_s": 24.101,
-     "pct_visto": 10.4,
+     "pct_visto": 10.3,
      "retencion_curva": null
     }
    }
@@ -9243,14 +9357,14 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 11.776,
+     "ver_medio_s": 11.695,
      "duracion_s": 68.3,
-     "pct_visto": 17.2,
+     "pct_visto": 17.1,
      "alcance": 138
     },
     "youtube": {
-     "vistas": 953,
-     "me_gusta": 10,
+     "vistas": 961,
+     "me_gusta": 11,
      "comentarios": 0,
      "compartidos": null,
      "guardados": null,
@@ -9309,7 +9423,7 @@
      "alcance": 107
     },
     "youtube": {
-     "vistas": 12,
+     "vistas": 22,
      "me_gusta": 0,
      "comentarios": 0,
      "compartidos": null,
@@ -9369,7 +9483,7 @@
      "alcance": 104
     },
     "youtube": {
-     "vistas": 104,
+     "vistas": 135,
      "me_gusta": 1,
      "comentarios": 0,
      "compartidos": null,
@@ -9384,9 +9498,9 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 5.18,
+     "ver_medio_s": 5.07,
      "duracion_s": 23.6,
-     "pct_visto": 2.8,
+     "pct_visto": 2.6,
      "retencion_curva": null
     }
    }
@@ -9423,13 +9537,13 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 11.241,
+     "ver_medio_s": 11.215,
      "duracion_s": 60.9,
-     "pct_visto": 18.5,
+     "pct_visto": 18.4,
      "alcance": 112
     },
     "youtube": {
-     "vistas": 1079,
+     "vistas": 1080,
      "me_gusta": 14,
      "comentarios": 0,
      "compartidos": null,
@@ -9444,9 +9558,9 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 5.47,
+     "ver_medio_s": 12.73,
      "duracion_s": 24.9,
-     "pct_visto": 0,
+     "pct_visto": 33.3,
      "retencion_curva": null
     }
    }
@@ -9478,15 +9592,15 @@
    },
    "metricas": {
     "instagram": {
-     "vistas": 145,
+     "vistas": 198,
      "me_gusta": 3,
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 19.559,
+     "ver_medio_s": 18.388,
      "duracion_s": 67.0,
-     "pct_visto": 29.2,
-     "alcance": 136
+     "pct_visto": 27.4,
+     "alcance": 185
     },
     "youtube": {
      "vistas": 0,
@@ -9499,15 +9613,113 @@
      "pct_visto": null
     },
     "tiktok": {
-     "vistas": 1,
+     "vistas": 4,
      "me_gusta": 0,
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 2.87,
+     "ver_medio_s": 1.84,
      "duracion_s": 28.5,
      "pct_visto": 0,
      "retencion_curva": null
+    }
+   }
+  },
+  {
+   "slug": "641_jambo_tanda_ahorro_comunal",
+   "publicado": "2026-12-16T07:49:15+00:00",
+   "titulo": "CUANDO ORGANIZAN UNA TANDA DE AHORRO EN CASA",
+   "ids": {
+    "instagram": "18461877781123321",
+    "youtube": "aRVrNGuEfPM",
+    "facebook": "1166075569491793"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": 178,
+    "protagonista": "jambo",
+    "ambito": "dinero_de_casa",
+    "gancho_tipo": "conflicto_en_marcha",
+    "escenario": "salon2",
+    "hora_publicacion": 8,
+    "franja_hora": "mañana(8-12)",
+    "duracion_s": 66.1,
+    "franja_duracion": ">60s",
+    "pregunta_existencial": true,
+    "caso_real": true,
+    "coletilla": true,
+    "nombre_completo_dicho": "sindy"
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 146,
+     "me_gusta": 3,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 18.528,
+     "duracion_s": 66.1,
+     "pct_visto": 28.0,
+     "alcance": 125
+    },
+    "youtube": {
+     "vistas": 10,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 67.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 78,
+     "me_gusta": 10,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 8.46,
+     "duracion_s": 26.501,
+     "pct_visto": 14.8,
+     "retencion_curva": null
+    }
+   }
+  },
+  {
+   "slug": "642_jambo_paquete_abierto_devolucion_rota",
+   "publicado": "2026-12-16T16:12:45+00:00",
+   "titulo": "CUANDO DEVUELVES UN PAQUETE QUE YA HAS USADO",
+   "ids": {
+    "instagram": "18021846581745661",
+    "youtube": "f2Y99K0xcXQ",
+    "facebook": "2676040246190534"
+   },
+   "rasgos": {
+    "tipo": "jambo",
+    "capitulo": 180,
+    "protagonista": "jambo",
+    "ambito": "compras",
+    "gancho_tipo": "conflicto_en_marcha",
+    "escenario": "portal",
+    "hora_publicacion": 17,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": 59.6,
+    "franja_duracion": "45-60s",
+    "pregunta_existencial": true,
+    "caso_real": true,
+    "coletilla": true,
+    "nombre_completo_dicho": "rosa"
+   },
+   "metricas": {
+    "youtube": {
+     "vistas": 11,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 60.0,
+     "pct_visto": null
     }
    }
   },
@@ -9798,7 +10010,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 11.87,
+     "ver_medio_s": 2.0,
      "duracion_s": 28.183,
      "pct_visto": 0,
      "retencion_curva": null
@@ -9945,7 +10157,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 5.33,
+     "ver_medio_s": 4.5,
      "duracion_s": 76.434,
      "pct_visto": 0,
      "retencion_curva": null
@@ -10087,7 +10299,7 @@
      "pct_visto": null
     },
     "tiktok": {
-     "vistas": 196,
+     "vistas": 197,
      "me_gusta": 1,
      "comentarios": 0,
      "compartidos": 0,
@@ -10223,17 +10435,6 @@
     "nombre_completo_dicho": null
    },
    "metricas": {
-    "instagram": {
-     "vistas": 61,
-     "me_gusta": 1,
-     "comentarios": 0,
-     "compartidos": 0,
-     "guardados": 0,
-     "ver_medio_s": 2.198,
-     "duracion_s": null,
-     "pct_visto": null,
-     "alcance": 57
-    },
     "youtube": {
      "vistas": 6,
      "me_gusta": 0,
@@ -10284,18 +10485,18 @@
    },
    "metricas": {
     "instagram": {
-     "vistas": 29,
+     "vistas": 32,
      "me_gusta": 1,
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 3.099,
+     "ver_medio_s": 3.253,
      "duracion_s": null,
      "pct_visto": null,
-     "alcance": 21
+     "alcance": 26
     },
     "youtube": {
-     "vistas": 4,
+     "vistas": 7,
      "me_gusta": 0,
      "comentarios": 0,
      "compartidos": null,
@@ -10313,6 +10514,66 @@
      "ver_medio_s": 0.67,
      "duracion_s": 33.858,
      "pct_visto": 0,
+     "retencion_curva": null
+    }
+   }
+  },
+  {
+   "slug": "811_secretario_hablas_organiza_dia",
+   "publicado": "2026-12-16T12:54:16+00:00",
+   "titulo": "Hablas. Tu secretario organiza el día.",
+   "ids": {
+    "instagram": "18141567925710610",
+    "youtube": "ePc-GdLK4MU",
+    "facebook": "1197178559514360"
+   },
+   "rasgos": {
+    "tipo": "promo_o_otro",
+    "capitulo": null,
+    "protagonista": null,
+    "ambito": null,
+    "gancho_tipo": null,
+    "escenario": null,
+    "hora_publicacion": 13,
+    "franja_hora": "tarde(13-17)",
+    "duracion_s": null,
+    "franja_duracion": null,
+    "pregunta_existencial": null,
+    "caso_real": null,
+    "coletilla": null,
+    "nombre_completo_dicho": null
+   },
+   "metricas": {
+    "instagram": {
+     "vistas": 1,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 0.416,
+     "duracion_s": null,
+     "pct_visto": null,
+     "alcance": 1
+    },
+    "youtube": {
+     "vistas": 0,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": null,
+     "guardados": null,
+     "ver_medio_s": null,
+     "duracion_s": 37.0,
+     "pct_visto": null
+    },
+    "tiktok": {
+     "vistas": 33,
+     "me_gusta": 0,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": 0,
+     "ver_medio_s": 2.39,
+     "duracion_s": 36.29,
+     "pct_visto": 3.1,
      "retencion_curva": null
     }
    }
@@ -10659,7 +10920,7 @@
      "comentarios": 0,
      "compartidos": 0,
      "guardados": 0,
-     "ver_medio_s": 3.81,
+     "ver_medio_s": 3.77,
      "duracion_s": 15.211,
      "pct_visto": 4.3,
      "retencion_curva": null
@@ -11479,19 +11740,7 @@
     "coletilla": null,
     "nombre_completo_dicho": "felipe"
    },
-   "metricas": {
-    "instagram": {
-     "vistas": 125,
-     "me_gusta": 2,
-     "comentarios": 0,
-     "compartidos": 0,
-     "guardados": 0,
-     "ver_medio_s": 10.52,
-     "duracion_s": 70.57,
-     "pct_visto": 14.9,
-     "alcance": 113
-    }
-   }
+   "metricas": {}
   },
   {
    "slug": "rec580_expres5_rebajas_precio_de_antes",
