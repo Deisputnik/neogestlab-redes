@@ -1,0 +1,241 @@
+{
+  "slug": "rosa-menu-dieta-casqueria",
+  "set": "cocina2",
+  "hora": 14,
+  "moraleja": "El ahorro por capricho siempre sale caro al estómago.",
+  "recuerdo": "Concha sigue encendiendo las estufas de butano que compró tras ignorar la derrama del tejado.",
+  "titulo_fijo": "CUANDO TU PADRE TE CONTROLA EL MENÚ DE LA SEMANA",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién se comerá la casquería barata comprada por el padre?",
+  "giro": "El padre de Rosa compró cien kilos de casquería caducada para no gastar en verduras.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Aplica la fórmula virales 25 sobre comidas de casa e imposición familiar absurdamente cruda.",
+  "ambito": "casa",
+  "chiste_base": "Una hija intenta hacer dieta saludable pero su padre tacaño la obliga a comer vísceras baratas.",
+  "resumen": "Rosa quiere imponer comida sana en casa y Neo revela que su padre gastó el presupuesto en casquería en mal estado.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡No me des más casquería de esa podrida!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "¡Apaga esa estufa de butano que huele raro!",
+      "por_que_hace_gracia": "Concha interrumpe la bronca culinaria protestando por el tufo a gas."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "susurra",
+      "t": "Eso del olor a tripa es del corasón.",
+      "por_que_hace_gracia": "El padre justifica la peste a vísceras acusando achaques cardíacos.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "risa": true,
+      "t": "¡Cómeme los huevos! ¡Prefiero pasar hambre a comer tripas!",
+      "por_que_hace_gracia": "Rosa prefiere la inanición antes que tragar la casquería de su padre.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe sienta cátedra nutricional citando vídeos de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Tráeme casquería.",
+      "por_que_hace_gracia": "El Pintas se apunta a comer oreja regalada mezclando sus muletillas."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "giro": true,
+      "risa": true,
+      "t": "¡El padre de Rosa Melano compró casquería pura!",
+      "por_que_hace_gracia": "Sindy destapa la compra masiva de vísceras infectas almacenadas en la cocina."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Que el trasto de Neo resuelva este desastre!",
+      "por_que_hace_gracia": "Rosa responsabiliza al robot de la acumulación de despojos alimenticios.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas pide limosna para compensar el mal trago de la cena."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el padre compró casquería barata y el congelador reventó.",
+      "por_que_hace_gracia": "Neo demuestra la ruina matemática del ahorro absurdo del padre."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El ahorro por capricho siempre sale caro al estómago.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 194,
+  "titulo_capitulo": "Rosa busca su espacio",
+  "avance_siguiente": "Siguiente: El Pintas revende freidoras de aire rotas en el rellano del segundo.",
+  "origen_revelado": "Rosa recuerda que su padre vendió la bici de su infancia para comprar casquería.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "informe de consumo sobre alimentación de hogar",
+    "resumen": "Conflictos familiares por recortes de presupuesto en la compra semanal de comida."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "comida",
+    "texto": "¿La verdura cara sienta peor que la oreja gratis?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "gancho_favorito": "¿Eres de comer ensalada pija o de comer lo que manda tu padre?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "¡Cómeme los huevos! ¡Prefiero pasar hambre a comer tripas!",
+      "por_que_incomoda": "Ver a una familia humilde al borde de la inanición por no comer vísceras en mal estado."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: el padre compró casquería barata y el congelador reventó.",
+      "por_que_incomoda": "El desperdicio violento de dinero en comida en mal estado."
+    }
+  ],
+  "siembra": {
+    "palabra": "casquería"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "Cien kilos de casquería pudriéndose tras reventar el congelador."
+    }
+  ],
+  "premisa_una_frase": "Rosa quiere comprar ensalada sana pero su padre la obliga a comer casquería barata y terminan rompiendo la nevera.",
+  "protagonista": "rosa",
+  "lio_del_protagonista": "Rosa intenta decidir el menú de su casa y su padre anula su autoridad comprando vísceras al por mayor.",
+  "aporta": {
+    "padre": "Impone la oreja de cerdo sobre la ensalada con seseo.",
+    "felipe": "Sentencia que el aguacate arruina la economía doméstica.",
+    "sindy": "Descubre los sacos de casquería almacenados.",
+    "jambo": "Pide un plato de casquería gratis con limosna.",
+    "conchaqueton": "Aplaza probar el menú para la semana que viene.",
+    "neo": "Calcula el coste real del supuesto ahorro en comida."
+  },
+  "continuidad": "Concha sigue encendiendo las estufas de butano que compró tras ignorar la derrama del tejado.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "felipe": "Lo vi en Tok Tok."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-16T17:17:07Z",
+  "corregido_en_ronda": 2
+}

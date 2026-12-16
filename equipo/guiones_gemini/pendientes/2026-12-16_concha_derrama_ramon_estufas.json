@@ -1,0 +1,209 @@
+{
+  "slug": "concha-derrama-ramon-estufas",
+  "set": "salon2",
+  "hora": 16,
+  "moraleja": "El aplazamiento no mata la deuda, solo la abriga.",
+  "recuerdo": "Sindy retoma la mentira del congelador en el portal que Rosa tuvo que desenchufar ayer.",
+  "titulo_fijo": "CUANDO DEJAS LA DERRAMA PARA LA SEMANA QUE VIENE",
+  "bucle_visual": "",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Cómo piensa pagar Concha la derrama del tejado sin dinero?",
+  "giro": "Concha gastó el dinero de la derrama en comprar tres estufas de caliente.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Aplica la fórmula de dinero_de_casa con obstáculo de frío y morosidad entrañable.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Una vecina aplaza una derrama comunitaria urgente para gastarse el fondo en calentarse sola.",
+  "resumen": "Concha ignora el cobro de la derrama del tejado hablando con su bolsa de agua y Neo demuestra que se compró estufas con el dinero.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "llora",
+      "t": "¡La derrama del tejado no se paga hoy!",
+      "p": [
+        "conchaqueton",
+        "rosa"
+      ],
+      "plano": "general"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Igual que la mentira del congelador que desenchufaste ayer!",
+      "por_que_hace_gracia": "Sindy le echa en cara las trampas recientes en mitad de la reunión."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "risa": true,
+      "t": "¡Concha Quetón, el tejado se cae a pedazos!",
+      "por_que_hace_gracia": "Rosa exige el pago inmediato amenazando con el derrumbe del edificio.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Con mandar un burofax se frena. Está estudiado.",
+      "por_que_hace_gracia": "Felipe sugiere solucionar filtraciones de agua mandando cartas oficiales."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "susurra",
+      "t": "Eso de la derrama en el techo es del corasón.",
+      "por_que_hace_gracia": "El padre atribuye una gotera del edificio a un fallo cardíaco colectivo.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha recurre a su aplazamiento clásico frente al cobrador."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo tejas.",
+      "por_que_hace_gracia": "El Pintas intenta colocar tejas robadas para la obra comunitaria."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "set": "portal",
+      "giro": true,
+      "risa": true,
+      "t": "¡Gasté toda la derrama en tres estufas de caliente!",
+      "por_que_hace_gracia": "Concha confiesa haber desviado el fondo común para calentarse los pies."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas pide limosna aprovechando que Concha confiesa el gasto."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la derrama eran cincuenta euros. Concha compró estufas y tiene frío.",
+      "por_que_hace_gracia": "Neo revela el desastre financiero de gastar más para terminar pasando el mismo frío."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "El aplazamiento no mata la deuda, solo la abriga.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 193,
+  "titulo_capitulo": "Ramón no paga la derrama",
+  "avance_siguiente": "Siguiente: Rosa Melano intenta alquilar la azotea para sacarle rendimiento a su padre.",
+  "origen_revelado": "Concha cuenta que llama Ramón a su bolsa desde la helada del ochenta y cinco.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Impayos de derramas comunitarias destinadas a reparaciones térmicas y de tejado."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "calefacción",
+    "texto": "¿Si caliento la casa con deudas, sube la temperatura?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "felipe": "Está estudiado."
+  },
+  "gancho_favorito": "¿Eres de los que pagan la derrama o de los que hablan con la bolsa de agua?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Concha Quetón, el tejado se cae a pedazos!",
+      "por_que_incomoda": "Asumir la ruina física de la casa común a chillidos."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: la derrama eran cincuenta euros. Concha compró estufas y tiene frío.",
+      "por_que_incomoda": "Malgastar el dinero común de la comunidad para terminar pasando el mismo frío."
+    }
+  ],
+  "siembra": {
+    "palabra": "derrama"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Concha debe la derrama del tejado tras gastarlo en estufas."
+    }
+  ],
+  "premisa_una_frase": "Concha aplaza el pago de la derrama del tejado echándole la culpa a su bolsa Ramón y el administrador amenaza con ejecutar la deuda.",
+  "protagonista": "conchaqueton",
+  "lio_del_protagonista": "A Concha le vence el último aviso de la derrama y pretende pagar al albañil con excusas térmicas.",
+  "aporta": {
+    "rosa": "Reclama el dinero de la derrama con gritos.",
+    "felipe": "Propone enviar burofaxes vacíos para ganar tiempo.",
+    "padre": "Dice que la gotera del tejado viene del corasón.",
+    "jambo": "Intenta vender tejas usadas sacadas de otra obra.",
+    "sindy": "Descubre las estufas compradas con la derrama.",
+    "neo": "Desglosa la compra absurda frente a la deuda."
+  },
+  "continuidad": "Sindy retoma la mentira del congelador en el portal que Rosa tuvo que desenchufar ayer.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "conchaqueton": "Eso lo arreglamos la semana que viene.",
+    "felipe": "Está estudiado."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-16T17:17:07Z",
+  "corregido_en_ronda": 2
+}
