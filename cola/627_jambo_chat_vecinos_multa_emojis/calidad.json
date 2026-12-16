@@ -1,0 +1,30 @@
+{
+  "aprobado": false,
+  "nota": 78,
+  "motivos": [
+    "Fallo de pronunciación y discrepancia de audio en control_audio.json: la locución pronuncia 'Neo y Slab' en lugar de 'Neogest Lab' en la frase de Sindy ('Esto de Neogest Lab lo destapa rápido').",
+    "control_audio.json reporta aprobado=false debido al bloqueo de voz."
+  ],
+  "como_arreglarlo": "CREADOR / TÉCNICO: Regenerar el audio de la réplica de Sindy para corregir la pronunciación de 'Neogest Lab' y volver a renderizar el episodio.",
+  "comentario": "La pieza tiene buen gancho y estructura cómica con giro claro, pero no se puede aprobar debido al fallo de pronunciación en la voz del personaje que desvirtúa el nombre de la marca.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío en el segundo 0 exigiendo 5 euros por abrir un enlace, planteando un conflicto económico inmediato."
+  },
+  "fecha": "2026-12-16T11:11:27Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-13T22:17:19+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
