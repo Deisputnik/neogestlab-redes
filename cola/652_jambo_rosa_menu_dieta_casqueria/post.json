@@ -1,0 +1,59 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando tu padre te controla el menú de la semana\nMándaselo a ese de tu casa que siempre lo lía.\n¿Quién se comerá la casquería barata comprada por el padre? Contesta con una palabra.\nSiguiente: El Pintas revende freidoras de aire rotas en el rellano del segundo. Sigue @neogestlab para no perdértelo.\n#vidadecasa #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-18T08:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr18 (equipo/casos_reales.md): informe de consumo sobre alimentación de hogar"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr18 (equipo/casos_reales.md), anonimizado: Conflictos familiares por recortes de presupuesto en la compra semanal de comida. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿La verdura cara sienta peor que la oreja gratis?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: El Pintas revende freidoras de aire rotas en el rellano del segundo.",
+  "youtube": {
+    "titulo": "Cuando tu padre te controla el menú de la 🏠 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa quiere imponer comida sana en casa y Neo revela que su padre gastó el presupuesto en casquería en mal estado. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "casa",
+      "familia"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando tu padre te controla el menú de la semana\nCompártelo con ese de tu casa que siempre lo lía 😂\n¿Quién se comerá la casquería barata comprada por el padre? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 194,
+  "titulo_capitulo": "Rosa busca su espacio",
+  "gancho_favorito": "¿Eres de comer ensalada pija o de comer lo que manda tu padre?",
+  "renderizado": "2026-12-16T18:08:47+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/652_jambo_rosa_menu_dieta_casqueria_corto.mp4"
+  },
+  "_duracion_s": 54.9,
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2026-12-22T16:30:00+01:00",
+  "prioridad_padre": true,
+  "asset": "652_jambo_rosa_menu_dieta_casqueria.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/652_jambo_rosa_menu_dieta_casqueria.mp4"
+}

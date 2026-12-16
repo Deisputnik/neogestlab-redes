@@ -7,113 +7,132 @@
     "titulo_capitulo": "La póliza de Felipe",
     "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL SEGURO",
     "gancho_tipo": "amenaza_con_plazo",
-    "promesa": "Felipe debe cancelar el seguro urgente hoy.",
-    "giro": "El comercial me vendió un seguro contra meteoritos.",
+    "promesa": "Felipe debe cancelar el seguro del piso hoy.",
+    "giro": "El seguro que contraté cubre impactos de meteoritos en Nicaragua.",
     "marca": false,
     "nombre_completo_dicho": "felipe",
     "por_que_funcionara": "Aplica la fórmula de conflicto con cobros bancarios.",
     "ambito": "dinero_de_casa",
     "chiste_base": "Un hombre intenta cancelar un seguro que no usa pero por no saber decir que no termina contratando coberturas absurdas.",
     "resumen": "Felipe intenta cancelar el seguro del piso pero descubre que aceptó renovarlo con extras absurdos por teléfono.",
-    "premisa_una_frase": "Felipe intenta cancelar el seguro del hogar para ahorrar pero aceptó por teléfono una renovación absurda con cobertura contra meteoritos.",
+    "premisa_una_frase": "Felipe intenta cancelar el seguro del hogar para ahorrar pero termina pagando una póliza absurda contra meteoritos.",
     "protagonista": "felipe",
-    "lio_del_protagonista": "Felipe debe dar de baja el seguro hoy.",
+    "lio_del_protagonista": "Felipe quiere cancelar su seguro de hogar hoy pero no sabe negociar por teléfono.",
     "aporta": {
-      "rosa": "Le exige el recibo cancelado urgentemente.",
-      "sindy": "Destapa que Felipe dijo sí a todo.",
-      "padre": "Opina sobre el seguro.",
-      "jambo": "Pide calderilla para sus hijos.",
-      "conchaqueton": "Pospone los pagos del seguro.",
-      "neo": "Analiza el coste del seguro absurdo."
+      "rosa": "Le exige pagar el agua pendiente antes del seguro.",
+      "sindy": "Le echa en cara su cobardía por teléfono.",
+      "padre": "Achaca el problema del seguro al corasón.",
+      "jambo": "Le pide limosna mientras discuten la póliza.",
+      "conchaqueton": "Propone posponer la baja de la póliza.",
+      "neo": "Calcula el desastre financiero de la póliza."
     },
-    "continuidad": "Rosa exige pagar el agua comunitaria pendiente.",
+    "continuidad": "Rosa exige a Felipe pagar el agua comunitaria pendiente que quedó debiendo ayer.",
     "guino_pais": "NI",
     "escenas": [
       {
         "e": "gancho",
         "h": "felipe",
         "emo": "miedo",
-        "t": "¡Rosa, el seguro me cobra trescientos hoy!"
+        "t": "¡La póliza del seguro me arruina hoy!"
       },
       {
         "e": "gag",
         "h": "rosa",
         "emo": "enfado",
-        "t": "¡Paga el agua comunitaria y deja ese seguro!",
-        "por_que_hace_gracia": "La presión económica por deudas pequeñas genera tensión.",
-        "risa": true
+        "risa": true,
+        "t": "¡Primero paga el agua comunitaria pendiente que debes desde ayer!",
+        "por_que_hace_gracia": "Priorizar deudas caseras ridículas ante un pánico financiero grave de un seguro."
       },
       {
         "e": "gag",
         "h": "padre",
         "emo": "susurra",
-        "t": "Eso es del corasón, no pagues, hijo.",
-        "por_que_hace_gracia": "El padre patologiza absurdamente cualquier gestión financiera."
-      },
-      {
-        "e": "gag",
-        "h": "jambo",
-        "emo": "chulea",
-        "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
-        "por_que_hace_gracia": "El Jambo interrumpe el conflicto con demandas pedestres."
-      },
-      {
-        "e": "gag",
-        "h": "conchaqueton",
-        "emo": "cansado",
-        "t": "Eso lo arreglamos la semana que viene, Felipe.",
-        "por_que_hace_gracia": "La inacción deliberada ante problemas urgentes frustra al protagonista."
-      },
-      {
-        "e": "gag",
-        "h": "sindy",
-        "emo": "ironia",
-        "t": "¡Dijiste sí a todo por pura cobardía, tonto!",
-        "por_que_hace_gracia": "La honestidad brutal expone la debilidad de Felipe."
+        "t": "Ese dolor de cabesa con el banco eso es del corasón.",
+        "por_que_hace_gracia": "Diagnóstico médico absurdo en seseo ante un problema bancario urgente."
       },
       {
         "e": "gag",
         "h": "felipe",
         "emo": "grita",
+        "t": "¡Es que me cobran trescientos euros por renovar el contrato!",
+        "por_que_hace_gracia": "El pánico real por cobros automáticos inflados por teléfono."
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "emo": "ironia",
+        "t": "¡Aceptaste la cobertura completa por cobarde y no saber decir no!",
+        "por_que_hace_gracia": "La burla directa sobre la falta de carácter del protagonista."
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "set": "pasillo3d",
+        "emo": "chulea",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos, ¡pero qué dices, loco!",
+        "por_que_hace_gracia": "El Jambo pidiendo limosna con sus muletillas en medio del lío."
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "emo": "grita",
+        "t": "¡El comercial telefónico no me dejaba colgar la llamada hoy!",
+        "por_que_hace_gracia": "La incapacidad vergonzosa de colgar una llamada de ventas agresiva."
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "emo": "cansado",
+        "t": "Eso lo arreglamos la semana que viene con una reclamación oficial.",
+        "por_que_hace_gracia": "La recomendación inútil de aplazar un cobro que vence hoy."
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "sorpresa",
         "giro": true,
         "risa": true,
-        "t": "¡Pero qué dices, loco! ¡Contraté un seguro absurdo!",
-        "por_que_hace_gracia": "La revelación de la estupidez propia escalando el problema."
+        "t": "¡Pero qué dices, loco! ¡El seguro cubre meteoritos en Nicaragua!",
+        "por_que_hace_gracia": "Revelación absurda de la póliza contratada que cubre catástrofes lejanas."
       },
       {
         "e": "remate",
         "h": "neo",
         "emo": "seco",
-        "t": "Tu seguro contra meteoritos cuesta trescientos, ¡qué seguro!",
-        "por_que_hace_gracia": "La humillación lógica al reiterar el gasto absurdo."
+        "t": "Tu seguro en Nicaragua contra meteoritos cuesta trescientos euros hoy.",
+        "por_que_hace_gracia": "La confirmación fría del robot sobre el gasto inútil del seguro."
       }
     ],
-    "moraleja": "No seas cobarde al contratar seguros absurdos.",
+    "moraleja": "Revisa siempre la letra pequeña antes de firmar.",
     "recuerdo": "Concha recuerda la manta que compró ayer.",
-    "avance_siguiente": "Sindy investiga el gasto eléctrico de Rosa.",
+    "avance_siguiente": "Mañana Sindy Entes descubre una deuda secreta en su factura de la luz.",
     "origen_revelado": null,
     "caso_real": {
       "caso_id": "cr23",
       "tipo_fuente": "nota prensa",
-      "resumen": "Usuario renueva póliza por no decir no."
+      "resumen": "Un cliente contrata por teléfono una póliza no deseada por no saber cancelar la llamada."
     },
-    "pregunta_final": "¿Debo asegurar mi vida contra caídas fatales?",
-    "respuesta_neo": "Sin créditos de uso.",
+    "pregunta_final": {
+      "id": "pf186",
+      "tema": "seguros",
+      "texto": "¿Debo contratar un seguro contra la mala suerte en los negocios?",
+      "respuesta_neo": "Sin créditos de uso."
+    },
     "coletillas": {
       "jambo": "Dame algo, por mis hijos",
       "conchaqueton": "Eso lo arreglamos la semana que viene."
     },
-    "gancho_favorito": "¡Felipe, el seguro me cobra trescientos hoy!",
+    "gancho_favorito": "¿Quién crees que cometió el peor error con el seguro del hogar?",
     "golpes_humor_negro": [
       {
         "escena": 2,
-        "frase": "¡Paga el agua comunitaria y deja ese seguro!",
-        "por_que_incomoda": "La miseria cotidiana de priorizar recibos básicos."
+        "frase": "¡Primero paga el agua comunitaria pendiente que debes desde ayer!",
+        "por_que_incomoda": "Priorizar deudas comunitarias frente al pánico financiero."
       },
       {
-        "escena": 8,
-        "frase": "Tu seguro contra meteoritos cuesta trescientos, ¡qué seguro!",
-        "por_que_incomoda": "La burla fría sobre la ruina financiera ajena."
+        "escena": 10,
+        "frase": "Tu seguro en Nicaragua contra meteoritos cuesta trescientos euros hoy.",
+        "por_que_incomoda": "La frialdad ante el cobro de un seguro inútil."
       }
     ],
     "siembra": {
@@ -142,7 +161,7 @@
   "coletillas_nuevas": {},
   "fuente": "gemini",
   "generado": "2026-12-15T18:16:42Z",
-  "_reparaciones": 1,
+  "_reparaciones": 3,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
@@ -180,6 +199,6 @@
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-15T18:28:59Z"
+    "fecha": "2026-12-16T01:48:06Z"
   }
 }

@@ -7,3 +7,4 @@
 - Requiere permiso (15/12/2026): Facebook rechaza el primer comentario con el enlace de prueba (`HTTP 403 pages_manage_engagement`) en los 76 reels publicados desde el 22/11, así que Facebook no lleva ningún enlace; hace falta que concedas ese permiso a la app de Meta (revisión de la app) y renueves el token de la página.
 - Calidad en respaldo Gemini (15/12/2026): revisar saldo/clave de Anthropic.
 - Decisión (16/12/2026): las promos con pregunta o eslogan de apertura (807, 810 y 811) pierden del 52 al 94 % al principio y la 811 hizo 7 vistas; 812 sale el 17/12 y 813 el 18/12 con el mismo tipo de apertura. Decidir si se posponen y se sacan Jambo en su hueco de las 13:40 hasta rehacer la apertura con una situación «Cuando…» (el re-render es código fuera de main).
+- Calidad en respaldo Gemini (16/12/2026): revisar saldo/clave de Anthropic.

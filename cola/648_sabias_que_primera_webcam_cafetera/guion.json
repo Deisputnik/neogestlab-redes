@@ -1,0 +1,168 @@
+{
+  "slug": "primera_webcam_cafetera",
+  "set": "bar",
+  "hora": 11,
+  "titulo_fijo": "LA PRIMERA WEBCAM DE LA HISTORIA ENFOCABA UNA CAFETERA",
+  "moraleja": "Si no hay café el trabajo no camina.",
+  "titular_post": "¿Sabías que la primera webcam de la historia se inventó solo para vigilar una cafetera?",
+  "resumen": "Neo explica cómo unos investigadores de Cambridge inventaron la primera webcam para no dar paseos en vano a por café.",
+  "hecho_id": "primera_webcam_cafetera",
+  "pregunta_final": {
+    "jambo": "¿Si apunto una cámara a la nevera se llena sola?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que la primera webcam grababa una cafetera?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que la primera webcam grababa una cafetera?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Eso es verdad. Lo vi en Tok Tok el martes.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Eso es verdad. Lo vi en Tok Tok el martes."
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: En mil novecientos noventa y uno, en Cambridge apuntaron una cámara a la cafetera para ver el café.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: En mil novecientos noventa y uno, en Cambridge apuntaron una cámara a la cafetera para ver el café.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "En mil novecientos noventa y tres esa cafetera pasó a verse por la web.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "En mil novecientos noventa y tres esa cafetera pasó a verse por la web.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Tanta ciencia solo para no levantarse de la silla.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Tanta ciencia solo para no levantarse de la silla.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Pues a mi termo le voy a poner otra webcam.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": true,
+      "v": "Pues a mi termo le voy a poner otra webcam."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Ninguna webcam va a llenar tu cafetera vacía.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Ninguna webcam va a llenar tu cafetera vacía."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si no hay café el trabajo no camina.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Si no hay café el trabajo no camina."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si apunto una cámara a la nevera se llena sola?",
+      "t": "¿Si apunto una cámara a la nevera se llena sola?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Universidad de Cambridge (Laboratorio de Computación)",
+    "BFI",
+    "History of Information",
+    "MIT Technology Review"
+  ],
+  "hecho_dato": "En 1991, unos investigadores de la Universidad de Cambridge apuntaron una cámara a la cafetera del pasillo para saber desde su mesa si quedaba café. Fue la primera webcam, y en 1993 pasó a verse por la web.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-16T01:42:26Z"
+}

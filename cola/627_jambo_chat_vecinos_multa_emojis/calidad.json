@@ -1,26 +1,29 @@
 {
   "aprobado": false,
-  "nota": 70,
+  "nota": 75,
   "motivos": [
-    "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' en vez de 'Esto de Neogest Lab lo destapa rápido' (bloqueo mecánico: faltan ['neogestlab'], sobran ['neo','y','slab']). No es jerga que Whisper ignore ('illo','pa',tacos): es el nombre de la marca mal pronunciado por el motor ElevenLabs, ininteligible/erróneo en el minuto ~0:44. Rechazo automático según equipo/roles/calidad.md ('voz ininteligible... = rechazo').",
-    "Esa misma réplica ('Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!') es además relleno expositivo: no aporta un chiste con mecanismo, solo anuncia que interviene Neo, rozando además sonar a mención publicitaria de la marca en boca de un personaje."
+    "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest Lab'."
   ],
-  "como_arreglarlo": "CREADOR: regenerar solo el audio de la frase de Sindy '¡Coño! ... Esto de Neogest Lab lo destapa rápido. ¡Que lo resuelva el Neo!' con ElevenLabs forzando la pronunciación correcta de 'Neogest Lab' (o reescribir la frase para evitar que el TTS fragmente la marca, p. ej. separar en SSML o usar 'Neogest' y 'Lab' como una sola palabra sin espacio problemático), volver a renderizar esa escena y repasar con control_audio.py antes de reenviar a Calidad. El resto del episodio (técnica, marca, V1-V7, gancho y risas) ya está correcto y no hace falta tocarlo.",
-  "gancho_segundo_cero": {
-    "cumple": true,
-    "por_que": "La primera frase '¡Cinco euros por abrir ese enlace!' (6 palabras) está en mitad del lío, con una cifra de dinero concreta, y plantea la pregunta de si esa multa es legítima o un abuso de Rosa, que solo se resuelve en el remate de Neo cuando se descubre que el cobro iba a su propia cuenta."
-  },
+  "como_arreglarlo": "CREADOR / RENDER: Regenerar el audio de la réplica de Sindy para que pronuncie adecuadamente 'Neogest Lab' y volver a renderizar el episodio.",
+  "comentario": "La pieza presenta un gancho potente y buen ritmo humorístico, pero se rechaza debido a un error de pronunciación sintética en la marca Neogest Lab que invalida el control de audio.",
   "risas_detectadas": [
     {
-      "frase": "Felipe Lotas, pagar por respirar es tu afición favorita.",
-      "mecanismo": "Verdad que nadie quería oír: Sindy retrata con crudeza la pasividad resignada de Felipe ante los abusos económicos de Rosa, en forma de pulla directa con nombre y apellido."
+      "frase": "¡Coño! El enlace del cobro tiene el alias bancario de Rosa.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
     },
     {
-      "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Cobrar en el portal es mío.",
-      "mecanismo": "Lógica absurda defendida en serio / el que saca tajada: el Pintas se indigna porque Rosa le hace competencia desleal en su propio timo del portal, reclamando el monopolio del chantaje como un derecho legítimo."
+      "frase": "Dato: cuarenta euros recaudados por ese enlace. Rosa cobró hasta por sus propios audios.",
+      "mecanismo": "literalidad y cifra exacta"
     }
   ],
-  "fecha": "2026-12-13T23:02:34Z",
-  "revisor": "Calidad (API)",
-  "render": "2026-12-13T22:17:19+00:00"
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero exigiendo dinero por un conflicto concreto."
+  },
+  "fecha": "2026-12-16T11:12:28Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-13T22:17:19+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }

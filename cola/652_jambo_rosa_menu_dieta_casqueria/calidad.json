@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio de El Jambo impecable. Cumple apertura en frío, gancho en el segundo cero con acusación culinaria, escalada en diálogos con humor negro bien construido, risas marcadas con mecanismos válidos, cierre de marca 2026 oficial e indicadores de audio en norma (-14.97 LUFS, pico -1.4 dBFS).",
+  "risas_detectadas": [
+    {
+      "frase": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¡El padre de Rosa Melano compró casquería pura!",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del conflicto con una frase directa de 7 palabras denunciando la casquería podrida."
+  },
+  "fecha": "2026-12-16T18:16:11Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T18:08:47+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

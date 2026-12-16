@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "652_jambo_rosa_menu_dieta_casqueria",
+    "set": "cocina2",
+    "hora": 14,
+    "moraleja": "El ahorro por capricho siempre sale caro al estómago.",
+    "titulo_fijo": "CUANDO TU PADRE TE CONTROLA EL MENÚ DE LA SEMANA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡No me des más casquería de esa podrida!",
+        "t": "¡No me des más casquería de esa podrida!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Apaga esa estufa de butano que huele raro!",
+        "t": "¡Apaga esa estufa de butano que huele raro!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Eso del olor a tripa es del corasón.",
+        "t": "Eso del olor a tripa es del corasón.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Cómeme los huevos! ¡Prefiero pasar hambre a comer tripas!",
+        "t": "¡Cómeme los huevos! ¡Prefiero pasar hambre a comer tripas!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
+        "t": "El aguacate engorda la cartera. Lo vi en Tok Tok.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Tráeme casquería.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Tráeme casquería.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡El padre de Rosa Melano compró casquería pura!",
+        "t": "¡El padre de Rosa Melano compró casquería pura!",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "set": "salon2",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Que el trasto de Neo resuelva este desastre!",
+        "t": "¡Que el trasto de Neo resuelva este desastre!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el padre compró casquería barata y el congelador reventó.",
+        "t": "Dato: el padre compró casquería barata y el congelador reventó.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "El ahorro por capricho siempre sale caro al estómago.",
+        "t": "El ahorro por capricho siempre sale caro al estómago.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿La verdura cara sienta peor que la oreja gratis?",
+        "t": "¿La verdura cara sienta peor que la oreja gratis?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 194,
+    "titulo_capitulo": "Rosa busca su espacio"
+  }
+]
