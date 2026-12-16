@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-16 05:01 UTC",
+ "hora_utc": "2026-12-16 05:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -108,34 +107,16 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 34.5,
+   "horas_para_salir": 34.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "648_sabias_que_primera_webcam_cafetera",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 53.5,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "647_jambo_cartas_banco_sin_abrir",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 130.5,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 74.5,
+   "horas_para_salir": 74.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -144,7 +125,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 98.5,
+   "horas_para_salir": 98.3,
    "motivo": "BLOQUEO DE AUDIO (control_audio.json, aprobado:false): la voz de Sindy pronuncia 'Esto de Neo y Slab lo destapa rápido' ",
    "regla": "ninguna"
   },
@@ -153,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 111.5,
+   "horas_para_salir": 111.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -162,18 +143,17 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 122.5,
+   "horas_para_salir": 122.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 5,
   "por_tipo": {
-   "rechazada": 5,
-   "sin_nota": 2
+   "rechazada": 5
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -182,7 +162,7 @@
   "aprobadas": 21
  },
  "cola": {
-  "neo_futuros": 16,
+  "neo_futuros": 17,
   "guiones_pendientes": 0,
   "montadas": []
  },
