@@ -42,8 +42,8 @@
       "e": "gag",
       "h": "padre",
       "emo": "sorpresa",
-      "t": "Eso es del corasón, la envidia os siesa los pies.",
-      "por_que_hace_gracia": "El padre justifica su gasto absurdo inventando propiedades curativas.",
+      "t": "Hija, eso es del corasón, el susto te altera la cabesa.",
+      "por_que_hace_gracia": "El padre diagnostica el enfado de su hija por la factura como un problema cardíaco.",
       "p": [
         "padre",
         "rosa"
@@ -73,8 +73,8 @@
       "h": "sindy",
       "emo": "ironia",
       "risa": true,
-      "t": "¡Gastaste cinco mil euros robados en achicharrar el edificio entero!",
-      "por_que_hace_gracia": "Sindy echa en cara la destrucción del cuadro eléctrico del bloque."
+      "t": "¡Prometía solucionar sus dolencias y acabó achicharrando el edificio entero!",
+      "por_que_hace_gracia": "Sindy recuerda la promesa del padre mientras señala que dejó medio bloque quemado."
     },
     {
       "e": "gag",
@@ -112,22 +112,32 @@
       "e": "gag",
       "h": "conchaqueton",
       "emo": "cansado",
-      "t": "Eso lo arreglamos la semana que viene, hace frío sin luz.",
-      "por_que_hace_gracia": "Concha pospone el problema pese a estar congelándose en la oscuridad."
+      "set": "portal",
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ],
+      "t": "Eso lo arreglamos la semana que viene. Hace frío sin luz.",
+      "por_que_hace_gracia": "Concha pospone revisar los plomos del portal aunque se congela a oscuras."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ],
       "t": "¡Qué pasa, loco! Arreglo los plomos por diez euros en mano.",
-      "por_que_hace_gracia": "El Pintas ofrece un servicio técnico ilegal a precio de saldo."
+      "por_que_hace_gracia": "El Pintas ofrece un servicio técnico ilegal en el portal a precio de saldo."
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "grita",
-      "t": "¡Silensio todos, los pies sanos no tienen prisio!",
-      "por_que_hace_gracia": "El padre exige silencio absoluto para disfrutar su masajeador robado.",
+      "set": "salon3d",
+      "t": "¡Silensio todos, los pies sanos no tienen presio!",
+      "por_que_hace_gracia": "El padre exige silencio absoluto desde el salón para disfrutar su masajeador robado.",
       "p": [
         "padre",
         "rosa"
@@ -154,8 +164,8 @@
         "rosa"
       ],
       "plano": "primerplano",
-      "t": "El masajeador consume cuatro mil vatios y el bloque aguanta dos mil.",
-      "por_que_hace_gracia": "Neo desmonta la locura del padre demostrando que el trasto duplicaba la potencia máxima."
+      "t": "El masajeador robado consume cuatro mil vatios y el bloque aguanta dos mil.",
+      "por_que_hace_gracia": "Neo desmonta la locura del padre demostrando que el trasto robado duplicaba la potencia máxima."
     },
     {
       "e": "cierre",
@@ -188,8 +198,8 @@
   "golpes_humor_negro": [
     {
       "escena": 4,
-      "frase": "¡Gastaste cinco mil euros robados en achicharrar el edificio entero!",
-      "por_que_incomoda": "Resalta el peligro de arruinar a la comunidad por un antojo personal."
+      "frase": "¡Prometía solucionar sus dolencias y acabó achicharrando el edificio entero!",
+      "por_que_incomoda": "Resalta el peligro de quemar a toda la comunidad por un antojo personal."
     },
     {
       "escena": 6,
@@ -228,15 +238,42 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T01:38:39Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
-      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
-      "CONTINUIDAD: el hilo de «continuidad» no sale en las 5 primeras réplicas (ninguna palabra en común): retómalo DENTRO del guion, con el objeto, la deuda o el personaje concretos del capítulo anterior"
+      "RISA: El guion tiene demasiados personajes que no aportan al juego cómico principal y el remate de Neo, aunque técnico, no deja en evidencia al padre con un golpe de humor negro suficientemente afilado.",
+      "HILO: Las escenas 7 y 8 (Concha y Jambo en el portal) son relleno innecesario que corta el ritmo del salón y no avanzan la premisa del masajeador.",
+      "RISA: Los golpes en las escenas 3, 5 y 8 no tienen un mecanismo de humor claro, son solo quejas o coletillas.",
+      "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+      "HILO: la escena 3, 5, 7, 8 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
+      "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo"
     ],
-    "arreglo_sugerido": "",
-    "fuente": "validador",
-    "fecha": "2026-12-16T01:47:05Z"
+    "arreglo_sugerido": "Eliminar las escenas 7 y 8. Centrar el juego cómico únicamente en la relación Rosa-Padre-Felipe. El golpe de Felipe debe ser una 'lógica absurda' más marcada y el remate de Neo debe ser más cruel respecto a cómo el padre dejó a la familia sin luz por un capricho.",
+    "fuente": "gemini",
+    "fecha": "2026-12-16T04:00:41Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Hija, eso es del corasón, el susto te altera la cabesa.",
+          "mecanismo": "Logica absurda defendida en serio"
+        },
+        {
+          "frase": "¡El masajeador vale cada séntimo que saqué de tu bolso!",
+          "mecanismo": "Verdad que nadie queria oir"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "premisa": "El padre de Rosa roba la tarjeta de su hija para comprar un masajeador que deja sin luz a todo el bloque.",
+      "salta_de_tema": true
+    }
   }
 }
