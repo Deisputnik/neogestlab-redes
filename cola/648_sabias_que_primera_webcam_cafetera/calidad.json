@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Episodio de la subserie «¿Sabías que?» impecable. Cumple con la estructura propia del formato: gancho directo «¿Sabías que...?» en el segundo cero con rótulo de situación claro, dato histórico con fuentes verificadas (Universidad de Cambridge, BFI, etc.), reacciones cómicas de Felipe y Sindy, enseñanza de bar sin la palabra prohibida y cierre oficial con la pregunta absurda del Jambo («¿Si apunto una cámara a la nevera se llena sola?») y Neo contestando «Sin créditos de uso.». Audio perfectamente normalizado a -14.4 LUFS y pico a -1.35 dBFS, sin silencios indebidos, tarjeta de cierre 2026 oficial y textos de redes sociales ajustados a las directivas.",
+  "comentario": "Pieza aprobada. Cumple excelentemente con el formato de la subserie «¿Sabías que?»: gancho inmediato en el segundo cero con el título fijo en pantalla, veracidad histórica contrastada con fuentes en post.json (Universidad de Cambridge, BFI, etc.), buena dinámica cómica con Felipe y Sindy, remate frío de Neo, cierre de la pregunta absurda del Jambo con «Sin créditos de uso.» y tarjeta de cierre oficial 2026. Parámetros de audio correctos (−14.4 LUFS y pico a −1.35 dBFS).",
   "risas_detectadas": [
     {
       "frase": "Tanta ciencia solo para no levantarse de la silla.",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el primer fotograma con la pregunta directa sobre el origen insólito de la primera webcam y título fijo visible de impacto."
+    "por_que": "Arranca desde el fotograma 0 con el título rotulado 'LA PRIMERA WEBCAM DE LA HISTORIA ENFOCABA UNA CAFETERA' y la pregunta de Sindy."
   },
-  "fecha": "2026-12-16T04:05:00Z",
+  "fecha": "2026-12-16T05:03:54Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T04:53:45+00:00",
   "respaldo": {
-    "modelo": "gemini-flash-latest"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-16T04:53:45+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-16T04:53:45+00:00"
+    "modelo": "gemini-3.6-flash"
+  }
 }

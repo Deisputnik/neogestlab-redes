@@ -1,14 +1,31 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO volumen -15.3 LUFS fuera de −14 ±1"
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio excelente que cumple rigurosamente con la biblia v7 y el estándar v8. La apertura en frío es correcta, el logo 2026 está presente en insignia y cierre, y el audio está perfectamente nivelado. El guion mantiene un hilo coherente sobre el corte de agua y el giro de los billetes en la bolsa de agua caliente (Ramón) funciona muy bien como remate cómico.",
+  "risas_detectadas": [
+    {
+      "frase": "Lo vi en Tok Tok. Tres meses sin pagar no es nada.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¡Pero si metí los billetes del recibo en Ramón!",
+      "mecanismo": "giro absurdo y desvergüenza"
+    },
+    {
+      "frase": "Eso es del corasón, vesino. El frío da sustos.",
+      "mecanismo": "comparación imposible y diagnóstico absurdo"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-16T04:05:14Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero con un conflicto de alto impacto (corte de agua) y una acusación directa que plantea una pregunta inmediata."
+  },
+  "fecha": "2026-12-16T05:04:19Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "aprobado_anterior": false,
-  "nota_anterior": 75,
-  "caducado": "2026-12-16T04:55:35+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-16T04:55:35+00:00"
+  "render": "2026-12-16T04:55:35+00:00",
+  "respaldo": {
+    "modelo": "gemini-3-flash-preview"
+  }
 }
