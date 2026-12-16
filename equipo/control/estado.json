@@ -1,41 +1,23 @@
 {
- "hora_utc": "2026-12-16 11:10 UTC",
+ "hora_utc": "2026-12-16 12:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-16T11:10:30Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-16T12:10:45Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
    "piezas": [
-    "627_jambo_chat_vecinos_multa_emojis"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-16T11:10:30Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 510 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 570 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-16T03:00:03Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "647_jambo_cartas_banco_sin_abrir"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-16T03:00:03Z",
    "regla": "R6",
@@ -117,26 +99,26 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-16T12:10:45Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "627_jambo_chat_vecinos_multa_emojis",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 100.3,
-   "motivo": "renderizada hace 60.9 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "633_jambo_radiadores_precintados_calefaccion",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 31.5,
+   "horas_para_salir": 30.5,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -145,8 +127,17 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 76.3,
+   "horas_para_salir": 75.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "627_jambo_chat_vecinos_multa_emojis",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
+   "urgencia": 0,
+   "horas_para_salir": 99.3,
+   "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
   {
@@ -154,7 +145,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 116.3,
+   "horas_para_salir": 115.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -163,7 +154,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 124.3,
+   "horas_para_salir": 123.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   }
@@ -171,10 +162,9 @@
  "piezas": {
   "paradas": 5,
   "por_tipo": {
-   "rechazada": 4,
-   "sin_nota": 1
+   "rechazada": 5
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -183,7 +173,7 @@
   "aprobadas": 22
  },
  "cola": {
-  "neo_futuros": 17,
+  "neo_futuros": 16,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -518,6 +508,6 @@
   "R2:calidad_api.yml": "2026-12-16T11:10:30Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-16T09:10:57Z"
+  "R13:render_rehechos.yml": "2026-12-16T12:10:45Z"
  }
 }
