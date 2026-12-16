@@ -43,14 +43,16 @@
   "capitulo": 188,
   "titulo_capitulo": "Concha se queda seca",
   "gancho_favorito": "¿Eres de los que pagan el primer día o de los que esperan al corte?",
-  "renderizado": false,
+  "renderizado": "2026-12-16T04:55:35+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/647_jambo_cartas_banco_sin_abrir.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/647_jambo_cartas_banco_sin_abrir_corto.mp4"
   },
   "_duracion_s": 62.3,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "_master_ciclo": "2026-12-16T04:53:51+00:00: LUFS -15.1 / pico -1.4 -> loudnorm -14 / -1,5",
+  "asset": "647_jambo_cartas_banco_sin_abrir.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/647_jambo_cartas_banco_sin_abrir.mp4"
 }
