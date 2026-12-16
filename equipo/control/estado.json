@@ -1,23 +1,24 @@
 {
- "hora_utc": "2026-12-16 19:12 UTC",
+ "hora_utc": "2026-12-16 19:51 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-16T19:51:57Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 62 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 102 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 95 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 134 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-16T12:53:20Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "649_jambo_felipe_seguro_freidora_telefono"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-16T14:10:40Z",
    "regla": "R8",
@@ -100,6 +101,15 @@
     "651_jambo_taller_fusible_estafa"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-16T19:51:57Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 44.3,
+   "horas_para_salir": 43.6,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "ninguna"
   },
@@ -119,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 84.3,
+   "horas_para_salir": 83.6,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -128,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 108.3,
+   "horas_para_salir": 107.6,
    "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
@@ -137,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 121.3,
+   "horas_para_salir": 120.6,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -146,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 132.3,
+   "horas_para_salir": 131.6,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -155,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 140.3,
+   "horas_para_salir": 139.6,
    "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
    "regla": "ninguna"
   }
@@ -509,6 +519,6 @@
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-16T17:31:36Z"
+  "R13:render_rehechos.yml": "2026-12-16T19:51:57Z"
  }
 }
