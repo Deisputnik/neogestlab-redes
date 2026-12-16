@@ -1,0 +1,236 @@
+{
+  "slug": "app-prueba-gratis-foto",
+  "set": "salon2",
+  "hora": 19,
+  "moraleja": "Lo gratis en internet se paga con tu herencia.",
+  "recuerdo": "El Pintas cobró a Felipe por un fusible robado de su cocina.",
+  "titulo_fijo": "CUANDO ACEPTAS UNA PRUEBA GRATIS Y TE COBRAN TODO",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién autorizó los cobros semanales en la tarjeta?",
+  "giro": "Felipe metió la tarjeta ajena para verse guapo en internet.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Aplica el patrón de cobrar suscripciones indeseadas por pulsar sí sin leer, el conflicto más viral en compras.",
+  "ambito": "compras",
+  "chiste_base": "Felipe acepta una prueba gratis de retoque facial y le cobran suscripción mensual en la tarjeta de Rosa.",
+  "resumen": "Felipe usa la tarjeta de Rosa para una app de fotos gratis, se multiplican los cargos y Neo destapa el engaño.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¡Cómeme los huevos! ¿Quién metió mi tarjeta?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¡La usé yo para pagar el fusible del microondas!",
+      "por_que_hace_gracia": "Felipe justifica el robo de la tarjeta con una avería doméstica absurda.",
+      "p": [
+        "felipe",
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "seco",
+      "risa": true,
+      "t": "Eso es del corasón, vesino. Tu cara no tiene arreglo.",
+      "por_que_hace_gracia": "El padre diagnostica fealdad física incurable como una cardiopatía letal con seseo.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene, que ya te embargaron.",
+      "por_que_hace_gracia": "Concha propone posponer la ayuda bancaria cuando el dinero ya fue embargado.",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Felipe Lotas, tu cara necesita un milagro, no suscripciones.",
+      "por_que_hace_gracia": "Sindy se burla de la fealdad de Felipe diciendo que necesita milagros.",
+      "p": [
+        "sindy",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Borro esa aplicación por diez euros. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón ofrece desinstalar aplicaciones del móvil a cambio de dinero callejero.",
+      "p": [
+        "jambo",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "llora",
+      "giro": true,
+      "risa": true,
+      "t": "¡Solo metí la tarjeta para quitarme las arrugas gratis!",
+      "por_que_hace_gracia": "Felipe confiesa que arruinó la cuenta bancaria por vanidad estética propia.",
+      "p": [
+        "felipe",
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Ya te cobraron otra cuota.",
+      "por_que_hace_gracia": "El gorrón avisa que la suscripción sigue cobrando mientras todos discuten.",
+      "p": [
+        "jambo",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Me han cobrado sesenta euros por dejarme igual de feo!",
+      "por_que_hace_gracia": "Felipe se indigna porque pagó sesenta euros sin conseguir ninguna mejoría física.",
+      "p": [
+        "felipe",
+        "padre"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Felipe cargó la tarjeta: cuatro suscripciones activas por retocarle la papada.",
+      "por_que_hace_gracia": "Neo confirma con datos fríos el gasto ridículo para editarse la papada."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Lo gratis en internet se paga con tu herencia.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 196,
+  "titulo_capitulo": "La prueba de la cara",
+  "avance_siguiente": "Sindy Entes descubrirá quién está vendiendo las fotos del portal a una web de bulos.",
+  "origen_revelado": "Felipe no sabe decir que no a los anuncios del móvil por miedo a perder amigos.",
+  "caso_real": {
+    "caso_id": "cr01",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Pruebas gratuitas de aplicaciones que se convierten en suscripciones de pago semanales de forma automática."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "fotografía",
+    "texto": "¿Si le saco foto a un euro puedo comprar pan?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Eres más de Felipe que cae en la trampa o de Rosa que se indigna?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "Eso es del corasón, vesino. Tu cara no tiene arreglo.",
+      "por_que_incomoda": "Aceptar que la fealdad o desgracia física es incurable con frialdad médica."
+    },
+    {
+      "escena": 10,
+      "frase": "Felipe cargó la tarjeta: cuatro suscripciones activas por retocarle la papada.",
+      "por_que_incomoda": "Descubrir que te han sacado dinero de la cuenta durante un año entero sin enterarte."
+    }
+  ],
+  "siembra": {
+    "palabra": "tarjeta"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe le debe doce meses de suscripción de app de fotos a la tarjeta de Rosa."
+    }
+  ],
+  "premisa_una_frase": "Felipe acepta una prueba gratis retocando fotos y arruina la tarjeta ajena con cobros semanales.",
+  "protagonista": "felipe",
+  "lio_del_protagonista": "Felipe dio a todo que sí en el móvil y le cargan treinta euros al mes por una prueba gratis que no canceló.",
+  "aporta": {
+    "rosa": "Descubre indignada que metieron su tarjeta en una prueba de pago.",
+    "padre": "Diagnostica con seseo que la fealdad de Felipe es un problema del corasón.",
+    "conchaqueton": "Propone aplazar la solución mientras el banco ya ejecutó el embargo.",
+    "sindy": "Le recuerda a Felipe que su cara no se arregla con suscripciones.",
+    "jambo": "Intenta cobrar diez euros por desinstalar la aplicación tramposa.",
+    "neo": "Calcula las cuatro suscripciones activas cargadas en la tarjeta de Rosa."
+  },
+  "continuidad": "Retoma la avería del fusible del microondas robado del capítulo 195.",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-16T23:24:44Z",
+  "_reparaciones": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-16T23:29:35Z"
+  }
+}
