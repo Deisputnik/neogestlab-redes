@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "647_jambo_cartas_banco_sin_abrir",
+    "set": "salon2",
+    "hora": 11,
+    "moraleja": "Aplazar las deudas engorda la cuenta del agua.",
+    "titulo_fijo": "CUANDO DEJAS LAS CARTAS PARA LA SEMANA QUE VIENE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "conchaqueton",
+        "v": "¡Nos han cortado el agua del recibo, Ramón!",
+        "t": "¡Nos han cortado el agua del recibo, Ramón!",
+        "p": [
+          "conchaqueton",
+          "felipe"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Lo vi en Tok Tok. Tres meses sin pagar no es nada.",
+        "t": "Lo vi en Tok Tok. Tres meses sin pagar no es nada.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Debes cuatro recibos por aplazar todo siempre!",
+        "t": "¡Debes cuatro recibos por aplazar todo siempre!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "enfado",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Eso lo arreglamos la semana que viene. Tenéis razón.",
+        "t": "Eso lo arreglamos la semana que viene. Tenéis razón.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "cansado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Eso es del corasón, vesino. El frío da sustos.",
+        "t": "Eso es del corasón, vesino. El frío da sustos.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Cómeme los huevos! ¡Paga el agua o a la calle!",
+        "t": "¡Cómeme los huevos! ¡Paga el agua o a la calle!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "set": "cocina2",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo garrafas. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo garrafas. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Pero si metí los billetes del recibo en Ramón!",
+        "t": "¡Pero si metí los billetes del recibo en Ramón!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "llora",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Se han deshecho los billetes ahí.",
+        "t": "¡Qué pasa, loco! Se han deshecho los billetes ahí.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flores"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el recibo del agua suma doscientos euros arruinados.",
+        "t": "Dato: el recibo del agua suma doscientos euros arruinados.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Aplazar las deudas engorda la cuenta del agua.",
+        "t": "Aplazar las deudas engorda la cuenta del agua.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si me lavo la cara con lluvia le debo dinero al ayuntamiento?",
+        "t": "¿Si me lavo la cara con lluvia le debo dinero al ayuntamiento?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 188,
+    "titulo_capitulo": "Concha se queda seca"
+  }
+]
