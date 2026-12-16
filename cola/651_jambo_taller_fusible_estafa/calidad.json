@@ -2,14 +2,14 @@
   "aprobado": false,
   "nota": 88,
   "motivos": [
-    "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciando la venta del fusible en lugar de empezar en mitad del conflicto planteando algo en juego o una pregunta que enganche."
+    "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciando lo que ofrece en lugar de empezar en mitad del conflicto con dinero, culpa o una pregunta que enganche."
   ],
-  "como_arreglarlo": "GUIONISTA: reescribir la réplica del gancho eliminando el saludo inicial ('¡Qué pasa, loco!') y abriendo directamente en mitad del lío con una pregunta o acusación sobre dinero, culpa o plazo (ej. '¿Quién ha pagado cincuenta euros por este fusible pelado?'). Volver a renderizar.",
-  "comentario": "Técnicamente la pieza cumple con todos los requisitos (logo oficial 2026, encuadre, apertura en frío con título, audio a −14.4 LUFS y tarjeta final), pero el estándar V8 es bloqueante y no permite que el gancho empiece con saludo ni descripción.",
+  "como_arreglarlo": "GUIONISTA: reescribir la primera réplica eliminando el saludo inicial ('¡Qué pasa, loco!') y arrancando directamente en mitad del conflicto con una pregunta o acusación concreta (ej. '¿Quién ha pagado cincuenta euros por este fusible pelado?'). Volver a renderizar.",
+  "comentario": "Técnicamente la pieza cumple los parámetros visuales y de audio (logo oficial 2026, encuadre 1080x1920, apertura en frío con título, -14.4 LUFS y tarjeta de cierre), pero al ser el estándar V8 bloqueante, no puede aprobarse si el gancho empieza con un saludo o anuncio descriptivo.",
   "risas_detectadas": [
     {
       "frase": "Eso del fallo eléctrico del portal es del corasón.",
-      "mecanismo": "lógica absurda defendida en serio al diagnosticar averías de la casa como achaques de salud"
+      "mecanismo": "lógica absurda defendida en serio al atribuir averías eléctricas a achaques de salud"
     },
     {
       "frase": "¡El Pintas vendió a Felipe nuestro propio fusible!",
@@ -18,10 +18,11 @@
   ],
   "gancho_segundo_cero": {
     "cumple": false,
-    "por_que": "Comienza con un saludo ('¡Qué pasa, loco!') y anunciando lo que hace ('¡Te vendo este fusible baratito!'), violando la regla R1 que exige abrir sin saludos y con una pregunta o tensión directa."
+    "por_que": "Comienza con un saludo ('¡Qué pasa, loco!') y anunciando lo que vende ('¡Te vendo este fusible baratito!'), incumpliendo la regla R1 que exige arrancar sin saludos y con una pregunta o conflicto directo."
   },
-  "fecha": "2026-12-16T18:10:55Z",
+  "fecha": "2026-12-16T19:11:26Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T18:15:02+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
   }
