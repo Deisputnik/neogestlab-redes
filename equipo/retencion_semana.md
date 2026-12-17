@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 16/12/2026 17:39 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 204 publicadas (excluidas: 0).
+Generado 17/12/2026 13:51 UTC · fuente: foto de YouTube Studio del 2026-12-11 (respaldo) · 47 piezas con retención de 209 publicadas (excluidas: 0).
 Métrica de gancho: % que se queda viendo (Studio). Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - duración = «≤35 s»: % que se queda viendo (Studio) 33.0% frente a 39.2% en el resto (-6.2; N=12 vs 35; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -24,7 +24,7 @@ LECCIONES (cada una con su N y su fiabilidad):
 
 
 ## Estado de las fuentes
-- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
+- youtube_analytics: FALTA el alcance https://www.googleapis.com/auth/yt-analytics.readonly en YOUTUBE_REFRESH_TOKEN (alcances actuales: https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube); sin él no hay curva de retención; se usa la foto de YouTube Studio. Guía: equipo/youtube_analytics_alcance.md
 - youtube_studio: respaldo: foto del 2026-12-11, 47 piezas unidas por título
 - FALTA para ver la curva de retención real: el alcance https://www.googleapis.com/auth/yt-analytics.readonly en el token YOUTUBE_REFRESH_TOKEN (guía: equipo/youtube_analytics_alcance.md)
 ## Mejores y peores piezas por gancho
@@ -34,8 +34,5 @@ Peores: «CUANDO DICEN DE DIVIDIR LA CUENTA IGUAL» 17.9 · «CUANDO COMPARTES E
 Aún no hay piezas con `guino_pais`: la comprobación está lista y se activará sola cuando las haya.
 ## Audiencia por país (% de vistas): México 23.6 · Argentina 10.9 · Colombia 7.0 · Chile 6.7 · España 5.1 · Perú 5.1 · EE. UU. 4.1 · Venezuela 4.0
 ## Canal: foto de Studio 2026-12-11: feed de Shorts 97.6 % de las vistas; se quedan viendo 36.7 % y saltan 63.3 %
-## Por qué y qué probar (sin LLM (HTTP 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,): solo estadística)
+## Por qué y qué probar (sin LLM (The read operation timed out): solo estadística)
 Solo estadística: lo anterior es asociación, no causa.
