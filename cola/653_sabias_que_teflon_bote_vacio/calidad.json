@@ -1,30 +1,27 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio del formato «¿Sabías que?». Abre en frío con gancho claro y título visible desde el segundo cero. Datos reales perfectamente respaldados por fuentes oficiales, humor negro bien encajado con la dinámica de Felipe y Sindy, remate de Neo frío y preciso y cierre estándar perfecto con el logo 2026 oficial y prueba gratuita.",
+  "comentario": "Excelente episodio en formato «¿Sabías que?». Apertura en frío impecable con gancho visual y narrativo desde el segundo 0, dato histórico rigurosamente documentado con fuentes oficiales y buen uso del humor con Felipe y Sindy. Parámetros de audio y cierre corporativo oficiales 2026 perfectamente cumplidos.",
   "risas_detectadas": [
     {
       "frase": "Un bote vacío con polvo blanco resbaladizo suena a la despensa del bar un lunes.",
-      "mecanismo": "verdad que nadie quería oír / comparación con la vida cotidiana"
+      "mecanismo": "comparación urbana / verdad cotidiana"
     },
     {
       "frase": "Pues mi sartén pega tanto que ayer el huevo frito me pidió empadronarse ahí.",
-      "mecanismo": "lógica absurda / eufemismo traducido a exageración urbana"
+      "mecanismo": "lógica absurda / exageración urbana"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del tema con la pregunta concreta '¿Sabías que un bote vacío inventó el teflón?' acompañada del título en pantalla desde el fotograma 0."
+    "por_que": "Plantea directamente la pregunta intrigante «¿Sabías que un bote vacío inventó el teflón?» con el título grande en pantalla desde el fotograma 0."
   },
-  "fecha": "2026-12-17T03:35:07Z",
+  "fecha": "2026-12-17T06:15:51Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-17T03:40:18+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-17T03:40:18+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-17T03:40:18+00:00"
+  }
 }
