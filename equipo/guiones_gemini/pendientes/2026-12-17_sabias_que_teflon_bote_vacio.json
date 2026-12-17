@@ -1,0 +1,105 @@
+{
+  "slug": "teflon_bote_vacio",
+  "set": "cocina3d",
+  "hora": 20,
+  "titulo_fijo": "EL TEFLÓN NACIÓ EN UN BOTE DE GAS VACÍO",
+  "moraleja": "Lo que no sale a gas, sale resbalando.",
+  "titular_post": "¿Sabías que el teflón se descubrió en un bote que debía tener gas y estaba vacío?",
+  "resumen": "Neo cuenta que el teflón apareció por error en un bote sin gas mientras Felipe pelea con su sartén.",
+  "hecho_id": "teflon_bote_vacio",
+  "pregunta_final": {
+    "jambo": "¿Si echo teflón en el sofá, las visitas se resbalan solas?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que un bote vacío inventó el teflón?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "pregunta",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Eso lo raspó un químico de su sartén vieja. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: el seis de abril de mil novecientos treinta y ocho, Roy Plunkett buscaba gas y halló teflón.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Un bote vacío con polvo blanco resbaladizo suena a la despensa del bar un lunes.",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Pues mi sartén pega tanto que ayer el huevo frito me pidió empadronarse ahí.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "enfado",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "El teflón nació en un bote vacío; en tu cocina solo sobrevive el estropajo.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Lo que no sale a gas, sale resbalando.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Science History Institute",
+    "APS News",
+    "Lemelson-MIT",
+    "Universidad Estatal de Ohio"
+  ],
+  "hecho_dato": "El 6 de abril de 1938, el químico Roy Plunkett, de DuPont, buscaba un gas refrigerante. Un bote que debía tener gas pesaba como si lo tuviera, pero estaba vacío: dentro había un polvo blanco resbaladizo. Era el teflón.",
+  "fuente": "gemini",
+  "generado": "2026-12-17T01:29:15Z"
+}
