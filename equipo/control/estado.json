@@ -1,30 +1,11 @@
 {
- "hora_utc": "2026-12-17 10:28 UTC",
+ "hora_utc": "2026-12-17 10:29 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-17T10:28:14Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-17T10:28:14Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1010 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1011 min (mínimo 1200))"
  ],
  "historial": [
   {

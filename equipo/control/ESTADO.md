@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-17 10:28 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
+Última pasada: 2026-12-17 10:29 UTC · semáforo: ÁMBAR · reserva: OK (20 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -12,8 +12,7 @@
 | 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 125.0 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-17T10:28:14Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-17T10:28:14Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-17T01:18:08Z · R13 · lanzar render_rehechos.yml · lanzado
