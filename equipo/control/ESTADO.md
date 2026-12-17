@@ -1,21 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-17 08:10 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
+Última pasada: 2026-12-17 08:22 UTC · semáforo: ÁMBAR · reserva: OK (21 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 31.3 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 71.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 95.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 108.3 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 119.3 | ninguna |
-| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 127.3 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 31.1 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 71.1 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 95.1 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 108.1 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 119.1 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 127.1 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-17T08:22:51Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-16T22:10:27Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-16T23:15:01Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T01:18:08Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T01:18:08Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -25,6 +24,7 @@
 - 2026-12-17T03:29:31Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-17T06:10:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T06:10:32Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-17T08:22:51Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-11T02:03:54Z · 589_jambo_factura_gas_caldera · rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h
@@ -45,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-18 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 106904 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 27.66 días al ciclo siguiente · caben ≈ 152 capítulos enteros (≈ 5.5 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 106904 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 27.65 días al ciclo siguiente · caben ≈ 152 capítulos enteros (≈ 5.5 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
