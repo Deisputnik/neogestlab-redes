@@ -1,16 +1,10 @@
 {
- "hora_utc": "2026-12-17 17:09 UTC",
+ "hora_utc": "2026-12-17 17:13 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 119 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 200 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-17T03:29:31Z",
+   "hora": "2026-12-17T17:13:42Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -19,14 +13,20 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-17T03:29:31Z",
+   "hora": "2026-12-17T17:13:42Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 203 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2026-12-17T06:10:32Z",
    "regla": "R8",
@@ -92,6 +92,24 @@
   },
   {
    "hora": "2026-12-17T15:10:53Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-17T17:13:42Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-17T17:13:42Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
@@ -503,10 +521,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-14T19:46:42Z",
   "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
-  "R8:guionista_gemini.yml": "2026-12-17T14:10:31Z",
+  "R8:guionista_gemini.yml": "2026-12-17T17:13:42Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-14T19:10:29Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-17T15:10:53Z"
+  "R13:render_rehechos.yml": "2026-12-17T17:13:42Z"
  }
 }

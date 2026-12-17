@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-17 17:09 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
+Última pasada: 2026-12-17 17:13 UTC · semáforo: ÁMBAR · reserva: OK (17 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -12,11 +12,10 @@
 | 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 118.3 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-17T17:13:42Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-17T17:13:42Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-17T03:29:31Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-17T03:29:31Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-17T06:10:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T06:10:32Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-17T08:22:51Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -25,6 +24,8 @@
 - 2026-12-17T13:10:47Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-17T14:10:31Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T15:10:53Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-17T17:13:42Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-17T17:13:42Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-11T02:03:54Z · 589_jambo_factura_gas_caldera · rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h
