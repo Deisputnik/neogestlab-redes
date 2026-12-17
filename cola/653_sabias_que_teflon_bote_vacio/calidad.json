@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
@@ -22,5 +22,9 @@
   "revisor": "Calidad (Gemini respaldo)",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  }
+  },
+  "aprobado_anterior": true,
+  "nota_anterior": 94,
+  "caducado": "2026-12-17T03:40:18+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-17T03:40:18+00:00"
 }
