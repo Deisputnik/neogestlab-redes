@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-17 03:39 UTC · aprobadas con vídeo en cola: 21 · estado: OK
+Actualizado: 2026-12-17 06:10 UTC · aprobadas con vídeo en cola: 20 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 646_jambo_padre_maquina_churros_capricho · sale 2026-12-17 08:30
@@ -14,7 +14,6 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 620_jambo_paquete_vecino_custodia · sale 2026-12-18 19:40
 - 612_jambo_sms_embargo_falso · sale 2026-12-18 21:30
 - 623_jambo_alquiler_sofa_por_horas · sale 2026-12-19 08:30
-- 653_sabias_que_teflon_bote_vacio · sale 2026-12-19 11:30
 - 616_jambo_habitacion_balcon_alquiler · sale 2026-12-19 16:30
 - 617_jambo_streaming_clave_compartida · sale 2026-12-19 19:40
 - 618_jambo_plaza_garaje_trastero_clandestino · sale 2026-12-19 21:30
