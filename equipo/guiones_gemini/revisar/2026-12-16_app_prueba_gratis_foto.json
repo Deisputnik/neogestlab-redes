@@ -26,15 +26,15 @@
       ],
       "plano": "general",
       "cast": {
-        "padre": {
-          "x": 0.46,
-          "flip": true
-        },
         "rosa": {
           "x": 0.63,
           "flip": true,
           "scale": 0.94,
           "detras": true
+        },
+        "felipe": {
+          "x": 0.46,
+          "flip": false
         }
       }
     },
@@ -42,8 +42,8 @@
       "e": "gag",
       "h": "felipe",
       "emo": "miedo",
-      "t": "¡La usé yo para pagar el fusible del microondas!",
-      "por_que_hace_gracia": "Felipe justifica el robo de la tarjeta con una avería doméstica absurda.",
+      "t": "¡La usé tras robar el fusible del microondas!",
+      "por_que_hace_gracia": "Felipe confiesa que usó la tarjeta ajena para tapar una avería.",
       "p": [
         "felipe",
         "rosa"
@@ -55,7 +55,7 @@
       "emo": "seco",
       "risa": true,
       "t": "Eso es del corasón, vesino. Tu cara no tiene arreglo.",
-      "por_que_hace_gracia": "El padre diagnostica fealdad física incurable como una cardiopatía letal con seseo.",
+      "por_que_hace_gracia": "El padre diagnostica fealdad física incurable como una cardiopatía con seseo.",
       "p": [
         "padre",
         "rosa"
@@ -65,11 +65,9 @@
           "x": 0.46,
           "flip": true
         },
-        "rosa": {
+        "felipe": {
           "x": 0.63,
-          "flip": true,
-          "scale": 0.94,
-          "detras": true
+          "flip": false
         }
       }
     },
@@ -81,7 +79,7 @@
       "por_que_hace_gracia": "Concha propone posponer la ayuda bancaria cuando el dinero ya fue embargado.",
       "p": [
         "conchaqueton",
-        "felipe"
+        "sindy"
       ]
     },
     {
@@ -92,18 +90,18 @@
       "por_que_hace_gracia": "Sindy se burla de la fealdad de Felipe diciendo que necesita milagros.",
       "p": [
         "sindy",
-        "felipe"
+        "conchaqueton"
       ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
-      "t": "¡Qué pasa, loco! Borro esa aplicación por diez euros. Dame algo, por mis hijos.",
-      "por_que_hace_gracia": "El gorrón ofrece desinstalar aplicaciones del móvil a cambio de dinero callejero.",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El gorrón interrumpe el problema para pedir dinero por sus supuestos hijos.",
       "p": [
         "jambo",
-        "felipe"
+        "conchaqueton"
       ]
     },
     {
@@ -116,15 +114,15 @@
       "por_que_hace_gracia": "Felipe confiesa que arruinó la cuenta bancaria por vanidad estética propia.",
       "p": [
         "felipe",
-        "rosa"
+        "jambo"
       ]
     },
     {
       "e": "gag",
       "h": "jambo",
-      "emo": "grita",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Ya te cobraron otra cuota.",
-      "por_que_hace_gracia": "El gorrón avisa que la suscripción sigue cobrando mientras todos discuten.",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Te borro esa foto del móvil por un euro.",
+      "por_que_hace_gracia": "El gorrón ofrece borrar fotos ajenas del teléfono cobrando dinero callejero.",
       "p": [
         "jambo",
         "felipe"
@@ -135,10 +133,10 @@
       "h": "felipe",
       "emo": "grita",
       "t": "¡Me han cobrado sesenta euros por dejarme igual de feo!",
-      "por_que_hace_gracia": "Felipe se indigna porque pagó sesenta euros sin conseguir ninguna mejoría física.",
+      "por_que_hace_gracia": "Felipe se indigna porque pagó sesenta euros sin conseguir ninguna mejoría.",
       "p": [
         "felipe",
-        "padre"
+        "conchaqueton"
       ]
     },
     {
@@ -210,7 +208,7 @@
     "padre": "Diagnostica con seseo que la fealdad de Felipe es un problema del corasón.",
     "conchaqueton": "Propone aplazar la solución mientras el banco ya ejecutó el embargo.",
     "sindy": "Le recuerda a Felipe que su cara no se arregla con suscripciones.",
-    "jambo": "Intenta cobrar diez euros por desinstalar la aplicación tramposa.",
+    "jambo": "Intenta cobrar dinero callejero por borrar fotos del móvil.",
     "neo": "Calcula las cuatro suscripciones activas cargadas en la tarjeta de Rosa."
   },
   "continuidad": "Retoma la avería del fusible del microondas robado del capítulo 195.",
@@ -223,7 +221,7 @@
   },
   "fuente": "gemini",
   "generado": "2026-12-16T23:24:44Z",
-  "_reparaciones": 1,
+  "_reparaciones": 2,
   "_autocritica_calidad": {
     "riesgo_rechazo": true,
     "motivos": [
@@ -231,6 +229,6 @@
     ],
     "arreglo_sugerido": "",
     "fuente": "validador",
-    "fecha": "2026-12-16T23:29:35Z"
+    "fecha": "2026-12-17T01:33:23Z"
   }
 }
