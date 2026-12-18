@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 13:19 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-18 13:23 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 2.2 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 42.2 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 66.2 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 79.2 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 90.2 | ninguna |
-| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 98.2 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 2.1 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 42.1 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 66.1 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 79.1 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 90.1 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 98.1 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
