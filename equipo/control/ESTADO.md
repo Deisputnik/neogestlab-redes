@@ -1,22 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 08:10 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
+Última pasada: 2026-12-18 08:16 UTC · semáforo: ÁMBAR · reserva: OK (16 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 7.3 | ninguna |
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 47.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 71.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 84.3 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 95.3 | ninguna |
-| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 103.3 | ninguna |
+| 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 7.2 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 47.2 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 71.2 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 84.2 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 95.2 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 103.2 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-18T08:16:19Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-18T08:16:19Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-17T19:22:09Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-17T20:10:32Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-17T22:10:32Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-17T22:57:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-18T00:32:19Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -25,6 +24,8 @@
 - 2026-12-18T02:44:44Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-18T06:10:35Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-18T06:10:35Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-18T08:16:19Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-18T08:16:19Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-11T02:03:54Z · 589_jambo_factura_gas_caldera · rechazada por Calidad (nota 87) y su hora pasó hace 7.4 h
