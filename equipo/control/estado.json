@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-18 20:51 UTC",
+ "hora_utc": "2026-12-18 20:52 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -171,7 +171,7 @@
   "aprobadas": 11
  },
  "cola": {
-  "neo_futuros": 9,
+  "neo_futuros": 8,
   "guiones_pendientes": 0,
   "montadas": []
  },
