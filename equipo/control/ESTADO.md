@@ -1,21 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 22:10 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-18 22:24 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 33.3 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 57.3 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 70.3 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 81.3 | ninguna |
-| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 89.3 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 33.1 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 57.1 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 70.1 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 81.1 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 89.1 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-18T22:10:29Z · R9 · expirar cola/633_jambo_radiadores_precintados_calefaccion · borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
+- 2026-12-18T22:24:10Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-18T22:24:10Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-18T11:10:33Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-18T13:17:36Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-18T15:12:49Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-18T15:12:49Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-18T15:23:09Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -24,6 +23,8 @@
 - 2026-12-18T20:12:41Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-18T20:12:41Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-18T22:10:29Z · R9 · expirar cola/633_jambo_radiadores_precintados_calefaccion · borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
+- 2026-12-18T22:24:10Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-18T22:24:10Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-12T15:10:25Z · 599_jambo_wifi_comunitario_antena_balcon · episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)
@@ -44,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-19 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 106299 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 26.08 días al ciclo siguiente · caben ≈ 151 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 106299 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 26.07 días al ciclo siguiente · caben ≈ 151 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
