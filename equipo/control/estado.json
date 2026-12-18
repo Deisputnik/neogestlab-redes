@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-18 18:25 UTC",
+ "hora_utc": "2026-12-18 19:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 15 min (mínimo 120))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -108,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -2.9,
+   "horas_para_salir": -3.7,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "R4"
   },
@@ -117,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 37.1,
+   "horas_para_salir": 36.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -126,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 61.1,
+   "horas_para_salir": 60.3,
    "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
@@ -135,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 74.1,
+   "horas_para_salir": 73.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -144,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 85.1,
+   "horas_para_salir": 84.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -153,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 93.1,
+   "horas_para_salir": 92.3,
    "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
    "regla": "ninguna"
   }
@@ -172,7 +172,7 @@
   "aprobadas": 12
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 9,
   "guiones_pendientes": 0,
   "montadas": []
  },
