@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-18 09:29 UTC · aprobadas con vídeo en cola: 15 · estado: OK
+Actualizado: 2026-12-18 10:10 UTC · aprobadas con vídeo en cola: 15 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 648_sabias_que_primera_webcam_cafetera · sale 2026-12-18 11:30
