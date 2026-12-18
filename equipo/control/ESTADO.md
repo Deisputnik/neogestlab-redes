@@ -1,12 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 06:28 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
+Última pasada: 2026-12-18 06:32 UTC · semáforo: ÁMBAR · reserva: OK (15 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 633_jambo_radiadores_precintados_calefaccion | rechazada | Rescate de guion | 9.0 | ninguna |
 | 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 49.0 | ninguna |
-| 654_sabias_que_origen_accidental_microondas | sin_nota | Calidad | 52.0 | R2 |
 | 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 73.0 | ninguna |
 | 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 86.0 | ninguna |
 | 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 97.0 | ninguna |

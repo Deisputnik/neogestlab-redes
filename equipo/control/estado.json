@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-18 06:28 UTC",
+ "hora_utc": "2026-12-18 06:32 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1002 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -121,15 +121,6 @@
    "regla": "ninguna"
   },
   {
-   "pieza": "654_sabias_que_origen_accidental_microondas",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 52.0,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "627_jambo_chat_vecinos_multa_emojis",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
@@ -167,12 +158,11 @@
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 6,
   "por_tipo": {
-   "rechazada": 6,
-   "sin_nota": 1
+   "rechazada": 6
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
