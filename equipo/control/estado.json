@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-18 19:10 UTC",
+ "hora_utc": "2026-12-18 19:48 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-18T19:48:32Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 98 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-18T08:16:19Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-18T08:16:19Z",
    "regla": "R13",
@@ -98,6 +98,15 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-18T19:48:32Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -3.7,
+   "horas_para_salir": -4.3,
    "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
    "regla": "R4"
   },
@@ -117,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 36.3,
+   "horas_para_salir": 35.7,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -126,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 60.3,
+   "horas_para_salir": 59.7,
    "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
@@ -135,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 73.3,
+   "horas_para_salir": 72.7,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -144,7 +153,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 84.3,
+   "horas_para_salir": 83.7,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -153,7 +162,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 92.3,
+   "horas_para_salir": 91.7,
    "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
    "regla": "ninguna"
   }
@@ -501,7 +510,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-18T15:12:49Z",
+  "R4:ciclo.yml": "2026-12-18T19:48:32Z",
   "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
   "R8:guionista_gemini.yml": "2026-12-18T15:12:49Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
