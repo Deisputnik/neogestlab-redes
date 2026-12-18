@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 22:26 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-18 22:27 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 33.1 | ninguna |
-| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 57.1 | ninguna |
-| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 70.1 | ninguna |
-| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 81.1 | ninguna |
-| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 89.1 | ninguna |
+| 624_jambo_basura_chat_comunidad | rechazada | Rescate de guion | 33.0 | ninguna |
+| 627_jambo_chat_vecinos_multa_emojis | rechazada | Rescate de guion | 57.0 | ninguna |
+| 629_jambo_oferta_fibra_router_permanencia | rechazada | Rescate de guion | 70.0 | ninguna |
+| 632_jambo_ayuda_infancia_hijo_prestado | rechazada | Rescate de guion | 81.0 | ninguna |
+| 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 89.0 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
