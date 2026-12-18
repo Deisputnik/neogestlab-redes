@@ -80,7 +80,8 @@
 - **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
 - **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
 
-#### GPS Andaluz
+#### GPS Libre (antes GPS Andaluz)
+- **Nombre:** desde el 18-12-2026 la app se llama «GPS Libre» (orden del dueño); «GPS Andaluz» queda como nombre antiguo. URL: https://ruta-mia-alma.base44.app. Pendiente de repasar el resto de documentos del repo que aún citan el nombre antiguo.
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
 - **Para quién:** sin dato.
 - **Estado:** 1 voz (JONATAN, «Andaluz pasota»), sin publicar.
