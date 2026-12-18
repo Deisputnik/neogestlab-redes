@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-18 13:17 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
+Última pasada: 2026-12-18 13:18 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -12,7 +12,7 @@
 | 651_jambo_taller_fusible_estafa | rechazada | Rescate de guion | 98.2 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-18T13:17:36Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-18T02:03:01Z · R6 · montar_episodio.py · montado
