@@ -1,22 +1,22 @@
 {
- "hora_utc": "2026-12-18 21:10 UTC",
+ "hora_utc": "2026-12-18 22:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-18T22:10:29Z",
+   "regla": "R9",
+   "accion": "expirar cola/633_jambo_radiadores_precintados_calefaccion",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h"
+  }
+ ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-18T11:10:33Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-18T11:10:33Z",
    "regla": "R13",
@@ -97,26 +97,26 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-18T22:10:29Z",
+   "regla": "R9",
+   "accion": "expirar cola/633_jambo_radiadores_precintados_calefaccion",
+   "piezas": [
+    "633_jambo_radiadores_precintados_calefaccion"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "633_jambo_radiadores_precintados_calefaccion",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 3,
-   "horas_para_salir": -5.7,
-   "motivo": "BLOQUEO MECÁNICO (control_audio.json, definitivo en guion v7): 'voz distinta del guion: faltan [pff, huelo], sobran [me,",
-   "regla": "R4"
-  },
-  {
    "pieza": "624_jambo_basura_chat_comunidad",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 34.3,
+   "horas_para_salir": 33.3,
    "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
    "regla": "ninguna"
   },
@@ -125,7 +125,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 58.3,
+   "horas_para_salir": 57.3,
    "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
    "regla": "ninguna"
   },
@@ -134,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 71.3,
+   "horas_para_salir": 70.3,
    "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
    "regla": "ninguna"
   },
@@ -143,7 +143,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 82.3,
+   "horas_para_salir": 81.3,
    "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
    "regla": "ninguna"
   },
@@ -152,23 +152,23 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 0,
-   "horas_para_salir": 90.3,
+   "horas_para_salir": 89.3,
    "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 5,
   "por_tipo": {
-   "rechazada": 6
+   "rechazada": 5
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 11
+  "aprobadas": 10
  },
  "cola": {
   "neo_futuros": 8,
@@ -176,12 +176,6 @@
   "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-12-04T06:08:28Z",
-   "pieza": "rec557_golpe3_bote_cumpleanos_concha",
-   "motivo": "rechazada por Calidad (nota 84) y su hora pasó hace 9.5 h",
-   "borrada": true
-  },
   {
    "hora": "2026-12-04T18:31:24Z",
    "pieza": "rec552_golpe6_factura_agua_cisterna",
@@ -294,6 +288,12 @@
    "hora": "2026-12-14T20:10:53Z",
    "pieza": "rec604_ex0_decimo_lavadora_loteria",
    "motivo": "rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-18T22:10:29Z",
+   "pieza": "633_jambo_radiadores_precintados_calefaccion",
+   "motivo": "rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h",
    "borrada": true
   }
  ],
