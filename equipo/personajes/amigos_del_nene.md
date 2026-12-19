@@ -3,5 +3,5 @@ Apodos de barrio dados por el dueño. Ficción de humor sitcom: sin víctimas re
 
 ## Estado
 - **Solo se nombran** (el Nene los cita en sus réplicas). Aún NO tienen voz ni dibujo: no hablan ni salen en plano.
-- No se les inventa personalidad ni pasado. Sus roles los fija el dueño; hasta entonces el guionista no les da rasgos propios.
+- Roles aceptados por el dueño (19/12/2026): **el Ruskis** = contacto de «importación», mercancía de origen dudoso con papeles que no cuadran (crítica a trámites y aduanas, sin burla de ningún origen); **el Anfeta** = hiperactivo, tres cosas a la vez y ninguna terminada (contrapunto del Nene); **el Ojo Pollo** = lo ve todo y no dice nada, habla una sola vez al final con la frase que lo cambia todo. Orden de alta con voz y dibujo: Ojo Pollo, Anfeta, Ruskis.
 - Para que hablen y salgan hace falta: voz (ElevenLabs), dibujo (Gemini/Flow) y alta en el reparto del código (`PERSONAJES_VALIDOS`, `REPARTO`).
