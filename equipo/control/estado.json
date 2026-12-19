@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-19 14:43 UTC",
+ "hora_utc": "2026-12-19 15:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-19T15:10:36Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 1 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-19T10:10:34Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-19T11:10:31Z",
    "regla": "R8",
@@ -99,6 +99,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T15:10:36Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 1 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -109,7 +118,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 0.8,
+   "horas_para_salir": 0.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -118,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 3.9,
+   "horas_para_salir": 3.5,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -127,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 5.8,
+   "horas_para_salir": 5.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -136,36 +145,35 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 16.8,
+   "horas_para_salir": 16.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
   {
    "pieza": "660_jambo_atencion_cliente_gotera_inspector",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 24.8,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 24.3,
+   "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
+   "regla": "ninguna"
   },
   {
    "pieza": "662_jambo_luz_estufa_portal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
    "urgencia": 1,
-   "horas_para_salir": 27.9,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 27.5,
+   "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
   "paradas": 6,
   "por_tipo": {
-   "rechazada": 4,
-   "sin_nota": 2
+   "rechazada": 6
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -509,6 +517,6 @@
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-19T10:10:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-19T13:10:31Z"
+  "R13:render_rehechos.yml": "2026-12-19T15:10:36Z"
  }
 }
