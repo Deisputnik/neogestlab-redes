@@ -151,6 +151,10 @@ def candidatos_rehacer(k=3):
 
 def preparar(n=None, rehacer=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
+    pausa = os.path.join(RAIZ, "equipo", "control", "GUIONISTA_CLAUDE_PAUSADO")
+    if os.path.exists(pausa):   # 19/12/2026 (orden del dueño): no entra nada nuevo en la cola hasta que apruebe el formato
+        print("NO HACE FALTA: guionista en pausa por orden del dueño hasta aprobar el formato (equipo/control/GUIONISTA_CLAUDE_PAUSADO). Termina sin escribir nada.")
+        return 0
     esperando = _en_espera()
     hueco = G.MAX_EN_ESPERA - len(esperando)
     if hueco <= 0:
