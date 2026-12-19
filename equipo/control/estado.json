@@ -1,22 +1,22 @@
 {
- "hora_utc": "2026-12-19 11:55 UTC",
+ "hora_utc": "2026-12-19 12:00 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-19T12:00:02Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "659_jambo_subarriendo_hasta_el_felpudo"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-19T02:30:14Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-19T05:03:01Z",
    "regla": "R8",
@@ -97,6 +97,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T12:00:02Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "659_jambo_subarriendo_hasta_el_felpudo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -107,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 3.6,
+   "horas_para_salir": 3.5,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -125,7 +134,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 8.6,
+   "horas_para_salir": 8.5,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -134,9 +143,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 19.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 19.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
@@ -483,7 +492,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-19T01:35:15Z",
+  "R4:ciclo.yml": "2026-12-19T12:00:02Z",
   "R7:render_episodios.yml": "2026-12-19T07:47:07Z",
   "R8:guionista_gemini.yml": "2026-12-19T11:10:31Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
