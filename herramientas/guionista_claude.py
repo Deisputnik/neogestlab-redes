@@ -72,7 +72,7 @@ OFICIOS_PINTAS = [
 ]
 MODOS_PINTAS = ["negocio", "apuro"]
 GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
-               "su novia (cita su grito con motivo concreto + «Te pido disculpas, Felipe»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
+               "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
 
 def bloque_pintas(cap0, n):

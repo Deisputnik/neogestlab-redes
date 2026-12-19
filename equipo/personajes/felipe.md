@@ -25,7 +25,8 @@ Se presenta en el Capítulo 2 (ver `equipo/arco_diciembre.md`). Cada trozo es un
 - **Desastre con la tecnología:** siempre que se acerca a algo electrónico, se rompe (móvil, ascensor, microondas, wifi). Es su gag de apoyo físico.
 - **Un gag principal por episodio** (lo asigna el código en el brief): sentencia, «sí a todo», basura, novia o tecnología. Los demás quedan de apoyo. Los gases: solo de apoyo, 1 de cada 3 episodios.
 - **«Sí a todo» con trampa:** dice que sí a algo que de verdad le compromete (prestar la bici, pagar la ronda, cuidar algo ajeno) y ese compromiso mueve el episodio.
-- **La novia sin salir, con mensajes distintos:** siempre una voz que se grita desde otra habitación o por teléfono, con un motivo concreto: «¡Felipe, tengo hambre!», «¡Tú vas a comprar ahora!». Tras el grito, su coletilla: «Te pido disculpas, Felipe». Nunca burla de su origen. La novia no tiene voz propia en el reparto: se oye como cita dentro de una réplica de Felipe o de quien la oye.
+- **La novia sin salir, con mensajes distintos:** siempre una voz que se grita desde otra habitación o por teléfono, con un motivo concreto: «¡Felipe, tengo hambre!», «¡Tú vas a comprar ahora!». Tras el grito, es FELIPE quien se disculpa. Nunca burla de su origen. La novia no tiene voz propia en el reparto: se oye como cita dentro de una réplica de Felipe o de quien la oye.
 - **Basura con consecuencia:** el objeto que encuentra se vuelve útil en el desenlace (una llave, un cable).
 - **ELIMINADO:** la copa abollada (el dueño no la quiere).
 - **Descartado:** rivalidad suave con Sindy (ya hay rivalidades en la serie).
+- **Segunda coletilla de Felipe (aclarada por el dueño el 19/12/2026): «Te pido disculpas.»** Es suya, no de la novia. La dice cuando se disculpa por todo (tras el grito de la novia, o cuando le toman el pelo). Convive con «Lo vi en Tok Tok»: una por episodio y solo si ES el chiste.
