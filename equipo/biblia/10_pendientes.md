@@ -16,3 +16,6 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 11. **Comisión sobre cada cobro** (Base44 o Stripe): pendiente de confirmar.
 12. **SaniFacil (nuevo nombre de APPCC Fácil):** nombre, funciones, planes y dirección nuevos sin publicar. Cuando estén, actualizar su ficha (sección 3), los precios (sección 5), `PlanesEstudio.jsx`, el Centro y los enlaces.
 13. **Intro solo la primera vez:** aplicada en SaniFacil el 9-12-2026; pendiente de llevarla al kit (`intro-neogest.js`) y al resto de apps, publicando cada una y comprobando que carga. AJ Sistema original no se toca.
+14. **Título de la serie:** el Jambo ahora se llama «el Nene»; sin decidir si «El Jambo que sabe» cambia (sale en vídeos, títulos y hashtags).
+15. **Decorados fotorrealistas sin usar aún en los episodios:** están dados de alta en el motor pero el guionista todavía no los elige; falta decidir cuándo sustituyen a los 3D.
+16. **Voz y dibujo de los personajes nuevos** (vecino inspector, Ojo Pollo, Anfeta, Ruskis, niño, madre de Felipe): hasta que existan solo se citan.
