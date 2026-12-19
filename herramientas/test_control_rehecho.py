@@ -56,8 +56,7 @@ class NoticiaV11(unittest.TestCase):
         import sketch_v11 as SK
         SK.NOTICIA_DIAS_MAX = 100000
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
-        ep["escenas"][-1]["t"] = "Dato: comprado a diez, vendido a treinta. Ni la papa chilena."
-        ep["escenas"][2]["t"] = "En Chile la papa ha subido muchísimo. Esto es oro."
+        ep["escenas"][-2]["t"] = "Dato: el alquiler no para de subir. Con luz o sin luz, el casero siempre sube."
         self.assertTrue(any("cifra real" in m for m in SK.validar(ep)))
 
 

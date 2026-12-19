@@ -27,8 +27,8 @@ import formato_serie as FS  # noqa: E402
 import guionista_gemini as G  # noqa: E402
 
 HABLANTES_MIN, HABLANTES_MAX = 2, 3          # sin contar a Neo
-ESCENAS_MIN, ESCENAS_MAX = 7, 10
-VOZ_MIN, VOZ_MAX = 55, 100   # 19/12/2026: el remate cierra el vídeo (sin cierre ni pregunta después)                   # palabras de voz (≈ 45-65 s con el reparto de ElevenLabs)
+ESCENAS_MIN, ESCENAS_MAX = 9, 12   # 19/12/2026 (3.ª): + moraleja de Neo + «¿Sabías que…?» absurdo del Nene
+VOZ_MIN, VOZ_MAX = 65, 120   # 19/12/2026: el remate cierra el vídeo (sin cierre ni pregunta después)                   # palabras de voz (≈ 45-65 s con el reparto de ElevenLabs)
 TOTAL_MAX = 122                              # con la pregunta final
 PALABRAS_GANCHO = 9
 PALABRAS_REPLICA = 13                        # el Nene hasta 15 (sus coletillas)
@@ -36,6 +36,10 @@ MIN_ESCALADA = 3
 VACIAS = {"cuando", "porque", "pero", "para", "como", "esto", "esta", "este", "todo", "todos", "nada", "algo", "ahora", "aqui", "solo", "hasta",
           "desde", "sobre", "entre", "tiene", "tengo", "hace", "hacer", "dice", "mismo", "misma", "vecino", "vecina", "loco", "pasa", "dame",
           "hijos", "quien", "donde", "otra", "otro"}
+
+
+TACOS = re.compile(r"\b(joder|jodid[oa]s?|hostia\w*|ostia\w*|cono|conazo|cojon\w*|cabron\w*|mierda\w*|gilipoll\w*|put[oa]s?|puta\w*|me cago|capull\w*|imbecil\w*|carajo|pavos|cagad\w*|tocapelotas|pringad[oa]s?|cutre\w*|mamon\w*|chorrad\w*)\b")
+INSULTOS_PROHIBIDOS = re.compile(r"\b(maric\w*|subnormal\w*|retrasad\w*|sudac\w*|panchit\w*|negrat\w*|moro|moros|gitanad\w*|mongol\w*)\b")
 
 
 def _claves(t):
@@ -128,16 +132,21 @@ def validar(ep):
     tipos = [e.get("e") for e in esc]
     # 19/12/2026 (orden del dueño: «los remates son demasiado básicos»): el vídeo TERMINA EN EL GOLPE. Nada de cierre explicado ni pregunta
     # absurda después: la moraleja sale solo como rótulo. Orden: gancho, gags (escalada y giro) y el remate (último; lo dice Neo).
-    if tipos[0] != "gancho" or tipos[-1] != "remate" or any(t != "gag" for t in tipos[1:-1]):
-        m.append("orden de escenas: gancho, gags (escalada y giro) y el remate de Neo como ÚLTIMA escena (sin cierre ni nada después del golpe)")
-    if esc[-1].get("h") != "neo":
-        m.append("el remate lo dice Neo")
-    if G._palabras(esc[-1].get("t")) > 16:
+    # 19/12/2026 (3.ª orden del dueño): tras el golpe, Neo dice la moraleja con el dato real y el Nene cierra con un «¿Sabías que…?» absurdo
+    # (verdad tonta contada como misterio, tipo «la piscina del Titanic sigue llena de agua»).
+    if tipos[0] != "gancho" or tipos[-3:] != ["remate", "moraleja", "absurdo"] or any(t != "gag" for t in tipos[1:-3]):
+        m.append("orden de escenas: gancho, gags (escalada y giro), remate (el golpe), moraleja de Neo y «¿Sabías que…?» absurdo del Nene")
+    if esc[-2].get("h") != "neo" or G._palabras(esc[-2].get("t")) > 22:
+        m.append("la moraleja la dice Neo, con el dato real, en 22 palabras como mucho")
+    if esc[-1].get("h") != "jambo" or "sabias que" not in G._norm(str(esc[-1].get("t") or "")) or G._palabras(esc[-1].get("t")) > 20:
+        m.append("la última escena es el Nene con un «¿Sabías que…?» absurdo pero cierto, en 20 palabras como mucho")
+    # 19/12/2026 (2.ª): el remate lo dice quien tenga el golpe (no forzosamente Neo)
+    if G._palabras(esc[-3].get("t")) > 16:
         m.append("remate de más de 16 palabras: un golpe corto, no una explicación")
     des = ep.get("remates_descartados")
     if not isinstance(des, list) or len([x for x in des if G._palabras(x) >= 3]) < 4:
         m.append('"remates_descartados": al menos 4 remates alternativos que escribiste y descartaste (te obliga a buscar el mejor)')
-    hablan = [e.get("h") for e in esc if e.get("h") != "neo"]
+    hablan = [e.get("h") for e in esc[:-1] if e.get("h") != "neo"]   # el «¿Sabías que…?» final del Nene no cuenta como papel
     distintos = set(hablan)
     if any(h not in G.PERSONAJES_VALIDOS for h in distintos):
         m.append("solo hablan personajes del reparto con voz (los nuevos solo se citan)")
@@ -149,10 +158,19 @@ def validar(ep):
             m.append(f"el protagonista habla {n_p} veces: mínimo 3 y más que nadie (el juego es suyo)")
     else:
         m.append("el protagonista no habla")
-    if any(e.get("h") == "neo" for e in esc[:-1]):
-        m.append("Neo solo habla al final (remate y cierre): dentro del sketch distrae")
-    if any(e.get("set") and e.get("set") != ep.get("set") for e in esc):
-        m.append("un solo decorado: nada de cambios de estancia (cada corte rompe el hilo)")
+    if any(e.get("h") == "neo" for i, e in enumerate(esc) if i != len(esc) - 2):
+        m.append("Neo solo habla en la moraleja: dentro del sketch distrae")
+    # 19/12/2026 (orden del dueño): 1-2 cambios de estancia a mitad del sketch; cada uno mete el plano de la casa por fuera (el ya guardado)
+    cambios, est = [], ep.get("set")
+    for i, e in enumerate(esc):
+        if e.get("set") and e.get("set") != est:
+            if e["set"] not in G.ESTANCIAS:
+                m.append(f"escena {i + 1}: set desconocido «{e['set']}»")
+            cambios.append(i); est = e["set"]
+    if not 1 <= len(cambios) <= 2:
+        m.append(f"{len(cambios)} cambios de estancia: pon 1 o 2 a mitad del sketch (cada uno mete el plano de la casa por fuera)")
+    if any(i < 2 or i >= len(esc) - 2 for i in cambios):
+        m.append("los cambios de estancia van a mitad: ni en las dos primeras escenas ni en el remate")
     voz = [G._palabras(e.get("t")) for e in esc]
     if voz[0] > PALABRAS_GANCHO:
         m.append(f"gancho de {voz[0]} palabras (máx {PALABRAS_GANCHO}): el juego en una frase")
@@ -166,8 +184,8 @@ def validar(ep):
     giros = [i for i, e in enumerate(esc) if e.get("giro")]
     if len(giros) != 1:
         m.append('exactamente una escena con "giro": true')
-    elif giros[0] < (len(esc) * 2) // 3 - 1 or esc[giros[0]].get("e") != "gag" or giros[0] != len(esc) - 2:
-        m.append("el giro va justo antes del remate (penúltima escena): giro y remate, y se acaba")
+    elif giros[0] < (len(esc) * 2) // 3 - 1 or esc[giros[0]].get("e") != "gag" or giros[0] >= len(esc) - 3:
+        m.append("el giro va en el último tercio, antes del remate")
     escalada = [e for e in esc[2:-1] if e.get("h") == prota and not e.get("giro")]
     if len(escalada) < MIN_ESCALADA - 1:
         m.append(f"escalada floja: el protagonista sube el juego al menos {MIN_ESCALADA} veces (gancho incluido)")
@@ -179,8 +197,8 @@ def validar(ep):
     base = " ".join([juego, str(ep.get("titulo_fijo") or ""), str(esc[0].get("t") or "")])
     if giros and not _comparten(esc[giros[0]].get("t", ""), base):
         m.append("el giro no recoge ninguna palabra del juego, del título o del gancho: tiene que salir del mismo juego")
-    if not _comparten(esc[-1].get("t", ""), base) and not _comparten(esc[-1].get("t", ""), esc[-2].get("t", "")):
-        m.append("el remate de Neo no recoge nada del juego ni del giro: tiene que rematar ESE juego")
+    if not _comparten(esc[-3].get("t", ""), base) and not _comparten(esc[-3].get("t", ""), esc[-4].get("t", "")):
+        m.append("el remate no recoge nada del juego ni del giro: tiene que rematar ESE juego")
     risas = sum(1 for e in esc if e.get("risa"))
     if not 1 <= risas <= 3:
         m.append('"risa": true en 1-3 escenas (el giro y, si acaso, un golpe de la escalada o el remate)')
@@ -194,6 +212,14 @@ def validar(ep):
     if sum(G._norm(str(e.get("t") or "")).count("comeme los huevos") for e in esc) > 1:
         m.append("«¡Cómeme los huevos!» como mucho una vez")
     m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
+    # 19/12/2026 (orden del dueño, ya vigente desde el 22/11): hablan como en la calle, con tacos; Neo es el único fino
+    voz_calle = " ".join(G._norm(str(e.get("t") or "")) for e in esc if e.get("h") != "neo")
+    if len(TACOS.findall(voz_calle)) < 3:
+        m.append("hablan demasiado fino: al menos 3 tacos o vulgarismos de calle (joder, coño, hostia, cojones, mierda, cabrón, gilipollas, me cago en…) repartidos con naturalidad; Neo es el único fino")
+    if any(TACOS.search(G._norm(str(e.get("t") or ""))) for e in esc if e.get("h") == "neo"):
+        m.append("Neo no dice tacos: es el único fino (el contraste hace gracia)")
+    if INSULTOS_PROHIBIDOS.search(" ".join(G._norm(str(e.get("t") or "")) for e in esc)):
+        m.append("insulto contra un colectivo (origen, orientación, discapacidad): prohibido; los tacos sí, los insultos a colectivos no")
     if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
         m.append("la palabra «moraleja» no se dice")
     if ep.get("pregunta_final"):

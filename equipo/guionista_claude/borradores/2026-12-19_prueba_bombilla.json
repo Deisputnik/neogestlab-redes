@@ -1,0 +1,123 @@
+{
+ "slug": "bombilla-fundida",
+ "set": "salon3d",
+ "hora": 20,
+ "protagonista": "padre",
+ "capitulo": 9998,
+ "titulo_capitulo": "La bombilla fundida",
+ "noticia": {
+  "titular": "El precio del alquiler en noviembre subió un 6 % y llega a 15,2 €/m² de media en España",
+  "pais": "ES",
+  "fecha": "2026-12-02",
+  "fuente": "Qué!",
+  "url": "https://www.que.es/2026/12/02/precio-alquiler-noviembre-espana/",
+  "dato": "6 %"
+ },
+ "titulo_fijo": "CUANDO TU CASERO COBRA HASTA LA BOMBILLA",
+ "juego": "El padre de Rosa le sube el alquiler a Felipe por las vistas al patio de luces, aunque la bombilla del patio está fundida.",
+ "premisa_una_frase": "El casero convierte cualquier cosa en excusa para subir el alquiler, hasta una bombilla fundida y luego la misma bombilla arreglada.",
+ "gancho_tipo": "conflicto_en_marcha",
+ "ambito": "barrio",
+ "chiste_base": "Para el casero todo es motivo de subida: lo roto es encanto y lo arreglado es reforma.",
+ "resumen": "El padre de Rosa sube el alquiler por un patio a oscuras; Rosa cambia la bombilla y él lo vende como reforma y vuelve a subir.",
+ "por_que_funcionara": "Todo inquilino ha oído excusas absurdas para subir el alquiler y el 6 % de noviembre es noticia.",
+ "giro": "Rosa ya ha cambiado la bombilla que su padre quería fundida.",
+ "moraleja": "Con luz o sin luz, el casero siempre sube.",
+ "remates_descartados": [
+  "Felipe, ahora la bombilla es LED: eso es eficiencia energética. Otro seis por ciento.",
+  "Pues paga a oscuras, que ahorras luz.",
+  "Rosa, quita la bombilla, que ahora el piso es vintage.",
+  "Felipe, la bombilla nueva tiene garantía. Tú no."
+ ],
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "padre",
+   "emo": "chulea",
+   "t": "Felipe, cojones, te subo el alquiler: tienes vistas.",
+   "p": [
+    "padre",
+    "felipe"
+   ],
+   "plano": "medio"
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "sorpresa",
+   "t": "¿Vistas? ¡Si mi ventana da al puto patio de luces!",
+   "por_que_hace_gracia": "Felipe dice lo obvio, como el espectador."
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "dolido",
+   "t": "¡Pero si la bombilla del patio lleva fundida un año, joder!",
+   "por_que_hace_gracia": "Siembra la bombilla del giro y del remate."
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "chulea",
+   "risa": true,
+   "t": "Patio de luces, chaval: ambiente romántico. Un seis por ciento más.",
+   "por_que_hace_gracia": "Subida: lo roto se vende como encanto."
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "resignado",
+   "t": "Me cago en la leche… Vale. Firmo.",
+   "por_que_hace_gracia": "Felipe no sabe decir que no: el espectador se ve en él."
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "susurra",
+   "set": "pasillo3d",
+   "p": [
+    "padre",
+    "rosa"
+   ],
+   "t": "Rosa, ni se te ocurra cambiar la bombilla del patio, ¿eh?",
+   "por_que_hace_gracia": "Tercera subida: la bombilla fundida era a propósito."
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "ironia",
+   "giro": true,
+   "risa": true,
+   "t": "Tarde, papá. Ya he cambiado la bombilla esta mañana.",
+   "por_que_hace_gracia": "Giro: Rosa le arruina la excusa al padre."
+  },
+  {
+   "e": "remate",
+   "h": "padre",
+   "emo": "chulea",
+   "set": "salon3d",
+   "p": [
+    "padre",
+    "felipe"
+   ],
+   "plano": "primerplano",
+   "t": "Felipe, buenas noticias, coño: patio reformado. Otro seis por ciento.",
+   "por_que_hace_gracia": "Inversión: la bombilla arreglada también sube el alquiler; para el casero todo es excusa."
+  },
+  {
+   "e": "moraleja",
+   "h": "neo",
+   "emo": "seco",
+   "t": "Dato: el alquiler subió un 6 % en noviembre. Con luz o sin luz, el casero siempre sube.",
+   "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+  },
+  {
+   "e": "absurdo",
+   "h": "jambo",
+   "emo": "misterio",
+   "plano": "primerplano",
+   "t": "¡Qué pasa, loco! ¿Sabías que la piscina del Titanic sigue llena de agua? Y sin pagar comunidad.",
+   "por_que_hace_gracia": "Verdad tonta contada como misterio, con guiño al alquiler."
+  }
+ ]
+}
