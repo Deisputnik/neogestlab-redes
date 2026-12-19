@@ -101,7 +101,14 @@ jobs:
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
-        run: python3 herramientas/guionista_gemini.py 4
+        # 19/12/2026 (orden del dueño): los guiones de Gemini bajaron de calidad; hasta el 1/1/2027 los escribe la tarea programada de Claude
+        # (herramientas/guionista_claude.py). Para volver a Gemini basta borrar equipo/control/GUIONISTA_GEMINI_PAUSADO.
+        run: |
+          if [ -f equipo/control/GUIONISTA_GEMINI_PAUSADO ]; then
+            echo "Guionista de Gemini PAUSADO (equipo/control/GUIONISTA_GEMINI_PAUSADO): escribe la tarea programada de Claude."
+          else
+            python3 herramientas/guionista_gemini.py 4
+          fi
 
       # 11/12/2026: «¿Sabías que?» (orden del dueño 10/12/2026; equipo/serie_jambo.md §19): 1 guion al día para el hueco de las 11:30. El Reloj lanza
       # al Guionista varias veces al día y el propio script se encarga de que salga SOLO UNO: si hoy ya hay un guion «¿Sabías que?» (en pendientes/ o ya
