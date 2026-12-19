@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 18:10 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 18:16 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | -2.7 | R4 |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 0.5 | R4 |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 2.3 | ninguna |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 13.3 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 21.3 | ninguna |
-| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 24.5 | ninguna |
+| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | -2.8 | R4 |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 0.4 | R4 |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 2.2 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 13.2 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 21.2 | ninguna |
+| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 24.4 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-19T18:10:34Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
