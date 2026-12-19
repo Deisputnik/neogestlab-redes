@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-19 12:08 UTC",
+ "hora_utc": "2026-12-19 12:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 6 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -106,17 +107,45 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 3.4,
+   "horas_para_salir": 3.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "656_jambo_derrama_cafe_devuelto",
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 2,
+   "horas_para_salir": 6.5,
+   "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "657_jambo_resenas_papazon_casa",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
+   "urgencia": 2,
+   "horas_para_salir": 8.3,
+   "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "659_jambo_subarriendo_hasta_el_felpudo",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 19.3,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 4,
   "por_tipo": {
-   "rechazada": 1
+   "rechazada": 3,
+   "sin_nota": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
