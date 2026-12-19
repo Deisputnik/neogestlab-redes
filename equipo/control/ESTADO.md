@@ -1,15 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 02:24 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 02:27 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec563_gp0_sms_paquete_falso_euro | sin_nota | Calidad | 9.2 | R2 |
-| rec576_ex0_decimo_de_palabra | sin_nota | Calidad | 11.7 | R2 |
-| 655_jambo_balcon_web_bulos | sin_nota | Calidad | 13.1 | R2 |
-| rec580_gp0_rebajas_precio_de_antes | sin_nota | Calidad | 14.7 | R2 |
-| 656_jambo_derrama_cafe_devuelto | sin_nota | Calidad | 16.3 | R2 |
-| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 18.1 | R7 |
+| 655_jambo_balcon_web_bulos | sin_nota | Calidad | 13.0 | R2 |
+| rec580_gp0_rebajas_precio_de_antes | sin_nota | Calidad | 14.6 | R2 |
+| 656_jambo_derrama_cafe_devuelto | sin_nota | Calidad | 16.2 | R2 |
+| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 18.0 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
