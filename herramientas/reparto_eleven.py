@@ -36,15 +36,19 @@ MODELO_GRITO = "eleven_v4"   # 19/12/2026: acepta etiquetas de interpretación (
 TACOS_GRITO = re.compile(r"(?i)\b(joder|jodid\w*|hostia\w*|coño|cojon\w*|cabr[oó]n\w*|mierda|gilipoll\w*|put[oa]\w*|me cago)\b")
 
 
+# 19/12/2026 (orden del dueño: «más bestia cuando se pelean; Rosa tiene que gritar con una voz muy aguda»)
+GRITO_POR_PERSONAJE = {"rosa": "[shrieking, very high-pitched, furious]", "sindy": "[shrieking, high-pitched]", "conchaqueton": "[screeching]"}
+
+
 def etiqueta_grito(escena):
     """[shouting] si la escena es una discusión a gritos (emo grita, o una exclamación con taco); [angry] si es enfado. Neo nunca grita."""
     if escena.get("h") == "neo":
         return None
     emo, t = escena.get("emo"), str(escena.get("v") or escena.get("t") or "")
     if emo == "grita" or (("¡" in t or t.rstrip().endswith("!")) and TACOS_GRITO.search(t)):
-        return "[shouting]"
+        return GRITO_POR_PERSONAJE.get(escena.get("h"), "[shouting angrily]")
     if emo == "enfado":
-        return "[angry]"
+        return "[angry, raising voice]"
     return None
 CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)
 DIA_RENOVACION = 14
@@ -184,6 +188,7 @@ def voice_spec(quien, escena, c, claras):
     etiqueta = etiqueta_grito(escena)
     if etiqueta:   # 19/12/2026 (orden del dueño: «cuando discuten tienen que alzar la voz, gritar»): con multilingual_v2 los ajustes no llegan a gritar
         texto, modelo = f"{etiqueta} " + re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip(), MODELO_GRITO
+        a = {**a, "stability": min(a["stability"], 0.25), "style": max(a["style"], 0.7)}   # más suelto = grito más bestia
     return {"text": texto, "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
             "model": modelo, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
 
