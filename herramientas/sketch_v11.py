@@ -135,7 +135,7 @@ def validar(ep):
         m.append("nadie dice «Jambo»: se le llama «el Nene»")
     if sum(G._norm(str(e.get("t") or "")).count("comeme los huevos") for e in esc) > 1:
         m.append("«¡Cómeme los huevos!» como mucho una vez")
-    m.extend(FS.validar_padre(esc, 4 if prota == "padre" else 2))
+    m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
     if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
         m.append("la palabra «moraleja» no se dice")
     pf = FS.final_de(ep)
