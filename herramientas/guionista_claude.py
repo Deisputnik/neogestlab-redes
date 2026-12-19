@@ -71,6 +71,8 @@ OFICIOS_PINTAS = [
     "taxista de ascensor", "tatuador de pegatinas", "empeñista de promesas",
 ]
 MODOS_PINTAS = ["negocio", "apuro"]
+GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
+               "su novia (cita su grito con motivo concreto + «Te pido disculpas, Felipe»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
 
 def bloque_pintas(cap0, n):
@@ -79,7 +81,7 @@ def bloque_pintas(cap0, n):
     for i in range(n):
         c = cap0 + i
         extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
-        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra}")
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''}")
     return "\n".join(lin)
 
 
@@ -138,7 +140,7 @@ Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras;
 {PR.bloque_prompt(cap0, n)}
 Guiño de país (lo decide el código):
 {guino}
-Oficio y modo del Pintas (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
+Oficio y modo del Pintas, y gag principal de Felipe (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
 {bloque_pintas(cap0, n)}
 "continuidad": 8-30 palabras sobre qué hilo del capítulo anterior (su avance, una deuda, un objeto) retoma este, y ese hilo SALE con palabras concretas en las 5 primeras réplicas. El primer capítulo de la tanda retoma lo que cierra el último publicado (abajo); los siguientes, el "avance_siguiente" del que acabas de escribir.
 Si protagoniza el padre: "capricho_padre" (5-18 palabras: lo que compró y no usa) y que el objeto se oiga en las réplicas.
