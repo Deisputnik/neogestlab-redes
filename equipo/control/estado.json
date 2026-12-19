@@ -1,10 +1,11 @@
 {
- "hora_utc": "2026-12-19 01:42 UTC",
+ "hora_utc": "2026-12-19 01:44 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -119,7 +120,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 9.9,
+   "horas_para_salir": 9.8,
    "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -128,27 +129,45 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 12.4,
+   "horas_para_salir": 12.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
+  },
+  {
+   "pieza": "655_jambo_balcon_web_bulos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 13.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "rec580_gp0_rebajas_precio_de_antes",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 15.4,
+   "horas_para_salir": 15.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
+  },
+  {
+   "pieza": "656_jambo_derrama_cafe_devuelto",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 16.9,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 6,
   "por_tipo": {
    "sin_nota": 2,
-   "sin_render": 2
+   "sin_render": 4
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -157,7 +176,7 @@
   "aprobadas": 2
  },
  "cola": {
-  "neo_futuros": 0,
+  "neo_futuros": 2,
   "guiones_pendientes": 0,
   "montadas": []
  },
