@@ -20,8 +20,8 @@ Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador 
 ## Cambios del 19/12/2026 (revisión de roles con el dueño)
 - **Dos modos:** *negocio* (vende un oficio absurdo con labia) y *apuro* (su trampa se le vuelve en contra y improvisa). El guion marca uno; el brief del guionista lo asigna por capítulo.
 - **Norma moral:** nunca le quita nada a quien no tiene; solo cobra a quien puede. Así el público le perdona.
-- **Debilidad:** no sabe mentirle a Concha (le fio un café, ver cap. 18); con ella baja la guardia.
-- **Enamorado de Rosa:** siempre intenta llegar a ella (piropo torpe, regalo de cartón, un «negocio» para verla). Es su ternura. El padre de Rosa se entromete y lo aparta; a Rosa le gusta Jambo pero lo niega por complacer a su padre.
+- **Debilidad:** no sabe mentirle a **Rosa**; con ella se le cae el morro. Concha es solo la vecina que le fio un café (cap. 18): amistad, nunca romance.
+- **Enamorado de Rosa (su único amor):** siempre intenta llegar a ella (piropo torpe, regalo de cartón, un «negocio» para verla). Es su ternura. El padre de Rosa se entromete y lo aparta; a Rosa le gusta Jambo pero lo niega por complacer a su padre.
 - **Muletillas:** «¡Qué pasa, loco!» como entrada (≥2 por episodio) y «Dame algo, por mis hijos» como cierre de petición. «¡Pero qué dices, loco!» queda como extra (máx. 1). El resto de su texto, chistes propios (validador `MIN_MULETILLAS_JAMBO`=2, `MAX_DICES_JAMBO`=1).
 - **Oficio nuevo cada episodio:** lista de oficios del Pintas (peluquero a domicilio, gestor de trasteros, intérprete jurado de gritos…) en `herramientas/guionista_claude.py` (`OFICIOS_PINTAS`); se asigna por capítulo para dar variedad sin cambiar su carácter.
 - **Voz más clara (audio):** `AJUSTES_JAMBO` con stability 0,42-0,56 y style 0,30-0,45 (antes 0,28-0,40 / 0,50-0,65, que comía sílabas) y tope de velocidad 1,08.
