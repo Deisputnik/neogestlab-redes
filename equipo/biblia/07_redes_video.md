@@ -65,6 +65,15 @@ Fuente para el guionista: `equipo/guionista_claude/reparto.md` (fichas cortas); 
 - Además de los que no retienen, se rehacen los episodios con **cero o pocas vistas** (≤50; lista en `datos/sin_vistas.json`, sacada de las analíticas de Zernio/TikTok) y van primero. El 19-12 había 18 episodios con 0 vistas en TikTok tras más de 3 días.
 - Todo rehecho sale con una **variante anti-duplicado** para que las redes no lo detecten como el mismo vídeo: zoom 3,5-6,4 % con recorte desplazado, color distinto, ritmo 2-4 % más rápido y sin metadatos (`herramientas/rehechos.py` → `variar_video`), además de título distinto.
 
+### YouTube: lectura de Studio y ajustes (19-12-2026)
+Fuente: YouTube Studio (capturas del dueño, 28 días hasta el 17-12-2026) y `claude/redes/youtube-studio-metricas-2026-12-19.md` del proyecto «Neogest Lab Corporativo».
+- Audiencia mensual 21,7 mil, en subida fuerte desde mediados de diciembre; +55 suscriptores en 28 días (Studio marca +358 %). El 98,0 % son usuarios nuevos, el 2,0 % ocasionales y menos del 0,1 % habituales; los suscriptores aportan el 0,3 % del tiempo de visualización.
+- Quién ve: México 29,2 %, Argentina 11,8 %, Colombia 6,6 % (España no entra entre los tres primeros; el 08-12 era 5,5 %). 25-34 años 39,4 %, 35-44 25,7 %, 18-24 12,1 %, 13-17 4,5 %. Mujeres 59,7 %. Móvil 59,0 %, televisión 30,7 % (covisionado 1,48), tableta 8,4 %. El 98,9 % de las visualizaciones es sin subtítulos.
+- Qué funciona: 4 de los 5 más vistos entre usuarios nuevos empiezan por «Cuando…» (el primero, 3,2 mil; el mejor de la lectura del 08-12 era 1,2 mil). Los canales que más ve esta audiencia son de humor de sketches: Ale&Key (1,2 mil suscriptores) y Jurado Popular (55).
+- Ajustes aplicados (reversibles; se miden hasta el 02-01-2027), en `DIRECTIVA_VIGENTE.md`: (1) YouTube no recibe promos de apps que dependen de España (Factura7D/Verifactu, Gestoría7D, Patinete al Día, SaniFacil/APPCC, GPS Andaluz, MEDICATOR; se marcan con `youtube.omitir: true`); ese hueco lo ocupa el siguiente Jambo o «¿Sabías que?» aprobado; Gestión Integral 7D, Secretario y Neogest Taller sí; (2) títulos «Cuando…» con situación universal, ≤ 45 caracteres + « #Shorts» y la palabra clave en los primeros 16; (3) descripción con «Suscríbete y mañana, el siguiente episodio.» y el avance del siguiente; (4) subtítulos en zona segura y humor apto para ver en familia.
+- No se hace por falta de evidencia: pista de subtítulos aparte ni mover horarios (el 97 % del tráfico es del feed de Shorts; sin muestra para decidir).
+- Medición: sin API de analytics (falta el alcance `yt-analytics.readonly` y Buzzfy no tiene YouTube): se lee Studio a mano cada ~7 días y se guarda en `datos/youtube_studio/` (foto del 19-12: `2026-12-19.{json,md}`).
+
 ### Voces y música (§6, §10)
 - **Velocidad de la voz del Jambo (14-12-2026, orden del dueño: «es demasiado lenta»):** factor de velocidad 0,86 → 1,05 (tope 1,12) y pausa de «por mis hijos» 0,6 → 0,4 s (`herramientas/reparto_eleven.py`).
 - Neo: Johnny `HMCmDsbKeaSZp5LMOYKR`. Promos, datos y empresa: Martin Osborne `D7dkYvH17OKLgp4SLulf`.

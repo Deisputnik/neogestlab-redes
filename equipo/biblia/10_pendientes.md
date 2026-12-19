@@ -19,3 +19,5 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 14. **Título de la serie:** el Jambo ahora se llama «el Nene»; sin decidir si «El Jambo que sabe» cambia (sale en vídeos, títulos y hashtags).
 15. **Decorados fotorrealistas sin usar aún en los episodios:** están dados de alta en el motor pero el guionista todavía no los elige; falta decidir cuándo sustituyen a los 3D.
 16. **Voz y dibujo de los personajes nuevos** (vecino inspector, Ojo Pollo, Anfeta, Ruskis, niño, madre de Felipe): hasta que existan solo se citan.
+17. **YouTube sin medir por API:** conectar YouTube a Buzzfy y dar el alcance `yt-analytics.readonly` al token (guía `equipo/youtube_analytics_alcance.md`); ambos pasos requieren que el dueño inicie sesión con la cuenta del canal.
+18. **Mercado de YouTube (México, Argentina, Colombia) frente a promos de apps españolas:** regla aplicada el 19-12-2026; decidir el 02-01-2027 con vistas/h por formato si se mantiene y si se crea contenido propio para Latinoamérica (jerga neutra, apps genéricas).

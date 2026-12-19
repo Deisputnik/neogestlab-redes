@@ -347,6 +347,14 @@ def cargar_studio(carpeta=None):
     d = ap.leer_json(os.path.join(carpeta, nombres[-1]))
     if isinstance(d, dict):
         d["_fecha"] = nombres[-1][:-5]
+        # Una foto solo de audiencia (sin top 50 por vídeo) no debe dejar sin métricas por pieza: se usa el top 50 de la última foto que lo tenga.
+        if not d.get("videos_top50_por_vistas"):
+            for n in reversed(nombres[:-1]):
+                ant = ap.leer_json(os.path.join(carpeta, n))
+                if isinstance(ant, dict) and ant.get("videos_top50_por_vistas"):
+                    d["videos_top50_por_vistas"] = ant["videos_top50_por_vistas"]
+                    d["_top50_de"] = n[:-5]
+                    break
         return d
     return None
 

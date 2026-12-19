@@ -387,6 +387,14 @@ def sin_punto(s):
     return str(s).strip().rstrip(".")
 
 
+SUSCRIPCION_YT = "Suscríbete y mañana, el siguiente episodio."   # 19/12/2026: el 99,7 % del tiempo de visualización de YouTube es de no suscritos
+
+
+def linea_suscripcion(av):
+    """Línea de la descripción de YouTube: avance del siguiente + petición de suscripción (directiva, «YouTube: ajustes por métricas»)."""
+    return f"{sin_punto(av)}. {SUSCRIPCION_YT}\n" if str(av or "").strip() else f"{SUSCRIPCION_YT}\n"
+
+
 def titulo_youtube(tf, emoji):
     base = frase(tf).rstrip(".")
     pal = base.split()
@@ -491,7 +499,7 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "avance_siguiente": avance(g, siguiente_titulo),
         "youtube": {
             "titulo": titulo_youtube(tf, emoji),
-            "descripcion": f"Humor negro de ficción: {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\nWeb: neogestlab.com\nBy Neogest Lab",
+            "descripcion": f"Humor negro de ficción: {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\n{linea_suscripcion(avance(g, siguiente_titulo))}Web: neogestlab.com\nBy Neogest Lab",
             "etiquetas": etiquetas,
         },
         "facebook": {
@@ -548,9 +556,8 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         "",
         MUSICA_TXT,
     ])
-    yt_titulo = (tit.rstrip("?").rstrip() + "?")
-    if len(yt_titulo) > 80:
-        yt_titulo = yt_titulo[:79].rstrip() + "…"
+    # 19/12/2026: título de YouTube = título fijo (≤ 45 caracteres + « #Shorts», sin «¿»), como en los episodios; antes se cortaba a 80 con «…»
+    yt_titulo = titulo_youtube(tf, "").replace("  #Shorts", "").replace(" #Shorts", "").strip()
     return {
         "tipo": "reel",
         "compartir_en_feed": True,
@@ -571,7 +578,7 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         "avance_siguiente": sig,
         "youtube": {
             "titulo": f"{yt_titulo} #Shorts",
-            "descripcion": f"{tit} {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\nWeb: neogestlab.com\nBy Neogest Lab",
+            "descripcion": f"{tit} {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\n{linea_suscripcion(sig)}Web: neogestlab.com\nBy Neogest Lab",
             "etiquetas": ["sabiasque", "curiosidades", "serieeljambo"],
         },
         "facebook": {"texto": f"{tit}\nCompártelo con alguien que se lo va a creer a la primera.\n{q}",
