@@ -21,7 +21,8 @@
         "felipe"
       ],
       "emo": "sorpresa",
-      "risa": false
+      "risa": false,
+      "v": "¿Sabías que Michael Jackson bailaba con clavos?"
     },
     {
       "e": "gag",
@@ -32,7 +33,8 @@
         "sindy"
       ],
       "emo": "chulea",
-      "risa": false
+      "risa": false,
+      "v": "Para no resbalar en la pista. Lo vi en Tok Tok."
     },
     {
       "e": "gag",
@@ -43,7 +45,14 @@
         "sindy"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Dato: en mil novecientos noventa y tres patentó con dos diseñadores zapatos con ranura para clavos del escenario.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flores"
+      }
     },
     {
       "e": "gag",
@@ -54,7 +63,8 @@
         "felipe"
       ],
       "emo": "ironia",
-      "risa": false
+      "risa": false,
+      "v": "Vamos, que esa inclinación tan mítica era puro truco de ferretería."
     },
     {
       "e": "gag",
@@ -65,7 +75,8 @@
         "sindy"
       ],
       "emo": "rie",
-      "risa": true
+      "risa": true,
+      "v": "Como mi cuñado, que clava los codos para no pagar nunca."
     },
     {
       "e": "remate",
@@ -76,7 +87,8 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Cualquier inclinación sin esos clavos patentados acaba directamente en el suelo."
     },
     {
       "e": "cierre",
@@ -87,7 +99,34 @@
         "felipe"
       ],
       "emo": "normal",
-      "risa": false
+      "risa": false,
+      "v": "Para no caerte, mejor clavarse al suelo."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "Si le pongo clavos a mis zapatillas, ¿bailo mejor?",
+      "t": "Si le pongo clavos a mis zapatillas, ¿bailo mejor?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "formato": "sabias_que",
@@ -100,6 +139,6 @@
     "Journal of Neurosurgery (2018)"
   ],
   "hecho_dato": "Michael Jackson patentó en 1993, con otros dos diseñadores, unos zapatos con una ranura en el talón que se enganchaba a un clavo del escenario: así hacía en directo la inclinación imposible de «Smooth Criminal» sin caerse. Es la patente estadounidense 5.255.452.",
-  "fuente": "gemini",
-  "generado": "2026-12-19T12:11:07Z"
+  "_fuente": "gemini",
+  "_generado": "2026-12-19T12:11:07Z"
 }

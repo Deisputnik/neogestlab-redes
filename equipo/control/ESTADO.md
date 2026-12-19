@@ -1,21 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 12:09 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-19 13:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 3.3 | ninguna |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 6.5 | ninguna |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 8.3 | ninguna |
-| 659_jambo_subarriendo_hasta_el_felpudo | sin_nota | Calidad | 19.3 | R2 |
+| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 2.3 | ninguna |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 5.5 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 7.3 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 18.3 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | sin_render | Supervisor | 26.3 | R7 |
+| 661_sabias_que_zapatos_michael_jackson | sin_render | Supervisor | 45.3 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
+- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
+- 2026-12-19T13:10:31Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-19T05:03:01Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-19T05:03:01Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-19T07:10:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T07:10:47Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T07:45:54Z · R6 · montar_episodio.py · montado
 - 2026-12-19T07:47:07Z · R7 · lanzar render_episodios.yml · lanzado
@@ -23,6 +24,9 @@
 - 2026-12-19T10:10:34Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-19T11:10:31Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T12:00:02Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
+- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
+- 2026-12-19T13:10:31Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-12T15:10:25Z · 599_jambo_wifi_comunitario_antena_balcon · episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)
@@ -43,7 +47,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 103824 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.49 días al ciclo siguiente · caben ≈ 148 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 103824 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.45 días al ciclo siguiente · caben ≈ 148 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
