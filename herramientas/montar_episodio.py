@@ -316,7 +316,7 @@ def validar(g, escenas, titulos, slugs, difs):
         return ["sin escenas"]
     if escenas[0].get("e") != "gancho":
         m.append("la primera escena no es el gancho")
-    if not any(e.get("e") == "remate" and e.get("h") == "neo" for e in escenas):
+    if not any(e.get("e") in ("remate", "moraleja") and e.get("h") == "neo" for e in escenas):   # 19/12/2026: en el sketch Neo dice la moraleja tras el golpe
         m.append("falta el remate de Neo")
     if not any(e.get("h") == "jambo" for e in escenas) and not (g.get("_guion_v11") or g.get("juego")):   # 19/12/2026: en el sketch el Nene puede no salir (cierra con la pregunta final)
         m.append("Jambo no dice ninguna réplica")
@@ -375,7 +375,7 @@ def validar(g, escenas, titulos, slugs, difs):
             m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
     for e in escenas:
         tope = TOPE_PALABRAS.get(e.get("h"), 14)
-        if e.get("e") == "remate":
+        if e.get("e") in ("remate", "moraleja", "absurdo"):
             tope = max(tope, 20)
         if e.get("e") != "cierre" and palabras(e["v"]) > tope + 4:
             m.append(f"réplica de {e.get('h')} de {palabras(e['v'])} palabras (tope {tope}); el Guionista debe recortarla")

@@ -178,7 +178,7 @@ def _llamar_gemini(prompt, api_key):
 
 
 def _prompt_autocritica(ep):
-    estandar = _leer(ESTANDAR, 9000)   # 04/12/2026: el bloque V8 «Risa y enganche» va el primero; 9000 para que siga cabiendo el formato vigente (v11)
+    estandar = _leer(ESTANDAR, 12000)   # 19/12/2026: 9000 -> 12000 (directrices del 19/12 al principio); 04/12/2026: el bloque V8 «Risa y enganche» va el primero; 9000 para que siga cabiendo el formato vigente (v11)
     manual = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md: aplica el bloque V8 del estandar)"
     version = ("v8 (generado desde %s): escrito ya con el manual de humor" % V8_CORTE) if _es_v8(ep) else (
         "anterior al corte v8 (%s): escrito con la formula antigua; la prueba de la risa se le aplica igual porque aun no ha gastado voz ni render" % V8_CORTE)
