@@ -190,15 +190,18 @@ Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente cono
 - Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. El remate de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
 - La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
 
-{bloque_rehacer}## 1. QUÉ ES UN SKETCH QUE FUNCIONA (la regla que manda)
-Un sketch es UN JUEGO: una sola cosa absurda que alguien hace por culpa de la noticia, en una situación cotidiana que todo el mundo reconoce, y que se SUBE de nivel tres veces sin cambiar de regla. Nada más. Si hay dos ideas, no hay sketch.
-- Escribe primero "juego" (8-35 palabras): quién hace qué cosa absurda, con qué regla y por qué noticia.
-- Personajes: el PROTAGONISTA (el que hace el absurdo, con su carácter) + 1 o 2 más (el «normal» que reacciona como reaccionaría el espectador, y si acaso uno que lo empeora). NO salen los demás. Neo solo al final.
-- Estructura: (1) gancho: el juego YA en marcha en una frase de ≤9 palabras (se entiende dónde y qué pasa); (2) el normal reacciona; (3-7) ESCALADA: el protagonista justifica el absurdo con su lógica y lo sube (mínimo 3 subidas del MISMO juego); cada réplica contesta a la anterior; en alguna se nombra la noticia en lenguaje de calle; (8) GIRO en el último tercio: la regla se vuelve contra el protagonista o el normal acaba atrapado en el mismo absurdo; (9) remate de Neo: la cifra real de la noticia, fría, que deja en evidencia que lo absurdo es la realidad; (10) cierre de Neo: la moraleja en una línea.
-- Después, "pregunta_final" del Nene (5-14 palabras entre ¿?) que sea un coletazo del MISMO juego, y Neo responde «Sin créditos de uso.». En 1 de cada 3 sketches, en su lugar, el Nene suelta un «¿Sabías que…?» de una chorrada absurda pero REAL que se pueda buscar en internet (Mentos con refresco de cola, la caca en cubos de los wombats…) o una obviedad contada como si fuera un misterio, con cara seria («¿Sabías que la piscina del Titanic sigue llena de agua?»: claro, está en el fondo del mar): búscala y comprueba que es cierta, pon el enlace en pregunta_final.fuente y no repitas ninguna.
-- Un solo decorado ("set"), sin cambios de estancia. Réplicas cortas (≤13 palabras; el Nene ≤15), que se entiendan oídas una sola vez. Voz total 70-105 palabras.
-- La gracia sale de la LÓGICA del absurdo tomada en serio (ironía, humor negro sereno), no de frases raras, insultos ni coletillas. Si una réplica no sube el juego ni reacciona a él, se quita.
-- Prueba: cuéntalo en una frase a alguien que nunca ha visto la serie. Si no se ríe o no lo entiende, cambia el juego.
+{bloque_rehacer}## 1. CÓMO SE CONSTRUYE LA RISA (manda sobre todo lo demás; sale de analizar los sketches en español más vistos y compartidos de las últimas semanas, de 300.000 a 26 millones de vistas, y de la teoría del chiste)
+Un chiste funciona así: la preparación te hace entender la situación de una manera y el remate te obliga a entenderla de OTRA, que también encaja con todo lo dicho. La risa es ese clic. Si no hay clic, no hay chiste, por mucho absurdo que haya.
+- PREMISA que se reconoce en 2 segundos (la compra cada vez más cara, el casero que sube el alquiler, el grupo de la familia).
+- UN JUEGO: una sola regla absurda que sale de la noticia y se SUBE tres veces sin cambiar de regla. 2-3 personajes; Neo solo dice el remate. Cada réplica contesta a la anterior.
+- GIRO = REVELACIÓN o INVERSIÓN, justo antes del remate: algo que estaba delante todo el rato cambia el sentido de lo anterior (el que vendía el oro era el que lo había comprado barato; el que impone la norma acaba sufriéndola; el que se quejaba lo hace peor). Siémbralo antes sin que se note: sorprendente pero inevitable.
+- REMATE (la última frase del vídeo, Neo, ≤16 palabras): un golpe CONCRETO (cifra real, objeto, consecuencia) que da una vuelta más o deja en evidencia a alguien. Después del remate NO HAY NADA: ni moraleja hablada (va en "moraleja", sale como rótulo) ni pregunta. Nunca expliques el chiste.
+- PROHIBIDO como remate: preguntas absurdas («¿si alquilo mi sombra pago comunidad?»), juegos de palabras flojos, frases que resumen lo que ya se ha visto («Felipe paga por su puerta»), moralejas habladas.
+- PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
+- PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
+- Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 55-100 palabras. Un solo decorado.
+- El Nene puede soltar un «¿Sabías que…?» absurdo pero real DENTRO del sketch si sirve al juego (una obviedad contada como misterio: «¿sabías que la piscina del Titanic sigue llena de agua?»), nunca al final.
 
 ## 2. JUEGOS QUE YA FUNCIONAN (para llevar la noticia al absurdo)
 1. Lo caro tratado como lujo: lo básico (patatas, pisos, luz) se tasa, se empeña o se custodia como joyas.
@@ -222,7 +225,7 @@ Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, tr
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
-Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), pregunta_final{{id, tema, texto, respuesta_neo}}.
+Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final ni escena de cierre: la última escena es el remate de Neo.
 «h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 EJEMPLO VÁLIDO:
 {json.dumps(ej11, ensure_ascii=False)}

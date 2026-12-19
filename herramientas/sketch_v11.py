@@ -27,8 +27,8 @@ import formato_serie as FS  # noqa: E402
 import guionista_gemini as G  # noqa: E402
 
 HABLANTES_MIN, HABLANTES_MAX = 2, 3          # sin contar a Neo
-ESCENAS_MIN, ESCENAS_MAX = 8, 11
-VOZ_MIN, VOZ_MAX = 70, 105                   # palabras de voz (≈ 45-65 s con el reparto de ElevenLabs)
+ESCENAS_MIN, ESCENAS_MAX = 7, 10
+VOZ_MIN, VOZ_MAX = 55, 100   # 19/12/2026: el remate cierra el vídeo (sin cierre ni pregunta después)                   # palabras de voz (≈ 45-65 s con el reparto de ElevenLabs)
 TOTAL_MAX = 122                              # con la pregunta final
 PALABRAS_GANCHO = 9
 PALABRAS_REPLICA = 13                        # el Nene hasta 15 (sus coletillas)
@@ -84,9 +84,9 @@ def validar_noticia(ep, hoy=None):
     dato = str(n.get("dato") or "").strip()
     if dato:
         num = re.findall(r"\d+(?:[.,]\d+)?", dato)
-        rem = " ".join(str(e.get("t") or "") for e in (ep.get("escenas") or [])[-2:] if isinstance(e, dict))
+        rem = " ".join(str(e.get("t") or "") for e in (ep.get("escenas") or [])[-3:] if isinstance(e, dict))
         if num and not any(x in rem or x.replace(",", ".") in rem or x.replace(".", ",") in rem for x in num):
-            m.append("el remate de Neo dice la cifra real de noticia.dato (en número)")
+            m.append("la cifra real de noticia.dato (en número) sale en el giro o en el remate")
     return m
 
 
@@ -126,10 +126,17 @@ def validar(ep):
     if any(not isinstance(e, dict) for e in esc):
         return m + ["cada escena es un objeto"]
     tipos = [e.get("e") for e in esc]
-    if tipos[0] != "gancho" or tipos[-1] != "cierre" or tipos[-2] != "remate" or any(t != "gag" for t in tipos[1:-2]):
-        m.append("orden de escenas: gancho, gags (escalada y giro), remate de Neo, cierre de Neo")
-    if esc[-1].get("h") != "neo" or esc[-2].get("h") != "neo":
-        m.append("el remate y el cierre los dice Neo")
+    # 19/12/2026 (orden del dueño: «los remates son demasiado básicos»): el vídeo TERMINA EN EL GOLPE. Nada de cierre explicado ni pregunta
+    # absurda después: la moraleja sale solo como rótulo. Orden: gancho, gags (escalada y giro) y el remate (último; lo dice Neo).
+    if tipos[0] != "gancho" or tipos[-1] != "remate" or any(t != "gag" for t in tipos[1:-1]):
+        m.append("orden de escenas: gancho, gags (escalada y giro) y el remate de Neo como ÚLTIMA escena (sin cierre ni nada después del golpe)")
+    if esc[-1].get("h") != "neo":
+        m.append("el remate lo dice Neo")
+    if G._palabras(esc[-1].get("t")) > 16:
+        m.append("remate de más de 16 palabras: un golpe corto, no una explicación")
+    des = ep.get("remates_descartados")
+    if not isinstance(des, list) or len([x for x in des if G._palabras(x) >= 3]) < 4:
+        m.append('"remates_descartados": al menos 4 remates alternativos que escribiste y descartaste (te obliga a buscar el mejor)')
     hablan = [e.get("h") for e in esc if e.get("h") != "neo"]
     distintos = set(hablan)
     if any(h not in G.PERSONAJES_VALIDOS for h in distintos):
@@ -142,7 +149,7 @@ def validar(ep):
             m.append(f"el protagonista habla {n_p} veces: mínimo 3 y más que nadie (el juego es suyo)")
     else:
         m.append("el protagonista no habla")
-    if any(e.get("h") == "neo" for e in esc[:-2]):
+    if any(e.get("h") == "neo" for e in esc[:-1]):
         m.append("Neo solo habla al final (remate y cierre): dentro del sketch distrae")
     if any(e.get("set") and e.get("set") != ep.get("set") for e in esc):
         m.append("un solo decorado: nada de cambios de estancia (cada corte rompe el hilo)")
@@ -159,12 +166,12 @@ def validar(ep):
     giros = [i for i, e in enumerate(esc) if e.get("giro")]
     if len(giros) != 1:
         m.append('exactamente una escena con "giro": true')
-    elif giros[0] < (len(esc) * 2) // 3 - 1 or esc[giros[0]].get("e") != "gag":
-        m.append("el giro va en un gag del último tercio, antes del remate")
-    escalada = [e for e in esc[2:-2] if e.get("h") == prota and not e.get("giro")]
+    elif giros[0] < (len(esc) * 2) // 3 - 1 or esc[giros[0]].get("e") != "gag" or giros[0] != len(esc) - 2:
+        m.append("el giro va justo antes del remate (penúltima escena): giro y remate, y se acaba")
+    escalada = [e for e in esc[2:-1] if e.get("h") == prota and not e.get("giro")]
     if len(escalada) < MIN_ESCALADA - 1:
         m.append(f"escalada floja: el protagonista sube el juego al menos {MIN_ESCALADA} veces (gancho incluido)")
-    for i in range(1, len(esc) - 2):
+    for i in range(1, len(esc)):
         if not str(esc[i].get("por_que_hace_gracia") or "").strip():
             m.append(f"escena {i + 1}: falta «por_que_hace_gracia» (qué sube del juego)")
             break
@@ -172,8 +179,8 @@ def validar(ep):
     base = " ".join([juego, str(ep.get("titulo_fijo") or ""), str(esc[0].get("t") or "")])
     if giros and not _comparten(esc[giros[0]].get("t", ""), base):
         m.append("el giro no recoge ninguna palabra del juego, del título o del gancho: tiene que salir del mismo juego")
-    if not _comparten(esc[-2].get("t", ""), base):
-        m.append("el remate de Neo no recoge ninguna palabra del juego, del título o del gancho: cierra ESE juego")
+    if not _comparten(esc[-1].get("t", ""), base) and not _comparten(esc[-1].get("t", ""), esc[-2].get("t", "")):
+        m.append("el remate de Neo no recoge nada del juego ni del giro: tiene que rematar ESE juego")
     risas = sum(1 for e in esc if e.get("risa"))
     if not 1 <= risas <= 3:
         m.append('"risa": true en 1-3 escenas (el giro y, si acaso, un golpe de la escalada o el remate)')
@@ -189,13 +196,6 @@ def validar(ep):
     m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
     if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
         m.append("la palabra «moraleja» no se dice")
-    pf = FS.final_de(ep)
-    m.extend(FS.validar_final(pf))
-    sabias = isinstance(pf, dict) and G._norm(str(pf.get("texto") or "")).lstrip("¿ ").startswith("sabias que")   # 19/12/2026: chorrada real del Nene
-    if sabias and not str(pf.get("fuente") or "").startswith("https://"):
-        m.append("pregunta_final «¿Sabías que…?» del Nene: es un dato real; pon su enlace en pregunta_final.fuente (https)")
-    if isinstance(pf, dict) and not sabias and not _comparten(pf.get("texto", ""), base):
-        m.append("pregunta_final: coletazo del MISMO juego (que lleve una palabra del juego o del título)")
-    if isinstance(pf, dict) and total + G._palabras(pf.get("texto")) + G._palabras(pf.get("respuesta_neo")) > TOTAL_MAX:
-        m.append(f"con la pregunta final pasa de {TOTAL_MAX} palabras (más de 70 s): recorta escalada")
+    if ep.get("pregunta_final"):
+        m.append("sin pregunta_final: el vídeo acaba en el remate (orden del dueño 19/12/2026: las preguntas absurdas del final no tenían gracia)")
     return m

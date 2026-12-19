@@ -348,6 +348,8 @@ def validar(g, escenas, titulos, slugs, difs):
         if pf is not None:   # 10/12/2026: final nuevo (el Jambo pregunta y Neo responde «Sin créditos de uso.»)
             m.extend(FS.validar_final(pf))
             pe = {"texto": pf["texto"], "respuesta_neo": pf["respuesta_neo"]}
+        elif g.get("juego"):   # 19/12/2026: el sketch acaba en el remate, sin pregunta final
+            pe = None
         elif not isinstance(pe, dict) or not str(pe.get("texto") or "").strip() or not str(pe.get("respuesta_neo") or "").strip():
             m.append("guion v7 sin pregunta_final {texto, respuesta_neo}")
         else:   # final antiguo: lo migra main() antes de validar; aquí solo llega con migrar_final desactivado (compatibilidad)
@@ -444,6 +446,8 @@ def comprobado_caso(g):
 
 def comentario_fijado(g, q):
     """v7: pregunta existencial de Sindy + «¿Quién es tu favorito?» (el cebo del comentario fijado)."""
+    if g.get("juego"):   # 19/12/2026: sketch sin pregunta final
+        return "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?"
     pf = FS.final_de(g)
     if pf and pf["texto"]:   # 10/12/2026: final nuevo (como el piloto 903)
         return f"El Jambo pregunta: «{pf['texto']}» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?"

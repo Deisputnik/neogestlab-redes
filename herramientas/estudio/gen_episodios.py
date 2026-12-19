@@ -379,6 +379,11 @@ async def main():
         # 27/11/2026 noche (orden del dueño, datos de Instagram: con la casa al abrir se va el 57-100 % en los primeros segundos;
         # abriendo en el lío, el 22-30 %): APERTURA EN FRÍO. La primera escena es la del gancho con el título fijo encima desde el
         # fotograma 0; la casa por fuera va DESPUÉS, sin texto, como cabecera de comedia americana. Ya no hay plano de casa al cierre.
+        if ep.get("sin_casa") and ep.get("moraleja") and not any(tipo.get(sc["id"]) == "cierre" for sc in scenes):   # 19/12/2026: sketch sin cierre hablado: la moraleja, solo rótulo sobre el remate
+            _rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
+            for sc in _rem:
+                sc.setdefault("texts", []).append({"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "start": 0.8, "y": 0.12})
+                sc["duration"] = sc.get("duration", 2) + 0.8
         titulo = ep.get("titulo_fijo") or ep.get("gancho_casa")   # sin título no se pinta el viejo «Esta casa del barrio tiene truco» (derogado)
         if scenes:
             scenes[0]["transition"] = "none"

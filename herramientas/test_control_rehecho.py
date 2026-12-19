@@ -56,7 +56,8 @@ class NoticiaV11(unittest.TestCase):
         import sketch_v11 as SK
         SK.NOTICIA_DIAS_MAX = 100000
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
-        ep["escenas"][-2]["t"] = "Dato: en Chile la papa subió muchísimo. Los sueldos, no."
+        ep["escenas"][-1]["t"] = "Dato: comprado a diez, vendido a treinta. Ni la papa chilena."
+        ep["escenas"][2]["t"] = "En Chile la papa ha subido muchísimo. Esto es oro."
         self.assertTrue(any("cifra real" in m for m in SK.validar(ep)))
 
 
@@ -69,6 +70,6 @@ class RehechoV11(unittest.TestCase):
         viejo = sorted(os.path.basename(d) for d in glob.glob(os.path.join(raiz, "publicados", "*_jambo_*")))[0]
         ep = json.load(open(os.path.join(raiz, "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
         ep.pop("noticia")
-        ep["escenas"][-2]["t"] = "Dato: la papa subió muchísimo en Chile. Los sueldos, no."
+        ep["escenas"][-1]["t"] = "Dato: comprado a diez, vendido a treinta. Ni la papa chilena."
         ep["rehecho_de"] = viejo
         self.assertFalse(any("noticia" in m for m in SK.validar(ep)))
