@@ -78,7 +78,8 @@ def bloque_pintas(cap0, n):
     lin = []
     for i in range(n):
         c = cap0 + i
-        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}")
+        extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra}")
     return "\n".join(lin)
 
 

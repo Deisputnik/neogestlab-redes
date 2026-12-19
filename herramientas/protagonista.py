@@ -65,7 +65,7 @@ def protagonista(capitulo):
 
 
 def tope_replicas_padre(ep):
-    """Tope de réplicas del padre en un guion: 4 si protagoniza él, 2 si protagoniza Rosa (su arco), 1 en el resto de capítulos v10 (sale, pero no manda); el tope
+    """Tope de réplicas del padre en un guion: 4 si protagoniza él, 2 siempre desde el 19/12/2026 (antes 1 fuera del suyo; Rosa ya tenía 2) en el resto de capítulos v10 (sale, pero no manda); el tope
     clásico de formato_serie (2) en guiones que no son v10."""
     import formato_serie as FS
     if isinstance(ep, dict) and ep.get("_guion_v10") is True:
@@ -75,7 +75,7 @@ def tope_replicas_padre(ep):
         if p == "rosa":
             return 2
         if p is not None:
-            return 1
+            return 2   # 19/12/2026 (dueño, rol del padre): 2 réplicas siempre (antes 1) para que quepan sus frases-escudo y su pulso con Jambo
     return FS.PADRE_MAX_REPLICAS
 
 

@@ -149,7 +149,7 @@ class RosaYPadreNoMandan(unittest.TestCase):
             por[PR.protagonista(c)] = PR.tope_replicas_padre({"_guion_v10": True, "capitulo": c})
         self.assertEqual(por["padre"], 4)
         self.assertEqual(por["rosa"], 2)
-        self.assertTrue(all(por[q] == 1 for q in ("jambo", "felipe", "sindy", "conchaqueton")))
+        self.assertTrue(all(por[q] == 2 for q in ("jambo", "felipe", "sindy", "conchaqueton")))
         self.assertEqual(PR.tope_replicas_padre({"capitulo": 641}), 2)   # guion que no es v10: el tope clásico
 
 

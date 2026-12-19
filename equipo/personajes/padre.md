@@ -24,3 +24,11 @@ La frena y la coarta a propósito: la quiere de chacha para él (asistenta para 
 - Con Rosa: ella (`detras`) habla escondida tras su padre y es valiente mientras él está; si él se aleja (`anim`: se va con la mano en el pecho), se queda sola en plano y deja de serlo.
 - Tiene que dar ternura Rosa y destaparse lo mala persona que es él, sin explicarlo.
 - Sirve de giro cuando el culpable es él (A «La multa de nadie»).
+
+## Cambios del 19/12/2026 (revisión de roles con el dueño)
+- **Rival de negocios de Jambo:** los dos huelen el dinero. El padre regatea, le «compra» por menos y a veces le gana. Jambo tiene un enemigo digno.
+- **Frases-escudo para entrometerse:** «Rosa, el bolso», «Rosa, mi abrigo», «Rosa, ven aquí». No explica que aparta a Rosa de Jambo: la manda. La tiene a su servicio.
+- **Le pone precio a todo,** hasta a que Jambo mire a Rosa («el paso, cinco euros»).
+- **Dicho de dinero con seseo** (en vez de «¡Qué desfachatés!»): «Lo barato sale caro, hijo» y otros dichos de dinero. Pocos, reconocibles.
+- **Un momento de debilidad:** muy de vez en cuando se queda solo un segundo y se le nota el miedo, sin explicarlo. Lo marca el brief (capítulos múltiplos de 30), no el azar.
+- **Réplicas:** 2 siempre (antes 1 fuera de su capítulo); 3-4 si protagoniza (`tope_replicas_padre`, `herramientas/protagonista.py`).
