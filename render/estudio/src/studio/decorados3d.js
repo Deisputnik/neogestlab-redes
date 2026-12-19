@@ -11,6 +11,9 @@ export const SETS_3D = [
   ["portal3d", "Portal 3D (buzones, puerta de cristal y escalera)"],
   // Fotorrealistas por IA (19/12/2026): se crean UNA vez y se guardan para siempre (equipo/decorados_biblioteca.md).
   ["salonreal", "Salón real (foto: sofá rojo, tele, ventana y alfombra)"],
+  ["cocinareal", "Cocina real (foto: damero, nevera y ventana)"],
+  ["dormitorioreal", "Dormitorio real (foto: cama, armario y ventana)"],
+  ["banoreal", "Baño real (foto: bañera, lavabo e inodoro)"],
 ];
 // Decorados con FOTO del Laboratorio de Vídeo (15/12/2026): `foto_<id>`; laboratorio/decorados_foto.py deja su PNG de dibujo (_dia/_noche) en dist/decorados3d/ antes del render. El flujo nunca los usa.
 export const isSet3d = (set) => SETS_3D.some(([id]) => id === set) || /^foto_[a-z0-9]{3,20}$/.test(String(set || ""));
