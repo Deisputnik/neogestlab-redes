@@ -1,16 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 14:18 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 14:30 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 1.2 | R4 |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 4.4 | ninguna |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 6.2 | ninguna |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 17.2 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | sin_nota | Calidad | 25.2 | R2 |
-| 662_jambo_luz_estufa_portal | sin_nota | Calidad | 28.4 | R2 |
-| 661_sabias_que_zapatos_michael_jackson | sin_nota | Calidad | 44.2 | R2 |
+| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 1.0 | R4 |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 4.2 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 6.0 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 17.0 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | sin_nota | Calidad | 25.0 | R2 |
+| 662_jambo_luz_estufa_portal | sin_nota | Calidad | 28.2 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
