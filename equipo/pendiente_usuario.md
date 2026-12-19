@@ -7,3 +7,6 @@
 - Calidad en respaldo Gemini (17/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (18/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (19/12/2026): revisar saldo/clave de Anthropic.
+- Requiere el dueño (19/12/2026): cambiar a mano la primera línea de la bio de Instagram por una oferta concreta (p. ej. «Facturas, presupuestos y albaranes con IA · Prueba gratis 7 días, sin tarjeta»); solo 16 visitas al perfil a la semana (0,28 % del alcance) y 0 toques de enlace. El enlace de la bio debe seguir siendo `/solicitar?app=gestion-integral-7d&src=bio`. Se mide hasta el 26/12.
+- Requiere el dueño (19/12/2026): Facebook sigue sin poner el enlace de prueba en el primer comentario desde el 22/11 (HTTP 403 `pages_manage_engagement`, 90 `resultado.json`): renovar el token de la página con el permiso `pages_manage_engagement`.
+- Requiere el dueño (19/12/2026): conectar la cuenta de YouTube a Buzzfy y dar al token el alcance `yt-analytics.readonly`; hoy YouTube solo se mide con la foto manual de Studio.
