@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "657_jambo_resenas_papazon_casa",
+    "set": "salon3d",
+    "hora": 20,
+    "moraleja": "Quien trata a su hija como un pedido, acaba devuelto.",
+    "titulo_fijo": "CUANDO TU PADRE TE PONE RESEÑAS COMO EN INTERNET",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "padre",
+        "v": "Rosa, el café: dos estrellas. Llegó frío.",
+        "t": "Rosa, el café: dos estrellas. Llegó frío.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¿Me estás poniendo nota, papá?",
+        "t": "¿Me estás poniendo nota, papá?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Reseña, hija. Como en Papason. Y sin foto.",
+        "t": "Reseña, hija. Como en Papason. Y sin foto.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Papá, que soy tu hija, no un pedido.",
+        "t": "Papá, que soy tu hija, no un pedido.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "dolido",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Y te cobro gastos de envío: del sofá a la cosina, dos euros.",
+        "t": "Y te cobro gastos de envío: del sofá a la cosina, dos euros.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Rosa, guárdate siempre el tique, que todo tiene garantía.",
+        "t": "¡Qué pasa, loco! Rosa, guárdate siempre el tique, que todo tiene garantía.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Garantía de dos años, nene. Si se estropea, la devuelvo.",
+        "t": "Garantía de dos años, nene. Si se estropea, la devuelvo.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Pues uso la garantía, papá. Te devuelvo yo: a la residencia.",
+        "t": "Pues uso la garantía, papá. Te devuelvo yo: a la residencia.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: catorce devoluciones en Papazon este mes. La de hoy es él.",
+        "t": "Dato: catorce devoluciones en Papazon este mes. La de hoy es él.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien trata a su hija como un pedido, acaba devuelto.",
+        "t": "Quien trata a su hija como un pedido, acaba devuelto.",
+        "p": [
+          "neo"
+        ],
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si devuelven al padre, Rosa tiene que pagar los portes?",
+        "t": "¿Si devuelven al padre, Rosa tiene que pagar los portes?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 199,
+    "titulo_capitulo": "Dos estrellas, hija",
+    "sin_casa": true
+  }
+]

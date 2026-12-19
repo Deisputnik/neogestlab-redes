@@ -364,7 +364,12 @@ def validar(g, escenas, titulos, slugs, difs):
             tope_padre = PR.tope_replicas_padre(g)
         except Exception:
             tope_padre = FS.PADRE_MAX_REPLICAS
-        m.extend(FS.validar_padre(escenas, tope_padre) + FS.validar_cabra(escenas))
+        if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: si protagoniza el padre, hasta 4 réplicas y puede abrir
+            tope_padre = 4 if g.get("protagonista") == "padre" else 2
+            m.extend(x for x in FS.validar_padre(escenas, tope_padre) if not (g.get("protagonista") == "padre" and "no abre ni remata" in x))
+            m.extend(FS.validar_cabra(escenas))
+        else:
+            m.extend(FS.validar_padre(escenas, tope_padre) + FS.validar_cabra(escenas))
         if est > 72:
             m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
     for e in escenas:
