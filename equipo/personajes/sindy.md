@@ -15,3 +15,11 @@ Se presenta en el Capítulo 3 (ver `equipo/arco_diciembre.md`). Cada trozo es un
 - Creció en la plaza; le decían «las niñas no dicen eso» y por eso no corta ninguna frase. Se ríe con tres dientes y se tapa la boca con una sola mano.
 - En el lío: destapa lo que incomoda a todos; es la única que le pone nombre. Lo piensa bajito, pero lo oye todo el bloque. Amiga de Rosa; con Neo, ternura (le sonrió cuando dijo «sin datos suficientes»).
 - Vulnerabilidad: la única vez que le dijeron «calla» en serio, se quedó callada una tarde entera y el barrio se asustó.
+
+## Cambios del 19/12/2026 (revisión de roles con el dueño)
+- **Su verdad desencadena el lío:** provoca (delata un secreto, rechaza un trato) en vez de solo reaccionar.
+- **Objeto propio:** una bolsa de pipas, siempre con ella. Gesto visual reconocible sin hablar.
+- **«Llegar tarde» como gag:** dice la verdad 2 segundos después de que otro la haya dicho y la repite igual; se nota la pausa y su cara.
+- **Momento tierno con Neo:** una réplica sincera por episodio («Neo, a ti te quiero»).
+- **Secreto pequeño:** se le nota que le gusta alguien del portal; nunca lo dice en voz alta ni dice quién.
+- **Protagonismo rediseñado:** su capítulo gira en torno a una verdad que se le atasca (la única que no se atreve a decir), no a un tema de dinero (`FICHA` en `herramientas/protagonista.py`).

@@ -43,7 +43,7 @@ FICHA = {
             "se aparta se encoge. Ternura, nunca burla.",
     "felipe": "se ha metido en el lío por NO SABER DECIR QUE NO (a todo contesta «sí»), le toman el pelo y peca de bueno; su novia le grita delante de la gente "
               "(solo oída o mencionada, sin burla de su origen ni de su acento); algún chiste suave de olor, nada explícito.",
-    "sindy": "DICE EN VOZ ALTA lo que nadie se atreve y destapa lo que incomoda a todos (ironía de bar); el lío es lo que ella ha dicho o descubierto.",
+    "sindy": "DICE EN VOZ ALTA lo que nadie se atreve y destapa lo que incomoda a todos (ironía de bar); el lío es lo que ella ha dicho o descubierto. Su episodio gira en torno a UNA verdad que se le atasca (la única que no se atreve a decir) y su bolsa de pipas la delata; no es un tema de dinero.",
     "padre": "su CAPRICHO: ha comprado algo que no necesita (lo usó tres días o ninguno) y el lío gira en torno a eso; dos caras (predica lo contrario de lo que "
              "hace), le endosa el problema a Rosa y ante el problema ajeno diagnostica «eso es del corasón».",
     "conchaqueton": "lo deja todo «para la semana que viene» y el plazo se le echa encima; le cuenta el lío a Ramón, su bolsa de agua caliente, y a veces le echa la culpa.",
