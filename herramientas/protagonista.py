@@ -30,9 +30,9 @@ PROTAGONISTA_ACTIVO = True
 ROTACION = ("jambo", "felipe", "sindy", "conchaqueton", "rosa", "jambo", "felipe", "sindy", "conchaqueton", "padre")
 MAX_REPLICAS_ROSA_SECUNDARIA = 3   # cuando NO protagoniza ni ella ni su padre: como mucho 3 réplicas (19/12/2026: antes 2; cabe el momento «lo niego pero me gusta» con Jambo)
 REPARTO = ("rosa", "felipe", "sindy", "jambo", "padre", "conchaqueton", "neo")
-NOMBRE = {"jambo": "Jambo Reseco (el Pintas)", "rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes",
+NOMBRE = {"jambo": "el Nene (Jambo Reseco)", "rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes",
           "padre": "el padre de Rosa", "conchaqueton": "Concha Quetón", "neo": "Neo"}
-ALIAS = {"jambo": r"jambo|pintas|piezas|reseco", "rosa": r"\brosa\b|melano", "felipe": r"felipe|lotas", "sindy": r"sindy|entes\b",
+ALIAS = {"jambo": r"jambo|nene|pintas|piezas|reseco", "rosa": r"\brosa\b|melano", "felipe": r"felipe|lotas", "sindy": r"sindy|entes\b",
          "padre": r"padre|pap[aá]\b|gaspar", "conchaqueton": r"concha|quet[oó]n|ram[oó]n", "neo": r"\bneo\b"}
 
 # Lo que pone cada protagonista en el lío (solo rasgos de sus fichas en equipo/personajes/; nada inventado)

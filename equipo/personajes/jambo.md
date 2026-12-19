@@ -25,3 +25,10 @@ Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador 
 - **Muletillas:** «¡Qué pasa, loco!» como entrada (≥2 por episodio) y «Dame algo, por mis hijos» como cierre de petición. «¡Pero qué dices, loco!» queda como extra (máx. 1). El resto de su texto, chistes propios (validador `MIN_MULETILLAS_JAMBO`=2, `MAX_DICES_JAMBO`=1).
 - **Oficio nuevo cada episodio:** lista de oficios del Pintas (peluquero a domicilio, gestor de trasteros, intérprete jurado de gritos…) en `herramientas/guionista_claude.py` (`OFICIOS_PINTAS`); se asigna por capítulo para dar variedad sin cambiar su carácter.
 - **Voz más clara (audio):** `AJUSTES_JAMBO` con stability 0,42-0,56 y style 0,30-0,45 (antes 0,28-0,40 / 0,50-0,65, que comía sílabas) y tope de velocidad 1,08.
+
+## Cambios del 19/12/2026 (2.ª tanda, dueño): el Nene
+- **Nuevo nombre: «el Nene»** (sustituye a «el Pintas»; el id interno sigue siendo `jambo`). En las réplicas se le llama «el Nene».
+- **Es el más listo de todos y el que menos lo parece.** Sus «negocios» parecen torpes y le salen mejor de lo que nadie ve; el giro o el remate deja claro que iba un paso por delante. Su modo *apuro* termina mostrando que lo tenía previsto.
+- **Tono de la serie:** sitcom de verdad, humor negro, realista y crítico con moraleja; no humor blanco.
+- **Amigos:** el Ruskis, el Anfeta y el Ojo Pollo (ver `equipo/personajes/amigos_del_nene.md`).
+- **Trato con el padre de Rosa:** se llaman «nene» el uno al otro («¿Qué pasa, nene?»).

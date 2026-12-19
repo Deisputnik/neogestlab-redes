@@ -71,6 +71,7 @@ OFICIOS_PINTAS = [
     "taxista de ascensor", "tatuador de pegatinas", "empeñista de promesas",
 ]
 MODOS_PINTAS = ["negocio", "apuro"]
+GAGS_CONCHA = ["su frío tiene consecuencias (cambia algo en el episodio)", "el plazo imposible («la semana que viene del año que viene»)", "Ramón reacciona (se ve su respuesta, sin hablar)"]
 GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
                "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
@@ -81,7 +82,7 @@ def bloque_pintas(cap0, n):
     for i in range(n):
         c = cap0 + i
         extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
-        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''}")
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''}")
     return "\n".join(lin)
 
 
@@ -104,6 +105,9 @@ def preparar(n=None):
     p = f"""ENCARGO: escribe {n} guiones de «El Jambo que sabe» (Shorts de humor de barrio, 45-70 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
 Lo que escribas lo valida un código estricto; si algo falla, te dirá el motivo exacto y lo corriges. Calidad antes que cantidad: un guion que no se entiende a la primera NO sirve.
 
+## 0. TONO (orden del dueño 19/12/2026)
+SITCOM de verdad, que haga reír de verdad: humor NEGRO, realista y CRÍTICO con moraleja (hipocresía, trámites, consumo, vecindad, dinero); nada de humor blanco ni ocurrencias suaves. Se ríe de la situación y del poder, nunca de colectivos ni de víctimas. El más listo de todos es el que menos lo parece: el Nene (Jambo); el giro o el remate deja ver que iba un paso por delante. La "moraleja" es una crítica concreta, no un refrán suave.
+
 ## 1. LA REGLA QUE MANDA: UNA HISTORIA, CAUSA → CONSECUENCIA
 Antes de escribir cada guion, escribe en una frase causal («X quiere/le cobran A, no puede porque B, y por eso C») la "premisa_una_frase". Si necesitas «y luego…» o dos temas, no hay guion.
 - Un solo lío, el que abre el gancho. CADA réplica contesta a la anterior o la complica; ninguna es un chiste suelto. Si quitas una réplica y se entiende igual, sobra.
@@ -117,8 +121,8 @@ gancho (≤8 palabras, ya en mitad del lío, una pregunta de culpa, cifra, cobro
 - Voz total entre 80 y 116 palabras (con la pregunta final, ≤135). Recorta golpes antes que alargar.
 - Sin saludos, sin explicar el chiste dentro de la réplica. «h» solo: rosa, felipe, sindy, neo, conchaqueton, jambo, padre. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado (no más de la mitad «normal»).
 - Cambia de estancia al menos una vez (campo "set" en esa escena) con otro grupo en "p". Estancias: salon2, cocina2, portal, terraza, dormitorio, bar, calle, salon3d, cocina3d, dormitorio3d, bano3d, pasillo3d (3D en uno de cada dos).
-- Salen TODOS y hablan al menos una vez. El protagonista (tabla) habla ≥3 veces y nunca menos que otro; los demás aportan una pieza del MISMO lío desde su carácter ("aporta"). Rosa solo 1-2 réplicas si no es la protagonista; el padre 1 (2 si protagoniza Rosa, 3-4 si lo protagoniza él).
-- El «Jambo» nunca se nombra en una réplica (se le llama «el Pintas», «este», «el vecino»). Nada de partidos, sustancias, personas reales ni marcas. Neogest Lab, como mucho una vez y de pasada (normalmente "marca": false).
+- Salen TODOS y hablan al menos una vez. El protagonista (tabla) habla ≥3 veces y nunca menos que otro; los demás aportan una pieza del MISMO lío desde su carácter ("aporta"). Rosa hasta 3 réplicas si no es la protagonista; el padre 2 (3-4 si lo protagoniza él).
+- A Jambo se le llama «el Nene» (ya no «el Pintas» ni «Jambo»; «Jambo» nunca se pronuncia). Sus amigos (el Ruskis, el Anfeta, el Ojo Pollo) solo se nombran: no hablan ni salen. Nada de partidos, sustancias, personas reales ni marcas. Neogest Lab, como mucho una vez y de pasada (normalmente "marca": false).
 - 2 golpes de humor negro reales (tratar algo serio con frialdad de trámite) en "golpes_humor_negro", con la frase TAL CUAL de esa escena. "risa": true en 1-3 golpes: el del giro (obligatorio), un humor negro o el remate.
 - Todo golpe y el remate llevan "por_que_hace_gracia" (5-25 palabras, lo explica a quien no conoce la serie).
 - Final: tras el cierre el Jambo hace una pregunta absurda pero original (campo "pregunta_final", 5-14 palabras entre ¿?; nueva, inventada por ti) y Neo responde siempre «Sin créditos de uso.».
@@ -140,7 +144,7 @@ Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras;
 {PR.bloque_prompt(cap0, n)}
 Guiño de país (lo decide el código):
 {guino}
-Oficio y modo del Pintas, y gag principal de Felipe (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
+Oficio y modo del Nene, gag principal de Felipe y de Concha (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
 {bloque_pintas(cap0, n)}
 "continuidad": 8-30 palabras sobre qué hilo del capítulo anterior (su avance, una deuda, un objeto) retoma este, y ese hilo SALE con palabras concretas en las 5 primeras réplicas. El primer capítulo de la tanda retoma lo que cierra el último publicado (abajo); los siguientes, el "avance_siguiente" del que acabas de escribir.
 Si protagoniza el padre: "capricho_padre" (5-18 palabras: lo que compró y no usa) y que el objeto se oiga en las réplicas.
