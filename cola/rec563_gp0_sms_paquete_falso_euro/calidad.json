@@ -1,0 +1,33 @@
+{
+  "aprobado": false,
+  "nota": 88,
+  "motivos": [
+    "El título de YouTube ('Cuando tu cuñado paga un euro (completo) #Shorts') tiene 48 caracteres, superando el límite máximo establecido de 45 caracteres."
+  ],
+  "como_arreglarlo": "CREADOR: acortar el título de YouTube en post.json a 45 caracteres o menos (por ejemplo, 'Cuando tu cuñado paga un euro #Shorts'). Basta con actualizar post.json, no hace falta rehacer el vídeo.",
+  "comentario": "Rehecho bien montado técnicamente con fórmula golpe_primero, audio ajustado y estructura del post correcta. Solo requiere ajustar la longitud del título de YouTube.",
+  "risas_detectadas": [
+    {
+      "frase": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
+      "mecanismo": "El que saca tajada del desastre y desvergüenza del vecino"
+    },
+    {
+      "frase": "Es de confianza: me pidió perdón por adelantado.",
+      "mecanismo": "Lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
+      "mecanismo": "Literalidad y cifra exacta con remate revelador"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Abre en frío en el segundo cero con el avance del golpe donde el Pintas confiesa la estafa del SMS y conecta con la situación del paquete por un euro."
+  },
+  "fecha": "2026-12-19T01:54:14Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-19T01:37:46+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

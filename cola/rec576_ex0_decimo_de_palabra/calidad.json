@@ -3,22 +3,18 @@
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho versión exprés muy bien ejecutado (17.9 s). Mantiene la coherencia narrativa (gancho → giro → remate de Neo), audio impecable en -14 LUFS y pico a -2.9 dBFS, marca 2026 correcta en todo el metraje y cierre con tarjeta de canal.",
+  "comentario": "Rehecho en versión exprés perfectamente ejecutado. Duración de 17.9 s dentro del rango 15-25 s, encuadre con variante de zoom/saturación adecuado, audio ajustado a -14.05 LUFS y pico a -2.94 dBFS. Gancho directo desde el segundo cero, ritmo ágil que va al giro y remate claro de Neo, cerrando con la tarjeta oficial de marca 2026 y pie de post totalmente conforme a la normativa.",
   "risas_detectadas": [
     {
-      "frase": "¡Coño! Nadie quiere firmar el papel del décimo. ¿Por qué será?",
-      "mecanismo": "verdad_que_nadie_queria_oir"
-    },
-    {
       "frase": "Dato: el décimo costó veinte euros. Los pagó el Pintas. Con los veinte que le fio Rosa.",
-      "mecanismo": "literalidad_y_cifra_exacta"
+      "mecanismo": "Literalidad y cifra exacta"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en mitad del lío reclamando la culpabilidad y el dinero del décimo en el fotograma cero."
+    "por_que": "Arranca en mitad del lío con '¡Veinte euros el décimo! ¿Quién ha pagado?', planteando un conflicto de dinero y culpa en 7 palabras desde el fotograma 0."
   },
-  "fecha": "2026-12-19T01:43:23Z",
+  "fecha": "2026-12-19T01:50:07Z",
   "revisor": "Calidad (Gemini respaldo)",
   "respaldo": {
     "modelo": "gemini-3.6-flash"

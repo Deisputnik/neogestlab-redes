@@ -3,28 +3,28 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho 'golpe_primero' excelente. El avance del giro al inicio engancha con claridad sin destripar el remate final de Neo, los niveles de audio y pico son perfectos (-14.5 LUFS, -1.95 dBFS), el logo oficial 2026 e insignia están bien colocados y la tarjeta comercial final cumple todas las directivas.",
+  "comentario": "Rehecho 'golpe_primero' impecable. El avance del giro (Rosa subiendo el alquiler 'rebajado') entra fuerte en el segundo cero con el título fijo, la estructura narrativa tiene hilo causal perfecto y la sátira del 'precio de antes' funciona excelentemente. Audio, marca 2026 y cierre comercial en regla.",
   "risas_detectadas": [
     {
       "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
-      "mecanismo": "verdad que nadie quería oír / comparación social"
+      "mecanismo": "verdad que nadie quería oír"
     },
     {
       "frase": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
       "mecanismo": "desvergüenza con nombre de estrategia"
     },
     {
-      "frase": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
-      "mecanismo": "literalidad y cifra exacta"
+      "frase": "¡Cien de descuento! Gracias, Rosa. Y eso que pagaba trescientos.",
+      "mecanismo": "lógica absurda defendida en serio"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre directamente en mitad de la discusión por el precio del abrigo con una cifra concreta de dinero ('¡Ese abrigo costaba sesenta el martes!'), dejando abierto el conflicto."
+    "por_que": "El avance del giro abre directamente con la trampa del precio inflado y la subida de alquiler, planteando el conflicto de inmediato."
   },
-  "fecha": "2026-12-19T01:44:48Z",
+  "fecha": "2026-12-19T01:52:16Z",
   "revisor": "Calidad (Gemini respaldo)",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
+    "modelo": "gemini-3.5-flash"
   }
 }
