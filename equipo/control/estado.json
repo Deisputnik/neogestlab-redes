@@ -1,23 +1,17 @@
 {
- "hora_utc": "2026-12-19 00:28 UTC",
+ "hora_utc": "2026-12-19 01:35 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-19T00:28:35Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-19T01:35:15Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
    "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-19T00:28:35Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "rec539_ex0_clave_wifi",
+    "rec563_gp0_sms_paquete_falso_euro",
+    "rec576_ex0_decimo_de_palabra",
+    "rec580_gp0_rebajas_precio_de_antes"
    ],
    "resultado": "lanzado"
   }
@@ -26,15 +20,6 @@
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-18T15:23:09Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-18T18:10:53Z",
    "regla": "R13",
@@ -115,15 +100,66 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T01:35:15Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec539_ex0_clave_wifi",
+    "rec563_gp0_sms_paquete_falso_euro",
+    "rec576_ex0_decimo_de_palabra",
+    "rec580_gp0_rebajas_precio_de_antes"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "rec539_ex0_clave_wifi",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 7.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec563_gp0_sms_paquete_falso_euro",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 10.0,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec576_ex0_decimo_de_palabra",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 12.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec580_gp0_rebajas_precio_de_antes",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 15.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 4,
+  "por_tipo": {
+   "sin_render": 4
+  },
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -461,7 +497,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-18T19:48:32Z",
+  "R4:ciclo.yml": "2026-12-19T01:35:15Z",
   "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
   "R8:guionista_gemini.yml": "2026-12-19T00:28:35Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
