@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-19 14:14 UTC",
+ "hora_utc": "2026-12-19 14:18 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -107,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 1.3,
+   "horas_para_salir": 1.2,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -125,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 6.3,
+   "horas_para_salir": 6.2,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -134,42 +135,51 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 17.3,
+   "horas_para_salir": 17.2,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
   {
    "pieza": "660_jambo_atencion_cliente_gotera_inspector",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 25.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "662_jambo_luz_estufa_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 28.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "661_sabias_que_zapatos_michael_jackson",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 44.2,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 7,
   "por_tipo": {
    "rechazada": 4,
-   "sin_render": 2
+   "sin_nota": 3
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "ALERTA",
-  "aprobadas": 1
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
