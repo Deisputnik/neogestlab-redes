@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-19 21:42 UTC",
+ "hora_utc": "2026-12-19 21:44 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
@@ -110,7 +110,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -3.0,
+   "horas_para_salir": -3.1,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "R4"
   },
@@ -146,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 21.0,
+   "horas_para_salir": 20.9,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
