@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-19 02:07 UTC",
+ "hora_utc": "2026-12-19 02:08 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
@@ -110,7 +110,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 9.5,
+   "horas_para_salir": 9.4,
    "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -119,7 +119,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 12.0,
+   "horas_para_salir": 11.9,
    "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -137,27 +137,26 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 15.0,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 14.9,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
    "pieza": "656_jambo_derrama_cafe_devuelto",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 16.5,
-   "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
-   "regla": "ninguna"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
   "paradas": 5,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 4
+   "sin_nota": 5
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
