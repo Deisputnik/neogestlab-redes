@@ -1,15 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 05:03 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-19 06:10 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 13.6 | ninguna |
-| 657_jambo_resenas_papazon_casa | sin_nota | Calidad | 15.4 | R2 |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 12.5 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 14.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-19T05:03:01Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-19T05:03:01Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-18T20:12:41Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -42,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-19 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 105034 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.79 días al ciclo siguiente · caben ≈ 150 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 105034 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.74 días al ciclo siguiente · caben ≈ 150 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
