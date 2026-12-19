@@ -23,6 +23,9 @@ export const CHARACTERS = {
   // con manchas y un roto, y una mosca rondándole. Todo eso lo activa "scruffy".
   // Padre de Rosa (~60 años, piloto 10/12/2026; aún sin nombre): algo subido de peso, pelo corto y blanco (orden del dueño 10/12/2026), chaleco de punto sobre polo, cara de caprichoso.
   padre: { label: "Padre de Rosa (humano, ~60 años)", kind: "human", pants: "#4b4a42", shoes: "#2a211c", skin: "#e6b393", shirt: "#e4dcc4", chaleco: "#7a4f3a", tie: null, hair: "#f1f1f4", belly: 1.32, papada: true, mofletes: true },
+  // Vecino inspector (19/12/2026, aprobado por el dueño): administrador/portero que aplica normas absurdas. Unos 55 años, calvo con gafas,
+  // bigote, camisa azul de uniforme con corbata fina (el único con corbata: es «oficial»), barriga de despacho.
+  inspector: { label: "El Inspector (vecino, humano)", kind: "human", pants: "#2e3440", shoes: "#151515", skin: "#e2ad88", shirt: "#7fa7c9", tie: "#7a1f24", hair: "#5a5a5a", bald: true, glasses: true, mustache: true, belly: 1.18 },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
 // Personajes NUEVOS del Laboratorio de Vídeo (14/12/2026): solo se registran si el spec trae `personajes_extra`; sin él, nada cambia en el flujo.
@@ -839,7 +842,7 @@ export function drawReaccion(ctx, who, o) {
 // ---------- etiqueta de nombre completo (aparece brevemente al entrar el personaje) ----------
 export const NOMBRES_COMPLETOS = {
   rosa: "Rosa Melano", felipe: "Felipe Lotas", sindy: "Sindy Entes", neo: "Neo",
-  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco", padre: "Padre de Rosa",
+  conchaqueton: "Concha Quetón", bit: "Bit", cliente: "Cliente", jambo: "Jambo Reseco", padre: "Padre de Rosa", inspector: "El Inspector",
 };
 
 export function drawNombreTag(ctx, x, y, who, alpha, S) {

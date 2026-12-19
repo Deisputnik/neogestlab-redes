@@ -1,6 +1,5 @@
 # El vecino «inspector» · administrador/portero del bloque (aceptado 19/12/2026)
 Autoridad del edificio que casi siempre pilla a todos: da el conflicto real de comunidad de vecinos y la crítica con moraleja (normas, derramas, multas, «eso no está permitido»).
 ## Estado
-- AÚN SIN VOZ NI DIBUJO: solo se cita en las réplicas («ahí viene el administrador»); no habla ni sale en plano.
-- Alta pendiente (prioridad 1 de los nuevos): voz (ElevenLabs), dibujo (Gemini/Flow) y registro en el código (`PERSONAJES_VALIDOS`, `REPARTO`).
+- DADO DE ALTA el 19/12/2026: id `inspector`; voz ElevenLabs «Toribio - Crafty and Playful» (`iQXWnPwmu2KxbSS9c8R6`, biblioteca; `herramientas/asegurar_voces_biblioteca.py` la añade a cada cuenta; solo ElevenLabs); dibujo en `render/estudio/src/studio/characters.js` (calvo, gafas, bigote, camisa azul de uniforme y corbata granate, barriga de despacho).
 - Sitcom, humor negro y crítico: contra el poder y la situación, nunca contra colectivos. El más listo sigue siendo el Nene.

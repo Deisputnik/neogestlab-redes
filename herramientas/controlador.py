@@ -200,7 +200,7 @@ def _con_padre(ruta):
     try:
         with open(ruta, encoding="utf-8") as fh:
             g = json.load(fh)
-        return any(isinstance(e, dict) and e.get("h") == "padre" for e in (g.get("escenas") or []))
+        return any(isinstance(e, dict) and e.get("h") in ("padre", "inspector") for e in (g.get("escenas") or []))   # 19/12/2026: también el inspector (solo ElevenLabs)
     except Exception:
         return False
 

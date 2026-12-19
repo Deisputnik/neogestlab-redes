@@ -139,8 +139,25 @@
         "id": "nMvZRihyU408YNgNXHuX",
         "nombre": "Gaspar - Raspy Grumpy Spanish Man",
         "_nota": "10/12/2026: padre de Rosa (formato aprobado 10/12). Solo ElevenLabs; sin voz de Gemini (herramientas/reparto_eleven.py SOLO_ELEVEN)."
+      },
+      "inspector": {
+        "id": "iQXWnPwmu2KxbSS9c8R6",
+        "nombre": "Toribio - Crafty and Playful",
+        "_nota": "19/12/2026: vecino inspector (administrador/portero de normas absurdas). Voz de biblioteca: herramientas/asegurar_voces_biblioteca.py la añade a cada cuenta. Solo ElevenLabs."
       }
     },
-    "caracteres_capitulo_estimado": 700
+    "caracteres_capitulo_estimado": 700,
+    "voces_biblioteca": {
+      "inspector": {
+        "id": "iQXWnPwmu2KxbSS9c8R6",
+        "buscar": "Toribio",
+        "nombre": "Toribio - Crafty and Playful"
+      },
+      "padre": {
+        "id": "nMvZRihyU408YNgNXHuX",
+        "buscar": "Gaspar",
+        "nombre": "Gaspar - Raspy Grumpy Spanish Man"
+      }
+    }
   }
 }

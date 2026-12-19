@@ -58,3 +58,17 @@ class NoticiaV11(unittest.TestCase):
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
         ep["escenas"][-2]["t"] = "Dato: en Chile la papa subió muchísimo. Los sueldos, no."
         self.assertTrue(any("cifra real" in m for m in SK.validar(ep)))
+
+
+class RehechoV11(unittest.TestCase):
+    def test_rehecho_no_exige_noticia(self):
+        import glob
+        import json
+        import sketch_v11 as SK
+        raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        viejo = sorted(os.path.basename(d) for d in glob.glob(os.path.join(raiz, "publicados", "*_jambo_*")))[0]
+        ep = json.load(open(os.path.join(raiz, "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+        ep.pop("noticia")
+        ep["escenas"][-2]["t"] = "Dato: la papa subió muchísimo en Chile. Los sueldos, no."
+        ep["rehecho_de"] = viejo
+        self.assertFalse(any("noticia" in m for m in SK.validar(ep)))

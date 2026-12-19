@@ -72,7 +72,7 @@ class Repo:
 
 class ParrillaCoherente(unittest.TestCase):
     def test_huecos_de_jambo_y_sabias_que_son_los_de_la_directiva(self):
-        self.assertEqual(M.HUECOS, ["16:30", "19:40", "21:30"])   # 19/12/2026: 3 capítulos nuevos; 08:30 = reutilizados
+        self.assertEqual(M.HUECOS, ["08:30", "16:30", "19:40", "21:30"])
         self.assertEqual(M.HUECOS_SABIAS_QUE, ["11:30"])
         self.assertEqual(M.HUECO_PROMO, "13:40")
         for h in ("11:30", "13:40", "12:40", "14:30"):
@@ -82,7 +82,7 @@ class ParrillaCoherente(unittest.TestCase):
         with open(os.path.join(RAIZ_REAL, "equipo", "plan.json"), encoding="utf-8") as f:
             par = json.load(f)["parrilla_diaria"]
         horas = sorted(h["hora"] for h in par["huecos"])
-        self.assertEqual(horas, sorted(M.HUECOS + M.HUECOS_SABIAS_QUE + [M.HUECO_PROMO, "08:30"]))   # 08:30: reutilizados (19/12/2026)
+        self.assertEqual(horas, sorted(M.HUECOS + M.HUECOS_SABIAS_QUE + [M.HUECO_PROMO]))
         mins = sorted(int(h[:2]) * 60 + int(h[3:]) for h in horas)
         for a, b in zip(mins, mins[1:]):
             self.assertGreaterEqual(b - a, par["minimo_minutos_entre_piezas_del_mismo_canal"])
@@ -107,8 +107,8 @@ class MontajeHuecos(unittest.TestCase):
             t = M.siguiente_hueco(AHORA, ocup)
             horas.append(hhmm(t))
             ocup.append(t)
-        self.assertEqual(set(horas), {"16:30", "19:40", "21:30"})
-        self.assertEqual(horas[:4], ["19:40", "21:30", "16:30", "19:40"])   # 16:05 + 3 h = 19:05 -> hoy 19:40 y 21:30, mañana 16:30 y 19:40 (08:30 es de reutilizados)
+        self.assertEqual(set(horas), {"08:30", "16:30", "19:40", "21:30"})
+        self.assertEqual(horas[:4], ["19:40", "21:30", "08:30", "16:30"])   # 16:05 + 3 h = 19:05 -> hoy 19:40 y 21:30, mañana 08:30 y 16:30
 
     def test_jambo_no_cae_a_las_1130_aunque_haya_un_sabias_que_en_cola_a_esa_hora(self):
         sabias = M.madrid_a_utc(dia(1), "11:30").astimezone(UTC)

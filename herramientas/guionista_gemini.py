@@ -69,7 +69,8 @@ MODELOS = [
 N_POR_DEFECTO = 4   # 2 pasadas al día x 4 = hasta 8 borradores para cubrir 5 episodios diarios tras el filtro del validador
 # 21/11/2026 (orden del dueño): Jambo Reseco vuelve al reparto del formato de barrio/salon
 # (tio chungo, de poca confianza, mal hablado) - ver equipo/serie_jambo.md.
-PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre"}   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
+PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector"}   # 19/12/2026: + vecino inspector
+#   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
 ESTILOS_VALIDOS = {"gancho", "gag", "remate", "cierre"}
 # 19/11/2026: rechazo mecánico de lo que más se parece a "declaración de postura" en vez de
 # una frase hablada con golpe cómico (el fallo real que el dueño señaló). No es perfecto

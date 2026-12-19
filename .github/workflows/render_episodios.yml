@@ -52,6 +52,9 @@ jobs:
       - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
         run: python3 herramientas/elegir_eleven.py
 
+      - name: Voces de biblioteca del reparto en cada cuenta (inspector, padre; no gasta créditos)
+        run: python3 herramientas/asegurar_voces_biblioteca.py || true
+
       - name: ¿Hay episodios sin vídeo?
         id: hay
         env:   # las claves de Gemini solo se leen para saber si queda cuota o hay una clave nueva (nunca se imprimen)

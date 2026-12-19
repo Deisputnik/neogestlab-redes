@@ -28,7 +28,8 @@ CICLO = os.environ.get("ELEVEN_CICLO_FILE") or os.path.join(RAIZ, "equipo", "con
 GASTO = os.environ.get("ELEVEN_GASTO_FILE") or os.path.join(RAIZ, "equipo", "control", "eleven_gasto.json")
 UTC = dt.timezone.utc
 PERSONAJES = ("rosa", "felipe", "sindy", "jambo", "conchaqueton")
-SOLO_ELEVEN = ("padre",)   # 10/12/2026: el padre de Rosa (Gaspar) no tiene voz de Gemini ni de edge-tts: un capítulo con él se hace entero con ElevenLabs o espera saldo, nunca con el respaldo de Gemini
+SOLO_ELEVEN = ("padre", "inspector")   # 19/12/2026: + vecino inspector (Toribio)
+#   # 10/12/2026: el padre de Rosa (Gaspar) no tiene voz de Gemini ni de edge-tts: un capítulo con él se hace entero con ElevenLabs o espera saldo, nunca con el respaldo de Gemini
 NEO_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny: solo Neo
 MODELO = "eleven_multilingual_v2"
 CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)

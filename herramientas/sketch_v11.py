@@ -91,7 +91,15 @@ def validar_noticia(ep, hoy=None):
 
 
 def validar(ep):
-    m = validar_noticia(ep) if isinstance(ep, dict) else []
+    m = []
+    if isinstance(ep, dict):
+        if ep.get("rehecho_de"):   # 19/12/2026: reescritura de un capítulo antiguo; la noticia es opcional (si la trae, se valida)
+            if not os.path.isdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "publicados", str(ep["rehecho_de"]))):
+                m.append("rehecho_de: el slug de un capítulo publicado (de la lista del encargo)")
+            if ep.get("noticia") is not None:
+                m += validar_noticia(ep)
+        else:
+            m += validar_noticia(ep)
     if not isinstance(ep, dict):
         return ["no es un objeto JSON"]
     for campo, lo, hi in (("juego", 8, 35), ("premisa_una_frase", 8, 35), ("titulo_fijo", 3, 10), ("giro", 5, 18), ("moraleja", 5, 10)):

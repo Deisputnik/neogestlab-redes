@@ -13,7 +13,7 @@ falsos rechazos masivos; los umbrales y su porcentaje de acierto histórico est�
 """
 import re
 
-PERSONAJES = {"rosa", "felipe", "sindy", "jambo", "neo", "padre", "conchaqueton", "cliente"}
+PERSONAJES = {"rosa", "felipe", "sindy", "jambo", "neo", "padre", "conchaqueton", "cliente", "inspector"}
 # palabras que no son «clave» del hilo (muletillas, nombres de personajes, relleno de diálogo)
 VACIAS = {"para", "pero", "como", "cuando", "donde", "porque", "esto", "esta", "este", "esos", "esas", "todo", "toda", "nada", "aqui", "aquí",
           "tiene", "tengo", "tienes", "hace", "está", "están", "pues", "otra", "otro", "quien", "quién", "cómo", "qué", "sobre", "desde", "hasta",

@@ -12,6 +12,7 @@ Uso (lo ejecuta la tarea programada de Claude; Claude es quien escribe los guion
                                                               equipo/guiones_gemini/pendientes/; imprime los motivos de los rechazados
 """
 import datetime
+import glob
 import json
 import os
 import random
@@ -90,7 +91,65 @@ def bloque_pintas(cap0, n):
     return "\n".join(lin)
 
 
-def preparar(n=None):
+
+def _rehechos_ya():
+    """Slugs antiguos que ya se han reescrito como sketch (campo rehecho_de en pendientes, procesados, cola o publicados)."""
+    hechos = set()
+    for patron in (os.path.join(G.PENDIENTES, "*.json"), os.path.join(RAIZ, "equipo", "guiones_gemini", "procesados", "*.json"),
+                   os.path.join(RAIZ, "cola", "*", "guion.json"), os.path.join(RAIZ, "publicados", "*", "guion.json")):
+        for f in glob.glob(patron):
+            try:
+                d = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                continue
+            for g in (d if isinstance(d, list) else [d]):
+                if isinstance(g, dict) and g.get("rehecho_de"):
+                    hechos.add(str(g["rehecho_de"]))
+    return hechos
+
+
+def candidatos_rehacer(k=3):
+    """19/12/2026 (orden del dueño: «rehacer los capítulos antiguos con las métricas antiguas, aprovechándolos al máximo»): episodios
+    antiguos del Jambo (sin formato sketch) ordenados por peor resultado: primero los de 0 vistas (datos/sin_vistas.json), luego el menor
+    «% que se queda» (datos/retencion.json), luego el resto."""
+    pub = {}
+    for d in glob.glob(os.path.join(RAIZ, "publicados", "*_jambo_*")):
+        try:
+            g = json.load(open(os.path.join(d, "guion.json"), encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(g, dict) and not g.get("juego") and g.get("escenas"):
+            pub[os.path.basename(d)] = g
+    ya = _rehechos_ya()
+    orden = []
+    try:
+        orden += [p["slug"] for p in json.load(open(os.path.join(RAIZ, "datos", "sin_vistas.json"), encoding="utf-8"))["piezas"]]
+    except Exception:
+        pass
+    ret = {}
+    try:
+        for p in json.load(open(os.path.join(RAIZ, "datos", "retencion.json"), encoding="utf-8"))["piezas"]:
+            v = (p.get("m") or {}).get("se_queda_pct")
+            if v is not None:
+                ret[p["slug"]] = v
+    except Exception:
+        pass
+    orden += sorted(ret, key=ret.get) + sorted(pub)
+    vistos, out = set(), []
+    for slug in orden:
+        if slug in vistos or slug in ya or slug not in pub:
+            continue
+        vistos.add(slug)
+        g = pub[slug]
+        out.append({"slug": slug, "titulo": g.get("titulo_fijo"), "premisa": g.get("premisa_una_frase") or g.get("resumen"),
+                    "chiste_base": g.get("chiste_base"), "giro": g.get("giro"), "moraleja": g.get("moraleja"),
+                    "metrica": ("0 vistas en TikTok" if slug in orden[:len(orden) - len(ret) - len(pub)] else
+                                (f"{ret[slug]} % se queda viendo" if slug in ret else "sin datos"))})
+        if len(out) >= k:
+            break
+    return out
+
+def preparar(n=None, rehacer=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
     esperando = _en_espera()
     hueco = G.MAX_EN_ESPERA - len(esperando)
@@ -99,6 +158,9 @@ def preparar(n=None):
         return 0
     n = min(n or N_POR_PASADA, hueco)
     cap0 = G._siguiente_capitulo()
+    if rehacer is None:   # la pasada de la tarde (14:37 Madrid) rehace un capítulo antiguo con el último hueco
+        rehacer = datetime.datetime.now(datetime.timezone.utc).hour >= 12
+    cands = candidatos_rehacer(3) if rehacer else []
     ej = json.load(open(os.path.join(DIR, "ejemplo.json"), encoding="utf-8"))
     guino, _pesos = GP.bloque_prompt(cap0, n)
     libres = []
@@ -110,6 +172,14 @@ def preparar(n=None):
     ej11["capitulo"] = cap0
     tabla = "\n".join(f"- capítulo {c}: PROTAGONISTA = {PR.NOMBRE.get(PR.protagonista(c), PR.protagonista(c))} (\"protagonista\": \"{PR.protagonista(c)}\")"
                       for c in range(cap0, cap0 + n))
+    bloque_rehacer = ""
+    if cands:
+        lista = "\n".join(f"- {c['slug']} ({c['metrica']}): «{c['titulo']}». Premisa: {c['premisa']} Giro: {c['giro']}" for c in cands)
+        bloque_rehacer = f"""## 0b. EL ÚLTIMO SKETCH DE ESTA TANDA REHACE UN CAPÍTULO ANTIGUO (orden del dueño: aprovechar lo antiguo que funcionó mal)
+Elige UNO de estos capítulos ya publicados, los de peor resultado, y reescríbelo como sketch del formato nuevo para el capítulo {cap0 + n - 1}. Conserva lo aprovechable (la situación cotidiana y la idea de fondo), redúcelo a UN solo juego con 2-3 personajes y escribe chistes nuevos; título «CUANDO…» nuevo. Pon "rehecho_de": "<slug elegido>". Si encaja una noticia actual sobre lo mismo, añádela en "noticia" (mejor); si no, puedes omitir "noticia" en este sketch.
+{lista}
+
+"""
     p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de 45-65 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
 Formato SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, no hace gracia»). Un código estricto lo valida y te dice qué falla.
 
@@ -120,7 +190,7 @@ Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente cono
 - Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. El remate de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
 - La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
 
-## 1. QUÉ ES UN SKETCH QUE FUNCIONA (la regla que manda)
+{bloque_rehacer}## 1. QUÉ ES UN SKETCH QUE FUNCIONA (la regla que manda)
 Un sketch es UN JUEGO: una sola cosa absurda que alguien hace por culpa de la noticia, en una situación cotidiana que todo el mundo reconoce, y que se SUBE de nivel tres veces sin cambiar de regla. Nada más. Si hay dos ideas, no hay sketch.
 - Escribe primero "juego" (8-35 palabras): quién hace qué cosa absurda, con qué regla y por qué noticia.
 - Personajes: el PROTAGONISTA (el que hace el absurdo, con su carácter) + 1 o 2 más (el «normal» que reacciona como reaccionaría el espectador, y si acaso uno que lo empeora). NO salen los demás. Neo solo al final.
@@ -153,7 +223,7 @@ Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, tr
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
 Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), pregunta_final{{id, tema, texto, respuesta_neo}}.
-«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
+«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 EJEMPLO VÁLIDO:
 {json.dumps(ej11, ensure_ascii=False)}
 
@@ -222,7 +292,9 @@ def main(argv=None):
         print(__doc__)
         return 2
     if argv[0] == "preparar":
-        return preparar(int(argv[1]) if len(argv) > 1 and argv[1].isdigit() else None)
+        reh = True if "--rehacer" in argv else (False if "--sin-rehacer" in argv else None)
+        nums = [a for a in argv[1:] if a.isdigit()]
+        return preparar(int(nums[0]) if nums else None, rehacer=reh)
     if len(argv) < 2:
         print("Falta el archivo JSON: guardar /tmp/guiones.json")
         return 2
