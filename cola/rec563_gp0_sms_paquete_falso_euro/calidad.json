@@ -1,30 +1,26 @@
 {
   "aprobado": false,
-  "nota": 88,
+  "nota": 82,
   "motivos": [
-    "El título de YouTube ('Cuando tu cuñado paga un euro (completo) #Shorts') tiene 48 caracteres, superando el límite máximo establecido de 45 caracteres."
+    "control_audio.json trae aprobado=false con bloqueo por descuadre de voz: sobran las palabras del avance 'el mensaje era mio dame algo por mis hijos' al haber sido analizado contra el guion lineal sin contemplar el teaser de la fórmula golpe_primero."
   ],
-  "como_arreglarlo": "CREADOR: acortar el título de YouTube en post.json a 45 caracteres o menos (por ejemplo, 'Cuando tu cuñado paga un euro #Shorts'). Basta con actualizar post.json, no hace falta rehacer el vídeo.",
-  "comentario": "Rehecho bien montado técnicamente con fórmula golpe_primero, audio ajustado y estructura del post correcta. Solo requiere ajustar la longitud del título de YouTube.",
+  "como_arreglarlo": "CONTROL AUDIO / CREADOR: actualizar control_audio para omitir el tramo del teaser en la verificación del guion en piezas rehechas con fórmula golpe_primero o re-validar el audio ajustado.",
+  "comentario": "La pieza cumple formato (1080x1920), LUFS (-14.86 dB), pico (-1.21 dBFS), tiempos, visuales y pie del post, pero no puede aprobarse mientras control_audio.json reporte bloqueos.",
   "risas_detectadas": [
     {
+      "frase": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
       "frase": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
-      "mecanismo": "El que saca tajada del desastre y desvergüenza del vecino"
-    },
-    {
-      "frase": "Es de confianza: me pidió perdón por adelantado.",
-      "mecanismo": "Lógica absurda defendida en serio"
-    },
-    {
-      "frase": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
-      "mecanismo": "Literalidad y cifra exacta con remate revelador"
+      "mecanismo": "el que saca tajada"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en frío en el segundo cero con el avance del golpe donde el Pintas confiesa la estafa del SMS y conecta con la situación del paquete por un euro."
+    "por_que": "Arranca en mitad del lío con revelación directa sobre dinero y engaño por mensaje."
   },
-  "fecha": "2026-12-19T01:54:14Z",
+  "fecha": "2026-12-19T01:59:00Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-19T01:37:46+00:00",
   "respaldo": {
