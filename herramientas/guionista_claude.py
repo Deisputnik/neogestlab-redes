@@ -47,6 +47,21 @@ def _casos_titulos():
     return out
 
 
+def _datos_retencion():
+    """Lo que dicen los datos propios (equipo/retencion_semana.md, lo escribe retencion.py): solo lecciones con diferencia clara + mejores/peores ganchos."""
+    try:
+        txt = open(os.path.join(RAIZ, "equipo", "retencion_semana.md"), encoding="utf-8").read()
+    except OSError:
+        return "(sin datos de retención todavía)"
+    out = []
+    for ln in txt.splitlines():
+        if ln.startswith("- ") and "diferencia clara" in ln and "→" in ln:
+            out.append(ln.split("(+")[0].split("(-")[0].strip() + "→ " + ln.rsplit("→", 1)[1].strip())
+        elif ln.startswith(("Mejores:", "Peores:")):
+            out.append(ln.strip())
+    return "\n".join(out[:10]) or "(sin lecciones claras todavía)"
+
+
 def preparar(n=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
     esperando = _en_espera()
@@ -86,6 +101,18 @@ gancho (≤8 palabras, ya en mitad del lío, una pregunta de culpa, cifra, cobro
 - Final: tras el cierre el Jambo hace una pregunta absurda pero original (campo "pregunta_final", 5-14 palabras entre ¿?; nueva, inventada por ti) y Neo responde siempre «Sin créditos de uso.».
 - Capítulos 1-6 llevarían "origen_revelado"; desde el {cap0} déjalo vacío.
 
+## 2b. FÓRMULA VIRAL (lo que decide si se ve, se comparte o se salta)
+El 63 % de los espectadores salta el Short antes de ~3 s: lo que no se entiende en el primer fotograma, no existe.
+1. TÍTULO (titulo_fijo, el texto grande del primer fotograma): un momento reconocible con un OBJETO o gesto concreto («CUANDO ABRES UN TUPPER Y NO SABES EL AÑO»), que provoque «¡me pasa!». Los trámites abstractos (dividir la cuenta, compartir el décimo) rinden peor.
+2. GANCHO: ya en mitad del lío, con una cosa concreta («Hay un calefactor enchufado en la escalera»). Mejor afirmación imposible o conflicto en marcha; la pregunta abierta retiene menos en los datos. Primera risa real antes de unas 25 palabras de voz (~segundo 10).
+3. RITMO: golpes cortos y cambios de estancia (más cortes retienen más). El giro va en el último tercio, antes del remate: los datos castigan el giro en los segundos 15-30.
+4. COMPARTIBLE: cada guion tiene UNA frase corta y repetible (en el giro o el remate) que alguien reenviaría «a mi vecino/a, a mi madre, a mi cuñado». Piensa a quién se la manda.
+5. RE-VER: el remate de Neo da una vuelta a lo sembrado al principio, de modo que apetece volver a verlo.
+6. COMENTARIOS: "gancho_favorito" y la pregunta final del Jambo tienen que ser concretas y divertidas, no genéricas; invitan a contestar.
+7. Humor negro sereno (frialdad de trámite) por encima del sarcasmo blanco; vecinos, casa y hora del día son lo que más se reenvía en este nicho.
+Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras; úsalo, no lo discutas):
+{_datos_retencion()}
+
 ## 3. TABLA DE ESTE ENCARGO (decidida por código; es obligatoria)
 {PR.bloque_prompt(cap0, n)}
 Guiño de país (lo decide el código):
@@ -108,7 +135,7 @@ Casos reales para inspirar el lío (campo "caso_real": caso_id opcional + "tipo_
 
 ## 6. ESQUEMA JSON
 Un objeto por guion con EXACTAMENTE estos campos (el ejemplo de abajo pasa el validador; es de OTRO tema, su forma es lo que copias, nunca su historia ni sus frases):
-slug, set, hora(0-23), moraleja(6-9 palabras, refrán de bar con mala leche), recuerdo(null o 6-12 palabras), titulo_fijo(≤10 palabras, empieza por «CUANDO» + situación cotidiana, sin IA/app/Neogest), gancho_tipo(conflicto_en_marcha|afirmacion_imposible|amenaza_con_plazo|pregunta_abierta), promesa(5-10 palabras), giro(6-14), marca(false), nombre_completo_dicho(a quién llaman por nombre y apellido), por_que_funcionara, ambito(casa|familia|compras|salud_y_citas|dinero_de_casa|ocio_y_viajes|barrio|trabajo), chiste_base(8-30 palabras), resumen(10-28), escenas[], capitulo, titulo_capitulo(≤6 palabras tipo sitcom), avance_siguiente(deja colgado al protagonista del capítulo siguiente de la tabla, nombrándolo), origen_revelado, caso_real, pregunta_final, coletillas(jambo siempre; rosa/felipe/concha/sindy solo si la coletilla ES el chiste; máx. 3 en total), gancho_favorito(pregunta de 6-30 palabras para elegir personaje favorito), golpes_humor_negro, siembra, memoria_nueva(0-3 {{tipo, texto}}), premisa_una_frase(8-35), protagonista, lio_del_protagonista(8-28), aporta{{todos menos el protagonista, 4-18 palabras cada uno}}, continuidad, capricho_padre, guino_pais(solo si la tabla lo manda).
+slug, set, hora(0-23), moraleja(6-9 palabras, refrán de bar con mala leche), recuerdo(null o 6-12 palabras), titulo_fijo(≤10 palabras, empieza por «CUANDO» + situación cotidiana, sin IA/app/Neogest), gancho_tipo(afirmacion_imposible|conflicto_en_marcha|amenaza_con_plazo; evita pregunta_abierta), promesa(5-10 palabras), giro(6-14), marca(false), nombre_completo_dicho(a quién llaman por nombre y apellido), por_que_funcionara, ambito(casa|familia|compras|salud_y_citas|dinero_de_casa|ocio_y_viajes|barrio|trabajo), chiste_base(8-30 palabras), resumen(10-28), escenas[], capitulo, titulo_capitulo(≤6 palabras tipo sitcom), avance_siguiente(deja colgado al protagonista del capítulo siguiente de la tabla, nombrándolo), origen_revelado, caso_real, pregunta_final, coletillas(jambo siempre; rosa/felipe/concha/sindy solo si la coletilla ES el chiste; máx. 3 en total), gancho_favorito(pregunta de 6-30 palabras para elegir personaje favorito), golpes_humor_negro, siembra, memoria_nueva(0-3 {{tipo, texto}}), premisa_una_frase(8-35), protagonista, lio_del_protagonista(8-28), aporta{{todos menos el protagonista, 4-18 palabras cada uno}}, continuidad, capricho_padre, guino_pais(solo si la tabla lo manda).
 No pongas _guion_v9, _guion_v10, fuente ni generado (los añade el código).
 
 EJEMPLO (forma válida; capítulo 197, protagonista Sindy):

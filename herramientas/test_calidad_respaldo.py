@@ -119,7 +119,7 @@ class TestActivacion(Base):
         self.assertEqual(R.leer_modo(), "auto")
         open(R.RUTA_MODO, "w").write("no es json")
         self.assertEqual(R.leer_modo(), "auto")
-        self.assertEqual(json.load(open(os.path.join(os.path.dirname(AQUI), "equipo", "control", "calidad_respaldo.json")))["modo"], "auto")
+        self.assertEqual(json.load(open(os.path.join(os.path.dirname(AQUI), "equipo", "control", "calidad_respaldo.json")))["modo"] in ("auto", "forzar"), True)   # 19/12/2026: «forzar» es la decisión vigente del dueño (14/12) hasta que vuelva la API de Anthropic; nunca «off»
 
     def test_uso_directo(self):
         self.assertTrue(R.usa_respaldo_directo("auto", False))     # sin ANTHROPIC_API_KEY
