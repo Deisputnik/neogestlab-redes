@@ -62,6 +62,26 @@ def _datos_retencion():
     return "\n".join(out[:10]) or "(sin lecciones claras todavía)"
 
 
+OFICIOS_PINTAS = [
+    "peluquero a domicilio sin tijeras", "gestor de trasteros ajenos", "intérprete jurado de gritos de vecinos",
+    "tasador de recuerdos", "guía turístico del propio portal", "vendedor de sombra por horas",
+    "agente de colocación de calcetines desparejados", "notario de apuestas de bar", "adiestrador de plantas",
+    "alquilador de silencio", "chófer de carrito de la compra", "perito de goteras con certificado propio",
+    "representante de artistas de azotea", "cobrador de aplausos", "asesor de cambios de hora",
+    "taxista de ascensor", "tatuador de pegatinas", "empeñista de promesas",
+]
+MODOS_PINTAS = ["negocio", "apuro"]
+
+
+def bloque_pintas(cap0, n):
+    """Oficio y modo del Pintas por capítulo (reparto rotatorio, lo decide el código para dar variedad)."""
+    lin = []
+    for i in range(n):
+        c = cap0 + i
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}")
+    return "\n".join(lin)
+
+
 def preparar(n=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
     esperando = _en_espera()
@@ -117,6 +137,8 @@ Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras;
 {PR.bloque_prompt(cap0, n)}
 Guiño de país (lo decide el código):
 {guino}
+Oficio y modo del Pintas (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
+{bloque_pintas(cap0, n)}
 "continuidad": 8-30 palabras sobre qué hilo del capítulo anterior (su avance, una deuda, un objeto) retoma este, y ese hilo SALE con palabras concretas en las 5 primeras réplicas. El primer capítulo de la tanda retoma lo que cierra el último publicado (abajo); los siguientes, el "avance_siguiente" del que acabas de escribir.
 Si protagoniza el padre: "capricho_padre" (5-18 palabras: lo que compró y no usa) y que el objeto se oiga en las réplicas.
 

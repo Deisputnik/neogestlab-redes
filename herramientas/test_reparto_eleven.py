@@ -47,7 +47,9 @@ class Ajustes(unittest.TestCase):
         for emo in RE.POR_EMO:
             self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 1.12)   # 14/12/2026: más ágil (antes 0,94, «demasiado lenta»)
             self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.98)
-            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
+            # 19/12/2026 (dueño: «que se entienda más», misma voz): dicción estable (stability ≥ 0,40) y style moderado (≤ 0,45)
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["stability"], 0.40)
+            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
 
     def test_neogest_se_pronuncia_en_espanol(self):
         self.assertEqual(RE.pronunciar_marca("Esto es de Neogest Lab."), "Esto es de Neojést Lab.")

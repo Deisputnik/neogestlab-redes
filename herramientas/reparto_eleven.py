@@ -57,19 +57,20 @@ POR_EMO = {
 # 10/12/2026 (orden del dueño): el Pintas es un ESTAFADOR TOTAL PERO CON GRACIA (labia, aplomo, sonrisa; ya no «colocado y cansino»). Más expresivo
 # (stability baja, style alto) y más fluido: el arrastre desaparece, la calle se queda en el acento y la jerga. Solo cambia el Pintas.
 AJUSTES_JAMBO = {
-    "normal":   {"stability": 0.36, "style": 0.55, "speed": 1.00},
-    "chulea":   {"stability": 0.32, "style": 0.62, "speed": 1.02},   # el vendedor seguro de sí mismo (su estado natural)
-    "ironia":   {"stability": 0.38, "style": 0.55, "speed": 0.98},
-    "susurra":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # el trato «entre tú y yo»
-    "cansado":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # ya no hay Pintas cansino: se trata como susurra
-    "grita":    {"stability": 0.28, "style": 0.65, "speed": 1.05},   # «¡Qué pasa, loco!» / «¡Pero qué dices, loco!»
-    "enfado":   {"stability": 0.28, "style": 0.62, "speed": 1.04},
-    "sorpresa": {"stability": 0.30, "style": 0.60, "speed": 1.03},
-    "pregunta": {"stability": 0.36, "style": 0.55, "speed": 1.00},
+    # 19/12/2026 (dueño: «a veces no se entiende»): stability sube y style baja = dicción estable y clara, sin perder el morro (antes 0,28-0,40 / 0,50-0,65, que arrastraba y comía sílabas).
+    "normal":   {"stability": 0.52, "style": 0.35, "speed": 1.00},
+    "chulea":   {"stability": 0.48, "style": 0.40, "speed": 1.00},   # el vendedor seguro de sí mismo (su estado natural)
+    "ironia":   {"stability": 0.54, "style": 0.35, "speed": 0.98},
+    "susurra":  {"stability": 0.56, "style": 0.30, "speed": 0.96},   # el trato «entre tú y yo»
+    "cansado":  {"stability": 0.56, "style": 0.30, "speed": 0.96},   # ya no hay Pintas cansino: se trata como susurra
+    "grita":    {"stability": 0.42, "style": 0.45, "speed": 1.00},   # «¡Qué pasa, loco!»
+    "enfado":   {"stability": 0.42, "style": 0.45, "speed": 1.00},
+    "sorpresa": {"stability": 0.44, "style": 0.42, "speed": 1.00},
+    "pregunta": {"stability": 0.52, "style": 0.35, "speed": 1.00},
 }
 # Concha, algo más pausada. El Pintas (10/12/2026, voz nueva elegida por el dueño): más lento y arrastrado (velocidad x0,86, tope 0,94); el alargue de vocales sigue solo en el TTS.
 FACTOR_VELOCIDAD = {"jambo": 1.05, "conchaqueton": 0.95}   # 14/12/2026 (orden del dueño: «la voz de el Jambo es demasiado lenta»): 0,86 → 1,05 (normal 1,05; grita 1,10)
-TOPE_VELOCIDAD = {"jambo": 1.12}   # antes 0,94 (10/12). Revertir: FACTOR 0.86 y TOPE 0.94
+TOPE_VELOCIDAD = {"jambo": 1.08}   # 19/12/2026: 1,12 → 1,08 (más claro)   # antes 0,94 (10/12). Revertir: FACTOR 0.86 y TOPE 0.94
 MARCA_PRONUNCIADA = ((re.compile(r"\bNeogest\b", re.I), "Neojést"),)   # 10/12/2026: la voz leía «Neo Guest Lab» (g de «guest»); en español es «Neojést» (j de «gesto»)
 
 

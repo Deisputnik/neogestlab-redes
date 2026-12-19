@@ -251,8 +251,10 @@ PATRON_ORGANIZACIONES = re.compile(r"\b(OCU|FACUA|INCIBE|AEPD|DGT|CNMC)\b")
 PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (anterior|pasado|uno|dos|\d+)|como (en|dijo|vimos)|ya sabemos|el que (ha )?visto|si has visto|quien (ha )?visto la serie|toda la serie|en la serie", re.I)
 COLETILLA_JAMBO = "dame algo por mis hijos"
 # 08/12/2026 (orden del dueño): el Pintas REPITE mucho su expresión de calle «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (biblia §5 y §18).
-PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b|\bpero que dices loco\b")
-MIN_MULETILLAS_JAMBO = 3   # apariciones mínimas por episodio en sus réplicas (suman las dos expresiones)
+PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b")   # 19/12/2026: la entrada del Pintas; «¡Pero qué dices, loco!» queda como extra (máx. 1)
+PATRON_DICES_JAMBO = re.compile(r"\bpero que dices loco\b")
+MIN_MULETILLAS_JAMBO = 2   # «¡Qué pasa, loco!» mínimo por episodio en sus réplicas (antes 3 entre las dos expresiones)
+MAX_DICES_JAMBO = 1
 # v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): la lista de casillas dejaba el guion sin un solo chiste.
 MAX_COLETILLAS = 3   # como mucho la del Pintas y dos más, y solo si SON el chiste (manual_humor.md §2.8)
 PATRON_FOLLETO = re.compile(r"\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|ahorra disgustos|es fundamental|es importante)\b", re.I)
@@ -534,7 +536,9 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
                 m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra o ninguna")
     n_mul = sum(len(PATRON_MULETILLA_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"])
     if n_mul < MIN_MULETILLAS_JAMBO:
-        m.append(f"el Pintas dice {n_mul} veces su muletilla de calle y tiene que repetirla mucho (≥ {MIN_MULETILLAS_JAMBO}): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)")
+        m.append(f"el Pintas dice {n_mul} veces «¡Qué pasa, loco!» y es su entrada de calle (≥ {MIN_MULETILLAS_JAMBO}) en sus réplicas (biblia §5 y §18)")
+    if sum(len(PATRON_DICES_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"]) > MAX_DICES_JAMBO:
+        m.append(f"«¡Pero qué dices, loco!» como mucho {MAX_DICES_JAMBO} vez por episodio (la muletilla es «¡Qué pasa, loco!»; el resto de su texto, chistes propios)")
     if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
         m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
     # --- v8: prueba de la risa, la parte que se puede comprobar sin leer (manual_humor.md §4)
