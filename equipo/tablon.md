@@ -2269,3 +2269,4 @@ Puntos clave:
 2026-12-19 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 0 sin render todavía) · nada
 2026-12-19 07:43 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-19 07:50 UTC · Guionista Claude (tarea programada) · crítico: cap. 200 ascensor-con-anuncios PASA 94/120; cap. 201 convenio-electrodomesticos descartado tras 2 vueltas (86/120, REESCRIBE) · nada
+2026-12-19 07:46 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 0 sin render todavía) · nada
