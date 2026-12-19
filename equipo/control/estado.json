@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-19 01:37 UTC",
+ "hora_utc": "2026-12-19 01:41 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -106,28 +107,28 @@
  "atascos": [
   {
    "pieza": "rec539_ex0_clave_wifi",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 7.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 7.3,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec563_gp0_sms_paquete_falso_euro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 10.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 9.9,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec576_ex0_decimo_de_palabra",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 12.5,
+   "horas_para_salir": 12.4,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -136,7 +137,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 15.5,
+   "horas_para_salir": 15.4,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
@@ -144,7 +145,8 @@
  "piezas": {
   "paradas": 4,
   "por_tipo": {
-   "sin_render": 4
+   "sin_nota": 2,
+   "sin_render": 2
   },
   "con_accion_auto": 4,
   "sin_solucion_auto": 0

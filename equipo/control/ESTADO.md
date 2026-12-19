@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 01:37 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 01:41 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec539_ex0_clave_wifi | sin_render | Supervisor | 7.4 | R4 |
-| rec563_gp0_sms_paquete_falso_euro | sin_render | Supervisor | 10.0 | R4 |
-| rec576_ex0_decimo_de_palabra | sin_render | Supervisor | 12.5 | R4 |
-| rec580_gp0_rebajas_precio_de_antes | sin_render | Supervisor | 15.5 | R4 |
+| rec539_ex0_clave_wifi | sin_nota | Calidad | 7.3 | R2 |
+| rec563_gp0_sms_paquete_falso_euro | sin_nota | Calidad | 9.9 | R2 |
+| rec576_ex0_decimo_de_palabra | sin_render | Supervisor | 12.4 | R4 |
+| rec580_gp0_rebajas_precio_de_antes | sin_render | Supervisor | 15.4 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
