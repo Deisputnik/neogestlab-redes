@@ -1,0 +1,10 @@
+{
+  "aprobado": false,
+  "nota": 75,
+  "motivos": [
+    "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md) | V7 PREGUNTA: falta pregunta_final (o pregunta_existencial antigua) con texto y respuesta_neo | V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo) | V7 FAVORITO: falta gancho_favorito (pregunta de 6-30 palabras para elegir personaje preferido) | V6 COLETILLA: Jambo no dice «Dame algo, por mis hijos» en la voz del guion"
+  ],
+  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
+  "fecha": "2026-12-19T14:12:57Z",
+  "revisor": "Calidad (Gemini respaldo)"
+}
