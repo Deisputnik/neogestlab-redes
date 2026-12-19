@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 02:41 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 02:43 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 16.0 | ninguna |
-| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 17.8 | R4 |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 15.9 | ninguna |
+| 657_jambo_resenas_papazon_casa | sin_nota | Calidad | 17.8 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)

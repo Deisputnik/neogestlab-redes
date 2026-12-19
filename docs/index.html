@@ -10,7 +10,7 @@
   h1 { font-size:22px; margin:0 0 4px; }
   h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
   .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
-  .luz { width:44px; height:44px; border-radius:50%; background:#e74c3c; box-shadow:0 0 18px #e74c3c; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#f0a500; box-shadow:0 0 18px #f0a500; }
   .sub { color:#9aa0ad; font-size:13px; }
   table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
@@ -23,13 +23,13 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-12-19 02:41 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-12-19 02:43 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
-      <div style="font-size:18px;font-weight:700">ROJO</div>
-      <div class="sub">Reserva: ALERTA · aprobadas con vídeo: 2 ·
+      <div style="font-size:18px;font-weight:700">ÁMBAR</div>
+      <div class="sub">Reserva: OK · aprobadas con vídeo: 3 ·
       piezas paradas: 2 ·
       sin solución automática: 0</div>
     </div>
@@ -47,11 +47,11 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td>656_jambo_derrama_cafe_devuelto</td><td>rechazada</td><td>Creador</td><td>2</td><td>16.0</td><td>ninguna</td><td>MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)</td></tr><tr><td>657_jambo_resenas_papazon_casa</td><td>sin_render</td><td>Supervisor</td><td>2</td><td>17.8</td><td>R4</td><td>esperando al ciclo (descarga del vídeo externo)</td></tr>
+    <tr><td>656_jambo_derrama_cafe_devuelto</td><td>rechazada</td><td>Creador</td><td>2</td><td>15.9</td><td>ninguna</td><td>MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)</td></tr><tr><td>657_jambo_resenas_papazon_casa</td><td>sin_nota</td><td>Calidad</td><td>2</td><td>17.8</td><td>R2</td><td>renderizada hace 0.0 h sin calidad.json vigente</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>rechazada: 1</li><li>sin_render: 1</li></ul>
+  <ul><li>rechazada: 1</li><li>sin_nota: 1</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>

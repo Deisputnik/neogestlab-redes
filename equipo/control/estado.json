@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-19 02:41 UTC",
+ "hora_utc": "2026-12-19 02:43 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 9 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 93 min (mínimo 120))"
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 95 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -111,33 +111,33 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.0,
+   "horas_para_salir": 15.9,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
   {
    "pieza": "657_jambo_resenas_papazon_casa",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 17.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
   "paradas": 2,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 2
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 1,
