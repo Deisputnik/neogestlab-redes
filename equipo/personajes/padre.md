@@ -32,3 +32,4 @@ La frena y la coarta a propósito: la quiere de chacha para él (asistenta para 
 - **Dicho de dinero con seseo** (en vez de «¡Qué desfachatés!»): «Lo barato sale caro, hijo» y otros dichos de dinero. Pocos, reconocibles.
 - **Un momento de debilidad:** muy de vez en cuando se queda solo un segundo y se le nota el miedo, sin explicarlo. Lo marca el brief (capítulos múltiplos de 30), no el azar.
 - **Réplicas:** 2 siempre (antes 1 fuera de su capítulo); 3-4 si protagoniza (`tope_replicas_padre`, `herramientas/protagonista.py`).
+- **Compras de «Papazon» y cursos (19/12/2026, dueño):** se pasa el día comprando en Papazon cosas tipo una canoa, una máquina de rayos UVA, una moto y luego otra moto, y tonterías de ese estilo que a los 2 días abandona. También cursos de todo tipo (hipnosis, etc.) que luego no aplica para nada. Es el capricho de su capítulo (`capricho_padre`) y gag de apoyo en otros.
