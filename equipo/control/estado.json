@@ -1,28 +1,8 @@
 {
- "hora_utc": "2026-12-19 21:38 UTC",
+ "hora_utc": "2026-12-19 21:39 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-19T21:38:41Z",
-   "regla": "R9",
-   "accion": "expirar cola/658_jambo_ascensor_con_anuncios",
-   "piezas": [
-    "658_jambo_ascensor_con_anuncios"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h"
-  },
-  {
-   "hora": "2026-12-19T21:38:41Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "656_jambo_derrama_cafe_devuelto",
-    "657_jambo_resenas_papazon_casa"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -139,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -1.1,
+   "horas_para_salir": -1.2,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -148,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 9.9,
+   "horas_para_salir": 9.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -157,7 +137,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 17.9,
+   "horas_para_salir": 17.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },

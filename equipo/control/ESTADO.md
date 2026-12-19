@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 21:38 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 21:39 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 656_jambo_derrama_cafe_devuelto | rechazada | Creador | -3.0 | R4 |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -1.1 | R4 |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 9.9 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 17.9 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -1.2 | R4 |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 9.8 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 17.8 | ninguna |
 | 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 21.0 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-19T21:38:41Z · R9 · expirar cola/658_jambo_ascensor_con_anuncios · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
-- 2026-12-19T21:38:41Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-19T14:02:14Z · R7 · lanzar render_episodios.yml · lanzado
