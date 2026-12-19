@@ -113,26 +113,32 @@ def preparar(n=None):
     p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de 45-65 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
 Formato SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, no hace gracia»). Un código estricto lo valida y te dice qué falla.
 
+## 0. PRIMERO, LA NOTICIA (orden del dueño 19/12/2026)
+Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente conozca o reconozca al oírla, del país que sea (España, México, Argentina, Colombia, Chile, EE. UU.…): vivienda y alquileres, precio de la comida, luz y gasolina, sueldos, impuestos, bancos, trámites y burocracia, leyes o normas absurdas, consumo, tecnología, titulares rarísimos. Búscala con la herramienta de búsqueda web (WebSearch) antes de escribir; un tema distinto en cada sketch y que no salga en «TEMAS YA HECHOS».
+- PROHIBIDO usar sucesos con víctimas: delitos sexuales, violencia, muertes, accidentes, menores, cárcel o juicios a personas. Aunque el titular suene gracioso, hay una víctima real: se descarta (el código lo rechaza).
+- Nada de nombrar políticos, partidos, empresas o personas reales: la noticia se cuenta como hecho («ha subido la papa», «la ley dice…»), y la crítica va contra la situación, no contra un nombre.
+- Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. El remate de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
+- La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
+
 ## 1. QUÉ ES UN SKETCH QUE FUNCIONA (la regla que manda)
-Un sketch es UN JUEGO: una sola cosa absurda que alguien hace en una situación cotidiana que todo el mundo reconoce, y que se SUBE de nivel tres veces sin cambiar de regla. Nada más. Si hay dos ideas, no hay sketch.
-- Escribe primero "juego" (8-35 palabras): quién hace qué cosa absurda y con qué regla («El Nene cobra el baño de Felipe como un parking: ticket, tarifa por minutos y abono»).
+Un sketch es UN JUEGO: una sola cosa absurda que alguien hace por culpa de la noticia, en una situación cotidiana que todo el mundo reconoce, y que se SUBE de nivel tres veces sin cambiar de regla. Nada más. Si hay dos ideas, no hay sketch.
+- Escribe primero "juego" (8-35 palabras): quién hace qué cosa absurda, con qué regla y por qué noticia.
 - Personajes: el PROTAGONISTA (el que hace el absurdo, con su carácter) + 1 o 2 más (el «normal» que reacciona como reaccionaría el espectador, y si acaso uno que lo empeora). NO salen los demás. Neo solo al final.
-- Estructura: (1) gancho: el juego YA en marcha en una frase de ≤9 palabras (se entiende dónde y qué pasa); (2) el normal reacciona; (3-7) ESCALADA: el protagonista justifica el absurdo con su lógica y lo sube (mínimo 3 subidas del MISMO juego); cada réplica contesta a la anterior; (8) GIRO en el último tercio: la regla se vuelve contra el protagonista o el normal acaba jugando al mismo juego mejor que él; (9) remate de Neo: dato frío que cierra ESE juego y deja a alguien en evidencia; (10) cierre de Neo: la enseñanza en una línea.
-- Después, "pregunta_final" del Nene (5-14 palabras entre ¿?) que sea un coletazo del MISMO juego, y Neo responde «Sin créditos de uso.».
+- Estructura: (1) gancho: el juego YA en marcha en una frase de ≤9 palabras (se entiende dónde y qué pasa); (2) el normal reacciona; (3-7) ESCALADA: el protagonista justifica el absurdo con su lógica y lo sube (mínimo 3 subidas del MISMO juego); cada réplica contesta a la anterior; en alguna se nombra la noticia en lenguaje de calle; (8) GIRO en el último tercio: la regla se vuelve contra el protagonista o el normal acaba atrapado en el mismo absurdo; (9) remate de Neo: la cifra real de la noticia, fría, que deja en evidencia que lo absurdo es la realidad; (10) cierre de Neo: la moraleja en una línea.
+- Después, "pregunta_final" del Nene (5-14 palabras entre ¿?) que sea un coletazo del MISMO juego, y Neo responde «Sin créditos de uso.». En 1 de cada 3 sketches, en su lugar, el Nene suelta un «¿Sabías que…?» de una chorrada absurda pero REAL que se pueda buscar en internet (Mentos con refresco de cola, la caca en cubos de los wombats…) o una obviedad contada como si fuera un misterio, con cara seria («¿Sabías que la piscina del Titanic sigue llena de agua?»: claro, está en el fondo del mar): búscala y comprueba que es cierta, pon el enlace en pregunta_final.fuente y no repitas ninguna.
 - Un solo decorado ("set"), sin cambios de estancia. Réplicas cortas (≤13 palabras; el Nene ≤15), que se entiendan oídas una sola vez. Voz total 70-105 palabras.
-- La gracia sale de la LÓGICA del absurdo tomada en serio (ironía de trámite, humor negro sereno), no de frases raras, insultos ni coletillas. Si una réplica no sube el juego ni reacciona a él, se quita.
+- La gracia sale de la LÓGICA del absurdo tomada en serio (ironía, humor negro sereno), no de frases raras, insultos ni coletillas. Si una réplica no sube el juego ni reacciona a él, se quita.
 - Prueba: cuéntalo en una frase a alguien que nunca ha visto la serie. Si no se ríe o no lo entiende, cambia el juego.
 
-## 2. JUEGOS QUE YA FUNCIONAN EN HUMOR CORTO (elige uno distinto en cada sketch y adáptalo a la casa y el barrio)
-1. Lo de internet en la vida real: aplicar la lógica de una app o red a algo cotidiano (valorar con estrellas al vecino, «términos y condiciones» para prestar sal, suscripción premium al sofá).
-2. Trámite absurdo en casa: convertir un favor doméstico en burocracia (cita previa para el baño, formulario para pedir el mando).
-3. El negocio imposible: cobrar con labia por algo gratis (el Nene) y que la gente pague.
-4. El experto falso: alguien da instrucciones con seguridad total y todo sale al revés (Felipe «lo vi en Tok Tok»).
-5. La excusa que escala: cada excusa más grande que la anterior hasta la confesión.
-6. La regla al pie de la letra: alguien cumple una norma de forma literal hasta el absurdo.
-7. El cambio de papeles: el que se quejaba acaba haciendo lo mismo, pero peor.
-8. La verdad incómoda: alguien dice en voz alta lo que todos piensan (Sindy) y nadie sabe dónde meterse.
-Títulos que mejor funcionan en nuestro canal: «CUANDO…» + momento cotidiano concreto («CUANDO TU COMPAÑERO DE PISO TE COBRA EL BAÑO»).
+## 2. JUEGOS QUE YA FUNCIONAN (para llevar la noticia al absurdo)
+1. Lo caro tratado como lujo: lo básico (patatas, pisos, luz) se tasa, se empeña o se custodia como joyas.
+2. Trámite absurdo en casa: la burocracia de la noticia aplicada a un favor doméstico (cita previa para el baño).
+3. El negocio imposible: el Nene hace negocio con el problema de la noticia y la gente paga.
+4. El experto falso: alguien explica la noticia con seguridad total y todo sale al revés (Felipe «lo vi en Tok Tok»).
+5. La regla al pie de la letra: alguien cumple la nueva norma de forma literal hasta el absurdo.
+6. El cambio de papeles: el que se quejaba de la noticia acaba haciendo lo mismo, pero peor.
+7. La verdad incómoda: alguien dice en voz alta lo que la noticia significa de verdad (Sindy) y nadie sabe dónde meterse.
+Títulos que mejor funcionan: «CUANDO…» + momento cotidiano concreto («CUANDO LA PATATA CUESTA MÁS QUE EL ORO»).
 
 ## 3. TONO
 Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, trámites, consumo, vecindad, dinero), contra la situación y el poder, nunca contra colectivos ni víctimas. El Nene parece el tonto y es el más listo. Español de calle de España; lo entiende un chaval de 12 años sin haber visto la serie. Sin marcas, partidos, sustancias ni personas reales.
@@ -146,7 +152,7 @@ Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, tr
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
-Campos: slug, set, hora(0-23), protagonista, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), pregunta_final{{id, tema, texto, respuesta_neo}}.
+Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), pregunta_final{{id, tema, texto, respuesta_neo}}.
 «h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 EJEMPLO VÁLIDO:
 {json.dumps(ej11, ensure_ascii=False)}

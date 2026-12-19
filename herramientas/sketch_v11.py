@@ -47,8 +47,51 @@ def _comparten(a, b):
     return bool(ka & kb) or any(x[:5] == y[:5] for x in ka for y in kb if len(x) >= 5 and len(y) >= 5)
 
 
-def validar(ep):
+# 19/12/2026 (orden del dueño): cada sketch parte de una NOTICIA REAL y reciente que la gente conoce (vivienda, precios, sueldos,
+# burocracia, consumo, leyes absurdas, tecnología…), del país que sea. Nunca de sucesos con víctimas: el humor negro va contra la
+# situación y el poder, no contra quien sufre un delito.
+NOTICIA_DIAS_MAX = 45
+PATRON_NOTICIA_PROHIBIDA = re.compile(
+    r"violac|agresi[oó]n sexual|abuso|sexual|asesin|homicid|muert|muri[oó]|fallec|cad[aá]ver|suicid|v[ií]ctima|maltrat|"
+    r"violencia de g[eé]nero|machis|secuestr|apu[ñn]al|dispar|tirot|atentad|terror|guerra|bombarde|accidente|incendio mortal|"
+    r"menor de edad|ni[ñn]o|ni[ñn]a|beb[eé]|pederast|c[aá]rcel|prisi[oó]n|detenid|condenad|juicio|dedo", re.I)
+
+
+def validar_noticia(ep, hoy=None):
+    import datetime as _dt
     m = []
+    n = ep.get("noticia")
+    if not isinstance(n, dict):
+        return ['falta "noticia": {titular, pais, fecha, fuente, url, dato}: el sketch parte de una noticia real reciente']
+    tit = str(n.get("titular") or "")
+    if not 4 <= G._palabras(tit) <= 25:
+        m.append("noticia.titular: el titular real, 4-25 palabras")
+    if not re.fullmatch(r"[A-Z]{2}", str(n.get("pais") or "")):
+        m.append("noticia.pais: código de 2 letras (ES, MX, AR, CL, CO, US…)")
+    if not str(n.get("url") or "").startswith("https://"):
+        m.append("noticia.url: enlace https a la noticia")
+    if not str(n.get("fuente") or "").strip():
+        m.append("noticia.fuente: medio u organismo que la publica")
+    try:
+        f = _dt.date.fromisoformat(str(n.get("fecha")))
+        hoy = hoy or _dt.date.today()
+        if not 0 <= (hoy - f).days <= NOTICIA_DIAS_MAX:
+            m.append(f"noticia.fecha: de los últimos {NOTICIA_DIAS_MAX} días (actualidad)")
+    except ValueError:
+        m.append("noticia.fecha: AAAA-MM-DD")
+    if PATRON_NOTICIA_PROHIBIDA.search(" ".join([tit, str(ep.get("juego") or "")])):
+        m.append("noticia prohibida: sucesos con víctimas (violencia, delitos sexuales, muertes, menores, cárcel) no se usan; elige economía, vivienda, precios, trámites, consumo, leyes o tecnología")
+    dato = str(n.get("dato") or "").strip()
+    if dato:
+        num = re.findall(r"\d+(?:[.,]\d+)?", dato)
+        rem = " ".join(str(e.get("t") or "") for e in (ep.get("escenas") or [])[-2:] if isinstance(e, dict))
+        if num and not any(x in rem or x.replace(",", ".") in rem or x.replace(".", ",") in rem for x in num):
+            m.append("el remate de Neo dice la cifra real de noticia.dato (en número)")
+    return m
+
+
+def validar(ep):
+    m = validar_noticia(ep) if isinstance(ep, dict) else []
     if not isinstance(ep, dict):
         return ["no es un objeto JSON"]
     for campo, lo, hi in (("juego", 8, 35), ("premisa_una_frase", 8, 35), ("titulo_fijo", 3, 10), ("giro", 5, 18), ("moraleja", 5, 10)):
@@ -140,7 +183,10 @@ def validar(ep):
         m.append("la palabra «moraleja» no se dice")
     pf = FS.final_de(ep)
     m.extend(FS.validar_final(pf))
-    if isinstance(pf, dict) and not _comparten(pf.get("texto", ""), base):
+    sabias = isinstance(pf, dict) and G._norm(str(pf.get("texto") or "")).lstrip("¿ ").startswith("sabias que")   # 19/12/2026: chorrada real del Nene
+    if sabias and not str(pf.get("fuente") or "").startswith("https://"):
+        m.append("pregunta_final «¿Sabías que…?» del Nene: es un dato real; pon su enlace en pregunta_final.fuente (https)")
+    if isinstance(pf, dict) and not sabias and not _comparten(pf.get("texto", ""), base):
         m.append("pregunta_final: coletazo del MISMO juego (que lleve una palabra del juego o del título)")
     if isinstance(pf, dict) and total + G._palabras(pf.get("texto")) + G._palabras(pf.get("respuesta_neo")) > TOTAL_MAX:
         m.append(f"con la pregunta final pasa de {TOTAL_MAX} palabras (más de 70 s): recorta escalada")

@@ -29,13 +29,32 @@ class SketchV11(unittest.TestCase):
     def test_el_ejemplo_v11_pasa(self):
         import json
         import sketch_v11 as SK
+        SK.NOTICIA_DIAS_MAX = 100000   # el ejemplo lleva una noticia con fecha fija
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
         self.assertEqual(SK.validar(ep), [])
 
     def test_rechaza_desfile_de_personajes(self):
         import json
         import sketch_v11 as SK
+        SK.NOTICIA_DIAS_MAX = 100000   # el ejemplo lleva una noticia con fecha fija
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
         for e, h in zip(ep["escenas"][1:8:2], ("rosa", "sindy", "padre", "conchaqueton")):
             e["h"] = h
         self.assertTrue(any("personajes además de Neo" in m for m in SK.validar(ep)))
+
+
+class NoticiaV11(unittest.TestCase):
+    def test_rechaza_sucesos_con_victimas(self):
+        import json
+        import sketch_v11 as SK
+        ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+        ep["noticia"]["titular"] = "Condenado a prisión un hombre por agresión sexual a su mujer"
+        self.assertTrue(any("prohibida" in m for m in SK.validar(ep)))
+
+    def test_exige_la_cifra_en_el_remate(self):
+        import json
+        import sketch_v11 as SK
+        SK.NOTICIA_DIAS_MAX = 100000
+        ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+        ep["escenas"][-2]["t"] = "Dato: en Chile la papa subió muchísimo. Los sueldos, no."
+        self.assertTrue(any("cifra real" in m for m in SK.validar(ep)))

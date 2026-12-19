@@ -422,6 +422,9 @@ def pregunta_cifra(g):
 
 def fuentes_caso(g):
     """v7 (V1): el caso real adaptado queda citado en `_fuentes` (caso_id de equipo/casos_reales.md + tipo de fuente) para que Calidad lo vea."""
+    n = g.get("noticia")   # 19/12/2026: sketch a partir de una noticia real
+    if isinstance(n, dict) and n.get("url"):
+        return [f"noticia real: «{n.get('titular')}» ({n.get('fuente')}, {n.get('pais')}, {n.get('fecha')}) {n.get('url')}"]
     cr = g.get("caso_real")
     if isinstance(cr, dict) and cr.get("caso_id"):
         return [f"caso_real {cr['caso_id']} (equipo/casos_reales.md): {str(cr.get('tipo_fuente') or '').strip()}"]
@@ -429,6 +432,10 @@ def fuentes_caso(g):
 
 
 def comprobado_caso(g):
+    n = g.get("noticia")
+    if isinstance(n, dict) and n.get("url"):
+        return (f"Sketch de humor de ficción a partir de la noticia real «{n.get('titular')}» ({n.get('fuente')}, {n.get('fecha')}, {n.get('url')}). "
+                f"Cifra real citada: {n.get('dato') or 'ninguna'}. Personajes y situación inventados.")
     cr = g.get("caso_real")
     if isinstance(cr, dict) and cr.get("caso_id"):
         return (f"Episodio de humor de ficción que adapta el caso real {cr['caso_id']} (equipo/casos_reales.md), anonimizado: "
