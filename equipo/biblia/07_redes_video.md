@@ -11,7 +11,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - Las cuentas antiguas ya no existen: no se publica en ellas, no se mencionan ni se enlazan.
 
 ### Cadencia (§3, orden del 10-12-2026, hasta nueva orden)
-- **6 publicaciones al día por canal**: 4 de El Jambo (08:30, 16:30, 19:40 y 21:30), 1 promo de app (13:40) y 1 «¿Sabías que?» (11:30), hora de Madrid.
+- **6 publicaciones al día por canal (orden del 19-12-2026):** 3 capítulos nuevos de El Jambo (16:30, 19:40 y 21:30), 1 «¿Sabías que?» (11:30), 1 promo de app (13:40) y 1 reutilizado de lo ya creado en cola (08:30), hora de Madrid; los rehechos van aparte por su carril.
 - **Lo que no funciona se rehace y se republica, y cuenta como publicación nueva.**
 - **«¿Sabías que?»**: historia curiosa y real que engancha, para variar la serie. Gancho «¿Sabías que…?» en menos de 3 s, 45-70 s, Neo da el dato verificado (fuente anotada en `post.json`), Felipe y Sindy reaccionan, moraleja de bar. Cero invención. **Formato aprobado por el dueño el 10-12-2026.** Su generador (`guionista_gemini.py --formato sabias_que`, solo con datos verificados del banco `equipo/sabias_que_hechos.json`): si el hueco no tiene pieza aprobada, lo sigue ocupando el siguiente Jambo aprobado. El generador se lanza solo 1 vez al día, y solo si hay hechos libres en el banco (sin hechos no gasta API). Ficha del formato: `equipo/serie_jambo.md` §19.
 - Mínimo 100 min entre piezas de un canal.
