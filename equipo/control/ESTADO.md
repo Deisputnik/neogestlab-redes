@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 15:36 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 15:37 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | -0.1 | R4 |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 3.1 | ninguna |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 3.0 | ninguna |
 | 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 4.9 | ninguna |
 | 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 15.9 | ninguna |
 | 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 23.9 | ninguna |
-| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 27.1 | ninguna |
+| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 27.0 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
