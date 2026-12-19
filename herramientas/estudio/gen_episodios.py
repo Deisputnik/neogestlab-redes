@@ -273,6 +273,10 @@ async def main():
     global ELEVEN_CHARS
     for ep in EPS:
         FS.normalizar_padre(ep["escenas"])   # 10/12/2026: idempotente; montar_episodio.py ya lo aplica al montar (las piezas viejas no tienen padre)
+        if ep.get("sin_casa"):   # 19/12/2026: formato sketch: cuando habla Rosa se la ve (no asoma tapada por el padre)
+            for _e in ep["escenas"]:
+                if isinstance(_e, dict) and _e.get("h") == "rosa":
+                    _e.pop("cast", None)
         FS.cabra_auto(ep["slug"], ep["escenas"])   # 10/12/2026: la cabra cruza sola (1-3 veces, determinista por id); idempotente y sin tocar los pilotos, que ya traen la suya
         n = ep["slug"][:3]; bg = {"type": "set", "set": ep["set"], "hour": ep["hora"], "night": ep["hora"] >= 21}; scenes = []
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
