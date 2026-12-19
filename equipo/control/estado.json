@@ -1,23 +1,10 @@
 {
- "hora_utc": "2026-12-19 00:19 UTC",
+ "hora_utc": "2026-12-19 00:28 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "semaforo": "ROJO",
+ "acciones": [
   {
-   "hora": "2026-12-18T15:12:49Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "633_jambo_radiadores_precintados_calefaccion"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-18T15:12:49Z",
+   "hora": "2026-12-19T00:28:35Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -25,6 +12,20 @@
    ],
    "resultado": "lanzado"
   },
+  {
+   "hora": "2026-12-19T00:28:35Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-18T15:23:09Z",
    "regla": "R13",
@@ -96,6 +97,24 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T00:28:35Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T00:28:35Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -109,8 +128,8 @@
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 10
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
@@ -444,10 +463,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-18T19:48:32Z",
   "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
-  "R8:guionista_gemini.yml": "2026-12-18T22:24:10Z",
+  "R8:guionista_gemini.yml": "2026-12-19T00:28:35Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-18T10:11:07Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-18T22:24:10Z"
+  "R13:render_rehechos.yml": "2026-12-19T00:28:35Z"
  }
 }
