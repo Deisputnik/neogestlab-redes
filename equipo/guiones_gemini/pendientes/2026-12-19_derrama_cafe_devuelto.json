@@ -1,0 +1,214 @@
+{
+  "slug": "derrama-cafe-devuelto",
+  "set": "portal",
+  "hora": 20,
+  "moraleja": "La semana que viene la paga siempre otro.",
+  "recuerdo": null,
+  "titulo_fijo": "CUANDO LA DERRAMA VENCE HOY Y TÚ DICES MAÑANA",
+  "gancho_tipo": "amenaza_con_plazo",
+  "promesa": "¿Quién pagará la derrama de Concha?",
+  "giro": "El papel de la mesa del Nene: la derrama, pagada por el café.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Todos hemos dejado un pago para la semana que viene y hemos esperado que lo pague otro.",
+  "ambito": "barrio",
+  "chiste_base": "Concha aplaza la derrama, todos se escaquean de pagarla y al final la había pagado el Nene para devolverle un café.",
+  "resumen": "Concha debe pagar hoy la derrama, todos se escaquean y descubre que el Nene ya la pagó para devolverle un café.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Cuarenta euros de derrama, y vence hoy, Ramón!",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Te la pago… «¡Felipe, es mi cena!». Te pido disculpas.",
+      "por_que_hace_gracia": "Felipe dice que sí sin pensar y el grito de su novia le obliga a echarse atrás."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "La semana que viene. Brr… a casa del Nene, que me debe café.",
+      "por_que_hace_gracia": "Concha estira el plazo un año entero y se cuela en casa ajena con Ramón, que se arruga de frío.",
+      "set": "salon3d",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Concha, tu «semana que viene» ya tiene nietos. ¿Pipas?",
+      "por_que_hace_gracia": "Sindy dice en voz alta que los plazos de Concha llevan tanto tiempo que ya han formado familia."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Concha, ese papel de mi mesa no se toca.",
+      "por_que_hace_gracia": "El Nene intenta esconder un papel justo cuando Concha se cuela en su casa.",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "ironia",
+      "t": "¿Qué pasa, nene? Pago yo… con la paga de Rosa.",
+      "por_que_hace_gracia": "El padre huele dinero en el papel del Nene y presume de generoso pagando con el dinero de su hija.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "normal",
+      "t": "Vale, papá. Mi paga: la moto, Cancún y ahora la derrama.",
+      "por_que_hace_gracia": "Rosa enumera los caprichos que ya pagó y la derrama se suma a la lista.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "t": "¡Tu papel! Derrama pagada «por el café». ¡Gracias, Nene!",
+      "por_que_hace_gracia": "Por el frío, Concha se tapa con el papel prohibido y descubre que el Nene ya pagó la derrama.",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Colorado… Invítame a otro café. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Nene se pone colorado con el agradecimiento y aun así vuelve a pedir por costumbre."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "conchaqueton"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: cuarenta euros. Prometieron dos, pagó uno. Como en toda comunidad.",
+      "por_que_hace_gracia": "Neo convierte el lío en la estadística de cualquier comunidad de vecinos: prometen muchos y paga uno."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "La semana que viene la paga siempre otro.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 198,
+  "titulo_capitulo": "El café de la derrama",
+  "avance_siguiente": "La canoa que compró el padre de Rosa no cabe por el portal.",
+  "origen_revelado": "",
+  "caso_real": {
+    "caso_id": "cr04",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Muchos vecinos aplazan el pago de las derramas de la comunidad y la deuda acaba repartida entre los que sí pagan."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "Ramón",
+    "texto": "¿Si Ramón se enfría, cuenta como aplazado?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Te pido disculpas"
+  },
+  "gancho_favorito": "¿Eres más de Concha, que lo deja para la semana que viene, o del Nene, que paga sin avisar?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "tu «semana que viene» ya tiene nietos",
+      "por_que_incomoda": "Se trata una deuda eterna de una persona mayor como si fuera una familia que crece."
+    },
+    {
+      "escena": 6,
+      "frase": "con la paga de Rosa",
+      "por_que_incomoda": "Un padre presume de generoso con el dinero de su hija, con total naturalidad."
+    }
+  ],
+  "siembra": {
+    "palabra": "derrama"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "El Nene ya no le debe el café a Concha: lo devolvió pagando su derrama."
+    }
+  ],
+  "premisa_una_frase": "Concha tiene que pagar hoy la derrama, la deja para la semana que viene y todos se escaquean, por eso descubre que el Nene ya la pagó.",
+  "protagonista": "conchaqueton",
+  "lio_del_protagonista": "Concha debe pagar hoy la derrama del portal, lo aplaza a la semana que viene y busca quién se la pague.",
+  "aporta": {
+    "felipe": "Dice que sí a pagarla y su novia le obliga a echarse atrás.",
+    "jambo": "Esconde el papel de su mesa y resulta que ya pagó la derrama.",
+    "sindy": "Dice en voz alta que los plazos de Concha son eternos.",
+    "padre": "Presume de pagar la derrama con la paga de Rosa.",
+    "rosa": "Obedece y recuerda que su paga ya pagó la moto y Cancún.",
+    "neo": "Cuenta cuántos prometieron pagar y quién pagó de verdad."
+  },
+  "continuidad": "Retoma el final del capítulo 197: Concha Quetón debe pagar hoy la derrama y se lo cuenta a Ramón.",
+  "capricho_padre": "",
+  "guino_pais": "MX",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Te pido disculpas"
+  },
+  "fuente": "claude",
+  "generado": "2026-12-19T01:43:04Z"
+}

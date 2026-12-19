@@ -2242,3 +2242,10 @@ Puntos clave:
 2026-12-18 23:55 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
 2026-12-19 00:28 UTC · Guionista Gemini · formato ¿Sabías que?: no hay hechos verificados libres en equipo/sabias_que_hechos.json: no se genera pieza (cero invención); el hueco de las 11:30 lo cubre el siguiente Jambo aprobado
 - 19/12/2026 · Guionista de Claude (sesión con el dueño): caps. 197 «balcon-web-bulos» y 198 «derrama-cafe-devuelto» tras 4 vueltas de crítico: 76/120 y 92/120 (aprobado ≥96). NO guardados en la cola; borradores en equipo/guionista_claude/borradores/2026-12-19_cap197-198.json.
+2026-12-19 01:42 UTC · Guionista Claude (tarea programada) · 0 guardados, 1 rechazados por el validador
+2026-12-19 01:42 UTC · Guionista Claude (tarea programada) · 0 guardados, 1 rechazados por el validador
+2026-12-19 01:42 UTC · Guionista Claude (tarea programada) · 0 guardados, 1 rechazados por el validador
+2026-12-19 01:43 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2026-12-19 01:43 UTC · Guionista Claude (tarea programada) · 0 guardados, 1 rechazados por el validador
+2026-12-19 01:43 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+- 19/12/2026 · Por orden del dueño, los caps. 197 y 198 de prueba entran a producción con todo lo nuevo pese a la nota del crítico (76 y 92); guiños ajustados a la regla nueva (AR y MX).
