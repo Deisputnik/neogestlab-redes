@@ -1,21 +1,8 @@
 {
- "hora_utc": "2026-12-19 01:35 UTC",
+ "hora_utc": "2026-12-19 01:37 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-19T01:35:15Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec539_ex0_clave_wifi",
-    "rec563_gp0_sms_paquete_falso_euro",
-    "rec576_ex0_decimo_de_palabra",
-    "rec580_gp0_rebajas_precio_de_antes"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],

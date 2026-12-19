@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 01:35 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 01:37 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,7 +10,7 @@
 | rec580_gp0_rebajas_precio_de_antes | sin_render | Supervisor | 15.5 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-19T01:35:15Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-18T18:10:53Z · R13 · lanzar render_rehechos.yml · lanzado
