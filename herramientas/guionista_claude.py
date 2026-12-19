@@ -25,7 +25,7 @@ import guino_pais as GP
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
-N_POR_PASADA = 4
+N_POR_PASADA = 2   # 19/12/2026: 3 capítulos nuevos al día con 2 pasadas (el crítico descarta los flojos)
 FUENTE = "claude"
 
 

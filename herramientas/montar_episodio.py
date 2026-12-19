@@ -36,7 +36,8 @@ UTC = dt.timezone.utc
 
 # Huecos de salida (hora de Madrid). Parrilla vigente (orden del dueño 10/12/2026, DIRECTIVA §3 y plan.json → parrilla_diaria):
 # 08:30 Jambo · 11:30 ¿Sabías que? · 13:40 promo de app · 16:30 / 19:40 / 21:30 Jambo. Mínimo 100 min entre piezas del mismo canal.
-HUECOS = ["08:30", "16:30", "19:40", "21:30"]   # episodios de El Jambo: nunca el 11:30 (es del «¿Sabías que?») ni el 13:40 (es de las promos)
+HUECOS = ["16:30", "19:40", "21:30"]   # 19/12/2026: 3 capítulos nuevos al día; el 08:30 es de reutilizados (relevo)
+_HUECOS_ANTES = ["08:30", "16:30", "19:40", "21:30"]   # episodios de El Jambo: nunca el 11:30 (es del «¿Sabías que?») ni el 13:40 (es de las promos)
 HUECOS_SABIAS_QUE = [FS.HORA_SABIAS_QUE]   # 10/12/2026: el «¿Sabías que?» sale a las 11:30; sin pieza aprobada ese hueco lo ocupa el siguiente Jambo aprobado (relevo.py), nunca al revés
 HUECO_PROMO = "13:40"                      # promos de app: las programa el Creador/promos, no este montaje; se declara aquí para que ningún episodio lo ocupe
 MIN_ENTRE_PIEZAS = 100

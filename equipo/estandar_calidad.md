@@ -2,6 +2,14 @@
 
 Lo mantiene el agente de CALIDAD (lo revisa cada lunes estudiando reels virales de IA y trucos). Creador lee esto antes de producir. Ningún reel se publica si no pasa este estándar.
 
+## DIRECTRICES DEL 19/12/2026 (orden del dueño; mandan sobre lo de abajo)
+- Tono: sitcom de verdad, humor NEGRO, realista y crítico con moraleja; contra la situación y el poder, nunca contra colectivos ni víctimas. Humor blanco o suave baja nota.
+- El Jambo se llama «el Nene» (también «el Pintas» en piezas antiguas: no es fallo en vídeos ya hechos). Es el más listo aunque no lo parezca. «¡Qué pasa, loco!» ≥2 y «Dame algo, por mis hijos» son suyos y no bajan nota.
+- Roles (fichas: equipo/guionista_claude/reparto.md): padre de Rosa y el Nene se llaman «nene»; padre con «Papazon» y caprichos; Felipe con novia citada y «Te pido disculpas»; Sindy con pipas; Concha con Ramón; Neo remata con moraleja crítica y dato frío. Los personajes nuevos (Ruskis, Anfeta, Ojo Pollo, vecino inspector, niño, madre de Felipe) solo se citan: si hablan o salen, rechazo.
+- Viralidad: la primera frase es la más fuerte y el protagonista sale en primer plano; el remate invita a comentar; una frase corta repetible.
+- Rehechos: llevan una variante visual (zoom, color, ritmo un 2-4 % más rápido); es intencionada y NO baja nota técnica.
+- Calidad mínima para publicar: 90. Ninguna pieza se aprueba solo por cumplir casillas: tiene que hacer gracia y enganchar.
+
 Versión 12 (04/12/2026, bloque V8 «Risa y enganche» de El Jambo: ver la sección siguiente). Versión 10 (19/11/2026, bloqueo del logo antiguo y pie con el isotipo 2026). Versión 9 (15/11/2026, «parece hecho por humanos», ver sección v9). Versión 8 (10/11/2026, retención y envíos; ver sección v8). Versión 6 (7/11/2026, serie de apps). Versión 5 (6/11/2026 20:35, Estratega, por la NUEVA ESTRATEGIA del usuario: IA fácil en dibujos animados doodle). Sustituye a la v4 (misterios reales con fotos y vídeo real). Base: algoritmo de Instagram 2026 (compartidos por mensaje, guardados y retención pesan más que los likes; contenido original) e informe Buzzfy «AI & tech» de 6/11 (en cuentas pequeñas funcionan los ganchos de pregunta, número o mini historia / antes-después en los primeros 2 s).
 
 ## V10 (14/12/2026): PROTAGONISTA, REPARTO COMPLETO Y CONTINUIDAD en «El Jambo que sabe» (solo guiones con `_guion_v10: true`; se SUMA a V8 y no cambia la nota mínima de 90)

@@ -185,7 +185,7 @@ class Planificar(unittest.TestCase):
         self.r.pieza("544_jambo_c", madrid_iso(dia(0), "19:40"))                       # ocupa el 19:40 de hoy
         self.r.pieza("rec541_gancho0_x", madrid_iso(dia(0), "21:05"), con_eps=False, tipo="recorte")   # a 25 min de 21:30: no vale para un capítulo
         c = {x["pieza"]: x["a"] for x in self.plan(claves={})}
-        self.assertEqual(M.madrid(c["540_jambo_a"]).strftime("%d %H:%M"), "02 08:30")   # 21:30 de hoy cae a 25 min de un recorte; 19:40 está ocupado; el 11:30 es del ¿Sabías que? y el 13:40 de las promos
+        self.assertEqual(M.madrid(c["540_jambo_a"]).strftime("%d %H:%M"), "02 16:30")   # 19/12/2026: el 08:30 es de reutilizados; 21:30 de hoy cae a 25 min de un recorte; 19:40 está ocupado; el 11:30 es del ¿Sabías que? y el 13:40 de las promos
         self.assertGreater(c["543_jambo_b"], c["540_jambo_a"])                          # orden relativo: 543 sigue detrás de 540
         fija = RP.fecha(self.r.post("544_jambo_c")["cuando"])
         for t in c.values():
