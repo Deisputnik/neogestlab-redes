@@ -1,14 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 02:09 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 02:17 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec563_gp0_sms_paquete_falso_euro | sin_nota | Calidad | 9.4 | R2 |
-| rec576_ex0_decimo_de_palabra | sin_nota | Calidad | 11.9 | R2 |
-| 655_jambo_balcon_web_bulos | sin_nota | Calidad | 13.3 | R2 |
-| rec580_gp0_rebajas_precio_de_antes | sin_nota | Calidad | 14.9 | R2 |
-| 656_jambo_derrama_cafe_devuelto | sin_nota | Calidad | 16.5 | R2 |
+| rec563_gp0_sms_paquete_falso_euro | sin_nota | Calidad | 9.3 | R2 |
+| rec576_ex0_decimo_de_palabra | sin_nota | Calidad | 11.8 | R2 |
+| 655_jambo_balcon_web_bulos | sin_nota | Calidad | 13.2 | R2 |
+| rec580_gp0_rebajas_precio_de_antes | sin_nota | Calidad | 14.8 | R2 |
+| 656_jambo_derrama_cafe_devuelto | sin_nota | Calidad | 16.4 | R2 |
+| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 18.2 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -44,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-19 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 105609 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.91 días al ciclo siguiente · caben ≈ 150 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 105609 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.9 días al ciclo siguiente · caben ≈ 150 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
