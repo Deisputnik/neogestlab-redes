@@ -89,10 +89,11 @@ def revisar_26(carpeta, post, guion, e, a):
             e.append("GUION guion.json es el spec de render (scenes/format): guarda el guion del episodio (escenas, moraleja, giro, recuerdo)")
         if not guion.get("giro"):
             e.append("GIRO falta el campo «giro» en guion.json (6-14 palabras: qué se creía y qué resulta ser; estándar retención v12)")
-        if not guion.get("recuerdo"):
-            e.append("RECUERDO falta el campo «recuerdo» en guion.json (episodio anterior ya publicado, dicho en una réplica)")
+        recuerdo = guion.get("recuerdo") or guion.get("continuidad")   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
+        if not recuerdo:
+            e.append("RECUERDO falta el campo «recuerdo» (o «continuidad») en guion.json (episodio anterior ya publicado, dicho en una réplica)")
         elif not (lambda cl: not cl or any(sum(w in norm(x) for w in cl) >= max(1, len(cl) // 2) for x in textos(guion.get("escenas") or [])))(
-                [w for w in re.findall(r"[a-z]{5,}", norm(guion["recuerdo"])) if w not in ("mismo", "misma", "vecino", "todos", "mundo")]):   # palabras clave, admite paráfrasis
+                [w for w in re.findall(r"[a-z]{5,}", norm(recuerdo)) if w not in ("mismo", "misma", "vecino", "todos", "mundo")]):   # palabras clave, admite paráfrasis
             a.append("RECUERDO el campo «recuerdo» no aparece en ninguna réplica: tiene que decirlo un personaje")
         dif = (cargar(os.path.join(RAIZ, "equipo", "voz_palabras_dificiles.json")) or {}).get("palabras") or {}
         voz = " ".join(str(x.get("v") or x.get("t") or "") for x in (guion.get("escenas") or []) if isinstance(x, dict))

@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "656_jambo_derrama_cafe_devuelto",
+    "set": "portal",
+    "hora": 20,
+    "moraleja": "La semana que viene la paga siempre otro.",
+    "titulo_fijo": "CUANDO LA DERRAMA VENCE HOY Y TÚ DICES MAÑANA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "conchaqueton",
+        "v": "¡Cuarenta euros de derrama, y vence hoy, Ramón!",
+        "t": "¡Cuarenta euros de derrama, y vence hoy, Ramón!",
+        "p": [
+          "conchaqueton",
+          "felipe"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Te la pago… «¡Felipe, es mi cena!». Te pido disculpas.",
+        "t": "Te la pago… «¡Felipe, es mi cena!». Te pido disculpas.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "La semana que viene. Brr… a casa del Nene, que me debe café.",
+        "t": "La semana que viene. Brr… a casa del Nene, que me debe café.",
+        "p": [
+          "conchaqueton",
+          "sindy"
+        ],
+        "emo": "cansado",
+        "set": "salon3d",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Concha, tu «semana que viene» ya tiene nietos. ¿Pipas?",
+        "t": "Concha, tu «semana que viene» ya tiene nietos. ¿Pipas?",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Concha, ese papel de mi mesa no se toca.",
+        "t": "¡Qué pasa, loco! Concha, ese papel de mi mesa no se toca.",
+        "p": [
+          "jambo",
+          "conchaqueton"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¿Qué pasa, nene? Pago yo… con la paga de Rosa.",
+        "t": "¿Qué pasa, nene? Pago yo… con la paga de Rosa.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Vale, papá. Mi paga: la moto, Cancún y ahora la derrama.",
+        "t": "Vale, papá. Mi paga: la moto, Cancún y ahora la derrama.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "normal",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Tu papel! Derrama pagada «por el café». ¡Gracias, Nene!",
+        "t": "¡Tu papel! Derrama pagada «por el café». ¡Gracias, Nene!",
+        "p": [
+          "conchaqueton",
+          "jambo"
+        ],
+        "emo": "sorpresa",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Colorado… Invítame a otro café. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Colorado… Invítame a otro café. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: cuarenta euros. Prometieron dos, pagó uno. Como en toda comunidad.",
+        "t": "Dato: cuarenta euros. Prometieron dos, pagó uno. Como en toda comunidad.",
+        "p": [
+          "neo",
+          "conchaqueton"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "La semana que viene la paga siempre otro.",
+        "t": "La semana que viene la paga siempre otro.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si Ramón se enfría, cuenta como aplazado?",
+        "t": "¿Si Ramón se enfría, cuenta como aplazado?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 198,
+    "titulo_capitulo": "El café de la derrama"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando la derrama vence hoy y tú dices mañana\nMándaselo al vecino que ya sabes.\n¿Quién pagará la derrama de Concha? Contesta con una palabra.\nSiguiente: La canoa que compró el padre de Rosa no cabe por el portal. Sigue @neogestlab para no perdértelo.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-19T19:40:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr04 (equipo/casos_reales.md): nota de prensa de una asociación de consumidores"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr04 (equipo/casos_reales.md), anonimizado: Muchos vecinos aplazan el pago de las derramas de la comunidad y la deuda acaba repartida entre los que sí pagan. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si Ramón se enfría, cuenta como aplazado?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: La canoa que compró el padre de Rosa no cabe por el portal",
+  "youtube": {
+    "titulo": "Cuando la derrama vence hoy y dices mañana #Shorts",
+    "descripcion": "Humor negro de ficción: Concha debe pagar hoy la derrama, todos se escaquean y descubre que el Nene ya la pagó para devolverle un café. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nSiguiente: La canoa que compró el padre de Rosa no cabe por el portal. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando la derrama vence hoy y tú dices mañana\nCompártelo con el vecino que ya sabes 😂\n¿Quién pagará la derrama de Concha? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 198,
+  "titulo_capitulo": "El café de la derrama",
+  "gancho_favorito": "¿Eres más de Concha, que lo deja para la semana que viene, o del Nene, que paga sin avisar?",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ]
+}
