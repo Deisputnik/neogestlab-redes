@@ -5,9 +5,9 @@
  "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 85 min (mínimo 120))"
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 86 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -122,7 +122,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 14.5,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
