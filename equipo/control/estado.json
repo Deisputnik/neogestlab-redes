@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-19 12:01 UTC",
+ "hora_utc": "2026-12-19 12:06 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -106,7 +107,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 3.5,
+   "horas_para_salir": 3.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -124,25 +125,25 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 8.5,
+   "horas_para_salir": 8.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
   {
    "pieza": "659_jambo_subarriendo_hasta_el_felpudo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 19.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 19.4,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
   "paradas": 4,
   "por_tipo": {
    "rechazada": 3,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
