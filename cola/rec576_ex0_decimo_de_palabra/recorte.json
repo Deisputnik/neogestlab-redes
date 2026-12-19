@@ -1,0 +1,162 @@
+{
+  "episodio": "576_jambo_decimo_de_palabra",
+  "tramo": "expres",
+  "clave": "576_jambo_decimo_de_palabra:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 50.4,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "576_jambo_decimo_de_palabra",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 0,
+    "variante": {
+      "zoom": 1.047,
+      "dx": 0,
+      "dy": 1,
+      "saturacion": 1.04,
+      "brillo": 0.01,
+      "tempo": 1.04
+    },
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.44
+    ],
+    [
+      24.82,
+      28.46
+    ],
+    [
+      39.42,
+      50.4
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -13.9,
+    "pico_dbfs": -2.9,
+    "duracion_s": 17.9,
+    "ancho": 1080,
+    "alto": 1920
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-19T01:09:42+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Veinte euros el décimo! ¿Quién ha pagado?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.22
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Yo elegí el número, Rosa Melano. Elegir es medio pagar.",
+      "risa": false,
+      "t0": 2.96,
+      "t1": 6.26
+    },
+    {
+      "idx": 2,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Y yo lo guardo. La custodia cuenta como participación.",
+      "risa": false,
+      "t0": 8.26,
+      "t1": 11.86
+    },
+    {
+      "idx": 3,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Nueve pagadores para veinte euros. Esto no es un décimo: es una herencia.",
+      "risa": true,
+      "t0": 12.8,
+      "t1": 17.2
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Yo voy de palabra, colega. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 19.86,
+      "t1": 23.72
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Coño! Nadie quiere firmar el papel del décimo. ¿Por qué será?",
+      "risa": false,
+      "t0": 24.9,
+      "t1": 28.24
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Sin papeles somos familia. Con papeles, somos deudores.",
+      "risa": true,
+      "t0": 30.0,
+      "t1": 33.4
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Familia de palabra y morosos por escrito. ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 34.84,
+      "t1": 38.62
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el décimo costó veinte euros. Los pagó el Pintas. Con los veinte que le fio Rosa.",
+      "risa": true,
+      "t0": 39.5,
+      "t1": 45.52
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Lo jugado de palabra, de palabra se cobra.",
+      "risa": false,
+      "t0": 47.28,
+      "t1": 50.18
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si un décimo es la décima parte de un billete, ¿quién se queda con los otros nueve?",
+      "risa": false,
+      "t0": 50.94,
+      "t1": 55.32
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 56.04,
+      "t1": 57.36
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "episodio": "580_jambo_rebajas_precio_de_antes",
+  "tramo": "golpe_primero",
+  "clave": "580_jambo_rebajas_precio_de_antes:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 11,
+  "ini_s": 25.64,
+  "fin_s": 65.18,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "580_jambo_rebajas_precio_de_antes",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 0,
+    "variante": {
+      "zoom": 1.056,
+      "dx": -1,
+      "dy": -1,
+      "saturacion": 1.08,
+      "brillo": 0.01,
+      "tempo": 1.02
+    },
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      25.64,
+      31.34
+    ],
+    [
+      0.0,
+      65.18
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.4,
+    "pico_dbfs": -2.0,
+    "duracion_s": 69.4,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 5.7
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-19T01:09:42+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Ese abrigo costaba sesenta el martes!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.0
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Y hoy noventa, rebajado de ciento veinte. ¡Ahorro treinta!",
+      "risa": false,
+      "t0": 2.52,
+      "t1": 5.72
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+      "risa": true,
+      "t0": 8.12,
+      "t1": 12.66
+    },
+    {
+      "idx": 3,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Cuanto más gasto, más ahorro. Con dos abrigos, salgo ganando.",
+      "risa": false,
+      "t0": 14.24,
+      "t1": 18.0
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Abrigos a veinte, tronco. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 20.08,
+      "t1": 23.6
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+      "risa": false,
+      "t0": 25.72,
+      "t1": 31.12
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Cien de descuento! Gracias, Rosa. Y eso que pagaba trescientos.",
+      "risa": true,
+      "t0": 31.66,
+      "t1": 35.28
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Te roban y das las gracias, Felipe Lotas! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 36.88,
+      "t1": 41.3
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
+      "risa": true,
+      "t0": 42.06,
+      "t1": 49.5
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Si te lo rebajan mucho, antes te lo subieron.",
+      "risa": false,
+      "t0": 51.34,
+      "t1": 54.26
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si lo rebajado cuesta la mitad, ¿cuál de las dos mitades me han vendido?",
+      "risa": false,
+      "t0": 54.96,
+      "t1": 59.06
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 59.8,
+      "t1": 61.12
+    }
+  ]
+}
