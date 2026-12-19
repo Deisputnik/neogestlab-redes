@@ -1,22 +1,22 @@
 {
- "hora_utc": "2026-12-19 14:04 UTC",
+ "hora_utc": "2026-12-19 14:12 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-19T14:12:46Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 114 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-19T10:10:34Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 3 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-19T10:10:34Z",
    "regla": "R10",
@@ -98,6 +98,15 @@
     "661_sabias_que_zapatos_michael_jackson"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T14:12:46Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 1.4,
+   "horas_para_salir": 1.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -117,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.6,
+   "horas_para_salir": 4.5,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -126,7 +135,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 6.4,
+   "horas_para_salir": 6.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -135,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 17.4,
+   "horas_para_salir": 17.3,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -144,36 +153,27 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 25.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 25.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "662_jambo_luz_estufa_portal",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "661_sabias_que_zapatos_michael_jackson",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 44.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 28.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 6,
   "por_tipo": {
    "rechazada": 4,
-   "sin_render": 3
+   "sin_render": 2
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -182,7 +182,7 @@
   "aprobadas": 1
  },
  "cola": {
-  "neo_futuros": 2,
+  "neo_futuros": 1,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -513,7 +513,7 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-19T14:02:14Z",
   "R7:render_episodios.yml": "2026-12-19T14:02:14Z",
-  "R8:guionista_gemini.yml": "2026-12-19T11:10:31Z",
+  "R8:guionista_gemini.yml": "2026-12-19T14:12:46Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-19T10:10:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
