@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-19 01:50 UTC",
+ "hora_utc": "2026-12-19 01:54 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -108,28 +107,28 @@
  "atascos": [
   {
    "pieza": "rec539_ex0_clave_wifi",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.2,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 7.1,
+   "motivo": "MECÁNICO control_audio.json aprobado=false (el audio no coincide con el guion o incumple medidas): voz distinta del guio",
+   "regla": "ninguna"
   },
   {
    "pieza": "rec563_gp0_sms_paquete_falso_euro",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
    "horas_para_salir": 9.7,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
+   "motivo": "El título de YouTube ('Cuando tu cuñado paga un euro (completo) #Shorts') tiene 48 caracteres, superando el límite máxim",
+   "regla": "ninguna"
   },
   {
    "pieza": "655_jambo_balcon_web_bulos",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 13.7,
+   "horas_para_salir": 13.6,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -146,10 +145,10 @@
  "piezas": {
   "paradas": 4,
   "por_tipo": {
-   "sin_nota": 2,
+   "rechazada": 2,
    "sin_render": 2
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

@@ -1,12 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 01:50 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 01:54 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec539_ex0_clave_wifi | sin_nota | Calidad | 7.2 | R2 |
-| rec563_gp0_sms_paquete_falso_euro | sin_nota | Calidad | 9.7 | R2 |
-| 655_jambo_balcon_web_bulos | sin_render | Supervisor | 13.7 | R4 |
+| rec539_ex0_clave_wifi | rechazada | Creador | 7.1 | ninguna |
+| rec563_gp0_sms_paquete_falso_euro | rechazada | Creador | 9.7 | ninguna |
+| 655_jambo_balcon_web_bulos | sin_render | Supervisor | 13.6 | R4 |
 | 656_jambo_derrama_cafe_devuelto | sin_render | Supervisor | 16.8 | R7 |
 
 ## Acciones de esta pasada
