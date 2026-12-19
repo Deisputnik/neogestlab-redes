@@ -68,8 +68,8 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
     const words = [];
     let cur = null, enTag = false;
     al.characters.forEach((ch, k) => {
-      if (ch === "<") enTag = true;
-      if (enTag) { if (ch === ">") enTag = false; return; }   // etiquetas SSML (<break .../>): no son palabras
+      if (ch === "<" || ch === "[") enTag = ch;
+      if (enTag) { if (ch === (enTag === "<" ? ">" : "]")) enTag = false; return; }   // etiquetas SSML y de interpretación ([shouting]…, 19/12/2026): no son palabras   // etiquetas SSML (<break .../>): no son palabras
       if (/\s/.test(ch)) { if (cur) { words.push(cur); cur = null; } return; }
       if (!cur) cur = { w: "", s: al.character_start_times_seconds[k], e: al.character_end_times_seconds[k] };
       cur.w += ch; cur.e = al.character_end_times_seconds[k];
