@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho 'golpe_primero' impecable. El avance del giro (Rosa subiendo el alquiler 'rebajado') entra fuerte en el segundo cero con el título fijo, la estructura narrativa tiene hilo causal perfecto y la sátira del 'precio de antes' funciona excelentemente. Audio, marca 2026 y cierre comercial en regla.",
+  "comentario": "Rehecho 'golpe_primero' impecable. El teaser del giro (Rosa aplicando la lógica de las rebajas al alquiler de Felipe) funciona como gancho directo en el segundo cero con el título fijo. La historia tiene coherencia causal cerrada, el humor negro sobre el precio inflado es nítido y la tarjeta de cierre 2026 junto con los niveles de audio cumplen todos los estándares.",
   "risas_detectadas": [
     {
       "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "El avance del giro abre directamente con la trampa del precio inflado y la subida de alquiler, planteando el conflicto de inmediato."
+    "por_que": "El avance del giro abre de inmediato en el lío con la subida encubierta del alquiler, planteando el conflicto sin rodeos desde el fotograma cero."
   },
-  "fecha": "2026-12-19T01:52:16Z",
+  "fecha": "2026-12-19T02:35:24Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-19T02:07:39+00:00",
   "respaldo": {
-    "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-19T02:07:39+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-19T02:07:39+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
