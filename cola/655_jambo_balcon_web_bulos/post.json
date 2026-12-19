@@ -43,17 +43,18 @@
   "capitulo": 197,
   "titulo_capitulo": "El reflejo de las pipas",
   "gancho_favorito": "¿Eres más de Sindy, que acusa a todo el portal, o del Nene, que ya lo sabía?",
-  "renderizado": false,
+  "renderizado": "2026-12-19T01:56:59+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/655_jambo_balcon_web_bulos.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/655_jambo_balcon_web_bulos_corto.mp4"
   },
   "_duracion_s": 68,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "655_jambo_balcon_web_bulos.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/655_jambo_balcon_web_bulos.mp4"
 }
