@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-19 14:12 UTC",
+ "hora_utc": "2026-12-19 14:14 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-19T14:12:46Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -126,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 4.5,
+   "horas_para_salir": 4.4,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -162,7 +152,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.5,
+   "horas_para_salir": 28.4,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
@@ -182,7 +172,7 @@
   "aprobadas": 1
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
   "montadas": []
  },
