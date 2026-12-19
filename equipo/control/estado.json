@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-19 07:58 UTC",
+ "hora_utc": "2026-12-19 08:00 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1111 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1113 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -108,12 +108,12 @@
  "atascos": [
   {
    "pieza": "658_jambo_ascensor_con_anuncios",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 7.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "656_jambo_derrama_cafe_devuelto",
@@ -138,15 +138,15 @@
   "paradas": 3,
   "por_tipo": {
    "rechazada": 2,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 3
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
@@ -419,7 +419,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-19 08:00 UTC",
+  "reinicio_utc": "2026-12-20 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
