@@ -69,7 +69,7 @@ Fuente para el guionista: `equipo/guionista_claude/reparto.md` (fichas cortas); 
 - **Velocidad de la voz del Jambo (14-12-2026, orden del dueño: «es demasiado lenta»):** factor de velocidad 0,86 → 1,05 (tope 1,12) y pausa de «por mis hijos» 0,6 → 0,4 s (`herramientas/reparto_eleven.py`).
 - Neo: Johnny `HMCmDsbKeaSZp5LMOYKR`. Promos, datos y empresa: Martin Osborne `D7dkYvH17OKLgp4SLulf`.
 - El Nene (Jambo): voz clonada del dueño `xHfmrlMkHQXHx8NGLGLE` (10-12-2026). **19-12-2026: se mantiene su voz pero se entiende mejor** (más estabilidad y menos estilo en `AJUSTES_JAMBO`; velocidad ×1,05, tope 1,08). Rosa: Engracia `CAUZuxZlJAKTgeXNvW7T`; Felipe: Anselmo `9ZO1spxvhrxOOrY16KSJ`; Sindy: Candela `lK0ONLTrmcFYJ2Of0rej`; Concha: Granny `M9RTtrzRACmbUzsEMq8p`.
-- Reparto ElevenLabs hasta el 4-1-2027; Gemini es la reserva; un capítulo nunca mezcla motores; sin saldo la pieza espera. edge-tts NO es respaldo. Prohibida la voz del dueño y sus clones.
+- Reparto ElevenLabs hasta el 4-1-2027; Gemini es la reserva; un capítulo nunca mezcla motores; sin saldo la pieza espera. edge-tts NO es respaldo. Prohibida la voz del dueño y sus clones, salvo la voz clonada del Nene que eligió él mismo el 10-12-2026.
 - **Voz del Jambo/Pintas:** está en darbishf (cuenta de la clave del repo), con el resto del reparto, y copiada en ajreparcion con el id `zv9GnY3XtGDzE2hCSzyw` (verificado el 13-12-2026). Cambiarla es solo cambiar el `id` en `equipo/voz_gemini.json` (`eleven_principal.voces.jambo`); los IDs son por cuenta. Antes de producción: prueba de `control_audio.py`, acento de España/andaluz y tildes.
 - **Padre de Rosa: Gaspar · Raspy Grumpy Spanish Man** `nMvZRihyU408YNgNXHuX` (biblioteca compartida; `pilotos_voces.py` la añade a la cuenta del flujo; Concha, mujer: Granny).
 - **Decorados 3D (10-12-2026):** `salon3d`, `cocina3d`, `dormitorio3d`, `bano3d`, `pasillo3d` y `portal3d`, día y noche, con luz, texturas y atrezo (`render/estudio/scripts/decorados3d.mjs`); los vectoriales `salon2`/`cocina2`/`portal` quedan de reserva.
@@ -105,4 +105,4 @@ Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo
 ### Pendiente de decidir
 Precios de Gestión Integral 7D y medios de pago concretos; clave de ajreparcion en los secretos y su saldo real tras la renovación (se comprueba por API); enlace nuevo de SaniFacil.
 
-Fuentes: `equipo/DIRECTIVA_VIGENTE.md` (revisada el 14-12-2026) y órdenes del dueño registradas hasta el 13-12-2026.
+Fuentes: `equipo/DIRECTIVA_VIGENTE.md` y órdenes del dueño registradas hasta el 19-12-2026.
