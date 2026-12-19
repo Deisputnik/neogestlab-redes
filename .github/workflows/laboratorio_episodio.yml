@@ -108,6 +108,13 @@ jobs:
           set -o pipefail
           {
             python3 laboratorio/episodio.py /tmp/payload.json /tmp/eps.json /tmp/base.spec.json
+            # 19/12/2026 (orden del dueño): «quiero ver el guion de Gemini antes de aplicarlo y poder cambiar palabras». solo_guion = se para aquí
+            # y sube <job>.guion.json (las líneas); la app las enseña editables y luego lanza el vídeo con «Mi texto exacto» (modo literal).
+            if python3 -c "import json,sys;sys.exit(0 if json.load(open('/tmp/payload.json')).get('solo_guion') else 1)"; then
+              python3 laboratorio/guion_para_revisar.py /tmp/eps.json /tmp/$JOB.guion.json
+              gh release upload laboratorio /tmp/$JOB.guion.json --clobber -R "$GITHUB_REPOSITORY"
+              exit 0
+            fi
             mkdir -p /tmp/epout
             D=$(cat /tmp/definitivo)
             if [ "$D" = 1 ] && python3 -c "import json,sys;x=json.load(open('/tmp/eps.json'))[0].get('personajes_extra') or {};sys.exit(0 if any(not d.get('voz_eleven') for d in x.values()) else 1)"; then
