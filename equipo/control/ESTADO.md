@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 14:30 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 14:43 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 1.0 | R4 |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 4.2 | ninguna |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 6.0 | ninguna |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 17.0 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | sin_nota | Calidad | 25.0 | R2 |
-| 662_jambo_luz_estufa_portal | sin_nota | Calidad | 28.2 | R2 |
+| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 0.8 | R4 |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 3.9 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 5.8 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 16.8 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | sin_nota | Calidad | 24.8 | R2 |
+| 662_jambo_luz_estufa_portal | sin_nota | Calidad | 27.9 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -45,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.4 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.39 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
