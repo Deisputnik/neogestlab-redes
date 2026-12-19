@@ -1,22 +1,24 @@
 {
- "hora_utc": "2026-12-19 18:23 UTC",
+ "hora_utc": "2026-12-19 18:44 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-19T18:44:03Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "658_jambo_ascensor_con_anuncios",
+    "656_jambo_derrama_cafe_devuelto",
+    "657_jambo_resenas_papazon_casa"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-19T13:10:31Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "660_jambo_atencion_cliente_gotera_inspector"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-19T13:10:31Z",
    "regla": "R6",
@@ -98,6 +100,17 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T18:44:03Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "658_jambo_ascensor_con_anuncios",
+    "656_jambo_derrama_cafe_devuelto",
+    "657_jambo_resenas_papazon_casa"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -2.9,
+   "horas_para_salir": -3.2,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -116,8 +129,8 @@
    "pieza": "656_jambo_derrama_cafe_devuelto",
    "tipo": "rechazada",
    "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 0.3,
+   "urgencia": 3,
+   "horas_para_salir": -0.1,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "R4"
   },
@@ -126,16 +139,16 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 2.1,
+   "horas_para_salir": 1.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "659_jambo_subarriendo_hasta_el_felpudo",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 13.1,
+   "horas_para_salir": 12.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -144,7 +157,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 21.1,
+   "horas_para_salir": 20.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -152,8 +165,8 @@
    "pieza": "662_jambo_luz_estufa_portal",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
-   "urgencia": 1,
-   "horas_para_salir": 24.3,
+   "urgencia": 2,
+   "horas_para_salir": 23.9,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
@@ -163,7 +176,7 @@
   "por_tipo": {
    "rechazada": 6
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -501,7 +514,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-19T14:02:14Z",
+  "R4:ciclo.yml": "2026-12-19T18:44:03Z",
   "R7:render_episodios.yml": "2026-12-19T14:02:14Z",
   "R8:guionista_gemini.yml": "2026-12-19T17:10:33Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
