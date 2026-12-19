@@ -32,6 +32,20 @@ SOLO_ELEVEN = ("padre", "inspector")   # 19/12/2026: + vecino inspector (Toribio
 #   # 10/12/2026: el padre de Rosa (Gaspar) no tiene voz de Gemini ni de edge-tts: un capítulo con él se hace entero con ElevenLabs o espera saldo, nunca con el respaldo de Gemini
 NEO_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny: solo Neo
 MODELO = "eleven_multilingual_v2"
+MODELO_GRITO = "eleven_v4"   # 19/12/2026: acepta etiquetas de interpretación ([shouting], [angry]); probado con la voz del padre (Gaspar)
+TACOS_GRITO = re.compile(r"(?i)\b(joder|jodid\w*|hostia\w*|coño|cojon\w*|cabr[oó]n\w*|mierda|gilipoll\w*|put[oa]\w*|me cago)\b")
+
+
+def etiqueta_grito(escena):
+    """[shouting] si la escena es una discusión a gritos (emo grita, o una exclamación con taco); [angry] si es enfado. Neo nunca grita."""
+    if escena.get("h") == "neo":
+        return None
+    emo, t = escena.get("emo"), str(escena.get("v") or escena.get("t") or "")
+    if emo == "grita" or (("¡" in t or t.rstrip().endswith("!")) and TACOS_GRITO.search(t)):
+        return "[shouting]"
+    if emo == "enfado":
+        return "[angry]"
+    return None
 CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)
 DIA_RENOVACION = 14
 
@@ -166,8 +180,12 @@ def voice_spec(quien, escena, c, claras):
     """Bloque `voice` de una escena del spec para `quien` (ElevenLabs, igual que el de Neo: render/estudio/scripts/eleven_neo.mjs lo genera con caché por hash).
     `display` = texto del guion para los subtítulos (el TTS del Pintas lleva ceceo)."""
     a = ajustes_voz(quien, escena.get("emo"))
-    return {"text": texto_tts(quien, escena, claras), "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
-            "model": MODELO, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
+    texto, modelo = texto_tts(quien, escena, claras), MODELO
+    etiqueta = etiqueta_grito(escena)
+    if etiqueta:   # 19/12/2026 (orden del dueño: «cuando discuten tienen que alzar la voz, gritar»): con multilingual_v2 los ajustes no llegan a gritar
+        texto, modelo = f"{etiqueta} " + re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip(), MODELO_GRITO
+    return {"text": texto, "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
+            "model": modelo, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
 
 
 def lineas(ep):
