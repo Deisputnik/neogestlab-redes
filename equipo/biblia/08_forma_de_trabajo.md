@@ -21,6 +21,11 @@ Por fases y en serie, un agente por fase: 1 uso, 1B diseño y marca, 2 funciones
 ### Buenas prácticas al construir (orden del dueño, 9-12-2026)
 Detalle en `claude/biblia/08b_procedimientos_apps.md` (sección «Buenas prácticas»): léelo antes de escribir código de una app.
 
+### Specify (Spec Kit) para los proyectos (orden del dueño, 19-12-2026)
+- A partir del 19-12-2026 los proyectos se llevan con **Specify** (GitHub Spec Kit, desarrollo guiado por especificaciones). Está instalado en el ordenador del dueño (Zorin OS 18.2) con `uv tool install specify-cli --from git+https://github.com/github/spec-kit.git`; versión instalada: 1.5.2.dev0.
+- Para empezar un proyecto: `specify init <nombre>`, o `specify init --here --integration claude` dentro de una carpeta que ya existe. Comprobar la instalación: `specify version`.
+- Claude ejecuta Specify por sí mismo; el dueño no usa la terminal (regla de Autonomía).
+
 ### Modelos y tokens
 - Lo mecánico en Haiku; redactar, evaluar y programar en Sonnet; Opus solo si Sonnet no basta.
 - **Fable solo para desatascar la producción y publicación de vídeos** cuando queden vídeos sin publicar o haya embudo. En cualquier otro caso, nunca. Los vídeos los produce el sistema de GitHub, no Claude: esa excepción es para reparar el sistema cuando se atasca.
@@ -38,4 +43,4 @@ Detalle en `claude/biblia/08b_procedimientos_apps.md` (sección «Buenas prácti
 ### Skills de la cuenta
 `biblia-neogest-lab` · `neogest-marca` · `posts-apps-neogest` · `base44-trabajo-seguro` · `enrutador-modelos` · `diseno-grafico-neogest` · `paletas-temas-neogest` · `laboratorio-ideas-neogest` · `hyperframes`.
 
-Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neogest-lab.md; órdenes del dueño registradas hasta el 10-12-2026.
+Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neogest-lab.md; órdenes del dueño registradas hasta el 19-12-2026.
