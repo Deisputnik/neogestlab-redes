@@ -128,7 +128,7 @@ PADRE_MAX_REPLICAS_PROTAGONISTA = 4   # 14/12/2026: el capítulo que protagoniza
 PADRE_FRASE = "del corasón"   # 14/12/2026 (orden del dueño): ante cualquier problema AJENO dice «eso es del corasón» (diagnostica al otro); NUNCA «mi corasón» (antes: «¡Eso es un problema de mi corasón!»)
 PATRON_MI_CORAZON = re.compile(r"\bmi\s+cora[sz][oó]n|\bcora[sz][oó]n\s+m[ií]o|\bme\s+(?:\w+\s+){1,3}?(?:el|al|del)\s+cora[sz][oó]n", re.I)   # «mi corasón», «el corasón mío», «me altera el corasón»
 # Reparto de los pilotos (herramientas/pilotos/A_eps.json): el padre en primer término mirando a Rosa y Rosa, más pequeña, asomando por detrás
-CAST_PADRE_ROSA = {"padre": {"x": 0.46, "flip": True}, "rosa": {"x": 0.63, "flip": True, "scale": 0.94, "detras": True}}
+CAST_PADRE_ROSA = {"padre": {"x": 0.46, "flip": True}, "rosa": {"x": 0.73, "flip": True, "scale": 0.94, "detras": True}}   # 19/12/2026: 0,63 -> 0,73, el dueño: «sepárala un poquito para que se le vea más»
 # formas con seseo del padre (resibía, corasón, vesino, vergüensa): en la boca de cualquier otro personaje son un error
 PATRON_SESEO_AJENO = re.compile(r"\b(coras[oó]n|resib\w*|vesin\w*|vergüens\w*|verguens\w*)", re.I)
 
