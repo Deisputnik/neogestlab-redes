@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-19 02:02 UTC",
+ "hora_utc": "2026-12-19 02:07 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 7 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -106,22 +106,13 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec539_ex0_clave_wifi",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 7.0,
-   "motivo": "MECÁNICO control_audio.json aprobado=false (el audio no coincide con el guion o incumple medidas): voz distinta del guio",
-   "regla": "ninguna"
-  },
-  {
    "pieza": "rec563_gp0_sms_paquete_falso_euro",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 9.5,
-   "motivo": "control_audio.json trae aprobado=false con bloqueo por descuadre de voz: sobran las palabras del avance 'el mensaje era ",
-   "regla": "ninguna"
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec576_ex0_decimo_de_palabra",
@@ -129,7 +120,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 12.0,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -137,28 +128,36 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 13.5,
+   "horas_para_salir": 13.4,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec580_gp0_rebajas_precio_de_antes",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 15.0,
    "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
    "pieza": "656_jambo_derrama_cafe_devuelto",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 16.6,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 16.5,
+   "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
   "paradas": 5,
   "por_tipo": {
-   "rechazada": 2,
-   "sin_nota": 2,
-   "sin_render": 1
+   "rechazada": 1,
+   "sin_nota": 4
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
