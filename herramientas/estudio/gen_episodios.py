@@ -385,7 +385,7 @@ async def main():
             if titulo:
                 scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18, "inmediato": True})   # inmediato: legible ya en el fotograma 0 (segundo cero)
             if ep.get("noticia_titular"):   # 19/12/2026 (orden del dueño: que se entienda de qué va desde el segundo cero): el titular real de la noticia
-                scenes[0].setdefault("texts", []).append({"id": uid(), "text": "NOTICIA: " + str(ep["noticia_titular"]), "style": "badge", "anim": "pop", "start": 0.0, "y": 0.31, "inmediato": True, "maxWidth": 0.8})
+                scenes[0].setdefault("texts", []).append({"id": uid(), "text": "NOTICIA: " + str(ep["noticia_titular"]), "style": "badge", "anim": "pop", "start": 0.0, "y": 0.37, "inmediato": True, "maxWidth": 0.8})
             # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
             # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
