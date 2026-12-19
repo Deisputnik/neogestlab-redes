@@ -3,7 +3,7 @@
 que el resto del estudio, para que fondo y personajes se vean como una sola escena.
 
 Uso: python3 herramientas/acabado_decorado.py ENTRADA.png SALIDA.png [--grano 6] [--viñeta 0.28] [--desenfoque 0.35]
-Salida: PNG vertical 1620x2880 (el motor lo pinta a pantalla completa; el zoom de cámara hasta ~1,8x no pixela).
+Salida: JPG (fotos, ~0,7 MB) o PNG vertical 1620x2880 (el motor lo pinta a pantalla completa; el zoom de cámara hasta ~1,8x no pixela).
 """
 import argparse
 import sys
@@ -70,7 +70,8 @@ def main(argv=None):
     if im is None:
         print("No se puede leer", a.entrada, file=sys.stderr)
         return 1
-    cv2.imwrite(a.salida, acabar(im, a.grano, a.vineta, a.desenfoque), [cv2.IMWRITE_PNG_COMPRESSION, 3])
+    par = [cv2.IMWRITE_JPEG_QUALITY, 92] if a.salida.lower().endswith((".jpg", ".jpeg")) else [cv2.IMWRITE_PNG_COMPRESSION, 3]
+    cv2.imwrite(a.salida, acabar(im, a.grano, a.vineta, a.desenfoque), par)
     print("OK", a.salida)
     return 0
 

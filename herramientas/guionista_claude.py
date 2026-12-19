@@ -76,13 +76,16 @@ GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "�
                "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
 
+HILOS_SERIE = ("el café del Nene y Concha", "el secreto de Sindy", "el Nene y Rosa con su padre en medio")
+
+
 def bloque_pintas(cap0, n):
     """Oficio y modo del Pintas por capítulo (reparto rotatorio, lo decide el código para dar variedad)."""
     lin = []
     for i in range(n):
         c = cap0 + i
         extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
-        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''} · Neo: remate = moraleja crítica con dato real{'; FALLO HUMANO pequeño de Neo que todos notan y nadie le dice' if c % 10 == 5 else ''}")
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''} · Neo: remate = moraleja crítica con dato real{'; FALLO HUMANO pequeño de Neo que todos notan y nadie le dice' if c % 10 == 5 else ''} · HILO QUE AVANZA este episodio: {HILOS_SERIE[c % len(HILOS_SERIE)]} (un paso concreto; termina con una pregunta pendiente){' · RELÁMPAGO: 8 escenas, voz 80-92 palabras, gancho puro y giro, sin relleno' if c % 10 in (3, 8) else ''}")
     return "\n".join(lin)
 
 
@@ -137,6 +140,9 @@ El 63 % de los espectadores salta el Short antes de ~3 s: lo que no se entiende 
 5. RE-VER: el remate de Neo da una vuelta a lo sembrado al principio, de modo que apetece volver a verlo.
 6. COMENTARIOS: "gancho_favorito" y la pregunta final del Jambo tienen que ser concretas y divertidas, no genéricas; invitan a contestar.
 7. Humor negro sereno (frialdad de trámite) por encima del sarcasmo blanco; vecinos, casa y hora del día son lo que más se reenvía en este nicho.
+8. PRIMER SEGUNDO: la primera réplica ya es la frase más fuerte o el lío montado, sin presentación (lo que más pesa en ENGANCHE). Escena 1: el protagonista en primer plano, nunca un decorado vacío.
+9. CIERRE QUE PROVOCA COMENTARIOS: el remate de Neo acaba con una moraleja crítica que invite a discrepar o a contar el propio caso (con tus palabras).
+10. FRASES QUE SE REPITEN: no inventes coletillas nuevas para el Nene; se conservan las que más se citan (python3 herramientas/calibrar_critico.py).
 Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras; úsalo, no lo discutas):
 {_datos_retencion()}
 
