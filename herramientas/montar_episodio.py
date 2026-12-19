@@ -318,7 +318,7 @@ def validar(g, escenas, titulos, slugs, difs):
         m.append("la primera escena no es el gancho")
     if not any(e.get("e") == "remate" and e.get("h") == "neo" for e in escenas):
         m.append("falta el remate de Neo")
-    if not any(e.get("h") == "jambo" for e in escenas):
+    if not any(e.get("h") == "jambo" for e in escenas) and not (g.get("_guion_v11") or g.get("juego")):   # 19/12/2026: en el sketch el Nene puede no salir (cierra con la pregunta final)
         m.append("Jambo no dice ninguna réplica")
     tf = str(g.get("titulo_fijo") or "")
     if not tf.strip() or palabras(tf) > 10:

@@ -1,0 +1,127 @@
+{
+  "slug": "subarriendo-hasta-el-felpudo",
+  "set": "salon3d",
+  "hora": 20,
+  "protagonista": "felipe",
+  "capitulo": 201,
+  "titulo_capitulo": "Hasta el felpudo",
+  "noticia": {
+    "titular": "El mercado del alquiler en España: un esfuerzo cada vez más desigual",
+    "pais": "ES",
+    "fecha": "2026-11-16",
+    "fuente": "CaixaBank Research",
+    "url": "https://www.caixabankresearch.com/es/analisis-sectorial/inmobiliario/mercado-del-alquiler-espana-esfuerzo-cada-vez-mas-desigual",
+    "dato": "algo más de 1 de cada 4 hogares"
+  },
+  "titulo_fijo": "CUANDO EL ALQUILER SUBE Y SUBARRIENDAS HASTA EL FELPUDO",
+  "juego": "Felipe, que no sabe decir que no, subarrienda trozos de su piso para pagar el alquiler, y el Inspector le cobra cada trozo.",
+  "premisa_una_frase": "Felipe alquila trozos de su piso para pagar el alquiler y por eso acaba durmiendo en el felpudo, que el Inspector le cobra.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "vivienda",
+  "chiste_base": "El alquiler sube tanto que el inquilino acaba alquilando su propia casa por trozos y pagando por dormir en la puerta.",
+  "resumen": "Felipe subarrienda el sofá, la bañera y el balcón para pagar el alquiler y el Inspector le cobra hasta el felpudo.",
+  "por_que_funcionara": "Todo el que alquila ha sentido que el piso ya no es suyo y que cada metro cuesta dinero.",
+  "giro": "Felipe duerme en el felpudo y el Inspector le cobra ocupación del portal.",
+  "moraleja": "Cuando todo se alquila, hasta la puerta cobra.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Me suben el alquiler: alquilo el sofá.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Felipe, eso no es ahorrar: es mudarte sin irte.",
+      "por_que_hace_gracia": "Sindy dice la verdad incómoda: está desalojándose a sí mismo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "Mudarme no. La bañera a un estudiante, el balcón a una pareja.",
+      "por_que_hace_gracia": "Felipe contesta a Sindy subiendo el juego: alquila más trozos.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Normativa, caballero: cada subarriendo, tres euros de formulario.",
+      "p": [
+        "inspector",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Llega la autoridad del bloque a cobrar por el absurdo."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Sí, sí, claro. Se lo pago con lo del felpudo.",
+      "por_que_hace_gracia": "Felipe dice que sí a pagar y adelanta el último trozo que le queda: el felpudo."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¿Y tú dónde duermes, listo?",
+      "por_que_hace_gracia": "Sindy remata la pregunta que todos piensan."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "En el felpudo. Lo alquilo de día y duermo de noche.",
+      "por_que_hace_gracia": "Tercera subida: ya solo le queda el felpudo, y también lo explota.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "giro": true,
+      "t": "De noche el felpudo es zona común: cinco euros la noche.",
+      "p": [
+        "inspector",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "La lógica de cobrarlo todo se vuelve contra Felipe: paga por dormir en su puerta.",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "plano": "primerplano",
+      "t": "Dato: más de 1 de cada 4 hogares que alquilan vive con sobreesfuerzo. Felipe paga 150 euros por su puerta.",
+      "por_que_hace_gracia": "Neo da la cifra real y deja claro que lo absurdo es el precio del alquiler."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cuando todo se alquila, hasta la puerta cobra."
+    }
+  ],
+  "pregunta_final": {
+    "id": "",
+    "tema": "alquiler",
+    "texto": "¿Si alquilo mi sombra, también pago comunidad?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-19T11:54:33Z",
+  "_motivo_descarte": "pre_entrega: ERROR  659_jambo_subarriendo_hasta_el_felpudo: B9 marca ajena en texto/guion: «caixabank»",
+  "_descartado": "2026-12-19T11:54Z",
+  "_montado_como": "659_jambo_subarriendo_hasta_el_felpudo",
+  "_montado": "2026-12-19T11:54Z"
+}

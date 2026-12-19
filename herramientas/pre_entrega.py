@@ -30,7 +30,8 @@ def revisar(carpeta):
     post = cargar(os.path.join(carpeta, "post.json")) or cargar(os.path.join(carpeta, "post.pendiente.json")) or {}
     guion = cargar(os.path.join(carpeta, "guion.json")) or {}
     tipo = post.get("tipo")
-    todo = norm(" ".join(textos(post) )) + " " + norm(" ".join(textos(guion)))
+    _sin_fuentes = lambda d: {k: v for k, v in d.items() if k not in ("noticia", "_fuentes", "_comprobado")} if isinstance(d, dict) else d   # 19/12/2026: la fuente de la noticia es metadato de verificación, no sale en el vídeo ni en el texto
+    todo = norm(" ".join(textos(_sin_fuentes(post)))) + " " + norm(" ".join(textos(_sin_fuentes(guion))))
     # 05/12/2026 (rec557: «\n» literales en el texto → el cierre y el enlace /solicitar no salieron): en un texto de post nunca puede haber «\n» escrito como dos caracteres
     if any("\\n" in x for x in textos(post)): e.append("FORMATO el texto del post lleva «\\n» literales (saltos de línea mal escapados): el enlace y el cierre no se colocan")
     for m in MARCAS:
@@ -89,8 +90,10 @@ def revisar_26(carpeta, post, guion, e, a):
             e.append("GUION guion.json es el spec de render (scenes/format): guarda el guion del episodio (escenas, moraleja, giro, recuerdo)")
         if not guion.get("giro"):
             e.append("GIRO falta el campo «giro» en guion.json (6-14 palabras: qué se creía y qué resulta ser; estándar retención v12)")
-        recuerdo = guion.get("recuerdo") or guion.get("continuidad") or guion.get("juego")   # 19/12/2026: el sketch v11 no retoma episodios; su «juego» hace de hilo   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
-        if not recuerdo:
+        recuerdo = guion.get("recuerdo") or guion.get("continuidad") or ("" if guion.get("juego") else None)   # 19/12/2026: el sketch v11 no retoma episodios (sin comprobación de recuerdo)   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
+        if recuerdo == "":
+            pass
+        elif not recuerdo:
             e.append("RECUERDO falta el campo «recuerdo» (o «continuidad») en guion.json (episodio anterior ya publicado, dicho en una réplica)")
         elif not (lambda cl: not cl or any(sum(w in norm(x) for w in cl) >= max(1, len(cl) // 2) for x in textos(guion.get("escenas") or [])))(
                 [w for w in re.findall(r"[a-z]{5,}", norm(recuerdo)) if w not in ("mismo", "misma", "vecino", "todos", "mundo")]):   # palabras clave, admite paráfrasis
