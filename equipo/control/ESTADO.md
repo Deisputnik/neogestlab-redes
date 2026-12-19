@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 07:45 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-19 07:47 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -9,10 +9,9 @@
 | 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 12.7 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-19T07:45:54Z · R6 · montar_episodio.py · montado
+- 2026-12-19T07:47:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-18T22:24:10Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T00:28:35Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T00:28:35Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T01:35:15Z · R4 · lanzar ciclo.yml · lanzado
@@ -22,6 +21,7 @@
 - 2026-12-19T07:10:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T07:10:47Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T07:45:54Z · R6 · montar_episodio.py · montado
+- 2026-12-19T07:47:07Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-12T15:10:25Z · 599_jambo_wifi_comunitario_antena_balcon · episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)

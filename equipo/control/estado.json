@@ -1,32 +1,23 @@
 {
- "hora_utc": "2026-12-19 07:45 UTC",
+ "hora_utc": "2026-12-19 07:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-19T07:45:54Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-19T07:47:07Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "658_jambo_ascensor_con_anuncios"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1099 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1100 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-18T22:24:10Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-19T00:28:35Z",
    "regla": "R8",
@@ -110,6 +101,15 @@
     "658_jambo_ascensor_con_anuncios"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-19T07:47:07Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "658_jambo_ascensor_con_anuncios"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -160,9 +160,7 @@
  "cola": {
   "neo_futuros": 1,
   "guiones_pendientes": 0,
-  "montadas": [
-   "658_jambo_ascensor_con_anuncios"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -490,7 +488,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-19T01:35:15Z",
-  "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
+  "R7:render_episodios.yml": "2026-12-19T07:47:07Z",
   "R8:guionista_gemini.yml": "2026-12-19T07:10:47Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-18T10:11:07Z",
