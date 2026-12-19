@@ -1,23 +1,13 @@
 {
- "hora_utc": "2026-12-19 02:30 UTC",
+ "hora_utc": "2026-12-19 02:34 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-19T02:30:14Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 0 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 81 min (mínimo 120))"
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 85 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -122,7 +112,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 13.0,
+   "horas_para_salir": 12.9,
    "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -131,7 +121,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 14.6,
+   "horas_para_salir": 14.5,
    "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -140,8 +130,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 16.2,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "horas_para_salir": 16.1,
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -149,9 +139,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 18.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 17.9,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
