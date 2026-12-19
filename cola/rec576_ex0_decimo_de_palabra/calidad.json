@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho versión exprés muy bien ejecutado (17.9 s). Mantiene la coherencia narrativa (gancho → giro → remate de Neo), audio impecable en -14 LUFS y pico a -2.9 dBFS, marca 2026 correcta en todo el metraje y cierre con tarjeta de canal.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! Nadie quiere firmar el papel del décimo. ¿Por qué será?",
+      "mecanismo": "verdad_que_nadie_queria_oir"
+    },
+    {
+      "frase": "Dato: el décimo costó veinte euros. Los pagó el Pintas. Con los veinte que le fio Rosa.",
+      "mecanismo": "literalidad_y_cifra_exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío reclamando la culpabilidad y el dinero del décimo en el fotograma cero."
+  },
+  "fecha": "2026-12-19T01:43:23Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho 'golpe_primero' excelente. El avance del giro al inicio engancha con claridad sin destripar el remate final de Neo, los niveles de audio y pico son perfectos (-14.5 LUFS, -1.95 dBFS), el logo oficial 2026 e insignia están bien colocados y la tarjeta comercial final cumple todas las directivas.",
+  "risas_detectadas": [
+    {
+      "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+      "mecanismo": "verdad que nadie quería oír / comparación social"
+    },
+    {
+      "frase": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: el abrigo valía sesenta. Tu alquiler, trescientos. Hoy pagas más por los dos y has dado las gracias.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Abre directamente en mitad de la discusión por el precio del abrigo con una cifra concreta de dinero ('¡Ese abrigo costaba sesenta el martes!'), dejando abierto el conflicto."
+  },
+  "fecha": "2026-12-19T01:44:48Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
