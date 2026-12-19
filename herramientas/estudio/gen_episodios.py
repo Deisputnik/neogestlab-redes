@@ -382,7 +382,7 @@ async def main():
             # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
             pos = int(ep.get("casa_pos", 2)) if len(scenes) > int(ep.get("casa_pos", 2)) else 1   # 10/12/2026: "casa_pos": 1 = la casa justo tras el primer golpe (¿Sabías que?)
-            if not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 10/12/2026: incluye la posición de inserción (antes con el cambio de estancia en ese punto salían DOS planos de casa seguidos)
+            if not ep.get("sin_casa") and not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 19/12/2026: "sin_casa" (formato sketch) = sin plano de casa a mitad; 10/12/2026: incluye la posición de inserción
                 scenes.insert(pos, bookend(dur=ep.get("casa_dur")))
         else:
             scenes.insert(0, bookend(hook=True, texto=titulo))

@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""FORMATO SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, la historia es pobre, no hace gracia;
+ajusta sketch de humor que ya sepas que funcionan»).
+
+Un capítulo = UN sketch con UN juego (la cosa absurda que alguien hace en una situación cotidiana reconocible), que escala tres veces entre
+2-3 personajes y lo cierra Neo. Sustituye, solo para los guiones con "_guion_v11", a las reglas acumuladas de v7-v10 que obligaban a que hablaran
+los siete personajes, cada uno con su gag, más guiño de país, hilo del capítulo anterior y cambio de decorado (el ruido que impedía entenderlo).
+
+Estructura obligatoria (escenas, en orden):
+  1 gancho   — el juego YA en marcha, en una frase (≤ 9 palabras): se entiende dónde estamos y qué pasa raro.
+  2 gag      — el «normal» reacciona y pregunta o se queja.
+  3-7 gag    — ESCALADA: el protagonista justifica el absurdo con su lógica y lo sube de nivel (mínimo 3 subidas del MISMO juego); cada réplica
+               contesta a la anterior.
+  giro       — en el último tercio: la lógica del juego se vuelve contra él o el normal acaba haciéndolo también (consecuencia de lo dicho).
+  remate     — Neo, con un dato frío que cierra ESE juego y deja a alguien en evidencia (crítica con moraleja).
+  cierre     — Neo, la enseñanza en una línea (= "moraleja").
+  + pregunta_final del Nene que sea un coletazo del MISMO juego (contiene una palabra del juego), y Neo: «Sin créditos de uso.».
+
+Uso: import sketch_v11 as SK; SK.validar(ep) → lista de motivos (vacía = válido).
+"""
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import formato_serie as FS  # noqa: E402
+import guionista_gemini as G  # noqa: E402
+
+HABLANTES_MIN, HABLANTES_MAX = 2, 3          # sin contar a Neo
+ESCENAS_MIN, ESCENAS_MAX = 8, 11
+VOZ_MIN, VOZ_MAX = 70, 105                   # palabras de voz (≈ 45-65 s con el reparto de ElevenLabs)
+TOTAL_MAX = 122                              # con la pregunta final
+PALABRAS_GANCHO = 9
+PALABRAS_REPLICA = 13                        # el Nene hasta 15 (sus coletillas)
+MIN_ESCALADA = 3
+VACIAS = {"cuando", "porque", "pero", "para", "como", "esto", "esta", "este", "todo", "todos", "nada", "algo", "ahora", "aqui", "solo", "hasta",
+          "desde", "sobre", "entre", "tiene", "tengo", "hace", "hacer", "dice", "mismo", "misma", "vecino", "vecina", "loco", "pasa", "dame",
+          "hijos", "quien", "donde", "otra", "otro"}
+
+
+def _claves(t):
+    return {w for w in re.findall(r"[a-zñ]{4,}", G._norm(t)) if w not in VACIAS}
+
+
+def _comparten(a, b):
+    ka, kb = _claves(a), _claves(b)
+    return bool(ka & kb) or any(x[:5] == y[:5] for x in ka for y in kb if len(x) >= 5 and len(y) >= 5)
+
+
+def validar(ep):
+    m = []
+    if not isinstance(ep, dict):
+        return ["no es un objeto JSON"]
+    for campo, lo, hi in (("juego", 8, 35), ("premisa_una_frase", 8, 35), ("titulo_fijo", 3, 10), ("giro", 5, 18), ("moraleja", 5, 10)):
+        n = G._palabras(ep.get(campo))
+        if not lo <= n <= hi:
+            m.append(f'«{campo}» de {lo}-{hi} palabras (tiene {n})')
+    if not str(ep.get("titulo_fijo") or "").upper().startswith("CUANDO"):
+        m.append("titulo_fijo empieza por «CUANDO» + situación cotidiana reconocible")
+    if ep.get("set") not in G.ESTANCIAS:
+        m.append(f"set: una de {', '.join(sorted(G.ESTANCIAS))}")
+    prota = ep.get("protagonista")
+    if prota not in G.PERSONAJES_VALIDOS or prota in ("neo", "cliente"):
+        m.append("protagonista: uno del reparto (no Neo)")
+    cap = ep.get("capitulo")
+    if not isinstance(cap, int) or isinstance(cap, bool) or cap < 1:
+        m.append('falta "capitulo"')
+    elif cap in G._capitulos_usados():
+        m.append(f"el capítulo {cap} ya está usado por otro guion: usa el número que te toca")
+    if not 1 <= G._palabras(ep.get("titulo_capitulo")) <= 6:
+        m.append("titulo_capitulo de 1-6 palabras")
+    esc = ep.get("escenas")
+    if not isinstance(esc, list) or not ESCENAS_MIN <= len(esc) <= ESCENAS_MAX:
+        return m + [f"escenas: entre {ESCENAS_MIN} y {ESCENAS_MAX}"]
+    if any(not isinstance(e, dict) for e in esc):
+        return m + ["cada escena es un objeto"]
+    tipos = [e.get("e") for e in esc]
+    if tipos[0] != "gancho" or tipos[-1] != "cierre" or tipos[-2] != "remate" or any(t != "gag" for t in tipos[1:-2]):
+        m.append("orden de escenas: gancho, gags (escalada y giro), remate de Neo, cierre de Neo")
+    if esc[-1].get("h") != "neo" or esc[-2].get("h") != "neo":
+        m.append("el remate y el cierre los dice Neo")
+    hablan = [e.get("h") for e in esc if e.get("h") != "neo"]
+    distintos = set(hablan)
+    if any(h not in G.PERSONAJES_VALIDOS for h in distintos):
+        m.append("solo hablan personajes del reparto con voz (los nuevos solo se citan)")
+    if not HABLANTES_MIN <= len(distintos) <= HABLANTES_MAX:
+        m.append(f"hablan {len(distintos)} personajes además de Neo: deben ser {HABLANTES_MIN}-{HABLANTES_MAX} (un sketch, no un desfile)")
+    if prota in distintos:
+        n_p = hablan.count(prota)
+        if n_p < 3 or any(hablan.count(h) > n_p for h in distintos):
+            m.append(f"el protagonista habla {n_p} veces: mínimo 3 y más que nadie (el juego es suyo)")
+    else:
+        m.append("el protagonista no habla")
+    if any(e.get("h") == "neo" for e in esc[:-2]):
+        m.append("Neo solo habla al final (remate y cierre): dentro del sketch distrae")
+    if any(e.get("set") and e.get("set") != ep.get("set") for e in esc):
+        m.append("un solo decorado: nada de cambios de estancia (cada corte rompe el hilo)")
+    voz = [G._palabras(e.get("t")) for e in esc]
+    if voz[0] > PALABRAS_GANCHO:
+        m.append(f"gancho de {voz[0]} palabras (máx {PALABRAS_GANCHO}): el juego en una frase")
+    for i, (e, n) in enumerate(zip(esc, voz), 1):
+        tope = 15 if e.get("h") == "jambo" else PALABRAS_REPLICA
+        if i > 1 and e.get("e") == "gag" and n > tope:
+            m.append(f"escena {i}: {n} palabras (máx {tope})")
+    total = sum(voz)
+    if not VOZ_MIN <= total <= VOZ_MAX:
+        m.append(f"{total} palabras de voz (entre {VOZ_MIN} y {VOZ_MAX}: 45-65 s)")
+    giros = [i for i, e in enumerate(esc) if e.get("giro")]
+    if len(giros) != 1:
+        m.append('exactamente una escena con "giro": true')
+    elif giros[0] < (len(esc) * 2) // 3 - 1 or esc[giros[0]].get("e") != "gag":
+        m.append("el giro va en un gag del último tercio, antes del remate")
+    escalada = [e for e in esc[2:-2] if e.get("h") == prota and not e.get("giro")]
+    if len(escalada) < MIN_ESCALADA - 1:
+        m.append(f"escalada floja: el protagonista sube el juego al menos {MIN_ESCALADA} veces (gancho incluido)")
+    for i in range(1, len(esc) - 2):
+        if not str(esc[i].get("por_que_hace_gracia") or "").strip():
+            m.append(f"escena {i + 1}: falta «por_que_hace_gracia» (qué sube del juego)")
+            break
+    juego = str(ep.get("juego") or "")
+    base = " ".join([juego, str(ep.get("titulo_fijo") or ""), str(esc[0].get("t") or "")])
+    if giros and not _comparten(esc[giros[0]].get("t", ""), base):
+        m.append("el giro no recoge ninguna palabra del juego, del título o del gancho: tiene que salir del mismo juego")
+    if not _comparten(esc[-2].get("t", ""), base):
+        m.append("el remate de Neo no recoge ninguna palabra del juego, del título o del gancho: cierra ESE juego")
+    risas = sum(1 for e in esc if e.get("risa"))
+    if not 1 <= risas <= 3:
+        m.append('"risa": true en 1-3 escenas (el giro y, si acaso, un golpe de la escalada o el remate)')
+    textos_nene = [str(e.get("t") or "") for e in esc if e.get("h") == "jambo"]
+    if textos_nene and not any(G.PATRON_MULETILLA_JAMBO.search(G._norm(t)) for t in textos_nene):
+        m.append("el Nene dice al menos una vez «¡Qué pasa, loco!»")
+    if sum(G._norm(t).count(G.COLETILLA_JAMBO) for t in textos_nene) > 1:
+        m.append("«Dame algo, por mis hijos» como mucho una vez")
+    if any(re.search(r"\bjambo\b", str(e.get("t") or ""), re.I) for e in esc):
+        m.append("nadie dice «Jambo»: se le llama «el Nene»")
+    if sum(G._norm(str(e.get("t") or "")).count("comeme los huevos") for e in esc) > 1:
+        m.append("«¡Cómeme los huevos!» como mucho una vez")
+    m.extend(FS.validar_padre(esc, 4 if prota == "padre" else 2))
+    if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
+        m.append("la palabra «moraleja» no se dice")
+    pf = FS.final_de(ep)
+    m.extend(FS.validar_final(pf))
+    if isinstance(pf, dict) and not _comparten(pf.get("texto", ""), base):
+        m.append("pregunta_final: coletazo del MISMO juego (que lleve una palabra del juego o del título)")
+    if isinstance(pf, dict) and total + G._palabras(pf.get("texto")) + G._palabras(pf.get("respuesta_neo")) > TOTAL_MAX:
+        m.append(f"con la pregunta final pasa de {TOTAL_MAX} palabras (más de 70 s): recorta escalada")
+    return m

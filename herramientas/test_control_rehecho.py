@@ -23,3 +23,19 @@ class ControlRehecho(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SketchV11(unittest.TestCase):
+    def test_el_ejemplo_v11_pasa(self):
+        import json
+        import sketch_v11 as SK
+        ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+        self.assertEqual(SK.validar(ep), [])
+
+    def test_rechaza_desfile_de_personajes(self):
+        import json
+        import sketch_v11 as SK
+        ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+        for e, h in zip(ep["escenas"][1:8:2], ("rosa", "sindy", "padre", "conchaqueton")):
+            e["h"] = h
+        self.assertTrue(any("personajes además de Neo" in m for m in SK.validar(ep)))

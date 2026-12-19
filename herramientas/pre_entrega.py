@@ -89,7 +89,7 @@ def revisar_26(carpeta, post, guion, e, a):
             e.append("GUION guion.json es el spec de render (scenes/format): guarda el guion del episodio (escenas, moraleja, giro, recuerdo)")
         if not guion.get("giro"):
             e.append("GIRO falta el campo «giro» en guion.json (6-14 palabras: qué se creía y qué resulta ser; estándar retención v12)")
-        recuerdo = guion.get("recuerdo") or guion.get("continuidad")   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
+        recuerdo = guion.get("recuerdo") or guion.get("continuidad") or guion.get("juego")   # 19/12/2026: el sketch v11 no retoma episodios; su «juego» hace de hilo   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
         if not recuerdo:
             e.append("RECUERDO falta el campo «recuerdo» (o «continuidad») en guion.json (episodio anterior ya publicado, dicho en una réplica)")
         elif not (lambda cl: not cl or any(sum(w in norm(x) for w in cl) >= max(1, len(cl) // 2) for x in textos(guion.get("escenas") or [])))(

@@ -69,7 +69,7 @@ AJUSTES_JAMBO = {
     "pregunta": {"stability": 0.52, "style": 0.35, "speed": 1.00},
 }
 # Concha, algo más pausada. El Pintas (10/12/2026, voz nueva elegida por el dueño): más lento y arrastrado (velocidad x0,86, tope 0,94); el alargue de vocales sigue solo en el TTS.
-FACTOR_VELOCIDAD = {"jambo": 1.05, "conchaqueton": 0.95}   # 14/12/2026 (orden del dueño: «la voz de el Jambo es demasiado lenta»): 0,86 → 1,05 (normal 1,05; grita 1,10)
+FACTOR_VELOCIDAD = {"jambo": 1.05, "conchaqueton": 1.12}   # 19/12/2026: Concha 0,95 → 1,12 (orden del dueño: «habla demasiado despacio»)   # 14/12/2026 (orden del dueño: «la voz de el Jambo es demasiado lenta»): 0,86 → 1,05 (normal 1,05; grita 1,10)
 TOPE_VELOCIDAD = {"jambo": 1.08}   # 19/12/2026: 1,12 → 1,08 (más claro)   # antes 0,94 (10/12). Revertir: FACTOR 0.86 y TOPE 0.94
 MARCA_PRONUNCIADA = ((re.compile(r"\bNeogest\b", re.I), "Neojést"),)   # 10/12/2026: la voz leía «Neo Guest Lab» (g de «guest»); en español es «Neojést» (j de «gesto»)
 

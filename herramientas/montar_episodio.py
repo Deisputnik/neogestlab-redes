@@ -645,6 +645,8 @@ def construir_eps(g, escenas, nombre):
             ep["titulo_capitulo"] = str(g["titulo_capitulo"]).strip()
     if g.get("formato") == FS.FORMATO_SABIAS_QUE:   # 10/12/2026: la casa justo tras la frase y 0,7 s (gen_episodios.py)
         ep["casa_pos"], ep["casa_dur"] = FS.SABIAS_CASA_POS, FS.SABIAS_CASA_DUR
+    if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: sin plano de casa por fuera a mitad (cortaba la historia tras el primer golpe)
+        ep["sin_casa"] = True
     if isinstance(g.get("merch"), list):
         ep["merch"] = g["merch"]
     if isinstance(g.get("musica"), dict):
