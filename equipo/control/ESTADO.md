@@ -1,20 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 13:10 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
+Última pasada: 2026-12-19 13:22 UTC · semáforo: ROJO · reserva: ALERTA (1 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 2.3 | ninguna |
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 5.5 | ninguna |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 7.3 | ninguna |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 18.3 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | sin_render | Supervisor | 26.3 | R7 |
-| 661_sabias_que_zapatos_michael_jackson | sin_render | Supervisor | 45.3 | R7 |
+| 658_jambo_ascensor_con_anuncios | rechazada | Rescate de guion | 2.1 | ninguna |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | 5.3 | ninguna |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | 7.1 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 18.1 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | sin_render | Supervisor | 26.1 | R7 |
+| 661_sabias_que_zapatos_michael_jackson | sin_render | Supervisor | 45.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
-- 2026-12-19T13:10:31Z · R6 · montar_episodio.py · montado
-- 2026-12-19T13:10:31Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-19T07:10:47Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -47,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 103824 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.45 días al ciclo siguiente · caben ≈ 148 capítulos enteros (≈ 5.8 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 103824 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.44 días al ciclo siguiente · caben ≈ 148 capítulos enteros (≈ 5.8 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
