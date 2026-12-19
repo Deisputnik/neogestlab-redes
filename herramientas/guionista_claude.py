@@ -82,7 +82,7 @@ def bloque_pintas(cap0, n):
     for i in range(n):
         c = cap0 + i
         extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
-        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''}")
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''} · Neo: remate = moraleja crítica con dato real{'; FALLO HUMANO pequeño de Neo que todos notan y nadie le dice' if c % 10 == 5 else ''}")
     return "\n".join(lin)
 
 
@@ -144,7 +144,7 @@ Lo que dicen NUESTROS datos de retención (automático, solo diferencias claras;
 {PR.bloque_prompt(cap0, n)}
 Guiño de país (lo decide el código):
 {guino}
-Oficio y modo del Nene, gag principal de Felipe y de Concha (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
+Oficio y modo del Nene, gag principal de Felipe y de Concha, y Neo (lo decide el código; el oficio es el «negocio» del capítulo, el modo está definido en su ficha):
 {bloque_pintas(cap0, n)}
 "continuidad": 8-30 palabras sobre qué hilo del capítulo anterior (su avance, una deuda, un objeto) retoma este, y ese hilo SALE con palabras concretas en las 5 primeras réplicas. El primer capítulo de la tanda retoma lo que cierra el último publicado (abajo); los siguientes, el "avance_siguiente" del que acabas de escribir.
 Si protagoniza el padre: "capricho_padre" (5-18 palabras: lo que compró y no usa) y que el objeto se oiga en las réplicas.

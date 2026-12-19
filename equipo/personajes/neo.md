@@ -16,3 +16,13 @@ Se presenta en el Capítulo 6 (ver `equipo/arco_diciembre.md`). Cada trozo es un
 - No entiende la ironía, pero es el único que escucha de verdad; sabe que «no saber también acompaña».
 - Cierre fijo: ante la pregunta absurda del Jambo responde **«Sin créditos de uso.»** (emoción seca).
 - Rasgo recurrente: la batería marcando siempre el catorce por ciento (¿fallo o broma suya?). Prototipo de Neogest Lab.
+
+## Cambios del 19/12/2026 (revisión de roles con el dueño: acepta A-F; la cabra no cambia)
+- **El remate de Neo es la moraleja crítica:** un dato real y frío que desnuda la hipocresía del episodio (trámites, comisiones, plazos).
+- **Batería como gag de ritmo:** al decir algo importante baja 1 % y a veces se apaga a medias.
+- **«Sin créditos de uso.»** solo tras una pregunta del Nene realmente absurda y original; si es floja, no se usa.
+- **Neo y el padre de Rosa:** el padre intenta venderle o instalarle algo y Neo responde con un dato brutal.
+- **Neo con Sindy:** una réplica sin ironía, su único momento de ablandarse.
+- **Un fallo humano cada diez capítulos** (capítulos que acaban en 5): error pequeño que todos notan y nadie le dice.
+- **La cabra:** sin cambios (cruza el fondo sola; nunca se escribe ni se nombra; la pone el código).
+
