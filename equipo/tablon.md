@@ -2298,3 +2298,5 @@ Puntos clave:
 2026-12-19 · Guionista Claude · cap. 202 «CUANDO TE ATIENDEN EN TRES MINUTOS Y NADA MÁS» (Sindy; noticia: ley atención al cliente, Xataka 13/12): crítico 90/120 PASA. Cap. 203 (Concha, rehecho de 581) descartado: 81/120 tras 2 vueltas, no guardado.
 2026-12-19 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 2 sin render todavía) · nada
 2026-12-19 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 2 sin render todavía) · nada
+2026-12-19 13:53 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2026-12-19 · Guionista Claude · cap. 203 «CUANDO LA LUZ CUESTA TANTO QUE TE COBRAN EL CALOR» (Concha; noticia: luz podría subir hasta 64 % en diciembre, Qué! 08/12): crítico 90/120 PASA. Cap. 204 (Rosa, rehecho de 576 décimo) descartado: 87/120 tras 2 vueltas, no guardado.
