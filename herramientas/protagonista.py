@@ -28,7 +28,7 @@ PROTAGONISTA_ACTIVO = True
 # 15/12/2026 (orden del dueño: «estáis poniendo demasiado protagonista a Rosa y su padre, hay que ir rotando»): rotación de 10 (antes de 6, donde Rosa y el padre
 # eran 2 de cada 6 = 33 %): Jambo, Felipe, Sindy y Concha 2 de cada 10 (20 % cada uno); Rosa y el padre 1 de cada 10 (10 % cada uno). Nunca el mismo dos seguidos.
 ROTACION = ("jambo", "felipe", "sindy", "conchaqueton", "rosa", "jambo", "felipe", "sindy", "conchaqueton", "padre")
-MAX_REPLICAS_ROSA_SECUNDARIA = 2   # cuando NO protagoniza ni ella ni su padre: como mucho 2 réplicas (sale, pero no manda)
+MAX_REPLICAS_ROSA_SECUNDARIA = 3   # cuando NO protagoniza ni ella ni su padre: como mucho 3 réplicas (19/12/2026: antes 2; cabe el momento «lo niego pero me gusta» con Jambo)
 REPARTO = ("rosa", "felipe", "sindy", "jambo", "padre", "conchaqueton", "neo")
 NOMBRE = {"jambo": "Jambo Reseco (el Pintas)", "rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes",
           "padre": "el padre de Rosa", "conchaqueton": "Concha Quetón", "neo": "Neo"}

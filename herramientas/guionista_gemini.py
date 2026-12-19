@@ -539,6 +539,8 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
         m.append(f"el Pintas dice {n_mul} veces «¡Qué pasa, loco!» y es su entrada de calle (≥ {MIN_MULETILLAS_JAMBO}) en sus réplicas (biblia §5 y §18)")
     if sum(len(PATRON_DICES_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"]) > MAX_DICES_JAMBO:
         m.append(f"«¡Pero qué dices, loco!» como mucho {MAX_DICES_JAMBO} vez por episodio (la muletilla es «¡Qué pasa, loco!»; el resto de su texto, chistes propios)")
+    if sum(_norm(t_).count("comeme los huevos") for t_ in por_quien.get("rosa", [])) > 2:
+        m.append("Rosa dice «¡Cómeme los huevos!» más de 2 veces: solo cuando se le escapa del padre o está nerviosa por Jambo (máx. 2 por episodio)")
     if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
         m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
     # --- v8: prueba de la risa, la parte que se puede comprobar sin leer (manual_humor.md §4)
