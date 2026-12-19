@@ -23,6 +23,7 @@ Uso:
 """
 import datetime as dt
 import glob
+import hashlib
 import json
 import os
 import re
@@ -40,6 +41,7 @@ RAIZ = R.RAIZ
 REGISTRO = os.path.join(RAIZ, "equipo", "rehechos", "registro.json")
 VEREDICTO = os.path.join(RAIZ, "equipo", "rehechos", "veredicto.md")
 RETENCION = os.path.join(RAIZ, "datos", "retencion.json")
+SIN_VISTAS = os.path.join(RAIZ, "datos", "sin_vistas.json")   # episodios con 0 o pocas vistas (Zernio/TikTok); lo refresca el equipo
 TIKTOK_PROMOCIONADO = "7715900567536569633"   # vídeo con publicidad de pago: fuera de todo análisis (regla del dueño)
 FORMULAS = ("golpe_primero", "expres_directo")
 TEASER_MIN_S, TEASER_MAX_S = 1.5, 7.0
@@ -86,6 +88,54 @@ def elegir_flops(piezas, cfg, hechos, assets):
         out.append((slug, float(se), int(vistas)))
     out.sort(key=lambda x: (x[1], -x[2]))
     return out
+
+
+def elegir_sin_vistas(datos, cfg, hechos, assets):
+    """Episodios con CERO o POCAS vistas (orden del dueño 19/12/2026: «los vídeos con pocas vistas o cero se rehacen»), de menos a más vistas:
+    [(slug, None, vistas)]. Requisitos: tipo jambo, mp4 en la release, sin rehecho previo, `max_vistas` o menos y publicado hace ≥ `min_dias`."""
+    c = cfg.get("sin_vistas") if isinstance(cfg.get("sin_vistas"), dict) else {}
+    if not c.get("activo", True):
+        return []
+    maximo = int(c.get("max_vistas", 50))
+    out, vistos = [], set()
+    for p in (datos or {}).get("piezas") or []:
+        slug = str(p.get("slug") or "")
+        v = p.get("vistas")
+        if slug in vistos or not re.match(r"\d{3}_jambo_", slug) or slug in hechos or (slug + ".mp4") not in assets:
+            continue
+        if v is None or int(v) > maximo:
+            continue
+        vistos.add(slug)
+        out.append((slug, None, int(v)))
+    out.sort(key=lambda x: (x[2], x[0]))
+    return out
+
+
+def variante(slug):
+    """Parámetros de la VARIANTE anti-duplicado de un rehecho (deterministas por episodio): las redes comparan huella visual y de audio, así que el
+    rehecho nunca sale idéntico al original: zoom 3,5-6,4 % con recorte desplazado, color distinto y ritmo 2-4 % más rápido (el audio igual)."""
+    h = int(hashlib.sha256(slug.encode("utf-8")).hexdigest(), 16)
+    return {"zoom": round(1.035 + (h % 30) / 1000.0, 3), "dx": ((h >> 8) % 3) - 1, "dy": ((h >> 12) % 3) - 1,
+            "saturacion": round(1.04 + ((h >> 16) % 7) / 100.0, 2), "brillo": round(((h >> 20) % 5 - 2) / 100.0, 2),
+            "tempo": round(1.02 + ((h >> 24) % 3) / 100.0, 2)}
+
+
+def variar_video(src, dst, slug):
+    """Aplica la variante anti-duplicado con ffmpeg (1080x1920 se conserva) y quita los metadatos. Devuelve los parámetros usados."""
+    import recortes_video as RV
+    v = variante(slug)
+    w, h = RV.W, RV.H
+    zw, zh = int(round(w * v["zoom"] / 2) * 2), int(round(h * v["zoom"] / 2) * 2)
+    x = max(0, min(zw - w, (zw - w) // 2 + v["dx"] * (zw - w) // 4))
+    y = max(0, min(zh - h, (zh - h) // 2 + v["dy"] * (zh - h) // 4))
+    fv = ("[0:v]scale=%d:%d,crop=%d:%d:%d:%d,eq=saturation=%.2f:brightness=%.2f,setpts=PTS/%.2f,setsar=1,format=yuv420p[v];"
+          "[0:a]atempo=%.2f[a]") % (zw, zh, w, h, x, y, v["saturacion"], v["brillo"], v["tempo"], v["tempo"])
+    os.makedirs(os.path.dirname(dst) or ".", exist_ok=True)
+    cmd = ["ffmpeg", "-hide_banner", "-y", "-i", src, "-filter_complex", fv, "-map", "[v]", "-map", "[a]", "-map_metadata", "-1",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+           "-movflags", "+faststart", dst]
+    RV.ejecutar(cmd)
+    return v
 
 
 def formula_para(hechos, cfg, hilo_ok):
@@ -191,13 +241,15 @@ def generar(max_n, simular):
     piezas = ret.get("piezas") or []
     assets = RV.assets_release()
     flops = elegir_flops(piezas, cfg, hechos, assets)
+    sin = elegir_sin_vistas(R.leer_json(SIN_VISTAS, {}) or {}, cfg, hechos, assets)   # 19/12/2026: los de cero o pocas vistas van PRIMERO
+    flops = sin + [f for f in flops if f[0] not in {x[0] for x in sin}]
     pesos = R.pesos_franja(open(R.APRENDIZAJE, encoding="utf-8").read() if os.path.exists(R.APRENDIZAJE) else "")
     existentes, ya_redes = RV.recortes_existentes()
     huecos = R.calendario(ahora, cfg, RV.capitulos_reales(), existentes, pesos)
     n_obj = min(len(huecos), int(max_n or cfg["max_por_ejecucion"]), int(cfg["max_por_ejecucion"]))
     log("Flops con vídeo disponible: %d · huecos libres: %d · se harán hasta %d" % (len(flops), len(huecos), n_obj))
     for slug, se, vistas in flops[:10]:
-        log("  %s · se queda %.1f %% · %d vistas" % (slug, se, vistas))
+        log("  %s · %s · %d vistas" % (slug, ("se queda %.1f %%" % se) if se is not None else "SIN VISTAS", vistas))
     if simular or n_obj <= 0 or not flops:
         return 0
     trabajo = tempfile.mkdtemp(prefix="rehechos_")
@@ -251,6 +303,11 @@ def generar(max_n, simular):
                           "dur": round(total + fin - ini, 2)}
                     medidas = montar_golpe_primero(video, teaser, info["titulo_fijo"], salida, trabajo)
                     rango = [float(x) for x in cfg["formulas"]["golpe_primero"]["duracion_s"]]
+                var = variar_video(salida, os.path.join(trabajo, "var", ident + ".mp4"), slug)   # anti-duplicado: nunca idéntico al original
+                salida = os.path.join(trabajo, "var", ident + ".mp4")
+                extra = {k: v for k, v in medidas.items() if k == "teaser_s"}
+                medidas = RV.medir(salida)
+                medidas.update(extra)
                 if not (rango[0] - 0.5 <= medidas["duracion_s"] <= rango[1] + 0.5 and RV.audio_ok(medidas)
                         and (medidas.get("ancho"), medidas.get("alto")) == (1080, 1920)):
                     raise RuntimeError("medidas fuera de norma: %s" % medidas)
@@ -260,7 +317,7 @@ def generar(max_n, simular):
                     redes = dict(redes, tiktok=False)   # TikTok pide ≤ 25 s: lo cubre expres_directo
                 url = "https://github.com/%s/releases/download/%s/%s.mp4" % (R.REPO, R.RELEASE_VIDEO, ident)
                 post = RV.construir_post(slug, info, esc, tr, cfg, hora, redes, url, ident)
-                post["rehecho"] = {"formula": formula, "episodio": slug, "duracion_s": rango, "se_queda_original_pct": se, "vistas_original": vistas,
+                post["rehecho"] = {"formula": formula, "episodio": slug, "duracion_s": rango, "se_queda_original_pct": se, "vistas_original": vistas, "variante": var,
                                    "hipotesis": cfg["formulas"][formula].get("descripcion", "")}
                 post["formula"] = "Rehecho de El Jambo que sabe · " + formula
                 post["_nota_creador"] = "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs)."

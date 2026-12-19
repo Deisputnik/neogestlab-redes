@@ -54,5 +54,11 @@
     "min_piezas_por_formula": 4,
     "margen_pts": 3.0
   },
-  "_cambio_2026_12_12b": "Orden del dueño: 5 rehechos CADA día, también hoy. separacion_min 100→60, separacion_capitulo_min 40→20 y hora_fin 22:30→23:30 para que quepan 5 entre los capítulos."
+  "_cambio_2026_12_12b": "Orden del dueño: 5 rehechos CADA día, también hoy. separacion_min 100→60, separacion_capitulo_min 40→20 y hora_fin 22:30→23:30 para que quepan 5 entre los capítulos.",
+  "sin_vistas": {
+    "activo": true,
+    "max_vistas": 50,
+    "min_dias": 3
+  },
+  "_cambio_2026_12_19": "Orden del dueño: los vídeos con pocas vistas o cero también se rehacen (datos/sin_vistas.json, primero) y todo rehecho sale con una variante anti-duplicado (zoom, color, ritmo, sin metadatos) para que las redes no lo detecten como el mismo vídeo."
 }

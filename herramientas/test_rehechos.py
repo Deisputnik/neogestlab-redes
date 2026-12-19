@@ -51,6 +51,26 @@ class Teaser(unittest.TestCase):
         self.assertIsNone(RH.teaser_golpe(esc, 40.0, CFG))
 
 
+class SinVistasYVariante(unittest.TestCase):
+    def test_elige_cero_vistas_con_mp4_y_sin_rehecho_previo(self):
+        datos = {"piezas": [{"slug": "581_jambo_bulo", "vistas": 0}, {"slug": "576_jambo_decimo", "vistas": 30},
+                            {"slug": "500_jambo_ya_visto", "vistas": 900}, {"slug": "402_gasto_hormiga_reel", "vistas": 0},
+                            {"slug": "550_jambo_hecho", "vistas": 0}, {"slug": "560_jambo_sin_mp4", "vistas": 0}]}
+        assets = {"581_jambo_bulo.mp4", "576_jambo_decimo.mp4", "500_jambo_ya_visto.mp4", "402_gasto_hormiga_reel.mp4", "550_jambo_hecho.mp4"}
+        r = RH.elegir_sin_vistas(datos, dict(CFG, sin_vistas={"activo": True, "max_vistas": 50}), {"550_jambo_hecho": {}}, assets)
+        self.assertEqual([x[0] for x in r], ["581_jambo_bulo", "576_jambo_decimo"])
+
+    def test_apagado(self):
+        datos = {"piezas": [{"slug": "581_jambo_bulo", "vistas": 0}]}
+        self.assertEqual(RH.elegir_sin_vistas(datos, dict(CFG, sin_vistas={"activo": False}), {}, {"581_jambo_bulo.mp4"}), [])
+
+    def test_variante_determinista_y_distinta_por_episodio(self):
+        self.assertEqual(RH.variante("581_jambo_a"), RH.variante("581_jambo_a"))
+        self.assertNotEqual(RH.variante("581_jambo_a"), RH.variante("582_jambo_b"))
+        v = RH.variante("581_jambo_a")
+        self.assertTrue(1.03 <= v["zoom"] <= 1.07 and 1.02 <= v["tempo"] <= 1.04)
+
+
 class Interruptor(unittest.TestCase):
     def test_publicacion_permitida_con_cfg_explicito_ignora_rehechos(self):
         self.assertFalse(R.publicacion_permitida({"activo": False}))
