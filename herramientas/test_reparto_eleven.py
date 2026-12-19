@@ -28,7 +28,8 @@ class Interruptor(unittest.TestCase):
         self.assertEqual({k: v["id"] for k, v in c["voces"].items()}, {
             "rosa": "CAUZuxZlJAKTgeXNvW7T", "felipe": "9ZO1spxvhrxOOrY16KSJ", "sindy": "lK0ONLTrmcFYJ2Of0rej",
             "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p",
-            "padre": "nMvZRihyU408YNgNXHuX"})   # 10/12/2026: el padre de Rosa (Gaspar)
+            "padre": "nMvZRihyU408YNgNXHuX",   # 10/12/2026: el padre de Rosa (Gaspar)
+            "inspector": "iQXWnPwmu2KxbSS9c8R6"})   # 19/12/2026: el vecino Inspector (Toribio)
 
 
 class Ajustes(unittest.TestCase):
