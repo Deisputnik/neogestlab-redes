@@ -309,7 +309,9 @@ async def main():
                     words = await tts(e["v"], e["h"], path, accion, e.get("emo")); dur = (words[-1]["e"] if words else 1.0) + 0.05
                 voice = {"text": e["v"], "provider": "edge", "speaker": e["h"] or "narrador", "url": path, "duration": dur, "words": words, "offset": 0.05, "tail": 0.12}
             if e["e"] == "cierre":
-                cierre_cast = [{"who": "felipe", "x": 0.3, "expr": "cansado"}, {"who": "neo", "x": 0.72, "expr": "feliz"}]
+                _hab = [x.get("h") for x in ep["escenas"] if x.get("h") not in (None, "neo") and x.get("e") != "pregunta"]   # 19/12/2026: el cierre con el protagonista del capítulo (antes Felipe fijo, aunque no saliera)
+                _prota = max(set(_hab), key=_hab.count) if _hab else "felipe"
+                cierre_cast = [{"who": _prota, "x": 0.3, "expr": "cansado"}, {"who": "neo", "x": 0.72, "expr": "feliz"}]
                 for cc in cierre_cast:
                     if cc["who"] not in vistos: cc["intro"] = True; vistos[cc["who"]] = True
                 scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, "characters": cierre_cast, "shot": "general", "voice": voice,

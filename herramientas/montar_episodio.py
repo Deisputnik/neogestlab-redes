@@ -739,6 +739,10 @@ def main(argv):
         n = siguiente_numero(nombres, reservados)
         nombre = f"{n:03d}_{'sabias_que' if sabias else 'jambo'}_{slug_base(g['slug'])}"[:64].rstrip("_")
         FS.normalizar_padre(escenas)         # 10/12/2026: padre de Rosa (seseo solo suyo, pareja en plano, Rosa detrás)
+        if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: en el sketch, quien habla se ve: Rosa sale delante cuando es su réplica
+            for e in escenas:
+                if isinstance(e, dict) and e.get("h") == "rosa" and isinstance(e.get("cast"), dict):
+                    e.pop("cast")
         FS.cabra_auto(nombre, escenas)       # 10/12/2026: la cabra cruza sola, determinista por id; idempotente (gen_episodios.py repite la llamada)
         carpeta = os.path.join(COLA, nombre)
         dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
