@@ -22,7 +22,7 @@ import guionista_gemini as G  # noqa: E402
 import montar_episodio as M  # noqa: E402
 import protagonista as PR  # noqa: E402
 
-PERSONAJES = {"rosa", "felipe", "sindy", "neo", "jambo", "padre", "conchaqueton", "cliente"}
+PERSONAJES = {"rosa", "felipe", "sindy", "neo", "jambo", "padre", "conchaqueton", "inspector", "cliente"}
 ALIAS = {"concha": "conchaqueton", "concha quetón": "conchaqueton", "conchaquetón": "conchaqueton", "el padre": "padre", "padre de rosa": "padre",
          "el pintas": "jambo", "pintas": "jambo", "piezas": "jambo", "jambo reseco": "jambo", "rosa melano": "rosa", "felipe lotas": "felipe", "sindy entes": "sindy"}
 
@@ -256,14 +256,15 @@ def serie_propia(p):
 
 # Personajes de «El Jambo que sabe» disponibles en CUALQUIER serie propia (ya están dibujados y tienen su voz; en la pantalla Personajes de la serie se pueden pausar o ajustar solo allí).
 # Descripciones breves sacadas de sus fichas (equipo/personajes/*.md); los ajustes del dueño en la serie se suman encima.
-ORIGINALES_SERIE = {
-    "jambo": ("Jambo Reseco, «el Pintas»", "el chungo de poca confianza, con mucho morro; va por la vida diciendo «dame algo, por mis hijos»"),
-    "rosa": ("Rosa Melano", "mujer muy guapa que parece segura y no lo está, con complejos inexistentes; coletilla «¡Cómeme los huevos!»; suele ir con su padre"),
-    "felipe": ("Felipe Lotas", "el empleado cansado que cree saber de todo («eso se arregla con una patada») y quiere que alguien le diga «tenías razón»"),
-    "sindy": ("Sindy Entes", "la empleada que dice lo que piensa a la cara, bajito, pero lo oye todo el bloque; sonríe aunque le falten dientes"),
-    "padre": ("Padre de Rosa", "hombre de unos 60 años, pelo corto y blanco, caprichoso y aficionado al dinero; da consejos que él no aplica; acompaña siempre a Rosa"),
-    "conchaqueton": ("Concha Quetón", "mujer mayor, clienta morosa y tierna; lo deja todo «para la semana que viene» y le cuenta su día a una bolsa de agua caliente llamada Ramón"),
-    "neo": ("Neo", "la IA de la casa; paciente y seca, contesta con frases breves de máquina"),
+ORIGINALES_SERIE = {   # 19/12/2026 (orden del dueño: «ponme todos los personajes con su rol existente»): roles vigentes de equipo/guionista_claude/reparto.md
+    "jambo": ("El Nene (Jambo Reseco)", "parece el tonto del barrio y es el más listo: sus «negocios» torpes le salen mejor de lo que nadie ve; entra con «¡Qué pasa, loco!»; «Dame algo, por mis hijos»; enamorado de Rosa (sutil); cierra con un «¿Sabías que…?» absurdo pero cierto, en susurro"),
+    "rosa": ("Rosa Melano", "muy guapa, un poco pija, llena de complejos; habla escondida detrás de su padre, que la tiene de chacha; le gusta el Nene y lo niega delante del padre (sutil); chilla aguda cuando discute; «¡Cómeme los huevos!» solo al Nene y muy de vez en cuando"),
+    "felipe": ("Felipe Lotas", "buenísima persona, enterado que sentencia («Lo vi en Tok Tok») y no sabe decir que no: siempre le toman el pelo; desastre con la tecnología; «Te pido disculpas»"),
+    "sindy": ("Sindy Entes", "dice en voz alta lo que nadie se atreve, a la cara y sin filtro; tres dientes menos; siempre con su bolsa de pipas; amiga de Rosa"),
+    "padre": ("Padre de Rosa", "unos 60 años, caprichoso y aficionado al dinero, habla con seseo («eso es del corasón»); compra tonterías en «Papazon»; celoso: no deja que el Nene se acerque a Rosa porque teme quedarse solo y sin quien le hace todo (se nota en la actitud); con el Nene se llaman «nene»"),
+    "conchaqueton": ("Concha Quetón", "señora mayor, siempre con frío, habla con Ramón (su bolsa de agua caliente); lo deja todo «para la semana que viene» y paga tarde; tierna y dramática"),
+    "inspector": ("El Inspector", "el vecino administrador del bloque: calvo, gafas, bigote y corbata; trae la norma, la multa o el trámite y lo aplica al pie de la letra («Normativa, caballero»)"),
+    "neo": ("Neo", "la IA de la casa: culta, seca, literal y el único fino; dice la moraleja crítica con un dato real; nunca grita ni dice tacos"),
 }
 
 
@@ -443,6 +444,51 @@ def episodio_literal(p, job, avisos):
     return ep
 
 
+def sketch_nuevo(p, job, avisos):
+    """FORMATO SKETCH aprobado por el dueño el 19/12/2026 («La bombilla fundida»): las mismas reglas que el guionista del flujo
+    (guionista_claude.brief_sketch + reparto + ejemplo), escrito por Gemini a partir de la idea o el guion del dueño. Sale como texto exacto."""
+    import guionista_claude as GC
+    import sketch_v11 as SK
+    ej = json.load(open(os.path.join(RAIZ, "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
+    reparto = open(os.path.join(RAIZ, "equipo", "guionista_claude", "reparto.md"), encoding="utf-8").read()
+    if p["modo"] == "guion":
+        encargo = ("El dueño YA HA ESCRITO el guion (abajo): RESPETA SUS FRASES y su historia; solo pásalo al esquema (quién habla, emo, set, giro, remate, "
+                   "moraleja y absurdo). Si le falta el final (moraleja de Neo y «¿Sabías que…?» del Nene), añádelo.")
+    else:
+        encargo = "El dueño pide UN sketch a partir de la IDEA de abajo."
+    prompt = ("ENCARGO: escribe UN SKETCH de humor de «El Jambo que sabe» (Short vertical de 45-65 s). Devuelve SOLO un objeto JSON con el esquema del ejemplo.\n"
+              "La noticia es OPCIONAL aquí: si la idea trae una noticia o una cifra real, ponla en \"noticia\" y la moraleja de Neo dice esa cifra; si no, omite \"noticia\" "
+              "y NO inventes cifras reales.\n\n" + GC.brief_sketch() + "\n## REPARTO (solo el carácter de quien sale)\n" + reparto +
+              "\n\n«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector, neo. «set» de estancia: salon3d, cocina3d, dormitorio3d, bano3d, pasillo3d."
+              "\nEJEMPLO VÁLIDO (copia la FORMA, nunca su historia ni sus frases):\n" + json.dumps(ej, ensure_ascii=False) +
+              "\n\n=== ENCARGO DEL DUEÑO (PRIORIDAD MÁXIMA) ===\n" + encargo + "\nAjustes:\n" + ajustes(p) + "\n\n=== TEXTO DEL DUEÑO ===\n" + p["texto"].strip()[:30000] + "\n=== FIN ===\n")
+    def fallos(g):
+        return [m for m in SK.validar(g) if "noticia" not in m and "cifra real" not in m]
+    g = pedir(prompt)
+    f = fallos(g)
+    if f:
+        g2 = pedir(prompt + "\n\nTU PRIMERA VERSIÓN FALLABA EN ESTO (corrígelo y devuelve el sketch entero):\n- " + "\n- ".join(f) + "\n" + json.dumps(g, ensure_ascii=False)[:12000])
+        f2 = fallos(g2)
+        if len(f2) <= len(f):
+            g, f = g2, f2
+    avisos.extend(f"Sketch: {m}" for m in f[:6])
+    esc = [e for e in (g.get("escenas") or []) if isinstance(e, dict) and str(e.get("t") or e.get("v") or "").strip()]
+    if not esc:
+        raise SystemExit("ERROR: el guion devuelto no trae escenas.")
+    q = dict(p, lineas=[{"h": e.get("h"), "v": e.get("t") or e.get("v"), "t": e.get("t") or e.get("v"), "emo": e.get("emo") or "normal", **({"set": e["set"]} if e.get("set") else {})} for e in esc],
+             moraleja=g.get("moraleja") or "", titulo=p.get("titulo") or g.get("titulo_fijo") or "")
+    ep = episodio_literal(q, job, avisos)
+    for e, o in zip(ep["escenas"], esc):   # conserva los tipos del sketch (remate, moraleja, absurdo) para el montaje y el rótulo
+        if o.get("e"):
+            e["e"] = o["e"]
+        if o.get("giro"):
+            e["giro"] = True
+        if o.get("risa"):
+            e["risa"] = True
+    ep["sin_casa"] = True     # plano de la casa solo en los cambios de estancia, nunca al principio
+    return ep
+
+
 def episodio_nuevo(p, job, avisos):
     if serie_propia(p):
         ep = episodio_serie(p, job, avisos)
@@ -456,6 +502,8 @@ def episodio_nuevo(p, job, avisos):
     if sabias:
         prompt = G._prompt_sabias_que(hecho) + "\n\nAJUSTES DEL DUEÑO (no cambian ninguna regla de arriba):\n" + ajustes(p) + \
             "\n\n=== FICHAS DE LOS PERSONAJES ===\n" + fichas(p)
+    elif pre.get("formato") in (None, "", "capitulo") and not (p.get("preset") or {}).get("formato_antiguo"):
+        return sketch_nuevo(p, job, avisos)   # 19/12/2026: el capítulo de El Jambo se escribe en el formato sketch aprobado por el dueño
     else:
         prot = str(pre.get("protagonista") or "").strip().lower()
         if prot in PR.ROTACION:   # el protagonista lo fija el código por número de capítulo (biblia, 14/12/2026): se elige un número cuya rotación sea el pedido

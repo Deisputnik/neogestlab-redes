@@ -14,6 +14,7 @@ sys.argv = [RUTA] + sys.argv[1:]
 
 # voz del borrador del padre: hombre mayor, grave y algo lento (distinta de Felipe y de Jambo). Provisional; el definitivo usa su voz clonada.
 PARCHE = 'VOZ.setdefault("padre", ("es-ES-AlvaroNeural", -10, -16))\n'
+PARCHE += 'VOZ.setdefault("inspector", ("es-MX-JorgeNeural", -4, -6))\nNOMBRES.setdefault("inspector", "El Inspector")\n'   # 19/12/2026: voz gratuita del Inspector en el borrador (el definitivo usa ElevenLabs)
 
 # voces gratuitas elegibles (laboratorio/voces_lab.py): sirven para personajes nuevos y para una línea concreta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

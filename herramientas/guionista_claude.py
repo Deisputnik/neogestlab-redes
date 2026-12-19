@@ -149,6 +149,43 @@ def candidatos_rehacer(k=3):
             break
     return out
 
+
+def brief_sketch():
+    """Secciones 1-3 del encargo (cómo se construye la risa, juegos y tono): las comparten el guionista y el Laboratorio de Vídeo (19/12/2026)."""
+    return """## 1. CÓMO SE CONSTRUYE LA RISA (manda sobre todo lo demás; sale de analizar los sketches en español más vistos y compartidos de las últimas semanas, de 300.000 a 26 millones de vistas, y de la teoría del chiste)
+Un chiste funciona así: la preparación te hace entender la situación de una manera y el remate te obliga a entenderla de OTRA, que también encaja con todo lo dicho. La risa es ese clic. Si no hay clic, no hay chiste, por mucho absurdo que haya.
+- PREMISA que se reconoce en 2 segundos (la compra cada vez más cara, el casero que sube el alquiler, el grupo de la familia).
+- UN JUEGO: una sola regla absurda que sale de la noticia y se SUBE tres veces sin cambiar de regla. 2-3 personajes; Neo solo habla en la moraleja. Cada réplica contesta a la anterior.
+- GIRO = REVELACIÓN o INVERSIÓN, antes del remate: algo que estaba delante todo el rato cambia el sentido de lo anterior (el que vendía el oro era el que lo había comprado barato; el que impone la norma acaba sufriéndola; el que se quejaba lo hace peor). Siémbralo antes sin que se note: sorprendente pero inevitable.
+- REMATE (≤16 palabras, lo dice quien tenga la gracia): un golpe CONCRETO (cifra, objeto, consecuencia) que da una vuelta más o deja en evidencia a alguien. Nunca expliques el chiste. Después solo van la moraleja de Neo y el «¿Sabías que…?» del Nene (ver FINAL).
+- PROHIBIDO como remate: preguntas absurdas («¿si alquilo mi sombra pago comunidad?»), juegos de palabras flojos, frases que resumen lo que ya se ha visto («Felipe paga por su puerta»).
+- PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
+- PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
+- Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 65-120 palabras.
+- DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
+- FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
+- ROLLITO SUTIL NENE-ROSA: si salen los dos, un detalle pequeño (una mirada, un regalo de nada, Rosa dulce cuando el padre no mira) y el padre, celoso, en medio. Sutil: nunca el tema del capítulo.
+- DISCUSIONES (orden del dueño 19/12/2026): cuando discuten, GRITAN: pon "emo": "grita" en esas réplicas (o "enfado" si es rabia contenida). El montaje las hace gritar de verdad. Neo nunca grita.
+- REGISTRO (orden del dueño, vigente desde el 22/11): todos hablan MAL, como en la calle: tacos y vulgarismos naturales (joder, coño, hostia, cojones, me cago en…, puto, chaval), al menos 3 repartidos. Es cambiar palabras finas por las de la calle sin perder la coherencia. Neo es el ÚNICO fino. Prohibidos los insultos contra colectivos (origen, orientación, discapacidad).
+- FINAL (orden del dueño 19/12/2026): 1) "remate": el golpe, lo dice quien tenga la gracia (≤16 palabras), idealmente una INVERSIÓN: la solución del problema se convierte en otro problema igual (la bombilla arreglada = «reforma», otra subida). 2) "moraleja": Neo, fino, con la cifra real de la noticia y la crítica en una frase (≤22 palabras). 3) "absurdo": el Nene cierra con «¿Sabías que…?» de un dato ABSURDO PERO CIERTO contado como un GRAN SECRETO, en susurro (modelo: «¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la piscina del Titanic sigue llena de agua?»). Sin guiño ni coletilla después: el dato solo, y se acaba (≤20 palabras). Ejemplo completo: equipo/guionista_claude/borradores/2026-12-19_prueba_bombilla.json.
+
+## 2. JUEGOS QUE YA FUNCIONAN (para llevar la noticia al absurdo)
+1. Lo caro tratado como lujo: lo básico (patatas, pisos, luz) se tasa, se empeña o se custodia como joyas.
+2. Trámite absurdo en casa: la burocracia de la noticia aplicada a un favor doméstico (cita previa para el baño).
+3. El negocio imposible: el Nene hace negocio con el problema de la noticia y la gente paga.
+4. El experto falso: alguien explica la noticia con seguridad total y todo sale al revés (Felipe «lo vi en Tok Tok»).
+5. La regla al pie de la letra: alguien cumple la nueva norma de forma literal hasta el absurdo.
+6. El cambio de papeles: el que se quejaba de la noticia acaba haciendo lo mismo, pero peor.
+7. La verdad incómoda: alguien dice en voz alta lo que la noticia significa de verdad (Sindy) y nadie sabe dónde meterse.
+Títulos que mejor funcionan: «CUANDO…» + momento cotidiano concreto («CUANDO LA PATATA CUESTA MÁS QUE EL ORO»).
+
+## 3. TONO
+Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, trámites, consumo, vecindad, dinero), contra la situación y el poder, nunca contra colectivos ni víctimas. El Nene parece el tonto y es el más listo. Español de calle de España; lo entiende un chaval de 12 años sin haber visto la serie. Sin marcas, partidos, sustancias ni personas reales.
+
+"""
+
+
 def preparar(n=None, rehacer=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
     pausa = os.path.join(RAIZ, "equipo", "control", "GUIONISTA_CLAUDE_PAUSADO")
@@ -194,39 +231,7 @@ Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente cono
 - Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. La moraleja de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
 - La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
 
-{bloque_rehacer}## 1. CÓMO SE CONSTRUYE LA RISA (manda sobre todo lo demás; sale de analizar los sketches en español más vistos y compartidos de las últimas semanas, de 300.000 a 26 millones de vistas, y de la teoría del chiste)
-Un chiste funciona así: la preparación te hace entender la situación de una manera y el remate te obliga a entenderla de OTRA, que también encaja con todo lo dicho. La risa es ese clic. Si no hay clic, no hay chiste, por mucho absurdo que haya.
-- PREMISA que se reconoce en 2 segundos (la compra cada vez más cara, el casero que sube el alquiler, el grupo de la familia).
-- UN JUEGO: una sola regla absurda que sale de la noticia y se SUBE tres veces sin cambiar de regla. 2-3 personajes; Neo solo dice el remate. Cada réplica contesta a la anterior.
-- GIRO = REVELACIÓN o INVERSIÓN, justo antes del remate: algo que estaba delante todo el rato cambia el sentido de lo anterior (el que vendía el oro era el que lo había comprado barato; el que impone la norma acaba sufriéndola; el que se quejaba lo hace peor). Siémbralo antes sin que se note: sorprendente pero inevitable.
-- REMATE (la última frase del vídeo, Neo, ≤16 palabras): un golpe CONCRETO (cifra real, objeto, consecuencia) que da una vuelta más o deja en evidencia a alguien. Después del remate NO HAY NADA: ni moraleja hablada (va en "moraleja", sale como rótulo) ni pregunta. Nunca expliques el chiste.
-- PROHIBIDO como remate: preguntas absurdas («¿si alquilo mi sombra pago comunidad?»), juegos de palabras flojos, frases que resumen lo que ya se ha visto («Felipe paga por su puerta»), moralejas habladas.
-- PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
-- PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
-- Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
-- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 65-120 palabras.
-- DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
-- FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
-- ROLLITO SUTIL NENE-ROSA: si salen los dos, un detalle pequeño (una mirada, un regalo de nada, Rosa dulce cuando el padre no mira) y el padre, celoso, en medio. Sutil: nunca el tema del capítulo.
-- DISCUSIONES (orden del dueño 19/12/2026): cuando discuten, GRITAN: pon "emo": "grita" en esas réplicas (o "enfado" si es rabia contenida). El montaje las hace gritar de verdad. Neo nunca grita.
-- REGISTRO (orden del dueño, vigente desde el 22/11): todos hablan MAL, como en la calle: tacos y vulgarismos naturales (joder, coño, hostia, cojones, me cago en…, puto, chaval), al menos 3 repartidos. Es cambiar palabras finas por las de la calle sin perder la coherencia. Neo es el ÚNICO fino. Prohibidos los insultos contra colectivos (origen, orientación, discapacidad).
-- FINAL (orden del dueño 19/12/2026): 1) "remate": el golpe, lo dice quien tenga la gracia (≤16 palabras), idealmente una INVERSIÓN: la solución del problema se convierte en otro problema igual (la bombilla arreglada = «reforma», otra subida). 2) "moraleja": Neo, fino, con la cifra real de la noticia y la crítica en una frase (≤22 palabras). 3) "absurdo": el Nene cierra con «¿Sabías que…?» de un dato ABSURDO PERO CIERTO contado como un GRAN SECRETO, en susurro (modelo: «¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la piscina del Titanic sigue llena de agua?»). Sin guiño ni coletilla después: el dato solo, y se acaba (≤20 palabras). Ejemplo completo: equipo/guionista_claude/borradores/2026-12-19_prueba_bombilla.json.
-- El Nene puede soltar un «¿Sabías que…?» absurdo pero real DENTRO del sketch si sirve al juego (una obviedad contada como misterio: «¿sabías que la piscina del Titanic sigue llena de agua?»), nunca al final.
-
-## 2. JUEGOS QUE YA FUNCIONAN (para llevar la noticia al absurdo)
-1. Lo caro tratado como lujo: lo básico (patatas, pisos, luz) se tasa, se empeña o se custodia como joyas.
-2. Trámite absurdo en casa: la burocracia de la noticia aplicada a un favor doméstico (cita previa para el baño).
-3. El negocio imposible: el Nene hace negocio con el problema de la noticia y la gente paga.
-4. El experto falso: alguien explica la noticia con seguridad total y todo sale al revés (Felipe «lo vi en Tok Tok»).
-5. La regla al pie de la letra: alguien cumple la nueva norma de forma literal hasta el absurdo.
-6. El cambio de papeles: el que se quejaba de la noticia acaba haciendo lo mismo, pero peor.
-7. La verdad incómoda: alguien dice en voz alta lo que la noticia significa de verdad (Sindy) y nadie sabe dónde meterse.
-Títulos que mejor funcionan: «CUANDO…» + momento cotidiano concreto («CUANDO LA PATATA CUESTA MÁS QUE EL ORO»).
-
-## 3. TONO
-Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, trámites, consumo, vecindad, dinero), contra la situación y el poder, nunca contra colectivos ni víctimas. El Nene parece el tonto y es el más listo. Español de calle de España; lo entiende un chaval de 12 años sin haber visto la serie. Sin marcas, partidos, sustancias ni personas reales.
-
-## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
+{bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
 {tabla}
 
 ## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste)
