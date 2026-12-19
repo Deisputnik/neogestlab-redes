@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Pieza excelente de la serie '¿Sabías que?'. Cumple rigurosamente con la verificación de la patente, fuentes oficializadas, apertura en frío, risas con mecanismo claro, remate de Neo con 'Sin créditos de uso.' y el branding kit 2026.",
+  "comentario": "Pieza excelente del formato '¿Sabías que?'. Cumple con la verificación de la patente (EE.UU. 5.255.452), fuentes oficiales citadas en post.json, apertura en frío, risas con mecanismos de humor claros, remate de Neo con 'Sin créditos de uso.' y la tarjeta de cierre con el logo oficial 2026.",
   "risas_detectadas": [
     {
       "frase": "Vamos, que esa inclinación tan mítica era puro truco de ferretería.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el segundo cero planteando la curiosidad sobre si Michael Jackson bailaba con clavos."
+    "por_que": "Abre en el segundo cero planteando la pregunta de curiosidad sobre los clavos en los zapatos de Michael Jackson."
   },
-  "fecha": "2026-12-19T14:10:01Z",
+  "fecha": "2026-12-19T14:21:11Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-19T14:14:13+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-19T14:14:13+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-19T14:14:13+00:00"
+  }
 }
