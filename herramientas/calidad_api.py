@@ -609,12 +609,34 @@ def _guardar_en_stash(pid, datos, video):
     _escribir_json_atomico(os.path.join(STASH, "piezas", pid + ".json"), {"calidad": datos, "video_externo": video})
 
 
+
+PATRON_DESCUADRE_VOZ = re.compile(r"faltan \[|sobran \[|voz distinta del guion|descuadre", re.I)
+
+
+def control_audio_rehecho(post, control):
+    """19/12/2026: un rehecho o recorte es un corte de un vídeo YA validado y publicado; su control_audio se mide contra el guion completo
+    del original, así que el descuadre de palabras (faltan/sobran) es un falso positivo. Se quitan SOLO esos bloqueos; el resto cuenta."""
+    if not isinstance(control, dict) or not isinstance(post, dict):
+        return control
+    if not (post.get("rehecho") or post.get("tipo") == "recorte"):
+        return control
+    bl = [str(b) for b in (control.get("bloqueos") or [])]
+    quedan = [b for b in bl if not PATRON_DESCUADRE_VOZ.search(b)]
+    if len(quedan) == len(bl):
+        return control
+    c = dict(control)
+    c["bloqueos"] = quedan
+    c["_nota_rehecho"] = "descuadre de voz contra el guion completo ignorado: es un corte de un vídeo ya validado (19/12/2026)"
+    if not quedan:
+        c["aprobado"] = True
+    return c
+
 def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
     pdir = os.path.join(COLA, pid)
     post = _leer_json(os.path.join(pdir, "post.json")) or {}
     cal_anterior = _leer_json(os.path.join(pdir, "calidad.json"))
     guion = _leer_json(os.path.join(pdir, "guion.json")) or _leer_json(os.path.join(pdir, "spec.json"))
-    control_audio = _leer_json(os.path.join(pdir, "control_audio.json"))
+    control_audio = control_audio_rehecho(post, _leer_json(os.path.join(pdir, "control_audio.json")))
     eps = _leer_json(os.path.join(pdir, "eps.json"))
     jambo = _es_jambo(pid, post)
     faltas = vg.comprobaciones_pieza(guion, eps, post) if jambo else []

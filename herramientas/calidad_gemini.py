@@ -405,7 +405,7 @@ def evaluar_pieza(cliente, sistema, pid, inspeccionar=None, limite=None):
     post = CA._leer_json(os.path.join(pdir, "post.json")) or {}
     cal_anterior = CA._leer_json(os.path.join(pdir, "calidad.json"))
     guion = CA._leer_json(os.path.join(pdir, "guion.json")) or CA._leer_json(os.path.join(pdir, "spec.json"))
-    control = CA._leer_json(os.path.join(pdir, "control_audio.json"))
+    control = CA.control_audio_rehecho(post, CA._leer_json(os.path.join(pdir, "control_audio.json")))   # 19/12/2026
     eps = CA._leer_json(os.path.join(pdir, "eps.json"))
     res = {"pid": pid, "escrito": False, "resumen": "", "respaldo": True}
 

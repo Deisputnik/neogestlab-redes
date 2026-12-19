@@ -121,7 +121,7 @@ Antes de escribir cada guion, escribe en una frase causal («X quiere/le cobran 
 
 ## 2. FORMA FIJA DEL EPISODIO (9-11 escenas)
 gancho (≤8 palabras, ya en mitad del lío, una pregunta de culpa, cifra, cobro o acusación; sin saludo) → 5-8 "gag" que escalan (el primero con risa antes de ~36 palabras de voz) → "remate" de Neo → "cierre" de Neo (la enseñanza en una línea, sin la palabra «moraleja»).
-- Voz total entre 80 y 116 palabras (con la pregunta final, ≤135). Recorta golpes antes que alargar.
+- Voz total entre 80 y 108 palabras (con la pregunta final, ≤126; más se pasa de 70 s). Recorta golpes antes que alargar.
 - Sin saludos, sin explicar el chiste dentro de la réplica. «h» solo: rosa, felipe, sindy, neo, conchaqueton, jambo, padre. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado (no más de la mitad «normal»).
 - Cambia de estancia al menos una vez (campo "set" en esa escena) con otro grupo en "p". Estancias: salon2, cocina2, portal, terraza, dormitorio, bar, calle, salon3d, cocina3d, dormitorio3d, bano3d, pasillo3d (3D en uno de cada dos).
 - Salen TODOS y hablan al menos una vez. El protagonista (tabla) habla ≥3 veces y nunca menos que otro; los demás aportan una pieza del MISMO lío desde su carácter ("aporta"). Rosa hasta 3 réplicas si no es la protagonista; el padre 2 (3-4 si lo protagoniza él).

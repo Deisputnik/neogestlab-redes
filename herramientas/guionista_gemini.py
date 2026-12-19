@@ -241,6 +241,7 @@ ARCO = os.path.join(RAIZ, "equipo", "arco_diciembre.md")
 MEMORIA_SERIE = os.path.join(RAIZ, "equipo", "memoria_serie.json")
 GUIONES_DIR = os.path.dirname(PENDIENTES)
 MAX_PALABRAS_PREGUNTA, MAX_PALABRAS_RESPUESTA_NEO, MAX_TOTAL_PALABRAS = 28, 8, 135   # total = voz del episodio + pregunta + respuesta (≈ 70 s)
+MAX_PALABRAS_VOZ_V10, MAX_TOTAL_PALABRAS_V10 = 108, 126   # 19/12/2026: guiones v10 con el reparto de ElevenLabs: 115 palabras duraron 72,2 s (cap. 198)
 PATRON_RESPUESTA_NEO = re.compile(r"(sin datos|datos insuficientes|no hay datos|no dispongo|no tengo datos|no tengo (la )?respuesta|esa no|no la resuelvo|no lo resuelvo|no puedo resolver|no (se )?puede resolver|indeterminad)", re.I)
 PATRON_PREGUNTA_VETADA = FS.PATRON_VETADO   # una sola definición (formato_serie.py)
 COLETILLAS_FIJAS = ("jambo", "conchaqueton", "felipe", "rosa")   # 10/12/2026: coletillas fijas por orden del dueño (Felipe «Lo vi en Tok Tok», Rosa «¡Cómeme los huevos!»): repetirlas no es un fallo
@@ -514,8 +515,9 @@ def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
     # --- voz total con la pregunta (≤ 70 s)
     voz = sum(_palabras(e.get("t")) for e in escenas)
     extra = _palabras((pe or {}).get("texto")) + _palabras((pe or {}).get("respuesta_neo")) if isinstance(pe, dict) else 0
-    if voz + extra > MAX_TOTAL_PALABRAS:
-        m.append(f"{voz + extra} palabras de voz con la pregunta final (máx {MAX_TOTAL_PALABRAS} para no pasar de 70 s): recorta golpes")
+    tope_total = MAX_TOTAL_PALABRAS_V10 if ep.get("_guion_v10") else MAX_TOTAL_PALABRAS
+    if voz + extra > tope_total:
+        m.append(f"{voz + extra} palabras de voz con la pregunta final (máx {tope_total} para no pasar de 70 s): recorta golpes")
     # --- coletillas por personaje
     col = ep.get("coletillas")
     por_quien = {q: [str(e.get("t", "")) for e in escenas if e.get("h") == q] for q in PERSONAJES_COLETILLA}
@@ -1578,8 +1580,9 @@ def _validar(ep, final_antiguo_ok=False):
     if not (MIN_GAGS <= len(gags) <= MAX_GAGS):
         motivos.append(f"{len(gags)} golpes de escalada (deben ser entre {MIN_GAGS} y {MAX_GAGS})")
     voz = sum(len(str(e.get("t", "")).split()) for e in escenas)
-    if escenas and not (MIN_PALABRAS_VOZ <= voz <= MAX_PALABRAS_VOZ):
-        motivos.append(f"{voz} palabras de voz en total (deben ser entre {MIN_PALABRAS_VOZ} y {MAX_PALABRAS_VOZ} para durar 45-70 s)")
+    max_voz = MAX_PALABRAS_VOZ_V10 if ep.get("_guion_v10") else MAX_PALABRAS_VOZ
+    if escenas and not (MIN_PALABRAS_VOZ <= voz <= max_voz):
+        motivos.append(f"{voz} palabras de voz en total (deben ser entre {MIN_PALABRAS_VOZ} y {max_voz} para durar 45-70 s)")
     if escenas and not any(e.get("h") == "jambo" for e in escenas):
         motivos.append("Jambo Reseco no dice ninguna réplica (debe salir siempre, al menos un golpe suyo)")
     _normalizar_escenas(escenas)
