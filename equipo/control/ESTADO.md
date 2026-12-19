@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 02:28 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-19 02:30 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,13 +7,12 @@
 | 655_jambo_balcon_web_bulos | sin_nota | Calidad | 13.0 | R2 |
 | rec580_gp0_rebajas_precio_de_antes | sin_nota | Calidad | 14.6 | R2 |
 | 656_jambo_derrama_cafe_devuelto | sin_nota | Calidad | 16.2 | R2 |
-| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 18.0 | R4 |
+| 657_jambo_resenas_papazon_casa | sin_render | Supervisor | 18.0 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-19T02:30:14Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-18T18:10:53Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-18T19:48:32Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-18T20:12:41Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-18T20:12:41Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -23,6 +22,7 @@
 - 2026-12-19T00:28:35Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T00:28:35Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T01:35:15Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-19T02:30:14Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-12T15:10:25Z · 599_jambo_wifi_comunitario_antena_balcon · episodio sin vídeo tras 4.1 días desde su primera hora (tope 4 días)
