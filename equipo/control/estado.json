@@ -1,25 +1,10 @@
 {
- "hora_utc": "2026-12-19 02:43 UTC",
+ "hora_utc": "2026-12-19 05:03 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 9 min (mínimo 25))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 95 min (mínimo 120))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-18T19:48:32Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "633_jambo_radiadores_precintados_calefaccion"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-18T20:12:41Z",
+   "hora": "2026-12-19T05:03:01Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -27,6 +12,21 @@
    ],
    "resultado": "lanzado"
   },
+  {
+   "hora": "2026-12-19T05:03:01Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 4 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-18T20:12:41Z",
    "regla": "R13",
@@ -101,6 +101,24 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T05:03:01Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-19T05:03:01Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 4 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 15.9,
+   "horas_para_salir": 13.6,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -120,8 +138,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 17.8,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 15.4,
+   "motivo": "renderizada hace 2.3 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -471,10 +489,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-19T01:35:15Z",
   "R7:render_episodios.yml": "2026-12-17T03:29:31Z",
-  "R8:guionista_gemini.yml": "2026-12-19T02:30:14Z",
+  "R8:guionista_gemini.yml": "2026-12-19T05:03:01Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-18T10:11:07Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-19T00:28:35Z"
+  "R13:render_rehechos.yml": "2026-12-19T05:03:01Z"
  }
 }
