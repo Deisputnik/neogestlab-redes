@@ -1,7 +1,7 @@
 {
- "hora_utc": "2026-12-18 23:54 UTC",
+ "hora_utc": "2026-12-19 00:19 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
@@ -100,58 +100,10 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "624_jambo_basura_chat_comunidad",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 1,
-   "horas_para_salir": 31.6,
-   "motivo": "V8 R1 (gancho en segundo cero) sigue sin corregirse: la primera frase en voz es '¡Subieron una foto de nuestra basura al",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "627_jambo_chat_vecinos_multa_emojis",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 1,
-   "horas_para_salir": 55.6,
-   "motivo": "Fallo de control de audio: la transcripción de Whisper detecta que la voz pronuncia 'Neo y Slab' en lugar de 'Neogest La",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "629_jambo_oferta_fibra_router_permanencia",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 1,
-   "horas_para_salir": 68.6,
-   "motivo": "GANCHO (R1, bloque V8 bloqueante): la primera frase '¡Ochenta euros! ¡Prometieron un router gratis!' sigue siendo una qu",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "632_jambo_ayuda_infancia_hijo_prestado",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 0,
-   "horas_para_salir": 79.6,
-   "motivo": "DURACIÓN: 76.9 s, por encima del límite de 45-70 s del formato vigente de El Jambo (v11, DIRECTIVA §5). No es un recorte",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "651_jambo_taller_fusible_estafa",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 0,
-   "horas_para_salir": 87.6,
-   "motivo": "Incumple el gancho en el segundo cero (R1 / V8): la primera frase arranca con un saludo ('¡Qué pasa, loco!') y anunciand",
-   "regla": "ninguna"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 5,
-  "por_tipo": {
-   "rechazada": 5
-  },
+  "paradas": 0,
+  "por_tipo": {},
   "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
@@ -161,7 +113,7 @@
   "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 8,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
   "montadas": []
  },
