@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-19 12:00 UTC",
+ "hora_utc": "2026-12-19 12:01 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-19T12:00:02Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "659_jambo_subarriendo_hasta_el_felpudo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -125,7 +115,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 6.7,
+   "horas_para_salir": 6.6,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -163,7 +153,7 @@
   "aprobadas": 1
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
   "montadas": []
  },
