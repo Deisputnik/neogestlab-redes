@@ -2296,3 +2296,5 @@ Puntos clave:
 2026-12-19 12:11 UTC · Calidad (API) · evaluadas 1 piezas: 659_jambo_subarriendo_hasta_el_felpudo rechazada (75) [respaldo Gemini]: MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md) | V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo) | V7 FAVORITO: falta gancho_favorito (pregunta de 6-30 palabras para elegir personaje preferido) | V6 COLETIL · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-19 12:50 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-19 · Guionista Claude · cap. 202 «CUANDO TE ATIENDEN EN TRES MINUTOS Y NADA MÁS» (Sindy; noticia: ley atención al cliente, Xataka 13/12): crítico 90/120 PASA. Cap. 203 (Concha, rehecho de 581) descartado: 81/120 tras 2 vueltas, no guardado.
+2026-12-19 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 2 sin render todavía) · nada
+2026-12-19 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 2 sin render todavía) · nada
