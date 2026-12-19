@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-19 08:00 UTC",
+ "hora_utc": "2026-12-19 08:27 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1113 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1140 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -108,19 +107,19 @@
  "atascos": [
   {
    "pieza": "658_jambo_ascensor_con_anuncios",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 7.5,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 7.0,
+   "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
+   "regla": "ninguna"
   },
   {
    "pieza": "656_jambo_derrama_cafe_devuelto",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 10.7,
+   "horas_para_salir": 10.2,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "ninguna"
   },
@@ -129,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 12.5,
+   "horas_para_salir": 12.0,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
@@ -137,10 +136,9 @@
  "piezas": {
   "paradas": 3,
   "por_tipo": {
-   "rechazada": 2,
-   "sin_nota": 1
+   "rechazada": 3
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
