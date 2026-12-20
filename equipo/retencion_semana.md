@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 20/12/2026 22:54 UTC · fuente: YouTube Analytics API · 80 piezas con retención de 234 publicadas (excluidas: 0).
+Generado 20/12/2026 23:01 UTC · fuente: YouTube Analytics API · 80 piezas con retención de 234 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - protagonista = «jambo»: retención a los 3 s 110.3% frente a 106.7% en el resto (+3.6; N=11 vs 52; N aceptable; dentro del ruido) → repetirlo.
