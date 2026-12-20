@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-20 15:20 UTC",
+ "hora_utc": "2026-12-20 15:51 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-20T15:51:10Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T10:47:54Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec565_gp1_decimo_gordo_compartido_lavadora"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T11:10:31Z",
    "regla": "R1",
@@ -104,6 +104,15 @@
     "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T15:51:10Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -114,7 +123,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -2.7,
+   "horas_para_salir": -3.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -133,7 +142,7 @@
   "aprobadas": 5
  },
  "cola": {
-  "neo_futuros": 3,
+  "neo_futuros": 2,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -461,7 +470,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T14:53:30Z",
+  "R1:render_piezas.yml": "2026-12-20T15:51:10Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T14:10:29Z",
