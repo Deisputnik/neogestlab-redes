@@ -1,20 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 13:10 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-20 13:13 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -0.5 | R1 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -0.6 | R1 |
 | rec578_ex1_piso_turistico_tercero | sin_nota | Calidad | 0.3 | R2 |
 | rec562_ex1_termostato_grados_congelados | sin_nota | Calidad | 3.9 | R2 |
 | rec565_gp1_decimo_gordo_compartido_lavadora | sin_nota | Calidad | 9.3 | R2 |
 | rec588_ex1_permanencia_trampa_baja_imposible | sin_nota | Calidad | 19.3 | R2 |
 | rec602_gp1_tupper_con_pasaporte | sin_nota | Calidad | 22.4 | R2 |
-| rec590_ex1_cobro_misterioso_plataforma | sin_render | Supervisor | 27.9 | R4 |
+| rec569_ex1_baliza_v16_coche | sin_nota | Calidad | 24.9 | R2 |
+| rec590_ex1_cobro_misterioso_plataforma | sin_nota | Calidad | 27.9 | R2 |
 | rec601_ex1_embargo_bocadillo_nomina | sin_render | Supervisor | 33.3 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-20T13:10:56Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T08:53:34Z · R10 · lanzar aprendizaje.yml · lanzado
