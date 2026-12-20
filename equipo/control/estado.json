@@ -1,20 +1,13 @@
 {
- "hora_utc": "2026-12-20 09:10 UTC",
+ "hora_utc": "2026-12-20 09:16 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [
-  {
-   "hora": "2026-12-20T09:10:52Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "ÁMBAR",
+ "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 1 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 6 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -111,11 +104,78 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "rec560_ex1_paquete_firmado_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 2.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec567_ex1_decimo_loteria_compartido",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 3.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "814_medicator_pastilla_de_hoy",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 3.4,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  },
+  {
+   "pieza": "rec578_ex1_piso_turistico_tercero",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 4.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "664_jambo_quien_calla_acepta",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 6.2,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec562_ex1_termostato_grados_congelados",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 7.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec565_gp1_decimo_gordo_compartido_lavadora",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 13.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 7,
+  "por_tipo": {
+   "sin_nota": 1,
+   "sin_render": 6
+  },
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -124,7 +184,7 @@
   "aprobadas": 6
  },
  "cola": {
-  "neo_futuros": 3,
+  "neo_futuros": 2,
   "guiones_pendientes": 0,
   "montadas": []
  },

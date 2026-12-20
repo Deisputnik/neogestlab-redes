@@ -1,13 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 09:10 UTC · semáforo: VERDE · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-20 09:16 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| rec560_ex1_paquete_firmado_portal | sin_render | Supervisor | 2.2 | R4 |
+| rec567_ex1_decimo_loteria_compartido | sin_render | Supervisor | 3.2 | R4 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | 3.4 | R1 |
+| rec578_ex1_piso_turistico_tercero | sin_render | Supervisor | 4.2 | R4 |
+| 664_jambo_quien_calla_acepta | sin_nota | Calidad | 6.2 | R2 |
+| rec562_ex1_termostato_grados_congelados | sin_render | Supervisor | 7.8 | R4 |
+| rec565_gp1_decimo_gordo_compartido_lavadora | sin_render | Supervisor | 13.2 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-20T09:10:52Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T00:48:59Z · R4 · lanzar ciclo.yml · lanzado
@@ -40,7 +46,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-21 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.62 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.61 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
