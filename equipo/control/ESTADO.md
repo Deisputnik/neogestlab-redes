@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 23:26 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-20 23:27 UTC · semáforo: VERDE · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | aprobada_vencida | Supervisor | -10.8 | ninguna |
+| (ninguna) | | | | |
 
 ## Acciones de esta pasada
 - (ninguna)

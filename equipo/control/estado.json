@@ -1,7 +1,7 @@
 {
- "hora_utc": "2026-12-20 23:26 UTC",
+ "hora_utc": "2026-12-20 23:27 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
@@ -103,29 +103,17 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "814_medicator_pastilla_de_hoy",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -10.8,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "aprobada_vencida": 1
-  },
+  "paradas": 0,
+  "por_tipo": {},
   "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 2
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 0,
