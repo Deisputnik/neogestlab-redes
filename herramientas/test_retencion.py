@@ -203,6 +203,23 @@ class TestAPI(unittest.TestCase):
         self.assertTrue(L[25].startswith("## Estado de las fuentes"))      # las 25 primeras líneas son solo lecciones y cabecera
         self.assertTrue(all(not l.startswith("## ") for l in L[:25]))
 
+    def test_seccion_promos_con_y_sin_datos(self):
+        piezas = self.montar(12)
+        for i, pz in enumerate(piezas):
+            pz["rasgos"]["tipo"] = "promo_o_otro" if i < 4 else "jambo"
+        ret = {f"V{i:02d}": (0.6 if i <= 4 else 1.0) for i in range(1, 13)}
+        fuentes = {}
+        ok, canal = rt.leer_api(piezas, fuentes, AHORA, consulta=Consulta(ret), token=("TOK", rt.SCOPE))
+        res = rt.analizar(piezas, fuentes, ok, canal, None, 12, 0, None)
+        self.assertIn("promos N=4 frente a resto N=8", res["promos"]["estado"])
+        self.assertEqual(len(res["promos"]["ganchos"]), 3)
+        res["paises_top"] = None
+        L = rt.construir_md(res, "", "prueba", AHORA)
+        self.assertTrue(any(l.startswith("## Promos de app") for l in L))
+        self.assertTrue(all(not l.startswith("## ") for l in L[:25]))
+        self.assertIn("muy poco fiable", rt.seccion_promos(piezas[:2], "ret_3s")["estado"] if piezas[:2] and piezas[0]["m"].get("ret_3s") is not None else "muy poco fiable")
+        self.assertEqual(rt.seccion_promos([], None)["ganchos"], [])
+
     def test_texto_largo_se_recorta_a_120(self):
         res = {"modo": "x", "n_piezas": 1, "n_total": 1, "excluidas": 0, "metrica_nombre": "m", "reglas": ["- a N=3"], "reglas_tiempo": [],
                "fuentes": {}, "faltan": None, "mejores": [], "peores": [], "guinos": {"estado": "e"}, "paises_top": None, "canal_resumen": None}

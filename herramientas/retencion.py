@@ -569,6 +569,14 @@ def construir_md(res, texto_llm, nota_llm, ahora):
         L.append("Mejores: " + " · ".join(f"«{x['titulo'][:40]}» {x['valor']}" + (f" (caída máx. a los {x['caida_max_t_s']} s)" if x.get("caida_max_t_s") else "") for x in mj))
         if pj:
             L.append("Peores: " + " · ".join(f"«{x['titulo'][:40]}» {x['valor']}" + (f" (caída máx. a los {x['caida_max_t_s']} s)" if x.get("caida_max_t_s") else "") for x in pj))
+    pr = res.get("promos")
+    if pr:
+        L.append("## Promos de app (para el productor del hueco de 13:40)")
+        L.append(f"Retención de las promos: {pr['estado']}. Copiar el gancho de las que más retienen, no el de las que menos.")
+        if pr.get("ganchos"):
+            L.append("Ganchos del resto que más retienen (copiar la situación del fotograma 0, con datos reales de la app): " + " · ".join(f"«{x['titulo'][:40]}» {x['valor']}" for x in pr["ganchos"]))
+        if pr.get("promos"):
+            L.append("Promos que mejor han retenido: " + " · ".join(f"«{x['titulo'][:40]}» {x['valor']}" for x in pr["promos"]))
     g = res["guinos"]
     L.append("## Guiños a países (`guino_pais`)")
     L.append(g["estado"])
@@ -605,6 +613,24 @@ def resumen_canal(canal, studio):
     return None
 
 
+def seccion_promos(piezas, metrica):
+    """Para el productor de promos (hueco 13:40): cuánto retienen las promos frente al resto y qué ganchos del resto retienen más.
+    Solo estadística descriptiva con su N; con N<3 en un lado lo dice y no saca conclusión."""
+    if not metrica:
+        return {"estado": "sin métrica de retención todavía", "promos": [], "ganchos": []}
+    con = [p for p in piezas if p["m"].get(metrica) is not None]
+    promos = [p for p in con if (p["rasgos"] or {}).get("tipo") == "promo_o_otro"]
+    resto = [p for p in con if (p["rasgos"] or {}).get("tipo") != "promo_o_otro"]
+    est = f"promos N={len(promos)} frente a resto N={len(resto)}"
+    if len(promos) < MIN_GRUPO or len(resto) < MIN_GRUPO:
+        return {"estado": est + " (muy poco fiable: hacen falta ≥3 de cada)", "promos": [], "ganchos": []}
+    mp, mr = media([p["m"][metrica] for p in promos]), media([p["m"][metrica] for p in resto])
+    top = sorted(resto, key=lambda p: -p["m"][metrica])[:3]
+    return {"estado": f"{est}: {_r(mp)} en promos frente a {_r(mr)} en el resto ({_r(mp - mr)})",
+            "promos": [{"slug": p["slug"], "titulo": p["titulo"][:60], "valor": _r(p["m"][metrica])} for p in sorted(promos, key=lambda p: -p["m"][metrica])[:3]],
+            "ganchos": [{"slug": p["slug"], "titulo": p["titulo"][:60], "valor": _r(p["m"][metrica])} for p in top]}
+
+
 def analizar(piezas, fuentes, hay_api, canal, studio, n_total, excluidas, faltan):
     metrica, nombre, unidad = elegir_metrica(piezas)
     gs = grupos(piezas, metrica) if metrica else []
@@ -617,7 +643,7 @@ def analizar(piezas, fuentes, hay_api, canal, studio, n_total, excluidas, faltan
     return {"modo": modo, "metrica": metrica, "metrica_nombre": nombre, "unidad": unidad, "n_piezas": con, "n_total": n_total, "excluidas": excluidas,
             "reglas": rg, "reglas_tiempo": rg2, "grupos": gs, "grupos_tiempo": gs2, "mejores": mj, "peores": pj, "fuentes": fuentes, "faltan": faltan,
             "guinos": analisis_guinos([p for p in piezas if p["m"]], metrica) if metrica else analisis_guinos([], metrica),
-            "canal_resumen": resumen_canal(canal, studio)}
+            "canal_resumen": resumen_canal(canal, studio), "promos": seccion_promos(piezas, metrica)}
 
 
 def main(argv=None):
