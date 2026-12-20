@@ -1,0 +1,50 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "MEDICATOR",
+  "app_slug": "medicator",
+  "publico": "Personas mayores y quien los cuida",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo diaria del hueco de 13:40 montada el 20/12/2026 por el productor diario (orden del dueño 20/12/2026: cada día 1 promo y 1 «¿Sabías que?»). Reutiliza clips genéricos de la Biblioteca de Neogest Studio ya usados en promos publicadas; sin generar nada nuevo con Gemini.",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → medicator (43 hechos verificados): pastilla de ahora en pantalla con botón grande «YA ME LA HE TOMADO» y deshacer; aviso en el inicio cuando hay cita médica hoy o mañana; escanear la caja del medicamento (CIMA/AEMPS). Solo usuario de pruebas (Carmen); siempre «orientativo, no sustituye a tu médico».",
+    "prohibido_afirmar respetado: sin avisos garantizados al móvil o a familiares, sin modo cuidador como función disponible, sin interacciones entre medicamentos, sin medir con el dedo ni Bluetooth, sin sustituir al médico, sin «gratis» sin más, sin diagnósticos, sin precios. «Consulta la base de datos oficial de la AEMPS» (nunca «avalada») y sin decir «IA» en la lectura de papeles (DIRECTIVA_VIGENTE.md §9 «Apps»)."
+  ],
+  "_comprobado": "20/12/2026: cada frase de la voz y de los rótulos sale de equipo/hechos_verificados.json → medicator. No se enseña pantalla de la app (clips genéricos de la Biblioteca); la voz nombra la función sin afirmar nada fuera de la ficha. Sin humor negro con esta app.",
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Prueba gratuita de MEDICATOR (sin tarjeta, sin datos bancarios y sin compromiso)",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace (/solicitar?app=medicator&src=…)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_clips_biblioteca": "flow-1-problema-papeleo, flow-6-solucion-portatil",
+  "texto": "¿Ya te tomaste la pastilla de hoy?\nMándaselo a quien en casa lleva la cuenta de las pastillas.\n¿Cuántas pastillas distintas se toma cada día en tu casa? Dilo con un número.\nMEDICATOR te enseña la pastilla que toca, con su cantidad y su hora, y con un botón grande apuntas «Ya me la he tomado» (y lo deshaces si te equivocas). Te avisa en el inicio si tienes cita médica hoy o mañana y escanea la caja del medicamento para consultar la base de datos oficial de la AEMPS. Orientativo: no sustituye a tu médico.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=medicator&src=instagram\nVoz generada por IA.\n#medicator #mayores #cuidadores #NeogestLab",
+  "cuando": "2026-12-20T13:40:00+01:00",
+  "gancho": "¿Ya te tomaste la pastilla de hoy?",
+  "titulo_fijo": "¿Ya te tomaste la pastilla de hoy?",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuántas pastillas distintas se toma cada día en tu casa? Dilo con un número.",
+  "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
+  "youtube": {
+    "titulo": "¿Ya te tomaste la pastilla de hoy? 💊 #Shorts",
+    "descripcion": "MEDICATOR: la pastilla que toca con su cantidad y su hora, botón grande «Ya me la he tomado» con deshacer, aviso en el inicio de la cita médica de hoy o mañana y escáner de la caja del medicamento con la base de datos oficial de la AEMPS. Orientativo: no sustituye a tu médico. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=medicator&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#medicator",
+      "#mayores",
+      "#cuidadores"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "¿Ya te tomaste la pastilla de hoy?\nCompártelo con quien en casa lleva la cuenta de las pastillas 💊\n¿Cuántas pastillas distintas se toma cada día en tu casa? Dilo con un número.\nVoz generada por IA.\n#medicator #mayores #cuidadores",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=medicator&src=facebook"
+  },
+  "renderizado": false,
+  "_nota_creador": "Montado por el productor diario (sin renderizar): lo renderiza solo el flujo de Actions."
+}
