@@ -1,33 +1,32 @@
 {
- "hora_utc": "2026-12-20 19:10 UTC",
+ "hora_utc": "2026-12-20 19:54 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 101 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 10)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-20T11:10:31Z",
+   "hora": "2026-12-20T19:54:02Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T19:54:02Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T12:10:36Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 6 rehechos en cola (objetivo 10)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T12:48:11Z",
    "regla": "R4",
@@ -105,6 +104,24 @@
     "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T19:54:02Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T19:54:02Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -115,7 +132,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -6.5,
+   "horas_para_salir": -7.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -131,7 +148,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 4
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 1,
@@ -462,10 +479,10 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T18:33:53Z",
+  "R1:render_piezas.yml": "2026-12-20T19:54:02Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
-  "R8:guionista_gemini.yml": "2026-12-20T14:10:29Z",
+  "R8:guionista_gemini.yml": "2026-12-20T19:54:02Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
