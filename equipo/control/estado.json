@@ -1,43 +1,35 @@
 {
- "hora_utc": "2026-12-20 13:31 UTC",
+ "hora_utc": "2026-12-20 14:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-20T13:31:22Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
+   "hora": "2026-12-20T14:10:29Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "814_medicator_pastilla_de_hoy"
+    "rec569_ex1_baliza_v16_coche",
+    "rec590_ex1_cobro_misterioso_plataforma",
+    "rec601_ex1_embargo_bocadillo_nomina"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T14:10:29Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 81 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T09:10:52Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T10:10:36Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "664_jambo_quien_calla_acepta"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T10:47:54Z",
    "regla": "R1",
@@ -113,6 +105,26 @@
     "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T14:10:29Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "rec569_ex1_baliza_v16_coche",
+    "rec590_ex1_cobro_misterioso_plataforma",
+    "rec601_ex1_embargo_bocadillo_nomina"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T14:10:29Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -123,53 +135,17 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -0.9,
+   "horas_para_salir": -1.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "rec578_ex1_piso_turistico_tercero",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 3,
-   "horas_para_salir": -0.0,
-   "motivo": "renderizada hace 2.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec565_gp1_decimo_gordo_compartido_lavadora",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 9.0,
-   "motivo": "renderizada hace 2.6 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec588_ex1_permanencia_trampa_baja_imposible",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 19.0,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec602_gp1_tupper_con_pasaporte",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 22.1,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
   },
   {
    "pieza": "rec569_ex1_baliza_v16_coche",
    "tipo": "sin_nota",
    "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 24.6,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "urgencia": 2,
+   "horas_para_salir": 23.9,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -177,8 +153,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 27.6,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 26.9,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -186,18 +162,18 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 33.0,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 32.3,
+   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 8,
+  "paradas": 4,
   "por_tipo": {
-   "sin_nota": 7,
+   "sin_nota": 3,
    "sin_render": 1
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -537,8 +513,8 @@
   "R1:render_piezas.yml": "2026-12-20T13:31:22Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
-  "R8:guionista_gemini.yml": "2026-12-20T11:10:31Z",
-  "R2:calidad_api.yml": "2026-12-20T10:10:36Z",
+  "R8:guionista_gemini.yml": "2026-12-20T14:10:29Z",
+  "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-20T12:10:36Z"
