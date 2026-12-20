@@ -25,7 +25,6 @@
     "tiktok": 5
   },
   "huecos_capitulos": [
-    "08:30",
     "11:30",
     "13:40",
     "16:30",
@@ -60,5 +59,6 @@
     "max_vistas": 50,
     "min_dias": 3
   },
-  "_cambio_2026_12_19": "Orden del dueño: los vídeos con pocas vistas o cero también se rehacen (datos/sin_vistas.json, primero) y todo rehecho sale con una variante anti-duplicado (zoom, color, ritmo, sin metadatos) para que las redes no lo detecten como el mismo vídeo."
+  "_cambio_2026_12_19": "Orden del dueño: los vídeos con pocas vistas o cero también se rehacen (datos/sin_vistas.json, primero) y todo rehecho sale con una variante anti-duplicado (zoom, color, ritmo, sin metadatos) para que las redes no lo detecten como el mismo vídeo.",
+  "dias_segunda_vuelta": 7
 }

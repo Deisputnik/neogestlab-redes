@@ -90,6 +90,26 @@ def elegir_flops(piezas, cfg, hechos, assets):
     return out
 
 
+def elegir_segunda_vuelta(hechos, cfg, assets, ahora):
+    """[(slug, (slug, None, 0))] de episodios ya rehechos UNA vez con fórmula hace ≥ `dias_segunda_vuelta` días (por defecto 7) y sin segunda vuelta:
+    se rehacen con la otra fórmula y otra variante (orden del dueño 20/12/2026: 5 rehechos al día aunque no queden flops nuevos). Los más antiguos primero."""
+    dias = float(cfg.get("dias_segunda_vuelta", 7))
+    out = []
+    for slug, h in (hechos or {}).items():
+        if not isinstance(h, dict) or not h.get("formula") or h.get("segunda") or not re.match(r"\d{3}_jambo_", slug) or (slug + ".mp4") not in assets:
+            continue
+        try:
+            f = dt.datetime.fromisoformat(str(h.get("generado") or h.get("fecha")))
+        except ValueError:
+            continue
+        if f.tzinfo is None:
+            f = f.replace(tzinfo=R.UTC)
+        if (ahora - f).total_seconds() >= dias * 86400:
+            out.append((f, slug))
+    out.sort()
+    return [(slug, (slug, None, 0)) for _, slug in out]
+
+
 def elegir_sin_vistas(datos, cfg, hechos, assets):
     """Episodios con CERO o POCAS vistas (orden del dueño 19/12/2026: «los vídeos con pocas vistas o cero se rehacen»), de menos a más vistas:
     [(slug, None, vistas)]. Requisitos: tipo jambo, mp4 en la release, sin rehecho previo, `max_vistas` o menos y publicado hace ≥ `min_dias`."""
@@ -243,6 +263,12 @@ def generar(max_n, simular):
     flops = elegir_flops(piezas, cfg, hechos, assets)
     sin = elegir_sin_vistas(R.leer_json(SIN_VISTAS, {}) or {}, cfg, hechos, assets)   # 19/12/2026: los de cero o pocas vistas van PRIMERO
     flops = sin + [f for f in flops if f[0] not in {x[0] for x in sin}]
+    segunda = set()
+    if len(flops) < int(cfg["max_por_ejecucion"]):   # 20/12/2026 (orden del dueño: «5 rehechos al día, con nueva estrategia»): se acabaron los flops nuevos →
+        for slug, sl in elegir_segunda_vuelta(hechos, cfg, assets, ahora):   # segunda vuelta con la OTRA fórmula a los ya rehechos hace ≥ 7 días
+            if slug not in {x[0] for x in flops}:
+                flops.append(sl)
+                segunda.add(slug)
     pesos = R.pesos_franja(open(R.APRENDIZAJE, encoding="utf-8").read() if os.path.exists(R.APRENDIZAJE) else "")
     existentes, ya_redes = RV.recortes_existentes()
     huecos = R.calendario(ahora, cfg, RV.capitulos_reales(), existentes, pesos)
@@ -279,6 +305,13 @@ def generar(max_n, simular):
                 teaser = teaser_golpe(esc, total, cfg)
                 hilo = hilo_coherente(info)
                 formula = formula_para(hechos, cfg, bool(teaser) and hilo)
+                if slug in segunda:   # la otra fórmula, nunca la misma que ya se probó
+                    usada = (hechos.get(slug) or {}).get("formula")
+                    otras = [f for f in formulas_activas(cfg) if f != usada and (f != "golpe_primero" or (teaser and hilo))]
+                    formula = otras[0] if otras else None
+                    if formula is None:
+                        hechos[slug]["segunda"] = {"formula": None, "fecha": ahora.isoformat(timespec="seconds")}
+                        continue
                 tramos = R.elegir_tramos(esc, total, cfg, hechos=set(), slug=slug)
                 if formula == "expres_directo" and not tramos:
                     formula = "golpe_primero" if teaser and hilo else None
@@ -287,7 +320,7 @@ def generar(max_n, simular):
                                     "fecha": ahora.isoformat(timespec="seconds")}
                     log("  %s: sin fórmula posible" % slug)
                     continue
-                ident = R.id_recorte(slug, ABREV[formula], 0)
+                ident = R.id_recorte(slug, ABREV[formula], 1 if slug in segunda else 0)
                 destino = os.path.join(R.COLA, ident)
                 if os.path.exists(destino):
                     continue
@@ -303,7 +336,7 @@ def generar(max_n, simular):
                           "dur": round(total + fin - ini, 2)}
                     medidas = montar_golpe_primero(video, teaser, info["titulo_fijo"], salida, trabajo)
                     rango = [float(x) for x in cfg["formulas"]["golpe_primero"]["duracion_s"]]
-                var = variar_video(salida, os.path.join(trabajo, "var", ident + ".mp4"), slug)   # anti-duplicado: nunca idéntico al original
+                var = variar_video(salida, os.path.join(trabajo, "var", ident + ".mp4"), slug + ("#2" if slug in segunda else ""))   # anti-duplicado: nunca idéntico al original
                 salida = os.path.join(trabajo, "var", ident + ".mp4")
                 extra = {k: v for k, v in medidas.items() if k == "teaser_s"}
                 medidas = RV.medir(salida)
@@ -342,8 +375,12 @@ def generar(max_n, simular):
                 for f in ("guion.json", "eps.json"):   # Calidad juzga la coherencia de la historia con el guion del original
                     if os.path.exists(os.path.join(carpeta, f)):
                         shutil.copy(os.path.join(carpeta, f), os.path.join(destino, f))
-                hechos[slug] = {"formula": formula, "id": ident, "cuando": post["cuando"], "se_queda_original_pct": se,
-                                "generado": ahora.isoformat(timespec="seconds")}
+                nuevo = {"formula": formula, "id": ident, "cuando": post["cuando"], "se_queda_original_pct": se,
+                         "generado": ahora.isoformat(timespec="seconds")}
+                if slug in segunda:
+                    hechos[slug]["segunda"] = nuevo
+                else:
+                    hechos[slug] = nuevo
                 R.escribir_json(REGISTRO, registro)
                 for red in ("youtube", "facebook", "tiktok"):
                     if redes.get(red):

@@ -197,10 +197,13 @@ def preparar(n=None, rehacer=None):
     if hueco <= 0:
         print(f"NO HACE FALTA: ya hay {len(esperando)} guiones esperando en pendientes/ (tope {G.MAX_EN_ESPERA}). Termina sin escribir nada.")
         return 0
-    n = min(n or N_POR_PASADA, hueco)
+    tarde = datetime.datetime.now(datetime.timezone.utc).hour >= 12
+    # 20/12/2026 (orden del dueño): EXACTAMENTE 3 capítulos nuevos al día = 2 en la pasada de la mañana + 1 en la de la tarde.
+    # Los rehechos van aparte (herramientas/rehechos.py, 5 al día); el guionista ya no rehace antiguos salvo que se le pida (--rehacer).
+    n = min(n or N_POR_PASADA, hueco, 1 if tarde else 2)
     cap0 = G._siguiente_capitulo()
-    if rehacer is None:   # la pasada de la tarde (14:37 Madrid) rehace un capítulo antiguo con el último hueco
-        rehacer = datetime.datetime.now(datetime.timezone.utc).hour >= 12
+    if rehacer is None:
+        rehacer = False
     cands = candidatos_rehacer(3) if rehacer else []
     ej = json.load(open(os.path.join(DIR, "ejemplo.json"), encoding="utf-8"))
     guino, _pesos = GP.bloque_prompt(cap0, n)
