@@ -96,7 +96,14 @@ def _limites_guion(guion, es7=None):
     golpes = sum(1 for e in esc if e.get("e") == "gag")
     if not gg.MIN_GAGS <= golpes <= gg.MAX_GAGS:
         f.append(f"{golpes} golpes (límites {gg.MIN_GAGS}-{gg.MAX_GAGS})")
-    if not gg.MIN_PALABRAS_VOZ <= voz <= max_voz:
+    if guion.get("_guion_v11"):
+        # 21/12/2026: el formato sketch v11 sustituye los topes v7-v10 y cuenta con sus propias constantes y su propio contador (sketch_v11.VOZ_MIN/VOZ_MAX);
+        # medirlo con el tope v7 daba un fallo falso en 662 (121 palabras con otro contador, 45-65 s dentro de lo permitido).
+        import sketch_v11 as sk
+        total = sum(gg._palabras(e.get("t")) for e in esc)
+        if not sk.VOZ_MIN <= total <= sk.VOZ_MAX:
+            f.append(f"{total} palabras de voz (límites v11 {sk.VOZ_MIN}-{sk.VOZ_MAX})")
+    elif not gg.MIN_PALABRAS_VOZ <= voz <= max_voz:
         f.append(f"{voz} palabras de voz (límites {gg.MIN_PALABRAS_VOZ}-{max_voz}{'' if es7 else ', guion antiguo'})")
     tf = guion.get("titulo_fijo")
     if not isinstance(tf, str) or not tf.strip() or len(tf.split()) > 10:
