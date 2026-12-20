@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho exprés excelente. Cumple perfectamente la estructura gancho → giro → remate en 22,37 s, con excelente coherencia narrativa, marcas 2026 en orden, niveles de audio en norma (-14,15 LUFS / -1,72 dBFS pico) y post bien formateado.",
+  "risas_detectadas": [
+    {
+      "frase": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Plantea un conflicto directo en mitad del lío sobre la temperatura y la factura con cifra y pregunta: '¡Quince grados y la factura sube! ¿Quién?'"
+  },
+  "fecha": "2026-12-20T10:14:53Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
