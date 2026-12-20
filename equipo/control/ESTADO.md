@@ -1,21 +1,19 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 01:53 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-20 04:54 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -5.4 | R4 |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 5.6 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 13.6 | ninguna |
-| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 16.8 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 2.6 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 10.6 | ninguna |
+| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 13.8 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-20T04:54:04Z · R9 · expirar cola/657_jambo_resenas_papazon_casa · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h
+- 2026-12-20T04:54:04Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-20T04:54:04Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-19T21:10:30Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-19T21:10:30Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-19T21:38:41Z · R9 · expirar cola/658_jambo_ascensor_con_anuncios · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
 - 2026-12-19T21:38:41Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-20T00:05:56Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-20T00:05:56Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -23,13 +21,16 @@
 - 2026-12-20T00:48:59Z · R9 · expirar cola/656_jambo_derrama_cafe_devuelto · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
 - 2026-12-20T00:48:59Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-20T00:50:00Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-20T04:54:04Z · R9 · expirar cola/657_jambo_resenas_papazon_casa · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h
+- 2026-12-20T04:54:04Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-20T04:54:04Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
-- 2026-12-13T17:10:21Z · rec550_ex0_deberes_mates_ia · rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
 - 2026-12-18T22:10:29Z · 633_jambo_radiadores_precintados_calefaccion · rechazada por Calidad (nota 88) y su hora pasó hace 6.7 h
 - 2026-12-19T21:38:41Z · 658_jambo_ascensor_con_anuncios · rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
 - 2026-12-20T00:48:59Z · 656_jambo_derrama_cafe_devuelto · rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
+- 2026-12-20T04:54:04Z · 657_jambo_resenas_papazon_casa · rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h
 
 ## Reprogramadas (R12: movidas al siguiente hueco en vez de expirar, últimas 6)
 - 2026-12-04T16:17:27Z · 570_jambo_whatsapp_comunidad_trastos · 2026-12-04T21:30:00+01:00 -> 2026-12-07T16:30:00+01:00 · capacidad de voz: no cabe a su hora con la cuota real de las claves
@@ -43,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102078 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.92 días al ciclo siguiente · caben ≈ 145 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102078 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.8 días al ciclo siguiente · caben ≈ 145 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

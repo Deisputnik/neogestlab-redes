@@ -1,15 +1,19 @@
 {
- "hora_utc": "2026-12-20 01:53 UTC",
+ "hora_utc": "2026-12-20 04:54 UTC",
  "modo": "real",
- "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "semaforo": "ÁMBAR",
+ "acciones": [
   {
-   "hora": "2026-12-19T21:10:30Z",
+   "hora": "2026-12-20T04:54:04Z",
+   "regla": "R9",
+   "accion": "expirar cola/657_jambo_resenas_papazon_casa",
+   "piezas": [
+    "657_jambo_resenas_papazon_casa"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
+  },
+  {
+   "hora": "2026-12-20T04:54:04Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -18,23 +22,19 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-19T21:10:30Z",
+   "hora": "2026-12-20T04:54:04Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-19T21:38:41Z",
-   "regla": "R9",
-   "accion": "expirar cola/658_jambo_ascensor_con_anuncios",
-   "piezas": [
-    "658_jambo_ascensor_con_anuncios"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-19T21:38:41Z",
    "regla": "R4",
@@ -98,26 +98,44 @@
     "663_sabias_que_pringles_inventor_bote"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T04:54:04Z",
+   "regla": "R9",
+   "accion": "expirar cola/657_jambo_resenas_papazon_casa",
+   "piezas": [
+    "657_jambo_resenas_papazon_casa"
+   ],
+   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
+  },
+  {
+   "hora": "2026-12-20T04:54:04Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T04:54:04Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "657_jambo_resenas_papazon_casa",
-   "tipo": "rechazada",
-   "rol": "Rescate de guion",
-   "urgencia": 3,
-   "horas_para_salir": -5.4,
-   "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
-   "regla": "R4"
-  },
-  {
    "pieza": "659_jambo_subarriendo_hasta_el_felpudo",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 5.6,
+   "horas_para_salir": 2.6,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -126,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 13.6,
+   "horas_para_salir": 10.6,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -135,23 +153,23 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 16.8,
+   "horas_para_salir": 13.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 3,
   "por_tipo": {
-   "rechazada": 4
+   "rechazada": 3
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 2
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 0,
@@ -159,12 +177,6 @@
   "montadas": []
  },
  "expiradas": [
-  {
-   "hora": "2026-12-05T15:09:01Z",
-   "pieza": "rec557_gancho0_bote_cumpleanos_concha",
-   "motivo": "rechazada por Calidad (nota 58) y su hora pasó hace 6.7 h",
-   "borrada": true
-  },
   {
    "hora": "2026-12-05T20:08:47Z",
    "pieza": "561_jambo_ropa_tenida_lavadora",
@@ -277,6 +289,12 @@
    "hora": "2026-12-20T00:48:59Z",
    "pieza": "656_jambo_derrama_cafe_devuelto",
    "motivo": "rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h",
+   "borrada": true
+  },
+  {
+   "hora": "2026-12-20T04:54:04Z",
+   "pieza": "657_jambo_resenas_papazon_casa",
+   "motivo": "rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h",
    "borrada": true
   }
  ],
@@ -485,10 +503,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-20T00:48:59Z",
   "R7:render_episodios.yml": "2026-12-20T00:50:00Z",
-  "R8:guionista_gemini.yml": "2026-12-20T00:05:56Z",
+  "R8:guionista_gemini.yml": "2026-12-20T04:54:04Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-19T10:10:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-20T00:05:56Z"
+  "R13:render_rehechos.yml": "2026-12-20T04:54:04Z"
  }
 }
