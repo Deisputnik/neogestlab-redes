@@ -21,7 +21,8 @@
         "felipe"
       ],
       "emo": "sorpresa",
-      "risa": false
+      "risa": false,
+      "v": "¿Sabías que enterraron a alguien en unas patatas?"
     },
     {
       "e": "gag",
@@ -32,7 +33,14 @@
         "sindy"
       ],
       "emo": "chulea",
-      "risa": false
+      "risa": false,
+      "v": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
@@ -43,7 +51,14 @@
         "sindy"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
@@ -54,7 +69,14 @@
         "felipe"
       ],
       "emo": "ironia",
-      "risa": true
+      "risa": true,
+      "v": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -65,7 +87,8 @@
         "sindy"
       ],
       "emo": "miedo",
-      "risa": true
+      "risa": true,
+      "v": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco."
     },
     {
       "e": "remate",
@@ -76,7 +99,8 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Asegúrate de no meter la mano buscando patatas en ese bote."
     },
     {
       "e": "cierre",
@@ -87,7 +111,34 @@
         "felipe"
       ],
       "emo": "normal",
-      "risa": false
+      "risa": false,
+      "v": "Mejor mirar bien la tapa antes de picar."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+      "t": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "formato": "sabias_que",
@@ -101,6 +152,6 @@
     "Snopes"
   ],
   "hecho_dato": "Fredric Baur, el químico que diseñó el bote de Pringles, pidió que lo enterraran en uno. Cuando murió en 2008, a los 89 años, sus hijos guardaron parte de sus cenizas en un bote de Pringles.",
-  "fuente": "gemini",
-  "generado": "2026-12-20T00:10:48Z"
+  "_fuente": "gemini",
+  "_generado": "2026-12-20T00:10:48Z"
 }

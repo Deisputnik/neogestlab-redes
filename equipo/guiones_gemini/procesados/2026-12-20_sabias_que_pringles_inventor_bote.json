@@ -1,0 +1,108 @@
+{
+  "slug": "pringles_inventor_bote",
+  "set": "bar",
+  "hora": 18,
+  "titulo_fijo": "EL INVENTOR DE PRINGLES FUE ENTERRADO EN UN BOTE",
+  "moraleja": "Mejor mirar bien la tapa antes de picar.",
+  "titular_post": "¿Sabías que el creador del bote de Pringles pidió que lo enterraran dentro de uno?",
+  "resumen": "Neo explica dónde acabaron las cenizas del inventor de Pringles y Felipe teme rebañar el aperitivo.",
+  "hecho_id": "pringles_inventor_enterrado_en_bote",
+  "pregunta_final": {
+    "jambo": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que enterraron a alguien en unas patatas?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "miedo",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Asegúrate de no meter la mano buscando patatas en ese bote.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Mejor mirar bien la tapa antes de picar.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Time",
+    "NPR",
+    "CBS News",
+    "NBC News",
+    "Snopes"
+  ],
+  "hecho_dato": "Fredric Baur, el químico que diseñó el bote de Pringles, pidió que lo enterraran en uno. Cuando murió en 2008, a los 89 años, sus hijos guardaron parte de sus cenizas en un bote de Pringles.",
+  "fuente": "gemini",
+  "generado": "2026-12-20T00:10:48Z",
+  "_montado_como": "663_sabias_que_pringles_inventor_bote",
+  "_montado": "2026-12-20T00:48Z"
+}
