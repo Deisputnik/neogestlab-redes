@@ -1,8 +1,15 @@
 {
- "hora_utc": "2026-12-20 00:05 UTC",
+ "hora_utc": "2026-12-20 00:06 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
+ "acciones": [],
+ "notas": [
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T00:05:56Z",
    "regla": "R8",
