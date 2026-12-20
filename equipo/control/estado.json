@@ -1,43 +1,33 @@
 {
- "hora_utc": "2026-12-20 10:10 UTC",
+ "hora_utc": "2026-12-20 10:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-20T10:10:36Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-20T10:47:54Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "664_jambo_quien_calla_acepta"
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T10:47:54Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec565_gp1_decimo_gordo_compartido_lavadora"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 98 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T00:50:00Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "663_sabias_que_pringles_inventor_bote"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T04:54:25Z",
-   "regla": "R9",
-   "accion": "expirar cola/657_jambo_resenas_papazon_casa",
-   "piezas": [
-    "657_jambo_resenas_papazon_casa"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
-  },
   {
    "hora": "2026-12-20T06:08:17Z",
    "regla": "R4",
@@ -109,6 +99,24 @@
     "664_jambo_quien_calla_acepta"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T10:47:54Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T10:47:54Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec565_gp1_decimo_gordo_compartido_lavadora"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -116,81 +124,63 @@
  "atascos": [
   {
    "pieza": "rec560_ex1_paquete_firmado_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 1.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 0.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec567_ex1_decimo_loteria_compartido",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 2.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 1.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "814_medicator_pastilla_de_hoy",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 2.5,
+   "horas_para_salir": 1.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "rec578_ex1_piso_turistico_tercero",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 3.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "664_jambo_quien_calla_acepta",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 5.3,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "horas_para_salir": 4.7,
+   "motivo": "renderizada hace 1.6 h sin calidad.json vigente",
    "regla": "R2"
-  },
-  {
-   "pieza": "rec562_ex1_termostato_grados_congelados",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 6.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "rec565_gp1_decimo_gordo_compartido_lavadora",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 12.3,
+   "horas_para_salir": 11.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 5,
   "por_tipo": {
-   "sin_nota": 1,
-   "sin_render": 6
+   "sin_nota": 3,
+   "sin_render": 2
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 6
+  "aprobadas": 5
  },
  "cola": {
   "neo_futuros": 2,
@@ -521,8 +511,8 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-20T06:08:17Z",
+  "R1:render_piezas.yml": "2026-12-20T10:47:54Z",
+  "R4:ciclo.yml": "2026-12-20T10:47:54Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T07:10:48Z",
   "R2:calidad_api.yml": "2026-12-20T10:10:36Z",
