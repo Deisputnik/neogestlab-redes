@@ -1,13 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 10:55 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-20 10:57 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec567_ex1_decimo_loteria_compartido | rechazada | Creador | 1.6 | R4 |
+| rec567_ex1_decimo_loteria_compartido | rechazada | Creador | 1.5 | R4 |
 | 814_medicator_pastilla_de_hoy | sin_render | Supervisor | 1.7 | R1 |
-| rec578_ex1_piso_turistico_tercero | sin_nota | Calidad | 2.6 | R2 |
-| rec562_ex1_termostato_grados_congelados | sin_nota | Calidad | 6.2 | R2 |
+| rec578_ex1_piso_turistico_tercero | sin_nota | Calidad | 2.5 | R2 |
+| rec562_ex1_termostato_grados_congelados | sin_nota | Calidad | 6.1 | R2 |
+| rec565_gp1_decimo_gordo_compartido_lavadora | sin_nota | Calidad | 11.5 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)

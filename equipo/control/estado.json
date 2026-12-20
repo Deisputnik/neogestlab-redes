@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-20 10:55 UTC",
+ "hora_utc": "2026-12-20 10:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 105 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 107 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -108,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.6,
+   "horas_para_salir": 1.5,
    "motivo": "El remate no se entiende sin el resto del episodio: se ha saltado del gancho (tocar la lotería) directamente al grito de",
    "regla": "R4"
   },
@@ -126,7 +126,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 2.6,
+   "horas_para_salir": 2.5,
    "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -135,19 +135,28 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 6.2,
+   "horas_para_salir": 6.1,
    "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec565_gp1_decimo_gordo_compartido_lavadora",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 11.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 5,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 2,
+   "sin_nota": 3,
    "sin_render": 1
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 5,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
