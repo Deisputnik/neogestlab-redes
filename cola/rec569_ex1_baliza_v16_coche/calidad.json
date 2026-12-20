@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente montaje exprés (rehecho). El conflicto engancha desde el segundo cero con la supuesta multa de 3.000 euros, la escalada de la venta de balizas se entiende a la perfección y el remate de Neo cierra la historia con precisión. Cumple todos los requisitos técnicos de audio, duración (21 s), marca 2026 y estructura del post.",
+  "risas_detectadas": [
+    {
+      "frase": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca inmediatamente en mitad del conflicto con una cifra y acusación potente: '¡Tres mil euros de multa sin baliza!'."
+  },
+  "fecha": "2026-12-20T13:00:31Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
