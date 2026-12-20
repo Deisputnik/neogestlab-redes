@@ -1,32 +1,14 @@
 {
- "hora_utc": "2026-12-20 00:48 UTC",
+ "hora_utc": "2026-12-20 00:50 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-20T00:48:59Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-20T00:50:00Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "663_sabias_que_pringles_inventor_bote"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-20T00:48:59Z",
-   "regla": "R9",
-   "accion": "expirar cola/656_jambo_derrama_cafe_devuelto",
-   "piezas": [
-    "656_jambo_derrama_cafe_devuelto"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h"
-  },
-  {
-   "hora": "2026-12-20T00:48:59Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "lanzado"
   }
@@ -35,17 +17,6 @@
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-19T18:44:03Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "658_jambo_ascensor_con_anuncios",
-    "656_jambo_derrama_cafe_devuelto",
-    "657_jambo_resenas_papazon_casa"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-19T21:10:30Z",
    "regla": "R8",
@@ -127,6 +98,15 @@
     "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T00:50:00Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "663_sabias_que_pringles_inventor_bote"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -164,7 +144,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 17.9,
+   "horas_para_salir": 17.8,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -193,11 +173,9 @@
   "aprobadas": 2
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
-  "montadas": [
-   "663_sabias_que_pringles_inventor_bote"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -525,7 +503,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-20T00:48:59Z",
-  "R7:render_episodios.yml": "2026-12-19T14:02:14Z",
+  "R7:render_episodios.yml": "2026-12-20T00:50:00Z",
   "R8:guionista_gemini.yml": "2026-12-20T00:05:56Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-19T10:10:34Z",

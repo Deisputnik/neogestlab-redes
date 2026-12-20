@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 00:48 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-20 00:50 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,16 +7,13 @@
 | 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -4.3 | R4 |
 | 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 6.7 | ninguna |
 | 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 14.7 | ninguna |
-| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 17.9 | ninguna |
+| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 17.8 | ninguna |
 | 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 57.7 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-20T00:48:59Z · R6 · montar_episodio.py · montado
-- 2026-12-20T00:48:59Z · R9 · expirar cola/656_jambo_derrama_cafe_devuelto · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
-- 2026-12-20T00:48:59Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-20T00:50:00Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-19T18:44:03Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-19T21:10:30Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T21:10:30Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T21:38:41Z · R9 · expirar cola/658_jambo_ascensor_con_anuncios · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
@@ -26,6 +23,7 @@
 - 2026-12-20T00:48:59Z · R6 · montar_episodio.py · montado
 - 2026-12-20T00:48:59Z · R9 · expirar cola/656_jambo_derrama_cafe_devuelto · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
 - 2026-12-20T00:48:59Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-20T00:50:00Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-13T17:10:21Z · rec550_ex0_deberes_mates_ia · rechazada por Calidad (nota 78) y su hora pasó hace 6.0 h
