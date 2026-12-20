@@ -2338,3 +2338,4 @@ Puntos clave:
 2026-12-20 06:08 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (6 al día, 0 sin render todavía) · nada
 2026-12-20 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (6 al día, 0 sin render todavía) · nada
 2026-12-20 07:48 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador · cap 205 «Quien calla acepta» (noticia: tarifas de operadoras suben en enero, Xataka 08/12) crítico 95/120 PASA · cap 204 «La pularda de Nochebuena» descartado: crítico 80/120 tras 2 vueltas
+2026-12-20 08:02 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (6 al día, 0 sin render todavía) · nada
