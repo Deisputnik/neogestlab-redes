@@ -1,7 +1,7 @@
 # Actualidad de la semana (ideas para guiones de El Jambo)
-Generado: 20/12/2026 23:32 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
+Generado: 20/12/2026 23:42 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
 Uso: el TITULAR es el único dato; el ángulo es solo una idea. Nunca nombrar personas, partidos, empresas ni tragedias, ni dar cifras como ciertas: se adapta la situación, no el dato.
-Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
+Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): error HTTPError · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
 
 1. **Una eléctrica deberá devolver 2.500 euros a una avilesina por una factura desproporcionada**
    - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMirwFBVV95cUxPRDdwZmV2UzNSQmRjblJZeUV3aER0bm9DX0FId1Z2ek1yR3UwV1hSWTZwTlhUOE5rcWhvMkdMZ3plQzVxQlFtdEdQRU5uMnlELWZvSHNQZVJrWnB3OGthZHpBQmxQLVRiSzM4ZmdGN182OGpjeXB6eWRkams3WjFwOVduSERia1JCTUtJT3E5ZUNtUGVTT3MzVVJLcllFZHprekFFeW95bzZtbjRrTmNZ0gG0AUFVX3lxTFBsZ2l0bkhCbXZxbk4tZ2JJSWlTcmZaNmFvMWRndUFDblJoNXhCbmpoc0RGczhobVBqdE51V2JkYkM2RkRXMjJZYzhVWncwUHJxa1RaUUtESEdOb0MzV0J1bWtQR04yN0pTV2hkOHJwdnozZUVsUTc5S2JZRUpxOC15QmdzZm1QQTdxdlFFUTgxaUp3SXNId1h3cVY2ZEpnek5kYzZHZ0hrNm83cEhMcEtWcFlZVQ?oc=5 · 20/12/2026
