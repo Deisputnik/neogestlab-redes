@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-20 23:24 UTC",
+ "hora_utc": "2026-12-20 23:26 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
@@ -106,30 +105,21 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec568_ex1_menu_cena_suplementos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 36.2,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec604_gp1_decimo_lavadora_loteria",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 38.7,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
-   "regla": "R2"
+   "pieza": "814_medicator_pastilla_de_hoy",
+   "tipo": "aprobada_vencida",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -10.8,
+   "motivo": "aprobada y con la hora pasada sin publicar",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "sin_nota": 2
+   "aprobada_vencida": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
