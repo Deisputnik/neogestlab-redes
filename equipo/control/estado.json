@@ -1,30 +1,10 @@
 {
- "hora_utc": "2026-12-20 23:20 UTC",
+ "hora_utc": "2026-12-20 23:24 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-20T23:20:39Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T23:20:39Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec570_gp1_whatsapp_comunidad_trastos",
-    "rec568_ex1_menu_cena_suplementos",
-    "rec604_gp1_decimo_lavadora_loteria"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
@@ -126,54 +106,36 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "814_medicator_pastilla_de_hoy",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -10.7,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
-  },
-  {
-   "pieza": "rec570_gp1_whatsapp_comunidad_trastos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 33.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
    "pieza": "rec568_ex1_menu_cena_suplementos",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 36.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec604_gp1_decimo_lavadora_loteria",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 38.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 2,
   "por_tipo": {
-   "sin_render": 4
+   "sin_nota": 2
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 3
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
