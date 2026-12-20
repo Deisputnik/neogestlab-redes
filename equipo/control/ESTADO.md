@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 10:47 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-20 10:50 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec560_ex1_paquete_firmado_portal | sin_nota | Calidad | 0.7 | R2 |
 | rec567_ex1_decimo_loteria_compartido | sin_nota | Calidad | 1.7 | R2 |
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | 1.9 | R1 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | 1.8 | R1 |
 | 664_jambo_quien_calla_acepta | sin_nota | Calidad | 4.7 | R2 |
 | rec565_gp1_decimo_gordo_compartido_lavadora | sin_render | Supervisor | 11.7 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-20T10:47:54Z · R1 · lanzar render_piezas.yml · lanzado
-- 2026-12-20T10:47:54Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T06:08:17Z · R4 · lanzar ciclo.yml · lanzado
