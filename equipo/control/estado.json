@@ -1,26 +1,23 @@
 {
- "hora_utc": "2026-12-20 20:02 UTC",
+ "hora_utc": "2026-12-20 20:17 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-20T20:17:07Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T12:48:11Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "rec588_ex1_permanencia_trampa_baja_imposible",
-    "rec602_gp1_tupper_con_pasaporte",
-    "rec569_ex1_baliza_v16_coche",
-    "rec590_ex1_cobro_misterioso_plataforma",
-    "rec601_ex1_embargo_bocadillo_nomina"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T13:10:56Z",
    "regla": "R1",
@@ -103,6 +100,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T20:17:07Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -113,7 +119,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -7.4,
+   "horas_para_salir": -7.6,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -460,7 +466,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T19:54:02Z",
+  "R1:render_piezas.yml": "2026-12-20T20:17:07Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T19:54:02Z",
