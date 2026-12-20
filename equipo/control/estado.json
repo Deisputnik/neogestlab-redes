@@ -1,25 +1,10 @@
 {
- "hora_utc": "2026-12-19 23:00 UTC",
+ "hora_utc": "2026-12-20 00:05 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-19T14:02:14Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "660_jambo_atencion_cliente_gotera_inspector",
-    "661_sabias_que_zapatos_michael_jackson"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-19T14:12:46Z",
+   "hora": "2026-12-20T00:05:56Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -27,6 +12,21 @@
    ],
    "resultado": "lanzado"
   },
+  {
+   "hora": "2026-12-20T00:05:56Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-19T15:10:36Z",
    "regla": "R13",
@@ -101,6 +101,24 @@
     "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T00:05:56Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T00:05:56Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,7 +129,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 3,
-   "horas_para_salir": -4.3,
+   "horas_para_salir": -5.4,
    "motivo": "MECÁNICO duración 72.2 s fuera de 45-70 s (jambo)",
    "regla": "R4"
   },
@@ -120,7 +138,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 3,
-   "horas_para_salir": -2.5,
+   "horas_para_salir": -3.6,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "R4"
   },
@@ -129,7 +147,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 8.5,
+   "horas_para_salir": 7.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -138,7 +156,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 16.5,
+   "horas_para_salir": 15.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -147,7 +165,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 19.7,
+   "horas_para_salir": 18.6,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
@@ -497,10 +515,10 @@
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
   "R4:ciclo.yml": "2026-12-19T21:38:41Z",
   "R7:render_episodios.yml": "2026-12-19T14:02:14Z",
-  "R8:guionista_gemini.yml": "2026-12-19T21:10:30Z",
+  "R8:guionista_gemini.yml": "2026-12-20T00:05:56Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-19T10:10:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-19T21:10:30Z"
+  "R13:render_rehechos.yml": "2026-12-20T00:05:56Z"
  }
 }

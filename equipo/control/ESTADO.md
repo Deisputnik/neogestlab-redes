@@ -1,21 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-19 23:00 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-20 00:05 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | -4.3 | R4 |
-| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -2.5 | R4 |
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 8.5 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 16.5 | ninguna |
-| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 19.7 | ninguna |
+| 656_jambo_derrama_cafe_devuelto | rechazada | Creador | -5.4 | R4 |
+| 657_jambo_resenas_papazon_casa | rechazada | Rescate de guion | -3.6 | R4 |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 7.4 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 15.4 | ninguna |
+| 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 18.6 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-20T00:05:56Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-20T00:05:56Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-19T14:02:14Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-19T14:12:46Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T15:10:36Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T17:10:33Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-19T18:10:34Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -24,6 +23,8 @@
 - 2026-12-19T21:10:30Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-19T21:38:41Z · R9 · expirar cola/658_jambo_ascensor_con_anuncios · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h
 - 2026-12-19T21:38:41Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-20T00:05:56Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-20T00:05:56Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-13T02:19:51Z · rec560_gp0_paquete_firmado_portal · rechazada por Calidad (nota 78) y su hora pasó hace 6.8 h
@@ -44,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.04 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 25.0 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
