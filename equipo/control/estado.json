@@ -1,8 +1,18 @@
 {
- "hora_utc": "2026-12-20 05:00 UTC",
+ "hora_utc": "2026-12-20 06:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-20T06:08:17Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "659_jambo_subarriendo_hasta_el_felpudo"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -79,6 +89,15 @@
     "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
+  },
+  {
+   "hora": "2026-12-20T06:08:17Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "659_jambo_subarriendo_hasta_el_felpudo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -89,16 +108,16 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 2.5,
+   "horas_para_salir": 1.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
-   "regla": "ninguna"
+   "regla": "R4"
   },
   {
    "pieza": "660_jambo_atencion_cliente_gotera_inspector",
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 10.5,
+   "horas_para_salir": 9.4,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   },
@@ -107,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 13.7,
+   "horas_para_salir": 12.5,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
@@ -117,7 +136,7 @@
   "por_tipo": {
    "rechazada": 3
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -455,7 +474,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-12T07:09:33Z",
-  "R4:ciclo.yml": "2026-12-20T00:48:59Z",
+  "R4:ciclo.yml": "2026-12-20T06:08:17Z",
   "R7:render_episodios.yml": "2026-12-20T00:50:00Z",
   "R8:guionista_gemini.yml": "2026-12-20T04:54:04Z",
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
