@@ -1,32 +1,32 @@
 {
- "hora_utc": "2026-12-20 10:57 UTC",
+ "hora_utc": "2026-12-20 11:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 107 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-20T06:08:17Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
+   "hora": "2026-12-20T11:10:31Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "659_jambo_subarriendo_hasta_el_felpudo"
+    "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-20T07:10:48Z",
+   "hora": "2026-12-20T11:10:31Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 22 min (mínimo 25))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T07:10:48Z",
    "regla": "R13",
@@ -98,26 +98,35 @@
     "rec565_gp1_decimo_gordo_compartido_lavadora"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T11:10:31Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T11:10:31Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec567_ex1_decimo_loteria_compartido",
-   "tipo": "rechazada",
-   "rol": "Creador",
-   "urgencia": 2,
-   "horas_para_salir": 1.5,
-   "motivo": "El remate no se entiende sin el resto del episodio: se ha saltado del gancho (tocar la lotería) directamente al grito de",
-   "regla": "R4"
-  },
-  {
    "pieza": "814_medicator_pastilla_de_hoy",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 1.7,
+   "horas_para_salir": 1.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -126,8 +135,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 2.5,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 2.3,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -135,8 +144,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 6.1,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 5.9,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -144,19 +153,18 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 11.5,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 11.3,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 4,
   "por_tipo": {
-   "rechazada": 1,
    "sin_nota": 3,
    "sin_render": 1
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -493,10 +501,10 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T10:47:54Z",
+  "R1:render_piezas.yml": "2026-12-20T11:10:31Z",
   "R4:ciclo.yml": "2026-12-20T10:47:54Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
-  "R8:guionista_gemini.yml": "2026-12-20T07:10:48Z",
+  "R8:guionista_gemini.yml": "2026-12-20T11:10:31Z",
   "R2:calidad_api.yml": "2026-12-20T10:10:36Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
