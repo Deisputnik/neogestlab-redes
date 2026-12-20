@@ -2368,3 +2368,4 @@ Puntos clave:
 2026-12-20 15:50 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 1 sin render todavía) · nada
 2026-12-20 15:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 1 sin render todavía) · nada
 2026-12-20 15:52 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 1 sin render todavía) · nada
+2026-12-20 16:25 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
