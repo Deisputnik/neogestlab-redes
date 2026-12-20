@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-20 17:30 UTC",
+ "hora_utc": "2026-12-20 17:42 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 0 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 13 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"
  ],
@@ -115,7 +115,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -4.8,
+   "horas_para_salir": -5.0,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
