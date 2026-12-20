@@ -1,27 +1,8 @@
 {
- "hora_utc": "2026-12-20 19:54 UTC",
+ "hora_utc": "2026-12-20 20:01 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-20T19:54:02Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T19:54:02Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"
@@ -132,7 +113,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -7.2,
+   "horas_para_salir": -7.4,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }

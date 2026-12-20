@@ -1,14 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 19:54 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-20 20:01 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -7.2 | R1 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -7.4 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-20T19:54:02Z · R1 · lanzar render_piezas.yml · lanzado
-- 2026-12-20T19:54:02Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T12:48:11Z · R4 · lanzar ciclo.yml · lanzado
