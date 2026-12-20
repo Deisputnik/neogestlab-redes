@@ -1,7 +1,7 @@
 {
  "hora_utc": "2026-12-20 23:30 UTC",
  "modo": "real",
- "semaforo": "VERDE",
+ "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
@@ -112,8 +112,8 @@
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 3
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
