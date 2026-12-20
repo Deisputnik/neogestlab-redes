@@ -2,17 +2,7 @@
  "hora_utc": "2026-12-20 20:17 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-20T20:17:07Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"

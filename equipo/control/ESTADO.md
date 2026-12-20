@@ -7,7 +7,7 @@
 | 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -7.6 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-20T20:17:07Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T13:10:56Z · R1 · lanzar render_piezas.yml · lanzado
