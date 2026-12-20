@@ -1,14 +1,3 @@
-2026-12-13 10:37  rec554_ex0_grupo_whatsapp_vecinos: publicando…
-2026-12-13 10:37  rec554_ex0_grupo_whatsapp_vecinos: fallo al publicar 2/3: gh release download cola: no assets match the file pattern
-2026-12-13 11:11  Control de audio: FALLA voz distinta del guion: faltan ['ay', 'mi', 'madre', 'eso', 'lo', 'arreglamos', 'la', 'semana', 'que', 'viene', 'si', 'el', 'boleto', 'esta', 'mojado', 'hacienda', 'nos', 'lo', 'embarga', 'igual', 'yo', 'puse', 'un', 'euro', 'dame', 'algo', 'por', 'mis', 'hijos', 'lavamos', 'una', 'copia', 'sin', 'v; duración 18.53 s
-2026-12-13 11:11  rec604_ex0_decimo_lavadora_loteria: control de audio del vídeo externo: aprobado=False LUFS=-13.8 pico=-2.3
-2026-12-13 11:11  rec604_ex0_decimo_lavadora_loteria: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-13 11:13  Control de audio: FALLA dura 71.2 s (máximo 70); voz distinta del guion: faltan ['ceno', 'de', 'lo', 'que', 'sobra', 'dame', 'algo', 'por', 'mis', 'hijos'], sobran ['aqui', 'pone', 'suplemento', 'organizadora', 'rosa', 'cena', 'gratis', 'pagamos', 'nosotros'] (rehacer esas frases); duración 71.17 s
-2026-12-13 11:13  rec568_gp0_menu_cena_suplementos: control de audio del vídeo externo: aprobado=False LUFS=-14.5 pico=-1.1
-2026-12-13 11:13  rec568_gp0_menu_cena_suplementos: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-13 12:10  608_jambo_tarifa_luz_precio_amigo: publicando…
-2026-12-13 12:11  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-13 12:12  publicado por video_url desde la URL pública del vídeo (la subida directa falló)
 2026-12-13 12:12  608_jambo_tarifa_luz_precio_amigo: YouTube publicado https://youtube.com/shorts/4MR4vkM07Bs
 2026-12-13 12:12  608_jambo_tarifa_luz_precio_amigo: Facebook publicado https://www.facebook.com/reel/1519215563429751
 2026-12-13 12:12  608_jambo_tarifa_luz_precio_amigo: publicado https://www.instagram.com/reel/Dg4vfTaCtcA/
@@ -599,3 +588,13 @@
 2026-12-20 23:50  rec570_gp1_whatsapp_comunidad_trastos: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-20 23:50  814_medicator_pastilla_de_hoy: NO publicado, sin aprobación de Calidad (nota >= 90) ni del dueño
 2026-12-20 22:50 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-20 23:53  814_medicator_pastilla_de_hoy: publicando…
+2026-12-20 23:53  814_medicator_pastilla_de_hoy: fallo al publicar 1/3: (#10) Application does not have permission for this action (código 10, subcódigo None)
+2026-12-20 23:54  Control de audio: FALLA voz distinta del guion: faltan ['son', 'suplementos', 'sindy', 'entes', 'pan', 'silla', 'y', 'mantel', 'lo', 'fino', 'se', 'paga', 'en', 'los', 'sitios', 'buenos', 'cobran', 'hasta', 'el', 'aire', 'eso', 'es', 'categoria', 'pues', 'que', 'me', 'cobren', 'el', 'pan', 'por', 'diente', 'pago', 'tres', ; duración 23.43 s
+2026-12-20 23:54  rec568_ex1_menu_cena_suplementos: control de audio del vídeo externo: aprobado=False LUFS=-14.3 pico=-2.2
+2026-12-20 23:54  rec568_ex1_menu_cena_suplementos: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-20 23:54  Control de audio: FALLA voz distinta del guion: faltan ['billete'], sobran ['esperad', 'este', 'decimo', 'roto', 'tiene', 'la', 'firma', 'del', 'pintas', 'a', 'billetes'] (rehacer esas frases); duración 55.44 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 4 palabras, ahora 1)']
+2026-12-20 23:54  rec604_gp1_decimo_lavadora_loteria: control de audio del vídeo externo: aprobado=False LUFS=-14.6 pico=-2.3
+2026-12-20 23:54  rec604_gp1_decimo_lavadora_loteria: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-20 23:54  814_medicator_pastilla_de_hoy: publicando…
+2026-12-20 23:54  814_medicator_pastilla_de_hoy: fallo al publicar 2/3: (#10) Application does not have permission for this action (código 10, subcódigo None)
