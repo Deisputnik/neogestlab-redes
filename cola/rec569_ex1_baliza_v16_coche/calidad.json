@@ -1,14 +1,10 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente montaje exprés (rehecho). El conflicto engancha desde el segundo cero con la supuesta multa de 3.000 euros, la escalada de la venta de balizas se entiende a la perfección y el remate de Neo cierra la historia con precisión. Cumple todos los requisitos técnicos de audio, duración (21 s), marca 2026 y estructura del post.",
+  "comentario": "Excelente versión exprés (rehecho). El conflicto arranca con fuerza desde el segundo cero con la supuesta multa de 3.000 euros, el salto al giro de la venta de balizas a nombre de Felipe funciona con total fluidez y el remate de Neo junto a la moraleja cierran la historia con precisión. Técnicamente impecable en audio (-14.1 LUFS, pico -2.7 dBFS), duración (21 s), rotulación y marca 2026 oficial.",
   "risas_detectadas": [
-    {
-      "frase": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
-      "mecanismo": "lógica absurda defendida en serio"
-    },
     {
       "frase": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
       "mecanismo": "desvergüenza con nombre de estrategia"
@@ -20,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca inmediatamente en mitad del conflicto con una cifra y acusación potente: '¡Tres mil euros de multa sin baliza!'."
+    "por_que": "Arranca inmediatamente en mitad del conflicto con una acusación y cifra concreta: '¡Tres mil euros de multa sin baliza!'."
   },
-  "fecha": "2026-12-20T13:00:31Z",
+  "fecha": "2026-12-20T14:21:41Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T13:11:49+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-20T13:11:49+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-20T13:11:49+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
