@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-20 06:10 UTC · aprobadas con vídeo en cola: 3 · estado: OK
+Actualizado: 2026-12-20 07:10 UTC · aprobadas con vídeo en cola: 3 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 654_sabias_que_origen_accidental_microondas · sale 2026-12-20 11:30
