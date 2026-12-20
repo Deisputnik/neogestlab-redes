@@ -1,29 +1,12 @@
 {
- "hora_utc": "2026-12-20 22:32 UTC",
+ "hora_utc": "2026-12-20 22:46 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-20T22:32:13Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T22:32:13Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 14 min (mínimo 20))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
  "historial": [
   {
@@ -125,17 +108,44 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -9.9,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": -10.1,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
+  },
+  {
+   "pieza": "rec570_gp1_whatsapp_comunidad_trastos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 33.7,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec568_ex1_menu_cena_suplementos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 36.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec604_gp1_decimo_lavadora_loteria",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 39.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 4,
   "por_tipo": {
-   "sin_render": 1
+   "sin_render": 4
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
