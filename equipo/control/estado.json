@@ -1,38 +1,25 @@
 {
- "hora_utc": "2026-12-20 12:48 UTC",
+ "hora_utc": "2026-12-20 13:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-20T12:48:11Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
+   "hora": "2026-12-20T13:10:56Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
    "piezas": [
-    "rec588_ex1_permanencia_trampa_baja_imposible",
-    "rec602_gp1_tupper_con_pasaporte",
-    "rec569_ex1_baliza_v16_coche",
-    "rec590_ex1_cobro_misterioso_plataforma",
-    "rec601_ex1_embargo_bocadillo_nomina"
+    "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T08:53:34Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "664_jambo_quien_calla_acepta"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T08:53:34Z",
    "regla": "R10",
@@ -117,6 +104,15 @@
     "rec601_ex1_embargo_bocadillo_nomina"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T13:10:56Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -127,7 +123,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -0.1,
+   "horas_para_salir": -0.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -136,8 +132,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 0.7,
-   "motivo": "renderizada hace 2.0 h sin calidad.json vigente",
+   "horas_para_salir": 0.3,
+   "motivo": "renderizada hace 2.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -145,8 +141,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 4.3,
-   "motivo": "renderizada hace 1.9 h sin calidad.json vigente",
+   "horas_para_salir": 3.9,
+   "motivo": "renderizada hace 2.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -154,43 +150,34 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 9.7,
-   "motivo": "renderizada hace 1.9 h sin calidad.json vigente",
+   "horas_para_salir": 9.3,
+   "motivo": "renderizada hace 2.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
    "pieza": "rec588_ex1_permanencia_trampa_baja_imposible",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 19.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 19.3,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec602_gp1_tupper_con_pasaporte",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 22.8,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "rec569_ex1_baliza_v16_coche",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 25.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 22.4,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec590_ex1_cobro_misterioso_plataforma",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.3,
+   "horas_para_salir": 27.9,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -199,18 +186,18 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 33.7,
+   "horas_para_salir": 33.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 8,
   "por_tipo": {
-   "sin_nota": 3,
-   "sin_render": 6
+   "sin_nota": 5,
+   "sin_render": 3
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -547,7 +534,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T11:10:31Z",
+  "R1:render_piezas.yml": "2026-12-20T13:10:56Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T11:10:31Z",
