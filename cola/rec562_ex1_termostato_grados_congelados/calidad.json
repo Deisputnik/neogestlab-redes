@@ -1,13 +1,13 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho exprés impecable. Mantiene un audio óptimo (-14.15 LUFS, pico -1.72 dBFS), duración ideal (22.37 s), encuadre visual con variante aplicada, cierre oficial 2026 correcto y estructura narrativa perfecta que se entiende sin contexto.",
+  "comentario": "Rehecho exprés impecable. Cumple con todos los estándares técnicos y narrativos: audio excelente a -14.15 LUFS y pico de -1.72 dBFS, duración de 22.37 s dentro del rango 15-25 s, gancho directo desde el fotograma cero, variante aplicada correctamente, tarjeta de cierre con logo oficial 2026 y texto del post perfectamente formateado con el cierre obligatorio.",
   "risas_detectadas": [
     {
       "frase": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto.",
-      "mecanismo": "desvergüenza con nombre de estrategia / giro por descubrimiento"
+      "mecanismo": "desvergüenza con nombre de estrategia"
     },
     {
       "frase": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el segundo 0 con un conflicto directo con cifra y acusación: '¡Quince grados y la factura sube! ¿Quién?'."
+    "por_que": "Abre en el segundo cero en mitad del lío con acusación y cifras claras: '¡Quince grados y la factura sube! ¿Quién?'."
   },
-  "fecha": "2026-12-20T10:24:50Z",
+  "fecha": "2026-12-20T13:21:38Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T10:51:53+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-20T10:51:53+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-20T10:51:53+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
