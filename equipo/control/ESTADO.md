@@ -1,15 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 08:53 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-20 08:56 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 659_jambo_subarriendo_hasta_el_felpudo | aprobada_vencida | Supervisor | -1.4 | ninguna |
 | 664_jambo_quien_calla_acepta | sin_render | Supervisor | 11.6 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-20T08:53:34Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-20T08:53:34Z · R10 · lanzar aprendizaje.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-20T00:48:59Z · R9 · expirar cola/656_jambo_derrama_cafe_devuelto · borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h

@@ -1,27 +1,8 @@
 {
- "hora_utc": "2026-12-20 08:53 UTC",
+ "hora_utc": "2026-12-20 08:56 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-20T08:53:34Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "664_jambo_quien_calla_acepta"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T08:53:34Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -121,15 +102,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "659_jambo_subarriendo_hasta_el_felpudo",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -1.4,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  },
-  {
    "pieza": "664_jambo_quien_calla_acepta",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -140,9 +112,8 @@
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "aprobada_vencida": 1,
    "sin_render": 1
   },
   "con_accion_auto": 1,
@@ -151,7 +122,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 3
+  "aprobadas": 6
  },
  "cola": {
   "neo_futuros": 3,
