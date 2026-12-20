@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 04:55 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-20 05:00 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 2.6 | ninguna |
-| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 10.6 | ninguna |
+| 659_jambo_subarriendo_hasta_el_felpudo | rechazada | Rescate de guion | 2.5 | ninguna |
+| 660_jambo_atencion_cliente_gotera_inspector | rechazada | Rescate de guion | 10.5 | ninguna |
 | 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 13.7 | ninguna |
 
 ## Acciones de esta pasada
