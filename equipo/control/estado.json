@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-20 10:50 UTC",
+ "hora_utc": "2026-12-20 10:55 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 100 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 105 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -104,58 +104,50 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec560_ex1_paquete_firmado_portal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 0.7,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "rec567_ex1_decimo_loteria_compartido",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 1.7,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 1.6,
+   "motivo": "El remate no se entiende sin el resto del episodio: se ha saltado del gancho (tocar la lotería) directamente al grito de",
+   "regla": "R4"
   },
   {
    "pieza": "814_medicator_pastilla_de_hoy",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 1.8,
+   "horas_para_salir": 1.7,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
   {
-   "pieza": "664_jambo_quien_calla_acepta",
+   "pieza": "rec578_ex1_piso_turistico_tercero",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 4.7,
-   "motivo": "renderizada hace 1.6 h sin calidad.json vigente",
+   "horas_para_salir": 2.6,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
-   "pieza": "rec565_gp1_decimo_gordo_compartido_lavadora",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "pieza": "rec562_ex1_termostato_grados_congelados",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 11.7,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 6.2,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 5,
+  "paradas": 4,
   "por_tipo": {
-   "sin_nota": 3,
-   "sin_render": 2
+   "rechazada": 1,
+   "sin_nota": 2,
+   "sin_render": 1
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -164,7 +156,7 @@
   "aprobadas": 5
  },
  "cola": {
-  "neo_futuros": 2,
+  "neo_futuros": 3,
   "guiones_pendientes": 0,
   "montadas": []
  },
