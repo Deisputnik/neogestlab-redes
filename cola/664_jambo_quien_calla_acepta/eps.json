@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "664_jambo_quien_calla_acepta",
+    "set": "portal",
+    "hora": 18,
+    "moraleja": "Quien calla acepta: contesta antes de enero.",
+    "titulo_fijo": "CUANDO TE SUBEN LA TARIFA Y CALLARSE ES ACEPTAR",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "inspector",
+        "v": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
+        "t": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
+        "t": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
+        "t": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+        "t": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "grita",
+        "set": "salon3d",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Yo no hablo, nene. Yo escribo cartas, joder.",
+        "t": "Yo no hablo, nene. Yo escribo cartas, joder.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
+        "t": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
+        "t": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
+        "t": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
+        "t": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
+        "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "capitulo": 205,
+    "titulo_capitulo": "Quien calla acepta",
+    "sin_casa": true,
+    "noticia_titular": "Los operadores suben precios en enero. Diciembre es el mes clave para no pagar (ES)"
+  }
+]

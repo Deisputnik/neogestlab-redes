@@ -1,0 +1,50 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando te suben la tarifa y callarse es aceptar\nMándaselo al vecino que ya sabes.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-20T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "noticia real: «Los operadores suben precios en enero. Diciembre es el mes clave para no pagar más en 2027» (Xataka, ES, 2026-12-08) https://xataka.com/telecomunicaciones/movistar-vodafone-orange-suben-precios-2027-este-mes-crucial-para-no-pagar-enero"
+  ],
+  "_comprobado": "Sketch de humor de ficción a partir de la noticia real «Los operadores suben precios en enero. Diciembre es el mes clave para no pagar más en 2027» (Xataka, 2026-12-08, https://xataka.com/telecomunicaciones/movistar-vodafone-orange-suben-precios-2027-este-mes-crucial-para-no-pagar-enero). Cifra real citada: 3,2 %. Personajes y situación inventados.",
+  "comentario_fijado": "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Cuando te suben la tarifa y callarse es 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: El Inspector sube la cuota del portal y da por aceptado a quien calla, derramas incluidas; el Nene, que escribe cartas, le recuerda que no contestó a su baja, y por su propia norma la ha aceptado. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando te suben la tarifa y callarse es aceptar\nCompártelo con el vecino que ya sabes 😂\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 205,
+  "titulo_capitulo": "Quien calla acepta",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ]
+}

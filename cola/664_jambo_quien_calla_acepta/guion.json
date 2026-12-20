@@ -36,18 +36,36 @@
       "emo": "seco",
       "t": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
       "p": [
-        "inspector",
-        "padre",
-        "jambo"
+        "inspector"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "grita",
       "t": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
-      "por_que_hace_gracia": "Siembra la regla: callar es aceptar; todos nos vemos en él."
+      "por_que_hace_gracia": "Siembra la regla: callar es aceptar; todos nos vemos en él.",
+      "v": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -55,7 +73,17 @@
       "emo": "seco",
       "risa": true,
       "t": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
-      "por_que_hace_gracia": "Primera subida: el silencio sirve para colarte cargos nuevos."
+      "por_que_hace_gracia": "Primera subida: el silencio sirve para colarte cargos nuevos.",
+      "v": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
+      "p": [
+        "inspector"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -64,25 +92,54 @@
       "set": "salon3d",
       "p": [
         "padre",
-        "jambo",
-        "inspector"
+        "rosa"
       ],
-      "t": "¡Aquí no hay ascensor, coño! ¡Nene, di algo tú!",
-      "por_que_hace_gracia": "El absurdo evidente de la derrama; el padre pide ayuda al Nene."
+      "t": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+      "por_que_hace_gracia": "El absurdo evidente de la derrama; el padre pide ayuda al Nene.",
+      "v": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+      "risa": false,
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Yo no hablo, nene. Yo escribo cartas, joder.",
-      "por_que_hace_gracia": "Siembra el giro sin que se note: parece una tontería."
+      "por_que_hace_gracia": "Siembra el giro sin que se note: parece una tontería.",
+      "v": "Yo no hablo, nene. Yo escribo cartas, joder.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
       "h": "inspector",
       "emo": "seco",
       "t": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
-      "por_que_hace_gracia": "Segunda subida: la regla llega hasta el pasado y descarta las cartas."
+      "por_que_hace_gracia": "Segunda subida: la regla llega hasta el pasado y descarta las cartas.",
+      "v": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
+      "risa": false,
+      "p": [
+        "inspector"
+      ]
     },
     {
       "e": "gag",
@@ -91,7 +148,17 @@
       "giro": true,
       "risa": true,
       "t": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
-      "por_que_hace_gracia": "Giro: la carta que parecía una tontería era una baja a tiempo."
+      "por_que_hace_gracia": "Giro: la carta que parecía una tontería era una baja a tiempo.",
+      "v": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "remate",
@@ -99,14 +166,24 @@
       "emo": "chulea",
       "plano": "primerplano",
       "t": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
-      "por_que_hace_gracia": "Inversión: el Nene usa contra el Inspector su propia frase de gancho."
+      "por_que_hace_gracia": "Inversión: el Nene usa contra el Inspector su propia frase de gancho.",
+      "v": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "moraleja",
       "h": "neo",
       "emo": "seco",
       "t": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
-      "por_que_hace_gracia": "Neo pone la cifra real y la crítica fría."
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica fría.",
+      "v": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
     },
     {
       "e": "absurdo",
@@ -114,11 +191,16 @@
       "emo": "susurra",
       "plano": "primerplano",
       "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
-      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más."
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más.",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "_guion_v9": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-20T07:48:41Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-20T07:48:41Z"
 }
