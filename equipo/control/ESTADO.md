@@ -11,8 +11,7 @@
 | 662_jambo_luz_estufa_portal | rechazada | Rescate de guion | 18.6 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-20T00:05:56Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-20T00:05:56Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-19T15:10:36Z · R13 · lanzar render_rehechos.yml · lanzado
