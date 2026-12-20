@@ -1,24 +1,22 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 13:15 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-20 13:31 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -0.6 | R1 |
-| rec578_ex1_piso_turistico_tercero | sin_nota | Calidad | 0.2 | R2 |
-| rec562_ex1_termostato_grados_congelados | sin_nota | Calidad | 3.8 | R2 |
-| rec565_gp1_decimo_gordo_compartido_lavadora | sin_nota | Calidad | 9.2 | R2 |
-| rec588_ex1_permanencia_trampa_baja_imposible | sin_nota | Calidad | 19.2 | R2 |
-| rec602_gp1_tupper_con_pasaporte | sin_nota | Calidad | 22.3 | R2 |
-| rec569_ex1_baliza_v16_coche | sin_nota | Calidad | 24.8 | R2 |
-| rec590_ex1_cobro_misterioso_plataforma | sin_nota | Calidad | 27.8 | R2 |
-| rec601_ex1_embargo_bocadillo_nomina | sin_nota | Calidad | 33.2 | R2 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -0.9 | R1 |
+| rec578_ex1_piso_turistico_tercero | sin_nota | Calidad | -0.0 | R2 |
+| rec565_gp1_decimo_gordo_compartido_lavadora | sin_nota | Calidad | 9.0 | R2 |
+| rec588_ex1_permanencia_trampa_baja_imposible | sin_nota | Calidad | 19.0 | R2 |
+| rec602_gp1_tupper_con_pasaporte | sin_nota | Calidad | 22.1 | R2 |
+| rec569_ex1_baliza_v16_coche | sin_nota | Calidad | 24.6 | R2 |
+| rec590_ex1_cobro_misterioso_plataforma | sin_nota | Calidad | 27.6 | R2 |
+| rec601_ex1_embargo_bocadillo_nomina | sin_nota | Calidad | 33.0 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-20T13:31:22Z · R1 · lanzar render_piezas.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-20T08:53:34Z · R10 · lanzar aprendizaje.yml · lanzado
 - 2026-12-20T09:10:52Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-20T10:10:36Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-20T10:47:54Z · R1 · lanzar render_piezas.yml · lanzado
@@ -28,6 +26,7 @@
 - 2026-12-20T12:10:36Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-20T12:48:11Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-20T13:10:56Z · R1 · lanzar render_piezas.yml · lanzado
+- 2026-12-20T13:31:22Z · R1 · lanzar render_piezas.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -48,7 +47,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-21 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.45 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.44 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
