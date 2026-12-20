@@ -1,10 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 21:29 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-20 21:30 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -8.8 | R1 |
+| 662_jambo_luz_estufa_portal | aprobada_vencida | Supervisor | -1.0 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)

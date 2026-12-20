@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-20 21:29 UTC",
+ "hora_utc": "2026-12-20 21:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)"
  ],
@@ -113,11 +113,21 @@
    "horas_para_salir": -8.8,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
+  },
+  {
+   "pieza": "662_jambo_luz_estufa_portal",
+   "tipo": "aprobada_vencida",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -1.0,
+   "motivo": "aprobada y con la hora pasada sin publicar",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 2,
   "por_tipo": {
+   "aprobada_vencida": 1,
    "sin_render": 1
   },
   "con_accion_auto": 1,
