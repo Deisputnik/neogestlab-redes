@@ -5,7 +5,11 @@
       "id": "rec558_ex0_cuenta_cena_partes_iguales",
       "cuando": "2026-12-12T15:30:00+01:00",
       "se_queda_original_pct": 17.9,
-      "generado": "2026-12-12T11:05:16+00:00"
+      "generado": "2026-12-12T11:05:16+00:00",
+      "segunda": {
+        "formula": null,
+        "fecha": "2026-12-20T09:11:31+00:00"
+      }
     },
     "567_jambo_decimo_loteria_compartido": {
       "formula": "golpe_primero",
@@ -13,14 +17,28 @@
       "se_queda_original_pct": 23.5,
       "generado": "2026-12-12T11:05:16+00:00",
       "estado": "descartado",
-      "motivo": "Calidad 86 (<90)"
+      "motivo": "Calidad 86 (<90)",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec567_ex1_decimo_loteria_compartido",
+        "cuando": "2026-12-20T13:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T09:11:31+00:00"
+      }
     },
     "578_jambo_piso_turistico_tercero": {
       "formula": "golpe_primero",
       "id": "rec578_gp0_piso_turistico_tercero",
       "cuando": "2026-12-12T22:30:00+01:00",
       "se_queda_original_pct": 26.2,
-      "generado": "2026-12-12T11:05:16+00:00"
+      "generado": "2026-12-12T11:05:16+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec578_ex1_piso_turistico_tercero",
+        "cuando": "2026-12-20T14:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T09:11:31+00:00"
+      }
     },
     "570_jambo_whatsapp_comunidad_trastos": {
       "formula": "expres_directo",
@@ -35,14 +53,28 @@
       "id": "rec560_gp0_paquete_firmado_portal",
       "cuando": "2026-12-12T20:30:00+01:00",
       "se_queda_original_pct": 26.8,
-      "generado": "2026-12-12T11:05:16+00:00"
+      "generado": "2026-12-12T11:05:16+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec560_ex1_paquete_firmado_portal",
+        "cuando": "2026-12-20T12:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T09:11:31+00:00"
+      }
     },
     "565_jambo_decimo_gordo_compartido_lavadora": {
       "formula": "expres_directo",
       "id": "rec565_ex0_decimo_gordo_compartido_lavadora",
       "cuando": "2026-12-12T18:05:00+01:00",
       "se_queda_original_pct": 23.5,
-      "generado": "2026-12-12T11:14:45+00:00"
+      "generado": "2026-12-12T11:14:45+00:00",
+      "segunda": {
+        "formula": "golpe_primero",
+        "id": "rec565_gp1_decimo_gordo_compartido_lavadora",
+        "cuando": "2026-12-20T23:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T09:11:31+00:00"
+      }
     },
     "588_jambo_permanencia_trampa_baja_imposible": {
       "formula": "golpe_primero",
@@ -63,14 +95,25 @@
       "id": "rec550_ex0_deberes_mates_ia",
       "cuando": "2026-12-13T12:10:00+01:00",
       "se_queda_original_pct": 30.1,
-      "generado": "2026-12-12T11:14:45+00:00"
+      "generado": "2026-12-12T11:14:45+00:00",
+      "segunda": {
+        "formula": null,
+        "fecha": "2026-12-20T09:11:31+00:00"
+      }
     },
     "562_jambo_termostato_grados_congelados": {
       "formula": "golpe_primero",
       "id": "rec562_gp0_termostato_grados_congelados",
       "cuando": "2026-12-13T18:05:00+01:00",
       "se_queda_original_pct": 30.7,
-      "generado": "2026-12-12T11:14:45+00:00"
+      "generado": "2026-12-12T11:14:45+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec562_ex1_termostato_grados_congelados",
+        "cuando": "2026-12-20T18:05:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T09:11:31+00:00"
+      }
     },
     "554_jambo_grupo_whatsapp_vecinos": {
       "formula": "expres_directo",

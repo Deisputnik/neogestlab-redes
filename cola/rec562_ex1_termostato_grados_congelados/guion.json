@@ -1,0 +1,208 @@
+{
+  "slug": "555_termostato_grados_congelados",
+  "set": "salon3d",
+  "hora": 19,
+  "moraleja": "Quien manda pasar frío duerme con la estufa.",
+  "recuerdo": "541_jambo_termostato_invierno",
+  "titulo_fijo": "CUANDO PASAS FRÍO EN CASA Y LA FACTURA SUBE",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién gasta tanto con quince grados en casa?",
+  "giro": "Creían que nadie gastaba y Rosa tenía un radiador escondido.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "En casa se pasa frío por ahorrar y la que impone el frío tiene calefacción privada en su cuarto.",
+  "resumen": "Rosa tiene a toda la casa a quince grados y la factura sube igual, hasta que Neo descubre el radiador que esconde en su cuarto.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Quince grados y la factura sube! ¿Quién?",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "plano": "general",
+      "risa": false,
+      "v": "¡Quince grados y la factura sube! ¿Quién?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.",
+      "por_que_hace_gracia": "Felipe vende pasar frío por no poder pagar como si fuera un secreto de salud.",
+      "risa": false,
+      "v": "Lo vi en un vídeo: el frío conserva. Por eso los pobres duramos tanto.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Yo ya no tirito, Felipe: vibro. Me llaman al móvil y ni lo noto.",
+      "por_que_hace_gracia": "Tiene tanto frío que su temblor se confunde con el móvil vibrando.",
+      "risa": false,
+      "v": "Yo ya no tirito, Felipe: vibro. Me llaman al móvil y ni lo noto.",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Abro la nevera pa calentarme. Dame algo, por mis hijos.",
+      "set": "cocina2",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "En esa casa la nevera es el sitio más caliente, y él lo cuenta como un truco.",
+      "risa": true,
+      "v": "Abro la nevera pa calentarme. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "t": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto.",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "giro": true,
+      "por_que_hace_gracia": "La que impone el frío a todos vive en verano detrás de su puerta.",
+      "risa": true,
+      "v": "Bajo la puerta de Rosa sale calor. Quince grados aquí y ahí dentro, agosto."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "No me consta ningún radiador. Y si existe, es una herencia recibida.",
+      "set": "salon3d",
+      "p": [
+        "rosa",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "Pillada con el radiador, Rosa responde igual que un cargo en rueda de prensa: ni lo sabe ni es culpa suya.",
+      "risa": false,
+      "v": "No me consta ningún radiador. Y si existe, es una herencia recibida."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "t": "¡Calefacción privada tiene Rosa Melano! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "El que defendía el frío se indigna en cuanto descubre que no era para todos.",
+      "risa": false,
+      "v": "¡Calefacción privada tiene Rosa Melano! ¡Que lo resuelva el Neo!",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una.",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "sello": "Radiador localizado",
+      "por_que_hace_gracia": "Las cifras dejan claro que el ahorro de todos pagaba el calor de una sola.",
+      "risa": true,
+      "v": "Dato: la calefacción de todos gasta doce euros. El radiador de Rosa, noventa. Quince grados para todos menos una."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Quien manda pasar frío duerme con la estufa.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "v": "Quien manda pasar frío duerme con la estufa.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
+      "t": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 1,
+  "titulo_capitulo": "Rosa manda aquí",
+  "avance_siguiente": "Siguiente: a Felipe le llega un paquete que no ha pedido",
+  "origen_revelado": "Rosa: el único yogur del domingo",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "estimación de asociación de consumidores sobre el gas en invierno",
+    "resumen": "La subida de tarifas del gas en invierno provoca facturas desorbitadas cuando hay fallos de lectura o termostatos mal regulados."
+  },
+  "pregunta_existencial": {
+    "id": "q009",
+    "tema": "hogar",
+    "texto": "Si un termo mantiene el frío frío y el calor caliente, ¿cómo sabe qué tiene que hacer?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "No me consta"
+  },
+  "gancho_favorito": "¿Eres más de Rosa que manda o de Concha que debe?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Por eso los pobres duramos tanto.",
+      "por_que_incomoda": "Pasar frío en casa por no poder pagar la calefacción se cuenta como si fuera una ventaja."
+    },
+    {
+      "escena": 4,
+      "frase": "Abro la nevera pa calentarme.",
+      "por_que_incomoda": "En esa casa hace más frío fuera de la nevera que dentro."
+    }
+  ],
+  "siembra": {
+    "palabra": "grados"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido tocar el termostato del salón sin permiso de Rosa."
+    }
+  ],
+  "coletillas_nuevas": {},
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-01T06:11:09Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
+}
