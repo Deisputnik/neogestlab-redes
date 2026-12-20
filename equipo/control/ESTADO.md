@@ -11,7 +11,7 @@
 | 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 57.7 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-20T00:50:00Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-19T21:10:30Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -44,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-20 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.97 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 102562 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.96 días al ciclo siguiente · caben ≈ 146 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
