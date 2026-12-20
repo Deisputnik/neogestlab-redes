@@ -1,25 +1,25 @@
 {
- "hora_utc": "2026-12-20 09:16 UTC",
+ "hora_utc": "2026-12-20 10:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-20T10:10:36Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "664_jambo_quien_calla_acepta"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 6 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 6 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T00:48:59Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "657_jambo_resenas_papazon_casa"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T00:50:00Z",
    "regla": "R7",
@@ -100,6 +100,15 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T10:10:36Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "664_jambo_quien_calla_acepta"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -110,7 +119,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 2.2,
+   "horas_para_salir": 1.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -119,7 +128,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.2,
+   "horas_para_salir": 2.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -128,7 +137,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.4,
+   "horas_para_salir": 2.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -137,7 +146,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 4.2,
+   "horas_para_salir": 3.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -146,8 +155,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 6.2,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 5.3,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -155,7 +164,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 7.8,
+   "horas_para_salir": 6.9,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -164,7 +173,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 13.2,
+   "horas_para_salir": 12.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
@@ -516,7 +525,7 @@
   "R4:ciclo.yml": "2026-12-20T06:08:17Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T07:10:48Z",
-  "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
+  "R2:calidad_api.yml": "2026-12-20T10:10:36Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-20T09:10:52Z"
