@@ -329,11 +329,20 @@ def metricas_facebook(piezas, fuentes):
     # Métricas de Reels/vídeo de página; las que el token o la versión de la API no den se saltan una a una
     intentos = ["blue_reels_play_count", "post_video_avg_time_watched", "total_video_views", "total_video_avg_time_watched"]
     for vid, pz in ids.items():
-        try:
-            d = fb.graph(vid, fields="length,reactions.summary(true).limit(0),comments.summary(true).limit(0),shares")
-        except Exception as e:
-            errores.append(limpiar(e)[:140])
+        d, ultimo_error = None, None
+        # Meta retiró campos en nodos de vídeo/Reel: probar de más a menos hasta que uno responda
+        for campos in ("length,likes.summary(true).limit(0),comments.summary(true).limit(0)",
+                       "length,comments.summary(true).limit(0)", "length"):
+            try:
+                d = fb.graph(vid, fields=campos)
+                break
+            except Exception as e:
+                ultimo_error = e
+        if d is None:
+            errores.append(limpiar(ultimo_error)[:140])
             continue
+        if not d.get("reactions"):
+            d["reactions"] = d.get("likes")
         vistas = ver_medio = None
         for met in intentos:
             try:
