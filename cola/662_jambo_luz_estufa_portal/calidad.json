@@ -1,11 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md) | V7 PREGUNTA: falta pregunta_final (o pregunta_existencial antigua) con texto y respuesta_neo | V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo) | V7 FAVORITO: falta gancho_favorito (pregunta de 6-30 palabras para elegir personaje preferido) | V6 COLETILLA: Jambo no dice «Dame algo, por mis hijos» en la voz del guion"
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente sketch v11 de El Jambo. Cumple apertura en frío con título fijo de 9 palabras en el fotograma 0, conflicto inmediato sobre el cobro de la estufa en zona común, giro redondo donde Concha le devuelve al Inspector su propia tarifa por arrimarse a Ramón por adelantado, remate frío de Neo con la cifra comprobada del 64% sin usar la palabra prohibida, marca oficial 2026 y estructura de pie de post impecable.",
+  "risas_detectadas": [
+    {
+      "frase": "Artículo cuatro, señora: calor en zona común, veinte céntimos el minuto, coño.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Normativa, caballero: Ramón, veinte céntimos el minuto, por adelantado. Que yo me conozco.",
+      "mecanismo": "recuperación"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-19T14:43:46Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Empieza en mitad del lío con el Inspector exigiendo el cobro por minutos del calor de la estufa en el portal según normativa."
+  },
+  "fecha": "2026-12-20T08:53:03Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-19T14:17:49+00:00"
+  "render": "2026-12-19T14:17:49+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }

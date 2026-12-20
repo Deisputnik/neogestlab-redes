@@ -1,11 +1,27 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.md) | V7 PREGUNTA: falta pregunta_final (o pregunta_existencial antigua) con texto y respuesta_neo | V7 AVANCE: falta avance_siguiente (gancho del siguiente capitulo) | V7 FAVORITO: falta gancho_favorito (pregunta de 6-30 palabras para elegir personaje preferido) | V6 COLETILLA: Jambo no dice «Dame algo, por mis hijos» en la voz del guion"
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Sketch v11 excelente. Cumple con la apertura en frío, ritmo rápido, parodia hilarante sobre la ley de atención telefónica en menos de 3 minutos aplicada cara a cara y remate de Neo impecable con el cierre de marca 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Pulse uno para hablar con una persona. Agentes en el baño. Tu-ru.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Reclamación registrada contra mí. Atendida en tres minutos. Plazo: quince días hábiles.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-19T14:43:42Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío con acusación directa y plazo acumulado ('tres semanas llamando... por la gotera'), planteando el conflicto de inmediato."
+  },
+  "fecha": "2026-12-20T08:48:56Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-19T14:16:50+00:00"
+  "render": "2026-12-19T14:16:50+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }
