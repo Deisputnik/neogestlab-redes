@@ -8,3 +8,5 @@
 - Calidad en respaldo Gemini (18/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (19/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (20/12/2026): revisar saldo/clave de Anthropic.
+- Requiere decisión (20/12/2026): fusionar el PR 93 («render_piezas: no saltar piezas con renderizado:false»). El filtro actual de `render_piezas.yml` salta toda pieza con la clave `renderizado`, aunque valga `false`, así que la promo 814 MEDICATOR lleva 9,5 h montada y sin vídeo (comprobado en local: n = 0) y hoy no ha salido ninguna promo. Toca un workflow; por eso no lo fusiono yo.
+- Requiere móvil (20/12/2026): abrir el perfil de Instagram y comprobar cuál es el enlace actual de la bio; Buzzfy devuelve solo `https://neogestlab.com`, sin ruta ni `src=bio`. Debe ser `/solicitar?app=gestion-integral-7d&src=bio` o no se mide el paso perfil → clic.
