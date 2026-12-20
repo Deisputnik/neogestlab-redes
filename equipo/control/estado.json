@@ -1,34 +1,8 @@
 {
- "hora_utc": "2026-12-20 04:54 UTC",
+ "hora_utc": "2026-12-20 04:55 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-20T04:54:25Z",
-   "regla": "R9",
-   "accion": "expirar cola/657_jambo_resenas_papazon_casa",
-   "piezas": [
-    "657_jambo_resenas_papazon_casa"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
-  }
- ],
- "notas": [
-  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)"
- ],
- "historial": [
-  {
-   "hora": "2026-12-19T21:10:30Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -133,7 +107,7 @@
    "tipo": "rechazada",
    "rol": "Rescate de guion",
    "urgencia": 2,
-   "horas_para_salir": 13.8,
+   "horas_para_salir": 13.7,
    "motivo": "MECÁNICO V7: faltan campos de la biblia v7 → V7 CASO REAL: falta caso_real con caso_id verificado (equipo/casos_reales.m",
    "regla": "ninguna"
   }
