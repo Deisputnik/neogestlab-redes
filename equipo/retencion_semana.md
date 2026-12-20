@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 20/12/2026 22:49 UTC · fuente: YouTube Analytics API · 80 piezas con retención de 234 publicadas (excluidas: 0).
+Generado 20/12/2026 22:54 UTC · fuente: YouTube Analytics API · 80 piezas con retención de 234 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - protagonista = «jambo»: retención a los 3 s 110.3% frente a 106.7% en el resto (+3.6; N=11 vs 52; N aceptable; dentro del ruido) → repetirlo.
@@ -37,15 +37,8 @@ Peores: «CUANDO DEJAS LA DERRAMA PARA LA SEMANA Q» 100.0 (caída máx. a los 5
 - VE: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 103.3 con guiño vs 107.4 sin él.
 ## Audiencia por país (% de vistas): México 30.5 · Argentina 12.4 · Colombia 6.8 · Chile 6.5 · Perú 5.5 · Venezuela 4.8 · EE. UU. 4.4 · Ecuador 4.1
 ## Canal: origen del tráfico (API): SHORTS 97.9 % · YT_SEARCH 1.2 % · ADVERTISING 0.5 % · YT_CHANNEL 0.3 %
-## Por qué y qué probar (redactado por gemini-flash-latest con las cifras reales)
-### POR QUÉ
-* **Hipótesis sobre el gancho:** Planteamos la hipótesis de que arrancar con una «afirmacion_imposible» (retención a los 3 s del 108.8% frente a 106.6% en el resto; N=11 vs 44) frena mejor el scroll que una «pregunta_abierta» (105.8% frente a 107.7%; N=19 vs 36) porque genera un choque cómico inmediato en vez de exigir un esfuerzo reflexivo al espectador.
-* **Hipótesis sobre el personaje principal:** La presencia de «jambo» como protagonista (retención a los 3 s del 110.3% frente a 106.7%; N=11 vs 52) parece funcionar como ancla visual reconocible del canal, atrayendo más que opciones como «sindy» (106.8% frente a 108.0%; N=34 vs 29).
-* **Hipótesis sobre la localización:** Sugerimos la hipótesis de que ubicar la acción en «cocina3d» (retención a los 3 s del 110.2% frente a 106.8%; N=9 vs 54) y en el ámbito «casa» (109.4% frente a 106.7%; N=8 vs 47) ofrece un contexto cotidiano más identificable desde el primer segundo que exteriores de «barrio» (105.8% frente a 107.3%; N=8 vs 47).
-* **Hipótesis sobre la tensión inicial del giro:** Postulamos como hipótesis que los guiones diseñados con giro tardío «>30 s» (retención a los 3 s del 109.2% frente a 106.8%; N=14 vs 49) dedican los primeros segundos a asentar un conflicto más sólido, mientras que los de giro temprano «<15 s» (105.9% frente a 107.5%; N=8 vs 55) queman la sorpresa deprisa y debilitan el gancho de entrada.
-* **Hipótesis sobre los guiños geográficos:** Los intentos de conectar con audiencias específicas mediante guiños (AR con N=2, BO con N=1, MX con N=1, VE con N=1) cuentan con muestras con N<3, por lo que este dato es muy poco fiable para explicar variaciones en el inicio del vídeo.
----
-### QUÉ PROBAR ESTA SEMANA
-* **Gancho:** Abrir exclusivamente con «afirmacion_imposible» (retención a los 3 s de 108.8% frente a 106.6%; N=11 vs 44) y descartar totalmente la «pregunta_abierta» (105.8% frente a 107.7%; N=19 vs 36).
-* **Ritmo:** Pautar el montaje en «9-11» escenas (retención a los 3 s de 107.9% frente a 106.8%; N=31 vs 32) ajustando la duración global a «51-60 s» (108.5% frente a 106.4%; N=28 vs 35), evitando fragmentar el ritmo con «≥12» escenas (106.8%; N=32 vs 31) o alargar a «>60 s» (106.1%; N=28 vs 35).
-* **Giro:** Estructurar la narrativa para retrasar el momento del giro a «>30 s» (retención a los 3 s de 109.2% frente a 106.8%; N=14 vs 49), eliminando giros tempranos a «<15 s» (105.9% frente a 107.5%; N=8 vs 55).
+## Por qué y qué probar (sin LLM (HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,): solo estadística)
+Solo estadística: lo anterior es asociación, no causa.
