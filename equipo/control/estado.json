@@ -1,26 +1,10 @@
 {
- "hora_utc": "2026-12-20 22:10 UTC",
+ "hora_utc": "2026-12-20 22:32 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-20T22:10:26Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
- "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 10)"
- ],
- "historial": [
-  {
-   "hora": "2026-12-20T13:31:22Z",
+   "hora": "2026-12-20T22:32:13Z",
    "regla": "R1",
    "accion": "lanzar render_piezas.yml",
    "piezas": [
@@ -29,16 +13,19 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-20T14:10:29Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-20T22:32:13Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
    "piezas": [
-    "rec569_ex1_baliza_v16_coche",
-    "rec590_ex1_cobro_misterioso_plataforma",
-    "rec601_ex1_embargo_bocadillo_nomina"
+    "rehechos: 5 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T14:10:29Z",
    "regla": "R8",
@@ -110,6 +97,24 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T22:32:13Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T22:32:13Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 5 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -120,7 +125,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -9.5,
+   "horas_para_salir": -9.9,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
@@ -467,13 +472,13 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T20:17:07Z",
+  "R1:render_piezas.yml": "2026-12-20T22:32:13Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T22:10:26Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-20T12:10:36Z"
+  "R13:render_rehechos.yml": "2026-12-20T22:32:13Z"
  }
 }
