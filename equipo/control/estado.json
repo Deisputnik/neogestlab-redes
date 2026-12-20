@@ -1,21 +1,23 @@
 {
- "hora_utc": "2026-12-20 08:56 UTC",
+ "hora_utc": "2026-12-20 09:10 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [],
+ "semaforo": "VERDE",
+ "acciones": [
+  {
+   "hora": "2026-12-20T09:10:52Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 1 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T00:48:59Z",
-   "regla": "R9",
-   "accion": "expirar cola/656_jambo_derrama_cafe_devuelto",
-   "piezas": [
-    "656_jambo_derrama_cafe_devuelto"
-   ],
-   "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 6.1 h"
-  },
   {
    "hora": "2026-12-20T00:48:59Z",
    "regla": "R4",
@@ -96,27 +98,24 @@
     "aprendizaje diario"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T09:10:52Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "664_jambo_quien_calla_acepta",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 11.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -460,6 +459,6 @@
   "R2:calidad_api.yml": "2026-12-16T19:10:19Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-20T07:10:48Z"
+  "R13:render_rehechos.yml": "2026-12-20T09:10:52Z"
  }
 }
