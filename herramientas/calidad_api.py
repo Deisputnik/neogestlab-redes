@@ -517,6 +517,13 @@ def _bloque_version(pid, post, guion, eps):
 
 def _bloque_version_v7(guion, eps, post):
     gen = vg.fecha_generado(guion)
+    if vg.es_sketch(guion):   # 20/12/2026: formato SKETCH aprobado por el dueño el 19/12 («La bombilla fundida»)
+        return ("VERSIÓN DEL GUION: SKETCH v11 (formato APROBADO POR EL DUEÑO el 19/12/2026). Los bloqueos V1-V7 NO SE APLICAN: no hay caso_real, "
+                "pregunta_final, avance_siguiente, gancho_favorito ni coletilla fija de Jambo, y eso es CORRECTO. Lo valida su propio código (sketch_v11). "
+                "Es correcto también: noticia real como chispa, tacos y lenguaje de calle (Neo fino), gritos en las discusiones, plano de la casa a mitad, "
+                "y el final golpe → moraleja de Neo con la cifra → «¿Sabías que…?» del Nene en susurro (esa última escena no es «algo después del remate»). "
+                "Evalúa con todo lo demás igual de estricto (audio, 45-70 s, marca, voces, que se entienda y haga gracia, texto del post, nota mínima 90). "
+                "No cites V1-V7 en motivos.\n\n")
     if vg.es_v7(guion):
         faltas = vg.comprobaciones_pieza(guion, eps, post)
         g = guion if isinstance(guion, dict) else {}
@@ -542,7 +549,7 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps=None):
     if post.get("tipo") == "recorte":
         rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
         extra = (BLOQUE_REHECHO if post.get("rehecho") else BLOQUE_RECORTE) + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
-    if _es_jambo(pid, post) and not vg.es_v7(guion) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
+    if _es_jambo(pid, post) and (not vg.es_v7(guion) or vg.es_sketch(guion)) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
         cal_anterior = {**cal_anterior, "motivos": [m for m in cal_anterior["motivos"] if m not in vg.motivos_v(cal_anterior["motivos"])],
                         "_nota": "motivos V1-V7 retirados: no aplican a un guion antiguo; reevalúa de cero"}
         cal_anterior.pop("como_arreglarlo", None)

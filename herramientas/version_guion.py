@@ -99,10 +99,17 @@ def comprobaciones_guion(ep):
     return m
 
 
+def es_sketch(guion):
+    g = guion or {}
+    return bool(g.get("_guion_v11") or (g.get("juego") and (g.get("noticia") or g.get("rehecho_de") or any((e or {}).get("e") in ("moraleja", "absurdo") for e in g.get("escenas") or []))))
+
+
 def comprobaciones_pieza(guion, eps=None, post=None):
     """Lo anterior más lo que debe llevar la pieza MONTADA de cola/<id>/ (guion.json + eps.json + post.json). [] si el guion es antiguo.
     Es lo que Calidad recibe como «comprobación mecánica» y lo que hace BLOQUEANTE para una pieza v7."""
     if not es_v7(guion):
+        return []
+    if es_sketch(guion):   # 20/12/2026: el formato SKETCH aprobado por el dueño el 19/12 tiene su propio validador (sketch_v11): sin caso_real, avance, favorito ni coletilla fija
         return []
     m = comprobaciones_guion(guion or {})
     voz = _norm(" ".join(str(e.get("v") or e.get("t") or "") for e in (guion or {}).get("escenas") or []))
@@ -184,7 +191,7 @@ def es_episodio_jambo(pid, post):
 def rechazo_v_obsoleto(pid, post, guion, cal):
     """True si cal (calidad.json) rechazó una pieza ANTIGUA de El Jambo por motivos V1-V7 (rechazo que el criterio por versión anula)."""
     return bool(cal) and cal.get("aprobado") is False and not cal.get("aprobado_por") and es_episodio_jambo(pid, post) \
-        and not es_v7(guion) and bool(motivos_v(cal.get("motivos")))
+        and (not es_v7(guion) or es_sketch(guion)) and bool(motivos_v(cal.get("motivos")))   # 20/12/2026: también los sketches (V1-V7 no les aplica)
 
 
 def candidatas_reevaluar(ahora=None, cola=COLA):
