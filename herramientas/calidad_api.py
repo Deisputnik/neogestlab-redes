@@ -447,6 +447,22 @@ def _lista_motivos(m):
     return [str(x).strip() for x in m if str(x).strip()]
 
 
+# 12/12/2026 (orden del dueño): REHECHOS (herramientas/rehechos.py). Un vídeo que no funcionaba se rehace con otra fórmula reaprovechando el vídeo
+# original ya aprobado y publicado (ffmpeg, sin voces nuevas). Es de tipo «recorte» con la clave `rehecho` en post.json; este bloque MANDA sobre BLOQUE_RECORTE.
+BLOQUE_REHECHO = (
+    "ESTA PIEZA ES UN REHECHO (post.json → tipo «recorte» con la clave `rehecho`; recorte.json = tramos y fórmula). Es OTRA VERSIÓN de un episodio de "
+    "El Jambo ya publicado y aprobado que no retuvo, montada con ffmpeg sobre su vídeo final (sin voces nuevas). `rehecho.formula` dice cuál: "
+    "«golpe_primero» = abre con el golpe del giro (2-6 s, con el título fijo en pantalla desde el fotograma 0) y sigue con el episodio ÍNTEGRO desde el "
+    "principio hasta su promo final de 3 s (duración total en `rehecho.duracion_s`, normalmente 47-80 s); «expres_directo» = versión exprés de 15-25 s "
+    "(gancho → golpe → remate, sin casa ni promo, tarjeta corta de marca). Aplica a «golpe_primero» las reglas de episodio (final con la pregunta absurda del "
+    "Jambo y «Sin créditos de uso.» si el original lo traía, promo de 3 s al final) SALVO que el golpe repetido al principio y al medio es LO ESPERADO y no es "
+    "repetición ni fallo de ritmo; a «expres_directo» aplica el bloque de recortes. En ambos: audio −14 LUFS ±1 y pico real ≤ −1 dBFS, sin cortes en media palabra "
+    "(ni en la unión del avance ni en las demás), sin silencios largos, 1080x1920, texto del post en 3 líneas + 3-5 hashtags + cierre «Pide tu prueba gratuita: sin "
+    "tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música, sin «moraleja» y con título de YouTube ≤ 45 caracteres. SE EXIGE ADEMÁS la coherencia "
+    "general de la historia (criterio «COHERENCIA GENERAL DE LA HISTORIA Y HUMOR» del prompt de sistema): el golpe del avance tiene que entenderse sin contexto y "
+    "no destripar un remate que no sea el propio golpe. El listón de 90 se mantiene.\n\n"
+)
+
 # 30/11/2026 (recortes de El Jambo, herramientas/recortes.py): un recorte NO es un episodio. Este bloque va en el contexto de las piezas de
 # tipo «recorte» y manda sobre las reglas de episodio (duración 45-70 s, remate, promo final de 3 s...).
 # 04/12/2026 (PR 77, recortes exprés): el recorte ya no es UN tramo «Así empieza» sino la versión exprés (gancho → golpe del giro → remate de
@@ -501,10 +517,17 @@ def _bloque_version(pid, post, guion, eps):
 
 def _bloque_version_v7(guion, eps, post):
     gen = vg.fecha_generado(guion)
+    if vg.es_sketch(guion):   # 20/12/2026: formato SKETCH aprobado por el dueño el 19/12 («La bombilla fundida»)
+        return ("VERSIÓN DEL GUION: SKETCH v11 (formato APROBADO POR EL DUEÑO el 19/12/2026). Los bloqueos V1-V7 NO SE APLICAN: no hay caso_real, "
+                "pregunta_final, avance_siguiente, gancho_favorito ni coletilla fija de Jambo, y eso es CORRECTO. Lo valida su propio código (sketch_v11). "
+                "Es correcto también: noticia real como chispa, tacos y lenguaje de calle (Neo fino), gritos en las discusiones, plano de la casa a mitad, "
+                "y el final golpe → moraleja de Neo con la cifra → «¿Sabías que…?» del Nene en susurro (esa última escena no es «algo después del remate»). "
+                "Evalúa con todo lo demás igual de estricto (audio, 45-70 s, marca, voces, que se entienda y haga gracia, texto del post, nota mínima 90). "
+                "No cites V1-V7 en motivos.\n\n")
     if vg.es_v7(guion):
         faltas = vg.comprobaciones_pieza(guion, eps, post)
         g = guion if isinstance(guion, dict) else {}
-        resumen = {k: g.get(k) for k in ("capitulo", "titulo_capitulo", "caso_real", "pregunta_existencial", "avance_siguiente", "gancho_favorito", "coletillas")}
+        resumen = {k: g.get(k) for k in ("capitulo", "titulo_capitulo", "caso_real", "pregunta_final", "pregunta_existencial", "avance_siguiente", "gancho_favorito", "coletillas")}
         resumen["escenas_con_risa_true"] = [i + 1 for i, e in enumerate(g.get("escenas") or []) if e.get("risa") is True]
         return ("VERSIÓN DEL GUION: v7 (biblia v7; generado %s, desde el corte %s). Los bloqueos V1-V7 de equipo/estandar_calidad.md SON BLOQUEANTES.\n"
                 "Comprobación mecánica determinista (no la discutas): %s\nCampos v7 del guion (completos, el guion de abajo puede ir recortado):\n```json\n%s\n```\n\n") % (
@@ -525,8 +548,8 @@ def _bloque_contexto(pid, post, cal_anterior, guion, control_audio, eps=None):
     extra = ""
     if post.get("tipo") == "recorte":
         rec = _leer_json(os.path.join(COLA, pid, "recorte.json")) or {}
-        extra = BLOQUE_RECORTE + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
-    if _es_jambo(pid, post) and not vg.es_v7(guion) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
+        extra = (BLOQUE_REHECHO if post.get("rehecho") else BLOQUE_RECORTE) + "recorte.json (tramos y `segmentos`, tiempos, texto de las escenas y medidas del generador):\n```json\n" + json.dumps(rec, ensure_ascii=False, indent=1)[:3500] + "\n```\n\n"
+    if _es_jambo(pid, post) and (not vg.es_v7(guion) or vg.es_sketch(guion)) and isinstance(cal_anterior, dict) and vg.motivos_v(cal_anterior.get("motivos")):
         cal_anterior = {**cal_anterior, "motivos": [m for m in cal_anterior["motivos"] if m not in vg.motivos_v(cal_anterior["motivos"])],
                         "_nota": "motivos V1-V7 retirados: no aplican a un guion antiguo; reevalúa de cero"}
         cal_anterior.pop("como_arreglarlo", None)
@@ -593,12 +616,34 @@ def _guardar_en_stash(pid, datos, video):
     _escribir_json_atomico(os.path.join(STASH, "piezas", pid + ".json"), {"calidad": datos, "video_externo": video})
 
 
+
+PATRON_DESCUADRE_VOZ = re.compile(r"faltan \[|sobran \[|voz distinta del guion|descuadre", re.I)
+
+
+def control_audio_rehecho(post, control):
+    """19/12/2026: un rehecho o recorte es un corte de un vídeo YA validado y publicado; su control_audio se mide contra el guion completo
+    del original, así que el descuadre de palabras (faltan/sobran) es un falso positivo. Se quitan SOLO esos bloqueos; el resto cuenta."""
+    if not isinstance(control, dict) or not isinstance(post, dict):
+        return control
+    if not (post.get("rehecho") or post.get("tipo") == "recorte"):
+        return control
+    bl = [str(b) for b in (control.get("bloqueos") or [])]
+    quedan = [b for b in bl if not PATRON_DESCUADRE_VOZ.search(b)]
+    if len(quedan) == len(bl):
+        return control
+    c = dict(control)
+    c["bloqueos"] = quedan
+    c["_nota_rehecho"] = "descuadre de voz contra el guion completo ignorado: es un corte de un vídeo ya validado (19/12/2026)"
+    if not quedan:
+        c["aprobado"] = True
+    return c
+
 def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
     pdir = os.path.join(COLA, pid)
     post = _leer_json(os.path.join(pdir, "post.json")) or {}
     cal_anterior = _leer_json(os.path.join(pdir, "calidad.json"))
     guion = _leer_json(os.path.join(pdir, "guion.json")) or _leer_json(os.path.join(pdir, "spec.json"))
-    control_audio = _leer_json(os.path.join(pdir, "control_audio.json"))
+    control_audio = control_audio_rehecho(post, _leer_json(os.path.join(pdir, "control_audio.json")))
     eps = _leer_json(os.path.join(pdir, "eps.json"))
     jambo = _es_jambo(pid, post)
     faltas = vg.comprobaciones_pieza(guion, eps, post) if jambo else []
@@ -774,6 +819,7 @@ MARCA_VIGENTE = (
     "RECREACIONES (Recepcionista 24h): el rótulo «Recreación · voces sintéticas» se exige mientras suena la llamada recreada (las voces "
     "del asistente y de quien llama), no en la locución del narrador que la presenta o la cierra. Ves pocos fotogramas sueltos: solo "
     "puedes rechazar por el rótulo si falta en un fotograma en el que claramente se está dentro de la llamada. "
+    "COHERENCIA GENERAL DE LA HISTORIA Y HUMOR (orden del dueño 12/12/2026: «los guiones con coherencia y humor; la historia no tiene una coherencia general»; se SUMA a todo lo demás y aplica a episodios de El Jambo, «¿Sabías que?» y rehechos con la fórmula «golpe_primero»): cuenta la historia en UNA frase causal con lo que ves y oyes. Nota < 90 («HILO: …» en motivos, con la escena o el minuto concreto) si: (a) no se puede resumir sin «y luego» ni sin dos temas distintos; (b) tres o más escenas no avanzan, complican ni agravan el conflicto del gancho; (c) el giro es un hecho nuevo que no sale de lo sembrado en las primeras escenas; (d) el remate de Neo no cierra esa misma historia o abre otro tema; (e) los chistes son frases sueltas que valdrían en cualquier otro episodio y no nacen de la situación. Una o dos escenas flojas son solo aviso (no rechazo). Si falla, como_arreglarlo = «GUIONISTA: reescribir el guion con una historia resumible en una frase causal (apartado P2 del prompt de guionista_gemini.py)»; en un rehecho, «REHECHOS: usar la fórmula expres_directo». "
     "COHERENCIA: no rechaces por marca o por cierre una pieza que lleva la misma insignia y la misma tarjeta que otras ya aprobadas. "
     "VOZ DE LAS PROMOS DE APP (orden del dueño 23/11/2026: «en las aplicaciones usamos Eleven siempre»): toda promo, demo o recreación "
     "de una app (cualquier pieza que NO sea un episodio de El Jambo) renderizada desde el 24/11/2026 debe llevar en post.json "
@@ -824,7 +870,7 @@ def _linea_tablon(resultados, sin_render_n, al_dia_n):
     for r in resultados:
         if r["escrito"]:
             estado = f"aprobada ({r['nota']})" if r["aprobado"] else f"rechazada ({r.get('nota')})"
-            partes.append(f"{r['pid']} {estado}: {r['resumen']}")
+            partes.append(f"{r['pid']} {estado}{' [respaldo Gemini]' if r.get('respaldo') else ''}: {r['resumen']}")
         else:
             partes.append(f"{r['pid']} SIN calidad.json nuevo ({r['resumen'] or 'sin resumen'})")
     cuerpo = " · ".join(partes)
@@ -840,7 +886,11 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
     corte = inicio + (PRESUPUESTO_S if presupuesto_s is None else presupuesto_s)
     duro = corte + (GRACIA_S if gracia_s is None else gracia_s)
 
+    caido = threading.Event()   # 11/12/2026: Anthropic no disponible por un motivo PERMANENTE (ver _es_permanente): no se sigue llamándola en esta pasada
+
     def tarea(pid):
+        if caido.is_set():
+            return {"pid": pid, "escrito": False, "permanente": True, "resumen": "Anthropic no disponible (error permanente)"}
         if time.monotonic() > corte:
             return None                      # no empezada: queda para la siguiente pasada
         try:
@@ -848,6 +898,10 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
         except PresupuestoAgotado:
             return {"pid": pid, "escrito": False, "resumen": "sin tiempo en esta pasada: se reintenta en la siguiente"}
         except Exception as e:
+            if _es_permanente(e):
+                caido.set()
+                return {"pid": pid, "escrito": False, "permanente": True, "motivo_permanente": f"{type(e).__name__} {getattr(e, 'status_code', '')}".strip(),
+                        "resumen": f"error: {e}"}
             return {"pid": pid, "escrito": False, "resumen": f"error: {e}"}
 
     por_pid = {}
@@ -858,6 +912,46 @@ def evaluar_en_paralelo(cliente, sistema, pids, hilos=None, presupuesto_s=None, 
             if r is not None:
                 por_pid[futuros[fut]] = r
     return [por_pid[p] for p in pids if p in por_pid]
+
+
+def _es_permanente(e):
+    """11/12/2026 (respaldo de Calidad con Gemini): True solo para 401/402/403 o saldo agotado/cuenta suspendida; nunca 429/5xx/timeouts."""
+    try:
+        import calidad_gemini
+        return calidad_gemini.es_error_permanente(e)
+    except Exception:
+        return False
+
+
+def _modo_respaldo():
+    """«auto» | «off» | «forzar» (equipo/control/calidad_respaldo.json). Si el módulo del respaldo no carga, «off»: comportamiento de siempre."""
+    try:
+        import calidad_gemini
+        return calidad_gemini.leer_modo()
+    except Exception:
+        return "off"
+
+
+def evaluar_lote(cliente, sistema, pids, modo="auto", directo=False, respaldo=None):
+    """Anthropic primero (como siempre). Solo si falla por un motivo PERMANENTE (o `directo`: sin clave / modo forzar) las piezas sin veredicto
+    pasan a Calidad de respaldo con Gemini (herramientas/calidad_gemini.py). 429/5xx/timeouts NO activan el respaldo. `respaldo` = módulo inyectable."""
+    def por_respaldo(lista, motivo):
+        r = respaldo
+        if r is None:
+            import calidad_gemini as r
+        r.anotar_aviso(motivo)
+        print(f"Calidad: Anthropic no disponible ({motivo}); {len(lista)} pieza(s) al respaldo de Gemini", flush=True)
+        return r.evaluar_lote(lista)
+
+    if directo:
+        return por_respaldo(pids, "modo forzar" if modo == "forzar" else "falta ANTHROPIC_API_KEY")
+    resultados = evaluar_en_paralelo(cliente, sistema, pids)
+    caidas = [r for r in resultados if r.get("permanente")]
+    if caidas and modo != "off":
+        motivo = next((r.get("motivo_permanente") for r in caidas if r.get("motivo_permanente")), "error permanente de Anthropic")
+        nuevos = {r["pid"]: r for r in por_respaldo([r["pid"] for r in caidas], motivo)}
+        resultados = [nuevos.get(r["pid"], r) if r.get("permanente") else r for r in resultados]
+    return resultados
 
 
 def guardar():
@@ -874,7 +968,9 @@ def guardar():
         if j and j.get("calidad"):
             piezas[n[:-5]] = j
     linea = _leer(os.path.join(STASH, "tablon.txt"))
-    if not piezas and not linea:
+    aviso = _leer(os.path.join(STASH, "registro.txt"))      # 11/12/2026: respaldo de Calidad (AVISO en registro.log)
+    pendiente = _leer(os.path.join(STASH, "pendiente.txt"))  # ... y UNA línea al día en equipo/pendiente_usuario.md
+    if not piezas and not linea and not aviso:
         print("Calidad (guardar): nada que subir")
         return 0
 
@@ -894,13 +990,22 @@ def guardar():
         if linea:
             with open(TABLON, "a", encoding="utf-8") as f:
                 f.write(linea if linea.endswith("\n") else linea + "\n")
+        if aviso:
+            with open(os.path.join(RAIZ, "registro.log"), "a", encoding="utf-8") as f:
+                f.write(aviso if aviso.endswith("\n") else aviso + "\n")
+        if pendiente:
+            ruta = os.path.join(RAIZ, "equipo", "pendiente_usuario.md")
+            clave = pendiente.split(")")[0]     # «- Calidad en respaldo Gemini (11/12/2026»: una línea por día
+            if clave not in _leer(ruta):
+                with open(ruta, "a", encoding="utf-8") as f:
+                    f.write(pendiente if pendiente.endswith("\n") else pendiente + "\n")
         return n
 
     git("config", "user.name", "expedientes-bot")
     git("config", "user.email", "expedientes-bot@users.noreply.github.com")
     for intento in range(1, 7):
         aplicar()
-        git("add", "equipo/tablon.md", "cola/")
+        git("add", "equipo/tablon.md", "cola/", "registro.log", "equipo/pendiente_usuario.md")
         if git("diff", "--cached", "--quiet").returncode == 0:
             print("Sin cambios que commitear")
             return 0
@@ -920,22 +1025,27 @@ def guardar():
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == "guardar":
         sys.exit(guardar())
-    try:
-        import anthropic
-    except ImportError:
-        print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
-        sys.exit(1)
+    # 11/12/2026: respaldo con Gemini (equipo/control/calidad_respaldo.json). Con Anthropic funcionando nada de esto cambia el comportamiento.
+    modo = _modo_respaldo()
     api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key:
-        print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
-        sys.exit(1)
+    directo = modo == "forzar" or (modo == "auto" and not api_key)   # sin llamar a Anthropic
+    anthropic = None
+    if not directo:
+        try:
+            import anthropic
+        except ImportError:
+            print("Falta el paquete anthropic (pip install anthropic)", file=sys.stderr)
+            sys.exit(1)
+        if not api_key:
+            print("Falta ANTHROPIC_API_KEY en el entorno", file=sys.stderr)
+            sys.exit(1)
 
     shutil.rmtree(STASH, ignore_errors=True)
     pendientes, al_dia, sin_render = piezas_pendientes()
     resultados = []
     if pendientes:
-        cliente = anthropic.Anthropic(api_key=api_key, max_retries=0, timeout=240.0)   # los reintentos los hace _crear_mensaje
-        resultados = evaluar_en_paralelo(cliente, _sistema(), pendientes[:MAX_PIEZAS])
+        cliente = None if directo else anthropic.Anthropic(api_key=api_key, max_retries=0, timeout=240.0)   # los reintentos los hace _crear_mensaje
+        resultados = evaluar_lote(cliente, None if directo else _sistema(), pendientes[:MAX_PIEZAS], modo, directo)
         if len(pendientes) > len(resultados):
             print(f"Calidad (API): {len(pendientes) - len(resultados)} piezas quedan para la siguiente pasada")
 

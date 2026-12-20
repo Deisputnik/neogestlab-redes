@@ -10,7 +10,7 @@
   h1 { font-size:22px; margin:0 0 4px; }
   h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
   .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
-  .luz { width:44px; height:44px; border-radius:50%; background:#f0a500; box-shadow:0 0 18px #f0a500; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#e74c3c; box-shadow:0 0 18px #e74c3c; }
   .sub { color:#9aa0ad; font-size:13px; }
   table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
@@ -23,20 +23,20 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-12-10 22:10 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-12-20 22:32 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
-      <div style="font-size:18px;font-weight:700">ÁMBAR</div>
-      <div class="sub">Reserva: OK · aprobadas con vídeo: 20 ·
-      piezas paradas: 8 ·
+      <div style="font-size:18px;font-weight:700">ROJO</div>
+      <div class="sub">Reserva: ALERTA · aprobadas con vídeo: 2 ·
+      piezas paradas: 1 ·
       sin solución automática: 0</div>
     </div>
   </div>
 
   <h2>Capacidad de voz de Gemini (hoy / mañana)</h2>
-  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-11 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 0 de 39756 créditos (partida+repo; el real lo da la API) · 3.08 días al ciclo siguiente · caben ≈ 0 capítulos enteros (≈ 0.0 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
+  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-21 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.06 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 6.0 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
 
   <h2>Reprogramadas (en vez de expirar)</h2>
   <table>
@@ -47,16 +47,16 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td>589_jambo_factura_gas_caldera</td><td>rechazada</td><td>Rescate de guion</td><td>3</td><td>-3.5</td><td>R4</td><td>V8 bloqueante (guion v8, generado 2026-12-06T16:32:56Z, tras el corte 04/12 14:00 UTC): solo hay UNA risa clara con meca</td></tr><tr><td>808_gestoria7d_trimestre_encima</td><td>sin_render</td><td>Supervisor</td><td>1</td><td>62.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>609_jambo_armario_empotrado_alquiler</td><td>rechazada</td><td>Rescate de guion</td><td>1</td><td>70.3</td><td>ninguna</td><td>Silencio de 0.72 s entre 12.7 y 13.4 s (control_audio.json), por encima del máximo de 0.6 s para episodios: corte justo </td></tr><tr><td>807_gps_andaluz_novedades_v2</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>86.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>810_patinete_al_dia_dias_seguro</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>110.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>811_secretario_hablas_organiza_dia</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>134.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>812_factura7d_verifactu_numero_saltado</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>158.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr><tr><td>813_gestion_integral_7d_traer_datos</td><td>sin_render</td><td>Supervisor</td><td>0</td><td>182.5</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr>
+    <tr><td>814_medicator_pastilla_de_hoy</td><td>sin_render</td><td>Supervisor</td><td>3</td><td>-9.9</td><td>R1</td><td>episodio sin vídeo todavía (sin render)</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>rechazada: 2</li><li>sin_render: 6</li></ul>
+  <ul><li>sin_render: 1</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>
     <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
-    <tr><td>2026-12-10T22:10:36Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-10T20:10:26Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-10T18:10:28Z</td><td>R10</td><td>lanzar aprendizaje.yml</td><td>aprendizaje diario</td><td>lanzado</td></tr><tr><td>2026-12-10T17:10:28Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-10T15:37:19Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>589_jambo_factura_gas_caldera, 594_jambo_horas_extra_reloj_fichar, 597_jambo_seguro_muerte_plazos, 598_jambo_mensaje_urgente_paquete_timo, 599_jambo_wifi_comunitario_antena_balcon, 603_jambo_bulo_ayuda_comida, 607_jambo_paquete_devolucion_caja_vacia, 608_jambo_tarifa_luz_precio_amigo, 609_jambo_armario_empotrado_alquiler, 612_jambo_sms_embargo_falso, 613_jambo_devolucion_vestido_etiqueta_boda, 614_jambo_reventa_cita_previa_medico, 616_jambo_habitacion_balcon_alquiler, 617_jambo_streaming_clave_compartida, 619_jambo_reserva_cena_suplemento_silla</td><td>lanzado</td></tr><tr><td>2026-12-10T15:37:19Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>808_gestoria7d_trimestre_encima, 807_gps_andaluz_novedades_v2, 810_patinete_al_dia_dias_seguro, 811_secretario_hablas_organiza_dia, 812_factura7d_verifactu_numero_saltado, 813_gestion_integral_7d_traer_datos</td><td>lanzado</td></tr><tr><td>2026-12-10T15:37:19Z</td><td>R12</td><td>reprogramar 613_jambo_devolucion_vestido_etiqueta_boda</td><td>613_jambo_devolucion_vestido_etiqueta_boda</td><td>movida: 2026-12-10T14:30:00+01:00 -&gt; 2026-12-17T16:30:00+01:00 · sin vídeo: su hora pasó hace 2.1 h</td></tr><tr><td>2026-12-10T15:37:19Z</td><td>R12</td><td>reprogramar 603_jambo_bulo_ayuda_comida</td><td>603_jambo_bulo_ayuda_comida</td><td>movida: 2026-12-10T12:40:00+01:00 -&gt; 2026-12-16T19:40:00+01:00 · sin vídeo: su hora pasó hace 4.0 h</td></tr><tr><td>2026-12-10T15:10:32Z</td><td>R6</td><td>montar_episodio.py</td><td>619_jambo_reserva_cena_suplemento_silla</td><td>montado</td></tr><tr><td>2026-12-10T14:10:28Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>1 guiones</td><td>lanzado</td></tr>
+    <tr><td>2026-12-20T22:32:13Z</td><td>R13</td><td>lanzar render_rehechos.yml</td><td>rehechos: 5 rehechos en cola de un objetivo de 10</td><td>lanzado</td></tr><tr><td>2026-12-20T22:32:13Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T22:10:26Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-20T20:17:07Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T19:54:02Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-20T19:54:02Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T18:33:53Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T15:51:10Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T14:53:30Z</td><td>R1</td><td>lanzar render_piezas.yml</td><td>814_medicator_pastilla_de_hoy</td><td>lanzado</td></tr><tr><td>2026-12-20T14:10:29Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr>
   </table>
 
   <h2>Sin solución automática</h2>

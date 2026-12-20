@@ -51,10 +51,10 @@ test("leer: contador vacío si cambia de ciclo; sumar acumula por tipo; tipo des
 });
 
 test("estimado: partida de este ciclo + lo contado por el repo; la partida de otro ciclo no vale", () => {
-  ciclo(REAL);
   const hoy = new Date(), c = G.inicioCiclo(hoy);
+  ciclo({ ...REAL, partida: { ciclo: c, gastado_en_cuenta: 17458 } });   // 19/12/2026: la partida sigue al ciclo actual (antes fijaba 2026-11-14 y el test caducó al renovarse el ciclo)
   fs.writeFileSync(process.env.ELEVEN_GASTO_FILE, JSON.stringify({ ciclo: c, episodios: 100, promos: 50, audicion: 1000 }));
-  assert.equal(G.estimado(hoy), (c === "2026-11-14" ? 17458 : 0) + 1150);
+  assert.equal(G.estimado(hoy), 17458 + 1150);
   ciclo({ ...REAL, partida: { ciclo: "1999-01-14", gastado_en_cuenta: 99999 } });
   assert.equal(G.estimado(hoy), null);
   ciclo({ ...REAL, partida: null });

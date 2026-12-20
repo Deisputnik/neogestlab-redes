@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "639_jambo_devolucion_abrigo_etiqueta_escondida",
+    "set": "dormitorio3d",
+    "hora": 11,
+    "moraleja": "Estrenar gratis deja manchas que no cubre la garantía",
+    "titulo_fijo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Quién manchó este abrigo de trescientos euros?",
+        "t": "¿Quién manchó este abrigo de trescientos euros?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "pregunta",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Huele a fritanga barata en la solapa, querida.",
+        "t": "Huele a fritanga barata en la solapa, querida.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+        "t": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "jambo"
+        ],
+        "emo": "chulea",
+        "set": "salon2",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+        "t": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+        "t": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flores"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+        "t": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+        "t": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Estrenar gratis deja manchas que no cubre la garantía",
+        "t": "Estrenar gratis deja manchas que no cubre la garantía",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+        "t": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 160,
+    "titulo_capitulo": "Etiqueta en el banquete"
+  }
+]

@@ -25,12 +25,6 @@
     "tipo_fuente": "informe de precios de un portal inmobiliario",
     "resumen": "Alquilar una habitación en piso compartido cuesta de media unos cuatrocientos treinta euros al mes y la oferta de habitaciones no para de crecer."
   },
-  "pregunta_existencial": {
-    "id": "q069",
-    "tema": "vivienda",
-    "texto": "Si el alquiler sube cada año y el sueldo no, ¿en qué año pago por entrar a mi casa?",
-    "respuesta_neo": "Sin datos suficientes."
-  },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos"
   },
@@ -97,7 +91,7 @@
       "e": "gag",
       "h": "jambo",
       "emo": "cansado",
-      "t": "¡Pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "t": "¡Pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos. ¡Pasa, loco!",
       "set": "portal",
       "p": [
         "jambo",
@@ -161,5 +155,11 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "pregunta_final": {
+    "id": "q069",
+    "tema": "vivienda",
+    "texto": "Si pago por entrar a mi casa, ¿la puerta me da cambio?",
+    "respuesta_neo": "Sin créditos de uso."
+  }
 }

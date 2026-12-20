@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "640_jambo_sms_aduanas_paquete_falso",
+    "set": "cocina3d",
+    "hora": 14,
+    "moraleja": "Hacer clic al aviso falso vacía la cartera.",
+    "titulo_fijo": "CUANDO LLEGA EL SMS FALSO DEL PAQUETE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¡Bloquean mi paquete en aduanas por un euro!",
+        "t": "¡Bloquean mi paquete en aduanas por un euro!",
+        "p": [
+          "felipe",
+          "rosa"
+        ],
+        "emo": "miedo",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Paga el euro, rata! Que no paren ese paquete.",
+        "t": "¡Paga el euro, rata! Que no paren ese paquete.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
+        "t": "¡Qué pasa, loco! ¡Ese paquete trae medicinas caducadas para revender!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Tanta retensión me altera el corasón! Rosa Melano, resuélvelo.",
+        "t": "¡Tanta retensión me altera el corasón! Rosa Melano, resuélvelo.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Ese mensaje pide tu tarjeta, ignorante. Te van a desplumar.",
+        "t": "Ese mensaje pide tu tarjeta, ignorante. Te van a desplumar.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "plano": "medio",
+        "set": "salon2",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Si pagas tasas, te llega el envío.",
+        "t": "¡Pero qué dices, loco! Si pagas tasas, te llega el envío.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
+        "t": "Di mi cuenta. ¡Ese paquete era mi regalo sorpresa para mí!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Vendo cajas usadas. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Vendo cajas usadas. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el SMS era falso. Felipe pagó cincuenta euros por el paquete de su propia caja.",
+        "t": "Dato: el SMS era falso. Felipe pagó cincuenta euros por el paquete de su propia caja.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Hacer clic al aviso falso vacía la cartera.",
+        "t": "Hacer clic al aviso falso vacía la cartera.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si el paquete está vacío, la aduana pesa el aire?",
+        "t": "¿Si el paquete está vacío, la aduana pesa el aire?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 177,
+    "titulo_capitulo": "Aduanas por SMS"
+  }
+]

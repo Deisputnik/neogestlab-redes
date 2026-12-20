@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "623_jambo_alquiler_sofa_por_horas",
+    "set": "salon2",
+    "hora": 15,
+    "moraleja": "Cobrar por el sofá sale caro al inquilino.",
+    "titulo_fijo": "CUANDO ALQUILAS EL SOFÁ POR HORAS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡El sofá está reservado hasta las seis!",
+        "t": "¡El sofá está reservado hasta las seis!",
+        "p": [
+          "rosa",
+          "felipe"
+        ],
+        "emo": "seco",
+        "plano": "general",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Rosa! ¿Cobras por sentarse en nuestra propia casa?",
+        "t": "¡Rosa! ¿Cobras por sentarse en nuestra propia casa?",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Cómeme los huevos! Aquí cada cojín amortiza su espacio.",
+        "t": "¡Cómeme los huevos! Aquí cada cojín amortiza su espacio.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Concha Quetón debe tres semanas de siesta en terciopelo.",
+        "t": "Concha Quetón debe tres semanas de siesta en terciopelo.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "set": "terraza",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Subarriendo la esquina blanda barato.",
+        "t": "¡Pero qué dices, loco! Subarriendo la esquina blanda barato.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡En ese sofá duerme don Anselmo, el casero!",
+        "t": "¡En ese sofá duerme don Anselmo, el casero!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "grita",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Le cobraste peaje al dueño! ¡Que lo resuelva el Neo!",
+        "t": "¡Le cobraste peaje al dueño! ¡Que lo resuelva el Neo!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el casero pagó diez euros por el sofá. Mañana os sube el alquiler trescientos.",
+        "t": "Dato: el casero pagó diez euros por el sofá. Mañana os sube el alquiler trescientos.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Cobrar por el sofá sale caro al inquilino.",
+        "t": "Cobrar por el sofá sale caro al inquilino.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si duermo de pie cuenta como plaza de garaje?",
+        "t": "¿Si duermo de pie cuenta como plaza de garaje?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 131,
+    "titulo_capitulo": "Peaje en el tres plazas"
+  }
+]

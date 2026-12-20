@@ -6,8 +6,17 @@ name: Aprendizaje y actualidad (diario, 30/11/2026)
 # 2) herramientas/actualidad.py: titulares de fuentes gratis (OCU, FACUA, Trends, AEMET, INE…) -> equipo/actualidad_semana.md.
 # Lo lanza el Controlador (regla R10: desde las 06:30 UTC, cooldown 20 h; el reloj externo lo llama cada hora) y el cron de abajo como respaldo.
 # Cada fuente es opcional: un secreto que falte o una red caída no hacen fallar el workflow.
+# 11/12/2026 (orden del dueño: «un agente que lea las métricas, sobre todo las de YouTube Studio»): tras aprendizaje.py corre herramientas/retencion.py
+#    (YouTube Analytics API: curva de retención por vídeo; respaldo: la foto de datos/youtube_studio/) -> equipo/retencion_semana.md (las 25 primeras líneas
+#    son lecciones para el Guionista), datos/retencion.json y equipo/audiencia_paises.json. Mismo reloj (una vez al día), sin Claude, sin pago.
+#    Para probarlo sin tocar main: «Run workflow» en una rama con solo_probar = true (no hace commit ni push).
 on:
   workflow_dispatch:
+    inputs:
+      solo_probar:
+        description: "true = ejecuta todo pero NO hace commit ni push (prueba en rama)"
+        type: boolean
+        default: false
   schedule:
     - cron: "47 6 * * *"
 
@@ -21,7 +30,7 @@ concurrency:
 jobs:
   aprendizaje:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
@@ -54,15 +63,30 @@ jobs:
       - name: Aprendizaje (métricas por red y rasgos)
         run: python3 herramientas/aprendizaje.py || echo "::warning::aprendizaje.py ha fallado; se conserva el archivo anterior"
 
+      - name: Retención (YouTube Analytics + foto de Studio) y países de la audiencia
+        run: python3 herramientas/retencion.py || echo "::warning::retencion.py ha fallado; se conservan los archivos anteriores"
+
+      - name: "Resultado de la prueba (solo_probar: no se guarda nada)"
+        if: ${{ inputs.solo_probar }}
+        run: |
+          echo "solo_probar = true: no se hace commit ni push"
+          head -30 equipo/retencion_semana.md || true
+          python3 - <<'PY'
+          import json
+          d = json.load(open("datos/retencion.json"))
+          print("modo:", d.get("modo"), "| fuentes:", json.dumps(d.get("fuentes"), ensure_ascii=False)[:700])
+          PY
+
       - name: Guardar cambios
+        if: ${{ !inputs.solo_probar }}
         run: |
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
-          for p in equipo/aprendizaje_semana.md equipo/actualidad_semana.md datos/aprendizaje.json; do
+          for p in equipo/aprendizaje_semana.md equipo/actualidad_semana.md datos/aprendizaje.json equipo/retencion_semana.md datos/retencion.json equipo/audiencia_paises.json; do
             [ -e "$p" ] && git add -A -- "$p"
           done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
-          git commit -q -m "Aprendizaje y actualidad: pasada diaria [skip ci]"
+          git commit -q -m "Aprendizaje, retención y actualidad: pasada diaria [skip ci]"
           # Mismo patrón robusto que ciclo.yml y controlador.yml: fetch + rebase, 5 intentos y rama de rescate como último recurso.
           for i in 1 2 3 4 5; do
             git fetch -q origin main || true

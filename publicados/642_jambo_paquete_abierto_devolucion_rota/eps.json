@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "642_jambo_paquete_abierto_devolucion_rota",
+    "set": "portal",
+    "hora": 12,
+    "moraleja": "Quien estrena paquete ajeno siempre paga el roto.",
+    "titulo_fijo": "CUANDO DEVUELVES UN PAQUETE QUE YA HAS USADO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Esta batidora vino rota de fábrica, inútil!",
+        "t": "¡Esta batidora vino rota de fábrica, inútil!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Di que explotó sola. Lo vi en Tok Tok.",
+        "t": "Di que explotó sola. Lo vi en Tok Tok.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡El humo negro me asfixia el corasón, hija!",
+        "t": "¡El humo negro me asfixia el corasón, hija!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Limpia la cuchilla. Rosa Melano no paga portes.",
+        "t": "Limpia la cuchilla. Rosa Melano no paga portes.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "seco",
+        "set": "cocina3d",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "tutu"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! Tengo cajas precintadas.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Tengo cajas precintadas.",
+        "p": [
+          "jambo",
+          "felipe"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "set": "portal",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Huele a plástico chamuscado y a juicio rápido.",
+        "t": "Huele a plástico chamuscado y a juicio rápido.",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Coño! ¡La batidora tiene restos de lentejas dentro!",
+        "t": "¡Coño! ¡La batidora tiene restos de lentejas dentro!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡El abuelo hizo puré! ¡Que lo resuelva el Neo!",
+        "t": "¡El abuelo hizo puré! ¡Que lo resuelva el Neo!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "rie",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la batidora fundió por triturar pienso. Trece usos. Rechazaron la devolución.",
+        "t": "Dato: la batidora fundió por triturar pienso. Trece usos. Rechazaron la devolución.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien estrena paquete ajeno siempre paga el roto.",
+        "t": "Quien estrena paquete ajeno siempre paga el roto.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si devuelvo una caja vacía me reembolsan el aire?",
+        "t": "¿Si devuelvo una caja vacía me reembolsan el aire?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 180,
+    "titulo_capitulo": "Puré bajo fianza"
+  }
+]

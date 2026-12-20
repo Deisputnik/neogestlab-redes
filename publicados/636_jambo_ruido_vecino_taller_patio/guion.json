@@ -1,0 +1,297 @@
+{
+  "slug": "ruido-vecino-taller-patio",
+  "set": "portal",
+  "hora": 16,
+  "moraleja": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+  "recuerdo": "Como la avería del taladro prestado en el rellano.",
+  "titulo_fijo": "CUANDO EL VECINO MONTA UN TALLER EN EL PATIO",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿De quién es la radial que retumba en el patio?",
+  "giro": "La máquina la alquiló el padre de Rosa para picar azulejos.",
+  "marca": false,
+  "nombre_completo_dicho": "",
+  "por_que_funcionara": "Conflictos por ruidos insoportables y obras sin licencia entre vecinos de comunidad.",
+  "ambito": "barrio",
+  "chiste_base": "Una vecina recoge firmas histérica contra ruidos insoportables de obra hasta descubrir que la radial opera en su propio sótano.",
+  "resumen": "Rosa intenta multar al vecindario por ruidos ilegales en el patio, pero la maquinaria la estaba usando su padre.",
+  "premisa_una_frase": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, mientras encubre que la usa su propio padre en casa.",
+  "capitulo": 175,
+  "titulo_capitulo": "Radial en el patio",
+  "avance_siguiente": "Siguiente: la fianza del balcón alquilado como suite de lujo.",
+  "origen_revelado": "Rosa aguanta los destrozos de su padre porque es incapaz de ponerle límites.",
+  "caso_real": {
+    "caso_id": "cr20",
+    "tipo_fuente": "informe municipal sobre ordenanzas de ruido y mediación vecinal",
+    "resumen": "Denuncias ciudadanas por ruidos de obras fuera de horario y peritajes acústicos en comunidades de propietarios."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "ruidos",
+    "texto": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién es el vecino ruidoso que no te deja dormir la siesta?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "por_que_incomoda": "Trata la pérdida traumática de dentadura por vibración como una ventaja financiera."
+    },
+    {
+      "escena": 5,
+      "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "por_que_incomoda": "Prefiere causar estruendo insoportable antes que quedarse en silencio y pensar en su propia muerte."
+    }
+  ],
+  "siembra": {
+    "palabra": "radial"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "norma",
+      "texto": "Prohibido meter herramientas de demolición en los dormitorios."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Esa radial no para! ¿Quién autorizó esta obra?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      },
+      "v": "¡Esa radial no para! ¿Quién autorizó esta obra?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "t": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "por_que_hace_gracia": "Humor negro celebrando que las vibraciones de la radial sustituyen al dentista que no puede pagar.",
+      "v": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "tutu"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "pregunta",
+      "t": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+      "por_que_hace_gracia": "Felipe señala la contradicción física en la coartada de Rosa sobre el origen del ruido.",
+      "v": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+      "por_que_hace_gracia": "Aprovecha las sospechas vecinales para venderle tapones a quien supuestamente denuncia el ruido.",
+      "v": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "set": "salon2",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "por_que_hace_gracia": "El padre justifica mantener el estruendo ilegal con un problema cardíaco y humor macabro.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      },
+      "v": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+      "por_que_hace_gracia": "El Pintas aprovecha la mención del funeral para pedir limosna de forma oportunista y descarada.",
+      "v": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+      "por_que_hace_gracia": "Expone de golpe la hipocresía de Rosa: su padre pica su salón mientras ella denuncia.",
+      "v": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "corona"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+      "por_que_hace_gracia": "Remata la hipocresía invitando a Rosa a imponerse la multa que pedía para los vecinos.",
+      "v": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+      "por_que_hace_gracia": "Neo resume con frialdad el absurdo: Rosa movilizó al edificio contra las obras de su padre.",
+      "v": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+      "emo": "normal",
+      "v": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+      "t": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "_reparaciones": 2,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:16:47Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa moviliza al edificio para denunciar una radial clandestina en obras, mientras encubre que la usa su propio padre en casa."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T02:16:47Z",
+  "_fuente": "gemini",
+  "_generado": "2026-12-14T00:16:15Z"
+}

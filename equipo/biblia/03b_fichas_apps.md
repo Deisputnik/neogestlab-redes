@@ -1,0 +1,195 @@
+<!-- Categoría de la Biblia de Neogest Lab. Índice: BIBLIA_NEOGEST_LAB.md -->
+## 3 (continuación). Catálogo de aplicaciones: fichas
+
+### 3.2 Fichas
+
+#### Gestión Integral 7D
+- **Qué es:** gestión comercial para autónomos y pymes de cualquier sector.
+- **Para quién:** autónomos y pymes.
+- **Estado:** factura; aloja el kit de marca 2026.
+- **Funciones comprobadas:** clientes, agenda y ruta del día con GPS y control de visitas; presupuesto→pedido→albarán→factura con PDF; cobros online (Stripe, TPV con Bizum, transferencia); compras/stock/márgenes; agentes IA que proponen y el usuario aprueba; importación de catálogo con IA (PDF/Excel); chat de soporte; marca propia en documentos.
+- **Lo diferencial:** sin dato en promos_diferenciales (solo «sacar de hechos_verificados»: IA, cámara, enlaces de pago, automatizaciones).
+- **Planes y precios:** 19 €/usuario/mes; 15 €/usuario/mes anual (180 €/usuario/año); soporte prioritario y formación 49 €/empresa/mes; implantación opcional 690 €; máx. 50 usuarios; prueba 7 días sin tarjeta ni permanencia.
+- **Prohibido afirmar:** Verifactu/certificado (su FAQ dice que NO sustituye a un sistema certificado); planes múltiples.
+- **CTA:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso».
+- **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
+
+#### Factura7D Verifactu
+- **Qué es:** facturación preparada para Verifactu.
+- **Para quién:** autónomos y pymes.
+- **Estado:** operativa, PWA/Android.
+- **Funciones comprobadas:** facturas con huella SHA-256 encadenada y QR tributario; «Verificar integridad»; rectificativas, tickets F2 y sustitución F3; retención IRPF y exenciones de IVA; clientes; exportación CSV/JSON; envío opcional a Gestoría7D.
+- **Lo diferencial:** huella encadenada, QR y verificación en un clic.
+- **Planes y precios (sin IVA):** Gratis 2 facturas completas/mes; Autónomo 14,90 €/mes (12,90 anual) + alta 29 €; Pro 29,90 (24,90) + alta 49 €. Sin prueba de X días: el gancho es el plan Gratis.
+- **Prohibido afirmar:** «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
+- **CTA:** plan Gratis (sin dato de fórmula literal).
+- **Notas:** Google Play: no hay constancia de publicación. Calendario que cita su web: 1-1-2027 sociedades, 1-7-2027 resto (las fechas vigentes de Verifactu: «Lista legal para toda app nueva», punto 13).
+
+#### Gestoría7D
+- **Qué es:** «tu gestoría en una app»: calcula y prepara, presenta el usuario.
+- **Para quién:** particulares, autónomos, sociedades/pymes y gestorías.
+- **Estado:** operativa; se promociona desde 15-11-2026.
+- **Funciones comprobadas:** libros con lectura IA que el usuario confirma; modelos 303, 130, 111, 115, 390 (347, 180, 190 informativos); calendario fiscal; Renta, alquileres, trámites; sociedades (202, 200); nóminas (hasta 5 trabajadores); banco; multicliente (50 clientes) y portal; importa de Factura7D.
+- **Lo diferencial:** lectura IA de facturas/tickets; notificaciones oficiales con resumen, plazo y borrador; conciliación de extracto (CSV, Excel, Norma 43).
+- **Planes y precios (sin IVA):** Gratis (modo prueba con topes); Particular 3,90 €/mes (3,25 anual); Autónomo 9,90 (8,25), 60 lecturas IA; Sociedad/Pyme 24,90 (20,75), 150; Gestoría desde 49 (40,75), 500, activación manual.
+- **Prohibido afirmar:** presentar ante AEAT/SS/SEPE; sustituir al gestor; que la AEAT acepta sus ficheros; Google Play; pago con tarjeta.
+- **CTA:** «prueba el plan Gratis sin tarjeta, sin datos bancarios y sin compromiso».
+- **Notas:** Android sin contratación (política de pagos).
+
+#### Neogest Secretario
+- **Qué es:** panel del asistente de voz y texto «secretario total» del dueño del negocio.
+- **Para quién:** autónomos y pymes (no atiende al público: eso es Recepcionista 24h).
+- **Estado:** en lanzamiento con demostración guiada de 30 min; sin prueba gratuita; panel en desarrollo; probado solo en pruebas propias.
+- **Funciones comprobadas:** Inicio, Chat, Aprobaciones, Bandeja con triaje, Contactos y leads, Agenda, Aprendizaje, Configuración; MFA; nada externo sale sin proponer, leer literal y confirmar; permisos 0-3.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA, sin cobro implementado):** Esencial 79 €/mes (69 anual), alta 290 €; Pro 129 (109), alta 490 €; Negocio desde 199 (169), alta desde 1.190 €; A medida con presupuesto.
+- **Prohibido afirmar:** WhatsApp/Gmail operativos sin conectar; envío autónomo; funcionamiento sin motor; prueba gratuita; verificado con clientes reales.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** motor externo (Pipecat). Prueba de voz real pendiente.
+
+#### Neogest Taller
+- **Qué es:** gestión de talleres pequeños, multi-taller.
+- **Para quién:** talleres pequeños.
+- **Estado:** sin planes, precios, Stripe ni prueba; demo en preparación (encargo 712).
+- **Funciones comprobadas:** órdenes con estados (Recibido a Entregado); clientes; mano de obra y material con IVA 21 % configurable; presupuesto imprimible/factura; aviso por WhatsApp prellenado; panel; MFA.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** sin precio definido.
+- **Prohibido afirmar:** Verifactu («facturas simples… todavía no homologadas»); multi-trabajador; stock; citas; cámara/IA; precios.
+- **CTA:** «Probar ahora» (landing).
+- **Notas:** solo con demo y ficha.
+
+#### Bandeja Autónoma
+- **Qué es:** clasifica y procesa correos y formularios y ejecuta la acción.
+- **Para quién:** negocios con correo y formularios entrantes (sin dato de segmento).
+- **Estado:** la más madura de las nuevas; sin cobro online.
+- **Funciones comprobadas:** entrada por Gmail, formulario embebible o webhook (Zapier/Make/n8n); extrae importe, fecha, nombre, correo; registra, responde con plantilla o avisa; pide aprobación si la confianza es baja; reglas, plantillas, RGPD.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA, aprobados 6-12-2026):** Demo gratis 15 mensajes/mes; Esencial 24 €/mes (240/año) 300 msg; Profesional 49 (490) 1.500 + IA 300; Negocio 99 (990) 5.000 + IA 1.500.
+- **Prohibido afirmar:** cobro online; lectura de WhatsApp; IA sin aprobación en dudosos; cifras de ahorro.
+- **CTA:** «Prueba» = plan Demo, no la frase «prueba gratuita sin tarjeta».
+- **Notas:** ficha de repo sin la URL rellenada.
+
+#### Patinete al Día
+- **Qué es:** utilidad gratuita de una pantalla sobre el registro de patinetes.
+- **Para quién:** propietarios de patinete.
+- **Estado:** publicada (v2.0 permanente).
+- **Funciones comprobadas:** cuenta atrás al 22-1-2027; checklist de 4 pasos (certificado, registro DGT, etiqueta, seguro); ficha del patinete; «Mis vencimientos» (hasta 50); datos solo en el navegador.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** oficial/DGT o asesoría legal; avisos o notificaciones; nube; que registre el patinete; cifras de propietarios.
+- **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
+- **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
+
+#### GPS Libre (antes GPS Andaluz)
+- **Nombre:** desde el 18-12-2026 la app se llama «GPS Libre» (orden del dueño); «GPS Andaluz» queda como nombre antiguo. URL: https://ruta-mia-alma.base44.app. Pendiente de repasar el resto de documentos del repo que aún citan el nombre antiguo.
+- **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
+- **Para quién:** sin dato.
+- **Estado:** 1 voz (JONATAN, «Andaluz pasota»), sin publicar.
+- **Funciones comprobadas:** Navegar, Favoritos, Ajustes, Estudio de voces (solo admin); rutas privadas con login y consentimiento RGPD.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** «ya con voces andaluzas» hasta publicar voces reales.
+- **CTA:** sin dato.
+- **Notas:** gancho viral; no promocionar sin voces grabadas.
+
+#### MEDICATOR
+- **Qué es:** citas médicas y medicación para personas mayores.
+- **Para quién:** mayores y cuidadores.
+- **Estado:** operativa; demo con usuario ficticio «Carmen».
+- **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, modo cuidador, avisos push, copia de seguridad, alergias, consentimiento RGPD.
+- **Lo diferencial:** cámara escanea la caja y trae datos de CIMA (AEMPS); lectura de recetas e informes en el móvil (en las promos no se dice «IA»: lo manda la directiva, sección 7); alerta roja de alergias y de componentes repetidos; modo «Muy fácil».
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; el ciclo no es método anticonceptivo.
+- **CTA:** sin dato.
+- **Notas:** prioridad 1 de rehacer promo (16-11).
+
+#### GH PLUS · Gestión Hogar
+- **Qué es:** finanzas del hogar.
+- **Para quién:** particulares y parejas.
+- **Estado:** PWA v1.0.0.
+- **Funciones comprobadas:** saldo y dinero disponible, gastos fijos, nóminas/pagas extra/embargos, préstamos, importación CSV, recibos, escaneo, gasto de hijos, hogar compartido con código, MFA.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratis, sin precio definido.
+- **Prohibido afirmar:** conexión bancaria (solo CSV).
+- **CTA:** sin dato.
+- **Notas:** datos financieros reales: capturas solo con cuenta de pruebas ficticia (crear usuario demo requiere visto bueno del dueño).
+
+#### APPCC Fácil (pasa a llamarse SaniFacil)
+- **Qué es:** registros de autocontrol APPCC.
+- **Para quién:** hostelería y alimentación.
+- **Estado:** **en rehacer (orden del dueño, 9-12-2026):** pasa a llamarse SaniFacil y cambian pantallas, funciones y planes. No se producen promos ni se prometen funciones hasta que `equipo/hechos_verificados.json` (`apps.appcc-facil`) tenga el nombre y las funciones nuevas. Lo que sigue describe la versión anterior (TWA/Android; portada corregida el 6-12-2026).
+- **Funciones comprobadas:** temperaturas con acción correctora, limpieza, aceite, proveedores con registro sanitario, recepción, informe para Sanidad (imprimir/PDF), plantilla de hostelería.
+- **Lo diferencial:** sin dato.
+- **Planes y precios (sin IVA):** Gratis (2 puntos, 2 proveedores, informe de hoy); Local 14,99 €/mes (12,49 anual) con prueba de 7 días.
+- **Prohibido afirmar:** garantía de inspección; sustituye al plan APPCC; IA en albaranes; avisos automáticos; pago en la app; 30 días de prueba; integración con 7D; «10 segundos».
+- **CTA:** sin dato.
+- **Notas:** Google Play: no afirmar; en Android no se muestran precios. La dirección actual dejará de funcionar al pasar a la de SaniFacil: habrá que cambiar el enlace en la web, el Centro, las bios y las descripciones.
+
+#### Neogest Studio (interna)
+- **Qué es:** estudio de vídeo interno con login.
+- **Para quién:** uso interno de Neogest Lab.
+- **Estado:** sin planes; no se vende.
+- **Funciones comprobadas:** editor por escenas y plantillas, voces (Piper, propia, subida, ElevenLabs), subtítulos Whisper, música con ducking, MP4 1080x1920/1920x1080 solo desde Chrome/Edge de escritorio.
+- **Lo diferencial:** no aplica.
+- **Planes y precios:** ninguno.
+- **Prohibido afirmar:** que se vende; exporta desde móvil; IA generativa de vídeo.
+- **CTA:** no aplica.
+- **Notas:** regla de voz: ElevenLabs solo en guiones definitivos; borradores con Piper. Pendiente: cambiar la taza «NL» al logo 2026.
+
+#### Insultator
+- **Qué es:** soundboard de humor.
+- **Para quién:** público general, sin cuenta.
+- **Estado:** operativa; 6 capturas reales.
+- **Funciones comprobadas:** categorías, buscador, favoritos, atajos, volumen, packs, Loop Studio, voz del navegador; admin sube voces.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** gratuita.
+- **Prohibido afirmar:** voces grabadas sin comprobar.
+- **CTA:** sin dato.
+- **Notas:** frases de humor negro muy duras: nunca en promoción.
+
+#### Studio Beats PRO
+- **Qué es:** estudio musical.
+- **Para quién:** sin dato.
+- **Estado:** pausado comercialmente.
+- **Funciones comprobadas:** SongStudio (Suno), multipista, DJ, vocal, biblioteca, exportación WAV/stems.
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** todo gratis hoy (`FREE_FOR_ALL = true`); «Gratis» y «Pro» sin precio.
+- **Prohibido afirmar:** precio o plan de pago.
+- **CTA:** sin dato.
+- **Notas:** no usar su logo como referencia de marca.
+
+#### AJ Sistema (AjReparacion Gestión)
+- **Qué es:** sistema de gestión del taller, comercializado como sistema a medida.
+- **Para quién:** negocios que quieran un sistema a medida.
+- **Estado:** en uso real con datos sensibles.
+- **Funciones comprobadas:** sin dato (sacar de `hechos_verificados`).
+- **Lo diferencial:** sin dato.
+- **Planes y precios:** sistema a medida desde 2.900 € (ver 5).
+- **Prohibido afirmar:** nada sacado de la original.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** original intocable; demos, capturas y marca solo en AJ Sistema DEMO.
+
+#### Centro de Contenido Apps y AJ Web
+- Son las webs de la sección 4. Centro: pública, entidad Producto con ficha por app; 18 apps con icono neón. AJ Web: no tocar.
+
+#### CajaSegura IA, Son Nasi Gestión
+- **Qué es:** apps por documentar; funciones sin inspeccionar.
+- **Estado:** estilo 2026 aplicado el 6-12-2026; sin demo.
+- **Prohibido afirmar:** cualquier función hasta inspeccionar vía MCP.
+- **Notas (riesgos):** CajaSegura: proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` (`config.json`, `proxy.js`) por revisar por credenciales de cámaras. Son Nasi: PIN solo en cliente (`PinLock.jsx`); `CopiaSeguridad.jsx` monta servidor local.
+
+#### Recepcionista 24h (servicio)
+- **Qué es:** asistente telefónico con IA (IONOS) contratado, configurado y mantenido por Neogest Lab para cada cliente.
+- **Para quién:** negocios que quieren que les cojan el teléfono.
+- **Estado:** precios propuestos por Claude, pendientes de confirmar por el dueño. Producto del Centro 6afb421703366f1f7ba05d58.
+- **Funciones comprobadas:** las que anuncia IONOS (24/7, desvío, calendario, resumen por correo); asistente de demostración del taller.
+- **Planes y precios:** sin precio fijado; no inventar. Propuesta: alta 290 €; Ilimitado 190 €/mes; 100 llamadas 150 €/mes; pack con web alta 990 € y 229 €/mes.
+- **Prohibido afirmar:** nombrar al proveedor; usar el número directo del asistente (+34 941 681 571); llamadas de clientes.
+- **CTA:** «Solicita información gratuita».
+- **Notas:** contrato a nombre del cliente. Sin confirmar si IONOS permite revender.
+
+#### Soporte por tickets (módulo común)
+- **Qué es:** botón flotante de ayuda en las apps; ticket y chat con aviso por correo a ajreparcion@gmail.com.
+- **Estado:** publicado el 15-11-2026 en las apps del Centro (no en AjReparacion Gestión, DEMO, copias ni pruebas); Gestoría7D tiene sistema propio.
+- **Precio:** ninguno; no es producto de venta.
+- **Notas:** los correos a clientes solo llegan si están registrados en la app. Panel en `/soporte-admin`.

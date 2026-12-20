@@ -1,0 +1,23 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio técnicamente limpio (1080x1920, 59.2s, -14.34 LUFS, pico -1.21 dB, sin silencios largos) con apertura en frío correcta (título \"CUANDO COMPARTES LA BOMBONA DE BUTANO\" desde el fotograma 0 sobre la escena del lío) y cierre con tarjeta 2026 + \"By Neogest Lab\" + \"Pide tu prueba gratuita\", sin plano de casa al cierre. Historia coherente en una frase causal: Rosa busca quién vació la bombona y el giro revela que Felipe regaló el calor calentando caldo a Concha Quetón para ligar; el remate de Neo cierra ese mismo conflicto con un cálculo frío (dos horas de gas, tres caldos, cero citas). Gancho en segundo cero cumple (pregunta de culpa que solo se resuelve con el giro) y hay dos risas claras con mecanismo reconocible, por lo que no se aplica el tope de 89. Bloqueos V1-V7 todos presentes (caso real cr06 anonimizado, coletilla del Pintas, escena de risa marcada, titulo_capitulo, comentario fijado, avance_siguiente, gancho_favorito, final con pregunta absurda y \"Sin créditos de uso\"). Voces ElevenLabs coherentes (nota justifica reparto entero por la voz del padre). Post con estructura de 3 líneas, cierre fijo, hashtags correctos, sin \"moraleja\", YouTube con #Shorts y Facebook con enlace en comentario.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién se ha fundido la bombona?', se dice en mitad del lío doméstico y plantea una pregunta de culpa (quién gastó el recurso compartido) que solo se resuelve con el giro final (Felipe regaló el calor a una vecina para ligar); no es saludo ni queja suelta."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una ley física invernal para justificar que falte gas."
+    },
+    {
+      "frase": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+      "mecanismo": "Verdad que nadie quería oír / desvergüenza revelada: el giro destapa que el calor de la casa se regaló para ligar torpemente."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T06:52:11Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T06:47:30+00:00"
+}

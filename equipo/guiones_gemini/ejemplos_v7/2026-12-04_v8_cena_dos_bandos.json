@@ -25,12 +25,6 @@
     "tipo_fuente": "estudio de una organización sobre la polarización",
     "resumen": "Una de cada cinco personas vivió una discusión fuerte de política en las cenas de Navidad y muchas han roto relaciones por ello."
   },
-  "pregunta_existencial": {
-    "id": "q052",
-    "tema": "navidad",
-    "texto": "Si Nochebuena es la noche buena, ¿cómo se llama la noche regular?",
-    "respuesta_neo": "Sin datos suficientes."
-  },
   "coletillas": {
     "jambo": "Dame algo, por mis hijos"
   },
@@ -97,7 +91,7 @@
       "e": "gag",
       "h": "jambo",
       "emo": "cansado",
-      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos. ¡Pasa, loco!",
       "set": "cocina3d",
       "p": [
         "jambo",
@@ -165,5 +159,11 @@
       ],
       "plano": "medio"
     }
-  ]
+  ],
+  "pregunta_final": {
+    "id": "q052",
+    "tema": "navidad",
+    "texto": "Si hay una noche buena, ¿dónde se guarda la noche mala?",
+    "respuesta_neo": "Sin créditos de uso."
+  }
 }

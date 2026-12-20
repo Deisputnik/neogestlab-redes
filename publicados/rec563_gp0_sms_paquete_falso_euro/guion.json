@@ -1,0 +1,221 @@
+{
+  "slug": "556_sms_paquete_falso_euro",
+  "set": "salon2",
+  "hora": 12,
+  "moraleja": "El que paga sin pedir compra para otro.",
+  "recuerdo": "551_jambo_paquete_vecino_misterioso",
+  "titulo_fijo": "CUANDO TU CUÑADO PAGA UN EURO POR MENSAJE",
+  "bucle_visual": "",
+  "gancho_tipo": "afirmacion_imposible",
+  "promesa": "¿Qué paquete le llega a Felipe por un euro?",
+  "giro": "Creían que era una estafa lejana y el mensaje lo mandó el vecino.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
+  "ambito": "compras",
+  "chiste_base": "Te llega un mensaje pidiendo un euro por un paquete que no has pedido, y el listo de la casa da la tarjeta y el pin.",
+  "resumen": "Felipe paga un euro por mensaje para recibir un paquete que no pidió, y Neo descubre que con su tarjeta el vecino se ha comprado un patinete.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Un euro y me traen un paquete!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "general",
+      "risa": false,
+      "v": "¡Un euro y me traen un paquete!"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¿Qué paquete? Tú no pides nada desde la comunión.",
+      "por_que_hace_gracia": "A Felipe no le manda nada nadie desde que era un crío.",
+      "risa": false,
+      "v": "¿Qué paquete? Tú no pides nada desde la comunión.",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+      "por_que_hace_gracia": "Razona que no haber pedido nada demuestra que es un regalo, y entrega la tarjeta entera.",
+      "risa": false,
+      "v": "Por eso es bueno: es sorpresa. Di la tarjeta y el pin por mensaje.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "Ha dado el pin por mensaje. A ese le roban y da las gracias.",
+      "set": "portal",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "por_que_hace_gracia": "Sindy resume a Felipe: el timado perfecto es el que además agradece.",
+      "risa": true,
+      "v": "Ha dado el pin por mensaje. A ese le roban y da las gracias."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "El mensaje era mío, tronco. Dame algo, por mis hijos.",
+      "p": [
+        "jambo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "giro": true,
+      "por_que_hace_gracia": "El estafador no era una banda lejana: era el vecino, que encima sigue pidiendo.",
+      "risa": true,
+      "v": "El mensaje era mío, tronco. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!",
+      "set": "salon2",
+      "p": [
+        "rosa",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Al vecino no se le da ni la hora y Felipe le ha dado la clave del banco.",
+      "risa": false,
+      "v": "¡El pin al vecino, Felipe Lotas! ¡A ese ni la hora!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Es de confianza: me pidió perdón por adelantado.",
+      "por_que_hace_gracia": "Que te pidan perdón antes es la prueba de que te van a hacer algo, y él lo toma como garantía.",
+      "risa": false,
+      "v": "Es de confianza: me pidió perdón por adelantado.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Que lo resuelva el Neo, antes de que le regale la casa!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "por_que_hace_gracia": "Visto lo visto, lo siguiente que Felipe entrega por mensaje es la casa.",
+      "risa": false,
+      "v": "¡Que lo resuelva el Neo, antes de que le regale la casa!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Paquete localizado",
+      "por_que_hace_gracia": "El paquete por fin existe: lo ha pagado Felipe y es para el vecino.",
+      "risa": true,
+      "v": "Dato: el Pintas pedía un euro. Con tu tarjeta ha comprado un patinete. El paquete llega mañana."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "El que paga sin pedir compra para otro.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "v": "El que paga sin pedir compra para otro.",
+      "risa": false
+    },
+    {
+      "e": "pregunta",
+      "h": "sindy",
+      "v": "¿Si el paquete llega y no hay nadie en casa, ha llegado de verdad o solo lo ha intentado?",
+      "t": "¿Si el paquete llega y no hay nadie en casa, ha llegado de verdad o solo lo ha intentado?",
+      "emo": "pregunta",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin datos suficientes.",
+      "t": "Sin datos suficientes.",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "medio"
+    }
+  ],
+  "capitulo": 2,
+  "titulo_capitulo": "El paquete sorpresa",
+  "avance_siguiente": "Siguiente: Sindy tiene una verdad que no cabe en el portal",
+  "origen_revelado": "Felipe: la copa abollada del concurso",
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "aviso de la oficina de seguridad del internauta",
+    "resumen": "Mensajes SMS fraudulentos que suplantan a correos pidiendo un pago simbólico de un euro para robar datos bancarios."
+  },
+  "pregunta_existencial": {
+    "id": "q050",
+    "tema": "transporte",
+    "texto": "¿Si el paquete llega y no hay nadie en casa, ha llegado de verdad o solo lo ha intentado?",
+    "respuesta_neo": "Sin datos suficientes."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos"
+  },
+  "gancho_favorito": "¿Quién es el cuñado de tu familia que cae en todos los enlaces?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "A ese le roban y da las gracias.",
+      "por_que_incomoda": "Hay gente a la que estafan y encima queda agradecida."
+    },
+    {
+      "escena": 7,
+      "frase": "me pidió perdón por adelantado",
+      "por_que_incomoda": "El que te va a robar te avisa y aun así confías en él."
+    }
+  ],
+  "siembra": {
+    "palabra": "mensaje"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe debe la tarjeta del banco bloqueada por el SMS."
+    }
+  ],
+  "coletillas_nuevas": {},
+  "corregido_en_ronda": 2,
+  "_fuente": "gemini",
+  "_generado": "2026-12-01T06:11:09Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
+}

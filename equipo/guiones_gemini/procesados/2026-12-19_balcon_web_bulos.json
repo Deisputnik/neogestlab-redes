@@ -1,0 +1,219 @@
+{
+  "slug": "balcon-web-bulos",
+  "set": "portal",
+  "hora": 19,
+  "moraleja": "Quien acusa a gritos, suele tener la foto.",
+  "recuerdo": null,
+  "titulo_fijo": "CUANDO TU BALCÓN SALE EN UNA WEB DE BULOS",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién colgó en internet la foto del balcón?",
+  "giro": "La foto la hizo Sindy para alguien, y no se atreve a decir para quién.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Todo el mundo ha visto su calle en un bulo y ha buscado culpables antes de mirarse al espejo.",
+  "ambito": "barrio",
+  "chiste_base": "Sindy acusa a todo el portal de colgar la foto de su balcón y resulta que la hizo ella para alguien que le gusta.",
+  "resumen": "Sindy acusa a todos de colgar la foto de su balcón y acaba confesando que la hizo ella para alguien del portal.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Mi foto del balcón, colgada en internet!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Lo vi en Tok Tok: quien más grita, la subió.",
+      "por_que_hace_gracia": "Felipe sentencia con una regla de internet que, sin saberlo, apunta a la que grita."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Ha sido el Nene, que vende hasta a su madre!",
+      "por_que_hace_gracia": "Sindy acusa sin pruebas con la frialdad de quien tasa a una madre como mercancía.",
+      "risa": true,
+      "p": [
+        "sindy",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Lo vi todo. Págame y hablo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Acusado de venderlo todo, el Nene contesta vendiendo lo que ha visto."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "ironia",
+      "t": "¿Qué pasa, nene? Eso es del corasón. Dos euros por el chivataso.",
+      "por_que_hace_gracia": "El padre contesta al Nene regateando el precio de delatar a una vecina.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "normal",
+      "t": "Yo no salgo: esto parece Buenos Aires en julio. ¿Verdad, Ramón?",
+      "por_que_hace_gracia": "Concha se declara inocente porque ni se asoma con el frío, y Ramón se arruga como si tiritara.",
+      "set": "salon3d",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "Papá, en el cristal sale la bolsa de pipas de Sindy.",
+      "por_que_hace_gracia": "Rosa, la única que mira la foto, encuentra la prueba que todos tenían delante.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "susurra",
+      "t": "Vale… la foto la hice yo. Para… nadie.",
+      "por_que_hace_gracia": "La que lo dice todo a la cara se atasca justo con la única verdad que no se atreve a decir.",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "sindy",
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¡Qué pasa, loco! Sé para quién. Callarme, cinco euros. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Nene ya sabía para quién era la foto y ahora cobra por callárselo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la foto del balcón salió del móvil de Sindy.",
+      "por_que_hace_gracia": "Neo destapa con un dato frío que la que acusaba a gritos llevaba la prueba en el bolsillo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien acusa a gritos, suele tener la foto.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 197,
+  "titulo_capitulo": "El reflejo de las pipas",
+  "avance_siguiente": "Concha Quetón debe pagar hoy la derrama y se lo cuenta a Ramón.",
+  "origen_revelado": "",
+  "caso_real": {
+    "caso_id": "cr27",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Vecinos encuentran fotos de su portal y sus balcones en páginas que inventan pies de foto para generar bulos y visitas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "pipas",
+    "texto": "¿Si cuento todas las pipas, ya soy contable?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "gancho_favorito": "¿Eres más de Sindy, que acusa a todo el portal, o del Nene, que ya lo sabía?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "vende hasta a su madre!",
+      "por_que_incomoda": "Se acusa a un vecino tasando a su madre como mercancía."
+    },
+    {
+      "escena": 5,
+      "frase": "Dos euros por el chivataso.",
+      "por_que_incomoda": "Se regatea el precio de delatar a una vecina como en un mercadillo."
+    }
+  ],
+  "siembra": {
+    "palabra": "foto"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "El Nene sabe para quién hizo Sindy la foto y cobra por callárselo."
+    }
+  ],
+  "premisa_una_frase": "Sindy acusa a gritos a todo el portal de colgar la foto de su balcón y, por gritarlo, se descubre que la hizo ella.",
+  "protagonista": "sindy",
+  "lio_del_protagonista": "Sindy acusa a gritos a todo el portal de colgar en internet la foto de su balcón.",
+  "aporta": {
+    "felipe": "Sentencia que quien más grita es quien la subió.",
+    "jambo": "Vende lo que vio y luego cobra por callar para quién era la foto.",
+    "conchaqueton": "Jura que con el frío ni ella ni Ramón salen al balcón.",
+    "padre": "Regatea el chivatazo a dos euros.",
+    "rosa": "Encuentra la bolsa de pipas de Sindy en la foto.",
+    "neo": "Dice de qué móvil salió la foto y cuándo."
+  },
+  "continuidad": "Retoma el final del capítulo 196: Sindy descubre quién sube las fotos del portal a una web de bulos.",
+  "capricho_padre": "",
+  "guino_pais": "AR",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok"
+  },
+  "fuente": "claude",
+  "generado": "2026-12-19T01:43:01Z",
+  "_motivo_descarte": "pre_entrega: ERROR  655_jambo_balcon_web_bulos: RECUERDO falta el campo «recuerdo» en guion.json (episodio anterior ya publicado, dicho en una réplica)",
+  "_descartado": "2026-12-19T01:43Z",
+  "_montado_como": "655_jambo_balcon_web_bulos",
+  "_montado": "2026-12-19T01:43Z"
+}

@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Episodio '¿Sabías que?' impecable. Datos históricos verificados con múltiples fuentes periodísticas de prestigio. Gancho directo desde el fotograma 0 con título claro, risas bien justificadas con humor negro y lógica absurda, presencia del isotipo oficial 2026 en todo el vídeo y cierre técnico y comercial impecables.",
+  "risas_detectadas": [
+    {
+      "frase": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "mecanismo": "humor negro / consecuencia absurda"
+    },
+    {
+      "frase": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+      "mecanismo": "lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Plantea desde el fotograma 0 la curiosidad chocante sobre el entierro del inventor en un bote de patatas, generando retención inmediata."
+  },
+  "fecha": "2026-12-20T01:58:37Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T01:54:48+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

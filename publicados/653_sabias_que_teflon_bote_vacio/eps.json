@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "653_sabias_que_teflon_bote_vacio",
+    "set": "cocina3d",
+    "hora": 20,
+    "moraleja": "Lo que no sale a gas, sale resbalando.",
+    "titulo_fijo": "EL TEFLÓN NACIÓ EN UN BOTE DE GAS VACÍO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¿Sabías que un bote vacío inventó el teflón?",
+        "t": "¿Sabías que un bote vacío inventó el teflón?",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "pregunta",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Eso lo raspó un químico de su sartén vieja. Lo vi en Tok Tok.",
+        "t": "Eso lo raspó un químico de su sartén vieja. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "neo",
+        "v": "Dato: el seis de abril de mil novecientos treinta y ocho, Roy Plunkett buscaba gas y halló teflón.",
+        "t": "Dato: el seis de abril de mil novecientos treinta y ocho, Roy Plunkett buscaba gas y halló teflón.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Un bote vacío con polvo blanco resbaladizo suena a la despensa del bar un lunes.",
+        "t": "Un bote vacío con polvo blanco resbaladizo suena a la despensa del bar un lunes.",
+        "p": [
+          "sindy",
+          "neo"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Pues mi sartén pega tanto que ayer el huevo frito me pidió empadronarse ahí.",
+        "t": "Pues mi sartén pega tanto que ayer el huevo frito me pidió empadronarse ahí.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "enfado",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "El teflón nació en un bote vacío; en tu cocina solo sobrevive el estropajo.",
+        "t": "El teflón nació en un bote vacío; en tu cocina solo sobrevive el estropajo.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Lo que no sale a gas, sale resbalando.",
+        "t": "Lo que no sale a gas, sale resbalando.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si echo teflón en el sofá, las visitas se resbalan solas?",
+        "t": "¿Si echo teflón en el sofá, las visitas se resbalan solas?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "casa_pos": 1,
+    "casa_dur": 0.7
+  }
+]

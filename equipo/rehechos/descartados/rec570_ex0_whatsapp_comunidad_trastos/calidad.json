@@ -1,0 +1,12 @@
+{
+  "aprobado": false,
+  "nota": 72,
+  "motivos": [
+    "HILO: el recorte salta de la escena 0 (gancho: Rosa grita por el sillón) directo a la escena 5 (Sindy: «la jefa tira su basura y culpa al bloque») sin incluir la escena 4 (Rosa: «¡Si ese sillón de flores era el mío de la terraza!»), que es EL GOLPE DEL GIRO marcado con risa:true en recorte.json. El espectador nunca ve ni oye a Rosa reconocer el sillón: Sindy acusa a 'la jefa' de algo que no se ha mostrado, y el remate de Neo («el sillón es de Rosa... olvidó la foto») explica un giro que el propio recorte nunca enseñó.",
+    "Esto incumple la exigencia explícita del rehecho expres_directo: 'el golpe del avance tiene que entenderse sin contexto y no destripar un remate que no sea el propio golpe'. Aquí pasa justo lo contrario: el remate destripa/explica un golpe que no está, en vez de rematar un golpe que sí se vio.",
+    "Quien no conozca el episodio original no entiende por qué Rosa es la culpable ni de qué se ríe Sindy: el chiste no se sostiene solo, falla el criterio de coherencia (apartado 9 del manual de humor / COHERENCIA GENERAL DE LA HISTORIA)."
+  ],
+  "como_arreglarlo": "REHECHOS: regenerar el tramo expres con herramientas/rehechos.py incluyendo la escena 4 (Rosa: «¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!») entre el gancho y la reacción de Sindy, para que el giro se vea antes del remate de Neo. La fórmula es expres_directo: gancho → golpe del giro → remate; falta justo el golpe del giro en el corte de escenas [0,5,6,7], debe ser [0,4,5,6] o [0,4,6] como mínimo.",
+  "fecha": "2026-12-12T11:13:03Z",
+  "revisor": "Calidad (API)"
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "bulo-ayuda-trescientos",
+  "set": "cocina3d",
+  "hora": 11,
+  "capitulo": 165,
+  "titulo_capitulo": "Trescientos euros del aire",
+  "premisa_una_frase": "Felipe cree que le ingresarán trescientos euros por un enlace de internet, pero Neo demuestra que pagó comisión por un timo evidente.",
+  "titulo_fijo": "CUANDO TE CREES LA AYUDA DE INTERNET",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Cobrará Felipe la supuesta ayuda de trescientos euros?",
+  "giro": "Felipe no cobró la ayuda: pagó cincuenta euros de gestión al timador.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Trata el tema recurrente de estafas digitales cotidianas con humor crudo.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Un cuñado presume de haber pedido una paga del gobierno por WhatsApp, pero resulta que mandó dinero para recibir la supuesta ayuda.",
+  "resumen": "Felipe presume de haber conseguido una ayuda pública y Neo descubre que le han robado cincuenta euros con un enlace trampa.",
+  "avance_siguiente": "Siguiente: la bombilla del rellano que parpadea en código morse.",
+  "caso_real": {
+    "caso_id": "cr29",
+    "tipo_fuente": "nota informativa de un centro social municipal",
+    "resumen": "Difusión de mensajes falsos prometiendo trescientos euros mensuales que derivan en cobros bancarios fraudulentos."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "dinero",
+    "texto": "¿Por qué el dinero nunca llama antes de irse de casa?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "gancho_favorito": "¿Eres de los que caen en los bulos o de los que desconfían de todo?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Con trescientos pavos como jamón. Que pase hambre el mes que viene.",
+      "por_que_incomoda": "Acepta la precariedad extrema gastando lo básico de semanas en un capricho efímero."
+    },
+    {
+      "escena": 5,
+      "frase": "¡Cómeme los huevos! Aquí el dinero público entra y desaparece.",
+      "por_que_incomoda": "Frialdad al constatar que las ayudas nunca llegan a la gente vulnerable del barrio."
+    }
+  ],
+  "siembra": {
+    "palabra": "enlace"
+  },
+  "recuerdo": null,
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe cincuenta euros perdidos en el enlace de la ayuda."
+    }
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "enfado",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "general",
+      "t": "¿Por qué dudas de mis trescientos euros?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "risa": true,
+      "por_que_hace_gracia": "Verdad cortante sobre la futilidad de las promesas mágicas de dinero.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "Con trescientos pavos como jamón. Que pase hambre el mes que viene."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "por_que_hace_gracia": "Confunde un enlace trampa con un trámite oficial del gobierno.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "Pinché el enlace oficial y ya viene el ingreso."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "set": "salon2",
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre de Rosa dramatiza un problema ajeno con su corazón por un simple enlace.",
+      "t": "¿Pinchas un enlase así? ¡Eso es un problema de mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa se crece con su padre al lado soltando su exabrupto ante el dinero público.",
+      "t": "¡Cómeme los huevos! Aquí el dinero público entra y desaparece.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Intenta revender turnos para un enlace gratuito antes de pedir dinero por sus hijos.",
+      "t": "¡Qué pasa, loco! Vendo turnos para ese enlace. Dame algo, por mis hijos."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "por_que_hace_gracia": "Felipe mete prisa para tapar la sospecha de su metedura de pata.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "plano": "medio",
+      "t": "¡Rellena la solicitud antes de que cierren el servidor!"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "giro": true,
+      "risa": true,
+      "por_que_hace_gracia": "El giro desvela que el sabiondo entregó dinero en vez de recibirlo.",
+      "t": "¡Hostia, Felipe Lotas! El enlace te ha cobrado cincuenta euros."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "por_que_hace_gracia": "Ofrece un préstamo usurero a la víctima aprovechando su desesperación.",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Te presto cincuenta al doble."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Neo expone en tres tiempos la pérdida neta del crédulo.",
+      "t": "Dato: prometían trescientos euros. El enlace costó cincuenta. Saldo negativo."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien promete dinero fácil se queda con tus datos.",
+      "emo": "normal"
+    }
+  ],
+  "moraleja": "Quien promete dinero fácil se queda con tus datos",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "padre": "¡Eso es un problema de mi corasón!",
+    "rosa": "¡Cómeme los huevos!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T09:13:48Z",
+  "_reparaciones": 3,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "RISA: La enseñanza ('Quien promete dinero fácil se queda con tus datos') suena a folleto institucional de ciberseguridad y advertencia técnica en lugar de un refrán de bar con mala leche."
+    ],
+    "arreglo_sugerido": "Cambiar la enseñanza final por un refrán de taberna afilado (ejemplo: 'Nadie te regala trescientos sin limpiarte la cartera') y afilar el remate de Neo para que el tercer tiempo deje en ridículo explícito a Felipe (ejemplo: 'Dato: prometían trescientos euros. El enlace cobró cincuenta. Felipe ha financiado al estafador.').",
+    "fuente": "gemini",
+    "fecha": "2026-12-13T21:15:40Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Con trescientos pavos como jamón. Que pase hambre el mes que viene.",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡Qué pasa, loco! Vendo turnos para ese enlace. Dame algo, por mis hijos.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! Te presto cincuenta al doble.",
+          "mecanismo": "el que saca tajada"
+        },
+        {
+          "frase": "Dato: prometían trescientos euros. El enlace costó cincuenta. Saldo negativo.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [
+        5
+      ],
+      "premisa": "Felipe presume de haber conseguido una ayuda pública por un enlace de internet, pero descubre que le han estafado cincuenta euros."
+    }
+  }
+}

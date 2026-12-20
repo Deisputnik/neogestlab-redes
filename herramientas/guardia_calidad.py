@@ -144,9 +144,12 @@ def comprobar(m):
             f.append("un rechazo V1-V7 sobre un guion antiguo ya no se reintenta (acción %s): bloquearía un episodio preparado" % accion)
     # 2. lo que lee Calidad
     t = _bloque_calidad(m)
-    if es7 and "BLOQUEANTES" not in t:
+    if vg.es_sketch(g):   # 20/12/2026: formato sketch aprobado: Calidad debe recibir su propio bloque (sin V1-V7)
+        if "SKETCH v11" not in t:
+            f.append("el contexto de Calidad ya no reconoce el formato sketch aprobado")
+    elif es7 and "BLOQUEANTES" not in t:
         f.append("el contexto de Calidad ya no marca V1-V7 como bloqueantes en un guion v7")
-    if not es7 and ("ANTIGUO" not in t or "NO SE APLICAN" not in t):
+    if not es7 and not vg.es_sketch(g) and ("ANTIGUO" not in t or "NO SE APLICAN" not in t):
         f.append("el contexto de Calidad ya no exime V1-V7 a un guion antiguo")
     # 3. pre_entrega
     import pre_entrega

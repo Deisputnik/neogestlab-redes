@@ -86,6 +86,16 @@ def volver_a_gemini(n, motivo):
     print(f"preparar_listos: {n}: pasa a Gemini entero ({motivo})", flush=True)
 
 
+def sin_gemini(n):
+    """10/12/2026: capítulo con el padre de Rosa (solo voz de ElevenLabs): sin saldo espera, no vuelve a Gemini."""
+    try:
+        import reparto_eleven as RE
+        eps = leer(f"cola/{n}/eps.json")
+        return RE.solo_eleven(eps[0] if isinstance(eps, list) else eps)
+    except Exception:
+        return False
+
+
 def espera_neo(n, motivo):
     pj = f"cola/{n}/post.json"
     p = leer(pj)
@@ -132,7 +142,7 @@ def preparar(solo="", maximo=4):
         specs = [f"{out}/{n3}.json"] + ([f"{out}/{n3}_corto.json"] if os.path.exists(f"{out}/{n3}_corto.json") else [])
         r = subprocess.run(["node", PREGEN, f"{DEST}/{n}/eleven-cache", *specs], env={**env, "ELEVEN_CACHE": CACHE}, text=True, capture_output=True)
         print((r.stdout or "")[-1500:], (r.stderr or "")[-500:], flush=True)
-        if rep == "eleven" and r.returncode == 3:   # sin saldo para el capítulo entero: nada pagado, el capítulo se hace con Gemini
+        if rep == "eleven" and r.returncode == 3 and not sin_gemini(n):   # sin saldo para el capítulo entero: nada pagado, el capítulo se hace con Gemini
             m = re.search(r"ELEVEN_MOTIVO=(.*)", r.stdout or "")
             shutil.rmtree(f"{DEST}/{n}", ignore_errors=True)
             volver_a_gemini(n, (m.group(1).strip() if m else "presupuesto agotado")[:120])

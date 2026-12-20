@@ -1,0 +1,248 @@
+{
+  "slug": "reserva-cena-suplemento-silla",
+  "set": "bar",
+  "hora": 21,
+  "moraleja": "Comer fuera sale caro si pagas por sentarte.",
+  "recuerdo": "Como la factura de luz estimada del mes de agosto.",
+  "titulo_fijo": "CUANDO EL RESTAURANTE TE COBRA SUPLEMENTO POR SILLA",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién aceptó pagar recargos por cubierto en el bar?",
+  "giro": "Felipe firmó el menú caro creyendo que le regalaban el postre.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Toca la indignación popular ante los abusos y cargos ocultos en hostelería.",
+  "ambito": "ocio_y_viajes",
+  "chiste_base": "Un grupo va a cenar y el restaurante les cobra por el hielo, el pan y el uso de las sillas en terraza.",
+  "resumen": "Rosa protesta por suplementos abusivos en la cuenta pero Neo demuestra que Felipe aceptó las cláusulas por ligar.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Cinco euros por silla! ¡Esto es atraco!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Es tasa de desgaste. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Inventa conceptos jurídicos delirantes para justificar el robo del hostelero."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "¡Comer de pie me arruina el corasón, vesina!",
+      "por_que_hace_gracia": "Usa su órgano vital como excusa para exigir asiento gratis.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "set": "salon2",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "t": "Tengo una amiga en Venezuela que cena sentada.",
+      "por_que_hace_gracia": "Compara el surrealismo de las tarifas con anécdotas lejanas sin pestañear."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "set": "bar",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Qué pasa, loco! Llevo servilletas.",
+      "por_que_hace_gracia": "Compensa el atraco saqueando los consumibles de papel del local."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Concha Quetón no paga. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Aplaza la cuenta con su descaro habitual mientras pasa frío."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Pide limosna tras robar material del bar a la vista de todos."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Felipe Lotas! ¿Aceptaste pagar la silla para ligar?",
+      "por_que_hace_gracia": "Descubre que la ruina vino por el intento patético de Felipe de impresionar.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡El Don Juan arruinado! ¡Que lo resuelva el Neo!",
+      "por_que_hace_gracia": "Se mofa del romanticismo desastroso y pide sentencia."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: el ticket sumó pan y silla. Felipe autorizó el suplemento con una sonrisa.",
+      "por_que_hace_gracia": "Resume la factura disparatada y expone la torpeza sentimental de Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comer fuera sale caro si pagas por sentarte.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 182,
+  "titulo_capitulo": "La silla de oro",
+  "avance_siguiente": "Siguiente: el contador de agua trucado con un imán del frigorífico.",
+  "origen_revelado": "Concha recuerda que no paga una cena desde el año noventa y dos.",
+  "caso_real": {
+    "caso_id": "cr18",
+    "tipo_fuente": "nota de prensa de consumidores",
+    "resumen": "Denuncian prácticas abusivas en hostelería por cobro ilegal de suplementos no informados en carta como el cubierto o hielo."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "restaurantes",
+    "texto": "¿Si como masticando despacio me cobran horas extra?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "gancho_favorito": "¿Eres de los que reclaman el ticket en el bar o pagas por vergüenza?",
+  "golpes_humor_negro": [
+    {
+      "escena": 4,
+      "frase": "Tengo una amiga en Venezuela que cena sentada.",
+      "por_que_incomoda": "Ironiza con la precariedad extrema trivializando carencias básicas en tono cómico."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: el ticket sumó pan y silla. Felipe autorizó el suplemento con una sonrisa.",
+      "por_que_incomoda": "Refleja la sumisión total al abuso hostelero a cambio de vanidad personal patética."
+    }
+  ],
+  "siembra": {
+    "palabra": "silla"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe los suplementos de hostelería a todo el grupo."
+    }
+  ],
+  "premisa_una_frase": "Rosa monta en cólera por cargos abusivos en la cuenta del restaurante pero Neo revela que Felipe los aceptó por intentar ligar.",
+  "guino_pais": "VE",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-14T18:20:45Z",
+  "corregido_en_ronda": 1,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "El guion es sólido y cumple con los estándares v8 y v9: gancho claro, conflicto único, giro derivado de lo sembrado y remate de Neo con dato preciso. Como mejora menor, se podría ajustar la réplica de Sindy (escena 4) para que el guiño a Venezuela se sienta aún más integrado en el conflicto de los precios, pero no es crítico.",
+    "fuente": "gemini",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "Es tasa de desgaste. Lo vi en Tok Tok.",
+          "mecanismo": "Lógica absurda defendida en serio"
+        },
+        {
+          "frase": "Tengo una amiga en Venezuela que cena sentada.",
+          "mecanismo": "Comparación imposible"
+        },
+        {
+          "frase": "¡El Don Juan arruinado! ¡Que lo resuelva el Neo!",
+          "mecanismo": "Verdad que nadie quería oír"
+        },
+        {
+          "frase": "Dato: el ticket sumó pan y silla. Felipe autorizó el suplemento con una sonrisa.",
+          "mecanismo": "Literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa protesta por cobros abusivos en un restaurante pero Neo descubre que Felipe los aceptó voluntariamente por intentar impresionar a una cita."
+    },
+    "fecha": "2026-12-14T18:28:46.433532Z"
+  },
+  "_motivo_descarte": "duplicado: ya existe un episodio «reserva_cena_suplemento_silla» (cola, publicados, revision, errores, descartados o usados)",
+  "_descartado": "2026-12-14T19:10Z"
+}

@@ -1,0 +1,155 @@
+{
+  "episodio": "602_jambo_tupper_con_pasaporte",
+  "tramo": "expres",
+  "clave": "602_jambo_tupper_con_pasaporte:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 39.86,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "602_jambo_tupper_con_pasaporte",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 27.1,
+    "vistas_original": 859,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.46
+    ],
+    [
+      17.42,
+      21.58
+    ],
+    [
+      31.76,
+      39.86
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.5,
+    "duracion_s": 16.26,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 14.7
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T11:14:45+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Mi guiso de ternera tenía cinta aislante!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.24
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "La nevera compartida es de libre disposición según la red.",
+      "risa": false,
+      "t0": 2.86,
+      "t1": 6.18
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Lo digo yo, que cobro menos: el tupper llevaba nombre.",
+      "risa": false,
+      "t0": 8.16,
+      "t1": 11.4
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Vendí el tupper. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 12.36,
+      "t1": 15.36
+    },
+    {
+      "idx": 4,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Cobré peaje de conservación por pegarle la cinta.",
+      "risa": true,
+      "t0": 17.5,
+      "t1": 20.28
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Cobra un impuesto por guardar la comida en frío!",
+      "risa": false,
+      "t0": 21.86,
+      "t1": 24.46
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Yo solo gasté tres euros en pan para mojar.",
+      "risa": false,
+      "t0": 25.28,
+      "t1": 27.32
+    },
+    {
+      "idx": 7,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Guardar tuppers ajenos consume electricidad de la casa.",
+      "risa": false,
+      "t0": 27.32,
+      "t1": 31.02
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la carne caducó. Felipe devoró el guiso robado.",
+      "risa": false,
+      "t0": 31.84,
+      "t1": 36.34
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Comida sin dueño acaba de cena en el hospital.",
+      "risa": false,
+      "t0": 37.24,
+      "t1": 39.64
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿Si una tortilla de patata lleva cebolla y otra no, son primas o enemigas?",
+      "risa": false,
+      "t0": 40.94,
+      "t1": 44.92
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 45.32,
+      "t1": 46.94
+    }
+  ]
+}

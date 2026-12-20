@@ -1,0 +1,326 @@
+#!/usr/bin/env python3
+"""Guionista de El Jambo que sabe con una tarea programada de Claude (orden del dueño, 19/12/2026).
+
+Sustituye TEMPORALMENTE (hasta el 1/1/2027, cuando vuelve la API de Claude) al guionista de Gemini. Misma regla de oro: los guiones los
+valida el MISMO código que ya usa el flujo (`guionista_gemini._validar`: gancho, hilo, giro, humor, reparto, protagonista rotatorio,
+continuidad, padre, cabra, guiño de país, longitud). Lo único nuevo es el prompt: ~5.000 tokens en vez de ~57.000.
+
+Uso (lo ejecuta la tarea programada de Claude; Claude es quien escribe los guiones):
+    python3 herramientas/guionista_claude.py preparar [n]   → imprime el encargo breve (o «NO HACE FALTA»)
+    python3 herramientas/guionista_claude.py comprobar f.json → solo valida (no guarda)
+    python3 herramientas/guionista_claude.py guardar f.json → valida el array de guiones de f.json y guarda los buenos en
+                                                              equipo/guiones_gemini/pendientes/; imprime los motivos de los rechazados
+"""
+import datetime
+import glob
+import json
+import os
+import random
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guionista_gemini as G
+import sketch_v11 as SK
+import protagonista as PR
+import guino_pais as GP
+
+RAIZ = G.RAIZ
+DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
+N_POR_PASADA = 2   # 19/12/2026: 3 capítulos nuevos al día con 2 pasadas (el crítico descarta los flojos)
+FUENTE = "claude"
+
+
+def _en_espera():
+    ahora = datetime.datetime.now().timestamp()
+    return [f for f in os.listdir(G.PENDIENTES)
+            if f.endswith(".json") and (ahora - G._generado_ts(os.path.join(G.PENDIENTES, f))) / 3600 < 36]
+
+
+def _leer(nombre):
+    return open(os.path.join(DIR, nombre), encoding="utf-8").read().strip()
+
+
+def _casos_titulos():
+    out = []
+    for cid, txt in G._casos_reales():
+        primera = txt.splitlines()[0].replace("###", "").strip()
+        out.append(primera)
+    return out
+
+
+def _datos_retencion():
+    """Lo que dicen los datos propios (equipo/retencion_semana.md, lo escribe retencion.py): solo lecciones con diferencia clara + mejores/peores ganchos."""
+    try:
+        txt = open(os.path.join(RAIZ, "equipo", "retencion_semana.md"), encoding="utf-8").read()
+    except OSError:
+        return "(sin datos de retención todavía)"
+    out = []
+    for ln in txt.splitlines():
+        if ln.startswith("- ") and "diferencia clara" in ln and "→" in ln:
+            out.append(ln.split("(+")[0].split("(-")[0].strip() + "→ " + ln.rsplit("→", 1)[1].strip())
+        elif ln.startswith(("Mejores:", "Peores:")):
+            out.append(ln.strip())
+    return "\n".join(out[:10]) or "(sin lecciones claras todavía)"
+
+
+OFICIOS_PINTAS = [
+    "peluquero a domicilio sin tijeras", "gestor de trasteros ajenos", "intérprete jurado de gritos de vecinos",
+    "tasador de recuerdos", "guía turístico del propio portal", "vendedor de sombra por horas",
+    "agente de colocación de calcetines desparejados", "notario de apuestas de bar", "adiestrador de plantas",
+    "alquilador de silencio", "chófer de carrito de la compra", "perito de goteras con certificado propio",
+    "representante de artistas de azotea", "cobrador de aplausos", "asesor de cambios de hora",
+    "taxista de ascensor", "tatuador de pegatinas", "empeñista de promesas",
+]
+MODOS_PINTAS = ["negocio", "apuro"]
+GAGS_CONCHA = ["su frío tiene consecuencias (cambia algo en el episodio)", "el plazo imposible («la semana que viene del año que viene»)", "Ramón reacciona (se ve su respuesta, sin hablar)"]
+GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
+               "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
+
+
+HILOS_SERIE = ("el café del Nene y Concha", "el secreto de Sindy", "el Nene y Rosa con su padre en medio")
+
+
+def bloque_pintas(cap0, n):
+    """Oficio y modo del Pintas por capítulo (reparto rotatorio, lo decide el código para dar variedad)."""
+    lin = []
+    for i in range(n):
+        c = cap0 + i
+        extra = " · MOMENTO DE DEBILIDAD del padre: se queda solo 1 segundo y se le nota el miedo, sin explicarlo" if c % 30 == 0 else ""
+        lin.append(f"- Cap. {c}: oficio «{OFICIOS_PINTAS[c % len(OFICIOS_PINTAS)]}», modo {MODOS_PINTAS[(c // 2) % 2]}{extra} · Felipe: gag principal = {GAGS_FELIPE[c % len(GAGS_FELIPE)]}{'; gases de apoyo' if c % 3 == 0 else ''} · Concha: gag principal = {GAGS_CONCHA[c % len(GAGS_CONCHA)]}{'; ESTE EPISODIO PAGA A TIEMPO y todos se sorprenden' if c % 10 == 0 else ''}{'; hilo del café: el Nene se lo devuelve y ella se emociona' if c % 7 == 0 else ''} · Neo: remate = moraleja crítica con dato real{'; FALLO HUMANO pequeño de Neo que todos notan y nadie le dice' if c % 10 == 5 else ''} · HILO QUE AVANZA este episodio: {HILOS_SERIE[c % len(HILOS_SERIE)]} (un paso concreto; termina con una pregunta pendiente){' · RELÁMPAGO: voz 80-92 palabras, réplicas de 3-6 palabras, ritmo seco, sin relleno (siguen todas las escenas obligatorias)' if c % 10 in (3, 8) else ''}")
+    return "\n".join(lin)
+
+
+
+def _rehechos_ya():
+    """Slugs antiguos que ya se han reescrito como sketch (campo rehecho_de en pendientes, procesados, cola o publicados)."""
+    hechos = set()
+    for patron in (os.path.join(G.PENDIENTES, "*.json"), os.path.join(RAIZ, "equipo", "guiones_gemini", "procesados", "*.json"),
+                   os.path.join(RAIZ, "cola", "*", "guion.json"), os.path.join(RAIZ, "publicados", "*", "guion.json")):
+        for f in glob.glob(patron):
+            try:
+                d = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                continue
+            for g in (d if isinstance(d, list) else [d]):
+                if isinstance(g, dict) and g.get("rehecho_de"):
+                    hechos.add(str(g["rehecho_de"]))
+    return hechos
+
+
+def candidatos_rehacer(k=3):
+    """19/12/2026 (orden del dueño: «rehacer los capítulos antiguos con las métricas antiguas, aprovechándolos al máximo»): episodios
+    antiguos del Jambo (sin formato sketch) ordenados por peor resultado: primero los de 0 vistas (datos/sin_vistas.json), luego el menor
+    «% que se queda» (datos/retencion.json), luego el resto."""
+    pub = {}
+    for d in glob.glob(os.path.join(RAIZ, "publicados", "*_jambo_*")):
+        try:
+            g = json.load(open(os.path.join(d, "guion.json"), encoding="utf-8"))
+        except Exception:
+            continue
+        if isinstance(g, dict) and not g.get("juego") and g.get("escenas"):
+            pub[os.path.basename(d)] = g
+    ya = _rehechos_ya()
+    orden = []
+    try:
+        orden += [p["slug"] for p in json.load(open(os.path.join(RAIZ, "datos", "sin_vistas.json"), encoding="utf-8"))["piezas"]]
+    except Exception:
+        pass
+    ret = {}
+    try:
+        for p in json.load(open(os.path.join(RAIZ, "datos", "retencion.json"), encoding="utf-8"))["piezas"]:
+            v = (p.get("m") or {}).get("se_queda_pct")
+            if v is not None:
+                ret[p["slug"]] = v
+    except Exception:
+        pass
+    orden += sorted(ret, key=ret.get) + sorted(pub)
+    vistos, out = set(), []
+    for slug in orden:
+        if slug in vistos or slug in ya or slug not in pub:
+            continue
+        vistos.add(slug)
+        g = pub[slug]
+        out.append({"slug": slug, "titulo": g.get("titulo_fijo"), "premisa": g.get("premisa_una_frase") or g.get("resumen"),
+                    "chiste_base": g.get("chiste_base"), "giro": g.get("giro"), "moraleja": g.get("moraleja"),
+                    "metrica": ("0 vistas en TikTok" if slug in orden[:len(orden) - len(ret) - len(pub)] else
+                                (f"{ret[slug]} % se queda viendo" if slug in ret else "sin datos"))})
+        if len(out) >= k:
+            break
+    return out
+
+
+def brief_sketch():
+    """Secciones 1-3 del encargo (cómo se construye la risa, juegos y tono): las comparten el guionista y el Laboratorio de Vídeo (19/12/2026)."""
+    return """## 1. CÓMO SE CONSTRUYE LA RISA (manda sobre todo lo demás; sale de analizar los sketches en español más vistos y compartidos de las últimas semanas, de 300.000 a 26 millones de vistas, y de la teoría del chiste)
+Un chiste funciona así: la preparación te hace entender la situación de una manera y el remate te obliga a entenderla de OTRA, que también encaja con todo lo dicho. La risa es ese clic. Si no hay clic, no hay chiste, por mucho absurdo que haya.
+- PREMISA que se reconoce en 2 segundos (la compra cada vez más cara, el casero que sube el alquiler, el grupo de la familia).
+- UN JUEGO: una sola regla absurda que sale de la noticia y se SUBE tres veces sin cambiar de regla. 2-3 personajes; Neo solo habla en la moraleja. Cada réplica contesta a la anterior.
+- GIRO = REVELACIÓN o INVERSIÓN, antes del remate: algo que estaba delante todo el rato cambia el sentido de lo anterior (el que vendía el oro era el que lo había comprado barato; el que impone la norma acaba sufriéndola; el que se quejaba lo hace peor). Siémbralo antes sin que se note: sorprendente pero inevitable.
+- REMATE (≤16 palabras, lo dice quien tenga la gracia): un golpe CONCRETO (cifra, objeto, consecuencia) que da una vuelta más o deja en evidencia a alguien. Nunca expliques el chiste. Después solo van la moraleja de Neo y el «¿Sabías que…?» del Nene (ver FINAL).
+- PROHIBIDO como remate: preguntas absurdas («¿si alquilo mi sombra pago comunidad?»), juegos de palabras flojos, frases que resumen lo que ya se ha visto («Felipe paga por su puerta»).
+- PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
+- PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
+- Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 65-120 palabras.
+- DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
+- FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
+- ROLLITO SUTIL NENE-ROSA: si salen los dos, un detalle pequeño (una mirada, un regalo de nada, Rosa dulce cuando el padre no mira) y el padre, celoso, en medio. Sutil: nunca el tema del capítulo.
+- DISCUSIONES (orden del dueño 19/12/2026): cuando discuten, GRITAN: pon "emo": "grita" en esas réplicas (o "enfado" si es rabia contenida). El montaje las hace gritar de verdad. Neo nunca grita.
+- REGISTRO (orden del dueño, vigente desde el 22/11): todos hablan MAL, como en la calle: tacos y vulgarismos naturales (joder, coño, hostia, cojones, me cago en…, puto, chaval), al menos 3 repartidos. Es cambiar palabras finas por las de la calle sin perder la coherencia. Neo es el ÚNICO fino. Prohibidos los insultos contra colectivos (origen, orientación, discapacidad).
+- FINAL (orden del dueño 19/12/2026): 1) "remate": el golpe, lo dice quien tenga la gracia (≤16 palabras), idealmente una INVERSIÓN: la solución del problema se convierte en otro problema igual (la bombilla arreglada = «reforma», otra subida). 2) "moraleja": Neo, fino, con la cifra real de la noticia y la crítica en una frase (≤22 palabras). 3) "absurdo": el Nene cierra con «¿Sabías que…?» de un dato ABSURDO PERO CIERTO contado como un GRAN SECRETO, en susurro (modelo: «¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la piscina del Titanic sigue llena de agua?»). Sin guiño ni coletilla después: el dato solo, y se acaba (≤20 palabras). Ejemplo completo: equipo/guionista_claude/borradores/2026-12-19_prueba_bombilla.json.
+
+## 2. JUEGOS QUE YA FUNCIONAN (para llevar la noticia al absurdo)
+1. Lo caro tratado como lujo: lo básico (patatas, pisos, luz) se tasa, se empeña o se custodia como joyas.
+2. Trámite absurdo en casa: la burocracia de la noticia aplicada a un favor doméstico (cita previa para el baño).
+3. El negocio imposible: el Nene hace negocio con el problema de la noticia y la gente paga.
+4. El experto falso: alguien explica la noticia con seguridad total y todo sale al revés (Felipe «lo vi en Tok Tok»).
+5. La regla al pie de la letra: alguien cumple la nueva norma de forma literal hasta el absurdo.
+6. El cambio de papeles: el que se quejaba de la noticia acaba haciendo lo mismo, pero peor.
+7. La verdad incómoda: alguien dice en voz alta lo que la noticia significa de verdad (Sindy) y nadie sabe dónde meterse.
+Títulos que mejor funcionan: «CUANDO…» + momento cotidiano concreto («CUANDO LA PATATA CUESTA MÁS QUE EL ORO»).
+
+## 3. TONO
+Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, trámites, consumo, vecindad, dinero), contra la situación y el poder, nunca contra colectivos ni víctimas. El Nene parece el tonto y es el más listo. Español de calle de España; lo entiende un chaval de 12 años sin haber visto la serie. Sin marcas, partidos, sustancias ni personas reales.
+
+"""
+
+
+def preparar(n=None, rehacer=None):
+    os.makedirs(G.PENDIENTES, exist_ok=True)
+    pausa = os.path.join(RAIZ, "equipo", "control", "GUIONISTA_CLAUDE_PAUSADO")
+    if os.path.exists(pausa):   # 19/12/2026 (orden del dueño): no entra nada nuevo en la cola hasta que apruebe el formato
+        print("NO HACE FALTA: guionista en pausa por orden del dueño hasta aprobar el formato (equipo/control/GUIONISTA_CLAUDE_PAUSADO). Termina sin escribir nada.")
+        return 0
+    esperando = _en_espera()
+    hueco = G.MAX_EN_ESPERA - len(esperando)
+    if hueco <= 0:
+        print(f"NO HACE FALTA: ya hay {len(esperando)} guiones esperando en pendientes/ (tope {G.MAX_EN_ESPERA}). Termina sin escribir nada.")
+        return 0
+    tarde = datetime.datetime.now(datetime.timezone.utc).hour >= 12
+    # 20/12/2026 (orden del dueño): EXACTAMENTE 3 capítulos nuevos al día = 2 en la pasada de la mañana + 1 en la de la tarde.
+    # Los rehechos van aparte (herramientas/rehechos.py, 5 al día); el guionista ya no rehace antiguos salvo que se le pida (--rehacer).
+    n = min(n or N_POR_PASADA, hueco, 1 if tarde else 2)
+    cap0 = G._siguiente_capitulo()
+    if rehacer is None:
+        rehacer = False
+    cands = candidatos_rehacer(3) if rehacer else []
+    ej = json.load(open(os.path.join(DIR, "ejemplo.json"), encoding="utf-8"))
+    guino, _pesos = GP.bloque_prompt(cap0, n)
+    libres = []
+    try:
+        libres = [f"{p['id']}: {p['texto']}" for p in G._preguntas_libres(8)]
+    except Exception:
+        pass
+    ej11 = json.load(open(os.path.join(DIR, "ejemplo_v11.json"), encoding="utf-8"))
+    ej11["capitulo"] = cap0
+    tabla = "\n".join(f"- capítulo {c}: PROTAGONISTA = {PR.NOMBRE.get(PR.protagonista(c), PR.protagonista(c))} (\"protagonista\": \"{PR.protagonista(c)}\")"
+                      for c in range(cap0, cap0 + n))
+    bloque_rehacer = ""
+    if cands:
+        lista = "\n".join(f"- {c['slug']} ({c['metrica']}): «{c['titulo']}». Premisa: {c['premisa']} Giro: {c['giro']}" for c in cands)
+        bloque_rehacer = f"""## 0b. EL ÚLTIMO SKETCH DE ESTA TANDA REHACE UN CAPÍTULO ANTIGUO (orden del dueño: aprovechar lo antiguo que funcionó mal)
+Elige UNO de estos capítulos ya publicados, los de peor resultado, y reescríbelo como sketch del formato nuevo para el capítulo {cap0 + n - 1}. Conserva lo aprovechable (la situación cotidiana y la idea de fondo), redúcelo a UN solo juego con 2-3 personajes y escribe chistes nuevos; título «CUANDO…» nuevo. Pon "rehecho_de": "<slug elegido>". Si encaja una noticia actual sobre lo mismo, añádela en "noticia" (mejor); si no, puedes omitir "noticia" en este sketch.
+{lista}
+
+"""
+    p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de 45-65 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
+Formato SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, no hace gracia»). Un código estricto lo valida y te dice qué falla.
+
+## 0. PRIMERO, LA NOTICIA (orden del dueño 19/12/2026)
+Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente conozca o reconozca al oírla, del país que sea (España, México, Argentina, Colombia, Chile, EE. UU.…): vivienda y alquileres, precio de la comida, luz y gasolina, sueldos, impuestos, bancos, trámites y burocracia, leyes o normas absurdas, consumo, tecnología, titulares rarísimos. Búscala con la herramienta de búsqueda web (WebSearch) antes de escribir; un tema distinto en cada sketch y que no salga en «TEMAS YA HECHOS».
+- PROHIBIDO usar sucesos con víctimas: delitos sexuales, violencia, muertes, accidentes, menores, cárcel o juicios a personas. Aunque el titular suene gracioso, hay una víctima real: se descarta (el código lo rechaza).
+- Nada de nombrar políticos, partidos, empresas o personas reales: la noticia se cuenta como hecho («ha subido la papa», «la ley dice…»), y la crítica va contra la situación, no contra un nombre.
+- Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. La moraleja de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
+- La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
+
+{bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
+{tabla}
+
+## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste)
+{_leer('reparto.md')}
+
+## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
+
+## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
+Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
+«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
+EJEMPLO VÁLIDO:
+{json.dumps(ej11, ensure_ascii=False)}
+
+## 8. EL EQUIPO Y CÓMO TERMINAR
+1. Escribe los {n} sketches en /tmp/guiones.json.
+2. python3 herramientas/guionista_claude.py comprobar /tmp/guiones.json → corrige hasta que no quede ningún motivo.
+3. CRÍTICO: lanza un subagente nuevo (modelo sonnet) con equipo/guionista_claude/critico.md, el reparto y /tmp/guiones.json. Corrige solo lo que señale (máx. 2 vueltas). Lo que siga en REESCRIBE no se guarda.
+4. python3 herramientas/guionista_claude.py guardar /tmp/guiones.json
+5. git add -A equipo/ ; git commit ; git pull --rebase origin main ; git push origin HEAD:main, y una línea en equipo/tablon.md con la nota del crítico de cada sketch.
+"""
+    print(p)
+    return 0
+
+
+def guardar(ruta, solo_comprobar=False):
+    try:
+        lote = json.load(open(ruta, encoding="utf-8"))
+    except Exception as e:
+        print(f"ERROR: no se puede leer {ruta} como JSON ({e})")
+        return 2
+    if isinstance(lote, dict):
+        lote = [lote]
+    hoy = datetime.date.today().isoformat()
+    guardados, rechazados = [], []
+    for i, ep in enumerate(lote):
+        if not isinstance(ep, dict):
+            rechazados.append((f"#{i}", ["no es un objeto JSON"]))
+            continue
+        ep["_guion_v9"] = True
+        ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
+        motivos = SK.validar(ep)
+        if motivos:
+            rechazados.append((ep.get("slug") or f"#{i}", motivos))
+            continue
+        if solo_comprobar:
+            guardados.append(f"(válido, sin guardar) {ep.get('slug')}")
+            continue
+        slug = re.sub(r"[^a-z0-9_]+", "_", str(ep.get("slug") or "").lower()).strip("_") or f"ep{i}"
+        nombre = f"{hoy}_{slug}.json"
+        ep["fuente"] = FUENTE
+        ep["generado"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        with open(os.path.join(G.PENDIENTES, nombre), "w", encoding="utf-8") as f:
+            json.dump(ep, f, ensure_ascii=False, indent=2)
+        G._marcar_pregunta(ep, nombre[:-5])
+        G._actualizar_memoria(ep)
+        guardados.append(nombre)
+    for nombre in guardados:
+        print(nombre if solo_comprobar else f"GUARDADO: {nombre}")
+    for slug, motivos in rechazados:
+        print(f"RECHAZADO {slug}:")
+        for m in motivos:
+            print(f"  - {m}")
+    if solo_comprobar:
+        return 0 if not rechazados else 1
+    linea = (f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · Guionista Claude (tarea programada) · "
+             f"{len(guardados)} guardados, {len(rechazados)} rechazados por el validador")
+    with open(G.TABLON, "a", encoding="utf-8") as f:
+        f.write(linea + "\n")
+    print(linea)
+    return 0 if not rechazados else 1
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] not in ("preparar", "guardar", "comprobar"):
+        print(__doc__)
+        return 2
+    if argv[0] == "preparar":
+        reh = True if "--rehacer" in argv else (False if "--sin-rehacer" in argv else None)
+        nums = [a for a in argv[1:] if a.isdigit()]
+        return preparar(int(nums[0]) if nums else None, rehacer=reh)
+    if len(argv) < 2:
+        print("Falta el archivo JSON: guardar /tmp/guiones.json")
+        return 2
+    return guardar(argv[1], solo_comprobar=(argv[0] == "comprobar"))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

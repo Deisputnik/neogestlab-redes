@@ -1,0 +1,59 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando usas algo para devolverlo el día catorce\nMándaselo a quien siempre firma sin leer.\n¿Rosa recuperará cien pavos por su freidora usada? Contesta con una palabra.\nSiguiente: las multas que Rosa cobra en el chat vecinal por poner fotos. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-15T16:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "caso_real cr10 (equipo/casos_reales.md): nota informativa de consumo"
+  ],
+  "_comprobado": "Episodio de humor de ficción que adapta el caso real cr10 (equipo/casos_reales.md), anonimizado: El plazo de catorce días para devoluciones online exige entregar los artículos sin deterioro por uso indebido. Sin cifras ni datos verificables añadidos; el giro es de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si meto la freidora vacía engorda el aire?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?",
+  "avance_siguiente": "Siguiente: las multas que Rosa cobra en el chat vecinal por poner fotos.",
+  "youtube": {
+    "titulo": "Cuando usas algo para devolverlo el día 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: Rosa intenta devolver una freidora llena de grasa diciendo que vino rota y Neo demuestra que cocinó trece cenas en ella. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando usas algo para devolverlo el día catorce\nCompártelo con quien siempre firma sin leer 😂\n¿Rosa recuperará cien pavos por su freidora usada? Contesta con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 150,
+  "titulo_capitulo": "Devolución con grasa",
+  "gancho_favorito": "¿Eres de los que devuelven la ropa sudada o de los que pagan callados?",
+  "renderizado": "2026-12-14T07:12:20+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/638_jambo_freidora_devolucion_trece_dias_corto.mp4"
+  },
+  "_duracion_s": 62.4,
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2026-12-19T19:40:00+01:00",
+  "prioridad_padre": true,
+  "asset": "638_jambo_freidora_devolucion_trece_dias.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/638_jambo_freidora_devolucion_trece_dias.mp4"
+}

@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho exprés impecable. Mantiene un ritmo ágil y cómico de 21 s que va directo del gancho de la supuesta multa al giro de la estafa de Felipe y al remate demoledor de Neo. Parámetros de audio perfectos (-14.1 LUFS, pico -2.7 dBFS), subtítulos y branding oficiales 2026 impecables, y texto de post perfectamente estructurado.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Comienza en el fotograma 0 en mitad del lío con una cifra y acusación potente: '¡Tres mil euros de multa sin baliza!'."
+  },
+  "fecha": "2026-12-20T14:28:57Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T13:11:49+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.7-flash"
+  }
+}

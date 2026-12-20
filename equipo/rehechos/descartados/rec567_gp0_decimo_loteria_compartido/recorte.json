@@ -1,0 +1,142 @@
+{
+  "episodio": "567_jambo_decimo_loteria_compartido",
+  "tramo": "golpe_primero",
+  "clave": "567_jambo_decimo_loteria_compartido:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 18.0,
+  "fin_s": 49.7,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "567_jambo_decimo_loteria_compartido",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 23.5,
+    "vistas_original": 957,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      18.0,
+      22.54
+    ],
+    [
+      0.0,
+      49.7
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.1,
+    "pico_dbfs": -2.1,
+    "duracion_s": 54.23,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.53
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T11:05:16+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¡Rosa, ha tocado el décimo de lotería!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.6
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Manda huevos! Yo mando, tú lo piensas. ¡Enséñame el papel!",
+      "risa": false,
+      "t0": 4.72,
+      "t1": 8.14
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Con tres dientes veo más que tú con treinta. No hay nada.",
+      "risa": false,
+      "t0": 8.76,
+      "t1": 12.12
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo, dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 13.86,
+      "t1": 16.22
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Fíate de mí, tengo estudios de oído! El décimo acabó lavado.",
+      "risa": true,
+      "t0": 18.08,
+      "t1": 21.94
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¿Y los cuartos quién los tiene guardados ahora?",
+      "risa": false,
+      "t0": 22.74,
+      "t1": 24.88
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Joder! ¡Que lo resuelva el Neo antes de perder todo!",
+      "risa": false,
+      "t0": 25.4,
+      "t1": 28.34
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Procedo con calma. La captura bancaria demuestra que el Pintas no pagó el décimo.",
+      "risa": false,
+      "t0": 28.34,
+      "t1": 33.98
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Firmar las participaciones evita perder los premios compartidos.",
+      "risa": false,
+      "t0": 35.0,
+      "t1": 38.5
+    },
+    {
+      "idx": 9,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si el décimo lavado no se puede cobrar, ¿la lavadora se considera beneficiaria del premio?",
+      "risa": false,
+      "t0": 39.38,
+      "t1": 44.1
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 44.5,
+      "t1": 45.76
+    }
+  ]
+}

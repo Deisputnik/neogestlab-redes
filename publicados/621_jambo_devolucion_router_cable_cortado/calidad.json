@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio técnicamente correcto: 1080x1920, 66.1s, -14.23 LUFS, pico -1.17 dBFS, sin silencios detectados. Apertura en frío válida desde el fotograma 0 (título «CUANDO DEVUELVES EL ROUTER SIN CABLES» con la situación, no con la casa), marca e isotipo 2026 correctos en insignia (todos los fotogramas) y en la tarjeta de cierre, sin plano de casa al final. Bloqueos V1-V7 (guion v7) cumplidos: caso real cr01 (penalización por router sin cables) anonimizado y citado en _fuentes/_comprobado, final entero en voz con la pregunta absurda del Jambo («¿Si devuelvo el router con pinzas me cobran también la ropa?») y «Sin créditos de uso.», golpes con por_que_hace_gracia razonado, una sola escena marcada risa:true (la 6, el giro), capítulo con titulo_capitulo/avance_siguiente/comentario_fijado/gancho_favorito, sin coletilla antigua de Jambo, sin nombre+sustancia prohibidos ni política de partidos. Historia con coherencia general: una sola premisa (evitar la penalización por el router sin cables), escalada de intentos de fraude/dramatización, giro sembrado (el cable cortado) que se cobra con la revelación de Felipe, y remate de Neo que cierra el mismo hilo con cifras exactas (router 50€, calzones de Felipe 3€) dejándolo en evidencia por desproporción. V8 (risa y enganche) cumple de sobra: gancho en mitad del lío que plantea una pregunta de culpabilidad que solo se resuelve con el giro, y al menos tres risas con mecanismo reconocible. Post.json con cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, pie en 3 líneas con pregunta que se contesta con una palabra, hashtags correctos (3-5), sin embudo prohibido, sin «moraleja» escrita, YouTube con título ≤45 car + #Shorts. Voz ElevenLabs declarada coherente con motor_voz y _reparto_voz_motivo. El único aviso de control_audio (variación menor «mis»/«mes», típico de jerga/acento) no afecta inteligibilidad ni es error de voz bloqueante.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¿Quién ha cortado los cables del router?», se dice ya en mitad del lío (con dos personajes alterados en escena) y plantea una acusación de culpa concreta que solo se resuelve al final con el giro de Felipe; no es un saludo ni una queja suelta, aunque no lleve cifra explícita en esa misma frase."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Tú manda la caja vacía, que pesa igual. Lo vi en Tok Tok.",
+      "mecanismo": "Desvergüenza con lógica de estafa defendida en serio: Felipe propone un fraude a la compañía como si fuera un truco práctico aprendido en redes sociales."
+    },
+    {
+      "frase": "¡Felipe cortó los cables del router para tender calzones!",
+      "mecanismo": "Giro por literalidad: el cable de fibra de alta tecnología termina degradado a cuerda de tender ropa interior, revelación que resuelve la pregunta del gancho."
+    },
+    {
+      "frase": "Dato: el router costaba cincuenta euros. Los cables, dos. Los calzones de Felipe eran de tres euros.",
+      "mecanismo": "Cifra exacta y regla de tres: el remate de Neo deja a Felipe en evidencia por la desproporción absurda entre lo destrozado (50€ de penalización) y lo obtenido (unos calzones de 3€)."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T20:12:56Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-13T19:15:12+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Formato «¿Sabías que?» correcto: gancho con titulo_fijo «EL PRIMER CAJERO AUTOMÁTICO DIO DIEZ LIBRAS» visible desde el fotograma 0, dato verificado (primer cajero automático, Enfield 1967, Reg Varney) con 2 fuentes citadas (Barclays, Guinness World Records) que coincide con _comprobado y con lo dicho en voz. Casa breve tras el gancho, Felipe y Sindy reaccionan con un par de golpes de ironía reconocibles, cierre con pregunta del Jambo y «Sin créditos de uso.». Técnica: 47.9 s, 1080x1920, -14.78 LUFS, pico -1.56 dBFS, sin silencios largos, sin discrepancias de contenido en whisper (solo variantes fonéticas de nombre propio, no bloquean). Marca: isotipo 2026 correcto en insignia en todos los fotogramas inspeccionados y en la tarjeta de cierre, coincide con la referencia oficial; tarjeta con «By Neogest Lab» y cierre de prueba gratuita, sin URL en pantalla. Post: estructura de 3 líneas + avance_siguiente + hashtags, cierre de prueba gratuita en Instagram, enlace en primer comentario en Facebook, sin «moraleja» escrita ni dicha, sin embudo de «comenta X». Voz ElevenLabs (voz_eleven) conforme a la orden vigente. Humor correcto pero moderado: 3 golpes con mecanismo reconocible (verdad incómoda sobre la falta de saldo, literalidad del remate de Neo) sostienen el aprobado sin ser carcajada fuerte; formato «¿Sabías que?» no exige el gancho V8 de dinero/culpa/plazo propio de la sitcom de caso real.",
+  "risas_detectadas": [
+    {
+      "frase": "A mí el mío me traga la tarjeta y me da las gracias.",
+      "mecanismo": "exageración/personificación de la máquina que humilla, verdad incómoda sobre no tener saldo"
+    },
+    {
+      "frase": "Normal, si hasta la máquina sabe que vienes sin saldo.",
+      "mecanismo": "verdad que nadie quería oír, remate seco sobre la pobreza cotidiana"
+    },
+    {
+      "frase": "En aquel estreno salió dinero, no como en tu cuenta corriente.",
+      "mecanismo": "comparación en el remate de Neo, literalidad fría que deja en evidencia a Felipe"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "La pieza es formato «¿Sabías que?», no episodio de caso real de la sitcom: el gancho es una pregunta de curiosidad («¿Sabías que un actor estrenó el primer cajero?») y no plantea dinero/culpa/plazo que solo se resuelva al final, como exige V8 para El Jambo propiamente dicho. Sí cumple el gancho propio de su formato: dato llamativo con titulo_fijo legible desde el fotograma 0."
+  },
+  "motivos": [],
+  "fecha": "2026-12-13T23:02:27Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-13T22:14:16+00:00"
+}

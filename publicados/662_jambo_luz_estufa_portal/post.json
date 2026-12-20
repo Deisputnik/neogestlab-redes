@@ -1,0 +1,61 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando la luz cuesta tanto que te cobran el calor\nMándaselo al vecino que ya sabes.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vecinos #humornegro #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-20T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "noticia real: «La factura de la luz podría subir hasta un 64% en diciembre: cuánto pagarás con tarifa regulada» (Qué!, ES, 2026-12-08) https://www.que.es/2026/12/08/factura-luz-diciembre-subida-64/"
+  ],
+  "_comprobado": "Sketch de humor de ficción a partir de la noticia real «La factura de la luz podría subir hasta un 64% en diciembre: cuánto pagarás con tarifa regulada» (Qué!, 2026-12-08, https://www.que.es/2026/12/08/factura-luz-diciembre-subida-64/). Cifra real citada: 64 %. Personajes y situación inventados.",
+  "comentario_fijado": "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Cuando la luz cuesta tanto que te cobran el 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: El Inspector cobra a Concha el minuto de estufa del portal y ella le aplaza el pago un lunes, una semana, un año. Cuando va a su casa a levantar el acta se congela, porque ni calefacción tiene, y pide arrimarse a Ramón: ella le cobra la misma tarifa, por adelantado, porque se conoce. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando la luz cuesta tanto que te cobran el calor\nCompártelo con el vecino que ya sabes 😂\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "capitulo": 203,
+  "titulo_capitulo": "La estufa del portal",
+  "renderizado": "2026-12-19T14:17:49+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/662_jambo_luz_estufa_portal_corto.mp4"
+  },
+  "_duracion_s": 69.8,
+  "voz_neo": "elevenlabs",
+  "asset": "662_jambo_luz_estufa_portal.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/662_jambo_luz_estufa_portal.mp4",
+  "cuando_original": "2026-12-20T19:40:00+01:00",
+  "prioridad_padre": true
+}

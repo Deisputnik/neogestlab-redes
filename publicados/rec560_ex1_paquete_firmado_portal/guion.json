@@ -1,0 +1,135 @@
+{
+  "slug": "paquete-firmado-portal",
+  "set": "portal",
+  "hora": 17,
+  "moraleja": "Quien firma por ti, estrena por ti.",
+  "recuerdo": "Recuerda cuando el Pintas cortó internet en el bloque.",
+  "titulo_fijo": "CUANDO PONE ENTREGADO Y TÚ NO TIENES NADA",
+  "bucle_visual": "",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién ha firmado el paquete de Sindy?",
+  "giro": "Creían que era un servicio oficial y el recibo es una servilleta del bar.",
+  "marca": true,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Manual de humor v8: acusación o misterio en el segundo cero, un solo juego cómico, giro que cambia el culpable y remate de Neo con dato en tres tiempos.",
+  "ambito": "barrio",
+  "chiste_base": "La aplicación dice que tu paquete está entregado, tú no lo tienes y el vecino se ha montado un negocio firmando por todos.",
+  "resumen": "El paquete de Sindy figura como entregado y lo ha firmado el Pintas, que cobra por guardar paquetes; Neo descubre que el de hoy lo lleva puesto.",
+  "coletillas_nuevas": {},
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Pone «entregado»! ¿Quién ha firmado?",
+      "p": [
+        "sindy",
+        "jambo"
+      ],
+      "plano": "general",
+      "v": "¡Pone «entregado»! ¿Quién ha firmado?"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Firmo yo, colega. Soy el punto de recogida del barrio.",
+      "v": "Firmo yo, colega. Soy el punto de recogida del barrio.",
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
+      "v": "¿Punto de recogida? ¡Si tú no recoges ni tu ropa!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Guardar son dos euros. Dame algo, por mis hijos.",
+      "plano": "primerplano",
+      "v": "Guardar son dos euros. Dame algo, por mis hijos.",
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo.",
+      "set": "salon2",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "v": "Es un servicio oficial. Yo llevo un año pagándole. Hasta me da recibo."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "giro": true,
+      "v": "Ese recibo es una servilleta del bar, Felipe Lotas. Y pone «gracias, primo».",
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "miedo",
+      "t": "¿Y mi paquete de hoy? Era un abrigo.",
+      "v": "¿Y mi paquete de hoy? Era un abrigo.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "v": "¡Que lo resuelva el Neo, que este cobra hasta por mirar!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "sello": "Abrigo localizado",
+      "v": "Dato: el Pintas ha firmado cuarenta paquetes este año. Devolvió treinta y nueve. El de hoy lo lleva puesto."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Quien firma por ti, estrena por ti.",
+      "p": [
+        "neo"
+      ],
+      "plano": "medio",
+      "v": "Quien firma por ti, estrena por ti."
+    }
+  ],
+  "_fuente": "gemini",
+  "_generado": "2026-11-30T00:22:24Z",
+  "_reescrito": "2026-12-04 v8 (orden del dueño: «no me parecen graciosos ni con enganche»); manual: equipo/manual_humor.md"
+}

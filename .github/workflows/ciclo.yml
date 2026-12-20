@@ -160,7 +160,9 @@ jobs:
         if: steps.trabajo.outputs.cola == 'si'
         env:
           TZ: Europe/Madrid
-        run: python3 herramientas/relevo.py || echo "relevo no disponible"
+        run: |
+          python3 herramientas/prioridad_padre.py || echo "prioridad padre no disponible"
+          python3 herramientas/relevo.py || echo "relevo no disponible"
 
       - name: Ciclo
         env:

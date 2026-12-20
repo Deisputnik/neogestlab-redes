@@ -220,7 +220,8 @@ class Calendario(unittest.TestCase):
     def test_dia_sin_capitulos_conocidos_usa_los_huecos_habituales(self):
         cs = R.capitulos_conocidos(dt.date(2026, 12, 4), [], CFG)
         horas = {c.strftime("%H:%M") for c in cs}
-        self.assertTrue({"12:40", "14:30", "16:30", "19:40", "21:30"} <= horas)
+        self.assertTrue({"08:30", "11:30", "13:40", "16:30", "19:40", "21:30"} <= horas)   # parrilla 10/12/2026 (las de Jambo + ¿Sabías que? + la promo de plan.json)
+        self.assertFalse({"12:40", "14:30"} & horas)
 
     def test_nunca_un_recorte_en_la_hora_de_un_capitulo(self):
         cs = R.capitulos_conocidos(dt.date(2026, 12, 4), [], CFG)

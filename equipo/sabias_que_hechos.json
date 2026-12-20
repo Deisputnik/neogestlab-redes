@@ -1,0 +1,290 @@
+{
+  "_leeme": "Banco de datos VERIFICADOS para el formato «¿Sabías que?» (equipo/serie_jambo.md §19). El Guionista (herramientas/guionista_gemini.py --formato sabias_que) solo escribe sobre un hecho de aquí con estado «verificado», fecha en «verificado_el», al menos 2 fuentes con nombre y sin «usado_en». Sin hecho libre no se genera pieza: no se inventa nada. Las fuentes pasan tal cual a post.json (_fuentes); el modelo nunca las escribe. «cifras_permitidas» = las cifras del dato escritas con letra (la voz las lee así); Neo no puede decir ninguna cifra que no esté en «dato» o en esa lista. Para añadir un hecho: comprobarlo en 2 fuentes abiertas, copiar el dato exacto y poner estado «verificado» con la fecha.",
+  "hechos": [
+    {
+      "id": "codigo_barras_chicles",
+      "estado": "verificado",
+      "verificado_el": "2026-12-10",
+      "dato": "El 26 de junio de 1974, en el supermercado Marsh de Troy (Ohio), se escaneó por primera vez un producto con código de barras: un paquete de 10 chicles Wrigley's Juicy Fruit, de 67 céntimos.",
+      "cifras_permitidas": [
+        "mil novecientos setenta y cuatro",
+        "veintiseis",
+        "diez",
+        "sesenta y siete"
+      ],
+      "fuentes": [
+        "GS1 (historia del código de barras)",
+        "Smithsonian Magazine",
+        "Supermarket News",
+        "CBS News",
+        "History.com"
+      ],
+      "usado_en": "903_piloto_c_sabias_que_chicles"
+    },
+    {
+      "id": "primer_cajero_automatico",
+      "estado": "verificado",
+      "verificado_el": "2026-12-10",
+      "dato": "El 27 de junio de 1967 se estrenó el primer cajero automático del mundo, en una sucursal de Barclays en Enfield, al norte de Londres: daba un billete de 10 libras por vez y el primero en sacar dinero fue el actor Reg Varney.",
+      "cifras_permitidas": [
+        "mil novecientos sesenta y siete",
+        "veintisiete",
+        "diez"
+      ],
+      "fuentes": [
+        "Barclays: «From the archives: the ATM is 50» (home.barclays, 2017)",
+        "Guinness World Records: «First cash dispenser»"
+      ],
+      "usado_en": "2026-12-11_sabias_que_primer_cajero_automatico"
+    },
+    {
+      "id": "primer_sms_merry_christmas",
+      "dato": "El 3 de diciembre de 1992, el ingeniero Neil Papworth, de 22 años, envió el primer SMS de la historia desde un ordenador al móvil de Richard Jarvis, de Vodafone. El mensaje decía «Merry Christmas».",
+      "cifras_permitidas": [
+        "tres",
+        "mil novecientos noventa y dos",
+        "veintidós"
+      ],
+      "fuentes": [
+        "Vodafone (25 aniversario del SMS)",
+        "HISTORY.com",
+        "Telefónica (origen e historia del SMS)",
+        "Xataka"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-13_sabias_que_primer_sms_navidad"
+    },
+    {
+      "id": "velcro_bardanas_perro",
+      "dato": "En 1941, el ingeniero suizo George de Mestral volvió de una excursión de caza por la montaña con su perro lleno de bardanas pegadas. Las miró al microscopio, copió sus ganchitos y patentó el velcro en 1955.",
+      "cifras_permitidas": [
+        "mil novecientos cuarenta y uno",
+        "mil novecientos cincuenta y cinco"
+      ],
+      "fuentes": [
+        "OMPI (la historia de Velcro)",
+        "HISTORY.com",
+        "Lemelson-MIT",
+        "APS News"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-14_sabias_que_velcro_de_perro"
+    },
+    {
+      "id": "primer_banner_1994",
+      "dato": "El 27 de octubre de 1994 apareció el primer banner publicitario de internet, de AT&T en la web HotWired. Decía: «¿Alguna vez has hecho clic con el ratón justo aquí? Lo harás».",
+      "cifras_permitidas": [
+        "veintisiete",
+        "mil novecientos noventa y cuatro"
+      ],
+      "fuentes": [
+        "Guinness World Records",
+        "IONOS Digital Guide",
+        "Digiday",
+        "ClickZ"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-15_sabias_que_primer_banner_internet"
+    },
+    {
+      "id": "primera_webcam_cafetera",
+      "dato": "En 1991, unos investigadores de la Universidad de Cambridge apuntaron una cámara a la cafetera del pasillo para saber desde su mesa si quedaba café. Fue la primera webcam, y en 1993 pasó a verse por la web.",
+      "cifras_permitidas": [
+        "mil novecientos noventa y uno",
+        "mil novecientos noventa y tres"
+      ],
+      "fuentes": [
+        "Universidad de Cambridge (Laboratorio de Computación)",
+        "BFI",
+        "History of Information",
+        "MIT Technology Review"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-16_sabias_que_primera_webcam_cafetera"
+    },
+    {
+      "id": "teflon_bote_vacio",
+      "dato": "El 6 de abril de 1938, el químico Roy Plunkett, de DuPont, buscaba un gas refrigerante. Un bote que debía tener gas pesaba como si lo tuviera, pero estaba vacío: dentro había un polvo blanco resbaladizo. Era el teflón.",
+      "cifras_permitidas": [
+        "seis",
+        "mil novecientos treinta y ocho"
+      ],
+      "fuentes": [
+        "Science History Institute",
+        "APS News",
+        "Lemelson-MIT",
+        "Universidad Estatal de Ohio"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-17_sabias_que_teflon_bote_vacio"
+    },
+    {
+      "id": "microondas_chocolate_derretido",
+      "dato": "Percy Spencer, ingeniero de la empresa Raytheon, probaba un magnetrón de radar cuando la barra de chocolate de su bolsillo se derritió. Probó después con palomitas, que saltaron, y con un huevo, que reventó: así nació el microondas.",
+      "cifras_permitidas": [],
+      "fuentes": [
+        "IEEE Spectrum",
+        "HISTORY.com",
+        "Biblioteca del Congreso de EE. UU.",
+        "Lemelson-MIT"
+      ],
+      "estado": "verificado",
+      "verificado_el": "2026-12-13",
+      "usado_en": "2026-12-18_sabias_que_origen_accidental_microondas"
+    },
+    {
+      "id": "michael_jackson_zapatos_antigravedad",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Michael Jackson patentó en 1993, con otros dos diseñadores, unos zapatos con una ranura en el talón que se enganchaba a un clavo del escenario: así hacía en directo la inclinación imposible de «Smooth Criminal» sin caerse. Es la patente estadounidense 5.255.452.",
+      "cifras_permitidas": [
+        "mil novecientos noventa y tres",
+        "dos",
+        "cinco millones doscientos cincuenta y cinco mil cuatrocientos cincuenta y dos",
+        "cuarenta y cinco"
+      ],
+      "fuentes": [
+        "Archivos Nacionales de EE. UU. (patente 5.255.452)",
+        "CBS News",
+        "MIT Lemelson Center",
+        "Journal of Neurosurgery (2018)"
+      ],
+      "usado_en": "2026-12-19_sabias_que_zapatos_michael_jackson"
+    },
+    {
+      "id": "pringles_inventor_enterrado_en_bote",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Fredric Baur, el químico que diseñó el bote de Pringles, pidió que lo enterraran en uno. Cuando murió en 2008, a los 89 años, sus hijos guardaron parte de sus cenizas en un bote de Pringles.",
+      "cifras_permitidas": [
+        "dos mil ocho",
+        "ochenta y nueve"
+      ],
+      "fuentes": [
+        "Time",
+        "NPR",
+        "CBS News",
+        "NBC News",
+        "Snopes"
+      ],
+      "usado_en": "2026-12-20_sabias_que_pringles_inventor_bote"
+    },
+    {
+      "id": "musk_vendio_videojuego_12_anos",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Con 12 años, Elon Musk programó un videojuego espacial llamado Blastar y vendió el código a una revista de informática sudafricana por 500 dólares. Lo publicaron en 1984.",
+      "cifras_permitidas": [
+        "doce",
+        "quinientos",
+        "mil novecientos ochenta y cuatro"
+      ],
+      "fuentes": [
+        "Fortune",
+        "CBS News",
+        "Vice",
+        "biografía de Ashlee Vance"
+      ]
+    },
+    {
+      "id": "facebook_azul_daltonismo",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Facebook es azul porque Mark Zuckerberg es daltónico para el rojo y el verde: él mismo contó en 2010 a The New Yorker que el azul es el color que mejor ve.",
+      "cifras_permitidas": [
+        "dos mil diez"
+      ],
+      "fuentes": [
+        "The New Yorker (2010)",
+        "CBS News",
+        "Gizmodo"
+      ]
+    },
+    {
+      "id": "amazon_se_iba_a_llamar_cadabra",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Amazon nació en 1994 en un garaje con el nombre de Cadabra, por «abracadabra». Lo cambiaron porque, por teléfono, su abogado lo entendía como «cadáver».",
+      "cifras_permitidas": [
+        "mil novecientos noventa y cuatro"
+      ],
+      "fuentes": [
+        "CNBC",
+        "History.com",
+        "Business Insider",
+        "libro «The Everything Store» de Brad Stone"
+      ]
+    },
+    {
+      "id": "wombat_caca_en_cubos",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Los wombats, unos marsupiales australianos, hacen caca en forma de cubo. Los científicos que descubrieron cómo lo hacen ganaron en 2019 el premio Ig Nobel, el de la ciencia que primero hace reír y luego pensar.",
+      "cifras_permitidas": [
+        "dos mil diecinueve"
+      ],
+      "fuentes": [
+        "Universidad de Tasmania",
+        "Georgia Tech",
+        "revista Soft Matter (2021)"
+      ]
+    },
+    {
+      "id": "mentos_coca_cola_geiser",
+      "estado": "verificado",
+      "verificado_el": "2026-12-19",
+      "dato": "Si echas caramelos Mentos en una botella de refresco de cola light, sale un géiser de espuma: no es química, es física. La superficie rugosa del caramelo hace que el gas del refresco forme burbujas de golpe.",
+      "cifras_permitidas": [],
+      "fuentes": [
+        "Scientific American",
+        "Journal of Chemical Education (2020)",
+        "Indiana Public Media"
+      ]
+    },
+    {
+      "id": "postit_pegamento_flojo",
+      "estado": "verificado",
+      "verificado_el": "2026-12-20",
+      "dato": "En 1968, el químico Spencer Silver, de 3M, creó un pegamento tan flojo que se despegaba sin dejar marca. Años después, Art Fry, que cantaba en el coro de su iglesia, lo usó para que los marcapáginas no se le cayeran del libro de cánticos. Los Post-it salieron a la venta en 1980.",
+      "cifras_permitidas": [
+        "mil novecientos sesenta y ocho",
+        "mil novecientos ochenta"
+      ],
+      "fuentes": [
+        "NPR",
+        "History.com",
+        "Lemelson-MIT (Instituto Tecnológico de Massachusetts)"
+      ]
+    },
+    {
+      "id": "nutrias_duermen_cogidas_patas",
+      "estado": "verificado",
+      "verificado_el": "2026-12-20",
+      "dato": "A veces las nutrias marinas duermen cogidas de las patas para no separarse a la deriva del grupo con el que descansan. No es lo más habitual: casi siempre se mantienen juntas con un simple contacto de cuerpo.",
+      "cifras_permitidas": [],
+      "fuentes": [
+        "Discover Magazine",
+        "Seattle Aquarium"
+      ]
+    },
+    {
+      "id": "pulpo_tres_corazones_sangre_azul",
+      "estado": "verificado",
+      "verificado_el": "2026-12-20",
+      "dato": "Un pulpo tiene tres corazones y la sangre azul. Dos corazones llevan la sangre a las branquias y el tercero la reparte por el cuerpo, y se para cuando el pulpo nada. Es azul porque transporta el oxígeno con una proteína con cobre en vez de hierro, como la nuestra.",
+      "cifras_permitidas": [
+        "tres",
+        "dos"
+      ],
+      "fuentes": [
+        "Smithsonian Magazine",
+        "Live Science"
+      ]
+    }
+  ]
+}

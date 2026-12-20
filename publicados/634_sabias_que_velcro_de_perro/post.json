@@ -1,0 +1,59 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo — ¿Sabías que?",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Biblioteca Pixabay de Neogest Studio",
+    "autor": "Pixabay",
+    "licencia": "Licencia de contenido de Pixabay",
+    "archivo": "estudio"
+  },
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "¿Sabías que el velcro se inventó gracias a unas bardanas pegadas a un perro?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)",
+  "cuando": "2026-12-16T11:30:00+01:00",
+  "formula": "El Jambo que sabe v7 · ¿Sabías que?",
+  "_fuentes": [
+    "OMPI (la historia de Velcro)",
+    "HISTORY.com",
+    "Lemelson-MIT",
+    "APS News"
+  ],
+  "_comprobado": "Dato verificado (velcro_bardanas_perro): En 1941, el ingeniero suizo George de Mestral volvió de una excursión de caza por la montaña con su perro lleno de bardanas pegadas. Las miró al microscopio, copió sus ganchitos y patentó el velcro en 1955. Fuentes: OMPI (la historia de Velcro); HISTORY.com; Lemelson-MIT; APS News. El humor y los personajes son de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si me visto entero de velcro, puedo dormir pegado al techo?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "¿Sabías que el velcro se inventó gracias a unas bardanas pegadas a un perro? #Shorts",
+    "descripcion": "¿Sabías que el velcro se inventó gracias a unas bardanas pegadas a un perro? Neo explica que George de Mestral inventó el velcro copiando las bardanas de su perro y Felipe presume de sus calcetines. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "sabiasque",
+      "curiosidades",
+      "serieeljambo"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Sabías que el velcro se inventó gracias a unas bardanas pegadas a un perro?\nCompártelo con alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "gancho_favorito": "¿Sabías que el velcro nació de un perro?",
+  "titulo_fijo": "EL VELCRO NACIÓ DE UN PERRO LLENO DE BARDANAS",
+  "renderizado": "2026-12-14T02:14:46+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 538 caracteres)",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/634_sabias_que_velcro_de_perro_corto.mp4"
+  },
+  "_duracion_s": 47.6,
+  "voz_neo": "elevenlabs",
+  "asset": "634_sabias_que_velcro_de_perro.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/634_sabias_que_velcro_de_perro.mp4"
+}

@@ -1,0 +1,9 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Rehecho «golpe_primero» del episodio 578 (piso turístico). Técnica correcta: 1080x1920, 70.57s (dentro del rango 47-80s de esta fórmula), -14.33 LUFS, pico -1.92 dBFS, sin silencios ni cortes a media palabra perceptibles. El control_audio.json marca \"máximo 70\" y discrepancias de Whisper, pero el rango real del rehecho es 47-80s (recorte.json) y las diferencias de transcripción (le/les, resenas/reseñas, con/sin tildes y signos) son ruido de Whisper con jerga y puntuación, no error de voz real: el guion y la transcripción contienen las mismas frases completas. Título fijo en pantalla desde el fotograma 0 con el golpe del giro de avance (Felipe presumiendo, el Jambo con la coletilla); sigue el episodio íntegro con gancho, escalada de gags, remate de Neo en tres tiempos (deja a Felipe convertido en decoración del anuncio de su propio piso turístico), cierre, pregunta existencial con «Sin datos suficientes» (guion antiguo, final coherente con su fecha) y promo de 3s sin casa al cierre. Marca e isotipo 2026 correctos en insignia y en la tarjeta de cierre, coincide con la referencia oficial; sin logo NL neón. Historia resumible en una frase causal: el piso turístico molesta a los vecinos con maletas y reseñas, y el giro da la vuelta a la tortilla cuando el propio casero anuncia también la vivienda de Felipe como turística. El golpe repetido al inicio y a mitad es la fórmula esperada de golpe_primero, no un fallo de ritmo. Hay mecanismos de humor reconocibles (verdad incómoda, desvergüenza con estrategia, remate con dato frío en tres tiempos); guion anterior al bloque V8, así que no se exige el tope de dos risas claras pero se cumplen de sobra.",
+  "motivos": [],
+  "fecha": "2026-12-12T12:13:14Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-12T11:32:48+00:00"
+}

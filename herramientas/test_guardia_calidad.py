@@ -26,7 +26,7 @@ def _muestra_antigua():
     for m in ms:
         if not vg.es_v7(m["guion"]):
             return m
-    m = dict(ms[0])
+    m = dict(next((x for x in ms if not vg.es_sketch(x["guion"])), ms[0]))   # 20/12/2026: un sketch no sirve de muestra antigua (tiene su propio bloque)
     m["guion"] = {k: v for k, v in m["guion"].items() if k not in vg.V7_CLAVES and k != "generado"}
     m["guion"]["_generado"] = "2026-11-29T10:00:00Z"
     return m

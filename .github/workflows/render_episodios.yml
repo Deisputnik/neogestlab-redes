@@ -43,6 +43,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
       MAX_PIEZAS: ${{ inputs.max || '4' }}
       PIEZA: ${{ inputs.pieza }}
       ELEVEN_PRINCIPAL_FORZAR: ${{ inputs.pieza != '' && inputs.forzar_eleven == '1' && '1' || '' }}
@@ -50,6 +51,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Elegir cuenta de ElevenLabs (ajreparcion / darbishf)
         run: python3 herramientas/elegir_eleven.py
+
+      - name: Voces de biblioteca del reparto en cada cuenta (inspector, padre; no gasta créditos)
+        run: python3 herramientas/asegurar_voces_biblioteca.py || true
 
       - name: ¿Hay episodios sin vídeo?
         id: hay
@@ -194,6 +198,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}   # solo para listar voces (gratis); ELEVEN_SOLO_CACHE impide cualquier gasto
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
       NEO_PREGENERADO: "1"
       TIEMPO_MAX_MIN: "35"
       MAX_PIEZAS: "1"

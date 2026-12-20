@@ -1,0 +1,256 @@
+{
+ "slug": "902_piloto_b_la_derrama",
+ "set": "portal3d",
+ "hora": 19,
+ "moraleja": "Quien levanta la mano, firma sin querer.",
+ "titulo_fijo": "CUANDO LA COMUNIDAD PIDE DERRAMA PARA EL PORTAL",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "felipe",
+   "v": "¡Trescientos euros de derrama! ¿Quién la votó?",
+   "t": "¡Trescientos euros de derrama! ¿Quién la votó?",
+   "p": [
+    "felipe",
+    "conchaqueton"
+   ],
+   "emo": "grita",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "v": "Yo no estuve. Cenaba.",
+   "t": "Yo no estuve. Cenaba.",
+   "p": [
+    "conchaqueton",
+    "felipe"
+   ],
+   "emo": "seco",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "v": "Yo pago siempre a tiempo. La gente no ahorra.",
+   "t": "Yo pago siempre a tiempo. La gente no ahorra.",
+   "p": [
+    "padre",
+    "rosa"
+   ],
+   "emo": "ironia",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": 1
+   },
+   "plano": "general",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   }
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "v": "¡Eso! Al que la votó, ¡cómeme los huevos!",
+   "t": "¡Eso! Al que la votó, ¡cómeme los huevos!",
+   "p": [
+    "rosa",
+    "padre"
+   ],
+   "emo": "enfado",
+   "risa": false,
+   "plano": "general",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   }
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "v": "¡Qué pasa, loco! Te pago la derrama: treinta. Dame algo, por mis hijos.",
+   "t": "¡Qué pasa, loco! Te pago la derrama: treinta. Dame algo, por mis hijos.",
+   "p": [
+    "jambo",
+    "felipe"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "set": "cocina3d"
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "v": "Trato hecho. ¡Genio!",
+   "t": "Trato hecho. ¡Genio!",
+   "p": [
+    "felipe",
+    "jambo"
+   ],
+   "emo": "chulea",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "v": "El acta dice que la votaste tú, Felipe Lotas.",
+   "t": "El acta dice que la votaste tú, Felipe Lotas.",
+   "p": [
+    "sindy",
+    "felipe"
+   ],
+   "emo": "grita",
+   "risa": true
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "v": "¡Solo levanté la mano para pedir un boli!",
+   "t": "¡Solo levanté la mano para pedir un boli!",
+   "p": [
+    "felipe",
+    "sindy"
+   ],
+   "emo": "sorpresa",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Comisión aparte.",
+   "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Comisión aparte.",
+   "p": [
+    "jambo",
+    "sindy"
+   ],
+   "emo": "grita",
+   "risa": false,
+   "plano": "general",
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": -1
+   }
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "v": "¡Treinta euros! ¡Qué problema para mi corasón!",
+   "t": "¡Treinta euros! ¡Qué problema para mi corasón!",
+   "p": [
+    "padre",
+    "rosa"
+   ],
+   "emo": "llora",
+   "risa": false,
+   "plano": "general",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true,
+     "anim": {
+      "f0": 0.55,
+      "f1": 0.97,
+      "x1": -0.4
+     }
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "cola": 1.3
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "v": "¡Cómeme los... ¿papá? ¡Papá, vuelve!",
+   "t": "¡Cómeme los... ¿papá? ¡Papá, vuelve!",
+   "p": [
+    "rosa",
+    "felipe"
+   ],
+   "emo": "sorpresa",
+   "risa": false
+  },
+  {
+   "e": "remate",
+   "h": "neo",
+   "v": "Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.",
+   "t": "Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.",
+   "p": [
+    "neo",
+    "felipe"
+   ],
+   "emo": "seco",
+   "risa": false
+  },
+  {
+   "e": "cierre",
+   "h": "neo",
+   "v": "Quien levanta la mano, firma sin querer.",
+   "t": "Quien levanta la mano, firma sin querer.",
+   "p": [
+    "neo",
+    "felipe"
+   ],
+   "emo": "normal",
+   "risa": false
+  },
+  {
+   "e": "pregunta",
+   "h": "jambo",
+   "v": "¿La derrama es de derramar o de derrumbarse?",
+   "t": "¿La derrama es de derramar o de derrumbarse?",
+   "p": [
+    "jambo",
+    "neo"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "plano": "medio"
+  },
+  {
+   "e": "pregunta",
+   "h": "neo",
+   "v": "Sin créditos de uso.",
+   "t": "Sin créditos de uso.",
+   "p": [
+    "neo",
+    "jambo"
+   ],
+   "emo": "seco",
+   "risa": false,
+   "plano": "medio"
+  }
+ ],
+ "giro": "Nadie votó la derrama; Felipe levantó la mano para pedir un boli y fue el séptimo voto.",
+ "resumen": "La comunidad pide 300 euros de derrama; el acta dice que la votó Felipe al levantar la mano para pedir un boli.",
+ "gancho_favorito": "¡Trescientos euros de derrama! ¿Quién la votó?",
+ "pregunta_final": {
+  "jambo": "¿La derrama es de derramar o de derrumbarse?",
+  "neo": "Sin créditos de uso."
+ },
+ "_fuente": "piloto aprobado por el dueño 10/12/2026"
+}

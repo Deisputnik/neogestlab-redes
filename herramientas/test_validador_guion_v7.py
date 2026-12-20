@@ -37,11 +37,11 @@ class Validador(unittest.TestCase):
     def test_capitulo_y_pregunta_ya_usados_siguen_rechazandose(self):
         """El aislamiento no debe esconder la regla: con el capítulo y la pregunta marcados como usados, el validador los rechaza."""
         ep = cargar()
-        pq = gg._norm(ep["pregunta_existencial"]["texto"])
+        pq = gg._norm(ep["pregunta_final"]["texto"])
         with mock.patch.object(gg, "_capitulos_usados", return_value={ep["capitulo"]}), mock.patch.object(gg, "_preguntas_usadas", return_value={pq}):
             errs = " ".join(gg._validar(copy.deepcopy(ep)))
         self.assertIn("ya está usado", errs)
-        self.assertIn("REPETIDA", errs)
+        self.assertIn("repetida", errs)
 
     def test_hay_tres_ejemplos(self):
         self.assertGreaterEqual(len(EJEMPLOS), 3)
@@ -61,7 +61,7 @@ class Validador(unittest.TestCase):
             self.assertTrue(any(fragmento.lower() in e.lower() for e in errs), errs)
 
     def test_sin_pregunta(self):
-        ep = cargar(); ep.pop("pregunta_existencial"); self._malo(ep, "pregunta")
+        ep = cargar(); ep.pop("pregunta_final"); self._malo(ep, "pregunta")
 
     def test_sin_caso_real(self):
         ep = cargar(); ep.pop("caso_real"); self._malo(ep, "caso")
@@ -93,7 +93,7 @@ class Validador(unittest.TestCase):
         self._malo(ep)
 
     def test_pregunta_larga(self):
-        ep = cargar(); ep["pregunta_existencial"]["texto"] = " ".join(["si"] * 35) + "?"; self._malo(ep)
+        ep = cargar(); ep["pregunta_final"]["texto"] = "¿" + " ".join(["si"] * 35) + "?"; self._malo(ep)
 
     def test_cuerpo_demasiado_largo(self):
         ep = cargar(); ep["escenas"][6]["t"] += " " + " ".join(["bueno"] * 30); self._malo(ep)

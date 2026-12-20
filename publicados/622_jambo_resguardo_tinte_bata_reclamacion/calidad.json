@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "comentario": "Episodio 167 \"Humo en la tintorería\": técnico correcto (1080x1920, 57.4s, -14.62 LUFS, pico -1.37 dB, sin silencios). Apertura en frío con título en fotograma 0 (7 palabras) sobre la escena del lío; cierre con remate de Neo y tarjeta de marca de 3s sin casa, isotipo 2026 correcto en insignia y cierre. Guion v7 completo (caso real cr11 anonimizado sin cifras inventadas, pregunta final con \"Sin créditos de uso.\", coletillas, escena 6 marcada risa:true). Cumple V8: gancho \"¿Quién perdió el resguardo de cien euros?\" plantea pregunta que solo se resuelve con el giro; al menos tres golpes con mecanismo reconocible de humor. Remate de Neo cierra la misma historia con un dato frío (coste de la reclamación fallida por no guardar el resguardo), sin abrir otro tema. Hilo coherente: una sola historia resumible en una frase causal, con escalada de excusas hasta el giro. Registro vulgar correcto, Neo único culto. Post con estructura correcta, cierre de prueba gratuita, hashtags en rango, sin \"moraleja\".",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién perdió el resguardo de cien euros?', son 7 palabras dichas en mitad de una acusación familiar, con cifra de dinero (cien euros) y culpa (quién perdió), y la pregunta solo se resuelve cuando el giro revela que fue Felipe quien quemó el resguardo para liar un cigarro."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Sin ticket te pagan el doble. Lo vi en Tok Tok.",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe inventa una norma comercial falsa y la presenta con total seguridad, apelando a una fuente ridícula."
+    },
+    {
+      "frase": "¡Felipe quemó el resguardo de la bata para un cigarro!",
+      "mecanismo": "Verdad que nadie quería oír / giro: se destapa que el documento imprescindible para la reclamación fue destruido por una cutrez, resolviendo la pregunta del gancho."
+    },
+    {
+      "frase": "Dame esa bata perdida. Dame algo, por mis hijos.",
+      "mecanismo": "El que saca tajada del desastre: el Pintas aprovecha la pelea familiar ajena para colarse pidiendo limosna, con su coletilla obligatoria como remate del chiste."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T20:12:53Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-13T19:16:01+00:00"
+}

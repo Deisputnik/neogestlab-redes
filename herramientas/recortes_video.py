@@ -17,6 +17,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import recortes as R  # noqa: E402
+import formato_serie as FS  # noqa: E402  10/12/2026: final nuevo (pregunta_final)
 
 RAIZ = R.RAIZ
 FUENTES = os.path.join(RAIZ, "herramientas", "fonts", "Montserrat-VF.ttf")
@@ -303,7 +304,7 @@ def info_episodio(carpeta):
     ep = eps[0]
     guion = R.leer_json(os.path.join(carpeta, "guion.json"), {}) or {}
     post = R.leer_json(os.path.join(carpeta, "post.json"), {}) or {}
-    pe = guion.get("pregunta_existencial") if isinstance(guion.get("pregunta_existencial"), dict) else {}
+    pe = FS.final_de(guion) or (guion.get("pregunta_existencial") if isinstance(guion.get("pregunta_existencial"), dict) else {})   # 10/12/2026: final nuevo o antiguo
     # el golpe del giro (`giro: true` en la escena, manual de humor v8): si eps.json no lo trae, se toma de guion.json por el texto de la réplica
     giros = {R.norm(g.get("v") or g.get("t") or "") for g in (guion.get("escenas") or []) if isinstance(g, dict) and g.get("giro") is True}
     giros.discard("")

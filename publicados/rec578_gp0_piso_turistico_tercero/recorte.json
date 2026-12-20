@@ -1,0 +1,151 @@
+{
+  "episodio": "578_jambo_piso_turistico_tercero",
+  "tramo": "golpe_primero",
+  "clave": "578_jambo_piso_turistico_tercero:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 11,
+  "ini_s": 25.04,
+  "fin_s": 63.8,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "578_jambo_piso_turistico_tercero",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 26.2,
+    "vistas_original": 505,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      25.04,
+      31.8
+    ],
+    [
+      0.0,
+      63.8
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.2,
+    "pico_dbfs": -1.9,
+    "duracion_s": 70.57,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 6.77
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T11:05:16+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Maletas a las tres! ¿Quién alquila el tercero?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.3
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Eso da nivel. Ya no somos vecinos: somos «encanto local».",
+      "risa": false,
+      "t0": 3.02,
+      "t1": 6.36
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Buscan un barrio auténtico, Felipe Lotas. Por eso sobramos los auténticos.",
+      "risa": true,
+      "t0": 8.68,
+      "t1": 13.24
+    },
+    {
+      "idx": 3,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Yo no me quejo: yo facturo. Café en el portal, cinco euros.",
+      "risa": false,
+      "t0": 14.74,
+      "t1": 18.96
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Les subo las maletas, quillo. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 21.06,
+      "t1": 24.24
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Hostia! Las reseñas del tercero: «Todo perfecto, salvo los vecinos. Gritan».",
+      "risa": true,
+      "t0": 25.12,
+      "t1": 30.5
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¿Una estrella? ¡En mi propia escalera y soy mal servicio!",
+      "risa": false,
+      "t0": 33.04,
+      "t1": 36.32
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Nos echan y encima nos puntúan. ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 37.1,
+      "t1": 40.12
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el tercero renta más por noches. El casero ya anuncia este piso. Felipe sale en las fotos.",
+      "risa": true,
+      "t0": 40.9,
+      "t1": 47.96
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Cuando el barrio se pone de moda, sobras tú.",
+      "risa": false,
+      "t0": 49.9,
+      "t1": 52.62
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si el ascensor admite seis personas, ¿quién decidió cuánto pesa la sexta?",
+      "risa": false,
+      "t0": 53.64,
+      "t1": 57.92
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 58.32,
+      "t1": 59.88
+    }
+  ]
+}

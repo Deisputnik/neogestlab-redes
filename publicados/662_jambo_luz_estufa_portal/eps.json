@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "662_jambo_luz_estufa_portal",
+    "set": "pasillo3d",
+    "hora": 19,
+    "moraleja": "Calentarse ya es un lujo de invierno.",
+    "titulo_fijo": "CUANDO LA LUZ CUESTA TANTO QUE TE COBRAN EL CALOR",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "inspector",
+        "v": "Señora, estufa en el portal: consumo de zona común. Normativa.",
+        "t": "Señora, estufa en el portal: consumo de zona común. Normativa.",
+        "p": [
+          "inspector",
+          "conchaqueton"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "La luz está carísima, hijo. A Ramón se le congela el agua.",
+        "t": "La luz está carísima, hijo. A Ramón se le congela el agua.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "dolido",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "auriculares"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Artículo cuatro, señora: calor en zona común, veinte céntimos el minuto, coño.",
+        "t": "Artículo cuatro, señora: calor en zona común, veinte céntimos el minuto, coño.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Te lo pago el lunes, hijo.",
+        "t": "Te lo pago el lunes, hijo.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "¿Qué lunes? Acta en su casa, y la estufa se queda aquí.",
+        "t": "¿Qué lunes? Acta en su casa, y la estufa se queda aquí.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "La semana que viene. Del año que viene. ¡Puto pesado, que tengo frío!",
+        "t": "La semana que viene. Del año que viene. ¡Puto pesado, que tengo frío!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Joder, en su casa ni estufa tiene. ¿Me arrimo a Ramón un minuto?",
+        "t": "Joder, en su casa ni estufa tiene. ¿Me arrimo a Ramón un minuto?",
+        "p": [
+          "inspector",
+          "conchaqueton"
+        ],
+        "emo": "cansado",
+        "set": "salon3d",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "conchaqueton",
+        "v": "Normativa, caballero: Ramón, veinte céntimos el minuto, por adelantado. Que yo me conozco.",
+        "t": "Normativa, caballero: Ramón, veinte céntimos el minuto, por adelantado. Que yo me conozco.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Dato: la luz podría subir hasta un 64 % en diciembre. Calentarse ya es un lujo.",
+        "t": "Dato: la luz podría subir hasta un 64 % en diciembre. Calentarse ya es un lujo.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pulpos tienen tres corazones?",
+        "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pulpos tienen tres corazones?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "capitulo": 203,
+    "titulo_capitulo": "La estufa del portal",
+    "sin_casa": true,
+    "noticia_titular": "La factura de la luz podría subir hasta un 64% en diciembre: cuánto pagarás (ES)"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 160 aprobado. Técnica correcta: 1080x1920, 60.9s (dentro de 45-70s), -14.47 LUFS, pico -2.04 dBFS, sin silencios largos, sin cortes a media palabra (control_audio aprobado). Marca correcta en todos los fotogramas: insignia 2026 arriba a la derecha y tarjeta de cierre con isotipo, \"NEOGESTLAB\", lema, \"By Neogest Lab\" y \"Pide tu prueba gratuita\" sin URL en pantalla; sin plano de casa al cierre. Apertura en frío correcta: título \"CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE\" desde el fotograma 0, con la frase del gancho en el primer segundo. Gancho en segundo cero cumple. Hay tres risas claras con mecanismo reconocible (verdad que nadie quería oír de Sindy, lógica absurda con fuente ridícula de Felipe, excusa de salud del padre). Historia coherente en una frase causal: Rosa intenta devolver un abrigo caro manchado antes de que venza el plazo, la familia intenta tapar o rentabilizar la mancha, y el giro (se manchó en un banquete al que fue Rosa de fiesta) sale de lo sembrado en el gancho; el remate de Neo cierra ese mismo hilo con un dato frío que además certifica que ya no hay devolución posible (tienda cerrada). Registro correcto: Neo culto, resto vulgar de barrio (el Jambo con su muletilla \"loco\" repetida a propósito, no cuenta como relleno). Coletilla del Pintas presente y es el chiste. Caso real cr10 citado y anonimizado sin cifras añadidas. Post con estructura de 3 líneas, cierre fijo, pregunta final con cifra/palabra, hashtags en regla, sin \"moraleja\" dicha ni escrita (aparece solo como enseñanza interna del guion, no en voz ni en texto). Voz ElevenLabs en app conforme a la orden vigente.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién manchó este abrigo de trescientos euros?', son 7 palabras en mitad del lío, con cifra concreta (300€) y plantea una pregunta (quién y cómo se manchó) que solo se resuelve con el giro de Rosa y el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Huele a fritanga barata en la solapa, querida.",
+      "mecanismo": "verdad que nadie quería oír: delata la trampa con un detalle sensorial concreto (olor a comida barata) que contrasta con un abrigo caro"
+    },
+    {
+      "frase": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+      "mecanismo": "lógica absurda defendida en serio: propone un remedio casero para encubrir el fraude citando una fuente ridícula como autoridad"
+    },
+    {
+      "frase": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+      "mecanismo": "desvergüenza con nombre de estrategia: usa una dolencia inventada para desvincularse de la estafa familiar"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T11:15:24Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T11:14:18+00:00"
+}

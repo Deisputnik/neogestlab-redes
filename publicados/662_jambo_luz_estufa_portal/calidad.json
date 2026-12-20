@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente sketch v11 de El Jambo. Cumple apertura en frío con título fijo de 9 palabras en el fotograma 0, conflicto inmediato sobre el cobro de la estufa en zona común, giro redondo donde Concha le devuelve al Inspector su propia tarifa por arrimarse a Ramón por adelantado, remate frío de Neo con la cifra comprobada del 64% sin usar la palabra prohibida, marca oficial 2026 y estructura de pie de post impecable.",
+  "risas_detectadas": [
+    {
+      "frase": "Artículo cuatro, señora: calor en zona común, veinte céntimos el minuto, coño.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Normativa, caballero: Ramón, veinte céntimos el minuto, por adelantado. Que yo me conozco.",
+      "mecanismo": "recuperación"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Empieza en mitad del lío con el Inspector exigiendo el cobro por minutos del calor de la estufa en el portal según normativa."
+  },
+  "fecha": "2026-12-20T08:53:03Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-19T14:17:49+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

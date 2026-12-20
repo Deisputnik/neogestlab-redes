@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "636_jambo_ruido_vecino_taller_patio",
+    "set": "portal",
+    "hora": 16,
+    "moraleja": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+    "titulo_fijo": "CUANDO EL VECINO MONTA UN TALLER EN EL PATIO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Esa radial no para! ¿Quién autorizó esta obra?",
+        "t": "¡Esa radial no para! ¿Quién autorizó esta obra?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "general",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+        "t": "Con esta radial se caen las muelas solas. ¡Qué ahorro en dentista!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "tutu"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+        "t": "Rosa, ¿cómo vibra tanto tu puerta si la obra está abajo?",
+        "p": [
+          "felipe"
+        ],
+        "emo": "pregunta",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+        "t": "¡Qué pasa, loco! Vendo tapones por si esa obra vive contigo, Rosa.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+        "t": "¡Eso es un problema de mi corasón! Sin ruido oigo mi entierro.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "set": "salon2",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flotador"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+        "t": "¡Pero qué dices, loco! Dame algo, por mis hijos, antes del entierro.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "sorpresa",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+        "t": "¡Mira! Tu padre usa la radial en tu salón mientras firmas denuncias.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+        "t": "¡Qué pasa, loco! Ahora fírmate la multa a ti misma.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+        "t": "Dato: la radial es del padre de Rosa. Denuncia su propia obra.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+        "t": "Quien denuncia ruidos ajenos suele esconder su propio escándalo.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+        "t": "¿Si los decibelios no se comen por qué me quitan el hambre?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 175,
+    "titulo_capitulo": "Radial en el patio"
+  }
+]

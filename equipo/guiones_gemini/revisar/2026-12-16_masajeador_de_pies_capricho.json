@@ -1,0 +1,291 @@
+{
+  "motivos_de_rechazo": [
+    "RISA: El guion tiene demasiados personajes que no aportan al juego cómico principal y el remate de Neo, aunque técnico, no deja en evidencia al padre con un golpe de humor negro suficientemente afilado.",
+    "HILO: Las escenas 7 y 8 (Concha y Jambo en el portal) son relleno innecesario que corta el ritmo del salón y no avanzan la premisa del masajeador.",
+    "RISA: Los golpes en las escenas 3, 5 y 8 no tienen un mecanismo de humor claro, son solo quejas o coletillas.",
+    "RISA: solo 2 golpe(s) con mecanismo reconocible (mínimo 4): el guion no hace gracia",
+    "HILO: la escena 3, 5, 7, 8 no hace avanzar la premisa (frase suelta, tema nuevo o relleno): cada réplica responde o escala la anterior",
+    "HILO: alguna escena salta de tema respecto a la contigua o el ultimo tercio abre un tema nuevo",
+    "ARREGLO SUGERIDO POR LA AUTOCRÍTICA: Eliminar las escenas 7 y 8. Centrar el juego cómico únicamente en la relación Rosa-Padre-Felipe. El golpe de Felipe debe ser una 'lógica absurda' más marcada y el remate de Neo debe ser más cruel respecto a cómo el padre dejó a la familia sin luz por un capricho.",
+    "MANTÉN al padre de Rosa: el guion DEBE llevar 1-2 réplicas con \"h\": \"padre\" en golpes de la escalada (nunca gancho, remate ni cierre), con seseo y, ante el problema de otro, «eso es del corasón» (nunca «mi corasón»); no las quites al reescribir. Mantén también el capítulo y el resto de la idea."
+  ],
+  "guion": {
+    "slug": "masajeador-de-pies-capricho",
+    "set": "salon3d",
+    "hora": 16,
+    "moraleja": "Comprar por capricho siempre lo termina pagando otro.",
+    "recuerdo": "El padre de Rosa ya atascó la cocina con la churrera industrial el mes pasado.",
+    "titulo_fijo": "CUANDO TU PADRE SE COMPRA UN CAPRICHO",
+    "gancho_tipo": "conflicto_en_marcha",
+    "promesa": "¿Quién robó la tarjeta para comprar el masajeador de pies?",
+    "giro": "El padre confiesa que robó la tarjeta para pagar el masajeador.",
+    "marca": false,
+    "nombre_completo_dicho": "rosa",
+    "por_que_funcionara": "Aprovecha el tirón de los caprichos innecesarios que arruinan la factura familiar.",
+    "ambito": "casa",
+    "chiste_base": "Un padre caprichoso compra un masajeador de pies gigante que consume más que un hospital.",
+    "resumen": "El padre de Rosa compra un masajeador gigante de pies que hace saltar los plomos y culpa a su hija tras robarle la tarjeta.",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "emo": "enfado",
+        "t": "¡Cinco mil euros de luz por este masajeador!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "plano": "medio",
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "emo": "sorpresa",
+        "t": "Hija, eso es del corasón, cura mis dolencias.",
+        "por_que_hace_gracia": "El padre achaca el problema del consumo del masajeador a un fallo cardíaco.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "emo": "chulea",
+        "risa": true,
+        "t": "Lo vi en Tok Tok, los pies gastan diez kilovatios.",
+        "por_que_hace_gracia": "Felipe opina sobre la potencia eléctrica citando información disparatada de redes sociales."
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "grita",
+        "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+        "por_que_hace_gracia": "Jambo interrumpe la bronca familiar pidiendo limosna desesperadamente."
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "emo": "ironia",
+        "t": "¡Prometía solucionar sus dolencias y achicharró el edificio entero!",
+        "por_que_hace_gracia": "Sindy ironiza sobre cómo los masajes del padre casi destruyen la finca."
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "emo": "chulea",
+        "giro": true,
+        "risa": true,
+        "t": "¡El masajeador vale cada séntimo que saqué de tu bolso!",
+        "por_que_hace_gracia": "El giro revela que el padre le hurtó la tarjeta a Rosa para pagar su capricho.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "emo": "cansado",
+        "t": "Eso lo arreglamos la semana que viene. Hace frío a oscuras.",
+        "por_que_hace_gracia": "Conchaqueton pospone revisar el fallo eléctrico aunque la casa se quede helada."
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "emo": "susurra",
+        "t": "¡Pero qué dices, loco! Reviso los plomos por diez euros.",
+        "por_que_hace_gracia": "Jambo propone una reparación clandestina de la luz a cambio de efectivo."
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "emo": "grita",
+        "t": "¡Silensio todos, mis pies sanos no tienen presio!",
+        "por_que_hace_gracia": "El padre exige silencio absoluto para disfrutar su masajeador robado.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "emo": "seco",
+        "t": "El masajeador robado consume cuatro mil vatios y dejaste a la familia a oscuras.",
+        "por_que_hace_gracia": "Neo humilla al padre al demostrarle que su robo dejó a la familia a oscuras.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "plano": "primerplano"
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "t": "Comprar por capricho siempre lo termina pagando otro.",
+        "emo": "seco"
+      }
+    ],
+    "capitulo": 189,
+    "titulo_capitulo": "El capricho del padre",
+    "avance_siguiente": "Siguiente: Conchaqueton busca llaves perdidas en el portal.",
+    "origen_revelado": "El padre de Rosa utiliza la tarjeta de su hija para comprar caprichos por internet.",
+    "caso_real": {
+      "caso_id": "cr12",
+      "tipo_fuente": "estudio de una asociación de consumidores",
+      "resumen": "Compras de aparatos eléctricos de gran consumo realizadas por capricho sin revisar la potencia."
+    },
+    "pregunta_final": {
+      "id": "",
+      "tema": "aparatos de luz",
+      "texto": "¿Si me doy un masaje a oscuras la luz sale gratis?",
+      "respuesta_neo": "Sin créditos de uso."
+    },
+    "coletillas": {
+      "jambo": "Dame algo, por mis hijos",
+      "felipe": "Lo vi en Tok Tok",
+      "conchaqueton": "Eso lo arreglamos la semana que viene."
+    },
+    "gancho_favorito": "¿En tu casa quién es el que compra trastos que nadie necesita?",
+    "golpes_humor_negro": [
+      {
+        "escena": 5,
+        "frase": "¡Prometía solucionar sus dolencias y achicharró el edificio entero!",
+        "por_que_incomoda": "Resalta el peligro de quemar la finca por un antojo personal."
+      },
+      {
+        "escena": 6,
+        "frase": "¡El masajeador vale cada séntimo que saqué de tu bolso!",
+        "por_que_incomoda": "Muestra el descaro del padre al confesar que le robó dinero a su propia hija."
+      }
+    ],
+    "siembra": {
+      "palabra": "masajeador"
+    },
+    "memoria_nueva": [
+      {
+        "tipo": "objeto",
+        "texto": "El masajeador de pies quemó la caja general de plomos."
+      }
+    ],
+    "premisa_una_frase": "El padre de Rosa roba su tarjeta para comprar un masajeador que deja sin luz a todo el bloque.",
+    "protagonista": "padre",
+    "lio_del_protagonista": "El padre compra un capricho costoso que no necesita y le echa el marrón del apagón a Rosa.",
+    "capricho_padre": "Un masajeador de pies industrial con calefacción que consume como un hospital.",
+    "aporta": {
+      "rosa": "Descubre el desastre eléctrico provocado por el aparato.",
+      "felipe": "Da datos falsos sobre la potencia del masajeador.",
+      "sindy": "Critica que el incendio del edificio viniera por sus dolencias.",
+      "jambo": "Intenta sacarle dinero a la familia durante la tensión.",
+      "conchaqueton": "Pospone la reparación del fallo de luz para la semana que viene.",
+      "neo": "Demuestra técnicamente que el capricho del padre nos dejó a oscuras."
+    },
+    "continuidad": "Engancha con el final del episodio 188 donde el padre prometía solucionar sus dolencias.",
+    "_guion_v9": true,
+    "_guion_v10": true,
+    "coletillas_nuevas": {
+      "jambo": "Dame algo, por mis hijos",
+      "felipe": "Lo vi en Tok Tok",
+      "conchaqueton": "Eso lo arreglamos la semana que viene."
+    }
+  },
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "slug": "masajeador-de-pies-capricho",
+  "set": "salon3d",
+  "capitulo": 189,
+  "marca": false,
+  "ambito": "casa",
+  "coletillas_nuevas": {},
+  "fuente": "gemini",
+  "generado": "2026-12-16T01:38:39Z",
+  "_reparaciones": 3,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "moraleja con 0 palabras (debe ser 6-9)",
+      "falta titulo_fijo o pasa de 10 palabras (texto grande del primer fotograma y título de YouTube, biblia §11)",
+      "solo 0 escenas (mínimo 8: gancho + 5 golpes + remate + cierre)",
+      "la primera escena no es el gancho",
+      "falta el remate (giro de Neo)",
+      "0 golpes de escalada (deben ser entre 5 y 8)",
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "no tienen ninguna réplica: rosa, felipe, sindy, jambo, neo (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "falta «chiste_base»: el chiste o situación de humor actual que adapta el episodio, en una frase (apartado I1)",
+      "falta «resumen»: una frase que cualquiera entienda con quién quiere qué, qué lo impide y cómo acaba (apartado I5)",
+      "falta \"titulo_capitulo\" (≤ 6 palabras, gracioso, tipo título de sitcom: «Rosa manda aquí»)",
+      "falta \"avance_siguiente\" (6-14 palabras: el trozo del próximo capítulo que deja con ganas, cliffhanger suave)",
+      "falta \"caso_real\": {\"tipo_fuente\", \"resumen\"} anonimizado (equipo/casos_reales.md)",
+      "falta \"pregunta_final\": {\"id\", \"tema\", \"texto\", \"respuesta_neo\"}: tras el remate y la enseñanza el Jambo hace una pregunta absurda pero original y Neo responde «Sin créditos de uso.» (biblia §6 punto 7)",
+      "falta \"coletillas\": {\"jambo\": \"Dame algo, por mis hijos\"} y, como mucho, dos más que SEAN el chiste de su réplica (manual_humor.md §2.8)",
+      "el Pintas dice 0 veces su muletilla de calle y tiene que repetirla mucho (≥ 3): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)",
+      "Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)",
+      "falta \"gancho_favorito\": pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (sin «comenta X y te envío»)",
+      "falta \"golpes_humor_negro\": al menos 2 {\"escena\", \"frase\", \"por_que_incomoda\"}",
+      "falta \"siembra\": {\"palabra\"}: la cosa del gancho o de los dos primeros golpes que vuelve en el golpe del giro",
+      "0 golpes con risa:true (deben ser entre 1 y 3, solo en golpes de gracia marcados)",
+      "falta \"premisa_una_frase\" (8-35 palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata TODO el episodio; R2.1)",
+      "PADRE: al capítulo 189 le toca el padre de Rosa (decidido por código): añade 1-2 réplicas suyas en golpes de la escalada, con su «eso es del corasón» ante el problema de otro (nunca «mi corasón»); sale, pero no manda: 1 réplica (2 si protagoniza Rosa, 3-4 si protagoniza él), nunca el gancho, el remate ni el cierre",
+      "PROTAGONISTA: al capítulo 189 le toca el padre de Rosa (decidido por código): \"protagonista\": \"padre\" y todo el episodio gira en torno a su lío",
+      "PROTAGONISTA: tienen que salir TODOS y hablar al menos una vez; faltan: Rosa Melano, Felipe Lotas, Sindy Entes, Jambo Reseco (el Pintas), el padre de Rosa, Concha Quetón, Neo",
+      "PROTAGONISTA: el padre de Rosa tiene 0 réplicas (mínimo 3): el episodio es suyo y ha de llevar la voz",
+      "falta \"lio_del_protagonista\" (8-28 palabras): qué le pasa o quiere al protagonista y por qué es SU problema",
+      "falta \"aporta\": {personaje: la pieza del MISMO lío que pone cada uno de los demás desde su carácter}",
+      "falta \"continuidad\" (8-30 palabras): qué hilo del capítulo anterior (el avance_siguiente, una deuda, un rencor, un objeto de la memoria de la serie) retoma este y dónde sale",
+      "\"avance_siguiente\" tiene que dejar colgado a Jambo Reseco (el Pintas) (protagonista del capítulo 190): nómbralo en el avance",
+      "falta \"capricho_padre\" (5-18 palabras): lo que ha comprado por capricho y no usa (o usó tres días)"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-16T06:18:19Z"
+  }
+}

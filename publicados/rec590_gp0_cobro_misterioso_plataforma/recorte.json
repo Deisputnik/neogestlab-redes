@@ -1,0 +1,133 @@
+{
+  "episodio": "590_jambo_cobro_misterioso_plataforma",
+  "tramo": "golpe_primero",
+  "clave": "590_jambo_cobro_misterioso_plataforma:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 20.26,
+  "fin_s": 53.0,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "590_jambo_cobro_misterioso_plataforma",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 33.5,
+    "vistas_original": 951,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      20.26,
+      25.08
+    ],
+    [
+      0.0,
+      53.0
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.7,
+    "pico_dbfs": -1.5,
+    "duracion_s": 57.8,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.8
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T15:11:18+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Cincuenta euros por yoga! ¿Quién autorizó esto?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.76
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia, Rosa! La clase de prueba de meditación es gratis. Está estudiado.",
+      "risa": false,
+      "t0": 3.64,
+      "t1": 7.5
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Rosa Melano, aquí el único mantra es llegar a fin de mes.",
+      "risa": false,
+      "t0": 10.8,
+      "t1": 14.36
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Yo levito sin comer. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 15.24,
+      "t1": 19.02
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Coño! La clase de prueba la activó la jefa desde el baño.",
+      "risa": true,
+      "t0": 20.34,
+      "t1": 23.8
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Fue despiste! ¡Era una inversión de paz! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 25.28,
+      "t1": 29.56
+    },
+    {
+      "idx": 6,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.",
+      "risa": true,
+      "t0": 30.28,
+      "t1": 37.04
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien te vende paz mental vive de estresarte.",
+      "risa": false,
+      "t0": 39.06,
+      "t1": 41.78
+    },
+    {
+      "idx": 8,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si «cargando» tarda más que cargar de verdad, ¿qué está haciendo mientras tanto?",
+      "risa": false,
+      "t0": 42.92,
+      "t1": 46.96
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 47.8,
+      "t1": 49.06
+    }
+  ]
+}

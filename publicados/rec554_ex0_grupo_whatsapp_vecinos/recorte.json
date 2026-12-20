@@ -1,0 +1,137 @@
+{
+  "episodio": "554_jambo_grupo_whatsapp_vecinos",
+  "tramo": "expres",
+  "clave": "554_jambo_grupo_whatsapp_vecinos:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 48.98,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "554_jambo_grupo_whatsapp_vecinos",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 32.9,
+    "vistas_original": 972,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.76
+    ],
+    [
+      23.68,
+      28.06
+    ],
+    [
+      37.44,
+      48.98
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -13.8,
+    "pico_dbfs": -1.3,
+    "duracion_s": 20.23,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 18.7
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T15:11:18+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "sindy",
+      "e": "gancho",
+      "texto": "¡Doscientos mensajes! ¿Quién ha cortado la luz?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.54
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Yo solo leo el último mensaje. Con eso ya opino de todo.",
+      "risa": false,
+      "t0": 3.34,
+      "t1": 6.68
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Ciento noventa son la del segundo dando los buenos días.",
+      "risa": false,
+      "t0": 9.06,
+      "t1": 11.94
+    },
+    {
+      "idx": 3,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Yo he puesto cuarenta quejas anónimas. Con mi foto, pero anónimas.",
+      "risa": false,
+      "t0": 13.0,
+      "t1": 16.84
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Yo solo enchufo, tronco. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 18.62,
+      "t1": 22.64
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia! El enchufe tiene candado. Y la llave la lleva Rosa Melano.",
+      "risa": false,
+      "t0": 23.76,
+      "t1": 27.84
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "La luz del portal es de todos. O sea, mía.",
+      "risa": false,
+      "t0": 30.54,
+      "t1": 33.74
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Y encima se queja! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 34.5,
+      "t1": 36.82
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: Rosa cortó la luz a las diez. A las diez y cinco escribió: «¿Quién ha sido? Qué vergüenza».",
+      "risa": false,
+      "t0": 37.52,
+      "t1": 45.14
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "El que más protesta suele tener el interruptor.",
+      "risa": false,
+      "t0": 46.14,
+      "t1": 48.76
+    }
+  ]
+}

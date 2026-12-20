@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "631_jambo_lavadora_visita_fantasma",
+    "set": "cocina3d",
+    "hora": 11,
+    "moraleja": "Quien firma ausencias vacías, paga las averías.",
+    "titulo_fijo": "CUANDO EL TÉCNICO DICE QUE ESTABAS AUSENTE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Ponen ausente! ¿Quién no abrió al técnico?",
+        "t": "¡Ponen ausente! ¿Quién no abrió al técnico?",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "enfado",
+        "plano": "medio",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Yo estaba! Mi novia me chilló y no oí.",
+        "t": "¡Yo estaba! Mi novia me chilló y no oí.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Huelo a charco podrido! ¡Eso es mi corasón!",
+        "t": "¡Huelo a charco podrido! ¡Eso es mi corasón!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Cállate ya, Felipe! Si no friegas, ¡cómeme los huevos!",
+        "t": "¡Cállate ya, Felipe! Si no friegas, ¡cómeme los huevos!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "El parte oficial dice que el técnico vino ayer.",
+        "t": "El parte oficial dice que el técnico vino ayer.",
+        "p": [
+          "sindy",
+          "jambo"
+        ],
+        "emo": "seco",
+        "set": "salon3d",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! ¡Qué pasa, loco! ¡Qué pasa, loco! Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "¡Firmé ausente para que el técnico no molestara!",
+        "t": "¡Firmé ausente para que el técnico no molestara!",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Felipe Lotas firmó eso! ¡Que lo resuelva el Neo!",
+        "t": "¡Felipe Lotas firmó eso! ¡Que lo resuelva el Neo!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: el técnico cobró cincuenta euros por darte por ausente. Felipe roncaba en el sofá.",
+        "t": "Dato: el técnico cobró cincuenta euros por darte por ausente. Felipe roncaba en el sofá.",
+        "p": [
+          "neo",
+          "rosa"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien firma ausencias vacías, paga las averías.",
+        "t": "Quien firma ausencias vacías, paga las averías.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si una lavadora centrifuga ropa sucia, el agua se marea?",
+        "t": "¿Si una lavadora centrifuga ropa sucia, el agua se marea?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 171,
+    "titulo_capitulo": "La visita fantasma"
+  }
+]

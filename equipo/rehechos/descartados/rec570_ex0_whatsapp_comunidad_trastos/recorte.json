@@ -1,0 +1,133 @@
+{
+  "episodio": "570_jambo_whatsapp_comunidad_trastos",
+  "tramo": "expres",
+  "clave": "570_jambo_whatsapp_comunidad_trastos:expres:0",
+  "lo": 0,
+  "hi": 7,
+  "ini_s": 0.0,
+  "fin_s": 38.62,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "570_jambo_whatsapp_comunidad_trastos",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 26.4,
+    "vistas_original": 971,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      3.18
+    ],
+    [
+      24.48,
+      38.62
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -13.7,
+    "pico_dbfs": -1.7,
+    "duracion_s": 18.87,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 17.333
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T11:05:16+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Un sillón en el portal! ¡Cincuenta mensajes hirviendo!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.96
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Felipe Lotas garantiza que la ley permite tirar muebles si tienen carcoma.",
+      "risa": false,
+      "t0": 3.6,
+      "t1": 7.8
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Manda huevos! El grupo arde y el sillón huele a tigre muerto.",
+      "risa": false,
+      "t0": 11.1,
+      "t1": 14.82
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Pa' mi cuarto... dame algo por mis hijos, illo.",
+      "risa": false,
+      "t0": 15.82,
+      "t1": 18.8
+    },
+    {
+      "idx": 4,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Un momento! ¡Si ese sillón de flores era el mío de la terraza!",
+      "risa": true,
+      "t0": 19.4,
+      "t1": 23.0
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡La jefa tira su basura y culpa al bloque! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 24.56,
+      "t1": 28.22
+    },
+    {
+      "idx": 6,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el sillón es de Rosa. Ella misma mandó al Pintas a bajarlo y olvidó la foto.",
+      "risa": false,
+      "t0": 28.22,
+      "t1": 34.58
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien acusa a los vecinos, suele guardar la culpa.",
+      "risa": false,
+      "t0": 35.64,
+      "t1": 38.4
+    },
+    {
+      "idx": 8,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿Por qué «separado» se escribe todo junto y «todo junto» se escribe separado?",
+      "risa": false,
+      "t0": 39.74,
+      "t1": 43.94
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 44.72,
+      "t1": 45.94
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "primer_banner_internet",
+  "set": "salon3d",
+  "hora": 20,
+  "titulo_fijo": "EL PRIMER BANNER DE INTERNET DECÍA LO HARÁS",
+  "moraleja": "Prometes no picar y acabas haciendo clic siempre.",
+  "titular_post": "¿Sabías que el primer banner de internet ya te ordenaba que hicieras clic?",
+  "resumen": "Neo cuenta cuándo y cómo nació el primer banner publicitario de internet y Felipe se indigna con la chulería del anuncio.",
+  "hecho_id": "primer_banner_1994",
+  "pregunta_final": {
+    "jambo": "¿Si pongo un banner en mi nevera, me obedecen los yogures?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que el primer banner ya mandaba?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "grita",
+      "risa": false,
+      "v": "¿Sabías que el primer banner ya mandaba?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Sí, amenazaba con cortarte el wifi. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Sí, amenazaba con cortarte el wifi. Lo vi en Tok Tok."
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: El veintisiete de octubre de mil novecientos noventa y cuatro apareció el primer banner de internet.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: El veintisiete de octubre de mil novecientos noventa y cuatro apareció el primer banner de internet.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flores"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "¿Y qué decía, que ganabas un jamón?",
+      "p": [
+        "sindy",
+        "neo"
+      ],
+      "emo": "pregunta",
+      "risa": false,
+      "v": "¿Y qué decía, que ganabas un jamón?"
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Era de AT&T en HotWired. Preguntaba si habías hecho clic justo ahí y añadía: Lo harás.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Era de AT&T en HotWired. Preguntaba si habías hecho clic justo ahí y añadía: Lo harás."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Lo harás, dice. Ni mi encargado me vacila con tanta fe.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "sorpresa",
+      "risa": true,
+      "v": "Lo harás, dice. Ni mi encargado me vacila con tanta fe.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "auriculares"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Normal, vio que somos de dedo fácil y nos tiene fichados.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Normal, vio que somos de dedo fácil y nos tiene fichados."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Y seguís obedeciendo al recuadro que os manda.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Y seguís obedeciendo al recuadro que os manda."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Prometes no picar y acabas haciendo clic siempre.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Prometes no picar y acabas haciendo clic siempre."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si pongo un banner en mi nevera, me obedecen los yogures?",
+      "t": "¿Si pongo un banner en mi nevera, me obedecen los yogures?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Guinness World Records",
+    "IONOS Digital Guide",
+    "Digiday",
+    "ClickZ"
+  ],
+  "hecho_dato": "El 27 de octubre de 1994 apareció el primer banner publicitario de internet, de AT&T en la web HotWired. Decía: «¿Alguna vez has hecho clic con el ratón justo aquí? Lo harás».",
+  "_fuente": "gemini",
+  "_generado": "2026-12-15T02:57:12Z"
+}

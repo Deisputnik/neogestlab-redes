@@ -1,0 +1,31 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho 'golpe_primero' excelente. El teaser inicial con Rosa aplicando la trampa de la rebaja al alquiler engancha de inmediato con el título fijo en el segundo cero. La narrativa es completamente coherente, con ritmo ágil y mecanismos de comedia claros. Audio en norma (-14.5 LUFS, pico -1.95 dBFS), logo oficial 2026 y tarjeta final vigentes.",
+  "risas_detectadas": [
+    {
+      "frase": "El precio «de antes» es como el sueldo «según valía»: nadie lo vio.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "Aprendo del abrigo: tu alquiler sube a quinientos. Rebajado, cuatrocientos. De nada.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "¡Cien de descuento! Gracias, Rosa. Y eso que pagaba trescientos.",
+      "mecanismo": "lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "El teaser del giro arranca en frío con la imposición del alquiler inflado y rebajado con título fijo, planteando el conflicto de inmediato."
+  },
+  "fecha": "2026-12-19T02:40:45Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-19T02:07:39+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.8-flash"
+  }
+}

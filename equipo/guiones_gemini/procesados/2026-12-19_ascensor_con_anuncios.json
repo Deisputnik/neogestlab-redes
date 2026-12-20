@@ -1,0 +1,108 @@
+{
+  "slug": "ascensor-con-anuncios",
+  "set": "portal",
+  "hora": 20,
+  "protagonista": "jambo",
+  "capitulo": 200,
+  "titulo_capitulo": "El ascensor con anuncios",
+  "titulo_fijo": "CUANDO TU VECINO TE COBRA POR SUBIR EN EL ASCENSOR",
+  "juego": "El Nene vende planes de suscripción para subir en el ascensor del portal: gratis con anuncios, premium sin anuncios y exclusivo para subir solo.",
+  "premisa_una_frase": "El Nene cobra por subir en el ascensor con planes de plataforma y Felipe, que no sabe decir que no, contrata todos sin ver que el ascensor está parado.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "casa",
+  "chiste_base": "Aplicar la lógica de una suscripción de internet a algo que antes era gratis, hasta que el cliente paga por todo.",
+  "resumen": "El Nene ofrece ascensor gratis con anuncios o planes de pago sin ellos; Felipe contrata el exclusivo, se pone a hacer anuncios él y no ve que el ascensor lleva averiado desde el lunes.",
+  "por_que_funcionara": "Todo el mundo ha pagado por quitar anuncios de una aplicación y ha sentido que antes era gratis.",
+  "giro": "Felipe, ya con plan exclusivo, convierte el ascensor en su tienda y hace los anuncios él mismo.",
+  "moraleja": "Quien paga sin comprobar, viaja siempre parado.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Ascensor gratis, pero con anuncios.",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¿Anuncios, Nene? Pero si es el ascensor del portal.",
+      "por_que_hace_gracia": "El normal descubre que le quieren poner publicidad en algo que siempre ha sido gratis."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Plan gratuito: te grito ofertas hasta el último piso.",
+      "por_que_hace_gracia": "El Nene aplica el modelo de las plataformas con total seriedad: lo gratis lleva anuncios."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Vale, el plan sin anuncios. ¿Cuánto es?",
+      "por_que_hace_gracia": "Felipe no sabe decir que no: en vez de quejarse, ya está comprando."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "risa": true,
+      "t": "Premium, dos euros: silencio. La música de ascensor, uno más.",
+      "por_que_hace_gracia": "Primera subida: hasta la música del ascensor se cobra aparte, como en cualquier suscripción."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "cansado",
+      "t": "Pago la música. ¿Y que no suba nadie conmigo?",
+      "por_que_hace_gracia": "Segunda subida: Felipe, que no sabe decir que no, pide más por su cuenta y se sube el precio solo."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Cinco más y subes solo. Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Tercera subida: quedarse solo en el ascensor es el plan exclusivo, el más caro."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "Ahora el ascensor es mío. ¡Anuncios! ¡Colchón casi limpio!",
+      "por_que_hace_gracia": "Felipe juega al mismo juego mejor que el Nene: convierte su plan exclusivo en escaparate y anuncia lo que encontró en la basura."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "plano": "primerplano",
+      "t": "Dato: el ascensor lleva averiado desde el lunes. Ocho euros por estar parado.",
+      "por_que_hace_gracia": "Neo suma lo pagado y deja en evidencia que Felipe ha comprado un viaje en un ascensor que no se mueve, mientras el Nene iba un paso por delante."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien paga sin comprobar, viaja siempre parado."
+    }
+  ],
+  "pregunta_final": {
+    "id": "",
+    "tema": "ascensor",
+    "texto": "¿Y si el ascensor se arregla, cobro la subida o la bajada?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-19T07:43:04Z",
+  "_montado_como": "658_jambo_ascensor_con_anuncios",
+  "_montado": "2026-12-19T07:45Z"
+}

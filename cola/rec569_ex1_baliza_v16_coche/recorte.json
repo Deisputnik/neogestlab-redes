@@ -1,0 +1,162 @@
+{
+  "episodio": "569_jambo_baliza_v16_coche",
+  "tramo": "expres",
+  "clave": "569_jambo_baliza_v16_coche:expres:0",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 0.0,
+  "fin_s": 50.48,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "569_jambo_baliza_v16_coche",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 0,
+    "variante": {
+      "zoom": 1.044,
+      "dx": -1,
+      "dy": 0,
+      "saturacion": 1.1,
+      "brillo": 0.02,
+      "tempo": 1.02
+    },
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      2.04
+    ],
+    [
+      22.96,
+      28.58
+    ],
+    [
+      38.22,
+      50.48
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -2.7,
+    "duracion_s": 21.0,
+    "ancho": 1080,
+    "alto": 1920
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-20T12:11:21+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¡Tres mil euros de multa sin baliza!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 1.82
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¿Tres mil? Por ese dinero vendo el coche y a ti dentro.",
+      "risa": true,
+      "t0": 2.48,
+      "t1": 5.7
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Y cárcel. Lo vi en un vídeo de un primo casi abogado.",
+      "risa": false,
+      "t0": 8.7,
+      "t1": 12.02
+    },
+    {
+      "idx": 3,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Tu primo es casi abogado como yo soy casi dentista.",
+      "risa": false,
+      "t0": 12.84,
+      "t1": 15.8
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Vendo balizas, colega. Cuarenta tengo. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 17.9,
+      "t1": 22.1
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Coño! Las cuarenta balizas del Pintas vienen a nombre de Felipe Lotas.",
+      "risa": true,
+      "t0": 23.04,
+      "t1": 27.28
+    },
+    {
+      "idx": 6,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Es prevención. Sin susto, ¿quién me las compra?",
+      "risa": false,
+      "t0": 30.0,
+      "t1": 32.94
+    },
+    {
+      "idx": 7,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Asusta a su familia para venderle linternas! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 33.78,
+      "t1": 37.44
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la multa son ochenta euros, sin cárcel. Felipe compró cuarenta balizas. Ha vendido una: a su madre.",
+      "risa": true,
+      "t0": 38.3,
+      "t1": 45.46
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien te mete miedo, algo te quiere vender.",
+      "risa": false,
+      "t0": 47.76,
+      "t1": 50.26
+    },
+    {
+      "idx": 10,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si la baliza parpadea en el maletero, ¿estoy avisando a las maletas del peligro?",
+      "risa": false,
+      "t0": 51.04,
+      "t1": 55.58
+    },
+    {
+      "idx": 11,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 56.32,
+      "t1": 57.6
+    }
+  ]
+}

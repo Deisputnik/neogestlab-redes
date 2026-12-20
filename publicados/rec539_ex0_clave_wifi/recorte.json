@@ -1,0 +1,153 @@
+{
+  "episodio": "539_jambo_clave_wifi",
+  "tramo": "expres",
+  "clave": "539_jambo_clave_wifi:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 50.1,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "539_jambo_clave_wifi",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 0,
+    "variante": {
+      "zoom": 1.059,
+      "dx": -1,
+      "dy": -1,
+      "saturacion": 1.04,
+      "brillo": -0.01,
+      "tempo": 1.03
+    },
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      3.4
+    ],
+    [
+      26.58,
+      29.92
+    ],
+    [
+      41.7,
+      50.1
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -13.9,
+    "pico_dbfs": -1.8,
+    "duracion_s": 16.27,
+    "ancho": 1080,
+    "alto": 1920
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-19T01:09:42+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Felipe! ¡Nos han cortado el internet ahora mismo!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.18
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Tranquila, Rosa. Eso cae por satélite. Lo sé seguro.",
+      "risa": false,
+      "t0": 5.1,
+      "t1": 9.82
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Coño, Rosa! Llevas seis meses chupando del router del tercero.",
+      "risa": false,
+      "t0": 11.12,
+      "t1": 14.76
+    },
+    {
+      "idx": 3,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Aquí se respeta el streaming. Felipe prometió señal eterna.",
+      "risa": false,
+      "t0": 15.22,
+      "t1": 19.3
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Illo… al loro con la antena. Fíame dos pavos.",
+      "risa": false,
+      "t0": 20.9,
+      "t1": 25.72
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Hostia! La red no era del vecino. Es del Pintas.",
+      "risa": false,
+      "t0": 26.66,
+      "t1": 29.7
+    },
+    {
+      "idx": 6,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Manda huevos! Le pagabas al Pintas por aire. Que lo arregle Neo.",
+      "risa": true,
+      "t0": 30.36,
+      "t1": 34.26
+    },
+    {
+      "idx": 7,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¿Y dónde está la antena de ese vagabundo ahora?",
+      "risa": false,
+      "t0": 35.36,
+      "t1": 38.0
+    },
+    {
+      "idx": 8,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Está pegada con chicle al marco de la ventana!",
+      "risa": false,
+      "t0": 39.06,
+      "t1": 41.28
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Rosa, cortaron el internet al desenchufar Felipe la red para su maquinilla.",
+      "risa": false,
+      "t0": 41.78,
+      "t1": 46.04
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Quien busca señal gratis acaba desconectado siempre.",
+      "risa": false,
+      "t0": 46.76,
+      "t1": 49.88
+    }
+  ]
+}

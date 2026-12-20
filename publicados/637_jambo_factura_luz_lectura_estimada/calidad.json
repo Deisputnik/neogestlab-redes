@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Técnico correcto: 1080x1920, 68.2s, -14.11 LUFS, pico -1.28 dBFS, silencio máx 0.56s. Apertura en frío con título y cifra desde el fotograma 0 ('¡Trescientos euros de recibo en agosto! ¿Quién?'); marca e isotipo 2026 correctos en insignia y en tarjeta de cierre, sin plano de casa al cierre. Gancho del segundo cero cumple. Risas con mecanismo claro: el padre dramatizando un infarto por la factura (exageración/lógica absurda), Felipe citando pseudociencia de 'Tok Tok' (verdad ridícula con fuente absurda) y el Pintas confesando sin pudor que durmió con el aire encendido colado en la casa (desvergüenza). Coletilla del Pintas bien integrada tras su petición dentro del lío; la muletilla de calle del Pintas no cuenta como coletilla extra y está permitida. Giro (el recibo cobró el mes en que todos estaban fuera) sale de lo sembrado y el remate de Neo cierra el mismo hilo con datos concretos que dejan en evidencia al Pintas. Historia resumible en una frase causal (una familia se acusa por un recibo disparado hasta que Neo revela que fue estimado y la casa estaba vacía), sin escenas sueltas que no avancen el conflicto. Post con estructura correcta (situación, destinatario, pregunta con cifra/palabra, hashtags, cierre de prueba gratuita) y sin 'moraleja' escrita. Pregunta final y campos v7 (coletillas, caso real cr03, capítulo, avance_siguiente) presentes. Avisos de control_audio (hijos/hichos, VAD) son jerga/pronunciación menor, no bloquean.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¡Trescientos euros de recibo en agosto! ¿Quién?', son 7 palabras en mitad del lío, con cifra concreta y una pregunta (quién lo provocó) que solo se resuelve con el remate de Neo al final."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Hasiendo cuentas me muero. ¡Eso es un problema de mi corasón!",
+      "mecanismo": "Lógica absurda defendida en serio / exageración: convierte el susto económico en un drama cardíaco inmediato."
+    },
+    {
+      "frase": "Es consumo fantasma, no del corazón. Lo vi en Tok Tok.",
+      "mecanismo": "Verdad ridícula citando una fuente absurda: el cuñado presume de pseudociencia de internet para quedar por encima."
+    },
+    {
+      "frase": "¡Pero qué dices, loco! ¡Qué pasa, loco! En agosto dormí con el aire.",
+      "mecanismo": "Desvergüenza / el que saca tajada: el gorrón confiesa sin pudor que se coló a vivir gratis con el aire puesto."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T07:13:49Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T07:11:52+00:00"
+}

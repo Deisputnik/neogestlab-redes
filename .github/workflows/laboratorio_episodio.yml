@@ -1,0 +1,169 @@
+name: Laboratorio de Vídeo · episodio de la serie (aislado del flujo de publicación)
+run-name: Lab ${{ inputs.job }}
+
+# Modo EPISODIO del Laboratorio de Vídeo (orden del dueño 14/12/2026): el mismo laboratorio privado, pero con el reparto de El Jambo que sabe (roles, coletillas,
+# decorados 3D, cabra, final de Jambo y Neo). Reutiliza SIN modificarlos el guionista (herramientas/guionista_gemini.py, solo lectura), herramientas/estudio/gen_episodios.py
+# y render/estudio/. Solo workflow_dispatch (desde la app): sin cron, sin commit, sin tocar cola/, plan.json, Calidad ni contadores del flujo. Salida: release «laboratorio».
+# Borrador = voces gratuitas (edge-tts, una por personaje). Definitivo = ElevenLabs (reparto_eleven), solo cuando el dueño lo pide. Detalle: laboratorio/LEEME.md.
+on:
+  workflow_dispatch:
+    inputs:
+      job:     { description: "Id del vídeo (a-z, 0-9, _ o -; 4-40 caracteres)", required: true }
+      payload: { description: "JSON: modo (prompt|guion|literal|cambio|spec), texto, lineas, base, spec, preset, definitivo, decorados", required: true }
+
+permissions: { contents: write }
+concurrency: { group: laboratorio-episodio, cancel-in-progress: false }
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      JOB: ${{ inputs.job }}
+      PAYLOAD: ${{ inputs.payload }}
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+      GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+      GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+      GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+      GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Validar entradas
+        run: |
+          [[ "$JOB" =~ ^[a-z0-9_-]{4,40}$ ]] || { echo "Id de vídeo no válido"; exit 1; }
+          printf '%s' "$PAYLOAD" > /tmp/payload.json
+          python3 - <<'PY'
+          import json, re
+          p = json.load(open('/tmp/payload.json'))
+          assert p.get('modo') in ('prompt', 'guion', 'literal', 'cambio', 'spec'), 'modo no válido'
+          assert not p.get('base') or re.fullmatch(r'[a-z0-9_-]{4,40}', p['base']), 'base no válida'
+          print('payload ok:', p['modo'], 'definitivo' if p.get('definitivo') else 'borrador')
+          open('/tmp/definitivo', 'w').write('1' if p.get('definitivo') else '0')
+          PY
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Caché del motor (node_modules + dist de render/estudio)
+        id: motor
+        uses: actions/cache@v4
+        with:
+          path: |
+            render/estudio/node_modules
+            render/estudio/dist
+          key: motor-${{ runner.os }}-${{ hashFiles('render/estudio/package-lock.json', 'render/estudio/package.json', 'render/estudio/vite.config.js', 'render/estudio/index.html', 'render/estudio/src/**', 'render/estudio/scripts/**') }}
+      - name: Chrome del runner
+        id: chrome
+        run: echo "chrome=$(command -v google-chrome || true)" >> "$GITHUB_OUTPUT"
+      - name: Chrome estable (solo si el runner no lo trae)
+        if: steps.chrome.outputs.chrome == ''
+        id: setup_chrome
+        uses: browser-actions/setup-chrome@v1
+        with: { chrome-version: stable }
+      - name: Herramientas (ffmpeg, fuentes, edge-tts, motor)
+        run: |
+          bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
+          pip install -q edge-tts "opencv-python-headless<5" pillow numpy   # opencv: fotos de decorado -> dibujo (laboratorio/decorados_foto.py)
+          CH="${{ steps.chrome.outputs.chrome }}"; [ -n "$CH" ] || CH="${{ steps.setup_chrome.outputs.chrome-path }}"
+          echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
+          if [ "${{ steps.motor.outputs.cache-hit }}" = "true" ] && [ -d render/estudio/node_modules/three ] && [ -f render/estudio/dist/index.html ]; then
+            echo "Motor: caché acertada"
+          else
+            cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+          fi
+      - name: Rhubarb Lip Sync (gratuito; si no se puede bajar, la boca va por envolvente)
+        continue-on-error: true
+        run: |
+          if [ ! -x "$HOME/rhubarb/rhubarb" ]; then
+            mkdir -p "$HOME/rhubarb" && cd /tmp
+            curl -fsSL --retry 3 -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+            unzip -q -o rhubarb.zip && cp -r Rhubarb-Lip-Sync-1.14.0-Linux/. "$HOME/rhubarb/"
+          fi
+          "$HOME/rhubarb/rhubarb" --version && echo "RHUBARB_BIN=$HOME/rhubarb/rhubarb" >> "$GITHUB_ENV"
+      - name: Cuenta de ElevenLabs (solo si el render es definitivo)
+        continue-on-error: true
+        run: |
+          [ "$(cat /tmp/definitivo)" = 1 ] || { echo "borrador: no se toca ElevenLabs"; exit 0; }
+          python3 herramientas/elegir_eleven.py
+      - name: Asegurar la release «laboratorio»
+        run: |
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create laboratorio -R "$GITHUB_REPOSITORY" -t laboratorio \
+            -n "Laboratorio de Vídeo: vídeos de prueba (se borran a los 30 días). No forman parte del flujo de publicación."
+      - name: Versión base (si es un cambio o una edición de escenas)
+        run: |
+          B=$(python3 -c "import json;print(json.load(open('/tmp/payload.json')).get('base') or '')")
+          [ -z "$B" ] || gh release download laboratorio -p "$B.spec.json" -O /tmp/base.spec.json -R "$GITHUB_REPOSITORY" || echo "sin base"
+      - name: Guion (Gemini con las fichas de los personajes) y render del episodio
+        run: |
+          set -o pipefail
+          {
+            python3 laboratorio/episodio.py /tmp/payload.json /tmp/eps.json /tmp/base.spec.json
+            # 19/12/2026 (orden del dueño): «quiero ver el guion de Gemini antes de aplicarlo y poder cambiar palabras». solo_guion = se para aquí
+            # y sube <job>.guion.json (las líneas); la app las enseña editables y luego lanza el vídeo con «Mi texto exacto» (modo literal).
+            if python3 -c "import json,sys;sys.exit(0 if json.load(open('/tmp/payload.json')).get('solo_guion') else 1)"; then
+              python3 laboratorio/guion_para_revisar.py /tmp/eps.json /tmp/$JOB.guion.json
+              gh release upload laboratorio /tmp/$JOB.guion.json --clobber -R "$GITHUB_REPOSITORY"
+              exit 0
+            fi
+            mkdir -p /tmp/epout
+            D=$(cat /tmp/definitivo)
+            if [ "$D" = 1 ] && python3 -c "import json,sys;x=json.load(open('/tmp/eps.json'))[0].get('personajes_extra') or {};sys.exit(0 if any(not d.get('voz_eleven') for d in x.values()) else 1)"; then
+              echo "ERROR: algún personaje nuevo aún no tiene voz de ElevenLabs elegida: elígela en Personajes, o haz el borrador."; exit 1
+            fi
+            [ "$D" != 1 ] || python3 laboratorio/eleven_cuenta_extra.py /tmp/eps.json
+            if [ "$D" = 1 ]; then
+              export REPARTO_VOZ=eleven ELEVEN_TIPO=episodios ELEVEN_GASTO_FILE=/tmp/lab_eleven_gasto.json ELEVEN_CACHE=/tmp/neogest-render/eleven-cache-lab
+              FINAL=--final
+            else
+              export NEO_VOZ=gemini     # borrador: todo el reparto con voces gratuitas (edge-tts); ElevenLabs no se toca
+              FINAL=
+            fi
+            if [ "$D" = 1 ]; then
+              python3 laboratorio/gen_definitivo.py /tmp/eps.json /tmp/epout   # = gen_episodios.py sin modificar + decorados elegidos por el dueño
+            else
+              python3 laboratorio/gen_borrador.py /tmp/eps.json /tmp/epout   # borrador: añade voz gratis para el padre (solo ElevenLabs en el flujo)
+            fi
+            N=$(python3 -c "import json;print(json.load(open('/tmp/eps.json'))[0]['slug'][:3])")
+            # personajes NUEVOS del dueño: el motor los dibuja solo si el spec trae `personajes_extra` (el flujo nunca lo trae)
+            python3 laboratorio/inyectar_extra.py /tmp/eps.json /tmp/epout/$N.json
+            # decorados con FOTO del dueño: se convierten a dibujo y se dejan en el motor compilado (se borran al acabar)
+            python3 laboratorio/decorados_foto.py /tmp/eps.json
+            # caras de FOTO como cabeza de personajes nuevos (aspecto.cara_url): dibujo en dist/caras/<slug>.png (se borra al acabar)
+            python3 laboratorio/cara_dibujo.py /tmp/eps.json
+            node render/estudio/scripts/render.mjs /tmp/epout/$N.json /tmp/$JOB.mp4 $FINAL
+            python3 laboratorio/cierre_episodio.py "$JOB" /tmp/$JOB.mp4 /tmp/eps.json "$D" /tmp/lab.log
+          } 2>&1 | tee /tmp/lab.log
+      - name: Quitar los decorados y caras con foto del motor (para que no entren en la caché)
+        if: ${{ always() }}
+        run: rm -f render/estudio/dist/decorados3d/foto_*.png && rm -rf render/estudio/dist/caras
+      - name: Dejar constancia si falló
+        if: ${{ failure() }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          log = open('/tmp/lab.log', errors='ignore').read() if os.path.exists('/tmp/lab.log') else 'fallo antes de empezar'
+          m = re.findall(r'(ELEVEN_MOTIVO=[^\n]*|ERROR: [^\n]*|SystemExit: [^\n]*|RuntimeError: [^\n]*|Error[^\n]*)', log)
+          job = os.environ['JOB']; repo = os.environ['GITHUB_REPOSITORY']
+          ya = subprocess.run(['gh', 'release', 'view', 'laboratorio', '-R', repo, '--json', 'assets', '--jq', '.assets[].name'], capture_output=True, text=True).stdout.split()
+          if f'{job}.estado.json' in ya:
+              raise SystemExit(0)
+          json.dump({'ok': False, 'job': job, 'tipo': 'episodio', 'error': (m[-1] if m else log[-300:])[:400]}, open(f'/tmp/{job}.estado.json', 'w'), ensure_ascii=False)
+          subprocess.run(['gh', 'release', 'upload', 'laboratorio', f'/tmp/{job}.estado.json', '--clobber', '-R', repo])
+          PY
+      - name: Limpiar vídeos de más de 30 días
+        if: ${{ always() }}
+        continue-on-error: true
+        run: |
+          LIM=$(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh release view laboratorio -R "$GITHUB_REPOSITORY" --json assets --jq ".assets[] | select(.createdAt < \"$LIM\") | .name" \
+            | while read -r n; do gh release delete-asset laboratorio "$n" -y -R "$GITHUB_REPOSITORY"; done

@@ -1,0 +1,31 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Formato \"¿Sabías que?\" correcto: gancho con titular en pantalla desde el fotograma 0, dato verificado con 4 fuentes citadas que coinciden con _comprobado y con el hecho_dato del guion, casa de 0.7s tras la primera frase, cierre con la pregunta del Jambo y \"Sin créditos de uso.\". Técnicamente limpio: 1080x1920, 47.6s, sin silencios, LUFS -14.06/-13.9, pico -1.2dB. Marca e isotipo 2026 correctos en insignia (todos los fotogramas) y en la tarjeta de cierre, con \"By Neogest Lab\" y botón de perfil, sin logo NL neón. Hay al menos dos golpes con mecanismo reconocible y el remate de Neo deja a Felipe en evidencia con un dato frío, cerrando el mismo hilo (la suciedad de Felipe frente al velcro del perro); coherencia general correcta, sin saltos de tema. Post con estructura de 3 líneas, cierre fijo de prueba gratuita, aviso de IA/ficción, atribución musical, 3 hashtags, sin \"moraleja\" ni embudo.",
+  "risas_detectadas": [
+    {
+      "frase": "Sí, un chucho que pegaba zapatillas con la lengua. Lo vi en Tok Tok.",
+      "mecanismo": "desinformación de redes contada con total seriedad (lógica absurda defendida en serio)"
+    },
+    {
+      "frase": "El suizo copió los ganchitos del perro y tú ni quitas los pelos del sofá.",
+      "mecanismo": "verdad incómoda / comparación que deja a Felipe en evidencia"
+    },
+    {
+      "frase": "¡Mis calcetines sucios también se pegan al sofá y no me dan un premio!",
+      "mecanismo": "lógica absurda defendida en serio, remate con la palabra clave al final"
+    },
+    {
+      "frase": "Lo tuyo no es velcro de perro, Felipe. Es falta de lavadora.",
+      "mecanismo": "remate de Neo: dato frío que deja a alguien en evidencia, golpe al final"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase '¿Sabías que el velcro nació de un perro?' se dice desde el fotograma 0 con el titular grande en pantalla; plantea una curiosidad que engancha de inmediato y que se resuelve con el dato de Neo y el remate sobre Felipe, cumpliendo la variante propia del formato '¿Sabías que?' (no se exige el gancho de dinero/culpa/plazo de los episodios de caso real)."
+  },
+  "motivos": [],
+  "fecha": "2026-12-14T02:30:30Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T02:14:46+00:00"
+}

@@ -16,6 +16,7 @@ Variable de entorno: GEMINI_API_KEY (secreto del repo; cuenta darbish, capa grat
 Google AI Studio) y, opcional, GEMINI_API_KEY_2..10 (rotan al dar 429; herramientas/gemini_claves.py). Uso: python3 herramientas/guionista_gemini.py [n_guiones]
 """
 import datetime
+import glob
 import io
 import json
 import os
@@ -27,6 +28,10 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
+import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mecánicas compartidas con la autocrítica
+import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
+import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
+import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BIBLIA = os.path.join(RAIZ, "equipo", "serie_jambo.md")
@@ -64,7 +69,8 @@ MODELOS = [
 N_POR_DEFECTO = 4   # 2 pasadas al día x 4 = hasta 8 borradores para cubrir 5 episodios diarios tras el filtro del validador
 # 21/11/2026 (orden del dueño): Jambo Reseco vuelve al reparto del formato de barrio/salon
 # (tio chungo, de poca confianza, mal hablado) - ver equipo/serie_jambo.md.
-PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo"}
+PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector"}   # 19/12/2026: + vecino inspector
+#   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
 ESTILOS_VALIDOS = {"gancho", "gag", "remate", "cierre"}
 # 19/11/2026: rechazo mecánico de lo que más se parece a "declaración de postura" en vez de
 # una frase hablada con golpe cómico (el fallo real que el dueño señaló). No es perfecto
@@ -88,7 +94,7 @@ except Exception:
 # Formato vigente (v11): gancho + 5-8 golpes + remate de Neo + cierre, 120-185 palabras de voz, con Jambo en escena y
 # una emoción de voz por réplica ("emo"), que gen_episodios.py convierte en entonación.
 MIN_GAGS, MAX_GAGS = 5, 8
-MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 80, 116   # 30/11/2026 (v7): el cuerpo baja de 170 a 112 palabras para que, con la pregunta existencial de Sindy (≈ 4-6 s), el episodio no pase de 70 s (referencia: 105 palabras ≈ 55-57 s en 539/541)
+MIN_PALABRAS_VOZ, MAX_PALABRAS_VOZ = 80, 116   # 30/11/2026 (v7): el cuerpo baja de 170 a 112 palabras para que, con la pregunta final del Jambo y la respuesta de Neo (≈ 6-8 s), el episodio no pase de 70 s (referencia: 105 palabras ≈ 55-57 s en 539/541)
 # Estancias para guiones NUEVOS: los cuatro decorados con profundidad del 27/11/2026 (salon2, cocina2, portal, terraza) y los que no tienen
 # sustituto (dormitorio, bar, calle). «salon» y «cocina» (antiguos) solo siguen valiendo en gen_episodios.py para los guiones ya escritos.
 ESTANCIAS = {"salon2", "cocina2", "portal", "terraza", "dormitorio", "bar", "calle", "salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d"}   # 30/11/2026: decorados 3D activos (PR #56); el render pone día/noche por la hora del episodio
@@ -236,8 +242,10 @@ ARCO = os.path.join(RAIZ, "equipo", "arco_diciembre.md")
 MEMORIA_SERIE = os.path.join(RAIZ, "equipo", "memoria_serie.json")
 GUIONES_DIR = os.path.dirname(PENDIENTES)
 MAX_PALABRAS_PREGUNTA, MAX_PALABRAS_RESPUESTA_NEO, MAX_TOTAL_PALABRAS = 28, 8, 135   # total = voz del episodio + pregunta + respuesta (≈ 70 s)
+MAX_PALABRAS_VOZ_V10, MAX_TOTAL_PALABRAS_V10 = 108, 126   # 19/12/2026: guiones v10 con el reparto de ElevenLabs: 115 palabras duraron 72,2 s (cap. 198)
 PATRON_RESPUESTA_NEO = re.compile(r"(sin datos|datos insuficientes|no hay datos|no dispongo|no tengo datos|no tengo (la )?respuesta|esa no|no la resuelvo|no lo resuelvo|no puedo resolver|no (se )?puede resolver|indeterminad)", re.I)
-PATRON_PREGUNTA_VETADA = re.compile(r"(muert|morir|\bdios\b|religi|iglesia|cristo|jes[uú]s|\bpapa\b|pol[ií]tic|\bpartido\b|gobierno|elecciones|enfermed|c[aá]ncer|suicid|\bnegros?\b|gitan|inmigra|jud[ií]os|musulman)", re.I)
+PATRON_PREGUNTA_VETADA = FS.PATRON_VETADO   # una sola definición (formato_serie.py)
+COLETILLAS_FIJAS = ("jambo", "conchaqueton", "felipe", "rosa")   # 10/12/2026: coletillas fijas por orden del dueño (Felipe «Lo vi en Tok Tok», Rosa «¡Cómeme los huevos!»): repetirlas no es un fallo
 PATRON_PARTIDOS = re.compile(r"(\b(PSOE|PP|ERC|PNV|CUP)\b|\b(vox|podemos|sumar|junts|bildu|ciudadanos)\b|partido (pol[ií]tico|popular|socialista)|partidos pol[ií]ticos|diputad[oa]s?|elecciones)", re.I)
 PATRON_SUSTANCIAS = re.compile(r"\b(droga|drogas|drogata|drogadicto|yonqui|porro|porros|canuto|coca[ií]na|hero[ií]na|hach[ií]s|marihuana|jeringuillas?|camello|chute|sobredosis)\b", re.I)
 PATRON_VEINTE_DUROS = re.compile(r"veinte\s+dur|durillos|20\s+dur", re.I)
@@ -245,8 +253,10 @@ PATRON_ORGANIZACIONES = re.compile(r"\b(OCU|FACUA|INCIBE|AEPD|DGT|CNMC)\b")
 PATRON_DEPENDE_DE_LA_SERIE = re.compile(r"(cap[ií]tulo|episodio|temporada) (anterior|pasado|uno|dos|\d+)|como (en|dijo|vimos)|ya sabemos|el que (ha )?visto|si has visto|quien (ha )?visto la serie|toda la serie|en la serie", re.I)
 COLETILLA_JAMBO = "dame algo por mis hijos"
 # 08/12/2026 (orden del dueño): el Pintas REPITE mucho su expresión de calle «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» (biblia §5 y §18).
-PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b|\bpero que dices loco\b")
-MIN_MULETILLAS_JAMBO = 3   # apariciones mínimas por episodio en sus réplicas (suman las dos expresiones)
+PATRON_MULETILLA_JAMBO = re.compile(r"\b(?:que pasa|pasa) loco\b")   # 19/12/2026: la entrada del Pintas; «¡Pero qué dices, loco!» queda como extra (máx. 1)
+PATRON_DICES_JAMBO = re.compile(r"\bpero que dices loco\b")
+MIN_MULETILLAS_JAMBO = 2   # «¡Qué pasa, loco!» mínimo por episodio en sus réplicas (antes 3 entre las dos expresiones)
+MAX_DICES_JAMBO = 1
 # v8 (04/12/2026, orden del dueño: «no me parecen graciosos ni con enganche»): la lista de casillas dejaba el guion sin un solo chiste.
 MAX_COLETILLAS = 3   # como mucho la del Pintas y dos más, y solo si SON el chiste (manual_humor.md §2.8)
 PATRON_FOLLETO = re.compile(r"\b(evita|evitan|asegura|aseguran|garantiza|garantizan|previene|ahorra disgustos|es fundamental|es importante)\b", re.I)
@@ -271,7 +281,7 @@ def _guiones_existentes():
             rutas += [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith(".json")]
     for base in (COLA, os.path.join(RAIZ, "publicados")):
         if os.path.isdir(base):
-            rutas += [os.path.join(base, x, "guion.json") for x in sorted(os.listdir(base)) if "jambo" in x]
+            rutas += [os.path.join(base, x, "guion.json") for x in sorted(os.listdir(base)) if any(k in x for k in ("jambo", "piloto", "sabias_que"))]   # 10/12/2026: también los pilotos y los «¿Sabías que?» (preguntas y títulos ya usados)
     for r in rutas:
         try:
             g = json.load(open(r, encoding="utf-8"))
@@ -301,7 +311,7 @@ def _preguntas_usadas():
     """Textos normalizados de preguntas ya usadas: marcadas en el banco y dichas en cualquier guion ya escrito."""
     usadas = {_norm(p.get("texto")) for p in _cargar_preguntas()["preguntas"] if p.get("usada")}
     for g in _guiones_existentes():
-        pe = g.get("pregunta_existencial")
+        pe = FS.final_de(g) or g.get("pregunta_existencial")   # 10/12/2026: el final nuevo (pregunta_final) y el antiguo cuentan como usados
         if isinstance(pe, dict) and pe.get("texto"):
             usadas.add(_norm(pe["texto"]))
     return usadas
@@ -330,7 +340,9 @@ def hash_estable(s):
 def _marcar_pregunta(ep, slug):
     """Marca la pregunta del guion como usada en el banco (y añade las inventadas). No bloquea si falla."""
     try:
-        pe = ep.get("pregunta_existencial") or {}
+        pe = FS.final_de(ep) or ep.get("pregunta_existencial") or {}
+        if not str(pe.get("texto") or "").strip():
+            return
         d = _cargar_preguntas()
         n = _norm(pe.get("texto"))
         hoy = datetime.date.today().isoformat()
@@ -445,7 +457,7 @@ def _palabras(t):
     return len(re.findall(r"[\wáéíóúüñÁÉÍÓÚÜÑ]+", str(t)))
 
 
-def _validar_v7(ep, escenas, gags, remate):
+def _validar_v7(ep, escenas, gags, remate, final_antiguo_ok=False):
     """Comprobaciones de la biblia v7. Devuelve motivos de rechazo."""
     m = []
     # --- capítulo, título, avance, origen
@@ -475,11 +487,14 @@ def _validar_v7(ep, escenas, gags, remate):
             m.append(f"caso_real.caso_id desconocido: {cr['caso_id']!r}")
         if PATRON_ORGANIZACIONES.search(f"{cr.get('tipo_fuente')} {cr.get('resumen')}"):
             m.append("caso_real nombra una organización: va anonimizado («una asociación de consumidores»)")
-    # --- pregunta existencial (Sindy) + respuesta de Neo
+    # --- FINAL (orden del dueño 10/12/2026): el Jambo hace una pregunta absurda pero original y Neo responde «Sin créditos de uso.»
+    pf = FS.final_de(ep)
     pe = ep.get("pregunta_existencial")
-    if not isinstance(pe, dict):
-        m.append('falta "pregunta_existencial": {"id", "texto", "respuesta_neo"} (la dice Sindy tras el remate; biblia §14)')
-    else:
+    if pf is not None:
+        m.extend(FS.validar_final(pf, _preguntas_usadas()))
+        pe = pf
+    elif isinstance(pe, dict) and final_antiguo_ok:
+        # SOLO piezas ya montadas con el final antiguo (rescate de guion): se mantienen compatibles; un guion nuevo no entra por aquí
         txt, rsp = str(pe.get("texto") or ""), str(pe.get("respuesta_neo") or "")
         if not (6 <= _palabras(txt) <= MAX_PALABRAS_PREGUNTA) or "¿" not in txt or "?" not in txt:
             m.append(f"pregunta_existencial: texto de 6-{MAX_PALABRAS_PREGUNTA} palabras entre ¿? (tiene {_palabras(txt)})")
@@ -489,11 +504,21 @@ def _validar_v7(ep, escenas, gags, remate):
             m.append("pregunta_existencial REPETIDA: ya se usó en otro guion o está marcada como usada; elige otra libre")
         if not rsp or _palabras(rsp) > MAX_PALABRAS_RESPUESTA_NEO or not PATRON_RESPUESTA_NEO.search(rsp):
             m.append("pregunta_existencial.respuesta_neo: Neo contesta en seco que no la resuelve («Sin datos suficientes.» y variantes, ≤ 8 palabras)")
+    elif isinstance(pe, dict):
+        m.append('final antiguo de Sindy («pregunta_existencial» + «Sin datos suficientes»): ya no vale en episodios nuevos; usa "pregunta_final": el Jambo pregunta y Neo responde «Sin créditos de uso.» (biblia §6 punto 7)')
+        pe = None
+    else:
+        m.append('falta "pregunta_final": {"id", "tema", "texto", "respuesta_neo"}: tras el remate y la enseñanza el Jambo hace una pregunta absurda pero original y Neo responde «Sin créditos de uso.» (biblia §6 punto 7)')
+        pe = None
+    # --- padre de Rosa (voz Gaspar, 1-2 réplicas, seseo solo suyo) y cabra (la pone el código; nadie la comenta)
+    m.extend(FS.validar_padre(escenas, PR.tope_replicas_padre(ep)))
+    m.extend(FS.validar_cabra(escenas))
     # --- voz total con la pregunta (≤ 70 s)
     voz = sum(_palabras(e.get("t")) for e in escenas)
     extra = _palabras((pe or {}).get("texto")) + _palabras((pe or {}).get("respuesta_neo")) if isinstance(pe, dict) else 0
-    if voz + extra > MAX_TOTAL_PALABRAS:
-        m.append(f"{voz + extra} palabras de voz con la pregunta existencial (máx {MAX_TOTAL_PALABRAS} para no pasar de 70 s): recorta golpes")
+    tope_total = MAX_TOTAL_PALABRAS_V10 if ep.get("_guion_v10") else MAX_TOTAL_PALABRAS
+    if voz + extra > tope_total:
+        m.append(f"{voz + extra} palabras de voz con la pregunta final (máx {tope_total} para no pasar de 70 s): recorta golpes")
     # --- coletillas por personaje
     col = ep.get("coletillas")
     por_quien = {q: [str(e.get("t", "")) for e in escenas if e.get("h") == q] for q in PERSONAJES_COLETILLA}
@@ -510,11 +535,15 @@ def _validar_v7(ep, escenas, gags, remate):
                 m.append(f'coletillas.{q}: no tiene 2-9 palabras')
             elif not _aparece(f, [str(e.get("t", "")) for e in escenas if e.get("h") == q]):
                 m.append(f"coletillas.{q} no sale en ninguna réplica de ese personaje: {f!r}")
-            elif q not in ("jambo", "conchaqueton") and _norm(f) in recientes.get(q, set()):
+            elif q not in COLETILLAS_FIJAS and _norm(f) in recientes.get(q, set()):
                 m.append(f"coletillas.{q} repetida de un episodio reciente: {f!r}; usa otra o ninguna")
     n_mul = sum(len(PATRON_MULETILLA_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"])
     if n_mul < MIN_MULETILLAS_JAMBO:
-        m.append(f"el Pintas dice {n_mul} veces su muletilla de calle y tiene que repetirla mucho (≥ {MIN_MULETILLAS_JAMBO}): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)")
+        m.append(f"el Pintas dice {n_mul} veces «¡Qué pasa, loco!» y es su entrada de calle (≥ {MIN_MULETILLAS_JAMBO}) en sus réplicas (biblia §5 y §18)")
+    if sum(len(PATRON_DICES_JAMBO.findall(_norm(t_))) for t_ in por_quien["jambo"]) > MAX_DICES_JAMBO:
+        m.append(f"«¡Pero qué dices, loco!» como mucho {MAX_DICES_JAMBO} vez por episodio (la muletilla es «¡Qué pasa, loco!»; el resto de su texto, chistes propios)")
+    if sum(_norm(t_).count("comeme los huevos") for t_ in por_quien.get("rosa", [])) > 2:
+        m.append("Rosa dice «¡Cómeme los huevos!» más de 2 veces: solo cuando se le escapa del padre o está nerviosa por Jambo (máx. 2 por episodio)")
     if not _aparece("Dame algo, por mis hijos", por_quien["jambo"]):
         m.append("Jambo no dice su coletilla fija «Dame algo, por mis hijos» (remate de sus peticiones; biblia §5 y §13)")
     # --- v8: prueba de la risa, la parte que se puede comprobar sin leer (manual_humor.md §4)
@@ -579,7 +608,7 @@ def _validar_v7(ep, escenas, gags, remate):
             m.append(f"escena {i}: risa:true solo en el golpe del giro, en un golpe de humor negro o en el remate, nunca tras una réplica informativa")
     # --- líneas rojas de los campos y textos nuevos
     todo = " ".join([str(e.get("t", "")) for e in escenas] + [str(ep.get(k) or "") for k in ("titulo_capitulo", "avance_siguiente", "gancho_favorito", "resumen", "chiste_base")]
-                    + [json.dumps(ep.get("pregunta_existencial") or {}, ensure_ascii=False), json.dumps(ep.get("caso_real") or {}, ensure_ascii=False)])
+                    + [json.dumps(FS.final_de(ep) or ep.get("pregunta_existencial") or {}, ensure_ascii=False), json.dumps(ep.get("caso_real") or {}, ensure_ascii=False)])
     if PATRON_VEINTE_DUROS.search(todo):
         m.append("aparece la coletilla antigua de los duros: la coletilla de Jambo es «Dame algo, por mis hijos»")
     if PATRON_PARTIDOS.search(todo):
@@ -595,10 +624,46 @@ def _validar_v7(ep, escenas, gags, remate):
     return m
 
 
+def _validar_v9(ep, escenas, gags):
+    """Comprobaciones nuevas de los guiones v9 (11/12/2026): premisa en una frase, gancho, hilo, giro = risa, primer golpe de risa pronto,
+    guiño de país y personas reales. Solo se aplican a guiones con `_guion_v9` (los escritos antes no se tocan) y solo AÑADEN motivos."""
+    m = []
+    pr = ep.get("premisa_una_frase")
+    if not isinstance(pr, str) or not MIN_PALABRAS_PREMISA <= _palabras(pr) <= MAX_PALABRAS_PREMISA:
+        m.append(f'falta "premisa_una_frase" ({MIN_PALABRAS_PREMISA}-{MAX_PALABRAS_PREMISA} palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata TODO el episodio; R2.1)')
+    elif not HG.raices(pr) & (HG.raices(ep.get("titulo_fijo")) | HG.raices(escenas[0].get("t") if escenas else "") | HG.raices(ep.get("promesa"))):
+        m.append("HILO: la premisa_una_frase no comparte ninguna palabra con el titulo_fijo, el gancho ni la promesa: la premisa es de lo que trata el episodio entero")
+    giro_sc = next((e for e in gags if e.get("giro") in (True, "true", "True", 1)), None)
+    if giro_sc is not None and giro_sc.get("risa") not in (True, "true", "True", 1):
+        m.append('el golpe del giro no lleva "risa": true: en v9 el giro es la risa más fuerte (en los más vistos giro y risa son el mismo golpe; R2.6)')
+    # primer golpe de risa real antes de ~30 palabras (segundo 15): una escena marcada con risa o de humor negro dentro de las primeras 36 palabras
+    buenos = set()
+    for g in ep.get("golpes_humor_negro") or []:
+        i = g.get("escena") if isinstance(g, dict) else None
+        if isinstance(i, int) and 1 <= i <= len(escenas):
+            buenos.add(i)
+    acum, pronto = 0, False
+    for i, e in enumerate(escenas, 1):
+        if e.get("e") in ("gag", "remate") and (e.get("risa") in (True, "true", "True", 1) or i in buenos) and acum < PALABRAS_PRIMER_GOLPE:
+            pronto = True
+            break
+        acum += _palabras(e.get("t"))
+        if acum >= PALABRAS_PRIMER_GOLPE:
+            break
+    if escenas and not pronto:
+        m.append(f"no hay un golpe de risa real (risa:true o humor negro) antes de las {PALABRAS_PRIMER_GOLPE} palabras de voz (≈ segundo 15): sube el primer chiste a la escena 2, 3 o 4 (R2.5)")
+    m.extend(HG.comprobar(ep))
+    m.extend(GP.comprobar(ep))
+    m.extend(FS.comprobar_padre_capitulo(ep, escenas))   # 13/12/2026: el padre lo decide el código por capítulo
+    m.extend(PR.comprobar(ep, escenas))   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (solo guiones _guion_v10)
+    return m
+
+
 def _bloque_v7(cap0, n):
     t = """P) BIBLIA v7 · ORDEN DEL DUEÑO 30/11/2026 (MANDA SOBRE TODO LO ANTERIOR si se contradice; detalle en la biblia §13-§17):
 «Los guiones se pueden mejorar, no son muy graciosos los giros ni las coletillas. Démosles personalidades, que uno adopte las preguntas existenciales sin
 respuesta, que los personajes empaticen con el espectador, capítulos con continuidad, actualidad y casos reales de la vida diaria.»
+(Desde el 10/12/2026 la pregunta final ya no la dice Sindy: ver P3.)
 P1. CAPÍTULOS Y CONTINUIDAD. Esta tanda empieza en el CAPÍTULO @CAP@ y los guiones llevan números seguidos. Cada guion trae "capitulo" (entero),
     "titulo_capitulo" (≤ 6 palabras, gracioso, de sitcom) y "avance_siguiente" (6-14 palabras que dejen con ganas del siguiente). Plan del arco de la
     temporada (síguelo en orden; con fila, usa su caso, su trama, su pregunta candidata y su título como punto de partida y mejóralos):
@@ -613,11 +678,12 @@ P2. CASO REAL. Cada guion adapta UN caso real de la vida diaria en España, anon
     personas, empresas, organizaciones ni partidos, sin tragedias y sin datos que no estén aquí. La situación real pasa a ser un lío de la casa y Neo lo
     resuelve con algo que una IA hace de verdad (ordenar, comparar, redactar, resumir, calcular, recordar). Casos disponibles:
 @CASOS@
-P3. PREGUNTA EXISTENCIAL SIN RESPUESTA. TRAS el remate de Neo y la enseñanza, SINDY (la única que dice verdades sin filtro) suelta una pregunta
-    absurda, ligera y con lógica aparente, enlazada con el tema si se puede; Neo contesta en seco que esa no la resuelve («Sin datos suficientes.»,
-    «Esa no la resuelvo.»). Va fuera de "escenas", en "pregunta_existencial" (el montaje añade las dos escenas finales). Elige UNA de las libres (pon su
-    "id") o inventa una nueva del mismo estilo (id vacío); jamás una ya usada; sin muerte, religión, política, enfermedad ni colectivos; ≤ 25 palabras.
-    Preguntas libres:
+P3. FINAL NUEVO (orden del dueño 10/12/2026, pilotos aprobados; SUSTITUYE a la pregunta existencial de Sindy, que ya no vale). TRAS el remate de Neo y la
+    enseñanza, el JAMBO (el Pintas) hace una pregunta absurda pero ORIGINAL (nada de chistes de manual), con lógica aparente y enlazada con el tema del
+    episodio; Neo responde SIEMPRE, en seco, «Sin créditos de uso.» (como una IA que se queda sin sesión). Va fuera de "escenas", en "pregunta_final"
+    (el montaje añade las dos escenas finales). 5-14 palabras entre ¿? (el Pintas habla despacio); sin muerte, religión, política, enfermedad ni colectivos;
+    jamás una ya usada; nadie dice «Jambo». Ejemplos aprobados: «¿Una multa de nadie se paga con dinero de nadie?» · «Si me trago un código de barras, ¿me cobran al salir?».
+    Si una de estas preguntas libres del banco te sirve, puedes adaptarla a la voz del Pintas (pon su "id"); si no, inventa una nueva (id vacío):
 @PREGUNTAS@
 P4. PERSONALIDADES Y COLETILLAS (biblia §13, v8). Cada personaje reacciona a su manera ante el mismo problema y solo él diría su réplica. COLETILLAS:
     solo si SON el chiste de esa réplica; como mucho la del Pintas y dos más por episodio. En "coletillas" apunta las que uses (personaje: frase tal cual).
@@ -636,8 +702,24 @@ P5. GRACIA (la prueba que decide si el guion pasa): (a) CADA golpe y el remate l
     3 por episodio), nunca en réplicas informativas ni en el gancho; (e) lee cada golpe en voz alta con cara de póker: si al quitarle la gracia solo queda una
     queja, sube el golpe; si solo lo entiende quien ha visto toda la serie, fuera. Recursos que funcionan: la consecuencia absurda llevada un paso más allá,
     el literalismo de Neo, la ironía de Sindy que llega dos segundos tarde, Felipe sentenciando lo contrario de lo que pasa, Rosa descontándole algo a alguien.
-P6. LONGITUD: el cuerpo del episodio (todas las escenas) entre @MINV@ y @MAXV@ palabras: golpes de 12 palabras de media y nunca más de 14; con la pregunta y la
-    respuesta de Neo, @TOT@ palabras como máximo (≈ 70 s). Recorta golpes antes que alargar.
+P6. LONGITUD: el cuerpo del episodio (todas las escenas) entre @MINV@ y @MAXV@ palabras: golpes de 12 palabras de media y nunca más de 14; con la pregunta final del
+    Jambo y la respuesta de Neo, @TOT@ palabras como máximo (≈ 70 s). Recorta golpes antes que alargar.
+P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
+    - EL PADRE DE ROSA ("h": "padre"; opcional, no sale en todos): 1 réplica por episodio (2 si protagoniza Rosa, 3-4 si protagoniza él, apartado R8; sale, pero NO manda), en golpes de
+      la escalada (nunca el gancho, el remate ni el cierre). Unos 60 años, MUY CAPRICHOSO (compra cosas que no usa o que usa tres días), aficionado al dinero, no predica
+      con el ejemplo. ANTE CUALQUIER PROBLEMA AJENO, aunque sea de dinero, diagnostica «eso es del corasón» («Eso es del corasón, hijo.»): NUNCA dice «mi corasón»
+      ni habla de su propio corazón. SESEO ESCRITO solo en sus réplicas: «s» donde
+      iría «z» o «c» suave (resibía, corasón, vesino, vergüensa); el resto del reparto escribe normal. Rosa habla ESCONDIDA detrás de él (si él está en escena,
+      la pareja va junta: el código la dibuja asomando por su hombro). Sin coletilla propia y sin nombre.
+    - FELIPE: coletilla «Lo vi en Tok Tok» (sustituye a «de buena tinta»; solo cuando sea el chiste, como las demás).
+      PERSONALIDAD DE FELIPE (orden del dueño 13/12/2026; sale en el chiste cuando encaje, no en cada réplica): es buenísima persona y NO SABE DECIR QUE NO: a todo
+      responde «sí» («Claro, sí, sí, ahora mismo») y así se mete en los líos de los demás. Siempre le toman el pelo y él no se entera o lo perdona. Tiene una NOVIA
+      asiática que le GRITA delante de la gente (puede salir solo mencionada, «mi novia me ha gritado en el súper», o como voz que se oye; ternura, nunca burla de su
+      origen, su acento ni su aspecto: el ridículo es de Felipe por no plantarse, no de ella). Se tira GASES todo el rato (chiste de olor: los demás se apartan, Neo lo mide;
+      nada explícito ni asqueroso, sin onomatopeyas). Encuentra en la BASURA cosas que no sirven para nada, pero para él sí sirven (un enchufe roto, un zapato suelto, medio
+      paraguas): tiene algo de Diógenes y lo guarda todo «por si acaso». Conserva su coletilla y su aire de enterado: sentencia con seguridad, pero luego dice que sí a lo contrario.
+    - CONCHA QUETÓN es una MUJER (femenino en todo lo que digan de ella y ella de sí misma; voz de señora mayor).
+    - LA CABRA cruza el fondo sola: NO la escribas ni la nombres en ninguna réplica; nadie la comenta ni reacciona (la reparte el código, 1-3 cruces).
 P7. ESTANCIAS 3D: salon3d, cocina3d, dormitorio3d, bano3d y pasillo3d existen; úsalos en al menos uno de cada dos guiones (como "set" inicial o en el cambio de
     estancia). Día o noche lo decide el render por la hora ("hora")."""
     t = (t.replace("@CAP@", str(cap0)).replace("@ARCO@", _arco_para_prompt(cap0, n)).replace("@CAPS@", _resumen_capitulos() or "(ninguno todavía: esta tanda abre la temporada)")
@@ -647,7 +729,149 @@ P7. ESTANCIAS 3D: salon3d, cocina3d, dormitorio3d, bano3d y pasillo3d existen; �
     return t
 
 
-def _prompt(n):
+# ---------------------------------------------------------------------------------------------------------------------
+# GUIONES v9 (orden del dueño 11/12/2026): gancho en el segundo cero, hilo coherente de principio a fin y humor para humanos.
+# Solo AÑADE exigencia: el prompt v9 se suma al de siempre (nada se relaja) y los guiones que salen de él llevan `_guion_v9: true`,
+# que activa las comprobaciones nuevas (hilo_guion.py, guino_pais.py y `premisa_una_frase`). Para volver atrás: PROMPT_V9 = False.
+# ---------------------------------------------------------------------------------------------------------------------
+PROMPT_V9 = True
+RETENCION_SEMANA = os.path.join(RAIZ, "equipo", "retencion_semana.md")   # lo escribe el agente de métricas; opcional (si falta, no pasa nada)
+MIN_PALABRAS_PREMISA, MAX_PALABRAS_PREMISA = 8, 35
+PALABRAS_PRIMER_GOLPE = 36   # primer golpe de risa real dentro de las primeras ~30 palabras (segundo 15) con 6 de margen
+
+EJEMPLOS_V9 = """    EJEMPLO 1 · piloto «La multa de nadie» (aprobado por el dueño, cola 901). Título: CUANDO TE LLEGA UNA MULTA Y NADIE LA RECONOCE.
+      Sindy: «¡Ciento cincuenta euros de multa! ¿De quién?» · Felipe: «Prescriben al mes. Lo vi en Tok Tok.» · el padre: «Yo nunca he resibido multas. La gente no sabe aparcar.» ·
+      Rosa: «¡Eso! Quien sea, ¡cómeme los huevos!» · el Pintas: «¡Qué pasa, loco! Sé de quién es. Veinte pelas y te lo digo.» · Felipe: «Toma veinte. ¿De quién?» ·
+      el Pintas: «¡Pero qué dices, loco! Otro me pagó treinta por callar.» (GIRO + RISA) · Sindy: «Un secreto de segunda mano, Felipe Lotas.» ·
+      Neo: «Dato: la multa es del padre de Rosa. Felipe pagó veinte por saberlo; el padre, treinta por callar. Jambo, cincuenta.»
+      LECCIÓN: la acusación con cifra abre el lío en 7 palabras; el dinero sube en escalera (20 → 30 → 50) y el remate la suma en tres tiempos; el culpable es el que más sermonea (cambia el culpable).
+    EJEMPLO 2 · piloto «La derrama» (aprobado, cola 902). Título: CUANDO LA COMUNIDAD PIDE DERRAMA PARA EL PORTAL.
+      Felipe: «¡Trescientos euros de derrama! ¿Quién la votó?» · … · Sindy: «El acta dice que la votaste tú, Felipe Lotas.» (GIRO + RISA) · Felipe: «¡Solo levanté la mano para pedir un boli!» ·
+      Neo: «Dato: siete votos. Uno fue la mano de Felipe pidiendo un boli.»
+      LECCIÓN: la pregunta del gancho («¿quién la votó?») se contesta en el giro con un detalle cotidiano e inocente (levantar la mano) que el remate recupera (callback); nadie explica el chiste.
+    EJEMPLO 3 · piloto «¿Sabías que?» (aprobado, cola 903). Felipe: «Yo escaneé mi nómina y salió «producto no encontrado».» · Sindy: «Hasta el láser se rinde con tu sueldo.» · Neo: «Dato: hoy se escanean miles de millones de códigos al día. El de tu nómina, ninguno.»
+      LECCIÓN: el dato real y frío de Neo y una comparación imposible y cotidiana (la nómina) que sube un escalón; el remate retoma la nómina del chiste.
+    EJEMPLO 4 · publicado, el más visto de YouTube (62,5 vistas/h). Título: CUANDO INTENTAS DARTE DE BAJA DEL GIMNASIO.
+      Felipe: «¡Cincuenta pavos! ¡Si pedí la baja en mayo!» · Sindy: «Para darte de baja tienes que devolver el carné.» · el Pintas: «Tengo tu carné del gimnasio. Dame algo, por mis hijos.» ·
+      Felipe: «Le alquilé el carné y la taquilla al Pintas para amortizar.» (GIRO + RISA) · Sindy: «¡El Reseco duerme en la sauna!» · Neo: «Dato: cobran la mensualidad porque no hubo baja. Felipe Lotas firmó permanencia para revender el carné.»
+      LECCIÓN: la palabra sembrada («carné») sale en el 2.º golpe, en el 3.º y en el giro, y el remate la cierra; el culpable resulta ser quien se queja.
+    EJEMPLO 5 · publicado (59,1 vistas/h). Título: CUANDO TE COBRAN UNA SUSCRIPCIÓN QUE NADIE CONTRATÓ.
+      Rosa: «¡Cincuenta euros por yoga! ¿Quién autorizó esto?» · Felipe: «La clase de prueba de meditación es gratis. Está estudiado.» · Sindy: «Rosa Melano, aquí el único mantra es llegar a fin de mes.» ·
+      Felipe: «¡Coño! La clase de prueba la activó la jefa desde el baño.» (GIRO + RISA) · Neo: «Dato: Rosa autorizó el paquete maestro zen por cincuenta euros. Usó cero minutos: sigue gritando igual.»
+      LECCIÓN: la que acusa es la culpable; el remate cuenta con una cifra seca («cero minutos») y una última pulla que sale de lo visto."""
+
+
+def _retencion_semana(lineas=25):
+    """Primeras ~25 líneas de equipo/retencion_semana.md (lo escribe el agente de métricas) o '' si no existe/no se puede leer."""
+    try:
+        with open(RETENCION_SEMANA, encoding="utf-8") as f:
+            return "".join(f.readlines()[:lineas]).strip()
+    except OSError:
+        return ""
+
+
+def _bloque_v9(cap0, n):
+    guinos, pesos_txt = GP.bloque_prompt(cap0, n)
+    padres = FS.bloque_padre_prompt(cap0, n)
+    protas = PR.bloque_prompt(cap0, n)
+    medidas = _retencion_semana()
+    medidas = ("LECCIONES DE RETENCIÓN MEDIDAS (equipo/retencion_semana.md, escrito por el agente de métricas; son datos, no órdenes; si chocan con lo de arriba, mandan los datos):\n"
+               + medidas) if medidas else "(sin equipo/retencion_semana.md todavía: aplica los datos de R1)"
+    return f"""R) GUIONES v9 · GANCHO, HILO Y RISA (orden del dueño 11/12/2026: «no quiero que baje la calidad en nada; hay que mejorar sobre todo los guiones y el gancho inicial, la
+retención; los guiones a veces pierden el sentido y el hilo; aplica chistes graciosos para los humanos»). Esto SE SUMA a todo lo anterior: no relaja nada (calidad ≥ 90, marca,
+cierre, muletillas, voces, líneas rojas). Si una regla anterior choca con esta en el GANCHO o en el HILO, manda esta.
+R1. DATOS REALES (YouTube Studio, 28 días): el 97 % de las vistas vienen del feed de Shorts; el 64 % se salta el Short y la duración media vista es de 0:18. Por eso manda el
+    gancho de los 3 primeros segundos y que el primer golpe de risa llegue antes del segundo 15 (unas 30 palabras de voz). Lo más visto son títulos «CUANDO …» con una situación
+    cotidiana reconocible. MEDIDO en los episodios publicados del formato vigente (N = 47 en YouTube, 19 en Instagram; vistas por hora):
+    - el giro y el golpe de risa son el MISMO golpe en los más vistos: 23,2 vistas/h cuando el giro es la risa frente a 7,5 cuando no (Instagram 7,1 frente a 3,2); en ningún
+      episodio de los 6 peores de Instagram coinciden;
+    - título «Cuando…»: 12,4 vistas/h frente a 2,7 en YouTube;
+    - gancho de 7 palabras de media en los 6 mejores (9 en los 6 peores) y conflicto antes de la palabra 14 (25 en los peores); un gancho que solo suelta una cifra rinde peor que
+      un gancho que acusa o pregunta («¿Quién…?»);
+    - episodios más cortos rinden más en Instagram (105 palabras de media en los mejores, 127 en los peores).
+R2. ESTRUCTURA OBLIGATORIA (el hilo; si falla una, el guion se rechaza). Antes de escribir el primer golpe, rellena "premisa_una_frase":
+    1. PREMISA EN UNA FRASE (8-35 palabras): quién quiere o le cobran qué, qué se lo impide y de qué va a tratar TODO el episodio. Es el hilo; todo lo demás cuelga de ella.
+    2. "titulo_fijo" = «CUANDO + situación cotidiana que se reconoce» con sujeto y situación (≥ 4 palabras), p. ej. «CUANDO TE COBRAN UNA SUSCRIPCIÓN QUE NADIE CONTRATÓ»; su palabra
+       clave (la cosa o el lío: «suscripción», «derrama», «carné») es la PALABRA CLAVE de todo el episodio.
+    3. SEGUNDO 0: la primera réplica tiene de 3 a 8 palabras (mejor 6-7), arranca ya en el conflicto concreto (una acusación con cifra o una pregunta de culpa, «¿Quién…?», un cobro,
+       un plazo, una cosa que ha pasado) y NUNCA empieza con saludo, «hoy…», «a ver…», «resulta que…» ni explica antes de enseñar. Se entiende sin sonido.
+    4. CADA RÉPLICA RESPONDE O ESCALA LA ANTERIOR: contesta lo que acaba de decirse, lo contradice, lo lleva un paso más allá o lo descubre; retoma una palabra de la réplica
+       anterior. Prohibida la frase ingeniosa suelta que podría estar en otro episodio y el golpe que abre otro tema. Entre dos escenas contiguas nunca se salta de tema.
+    5. PRIMER GOLPE DE RISA REAL antes de las 30 palabras de voz (escena 2, 3 o 4 como mucho): un chiste con mecanismo, no solo el gancho.
+    6. EL GIRO SALE DE LA PREMISA Y ES LA RISA MÁS FUERTE: el golpe con "giro": true lleva también "risa": true, cambia el culpable o de qué iba el lío y usa el objeto o la
+       palabra clave sembrada en el gancho o en los dos primeros golpes (dila LITERALMENTE en el giro). Nunca un giro que traiga algo que no se había visto.
+    7. EL REMATE DE NEO CIERRA ESE HILO: repite la palabra clave (o el objeto del gancho), contesta a la pregunta del gancho y deja a alguien en evidencia con el golpe al final
+       (dato en tres tiempos, corto). Sin explicar el chiste.
+    8. ÚLTIMO TERCIO SIN NOVEDADES: ningún personaje que no haya hablado antes, ningún tema, objeto ni sustantivo clave nuevo desde el giro; los golpes de después del giro
+       explotan lo ya sembrado.
+    9. TEST DEL HILO antes de responder: resume tu guion en la premisa y comprueba escena por escena que cada una la hace avanzar (responde, escala, descubre o cierra). Si una
+       escena se puede quitar sin que se note, reescríbela o quítala. Si el giro no se deduce de la premisa, reescribe el guion.
+R3. OFICIO DE CHISTE (humor para humanos, no para validadores): el que lo oiga por primera vez tiene que reírse sin saber nada de la serie.
+    - DETALLE ESPECÍFICO MEJOR QUE GENÉRICO: «cuarenta balizas a nombre de Felipe», «el carné y la taquilla», «levantó la mano para pedir un boli»; no «muchas cosas», «un problema».
+    - REGLA DE TRES CON ESCALADA: dos cosas normales y la tercera rompe o sube (20 → 30 → 50 euros; «sin techo, sin puerta, sin vergüenza»).
+    - DESPISTE (misdirection) Y GIRO: se hace creer una cosa (que el culpable es otro, que el problema es el dinero) y se destapa otra con un detalle sembrado.
+    - CALLBACK: algo dicho al principio vuelve en el remate con otro sentido (el boli, el carné, el yoga).
+    - OBSERVACIÓN COTIDIANA RECONOCIBLE: lo que cualquiera ha vivido (la baja del gimnasio, la derrama, el cobro que no contrataste); el espectador piensa «esto soy yo».
+    - NO EXPLICAR EL CHISTE: ni los personajes («es que…») ni Neo lo comentan; la palabra que hace reír va al final de la frase.
+    - REMATE CORTO: la frase de Neo acaba en el golpe; 12-20 palabras, nada después.
+    Para cada golpe y el remate, "por_que_hace_gracia" dice el mecanismo en una frase.
+    EJEMPLOS DE ESTILO (aprobados por el dueño o los más vistos; NO los copies, copia su oficio):
+{EJEMPLOS_V9}
+R4. {medidas}
+R5. GUIÑO A LA AUDIENCIA LATINOAMERICANA (orden del dueño 11/12/2026). El español de España y la jerga NO cambian. Aprox. 1 de cada 4 episodios (decidido por el código según el
+    número de capítulo, no por ti) lleva UN guiño a gente de allí o a su país, integrado en la trama o en el chiste (nunca como anuncio pegado): un saludo («un abrazo a los de
+    …»), un viaje, un primo, amigo o vecino de allí, una anécdota cotidiana. Países y pesos de la audiencia: {pesos_txt}. Esta tanda:
+{guinos}
+    Reglas del guiño: va en un golpe de la escalada (nunca en el titulo_fijo, en el remate de Neo, en el cierre ni en la pregunta final del Jambo); no rompe el hilo (el test del hilo
+    sigue mandando: el guiño sirve a la premisa o es un chiste breve dentro de ella); cariñoso y respetuoso, SIN estereotipos, burla, caricatura de acento ni jerga ajena (los
+    personajes siguen hablando español de España), sin política y CERO hechos inventados: nada sobre comidas, lugares o costumbres del país; si dudas, que sea una persona de allí
+    («mi primo de Monterrey», «una amiga de Medellín») sin afirmar nada del país. Cuando hay guiño, el guion lleva "guino_pais" con el código ISO de ese país («MX»); cuando no
+    hay guiño, NO pongas "guino_pais" y no menciones ningún país latinoamericano ni sus ciudades.
+R6. PERSONAS REALES (orden del dueño 11/12/2026): ningún personaje, voz, gesto, atrezo ni frase puede pretender ser o evocar de forma reconocible a una persona real (políticos,
+    presidentes, famosos), con nombre o sin él. Los personajes son siempre inventados o personas anónimas y cotidianas (el primo, la vecina, el del bar).
+R7. EL PADRE DE ROSA Y SU ARCO (orden del dueño 13/12/2026: «solo he visto 1 o 2 con el padre»). Aquí NO es opcional: lo decide el código por número de capítulo (hoy, todos los episodios de El Jambo lo llevan). Esta tanda:
+{padres}
+    En los capítulos CON EL PADRE: 1 réplica suya (2 si protagoniza Rosa, 3-4 si lo protagoniza él; golpes de la escalada; nunca gancho, remate ni cierre), seseo escrito solo en las suyas y,
+    ante el problema de OTRO, su «eso es del corasón» (nunca «mi corasón»: no habla de su propio corazón). Es caprichoso: compra cosas que no usa o usa tres días. Y, SOLO si el capítulo lo protagonizan Rosa o él, un momento del arco de Rosa, sin explicarlo (en los demás, Rosa solo dice lo que pide el lío del protagonista): Rosa querría ser más feliz y vivir su vida, pero su padre la coarta porque la quiere de chacha
+    y teme quedarse solo; con él al lado es valiente y suelta «¡Cómeme los huevos!», y si él se aparta se encoge. Ternura, nunca burla: el padre queda en evidencia solo con lo que
+    hace (le manda cosas, le habla por encima, ella obedece mientras presume). Que no sea un cameo: su réplica o la de Rosa tienen que formar parte del chiste del hilo. En los
+    capítulos SIN el padre, nada de él.
+R8. EPISODIO CON DUEÑO, REPARTO COMPLETO Y CONTINUIDAD (orden del dueño 14/12/2026: «los guiones siguen sin entenderse, cada personaje va a lo suyo, no hay nexo entre ellos;
+    cada episodio debe centrarse en un personaje y el resto aportan, deben salir todos pero rotar los protagonistas, deben enganchar, tener continuidad entre episodios,
+    situaciones reales de humor; hay que subir calidad»). Se SUMA a todo lo anterior; si una regla anterior choca con esta en el reparto de réplicas, manda esta.
+    El protagonista de cada capítulo lo decide el CÓDIGO (rotación fija; no lo cambies):
+{protas}
+    1. UN LÍO, UN DUEÑO: todo el episodio trata del problema concreto del protagonista (campo "lio_del_protagonista": qué le pasa o quiere y por qué es SU problema). El gancho es
+       ese problema ya en marcha (alguien le acusa, le cobra, le pilla), cada golpe lo empeora o lo destapa y el giro es SU giro: lo dice él/ella o lo nombra.
+    2. LOS DEMÁS APORTAN, NO COMPITEN: salen TODOS (rosa, felipe, sindy, jambo, padre, conchaqueton y neo hablan al menos una vez; hasta 10 réplicas en total) y el protagonista habla
+       más que cualquiera (mínimo 3 réplicas). Cada uno de los demás pone UNA pieza distinta del MISMO lío desde su carácter (campo "aporta"). Ejemplo con protagonista Felipe y lío
+       «le han endosado pagar el regalo de la comunidad»: Rosa aporta la cuenta que no sale; Sindy, que él dijo que sí sin leer; el padre, su «eso es del corasón» y el capricho que no
+       usa; Jambo, el negocio que saca de ahí; Concha, el plazo que dejó para la semana que viene; Neo, el dato que lo cierra.
+    3. NADIE SUELTA UN CHISTE QUE NO CONTESTE: cada réplica contesta, contradice o empeora la anterior y nombra a quien se dirige; las coletillas y el humor negro van DENTRO de esa
+       respuesta (Jambo pide «Dame algo, por mis hijos» a QUIEN le acaba de hablar, por algo que acaba de pasar). Prohibida la ocurrencia suelta que podría estar en otro capítulo,
+       aunque tenga gracia; prohibidas las frases que un espectador de doce años no entendería a la primera.
+    4. SITUACIÓN REAL: el lío es algo cotidiano que cualquiera ha vivido (el del "caso_real"); la risa sale de cómo reacciona cada carácter ante ESE problema, no de una frase rara.
+    5. CONTINUIDAD: este capítulo retoma en las 5 primeras réplicas UN hilo del anterior (su "avance_siguiente", o una deuda, un rencor o un objeto del RESUMEN DE CAPÍTULOS / MEMORIA
+       DE LA SERIE de arriba) y lo cuenta en "continuidad" (8-30 palabras). Si el capítulo anterior es de esta misma tanda, retoma el "avance_siguiente" que acabas de escribir.
+       El "avance_siguiente" deja colgado al protagonista del capítulo siguiente (tabla de arriba) y "memoria_nueva" siembra algo que se recordará.
+    6. EL PADRE caprichoso: cuando el protagonista es él, su capricho (algo que compró y no usa o usó tres días) ES el lío: rellena "capricho_padre" y que el objeto se oiga en las
+       réplicas; con 3-4 réplicas suyas, dos caras (predica lo contrario de lo que hace) y Rosa con él al lado."""
+
+
+def _prompt_v9_campos():
+    return {
+        "premisa_una_frase": "OBLIGATORIO (v9), 8-35 palabras: quién quiere o le cobran qué, qué se lo impide y de qué trata todo el episodio (R2.1); es el hilo",
+        "protagonista": "OBLIGATORIO (R8): el id que fija el código para este capítulo en la tabla de R8 (jambo|rosa|felipe|sindy|padre|conchaqueton)",
+        "lio_del_protagonista": "OBLIGATORIO (R8), 8-28 palabras: qué le pasa o quiere al protagonista y por qué es SU problema; todo el episodio trata de esto",
+        "aporta": {"(cada uno de los otros 6: rosa|felipe|sindy|jambo|padre|conchaqueton|neo, menos el protagonista)": "4-18 palabras: la pieza del MISMO lío que pone, desde su carácter"},
+        "continuidad": "OBLIGATORIO (R8), 8-30 palabras: qué hilo del capítulo anterior retoma (avance_siguiente, deuda, rencor u objeto) y dónde; tiene que salir en las 5 primeras réplicas",
+        "capricho_padre": "SOLO si el protagonista es el padre: 5-18 palabras, lo que ha comprado por capricho y no usa o usó tres días; el objeto se oye en las réplicas",
+        "guino_pais": "SOLO si en la lista de R5 este capítulo lleva guiño: el código ISO del país («MX»); si no, no pongas este campo",
+    }
+
+
+def _prompt(n, v9=None):
+    v9 = PROMPT_V9 if v9 is None else v9
     coletillas = _coletillas_recientes()
     memoria = _memoria(); rendimiento = _rendimiento(); noticias = _noticias(); estancias = ", ".join(sorted(ESTANCIAS))
     biblia = _biblia_para_guion()
@@ -702,8 +926,8 @@ def _prompt(n):
         "avance_siguiente": "6-14 palabras: trozo del próximo capítulo que deja con ganas (cliffhanger suave); sin la palabra moraleja",
         "origen_revelado": "6-20 palabras: el trocito del origen de un personaje que sale en este capítulo (obligatorio en los capítulos 1-6, opcional después; equipo/personajes/)",
         "caso_real": {"caso_id": "crNN de la lista de casos (opcional si usas uno nuevo)", "tipo_fuente": "p. ej. «nota de prensa de una asociación de consumidores» (sin nombres de organizaciones)", "resumen": "una frase (8-35 palabras) con la situación real, anonimizada y sin datos inventados"},
-        "pregunta_existencial": {"id": "qNNN de las libres, o vacío si inventas una nueva del mismo estilo", "tema": "tema de la pregunta", "texto": "la pregunta, entre ¿?, ≤ 25 palabras, absurda, ligera, lógica en apariencia; la dice Sindy", "respuesta_neo": "«Sin datos suficientes.» o variante, ≤ 8 palabras"},
-        "coletillas": {"jambo": "Dame algo, por mis hijos", "(opcional, máx. dos más) rosa|felipe|sindy|neo|conchaqueton": "solo si la coletilla ES el chiste de esa réplica; sale tal cual"},
+        "pregunta_final": {"id": "qNNN de las libres, o vacío si inventas una nueva", "tema": "tema de la pregunta", "texto": "la pregunta, entre ¿?, 5-14 palabras, absurda pero original, lógica en apariencia, enlazada con el tema; la dice el Jambo", "respuesta_neo": "Sin créditos de uso."},
+        "coletillas": {"jambo": "Dame algo, por mis hijos", "(opcional, máx. dos más) rosa|felipe «Lo vi en Tok Tok»|sindy|neo|conchaqueton": "solo si la coletilla ES el chiste de esa réplica; sale tal cual"},
         "gancho_favorito": "pregunta de 6-30 palabras para que cada espectador elija su personaje preferido (biblia §13)",
         "golpes_humor_negro": [{"escena": "número (desde 1) de un golpe o del remate", "frase": "la frase TAL CUAL está en esa escena", "por_que_incomoda": "lo que queda al quitarle la gracia (6-25 palabras)"}, {"escena": "otro golpe distinto", "frase": "...", "por_que_incomoda": "..."}],
         "siembra": {"palabra": "cosa u objeto del gancho o de los dos primeros golpes que vuelve en el golpe del giro"},
@@ -716,7 +940,12 @@ def _prompt(n):
         if e_.get("giro"):
             e_["risa"] = True
     bloque_v7 = _bloque_v7(cap0, n)
+    bloque_v9 = _bloque_v9(cap0, n) if v9 else ""
+    if v9:
+        esquema.update(_prompt_v9_campos())
     manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
+    # el §8 (v9) es la documentación de la mejora: lo que el modelo necesita ya va en `_bloque_v9`; así `PROMPT_V9 = False` devuelve el prompt de antes tal cual
+    manual_humor = manual_humor.split("\n## 8. v9")[0].rstrip() + "\n"
     return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
@@ -1097,7 +1326,7 @@ K) REPARTO CON IDENTIDAD Y MEMORIA (orden del dueño 27/11 noche: «los personaj
    arena en los capítulos y tienen memoria en los episodios de lo que les pasó en veces anteriores»):
    K1. QUIÉN ES CADA UNO (si una réplica la podría decir otro sin que se note, está mal escrita):
        - Rosa Melano: manda en la casa, tacaña y cursi, pone normas absurdas, se escaquea y jamás reconoce un error.
-       - Felipe Lotas: el cuñado enterado, cara de empanado; sentencia cosas falsas con seguridad total y la realidad le deja en evidencia.
+       - Felipe Lotas: el cuñado enterado, cara de empanado; sentencia cosas falsas con seguridad total y la realidad le deja en evidencia; además no sabe decir que no (a todo «sí»), le toman el pelo, su novia le grita, gases suaves y guarda cosas de la basura (P8).
        - Sindy Entes: tres dientes y cero filtros; la única que dice la verdad a la cara, con un argumento que no se puede rebatir.
        - Concha Quetón (no sale siempre): siempre tiene frío, pide plazos y favores, «Eso lo arreglamos la semana que viene».
        - Jambo Reseco, «el Pintas»: el gorrón de la calle; pide, vende algo dudoso y se sabe las trampas de todo (apartado G).
@@ -1151,14 +1380,29 @@ O) ANTES DE ESCRIBIR, MIRA QUÉ HA FUNCIONADO Y POR QUÉ (orden del dueño 27/11
 
 {bloque_v7}
 
+P2) COHERENCIA GENERAL DE LA HISTORIA Y HUMOR (orden del dueño 12/12/2026: «es importante los guiones con coherencia y humor; la historia no tiene una coherencia general»).
+   SE SUMA a todo lo anterior y no relaja nada. Antes de dar por bueno el guion, pasa esta prueba y reescribe si suspende:
+   P2.1. RESUMEN SIN «Y LUEGO»: la historia entera cabe en UNA frase causal («Felipe pide la baja del gimnasio, no puede devolver el carné porque se lo
+         alquiló al Pintas, y por eso le siguen cobrando»). Si para resumirla necesitas «y luego…», «y de repente…» o dos temas, NO hay coherencia: reescribe.
+   P2.2. UN SOLO CONFLICTO de principio a fin: el que abre el gancho. Cada réplica lo responde, lo complica o lo agrava (causa → consecuencia); ninguna
+         escena existe solo para meter un chiste suelto. Si puedes quitar una escena y la historia se entiende igual, quítala o conviértela en parte del hilo.
+   P2.3. LO SEMBRADO SE COBRA: todo dato, objeto, cifra o rencor que aparece en las 3 primeras escenas vuelve en el giro o en el remate (callback), y el giro
+         es la consecuencia lógica y absurda de algo YA dicho, nunca un hecho nuevo que cae del cielo. Los personajes se comportan según su carácter de siempre.
+   P2.4. EL HUMOR VIENE DE LA SITUACIÓN: la risa nace de lo que el personaje quiere, de lo que hace para conseguirlo y de cómo le sale mal (escalada con
+         regla de tres), no de insultos ni de frases sueltas. Un chiste que se pudiera cambiar de episodio sin tocarlo no vale.
+   P2.5. EL REMATE DE NEO CIERRA ESA MISMA HISTORIA con un dato frío y un cálculo o resumen de lo ocurrido; no abre otro tema ni explica el chiste.
+   Si no puedes escribir esa frase causal de la historia, no hay guion: reescríbelo antes de entregarlo.
+
 Q) OFICIO DE COMEDIA v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche»). MANDA SOBRE TODO LO ANTERIOR en CÓMO se escribe
 cada réplica: si una regla de arriba te obliga a meter una frase que no es un chiste (una coletilla por cumplir, una queja, un consejo), gana este
 manual. Antes de dar un guion por bueno pásale la «prueba de la risa» del punto 4. Escribe al nivel de los ejemplos «DESPUÉS» del punto 5, no los copies:
 {manual_humor}
 
+{bloque_v9}
+
 Devuelve SOLO un array JSON (sin texto fuera del JSON, sin ``` ) con {n} objetos, cada uno
 con este esquema exacto (valores de ejemplo, escríbelos tú con contenido real distinto en
-cada guion; "h" solo puede ser rosa, felipe, sindy, neo, cliente, conchaqueton o jambo; "e" solo puede ser
+cada guion; "h" solo puede ser rosa, felipe, sindy, neo, cliente, conchaqueton, jambo o padre; "e" solo puede ser
 gancho, gag, remate o cierre; entre 8 y 11 escenas, con el patrón gancho, {MIN_GAGS}-{MAX_GAGS}x gag,
 remate, cierre):
 {json.dumps(esquema, ensure_ascii=False, indent=2)}
@@ -1270,8 +1514,45 @@ def _llamar_gemini(prompt):
         return None
 
 
-def _validar(ep):
-    """Rechazo mecánico de lo que ya sabemos que Calidad tumba; no sustituye su revisión."""
+def _normalizar_escenas(escenas):
+    """Normaliza en sitio lo opcional de cada escena (emo, p, a, plano): si viene mal se corrige o se quita, nunca tumba el guion. Lo comparten el guion de El Jambo y el de «¿Sabías que?»."""
+    for e in escenas:
+        if isinstance(e, dict) and e.get("emo") not in EMOCIONES:
+            e["emo"] = "normal"   # una emoción desconocida o ausente no tumba el guion: se dice normal
+        # 27/11/2026 (planos): «p» (personajes en plano, máx 2, con quien habla) y «a» (acción) son opcionales; si vienen mal se quitan,
+        # no tumban el guion (gen_episodios.py romperia con un personaje que no existe).
+        if isinstance(e, dict) and "p" in e:
+            p_ = e.get("p")
+            if not (isinstance(p_, list) and 1 <= len(p_) <= 2 and all(x in PERSONAJES_VALIDOS for x in p_) and (not e.get("h") or e.get("h") in p_)):
+                del e["p"]
+        if isinstance(e, dict) and "a" in e:
+            a_ = e.get("a")
+            a_ = {k: v for k, v in a_.items() if k in PERSONAJES_VALIDOS and v in ACCIONES} if isinstance(a_, dict) else {}
+            if a_:
+                e["a"] = a_
+            else:
+                del e["a"]
+        if isinstance(e, dict) and "plano" in e and e.get("plano") not in ("auto", "medio", "primerplano", "general"):
+            del e["plano"]   # «plano» inválido: se quita, nunca tumba el guion
+
+
+
+def _normalizar_estancias(ep, escenas):
+    """Estancias por escena: se quitan las que no existen, repiten la actual o pasan de 2 cambios (nunca tumban el guion). Devuelve cuántos cambios quedan."""
+    cambios, actual = 0, ep.get("set")
+    for e in escenas:
+        if isinstance(e, dict) and "set" in e:
+            if e.get("set") not in ESTANCIAS or e.get("set") == actual or cambios >= 2:
+                del e["set"]
+            else:
+                cambios += 1; actual = e["set"]
+    return cambios
+
+
+def _validar(ep, final_antiguo_ok=False):
+    """Rechazo mecánico de lo que ya sabemos que Calidad tumba; no sustituye su revisión.
+    `final_antiguo_ok` (solo el rescate de guion, sobre piezas ya montadas con el final antiguo de Sindy): no rechaza `pregunta_existencial`;
+    un guion NUEVO nunca lo usa y el final antiguo se rechaza."""
     motivos = []
     if not isinstance(ep.get("slug"), str) or not ep["slug"].strip():
         motivos.append("sin slug")
@@ -1300,37 +1581,17 @@ def _validar(ep):
     if not (MIN_GAGS <= len(gags) <= MAX_GAGS):
         motivos.append(f"{len(gags)} golpes de escalada (deben ser entre {MIN_GAGS} y {MAX_GAGS})")
     voz = sum(len(str(e.get("t", "")).split()) for e in escenas)
-    if escenas and not (MIN_PALABRAS_VOZ <= voz <= MAX_PALABRAS_VOZ):
-        motivos.append(f"{voz} palabras de voz en total (deben ser entre {MIN_PALABRAS_VOZ} y {MAX_PALABRAS_VOZ} para durar 45-70 s)")
+    max_voz = MAX_PALABRAS_VOZ_V10 if ep.get("_guion_v10") else MAX_PALABRAS_VOZ
+    if escenas and not (MIN_PALABRAS_VOZ <= voz <= max_voz):
+        motivos.append(f"{voz} palabras de voz en total (deben ser entre {MIN_PALABRAS_VOZ} y {max_voz} para durar 45-70 s)")
     if escenas and not any(e.get("h") == "jambo" for e in escenas):
         motivos.append("Jambo Reseco no dice ninguna réplica (debe salir siempre, al menos un golpe suyo)")
-    for e in escenas:
-        if isinstance(e, dict) and e.get("emo") not in EMOCIONES:
-            e["emo"] = "normal"   # una emoción desconocida o ausente no tumba el guion: se dice normal
-        # 27/11/2026 (planos): «p» (personajes en plano, máx 2, con quien habla) y «a» (acción) son opcionales; si vienen mal se quitan,
-        # no tumban el guion (gen_episodios.py romperia con un personaje que no existe).
-        if isinstance(e, dict) and "p" in e:
-            p_ = e.get("p")
-            if not (isinstance(p_, list) and 1 <= len(p_) <= 2 and all(x in PERSONAJES_VALIDOS for x in p_) and (not e.get("h") or e.get("h") in p_)):
-                del e["p"]
-        if isinstance(e, dict) and "a" in e:
-            a_ = e.get("a")
-            a_ = {k: v for k, v in a_.items() if k in PERSONAJES_VALIDOS and v in ACCIONES} if isinstance(a_, dict) else {}
-            if a_:
-                e["a"] = a_
-            else:
-                del e["a"]
-        if isinstance(e, dict) and "plano" in e and e.get("plano") not in ("auto", "medio", "primerplano", "general"):
-            del e["plano"]   # «plano» inválido: se quita, nunca tumba el guion
+    _normalizar_escenas(escenas)
+    for c_ in FS.normalizar_padre(escenas):   # 10/12/2026: seseo del padre y Rosa asomando por su hombro (se corrige en sitio, nunca tumba el guion)
+        print(f"  [padre] {c_}")
     # 27/11/2026 (orden final del dueño): estancias por escena (se normalizan, nunca tumban el guion), reparto completo, sin la palabra
     # «moraleja», y Neogest Lab como mucho una vez.
-    cambios, actual = 0, ep.get("set")
-    for e in escenas:
-        if isinstance(e, dict) and "set" in e:
-            if e.get("set") not in ESTANCIAS or e.get("set") == actual or cambios >= 2:
-                del e["set"]
-            else:
-                cambios += 1; actual = e["set"]
+    cambios = _normalizar_estancias(ep, escenas)
     if cambios == 0:
         motivos.append('no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo "set" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación')
     hablan = {e.get("h") for e in escenas if isinstance(e, dict) and e.get("h")}
@@ -1386,7 +1647,9 @@ def _validar(ep):
     if not 8 <= len(str(ep.get("resumen") or "").split()) <= 35:
         motivos.append("falta «resumen»: una frase que cualquiera entienda con quién quiere qué, qué lo impide y cómo acaba (apartado I5)")
     motivos.extend(_validar_retencion(ep, escenas, gags, remate))
-    motivos.extend(_validar_v7(ep, escenas, gags, remate))   # 30/11/2026: biblia v7
+    motivos.extend(_validar_v7(ep, escenas, gags, remate, final_antiguo_ok))   # 30/11/2026: biblia v7; 10/12/2026: final nuevo
+    if HG.es_v9(ep):   # 11/12/2026: guiones v9 (gancho, hilo, giro = risa, guiño de país, personas reales); solo añade motivos
+        motivos.extend(_validar_v9(ep, escenas, gags))
     return motivos
 
 
@@ -1520,11 +1783,20 @@ def _prompt_correccion(malos):
         "ni explicar) y lleva exclamación, pregunta, cifra o puntos suspensivos; exactamente UN golpe lleva \"giro\": true, entre el 3.º y el penúltimo; "
         "nunca dos réplicas seguidas del mismo personaje; el remate de Neo repite una palabra del gancho o de la promesa y la responde;\n"
         "- el campo \"titulo_fijo\" va relleno, con 10 palabras como mucho (la situación con el colectivo, sin preguntas de producto);\n"
-        "- biblia v7: conserva y completa los campos capitulo, titulo_capitulo (≤ 6 palabras), avance_siguiente, origen_revelado, caso_real, pregunta_existencial "
-        "(texto ≤ 28 palabras entre ¿?, respuesta_neo ≤ 8 palabras que diga que no la resuelve; no repetida), coletillas (una por personaje que sale TAL CUAL en una "
+        "- biblia v7: conserva y completa los campos capitulo, titulo_capitulo (≤ 6 palabras), avance_siguiente, origen_revelado, caso_real, pregunta_final "
+        "(el final nuevo: texto de 5-14 palabras entre ¿? que dice el Jambo, original y no repetida; respuesta_neo EXACTAMENTE «Sin créditos de uso.»; el final antiguo de Sindy ya no vale), "
+        "el padre de Rosa como mucho 2 réplicas (3-4 si protagoniza), con seseo escrito solo en las suyas y sin «mi corasón», y ninguna réplica habla de la cabra, coletillas (una por personaje que sale TAL CUAL en una "
         "réplica suya; Jambo: «Dame algo, por mis hijos»; nunca la coletilla antigua de los duros), gancho_favorito, golpes_humor_negro (≥ 2, con la frase tal cual), siembra, "
         "por_que_hace_gracia en cada golpe y en el remate (5-25 palabras, sin depender de otros capítulos) y «risa»: true en 1-3 golpes de gracia (nunca «risas»);\n"
-        "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n\n"
+        "- el remate lo dice \"neo\"; no cambies \"set\", \"slug\" ni los nombres de personaje (\"h\").\n"
+        "- v9 (gancho e hilo): \"premisa_una_frase\" (8-35 palabras) va rellena; \"titulo_fijo\" = «CUANDO + situación» (≥ 4 palabras); la primera réplica tiene 3-8 palabras, arranca ya en el conflicto concreto y no saluda; "
+        "cada réplica responde o escala la anterior; hay un golpe de risa real (risa:true o humor negro) antes de las 36 palabras de voz; el golpe del giro lleva \"giro\": true Y \"risa\": true y usa la palabra clave "
+        "de la premisa; el remate de Neo repite esa palabra clave; ningún personaje ni tema nuevo en el último tercio; el guiño de país solo si la lista de la tanda lo pide, con \"guino_pais\" (ISO) y sin estereotipos "
+        "ni hechos sobre el país; ninguna persona real, con nombre o por rasgo reconocible; los motivos que empiezan por GANCHO, HILO, GUIÑO o PERSONA REAL se arreglan sin romper nada más.\n"
+        "- v10 (14/12/2026, solo si el guion trae \"_guion_v10\": true): \"protagonista\" lo fija el código y todo el episodio gira en su lío (\"lio_del_protagonista\"); salen TODOS (rosa, felipe, sindy, jambo, padre, "
+        "conchaqueton y neo, ≥ 1 réplica cada uno) y el protagonista habla ≥ 3 veces y más que ninguno (el padre, si es el protagonista, puede tener 3-4 réplicas); \"aporta\" lleva una pieza del mismo lío por cada uno de los "
+        "demás; \"continuidad\" retoma un hilo del capítulo anterior que se oye en las 5 primeras réplicas; \"avance_siguiente\" nombra al protagonista del capítulo siguiente; el padre nunca dice «mi corasón», dice "
+        "«eso es del corasón» ante el problema de otro; los motivos que empiezan por PROTAGONISTA o CONTINUIDAD se arreglan sin romper nada más.\n\n"
         "Guiones rechazados:\n" + json.dumps(casos, ensure_ascii=False, indent=1)
     )
 
@@ -1545,8 +1817,233 @@ def _generado_ts(ruta):
         return time.time()
 
 
-def main():
-    n = int(sys.argv[1]) if len(sys.argv) > 1 else N_POR_DEFECTO
+# ---------------------------------------------------------------------------------------------------------------------
+# Formato «¿Sabías que?» (10/12/2026, equipo/serie_jambo.md §19; piloto cola/903_piloto_c_sabias_que_chicles).
+# CERO INVENCIÓN: el modelo solo escribe el guion alrededor de un hecho del banco verificado (equipo/sabias_que_hechos.json,
+# con ≥ 2 fuentes y fecha de verificación). Sin hecho libre no se pide nada y no sale pieza. Las fuentes las copia el código.
+# ---------------------------------------------------------------------------------------------------------------------
+HECHOS = FS.HECHOS_SABIAS_QUE
+MAX_EN_ESPERA_SABIAS = 2
+
+
+def _hechos_libres():
+    return FS.hechos_libres(FS.cargar_hechos(HECHOS))
+
+
+def _marcar_hecho_usado(hecho_id, nombre):
+    """El hecho queda marcado como usado en el banco (no se repite)."""
+    try:
+        with open(HECHOS, encoding="utf-8") as f:
+            d = json.load(f)
+        for h in d.get("hechos", []):
+            if isinstance(h, dict) and h.get("id") == hecho_id:
+                h["usado_en"] = nombre
+        with open(HECHOS, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    except Exception as e:
+        print(f"No se pudo marcar el hecho {hecho_id} como usado: {e}")
+
+
+def _titulos_usados():
+    return {_norm(g.get("titulo_fijo")) for g in _guiones_existentes() if g.get("titulo_fijo")}
+
+
+def _prompt_sabias_que(hecho):
+    pilotos = {
+        "slug": "chicles_codigo_barras", "set": "salon3d", "hora": 19,
+        "titulo_fijo": "EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE",
+        "moraleja": "Lo que no se registra, no se cobra.",
+        "titular_post": "¿Sabías que el primer código de barras que se escaneó fue en unos chicles?",
+        "resumen": "Neo cuenta que el primer producto escaneado fue un paquete de chicles y Felipe descubre que su nómina no tiene código.",
+        "hecho_id": "(el id del hecho que te doy)",
+        "pregunta_final": {"jambo": "Si me trago un código de barras, ¿me cobran al salir?", "neo": "Sin créditos de uso."},
+        "escenas": [
+            {"e": "gancho", "h": "sindy", "t": "¿Sabías que unos chicles cambiaron las tiendas?", "p": ["sindy", "felipe"], "emo": "grita", "risa": False},
+            {"e": "gag", "h": "felipe", "t": "Los inventó mi primo. Lo vi en Tok Tok.", "p": ["felipe", "sindy"], "emo": "chulea", "risa": False},
+            {"e": "gag", "h": "neo", "t": "Dato: (año, lugar, cifra: SOLO del dato verificado).", "p": ["neo", "sindy"], "emo": "seco", "risa": False},
+            {"e": "gag", "h": "felipe", "t": "(reacción con el humor de bar de Felipe)", "p": ["felipe", "sindy"], "emo": "sorpresa", "risa": True},
+            {"e": "remate", "h": "neo", "t": "(cierra el dato, sin cifras nuevas)", "p": ["neo", "felipe"], "emo": "seco", "risa": False},
+            {"e": "cierre", "h": "neo", "t": "(la moraleja de bar, igual que el campo moraleja)", "p": ["neo", "felipe"], "emo": "normal", "risa": False},
+        ],
+    }
+    return f"""Eres el guionista de «El Jambo que sabe», serie de humor vertical de Neogest Lab (español de España, tono cercano, humor de bar sin cara).
+Escribe UN guion del formato «¿SABÍAS QUE?»: Neo (la IA fría) da UN dato verificado y la familia reacciona. Devuelve SOLO un objeto JSON, sin texto alrededor.
+
+HECHO VERIFICADO (el ÚNICO dato que existe; no añadas ni cambies ninguna cifra, fecha, lugar ni nombre):
+id: {hecho.get('id')}
+dato: {hecho.get('dato')}
+fuentes (las copia el código; tú no las escribes): {'; '.join(str(f) for f in hecho.get('fuentes') or [])}
+cifras que Neo puede decir (las del dato): {', '.join(sorted(FS.cifras_permitidas(hecho))) or '(ninguna)'}
+
+REGLAS (las comprueba un validador mecánico; lo que no cumpla vuelve rechazado):
+1. Gancho (primera escena, "e":"gancho"): empieza por «¿Sabías que…?» y tiene {FS.SABIAS_MAX_GANCHO} palabras como máximo; lo dice Sindy, Felipe o Rosa, nunca Neo.
+2. Neo da el dato en una réplica que empieza por «Dato:» y SOLO con cifras del hecho verificado. Las cifras van escritas con letra («mil novecientos setenta y cuatro»), porque la voz las lee así. Si el dato no trae un número, Neo no inventa ninguno.
+3. Felipe reacciona y dice una vez su coletilla «Lo vi en Tok Tok» (en broma, afirmando una tontería). Sindy reacciona con ironía de bar. Rosa, Concha (mujer) y el padre de Rosa pueden salir, sin protagonismo.
+4. Entre {FS.SABIAS_MIN_VOZ} y {FS.SABIAS_MAX_VOZ} palabras de voz sumando las escenas del cuerpo; ninguna réplica de más de 20 palabras (mejor 6-14). Estilos: un gancho, varios "gag", UN "remate" de Neo y el "cierre" al final con la moraleja de bar (6-9 palabras, sin la palabra «moraleja»).
+5. Entre 1 y 3 golpes con "risa": true. Cada escena lleva "emo" (grita, enfado, sorpresa, ironia, chulea, cansado, susurra, miedo, llora, rie, seco, pregunta, normal) y "p" (1-2 personajes en plano, con el que habla).
+6. FINAL: "pregunta_final": {{"jambo": pregunta absurda pero original de {FS.MIN_PALABRAS_PREGUNTA_FINAL}-{FS.MAX_PALABRAS_PREGUNTA_FINAL} palabras entre ¿? sobre el tema del dato, sin política, religión, enfermedades ni muertes, "neo": EXACTAMENTE «{FS.FRASE_NEO_FINAL}»}}. No escribas las escenas del final: las añade el código.
+7. Nadie dice «Jambo». Nadie habla de la cabra. Si sale el padre de Rosa: 1 réplica (más solo si protagoniza), con seseo escrito solo en las suyas, y ante el problema de otro dice «eso es del corasón» (nunca «mi corasón»). Sin palabras que la voz dice mal: {', '.join(PALABRAS_DIFICILES) or '(ninguna)'}.
+8. No inventes nada fuera del hecho: nada de «según estudios», porcentajes, años ni nombres que no estén en el dato. El humor sale de la reacción, no de datos nuevos.
+9. GANCHO Y HILO (v9, 11/12/2026; se suman a lo anterior): el «¿Sabías que…?» abre ya con el dato más sorprendente dicho en pocas palabras (nada de preámbulo) y el título fijo anuncia la cosa («EL PRIMER CÓDIGO DE BARRAS ESCANEADO FUE UN CHICLE»). Cada réplica responde o escala la anterior (el dato → la reacción → un escalón más absurdo y cotidiano → el remate); el remate de Neo vuelve a una palabra del gancho o del título y cierra ESE hilo, sin temas nuevos. HUMOR: un detalle específico mejor que uno genérico, una comparación imposible o un callback que nace de la reacción de Felipe o Sindy (en el piloto: la nómina que el láser no encuentra); no expliques el chiste y deja el remate corto. Sin guiño de país (eso es solo de los episodios de El Jambo) y ninguna persona real, con nombre o por rasgo reconocible.
+10. Campos: slug (2-4 palabras con guiones bajos), set (uno de: {', '.join(sorted(ESTANCIAS))}), hora (0-23), titulo_fijo (≤ 10 palabras, MAYÚSCULAS, el dato en grande), moraleja (6-9 palabras), titular_post («¿Sabías que …?» entero, ≤ 22 palabras, acaba en ?), resumen (1 frase), hecho_id ("{hecho.get('id')}"), pregunta_final, escenas. No pongas "formato", "casa_pos" ni "_fuentes": los pone el código.
+
+EJEMPLO DE FORMA (piloto aprobado por el dueño, otro tema; no copies sus frases):
+{json.dumps(pilotos, ensure_ascii=False, indent=1)}
+"""
+
+
+def _validar_hilo_sabias_que(ep, escenas):
+    """v9 (11/12/2026), solo añade: el remate de Neo cierra el hilo (comparte una palabra con el gancho, el título o el golpe anterior), no hay guiño de país
+    (es solo de El Jambo) y nadie evoca a una persona real."""
+    m = []
+    remate = next((e for e in escenas if e.get("e") == "remate"), None)
+    if remate is not None and escenas:
+        i = escenas.index(remate)
+        base = HG.raices(escenas[0].get("t")) | HG.raices(ep.get("titulo_fijo")) | (HG.raices(escenas[i - 1].get("t")) if i > 0 else set())
+        if base and not base & HG.raices(remate.get("t")):
+            m.append("HILO: el remate de Neo no recoge ninguna palabra del gancho, del título ni del golpe anterior: tiene que cerrar el hilo del dato")
+    if ep.get("guino_pais"):
+        m.append("GUIÑO: el «¿Sabías que?» no lleva guiño de país (solo los episodios de El Jambo): quita guino_pais")
+    m.extend(GP.comprobar_personas_reales(ep))
+    return m
+
+
+def _validar_sabias_que(ep, hecho):
+    """Validación del guion «¿Sabías que?» recién generado: normaliza lo opcional y aplica FS.validar_sabias_que + reglas de voz de la serie."""
+    if not isinstance(ep, dict):
+        return ["no es un objeto JSON"]
+    motivos = []
+    if not isinstance(ep.get("slug"), str) or not ep["slug"].strip():
+        motivos.append("sin slug")
+    escenas = ep.get("escenas") if isinstance(ep.get("escenas"), list) else []
+    escenas = [e for e in escenas if isinstance(e, dict)]
+    ep["escenas"] = escenas
+    if ep.get("set") not in ESTANCIAS:
+        ep["set"] = "salon3d"
+    if not isinstance(ep.get("hora"), int) or isinstance(ep.get("hora"), bool) or not 0 <= ep["hora"] <= 23:
+        ep["hora"] = 19
+    _normalizar_escenas(escenas)
+    _normalizar_estancias(ep, escenas)
+    FS.normalizar_padre(escenas)
+    for e in escenas:
+        tl = str(e.get("t", "")).lower()
+        for w in PALABRAS_DIFICILES:
+            if re.search(r"(?<![a-záéíóúñ])" + re.escape(w) + r"(?![a-záéíóúñ])", tl):
+                motivos.append(f"palabra que la voz dice mal: «{w}» (equipo/voz_palabras_dificiles.json): cámbiala")
+        if e.get("h") and re.search(r"\bjambo\b", str(e.get("t", "")), re.I):
+            motivos.append("una réplica dice «Jambo»: nadie pronuncia ese nombre")
+    motivos.extend(FS.validar_sabias_que(ep, hecho, _titulos_usados()))
+    motivos.extend(_validar_hilo_sabias_que(ep, escenas))   # 11/12/2026 (v9): hilo y personas reales; solo añade
+    pf = FS.final_de(ep)
+    if pf and _norm(pf["texto"]) in _preguntas_usadas():
+        motivos.append(f"pregunta_final repetida: {pf['texto']!r}")
+    return list(dict.fromkeys(motivos))
+
+
+def _prompt_correccion_sabias_que(hecho, ep, motivos):
+    return (_prompt_sabias_que(hecho) + "\nTU ANTERIOR INTENTO FUE RECHAZADO. Devuelve el MISMO guion corregido (solo el objeto JSON), arreglando exactamente estos motivos y sin romper el resto:\n- "
+            + "\n- ".join(motivos) + "\n\nGuion rechazado:\n" + json.dumps(ep, ensure_ascii=False, indent=1))
+
+
+def _sabias_de_hoy():
+    """Nombre del guion «¿Sabías que?» ya generado hoy (en pendientes/ o en la carpeta hermana a la que pasa al montarse o descartarse), o None.
+    El Reloj lanza al Guionista varias veces al día: el formato es de 1 al día, así que las demás pasadas no piden nada ni gastan API."""
+    hoy = datetime.date.today().isoformat()
+    base = os.path.dirname(PENDIENTES)
+    for carpeta in [PENDIENTES] + sorted(glob.glob(os.path.join(base, "*", ""))):
+        for f in sorted(glob.glob(os.path.join(carpeta, f"{hoy}_sabias_que_*.json"))):
+            return os.path.basename(f)
+    return None
+
+
+def _anotar_tablon_una_vez_al_dia(linea):
+    """Añade la línea al tablón salvo que hoy ya haya otra igual (menos la hora): las pasadas repetidas del día no llenan el tablón."""
+    marca = linea.split(" UTC · ", 1)[-1]
+    hoy = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    try:
+        previas = [l for l in open(TABLON, encoding="utf-8").read().splitlines()[-40:] if l.startswith(hoy) and marca in l]
+    except OSError:
+        previas = []
+    if not previas:
+        with open(TABLON, "a", encoding="utf-8") as f:
+            f.write(linea + "\n")
+    print(linea)
+
+
+def generar_sabias_que(llamar=None):
+    """Pide a Gemini UN guion «¿Sabías que?» sobre un hecho verificado libre y lo deja en pendientes/ con formato:"sabias_que".
+    Como máximo 1 al día (el workflow del Guionista lo intenta en cada pasada) y solo con hecho verificado libre: sin él, o si hoy ya hay uno, no se
+    pide nada ni se gasta API (cero invención). `llamar` = función(prompt)->JSON (los tests pasan un falso)."""
+    llamar = llamar or _llamar_gemini
+    ya = _sabias_de_hoy()
+    if ya:
+        print(f"Hoy ya hay un guion «¿Sabías que?» ({ya}): formato de 1 al día, no se pide otro ni se gasta API.")
+        return 0
+    libres = _hechos_libres()
+    if not libres:
+        linea = (f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · Guionista Gemini · formato ¿Sabías que?: no hay hechos verificados libres en "
+                 "equipo/sabias_que_hechos.json: no se genera pieza (cero invención); el hueco de las 11:30 lo cubre el siguiente Jambo aprobado")
+        _anotar_tablon_una_vez_al_dia(linea)
+        return 0
+    os.makedirs(PENDIENTES, exist_ok=True)
+    esperando = [f for f in os.listdir(PENDIENTES) if f.endswith(".json") and "sabias_que" in f]
+    if len(esperando) >= MAX_EN_ESPERA_SABIAS:
+        print(f"Ya hay {len(esperando)} guiones «¿Sabías que?» en pendientes/ (tope {MAX_EN_ESPERA_SABIAS}): no se pide ninguno.")
+        return 0
+    hecho = libres[0]
+    ep, motivos = None, []
+    prompt = _prompt_sabias_que(hecho)
+    for ronda in range(RONDAS_CORRECCION + 1):
+        r = llamar(prompt)
+        if isinstance(r, list):
+            r = r[0] if r else None
+        if r is None:
+            print("Gemini no devolvió guion «¿Sabías que?»: no se genera pieza.")
+            return 0
+        ep = r
+        motivos = _validar_sabias_que(ep, hecho)
+        if not motivos:
+            break
+        print(f"«¿Sabías que?» rechazado en la ronda {ronda}: {'; '.join(motivos)[:400]}")
+        prompt = _prompt_correccion_sabias_que(hecho, ep, motivos)
+    if motivos:
+        linea = (f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · Guionista Gemini · formato ¿Sabías que? sobre {hecho.get('id')}: "
+                 f"rechazado por el validador tras {RONDAS_CORRECCION + 1} intentos ({'; '.join(motivos)[:300]})")
+        with open(TABLON, "a", encoding="utf-8") as f:
+            f.write(linea + "\n")
+        print(linea)
+        return 0
+    FS.aplicar_formato_sabias_que(ep, hecho)
+    slug = re.sub(r"[^a-z0-9_]+", "_", str(ep.get("slug") or "").lower()).strip("_") or "dato"
+    nombre = f"{datetime.date.today().isoformat()}_sabias_que_{slug}.json"
+    ep["fuente"] = "gemini"
+    ep["generado"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    with open(os.path.join(PENDIENTES, nombre), "w", encoding="utf-8") as f:
+        json.dump(ep, f, ensure_ascii=False, indent=2)
+    _marcar_pregunta(ep, nombre[:-5])
+    _marcar_hecho_usado(hecho["id"], nombre[:-5])
+    linea = (f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC · Guionista Gemini · formato ¿Sabías que? sobre {hecho['id']}: "
+             f"1 guion en equipo/guiones_gemini/pendientes/{nombre}")
+    with open(TABLON, "a", encoding="utf-8") as f:
+        f.write(linea + "\n")
+    print(linea)
+    return 0
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    formato = None
+    if "--formato" in argv:
+        i = argv.index("--formato")
+        formato = argv[i + 1] if i + 1 < len(argv) else ""
+        del argv[i:i + 2]
+    if formato:
+        if formato != FS.FORMATO_SABIAS_QUE:
+            print(f"Formato desconocido: {formato!r} (el único formato alternativo es «{FS.FORMATO_SABIAS_QUE}»)")
+            return 2
+        return generar_sabias_que()
+    n = int(argv[0]) if argv and argv[0].isdigit() else N_POR_DEFECTO
     os.makedirs(PENDIENTES, exist_ok=True)
 
     # 23/11/2026: el Reloj lanza al Guionista 4 veces al día (antes 2) para que una pasada fallida por cuota o
@@ -1616,6 +2113,10 @@ def main():
             if not isinstance(ep, dict):
                 rechazados.append((f"#{i}", ["no es un objeto JSON"]))
                 continue
+            if PROMPT_V9:
+                ep["_guion_v9"] = True   # lo pone el código (no el modelo): activa las comprobaciones de gancho, hilo y guiño
+                if PR.PROTAGONISTA_ACTIVO:
+                    ep["_guion_v10"] = True   # 14/12/2026: activa protagonista rotatorio, todos en escena y continuidad
             motivos = _validar(ep)
             if motivos:
                 malos.append((ep, motivos))

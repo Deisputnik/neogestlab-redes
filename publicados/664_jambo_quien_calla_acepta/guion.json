@@ -1,0 +1,206 @@
+{
+  "slug": "quien-calla-acepta",
+  "set": "portal",
+  "hora": 18,
+  "protagonista": "jambo",
+  "capitulo": 205,
+  "titulo_capitulo": "Quien calla acepta",
+  "noticia": {
+    "titular": "Los operadores suben precios en enero. Diciembre es el mes clave para no pagar más en 2027",
+    "pais": "ES",
+    "fecha": "2026-12-08",
+    "fuente": "Xataka",
+    "url": "https://xataka.com/telecomunicaciones/movistar-vodafone-orange-suben-precios-2027-este-mes-crucial-para-no-pagar-enero",
+    "dato": "3,2 %"
+  },
+  "titulo_fijo": "CUANDO TE SUBEN LA TARIFA Y CALLARSE ES ACEPTAR",
+  "juego": "El Inspector impone que quien no contesta a la subida de la cuota la acepta, y el silencio se usa para cargar cosas nuevas hasta que el Nene se lo aplica a él.",
+  "premisa_una_frase": "Todos hemos recibido una carta de subida en la que si no contestas se da por aceptada.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "La norma de que callar es aceptar se vuelve contra el que la impone cuando él no contesta.",
+  "resumen": "El Inspector sube la cuota del portal y da por aceptado a quien calla, derramas incluidas; el Nene, que escribe cartas, le recuerda que no contestó a su baja, y por su propia norma la ha aceptado.",
+  "por_que_funcionara": "La subida de tarifas en enero es noticia y todo el mundo conoce la carta en la que callar es aceptar.",
+  "giro": "El Nene mandó carta de baja y el Inspector no contestó: por su propia norma, la acepta.",
+  "moraleja": "Quien calla acepta: contesta antes de enero.",
+  "remates_descartados": [
+    "Pues acepte que el portal es mío, administrador.",
+    "Mi silencio le cuesta cinco euros la hora.",
+    "Callo desde 2019: me debe siete años de silencio.",
+    "Acepto la subida, pero paga usted mi parte."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
+      "p": [
+        "inspector"
+      ],
+      "plano": "medio",
+      "v": "Normativa, caballero: la cuota sube en enero. Quien no conteste, acepta.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
+      "por_que_hace_gracia": "Siembra la regla: callar es aceptar; todos nos vemos en él.",
+      "v": "¡Yo no he dicho que sí, hostia! ¡Solo estoy callado!",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "risa": true,
+      "t": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
+      "por_que_hace_gracia": "Primera subida: el silencio sirve para colarte cargos nuevos.",
+      "v": "Callado, aceptado. Y la derrama del ascensor, que tampoco protestó.",
+      "p": [
+        "inspector"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "set": "salon3d",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+      "por_que_hace_gracia": "El absurdo evidente de la derrama; el padre pide ayuda al Nene.",
+      "v": "¡Aquí no hay assensor, coño! ¡Nene, di algo tú!",
+      "risa": false,
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Yo no hablo, nene. Yo escribo cartas, joder.",
+      "por_que_hace_gracia": "Siembra el giro sin que se note: parece una tontería.",
+      "v": "Yo no hablo, nene. Yo escribo cartas, joder.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
+      "por_que_hace_gracia": "Segunda subida: la regla llega hasta el pasado y descarta las cartas.",
+      "v": "Cartas no cuentan. Silencio sí: aceptado, incluido 2019.",
+      "risa": false,
+      "p": [
+        "inspector"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
+      "por_que_hace_gracia": "Giro: la carta que parecía una tontería era una baja a tiempo.",
+      "v": "¡Qué pasa, loco! El uno de diciembre le mandé carta de baja. ¿Contestó?",
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "plano": "primerplano",
+      "t": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
+      "por_que_hace_gracia": "Inversión: el Nene usa contra el Inspector su propia frase de gancho.",
+      "v": "¿Silencio? Quien calla, acepta: baja aceptada, sin penalización. Normativa, caballero.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica fría.",
+      "v": "Dato: una operadora sube sus tarifas un 3,2 % de media en enero. Callar es aceptar.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más.",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que el plátano es una baya y la fresa no?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "_fuente": "claude",
+  "_generado": "2026-12-20T07:48:41Z"
+}

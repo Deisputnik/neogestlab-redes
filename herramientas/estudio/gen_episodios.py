@@ -45,6 +45,8 @@ if REPARTO_ELEVEN:
     import reparto_eleven as RE
     RE_CFG = RE.config()
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
 # episodios (presentes y futuros) pasan a usarla automáticamente; hasta entonces None = set
@@ -64,7 +66,7 @@ PLANOS = ("medio", "primerplano", "general")   # valores válidos del campo opci
 # además de la etiqueta en pantalla al entrar cada personaje, que a veces pasa desapercibida,
 # el reparto completo se repite siempre al final como créditos de cine).
 NOMBRES = {"rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes", "neo": "Neo",
-           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco"}
+           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector"}
 
 # ---------------------------------------------------------------------------------------------------------
 # EXPRESIVIDAD DE VOZ v6 (23/11/2026, orden del dueño: «haz que mejoren las expresiones de voz»).
@@ -270,6 +272,12 @@ def creditos(elenco):
 async def main():
     global ELEVEN_CHARS
     for ep in EPS:
+        FS.normalizar_padre(ep["escenas"])   # 10/12/2026: idempotente; montar_episodio.py ya lo aplica al montar (las piezas viejas no tienen padre)
+        if ep.get("sin_casa"):   # 19/12/2026: formato sketch: cuando habla Rosa se la ve (no asoma tapada por el padre)
+            for _e in ep["escenas"]:
+                if isinstance(_e, dict) and _e.get("h") == "rosa":
+                    _e.pop("cast", None)
+        FS.cabra_auto(ep["slug"], ep["escenas"])   # 10/12/2026: la cabra cruza sola (1-3 veces, determinista por id); idempotente y sin tocar los pilotos, que ya traen la suya
         n = ep["slug"][:3]; bg = {"type": "set", "set": ep["set"], "hour": ep["hora"], "night": ep["hora"] >= 21}; scenes = []
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
@@ -305,7 +313,9 @@ async def main():
                     words = await tts(e["v"], e["h"], path, accion, e.get("emo")); dur = (words[-1]["e"] if words else 1.0) + 0.05
                 voice = {"text": e["v"], "provider": "edge", "speaker": e["h"] or "narrador", "url": path, "duration": dur, "words": words, "offset": 0.05, "tail": 0.12}
             if e["e"] == "cierre":
-                cierre_cast = [{"who": "felipe", "x": 0.3, "expr": "cansado"}, {"who": "neo", "x": 0.72, "expr": "feliz"}]
+                _hab = [x.get("h") for x in ep["escenas"] if x.get("h") not in (None, "neo") and x.get("e") != "pregunta"]   # 19/12/2026: el cierre con el protagonista del capítulo (antes Felipe fijo, aunque no saliera)
+                _prota = max(set(_hab), key=_hab.count) if _hab else "felipe"
+                cierre_cast = [{"who": _prota, "x": 0.3, "expr": "cansado"}, {"who": "neo", "x": 0.72, "expr": "feliz"}]
                 for cc in cierre_cast:
                     if cc["who"] not in vistos: cc["intro"] = True; vistos[cc["who"]] = True
                 scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, "characters": cierre_cast, "shot": "general", "voice": voice,
@@ -360,8 +370,8 @@ async def main():
                 if isinstance(a_, dict) and "f0" in a_: c_["anim"] = {"t0": round(0.05 + a_["f0"] * dur, 2), "t1": round(0.05 + a_["f1"] * dur, 2), "x1": a_["x1"]}
             if isinstance(e.get("cabra"), dict):   # 10/12/2026: la cabra cruza el fondo (engine.js drawStage); solo imagen, sin voz ni subtítulo. f0/f1 = fracciones de la escena
                 cb = e["cabra"]; d_ = sc["duration"]
-                dur_ = min(1.5, (cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_)   # 10/12/2026: la cabra cruza rápido (≤1,5 s)
-                sc["cabra"] = {"t0": round(cb.get("f0", 0.04) * d_ + max(0.0, ((cb.get("f1", 0.96) - cb.get("f0", 0.04)) * d_ - dur_) / 2), 2), "dur": round(dur_, 2), "dir": cb.get("dir", 1)}
+                t0_, dur_ = FS.cabra_tiempos(cb, d_)   # 11/12/2026: pase fugaz de FS.CABRA_DUR (0,5 s; antes ≤ 1,5 s), centrado en la ventana f0-f1
+                sc["cabra"] = {"t0": t0_, "dur": dur_, "dir": cb.get("dir", 1)}
                 if cb.get("adorno"): sc["cabra"]["adorno"] = cb["adorno"]
             scenes.append(sc); tipo[sc["id"]] = e["e"]
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
@@ -369,16 +379,23 @@ async def main():
         # 27/11/2026 noche (orden del dueño, datos de Instagram: con la casa al abrir se va el 57-100 % en los primeros segundos;
         # abriendo en el lío, el 22-30 %): APERTURA EN FRÍO. La primera escena es la del gancho con el título fijo encima desde el
         # fotograma 0; la casa por fuera va DESPUÉS, sin texto, como cabecera de comedia americana. Ya no hay plano de casa al cierre.
+        if ep.get("sin_casa") and ep.get("moraleja") and not any(tipo.get(sc["id"]) == "cierre" for sc in scenes):   # 19/12/2026: sketch sin cierre hablado: la moraleja, solo rótulo sobre el remate
+            _rem = ([sc for sc in scenes if tipo.get(sc["id"]) == "moraleja"] or [sc for sc in scenes if tipo.get(sc["id"]) == "remate"])[-1:]   # 19/12/2026: rótulo sobre la moraleja de Neo
+            for sc in _rem:
+                sc.setdefault("texts", []).append({"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "start": 0.8, "y": 0.12})
+                sc["duration"] = sc.get("duration", 2) + 0.8
         titulo = ep.get("titulo_fijo") or ep.get("gancho_casa")   # sin título no se pinta el viejo «Esta casa del barrio tiene truco» (derogado)
         if scenes:
             scenes[0]["transition"] = "none"
             if titulo:
                 scenes[0].setdefault("texts", []).insert(0, {"id": uid(), "text": titulo, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.18, "inmediato": True})   # inmediato: legible ya en el fotograma 0 (segundo cero)
+            if ep.get("noticia_titular"):   # 19/12/2026 (orden del dueño: que se entienda de qué va desde el segundo cero): el titular real de la noticia
+                scenes[0].setdefault("texts", []).append({"id": uid(), "text": "NOTICIA: " + str(ep["noticia_titular"]), "style": "badge", "anim": "pop", "start": 0.0, "y": 0.37, "inmediato": True, "maxWidth": 0.8})
             # 04/12/2026 (datos de Instagram/TikTok: el tiempo medio visto se clava en ~6 s en todos los episodios, justo cuando acaba el plano
             # mudo de la casa que entraba a los 3,5 s): la casa por fuera (con el título del capítulo, engine.js chapterOf) va DESPUÉS del
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
             pos = int(ep.get("casa_pos", 2)) if len(scenes) > int(ep.get("casa_pos", 2)) else 1   # 10/12/2026: "casa_pos": 1 = la casa justo tras el primer golpe (¿Sabías que?)
-            if not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 10/12/2026: incluye la posición de inserción (antes con el cambio de estancia en ese punto salían DOS planos de casa seguidos)
+            if not ep.get("sin_casa") and not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 19/12/2026: "sin_casa" (formato sketch) = sin plano de casa a mitad; 10/12/2026: incluye la posición de inserción
                 scenes.insert(pos, bookend(dur=ep.get("casa_dur")))
         else:
             scenes.insert(0, bookend(hook=True, texto=titulo))

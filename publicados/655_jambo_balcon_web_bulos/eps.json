@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "655_jambo_balcon_web_bulos",
+    "set": "portal",
+    "hora": 19,
+    "moraleja": "Quien acusa a gritos, suele tener la foto.",
+    "titulo_fijo": "CUANDO TU BALCÓN SALE EN UNA WEB DE BULOS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¡Mi foto del balcón, colgada en internet!",
+        "t": "¡Mi foto del balcón, colgada en internet!",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "grita",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Lo vi en Tok Tok: quien más grita, la subió.",
+        "t": "Lo vi en Tok Tok: quien más grita, la subió.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Ha sido el Nene, que vende hasta a su madre!",
+        "t": "¡Ha sido el Nene, que vende hasta a su madre!",
+        "p": [
+          "sindy",
+          "jambo"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Lo vi todo. Págame y hablo. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Lo vi todo. Págame y hablo. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¿Qué pasa, nene? Eso es del corasón. Dos euros por el chivataso.",
+        "t": "¿Qué pasa, nene? Eso es del corasón. Dos euros por el chivataso.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Yo no salgo: esto parece Buenos Aires en julio. ¿Verdad, Ramón?",
+        "t": "Yo no salgo: esto parece Buenos Aires en julio. ¿Verdad, Ramón?",
+        "p": [
+          "conchaqueton",
+          "sindy"
+        ],
+        "emo": "normal",
+        "set": "salon3d",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Papá, en el cristal sale la bolsa de pipas de Sindy.",
+        "t": "Papá, en el cristal sale la bolsa de pipas de Sindy.",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.63,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Vale… la foto la hice yo. Para… nadie.",
+        "t": "Vale… la foto la hice yo. Para… nadie.",
+        "p": [
+          "sindy",
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Sé para quién. Callarme, cinco euros. Dame algo, por mis hijos.",
+        "t": "¡Qué pasa, loco! Sé para quién. Callarme, cinco euros. Dame algo, por mis hijos.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Dato: la foto del balcón salió del móvil de Sindy.",
+        "t": "Dato: la foto del balcón salió del móvil de Sindy.",
+        "p": [
+          "neo",
+          "sindy"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien acusa a gritos, suele tener la foto.",
+        "t": "Quien acusa a gritos, suele tener la foto.",
+        "p": [
+          "neo"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si cuento todas las pipas, ya soy contable?",
+        "t": "¿Si cuento todas las pipas, ya soy contable?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "capitulo": 197,
+    "titulo_capitulo": "El reflejo de las pipas"
+  }
+]

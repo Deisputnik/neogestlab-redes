@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Episodio sólido: técnica correcta (1080x1920, 56.17s, -14.15 LUFS, pico -1.26dB, sin silencios), apertura en frío con gancho de dinero/culpa real (\"¿Cuánto me debes por el armario, Felipe?\"), marca e isotipo 2026 correctos en todos los fotogramas y tarjeta de cierre vigente sin plano de casa. Dos risas claras con mecanismo reconocible, giro que cambia el culpable (Felipe paga a Rosa por dormir en el armario), remate de Neo en tres tiempos que deja a Rosa en evidencia con dato concreto, y enseñanza de refrán de bar (\"Antes se alquilaba un piso, hoy un perchero\"). Coletilla del Pintas presente y usada como chiste. Pie del post con estructura correcta (situación/destinatario/pregunta), cierre fijo de prueba gratuita, hashtags en rango, sin moraleja ni embudo prohibido. Voces ElevenLabs (reparto entero), consistente con post.json.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Cuánto me debes por el armario, Felipe?' (7 palabras), arranca en mitad del lío con una acusación de dinero/deuda, y esa pregunta solo se resuelve con el remate de Neo que revela quién pagó realmente a quién."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Felipe Lotas ve chollos! ¡Tiene suite interior!",
+      "mecanismo": "Lógica absurda defendida en serio: Felipe presenta como ventaja un armario sin ventanas a pie de pasillo."
+    },
+    {
+      "frase": "¡Coño, Rosa! ¿Un perchero doblado lo llamas habitación exterior?",
+      "mecanismo": "Verdad que nadie quería oír: Sindy desmonta con literalidad el eufemismo de 'habitación exterior' aplicado a un armario."
+    },
+    {
+      "frase": "Dato: el armario mide un metro. Rosa cobró trescientos euros a Felipe por dormir de pie.",
+      "mecanismo": "Remate de Neo en tres tiempos con cifra exacta que deja a Rosa en evidencia por el abuso."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-12T09:57:42Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-10T20:29:19+00:00"
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "pringles_inventor_bote",
+  "set": "bar",
+  "hora": 18,
+  "titulo_fijo": "EL INVENTOR DE PRINGLES FUE ENTERRADO EN UN BOTE",
+  "moraleja": "Mejor mirar bien la tapa antes de picar.",
+  "titular_post": "¿Sabías que el creador del bote de Pringles pidió que lo enterraran dentro de uno?",
+  "resumen": "Neo explica dónde acabaron las cenizas del inventor de Pringles y Felipe teme rebañar el aperitivo.",
+  "hecho_id": "pringles_inventor_enterrado_en_bote",
+  "pregunta_final": {
+    "jambo": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que enterraron a alguien en unas patatas?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que enterraron a alguien en unas patatas?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flotador"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "miedo",
+      "risa": true,
+      "v": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Asegúrate de no meter la mano buscando patatas en ese bote.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Asegúrate de no meter la mano buscando patatas en ese bote."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Mejor mirar bien la tapa antes de picar.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Mejor mirar bien la tapa antes de picar."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+      "t": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Time",
+    "NPR",
+    "CBS News",
+    "NBC News",
+    "Snopes"
+  ],
+  "hecho_dato": "Fredric Baur, el químico que diseñó el bote de Pringles, pidió que lo enterraran en uno. Cuando murió en 2008, a los 89 años, sus hijos guardaron parte de sus cenizas en un bote de Pringles.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-20T00:10:48Z"
+}

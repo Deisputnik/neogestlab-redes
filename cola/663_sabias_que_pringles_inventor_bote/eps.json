@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "663_sabias_que_pringles_inventor_bote",
+    "set": "bar",
+    "hora": 18,
+    "moraleja": "Mejor mirar bien la tapa antes de picar.",
+    "titulo_fijo": "EL INVENTOR DE PRINGLES FUE ENTERRADO EN UN BOTE",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¿Sabías que enterraron a alguien en unas patatas?",
+        "t": "¿Sabías que enterraron a alguien en unas patatas?",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+        "t": "Seguro que crujía mucho. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "neo",
+        "v": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+        "t": "Dato: Fredric Baur diseñó el bote de Pringles y en dos mil ocho sus hijos guardaron cenizas en uno.",
+        "p": [
+          "neo",
+          "sindy"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+        "t": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+        "t": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "miedo",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Asegúrate de no meter la mano buscando patatas en ese bote.",
+        "t": "Asegúrate de no meter la mano buscando patatas en ese bote.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Mejor mirar bien la tapa antes de picar.",
+        "t": "Mejor mirar bien la tapa antes de picar.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+        "t": "¿Por qué cuesta tanto sacar la última patata del tubo?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "casa_pos": 1,
+    "casa_dur": 0.7
+  }
+]

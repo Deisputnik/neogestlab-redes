@@ -1,0 +1,4 @@
+{
+  "_nota": "Interruptor de la Calidad de RESPALDO con Gemini (herramientas/calidad_gemini.py; DIRECTIVA §0.4 y §4). modo: «auto» = usa Gemini SOLO si la API de Anthropic no está disponible por un motivo permanente (falta ANTHROPIC_API_KEY, 401/402/403, saldo agotado, cuenta suspendida; nunca por 429/5xx/timeouts); «off» = nunca (comportamiento anterior); «forzar» = Gemini siempre, sin llamar a Anthropic (solo para pruebas). Revertir: poner «off». 14/12/2026: puesto en «forzar» porque la API de Anthropic está sin acceso hasta el 01/01/2027; volver a «auto» solo si el dueño repone saldo.",
+  "modo": "forzar"
+}

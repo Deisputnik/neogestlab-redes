@@ -14,7 +14,7 @@ Plan de 14 capítulos CONSECUTIVOS con numeración continua (el primer episodio 
 | Nº | Título | Caso | Pregunta | Trama y gancho de favorito | Origen revelado | Avance (cliffhanger) |
 |---|---|---|---|---|---|---|
 | 1 | Rosa manda aquí | cr06 | q009 | Rosa baja el termostato y cuenta los grados como si fueran yogures; la caldera no se apaga y nadie lo sabe | Rosa: el único yogur del domingo | Siguiente: Felipe jura que lo vio en un vídeo |
-| 2 | Felipe lo vio en un vídeo | cr13 | q050 | Felipe espera un paquete y cree el SMS que le pide un euro; Neo descubre quién es el remitente | Felipe: la copa abollada del concurso | Siguiente: Sindy tiene una verdad que no cabe en el portal |
+| 2 | Felipe lo vio en un vídeo | cr13 | q050 | Felipe espera un paquete y cree el SMS que le pide un euro; Neo descubre quién es el remitente | Felipe: el concurso de cultura general del cole | Siguiente: Sindy tiene una verdad que no cabe en el portal |
 | 3 | Sindy lo dice bajito | cr20 | q063 | el vecino taladra y Sindy lo dice a la cara; todo el bloque lo oye menos él | Sindy: los tres dientes | Siguiente: llega el Pintas con un décimo y una promesa |
 | 4 | El Pintas pasa por aquí | cr08 | q036 | décimo del Gordo compartido sin papeles; el Pintas se apunta sin pagar «por sus hijos»; Felipe lo guarda en un sitio seguro | Jambo: los cromos firmados | Siguiente: Concha lo paga la semana que viene |
 | 5 | Concha lo arregla la semana que viene | cr02 | q039 | Concha lleva tres semanas intentando una cita que nunca se abre | Concha: Ramón y la nevada | Siguiente: Neo abre los ojos en casa de Rosa |

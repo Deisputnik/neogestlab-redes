@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "660_jambo_atencion_cliente_gotera_inspector",
+    "set": "salon3d",
+    "hora": 20,
+    "moraleja": "Atender rápido no es resolver el problema.",
+    "titulo_fijo": "CUANDO TE ATIENDEN EN TRES MINUTOS Y NADA MÁS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¡Llevo tres semanas llamando a la comunidad por la gotera del techo, coño!",
+        "t": "¡Llevo tres semanas llamando a la comunidad por la gotera del techo, coño!",
+        "p": [
+          "sindy",
+          "inspector"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Normativa, caballero: atendida en tres minutos. Plazo: quince días hábiles.",
+        "t": "Normativa, caballero: atendida en tres minutos. Plazo: quince días hábiles.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Pues arréglala, coño! ¡Me llueve del piso de arriba!",
+        "t": "¡Pues arréglala, coño! ¡Me llueve del piso de arriba!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Pulse uno para hablar con una persona. Agentes en el baño. Tu-ru.",
+        "t": "Pulse uno para hablar con una persona. Agentes en el baño. Tu-ru.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¡Pulso uno, joder! ¡Y deja de tararear, que estás delante!",
+        "t": "¡Pulso uno, joder! ¡Y deja de tararear, que estás delante!",
+        "p": [
+          "sindy"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "¿En el baño? ¡Vives arriba, Inspector! ¡Es TU bañera, coño!",
+        "t": "¿En el baño? ¡Vives arriba, Inspector! ¡Es TU bañera, coño!",
+        "p": [
+          "sindy",
+          "inspector"
+        ],
+        "emo": "seco",
+        "set": "pasillo3d",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "inspector",
+        "v": "Reclamación registrada contra mí. Atendida en tres minutos. Plazo: quince días hábiles.",
+        "t": "Reclamación registrada contra mí. Atendida en tres minutos. Plazo: quince días hábiles.",
+        "p": [
+          "inspector",
+          "sindy"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "set": "salon3d",
+        "risa": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Dato: desde el 28 de diciembre, el 95 % de llamadas, en menos de 3 minutos. Atender no es resolver.",
+        "t": "Dato: desde el 28 de diciembre, el 95 % de llamadas, en menos de 3 minutos. Atender no es resolver.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pulpos tienen tres corazones?",
+        "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pulpos tienen tres corazones?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "capitulo": 202,
+    "titulo_capitulo": "Atendida en tres minutos",
+    "sin_casa": true,
+    "noticia_titular": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a (ES)"
+  }
+]

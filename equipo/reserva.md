@@ -1,24 +1,6 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-10 22:10 UTC · aprobadas con vídeo en cola: 20 · estado: OK
+Actualizado: 2026-12-20 22:32 UTC · aprobadas con vídeo en cola: 2 · estado: ALERTA
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
-- 594_jambo_horas_extra_reloj_fichar · sale 2026-12-11 14:30
-- 595_jambo_comida_caducada_tupper · sale 2026-12-11 16:30
-- 597_jambo_seguro_muerte_plazos · sale 2026-12-11 19:40
-- 598_jambo_mensaje_urgente_paquete_timo · sale 2026-12-11 21:30
-- 614_jambo_reventa_cita_previa_medico · sale 2026-12-12 12:40
-- 615_jambo_parte_falso_seguro_gotera · sale 2026-12-12 14:30
-- 599_jambo_wifi_comunitario_antena_balcon · sale 2026-12-12 16:30
-- 605_jambo_calefaccion_central_contador · sale 2026-12-12 19:40
-- 606_jambo_comunidad_grupo_whatsapp_derrama · sale 2026-12-12 21:30
-- 607_jambo_paquete_devolucion_caja_vacia · sale 2026-12-13 16:30
-- 608_jambo_tarifa_luz_precio_amigo · sale 2026-12-13 19:40
-- 610_jambo_baja_gimnasio_permanencia · sale 2026-12-14 16:30
-- 611_jambo_registro_jornada_horas_bar · sale 2026-12-14 19:40
-- 612_jambo_sms_embargo_falso · sale 2026-12-14 21:30
-- 616_jambo_habitacion_balcon_alquiler · sale 2026-12-15 16:30
-- 617_jambo_streaming_clave_compartida · sale 2026-12-15 19:40
-- 618_jambo_plaza_garaje_trastero_clandestino · sale 2026-12-15 21:30
-- 619_jambo_reserva_cena_suplemento_silla · sale 2026-12-16 16:30
-- 603_jambo_bulo_ayuda_comida · sale 2026-12-16 19:40
-- 613_jambo_devolucion_vestido_etiqueta_boda · sale 2026-12-17 16:30
+- 661_sabias_que_zapatos_michael_jackson · sale 2026-12-21 11:30
+- 663_sabias_que_pringles_inventor_bote · sale 2026-12-22 11:30

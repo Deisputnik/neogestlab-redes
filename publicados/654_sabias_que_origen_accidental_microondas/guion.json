@@ -1,0 +1,151 @@
+{
+  "slug": "origen_accidental_microondas",
+  "set": "cocina2",
+  "hora": 14,
+  "titulo_fijo": "EL MICROONDAS NACIÓ POR UN CHOCOLATE DERRETIDO",
+  "moraleja": "A veces un desastre cocina un gran invento.",
+  "titular_post": "¿Sabías que el microondas nació de un chocolate derretido?",
+  "resumen": "Neo explica cómo Percy Spencer inventó el microondas por accidente mientras Sindy y Felipe debaten sobre la cocina.",
+  "hecho_id": "microondas_chocolate_derretido",
+  "pregunta_final": {
+    "jambo": "¿Si meto un móvil en el microondas se calientan los mensajes?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "t": "¿Sabías que el microondas nació de un chocolate?",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que el microondas nació de un chocolate?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Claro, y mi abuela inventó la penicilina en un chiringuito, Felipe. Qué cosas dices.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": false,
+      "v": "Claro, y mi abuela inventó la penicilina en un chiringuito, Felipe. Qué cosas dices."
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: Percy Spencer probaba un magnetrón cuando su chocolate se derritió. Luego palomitas saltaron y un huevo reventó.",
+      "p": [
+        "neo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: Percy Spencer probaba un magnetrón cuando su chocolate se derritió. Luego palomitas saltaron y un huevo reventó.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "cono_obra"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Lo vi en Tok Tok, el chocolate se derritió solo por el radar, ¡es magia!",
+      "p": [
+        "felipe"
+      ],
+      "emo": "chulea",
+      "risa": true,
+      "v": "Lo vi en Tok Tok, el chocolate se derritió solo por el radar, ¡es magia!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flores"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "¡Menudo desastre! Yo una vez quemé el café y casi vienen los bomberos al piso.",
+      "p": [
+        "sindy"
+      ],
+      "emo": "rie",
+      "risa": true,
+      "v": "¡Menudo desastre! Yo una vez quemé el café y casi vienen los bomberos al piso.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Así, tras probar palomitas y huevos con el magnetrón, nació el microondas para fundir el chocolate.",
+      "p": [
+        "neo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Así, tras probar palomitas y huevos con el magnetrón, nació el microondas para fundir el chocolate."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "A veces un desastre cocina un gran invento.",
+      "p": [
+        "neo"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "A veces un desastre cocina un gran invento."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si meto un móvil en el microondas se calientan los mensajes?",
+      "t": "¿Si meto un móvil en el microondas se calientan los mensajes?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "IEEE Spectrum",
+    "HISTORY.com",
+    "Biblioteca del Congreso de EE. UU.",
+    "Lemelson-MIT"
+  ],
+  "hecho_dato": "Percy Spencer, ingeniero de la empresa Raytheon, probaba un magnetrón de radar cuando la barra de chocolate de su bolsillo se derritió. Probó después con palomitas, que saltaron, y con un huevo, que reventó: así nació el microondas.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-18T01:19:41Z"
+}

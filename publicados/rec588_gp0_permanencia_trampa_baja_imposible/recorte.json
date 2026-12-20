@@ -1,0 +1,133 @@
+{
+  "episodio": "588_jambo_permanencia_trampa_baja_imposible",
+  "tramo": "golpe_primero",
+  "clave": "588_jambo_permanencia_trampa_baja_imposible:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 9,
+  "ini_s": 18.5,
+  "fin_s": 45.5,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "588_jambo_permanencia_trampa_baja_imposible",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": 27.0,
+    "vistas_original": 894,
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      18.5,
+      22.74
+    ],
+    [
+      0.0,
+      45.5
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.4,
+    "pico_dbfs": -1.2,
+    "duracion_s": 49.73,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.23
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-12T11:14:45+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¡Cincuenta pavos! ¡Si pedí la baja en mayo!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.3
+    },
+    {
+      "idx": 1,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Coño, Felipe! Para darte de baja tienes que devolver el carné.",
+      "risa": false,
+      "t0": 2.94,
+      "t1": 6.3
+    },
+    {
+      "idx": 2,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Yo te retengo la cuota de la paga. Es una inversión.",
+      "risa": false,
+      "t0": 9.58,
+      "t1": 12.96
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Tengo tu carné del gimnasio. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 13.82,
+      "t1": 17.4
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Le alquilé el carné y la taquilla al Pintas para amortizar.",
+      "risa": true,
+      "t0": 18.58,
+      "t1": 21.44
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡El Reseco duerme en la sauna! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 23.24,
+      "t1": 26.18
+    },
+    {
+      "idx": 6,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: cobran la mensualidad porque no hubo baja. Felipe Lotas firmó permanencia para revender el carné.",
+      "risa": false,
+      "t0": 26.92,
+      "t1": 33.34
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Ahorrar en la cuota te llena de gorrones.",
+      "risa": false,
+      "t0": 34.18,
+      "t1": 36.06
+    },
+    {
+      "idx": 8,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿A qué hora se hace tarde para llegar pronto?",
+      "risa": false,
+      "t0": 37.32,
+      "t1": 39.34
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 40.36,
+      "t1": 41.52
+    }
+  ]
+}

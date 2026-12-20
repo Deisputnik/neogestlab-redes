@@ -1,0 +1,123 @@
+{
+  "slug": "atencion-cliente-gotera-inspector",
+  "set": "salon3d",
+  "hora": 20,
+  "protagonista": "sindy",
+  "capitulo": 202,
+  "titulo_capitulo": "Atendida en tres minutos",
+  "noticia": {
+    "titular": "Ya es oficial: España cambia las normas el 28 de diciembre y obligará a las empresas a atender por teléfono en menos de 3 minutos",
+    "pais": "ES",
+    "fecha": "2026-12-13",
+    "fuente": "Xataka",
+    "url": "https://www.xataka.com/telecomunicaciones/espana-cambia-normas-28-diciembre-no-podran-tenerte-tres-minutos-al-telefono-esperando-hay-letra-pequena",
+    "dato": "95 % de las llamadas en menos de 3 minutos"
+  },
+  "titulo_fijo": "CUANDO TE ATIENDEN EN TRES MINUTOS Y NADA MÁS",
+  "juego": "El Inspector aplica a Sindy la nueva ley de atención telefónica al pie de la letra: la atiende en menos de tres minutos con menú de voz, pero la gotera sigue.",
+  "premisa_una_frase": "Reclamas una avería, te atienden rapidísimo con plazo y menú de voz, y la avería sigue exactamente igual.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "La ley obliga a atender rápido, no a resolver; y el que te atiende es el causante de la avería.",
+  "resumen": "Sindy reclama una gotera al Inspector, que la atiende en tres minutos con plazo, menú de voz y música de espera, hasta que Sindy cae en que el agua baja de su propia bañera y él se registra una reclamación.",
+  "por_que_funcionara": "Todos hemos sufrido atención al cliente interminable y la ley del 28 de diciembre es noticia.",
+  "giro": "Sindy descubre que el agua cae de la bañera del propio Inspector.",
+  "moraleja": "Atender rápido no es resolver el problema.",
+  "remates_descartados": [
+    "Su llamada es importante, por eso la hemos puesto en espera.",
+    "Pulse uno si quiere que le pulse el uno.",
+    "Gotera atendida en tres minutos; bañera, en quince días.",
+    "Normativa, caballero: ahora le atiendo yo."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Llevo tres semanas llamando a la comunidad por la gotera del techo, coño!",
+      "p": [
+        "sindy",
+        "inspector"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "chulea",
+      "t": "Normativa, caballero: atendida en tres minutos. Plazo: quince días hábiles.",
+      "por_que_hace_gracia": "Primera subida: cumple la ley al pie de la letra y le mete plazo; siembra 'Normativa, caballero', 'tres minutos' y 'quince días hábiles'."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Pues arréglala, coño! ¡Me llueve del piso de arriba!",
+      "por_que_hace_gracia": "Sindy pide lo único que importa y siembra que el agua viene de arriba."
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Pulse uno para hablar con una persona. Agentes en el baño. Tu-ru.",
+      "por_que_hace_gracia": "Segunda subida: la 'persona' es él, plantado delante, hablando como un menú de voz, con música de espera tarareada y siembra el baño.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¡Pulso uno, joder! ¡Y deja de tararear, que estás delante!",
+      "por_que_hace_gracia": "Tercera subida: Sindy cumple el menú al pie de la letra y le grita a un menú que está plantado delante."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "¿En el baño? ¡Vives arriba, Inspector! ¡Es TU bañera, coño!",
+      "por_que_hace_gracia": "Giro: Sindy llega tarde a la verdad incómoda, que estaba delante todo el rato: el que 'atiende' es quien causa la avería.",
+      "giro": true,
+      "risa": true,
+      "set": "pasillo3d",
+      "p": [
+        "sindy",
+        "inspector"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Reclamación registrada contra mí. Atendida en tres minutos. Plazo: quince días hábiles.",
+      "por_que_hace_gracia": "Inversión: aplica su propia ley a sí mismo, con sus mismas palabras, y la gotera sigue igual.",
+      "set": "salon3d",
+      "p": [
+        "inspector",
+        "sindy"
+      ],
+      "plano": "primerplano",
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: desde el 28 de diciembre, el 95 % de llamadas, en menos de 3 minutos. Atender no es resolver.",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pulpos tienen tres corazones?",
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más.",
+      "plano": "primerplano"
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-19T12:50:12Z",
+  "_montado_como": "660_jambo_atencion_cliente_gotera_inspector",
+  "_montado": "2026-12-19T13:10Z"
+}

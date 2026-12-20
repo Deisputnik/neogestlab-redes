@@ -1,0 +1,263 @@
+{
+  "slug": "padre-maquina-churros-capricho",
+  "set": "cocina3d",
+  "hora": 17,
+  "moraleja": "Comprar por capricho vacía el bolsillo de todos.",
+  "recuerdo": "Como la freidora que devolvieron llena de grasa.",
+  "titulo_fijo": "CUANDO COMPRAS UN TRASTO QUE NO VAS A USAR",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Logrará el padre justificar su churrera industrial?",
+  "giro": "La máquina de churros que compró el padre consume la luz de todo el bloque.",
+  "marca": false,
+  "nombre_completo_dicho": "rosa",
+  "por_que_funcionara": "La temática de compras absurdas y desorden doméstico funciona muy bien en YouTube Shorts.",
+  "ambito": "compras",
+  "chiste_base": "El padre compra una churrera industrial por capricho y pretende que Rosa pague el desaguisado.",
+  "resumen": "El padre compra una churrera industrial que atasca la cocina y Neo demuestra que gasta más aceite que un camión.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Papá, este trasto bloquea todo el portal!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "Trague grasa de Argentina, eso es del corasón, hija.",
+      "por_que_hace_gracia": "Justifica una compra colosal e inútil apelando a su falso problema cardíaco.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "p": [
+        "sindy",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "¡Venga ya! Esa churrera la tiraron de la feria.",
+      "por_que_hace_gracia": "Sindy dice la verdad sin rodeos delatando el origen del trasto."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡La churrera es una inversión de futuro, malpensada!",
+      "por_que_hace_gracia": "El padre defiende enfadado su compra absurda.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "El negocio del churro no quiebra. Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Felipe defiende como gurú de finanzas un artefacto oxidado."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "p": [
+        "conchaqueton",
+        "felipe"
+      ],
+      "plano": "medio",
+      "t": "Si calienta me sirve. Eso lo arreglamos la semana que viene.",
+      "por_que_hace_gracia": "Concha solo busca calor gratis sin importarle el peligro de la máquina."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "El Pintas entra en tromba descolocado pidiendo dinero sin venir a cuento."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "giro": true,
+      "risa": true,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "t": "¡Esta churrera nesesita tressientos voltios para ensender la lus!",
+      "por_que_hace_gracia": "Admite que el aparato requiere una potencia industrial inalcanzable.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "plano": "medio",
+      "t": "¡Qué pasa, loco! Compra churros.",
+      "por_que_hace_gracia": "El Pintas quiere vender la comida que aún no se ha cocinado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "padre"
+      ],
+      "plano": "primerplano",
+      "t": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
+      "por_que_hace_gracia": "Neo sentencia el balance desastroso del capricho del padre en tres golpes secos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Comprar por capricho vacía el bolsillo de todos.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 184,
+  "titulo_capitulo": "Churros de alta tensión",
+  "avance_siguiente": "Concha esconde las cartas del banco bajo su manta de lana.",
+  "origen_revelado": "El padre confiesa que compra cacharros viejos para no sentirse inútil en la casa.",
+  "caso_real": {
+    "caso_id": "cr11",
+    "tipo_fuente": "estudio de consumo sobre compras de segunda mano",
+    "resumen": "Adquisición compulsiva de maquinaria obsoleta sin garantía que genera averías graves en el hogar."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "inventos",
+    "texto": "¿Si metes aceite hirviendo en la lavadora sale ropa frita?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿En tu casa quién compra cosas que luego nadie utiliza?",
+  "golpes_humor_negro": [
+    {
+      "escena": 2,
+      "frase": "Trague grasa de Argentina, eso es del corasón, hija.",
+      "por_que_incomoda": "Muestra a un padre manipulando a su hija con su salud mientras gasta lo que no tiene."
+    },
+    {
+      "escena": 10,
+      "frase": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
+      "por_que_incomoda": "Trata con indiferencia contable la pérdida económica de una familia precaria."
+    }
+  ],
+  "siembra": {
+    "palabra": "churrera"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "objeto",
+      "texto": "La churrera quemada del padre se queda oxidándose en la terraza."
+    }
+  ],
+  "premisa_una_frase": "El padre compra una churrera industrial inservible que amenaza con quemar la instalación de la casa.",
+  "protagonista": "padre",
+  "lio_del_protagonista": "El padre gastó el dinero común en una churrera inútil y culpa a la red eléctrica para no admitirlo.",
+  "aporta": {
+    "rosa": "Le recrimina el estropicio pero intenta protegerle por dependencia emocional.",
+    "sindy": "Señala que el aparato es chatarra peligrosa de segunda mano.",
+    "felipe": "Predica que la hostelería casera es una inversión infalible.",
+    "jambo": "Aparece reclamando su tajada con sus muletillas callejeras.",
+    "conchaqueton": "Intenta arrimarse al humo para combatir el frío del piso.",
+    "neo": "Desglosa la factura del desastre y la nula producción de churros."
+  },
+  "continuidad": "Recoge el avance del episodio anterior sobre el trasto inútil que taponaba el portal.",
+  "capricho_padre": "Una churrera industrial oxidada que no enciende",
+  "guino_pais": "AR",
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-15T08:04:02Z",
+  "corregido_en_ronda": 1,
+  "_montado_como": "646_jambo_padre_maquina_churros_capricho",
+  "_montado": "2026-12-15T09:10Z"
+}

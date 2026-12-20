@@ -28,8 +28,28 @@ CICLO = os.environ.get("ELEVEN_CICLO_FILE") or os.path.join(RAIZ, "equipo", "con
 GASTO = os.environ.get("ELEVEN_GASTO_FILE") or os.path.join(RAIZ, "equipo", "control", "eleven_gasto.json")
 UTC = dt.timezone.utc
 PERSONAJES = ("rosa", "felipe", "sindy", "jambo", "conchaqueton")
+SOLO_ELEVEN = ("padre", "inspector")   # 19/12/2026: + vecino inspector (Toribio)
+#   # 10/12/2026: el padre de Rosa (Gaspar) no tiene voz de Gemini ni de edge-tts: un capítulo con él se hace entero con ElevenLabs o espera saldo, nunca con el respaldo de Gemini
 NEO_ID = "HMCmDsbKeaSZp5LMOYKR"   # Johnny: solo Neo
 MODELO = "eleven_multilingual_v2"
+MODELO_GRITO = "eleven_v4"   # 19/12/2026: acepta etiquetas de interpretación ([shouting], [angry]); probado con la voz del padre (Gaspar)
+TACOS_GRITO = re.compile(r"(?i)\b(joder|jodid\w*|hostia\w*|coño|cojon\w*|cabr[oó]n\w*|mierda|gilipoll\w*|put[oa]\w*|me cago)\b")
+
+
+# 19/12/2026 (orden del dueño: «más bestia cuando se pelean; Rosa tiene que gritar con una voz muy aguda»)
+GRITO_POR_PERSONAJE = {"rosa": "[shrieking, very high-pitched, furious]", "sindy": "[shrieking, high-pitched]", "conchaqueton": "[screeching]"}
+
+
+def etiqueta_grito(escena):
+    """[shouting] si la escena es una discusión a gritos (emo grita, o una exclamación con taco); [angry] si es enfado. Neo nunca grita."""
+    if escena.get("h") == "neo":
+        return None
+    emo, t = escena.get("emo"), str(escena.get("v") or escena.get("t") or "")
+    if emo == "grita" or (("¡" in t or t.rstrip().endswith("!")) and TACOS_GRITO.search(t)):
+        return GRITO_POR_PERSONAJE.get(escena.get("h"), "[shouting angrily]")
+    if emo == "enfado":
+        return "[angry, raising voice]"
+    return None
 CARACTERES_CAPITULO = 700   # estimación de equipo/control/audicion_eleven.md (el 569 con reparto completo: 697)
 DIA_RENOVACION = 14
 
@@ -56,19 +76,20 @@ POR_EMO = {
 # 10/12/2026 (orden del dueño): el Pintas es un ESTAFADOR TOTAL PERO CON GRACIA (labia, aplomo, sonrisa; ya no «colocado y cansino»). Más expresivo
 # (stability baja, style alto) y más fluido: el arrastre desaparece, la calle se queda en el acento y la jerga. Solo cambia el Pintas.
 AJUSTES_JAMBO = {
-    "normal":   {"stability": 0.36, "style": 0.55, "speed": 1.00},
-    "chulea":   {"stability": 0.32, "style": 0.62, "speed": 1.02},   # el vendedor seguro de sí mismo (su estado natural)
-    "ironia":   {"stability": 0.38, "style": 0.55, "speed": 0.98},
-    "susurra":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # el trato «entre tú y yo»
-    "cansado":  {"stability": 0.40, "style": 0.50, "speed": 0.96},   # ya no hay Pintas cansino: se trata como susurra
-    "grita":    {"stability": 0.28, "style": 0.65, "speed": 1.05},   # «¡Qué pasa, loco!» / «¡Pero qué dices, loco!»
-    "enfado":   {"stability": 0.28, "style": 0.62, "speed": 1.04},
-    "sorpresa": {"stability": 0.30, "style": 0.60, "speed": 1.03},
-    "pregunta": {"stability": 0.36, "style": 0.55, "speed": 1.00},
+    # 19/12/2026 (dueño: «a veces no se entiende»): stability sube y style baja = dicción estable y clara, sin perder el morro (antes 0,28-0,40 / 0,50-0,65, que arrastraba y comía sílabas).
+    "normal":   {"stability": 0.52, "style": 0.35, "speed": 1.00},
+    "chulea":   {"stability": 0.48, "style": 0.40, "speed": 1.00},   # el vendedor seguro de sí mismo (su estado natural)
+    "ironia":   {"stability": 0.54, "style": 0.35, "speed": 0.98},
+    "susurra":  {"stability": 0.56, "style": 0.30, "speed": 0.96},   # el trato «entre tú y yo»
+    "cansado":  {"stability": 0.56, "style": 0.30, "speed": 0.96},   # ya no hay Pintas cansino: se trata como susurra
+    "grita":    {"stability": 0.42, "style": 0.45, "speed": 1.00},   # «¡Qué pasa, loco!»
+    "enfado":   {"stability": 0.42, "style": 0.45, "speed": 1.00},
+    "sorpresa": {"stability": 0.44, "style": 0.42, "speed": 1.00},
+    "pregunta": {"stability": 0.52, "style": 0.35, "speed": 1.00},
 }
 # Concha, algo más pausada. El Pintas (10/12/2026, voz nueva elegida por el dueño): más lento y arrastrado (velocidad x0,86, tope 0,94); el alargue de vocales sigue solo en el TTS.
-FACTOR_VELOCIDAD = {"jambo": 0.86, "conchaqueton": 0.95}   # 10/12/2026 (orden del dueño): voz nueva, más lenta y arrastrada
-TOPE_VELOCIDAD = {"jambo": 0.94}
+FACTOR_VELOCIDAD = {"jambo": 1.05, "conchaqueton": 1.12}   # 19/12/2026: Concha 0,95 → 1,12 (orden del dueño: «habla demasiado despacio»)   # 14/12/2026 (orden del dueño: «la voz de el Jambo es demasiado lenta»): 0,86 → 1,05 (normal 1,05; grita 1,10)
+TOPE_VELOCIDAD = {"jambo": 1.08}   # 19/12/2026: 1,12 → 1,08 (más claro)   # antes 0,94 (10/12). Revertir: FACTOR 0.86 y TOPE 0.94
 MARCA_PRONUNCIADA = ((re.compile(r"\bNeogest\b", re.I), "Neojést"),)   # 10/12/2026: la voz leía «Neo Guest Lab» (g de «guest»); en español es «Neojést» (j de «gesto»)
 
 
@@ -140,7 +161,17 @@ def texto_tts(quien, escena, claras):
     texto = str(escena.get("voz_tts") or escena["v"]).replace("*", "")
     if quien == "jambo":
         texto = VG.alargar(VG.ceceo(texto, claras), claras)
-    return pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
+    t = pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
+    return pausa_coletilla(t) if quien == "jambo" else t
+
+
+PAUSA_COLETILLA = '<break time="0.4s" />'   # orden del dueño 10/12/2026: pequeño silencio antes de «por mis hijos»; 14/12/2026: 0,6 → 0,4 s (voz demasiado lenta)
+
+
+def pausa_coletilla(texto):
+    """«Dame algo, por mis hijos»: silencio de 0,6 s antes de «por mis hijos» (SSML <break>, solo en el TTS del Pintas; subtítulos y guion no cambian)."""
+    # 10/12/2026: se aplica DESPUÉS del ceceo/alargue del Pintas, que escribe «por miz hijooz»; con «mis hijos» literal la pausa no se aplicaba nunca (comprobado en los pilotos v3)
+    return re.sub(r"(?i)(dame\s+alg[oó]+)\s*[,.…]*\s*(por\s+mi[sz]+\s+hij[oó]+[sz]*)", lambda m: f"{m.group(1)}, {PAUSA_COLETILLA} {m.group(2)}", texto)
 
 
 def voz_de(quien, c=None):
@@ -153,8 +184,13 @@ def voice_spec(quien, escena, c, claras):
     """Bloque `voice` de una escena del spec para `quien` (ElevenLabs, igual que el de Neo: render/estudio/scripts/eleven_neo.mjs lo genera con caché por hash).
     `display` = texto del guion para los subtítulos (el TTS del Pintas lleva ceceo)."""
     a = ajustes_voz(quien, escena.get("emo"))
-    return {"text": texto_tts(quien, escena, claras), "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
-            "model": MODELO, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
+    texto, modelo = texto_tts(quien, escena, claras), MODELO
+    etiqueta = etiqueta_grito(escena)
+    if etiqueta:   # 19/12/2026 (orden del dueño: «cuando discuten tienen que alzar la voz, gritar»): con multilingual_v2 los ajustes no llegan a gritar
+        texto, modelo = f"{etiqueta} " + re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip(), MODELO_GRITO
+        a = {**a, "stability": min(a["stability"], 0.25), "style": max(a["style"], 0.7)}   # más suelto = grito más bestia
+    return {"text": texto, "display": str(escena["v"]).replace("*", ""), "provider": "elevenlabs", "voiceId": voz_de(quien, c),
+            "model": modelo, "stability": a["stability"], "style": a["style"], "speed": a["speed"], "speaker": quien, "offset": 0.05, "tail": 0.12}
 
 
 def lineas(ep):
@@ -165,6 +201,11 @@ def cubiertos(ep, c=None):
     """True si todos los que hablan (menos Neo, Johnny) tienen voz de ElevenLabs elegida."""
     c = config() if c is None else c
     return all(e["h"] == "neo" or voz_de(e["h"], c) for e in lineas(ep))
+
+
+def solo_eleven(ep):
+    """True si en el capítulo habla alguien que solo tiene voz de ElevenLabs (el padre de Rosa): no puede volver a Gemini."""
+    return any(e.get("h") in SOLO_ELEVEN for e in lineas(ep or {}))
 
 
 def coste_capitulo(ep, c=None):
@@ -183,6 +224,9 @@ def decidir(post, ep, activa, *, voces_gemini=False, replicas_gemini=0, puede=No
     """(reparto, motivo, fijar). `voces_gemini`: voces completas de Gemini ya hechas (caché o carpeta); `replicas_gemini`: réplicas aprobadas y guardadas;
     `puede(coste)`: ¿cabe el capítulo en el saldo real? `fijar`=True: se guarda en post.json y no cambia."""
     fijado = post.get("_reparto_voz")
+    if solo_eleven(ep) and activa and cubiertos(ep, c if c is not None else config()):
+        # 10/12/2026: sin respaldo de Gemini para el padre de Rosa. Se fija «eleven»; si no hay saldo, preparar_listos.py lo deja esperando (no baja a Gemini).
+        return "eleven", "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs", True
     # 04/12/2026 (noche, orden del dueño: «elimina el cuello de botella», los créditos del ciclo se gastan enteros antes del 14/12): un capítulo que ESPERA
     # cuota de Gemini sin tener las voces de Gemini completas se rehace entero con ElevenLabs en cuanto el saldo cubre el capítulo entero. Las réplicas
     # parciales de Gemini se descartan (son gratis; los créditos del ciclo caducan). Nunca se mezclan dos repartos dentro de un capítulo.

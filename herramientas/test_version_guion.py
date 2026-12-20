@@ -61,7 +61,7 @@ class Criterio(unittest.TestCase):
             self.assertEqual(vg.comprobaciones_guion(g), [], os.path.basename(f))
 
     def test_v7_incompleto_detecta_cada_bloque(self):
-        casos = {"pregunta_existencial": "PREGUNTA", "caso_real": "CASO REAL", "titulo_capitulo": "CAPITULO", "gancho_favorito": "FAVORITO", "avance_siguiente": "AVANCE"}
+        casos = {"pregunta_final": "PREGUNTA", "caso_real": "CASO REAL", "titulo_capitulo": "CAPITULO", "gancho_favorito": "FAVORITO", "avance_siguiente": "AVANCE"}
         for k, txt in casos.items():
             g = v7(); g.pop(k)
             self.assertTrue(any(txt in m for m in vg.comprobaciones_guion(g)), k)

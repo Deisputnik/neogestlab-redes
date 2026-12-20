@@ -1,0 +1,27 @@
+name: Copiar la voz clonada del Jambo a la otra cuenta de ElevenLabs
+
+# 13/12/2026: la voz clonada del dueño (Jambo) solo existe en una de las dos cuentas. Descarga sus muestras originales de esa cuenta
+# y vuelve a clonar en la que no la ve. Con solo_mirar=1 solo lista las muestras (no crea nada). No imprime claves.
+on:
+  workflow_dispatch:
+    inputs:
+      solo_mirar: { description: "1 = solo listar muestras", default: "1" }
+      voz_id: { description: "voice_id origen", default: "xHfmrlMkHQXHx8NGLGLE" }
+
+permissions: { contents: read }
+
+jobs:
+  clonar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+      VOZ_ID: ${{ inputs.voz_id }}
+      SOLO_MIRAR: ${{ inputs.solo_mirar }}
+      NOMBRE: Jambo clon (copia)
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar voz
+        run: python3 herramientas/clonar_voz_entre_cuentas.py

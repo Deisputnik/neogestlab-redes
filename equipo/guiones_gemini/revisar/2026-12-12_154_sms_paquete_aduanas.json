@@ -1,0 +1,170 @@
+{
+  "slug": "154_sms_paquete_aduanas",
+  "set": "salon3d",
+  "hora": 17,
+  "capitulo": 154,
+  "titulo_capitulo": "Aduana en el felpudo",
+  "titulo_fijo": "CUANDO TE LLEGA EL SMS DEL PAQUETE FALSO",
+  "bucle_visual": "",
+  "gancho_tipo": "conflicto_en_marcha",
+  "premisa_una_frase": "Felipe paga dos euros por desatascar un paquete en la aduana y resulta ser una caja suya que él mismo envió.",
+  "promesa": "¿Quién reclama dinero por el paquete de Felipe retenido?",
+  "giro": "El paquete lo envió el propio Felipe para fardar de sus compras.",
+  "marca": false,
+  "nombre_completo_dicho": "felipe",
+  "por_que_funcionara": "Abre con incógnita monetaria directa y escala el absurdo de las estafas cotidianas con remate circular.",
+  "ambito": "compras",
+  "chiste_base": "Un hombre paga tasas aduaneras por una entrega urgente y descubre que se está pagando a sí mismo por recibir su propia basura.",
+  "resumen": "Felipe paga tasas de aduana por un SMS falso y Neo revela que el paquete contenía su propia ropa vieja.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¿Quién me cobra por este paquete retenido?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Es la estafa de paquetería digital, alma de cántaro!",
+      "por_que_hace_gracia": "Sindy se burla de la ingenuidad tecnológica del vecino al caer en la estafa."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "risa": true,
+      "t": "¡Ese timo me hase daño! ¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El suegro dramatiza el cobro con seseo y achaque cardíaco desmedido.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Ofrece un rescate de paquetería callejero sin tener furgoneta ni permiso."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "enfado",
+      "t": "¡Pero qué dices, loco! Lo vi en Tok Tok.",
+      "por_que_hace_gracia": "Usa una red social de vídeos cortos como su única fuente de derecho."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "rie",
+      "giro": true,
+      "risa": true,
+      "t": "¡Qué pasa, loco! ¡Si el paquete lo enviaste tú mismo!",
+      "por_que_hace_gracia": "Descubre que el timado pagó por liberarse a sí mismo un envío propio."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "¡Eso es un problema de mi corasón!",
+      "por_que_hace_gracia": "El padre interrumpe el absurdo con su dolencia física crónica.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Nadie robaba el paquete. Pagaste por recibir tu propia ropa vieja.",
+      "por_que_hace_gracia": "Desglosa con frialdad matemática la tontería de pagar por pertenencias propias."
+    }
+  ],
+  "moraleja": "Quien busca envíos ajenos paga sus paquetes.",
+  "recuerdo": "Como la devolución trucada con peso falso del paquete anterior.",
+  "avance_siguiente": "Siguiente: el mercadeo negro de turnos para la cita médica del ambulatorio.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr13",
+    "tipo_fuente": "nota de prensa de una asociación de consumidores",
+    "resumen": "Mensajes fraudulentos de paquetería exigen micropagos para liberar supuestos envíos retenidos y robar datos."
+  },
+  "pregunta_final": {
+    "id": "pf154",
+    "tema": "aduanas y paquetes",
+    "texto": "¿Si me mando una carta vacía pago impuestos por el aire?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "padre": "¡Eso es un problema de mi corasón!"
+  },
+  "gancho_favorito": "¿Eres de los que caen en cualquier SMS?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Ese timo me hase daño! ¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Exagera la angustia de salud de un anciano ante un fraude digital menor."
+    },
+    {
+      "escena": 7,
+      "frase": "¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "Usa la enfermedad cardíaca como muleta cómica constante."
+    }
+  ],
+  "siembra": {
+    "palabra": "paquete"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "rencor",
+      "texto": "Felipe aún no ha recogido su caja de ropa."
+    }
+  ],
+  "_guion_v9": true,
+  "coletillas_nuevas": {},
+  "fuente": "gemini",
+  "generado": "2026-12-12T17:15:32Z",
+  "_reparaciones": 3,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "73 palabras de voz en total (deben ser entre 80 y 116 para durar 45-70 s)",
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "no tienen ninguna réplica: rosa (apartado K2: Rosa, Felipe, Sindy, Jambo y Neo aportan algo en cada episodio)",
+      "el Pintas dice 2 veces su muletilla de calle y tiene que repetirla mucho (≥ 3): «¡Qué pasa, loco!» y «¡Pero qué dices, loco!» en sus réplicas (biblia §5 y §18)"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-14T17:31:44Z"
+  }
+}

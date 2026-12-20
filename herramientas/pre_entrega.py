@@ -30,7 +30,8 @@ def revisar(carpeta):
     post = cargar(os.path.join(carpeta, "post.json")) or cargar(os.path.join(carpeta, "post.pendiente.json")) or {}
     guion = cargar(os.path.join(carpeta, "guion.json")) or {}
     tipo = post.get("tipo")
-    todo = norm(" ".join(textos(post) )) + " " + norm(" ".join(textos(guion)))
+    _sin_fuentes = lambda d: {k: v for k, v in d.items() if k not in ("noticia", "_fuentes", "_comprobado")} if isinstance(d, dict) else d   # 19/12/2026: la fuente de la noticia es metadato de verificación, no sale en el vídeo ni en el texto
+    todo = norm(" ".join(textos(_sin_fuentes(post)))) + " " + norm(" ".join(textos(_sin_fuentes(guion))))
     # 05/12/2026 (rec557: «\n» literales en el texto → el cierre y el enlace /solicitar no salieron): en un texto de post nunca puede haber «\n» escrito como dos caracteres
     if any("\\n" in x for x in textos(post)): e.append("FORMATO el texto del post lleva «\\n» literales (saltos de línea mal escapados): el enlace y el cierre no se colocan")
     for m in MARCAS:
@@ -89,10 +90,13 @@ def revisar_26(carpeta, post, guion, e, a):
             e.append("GUION guion.json es el spec de render (scenes/format): guarda el guion del episodio (escenas, moraleja, giro, recuerdo)")
         if not guion.get("giro"):
             e.append("GIRO falta el campo «giro» en guion.json (6-14 palabras: qué se creía y qué resulta ser; estándar retención v12)")
-        if not guion.get("recuerdo"):
-            e.append("RECUERDO falta el campo «recuerdo» en guion.json (episodio anterior ya publicado, dicho en una réplica)")
+        recuerdo = guion.get("recuerdo") or guion.get("continuidad") or ("" if guion.get("juego") else None)   # 19/12/2026: el sketch v11 no retoma episodios (sin comprobación de recuerdo)   # 19/12/2026: en guiones v10 la «continuidad» (obligatoria, dicha en las 5 primeras réplicas) hace de recuerdo
+        if recuerdo == "":
+            pass
+        elif not recuerdo:
+            e.append("RECUERDO falta el campo «recuerdo» (o «continuidad») en guion.json (episodio anterior ya publicado, dicho en una réplica)")
         elif not (lambda cl: not cl or any(sum(w in norm(x) for w in cl) >= max(1, len(cl) // 2) for x in textos(guion.get("escenas") or [])))(
-                [w for w in re.findall(r"[a-z]{5,}", norm(guion["recuerdo"])) if w not in ("mismo", "misma", "vecino", "todos", "mundo")]):   # palabras clave, admite paráfrasis
+                [w for w in re.findall(r"[a-z]{5,}", norm(recuerdo)) if w not in ("mismo", "misma", "vecino", "todos", "mundo")]):   # palabras clave, admite paráfrasis
             a.append("RECUERDO el campo «recuerdo» no aparece en ninguna réplica: tiene que decirlo un personaje")
         dif = (cargar(os.path.join(RAIZ, "equipo", "voz_palabras_dificiles.json")) or {}).get("palabras") or {}
         voz = " ".join(str(x.get("v") or x.get("t") or "") for x in (guion.get("escenas") or []) if isinstance(x, dict))
@@ -185,7 +189,7 @@ V7_FIJO = """## Lecciones fijas de la biblia v7 (30/11/2026; esta sección la co
 - Un chiste que no se sabe explicar en una frase (por_que_hace_gracia) no hace gracia: se reescribe o se quita.
 - Las risas solo suenan en las escenas marcadas risa:true (1-3 por episodio, en los golpes mas fuertes); nunca en toda la pieza.
 - Cada episodio parte de un caso real verificado (equipo/casos_reales.md) y se anonimiza: sin marcas, organismos ni nombres propios.
-- La pregunta existencial final sale del tema del episodio, va entera en voz y Neo responde con la frase fija («Sin datos suficientes.» salvo variantes de la lista).
+- El final (desde el 10/12/2026): el Jambo hace una pregunta absurda pero original, entera en voz, y Neo responde «Sin créditos de uso.» (pregunta_final). Las piezas anteriores con la pregunta de Sindy y «Sin datos suficientes.» siguen valiendo.
 - Coletilla de Jambo: «Dame algo, por mis hijos». La coletilla antigua de los duros esta retirada.
 - Jambo nunca se nombra en voz; nadie nombra sustancias; sin partidos ni politica.
 - Con pregunta final, cuerpo de 80-112 palabras y 135 en total: mas largo pasa de 60 s."""

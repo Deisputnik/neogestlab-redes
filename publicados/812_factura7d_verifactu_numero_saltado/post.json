@@ -1,0 +1,68 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Factura7D Verifactu",
+  "app_slug": "factura7d-verifactu",
+  "publico": "Autónomos y pymes",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+  "_fuentes": [
+    "Factura7D Verifactu sigue en «sin_ficha_o_pendiente_de_verificar» de equipo/hechos_verificados.json. Hechos tomados de la ficha Producto del Centro (hechos_verificados, código de la app por MCP el 14/11/2026): numeración correlativa por serie y año (A-AAAA-0001), huella SHA-256 encadenada al emitir o anular, «Verificar integridad» (comprueba huellas, encadenamiento y que no haya huecos). Comprobado de nuevo el 08/12/2026 por lectura de código (Base44, solo lectura): botón «Verificar integridad» en src/routes/_authed/registro.jsx. Plan gratis de 2 facturas al mes (directiva §5).",
+    "prohibido_afirmar respetado (ficha Producto): no envía registros a la AEAT, no está certificada ni homologada, no integración con Gestión Integral 7D, no Google Play, no «sin tarjeta, sin datos» (el alta pide cuenta), no tickets F2/F3 gratis. Se dice solo «preparada para Verifactu». Cierre propio de Factura7D (§3). Distinta de 715 (retención/QR) y 702.",
+    "Para Centro: añadir esta ficha a equipo/hechos_verificados.json si Calidad la exige."
+  ],
+  "monetizacion": {
+    "objetivo": "clic_enlace",
+    "oferta": "Factura7D: plan gratis de 2 facturas al mes, sin permanencia",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 478,
+  "_datos_demo": "Sin capturas de la app (exige cuenta; sin entorno de pruebas accesible desde la nube). Clips genéricos de la Biblioteca (gemini-20, flow-6; sin caras ni marcas) con texto animado. Ningún dato de cliente.",
+  "_clips_biblioteca": "gemini-20-facturas-plazo, flow-6-solucion-portatil",
+  "texto": "¿Y si te saltas un número de factura?\nMándaselo a ese autónomo que numera las facturas a mano.\n¿Cuántas facturas emites al mes? Dilo con un número.\nFactura7D Verifactu numera cada factura de forma correlativa por serie y año, le pone su huella encadenada a la anterior y, con «Verificar integridad», comprueba las huellas, el encadenado y que no haya huecos. Una facturación preparada para Verifactu. Plan gratis de 2 facturas al mes; de pago desde 12,90 € al mes en anual (14,90 € en mensual) más alta de 29 €, más IVA.\nPruébala gratis: 2 facturas al mes, sin permanencia. Enlace en el perfil.\nVoz generada por IA.\n#verifactu #autonomos #facturacion #NeogestLab",
+  "cuando": "2026-12-17T13:40:00+01:00",
+  "gancho": "¿Y si te saltas un número de factura?",
+  "titulo_fijo": "¿Y si te saltas un número de factura?",
+  "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuántas facturas emites al mes? Dilo con un número.",
+  "avance_siguiente": "Siguiente: traer tus datos a Gestión Integral 7D",
+  "youtube": {
+    "titulo": "Autónomo: ¿y si te saltas una factura? 🧾 #Shorts",
+    "descripcion": "Factura7D Verifactu: numeración correlativa por serie y año, huella encadenada a la anterior y «Verificar integridad» para comprobar que no hay huecos. Desde 12,90 €/mes en anual, más IVA. Pruébala gratis: 2 facturas al mes, sin permanencia. Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#verifactu",
+      "#autonomos",
+      "#facturacion"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Y si te saltas un número de factura?\nCompártelo con ese autónomo que numera las facturas a mano 😂\n¿Cuántas facturas emites al mes? Dilo con un número.\nVoz generada por IA.\n#verifactu #autonomos #facturacion"
+  },
+  "voz_render": "elevenlabs (frases ya generadas, 0 caracteres nuevos)",
+  "_master_ciclo": "2026-12-12T07:11:42+00:00: LUFS -15.1 / pico -1.1 -> loudnorm -14 / -1,5",
+  "_calidad_previa": {
+    "nota": 78,
+    "fecha": "2026-12-08T05:25:06Z",
+    "motivos": [
+      "Bloqueo A1 (estándar v7, series APPS) sin corregir: el reel declara locución pero mantiene huecos sin voz por encima de 1,5 s en los mismos puntos que el calidad.json anterior: 5.39-7.66s (2.27s), 11.59-13.55s (1.96s), 2",
+      "El guion.json confirma que no se ha retocado el reparto voz/duración: la escena 2 dura 4.7s pero su voz ('Numerar a mano y rezar para que no falte ninguna.') ocupa solo ~2.4s, dejando el resto de la escena (con el texto ",
+      "El resto de la pieza (fuentes citadas y verificadas por lectura de código, prohibido_afirmar respetado, marca/isotipo 2026 correcto en todos los fotogramas, cierre sin URL con 'Enlace en el perfil' y 'By Neogest Lab', vo"
+    ]
+  },
+  "_rescates": [
+    {
+      "fecha": "2026-12-10T15:36:05Z",
+      "motivo": "montaje de promos: la escena dura lo que dura su voz (build.mjs) para cerrar huecos sin voz > 1,5 s (Calidad A1)"
+    }
+  ],
+  "renderizado": "2026-12-12T07:11:47+00:00",
+  "asset": "812_factura7d_verifactu_numero_saltado.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/812_factura7d_verifactu_numero_saltado.mp4"
+}

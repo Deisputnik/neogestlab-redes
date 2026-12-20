@@ -23,6 +23,9 @@ import subprocess
 import sys
 import unicodedata
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import formato_serie as FS   # noqa: E402  10/12/2026: final nuevo, padre de Rosa, cabra automática y «¿Sabías que?» (una sola definición)
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GUIONES = os.path.join(RAIZ, "equipo", "guiones_gemini")
 PENDIENTES = os.path.join(GUIONES, "pendientes")
@@ -31,12 +34,15 @@ DESCARTADOS = os.path.join(GUIONES, "descartados")
 COLA = os.path.join(RAIZ, "cola")
 UTC = dt.timezone.utc
 
-# Huecos de salida (hora de Madrid), orden del dueño 29/11/2026. Mínimo 100 min entre piezas del mismo canal (DIRECTIVA §3).
-HUECOS = ["12:40", "14:30", "16:30", "19:40", "21:30"]
+# Huecos de salida (hora de Madrid). Parrilla vigente (orden del dueño 10/12/2026, DIRECTIVA §3 y plan.json → parrilla_diaria):
+# 08:30 Jambo · 11:30 ¿Sabías que? · 13:40 promo de app · 16:30 / 19:40 / 21:30 Jambo. Mínimo 100 min entre piezas del mismo canal.
+HUECOS = ["16:30", "19:40", "21:30"]   # 20/12/2026 (orden del dueño): 3 capítulos nuevos al día; 11:30 es del «¿Sabías que?» y 13:40 de la promo; los 5 rehechos van aparte
+HUECOS_SABIAS_QUE = [FS.HORA_SABIAS_QUE]   # 10/12/2026: el «¿Sabías que?» sale a las 11:30; sin pieza aprobada ese hueco lo ocupa el siguiente Jambo aprobado (relevo.py), nunca al revés
+HUECO_PROMO = "13:40"                      # promos de app: las programa el Creador/promos, no este montaje; se declara aquí para que ningún episodio lo ocupe
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
-CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
+CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
 URL_SOLICITAR = "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src={red}"
 CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
@@ -120,6 +126,11 @@ def madrid_a_utc(dia, hhmm):
         return ingenuo.replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
 
 
+def huecos_de(pid):
+    """Huecos de salida que le corresponden a una pieza: el 11:30 para el «¿Sabías que?», los 4 de Jambo para el resto de episodios."""
+    return HUECOS_SABIAS_QUE if FS.es_sabias_que(pid) else HUECOS
+
+
 def ocupados():
     """Instantes de salida ya ocupados por piezas de cola/ (y futuras de publicados/)."""
     out = []
@@ -134,14 +145,14 @@ def ocupados():
     return out
 
 
-def siguiente_hueco(ahora, ocup, aceptar=None):
+def siguiente_hueco(ahora, ocup, aceptar=None, huecos=None):
     """Primer hueco de HUECOS (Madrid) a ≥ MARGEN_MIN de «ahora» y a ≥ MIN_ENTRE_PIEZAS de cualquier pieza ya programada.
     `aceptar(t)` (1/12/2026, capacidad de voz): si se da, el hueco además debe cumplirlo; si ninguno lo cumple en DIAS_VOZ días (p. ej. una voz que
     ninguna clave puede servir) se usa el primer hueco libre sin la condición, como antes: nunca se queda sin hueco por la cuota."""
     dia = madrid(ahora).date()
     primero = None
     for n in range(60):
-        for h in HUECOS:
+        for h in (huecos or HUECOS):
             t = madrid_a_utc(dia, h)
             if (t - ahora).total_seconds() < MARGEN_MIN * 60:
                 continue
@@ -210,7 +221,7 @@ def slug_base(s):
     s = norm(s)
     s = re.sub(r"[^a-z0-9_]+", "_", s).strip("_")
     s = re.sub(r"^\d+_?", "", s)
-    s = re.sub(r"^jambo_?", "", s)
+    s = re.sub(r"^(jambo|sabias_que)_?", "", s)
     return s.strip("_") or "episodio"
 
 
@@ -236,7 +247,7 @@ def siguiente_numero(nombres, reservados=()):
 def titulos_existentes():
     t = set()
     for c in ("cola", "publicados", "revision"):
-        for p in glob.glob(os.path.join(RAIZ, c, "*jambo*", "guion.json")):
+        for p in glob.glob(os.path.join(RAIZ, c, "*jambo*", "guion.json")) + glob.glob(os.path.join(RAIZ, c, "*sabias_que*", "guion.json")):
             g = leer(p, {}) or {}
             if g.get("titulo_fijo"):
                 t.add(norm(g["titulo_fijo"]).strip())
@@ -244,7 +255,7 @@ def titulos_existentes():
 
 
 def slugs_existentes():
-    s = {slug_base(n) for n in nombres_existentes() if "jambo" in n}
+    s = {slug_base(n) for n in nombres_existentes() if "jambo" in n or "sabias_que" in n}
     for c in ("usados", "procesados"):
         for p in glob.glob(os.path.join(GUIONES, c, "*.json")):
             s.add(slug_base(re.sub(r"^\d{4}-\d{2}-\d{2}_", "", os.path.basename(p)[:-5])))
@@ -305,9 +316,9 @@ def validar(g, escenas, titulos, slugs, difs):
         return ["sin escenas"]
     if escenas[0].get("e") != "gancho":
         m.append("la primera escena no es el gancho")
-    if not any(e.get("e") == "remate" and e.get("h") == "neo" for e in escenas):
+    if not any(e.get("e") in ("remate", "moraleja") and e.get("h") == "neo" for e in escenas):   # 19/12/2026: en el sketch Neo dice la moraleja tras el golpe
         m.append("falta el remate de Neo")
-    if not any(e.get("h") == "jambo" for e in escenas):
+    if not any(e.get("h") == "jambo" for e in escenas) and not (g.get("_guion_v11") or g.get("juego")):   # 19/12/2026: en el sketch el Nene puede no salir (cierra con la pregunta final)
         m.append("Jambo no dice ninguna réplica")
     tf = str(g.get("titulo_fijo") or "")
     if not tf.strip() or palabras(tf) > 10:
@@ -331,23 +342,40 @@ def validar(g, escenas, titulos, slugs, difs):
             m.append(f"palabra que la voz dice mal: «{w}» (equipo/voz_palabras_dificiles.json)")
     if re.search(r"\bmoralej", " ".join(e["v"] for e in escenas), re.I):
         m.append("la palabra «moraleja» aparece en una réplica")
-    if g.get("capitulo") is not None or g.get("pregunta_existencial") is not None:   # guion v7
+    if g.get("capitulo") is not None or g.get("pregunta_existencial") is not None or g.get("pregunta_final") is not None:   # guion v7
+        pf = FS.final_de(g)
         pe = g.get("pregunta_existencial")
-        if not isinstance(pe, dict) or not str(pe.get("texto") or "").strip() or not str(pe.get("respuesta_neo") or "").strip():
-            m.append("guion v7 sin pregunta_existencial {texto, respuesta_neo}")
-        else:
+        if pf is not None:   # 10/12/2026: final nuevo (el Jambo pregunta y Neo responde «Sin créditos de uso.»)
+            m.extend(FS.validar_final(pf))
+            pe = {"texto": pf["texto"], "respuesta_neo": pf["respuesta_neo"]}
+        elif g.get("juego"):   # 19/12/2026: el sketch acaba en el remate, sin pregunta final
+            pe = None
+        elif not isinstance(pe, dict) or not str(pe.get("texto") or "").strip() or not str(pe.get("respuesta_neo") or "").strip():
+            m.append("guion v7 sin pregunta_final {texto, respuesta_neo}")
+        else:   # final antiguo: lo migra main() antes de validar; aquí solo llega con migrar_final desactivado (compatibilidad)
             if palabras(pe["texto"]) > 28 or "¿" not in pe["texto"] or palabras(pe["respuesta_neo"]) > 8:
                 m.append("pregunta_existencial fuera de tope (texto ≤ 28 palabras entre ¿?, respuesta de Neo ≤ 8)")
-            if re.search(r"\bmoralej", pe["texto"] + " " + pe["respuesta_neo"], re.I):
-                m.append("la palabra «moraleja» aparece en la pregunta existencial")
+        if isinstance(pe, dict) and re.search(r"\bmoralej", str(pe.get("texto")) + " " + str(pe.get("respuesta_neo")), re.I):
+            m.append("la palabra «moraleja» aparece en la pregunta final")
         if not str(g.get("titulo_capitulo") or "").strip() or len(str(g["titulo_capitulo"]).split()) > 6:
             m.append("guion v7 sin titulo_capitulo (≤ 6 palabras)")
         est = duracion_estimada(escenas, pe)
+        try:   # 15/12/2026: tope de réplicas del padre según quién protagoniza (mismo criterio que el Guionista)
+            import protagonista as PR
+            tope_padre = PR.tope_replicas_padre(g)
+        except Exception:
+            tope_padre = FS.PADRE_MAX_REPLICAS
+        if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: si protagoniza el padre, hasta 4 réplicas y puede abrir
+            tope_padre = 4 if g.get("protagonista") == "padre" else 2
+            m.extend(x for x in FS.validar_padre(escenas, tope_padre) if not (g.get("protagonista") == "padre" and "no abre ni remata" in x))
+            m.extend(FS.validar_cabra(escenas))
+        else:
+            m.extend(FS.validar_padre(escenas, tope_padre) + FS.validar_cabra(escenas))
         if est > 72:
             m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
     for e in escenas:
         tope = TOPE_PALABRAS.get(e.get("h"), 14)
-        if e.get("e") == "remate":
+        if e.get("e") in ("remate", "moraleja", "absurdo"):
             tope = max(tope, 20)
         if e.get("e") != "cierre" and palabras(e["v"]) > tope + 4:
             m.append(f"réplica de {e.get('h')} de {palabras(e['v'])} palabras (tope {tope}); el Guionista debe recortarla")
@@ -363,6 +391,14 @@ def frase(s):
 
 def sin_punto(s):
     return str(s).strip().rstrip(".")
+
+
+SUSCRIPCION_YT = "Suscríbete y mañana, el siguiente episodio."   # 19/12/2026: el 99,7 % del tiempo de visualización de YouTube es de no suscritos
+
+
+def linea_suscripcion(av):
+    """Línea de la descripción de YouTube: avance del siguiente + petición de suscripción (directiva, «YouTube: ajustes por métricas»)."""
+    return f"{sin_punto(av)}. {SUSCRIPCION_YT}\n" if str(av or "").strip() else f"{SUSCRIPCION_YT}\n"
 
 
 def titulo_youtube(tf, emoji):
@@ -387,6 +423,9 @@ def pregunta_cifra(g):
 
 def fuentes_caso(g):
     """v7 (V1): el caso real adaptado queda citado en `_fuentes` (caso_id de equipo/casos_reales.md + tipo de fuente) para que Calidad lo vea."""
+    n = g.get("noticia")   # 19/12/2026: sketch a partir de una noticia real
+    if isinstance(n, dict) and n.get("url"):
+        return [f"noticia real: «{n.get('titular')}» ({n.get('fuente')}, {n.get('pais')}, {n.get('fecha')}) {n.get('url')}"]
     cr = g.get("caso_real")
     if isinstance(cr, dict) and cr.get("caso_id"):
         return [f"caso_real {cr['caso_id']} (equipo/casos_reales.md): {str(cr.get('tipo_fuente') or '').strip()}"]
@@ -394,6 +433,10 @@ def fuentes_caso(g):
 
 
 def comprobado_caso(g):
+    n = g.get("noticia")
+    if isinstance(n, dict) and n.get("url"):
+        return (f"Sketch de humor de ficción a partir de la noticia real «{n.get('titular')}» ({n.get('fuente')}, {n.get('fecha')}, {n.get('url')}). "
+                f"Cifra real citada: {n.get('dato') or 'ninguna'}. Personajes y situación inventados.")
     cr = g.get("caso_real")
     if isinstance(cr, dict) and cr.get("caso_id"):
         return (f"Episodio de humor de ficción que adapta el caso real {cr['caso_id']} (equipo/casos_reales.md), anonimizado: "
@@ -403,6 +446,11 @@ def comprobado_caso(g):
 
 def comentario_fijado(g, q):
     """v7: pregunta existencial de Sindy + «¿Quién es tu favorito?» (el cebo del comentario fijado)."""
+    if g.get("juego"):   # 19/12/2026: sketch sin pregunta final
+        return "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?"
+    pf = FS.final_de(g)
+    if pf and pf["texto"]:   # 10/12/2026: final nuevo (como el piloto 903)
+        return f"El Jambo pregunta: «{pf['texto']}» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías? ¿Quién es tu favorito?"
     pe = g.get("pregunta_existencial")
     if isinstance(pe, dict) and str(pe.get("texto") or "").strip():
         return f"{str(pe['texto']).strip()} Neo dice que no tiene datos. ¿Y tú? ¿Quién es tu favorito?"
@@ -466,7 +514,7 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "avance_siguiente": avance(g, siguiente_titulo),
         "youtube": {
             "titulo": titulo_youtube(tf, emoji),
-            "descripcion": f"Humor negro de ficción: {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\nWeb: neogestlab.com\nBy Neogest Lab",
+            "descripcion": f"Humor negro de ficción: {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\n{linea_suscripcion(avance(g, siguiente_titulo))}Web: neogestlab.com\nBy Neogest Lab",
             "etiquetas": etiquetas,
         },
         "facebook": {
@@ -478,6 +526,82 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         **({"gancho_favorito": str(g["gancho_favorito"]).strip()} if str(g.get("gancho_favorito") or "").strip() else {}),
         "renderizado": False,
         "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+    }
+
+
+def validar_sabias_que(g, escenas, titulos, slugs, difs):
+    """«¿Sabías que?» (guion con formato:"sabias_que"): el hecho del banco verificado manda. Sin hecho verificado con fuentes no se monta pieza."""
+    hecho = next((h for h in FS.cargar_hechos() if h.get("id") == g.get("hecho_id")), None)
+    m = []
+    if not escenas:
+        return ["sin escenas"]
+    if hecho is None:
+        return [f"hecho_id {g.get('hecho_id')!r} no está en equipo/sabias_que_hechos.json: sin dato verificado no hay pieza (cero invención)"]
+    m.extend(FS.validar_sabias_que({**g, "escenas": escenas}, hecho, titulos))
+    if slug_base(g.get("slug", "")) in slugs:
+        m.append(f"duplicado: ya existe una pieza «{slug_base(g.get('slug', ''))}»")
+    voz = norm(" ".join(e["v"] for e in escenas))
+    for w in difs:
+        if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", voz):
+            m.append(f"palabra que la voz dice mal: «{w}» (equipo/voz_palabras_dificiles.json)")
+    fuentes = [str(f).strip() for f in g.get("_fuentes") or [] if str(f).strip()]
+    if len(fuentes) < 2 or fuentes != [str(f).strip() for f in hecho.get("fuentes") or [] if str(f).strip()]:
+        m.append("_fuentes del guion no coinciden con las del hecho verificado (≥ 2): las copia el código, no el modelo")
+    return m
+
+
+def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
+    """post.json de un «¿Sabías que?», con la forma del piloto 903 (cola/903_piloto_c_sabias_que_chicles/post.json). Las fuentes salen del hecho verificado."""
+    tf = str(g["titulo_fijo"]).strip()
+    tit = str(g.get("titular_post") or "").strip()
+    pf = FS.final_de(g) or {"texto": "", "respuesta_neo": FS.FRASE_NEO_FINAL}
+    resumen = sin_punto(g.get("resumen") or tit)
+    sig = (f"Siguiente: {sin_punto(frase(siguiente_titulo)).lower()}" if siguiente_titulo
+           else "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab")
+    sigue = sig + "." if "@neogestlab" in sig else f"{sig}. Sigue @neogestlab para no perdértelo."
+    q = "¿Qué te ha parecido? Cuéntalo con una palabra."
+    texto = "\n".join([
+        tit,
+        "Mándaselo a alguien que se lo va a creer a la primera.",
+        q,
+        sigue,
+        "#sabiasque #curiosidades #serieeljambo",
+        f"{CIERRE} → {URL_SOLICITAR.format(red='instagram')}",
+        "Curiosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA",
+        "",
+        MUSICA_TXT,
+    ])
+    # 19/12/2026: título de YouTube = título fijo (≤ 45 caracteres + « #Shorts», sin «¿»), como en los episodios; antes se cortaba a 80 con «…»
+    yt_titulo = titulo_youtube(tf, "").replace("  #Shorts", "").replace(" #Shorts", "").strip()
+    return {
+        "tipo": "reel",
+        "compartir_en_feed": True,
+        "prueba_no_seguidores": False,
+        "formato": "Serie El Jambo — ¿Sabías que?",
+        "publico": "barrio",
+        "portada_ms": 0,
+        "monetizacion": {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)", "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
+        "musica": {"titulo": "Biblioteca Pixabay de Neogest Studio", "autor": "Pixabay", "licencia": "Licencia de contenido de Pixabay", "archivo": "estudio"},
+        "motor": "estudio-actions",
+        "motor_voz": "voz_disenada",
+        "texto": texto,
+        "cuando": cuando.isoformat(timespec="seconds"),
+        "formula": "El Jambo que sabe v7 · ¿Sabías que?",
+        "_fuentes": list(g.get("_fuentes") or []),
+        "_comprobado": f"Dato verificado ({g.get('hecho_id')}): {g.get('hecho_dato', '')} Fuentes: {'; '.join(g.get('_fuentes') or [])}. El humor y los personajes son de ficción.",
+        "comentario_fijado": f"El Jambo pregunta: «{pf['texto']}» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías?",
+        "avance_siguiente": sig,
+        "youtube": {
+            "titulo": f"{yt_titulo} #Shorts",
+            "descripcion": f"{tit} {resumen}. {CIERRE}: {URL_SOLICITAR.format(red='youtube')}\n{linea_suscripcion(sig)}Web: neogestlab.com\nBy Neogest Lab",
+            "etiquetas": ["sabiasque", "curiosidades", "serieeljambo"],
+        },
+        "facebook": {"texto": f"{tit}\nCompártelo con alguien que se lo va a creer a la primera.\n{q}",
+                     "comentario": f"{CIERRE} → {URL_SOLICITAR.format(red='facebook')}"},
+        "gancho_favorito": str(g.get("gancho_favorito") or "").strip() or str((g.get("escenas") or [{}])[0].get("t") or "").strip(),
+        "titulo_fijo": tf,
+        "renderizado": False,
+        "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
     }
 
 
@@ -512,7 +636,11 @@ def construir_guion(g, escenas):
     for k in ("fuente", "generado"):   # pre_entrega (B9) lee los campos sin guion bajo: «gemini» sería «marca ajena»
         if k in out:
             out["_" + k] = out.pop(k)
-    out["escenas"] = escenas + (escenas_pregunta(out["pregunta_existencial"]) if isinstance(out.get("pregunta_existencial"), dict) and out["pregunta_existencial"].get("texto") else [])
+    pf = FS.final_de(out)
+    if pf and pf["texto"]:   # 10/12/2026: final nuevo (el Jambo pregunta, Neo «Sin créditos de uso.»); si no, el antiguo de Sindy (guiones montados antes)
+        out["escenas"] = escenas + FS.escenas_final(pf)
+    else:
+        out["escenas"] = escenas + (escenas_pregunta(out["pregunta_existencial"]) if isinstance(out.get("pregunta_existencial"), dict) and out["pregunta_existencial"].get("texto") else [])
     if not out.get("giro"):
         for e in escenas:
             if e.get("giro"):
@@ -530,6 +658,13 @@ def construir_eps(g, escenas, nombre):
         ep["capitulo"] = g["capitulo"]
         if g.get("titulo_capitulo"):
             ep["titulo_capitulo"] = str(g["titulo_capitulo"]).strip()
+    if g.get("formato") == FS.FORMATO_SABIAS_QUE:   # 10/12/2026: la casa justo tras la frase y 0,7 s (gen_episodios.py)
+        ep["casa_pos"], ep["casa_dur"] = FS.SABIAS_CASA_POS, FS.SABIAS_CASA_DUR
+    if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: sin plano de casa por fuera a mitad (cortaba la historia tras el primer golpe)
+        ep["sin_casa"] = True
+    if isinstance(g.get("noticia"), dict) and g["noticia"].get("titular"):   # 19/12/2026: rótulo con el titular real al inicio
+        tit = " ".join(str(g["noticia"]["titular"]).split()[:14])
+        ep["noticia_titular"] = tit + (f" ({g['noticia'].get('pais')})" if g["noticia"].get("pais") else "")
     if isinstance(g.get("merch"), list):
         ep["merch"] = g["merch"]
     if isinstance(g.get("musica"), dict):
@@ -556,6 +691,13 @@ def mover(origen, destino_dir, extra=None, dry=False):
     shutil.move(origen, os.path.join(destino_dir, os.path.basename(origen)))
 
 
+def guion_con_padre(g):
+    """True si algún golpe del guion lo dice el padre de Rosa (h == «padre»)."""
+    if not isinstance(g, dict):
+        return False
+    return any(isinstance(e, dict) and e.get("h") == "padre" for e in (g.get("escenas") or []))
+
+
 def main(argv):
     dry = "--dry-run" in argv
     tope = None
@@ -571,6 +713,9 @@ def main(argv):
             args.append(a)
         i += 1
     ficheros = [os.path.abspath(a) for a in args] or sorted(glob.glob(os.path.join(PENDIENTES, "*.json")))
+    if not args:
+        # 13/12/2026: los guiones con el padre de Rosa se montan ANTES que los antiguos sin padre (orden estable: dentro de cada grupo, por antigüedad)
+        ficheros.sort(key=lambda f: 0 if guion_con_padre(leer(f)) else 1)
     if not ficheros:
         print("montar_episodio: no hay guiones en pendientes/")
         return 0
@@ -594,22 +739,33 @@ def main(argv):
             print(f"DESCARTADO {base}: no es JSON válido")
             mover(f, DESCARTADOS, None, dry)
             continue
+        g, motivo_final = FS.migrar_final(g)   # 10/12/2026: borrador con el final antiguo de Sindy → final nuevo (o se descarta si la pregunta no cabe)
+        sabias = g.get("formato") == FS.FORMATO_SABIAS_QUE
         escenas, prob = preparar(g)
-        motivos = prob + validar(g, escenas, titulos, slugs, difs)
+        if motivo_final:
+            prob.append(motivo_final)
+        motivos = prob + (validar_sabias_que(g, escenas, titulos, slugs, difs) if sabias else validar(g, escenas, titulos, slugs, difs))
         if motivos:
             print(f"DESCARTADO {base}: {'; '.join(motivos)}")
             mover(f, DESCARTADOS, {"_motivo_descarte": "; ".join(motivos), "_descartado": ahora.strftime("%Y-%m-%dT%H:%MZ")}, dry)
             continue
         n = siguiente_numero(nombres, reservados)
-        nombre = f"{n:03d}_jambo_{slug_base(g['slug'])}"[:64].rstrip("_")
+        nombre = f"{n:03d}_{'sabias_que' if sabias else 'jambo'}_{slug_base(g['slug'])}"[:64].rstrip("_")
+        FS.normalizar_padre(escenas)         # 10/12/2026: padre de Rosa (seseo solo suyo, pareja en plano, Rosa detrás)
+        if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: en el sketch, quien habla se ve: Rosa sale delante cuando es su réplica
+            for e in escenas:
+                if isinstance(e, dict) and e.get("h") == "rosa" and isinstance(e.get("cast"), dict):
+                    e.pop("cast")
+        FS.cabra_auto(nombre, escenas)       # 10/12/2026: la cabra cruza sola, determinista por id; idempotente (gen_episodios.py repite la llamada)
         carpeta = os.path.join(COLA, nombre)
         dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
-        cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None)
+        cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None,
+                                 HUECOS_SABIAS_QUE if sabias else None)
         if plan is not None:
             plan.anadir(nombre, cuando, dem)   # los siguientes del mismo lote ya cuentan con este
         sig = next((x[1].get("titulo_fijo") for x in cargados[k + 1:] if isinstance(x[1], dict) and x[1].get("titulo_fijo")), None)
         avisos = []
-        if isinstance(g.get("capitulo"), int):
+        if isinstance(g.get("capitulo"), int) and not sabias:
             usados = capitulos_usados() | cap_reservados
             if g["capitulo"] in usados:
                 nuevo = max(usados) + 1
@@ -617,11 +773,11 @@ def main(argv):
                 g = {**g, "capitulo": nuevo}
             cap_reservados.add(g["capitulo"])
         guion = construir_guion(g, escenas)
-        post = construir_post(guion, escenas, n, cuando, sig)
-        est = duracion_estimada(guion["escenas"] if guion.get("pregunta_existencial") else escenas, None)
+        post = construir_post_sabias_que(guion, n, cuando, sig) if sabias else construir_post(guion, escenas, n, cuando, sig)
+        est = duracion_estimada(guion["escenas"] if (guion.get("pregunta_existencial") or FS.final_de(guion)) else escenas, None)
         if est > 68:
             avisos.append(f"duración estimada {est:.0f} s: cerca del tope de 70 s; Calidad la medirá en el render")
-        if not guion.get("recuerdo"):
+        if not guion.get("recuerdo") and not sabias:
             avisos.append("falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir")
         if avisos:
             post["_avisos_montaje"] = avisos

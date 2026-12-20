@@ -1,0 +1,146 @@
+{
+  "episodio": "565_jambo_decimo_gordo_compartido_lavadora",
+  "tramo": "expres",
+  "clave": "565_jambo_decimo_gordo_compartido_lavadora:expres:0",
+  "lo": 0,
+  "hi": 8,
+  "ini_s": 0.0,
+  "fin_s": 48.36,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "565_jambo_decimo_gordo_compartido_lavadora",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": 23.5,
+    "vistas_original": 889,
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      6.86
+    ],
+    [
+      27.7,
+      31.22
+    ],
+    [
+      38.86,
+      48.36
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -1.6,
+    "duracion_s": 21.43,
+    "ancho": 1080,
+    "alto": 1920,
+    "contenido_s": 19.9
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-12T11:14:45+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "jambo",
+      "e": "gancho",
+      "texto": "¡Tenemos el décimo del Gordo de tres millones!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 6.64
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "El frío es una actitud, pero enseña ese boleto ya.",
+      "risa": false,
+      "t0": 10.58,
+      "t1": 14.02
+    },
+    {
+      "idx": 2,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Yo ya lo sabía, pero llegué tarde a la ventanilla!",
+      "risa": false,
+      "t0": 14.94,
+      "t1": 17.66
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "Chacho, dame algo, por mis hijos, para la celebración previa.",
+      "risa": false,
+      "t0": 18.74,
+      "t1": 26.1
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Guardé ese décimo en el bolsillo del pantalón sucio!",
+      "risa": true,
+      "t0": 27.78,
+      "t1": 30.46
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Que alguien lo diga: ya lo digo yo, la habéis liado.",
+      "risa": false,
+      "t0": 31.42,
+      "t1": 34.58
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Como hayáis perdido el dinero os muelo a palos!",
+      "risa": false,
+      "t0": 35.2,
+      "t1": 38.18
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Procedo con calma. El décimo del Gordo terminó destruido dentro de la lavadora.",
+      "risa": false,
+      "t0": 38.94,
+      "t1": 44.0
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Firmar participaciones evita perder premios en la lavadora.",
+      "risa": false,
+      "t0": 45.24,
+      "t1": 48.14
+    },
+    {
+      "idx": 9,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "¿Si el dinero no da la felicidad, por qué nos la quita cuando se va a fin de mes?",
+      "risa": false,
+      "t0": 49.32,
+      "t1": 53.0
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin datos suficientes.",
+      "risa": false,
+      "t0": 53.48,
+      "t1": 54.7
+    }
+  ]
+}

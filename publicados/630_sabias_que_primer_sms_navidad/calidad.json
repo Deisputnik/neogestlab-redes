@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Formato «¿Sabías que?» correcto: gancho con título fijo desde el fotograma 0, dato verificado con 4 fuentes citadas (Vodafone, HISTORY.com, Telefónica, Xataka) coincidente con _comprobado, reacciones de Felipe y Sindy con mecanismo de humor (literalidad de Neo, verdad incómoda de Sindy, remate que cierra el mismo hilo SMS festivo/SMS de descubierto), moraleja de bar sin decir la palabra prohibida, cierre con pregunta del Jambo y «Sin créditos de uso.». Técnica correcta: 1080x1920, 50.9 s (dentro de 45-70 s), sin silencios, LUFS -14.5/pico -1.29 dBFS, insignia y tarjeta de cierre con el logo 2026 completo en todos los fotogramas. Voces ElevenLabs reparto completo, transcripción Whisper coincide con el guion. Texto del post con la estructura de 3 líneas, hashtags correctos y cierre de prueba gratuita. El rechazo anterior aplicó por error el criterio de gancho V8 de episodios de caso real (dinero/culpa/plazo), que no corresponde a este sub-formato «¿Sabías que?», exento de V1/V3/V6/V7 y con sus propias reglas de gancho (pregunta de curiosidad desde el fotograma 0).",
+  "gancho_segundo_cero": {
+    "cumple": false,
+    "por_que": "No aplica el criterio V8 de episodios de caso real: este es un recorte «¿Sabías que?», cuyo gancho exigido es la pregunta de curiosidad desde el fotograma 0 con título fijo, no una acusación con dinero/culpa/plazo. Cumple su propio estándar de formato."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Ojalá mi banco usara ordenador para felicitarme en vez de cobrarme.",
+      "mecanismo": "verdad que nadie quería oír / comparación irónica entre el pasado festivo y el presente bancario"
+    },
+    {
+      "frase": "Tu banco solo te manda un SMS cuando estás sin saldo.",
+      "mecanismo": "observación cotidiana con regla de tres (escala el golpe anterior)"
+    },
+    {
+      "frase": "Ese primer SMS decía Merry Christmas, los tuyos dicen descubierto.",
+      "mecanismo": "remate con callback: recupera la frase del gancho (Merry Christmas) y la contrasta con la cifra/situación actual"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-13T23:02:37Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-13T22:14:40+00:00"
+}

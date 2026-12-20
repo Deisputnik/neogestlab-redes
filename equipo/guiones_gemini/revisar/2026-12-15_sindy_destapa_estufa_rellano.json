@@ -1,0 +1,198 @@
+{
+  "slug": "sindy-destapa-estufa-rellano",
+  "set": "portal",
+  "hora": 19,
+  "capitulo": 187,
+  "titulo_capitulo": "El enchufe fantasma",
+  "titulo_fijo": "CUANDO UN VECINO SE ENGANCHA A LA LUZ",
+  "gancho_tipo": "conflicto_en_marcha",
+  "promesa": "¿Quién ha pinchado el cable del descansillo?",
+  "giro": "El cable alimenta la estufa de Rosa ilegalmente.",
+  "marca": false,
+  "nombre_completo_dicho": "sindy",
+  "por_que_funcionara": "Explota el conflicto vecinal clásico de consumo eléctrico comunitario con giro acusatorio.",
+  "ambito": "barrio",
+  "chiste_base": "Una vecina denuncia consumo eléctrico ajeno y la estufa de Rosa termina al descubierto.",
+  "resumen": "Sindy descubre un cable sospechoso en el portal y demuestra que la estufa de Rosa gasta luz comunitaria.",
+  "premisa_una_frase": "Sindy denuncia un consumo abusivo en la luz comunitaria y descubre que el cable enganchado va a la estufa de Rosa.",
+  "protagonista": "sindy",
+  "lio_del_protagonista": "Sindy no soporta pagar de más en la factura de la luz comunitaria por culpa de un vecino pícaro.",
+  "aporta": {
+    "rosa": "Acusa a los vecinos de tacaños mientras esconde el calefactor.",
+    "felipe": "Asegura que en internet dicen que la luz comunitaria es gratis.",
+    "padre": "Opina con seseo que pasar frío en el rellano perjudica el corasón.",
+    "jambo": "Pide dinero desesperadamente tras ver chispas en el cable.",
+    "conchaqueton": "Intenta posponer el lío porque tiene las manos heladas.",
+    "neo": "Calcula el consumo robado exactamente en kilovatios."
+  },
+  "continuidad": "Rosa le recrimina a Felipe que el seguro de la comunidad aún sigue cobrándose indebidamente.",
+  "guino_pais": "MX",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡Ese cable pirata nos sube la luz!",
+      "p": [
+        "sindy",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¡Lo vi en Tok Tok, igual que el seguro!",
+      "por_que_hace_gracia": "Felipe justifica el fraude citando un consejo absurdo de redes sociales."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "risa": true,
+      "t": "¡Qué pasa, loco! ¡Dame algo, por mis hijos!",
+      "por_que_hace_gracia": "Jambo irrumpe pidiendo limosna en mitad de la bronca por la electricidad."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "seco",
+      "t": "Ese consumo helado en el pasillo, eso es del corasón.",
+      "por_que_hace_gracia": "El padre atribuye el problema de la luz a sus achaques del corazón.",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "susurra",
+      "t": "¡Sigamos el trozo de cable hasta la puerta culpable!",
+      "por_que_hace_gracia": "Sindy investiga el origen del cable con determinación de detective."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "giro": true,
+      "risa": true,
+      "t": "¡El cable calienta mi estufa y tengo derecho!",
+      "por_que_hace_gracia": "Rosa confiesa sin darse cuenta que está pinchando la luz comunitaria.",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco!",
+      "por_que_hace_gracia": "Jambo reacciona asombrado ante la confesión descarada de Rosa."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo arreglamos la semana que viene, señores.",
+      "por_que_hace_gracia": "Concha pospone resolver la estafa comunitaria para no pasar frío."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¡Menuda cara dura enganchar la calefacción a todos!",
+      "por_que_hace_gracia": "Sindy indignada acusa frontalmente a Rosa por el abuso del consumo."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Rosa tiene su estufa robando del cable principal.",
+      "por_que_hace_gracia": "Neo dictamina fríamente que el cable defraudado pertenece a Rosa."
+    }
+  ],
+  "moraleja": "El ladrón confiesa su delito ante la estufa",
+  "avance_siguiente": "Concha Quetón intentará cobrar las derramas pendientes de la comunidad en el próximo episodio.",
+  "origen_revelado": null,
+  "caso_real": {
+    "caso_id": "cr15",
+    "tipo_fuente": "nota informativa de administradores de fincas",
+    "resumen": "Disputa vecinal por consumo eléctrico derivado irregularmente desde zonas comunes a una vivienda particular."
+  },
+  "pregunta_final": {
+    "id": "pf187",
+    "tema": "electricidad",
+    "texto": "¿Si robo luz a México pago en pesos?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "gancho_favorito": "¿Eres de los que vigilan el contador de la luz?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡Qué pasa, loco! ¡Dame algo, por mis hijos!",
+      "por_que_incomoda": "El gorrón pide dinero aprovechando la pelea por el recibo de la luz."
+    },
+    {
+      "escena": 10,
+      "frase": "Rosa tiene su estufa robando del cable principal.",
+      "por_que_incomoda": "La luz de los vecinos sin recursos financia la calefacción ajena."
+    }
+  ],
+  "siembra": {
+    "palabra": "cable"
+  },
+  "_guion_v9": true,
+  "_guion_v10": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "felipe": "Lo vi en Tok Tok",
+    "conchaqueton": "Eso lo arreglamos la semana que viene."
+  },
+  "memoria_nueva": [],
+  "fuente": "gemini",
+  "generado": "2026-12-15T18:16:42Z",
+  "_reparaciones": 3,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": true,
+    "motivos": [
+      "no hay ningún cambio de estancia: el patrón fijo pide al menos uno (campo \"set\" en la escena donde se cambia; apartado N), con otro grupo de personajes y otra conversación",
+      "HILO: entra un personaje nuevo en el último tercio (conchaqueton): el final se juega con los que ya estaban",
+      "GUIÑO: el guiño de país ocupa pregunta_final: no puede estar en el título fijo, el remate de Neo, el cierre ni la pregunta final",
+      "PROTAGONISTA: el giro lo dice Sindy Entes o trata de él/ella (nómbralo en el golpe del giro): es SU lío el que da la vuelta"
+    ],
+    "arreglo_sugerido": "",
+    "fuente": "validador",
+    "fecha": "2026-12-15T22:52:56Z"
+  }
+}

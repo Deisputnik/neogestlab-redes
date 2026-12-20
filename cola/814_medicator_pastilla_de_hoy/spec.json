@@ -1,0 +1,186 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3.4,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 1,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "¿Ya te tomaste *la pastilla* de hoy?",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Ya te tomaste la pastilla de hoy?"
+      }
+    },
+    {
+      "duration": 4.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 3,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Dudas, miras la caja y *no te acuerdas*",
+          "style": "hook",
+          "y": 0.32,
+          "start": 0.3
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Dudas, miras la caja y no te acuerdas."
+      }
+    },
+    {
+      "duration": 8.2,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 3,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*MEDICATOR*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "La pastilla que toca, con su cantidad y su hora",
+          "style": "subtitle",
+          "y": 0.4,
+          "start": 0.5
+        },
+        {
+          "text": "Botón grande: «Ya me la he tomado»",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 2.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "MEDICATOR te dice qué pastilla te toca y, con un botón grande, apuntas: ya me la he tomado."
+      }
+    },
+    {
+      "duration": 6.4,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 1,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Cita médica hoy o mañana",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Te lo *avisa en el inicio*",
+          "style": "hook",
+          "y": 0.3,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y si tienes cita médica hoy o mañana, te lo avisa en el inicio."
+      }
+    },
+    {
+      "duration": 6.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 4,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Escanea la caja",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Base de datos oficial de la *AEMPS*",
+          "style": "hook",
+          "y": 0.3,
+          "start": 0.4
+        },
+        {
+          "text": "Orientativo: no sustituye a tu médico",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 2.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Escanea la caja del medicamento: MEDICATOR consulta la base de datos oficial de la AEMPS."
+      }
+    },
+    {
+      "duration": 5.9,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 2,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "MEDICATOR",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Pide tu prueba gratuita · sin tarjeta, sin datos bancarios y sin compromiso",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pide tu prueba gratuita, sin tarjeta y sin compromiso. Enlace en el perfil."
+      }
+    }
+  ]
+}

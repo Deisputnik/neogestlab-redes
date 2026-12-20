@@ -23,11 +23,13 @@ class Interruptor(unittest.TestCase):
         self.assertTrue(RE.activo({**CFG, "activo": False}, dt.datetime(2026, 12, 5, tzinfo=UTC), forzar=True))   # prueba real de un capítulo
         self.assertFalse(RE.activo({"activo": True}, forzar=True))   # sin voces elegidas no hay reparto
 
-    def test_config_real_tiene_las_cinco_voces_elegidas(self):
+    def test_config_real_tiene_las_seis_voces_elegidas(self):
         c = RE.config()
         self.assertEqual({k: v["id"] for k, v in c["voces"].items()}, {
             "rosa": "CAUZuxZlJAKTgeXNvW7T", "felipe": "9ZO1spxvhrxOOrY16KSJ", "sindy": "lK0ONLTrmcFYJ2Of0rej",
-            "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p"})
+            "jambo": "xHfmrlMkHQXHx8NGLGLE", "conchaqueton": "M9RTtrzRACmbUzsEMq8p",
+            "padre": "nMvZRihyU408YNgNXHuX",   # 10/12/2026: el padre de Rosa (Gaspar)
+            "inspector": "iQXWnPwmu2KxbSS9c8R6"})   # 19/12/2026: el vecino Inspector (Toribio)
 
 
 class Ajustes(unittest.TestCase):
@@ -44,9 +46,11 @@ class Ajustes(unittest.TestCase):
     def test_el_pintas_es_lento_y_arrastrado(self):
         # 10/12/2026: estafador con labia (ya no «colocado y cansino»): fluido, pero con tope de velocidad y más expresivo que antes.
         for emo in RE.POR_EMO:
-            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.94)   # 10/12/2026: voz nueva más lenta y arrastrada
-            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.80)
-            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
+            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["speed"], 1.12)   # 14/12/2026: más ágil (antes 0,94, «demasiado lenta»)
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["speed"], 0.98)
+            # 19/12/2026 (dueño: «que se entienda más», misma voz): dicción estable (stability ≥ 0,40) y style moderado (≤ 0,45)
+            self.assertGreaterEqual(RE.ajustes_voz("jambo", emo)["stability"], 0.40)
+            self.assertLessEqual(RE.ajustes_voz("jambo", emo)["style"], 0.45)
 
     def test_neogest_se_pronuncia_en_espanol(self):
         self.assertEqual(RE.pronunciar_marca("Esto es de Neogest Lab."), "Esto es de Neojést Lab.")

@@ -33,7 +33,8 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
   mkdirSync(CACHE, { recursive: true });
   const vr = await fetch("https://api.elevenlabs.io/v1/voices", { headers: { "xi-api-key": EL } }).then((r) => r.json());   // lista de voces: gratis
   const byName = Object.fromEntries((vr.voices || []).map((v) => [v.name.split(" ")[0].toLowerCase(), v.voice_id]));
-  const idDe = (v) => byName[String(v.voiceId || "liam").toLowerCase()] || v.voiceId;
+  let MAPA = {}; try { MAPA = JSON.parse(process.env.ELEVEN_VOZ_MAPA || "{}"); } catch {}   // 13/12/2026: id de la voz clonada del Jambo en la cuenta elegida (herramientas/elegir_eleven.py)
+  const idDe = (v) => MAPA[v.voiceId] || byName[String(v.voiceId || "liam").toLowerCase()] || v.voiceId;
   const ajustes = (v) => ({ text: v.text.replace(/\*/g, ""), model: v.model || "eleven_multilingual_v2", stability: v.stability ?? 0.4, style: v.style ?? 0.35, speed: v.speed ?? 1 });
   const clave = (v) => createHash("sha1").update(JSON.stringify([idDe(v), ajustes(v)])).digest("hex");
   const nuevos = pendEL.filter((s) => !existsSync(`${CACHE}/${clave(s.voice)}.json`));
@@ -65,8 +66,10 @@ export async function neoEleven(scenes, { EL, TIPO = "episodios", CACHE, ASSETS,
     writeFileSync(`${ASSETS}/${name}`, Buffer.from(j.audio_base64, "base64"));
     const al = j.alignment;
     const words = [];
-    let cur = null;
+    let cur = null, enTag = false;
     al.characters.forEach((ch, k) => {
+      if (ch === "<" || ch === "[") enTag = ch;
+      if (enTag) { if (ch === (enTag === "<" ? ">" : "]")) enTag = false; return; }   // etiquetas SSML y de interpretación ([shouting]…, 19/12/2026): no son palabras   // etiquetas SSML (<break .../>): no son palabras
       if (/\s/.test(ch)) { if (cur) { words.push(cur); cur = null; } return; }
       if (!cur) cur = { w: "", s: al.character_start_times_seconds[k], e: al.character_end_times_seconds[k] };
       cur.w += ch; cur.e = al.character_end_times_seconds[k];

@@ -1,0 +1,257 @@
+{
+  "slug": "bombona-estufa-balcon-precinto",
+  "set": "cocina3d",
+  "hora": 14,
+  "moraleja": "Ahorrar en gas pasando frío congela cualquier amistad.",
+  "recuerdo": "La cerradura del buzón sigue rota con cinta adhesiva.",
+  "titulo_fijo": "CUANDO COMPARTES LA BOMBONA DE BUTANO",
+  "gancho_tipo": "pregunta_abierta",
+  "promesa": "¿Quién gastó la bombona de la estufa común?",
+  "giro": "Felipe usó la bombona para calentar el caldo a escondidas.",
+  "marca": false,
+  "nombre_completo_dicho": "conchaqueton",
+  "por_que_funcionara": "Combina la penuria invernal del butano con la trampa de favores vecinales no pagados.",
+  "ambito": "dinero_de_casa",
+  "chiste_base": "Unos vecinos comparten una bombona de gas con marcas de rotulador y descubren que uno la gastó invitando caldos a una morosa.",
+  "resumen": "Rosa descubre que la estufa comunitaria está vacía porque Felipe usó la bombona para invitar a sopa a Concha Quetón.",
+  "premisa_una_frase": "Rosa exige dinero por una bombona gastada y se descubre que Felipe regaló el calor.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¿Quién se ha fundido la bombona?",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "general",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+      "p": [
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe justifica que falte gas inventándose una ley física invernal absurda."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "miedo",
+      "t": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "El padre vincula el frío doméstico con un infarto inminente para dar pena.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "set": "salon2",
+      "t": "¡Mi primo de Bolivia ya traería gas! ¡Cómeme los huevos!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Rosa compara la inutilidad de casa con un familiar lejano antes de insultar.",
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.63,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! ¡Ponme sopa caliente! Dame algo, por mis hijos.",
+      "por_que_hace_gracia": "Jambo exige sopa caliente aprovechando la bronca antes de pedir limosna."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "t": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Se descubre que el calor que falta en casa se regaló para ligar torpemente."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "grita",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! ¡Caldito para ella y yo tiritando!",
+      "por_que_hace_gracia": "Jambo se indigna por quedarse tiritando mientras una vecina tomaba caldo gratis."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "llora",
+      "t": "¡Helé la casa por un ligue y ni probé el caldo!",
+      "p": [
+        "felipe",
+        "neo"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Felipe confiesa haber congelado la casa para nada y ni haber cenado."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "emo": "seco",
+      "p": [
+        "neo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "t": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+      "por_que_hace_gracia": "Neo resume el desastre en tres cifras secas que dejan en ridículo a Felipe."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Ahorrar en gas pasando frío congela cualquier amistad.",
+      "emo": "normal"
+    }
+  ],
+  "capitulo": 170,
+  "titulo_capitulo": "Caldo con butano ajeno",
+  "avance_siguiente": "Siguiente: el candado del trastero cerrado por fuera.",
+  "origen_revelado": "Rosa racionaba las mantas para que su padre no invitara a cenar a extraños.",
+  "caso_real": {
+    "caso_id": "cr06",
+    "tipo_fuente": "nota técnica sobre gasto energético en hogares vulnerables",
+    "resumen": "Disputas por el prorrateo de suministros básicos no canalizados en viviendas compartidas."
+  },
+  "pregunta_final": {
+    "id": "",
+    "tema": "calefaccion",
+    "texto": "¿Si respiro hondo gasto el calor que pagó otro?",
+    "respuesta_neo": "Sin créditos de uso."
+  },
+  "coletillas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "padre": "¡Eso es un problema de mi corasón!"
+  },
+  "gancho_favorito": "¿Eres de los que vigilan la bombona con rotulador o de los que invitan con gas ajeno?",
+  "golpes_humor_negro": [
+    {
+      "escena": 3,
+      "frase": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+      "por_que_incomoda": "El anciano utiliza su fallo cardíaco inminente para dramatizar el corte del suministro."
+    },
+    {
+      "escena": 8,
+      "frase": "¡Helé la casa por un ligue y ni probé el caldo!",
+      "por_que_incomoda": "Dejar a toda la familia tiritando sin calefacción por una cita fallida."
+    }
+  ],
+  "siembra": {
+    "palabra": "bombona"
+  },
+  "memoria_nueva": [
+    {
+      "tipo": "deuda",
+      "texto": "Felipe debe catorce euros de butano a la caja común."
+    }
+  ],
+  "guino_pais": "BO",
+  "_guion_v9": true,
+  "coletillas_nuevas": {
+    "jambo": "Dame algo, por mis hijos",
+    "rosa": "¡Cómeme los huevos!",
+    "padre": "¡Eso es un problema de mi corasón!"
+  },
+  "fuente": "gemini",
+  "generado": "2026-12-13T11:27:12Z",
+  "_reparaciones": 3,
+  "_autocritica_calidad": {
+    "riesgo_rechazo": false,
+    "motivos": [],
+    "arreglo_sugerido": "",
+    "fuente": "gemini",
+    "fecha": "2026-12-14T02:19:03Z",
+    "risa": {
+      "golpes_con_mecanismo": [
+        {
+          "frase": "El gas se encoge con el frío. ¡Pasa cada invierno!",
+          "mecanismo": "lógica absurda defendida en serio"
+        },
+        {
+          "frase": "¡El frío me aprieta el braso! ¡Eso es un problema de mi corasón!",
+          "mecanismo": "desvergüenza con nombre de estrategia"
+        },
+        {
+          "frase": "¡Felipe gastó la bombona calentando caldo para Concha Quetón!",
+          "mecanismo": "verdad que nadie quería oír"
+        },
+        {
+          "frase": "Felipe fundió la bombona: dos horas de gas, tres caldos y cero citas.",
+          "mecanismo": "literalidad y cifra exacta"
+        }
+      ],
+      "gancho_pregunta_abierta": true
+    },
+    "hilo": {
+      "escenas_que_no_avanzan": [],
+      "premisa": "Rosa exige explicaciones por la bombona vacía y se descubre que Felipe regaló el calor calentando caldo para ligar."
+    }
+  },
+  "_reparado_de_revisar": "2026-12-14T02:19:03Z",
+  "_montado_como": "635_jambo_bombona_estufa_balcon_precinto",
+  "_montado": "2026-12-14T02:29Z"
+}

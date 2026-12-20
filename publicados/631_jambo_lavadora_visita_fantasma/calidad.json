@@ -1,0 +1,23 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Técnico correcto: 1080x1920, 57.2s (dentro de 45-70s), -14.36 LUFS, pico -1.27dB, sin silencios largos, marca e insignia 2026 válidas en todos los fotogramas, cierre con tarjeta oficial sin plano de casa. Apertura en frío cumplida: título «CUANDO EL TÉCNICO DICE QUE ESTABAS AUSENTE» desde el fotograma 0, en mitad del lío. Guion v7: caso real cr22 bien anonimizado y citado en _fuentes/_comprobado, pregunta final completa en voz con «Sin créditos de uso.», coletilla del Pintas presente, Jambo no se nombra en voz, sin sustancias ni política de partidos, titulo_capitulo/avance_siguiente/comentario_fijado/gancho_favorito presentes, escena de risa coincide con escenas_con_risa_true=[7]. Control de audio aprobado sin bloqueos (el aviso de «oí/huelo» vs «fui/vuelo» es jerga/pronunciación, no error de voz). Historia coherente en una frase causal (Rosa reclama por la lavadora, el seguro no paga porque Felipe firmó ausencia falsa, el giro lo confirma y Neo lo remata) sin escenas que no avancen el conflicto. V8: hay gancho claro en el segundo cero y dos risas con mecanismo reconocible, por lo que no cae en el tope de 89; aun así la réplica de Rosa «cómeme los huevos» es solo una grosería de enfado (no cuenta como risa) y la del padre es floja, por lo que se queda en el mínimo aprobable y no sube más.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, «¡Ponen ausente! ¿Quién no abrió al técnico?», son 7 palabras en mitad del lío (acusación sobre quién dejó plantado al técnico, arruinando el aviso de garantía) que plantea una pregunta que solo se resuelve con el giro de Felipe al final del episodio."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "¡Firmé ausente para que el técnico no molestara!",
+      "mecanismo": "lógica absurda defendida en serio / autoincriminación: Felipe confirma orgulloso por escrito la torpeza que arruina la reclamación de toda la casa"
+    },
+    {
+      "frase": "¡Huelo a charco podrido! ¡Eso es mi corasón!",
+      "mecanismo": "desvergüenza con comparación imposible: el padre convierte el problema de la colada sucia de toda la casa en un drama cardíaco sobre sí mismo"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T00:14:04Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T00:12:49+00:00"
+}

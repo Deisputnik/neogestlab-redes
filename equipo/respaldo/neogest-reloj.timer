@@ -1,0 +1,12 @@
+[Unit]
+Description=Neogest Lab - Reloj de respaldo cada 30 minutos
+
+[Timer]
+# minutos 08 y 38: no coincide con el cron de GitHub (13 y 43), así el respaldo cubre los huecos sin pisarlo
+OnCalendar=*:08,38
+RandomizedDelaySec=60
+Persistent=false
+Unit=neogest-reloj.service
+
+[Install]
+WantedBy=timers.target

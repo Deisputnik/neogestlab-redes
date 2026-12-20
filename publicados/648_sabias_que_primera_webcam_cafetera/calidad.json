@@ -1,0 +1,31 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Pieza aprobada. Cumple excelentemente con el formato de la subserie «¿Sabías que?»: gancho inmediato en el segundo cero con el título fijo en pantalla, veracidad histórica contrastada con fuentes en post.json (Universidad de Cambridge, BFI, etc.), buena dinámica cómica con Felipe y Sindy, remate frío de Neo, cierre de la pregunta absurda del Jambo con «Sin créditos de uso.» y tarjeta de cierre oficial 2026. Parámetros de audio correctos (−14.4 LUFS y pico a −1.35 dBFS).",
+  "risas_detectadas": [
+    {
+      "frase": "Tanta ciencia solo para no levantarse de la silla.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "Pues a mi termo le voy a poner otra webcam.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¿Si apunto una cámara a la nevera se llena sola?",
+      "mecanismo": "lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca desde el fotograma 0 con el título rotulado 'LA PRIMERA WEBCAM DE LA HISTORIA ENFOCABA UNA CAFETERA' y la pregunta de Sindy."
+  },
+  "fecha": "2026-12-16T05:03:54Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-16T04:53:45+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

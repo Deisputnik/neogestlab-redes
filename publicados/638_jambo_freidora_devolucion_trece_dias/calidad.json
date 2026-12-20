@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "comentario": "Episodio 150 de El Jambo (guion v7/v8), caso real cr10 (devoluciones tras 14 días, anonimizado sin cifras añadidas). Técnica: 1080x1920, 62.4s, LUFS -14.3, pico -2.36dB, sin silencios largos. Apertura en frío correcta: título en fotograma 0 sobre la escena del lío, sin plano de casa al cierre, isotipo 2026 correcto en insignia (todas las escenas) y en la tarjeta final completa (logo+rótulo+lema, By Neogest Lab, prueba gratuita). Bloqueos V1-V7 superados por comprobación mecánica: caso real citado, final en voz con pregunta absurda y 'Sin créditos de uso.', coletilla del Pintas como chiste, Jambo no nombrado en voz, sin sustancias ni política de partidos. Gancho segundo cero cumple: '¿Quién me niega cien pavos por la freidora?' en mitad del lío con dinero concreto, pregunta que solo se resuelve en el remate. Risas con mecanismo claro (tres frases cumplen, por encima del mínimo de dos). Coherencia general: la historia se resume en una frase causal (Rosa intenta devolver una freidora sucia alegando defecto de fábrica y Neo demuestra que llevaba trece cenas de uso); lo sembrado (grasa visible desde el inicio) se cobra en el giro de los torreznos fósiles; el remate de Neo cierra la misma historia con datos en tres tiempos. Post con estructura correcta (situación/destinatario/pregunta con cifra), cierre de prueba gratuita, hashtags en regla, sin embudos prohibidos. Voces ElevenLabs completas y justificadas por el padre (Gaspar, voz exclusiva de Eleven).",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase, '¿Quién me niega cien pavos por la freidora?', arranca en mitad del lío (una discusión ya en marcha), con una cifra de dinero concreta de por medio, y plantea una pregunta (¿consigue Rosa el reembolso?) que solo se contesta con el remate de Neo al final ('Denegados cien pavos... cocinó trece cenas antes de devolverla')."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Rosa Melano, esa freidora chorrea más grasa que una churrería de feria.",
+      "mecanismo": "comparación imposible/hiperbólica que expone la suciedad real tras la excusa del defecto de fábrica"
+    },
+    {
+      "frase": "¡Esa freidora esconde tres torreznos fósiles quemados pegados al teflón!",
+      "mecanismo": "giro con descubrimiento literal y grotesco (regla de tres: fósiles, quemados, pegados) que desmonta la mentira de Rosa"
+    },
+    {
+      "frase": "¡Pero qué dices, loco! Esos torreznos eran mi cena de anoche.",
+      "mecanismo": "desvergüenza / el que saca tajada del desastre: el Pintas reclama como propia la suciedad que incrimina a Rosa"
+    }
+  ],
+  "motivos": [],
+  "fecha": "2026-12-14T07:14:01Z",
+  "revisor": "Calidad (API)",
+  "render": "2026-12-14T07:12:20+00:00"
+}
