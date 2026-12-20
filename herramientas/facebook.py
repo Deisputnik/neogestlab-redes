@@ -141,10 +141,24 @@ def comentar_primero(objeto_id, post):
         msg = texto_primer_comentario(post)
         if not msg:
             return "sin_comentario"
-        graph(f"{objeto_id}/comments", "POST", message=msg)
-        return "publicado"
+        try:
+            graph(f"{objeto_id}/comments", "POST", message=msg)
+            return "publicado"
+        except Exception as e:  # pragma: no cover (red)
+            if not sin_permiso_comentar(e):
+                raise
+            # 20/12/2026: Meta no concede pages_manage_engagement sin App Review (HTTP 403 «(#200)»): el enlace no se
+            # pierde, se añade a la descripción del propio post (best effort; si Meta lo rechaza, queda el error).
+            graph(f"{objeto_id}", "POST", description=f"{texto_facebook(post)}\n\n{msg}"[:60000])
+            return "en_descripcion"
     except Exception as e:  # pragma: no cover (red)
         return _limpio(f"error: {e}")[:200]
+
+
+def sin_permiso_comentar(exc):
+    """True si el error de Graph es el de permiso de comentarios no disponible (pages_manage_engagement / code 200)."""
+    t = str(exc)
+    return "pages_manage_engagement" in t or "(#200)" in t
 
 
 def publicar_reel(video, post):

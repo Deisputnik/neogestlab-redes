@@ -8,3 +8,4 @@
 - Calidad en respaldo Gemini (18/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (19/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (20/12/2026): revisar saldo/clave de Anthropic.
+- Facebook (20/12/2026): para que el enlace vuelva al primer comentario hace falta que Meta apruebe `pages_manage_engagement` (App Review de la app, o poner la app en modo desarrollo con tu usuario como administrador). Mientras tanto el enlace va en la descripción del post (`en_descripcion`).
