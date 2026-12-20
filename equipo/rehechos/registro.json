@@ -81,14 +81,28 @@
       "id": "rec588_gp0_permanencia_trampa_baja_imposible",
       "cuando": "2026-12-12T23:30:00+01:00",
       "se_queda_original_pct": 27.0,
-      "generado": "2026-12-12T11:14:45+00:00"
+      "generado": "2026-12-12T11:14:45+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec588_ex1_permanencia_trampa_baja_imposible",
+        "cuando": "2026-12-21T09:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T12:11:21+00:00"
+      }
     },
     "602_jambo_tupper_con_pasaporte": {
       "formula": "expres_directo",
       "id": "rec602_ex0_tupper_con_pasaporte",
       "cuando": "2026-12-13T09:30:00+01:00",
       "se_queda_original_pct": 27.1,
-      "generado": "2026-12-12T11:14:45+00:00"
+      "generado": "2026-12-12T11:14:45+00:00",
+      "segunda": {
+        "formula": "golpe_primero",
+        "id": "rec602_gp1_tupper_con_pasaporte",
+        "cuando": "2026-12-21T12:35:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T12:11:21+00:00"
+      }
     },
     "550_jambo_deberes_mates_ia": {
       "formula": "expres_directo",
@@ -120,21 +134,39 @@
       "id": "rec554_ex0_grupo_whatsapp_vecinos",
       "cuando": "2026-12-13T10:30:00+01:00",
       "se_queda_original_pct": 32.9,
-      "generado": "2026-12-12T15:11:18+00:00"
+      "generado": "2026-12-12T15:11:18+00:00",
+      "segunda": {
+        "formula": null,
+        "fecha": "2026-12-20T12:11:21+00:00"
+      }
     },
     "590_jambo_cobro_misterioso_plataforma": {
       "formula": "golpe_primero",
       "id": "rec590_gp0_cobro_misterioso_plataforma",
       "cuando": "2026-12-13T23:30:00+01:00",
       "se_queda_original_pct": 33.5,
-      "generado": "2026-12-12T15:11:18+00:00"
+      "generado": "2026-12-12T15:11:18+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec590_ex1_cobro_misterioso_plataforma",
+        "cuando": "2026-12-21T18:05:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T12:11:21+00:00"
+      }
     },
     "601_jambo_embargo_bocadillo_nomina": {
       "formula": "golpe_primero",
       "id": "rec601_gp0_embargo_bocadillo_nomina",
       "cuando": "2026-12-14T09:30:00+01:00",
       "se_queda_original_pct": 33.7,
-      "generado": "2026-12-12T15:11:18+00:00"
+      "generado": "2026-12-12T15:11:18+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec601_ex1_embargo_bocadillo_nomina",
+        "cuando": "2026-12-21T23:30:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T12:11:21+00:00"
+      }
     },
     "596_jambo_fianza_habitacion_balcon": {
       "formula": "expres_directo",
@@ -148,7 +180,14 @@
       "id": "rec569_gp0_baliza_v16_coche",
       "cuando": "2026-12-14T11:30:00+01:00",
       "se_queda_original_pct": 35.8,
-      "generado": "2026-12-12T15:11:18+00:00"
+      "generado": "2026-12-12T15:11:18+00:00",
+      "segunda": {
+        "formula": "expres_directo",
+        "id": "rec569_ex1_baliza_v16_coche",
+        "cuando": "2026-12-21T15:05:00+01:00",
+        "se_queda_original_pct": null,
+        "generado": "2026-12-20T12:11:21+00:00"
+      }
     },
     "604_jambo_decimo_lavadora_loteria": {
       "formula": "expres_directo",
