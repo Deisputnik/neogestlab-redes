@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-20 14:28 UTC",
+ "hora_utc": "2026-12-20 14:53 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 19 min (mínimo 20))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 7 rehechos en cola (objetivo 10)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-20T10:47:54Z",
+   "hora": "2026-12-20T14:53:30Z",
    "regla": "R1",
    "accion": "lanzar render_piezas.yml",
    "piezas": [
     "814_medicator_pastilla_de_hoy"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 7 rehechos en cola (objetivo 10)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T10:47:54Z",
    "regla": "R4",
@@ -104,6 +104,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T14:53:30Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -114,27 +123,17 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -1.8,
+   "horas_para_salir": -2.2,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
-  },
-  {
-   "pieza": "rec601_ex1_embargo_bocadillo_nomina",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 32.0,
-   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
-   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "sin_nota": 1,
    "sin_render": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -471,7 +470,7 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T13:31:22Z",
+  "R1:render_piezas.yml": "2026-12-20T14:53:30Z",
   "R4:ciclo.yml": "2026-12-20T12:48:11Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T14:10:29Z",

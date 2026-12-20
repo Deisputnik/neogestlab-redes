@@ -1,17 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 14:28 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-20 14:53 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -1.8 | R1 |
-| rec601_ex1_embargo_bocadillo_nomina | sin_nota | Calidad | 32.0 | R2 |
+| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -2.2 | R1 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-20T14:53:30Z · R1 · lanzar render_piezas.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-20T10:47:54Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T10:47:54Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-20T11:10:31Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T11:10:31Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -21,6 +19,7 @@
 - 2026-12-20T13:31:22Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T14:10:29Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-20T14:10:29Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-20T14:53:30Z · R1 · lanzar render_piezas.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -41,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-21 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.4 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101363 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.38 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 5.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
