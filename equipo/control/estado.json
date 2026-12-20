@@ -4,25 +4,23 @@
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-20T04:54:04Z",
+   "hora": "2026-12-20T04:54:25Z",
    "regla": "R9",
    "accion": "expirar cola/657_jambo_resenas_papazon_casa",
    "piezas": [
     "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
-  },
+  }
+ ],
+ "notas": [
+  "R8 guionista_gemini.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13 render_rehechos.yml: no se lanza (ya hay una ejecución en cola o en curso)"
+ ],
+ "historial": [
   {
-   "hora": "2026-12-20T04:54:04Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T04:54:04Z",
+   "hora": "2026-12-19T21:10:30Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
@@ -100,31 +98,13 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-20T04:54:04Z",
+   "hora": "2026-12-20T04:54:25Z",
    "regla": "R9",
    "accion": "expirar cola/657_jambo_resenas_papazon_casa",
    "piezas": [
     "657_jambo_resenas_papazon_casa"
    ],
    "resultado": "borrada: rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h"
-  },
-  {
-   "hora": "2026-12-20T04:54:04Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T04:54:04Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -292,7 +272,7 @@
    "borrada": true
   },
   {
-   "hora": "2026-12-20T04:54:04Z",
+   "hora": "2026-12-20T04:54:25Z",
    "pieza": "657_jambo_resenas_papazon_casa",
    "motivo": "rechazada por Calidad (nota 75) y su hora pasó hace 8.4 h",
    "borrada": true
