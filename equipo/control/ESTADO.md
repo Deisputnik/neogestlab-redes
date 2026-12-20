@@ -1,13 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 22:46 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-20 22:50 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | sin_render | Supervisor | -10.1 | R1 |
-| rec570_gp1_whatsapp_comunidad_trastos | sin_render | Supervisor | 33.7 | R4 |
-| rec568_ex1_menu_cena_suplementos | sin_render | Supervisor | 36.8 | R4 |
-| rec604_gp1_decimo_lavadora_loteria | sin_render | Supervisor | 39.3 | R4 |
+| 814_medicator_pastilla_de_hoy | aprobada_vencida | Supervisor | -10.2 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
