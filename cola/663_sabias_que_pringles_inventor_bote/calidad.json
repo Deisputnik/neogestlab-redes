@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Pieza '¿Sabías que?' muy bien ejecutada. Gancho directo desde el fotograma 0, datos verificados con 5 fuentes oficiales, risas bien marcadas con el humor negro característico de la serie, cierre correcto con Neo, pregunta del Jambo y tarjeta oficial 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Pues como te descuides en el aperitivo del domingo, te comes al químico.",
+      "mecanismo": "humor negro / consecuencia absurda"
+    },
+    {
+      "frase": "A mí no me mires, que yo siempre vuelco el tubo entero en el cuenco.",
+      "mecanismo": "lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Plantea en el fotograma 0 una pregunta chocante con la curiosidad de ser enterrado en patatas, reteniendo la atención desde el primer segundo."
+  },
+  "fecha": "2026-12-20T00:58:03Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
+}
