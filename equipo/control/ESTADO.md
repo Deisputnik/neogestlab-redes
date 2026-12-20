@@ -1,12 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 22:55 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-20 23:07 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 814_medicator_pastilla_de_hoy | aprobada_vencida | Supervisor | -10.3 | ninguna |
-| rec568_ex1_menu_cena_suplementos | sin_nota | Calidad | 36.7 | R2 |
-| rec604_gp1_decimo_lavadora_loteria | sin_nota | Calidad | 39.2 | R2 |
+| 814_medicator_pastilla_de_hoy | aprobada_vencida | Supervisor | -10.5 | ninguna |
+| rec568_ex1_menu_cena_suplementos | sin_nota | Calidad | 36.5 | R2 |
+| rec604_gp1_decimo_lavadora_loteria | sin_nota | Calidad | 39.0 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)

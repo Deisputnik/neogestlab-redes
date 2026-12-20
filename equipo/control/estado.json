@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-20 22:55 UTC",
+ "hora_utc": "2026-12-20 23:07 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 9 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 22 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
@@ -108,7 +108,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -10.3,
+   "horas_para_salir": -10.5,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -117,8 +117,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 36.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 36.5,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -126,8 +126,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 39.2,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 39.0,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
