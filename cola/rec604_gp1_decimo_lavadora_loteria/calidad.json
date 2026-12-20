@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho 'golpe_primero' impecable. Abre correctamente con el golpe del giro y el título fijo desde el segundo 0, enganchando de inmediato sin destripar el remate final de Neo. Medidas de audio (-14.7 LUFS, pico -2.3 dBFS), encuadre 1080x1920, variantes de ritmo/zoom y cierre comercial de marca perfectamente ejecutados. Texto de post conforme a la biblia §11.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Esperad! ¡Este décimo roto tiene la firma del Pintas!",
+      "mecanismo": "despiste y giro"
+    },
+    {
+      "frase": "Yo puse un euro. Dame algo, por mis hijos.",
+      "mecanismo": "el que saca tajada del desastre"
+    },
+    {
+      "frase": "Dato: el décimo centrifugado era falso. Concha guardaba el verdadero en el abrigo.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero con el conflicto de la firma del Pintas en el décimo centrifugado, abriendo la pregunta de qué pasará con el boleto compartido."
+  },
+  "fecha": "2026-12-20T22:50:00Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
+}

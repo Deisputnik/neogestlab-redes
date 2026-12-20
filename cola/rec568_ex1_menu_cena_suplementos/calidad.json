@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho exprés (expres_directo) impecable. Duración de 23.4 s perfecta, gancho potente en el segundo cero, audio ajustado en norma (-14.5 LUFS, pico -2.2 dBFS), gráfica e isotipo 2026 impecables y texto del post completo conforme a directiva.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: lo que no está en la carta no se cobra. Pan, silla y Rosa: cero euros. Menú: veinte.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Empieza de golpe en mitad de la discusión con una cifra y un reclamo económico claro: ¡Sesenta euros! ¡El menú era de veinte!"
+  },
+  "fecha": "2026-12-20T22:48:52Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
+}
