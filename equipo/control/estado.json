@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-20 22:53 UTC",
+ "hora_utc": "2026-12-20 22:55 UTC",
  "modo": "real",
- "semaforo": "ROJO",
+ "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 9 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
@@ -107,23 +108,42 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -10.2,
+   "horas_para_salir": -10.3,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "rec568_ex1_menu_cena_suplementos",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 36.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec604_gp1_decimo_lavadora_loteria",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 39.2,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 3,
   "por_tipo": {
-   "aprobada_vencida": 1
+   "aprobada_vencida": 1,
+   "sin_nota": 2
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "ALERTA",
-  "aprobadas": 2
+  "estado": "OK",
+  "aprobadas": 3
  },
  "cola": {
   "neo_futuros": 0,
