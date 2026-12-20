@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho 'golpe_primero' impecable. Abre correctamente con el golpe del giro y el título fijo desde el segundo 0, enganchando de inmediato sin destripar el remate final de Neo. Medidas de audio (-14.7 LUFS, pico -2.3 dBFS), encuadre 1080x1920, variantes de ritmo/zoom y cierre comercial de marca perfectamente ejecutados. Texto de post conforme a la biblia §11.",
+  "comentario": "Rehecho 'golpe_primero' perfectamente ejecutado. Abre con el golpe del giro en el segundo cero con el título fijo en pantalla, enganchando de inmediato sin desvelar el remate final de Neo. Medidas técnicas óptimas (-14.7 LUFS, pico -2.27 dBFS, 55.4 s de duración, 1080x1920), transiciones limpias sin cortes a media palabra, tarjeta de cierre con logo oficial 2026 y texto de post según directiva §11.",
   "risas_detectadas": [
     {
       "frase": "¡Esperad! ¡Este décimo roto tiene la firma del Pintas!",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero con el conflicto de la firma del Pintas en el décimo centrifugado, abriendo la pregunta de qué pasará con el boleto compartido."
+    "por_que": "Arranca en el segundo cero con el conflicto de la firma del Pintas en el décimo centrifugado, planteando de inmediato el dilema sobre la propiedad del boleto compartido."
   },
-  "fecha": "2026-12-20T22:50:00Z",
+  "fecha": "2026-12-20T23:24:23Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T22:54:55+00:00",
   "respaldo": {
-    "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-20T22:54:55+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-20T22:54:55+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }

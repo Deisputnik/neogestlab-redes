@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho exprés (expres_directo) impecable. Duración de 23.4 s perfecta, gancho potente en el segundo cero, audio ajustado en norma (-14.5 LUFS, pico -2.2 dBFS), gráfica e isotipo 2026 impecables y texto del post completo conforme a directiva.",
+  "comentario": "Rehecho exprés impecable. Mantiene un hilo causal limpio y directo (gancho de la cuenta inflada → golpe del suplemento organizadora → remate frío de Neo). Audio ajustado a norma (-14.45 LUFS, pico -2.23 dBFS), encuadre y variación visual correctos, tarjeta de cierre oficial 2026 y texto del post con estructura y llamada a la acción vigentes.",
   "risas_detectadas": [
     {
       "frase": "¡Hostia! Aquí pone «suplemento organizadora». ¡Rosa cena gratis y lo pagamos nosotros!",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Empieza de golpe en mitad de la discusión con una cifra y un reclamo económico claro: ¡Sesenta euros! ¡El menú era de veinte!"
+    "por_que": "Arranca en el segundo cero en pleno conflicto económico con una cifra clara: ¡Sesenta euros! ¡El menú era de veinte!"
   },
-  "fecha": "2026-12-20T22:48:52Z",
+  "fecha": "2026-12-20T23:23:34Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-20T22:54:05+00:00",
   "respaldo": {
-    "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-20T22:54:05+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-20T22:54:05+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
