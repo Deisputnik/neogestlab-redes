@@ -1,25 +1,10 @@
 {
- "hora_utc": "2026-12-20 23:07 UTC",
+ "hora_utc": "2026-12-20 23:20 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 22 min (mínimo 25))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 10)"
- ],
- "historial": [
+ "semaforo": "ROJO",
+ "acciones": [
   {
-   "hora": "2026-12-20T14:10:29Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T14:53:30Z",
+   "hora": "2026-12-20T23:20:39Z",
    "regla": "R1",
    "accion": "lanzar render_piezas.yml",
    "piezas": [
@@ -27,6 +12,23 @@
    ],
    "resultado": "lanzado"
   },
+  {
+   "hora": "2026-12-20T23:20:39Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec570_gp1_whatsapp_comunidad_trastos",
+    "rec568_ex1_menu_cena_suplementos",
+    "rec604_gp1_decimo_lavadora_loteria"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 10)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-20T15:51:10Z",
    "regla": "R1",
@@ -98,6 +100,26 @@
     "rehechos: 5 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T23:20:39Z",
+   "regla": "R1",
+   "accion": "lanzar render_piezas.yml",
+   "piezas": [
+    "814_medicator_pastilla_de_hoy"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-20T23:20:39Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "rec570_gp1_whatsapp_comunidad_trastos",
+    "rec568_ex1_menu_cena_suplementos",
+    "rec604_gp1_decimo_lavadora_loteria"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,36 +130,44 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -10.5,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
+   "horas_para_salir": -10.7,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  },
+  {
+   "pieza": "rec570_gp1_whatsapp_comunidad_trastos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 33.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec568_ex1_menu_cena_suplementos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 36.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 36.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec604_gp1_decimo_lavadora_loteria",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 39.0,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 38.7,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 4,
   "por_tipo": {
-   "aprobada_vencida": 1,
-   "sin_nota": 2
+   "sin_render": 4
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -474,8 +504,8 @@
   }
  },
  "ultima": {
-  "R1:render_piezas.yml": "2026-12-20T22:32:13Z",
-  "R4:ciclo.yml": "2026-12-20T12:48:11Z",
+  "R1:render_piezas.yml": "2026-12-20T23:20:39Z",
+  "R4:ciclo.yml": "2026-12-20T23:20:39Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
   "R8:guionista_gemini.yml": "2026-12-20T22:10:26Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
