@@ -18,7 +18,7 @@ concurrency: { group: render-rehechos, cancel-in-progress: false }
 jobs:
   recortes:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
       TZ: Europe/Madrid
@@ -57,6 +57,9 @@ jobs:
             [ "$ok" = si ] || { echo "No se pudo instalar ffmpeg"; exit 1; }
           fi
           pip install --quiet pillow numpy faster-whisper
+          # 21/12/2026: Demucs (CPU) para quitar la música Pixabay reclamada por Content ID de los vídeos originales
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet demucs soundfile
 
       - name: Caché del modelo Whisper
         if: steps.toca.outputs.n == '1' || inputs.max != ''

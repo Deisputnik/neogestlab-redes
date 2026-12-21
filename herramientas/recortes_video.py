@@ -250,6 +250,54 @@ def filtros_union(segs, tarjeta_s, t0_promo, apertura_s=0.3):
     return ";".join(fa), fv, round(sum(b - a for a, b in segs), 3)
 
 
+# 21/12/2026 (orden del dueño «quita la música de todos, no quiero líos»): YouTube Content ID reclamó la música Pixabay de los episodios
+# (comedia:2, :3 y :4). Los rehechos reutilizan el mp4 original, que la lleva mezclada: antes de cortar se separa la voz con Demucs (gratis, CPU)
+# y se le pone debajo una pista de Kevin MacLeod (CC BY 4.0, carpeta musica/) con su crédito en el post. Si la separación falla, la pieza se
+# DESCARTA: nunca se publica un rehecho con la música original.
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MUSICA_LIBRE = [("fluffing_a_duck.mp3", "Fluffing a Duck"), ("monkeys_spinning_monkeys.mp3", "Monkeys Spinning Monkeys"),
+                ("sneaky_snitch.mp3", "Sneaky Snitch"), ("life_of_riley.mp3", "Life of Riley")]
+
+
+def pista_libre(slug):
+    """(archivo, título) de Kevin MacLeod para el episodio: la misma rotación que gen_episodios.py (número del episodio % 4)."""
+    try:
+        i = int(str(slug)[:3]) % len(MUSICA_LIBRE)
+    except ValueError:
+        i = 0
+    return MUSICA_LIBRE[i]
+
+
+def credito_libre(slug):
+    t = pista_libre(slug)[1]
+    return {"titulo": t, "autor": "Kevin MacLeod", "licencia": "CC BY 4.0", "url": "https://incompetech.com",
+            "atribucion": 'Música: "%s" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0' % t}
+
+
+def limpiar_musica(video, slug, tmp, volumen=0.10):
+    """Devuelve un mp4 con el mismo vídeo y el audio = solo voz (Demucs, 2 pistas) + música libre de Kevin MacLeod en bucle, baja.
+    Lanza RuntimeError si no se puede (la pieza se descarta)."""
+    d = os.path.join(tmp, "sin_musica")
+    os.makedirs(d, exist_ok=True)
+    wav = os.path.join(d, "orig.wav")
+    ejecutar(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", video, "-vn", "-ac", "2", "-ar", "44100", wav])
+    r = subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-d", "cpu", "-o", d, wav],
+                       capture_output=True, text=True)
+    voz = os.path.join(d, "htdemucs", "orig", "vocals.wav")
+    if r.returncode or not os.path.exists(voz):
+        raise RuntimeError("no se pudo quitar la música original (Demucs): " + (r.stderr or r.stdout)[-300:])
+    archivo, _ = pista_libre(slug)
+    pista = os.path.join(RAIZ, "musica", archivo)
+    if not os.path.exists(pista):
+        raise RuntimeError("falta la pista libre " + pista)
+    salida = os.path.join(d, os.path.basename(video))
+    ejecutar(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", video, "-i", voz, "-stream_loop", "-1", "-i", pista,
+              "-filter_complex", "[2:a]volume=%.2f[m];[1:a][m]amix=inputs=2:duration=first:normalize=0[a]" % volumen,
+              "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", salida])
+    log("  %s: música original quitada (Demucs) y puesta «%s» de Kevin MacLeod" % (slug, pista_libre(slug)[1]))
+    return salida
+
+
 def renderizar_recorte(src, v, hook, salida, cfg, tmp):
     """Pega los tramos de `v` (versión exprés: gancho + golpe + remate…; o un solo tramo [v.ini, v.fin]), añade la tarjeta de marca mínima y
     masteriza el audio. `hook`: texto extra en pantalla (la versión exprés no lleva: el gancho ya trae el título fijo). Devuelve las medidas."""
@@ -458,7 +506,8 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "portada_ms": 500,                 # el gancho con el título fijo ya entero
         "monetizacion": base.get("monetizacion") or {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)",
                                                      "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
-        "musica": base.get("musica"),
+        "musica": credito_libre(slug),
+        "musica_atribucion_requerida": True,
         "motor": "recorte-ffmpeg",
         "motor_voz": base.get("motor_voz", "voz_disenada"),
         "texto": tx["texto"],
@@ -475,6 +524,10 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "video_externo": url,
         "renderizado": False,
     }
+    lineas = [l for l in post["texto"].split("\n") if not l.strip().startswith("Música:")]
+    while lineas and not lineas[-1].strip():
+        lineas.pop()
+    post["texto"] = "\n".join(lineas + ["", credito_libre(slug)["atribucion"]])
     post, cambios = R.corregir_post(post)      # autocorrección determinista (título sin emoji ≤ 45, hashtags, cierre, aviso...)
     if cambios:
         log("  %s: texto autocorregido (%s)" % (ident, "; ".join(cambios)[:300]))
@@ -518,7 +571,7 @@ def generar(max_n, simular):
             analizados += 1
             try:
                 gh("release", "download", R.RELEASE_VIDEO, "-p", asset, "-D", trabajo, "--clobber")
-                video = os.path.join(trabajo, asset)
+                video = limpiar_musica(os.path.join(trabajo, asset), slug, trabajo)
                 info, esc, total, tramos = analizar_episodio(slug, carpeta, video, cfg, registro)
             except Exception as e:   # un episodio que falla no frena a los demás ni a los capítulos
                 log("  %s: omitido (%s)" % (slug, str(e)[:200]))

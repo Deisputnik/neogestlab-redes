@@ -66,7 +66,7 @@ async def main():
             if e.get("overlays"): sc["overlays"] = [dict(o, id=uid()) for o in e["overlays"]]
             if e.get("sfx"): sc["sfx"] = e["sfx"]
             total += sc["duration"]; scenes.append(sc)
-        spec = {"version": 1, "format": "9:16", "fps": 30, "final": not EDGE, "music": {"track": ep.get("musica", "corporativo:1"), "volume": 0.3, "duck": True, "duckLevel": 0.45},
+        spec = {"version": 1, "format": "9:16", "fps": 30, "final": not EDGE, "music": {"track": "corporativo:1", "volume": 0.0},   # 21/12/2026: sin música (Content ID reclamó la biblioteca Pixabay del estudio)
                 "subtitles": {"enabled": True, "words": 2, "style": "amarillo", "emojis": False, "size": 0.066},
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.5}, "scenes": scenes}
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False)

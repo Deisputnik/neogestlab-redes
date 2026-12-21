@@ -62,23 +62,41 @@
   "_cambio_2026_12_19": "Orden del dueño: los vídeos con pocas vistas o cero también se rehacen (datos/sin_vistas.json, primero) y todo rehecho sale con una variante anti-duplicado (zoom, color, ritmo, sin metadatos) para que las redes no lo detecten como el mismo vídeo.",
   "dias_segunda_vuelta": 7,
   "musica_reclamada": {
-    "_por_que": "21/12/2026: YouTube (Content ID) bloqueó en todo el mundo el 584 por la música «Backyard Bonanza» (comedia:2). Estos episodios se renderizaron con una pista reclamada (comedia:2 o comedia:4, detectado comparando el audio del mp4 con las pistas): su vídeo NO se reutiliza (ni rehechos ni segunda vuelta) hasta que se rendericen de nuevo con música limpia.",
+    "_por_que": "21/12/2026: YouTube (Content ID) bloqueó en todo el mundo el 584 por la música «Backyard Bonanza» (comedia:2). Estos episodios se renderizaron con una pista reclamada (comedia:2 o comedia:4, detectado comparando el audio del mp4 con las pistas): su vídeo NO se reutiliza (ni rehechos ni segunda vuelta) hasta que se rendericen de nuevo con música limpia. Ampliado el 21/12/2026 tarde: YouTube también reclamó comedia:3 («Too Fancy to Be Serious», STAROSTIN); se vetan los episodios renderizados con comedia:3.",
     "episodios": [
       "539_jambo_clave_wifi",
+      "541_jambo_termostato_invierno",
       "542_jambo_derrama_humedad",
       "547_jambo_menu_semanal_caducado",
       "550_jambo_deberes_mates_ia",
+      "553_jambo_menu_nevera_vacia",
       "554_jambo_grupo_whatsapp_vecinos",
       "557_jambo_bote_cumpleanos_concha",
+      "559_jambo_wifi_vecino",
       "560_jambo_paquete_firmado_portal",
+      "562_jambo_termostato_grados_congelados",
       "563_jambo_sms_paquete_falso_euro",
+      "565_jambo_decimo_gordo_compartido_lavadora",
+      "568_jambo_menu_cena_suplementos",
       "569_jambo_baliza_v16_coche",
+      "571_jambo_terraza_en_alquiler",
+      "577_jambo_mama_movil_roto",
       "578_jambo_piso_turistico_tercero",
+      "580_jambo_rebajas_precio_de_antes",
       "581_jambo_bulo_reenviado_familia",
       "584_jambo_embargo_de_la_nomina",
+      "586_jambo_inquilino_del_pasillo",
       "587_jambo_cuatro_mil_para_la_madre",
+      "592_jambo_devolucion_sarten_catorce_dias",
+      "593_jambo_dieta_milagro_bascula_trucada",
+      "595_jambo_comida_caducada_tupper",
       "596_jambo_fianza_habitacion_balcon",
-      "602_jambo_tupper_con_pasaporte"
-    ]
+      "601_jambo_embargo_bocadillo_nomina",
+      "602_jambo_tupper_con_pasaporte",
+      "604_jambo_decimo_lavadora_loteria",
+      "605_jambo_calefaccion_central_contador",
+      "611_jambo_registro_jornada_horas_bar"
+    ],
+    "vetar_todo_lo_anterior_a": "2026-12-21"
   }
 }

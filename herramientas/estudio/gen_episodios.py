@@ -220,33 +220,49 @@ def transicion_casa(k, dur=None):
 
 # Música (orden del dueño 23/11 22:42: «falta música»): antes iba a 0,16 y bajaba a 0,3 bajo la voz, y medida quedaba a
 # -30 dB en los huecos y casi inaudible bajo las voces. Ahora 0,34 y 0,45 bajo la voz. "musica" en el episodio lo cambia.
-MUSICA = {"track": "comedia:1", "volume": 0.34, "duck": True, "duckLevel": 0.45}
-# 27/11/2026 (orden del dueño: «mejora la música, de más calidad»): hasta hoy TODOS los episodios llevaban la misma pista (comedia:1).
-# Ahora rota por número de episodio entre las pistas de comedia de la biblioteca del estudio (Pixabay, MP3 a 256 kb/s), así dos episodios
-# seguidos nunca comparten música. "musica" en el episodio sigue mandando si viene.
-# 02/12/2026: YouTube (Content ID) reclamó el audio del 550 («Funny Music», Birthday PAPA) y lo bloqueó en todo el mundo. 550 % 4 = 2 → comedia:4,
-# así que esa pista queda fuera de la rotación. Quedan comedia:1-3 (sin reclamaciones conocidas).
-# 09/12/2026: YouTube (Content ID) reclamó el audio del 587 («Backyard Bonanza», The_Mountain) y lo bloqueó en todo el mundo. 587 % 3 = 2 → comedia:2,
-# así que esa pista también queda fuera. Quedan comedia:1 y comedia:3 (sin reclamaciones conocidas).
-PISTAS = ["comedia:1", "comedia:3"]
+MUSICA = {"volume": 0.34, "duck": True, "duckLevel": 0.45}
+# 27/11/2026: la música rota por número de episodio para que dos seguidos no la compartan.
+# 21/12/2026 (orden del dueño «quita la música de todos, no quiero líos»): YouTube Content ID reclamó TODAS las pistas de comedia de la
+# biblioteca Pixabay del estudio: comedia:4 («Funny Music», Birthday PAPA), comedia:2 («Backyard Bonanza», The_Mountain) y comedia:3
+# («Too Fancy to Be Serious», STAROSTIN). Desde hoy los episodios solo llevan pistas de Kevin MacLeod (incompetech.com, CC BY 4.0),
+# servidas desde render/estudio/public/musica/ (copia de musica/), con su crédito obligatorio en el texto del post (montar_episodio.py).
+LIBRES = [
+    ("fluffing_a_duck.mp3", "Fluffing a Duck"),
+    ("monkeys_spinning_monkeys.mp3", "Monkeys Spinning Monkeys"),
+    ("sneaky_snitch.mp3", "Sneaky Snitch"),
+    ("life_of_riley.mp3", "Life of Riley"),
+]
+PISTAS = ["kmacleod:" + a for a, _ in LIBRES]
 
-# PISTAS PROHIBIDAS (reclamación de Content ID en YouTube, 02/12/2026): nunca se usan, ni por rotación ni por "musica" del episodio.
-PISTAS_PROHIBIDAS = {"comedia:4", "comedia:2"}
+# PISTAS PROHIBIDAS (Content ID): nunca se usan, ni por rotación ni por "musica" del episodio. Toda la biblioteca Pixabay queda fuera.
+PISTAS_PROHIBIDAS = {"comedia:1", "comedia:2", "comedia:3", "comedia:4"}
+
+def _pista(track):
+    a = track.split(":", 1)[1]
+    return {"track": track, "url": "/musica/" + a}
 
 def musica_de(n):
     try:
-        m = {**MUSICA, "track": PISTAS[int(n) % len(PISTAS)]}
+        i = int(n) % len(PISTAS)
     except ValueError:
-        m = dict(MUSICA)
-    return m
+        i = 0
+    return {**MUSICA, **_pista(PISTAS[i])}
+
+def titulo_musica(n):
+    try:
+        i = int(n) % len(LIBRES)
+    except ValueError:
+        i = 0
+    return LIBRES[i][1]
 
 def musica_final(n, ep):
-    """Música de rotación + la que pida el episodio, salvo que sea una pista prohibida (entonces manda la de rotación)."""
+    """Música de rotación; el episodio solo puede cambiar volumen o atenuación, nunca la pista (todas las ajenas a LIBRES quedan fuera)."""
     base = musica_de(n)
-    pedida = ep.get("musica") or {}
+    pedida = {k: v for k, v in (ep.get("musica") or {}).items() if k in ("volume", "duck", "duckLevel")}
+    pista = (ep.get("musica") or {}).get("track")
     m = {**base, **pedida}
-    if m.get("track") in PISTAS_PROHIBIDAS:
-        m["track"] = base["track"]
+    if pista in PISTAS:
+        m.update(_pista(pista))
     return m
 
 def promo_empresa():

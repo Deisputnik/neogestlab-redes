@@ -46,7 +46,26 @@ CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "
 URL_SOLICITAR = "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src={red}"
 CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
-MUSICA_TXT = "Música: biblioteca Pixabay de Neogest Studio (licencia de contenido de Pixabay)"
+# 21/12/2026: Content ID reclamó la biblioteca Pixabay; los episodios solo llevan Kevin MacLeod (CC BY 4.0) y el crédito es OBLIGATORIO.
+# La lista y la rotación son las de herramientas/estudio/gen_episodios.py (LIBRES; un test comprueba que coinciden).
+LIBRES_MUSICA = ["Fluffing a Duck", "Monkeys Spinning Monkeys", "Sneaky Snitch", "Life of Riley"]
+
+
+def titulo_musica(n):
+    try:
+        return LIBRES_MUSICA[int(n) % len(LIBRES_MUSICA)]
+    except (TypeError, ValueError):
+        return LIBRES_MUSICA[0]
+
+
+def credito_musica(n):
+    t = titulo_musica(n)
+    return {"titulo": t, "autor": "Kevin MacLeod", "licencia": "CC BY 4.0", "url": "https://incompetech.com",
+            "atribucion": f'Música: "{t}" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0'}
+
+
+def musica_txt(n):
+    return credito_musica(n)["atribucion"]
 TOPE_PALABRAS = {"jambo": 10, "neo": 20}   # el resto 14 (equipo/voz_palabras_dificiles.json «reglas»)
 
 # A quién mandárselo, hashtag del colectivo, emoji de YouTube y etiquetas por ámbito del lío (campo «ambito» del Guionista)
@@ -486,7 +505,7 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         f"{CIERRE} → {URL_SOLICITAR.format(red='instagram')}",
         AVISO_IA,
         "",
-        MUSICA_TXT,
+        musica_txt(nnn),
     ])
     resumen = sin_punto(g.get("resumen") or linea1)
     return {
@@ -501,8 +520,8 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
             "oferta": "prueba gratuita en /solicitar (texto del post)",
             "paso_embudo": "alcance → visita al perfil → prueba gratuita",
         },
-        "musica": {"titulo": "Biblioteca Pixabay de Neogest Studio", "autor": "Pixabay",
-                   "licencia": "Licencia de contenido de Pixabay", "archivo": "estudio"},
+        "musica": credito_musica(nnn),
+        "musica_atribucion_requerida": True,
         "motor": "estudio-actions",
         "motor_voz": "voz_disenada",
         "texto": texto,
@@ -569,7 +588,7 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         f"{CIERRE} → {URL_SOLICITAR.format(red='instagram')}",
         "Curiosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA",
         "",
-        MUSICA_TXT,
+        musica_txt(nnn),
     ])
     # 19/12/2026: título de YouTube = título fijo (≤ 45 caracteres + « #Shorts», sin «¿»), como en los episodios; antes se cortaba a 80 con «…»
     yt_titulo = titulo_youtube(tf, "").replace("  #Shorts", "").replace(" #Shorts", "").strip()
@@ -581,7 +600,8 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         "publico": "barrio",
         "portada_ms": 0,
         "monetizacion": {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)", "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
-        "musica": {"titulo": "Biblioteca Pixabay de Neogest Studio", "autor": "Pixabay", "licencia": "Licencia de contenido de Pixabay", "archivo": "estudio"},
+        "musica": credito_musica(nnn),
+        "musica_atribucion_requerida": True,
         "motor": "estudio-actions",
         "motor_voz": "voz_disenada",
         "texto": texto,

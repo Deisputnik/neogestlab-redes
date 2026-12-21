@@ -120,4 +120,5 @@ Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo
 ### Pendiente de decidir
 Medios de pago concretos; enlace nuevo de SaniFacil.
 
+- **MÚSICA (21/12/2026, orden del dueño «quita la música de todos»):** solo Kevin MacLeod con crédito CC BY en el post; prohibida toda la biblioteca Pixabay del estudio (Content ID). Los rehechos quitan la música original con Demucs. Detalle en DIRECTIVA_VIGENTE.md.
 Fuentes: `equipo/DIRECTIVA_VIGENTE.md` y órdenes del dueño registradas hasta el 21-12-2026.

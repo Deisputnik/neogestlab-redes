@@ -293,7 +293,7 @@ def generar(max_n, simular):
             video = None
             try:
                 RV.gh("release", "download", R.RELEASE_VIDEO, "-p", slug + ".mp4", "-D", trabajo, "--clobber")
-                video = os.path.join(trabajo, slug + ".mp4")
+                video = RV.limpiar_musica(os.path.join(trabajo, slug + ".mp4"), slug, trabajo)   # 21/12/2026: sin la música Pixabay reclamada
                 info = RV.info_episodio(carpeta)
                 if not info:
                     raise RuntimeError("sin eps.json con escenas")
