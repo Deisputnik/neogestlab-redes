@@ -21,4 +21,4 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 
 - Aprobados por el dueño: nombre «Filosofía en los huesos», foto, portada, textos y plató. Comprobado el 21/12/2026: ningún canal de YouTube con ese nombre en la búsqueda y @filosofiaenloshuesos sin ocupar.
 - Personalidad y voces: `rosendo/personalidad.md`.
-- Voz elegida (21/12/2026): Gemini `Fenrir` (voz 4). 3 Shorts montados en castellano y en inglés, con música original (rosendo/piloto/musica.py). Textos en rosendo/canal/publicacion.md. Canal en castellano montado como @filosofiaenloshuesos y 3 Shorts programados el 23, 25 y 28/12/2026 a las 19:00. Falta crear el canal en inglés y programar sus 3 Shorts.
+- Voz elegida (21/12/2026): Gemini `Fenrir` (voz 4). 3 Shorts montados en castellano y en inglés, con música original (rosendo/piloto/musica.py). Textos en rosendo/canal/publicacion.md. Canal en castellano montado como @filosofiaenloshuesos y Canal en inglés «Philosophy to the Bone» (@philosophytothebone). Estreno el 21/12/2026: 3 Shorts por canal programados el 21, 23 y 25/12 a las 19:00; manda rosendo/agenda.json.
