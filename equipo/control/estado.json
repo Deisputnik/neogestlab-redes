@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-21 02:42 UTC",
+ "hora_utc": "2026-12-21 06:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-21T02:42:24Z",
+   "hora": "2026-12-21T06:11:07Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -14,20 +14,11 @@
   }
  ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T20:17:07Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T22:10:26Z",
    "regla": "R8",
@@ -110,6 +101,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T06:11:07Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -119,9 +119,9 @@
    "pieza": "665_sabias_que_videojuego_blastar_quinientos",
    "tipo": "sin_nota",
    "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 55.8,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "urgencia": 2,
+   "horas_para_salir": 52.3,
+   "motivo": "renderizada hace 3.5 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -470,7 +470,7 @@
   "R1:render_piezas.yml": "2026-12-20T23:20:39Z",
   "R4:ciclo.yml": "2026-12-20T23:20:39Z",
   "R7:render_episodios.yml": "2026-12-21T02:05:21Z",
-  "R8:guionista_gemini.yml": "2026-12-21T02:42:24Z",
+  "R8:guionista_gemini.yml": "2026-12-21T06:11:07Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
