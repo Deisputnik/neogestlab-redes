@@ -1,14 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 23:14 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-21 23:16 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | aprobada_vencida | Supervisor | -7.7 | ninguna |
+| 666_jambo_cena_casera_codigo_de_barras | aprobada_vencida | Supervisor | -7.8 | ninguna |
 | 667_jambo_jamon_oler_a_euro | aprobada_vencida | Supervisor | -4.6 | ninguna |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 12.7 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 36.7 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-21T23:14:58Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T14:10:43Z · R8 · lanzar guionista_gemini.yml · lanzado
