@@ -12,3 +12,8 @@ Faltan (solo el dueño los crea y pega; nunca en un chat ni en un fichero):
 - `YOUTUBE_REFRESH_TOKEN_ROSENDO_EN` (canal en inglés)
 
 Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda de ajustes → «Use your own OAuth credentials» (el mismo cliente del canal NeogestLab) → alcance `https://www.googleapis.com/auth/youtube` → autorizar eligiendo EL CANAL de Rosendo que toque → «Exchange authorization code for tokens» → copiar el Refresh token al secreto.
+
+## Ritmo de la voz y cómo rehacer un vídeo (21/12/2026)
+
+- Orden del dueño: sin huecos entre frases y con entusiasmo. `voces/episodio.py` lo aplica a todo episodio nuevo (estilo enérgico, silencios recortados a 0,22 s y control de que la voz dice el guion). No volver a usar pausas largas.
+- Para sustituir un vídeo programado que aún no ha salido: en `agenda.json` poner `"estado": "rehacer"` y borrar sus ficheros en `voces/episodios/`. Sube la versión nueva y deja la anterior privada y sin programar (no la borra).
