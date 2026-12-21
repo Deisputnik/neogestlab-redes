@@ -1,15 +1,23 @@
 {
  "1_abuelo_catedratico": {
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'"
+  "voz": "voice_ri64xemn97yj",
+  "modelo": "gemini-3.8-flash-tts",
+  "segundos": 28.9
  },
  "2_castizo_guason": {
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'"
+  "voz": "voice_s2xskapx0qtm",
+  "modelo": "gemini-3.8-flash-tts",
+  "segundos": 20.2
  },
  "3_ronco": {
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'"
+  "voz": "Algenib",
+  "modelo": "gemini-3.8-flash-tts",
+  "segundos": 33.7
  },
  "4_vivaracho": {
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'"
+  "voz": "Fenrir",
+  "modelo": "gemini-3.8-flash-tts",
+  "segundos": 27.1
  },
  "5_alvaro_edge": {
   "voz": "es-ES-AlvaroNeural"
