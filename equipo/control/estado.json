@@ -1,22 +1,13 @@
 {
- "hora_utc": "2026-12-21 08:52 UTC",
+ "hora_utc": "2026-12-21 08:54 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-21T08:52:04Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "815_gestoria7d_ticket_en_el_pantalon"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 550 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 553 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -129,8 +120,8 @@
    "rol": "Supervisor",
    "urgencia": 2,
    "horas_para_salir": 6.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "667_jambo_jamon_oler_a_euro",
@@ -138,8 +129,8 @@
    "rol": "Supervisor",
    "urgencia": 2,
    "horas_para_salir": 9.8,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
