@@ -1,13 +1,13 @@
 {
- "hora_utc": "2026-12-21 08:54 UTC",
+ "hora_utc": "2026-12-21 09:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 9 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 553 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 569 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -110,8 +110,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.8,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 3.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
   {
@@ -119,7 +119,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 6.6,
+   "horas_para_salir": 6.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -128,7 +128,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 9.8,
+   "horas_para_salir": 9.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
