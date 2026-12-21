@@ -2,23 +2,10 @@
  "hora_utc": "2026-12-21 14:38 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-21T14:38:02Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "666_jambo_cena_casera_codigo_de_barras",
-    "667_jambo_jamon_oler_a_euro",
-    "663_sabias_que_pringles_inventor_bote",
-    "665_sabias_que_videojuego_blastar_quinientos"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 896 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 897 min (mínimo 1200))"
  ],
  "historial": [
   {

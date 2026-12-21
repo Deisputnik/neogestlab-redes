@@ -10,7 +10,7 @@
 | 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 43.9 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-21T14:38:02Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T07:54:09Z · R6 · montar_episodio.py · montado
