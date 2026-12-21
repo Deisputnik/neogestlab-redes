@@ -1,16 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 16:57 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-21 17:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | -1.5 | R4 |
-| 667_jambo_jamon_oler_a_euro | sin_render | Supervisor | 1.7 | R4 |
-| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 17.5 | R4 |
-| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 41.5 | R4 |
+| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | -1.7 | R4 |
+| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 17.3 | R4 |
+| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 41.3 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-21T16:57:04Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T08:47:25Z · R7 · lanzar render_episodios.yml · lanzado

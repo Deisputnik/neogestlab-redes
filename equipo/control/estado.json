@@ -1,23 +1,13 @@
 {
- "hora_utc": "2026-12-21 16:57 UTC",
+ "hora_utc": "2026-12-21 17:09 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [
-  {
-   "hora": "2026-12-21T16:57:04Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 107 min (mínimo 120))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 13 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 119 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 38 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 50 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -124,16 +114,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -1.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "667_jambo_jamon_oler_a_euro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 1.7,
+   "horas_para_salir": -1.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -142,7 +123,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 17.5,
+   "horas_para_salir": 17.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -151,17 +132,17 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.5,
+   "horas_para_salir": 41.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 3,
   "por_tipo": {
-   "sin_render": 4
+   "sin_render": 3
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
