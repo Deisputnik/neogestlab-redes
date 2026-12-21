@@ -1,32 +1,23 @@
 {
- "hora_utc": "2026-12-21 19:10 UTC",
+ "hora_utc": "2026-12-21 19:48 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-21T19:10:47Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
+   "hora": "2026-12-21T19:48:35Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 171 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 209 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-21T08:52:04Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "815_gestoria7d_ticket_en_el_pantalon"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-21T09:44:27Z",
    "regla": "R4",
@@ -111,6 +102,15 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T19:48:35Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -121,15 +121,24 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -3.7,
+   "horas_para_salir": -4.3,
+   "motivo": "aprobada y con la hora pasada sin publicar",
+   "regla": "ninguna"
+  },
+  {
+   "pieza": "667_jambo_jamon_oler_a_euro",
+   "tipo": "aprobada_vencida",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -1.1,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 2,
   "por_tipo": {
-   "aprobada_vencida": 1
+   "aprobada_vencida": 2
   },
   "con_accion_auto": 0,
   "sin_solucion_auto": 0
@@ -471,7 +480,7 @@
   "R1:render_piezas.yml": "2026-12-21T08:52:04Z",
   "R4:ciclo.yml": "2026-12-21T14:38:02Z",
   "R7:render_episodios.yml": "2026-12-21T08:47:25Z",
-  "R8:guionista_gemini.yml": "2026-12-21T17:17:44Z",
+  "R8:guionista_gemini.yml": "2026-12-21T19:48:35Z",
   "R2:calidad_api.yml": "2026-12-21T10:10:36Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
