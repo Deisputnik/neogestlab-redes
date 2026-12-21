@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-20 23:33 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-21 00:40 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,10 +7,9 @@
 | (ninguna) | | | | |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-21T00:40:53Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-20T15:51:10Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T18:33:53Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T19:54:02Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T19:54:02Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -20,6 +19,7 @@
 - 2026-12-20T22:32:13Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-20T23:20:39Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-20T23:20:39Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-21T00:40:53Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -40,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-21 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101048 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 24.02 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 101048 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 23.97 días al ciclo siguiente · caben ≈ 144 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-20 23:33 UTC",
+ "hora_utc": "2026-12-21 00:40 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-21T00:40:53Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 10)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T15:51:10Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T18:33:53Z",
    "regla": "R1",
@@ -97,6 +98,15 @@
     "rec570_gp1_whatsapp_comunidad_trastos",
     "rec568_ex1_menu_cena_suplementos",
     "rec604_gp1_decimo_lavadora_loteria"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T00:40:53Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
@@ -447,7 +457,7 @@
   "R1:render_piezas.yml": "2026-12-20T23:20:39Z",
   "R4:ciclo.yml": "2026-12-20T23:20:39Z",
   "R7:render_episodios.yml": "2026-12-20T08:53:34Z",
-  "R8:guionista_gemini.yml": "2026-12-20T22:10:26Z",
+  "R8:guionista_gemini.yml": "2026-12-21T00:40:53Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
