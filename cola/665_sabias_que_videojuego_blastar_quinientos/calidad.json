@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente ejecución de la variante '¿Sabías que?'. Cumple perfectamente con los requerimientos: dato real bien documentado con fuentes citadas en post.json, apertura en frío con título fijo de 8 palabras, dinámica ágil entre Felipe y Sindy, remate seco de Neo dejando en evidencia las rabietas de Felipe y cierre final con la pregunta absurda del Jambo. Parámetros de audio y tarjeta de cierre de marca 2026 impecables.",
+  "comentario": "Excelente ejecución del formato '¿Sabías que?'. Cumple todos los requisitos específicos: gancho en el segundo cero con título fijo de 8 palabras, dato histórico verificado con múltiples fuentes en post.json (Fortune, CBS News, etc.), ágil intercambio entre Sindy y Felipe, remate contundente de Neo contra las rabietas de Felipe, y remate final con la pregunta absurda del Jambo respondida con 'Sin créditos de uso'. Técnicamente impecable en LUFS (-14.17), pico (-1.22 dBFS), subtítulos e insignia y tarjeta de cierre con el logo oficial 2026.",
   "risas_detectadas": [
     {
       "frase": "Era culpa de los botones, tenían pelusa y sudor de victoria.",
@@ -11,20 +11,17 @@
     },
     {
       "frase": "Aquel videojuego daba beneficios, tus berrinches solo daban vergüenza.",
-      "mecanismo": "remate de evidencia con contraste"
+      "mecanismo": "verdad que nadie quería oír"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Inicia directamente formulando la curiosidad del crío y la venta del videojuego por quinientos dólares desde el fotograma 0."
+    "por_que": "Abre en frío desde el fotograma cero con el título fijo completo y la formulación directa de la curiosidad con cifra en voz."
   },
-  "fecha": "2026-12-21T02:10:45Z",
+  "fecha": "2026-12-21T06:21:29Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-21T02:41:50+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-21T02:41:50+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-21T02:41:50+00:00"
+    "modelo": "gemini-3.8-flash"
+  }
 }
