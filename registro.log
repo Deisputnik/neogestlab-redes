@@ -1,9 +1,3 @@
-2026-12-13 23:16  Control de audio: OK; duración 59.9 s
-2026-12-13 23:16  626_jambo_reventa_cita_previa: control de audio del vídeo externo: aprobado=True LUFS=-14.5 pico=-1.3
-2026-12-13 23:16  626_jambo_reventa_cita_previa: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-13 23:17  Control de audio: FALLA voz distinta del guion: faltan ['neogestlab'], sobran ['neo', 'y', 'slab'] (rehacer esas frases); duración 59.6 s
-2026-12-13 23:17  627_jambo_chat_vecinos_multa_emojis: control de audio del vídeo externo: aprobado=False LUFS=-14.2 pico=-1.2
-2026-12-13 23:17  627_jambo_chat_vecinos_multa_emojis: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-13 23:17  Estadísticas actualizadas (30 posts, 1600 seguidores)
 2026-12-13 23:56  rec590_gp0_cobro_misterioso_plataforma: publicando…
 2026-12-13 23:57  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
@@ -598,3 +592,9 @@
 2026-12-21 17:13 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-21 17:53 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-21 20:49  Estadísticas actualizadas (30 posts, 1596 seguidores)
+2026-12-22 00:15  668_promo_todo_un_mundo_voz: vídeo externo masterizado en el ciclo (LUFS -15.1, pico -0.6 -> -14 / -1,5)
+2026-12-22 00:15  668_promo_todo_un_mundo_voz: control de audio del vídeo externo: aprobado=None LUFS=-14.9 pico=-1.3
+2026-12-22 00:15  668_promo_todo_un_mundo_voz: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-22 00:15  669_promo_menos_papeleo: vídeo externo masterizado en el ciclo (LUFS -13.3, pico -0.4 -> -14 / -1,5)
+2026-12-22 00:15  669_promo_menos_papeleo: control de audio del vídeo externo: aprobado=None LUFS=-14.3 pico=-1.5
+2026-12-22 00:15  669_promo_menos_papeleo: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
