@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-21 15:10 UTC",
+ "hora_utc": "2026-12-21 16:10 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 929 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 989 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -112,8 +112,8 @@
    "pieza": "666_jambo_cena_casera_codigo_de_barras",
    "tipo": "sin_render",
    "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 0.3,
+   "urgencia": 3,
+   "horas_para_salir": -0.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -122,7 +122,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.5,
+   "horas_para_salir": 2.5,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -131,7 +131,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 19.3,
+   "horas_para_salir": 18.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -140,7 +140,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.3,
+   "horas_para_salir": 42.3,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
@@ -159,7 +159,7 @@
   "aprobadas": 0
  },
  "cola": {
-  "neo_futuros": 2,
+  "neo_futuros": 1,
   "guiones_pendientes": 0,
   "montadas": []
  },
