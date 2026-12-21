@@ -21,4 +21,4 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 
 - Aprobados por el dueño: nombre «Filosofía en los huesos», foto, portada, textos y plató. Comprobado el 21/12/2026: ningún canal de YouTube con ese nombre en la búsqueda y @filosofiaenloshuesos sin ocupar.
 - Personalidad y voces: `rosendo/personalidad.md`.
-- Voz elegida (21/12/2026): Gemini `Fenrir` (voz 4). Piloto montado y 3 guiones escritos, pendientes de visto bueno.
+- Voz elegida (21/12/2026): Gemini `Fenrir` (voz 4). 3 Shorts montados en castellano y en inglés, con música original (rosendo/piloto/musica.py). Textos en rosendo/canal/publicacion.md. Falta crear/aplicar el canal y publicar.
