@@ -8,7 +8,7 @@
 | 667_jambo_jamon_oler_a_euro | aprobada_vencida | Supervisor | -1.1 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-21T19:48:35Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T09:44:27Z · R4 · lanzar ciclo.yml · lanzado
