@@ -9,3 +9,4 @@
 - Calidad en respaldo Gemini (20/12/2026): revisar saldo/clave de Anthropic.
 - Requiere conexión (10/12/2026): conectar la cuenta de YouTube NeogestLab a Buzzfy (https://buzzfy.co → Conectar YouTube) para que el Supervisor pueda medir vistas y suscriptores de YouTube en el embudo diario; hoy `yt_channel` falla por falta de conexión.
 - Requiere decisión (12/12/2026): el cierre de la promo del Secretario. La 811 (sale el 16/12 13:40) y la publicada el 11/12 cierran con «Solicita información gratuita», pero §3 de la directiva exige «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» (solo exceptúa a Factura7D y, con otra frase, a Recepcionista 24h). Dime si el Secretario tiene excepción escrita por la oferta de lanzamiento (demostración guiada de 30 minutos) o si se cambia el cierre antes del 16/12.
+- Calidad en respaldo Gemini (21/12/2026): revisar saldo/clave de Anthropic.
