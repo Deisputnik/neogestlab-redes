@@ -59,7 +59,10 @@ def pendientes(agenda, ahora):
 
 def acceso(idioma):
     """Token de acceso del canal de ese idioma, o None si falta el secreto."""
-    token = os.environ.get(f"YOUTUBE_REFRESH_TOKEN_ROSENDO_{idioma.upper()}")
+    nombre = f"YOUTUBE_REFRESH_TOKEN_ROSENDO_{idioma.upper()}"
+    token = os.environ.get(nombre, "").strip()    # un salto de línea pegado rompe el permiso
+    if token and not token.startswith("1//"):
+        print(f"::warning::{nombre} no parece un Refresh token (empieza por 1//): revisa qué se pegó")
     if not (token and os.environ.get("YOUTUBE_CLIENT_ID") and os.environ.get("YOUTUBE_CLIENT_SECRET")):
         return None
     os.environ["YOUTUBE_REFRESH_TOKEN"] = token   # solo dentro de este proceso
