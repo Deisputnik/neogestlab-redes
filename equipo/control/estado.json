@@ -1,22 +1,12 @@
 {
- "hora_utc": "2026-12-21 06:11 UTC",
+ "hora_utc": "2026-12-21 07:08 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-21T06:11:07Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "ROJO",
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 10)"
+  "R13: ya hay 8 rehechos en cola (objetivo 10)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 446 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -114,29 +104,17 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "665_sabias_que_videojuego_blastar_quinientos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 52.3,
-   "motivo": "renderizada hace 3.5 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_nota": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 3
+  "estado": "ALERTA",
+  "aprobadas": 2
  },
  "cola": {
   "neo_futuros": 0,
