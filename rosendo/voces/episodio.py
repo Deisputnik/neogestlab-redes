@@ -30,6 +30,6 @@ for slug in open("rosendo/voces/episodio.txt").read().split():
     mp3 = f"{D}/{g['slug']}.mp3"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/v.wav", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
     pcm16 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
-    segs, _ = m.transcribe(np.frombuffer(pcm16, np.int16).astype(np.float32) / 32768.0, language="es", word_timestamps=True)
+    segs, _ = m.transcribe(np.frombuffer(pcm16, np.int16).astype(np.float32) / 32768.0, language=g.get("idioma", "es"), word_timestamps=True)
     palabras = [{"w": w.word.strip(), "a": round(w.start, 3), "b": round(w.end, 3)} for s in segs for w in s.words]
     json.dump({"segundos": round(len(pcm) / 48000, 2), "palabras": palabras}, open(f"{D}/{g['slug']}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
