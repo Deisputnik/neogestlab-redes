@@ -2437,3 +2437,5 @@ Puntos clave:
 2026-12-21 20:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-21 20:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 0 sin render todavía) · nada
 2026-12-21 21:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (4 al día, 0 sin render todavía) · nada
+
+2026-12-21 21:12 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (3 comentarios tratados), 0 leads nuevos · nada · nada del dueño
