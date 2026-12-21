@@ -1,17 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 09:57 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
+Última pasada: 2026-12-21 10:10 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | sin_nota | Calidad | 5.5 | R2 |
-| 667_jambo_jamon_oler_a_euro | sin_nota | Calidad | 8.7 | R2 |
+| 666_jambo_cena_casera_codigo_de_barras | sin_nota | Calidad | 5.3 | R2 |
+| 667_jambo_jamon_oler_a_euro | sin_nota | Calidad | 8.5 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-21T10:10:36Z · R2 · lanzar calidad_api.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-21T01:33:40Z · R6 · montar_episodio.py · montado
 - 2026-12-21T02:05:21Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-21T02:42:24Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-21T06:11:07Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -21,6 +20,7 @@
 - 2026-12-21T08:47:25Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-21T08:52:04Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-21T09:44:27Z · R4 · lanzar ciclo.yml · lanzado
+- 2026-12-21T10:10:36Z · R2 · lanzar calidad_api.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
