@@ -1,12 +1,13 @@
 {
- "hora_utc": "2026-12-21 12:10 UTC",
+ "hora_utc": "2026-12-21 13:10 UTC",
  "modo": "real",
  "semaforo": "VERDE",
  "acciones": [],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 749 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 809 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -114,7 +115,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 6
+  "aprobadas": 5
  },
  "cola": {
   "neo_futuros": 2,
