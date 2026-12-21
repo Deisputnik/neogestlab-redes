@@ -101,7 +101,8 @@ def linea(t):  # *palabras* entre asteriscos van en oro
     return out
 GANCHO = capa([linea(t) for t in G["gancho"]], 105, 88)
 FUENTES = {int(i): capa([[(t, CREMA)]], 170, 40, caja=True) for i, t in G.get("rotulos", {}).items()}
-FIN = capa([[("Filosofía", CREMA)], [("en los huesos", ORO)]], 140, 104)
+F = G.get("fin", ["Filosofía", "en los huesos"])
+FIN = capa([[(F[0], CREMA)], [(F[1], ORO)]], 140, 104)
 CARA = {"medio": (540, 700), "primer_plano": (540, 800)}
 def cuadro(n):
     s = n/FPS
@@ -129,8 +130,10 @@ def cuadro(n):
 if len(sys.argv) > 1:
     hoja = [cv2.resize(cuadro(int(float(x)*FPS)), (360, 640)) for x in sys.argv[2:]]
     cv2.imwrite("hoja.jpg", np.hstack(hoja)); sys.exit()
-ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO,
-    "-af", "apad", "-shortest", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
+import musica; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav")
+MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[v][m]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=48000[a]"
+ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO, "-i", f"/tmp/{SLUG}_musica.wav",
+    "-filter_complex", MEZCLA, "-map", "0:v", "-map", "[a]", "-t", f"{N/FPS:.3f}", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
 for n in range(N): ff.stdin.write(cuadro(n).tobytes())
 ff.stdin.close()
 assert ff.wait() == 0
