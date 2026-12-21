@@ -19,6 +19,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(RAIZ)
 sys.path.insert(0, os.path.join(REPO, "herramientas"))
 import youtube  # noqa: E402  (solo se reutilizan sus peticiones; el permiso se elige aquí)
+from guardia_youtube import motivo  # noqa: E402  (bloqueos y posible Content ID, como en los otros canales)
 
 AGENDA = os.path.join(RAIZ, "agenda.json")
 ZONA = ZoneInfo("Europe/Madrid")
@@ -112,9 +113,18 @@ def producir(slug):
 
 
 def estado_videos(tok, ids):
-    _, _, c = youtube._peticion(f"{youtube.API}/videos?part=status&id={','.join(ids)}",
+    _, _, c = youtube._peticion(f"{youtube.API}/videos?part=status,contentDetails&id={','.join(ids)}",
                                 cabeceras={"Authorization": f"Bearer {tok}"})
-    return {i["id"]: i["status"] for i in json.loads(c).get("items", [])}
+    return {i["id"]: i for i in json.loads(c).get("items", [])}
+
+
+def reprogramar(tok, vid, d):
+    """Pone en YouTube la fecha de la agenda a un vídeo que aún no ha salido."""
+    cuerpo = json.dumps({"id": vid, "status": {
+        "privacyStatus": "private", "publishAt": en_utc(d), "selfDeclaredMadeForKids": False,
+        "containsSyntheticMedia": True, "embeddable": True, "publicStatsViewable": True, "license": "youtube"}}).encode()
+    youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
+                      {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
 
 
 def revisar(agenda, ahora):
@@ -136,7 +146,13 @@ def revisar(agenda, ahora):
                 e["video_id"] = e.get("video_id") or previos.get(e["titulo"])
             estados = estado_videos(tok, [e["video_id"] for e in mios if e["video_id"]]) if mios else {}
             for e in mios:
-                s = estados.get(e["video_id"])
+                v = estados.get(e["video_id"])
+                s = (v or {}).get("status")
+                if s and fecha(e["fecha"]) > ahora and s.get("privacyStatus") == "private" \
+                        and s.get("publishAt", "")[:16] != en_utc(fecha(e["fecha"]))[:16]:
+                    reprogramar(tok, e["video_id"], fecha(e["fecha"]))
+                    s = {**s, "publishAt": en_utc(fecha(e["fecha"]))}
+                    print(f"revisión {i} {e['slug']}: fecha cambiada a {e['fecha']}")
                 if not s:
                     mal = "no está en el canal"
                 elif s.get("uploadStatus") in ("failed", "rejected", "deleted"):
@@ -150,6 +166,8 @@ def revisar(agenda, ahora):
                     fallos += 1
                     print(f"::error::revisión {i} {e['slug']}: {mal}")
                 else:
+                    if motivo(v):
+                        print(f"::warning::revisión {i} {e['slug']}: {motivo(v)}")
                     print(f"revisión {i} {e['slug']}: OK {e['fecha']} {s.get('uploadStatus')} https://youtube.com/shorts/{e['video_id']}")
             futuros = sorted(e["fecha"] for e in mios if fecha(e["fecha"]) > ahora)
             print(f"revisión {i} {handle}: {len(futuros)} programados, cubierto hasta {futuros[-1] if futuros else 'NADA'}")

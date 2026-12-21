@@ -54,7 +54,7 @@ def test_sube_y_marca_programado(tmp_path, monkeypatch):
     assert p.main(False) == 0 and subidas == ["x"] and leer()["estado"] == "programado"
 
 
-def test_revisar_detecta_lo_que_falta_y_la_hora_mal(monkeypatch):
+def test_revisar_corrige_la_hora_y_detecta_lo_que_falta(monkeypatch):
     ahora = t("2026-12-21T18:00")
     a = {"canales": {"es": "@c"}, "episodios": [
         {"slug": s, "idioma": "es", "estado": "programado", "titulo": s, "fecha": f}
@@ -64,6 +64,10 @@ def test_revisar_detecta_lo_que_falta_y_la_hora_mal(monkeypatch):
     monkeypatch.setattr(p, "ya_subidos", lambda tok, l: {"bien": "1", "hora": "2"})
     base = {"uploadStatus": "processed", "privacyStatus": "private"}
     monkeypatch.setattr(p, "estado_videos", lambda tok, ids: {
-        "1": {**base, "publishAt": "2026-12-23T18:00:00Z"}, "2": {**base, "publishAt": "2026-12-25T10:00:00Z"}})
-    assert p.revisar(a, ahora) == 2
+        "1": {"status": {**base, "publishAt": "2026-12-23T18:00:00Z"}},
+        "2": {"status": {**base, "publishAt": "2026-12-25T10:00:00Z"}}})
+    cambios = []
+    monkeypatch.setattr(p, "reprogramar", lambda tok, vid, d: cambios.append((vid, p.en_utc(d))))
+    assert p.revisar(a, ahora) == 1
+    assert cambios == [("2", "2026-12-25T18:00:00Z")]
     assert a["episodios"][0]["video_id"] == "1"
