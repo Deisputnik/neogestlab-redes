@@ -1,15 +1,14 @@
 {
- "hora_utc": "2026-12-21 10:10 UTC",
+ "hora_utc": "2026-12-21 11:10 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [
   {
-   "hora": "2026-12-21T10:10:36Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-21T11:10:51Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "666_jambo_cena_casera_codigo_de_barras",
-    "667_jambo_jamon_oler_a_euro"
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
@@ -17,18 +16,9 @@
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 629 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 689 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-21T02:05:21Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "665_sabias_que_videojuego_blastar_quinientos"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-21T02:42:24Z",
    "regla": "R8",
@@ -111,36 +101,24 @@
     "667_jambo_jamon_oler_a_euro"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T11:10:51Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "666_jambo_cena_casera_codigo_de_barras",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 5.3,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "667_jambo_jamon_oler_a_euro",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 8.5,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 2,
-  "por_tipo": {
-   "sin_nota": 2
-  },
-  "con_accion_auto": 2,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -480,7 +458,7 @@
   "R1:render_piezas.yml": "2026-12-21T08:52:04Z",
   "R4:ciclo.yml": "2026-12-21T09:44:27Z",
   "R7:render_episodios.yml": "2026-12-21T08:47:25Z",
-  "R8:guionista_gemini.yml": "2026-12-21T08:47:25Z",
+  "R8:guionista_gemini.yml": "2026-12-21T11:10:51Z",
   "R2:calidad_api.yml": "2026-12-21T10:10:36Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
