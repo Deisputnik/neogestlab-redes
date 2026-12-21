@@ -2393,4 +2393,4 @@ Puntos clave:
 2026-12-21 00:41 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 0 sin render todavía) · nada
 2026-12-21 00:45 UTC · Guionista Gemini · formato ¿Sabías que? sobre musk_vendio_videojuego_12_anos: 1 guion en equipo/guiones_gemini/pendientes/2026-12-21_sabias_que_videojuego_blastar_quinientos.json
 
-2026-12-21 01:34 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-21 01:34 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (1 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-21 01:34 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 0 sin render todavía) · nada
