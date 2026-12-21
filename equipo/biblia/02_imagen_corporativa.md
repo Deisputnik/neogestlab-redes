@@ -28,7 +28,7 @@
 **Solo la primera vez (orden del dueño, 9-12-2026):** la intro completa se muestra la primera vez en cada aparato, o si hace más de 7 días que no se ve; en el resto de cargas se salta, para no retrasar el uso diario (tardaba de 6 a 9 segundos en cada carga). No se elimina: es marca de la casa. Rige para todas las apps; la lógica va dentro del propio `intro-neogest.js` del kit para que todas se comporten igual.
 
 ### Estilo gráfico unificado (orden del dueño, 6-12-2026)
-Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, GPS Andaluz, GH PLUS · Gestión Hogar, Insultator, Factura7D Verifactu, APPCC Fácil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA y Son Nasi Gestión. Gestoría7D, Secretario, Taller, Bandeja Autónoma y Patinete al Día ya lo cumplían.
+Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, GPS Libre, GH PLUS · Gestión Hogar, Insultator, Factura7D Verifactu, SaniFacil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA y Son Nasi Gestión. Gestoría7D, Secretario, Taller, Bandeja Autónoma y Patinete al Día ya lo cumplían.
 
 **Estándar:** primario #13305A en claro y #12B8C8 en oscuro; verde #8DC63F para éxito; texto #404040; fondo oscuro #071226; Montserrat; radios 0.75rem; cabecera con logo 2026 (≈32 px) más nombre del producto; pie con «By Neogest Lab» y logo 2026; theme_color #13305A y background_color #071226. Modo oscuro con conmutador visible obligatorio en toda app.
 
@@ -37,7 +37,7 @@ Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, GPS Andaluz, 
 | MEDICATOR | Botones con turquesa #0B7F8F y verde #4E8A1E (contraste AA); tarjetas de 28 px y ancho 640 px por accesibilidad |
 | GH PLUS | Escalas indigo/violet de Tailwind recoloreadas a rampa marino/turquesa |
 | Insultator | Conserva colores de categoría (#ff6b4a, #ffc93c, #4cc9f0, #b69cff, #3ddc97) |
-| GPS Andaluz | Conserva colores de mapa, ruta y posición (verdes) |
+| GPS Libre | Conserva colores de mapa, ruta y posición (verdes) |
 | Gestión Integral 7D | No toca `MarcaEmpresa` de cada cliente ni el ámbar de «urgente» |
 | Centro | `--nl-celeste/violeta` en turquesa; `--nl-magenta/coral` en verde |
 | CajaSegura IA | Botón principal en degradado turquesa→verde, texto #071226; cartel PDF con logo 2026 |
@@ -58,6 +58,6 @@ https://flashy-seven-flow-pro.base44.app/marca-2026/ (alojado en 7D, `public/mar
 AJ Sistema original (intocable), ajreparacion.com (Barlow Condensed y acento ember, decisión del dueño), copias y pruebas.
 
 ### Sin verificar a ojo
-El estilo 2026 se comprobó a ojo solo en Factura7D, APPCC Fácil, Insultator y la sección Planes del Centro (escritorio, oscuro); en el resto, solo build, lint y grep, y en ninguna la vista móvil ni el modo claro. Antes de grabar capturas, verificar cada app desplegada: las anteriores al 6-12-2026 muestran colores antiguos. Estado completo en `equipo/archivo/BIBLIA_archivo_2026-12-13.md`.
+El estilo 2026 se comprobó a ojo solo en Factura7D, SaniFacil, Insultator y la sección Planes del Centro (escritorio, oscuro); en el resto, solo build, lint y grep, y en ninguna la vista móvil ni el modo claro. Antes de grabar capturas, verificar cada app desplegada: las anteriores al 6-12-2026 muestran colores antiguos. Estado completo en `equipo/archivo/BIBLIA_archivo_2026-12-13.md`.
 
 Fuentes: claude/contexto-neogest-lab.md; claude/imagen-corporativa.md; claude/marca_2026_LEEME.md

@@ -25,4 +25,4 @@ La Biblia está repartida por categorías (índice: `equipo/BIBLIA_NEOGEST_LAB.m
 | Web del taller (muestra de web a medida) | https://ajreparacion.com |
 | Plan de empresa (1-11-2026) | https://claude.ai/artifact/UY7ei2TERF1y4YXtv8JTV6 |
 | Presentación de venta de Factura7D | https://claude.ai/artifact/QuVLNJr7C9frvZfYFrNE8J |
-| Guion de grabación de voces de GPS Andaluz | https://claude.ai/artifact/XWrURa4ASPQTQgHwB5crMe |
+| Guion de grabación de voces de GPS Libre | https://claude.ai/artifact/XWrURa4ASPQTQgHwB5crMe |

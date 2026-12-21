@@ -36,11 +36,11 @@ Detalle en `claude/biblia/08b_procedimientos_apps.md` (sección «Buenas prácti
 - Para escribir en `Deisputnik/neogestlab-redes`: llamar antes a `add_repo` con acceso de escritura y usar las herramientas de GitHub por MCP; ante un 401 o 403, repetir `add_repo` y reintentar una vez. No se dice que el acceso está resuelto sin un push que haya funcionado. Vía alternativa: el editor web de GitHub.
 
 ### Gasto
-- Solo herramientas y canales gratuitos. Única excepción de pago: ElevenLabs. En redes, la revisión de Calidad y los arreglos de texto gastan además créditos de la API de Anthropic.
+- Solo herramientas y canales gratuitos. Única excepción de pago: ElevenLabs. En redes, desde el 14-12-2026 y hasta el 1-1-2027 la API de Anthropic está sin acceso: Calidad, Rescate de guion, Creador y Comunidad usan Gemini (gratis).
 - Publicidad de pago solo si el dueño lo pide: tope 30 €/mes desde el mes 3 y solo para amplificar vídeos que ya funcionan.
 - Los audios generados se guardan y se reutilizan; no se genera dos veces lo mismo.
 
 ### Skills de la cuenta
 `biblia-neogest-lab` · `neogest-marca` · `posts-apps-neogest` · `base44-trabajo-seguro` · `enrutador-modelos` · `diseno-grafico-neogest` · `paletas-temas-neogest` · `laboratorio-ideas-neogest` · `hyperframes`.
 
-Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neogest-lab.md; órdenes del dueño registradas hasta el 19-12-2026.
+Fuentes: instrucciones del proyecto Neogest Lab Corporativo; claude/contexto-neogest-lab.md; órdenes del dueño registradas hasta el 21-12-2026.

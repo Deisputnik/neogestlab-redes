@@ -50,14 +50,14 @@ Se cumple en TODA app nueva o rehecha: textos legales, casillas, bajas y exporta
 | App | Entorno |
 |---|---|
 | Gestión Integral 7D | Empresa «Entorno de pruebas Neogest»; demo.7d.neogest@example.com (empleado); la licencia de prueba venció el 30-11-2026: renovarla antes de usarlo |
-| GPS Andaluz | demo.gps.neogest@example.com (5 favoritos andaluces) |
+| GPS Libre | demo.gps.neogest@example.com (5 favoritos andaluces) |
 | Studio Beats PRO | demo.beats.neogest@example.com (nivel 7) |
 | AJ Sistema | App «AJ Sistema DEMO»; demo.ajsistema.neogest@example.com (admin); PIN y usuario de la demo en `claude/entornos-de-pruebas.md` |
 | MEDICATOR | Usuario ficticio «Carmen» |
 | ajreparacion.com | No necesita: todo es público |
 | GH PLUS | **Falta**: crear cuenta de pruebas requiere visto bueno del dueño |
 | Neogest Taller | Demo en preparación |
-| Factura7D, Gestoría7D, APPCC Fácil, Bandeja, Secretario, Neogest Studio, CajaSegura, Son Nasi | Sin entorno documentado |
+| Factura7D, Gestoría7D, SaniFacil, Bandeja, Secretario, Neogest Studio, CajaSegura, Son Nasi | Sin entorno documentado |
 
 ### GH PLUS
 Guarda finanzas personales (nóminas, embargos, préstamos): capturas solo desde una cuenta de pruebas con datos ficticios, nunca la cuenta real.

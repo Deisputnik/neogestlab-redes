@@ -23,7 +23,7 @@
 - **Planes y precios (sin IVA):** Gratis 2 facturas completas/mes; Autónomo 14,90 €/mes (12,90 anual) + alta 29 €; Pro 29,90 (24,90) + alta 49 €. Sin prueba de X días: el gancho es el plan Gratis.
 - **Prohibido afirmar:** «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
 - **CTA:** plan Gratis (sin dato de fórmula literal).
-- **Notas:** Google Play: no hay constancia de publicación. Calendario que cita su web: 1-1-2027 sociedades, 1-7-2027 resto (las fechas vigentes de Verifactu: «Lista legal para toda app nueva», punto 13).
+- **Notas:** Google Play: no hay constancia de publicación. Plazo vigente de Verifactu: antes del 6-10-2028 (categoría 8b, «Lista legal», punto 13); no citar fechas de 2027.
 
 #### Gestoría7D
 - **Qué es:** «tu gestoría en una app»: calcula y prepara, presenta el usuario.
@@ -80,28 +80,26 @@
 - **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
 - **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
 
-#### GPS Libre (antes GPS Andaluz)
-- **Nombre:** desde el 18-12-2026 la app se llama «GPS Libre» (orden del dueño); «GPS Andaluz» queda como nombre antiguo. URL: https://ruta-mia-alma.base44.app. Pendiente de repasar el resto de documentos del repo que aún citan el nombre antiguo.
+#### GPS Libre
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
-- **Para quién:** sin dato.
-- **Estado:** 1 voz (JONATAN, «Andaluz pasota»), sin publicar.
-- **Funciones comprobadas:** Navegar, Favoritos, Ajustes, Estudio de voces (solo admin); rutas privadas con login y consentimiento RGPD.
+- **Para quién:** conductores; tono de ocio y humor.
+- **Estado:** v2 publicada el 7-12-2026; se puede promocionar.
+- **Funciones comprobadas (7-12-2026):** búsqueda de sitios y rutas; favoritos; voz andaluza (3 acentos); modo guía turístico; compartir el viaje en directo; avisos de radares y de tráfico; avisos de otros conductores; aviso de zonas de bajas emisiones y de descanso; recuerda dónde aparcaste; música y radio; mapas y capas; rutas privadas con login y consentimiento RGPD. Detalle literal en `equipo/hechos_verificados.json` (`apps.gps-andaluz`).
 - **Lo diferencial:** sin dato.
 - **Planes y precios:** gratuita.
-- **Prohibido afirmar:** «ya con voces andaluzas» hasta publicar voces reales.
-- **CTA:** sin dato.
-- **Notas:** gancho viral; no promocionar sin voces grabadas.
+- **Prohibido afirmar:** «gratis» o «sin registro»; «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor».
+- **CTA:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso».
+- **Notas:** gancho viral.
 
 #### MEDICATOR
 - **Qué es:** citas médicas y medicación para personas mayores.
 - **Para quién:** mayores y cuidadores.
 - **Estado:** operativa; demo con usuario ficticio «Carmen».
-- **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, modo cuidador, avisos push, copia de seguridad, alergias, consentimiento RGPD.
+- **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, copia de seguridad, alergias, consentimiento RGPD.
 - **Lo diferencial:** cámara escanea la caja y trae datos de CIMA (AEMPS); lectura de recetas e informes en el móvil (en las promos no se dice «IA»: lo manda la directiva, sección 7); alerta roja de alergias y de componentes repetidos; modo «Muy fácil».
 - **Planes y precios:** gratuita.
-- **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; el ciclo no es método anticonceptivo.
+- **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; modo cuidador como función disponible; avisos garantizados al móvil o a familiares; el ciclo no es método anticonceptivo.
 - **CTA:** sin dato.
-- **Notas:** prioridad 1 de rehacer promo (16-11).
 
 #### GH PLUS · Gestión Hogar
 - **Qué es:** finanzas del hogar.
@@ -114,16 +112,16 @@
 - **CTA:** sin dato.
 - **Notas:** datos financieros reales: capturas solo con cuenta de pruebas ficticia (crear usuario demo requiere visto bueno del dueño).
 
-#### APPCC Fácil (pasa a llamarse SaniFacil)
+#### SaniFacil
 - **Qué es:** registros de autocontrol APPCC.
 - **Para quién:** hostelería y alimentación.
-- **Estado:** **en rehacer (orden del dueño, 9-12-2026):** pasa a llamarse SaniFacil y cambian pantallas, funciones y planes. No se producen promos ni se prometen funciones hasta que `equipo/hechos_verificados.json` (`apps.appcc-facil`) tenga el nombre y las funciones nuevas. Lo que sigue describe la versión anterior (TWA/Android; portada corregida el 6-12-2026).
-- **Funciones comprobadas:** temperaturas con acción correctora, limpieza, aceite, proveedores con registro sanitario, recepción, informe para Sanidad (imprimir/PDF), plantilla de hostelería.
+- **Estado:** en rehacer (orden del dueño, 9-12-2026). No se producen promos ni se prometen funciones hasta que `equipo/hechos_verificados.json` (`apps.appcc-facil`) tenga las funciones nuevas.
+- **Funciones comprobadas:** sin dato.
 - **Lo diferencial:** sin dato.
-- **Planes y precios (sin IVA):** Gratis (2 puntos, 2 proveedores, informe de hoy); Local 14,99 €/mes (12,49 anual) con prueba de 7 días.
-- **Prohibido afirmar:** garantía de inspección; sustituye al plan APPCC; IA en albaranes; avisos automáticos; pago en la app; 30 días de prueba; integración con 7D; «10 segundos».
+- **Planes y precios (sin IVA):** Gratis; Local 14,99 €/mes (12,49 anual), confirmado el 10-12-2026.
+- **Prohibido afirmar:** garantía de inspección; que sustituye al plan APPCC.
 - **CTA:** sin dato.
-- **Notas:** Google Play: no afirmar; en Android no se muestran precios. La dirección actual dejará de funcionar al pasar a la de SaniFacil: habrá que cambiar el enlace en la web, el Centro, las bios y las descripciones.
+- **Notas:** la dirección actual dejará de funcionar al pasar a la de SaniFacil: habrá que cambiar el enlace en la web, el Centro, las bios y las descripciones.
 
 #### Neogest Studio (interna)
 - **Qué es:** estudio de vídeo interno con login.
