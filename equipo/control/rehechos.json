@@ -60,5 +60,25 @@
     "min_dias": 3
   },
   "_cambio_2026_12_19": "Orden del dueño: los vídeos con pocas vistas o cero también se rehacen (datos/sin_vistas.json, primero) y todo rehecho sale con una variante anti-duplicado (zoom, color, ritmo, sin metadatos) para que las redes no lo detecten como el mismo vídeo.",
-  "dias_segunda_vuelta": 7
+  "dias_segunda_vuelta": 7,
+  "musica_reclamada": {
+    "_por_que": "21/12/2026: YouTube (Content ID) bloqueó en todo el mundo el 584 por la música «Backyard Bonanza» (comedia:2). Estos episodios se renderizaron con una pista reclamada (comedia:2 o comedia:4, detectado comparando el audio del mp4 con las pistas): su vídeo NO se reutiliza (ni rehechos ni segunda vuelta) hasta que se rendericen de nuevo con música limpia.",
+    "episodios": [
+      "539_jambo_clave_wifi",
+      "542_jambo_derrama_humedad",
+      "547_jambo_menu_semanal_caducado",
+      "550_jambo_deberes_mates_ia",
+      "554_jambo_grupo_whatsapp_vecinos",
+      "557_jambo_bote_cumpleanos_concha",
+      "560_jambo_paquete_firmado_portal",
+      "563_jambo_sms_paquete_falso_euro",
+      "569_jambo_baliza_v16_coche",
+      "578_jambo_piso_turistico_tercero",
+      "581_jambo_bulo_reenviado_familia",
+      "584_jambo_embargo_de_la_nomina",
+      "587_jambo_cuatro_mil_para_la_madre",
+      "596_jambo_fianza_habitacion_balcon",
+      "602_jambo_tupper_con_pasaporte"
+    ]
+  }
 }

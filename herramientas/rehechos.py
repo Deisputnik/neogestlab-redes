@@ -263,10 +263,12 @@ def generar(max_n, simular):
     flops = elegir_flops(piezas, cfg, hechos, assets)
     sin = elegir_sin_vistas(R.leer_json(SIN_VISTAS, {}) or {}, cfg, hechos, assets)   # 19/12/2026: los de cero o pocas vistas van PRIMERO
     flops = sin + [f for f in flops if f[0] not in {x[0] for x in sin}]
+    vetados = set((cfg.get("musica_reclamada") or {}).get("episodios") or [])   # 21/12/2026: música reclamada por Content ID → nunca se reutiliza su vídeo
+    flops = [f for f in flops if f[0] not in vetados]
     segunda = set()
     if len(flops) < int(cfg["max_por_ejecucion"]):   # 20/12/2026 (orden del dueño: «5 rehechos al día, con nueva estrategia»): se acabaron los flops nuevos →
         for slug, sl in elegir_segunda_vuelta(hechos, cfg, assets, ahora):   # segunda vuelta con la OTRA fórmula a los ya rehechos hace ≥ 7 días
-            if slug not in {x[0] for x in flops}:
+            if slug not in {x[0] for x in flops} and slug not in vetados:
                 flops.append(sl)
                 segunda.add(slug)
     pesos = R.pesos_franja(open(R.APRENDIZAJE, encoding="utf-8").read() if os.path.exists(R.APRENDIZAJE) else "")
