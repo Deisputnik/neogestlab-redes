@@ -36,7 +36,7 @@ for v in PEDIDO["voces"]:
                         raw = base64.b64decode(d); pcm += raw[44:] if raw[:4] == b"RIFF" else raw
                 wav = f"/tmp/{n}.wav"
                 open(wav, "wb").write(b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
-                mp3(wav, n); inf[n] = {"voz": voz, "modelo": modelo, "segundos": round(len(pcm) / 48000, 1)}
+                inf[n] = {"voz": voz, "modelo": modelo, "segundos": round(len(pcm) / 48000, 1)}; mp3(wav, n)
                 break
             except urllib.error.HTTPError as e:
                 inf[n] = {"voz": voz, "error": e.read().decode("utf-8", "replace")[:300]}
