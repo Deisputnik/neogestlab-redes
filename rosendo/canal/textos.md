@@ -1,3 +1,5 @@
+> Aprobado por el dueño el 21/12/2026. Pendiente de aplicar en el canal.
+
 # Textos del canal (propuesta, pendiente del visto bueno del dueño)
 
 **Nombre:** Filosofía en los huesos

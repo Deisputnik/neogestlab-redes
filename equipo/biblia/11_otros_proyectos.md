@@ -16,3 +16,8 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 - **Flujo:** usa todo el flujo ya existente (voces Gemini, guionista, Calidad, subida a YouTube y reloj), con cola propia (`rosendo/cola/`) y su propio permiso de YouTube (`YOUTUBE_REFRESH_TOKEN_ROSENDO`). Nunca publica en las cuentas de Neogest Lab.
 - **Contenido:** cada idea lleva autor, obra y pasaje comprobados; sin fuente no sale. Nada de salud mental, medicación, leyes, dinero ni política. Se marca el uso de IA y la descripción dice «Rosendo es un personaje de ficción creado con IA».
 - **Pendiente:** visto bueno de imagen, voz y guiones; permiso de YouTube del canal; montar el paso de publicación.
+
+### Visto bueno y personalidad (21/12/2026)
+
+- Aprobados por el dueño: nombre «Filosofía en los huesos», foto, portada, textos y plató. Comprobado el 21/12/2026: ningún canal de YouTube con ese nombre en la búsqueda y @filosofiaenloshuesos sin ocupar.
+- Personalidad y voces: `rosendo/personalidad.md`.
