@@ -1,12 +1,13 @@
 """Voz de un episodio de Rosendo: una sola petición TTS + marcas de tiempo por palabra. No publica nada."""
-import base64, json, os, struct, subprocess, time, urllib.error, urllib.request
+import base64, json, os, struct, subprocess, sys, time, urllib.error, urllib.request
 API = "https://generativelanguage.googleapis.com/v1beta"
-claves = [c for c in (os.environ.get("GEMINI_API_KEY_2"), os.environ.get("GEMINI_API_KEY_3"), os.environ.get("GEMINI_API_KEY")) if c]
+# Las claves altas primero, para no competir con las voces de Neogest Lab.
+claves = [c for c in (os.environ.get(n) for n in [f"GEMINI_API_KEY_{i}" for i in range(10, 1, -1)] + ["GEMINI_API_KEY"]) if c]
 D = "rosendo/voces/episodios"; os.makedirs(D, exist_ok=True)
 from faster_whisper import WhisperModel
 import numpy as np
 m = WhisperModel("small", device="cpu", compute_type="int8")
-for slug in open("rosendo/voces/episodio.txt").read().split():
+for slug in sys.argv[1:] or open("rosendo/voces/episodio.txt").read().split():
     g = json.load(open(f"rosendo/guiones/{slug}.json", encoding="utf-8"))
     estilo = g.get("estilo") or "Spanish storyteller from Spain, European Spanish accent, excited, funny, mischievous, talks straight to the listener"
     partes = [{"text": ("<long pause> " if i else "") + f, "speech_metadata": {"style": estilo}} for i, f in enumerate(g["frases"])]

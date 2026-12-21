@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Produce y programa los Shorts de Rosendo pendientes en rosendo/agenda.json.
+
+Voz (Gemini) → montaje → subida a YouTube con fecha de publicación. Cada canal usa su propio
+permiso (YOUTUBE_REFRESH_TOKEN_ROSENDO_ES / _EN) y solo sube si el permiso es de SU canal.
+Nunca usa el permiso de Neogest Lab. Sin permiso, ese idioma se salta sin gastar nada.
+
+  python3 rosendo/publica.py            # hace lo pendiente
+  python3 rosendo/publica.py --simular  # dice qué haría, sin voz, sin montaje y sin subir
+"""
+import datetime as dt
+import json
+import os
+import subprocess
+import sys
+from zoneinfo import ZoneInfo
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(RAIZ)
+sys.path.insert(0, os.path.join(REPO, "herramientas"))
+import youtube  # noqa: E402  (solo se reutilizan sus peticiones; el permiso se elige aquí)
+
+AGENDA = os.path.join(RAIZ, "agenda.json")
+ZONA = ZoneInfo("Europe/Madrid")
+DIAS = (0, 2, 4)          # lunes, miércoles, viernes
+HORA = 19
+ANTELACION = 8            # días: lo que se deja programado por adelantado
+
+
+def fecha(texto):
+    return dt.datetime.fromisoformat(texto).replace(tzinfo=ZONA)
+
+
+def siguiente_hueco(ahora, ocupadas):
+    """Primer lunes, miércoles o viernes a las 19:00 (España) posterior a `ahora` + 2 h y libre."""
+    d = ahora.astimezone(ZONA).replace(hour=HORA, minute=0, second=0, microsecond=0)
+    while d <= ahora + dt.timedelta(hours=2) or d.weekday() not in DIAS or d.strftime("%Y-%m-%dT%H:%M") in ocupadas:
+        d += dt.timedelta(days=1)
+    return d
+
+
+def en_utc(d):
+    return d.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def pendientes(agenda, ahora):
+    """Entradas a producir ya. Las que se quedaron sin fecha futura pasan al siguiente hueco libre."""
+    salida = []
+    for e in agenda["episodios"]:
+        if e["estado"] != "pendiente":
+            continue
+        if fecha(e["fecha"]) <= ahora + dt.timedelta(hours=2):
+            ocupadas = {x["fecha"] for x in agenda["episodios"] if x is not e and x["idioma"] == e["idioma"]}
+            e["fecha"] = siguiente_hueco(ahora, ocupadas).strftime("%Y-%m-%dT%H:%M")
+        if fecha(e["fecha"]) <= ahora + dt.timedelta(days=ANTELACION):
+            salida.append(e)
+    return sorted(salida, key=lambda e: e["fecha"])
+
+
+def acceso(idioma):
+    """Token de acceso del canal de ese idioma, o None si falta el secreto."""
+    token = os.environ.get(f"YOUTUBE_REFRESH_TOKEN_ROSENDO_{idioma.upper()}")
+    if not (token and os.environ.get("YOUTUBE_CLIENT_ID") and os.environ.get("YOUTUBE_CLIENT_SECRET")):
+        return None
+    os.environ["YOUTUBE_REFRESH_TOKEN"] = token   # solo dentro de este proceso
+    return youtube.token_acceso()
+
+
+def canal(tok):
+    _, _, c = youtube._peticion(f"{youtube.API}/channels?part=snippet,contentDetails&mine=true",
+                                cabeceras={"Authorization": f"Bearer {tok}"})
+    items = json.loads(c).get("items", [])
+    if not items:
+        raise RuntimeError("el permiso no da acceso a ningún canal")
+    return items[0]["snippet"].get("customUrl", ""), items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+
+
+def ya_subidos(tok, lista):
+    """{título: id} de lo último subido al canal (incluye programados): evita duplicados."""
+    _, _, c = youtube._peticion(f"{youtube.API}/playlistItems?part=snippet&maxResults=50&playlistId={lista}",
+                                cabeceras={"Authorization": f"Bearer {tok}"})
+    return {i["snippet"]["title"]: i["snippet"]["resourceId"]["videoId"] for i in json.loads(c).get("items", [])}
+
+
+def subir(tok, video, e):
+    meta = json.dumps({
+        "snippet": {"title": e["titulo"][:100], "description": e["descripcion"][:4900], "categoryId": "27",
+                    "defaultLanguage": e["idioma"], "defaultAudioLanguage": e["idioma"]},
+        "status": {"privacyStatus": "private", "publishAt": en_utc(fecha(e["fecha"])),
+                   "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True},
+    }).encode()
+    tam = os.path.getsize(video)
+    _, cab, _ = youtube._peticion(youtube.UPLOAD_URL, meta, {
+        "Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+        "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(tam)}, metodo="POST")
+    with open(video, "rb") as f:
+        _, _, cuerpo = youtube._peticion(cab.get("Location") or cab["location"], f.read(), {
+            "Authorization": f"Bearer {tok}", "Content-Type": "video/mp4", "Content-Length": str(tam)},
+            metodo="PUT", timeout=900)
+    return json.loads(cuerpo)["id"]
+
+
+def producir(slug):
+    """Devuelve la ruta del vídeo montado; genera la voz solo si no existe."""
+    if not os.path.exists(os.path.join(RAIZ, "voces", "episodios", f"{slug}.json")):
+        subprocess.run([sys.executable, os.path.join(RAIZ, "voces", "episodio.py"), slug], cwd=REPO, check=True)
+    subprocess.run([sys.executable, os.path.join(RAIZ, "piloto", "monta.py"), slug], cwd="/tmp", check=True)
+    return f"/tmp/{slug}.mp4"
+
+
+def guardar(agenda):
+    with open(AGENDA, "w", encoding="utf-8") as f:
+        json.dump(agenda, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+
+def main(simular):
+    agenda = json.load(open(AGENDA, encoding="utf-8"))
+    ahora = dt.datetime.now(ZONA)
+    lista = pendientes(agenda, ahora)
+    if simular:
+        for e in lista:
+            print(f"haría: {e['idioma']} {e['slug']} → {e['fecha']}")
+        print(f"{len(lista)} pendientes en los próximos {ANTELACION} días")
+        return 0
+    canales, fallos = {}, 0
+    for e in lista:
+        i = e["idioma"]
+        try:
+            if i not in canales:
+                tok = acceso(i)
+                if not tok:
+                    print(f"{i}: falta el secreto YOUTUBE_REFRESH_TOKEN_ROSENDO_{i.upper()}; se salta")
+                    canales[i] = None
+                else:
+                    handle, subidas = canal(tok)
+                    if handle.lower() != agenda["canales"][i].lower():
+                        raise RuntimeError(f"el permiso es del canal {handle}, no de {agenda['canales'][i]}: no se sube nada")
+                    canales[i] = (tok, ya_subidos(tok, subidas))
+            if not canales[i]:
+                continue
+            tok, previos = canales[i]
+            vid = previos.get(e["titulo"]) or subir(tok, producir(e["slug"]), e)
+            e.update(estado="programado", video_id=vid)
+            guardar(agenda)
+            print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")
+        except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
+            fallos += 1
+            canales.setdefault(i, None)
+            print(f"::error::{i} {e['slug']}: {ex}")
+    guardar(agenda)
+    return 1 if fallos else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main("--simular" in sys.argv))

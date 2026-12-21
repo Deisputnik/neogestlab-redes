@@ -1,0 +1,53 @@
+import datetime as dt
+import publica as p
+
+
+def t(s):
+    return dt.datetime.fromisoformat(s).replace(tzinfo=p.ZONA)
+
+
+def test_hueco_salta_dias_y_ocupados():
+    assert p.siguiente_hueco(t("2026-12-21T18:00"), set()).strftime("%Y-%m-%dT%H:%M") == "2026-12-23T19:00"
+    assert p.siguiente_hueco(t("2026-12-21T10:00"), {"2026-12-21T19:00"}).strftime("%d") == "23"
+
+
+def test_utc_invierno_y_verano():
+    assert p.en_utc(t("2026-12-23T19:00")) == "2026-12-23T18:00:00Z"
+    assert p.en_utc(t("2027-07-02T19:00")) == "2027-07-02T17:00:00Z"
+
+
+def test_pendientes_reprograma_lo_pasado_y_respeta_la_ventana():
+    a = {"episodios": [
+        {"estado": "pendiente", "idioma": "es", "fecha": "2026-12-01T19:00"},
+        {"estado": "programado", "idioma": "es", "fecha": "2026-12-23T19:00"},
+        {"estado": "pendiente", "idioma": "es", "fecha": "2027-03-01T19:00"},
+    ]}
+    lista = p.pendientes(a, t("2026-12-21T18:00"))
+    assert [e["fecha"] for e in lista] == ["2026-12-25T19:00"]
+
+
+def _agenda(tmp_path, monkeypatch, handle):
+    import json
+    a = {"canales": {"es": "@filosofiaenloshuesos"}, "episodios": [
+        {"slug": "x", "idioma": "es", "estado": "pendiente", "titulo": "T", "descripcion": "D",
+         "fecha": (dt.datetime.now(p.ZONA) + dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M")}]}
+    ruta = tmp_path / "agenda.json"
+    ruta.write_text(json.dumps(a))
+    subidas = []
+    monkeypatch.setattr(p, "AGENDA", str(ruta))
+    monkeypatch.setattr(p, "acceso", lambda i: "tok")
+    monkeypatch.setattr(p, "canal", lambda tok: (handle, "UU"))
+    monkeypatch.setattr(p, "ya_subidos", lambda tok, l: {})
+    monkeypatch.setattr(p, "producir", lambda slug: "v.mp4")
+    monkeypatch.setattr(p, "subir", lambda tok, v, e: subidas.append(e["slug"]) or "ID")
+    return lambda: json.loads(ruta.read_text())["episodios"][0], subidas
+
+
+def test_no_sube_a_un_canal_que_no_es_el_suyo(tmp_path, monkeypatch):
+    leer, subidas = _agenda(tmp_path, monkeypatch, "@neogestlab")
+    assert p.main(False) == 1 and subidas == [] and leer()["estado"] == "pendiente"
+
+
+def test_sube_y_marca_programado(tmp_path, monkeypatch):
+    leer, subidas = _agenda(tmp_path, monkeypatch, "@FilosofiaEnLosHuesos")
+    assert p.main(False) == 0 and subidas == ["x"] and leer()["estado"] == "programado"

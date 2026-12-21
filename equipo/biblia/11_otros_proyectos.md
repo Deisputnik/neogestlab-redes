@@ -13,9 +13,9 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 - **Canal:** https://www.youtube.com/@filosofiaenloshuesos («Filosofía en los huesos», antes «Dei Sputnik»). Cuenta de Google: en la copia privada del proyecto, no en este repo público.
 - **Concepto:** Rosendo, un esqueleto con gafas de intelectual, cuenta una situación de hoy y la responde con la idea de un gran pensador. Vertical, 45-60 s.
 - **Imagen:** 3D real y de calidad. Plató y personaje permanentes en `rosendo/3d/`; no se regeneran.
-- **Flujo:** usa todo el flujo ya existente (voces Gemini, guionista, Calidad, subida a YouTube y reloj), con cola propia (`rosendo/cola/`) y su propio permiso de YouTube (`YOUTUBE_REFRESH_TOKEN_ROSENDO`). Nunca publica en las cuentas de Neogest Lab.
+- **Flujo:** usa todo el flujo ya existente (voces Gemini, guionista, Calidad, subida a YouTube y reloj), con cola propia (`rosendo/cola/`) y un permiso de YouTube por canal (`YOUTUBE_REFRESH_TOKEN_ROSENDO_ES` y `_EN`). Nunca publica en las cuentas de Neogest Lab.
 - **Contenido:** cada idea lleva autor, obra y pasaje comprobados; sin fuente no sale. Nada de salud mental, medicación, leyes, dinero ni política. Se marca el uso de IA y la descripción dice «Rosendo es un personaje de ficción creado con IA».
-- **Pendiente:** canal en inglés; permiso de YouTube del canal; montar el paso de publicación.
+- **Pendiente:** canal en inglés; secretos de YouTube de los dos canales. Publicación automática montada: `rosendo/FLUJO.md`.
 
 ### Visto bueno y personalidad (21/12/2026)
 
