@@ -70,8 +70,8 @@ def revisar(carpeta):
         n = len(re.sub(r"[*¡!¿?«»]", "", txt).split())
         if txt and n > 8: a.append("B1 gancho de %d palabras (máximo 8): «%s»" % (n, txt[:60]))
         # Directiva 15/11 §5: el post de un episodio de El Jambo cierra con la prueba gratuita (con enlace /solicitar) y la pregunta (vale para Instagram; en Facebook el enlace va en el primer comentario, biblia §11.3)
-        if "jambo" in os.path.basename(carpeta) and not re.search(r"prueba gratuita", t, re.I):
-            a.append("§5 el texto del post de un episodio no lleva el cierre «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» con el enlace /solicitar")
+        if "jambo" in os.path.basename(carpeta) and not re.search(r"todo un mundo de apps", t, re.I):
+            a.append("§5 el texto del post de un episodio no lleva el cierre «Todo un mundo de apps, hecho para ti» con el enlace neogestlab.com")
         revisar_14(carpeta, post, guion, e, a)
         revisar_26(carpeta, post, guion, e, a)
     return e, a

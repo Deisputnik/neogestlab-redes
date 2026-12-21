@@ -1,6 +1,9 @@
 # DIRECTIVA VIGENTE · redes de Neogest Lab
 Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la contradice, manda esta. Orden: dueño → esta directiva → `equipo/serie_jambo.md` (biblia) → `equipo/roles/*.md` (solo prompts de API). Lo demás son datos, no reglas. Español de España.
 
+## ORDEN DEL DUEÑO 22/12/2026 (manda sobre todo lo que contradiga abajo)
+Nada de «solicita» ni «pide tu prueba gratuita» en vídeos, textos, comentarios, respuestas ni perfiles: da desconfianza. Cierre fijo: «Todo un mundo de apps, hecho para ti.» y el enlace https://neogestlab.com (con ?src=<red>). Lo demás lo verán en la web.
+
 ## 0. Principios
 1. **Todo vive en GitHub Actions.** El PC del dueño puede estar apagado. Claude (sesiones, tareas programadas, Claude Code) no hace vídeos ni opera la cola.
 2. **Nada de Base44 en producción.** El render va en Actions con HyperFrames y un motor propio del repo. Base44 solo aloja el enlace de prueba gratuita (§5).
@@ -58,7 +61,7 @@ Detalle por red y bucle de monetización: `equipo/serie_jambo.md` (§6, §11, §
 | Episodio de El Jambo | 45-70 s | Apertura en frío con `titulo_fijo` (≤ 10 palabras) desde el fotograma 0; remate de Neo + enseñanza (sin decir «moraleja»); promo de 3 s al final; silencios ≤ 0,6 s; −14 LUFS, pico −1 dB. Versión corta ≤ 25 s para TikTok y 1 de cada 5 en YouTube |
 | Promo de app | 25-45 s (en TikTok ≤ 20 s) | ANTES/DESPUÉS con bucle de retención (problema real → pregunta → la app lo resuelve en pantalla con datos ficticios → resultado). Abre con lo que no hacen las demás (IA, cámara, lectura de documentos…). Silencios ≤ 1,5 s; cierre ≤ 3 s con logo 2026 y «By Neogest Lab»; «Enlace en el perfil», nunca la URL en pantalla |
 | Reel de datos | corto | Cada cifra con fuente oficial abierta y `estado: "verificado"` (`equipo/FORMATO_DATOS.md`); misma voz, música y volumen que la promo |
-**Cierre obligatorio en promos y posts de app:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso», con el enlace `https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=<slug>&src=instagram|facebook|youtube|tiktok|linkedin|google`. Excepción: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia». Prohibido «comenta X y te envío» y «palabra clave → DM». Nunca se escribe a quien no lo haya pedido (LSSI art. 21).
+**Cierre obligatorio en promos y posts de app:** «Todo un mundo de apps, hecho para ti», con el enlace `https://neogestlab.com/?app=<slug>&src=instagram|facebook|youtube|tiktok|linkedin|google`. Excepción: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia». Prohibido «comenta X y te envío» y «palabra clave → DM». Nunca se escribe a quien no lo haya pedido (LSSI art. 21).
 **Por red:**
 - **Instagram:** reel; texto en 3 líneas (situación con colectivo = `titulo_fijo`; «Mándaselo a…»; pregunta que se contesta con una palabra o cifra), luego prueba gratuita y avisos de IA/ficción; 3-5 hashtags; nunca «Moraleja». **La URL no se publica en el pie** (Instagram no la hace clicable: 0 toques de enlace con ella puesta): `publicar_gh.py` (`pie_instagram`) la cambia por «Enlace en el perfil.» al publicar, y el enlace medible de Instagram es el de la bio (`src=bio`). El `texto` del `post.json` se sigue escribiendo con la URL `src=instagram`, porque de él sacan su enlace clicable YouTube y Facebook (experimento de conversión 06–12/12/2026, §0.9; el 12/12 se decide si se queda).
 - **YouTube:** Short; título ≤ 45 caracteres + « #Shorts» (colectivo + situación + emoji; sin «IA», «app» ni «Neogest»); comentario fijado = pregunta, nunca enlace; descripción con `/solicitar?…&src=youtube`, «Web: neogestlab.com» y «By Neogest Lab»; ≤ 3 hashtags.

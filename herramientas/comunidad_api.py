@@ -85,7 +85,7 @@ def _llamar_api(rol_md, hechos_verificados, pendientes):
         "aparecen aquí; si aun así reconoces un nombre como suyo, omítelo.\n"
         "- Respuestas cortas, cercanas, humanas, distintas entre sí; cierre con la prueba "
         "gratuita \"sin tarjeta, sin datos bancarios y sin compromiso\" y el enlace "
-        "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=<slug>&src=<facebook|youtube> "
+        "https://neogestlab.com/?app=<slug>&src=<facebook|youtube> "
         "cuando el interesado pregunte por una app o pida probarla.\n"
         "- Si alguien pide precio, prueba o una app/web a medida, añade una entrada en "
         "\"leads\" (canal, resumen corto sin datos personales), aparte de la respuesta.\n"

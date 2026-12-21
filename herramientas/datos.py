@@ -43,7 +43,7 @@ OSCURO = (8, 12, 28)
 SUB_CY = 1445           # banda de subtítulos (encima de la interfaz de Instagram)
 PIE_Y = 1306            # y del pie «Fuente: …»
 TIPOS = ("contador", "barras", "linea", "comparar", "porcentaje", "ranking", "texto")
-CIERRE_PANTALLA = "Prueba gratuita · sin tarjeta · sin compromiso"
+CIERRE_PANTALLA = "Todo un mundo de apps, hecho para ti"
 FIRMA = "By Neogest Lab"
 TRANS = 7               # fotogramas de la transición de entrada
 

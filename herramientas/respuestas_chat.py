@@ -35,10 +35,9 @@ MAX_PALABRAS = 20
 
 CENTRO = ("https://centro-de-contenido-apps-2f0a3cd6.base44.app/?src=instagram"
           "&utm_source=instagram&utm_medium=dm&utm_campaign=respuestas_chat")
-PRUEBA_7D = ("https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar"
-             "?app=gestion-integral-7d&src=instagram&utm_source=instagram"
+PRUEBA_7D = ("https://neogestlab.com/?src=instagram&utm_source=instagram"
              "&utm_medium=dm&utm_campaign=respuestas_chat")
-CIERRE = "sin tarjeta, sin datos bancarios y sin compromiso"
+CIERRE = "Todo un mundo de apps, hecho para ti"
 
 TEXTOS = {
     "APPS":
@@ -49,8 +48,8 @@ TEXTOS = {
         f"Las tienes todas aquí: {CENTRO}\n\n"
         "¿Para qué la necesitas? Cuéntamelo y te digo cuál te encaja.",
     "PRUEBA":
-        f"¡Genial! 🙌 Pide tu prueba gratuita: {CIERRE}.\n"
-        f"Elige la app y rellena la solicitud aquí: {CENTRO}\n\n"
+        f"¡Genial! 🙌 {CIERRE}.\n"
+        f"Míralas todas y elige la tuya aquí: {CENTRO}\n\n"
         f"Si tienes un negocio, empieza por Gestión Integral 7D: {PRUEBA_7D}",
     "MEDIDA":
         "¡Nos encanta! 💡 Hacemos apps a medida para cualquier negocio o persona. Cuéntame en un mensaje:\n"
@@ -60,7 +59,7 @@ TEXTOS = {
         "Te contesto personalmente lo antes posible.",
     "PRECIO":
         "Depende de la app y de lo que necesites, así que no damos un precio cerrado por aquí. "
-        f"Lo que sí puedes hacer ya es pedir tu prueba gratuita, {CIERRE}: {CENTRO}\n\n"
+        f"Puedes ver todas las apps aquí: {CENTRO}\n\n"
         "Si buscas una app a medida, cuéntame qué necesitas y te contesto personalmente con lo que costaría.",
     "SALUDO":
         "¡Hola! 👋 Gracias por escribir a Neogest Lab. Dime qué buscas:\n"

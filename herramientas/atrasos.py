@@ -54,7 +54,7 @@ def es_escaparate(p):
     if p.get("tipo") == "video_centro" or p.get("app"):
         return True
     t = str(p.get("texto") or "").lower()
-    return "solicitar?app=" in t or "ajreparacion.com" in t
+    return "solicitar?app=" in t or "neogestlab.com/?app=" in t or "ajreparacion.com" in t
 
 
 def aplicar_pausa(cola):
@@ -161,10 +161,10 @@ def construir():
         # lo escribe quien tenga acceso a Base44 (VideoMezcla con estado «aprobado»): {slug, formato, titulo, duracion, mp4}
         if v.get("estado") != "aprobado":
             continue
-        enlace = lambda src: f"{CENTRO}/solicitar?app={v['slug']}&src={src}"
+        enlace = lambda src: f"https://neogestlab.com/?app={v['slug']}&src={src}"
         base = {"id": f"centro_{v['slug']}_{v['formato']}", "tipo": "video_centro", "nota": 90, "retencion": 0.0,
                 "app": v.get("titulo"), "url_mp4": CENTRO + v["mp4"], "duracion": v.get("duracion"),
-                "texto": f"{v['titulo']}\n\nPrueba gratuita: {enlace('{src}')}\nBy Neogest Lab"}
+                "texto": f"{v['titulo']}\n\nDescúbrela: {enlace('{src}')}\nBy Neogest Lab"}
         nuevas["facebook"].append({**base, "texto": base["texto"].replace("{src}", "facebook")})
         if v.get("formato") in ("vertical", "reel"):
             nuevas["youtube"].append({**base, "texto": base["texto"].replace("{src}", "youtube"),

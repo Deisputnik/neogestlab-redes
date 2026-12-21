@@ -99,7 +99,8 @@ PATRONES_EMBUDO = [
     re.compile(r"\bpalabra\s+clave\b", re.I),
     re.compile(r"\b(te|os)\s+(lo\s+)?(env[ií]o|mando)\s+(por|al)\s+(dm|privado|mensaje)", re.I),
 ]
-CIERRES = ("pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso",
+CIERRES = ("todo un mundo de apps, hecho para ti",
+           "pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso",
            "pruébala gratis: 2 facturas al mes, sin permanencia",
            "solicita información gratuita", "app gratis", "pruébala gratis")   # las apps gratuitas (MEDICATOR, Patinete al Día…) cierran con «gratis»
 DURACION = {"jambo": (45.0, 70.0), "recorte": (15.0, 25.0), "promo": (25.0, 45.0)}
@@ -187,7 +188,7 @@ def reglas_texto(pid, post, guion, eps, control_audio):
     if cat in ("jambo", "recorte", "rehecho", "promo"):
         texto = str(post.get("texto") or "").lower()
         if not any(c in texto for c in CIERRES):
-            motivos.append("MECÁNICO falta el cierre obligatorio en el texto del post: «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso»")
+            motivos.append("MECÁNICO falta el cierre obligatorio en el texto del post: «Todo un mundo de apps, hecho para ti»")
     if cat in ("recorte", "rehecho"):
         tit = str((post.get("youtube") or {}).get("titulo") or "")
         base = tit.replace(" #Shorts", "").replace("#Shorts", "").strip()

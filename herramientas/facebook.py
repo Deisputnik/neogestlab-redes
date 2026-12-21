@@ -90,13 +90,13 @@ def tiene_producto(post):
     """¿La pieza lleva producto (app o web)? Solo entonces se pone el enlace /solicitar con src (DIRECTIVA §13 cambio 3):
     un episodio sin producto no lleva enlace ni venta, solo el motivo para seguir la página (§14)."""
     t = (post.get("texto") or "").lower()
-    return bool(_slug(post) or post.get("app") or post.get("tipo") == "video_centro" or "solicitar?app=" in t
+    return bool(_slug(post) or post.get("app") or post.get("tipo") == "video_centro" or "solicitar?app=" in t or "neogestlab.com/?" in t
                 or "ajreparacion.com" in t)
 
 
 def enlace_facebook(post):
     app = _slug(post)
-    return f"{CENTRO}/solicitar?{'app=' + app + '&' if app else ''}src=facebook"
+    return f"https://neogestlab.com/?{'app=' + app + '&' if app else ''}src=facebook"
 
 
 def texto_facebook(post):
@@ -111,7 +111,7 @@ def texto_facebook(post):
         t = post.get("texto", "").replace("src=instagram", "src=facebook").replace("src=youtube", "src=facebook")
         # 27/11/2026 (biblia §11.3, punto 4): en Facebook el enlace de la prueba va SOLO en el primer comentario
         # (comentar_primero), no en el texto del post; y sin la palabra «Moraleja» (biblia §3).
-        t = re.sub(r"(?im)^.*(enlace en el perfil|solicitar\?|prueba gratuita).*$", "", t)
+        t = re.sub(r"(?im)^.*(enlace en el perfil|solicitar\?|neogestlab\.com/\?|prueba gratuita|todo un mundo de apps).*$", "", t)
         t = re.sub(r"(?im)^moraleja:\s*", "", t)
         t = re.sub(r"(?im)^.*(comenta|escríbeme|escribeme).{0,60}por privado.*$", "", t)
     if SEGUIR not in t:
@@ -130,7 +130,7 @@ def texto_primer_comentario(post):
     if not tiene_producto(post):
         return None
     if _slug(post) or post.get("app") or post.get("tipo") == "video_centro":
-        return f"Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → {enlace_facebook(post)}"
+        return f"Todo un mundo de apps, hecho para ti → {enlace_facebook(post)}"
     return "Mira el ejemplo de web a medida: https://ajreparacion.com · Escribe WEB y te hago una maqueta gratis, sin compromiso."
 
 

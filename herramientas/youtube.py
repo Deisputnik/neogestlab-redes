@@ -116,15 +116,15 @@ def metadatos(post):
     elif not yt.get("largo") and "#shorts" not in titulo.lower():
         titulo = titulo[:45].rstrip() + " #Shorts"
     app = post.get("app")
-    enlace = f"{CENTRO}/solicitar?{'app=' + app + '&' if app else ''}src=youtube"
+    enlace = f"https://neogestlab.com/?{'app=' + app + '&' if app else ''}src=youtube"
     texto_l = texto.lower()
-    producto = bool(app or post.get("tipo") == "video_centro" or "solicitar?app=" in texto_l or "ajreparacion.com" in texto_l)
+    producto = bool(app or post.get("tipo") == "video_centro" or "solicitar?app=" in texto_l or "neogestlab.com/?" in texto_l or "ajreparacion.com" in texto_l)
     if yt.get("descripcion"):
         desc = yt["descripcion"]
     else:
         desc = texto.replace("src=instagram", "src=youtube")
         if producto:   # enlace solo con producto (DIRECTIVA §13 cambio 3); un episodio sin producto no lleva enlace ni venta
-            desc = desc.replace("Enlace en el perfil.", f"Pídela aquí: {enlace}").replace("Enlace en el perfil", f"Pídela aquí: {enlace}")
+            desc = desc.replace("Enlace en el perfil.", f"Descúbrelas en {enlace}").replace("Enlace en el perfil", f"Descúbrelas en {enlace}")
             if enlace not in desc and "ajreparacion.com" not in desc:
                 desc += f"\n\n{enlace}"
         else:

@@ -43,8 +43,8 @@ MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
 CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
-URL_SOLICITAR = "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src={red}"
-CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+URL_SOLICITAR = "https://neogestlab.com/?src={red}"
+CIERRE = "Todo un mundo de apps, hecho para ti"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
 # 21/12/2026: Content ID reclamó la biblioteca Pixabay; los episodios solo llevan Kevin MacLeod (CC BY 4.0) y el crédito es OBLIGATORIO.
 # La lista y la rotación son las de herramientas/estudio/gen_episodios.py (LIBRES; un test comprueba que coinciden).
@@ -517,8 +517,8 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "portada_ms": 0,
         "monetizacion": {
             "objetivo": "visita_perfil",
-            "oferta": "prueba gratuita en /solicitar (texto del post)",
-            "paso_embudo": "alcance → visita al perfil → prueba gratuita",
+            "oferta": "catálogo en neogestlab.com (texto del post)",
+            "paso_embudo": "alcance → visita al perfil → web",
         },
         "musica": credito_musica(nnn),
         "musica_atribucion_requerida": True,
@@ -599,7 +599,7 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         "formato": "Serie El Jambo — ¿Sabías que?",
         "publico": "barrio",
         "portada_ms": 0,
-        "monetizacion": {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)", "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
+        "monetizacion": {"objetivo": "visita_perfil", "oferta": "catálogo en neogestlab.com (texto del post)", "paso_embudo": "alcance → visita al perfil → web"},
         "musica": credito_musica(nnn),
         "musica_atribucion_requerida": True,
         "motor": "estudio-actions",

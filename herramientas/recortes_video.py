@@ -504,8 +504,8 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "formato": base.get("formato", "Serie El Jambo"),
         "publico": base.get("publico", "barrio"),
         "portada_ms": 500,                 # el gancho con el título fijo ya entero
-        "monetizacion": base.get("monetizacion") or {"objetivo": "visita_perfil", "oferta": "prueba gratuita en /solicitar (texto del post)",
-                                                     "paso_embudo": "alcance → visita al perfil → prueba gratuita"},
+        "monetizacion": base.get("monetizacion") or {"objetivo": "visita_perfil", "oferta": "catálogo en neogestlab.com (texto del post)",
+                                                     "paso_embudo": "alcance → visita al perfil → web"},
         "musica": credito_libre(slug),
         "musica_atribucion_requerida": True,
         "motor": "recorte-ffmpeg",

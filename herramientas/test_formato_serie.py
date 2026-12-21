@@ -416,7 +416,7 @@ class SabiasQue(unittest.TestCase):
         self.assertEqual(M.madrid(M.fecha(post["cuando"])).strftime("%H:%M"), "11:30")
         self.assertEqual(post["_fuentes"], HECHO["fuentes"])
         self.assertTrue(post["texto"].startswith("¿Sabías que"))
-        self.assertIn("Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso", post["texto"])
+        self.assertIn("Todo un mundo de apps, hecho para ti", post["texto"])
         self.assertEqual((eps["casa_pos"], eps["casa_dur"]), (1, 0.7))
         self.assertEqual([e["t"] for e in eps["escenas"][-2:]][1], "Sin créditos de uso.")
         self.assertEqual(eps["escenas"][-2]["h"], "jambo")

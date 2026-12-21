@@ -545,7 +545,7 @@ def capitulos_pendientes_hoy(ahora):
 
 # ---------------------------------------------------------------- textos (puros)
 
-CIERRE_TEXTO = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+CIERRE_TEXTO = "Todo un mundo de apps, hecho para ti"
 VETADAS = re.compile(r"moraleja|comenta\s+[«\"“]?\w+[»\"”]?\s+y\s+te\s+env", re.I)
 
 
@@ -648,8 +648,10 @@ def lineas_post(texto):
             d["l2"] = s
         elif s.startswith("#"):
             d["hashtags"] = s
-        elif s.lower().startswith("pide tu prueba gratuita"):
-            d["cierre"] = s
+        elif s.lower().startswith(("todo un mundo de apps", "pide tu prueba gratuita")):
+            # 22/12/2026 (orden del dueño): nada de «solicita»; un cierre antiguo se convierte al nuevo
+            s = re.sub(r"(?i)pide tu prueba gratuita(: sin tarjeta, sin datos bancarios y sin compromiso)?", CIERRE_TEXTO, s)
+            d["cierre"] = re.sub(r"https?://\S*/solicitar\?(?:app=[\w-]+&)?", "https://neogestlab.com/?", s)
         elif s.lower().startswith("humor negro de ficción"):
             d["aviso"] = s
         elif s.startswith("Música:"):
@@ -697,7 +699,7 @@ EP_COMPLETO = "Episodio completo en el perfil"
 def corregir_post(post):
     """Autocorrección DETERMINISTA del post de un recorte (antes de validar y de crear la pieza). Devuelve (post_nuevo, [cambios]).
     Arregla lo que Calidad suele rechazar y se puede arreglar sin inventar nada: título de YouTube (sin emoji, ≤ 45 + « #Shorts», corte limpio),
-    hashtags (3-5, sin repetidos), cierre «Pide tu prueba gratuita…», aviso de ficción/IA, «Episodio completo en el perfil» (texto de Instagram,
+    hashtags (3-5, sin repetidos), cierre «Todo un mundo de apps, hecho para ti», aviso de ficción/IA, «Episodio completo en el perfil» (texto de Instagram,
     Facebook y descripción de YouTube) y firma «By Neogest Lab». Lo que no se pueda arreglar (moraleja, primera línea larga...) lo caza
     `problemas_texto`, y entonces la pieza se descarta."""
     p = json.loads(json.dumps(post))
@@ -741,7 +743,7 @@ def corregir_post(post):
     if CIERRE_TEXTO.lower() not in texto.lower():
         pos = max([i for i, l in enumerate(lineas) if l.strip().startswith("#")] or [len(lineas) - 1]) + 1
         lineas.insert(pos, CIERRE_TEXTO)
-        cambios.append("añadido el cierre de prueba gratuita")
+        cambios.append("añadido el cierre fijo")
         texto = "\n".join(lineas)
     if "humor negro de ficción" not in texto.lower():
         pos = max([i for i, l in enumerate(lineas) if CIERRE_TEXTO.lower() in l.lower()] or [len(lineas) - 1]) + 1
@@ -774,7 +776,7 @@ def problemas_texto(post):
     if EP_COMPLETO not in t:
         p.append("falta «Episodio completo en el perfil»")
     if CIERRE_TEXTO.lower() not in t.lower():
-        p.append("falta el cierre «Pide tu prueba gratuita…»")
+        p.append("falta el cierre «Todo un mundo de apps, hecho para ti»")
     if "humor negro de ficción" not in t.lower():
         p.append("falta el aviso de ficción/IA")
     if post.get("musica") and "Música:" not in t:

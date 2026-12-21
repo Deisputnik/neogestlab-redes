@@ -219,8 +219,8 @@ def revisar(guion, video):
     cierre = next((e for e in reversed(esc) if str(e.get("estilo")) == "cierre"), None)
     if not esc or esc[-1].get("estilo") != "cierre":
         bl.append('la última escena no es el cierre ("estilo": "cierre")')
-    elif "prueba gratuita" not in limpio((cierre.get("voz") or "") + " " + (cierre.get("texto") or "")).lower():
-        av.append("el cierre no menciona la prueba gratuita")
+    elif "todo un mundo" not in limpio((cierre.get("voz") or "") + " " + (cierre.get("texto") or "")).lower():
+        av.append("el cierre no lleva «Todo un mundo de apps, hecho para ti»")
     elif con_voz and not all(k in limpio(cierre.get("voz") or "").lower() for k in ("sin tarjeta", "sin compromiso")):
         av.append("la voz del cierre debería decir «sin tarjeta, sin datos bancarios y sin compromiso»")
     # 10. monetización del post

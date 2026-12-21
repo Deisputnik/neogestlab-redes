@@ -457,8 +457,7 @@ BLOQUE_REHECHO = (
     "(gancho → golpe → remate, sin casa ni promo, tarjeta corta de marca). Aplica a «golpe_primero» las reglas de episodio (final con la pregunta absurda del "
     "Jambo y «Sin créditos de uso.» si el original lo traía, promo de 3 s al final) SALVO que el golpe repetido al principio y al medio es LO ESPERADO y no es "
     "repetición ni fallo de ritmo; a «expres_directo» aplica el bloque de recortes. En ambos: audio −14 LUFS ±1 y pico real ≤ −1 dBFS, sin cortes en media palabra "
-    "(ni en la unión del avance ni en las demás), sin silencios largos, 1080x1920, texto del post en 3 líneas + 3-5 hashtags + cierre «Pide tu prueba gratuita: sin "
-    "tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música, sin «moraleja» y con título de YouTube ≤ 45 caracteres. SE EXIGE ADEMÁS la coherencia "
+    "(ni en la unión del avance ni en las demás), sin silencios largos, 1080x1920, texto del post en 3 líneas + 3-5 hashtags + cierre «Todo un mundo de apps, hecho para ti» + aviso de IA + música, sin «moraleja» y con título de YouTube ≤ 45 caracteres. SE EXIGE ADEMÁS la coherencia "
     "general de la historia (criterio «COHERENCIA GENERAL DE LA HISTORIA Y HUMOR» del prompt de sistema): el golpe del avance tiene que entenderse sin contexto y "
     "no destripar un remate que no sea el propio golpe. El listón de 90 se mantiene.\n\n"
 )
@@ -481,7 +480,7 @@ BLOQUE_RECORTE = (
     "VALE SOLA: quien no ha visto el episodio entiende el lío con lo que oye y el vídeo ACABA EN EL REMATE de Neo (o en la enseñanza), no en un "
     "«continuará» ni en un principio sin final; (6) cierra con la tarjeta corta de marca: logo oficial 2026 y «By Neogest Lab», sin URL en pantalla. "
     "La frase «Episodio completo en el perfil» es OPCIONAL en la tarjeta y en el texto del post: ni que esté ni que falte es motivo de rechazo; (7) el "
-    "texto del post (3 líneas + 3-5 hashtags + «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso» + aviso de IA + música) va "
+    "texto del post (3 líneas + 3-5 hashtags + «Todo un mundo de apps, hecho para ti» + aviso de IA + música) va "
     "sin la palabra «moraleja», sin «comenta X y te envío» y sin repetir otro texto; (8) título de YouTube ≤ 45 caracteres antes de « #Shorts» (cuenta "
     "cada carácter como 1, sin inventar «unidades de YouTube»; el generador ya lo valida y no lleva emoji; si lleva emoji o pasa de 45 es rechazo solo "
     "de texto); (9) humor negro, vocabulario de barrio y voces de los personajes tal cual salen en el episodio (no se cambian). Un recorte cuyo remate "
@@ -748,8 +747,7 @@ FORMATO_VIGENTE = (
     "renderizado antes con casa al abrir y cerrar no se rechaza por eso. Evalúa además (orden del dueño 22/11): "
     "todos hablan con vocabulario vulgar/choni de barrio y tacos comunes; Neo es el ÚNICO culto y habla con respeto; los demás MUY mal hablados y muy vulgares (no un taco suelto), Felipe Lotas como cuñado enterado y Jambo Reseco como gorrón caradura (orden del dueño 22/11 noche); humor negro "
     "real; Jambo Reseco presente cuando toque; giro de Neo, enseñanza final (la palabra «moraleja» NO puede decirse ni escribirse, ni en el vídeo ni en el texto del post: si aparece, rechaza) y recuerdo. «illo», «pa» y los tacos que Whisper no transcribe "
-    "NO son error de voz. El listón de 90 se mantiene. Cierre fijo del post de Instagram: «Pide tu prueba gratuita: sin tarjeta, sin datos "
-    "bancarios y sin compromiso» (en Facebook el enlace va en el primer comentario, no en el texto); el texto del post tiene en la línea 1 la situación con el colectivo, en la 2 a quién mandárselo y en la 3 una pregunta que se contesta con una cifra, 3-5 hashtags, sin el reparto entero ni preguntas de producto como gancho (biblia §11); prohibido cualquier embudo («comenta X y te envío»). Repo vivo: Deisputnik/neogestlab-redes."
+    "NO son error de voz. El listón de 90 se mantiene. Cierre fijo del post de Instagram: «Todo un mundo de apps, hecho para ti» (en Facebook el enlace va en el primer comentario, no en el texto); el texto del post tiene en la línea 1 la situación con el colectivo, en la 2 a quién mandárselo y en la 3 una pregunta que se contesta con una cifra, 3-5 hashtags, sin el reparto entero ni preguntas de producto como gancho (biblia §11); prohibido cualquier embudo («comenta X y te envío»). Repo vivo: Deisputnik/neogestlab-redes."
 )
 
 
@@ -814,7 +812,7 @@ MARCA_VIGENTE = (
     "del logo oficial: compara con ella; si lo que ves coincide, la marca está bien. "
     "TARJETA DE CIERRE del vídeo (DIRECTIVA §5): plano estático de hasta 3 s con el logo 2026, «By Neogest Lab» y el botón «Enlace en "
     "el perfil» (nunca una URL en pantalla). Esa tarjeta es la plantilla vigente: no la rechaces por no llevar escrita la frase de "
-    "prueba gratuita; el cierre fijo («Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso», o «Solicita "
+    "prueba gratuita; el cierre fijo («Todo un mundo de apps, hecho para ti», o «Solicita "
     "información gratuita…» en Recepcionista 24h) se exige en el TEXTO del post y suele ir además en el plano anterior a la tarjeta. "
     "RECREACIONES (Recepcionista 24h): el rótulo «Recreación · voces sintéticas» se exige mientras suena la llamada recreada (las voces "
     "del asistente y de quien llama), no en la locución del narrador que la presenta o la cierra. Ves pocos fotogramas sueltos: solo "

@@ -32,8 +32,8 @@ RELEASE = "redes"
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
 BUFFER = "https://api.buffer.com"
 PROHIBIDO = re.compile(r"Escr[ií]beme|[Cc]omenta [A-ZÁÉÍÓÚ]{3,}\b|te (lo )?env[ií]o|palabra clave", re.U)
-CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
-SOLICITAR = "https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar"
+CIERRE = "Todo un mundo de apps, hecho para ti"
+SOLICITAR = "https://neogestlab.com/"
 
 
 def leer(ruta, defecto):
@@ -68,11 +68,11 @@ def texto_canal(nombre, post, cfg, canal):
         if not l or re.fullmatch(r"(#\w+\s*)+", l, re.U):
             continue                                   # fuera las etiquetas de Instagram
         l = re.sub(r"(?i)^moraleja:\s*", "", l)          # 27/11/2026: nunca la palabra «Moraleja» en el texto de ninguna red
-        if l.lower().startswith("pide tu prueba gratuita") or l.lower().startswith("pruébala gratis"):
+        if l.lower().startswith(("todo un mundo de apps", "pide tu prueba gratuita")) or l.lower().startswith("pruébala gratis"):
             continue                                   # el cierre se pone una sola vez, abajo
         if canal == "google" and re.search(r"m[aá]ndaselo|cu[eé]ntalo en comentarios\.?$", l, re.I):
             continue                                   # en la ficha de Google no hay comentarios ni reenvíos
-        l = re.sub(r"\s*(→\s*)?enlace /solicitar del perfil.*$", "", l, flags=re.I)
+        l = re.sub(r"\s*(→\s*)?enlace (?:/solicitar )?del perfil.*$", "", l, flags=re.I)
         l = re.sub(r"\s*Enlace en el perfil\.?$", "", l, flags=re.I)
         if "generad" in l.lower() and "ia" in l.lower():
             tiene_ia = True
