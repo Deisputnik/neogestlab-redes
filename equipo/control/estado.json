@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-21 18:10 UTC",
+ "hora_utc": "2026-12-21 18:15 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 111 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 116 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -111,7 +111,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -2.7,
+   "horas_para_salir": -2.8,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   }

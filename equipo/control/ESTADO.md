@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 18:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-21 18:15 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | aprobada_vencida | Supervisor | -2.7 | ninguna |
+| 666_jambo_cena_casera_codigo_de_barras | aprobada_vencida | Supervisor | -2.8 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
