@@ -6,9 +6,13 @@ def t(s):
     return dt.datetime.fromisoformat(s).replace(tzinfo=p.ZONA)
 
 
-def test_hueco_salta_dias_y_ocupados():
-    assert p.siguiente_hueco(t("2026-12-21T18:00"), set()).strftime("%Y-%m-%dT%H:%M") == "2026-12-23T19:00"
-    assert p.siguiente_hueco(t("2026-12-21T10:00"), {"2026-12-21T19:00"}).strftime("%d") == "23"
+def test_huecos_tres_al_dia_por_canal():
+    f = lambda d: d.strftime("%Y-%m-%dT%H:%M")
+    assert f(p.siguiente_hueco(t("2026-12-22T00:40"), set(), "es")) == "2026-12-22T13:30"
+    assert f(p.siguiente_hueco(t("2026-12-22T00:40"), {"2026-12-22T13:30", "2026-12-22T19:00"}, "es")) == "2026-12-22T21:30"
+    assert f(p.siguiente_hueco(t("2026-12-22T20:00"), set(), "es")) == "2026-12-23T13:30"   # 21:30 queda a menos de 2 h
+    assert f(p.siguiente_hueco(t("2026-12-22T00:40"), set(), "en")) == "2026-12-22T18:00"
+    assert f(p.siguiente_hueco(t("2026-12-22T22:00"), set(), "en")) == "2026-12-23T02:00"
 
 
 def test_utc_invierno_y_verano():
@@ -23,7 +27,7 @@ def test_pendientes_reprograma_lo_pasado_y_respeta_la_ventana():
         {"estado": "pendiente", "idioma": "es", "fecha": "2027-03-01T19:00"},
     ]}
     lista = p.pendientes(a, t("2026-12-21T18:00"))
-    assert [e["fecha"] for e in lista] == ["2026-12-25T19:00"]
+    assert [e["fecha"] for e in lista] == ["2026-12-21T21:30"]
 
 
 def _agenda(tmp_path, monkeypatch, handle):

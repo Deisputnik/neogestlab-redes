@@ -17,3 +17,10 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 
 - Orden del dueño: sin huecos entre frases y con entusiasmo. `voces/episodio.py` lo aplica a todo episodio nuevo (estilo enérgico, silencios recortados a 0,22 s y control de que la voz dice el guion). No volver a usar pausas largas.
 - Para sustituir un vídeo programado que aún no ha salido: en `agenda.json` poner `"estado": "rehacer"` y borrar sus ficheros en `voces/episodios/`. Sube la versión nueva y deja la anterior privada y sin programar (no la borra).
+
+## Ritmo: 3 al día por canal (orden del dueño, 22/12/2026)
+
+- Horas punta en `publica.py` (`HORAS`, hora de Madrid): es 13:30, 19:00, 21:30; en 02:00, 18:00, 23:00 (12:00, 17:00 y 20:00 de la costa este de EE. UU.). Todos los días.
+- Se produce y programa con 3 días de antelación (`ANTELACION`). Subir cuesta 1 unidad de cuota de YouTube (límite propio de 100 al día): 6 al día caben de sobra.
+- Los guiones los repone la tarea programada «Rosendo · guiones» hasta cubrir 7 días (21 por idioma).
+- Al tener seguidores, bajar el ritmo: quitar horas de `HORAS`.

@@ -23,21 +23,25 @@ from guardia_youtube import motivo  # noqa: E402  (bloqueos y posible Content ID
 
 AGENDA = os.path.join(RAIZ, "agenda.json")
 ZONA = ZoneInfo("Europe/Madrid")
-DIAS = (0, 2, 4)          # lunes, miércoles, viernes
-HORA = 19
-ANTELACION = 8            # días: lo que se deja programado por adelantado
+# 3 al día por canal en horas punta (orden del dueño, 22/12/2026; se bajará al tener seguidores).
+# es: 13:30, 19:00 y 21:30 en España. en: 12:00, 17:00 y 20:00 de la costa este de EE. UU. (hora de Madrid).
+HORAS = {"es": ((13, 30), (19, 0), (21, 30)), "en": ((2, 0), (18, 0), (23, 0))}
+ANTELACION = 3            # días: lo que se deja programado por adelantado
 
 
 def fecha(texto):
     return dt.datetime.fromisoformat(texto).replace(tzinfo=ZONA)
 
 
-def siguiente_hueco(ahora, ocupadas):
-    """Primer lunes, miércoles o viernes a las 19:00 (España) posterior a `ahora` + 2 h y libre."""
-    d = ahora.astimezone(ZONA).replace(hour=HORA, minute=0, second=0, microsecond=0)
-    while d <= ahora + dt.timedelta(hours=2) or d.weekday() not in DIAS or d.strftime("%Y-%m-%dT%H:%M") in ocupadas:
-        d += dt.timedelta(days=1)
-    return d
+def siguiente_hueco(ahora, ocupadas, idioma="es"):
+    """Primera hora punta del canal posterior a `ahora` + 2 h y libre."""
+    dia = ahora.astimezone(ZONA).replace(hour=0, minute=0, second=0, microsecond=0)
+    while True:
+        for h, m in HORAS[idioma]:
+            d = dia.replace(hour=h, minute=m)
+            if d > ahora + dt.timedelta(hours=2) and d.strftime("%Y-%m-%dT%H:%M") not in ocupadas:
+                return d
+        dia += dt.timedelta(days=1)
 
 
 def en_utc(d):
@@ -59,7 +63,7 @@ def pendientes(agenda, ahora):
             continue
         if fecha(e["fecha"]) <= ahora + dt.timedelta(hours=2):
             ocupadas = {x["fecha"] for x in agenda["episodios"] if x is not e and x["idioma"] == e["idioma"]}
-            e["fecha"] = siguiente_hueco(ahora, ocupadas).strftime("%Y-%m-%dT%H:%M")
+            e["fecha"] = siguiente_hueco(ahora, ocupadas, e["idioma"]).strftime("%Y-%m-%dT%H:%M")
         if fecha(e["fecha"]) <= ahora + dt.timedelta(days=ANTELACION):
             salida.append(e)
     return sorted(salida, key=lambda e: e["fecha"])
