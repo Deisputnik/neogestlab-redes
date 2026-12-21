@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-21 17:18 UTC",
+ "hora_utc": "2026-12-21 17:53 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 59 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 93 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -112,7 +112,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -1.8,
+   "horas_para_salir": -2.4,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -121,7 +121,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 17.2,
+   "horas_para_salir": 16.6,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -130,7 +130,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 41.2,
+   "horas_para_salir": 40.6,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
