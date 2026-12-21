@@ -1,23 +1,13 @@
 {
- "hora_utc": "2026-12-21 09:44 UTC",
+ "hora_utc": "2026-12-21 09:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-21T09:44:27Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "667_jambo_jamon_oler_a_euro"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 13 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 603 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 616 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -116,40 +106,30 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "815_gestoria7d_ticket_en_el_pantalon",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 2.9,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "666_jambo_cena_casera_codigo_de_barras",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 5.8,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "horas_para_salir": 5.5,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
    "pieza": "667_jambo_jamon_oler_a_euro",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 8.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 8.7,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 2,
-   "sin_render": 1
+   "sin_nota": 2
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

@@ -1,15 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 09:44 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
+Última pasada: 2026-12-21 09:57 UTC · semáforo: ÁMBAR · reserva: OK (3 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 815_gestoria7d_ticket_en_el_pantalon | sin_nota | Calidad | 2.9 | R2 |
-| 666_jambo_cena_casera_codigo_de_barras | sin_nota | Calidad | 5.8 | R2 |
-| 667_jambo_jamon_oler_a_euro | sin_render | Supervisor | 8.9 | R4 |
+| 666_jambo_cena_casera_codigo_de_barras | sin_nota | Calidad | 5.5 | R2 |
+| 667_jambo_jamon_oler_a_euro | sin_nota | Calidad | 8.7 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-21T09:44:27Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T01:33:40Z · R6 · montar_episodio.py · montado
