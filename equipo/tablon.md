@@ -2402,3 +2402,4 @@ Puntos clave:
 2026-12-21 07:08 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 2026-12-21 07:41 UTC · Guionista Claude (tarea programada) · 2 guardados, 0 rechazados por el validador
 2026-12-21 07:41 UTC · Guionista Claude · crítico: cap. 206 «El jamón a euro» 92/120 PASA; cap. 207 «El flan casero» 96/120 PASA (2.ª vuelta)
+2026-12-21 07:54 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
