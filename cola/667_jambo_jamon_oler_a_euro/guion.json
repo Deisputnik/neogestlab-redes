@@ -40,28 +40,45 @@
         "felipe",
         "jambo"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Oler el jamón cuesta un euro, joder!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "sorpresa",
       "t": "¡Qué pasa, loco! ¿Un euro a tu colega?",
-      "por_que_hace_gracia": "El espectador pregunta lo mismo."
+      "por_que_hace_gracia": "El espectador pregunta lo mismo.",
+      "v": "¡Qué pasa, loco! ¿Un euro a tu colega?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "seco",
       "t": "Precio de colega: un euro por agujero de nariz, hostia.",
-      "por_que_hace_gracia": "Sube 1: se cobra por agujero."
+      "por_que_hace_gracia": "Sube 1: se cobra por agujero.",
+      "v": "Precio de colega: un euro por agujero de nariz, hostia.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Toma dos. Y te lo guardo, que aquí lo roban.",
-      "por_que_hace_gracia": "El Nene paga y mete la mano: siembra."
+      "por_que_hace_gracia": "El Nene paga y mete la mano: siembra.",
+      "v": "Toma dos. Y te lo guardo, que aquí lo roban.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -69,7 +86,17 @@
       "emo": "cansado",
       "t": "Me cago en todo… Vale. Pero nadie lo huele gratis.",
       "por_que_hace_gracia": "Sube 2: Felipe no sabe decir que no y fija la norma.",
-      "risa": true
+      "risa": true,
+      "v": "Me cago en todo… Vale. Pero nadie lo huele gratis.",
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
@@ -77,7 +104,12 @@
       "emo": "grita",
       "t": "¡Nene, ábreme, cojones, que echo de menos mi jamón!",
       "por_que_hace_gracia": "Sube 3: ya va a mendigar su propio jamón.",
-      "set": "pasillo3d"
+      "set": "pasillo3d",
+      "v": "¡Nene, ábreme, cojones, que echo de menos mi jamón!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -86,14 +118,29 @@
       "t": "Dos euros, loco, uno por agujero: tu norma.",
       "por_que_hace_gracia": "Giro: la norma de Felipe contra Felipe.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "Dos euros, loco, uno por agujero: tu norma.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "enfado",
       "t": "Toma, joder… ¿Pero dónde coño está?",
-      "por_que_hace_gracia": "Felipe paga y busca: prepara el golpe."
+      "por_que_hace_gracia": "Felipe paga y busca: prepara el golpe.",
+      "v": "Toma, joder… ¿Pero dónde coño está?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "remate",
@@ -102,14 +149,23 @@
       "t": "Huele, loco: el jamón está en mi aliento. El hueso, de regalo.",
       "por_que_hace_gracia": "Se lo ha cenado: Felipe ha pagado por oler su aliento.",
       "plano": "primerplano",
-      "risa": true
+      "risa": true,
+      "v": "Huele, loco: el jamón está en mi aliento. El hueso, de regalo.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "moraleja",
       "h": "neo",
       "emo": "seco",
       "t": "Dato: jamón de cebo, 74,59 euros el kilo. A ese precio, hasta el olor cotiza.",
-      "por_que_hace_gracia": "La cifra real explica el juego."
+      "por_que_hace_gracia": "La cifra real explica el juego.",
+      "v": "Dato: jamón de cebo, 74,59 euros el kilo. A ese precio, hasta el olor cotiza.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
     },
     {
       "e": "absurdo",
@@ -117,11 +173,16 @@
       "emo": "susurra",
       "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los koalas tienen huellas dactilares?",
       "por_que_hace_gracia": "Verdad rara contada como secreto.",
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los koalas tienen huellas dactilares?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "_guion_v9": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-21T07:41:58Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-21T07:41:58Z"
 }

@@ -1,0 +1,170 @@
+{
+  "slug": "cena-casera-codigo-de-barras",
+  "set": "cocina3d",
+  "hora": 21,
+  "protagonista": "sindy",
+  "noticia": {
+    "titular": "Más de la mitad de los españoles ya no cocina en Navidad: arrasa el delivery y los platos preparados",
+    "pais": "ES",
+    "fecha": "2026-12-10",
+    "fuente": "Qué!",
+    "url": "https://www.que.es/2026/12/10/delivery-navidad-platos-preparados/",
+    "dato": "3 de cada 10"
+  },
+  "capitulo": 207,
+  "titulo_capitulo": "El flan casero",
+  "titulo_fijo": "CUANDO LA CENA CASERA LLEVA CÓDIGO DE BARRAS",
+  "juego": "En la cena casera de Rosa todo es comprado y Sindy lo destapa plato a plato, menos un flan del que no quiere hablar.",
+  "premisa_una_frase": "En Nochebuena todo es casero hasta que alguien mira el envase de cada plato.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "Todo lo casero es de tienda, incluido el flan que Rosa acaba delatando: el que ella misma regaló como suyo.",
+  "resumen": "Sindy destapa la cena comprada de Rosa y calla sobre un flan; Rosa lo delata y resulta que se lo regaló ella.",
+  "por_que_funcionara": "Casi todos han colado algo comprado como casero en una cena de Navidad.",
+  "giro": "Rosa descubre que el flan de Sindy trae la pestañita del súper.",
+  "moraleja": "Lo casero de Navidad viene muchas veces de tienda.",
+  "remates_descartados": [
+    "Lo compré en el súper, tía, pero lo he desmoldado yo.",
+    "Vale, no sé hacer flan, pero tú no sabes ni sopa.",
+    "Pues pruébalo, que caducó ayer: eso no se compra.",
+    "Es casero, coño: me lo ha dado mi casero caducado."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¿Nochebuena casera, tía? ¡Si en la sopa flota el tapón del brick!",
+      "por_que_hace_gracia": "El juego en marcha: la cena casera delatada.",
+      "p": [
+        "sindy",
+        "rosa"
+      ],
+      "plano": "medio",
+      "v": "¿Nochebuena casera, tía? ¡Si en la sopa flota el tapón del brick!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "dolido",
+      "t": "¡Qué dices! La sopa vale, pero las croquetas son mías, joder.",
+      "por_que_hace_gracia": "Rosa cede un plato y redobla.",
+      "v": "¡Qué dices! La sopa vale, pero las croquetas son mías, joder.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¿Tuyas? ¡Por dentro siguen congeladas, hostia! Toma pipas.",
+      "por_que_hace_gracia": "Sube 1: las croquetas.",
+      "v": "¿Tuyas? ¡Por dentro siguen congeladas, hostia! Toma pipas.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Pues el pavo lo he rellenado yo sola, cabrona!",
+      "por_que_hace_gracia": "Rosa sube la apuesta.",
+      "v": "¡Pues el pavo lo he rellenado yo sola, cabrona!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "¿Tú sola? ¡Si lleva el precio pegado en el culo!",
+      "por_que_hace_gracia": "Sube 2: el precio a la vista.",
+      "set": "salon3d",
+      "risa": true,
+      "v": "¿Tú sola? ¡Si lleva el precio pegado en el culo!",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "susurra",
+      "t": "Mi flan sí es casero, coño. De ese no digo nada.",
+      "por_que_hace_gracia": "Sube 3: la que lo dice todo se calla algo.",
+      "v": "Mi flan sí es casero, coño. De ese no digo nada.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "¿Casero? ¡Si tu flan trae la pestañita de plástico, lista!",
+      "por_que_hace_gracia": "Giro: Rosa ataca justo el flan.",
+      "giro": true,
+      "v": "¿Casero? ¡Si tu flan trae la pestañita de plástico, lista!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "Claro: me regalaste tú el flan ayer, jurando que lo habías hecho.",
+      "por_que_hace_gracia": "Rosa se ha delatado sola y Sindy callaba por cariño.",
+      "plano": "primerplano",
+      "risa": true,
+      "v": "Claro: me regalaste tú el flan ayer, jurando que lo habías hecho.",
+      "p": [
+        "sindy"
+      ]
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: casi 3 de cada 10 han colado comida comprada como casera. Algunos, hasta en regalo.",
+      "por_que_hace_gracia": "La cifra real explica el juego.",
+      "v": "Dato: casi 3 de cada 10 han colado comida comprada como casera. Algunos, hasta en regalo.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los flamencos nacen grises?",
+      "por_que_hace_gracia": "Verdad rara contada como secreto.",
+      "plano": "primerplano",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los flamencos nacen grises?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "_fuente": "claude",
+  "_generado": "2026-12-21T07:41:58Z"
+}
