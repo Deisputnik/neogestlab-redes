@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-21 14:38 UTC",
+ "hora_utc": "2026-12-21 14:47 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "ROJO",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 897 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 906 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -112,7 +112,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 0.9,
+   "horas_para_salir": 0.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -121,7 +121,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 4.0,
+   "horas_para_salir": 3.9,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -130,7 +130,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 19.9,
+   "horas_para_salir": 19.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -139,7 +139,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 43.9,
+   "horas_para_salir": 43.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
@@ -154,8 +154,8 @@
  },
  "espera_voz": [],
  "reserva": {
-  "estado": "OK",
-  "aprobadas": 4
+  "estado": "ALERTA",
+  "aprobadas": 0
  },
  "cola": {
   "neo_futuros": 2,
