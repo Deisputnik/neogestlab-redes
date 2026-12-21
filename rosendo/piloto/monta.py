@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1080, 1920, 30
 R = os.path.dirname(os.path.abspath(__file__)) + "/.."; SLUG = sys.argv[1]; del sys.argv[1]
 G = json.load(open(f"{R}/guiones/{SLUG}.json", encoding="utf-8")); V = json.load(open(f"{R}/voces/episodios/{SLUG}.json", encoding="utf-8"))
-AUDIO = f"{R}/voces/episodios/{SLUG}.mp3"; DUR = V["segundos"] + 1.6; N = int(DUR*FPS)
+AUDIO = f"{R}/voces/episodios/{SLUG}.mp3"; DUR = V["segundos"] + 1.0; N = int(DUR*FPS)
 # ---------- tiempos de cada palabra del guion ----------
 norm = lambda w: "".join(c for c in unicodedata.normalize("NFD", w.lower()) if c.isalnum())
 sw = [(i, w) for i, f in enumerate(G["frases"]) for w in f.split()]

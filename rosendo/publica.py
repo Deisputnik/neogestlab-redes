@@ -48,6 +48,13 @@ def pendientes(agenda, ahora):
     """Entradas a producir ya. Las que se quedaron sin fecha futura pasan al siguiente hueco libre."""
     salida = []
     for e in agenda["episodios"]:
+        if e["estado"] == "rehacer":
+            if fecha(e["fecha"]) <= ahora + dt.timedelta(minutes=10):
+                e["estado"] = "programado"   # ya sale o ha salido: se queda la versión anterior
+                print(f"::warning::{e['slug']}: sin tiempo para rehacerlo; se queda el vídeo anterior")
+                continue
+            salida.append(e)
+            continue
         if e["estado"] != "pendiente":
             continue
         if fecha(e["fecha"]) <= ahora + dt.timedelta(hours=2):
@@ -84,6 +91,25 @@ def ya_subidos(tok, lista):
     _, _, c = youtube._peticion(f"{youtube.API}/playlistItems?part=snippet&maxResults=50&playlistId={lista}",
                                 cabeceras={"Authorization": f"Bearer {tok}"})
     return {i["snippet"]["title"]: i["snippet"]["resourceId"]["videoId"] for i in json.loads(c).get("items", [])}
+
+
+def otros_ids(tok, lista, titulo, viejo):
+    """Id de una subida anterior de esta misma repetición (mismo título, distinto del vídeo a sustituir)."""
+    _, _, c = youtube._peticion(f"{youtube.API}/playlistItems?part=snippet&maxResults=50&playlistId={lista}",
+                                cabeceras={"Authorization": f"Bearer {tok}"})
+    return next((i["snippet"]["resourceId"]["videoId"] for i in json.loads(c).get("items", [])
+                 if i["snippet"]["title"] == titulo and i["snippet"]["resourceId"]["videoId"] not in viejo), None)
+
+
+def retirar(tok, vid):
+    """Quita la programación a la versión anterior: queda privada (no se borra)."""
+    cuerpo = json.dumps({"id": vid, "status": {
+        "privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}).encode()
+    youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
+                      {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
+    s = (estado_videos(tok, [vid]).get(vid) or {}).get("status", {})
+    if s.get("publishAt"):
+        raise RuntimeError(f"la versión anterior {vid} sigue programada: quítala a mano en YouTube Studio")
 
 
 def subir(tok, video, e):
@@ -205,11 +231,19 @@ def main(simular):
                     handle, subidas = canal(tok)
                     if handle.lower() != agenda["canales"][i].lower():
                         raise RuntimeError(f"el permiso es del canal {handle}, no de {agenda['canales'][i]}: no se sube nada")
-                    canales[i] = (tok, ya_subidos(tok, subidas))
+                    canales[i] = (tok, ya_subidos(tok, subidas), subidas)
             if not canales[i]:
                 continue
-            tok, previos = canales[i]
-            vid = previos.get(e["titulo"]) or subir(tok, producir(e["slug"]), e)
+            tok, previos, subidas = canales[i]
+            if e["estado"] == "rehacer":
+                viejos = e.setdefault("anteriores", [])
+                if e["video_id"] not in viejos:
+                    viejos.append(e["video_id"])
+                vid = otros_ids(tok, subidas, e["titulo"], viejos) or subir(tok, producir(e["slug"]), e)
+                for v in viejos:
+                    retirar(tok, v)
+            else:
+                vid = previos.get(e["titulo"]) or subir(tok, producir(e["slug"]), e)
             e.update(estado="programado", video_id=vid)
             guardar(agenda)
             print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")

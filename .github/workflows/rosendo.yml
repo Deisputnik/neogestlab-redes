@@ -34,6 +34,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: |
           test -f "rosendo/guiones/$SLUG.json"
@@ -41,6 +43,10 @@ jobs:
           python3 -c 'import os,sys; sys.path.insert(0,"rosendo"); import publica; publica.producir(os.environ["SLUG"])'
           ffprobe -v error -show_entries stream=codec_type,width,height:format=duration,size -of compact "/tmp/$SLUG.mp4"
           ffmpeg -hide_banner -i "/tmp/$SLUG.mp4" -af volumedetect -vn -f null - 2>&1 | grep mean_volume
+      - name: Guardar la prueba
+        if: inputs.probar != ''
+        uses: actions/upload-artifact@v4
+        with: { name: prueba, path: "/tmp/${{ inputs.probar }}.mp4", retention-days: 3 }
       - name: Producir y programar lo pendiente
         if: ${{ !inputs.probar }}
         env:
