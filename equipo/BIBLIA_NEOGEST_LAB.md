@@ -30,6 +30,7 @@ Esta es la **biblia índice**. El contenido está repartido por categorías en d
 | 8b | Procedimientos de apps | Procedimiento por fases, buenas prácticas al construir y lista legal de 17 puntos | Creas, rehaces o cierras una app | `08b_procedimientos_apps.md` |
 | 9 | Fuentes y enlaces | Qué documento manda en cada tema y enlaces de recursos | Dudas cuál es la fuente de un dato | `09_fuentes_enlaces.md` |
 | 10 | Pendientes y dudas | Puntos en los que las fuentes se contradicen o falta un dato | Antes de afirmar algo dudoso | `10_pendientes.md` |
+| 11 | Proyectos separados | Neogest Lab, Moneybaby y Rosendo: cuentas, repos y marca de cada uno | Trabajas en un canal que no es de Neogest Lab | `11_otros_proyectos.md` |
 
 Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_2026-12-13.md`.
 
