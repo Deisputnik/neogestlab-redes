@@ -10,5 +10,10 @@
 
 Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · remate y pregunta.
 
-## Voces en audición (rama `rosendo/voces`)
-1 catedrático (Gemini diseñada `voice_ri64xemn97yj`) · 2 castizo guasón (Gemini diseñada `voice_s2xskapx0qtm`) · 3 ronco (Gemini Algenib) · 4 vivaracho (Gemini Fenrir) · 5 narrador serio (edge-tts es-ES-AlvaroNeural). Pendiente de que el dueño elija.
+## Voz (elegida por el dueño, 21-12-2026)
+**Voz 4 «vivaracho»:** Gemini TTS `Fenrir`, con el estilo de `guiones/01_golondrina.json`. Una petición por episodio.
+
+## Hacer un episodio
+1. Guion en `guiones/<slug>.json` (frases, gancho, rótulos de fuente, citas comprobadas).
+2. Voz: en la rama `rosendo/voces`, escribir el slug en `voces/episodio.txt` y hacer push.
+3. Montaje: `python3 piloto/monta.py <slug>`. Las poses de `poses/` ya están pintadas y se reutilizan.
