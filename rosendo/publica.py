@@ -108,6 +108,54 @@ def producir(slug):
     return f"/tmp/{slug}.mp4"
 
 
+def estado_videos(tok, ids):
+    _, _, c = youtube._peticion(f"{youtube.API}/videos?part=status&id={','.join(ids)}",
+                                cabeceras={"Authorization": f"Bearer {tok}"})
+    return {i["id"]: i["status"] for i in json.loads(c).get("items", [])}
+
+
+def revisar(agenda, ahora):
+    """Comprueba en cada canal que lo «programado» existe, no está rechazado y tiene su fecha. Devuelve los fallos."""
+    fallos = 0
+    for i, esperado in agenda["canales"].items():
+        try:
+            tok = acceso(i)
+            if not tok:
+                print(f"revisión {i}: falta el secreto del canal")
+                continue
+            handle, subidas = canal(tok)
+            if handle.lower() != esperado.lower():
+                raise RuntimeError(f"el permiso es del canal {handle}, no de {esperado}")
+            previos = ya_subidos(tok, subidas)
+            mios = [e for e in agenda["episodios"] if e["idioma"] == i and e["estado"] == "programado"
+                    and fecha(e["fecha"]) > ahora - dt.timedelta(days=7)]
+            for e in mios:
+                e["video_id"] = e.get("video_id") or previos.get(e["titulo"])
+            estados = estado_videos(tok, [e["video_id"] for e in mios if e["video_id"]]) if mios else {}
+            for e in mios:
+                s = estados.get(e["video_id"])
+                if not s:
+                    mal = "no está en el canal"
+                elif s.get("uploadStatus") in ("failed", "rejected", "deleted"):
+                    mal = f"{s['uploadStatus']} {s.get('rejectionReason') or s.get('failureReason') or ''}"
+                elif fecha(e["fecha"]) > ahora and not (
+                        s.get("privacyStatus") == "private" and s.get("publishAt", "")[:16] == en_utc(fecha(e["fecha"]))[:16]):
+                    mal = f"no está programado a su hora ({s.get('privacyStatus')}, {s.get('publishAt')})"
+                else:
+                    mal = ""
+                if mal:
+                    fallos += 1
+                    print(f"::error::revisión {i} {e['slug']}: {mal}")
+                else:
+                    print(f"revisión {i} {e['slug']}: OK {e['fecha']} {s.get('uploadStatus')} https://youtube.com/shorts/{e['video_id']}")
+            futuros = sorted(e["fecha"] for e in mios if fecha(e["fecha"]) > ahora)
+            print(f"revisión {i} {handle}: {len(futuros)} programados, cubierto hasta {futuros[-1] if futuros else 'NADA'}")
+        except Exception as ex:
+            fallos += 1
+            print(f"::error::revisión {i}: {ex}")
+    return fallos
+
+
 def guardar(agenda):
     with open(AGENDA, "w", encoding="utf-8") as f:
         json.dump(agenda, f, ensure_ascii=False, indent=1)
@@ -148,6 +196,7 @@ def main(simular):
             fallos += 1
             canales.setdefault(i, None)
             print(f"::error::{i} {e['slug']}: {ex}")
+    fallos += revisar(agenda, ahora)
     guardar(agenda)
     return 1 if fallos else 0
 

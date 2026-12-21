@@ -38,6 +38,7 @@ def _agenda(tmp_path, monkeypatch, handle):
     monkeypatch.setattr(p, "acceso", lambda i: "tok")
     monkeypatch.setattr(p, "canal", lambda tok: (handle, "UU"))
     monkeypatch.setattr(p, "ya_subidos", lambda tok, l: {})
+    monkeypatch.setattr(p, "revisar", lambda agenda, ahora: 0)
     monkeypatch.setattr(p, "producir", lambda slug: "v.mp4")
     monkeypatch.setattr(p, "subir", lambda tok, v, e: subidas.append(e["slug"]) or "ID")
     return lambda: json.loads(ruta.read_text())["episodios"][0], subidas
@@ -51,3 +52,18 @@ def test_no_sube_a_un_canal_que_no_es_el_suyo(tmp_path, monkeypatch):
 def test_sube_y_marca_programado(tmp_path, monkeypatch):
     leer, subidas = _agenda(tmp_path, monkeypatch, "@FilosofiaEnLosHuesos")
     assert p.main(False) == 0 and subidas == ["x"] and leer()["estado"] == "programado"
+
+
+def test_revisar_detecta_lo_que_falta_y_la_hora_mal(monkeypatch):
+    ahora = t("2026-12-21T18:00")
+    a = {"canales": {"es": "@c"}, "episodios": [
+        {"slug": s, "idioma": "es", "estado": "programado", "titulo": s, "fecha": f}
+        for s, f in (("bien", "2026-12-23T19:00"), ("hora", "2026-12-25T19:00"), ("falta", "2026-12-28T19:00"))]}
+    monkeypatch.setattr(p, "acceso", lambda i: "tok")
+    monkeypatch.setattr(p, "canal", lambda tok: ("@c", "UU"))
+    monkeypatch.setattr(p, "ya_subidos", lambda tok, l: {"bien": "1", "hora": "2"})
+    base = {"uploadStatus": "processed", "privacyStatus": "private"}
+    monkeypatch.setattr(p, "estado_videos", lambda tok, ids: {
+        "1": {**base, "publishAt": "2026-12-23T18:00:00Z"}, "2": {**base, "publishAt": "2026-12-25T10:00:00Z"}})
+    assert p.revisar(a, ahora) == 2
+    assert a["episodios"][0]["video_id"] == "1"

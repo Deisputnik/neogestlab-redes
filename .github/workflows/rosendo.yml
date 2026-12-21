@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths: ["rosendo/agenda.json", "rosendo/publica.py", ".github/workflows/rosendo.yml"]
   workflow_dispatch:
+    inputs:
+      probar:
+        description: "Slug: genera voz y montaje de prueba, sin subir ni guardar nada"
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -23,7 +27,22 @@ jobs:
       - run: pip install --quiet faster-whisper mido numpy opencv-python-headless pillow pytest
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
       - run: cd rosendo && python -m pytest -q test_publica.py
+      - name: Probar voz y montaje
+        if: inputs.probar != ''
+        env:
+          SLUG: ${{ inputs.probar }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: |
+          test -f "rosendo/guiones/$SLUG.json"
+          rm -f "rosendo/voces/episodios/$SLUG.json" "rosendo/voces/episodios/$SLUG.mp3"
+          python3 -c 'import os,sys; sys.path.insert(0,"rosendo"); import publica; publica.producir(os.environ["SLUG"])'
+          ffprobe -v error -show_entries stream=codec_type,width,height:format=duration,size -of compact "/tmp/$SLUG.mp4"
+          ffmpeg -hide_banner -i "/tmp/$SLUG.mp4" -af volumedetect -vn -f null - 2>&1 | grep mean_volume
       - name: Producir y programar lo pendiente
+        if: ${{ !inputs.probar }}
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
@@ -41,7 +60,7 @@ jobs:
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: python3 rosendo/publica.py
       - name: Guardar agenda y voces
-        if: always()
+        if: ${{ always() && !inputs.probar }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
