@@ -1,33 +1,34 @@
 {
- "hora_utc": "2026-12-21 08:10 UTC",
+ "hora_utc": "2026-12-21 08:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-21T08:47:25Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "666_jambo_cena_casera_codigo_de_barras",
+    "667_jambo_jamon_oler_a_euro"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T08:47:25Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 10)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 509 min (mínimo 1200))"
+  "R13: ya hay 7 rehechos en cola (objetivo 10)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 546 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-20T22:32:13Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-20T23:20:39Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "814_medicator_pastilla_de_hoy"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-20T23:20:39Z",
    "regla": "R4",
@@ -101,6 +102,25 @@
     "667_jambo_jamon_oler_a_euro"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-21T08:47:25Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "666_jambo_cena_casera_codigo_de_barras",
+    "667_jambo_jamon_oler_a_euro"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-21T08:47:25Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,7 +131,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 7.3,
+   "horas_para_salir": 6.7,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -120,7 +140,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 10.5,
+   "horas_para_salir": 9.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -469,8 +489,8 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-20T23:20:39Z",
   "R4:ciclo.yml": "2026-12-20T23:20:39Z",
-  "R7:render_episodios.yml": "2026-12-21T02:05:21Z",
-  "R8:guionista_gemini.yml": "2026-12-21T06:11:07Z",
+  "R7:render_episodios.yml": "2026-12-21T08:47:25Z",
+  "R8:guionista_gemini.yml": "2026-12-21T08:47:25Z",
   "R2:calidad_api.yml": "2026-12-20T14:10:29Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
