@@ -2404,3 +2404,4 @@ Puntos clave:
 2026-12-21 07:41 UTC · Guionista Claude · crítico: cap. 206 «El jamón a euro» 92/120 PASA; cap. 207 «El flan casero» 96/120 PASA (2.ª vuelta)
 2026-12-21 07:54 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-21 07:54 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
+2026-12-21 09:04 UTC · Calidad (API) · evaluadas 2 piezas: 666_jambo_cena_casera_codigo_de_barras SIN calidad.json nuevo (sin veredicto de Gemini (se reintenta en la pasada siguiente): sin tiempo en esta pasada (gemini-3.7-flash: HTTP 503)) · 667_jambo_jamon_oler_a_euro SIN calidad.json nuevo (sin veredicto de Gemini (se reintenta en la pasada siguiente): sin tiempo en esta pasada (gemini-3.7-flash: TimeoutError)) · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
