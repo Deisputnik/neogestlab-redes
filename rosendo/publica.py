@@ -195,6 +195,15 @@ def revisar(agenda, ahora):
                     if motivo(v):
                         print(f"::warning::revisión {i} {e['slug']}: {motivo(v)}")
                     print(f"revisión {i} {e['slug']}: OK {e['fecha']} {s.get('uploadStatus')} https://youtube.com/shorts/{e['video_id']}")
+            # Las versiones sustituidas no pueden quedar programadas: saldrían dos veces.
+            viejos = [v for e in agenda["episodios"] if e["idioma"] == i for v in e.get("anteriores", [])]
+            for v, d in (estado_videos(tok, viejos) if viejos else {}).items():
+                s = d.get("status", {})
+                if s.get("privacyStatus") != "private" or s.get("publishAt"):
+                    retirar(tok, v)
+                    print(f"::warning::revisión {i}: retirada la versión anterior {v}")
+                else:
+                    print(f"revisión {i}: versión anterior {v} privada y sin programar")
             futuros = sorted(e["fecha"] for e in mios if fecha(e["fecha"]) > ahora)
             print(f"revisión {i} {handle}: {len(futuros)} programados, cubierto hasta {futuros[-1] if futuros else 'NADA'}")
         except Exception as ex:
