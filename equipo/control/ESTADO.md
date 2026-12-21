@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 14:48 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-21 15:10 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | 0.7 | R4 |
-| 667_jambo_jamon_oler_a_euro | sin_render | Supervisor | 3.9 | R4 |
-| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 19.7 | R4 |
-| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 43.7 | R4 |
+| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | 0.3 | R4 |
+| 667_jambo_jamon_oler_a_euro | sin_render | Supervisor | 3.5 | R4 |
+| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 19.3 | R4 |
+| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 43.3 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -43,7 +43,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-22 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98595 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 23.38 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98595 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 23.37 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
