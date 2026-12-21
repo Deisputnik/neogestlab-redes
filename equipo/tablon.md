@@ -2417,3 +2417,4 @@ Puntos clave:
 2026-12-21 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 
 2026-12-21 13:20 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (2 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-21 13:44 UTC · Guionista Claude (tarea programada) · 0 guardados: cap. 208 (Concha) descartado por el crítico · «CUANDO TE SUBEN LA PENSIÓN UN TRES Y MEDIO» (pensiones 2027) 76→76→69/120 tras 2 vueltas · «CUANDO TE CALIENTAS A BASE DE CABREOS» (butano 19,55 €) 75/120 · mínimo 90 · no se guarda forzado
