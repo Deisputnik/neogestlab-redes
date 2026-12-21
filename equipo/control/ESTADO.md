@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-21 17:09 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
+Última pasada: 2026-12-21 17:17 UTC · semáforo: ROJO · reserva: ALERTA (0 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | -1.7 | R4 |
-| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 17.3 | R4 |
-| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 41.3 | R4 |
+| 666_jambo_cena_casera_codigo_de_barras | aprobada_vencida | Supervisor | -1.8 | ninguna |
+| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 17.2 | R4 |
+| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 41.2 | R4 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-21T17:17:44Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-21T08:47:25Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-21T08:47:25Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-21T08:52:04Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-21T09:44:27Z · R4 · lanzar ciclo.yml · lanzado
@@ -22,6 +21,7 @@
 - 2026-12-21T14:10:43Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-21T14:38:02Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-21T16:57:04Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-21T17:17:44Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -42,7 +42,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-22 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98595 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 23.29 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98595 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 23.28 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
