@@ -2470,3 +2470,4 @@ Puntos clave:
 2026-12-22 07:51 UTC · Guionista Claude (tarea programada) · 2 guardados, 0 rechazados por el validador
 - 2026-12-22 · Guionista Claude (1.ª pasada): caps. 212 «Angulas de Navidad» (crítico 91/120, PASA; noticia OCU +8,6 % alimentos navideños) y 213 «Tarifa plana de calor» (94/120, PASA; noticia luz +15,6 % megavatio hora) guardados. Cap. 211 (compra de 2021, 86/120) descartado tras 2 vueltas.
 2026-12-22 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2026-12-22 08:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 0 sin render todavía) · nada
