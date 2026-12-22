@@ -35,6 +35,15 @@ class Trama(unittest.TestCase):
     def test_el_montaje_admite_las_mismas_replicas_del_padre(self):
         self.assertEqual([T.tope_padre({"capitulo": c, "protagonista": p}) for c, p in ((220, "jambo"), (221, "jambo"), (229, "padre"))], [3, 2, 4])
 
+    def test_el_nene_y_rosa_salen_juntos_en_el_plano(self):
+        import formato_serie as FS
+        esc = [{"e": "gancho", "h": "jambo", "t": "Un regalo para Rosa", "p": ["jambo"]}, {"e": "gag", "h": "padre", "t": "Aduana", "p": ["padre"]},
+               {"e": "gag", "h": "rosa", "t": "¿No traes otro, Nene?", "p": ["rosa"]}, {"e": "gag", "h": "jambo", "t": "¿Me siento al lado de Rosa?", "p": ["jambo"]},
+               {"e": "gag", "h": "rosa", "t": "Papá, están vacíos", "p": ["rosa"]}]
+        FS.normalizar_padre(esc)
+        self.assertEqual([e["p"] for e in esc], [["jambo"], ["padre", "rosa"], ["rosa", "jambo"], ["jambo", "rosa"], ["rosa", "padre"]])
+        self.assertEqual(FS.normalizar_padre(esc), [])
+
     def test_guino(self):
         self.assertEqual(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "El Nene se ha peinado, que viene Rosa")), [])
         self.assertTrue(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "Hoy hay patatas")))

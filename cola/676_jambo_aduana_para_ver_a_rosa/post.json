@@ -44,7 +44,7 @@
   },
   "capitulo": 220,
   "titulo_capitulo": "La aduana de Rosa",
-  "renderizado": "2026-12-22T23:44:50+00:00",
+  "renderizado": false,
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
@@ -56,7 +56,5 @@
   },
   "_duracion_s": 65.2,
   "voz_neo": "elevenlabs",
-  "_master_ciclo": "2026-12-22T23:42:48+00:00: LUFS -14.7 / pico -1.3 -> loudnorm -14 / -1,5",
-  "asset": "676_jambo_aduana_para_ver_a_rosa.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/676_jambo_aduana_para_ver_a_rosa.mp4"
+  "_master_ciclo": "2026-12-22T23:42:48+00:00: LUFS -14.7 / pico -1.3 -> loudnorm -14 / -1,5"
 }

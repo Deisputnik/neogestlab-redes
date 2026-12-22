@@ -144,11 +144,26 @@ def con_padre(escenas):
     return any(isinstance(e, dict) and (e.get("h") == PADRE or PADRE in (e.get("p") or [])) for e in escenas)
 
 
+def _pareja(e):
+    """[hablante, otro] si el Nene habla de Rosa o Rosa habla al Nene: salen los dos en el plano (orden del dueño 23/12/2026: que se note)."""
+    t = str(e.get("t") or e.get("v") or "").lower()
+    if e.get("e") in ("gancho", "moraleja", "absurdo"):
+        return None
+    if e.get("h") == "jambo" and re.search(r"\brosa\b", t):
+        return ["jambo", "rosa"]
+    if e.get("h") == "rosa" and re.search(r"\bnene\b", t):
+        return ["rosa", "jambo"]
+    return None
+
+
 def normalizar_padre(escenas):
     """Deja el reparto del padre como en los pilotos, EN SITIO y de forma idempotente: (1) seseo en sus réplicas (v, t y voz_tts); (2) donde él o Rosa
     hablan y el otro está en escena, la pareja va junta (`p` = [hablante, otro]) y Rosa asoma por su hombro (`cast` de los pilotos, solo si la escena
     no trae el suyo). Devuelve la lista de cambios (para el log)."""
     cambios = []
+    for i, e in enumerate(escenas, 1):
+        if isinstance(e, dict) and _pareja(e) and e.get("p") != _pareja(e):
+            e["p"] = _pareja(e); e.pop("cast", None); cambios.append(f"escena {i}: el Nene y Rosa, juntos en el plano")
     if not con_padre(escenas):
         return cambios
     for i, e in enumerate(escenas, 1):
@@ -158,7 +173,7 @@ def normalizar_padre(escenas):
             for k in ("v", "t", "voz_tts"):
                 if isinstance(e.get(k), str) and sesear(e[k]) != e[k]:
                     e[k] = sesear(e[k]); cambios.append(f"escena {i}: seseo en «{k}» del padre")
-        if e.get("h") in (PADRE, "rosa"):
+        if e.get("h") in (PADRE, "rosa") and not _pareja(e):
             otro = "rosa" if e["h"] == PADRE else PADRE
             if e.get("p") != [e["h"], otro]:
                 e["p"] = [e["h"], otro]; cambios.append(f"escena {i}: p = [{e['h']}, {otro}] (Rosa habla escondida detrás del padre)")
