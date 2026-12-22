@@ -1,6 +1,3 @@
-2026-12-14 07:13  Estadísticas actualizadas (30 posts, 1600 seguidores)
-2026-12-14 07:47  Control de audio: OK; duración 59.2 s; avisos: ["voz distinta del guion: faltan ['ni'], sobran ['mi'] (rehacer esas frases)"]
-2026-12-14 07:47  635_jambo_bombona_estufa_balcon_precinto: control de audio del vídeo externo: aprobado=True LUFS=-14.2 pico=-1.2
 2026-12-14 07:47  635_jambo_bombona_estufa_balcon_precinto: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-14 07:48  Control de audio: OK; duración 68.3 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 5 palabras, ahora 1)', "voz distinta del guion: faltan ['los'], sobran ['lo'] (rehacer esas frases)"]
 2026-12-14 07:48  636_jambo_ruido_vecino_taller_patio: control de audio del vídeo externo: aprobado=True LUFS=-14.5 pico=-1.4
@@ -599,3 +596,5 @@
 2026-12-22 02:40  670_sabias_que_facebook_color_azul: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-22 01:39 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-22 02:07 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-22 03:09  AVISO TOKEN Instagram/Meta: token caducado o anulado; renovar el secreto en GitHub (el ciclo sigue). Detalle: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session 
+2026-12-22 03:09  Error en estadísticas: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. (código 190, subcódigo 460)
