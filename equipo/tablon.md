@@ -2494,3 +2494,4 @@ Puntos clave:
 2026-12-22 13:48 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-22 14:05 UTC · Guionista Claude · crítico: cap.219 «La pularda con seguro» 93/120 PASA (guardado); cap.218 «La estufa enchufada» 84/120 (ESCALADA+GIRO 14, REMATE 13) tras 2 vueltas: descartado
 2026-12-22 13:55 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 0 sin render todavía) · nada
+2026-12-22 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
