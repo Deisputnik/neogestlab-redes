@@ -1,44 +1,23 @@
 {
- "hora_utc": "2026-12-22 00:29 UTC",
+ "hora_utc": "2026-12-22 00:51 UTC",
  "modo": "real",
  "semaforo": "ROJO",
  "acciones": [
   {
-   "hora": "2026-12-22T00:29:04Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-22T00:51:58Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
    "piezas": [
-    "668_promo_todo_un_mundo_voz",
-    "669_promo_menos_papeleo"
+    "670_sabias_que_facebook_color_azul"
    ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T00:29:04Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
+   "resultado": "montado"
   }
  ],
  "notas": [
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-21T14:38:02Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "666_jambo_cena_casera_codigo_de_barras",
-    "667_jambo_jamon_oler_a_euro",
-    "663_sabias_que_pringles_inventor_bote",
-    "665_sabias_que_videojuego_blastar_quinientos"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-21T16:57:04Z",
    "regla": "R13",
@@ -120,55 +99,91 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T00:51:58Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "670_sabias_que_facebook_color_azul"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "666_jambo_cena_casera_codigo_de_barras",
-   "tipo": "aprobada_vencida",
+   "pieza": "663_sabias_que_pringles_inventor_bote",
+   "tipo": "sin_render",
    "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -9.0,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "667_jambo_jamon_oler_a_euro",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -5.8,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
+   "urgencia": 2,
+   "horas_para_salir": 9.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "668_promo_todo_un_mundo_voz",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 11.5,
-   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
+   "horas_para_salir": 11.1,
+   "motivo": "renderizada hace 1.6 h sin calidad.json vigente",
    "regla": "R2"
+  },
+  {
+   "pieza": "666_jambo_cena_casera_codigo_de_barras",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 14.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "667_jambo_jamon_oler_a_euro",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 17.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "665_sabias_que_videojuego_blastar_quinientos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 33.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "669_promo_menos_papeleo",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 35.5,
-   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
+   "horas_para_salir": 35.1,
+   "motivo": "renderizada hace 1.6 h sin calidad.json vigente",
    "regla": "R2"
+  },
+  {
+   "pieza": "670_sabias_que_facebook_color_azul",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 57.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 7,
   "por_tipo": {
-   "aprobada_vencida": 2,
-   "sin_nota": 2
+   "sin_nota": 2,
+   "sin_render": 5
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -177,9 +192,11 @@
   "aprobadas": 2
  },
  "cola": {
-  "neo_futuros": 0,
+  "neo_futuros": 1,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "670_sabias_que_facebook_color_azul"
+  ]
  },
  "expiradas": [
   {
