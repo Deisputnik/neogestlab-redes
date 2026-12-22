@@ -1,61 +1,24 @@
 {
- "hora_utc": "2026-12-22 08:53 UTC",
+ "hora_utc": "2026-12-22 08:56 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
+   "hora": "2026-12-22T08:56:18Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
    "piezas": [
-    "816_gps_andaluz_viaje_en_directo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "668_promo_todo_un_mundo_voz",
-    "669_promo_menos_papeleo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "672_jambo_angulas_con_pipas",
+    "673_jambo_tarifa_plana_de_calor"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 994 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 997 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T06:10:43Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-22T06:34:12Z",
    "regla": "R4",
@@ -139,6 +102,16 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T08:56:18Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "672_jambo_angulas_con_pipas",
+    "673_jambo_tarifa_plana_de_calor"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -150,7 +123,7 @@
    "rol": "Calidad",
    "urgencia": 3,
    "horas_para_salir": -1.4,
-   "motivo": "renderizada hace 9.6 h sin calidad.json vigente",
+   "motivo": "renderizada hace 9.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -158,7 +131,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.8,
+   "horas_para_salir": 3.7,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   },
@@ -176,9 +149,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 13.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 13.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "673_jambo_tarifa_plana_de_calor",
@@ -186,8 +159,8 @@
    "rol": "Supervisor",
    "urgencia": 2,
    "horas_para_salir": 22.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "669_promo_menos_papeleo",
@@ -195,7 +168,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 27.1,
-   "motivo": "renderizada hace 9.6 h sin calidad.json vigente",
+   "motivo": "renderizada hace 9.7 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -544,7 +517,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-22T08:53:10Z",
-  "R4:ciclo.yml": "2026-12-22T06:34:12Z",
+  "R4:ciclo.yml": "2026-12-22T08:56:18Z",
   "R7:render_episodios.yml": "2026-12-22T01:12:43Z",
   "R8:guionista_gemini.yml": "2026-12-22T08:53:10Z",
   "R2:calidad_api.yml": "2026-12-22T08:53:10Z",
