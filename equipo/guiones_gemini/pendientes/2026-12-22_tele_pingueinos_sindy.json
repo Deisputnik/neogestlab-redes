@@ -1,0 +1,129 @@
+{
+  "slug": "tele-pingueinos-sindy",
+  "set": "salon3d",
+  "hora": 21,
+  "protagonista": "sindy",
+  "capitulo": 217,
+  "titulo_capitulo": "El perfil de los pingüinos",
+  "noticia": {
+    "titular": "Las operadoras españolas detallan fecha y cuantía de sus incrementos de tarifas en 2027",
+    "pais": "ES",
+    "fecha": "2026-12-04",
+    "fuente": "Mobile World Live",
+    "url": "https://www.mobileworldlive.com/spanish/las-operadoras-espanolas-detallan-fecha-y-cuantia-de-sus-incrementos-de-tarifas-en-2027/",
+    "dato": "3,2 %"
+  },
+  "titulo_fijo": "CUANDO ALGUIEN VE PINGÜINOS EN TU TELE",
+  "juego": "Felipe busca quién ve pingüinos en su tele de pago y Sindy suelta verdades a todos hasta que se descubre que es él, dormido, y ella lo sabía.",
+  "premisa_una_frase": "Felipe busca al intruso de su tele de pago y Sindy, que dice todas las verdades, se calla la única: que lo sabía desde hace siete noches.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "El que ve pingüinos en la tele de Felipe es el propio Felipe, y Sindy lo sabía y no quiso cortarle el capítulo.",
+  "resumen": "Felipe busca al intruso de su tele de pago; Sindy suelta verdades hasta que el perfil de los pingüinos se llama Felipe y ella confiesa que se lo callaba por el capítulo cuatro.",
+  "por_que_funcionara": "Todos hemos buscado al culpable de algo que acabamos descubriendo que era nuestro, y la tele de pago sube cada enero.",
+  "giro": "El perfil de los pingüinos se llama Felipe: el intruso es él mismo, dormido.",
+  "moraleja": "Hay quien paga la tele para dormirse con ella.",
+  "remates_descartados": [
+    "Pues que suban la tarifa, joder, pero que me dejen el mando.",
+    "Felipe, te cobro la mitad de los pingüinos.",
+    "O sea que me robo la tele… ¡y encima me suben la tarifa!",
+    "Sindy, la próxima vez dímelo antes y la vemos juntos."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¡Felipe, joder, alguien ve pingüinos en tu tele todas las noches a las tres!",
+      "emo": "grita",
+      "p": [
+        "sindy",
+        "felipe",
+        "rosa"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "¡Mi contraseña es segurísima!",
+      "emo": "sorpresa",
+      "por_que_hace_gracia": "Felipe presume de lo que no tiene."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Es uno dos tres cuatro. La sabe hasta Neo.",
+      "emo": "ironia",
+      "por_que_hace_gracia": "Sindy dice la verdad sin filtro."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "t": "¡A mí no me mires! ¡Yo solo veo cosas caras, cojones!",
+      "emo": "grita",
+      "por_que_hace_gracia": "Rosa pija se defiende antes de que la acusen."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Eso es alguien que se acuesta con el mando en la mano.",
+      "emo": "ironia",
+      "risa": true,
+      "por_que_hace_gracia": "Sindy casi lo dice sin decirlo."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "t": "¡Felipe, el perfil de los pingüinos se llama «Felipe»!",
+      "emo": "sorpresa",
+      "giro": true,
+      "risa": true,
+      "set": "pasillo3d",
+      "p": [
+        "rosa",
+        "felipe",
+        "sindy"
+      ],
+      "por_que_hace_gracia": "Giro: el ladrón de la tele es el dueño."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "¿Yo? ¡Pero si a esa hora duermo, hostia!",
+      "emo": "sorpresa",
+      "por_que_hace_gracia": "Felipe niega lo evidente."
+    },
+    {
+      "e": "remate",
+      "h": "sindy",
+      "t": "Te lo iba a decir hace siete noches… pero iba por el capítulo cuatro.",
+      "emo": "susurra",
+      "set": "salon3d",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Reinterpreta todo: Sindy se callaba porque ella también veía los pingüinos."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "t": "Dato: las operadoras suben sus tarifas entre un 3 % y un 3,2 %. Quien paga la tele se duerme con ella.",
+      "emo": "seco",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pingüinos papúa piden matrimonio con una piedra?",
+      "emo": "susurra",
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Verdad tierna contada como gran secreto."
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-22T13:26:55Z"
+}

@@ -2489,3 +2489,5 @@ Puntos clave:
 2026-12-22 13:12 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (3 comentarios tratados), 0 leads nuevos · nada · nada del dueño
 2026-12-22 13:15 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-22 13:20 UTC · Guionista Claude · crítico: cap.215 «La Navidad de alquiler» 91/120 PASA (guardado); cap.214 «El sueldo de Rosa» 90/120 con REMATE 14 tras 2 vueltas: descartado
+2026-12-22 13:26 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2026-12-22 14:10 UTC · Guionista Claude · crítico: cap.217 «El perfil de los pingüinos» 92/120 PASA (guardado); cap.216 «El carnet en la nube» 80/120 REMATE 14 tras 2 vueltas: descartado
