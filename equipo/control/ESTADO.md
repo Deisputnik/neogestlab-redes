@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 21:56 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-22 21:57 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 35.6 | ninguna |
+| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 35.5 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
