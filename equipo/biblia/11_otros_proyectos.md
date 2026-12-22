@@ -28,6 +28,6 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 - **Facebook:** https://www.facebook.com/profile.php?id=61597613082766 creada el 22/12/2026. Short 1 publicado; 2, 3 y 4 programados el 22/12 (13:30, 19:00 y 21:30) y 6 y 7 el 23/12 (13:30 y 19:00), a la vez que en YouTube. Etiqueta de IA activada. «Compartir siempre reels en historia» activado.
 - **TikTok:** https://www.tiktok.com/@filosofiaenloshuesos (22/12/2026). Es una cuenta anterior del dueño convertida por decisión suya; sus vídeos antiguos están en «Solo yo», sin borrar. El usuario no se puede volver a cambiar hasta el 21/01/2027.
 - **Instagram:** @filosofiaenloshuesos sin ocupar el 22/12/2026; cuenta pendiente de crear (contraseña y código los pone el dueño).
-- **Vía de publicación propuesta:** Buffer gratis (3 canales, 10 programados por canal). Zernio cobra por cuenta conectada y queda descartado para Rosendo mientras la regla sea «solo gratis».
+- **Vía de publicación:** Buffer, plan gratis (3 canales, 10 programados por canal). TikTok conectado el 22/12/2026: vídeo 1 enviado y 5 programados el 22 y 23/12 (13:30, 19:00 y 21:30; 13:30 y 19:00), con la etiqueta de IA. Facebook e Instagram, sin conectar a Buffer. En TikTok las historias no están automatizadas. Zernio cobra por cuenta conectada y queda descartado para Rosendo mientras la regla sea «solo gratis».
 - **Pendiente:** publicar en estas redes desde GitHub; de momento `rosendo/publica.py` solo sube a YouTube.
 - Toda publicación nueva sale también en la historia de su red (categoría 7).
