@@ -1,0 +1,171 @@
+{
+  "episodio": "650_jambo_concha_derrama_ramon_estufas",
+  "tramo": "expres",
+  "clave": "650_jambo_concha_derrama_ramon_estufas:expres:0",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 0.0,
+  "fin_s": 51.3,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "650_jambo_concha_derrama_ramon_estufas",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 227,
+    "variante": {
+      "zoom": 1.056,
+      "dx": 0,
+      "dy": 1,
+      "saturacion": 1.08,
+      "brillo": -0.01,
+      "tempo": 1.04
+    },
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "segmentos_s": [
+    [
+      0.0,
+      3.42
+    ],
+    [
+      30.28,
+      36.36
+    ],
+    [
+      41.6,
+      51.3
+    ]
+  ],
+  "golpe": 7,
+  "medidas": {
+    "lufs": -14.0,
+    "pico_dbfs": -2.6,
+    "duracion_s": 20.07,
+    "ancho": 1080,
+    "alto": 1920
+  },
+  "estructura": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero.",
+  "generado": "2026-12-22T14:16:36+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "conchaqueton",
+      "e": "gancho",
+      "texto": "¡La derrama del tejado no se paga hoy!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 3.2
+    },
+    {
+      "idx": 1,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Igual que la mentira del congelador que desenchufaste ayer!",
+      "risa": false,
+      "t0": 3.8,
+      "t1": 7.14
+    },
+    {
+      "idx": 2,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Concha Quetón, el tejado se cae a pedazos!",
+      "risa": true,
+      "t0": 8.62,
+      "t1": 11.66
+    },
+    {
+      "idx": 3,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Con mandar un burofax se frena. Está estudiado.",
+      "risa": false,
+      "t0": 12.7,
+      "t1": 15.7
+    },
+    {
+      "idx": 4,
+      "h": "padre",
+      "e": "gag",
+      "texto": "Eso de la derrama en el techo es del corasón.",
+      "risa": false,
+      "t0": 16.56,
+      "t1": 19.22
+    },
+    {
+      "idx": 5,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "Eso lo arreglamos la semana que viene.",
+      "risa": false,
+      "t0": 20.24,
+      "t1": 23.3
+    },
+    {
+      "idx": 6,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo tejas.",
+      "risa": false,
+      "t0": 24.46,
+      "t1": 28.84
+    },
+    {
+      "idx": 7,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "¡Gasté toda la derrama en tres estufas de caliente!",
+      "risa": true,
+      "t0": 30.36,
+      "t1": 35.06
+    },
+    {
+      "idx": 8,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 36.66,
+      "t1": 40.5
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la derrama eran cincuenta euros. Concha compró estufas y tiene frío.",
+      "risa": false,
+      "t0": 41.68,
+      "t1": 46.64
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "El aplazamiento no mata la deuda, solo la abriga.",
+      "risa": false,
+      "t0": 47.64,
+      "t1": 51.08
+    },
+    {
+      "idx": 11,
+      "h": "jambo",
+      "e": "pregunta",
+      "texto": "¿Si caliento la casa con deudas, sube la temperatura?",
+      "risa": false,
+      "t0": 52.28,
+      "t1": 56.08
+    },
+    {
+      "idx": 12,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin créditos de uso.",
+      "risa": false,
+      "t0": 56.08,
+      "t1": 58.2
+    }
+  ]
+}

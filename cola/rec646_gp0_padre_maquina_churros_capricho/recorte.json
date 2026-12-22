@@ -1,0 +1,168 @@
+{
+  "episodio": "646_jambo_padre_maquina_churros_capricho",
+  "tramo": "golpe_primero",
+  "clave": "646_jambo_padre_maquina_churros_capricho:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 12,
+  "ini_s": 35.52,
+  "fin_s": 64.23,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "646_jambo_padre_maquina_churros_capricho",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 724,
+    "variante": {
+      "zoom": 1.041,
+      "dx": 1,
+      "dy": -1,
+      "saturacion": 1.09,
+      "brillo": 0.01,
+      "tempo": 1.03
+    },
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      35.52,
+      40.08
+    ],
+    [
+      0.0,
+      64.23
+    ]
+  ],
+  "golpe": 7,
+  "medidas": {
+    "lufs": -13.9,
+    "pico_dbfs": -1.2,
+    "duracion_s": 66.87,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.53
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-22T14:16:36+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¡Papá, este trasto bloquea todo el portal!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.8
+    },
+    {
+      "idx": 1,
+      "h": "padre",
+      "e": "gag",
+      "texto": "Trague grasa de Argentina, eso es del corasón, hija.",
+      "risa": false,
+      "t0": 3.48,
+      "t1": 6.8
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Venga ya! Esa churrera la tiraron de la feria.",
+      "risa": false,
+      "t0": 8.16,
+      "t1": 11.28
+    },
+    {
+      "idx": 3,
+      "h": "padre",
+      "e": "gag",
+      "texto": "¡La churrera es una inversión de futuro, malpensada!",
+      "risa": false,
+      "t0": 12.2,
+      "t1": 15.0
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "El negocio del churro no quiebra. Lo vi en Tok Tok.",
+      "risa": false,
+      "t0": 16.5,
+      "t1": 19.7
+    },
+    {
+      "idx": 5,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "Si calienta me sirve. Eso lo arreglamos la semana que viene.",
+      "risa": false,
+      "t0": 20.34,
+      "t1": 25.88
+    },
+    {
+      "idx": 6,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! ¡Pero qué dices, loco! Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 25.88,
+      "t1": 34.54
+    },
+    {
+      "idx": 7,
+      "h": "padre",
+      "e": "gag",
+      "texto": "¡Esta churrera nesesita tressientos voltios para ensender la lus!",
+      "risa": true,
+      "t0": 35.6,
+      "t1": 39.2
+    },
+    {
+      "idx": 8,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! Compra churros.",
+      "risa": false,
+      "t0": 40.28,
+      "t1": 43.0
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
+      "risa": false,
+      "t0": 44.08,
+      "t1": 48.98
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Comprar por capricho vacía el bolsillo de todos.",
+      "risa": false,
+      "t0": 50.04,
+      "t1": 52.66
+    },
+    {
+      "idx": 11,
+      "h": "jambo",
+      "e": "pregunta",
+      "texto": "¿Si metes aceite hirviendo en la lavadora sale ropa frita?",
+      "risa": false,
+      "t0": 52.66,
+      "t1": 58.42
+    },
+    {
+      "idx": 12,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin créditos de uso.",
+      "risa": false,
+      "t0": 58.84,
+      "t1": 60.38
+    }
+  ]
+}

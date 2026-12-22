@@ -1,0 +1,168 @@
+{
+  "episodio": "649_jambo_felipe_seguro_freidora_telefono",
+  "tramo": "golpe_primero",
+  "clave": "649_jambo_felipe_seguro_freidora_telefono:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 12,
+  "ini_s": 21.94,
+  "fin_s": 60.48,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "649_jambo_felipe_seguro_freidora_telefono",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 1020,
+    "variante": {
+      "zoom": 1.062,
+      "dx": 0,
+      "dy": 0,
+      "saturacion": 1.04,
+      "brillo": -0.01,
+      "tempo": 1.03
+    },
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      21.94,
+      25.86
+    ],
+    [
+      0.0,
+      60.48
+    ]
+  ],
+  "golpe": 5,
+  "medidas": {
+    "lufs": -14.4,
+    "pico_dbfs": -1.9,
+    "duracion_s": 62.6,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 3.93
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-22T14:16:36+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "rosa",
+      "e": "gancho",
+      "texto": "¿Quién contrató el seguro de esta freidora?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.04
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Acepté por no colgar! Lo vi en Tok Tok.",
+      "risa": false,
+      "t0": 2.84,
+      "t1": 5.42
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Aseguras chatarra porque te da pavor colgar a comerciales!",
+      "risa": false,
+      "t0": 6.82,
+      "t1": 9.9
+    },
+    {
+      "idx": 3,
+      "h": "padre",
+      "e": "gag",
+      "texto": "Pagar por grasias ajenas, eso es del corasón.",
+      "risa": false,
+      "t0": 10.66,
+      "t1": 13.54
+    },
+    {
+      "idx": 4,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! ¡Pero qué dices, loco! Traspásaselo a un muerto.",
+      "risa": false,
+      "t0": 14.56,
+      "t1": 20.32
+    },
+    {
+      "idx": 5,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Puse el seguro de esa freidora a nombre del suegro!",
+      "risa": true,
+      "t0": 22.02,
+      "t1": 24.58
+    },
+    {
+      "idx": 6,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "¡Esa freidora no vale nada! Eso lo arreglamos la semana que viene.",
+      "risa": false,
+      "t0": 26.06,
+      "t1": 30.86
+    },
+    {
+      "idx": 7,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! Dame algo, por mis hijos, y te lo anulo.",
+      "risa": false,
+      "t0": 31.8,
+      "t1": 37.02
+    },
+    {
+      "idx": 8,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡El comercial me lloró para que dijera sí a todo!",
+      "risa": false,
+      "t0": 37.94,
+      "t1": 40.3
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Felipe aseguró la freidora por cobarde: cuarenta euros mensuales perdidos.",
+      "risa": false,
+      "t0": 41.28,
+      "t1": 45.54
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Decir sí por teléfono sale más caro que colgar.",
+      "risa": false,
+      "t0": 46.3,
+      "t1": 49.42
+    },
+    {
+      "idx": 11,
+      "h": "jambo",
+      "e": "pregunta",
+      "texto": "¿Si digo que sí dormido por teléfono me cobran un crucero?",
+      "risa": false,
+      "t0": 50.5,
+      "t1": 54.56
+    },
+    {
+      "idx": 12,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin créditos de uso.",
+      "risa": false,
+      "t0": 55.32,
+      "t1": 56.62
+    }
+  ]
+}

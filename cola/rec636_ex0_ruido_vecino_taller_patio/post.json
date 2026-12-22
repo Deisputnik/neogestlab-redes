@@ -1,0 +1,79 @@
+{
+  "tipo": "recorte",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 500,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "prueba gratuita en /solicitar (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → prueba gratuita"
+  },
+  "musica": {
+    "titulo": "Fluffing a Duck",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Fluffing a Duck\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "recorte-ffmpeg",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando el vecino monta un taller en el patio\nMándaselo al vecino que ya sabes.\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.\n#vecinos #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Fluffing a Duck\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-23T15:40:00+01:00",
+  "formula": "Rehecho de El Jambo que sabe · expres_directo",
+  "_fuentes": [],
+  "_comprobado": "Recorte de un episodio ya publicado y aprobado; sin cifras nuevas ni funciones de apps.",
+  "comentario_fijado": "¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil de @neogestlab",
+  "youtube": {
+    "titulo": "El vecino monta un taller en el patio #Shorts",
+    "descripcion": "Cuando el vecino monta un taller en el patio\nVersión exprés del episodio. Episodio completo en el canal.\nHumor negro de ficción: Rosa intenta multar al vecindario por ruidos ilegales en el patio, pero la maquinaria la estaba usando su padre. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso: https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=youtube\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando el vecino monta un taller en el patio\nCompártelo con el vecino que ya sabes 😂\n¿Quién es así en tu casa? Contesta con un nombre. Episodio completo en el perfil.",
+    "comentario": "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gestion-integral-7d&src=facebook"
+  },
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec636_ex0_ruido_vecino_taller_patio.mp4"
+  },
+  "recorte": {
+    "episodio": "636_jambo_ruido_vecino_taller_patio",
+    "tramo": "expres",
+    "clave": "636_jambo_ruido_vecino_taller_patio:expres:0",
+    "escenas": [
+      0,
+      6,
+      8,
+      9
+    ]
+  },
+  "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec636_ex0_ruido_vecino_taller_patio.mp4",
+  "renderizado": false,
+  "rehecho": {
+    "formula": "expres_directo",
+    "episodio": "636_jambo_ruido_vecino_taller_patio",
+    "duracion_s": [
+      15.0,
+      25.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 990,
+    "variante": {
+      "zoom": 1.047,
+      "dx": -1,
+      "dy": 1,
+      "saturacion": 1.05,
+      "brillo": 0.0,
+      "tempo": 1.02
+    },
+    "hipotesis": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+  },
+  "_duracion_s": 18.6
+}
