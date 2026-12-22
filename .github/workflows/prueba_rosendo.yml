@@ -1,0 +1,31 @@
+name: Prueba lectura Rosendo
+on: { push: { branches: ["prueba/panel-rosendo"] } }
+permissions: { contents: read }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          BUFFER: ${{ secrets.BUFFER_API_KEY != '' }}
+        run: |
+          echo "buffer=$BUFFER"
+          python3 - <<'P'
+          import os,json,urllib.parse,urllib.request,urllib.error
+          G="https://graph.facebook.com/v27.0/"
+          def g(r,t,**p):
+              p["access_token"]=os.environ[t]
+              try: return json.load(urllib.request.urlopen(G+r+"?"+urllib.parse.urlencode(p),timeout=40))
+              except urllib.error.HTTPError as e: return {"error":json.loads(e.read()).get("error",{}).get("message","")[:200]}
+          for t in ("PAGE_TOKEN","FACEBOOK_PAGE_TOKEN"):
+              r=g("17841400403112257",t,fields="business_discovery.username(filosofiaenloshuesos){followers_count,media_count,media.limit(3){timestamp,media_type,media_product_type,like_count,comments_count,view_count,permalink}}")
+              print(t,"IG",json.dumps(r)[:1500])
+              r=g("me/accounts",t,fields="id,name,followers_count",limit=20)
+              print(t,"PAG",r.get("error") or [(x["id"],x.get("name"),x.get("followers_count")) for x in r["data"]])
+              print(t,"FB",json.dumps(g("61597613082766",t,fields="id,name,followers_count"))[:300])
+              d=g("debug_token",t,input_token=os.environ[t]).get("data",{})
+              print(t,d.get("type"),d.get("application"),d.get("scopes"))
+          P
