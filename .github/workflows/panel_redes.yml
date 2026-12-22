@@ -1,0 +1,41 @@
+name: Panel de redes (métricas a la app privada)
+
+# Orden del dueño 22/12/2026: app privada «Neogest Redes» con todos los canales. Cada 6 h lee las métricas (herramientas/panel_redes.py)
+# y las envía a la app. Solo lectura: no publica, no escribe en el repo y no toca el flujo de publicación.
+# La app comprueba la identidad de ESTE archivo en main (OIDC): si se renombra o se mueve, hay que cambiarlo también en la app
+# (src/lib/github-oidc.server.js) y en las funciones resumenRedes (Centro) y resumenAltas (Gestión Integral 7D).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 4,10,16,22 * * *"
+  push:
+    branches: [main]
+    paths: ["herramientas/panel_redes.py", ".github/workflows/panel_redes.yml"]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: panel-redes
+  cancel-in-progress: false
+
+jobs:
+  recoger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 herramientas/panel_redes.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
