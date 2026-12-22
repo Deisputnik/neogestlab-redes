@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 13:09 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-22 13:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | -5.7 | R2 |
+| 663_sabias_que_pringles_inventor_bote | aprobada_vencida | Supervisor | -2.7 | ninguna |
 | 671_jambo_zona_bajas_emisiones_portal | rechazada | Creador | 7.3 | ninguna |
 | 669_promo_menos_papeleo | sin_nota | Calidad | 22.8 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T13:09:30Z · R2 · lanzar calidad_api.yml · lanzado
-- 2026-12-22T13:09:30Z · R10 · lanzar aprendizaje.yml · lanzado
+- 2026-12-22T13:10:59Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T08:53:10Z · R1 · lanzar render_piezas.yml · lanzado
 - 2026-12-22T08:53:10Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T08:53:10Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T08:53:10Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -22,6 +22,7 @@
 - 2026-12-22T12:10:32Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:09:30Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:09:30Z · R10 · lanzar aprendizaje.yml · lanzado
+- 2026-12-22T13:10:59Z · R13 · lanzar render_rehechos.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
