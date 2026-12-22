@@ -1,0 +1,35 @@
+name: Rosendo · estadísticas de los canales
+on:
+  schedule:
+    - cron: "40 7,19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rosendo-estadisticas
+  cancel-in-progress: false
+jobs:
+  leer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Leer cifras
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}
+        run: python3 rosendo/estadisticas.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add rosendo/estadisticas.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Rosendo: estadísticas de los canales"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 20; done
+          exit 1
