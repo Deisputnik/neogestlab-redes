@@ -17,3 +17,9 @@ Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · r
 1. Guion en `guiones/<slug>.json` (frases, gancho, rótulos de fuente, citas comprobadas).
 2. Voz: en la rama `rosendo/voces`, escribir el slug en `voces/episodio.txt` y hacer push.
 3. Montaje: `python3 piloto/monta.py <slug>`. Las poses de `poses/` ya están pintadas y se reutilizan.
+
+<!-- FORMULA:INICIO (lo escribe herramientas/entrenador.py; no editar a mano) -->
+## Qué dicen las métricas (léelo antes de escribir)
+Base: 0 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+HAZ (demostrado): nada todavía.
+<!-- FORMULA:FIN -->
