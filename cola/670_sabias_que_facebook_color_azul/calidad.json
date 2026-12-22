@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Pieza excelente de «¿Sabías que?». Fuentes verificadas en el post (The New Yorker, CBS News, Gizmodo), gancho directo en el segundo cero, risas bien encajadas con el personaje de Felipe y Neo, audio perfectamente nivelado a -14 LUFS y cierre con el logo oficial 2026.",
+  "comentario": "Pieza de '¿Sabías que?' excelente. Cumple con la apertura en frío, el dato está verificado con fuentes de prestigio citadas en el post y el humor negro está bien integrado en la dinámica de los personajes. El audio cumple los estándares de LUFS y pico, y el cierre utiliza correctamente el logo oficial 2026 y la tarjeta de marca vigente.",
   "risas_detectadas": [
     {
       "frase": "Como tú en la barra, que jamás distingues los números rojos.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Empieza en el fotograma 0 con la pregunta directa sobre el daltonismo del creador de Facebook y el rótulo visible en pantalla."
+    "por_que": "Plantea la curiosidad sobre el color de Facebook desde el primer fotograma con el título fijo y la locución directa."
   },
-  "fecha": "2026-12-22T01:21:46Z",
+  "fecha": "2026-12-22T02:08:11Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T01:40:13+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-22T01:40:13+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-22T01:40:13+00:00"
+    "modelo": "gemini-3-flash-preview"
+  }
 }

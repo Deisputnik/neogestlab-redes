@@ -2455,3 +2455,4 @@ Puntos clave:
 2026-12-22 01:55 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 - 2026-12-22 · Guionista Claude: cap. 210 «Zona de bajas emisiones» guardado (crítico 94/120, PASA). Cap. 208 (88/120) y 209 (76/120) descartados tras 2 vueltas.
 - 2026-12-22 · Guionista Claude (2.ª pasada): caps. 211 (carné, 76/120), 212 (cena de Navidad, 83/120) y 213 (frío polar, 80/120) descartados tras 2 vueltas; no se guarda nada forzado.
+2026-12-22 02:08 UTC · Calidad (API) · evaluadas 1 piezas: 670_sabias_que_facebook_color_azul aprobada (92) [respaldo Gemini]: Pieza de '¿Sabías que?' excelente. Cumple con la apertura en frío, el dato está verificado con fuentes de prestigio citadas en el post y el humor negro está bien integrado en la dinámica de los personajes. El audio cumple los estándares de LUFS y pico, y el cierre utiliza correctamente el logo ofici · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
