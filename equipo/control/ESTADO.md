@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 17:53 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-22 17:58 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec620_ex0_paquete_vecino_custodia | sin_nota | Calidad | 37.6 | R2 |
-| rec608_gp0_tarifa_luz_precio_amigo | sin_nota | Calidad | 39.6 | R2 |
-| rec639_ex0_devolucion_abrigo_etiqueta_escondida | sin_nota | Calidad | 44.8 | R2 |
-| rec647_gp0_cartas_banco_sin_abrir | sin_nota | Calidad | 46.8 | R2 |
+| rec620_ex0_paquete_vecino_custodia | sin_nota | Calidad | 37.5 | R2 |
+| rec608_gp0_tarifa_luz_precio_amigo | sin_nota | Calidad | 39.5 | R2 |
+| rec639_ex0_devolucion_abrigo_etiqueta_escondida | sin_nota | Calidad | 44.7 | R2 |
+| rec647_gp0_cartas_banco_sin_abrir | sin_nota | Calidad | 46.7 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
