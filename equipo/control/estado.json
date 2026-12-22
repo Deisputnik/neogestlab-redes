@@ -1,32 +1,32 @@
 {
- "hora_utc": "2026-12-21 23:49 UTC",
+ "hora_utc": "2026-12-22 00:29 UTC",
  "modo": "real",
  "semaforo": "ROJO",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 2 min (mínimo 25))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 450 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-21T14:10:43Z",
+   "hora": "2026-12-22T00:29:04Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "668_promo_todo_un_mundo_voz",
+    "669_promo_menos_papeleo"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T00:29:04Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-21T14:10:43Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 5 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-21T14:38:02Z",
    "regla": "R4",
@@ -101,6 +101,25 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T00:29:04Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "668_promo_todo_un_mundo_voz",
+    "669_promo_menos_papeleo"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T00:29:04Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,7 +130,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -8.3,
+   "horas_para_salir": -9.0,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -120,7 +139,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -5.2,
+   "horas_para_salir": -5.8,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -129,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 12.2,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 11.5,
+   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -138,8 +157,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 36.2,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 35.5,
+   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -489,8 +508,8 @@
   "R1:render_piezas.yml": "2026-12-21T08:52:04Z",
   "R4:ciclo.yml": "2026-12-21T14:38:02Z",
   "R7:render_episodios.yml": "2026-12-21T08:47:25Z",
-  "R8:guionista_gemini.yml": "2026-12-21T22:13:38Z",
-  "R2:calidad_api.yml": "2026-12-21T10:10:36Z",
+  "R8:guionista_gemini.yml": "2026-12-22T00:29:04Z",
+  "R2:calidad_api.yml": "2026-12-22T00:29:04Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-21T23:14:58Z"
