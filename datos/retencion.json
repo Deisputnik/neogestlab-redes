@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-22T13:11:19+00:00",
+ "generado": "2026-12-22T14:47:40+00:00",
  "modo": "YouTube Analytics API",
  "metrica": "ret_3s",
  "fuentes": {
-  "youtube_analytics": "ok (79 vídeos con curva de 80 candidatos; 1 sin datos aún)",
+  "youtube_analytics": "ok (78 vídeos con curva de 80 candidatos; 2 sin datos aún)",
   "youtube_studio": "foto del 2026-12-19 disponible (no se usa: hay API)"
  },
  "faltan": null,
@@ -429,9 +429,9 @@
    "valor": "jambo",
    "n": 62,
    "media": 14.1,
-   "resto_n": 17,
-   "resto_media": 9.4,
-   "diff": 4.7,
+   "resto_n": 16,
+   "resto_media": 8.9,
+   "diff": 5.1,
    "fiabilidad": "N aceptable",
    "senal": "diferencia clara"
   },
@@ -440,7 +440,7 @@
    "valor": "sabias_que",
    "n": 8,
    "media": 10.9,
-   "resto_n": 71,
+   "resto_n": 70,
    "resto_media": 13.3,
    "diff": -2.4,
    "fiabilidad": "N aceptable",
@@ -449,11 +449,11 @@
   {
    "rasgo": "tipo",
    "valor": "promo_o_otro",
-   "n": 9,
-   "media": 8.0,
+   "n": 8,
+   "media": 7.0,
    "resto_n": 70,
    "resto_media": 13.7,
-   "diff": -5.7,
+   "diff": -6.7,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -836,20 +836,20 @@
    "valor": "mañana(8-12)",
    "n": 25,
    "media": 13.8,
-   "resto_n": 54,
-   "resto_media": 12.7,
-   "diff": 1.1,
+   "resto_n": 53,
+   "resto_media": 12.6,
+   "diff": 1.2,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "franja_hora",
    "valor": "noche(18-23)",
-   "n": 26,
-   "media": 12.8,
+   "n": 25,
+   "media": 12.7,
    "resto_n": 53,
    "resto_media": 13.2,
-   "diff": -0.4,
+   "diff": -0.5,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -858,16 +858,16 @@
    "valor": "tarde(13-17)",
    "n": 28,
    "media": 12.6,
-   "resto_n": 51,
-   "resto_media": 13.3,
-   "diff": -0.7,
+   "resto_n": 50,
+   "resto_media": 13.2,
+   "diff": -0.6,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   }
  ],
  "guinos": {
   "n_con": 5,
-  "n_sin": 74,
+  "n_sin": 73,
   "por_pais": {
    "AR": {
     "piezas": [
@@ -8781,51 +8781,6 @@
     "pct_visto": 25.6,
     "interesadas_pct": 16.2,
     "duracion_s": 27.0,
-    "fuente": "api"
-   },
-   "curva": []
-  },
-  {
-   "slug": "720_secretario_promo",
-   "publicado": "2026-12-06T20:09:40+00:00",
-   "ids": {
-    "instagram": "18114572912348701",
-    "youtube": "34dtQ-Q1aPE",
-    "facebook": null
-   },
-   "rasgos": {
-    "tipo": "promo_o_otro",
-    "capitulo": null,
-    "protagonista": null,
-    "ambito": null,
-    "gancho_tipo": null,
-    "escenario": null,
-    "hora_publicacion": 21,
-    "franja_hora": "noche(18-23)",
-    "duracion_s": null,
-    "franja_duracion": null,
-    "pregunta_existencial": null,
-    "caso_real": null,
-    "coletilla": null,
-    "nombre_completo_dicho": null,
-    "n_escenas": null,
-    "palabras_gancho": null,
-    "franja_giro": null,
-    "guino_pais": null,
-    "cabra": null,
-    "formato_promo": null,
-    "formula_rehecho": null,
-    "t_giro_s": null,
-    "n_escenas_num": null,
-    "palabras_gancho_num": null
-   },
-   "m": {
-    "vistas": 24,
-    "vistas_interesadas": 2,
-    "duracion_media_s": 16,
-    "pct_visto": 36.2,
-    "interesadas_pct": 8.3,
-    "duracion_s": 45.0,
     "fuente": "api"
    },
    "curva": []

@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 22/12/2026 13:11 UTC · fuente: YouTube Analytics API · 79 piezas con retención de 240 publicadas (excluidas: 0).
+Generado 22/12/2026 14:47 UTC · fuente: YouTube Analytics API · 78 piezas con retención de 242 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - protagonista = «jambo»: retención a los 3 s 110.3% frente a 106.5% en el resto (+3.8; N=11 vs 47; N aceptable; dentro del ruido) → repetirlo.
@@ -17,14 +17,14 @@ LECCIONES (cada una con su N y su fiabilidad):
 - ámbito = «dinero_de_casa»: retención a los 3 s 107.8% frente a 106.7% en el resto (+1.1; N=13 vs 37; N aceptable; dentro del ruido) → repetirlo.
 - duración = «51-60 s»: retención a los 3 s 107.8% frente a 106.8% en el resto (+1.0; N=25 vs 33; N aceptable; dentro del ruido) → repetirlo.
 - ámbito = «barrio»: segundos vistos de media 8.7 s frente a 15.2 s en el resto (-6.4; N=11 vs 48; N aceptable; diferencia clara) → evitarlo o cambiarlo.
+- tipo de pieza = «jambo»: segundos vistos de media 14.1 s frente a 8.9 s en el resto (+5.1; N=62 vs 16; N aceptable; diferencia clara) → repetirlo.
 - tipo de gancho = «afirmacion_imposible»: segundos vistos de media 18.2 s frente a 13.3 s en el resto (+5.0; N=8 vs 51; N aceptable; diferencia clara) → repetirlo.
-- tipo de pieza = «jambo»: segundos vistos de media 14.1 s frente a 9.4 s en el resto (+4.7; N=62 vs 17; N aceptable; diferencia clara) → repetirlo.
-- tipo de pieza = «promo_o_otro»: segundos vistos de media 8.0 s frente a 13.7 s en el resto (-5.7; N=9 vs 70; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- tipo de pieza = «promo_o_otro»: segundos vistos de media 7.0 s frente a 13.7 s en el resto (-6.7; N=8 vs 70; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
 
 
 
 ## Estado de las fuentes
-- youtube_analytics: ok (79 vídeos con curva de 80 candidatos; 1 sin datos aún)
+- youtube_analytics: ok (78 vídeos con curva de 80 candidatos; 2 sin datos aún)
 - youtube_studio: foto del 2026-12-19 disponible (no se usa: hay API)
 ## Mejores y peores piezas por gancho
 Mejores: «CUANDO TE LLEGA UNA MULTA Y NADIE LA REC» 133.7 (caída máx. a los 5.8 s) · «EL SMS DEL EMBARGO QUE VIENE DEL BANCO» 120.3 (caída máx. a los 56.4 s) · «CUANDO JUGÁIS UN DÉCIMO A MEDIAS SIN PAP» 120.2 (caída máx. a los 4.5 s)
