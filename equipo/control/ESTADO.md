@@ -1,16 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 21:57 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-22 22:10 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 35.5 | ninguna |
+| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 35.3 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-22T22:10:41Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T13:10:59Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-22T13:54:28Z · R6 · montar_episodio.py · montado
 - 2026-12-22T13:54:28Z · R6 · montar_episodio.py · montado
 - 2026-12-22T13:54:28Z · R2 · lanzar calidad_api.yml · lanzado
@@ -20,6 +19,7 @@
 - 2026-12-22T16:43:06Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-22T17:10:40Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T20:10:34Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-22T22:10:41Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
