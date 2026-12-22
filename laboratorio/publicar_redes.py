@@ -26,7 +26,7 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
 RELEASE = "laboratorio"
 TMP = "/tmp/labpub"
 CENTRO = "https://centro-de-contenido-apps-2f0a3cd6.base44.app"
-CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+CIERRE = "Todo un mundo de apps, hecho para ti"   # 22/12/2026, orden del dueño
 AVISO = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
 AVISO_CORTO = "Voz generada por IA"
 APP_POR_DEFECTO = "gestion-integral-7d"
@@ -146,13 +146,13 @@ def preparar(job, token):
     cierre = CIERRE
     ig = "\n".join([titulo, *cuerpo, f"{cierre}. Enlace en el perfil.", aviso])
     tk = "\n".join([titulo, *cuerpo, f"{cierre}. Enlace en el perfil.", aviso_tk])
-    yt = "\n".join([*cuerpo, f"{cierre}: {enlace(app, 'youtube')}", "Web: neogestlab.com", "By Neogest Lab"]).strip()
+    yt = "\n".join([*cuerpo, f"{cierre}: https://neogestlab.com/?app={app}&src=youtube", "Web: neogestlab.com", "By Neogest Lab"]).strip()
     fb = "\n".join([titulo, *fb_cuerpo])
     redes = {
         "instagram": {"texto": ig, "hashtags": hashtags(base_tags, 5)},
         "tiktok": {"texto": tk, "hashtags": hashtags(base_tags, 5)},
         "youtube": {"titulo": titulo_corto(titulo) + " #Shorts", "texto": yt, "hashtags": hashtags(base_tags, 3)},
-        "facebook": {"texto": fb, "hashtags": hashtags(base_tags, 3), "comentario": f"{cierre} → {enlace(app, 'facebook')}"},
+        "facebook": {"texto": fb, "hashtags": hashtags(base_tags, 3), "comentario": f"{cierre} → https://neogestlab.com/?app={app}&src=facebook"},
     }
     aviso_borrador = "" if est.get("definitivo") else "Es un borrador (voces gratuitas de ordenador). Para publicar, mejor haz antes la versión definitiva con ElevenLabs."
     subir(job, ".redes.json", {"ok": True, "token": token, "job": job, "definitivo": bool(est.get("definitivo")), "aviso": aviso_borrador, "redes": redes})

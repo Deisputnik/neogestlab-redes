@@ -135,15 +135,15 @@ FONDOS_APP = {
 
 
 def contexto_promo(preset):
-    """Formato «Promo de app» (equipo/DIRECTIVA_VIGENTE.md §3 y cierre obligatorio): ANTES/DESPUÉS, solo funciones verificadas y cierre con la prueba gratuita."""
+    """Formato «Promo de app» (equipo/DIRECTIVA_VIGENTE.md §3 y cierre obligatorio): ANTES/DESPUÉS, solo funciones verificadas y cierre de marca."""
     slug = str(preset.get("app") or "").strip()
     ruta = os.path.join(AQUI, "..", "equipo", "hechos_verificados.json")
     app = ((cargar_json(ruta) or {}).get("apps") or {}).get(slug) if os.path.exists(ruta) else None
     if not app:
         raise SystemExit(f"Promo: la app «{slug}» no está en equipo/hechos_verificados.json (elige una de la lista)")
     cta = str(app.get("cta") or "").strip()
-    if not cta or cta.lower().startswith("prueba gratuita"):   # cierre obligatorio de la directiva §3
-        cta = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+    if not cta or "prueba gratuita" in cta.lower():   # cierre obligatorio de la directiva §3
+        cta = "Todo un mundo de apps, hecho para ti"   # 22/12/2026, orden del dueño
     cierre = cta.rstrip(". ") + ". Enlace en el perfil."
     return (
         f"\n\nFORMATO PROMO DE APP «{app.get('nombre')}» (reglas del dueño, obligatorias):\n"

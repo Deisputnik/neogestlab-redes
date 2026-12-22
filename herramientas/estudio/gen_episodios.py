@@ -270,8 +270,7 @@ def promo_empresa():
     # 23/11 22:44). Tarjeta del logo 2026 + firma (la dibuja el estudio con kind "outro") y el cierre de la directiva.
     return {"id": uid(), "kind": "outro", "duration": 3.0, "transition": "fade", "voice": None, "background": {"type": "gradient"}, "characters": [], "texts": [
         {"id": uid(), "text": "Apps con IA para tu negocio", "style": "hook", "anim": "pop", "start": 0.25, "y": 0.17},
-        {"id": uid(), "text": "Pide tu prueba gratuita", "style": "hook", "anim": "pop", "start": 0.7, "y": 0.68},
-        {"id": uid(), "text": "Sin tarjeta · sin datos bancarios · sin compromiso", "style": "badge", "anim": "pop", "start": 1.0, "y": 0.78}]}
+        {"id": uid(), "text": "Todo un mundo de apps, hecho para ti.", "style": "hook", "anim": "pop", "start": 0.7, "y": 0.68}]}
 
 def creditos(elenco):
     # Reparto completo como créditos de cine al final de cada episodio (orden del dueño 21/11

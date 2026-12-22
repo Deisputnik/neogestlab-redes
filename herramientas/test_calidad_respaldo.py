@@ -17,7 +17,7 @@ sys.path.insert(0, AQUI)
 import calidad_api as ca
 import calidad_gemini as R
 
-CIERRE = "Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso"
+CIERRE = "Todo un mundo de apps, hecho para ti"
 VIDEO_OK = ({"duracion_s": 31.0, "silencios": [], "audio": {"lufs_medido": -14.2, "pico_real_medido_db": -1.4}}, [{"t": 0.5, "b64": "AAAA"}])
 
 

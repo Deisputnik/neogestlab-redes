@@ -103,9 +103,8 @@ PATRONES_EMBUDO = [
     re.compile(r"\b(te|os)\s+(lo\s+)?(env[ií]o|mando)\s+(por|al)\s+(dm|privado|mensaje)", re.I),
 ]
 CIERRES = ("todo un mundo de apps, hecho para ti",
-           "pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso",
            "pruébala gratis: 2 facturas al mes, sin permanencia",
-           "solicita información gratuita", "app gratis", "pruébala gratis")   # las apps gratuitas (MEDICATOR, Patinete al Día…) cierran con «gratis»
+           "quiero conocerla", "app gratis", "pruébala gratis")   # las apps gratuitas (MEDICATOR, Patinete al Día…) cierran con «gratis»
 DURACION = {"jambo": (45.0, 70.0), "recorte": (15.0, 25.0), "promo": (25.0, 45.0)}
 TOLERANCIA_S = 0.5
 
