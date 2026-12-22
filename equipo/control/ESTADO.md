@@ -1,15 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 15:08 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-22 15:08 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.0 | R2 |
-| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.4 | R2 |
-| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.4 | R2 |
 | rec636_ex0_ruido_vecino_taller_patio | sin_nota | Calidad | 23.5 | R2 |
 | rec646_gp0_padre_maquina_churros_capricho | sin_nota | Calidad | 25.5 | R2 |
-| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.4 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)

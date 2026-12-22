@@ -106,33 +106,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "671_jambo_zona_bajas_emisiones_portal",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 7.0,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec650_ex0_concha_derrama_ramon_estufas",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 16.4,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec649_gp0_felipe_seguro_freidora_telefono",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 18.4,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "rec636_ex0_ruido_vecino_taller_patio",
    "tipo": "sin_nota",
    "rol": "Calidad",
@@ -149,32 +122,23 @@
    "horas_para_salir": 25.5,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
-  },
-  {
-   "pieza": "675_jambo_tele_pingueinos_sindy",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 77.4,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
-   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 6
+   "sin_nota": 2
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 9
+  "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 7,
   "guiones_pendientes": 0,
   "montadas": []
  },
