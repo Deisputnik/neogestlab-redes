@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 92,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Pieza excelente de «¿Sabías que?». Fuentes verificadas en el post (The New Yorker, CBS News, Gizmodo), gancho directo en el segundo cero, risas bien encajadas con el personaje de Felipe y Neo, audio perfectamente nivelado a -14 LUFS y cierre con el logo oficial 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Como tú en la barra, que jamás distingues los números rojos.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "El daltonismo explica el diseño, pero no tus cuentas pendientes.",
+      "mecanismo": "literalidad y dato que deja en evidencia"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Empieza en el fotograma 0 con la pregunta directa sobre el daltonismo del creador de Facebook y el rótulo visible en pantalla."
+  },
+  "fecha": "2026-12-22T01:21:46Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

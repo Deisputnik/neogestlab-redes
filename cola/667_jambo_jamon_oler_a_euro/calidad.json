@@ -3,7 +3,7 @@
   "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente adaptación del formato Sketch v11. El juego cómico (cobrar un euro por agujero de nariz para oler el jamón de Navidad ante la subida de precios) es único, claro, escala limpiamente y se resuelve con el Nene aplicándole a Felipe su propia norma tras haberse cenado el jamón. Apertura en frío impecable desde el segundo cero, ritmo ágil, mezcla de audio y niveles LUFS en norma (-14.5 LUFS, pico -1.2 dBFS), remate de Neo con la cifra oficial y cierre de marca y tarjeta comercial conformes a la directiva vigente.",
+  "comentario": "Excelente ejecución del formato Sketch v11. El juego cómico (cobrar un euro por agujero de nariz para oler el jamón) es sólido, escala con dinamismo y remata limpiamente cuando el Nene le aplica a Felipe su propia norma. La apertura en frío es inmediata en el lío, los niveles de audio y sincronización son impecables y el cierre de marca y plantilla técnica cumplen al 100%.",
   "risas_detectadas": [
     {
       "frase": "Precio de colega: un euro por agujero de nariz, hostia.",
@@ -16,20 +16,16 @@
     {
       "frase": "Dos euros, loco, uno por agujero: tu norma.",
       "mecanismo": "recuperación"
-    },
-    {
-      "frase": "Huele, loco: el jamón está en mi aliento. El hueso, de regalo.",
-      "mecanismo": "el que saca tajada del desastre"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero en mitad del lío con una frase contundente de 7 palabras («¡Oler el jamón cuesta un euro, joder!») planteando el absurdo económico de inmediato."
+    "por_que": "Arranca en el segundo cero en mitad del conflicto con una frase contundente de 7 palabras («¡Oler el jamón cuesta un euro, joder!») planteando una disyuntiva monetaria absurda de inmediato."
   },
-  "fecha": "2026-12-22T01:19:09Z",
+  "fecha": "2026-12-22T01:23:38Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-22T01:13:39+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
+    "modelo": "gemini-3.6-flash"
   }
 }
