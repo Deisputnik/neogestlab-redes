@@ -37,3 +37,6 @@ Está en la comodidad: con el tema de la vivienda, ahora mismo no puede permitir
 - **Afición propia:** canta bajito y dibuja en servilletas (algo suyo, inocente, que no depende de nadie).
 - **Réplicas:** hasta 3 si no protagoniza (`MAX_REPLICAS_ROSA_SECUNDARIA`=3, antes 2) para que quepa el momento con Jambo.
 - **Coletilla más escasa:** «¡Cómeme los huevos!» máx. 2 por episodio y solo cuando se le escapa del padre o está nerviosa por Jambo (validador en `guionista_gemini.py`).
+
+## Cambios del 23/12/2026 (orden del dueño)
+- **Su arco:** le gusta el Nene y lo niega; poco a poco madura, deja de obedecer en todo y acaba enfrentándose a su padre para escapar de su control. Solo entonces ella y el Nene acaban juntos. Fases en `equipo/guionista_claude/trama_rosa.json`.

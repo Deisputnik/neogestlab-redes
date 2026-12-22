@@ -8,7 +8,7 @@ Puntúa cada sketch de 0 a 20 en seis criterios y justifica cada nota en UNA lí
 2. UN SOLO JUEGO: ¿hay una sola idea absurda y todas las réplicas la sirven? ¿sobra alguna réplica o personaje?
 3. ESCALADA Y GIRO: ¿el juego sube al menos tres veces con la misma regla? ¿el giro es consecuencia lógica del juego y sorprende?
 4. HACE REÍR: ¿te reirías en voz alta al menos una vez? Sé exigente: sonreír no basta. ¿La lógica del absurdo tomada en serio da risa real (ironía, humor negro con crítica)? ¿hay al menos un golpe que reenviarías?
-5. PERSONAJES: ¿el protagonista suena a su ficha y el «normal» reacciona como el espectador? (El Nene parece tonto y es el más listo.)
+5. PERSONAJES Y TRAMA (orden del dueño 23/12/2026: el Nene y Rosa se gustan, el padre se entromete siempre y el Nene se arregla poco a poco por ella): ¿se nota con gracia en la escena que dice "trama"? Si parece pegada o cursi, réstalo aquí. Además, ¿el protagonista suena a su ficha y el «normal» reacciona como el espectador? (El Nene parece tonto y es el más listo.)
 6. REMATE (la escena "remate", no la moraleja ni el absurdo): ¿obliga a ver el sketch de otra forma o da una vuelta más? ¿se lo contarías a un amigo en el bar? ¿es mejor que los «remates_descartados»? (si uno descartado es mejor, dilo). La moraleja de Neo y el «¿Sabías que…?» del Nene van después por formato: no restan.
 
 Veredicto: PASA si el total es ≥ 90 (de 120), ningún criterio baja de 13, SE ENTIENDE llega a 15 y REMATE llega a 15. Si no, REESCRIBE: indica las escenas exactas y QUÉ falla. No reescribas el sketch entero ni propongas chistes nuevos; señala el fallo.

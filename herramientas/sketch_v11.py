@@ -25,6 +25,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS  # noqa: E402
 import guionista_gemini as G  # noqa: E402
+import trama_nene as TN  # noqa: E402
 
 HABLANTES_MIN, HABLANTES_MAX = 2, 3          # sin contar a Neo
 ESCENAS_MIN, ESCENAS_MAX = 9, 12   # 19/12/2026 (3.ª): + moraleja de Neo + «¿Sabías que…?» absurdo del Nene
@@ -216,7 +217,7 @@ def validar(ep):
             vecinos = {esc[j].get("h") for j in (i - 1, i + 1) if 0 <= j < len(esc)}
             if e.get("h") != "rosa" or "jambo" not in vecinos:
                 m.append("«¡Cómeme los huevos!» solo lo dice Rosa y solo al Nene (justo después o antes de una réplica suya)")
-    m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
+    m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 3 if TN.centrado(cap) else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
     # 19/12/2026 (orden del dueño, ya vigente desde el 22/11): hablan como en la calle, con tacos; Neo es el único fino
     voz_calle = " ".join(G._norm(str(e.get("t") or "")) for e in esc if e.get("h") != "neo")
     if len(TACOS.findall(voz_calle)) < 3:
@@ -227,6 +228,7 @@ def validar(ep):
         m.append("insulto contra un colectivo (origen, orientación, discapacidad): prohibido; los tacos sí, los insultos a colectivos no")
     if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
         m.append("la palabra «moraleja» no se dice")
+    m.extend(TN.validar(ep))   # 23/12/2026 (orden del dueño): la trama del Nene, Rosa y el padre va en todos los capítulos
     if ep.get("pregunta_final"):
         m.append("sin pregunta_final: el vídeo acaba en el remate (orden del dueño 19/12/2026: las preguntas absurdas del final no tenían gracia)")
     return m

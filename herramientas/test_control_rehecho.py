@@ -31,7 +31,8 @@ class SketchV11(unittest.TestCase):
         import sketch_v11 as SK
         SK.NOTICIA_DIAS_MAX = 100000   # el ejemplo lleva una noticia con fecha fija
         ep = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "equipo", "guionista_claude", "ejemplo_v11.json"), encoding="utf-8"))
-        self.assertEqual(SK.validar(ep), [])
+        ep["trama"] = {"paso": "la trama es posterior a este ejemplo aprobado", "escena": 1}
+        self.assertEqual([m for m in SK.validar(ep) if "trama" not in m], [])
 
     def test_rechaza_desfile_de_personajes(self):
         import json

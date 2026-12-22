@@ -32,3 +32,7 @@ Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador 
 - **Tono de la serie:** sitcom de verdad, humor negro, realista y crítico con moraleja; no humor blanco.
 - **Amigos:** el Ruskis, el Anfeta y el Ojo Pollo (ver `equipo/personajes/amigos_del_nene.md`).
 - **Trato con el padre de Rosa:** se llaman «nene» el uno al otro («¿Qué pasa, nene?»).
+
+## Cambios del 23/12/2026 (orden del dueño)
+- **Se arregla poco a poco por Rosa.** A la larga deja de ser un pintas. Seis niveles según el capítulo, en `equipo/guionista_claude/trama_rosa.json`: ducha (224), camiseta nueva (240), afeitado (260), sin ojeras (285), melena recogida (310) y pelo corto con polo (340). Lo dibuja el motor (`aspecto_nene`) y lo cuenta el guion. Él siempre lo niega.
+- Sustituye a la idea de que sea siempre el más desaliñado. No cambian su forma de hablar, su labia ni que sea el más listo.

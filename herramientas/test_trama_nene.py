@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Trama Nene-Rosa-padre (orden del dueño 23/12/2026)."""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(__file__))
+import trama_nene as T  # noqa: E402
+
+
+def ep(c, hablan, escena, texto=None, **k):
+    esc = [{"h": h, "t": "hola"} for h in hablan] + [{"h": "neo", "t": "dato"}, {"h": "jambo", "t": "¿Sabías que?"}]
+    if texto:
+        esc[escena - 1]["t"] = texto
+    return {"capitulo": c, "escenas": esc, "trama": {"paso": "él le regala una naranja y el padre la aparta", "escena": escena}, **k}
+
+
+class Trama(unittest.TestCase):
+    def test_uno_de_cada_tres_es_de_la_trama(self):
+        self.assertEqual([c for c in range(215, 230) if T.centrado(c)], [220, 223, 226, 229])
+        self.assertEqual([T.protagonista(c) for c in (220, 221, 223, 226, 229)], ["jambo", None, "rosa", "jambo", "padre"])
+
+    def test_capitulos_anteriores_y_rehechos_no_cambian(self):
+        self.assertEqual(T.validar({"capitulo": 219}), [])
+        self.assertEqual(T.validar({"capitulo": 220, "rehecho_de": "x"}), [])
+
+    def test_sin_trama_se_rechaza(self):
+        self.assertTrue(T.validar({"capitulo": 221, "escenas": []}))
+
+    def test_capitulo_de_la_trama(self):
+        bien = ep(220, ["jambo", "rosa", "padre", "jambo", "padre", "jambo"], 1, "Rosa, guapa, te traigo una naranja", protagonista="jambo")
+        self.assertEqual(T.validar(bien), [])
+        self.assertTrue(T.validar(ep(220, ["jambo", "sindy", "jambo"], 1, "Rosa, guapa", protagonista="jambo")))
+
+    def test_guino(self):
+        self.assertEqual(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "El Nene se ha peinado, que viene Rosa")), [])
+        self.assertTrue(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "Hoy hay patatas")))
+
+    def test_el_final_no_llega_sin_orden_del_dueno(self):
+        self.assertEqual([T.fase(c)["nombre"] for c in (220, 300, 340, 5000)], ["tonteo", "Rosa madura", "Rosa se enfrenta a su padre", "Rosa se enfrenta a su padre"])
+
+    def test_aspecto_solo_mejora(self):
+        n = [T.nivel(c) for c in range(200, 400)]
+        self.assertEqual((n[0], n[-1]), (0, 6))
+        self.assertEqual(n, sorted(n))
+        self.assertTrue(all(b - a <= 1 for a, b in zip(n, n[1:])))
+
+
+if __name__ == "__main__":
+    unittest.main()

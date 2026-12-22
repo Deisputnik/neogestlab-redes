@@ -24,6 +24,7 @@ import guionista_gemini as G
 import sketch_v11 as SK
 import protagonista as PR
 import guino_pais as GP
+import trama_nene as TN
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
@@ -174,7 +175,7 @@ Un chiste funciona así: la preparación te hace entender la situación de una m
 - Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 65-120 palabras.
 - DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
 - FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
-- ROLLITO SUTIL NENE-ROSA: si salen los dos, un detalle pequeño (una mirada, un regalo de nada, Rosa dulce cuando el padre no mira) y el padre, celoso, en medio. Sutil: nunca el tema del capítulo.
+- EL NENE Y ROSA SE GUSTAN y el padre lo impide (orden del dueño 23/12/2026): es la trama de fondo de la serie y se nota en cada capítulo.
 - DISCUSIONES (orden del dueño 19/12/2026): cuando discuten, GRITAN: pon "emo": "grita" en esas réplicas (o "enfado" si es rabia contenida). El montaje las hace gritar de verdad. Neo nunca grita.
 - REGISTRO (orden del dueño, vigente desde el 22/11): todos hablan MAL, como en la calle: tacos y vulgarismos naturales (joder, coño, hostia, cojones, me cago en…, puto, chaval), al menos 3 repartidos. Es cambiar palabras finas por las de la calle sin perder la coherencia. Neo es el ÚNICO fino. Prohibidos los insultos contra colectivos (origen, orientación, discapacidad).
 - FINAL (orden del dueño 19/12/2026): 1) "remate": el golpe, lo dice quien tenga la gracia (≤16 palabras), idealmente una INVERSIÓN: la solución del problema se convierte en otro problema igual (la bombilla arreglada = «reforma», otra subida). 2) "moraleja": Neo, fino, con la cifra real de la noticia y la crítica en una frase (≤22 palabras). 3) "absurdo": el Nene cierra con «¿Sabías que…?» de un dato ABSURDO PERO CIERTO contado como un GRAN SECRETO, en susurro (modelo: «¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la piscina del Titanic sigue llena de agua?»). Sin guiño ni coletilla después: el dato solo, y se acaba (≤20 palabras). Ejemplo completo: equipo/guionista_claude/borradores/2026-12-19_prueba_bombilla.json.
@@ -242,8 +243,8 @@ def preparar(n=None, rehacer=None):
         pass
     ej11 = json.load(open(os.path.join(DIR, "ejemplo_v11.json"), encoding="utf-8"))
     ej11["capitulo"] = cap0
-    tabla = "\n".join(f"- capítulo {c}: PROTAGONISTA = {PR.NOMBRE.get(PR.protagonista(c), PR.protagonista(c))} (\"protagonista\": \"{PR.protagonista(c)}\")"
-                      for c in range(cap0, cap0 + n))
+    protas = {c: TN.protagonista(c) or PR.protagonista(c) for c in range(cap0, cap0 + n)}
+    tabla = "\n".join(f"- capítulo {c}: PROTAGONISTA = {PR.NOMBRE.get(p, p)} (\"protagonista\": \"{p}\")" for c, p in protas.items())
     bloque_rehacer = ""
     if cands:
         lista = "\n".join(f"- {c['slug']} ({c['metrica']}): «{c['titulo']}». Premisa: {c['premisa']} Giro: {c['giro']}" for c in cands)
@@ -269,15 +270,16 @@ Aplícalo al elegir situación, gancho y momento del giro. Si choca con el forma
 {bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
 {tabla}
 
+{TN.bloque(cap0, n)}
 ## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste)
 {_leer('reparto.md')}
 
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
-Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
+Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), trama{{paso, escena}} (sección 4b), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
 «h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
-EJEMPLO VÁLIDO:
+EJEMPLO VÁLIDO (escrito antes de la sección 4b: le falta "trama", que en el tuyo es obligatoria):
 {json.dumps(ej11, ensure_ascii=False)}
 
 ## 8. EL EQUIPO Y CÓMO TERMINAR

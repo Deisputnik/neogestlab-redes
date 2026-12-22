@@ -1,0 +1,61 @@
+{
+ "_nota": "Trama Nene-Rosa-padre (orden del dueño 23/12/2026). La leen herramientas/trama_nene.py (guion y validador) y el motor de dibujo (aspecto del Nene). Para ir más deprisa o más despacio, cambiar «desde» (número de capítulo). Sale 1 capítulo nuevo al día.",
+ "desde_capitulo": 220,
+ "cada": 3,
+ "aspecto": [
+  {
+   "nivel": 1,
+   "desde": 224,
+   "cambio": "se ha duchado: ya no lleva mosca ni manchas en la camiseta"
+  },
+  {
+   "nivel": 2,
+   "desde": 240,
+   "cambio": "estrena camiseta, sin rotos y del color que le gusta a Rosa"
+  },
+  {
+   "nivel": 3,
+   "desde": 260,
+   "cambio": "se ha afeitado la barba de varios días y tiene menos ojeras"
+  },
+  {
+   "nivel": 4,
+   "desde": 285,
+   "cambio": "duerme bien: ojos abiertos y sin ojeras"
+  },
+  {
+   "nivel": 5,
+   "desde": 310,
+   "cambio": "se ha recogido la melena"
+  },
+  {
+   "nivel": 6,
+   "desde": 340,
+   "cambio": "pelo corto y peinado y polo con cuello: ya no parece un pintas"
+  }
+ ],
+ "fases": [
+  {
+   "desde": 220,
+   "nombre": "tonteo",
+   "regla": "se gustan y lo niegan; el padre siempre llega a tiempo y Rosa le obedece"
+  },
+  {
+   "desde": 285,
+   "nombre": "Rosa madura",
+   "regla": "Rosa empieza a decidir cosas pequeñas sin pedir permiso (un «no» flojito, una mentira al padre, un rato a solas); el padre aprieta más y se le nota el miedo a quedarse solo"
+  },
+  {
+   "desde": 340,
+   "nombre": "Rosa se enfrenta a su padre",
+   "regla": "Rosa le planta cara de verdad y se va escapando de su control, paso a paso, con idas y venidas; el Nene la apoya sin decidir por ella"
+  },
+  {
+   "desde": null,
+   "nombre": "juntos",
+   "regla": "final de la trama: acaban juntos y el padre lo acepta a su manera"
+  }
+ ],
+ "_final": "Orden del dueño 23/12/2026: el final es que acaben juntos, poco a poco. «desde» de esa fase queda en null hasta que el dueño diga cuándo; mientras tanto no se besan ni se declaran.",
+ "voz": "Más adelante el dueño grabará una voz normal para el Nene, para convertirlo poco a poco en un chico atractivo. Hasta entonces, la voz clonada de siempre. No cambiarla por otra."
+}

@@ -28,6 +28,11 @@ export const CHARACTERS = {
   inspector: { label: "El Inspector (vecino, humano)", kind: "human", pants: "#2e3440", shoes: "#151515", skin: "#e2ad88", shirt: "#7fa7c9", tie: "#7a1f24", hair: "#5a5a5a", bald: true, glasses: true, mustache: true, belly: 1.18 },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
+// Aspecto del Nene (orden del dueño 23/12/2026: se va arreglando poco a poco, por Rosa). 0 = el pintas de siempre … 6 = arreglado.
+// 1 sin mosca ni manchas · 2 camiseta nueva sin roto · 3 afeitado y menos ojeras · 4 ojos abiertos · 5 melena recogida · 6 pelo corto y polo.
+let nivelNene = 0;
+export function configurarAspectoNene(n) { nivelNene = Math.min(6, Math.max(0, Math.round(Number(n) || 0))); }
+const CAMISETA_NENE = { 2: "#3f7f86", 3: "#3f7f86", 4: "#3f7f86", 5: "#2f6f9a", 6: "#f3efe4" };
 // Personajes NUEVOS del Laboratorio de Vídeo (14/12/2026): solo se registran si el spec trae `personajes_extra`; sin él, nada cambia en el flujo.
 // aspecto = {piel, camisa, pelo, pantalon, zapatos, gafas, calvo, mujer, barriga, bigote, corbata}; siempre humanos, con los colores elegidos.
 export function registrarPersonajes(extra) {
@@ -423,10 +428,12 @@ function drawMelenaAtras(ctx, c, u, st) {
 
 function drawHuman(ctx, c, u, st) {
   const { expr, blink, t, lookX } = st;
+  const nene = c.scruffy ? nivelNene : 0;
+  if (nene >= 2) c = { ...c, shirt: CAMISETA_NENE[nene] };
   const b = c.belly || 1;
   const manga = c.suit ? "#3a3e4b" : c.shirt;
   const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit ? manga : c.skin, handFill: c.skin });
-  if (c.scruffy) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
+  if (c.scruffy && nene < 5) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
   brazoHum(-1); // brazo lejano, detrás del torso
   // torso
   ctx.beginPath();
@@ -465,14 +472,23 @@ function drawHuman(ctx, c, u, st) {
     fillStroke(ctx, c.tie, 1.4 * u);
   }
   if (c.scruffy) {
-    // cuello de la camiseta dado de sí
-    ctx.beginPath(); ctx.moveTo(-9 * u, -42 * u); ctx.quadraticCurveTo(0, -30 * u, 9 * u, -42 * u); ctx.closePath();
+    // cuello de la camiseta dado de sí (desde el nivel 2, en su sitio)
+    ctx.beginPath(); ctx.moveTo(-9 * u, -42 * u); ctx.quadraticCurveTo(0, (nene >= 2 ? -36 : -30) * u, 9 * u, -42 * u); ctx.closePath();
     fillStroke(ctx, c.skin, 1.4 * u);
+    if (nene >= 6) {
+      // polo: solapas del cuello y dos botones
+      [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 10 * u, -43 * u); ctx.lineTo(k * 1.2 * u, -35 * u); ctx.lineTo(k * 9 * u, -31 * u); ctx.lineTo(k * 14 * u, -40 * u); ctx.closePath(); fillStroke(ctx, "#2f6f9a", 1.3 * u); });
+      ctx.fillStyle = INK; [-29, -24].forEach((y) => { ctx.beginPath(); ctx.arc(0, y * u, 1.1 * u, 0, Math.PI * 2); ctx.fill(); });
+    }
+  }
+  if (c.scruffy && nene < 1) {
     // manchas
     ctx.fillStyle = "rgba(120,96,40,0.55)";
     [[-10, -22, 5, 3.2], [9, -12, 4, 5], [-3, -8, 3, 2.2]].forEach(([x, y, rx, ry]) => { ctx.beginPath(); ctx.ellipse(x * u, y * u, rx * u, ry * u, 0.4, 0, Math.PI * 2); ctx.fill(); });
     ctx.fillStyle = "rgba(30,30,30,0.35)";
     ctx.beginPath(); ctx.ellipse(12 * u, -27 * u, 3.2 * u, 2.2 * u, -0.3, 0, Math.PI * 2); ctx.fill();
+  }
+  if (c.scruffy && nene < 2) {
     // roto con la piel asomando
     ctx.beginPath(); ctx.moveTo(-15 * u, -14 * u); ctx.lineTo(-11 * u, -17 * u); ctx.lineTo(-9 * u, -13 * u); ctx.lineTo(-12 * u, -9 * u); ctx.lineTo(-16 * u, -11 * u); ctx.closePath();
     fillStroke(ctx, c.skin, 1.1 * u);
@@ -552,16 +568,26 @@ function drawHuman(ctx, c, u, st) {
     // que deja libres cejas y ojos, y dos mechones laterales que enmarcan la cara y caen sobre los hombros. Mismo color de pelo del personaje.
     const sw = st.melenaSway * u;
     ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.3 * u; ctx.lineJoin = "round";
+    if (nene === 5) {
+      // coleta: asoma por un lado de la nuca y se mueve con la cabeza
+      ctx.beginPath(); ctx.moveTo(17 * u, -76 * u); ctx.quadraticCurveTo(34 * u + sw * 0.4, -74 * u, 30 * u + sw, -44 * u); ctx.quadraticCurveTo(24 * u + sw * 0.6, -56 * u, 19 * u, -64 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    }
+    if (nene >= 6) {
+      // pelo corto con raya al lado
+      ctx.beginPath(); ctx.moveTo(-20 * u, -62 * u); ctx.bezierCurveTo(-25 * u, -90 * u, 22 * u, -94 * u, 20.5 * u, -62 * u);
+      ctx.quadraticCurveTo(18 * u, -72 * u, 12 * u, -75 * u); ctx.quadraticCurveTo(0, -72 * u, -10 * u, -77 * u); ctx.quadraticCurveTo(-17 * u, -73 * u, -20 * u, -62 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
+    } else {
     ctx.beginPath(); ctx.moveTo(-21 * u, -58 * u); ctx.bezierCurveTo(-30 * u, -92 * u, 30 * u, -92 * u, 21 * u, -58 * u);
     ctx.lineTo(19 * u, -66 * u); ctx.quadraticCurveTo(10 * u, -78 * u, 0, -76 * u); ctx.quadraticCurveTo(-10 * u, -78 * u, -19 * u, -66 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
-    [-1, 1].forEach((k) => {
+    }
+    if (nene < 5) [-1, 1].forEach((k) => {
       ctx.beginPath(); ctx.moveTo(k * 18 * u, -70 * u); ctx.lineTo(k * 27 * u, -60 * u); ctx.lineTo(k * (31 * u) + sw * 0.5 * 1, -42 * u);
       ctx.lineTo(k * 29 * u + sw, -27 * u); ctx.lineTo(k * 24 * u + sw * 0.8, -36 * u); ctx.lineTo(k * 21.5 * u + sw * 0.4, -48 * u); ctx.lineTo(k * 18.6 * u, -58 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
     });
     ctx.strokeStyle = "rgba(255,255,255,0.24)"; ctx.lineWidth = 1.3 * u; ctx.lineCap = "round";
-    [[-10, -88, -16, -72], [0, -90, -4, -78], [10, -88, 15, -72]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
+    if (nene < 5) [[-10, -88, -16, -72], [0, -90, -4, -78], [10, -88, 15, -72]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
     // párpados caídos: tapan la mitad de arriba del ojo siempre (no cuando se sorprende)
-    if (expr !== "sorprendido") {
+    if (expr !== "sorprendido" && nene < 4) {
       [-1, 1].forEach((s) => {
         ctx.save();
         ctx.beginPath(); ctx.ellipse(s * 8 * u, -64 * u, 5.1 * u, 5.9 * u, 0, 0, Math.PI * 2); ctx.clip();
@@ -570,14 +596,16 @@ function drawHuman(ctx, c, u, st) {
         ctx.restore();
       });
     }
-    // ojeras fijas, marcadas
-    ctx.strokeStyle = "rgba(70,40,95,0.75)"; ctx.lineWidth = 1.7 * u;
+    // ojeras fijas, marcadas (más suaves en el nivel 3; desde el 4 no hay)
+    if (nene < 4) {
+    ctx.strokeStyle = `rgba(70,40,95,${nene === 3 ? 0.35 : 0.75})`; ctx.lineWidth = 1.7 * u;
     [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58.6 * u, 4.6 * u, 0.25, Math.PI - 0.25); ctx.stroke(); });
-    ctx.fillStyle = "rgba(70,40,95,0.22)";
+    ctx.fillStyle = `rgba(70,40,95,${nene === 3 ? 0.08 : 0.22})`;
     [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(s * 8 * u, -56.6 * u, 4.4 * u, 2.2 * u, 0, 0, Math.PI * 2); ctx.fill(); });
+    }
     // barba de varios días
     ctx.fillStyle = "rgba(30,30,30,0.5)";
-    for (let i = 0; i < 26; i++) {
+    if (nene < 3) for (let i = 0; i < 26; i++) {
       const a = Math.PI * (0.08 + 0.84 * ((i * 7) % 26) / 25), r = 12.5 + ((i * 5) % 6);
       ctx.beginPath(); ctx.arc(Math.cos(a) * r * u * 1.05, (-62 + Math.sin(a) * r * 1.12) * u, 0.62 * u, 0, Math.PI * 2); ctx.fill();
     }
@@ -602,7 +630,7 @@ function drawHuman(ctx, c, u, st) {
   if (expr === "cansado") { ctx.strokeStyle = "rgba(90,60,120,0.5)"; ctx.lineWidth = 1.4 * u; [-1, 1].forEach((s) => { ctx.beginPath(); ctx.arc(s * 8 * u, -58 * u, 4 * u, 0.2, Math.PI - 0.2); ctx.stroke(); }); }
   if (c.nuevo) rasgosArriba(ctx, u, c.nuevo, c);
   ctx.restore();
-  if (c.scruffy) {
+  if (c.scruffy && nene < 1) {
     const fx = Math.cos(t * 2.3) * 27 * u + Math.sin(t * 5.1) * 4 * u, fy = -84 * u + Math.sin(t * 3.7) * 9 * u;
     ctx.fillStyle = "rgba(235,235,245,0.75)";
     [-1, 1].forEach((s) => { ctx.beginPath(); ctx.ellipse(fx + s * 1.5 * u, fy - 1.3 * u, 1.6 * u, 0.9 * u, s * 0.6 + Math.sin(t * 40) * 0.3, 0, Math.PI * 2); ctx.fill(); });

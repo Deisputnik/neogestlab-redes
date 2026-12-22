@@ -34,3 +34,8 @@ La frena y la coarta a propósito: la quiere de chacha para él (asistenta para 
 - **Réplicas:** 2 siempre (antes 1 fuera de su capítulo); 3-4 si protagoniza (`tope_replicas_padre`, `herramientas/protagonista.py`).
 - **Compras de «Papazon» y cursos (19/12/2026, dueño):** se pasa el día comprando en Papazon cosas tipo una canoa, una máquina de rayos UVA, una moto y luego otra moto, y tonterías de ese estilo que a los 2 días abandona. También cursos de todo tipo (hipnosis, etc.) que luego no aplica para nada. Es el capricho de su capítulo (`capricho_padre`) y gag de apoyo en otros.
 - **Trato con el Nene (19/12/2026, dueño):** el padre de Rosa y el Nene se llaman «nene» el uno al otro («¿Qué pasa, nene?»), incluso cuando regatean o él lo aparta de Rosa.
+
+## Cambios del 23/12/2026 (orden del dueño)
+- **Critica al Nene delante de Rosa** para que ella no se vaya con él: la pinta, el dinero, los negocios. Cuando el Nene se arregla, le busca otra pega.
+- **Su miedo de verdad:** quedarse solo. ¿Quién se va a ocupar de él? Se le escapa en preguntas prácticas, nunca en un discurso. Es lo que hace que se le entienda y dé ternura.
+- **A la larga** Rosa se enfrenta a él, y al final lo acepta a su manera. Fases en `equipo/guionista_claude/trama_rosa.json`.
