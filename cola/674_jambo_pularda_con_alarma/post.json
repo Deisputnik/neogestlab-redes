@@ -19,7 +19,7 @@
   },
   "musica_atribucion_requerida": true,
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando la pularda de navidad tiene seguro y alarma\nMándaselo a quien siempre firma sin leer.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: cuando alguien ve pingüinos en tu tele. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
   "cuando": "2026-12-23T16:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -48,5 +48,13 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/674_jambo_pularda_con_alarma.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/674_jambo_pularda_con_alarma_corto.mp4"
+  },
+  "_duracion_s": 58.4,
+  "voz_neo": "elevenlabs"
 }
