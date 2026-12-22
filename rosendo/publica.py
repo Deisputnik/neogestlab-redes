@@ -285,6 +285,11 @@ def main(simular):
                 guardar(agenda)
             print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")
         except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
+            if "uploadLimitExceeded" in str(ex):  # tope diario de subidas de YouTube: no se insiste, se reintenta en la siguiente pasada
+                canales[i] = None
+                if e["estado"] == "rehacer":
+                    print(f"::warning::{i} {e['slug']}: YouTube ha llegado al tope de subidas; se queda el vídeo anterior y se reintenta mañana")
+                    continue
             fallos += 1
             canales.setdefault(i, None)
             print(f"::error::{i} {e['slug']}: {ex}")
