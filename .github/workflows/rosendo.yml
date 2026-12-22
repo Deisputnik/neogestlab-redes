@@ -1,7 +1,7 @@
 name: Rosendo · producir y programar
 on:
   schedule:
-    - cron: "23 7 * * *"      # una vez al día; se programa con 8 días de margen, un retraso no importa
+    - cron: "23 7,13,19 * * *"   # tres veces al día: si YouTube corta las subidas por el tope diario, la siguiente pasada retoma lo que quedó (rehacer incluido)
   push:
     branches: [main]
     paths: ["rosendo/agenda.json", "rosendo/publica.py", ".github/workflows/rosendo.yml"]
