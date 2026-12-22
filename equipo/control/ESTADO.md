@@ -1,16 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 17:10 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-22 17:50 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec620_ex0_paquete_vecino_custodia | sin_render | Supervisor | 38.3 | R4 |
-| rec608_gp0_tarifa_luz_precio_amigo | sin_render | Supervisor | 40.3 | R4 |
-| rec639_ex0_devolucion_abrigo_etiqueta_escondida | sin_render | Supervisor | 45.5 | R4 |
-| rec647_gp0_cartas_banco_sin_abrir | sin_render | Supervisor | 47.5 | R4 |
+| rec620_ex0_paquete_vecino_custodia | sin_nota | Calidad | 37.7 | R2 |
+| rec608_gp0_tarifa_luz_precio_amigo | sin_nota | Calidad | 39.7 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T17:10:40Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T13:09:30Z · R10 · lanzar aprendizaje.yml · lanzado
@@ -43,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.28 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.26 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

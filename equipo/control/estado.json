@@ -1,20 +1,10 @@
 {
- "hora_utc": "2026-12-22 17:10 UTC",
+ "hora_utc": "2026-12-22 17:50 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T17:10:40Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 11 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -119,47 +109,29 @@
  "atascos": [
   {
    "pieza": "rec620_ex0_paquete_vecino_custodia",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 38.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 37.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 40.3,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "rec639_ex0_devolucion_abrigo_etiqueta_escondida",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 45.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "rec647_gp0_cartas_banco_sin_abrir",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 47.5,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 39.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 2,
   "por_tipo": {
-   "sin_render": 4
+   "sin_nota": 2
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
