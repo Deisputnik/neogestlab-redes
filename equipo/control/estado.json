@@ -1,10 +1,11 @@
 {
- "hora_utc": "2026-12-22 15:08 UTC",
+ "hora_utc": "2026-12-22 15:19 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 64 min (mínimo 120))"
  ],
  "historial": [
   {
@@ -104,38 +105,17 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "rec636_ex0_ruido_vecino_taller_patio",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 23.5,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec646_gp0_padre_maquina_churros_capricho",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 25.5,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 2,
-  "por_tipo": {
-   "sin_nota": 2
-  },
-  "con_accion_auto": 2,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 8
+  "aprobadas": 10
  },
  "cola": {
   "neo_futuros": 7,
