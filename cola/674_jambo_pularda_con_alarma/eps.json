@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "674_jambo_pularda_con_alarma",
+    "set": "cocina3d",
+    "hora": 22,
+    "moraleja": "El pollo tiene seguro; tu bolsillo, no.",
+    "titulo_fijo": "CUANDO LA PULARDA DE NAVIDAD TIENE SEGURO Y ALARMA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¡Papá, has puesto alarma a la pularda, joder!",
+        "t": "¡Papá, has puesto alarma a la pularda, joder!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "La pularda ha subido un setenta y dos por siento. Es una inversión.",
+        "t": "La pularda ha subido un setenta y dos por siento. Es una inversión.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "corona"
+        },
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Es un pollo gordo, no un diamante, coño!",
+        "t": "¡Es un pollo gordo, no un diamante, coño!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Rosa, a la caja fuerte. No se abre hasta valer el doble.",
+        "t": "Rosa, a la caja fuerte. No se abre hasta valer el doble.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "set": "salon3d",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Vecino, si no se abre, cenáis en mi casa. Pongo el turrón.",
+        "t": "Vecino, si no se abre, cenáis en mi casa. Pongo el turrón.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Vesino, la sena se mira, no se come. Tiene seguro.",
+        "t": "Vesino, la sena se mira, no se come. Tiene seguro.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Es de cartón, papá, joder! ¡La buena me la cené yo el sábado!",
+        "t": "¡Es de cartón, papá, joder! ¡La buena me la cené yo el sábado!",
+        "p": [
+          "rosa",
+          "padre"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "padre",
+        "v": "¿Cartón? Perfecto, no caduca. Rosa, el abrigo: senamos con Felipe.",
+        "t": "¿Cartón? Perfecto, no caduca. Rosa, el abrigo: senamos con Felipe.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "plano": "primerplano",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Dato: alimentos frescos de Navidad, un 8,6 % más, máximo desde 2018; la pularda, un 72 %. Tú, sin seguro.",
+        "t": "Dato: alimentos frescos de Navidad, un 8,6 % más, máximo desde 2018; la pularda, un 72 %. Tú, sin seguro.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Un secreto… ¿Sabías que el frisbee se llama así por una pastelería?",
+        "t": "¡Qué pasa, loco! Un secreto… ¿Sabías que el frisbee se llama así por una pastelería?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "capitulo": 219,
+    "titulo_capitulo": "La pularda con seguro",
+    "sin_casa": true,
+    "noticia_titular": "La OCU detecta una subida del 8,6% en los alimentos frescos navideños: la mayor (ES)"
+  }
+]

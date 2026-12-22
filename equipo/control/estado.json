@@ -1,41 +1,42 @@
 {
- "hora_utc": "2026-12-22 13:12 UTC",
+ "hora_utc": "2026-12-22 13:54 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 62 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-22T08:53:10Z",
+   "hora": "2026-12-22T13:54:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "674_jambo_pularda_con_alarma"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T13:54:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "675_jambo_tele_pingueinos_sindy"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T13:54:28Z",
    "regla": "R2",
    "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "668_promo_todo_un_mundo_voz",
     "669_promo_menos_papeleo"
    ],
    "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T08:53:10Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6 DESCARTADO 2026-12-22_navidad_alquilada_nene.json: palabra que la voz dice mal: «trastero» (equipo/voz_palabras_dificiles.json)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 104 min (mínimo 120))",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-22T08:56:18Z",
    "regla": "R4",
@@ -99,35 +100,44 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T13:54:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "674_jambo_pularda_con_alarma"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T13:54:28Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "675_jambo_tele_pingueinos_sindy"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T13:54:28Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "669_promo_menos_papeleo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "668_promo_todo_un_mundo_voz",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 3,
-   "horas_para_salir": -5.7,
-   "motivo": "renderizada hace 13.9 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "663_sabias_que_pringles_inventor_bote",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -2.7,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  },
-  {
    "pieza": "671_jambo_zona_bajas_emisiones_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 7.3,
+   "horas_para_salir": 6.6,
    "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
    "regla": "ninguna"
   },
@@ -136,30 +146,51 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 22.8,
-   "motivo": "renderizada hace 13.9 h sin calidad.json vigente",
+   "horas_para_salir": 22.1,
+   "motivo": "renderizada hace 14.6 h sin calidad.json vigente",
    "regla": "R2"
+  },
+  {
+   "pieza": "674_jambo_pularda_con_alarma",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 25.6,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "675_jambo_tele_pingueinos_sindy",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 28.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
   "paradas": 4,
   "por_tipo": {
-   "aprobada_vencida": 1,
    "rechazada": 1,
-   "sin_nota": 2
+   "sin_nota": 1,
+   "sin_render": 2
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 8
+  "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 4,
+  "neo_futuros": 6,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "674_jambo_pularda_con_alarma",
+   "675_jambo_tele_pingueinos_sindy"
+  ]
  },
  "expiradas": [
   {
@@ -489,7 +520,7 @@
   "R4:ciclo.yml": "2026-12-22T08:56:18Z",
   "R7:render_episodios.yml": "2026-12-22T01:12:43Z",
   "R8:guionista_gemini.yml": "2026-12-22T11:10:46Z",
-  "R2:calidad_api.yml": "2026-12-22T13:09:30Z",
+  "R2:calidad_api.yml": "2026-12-22T13:54:28Z",
   "R10:aprendizaje.yml": "2026-12-22T13:09:30Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-22T13:10:59Z"

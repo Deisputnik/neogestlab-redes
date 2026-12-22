@@ -36,32 +36,47 @@
       "t": "¡Felipe, joder, alguien ve pingüinos en tu tele todas las noches a las tres!",
       "emo": "grita",
       "p": [
-        "sindy",
-        "felipe",
-        "rosa"
+        "sindy"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Felipe, joder, alguien ve pingüinos en tu tele todas las noches a las tres!",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "felipe",
       "t": "¡Mi contraseña es segurísima!",
       "emo": "sorpresa",
-      "por_que_hace_gracia": "Felipe presume de lo que no tiene."
+      "por_que_hace_gracia": "Felipe presume de lo que no tiene.",
+      "v": "¡Mi contraseña es segurísima!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "t": "Es uno dos tres cuatro. La sabe hasta Neo.",
       "emo": "ironia",
-      "por_que_hace_gracia": "Sindy dice la verdad sin filtro."
+      "por_que_hace_gracia": "Sindy dice la verdad sin filtro.",
+      "v": "Es uno dos tres cuatro. La sabe hasta Neo.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "t": "¡A mí no me mires! ¡Yo solo veo cosas caras, cojones!",
       "emo": "grita",
-      "por_que_hace_gracia": "Rosa pija se defiende antes de que la acusen."
+      "por_que_hace_gracia": "Rosa pija se defiende antes de que la acusen.",
+      "v": "¡A mí no me mires! ¡Yo solo veo cosas caras, cojones!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -69,7 +84,17 @@
       "t": "Eso es alguien que se acuesta con el mando en la mano.",
       "emo": "ironia",
       "risa": true,
-      "por_que_hace_gracia": "Sindy casi lo dice sin decirlo."
+      "por_que_hace_gracia": "Sindy casi lo dice sin decirlo.",
+      "v": "Eso es alguien que se acuesta con el mando en la mano.",
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
     },
     {
       "e": "gag",
@@ -80,18 +105,22 @@
       "risa": true,
       "set": "pasillo3d",
       "p": [
-        "rosa",
-        "felipe",
-        "sindy"
+        "rosa"
       ],
-      "por_que_hace_gracia": "Giro: el ladrón de la tele es el dueño."
+      "por_que_hace_gracia": "Giro: el ladrón de la tele es el dueño.",
+      "v": "¡Felipe, el perfil de los pingüinos se llama «Felipe»!"
     },
     {
       "e": "gag",
       "h": "felipe",
       "t": "¿Yo? ¡Pero si a esa hora duermo, hostia!",
       "emo": "sorpresa",
-      "por_que_hace_gracia": "Felipe niega lo evidente."
+      "por_que_hace_gracia": "Felipe niega lo evidente.",
+      "v": "¿Yo? ¡Pero si a esa hora duermo, hostia!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
@@ -104,14 +133,21 @@
         "felipe"
       ],
       "plano": "primerplano",
-      "por_que_hace_gracia": "Reinterpreta todo: Sindy se callaba porque ella también veía los pingüinos."
+      "por_que_hace_gracia": "Reinterpreta todo: Sindy se callaba porque ella también veía los pingüinos.",
+      "v": "Te lo iba a decir hace siete noches… pero iba por el capítulo cuatro.",
+      "risa": false
     },
     {
       "e": "moraleja",
       "h": "neo",
       "t": "Dato: las operadoras suben sus tarifas entre un 3 % y un 3,2 %. Quien paga la tele se duerme con ella.",
       "emo": "seco",
-      "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica.",
+      "v": "Dato: las operadoras suben sus tarifas entre un 3 % y un 3,2 %. Quien paga la tele se duerme con ella.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
     },
     {
       "e": "absurdo",
@@ -119,11 +155,16 @@
       "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pingüinos papúa piden matrimonio con una piedra?",
       "emo": "susurra",
       "plano": "primerplano",
-      "por_que_hace_gracia": "Verdad tierna contada como gran secreto."
+      "por_que_hace_gracia": "Verdad tierna contada como gran secreto.",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los pingüinos papúa piden matrimonio con una piedra?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "_guion_v9": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-22T13:26:55Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-22T13:26:55Z"
 }

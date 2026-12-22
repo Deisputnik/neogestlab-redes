@@ -1,0 +1,52 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "musica": {
+    "titulo": "Sneaky Snitch",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando la pularda de navidad tiene seguro y alarma\nMándaselo a quien siempre firma sin leer.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: cuando alguien ve pingüinos en tu tele. Sigue @neogestlab para no perdértelo.\n#consumo #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-23T16:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "noticia real: «La OCU detecta una subida del 8,6% en los alimentos frescos navideños: la mayor desde 2018» (Qué!, ES, 2026-12-04) https://www.que.es/2026/12/04/precios-alimentos-navidad-ocu/"
+  ],
+  "_comprobado": "Sketch de humor de ficción a partir de la noticia real «La OCU detecta una subida del 8,6% en los alimentos frescos navideños: la mayor desde 2018» (Qué!, 2026-12-04, https://www.que.es/2026/12/04/precios-alimentos-navidad-ocu/). Cifra real citada: 8,6 %. Personajes y situación inventados.",
+  "comentario_fijado": "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?",
+  "avance_siguiente": "Siguiente: cuando alguien ve pingüinos en tu tele",
+  "youtube": {
+    "titulo": "Cuando la pularda de navidad tiene seguro y 🛒 #Shorts",
+    "descripcion": "Humor negro de ficción: El padre de Rosa guarda una pularda en una caja fuerte con seguro; Rosa revela que es de cartón y que la buena se la cenó ella; él aplaude el cartón y acaba cenando en casa de Felipe. Todo un mundo de apps, hecho para ti: https://neogestlab.com/?src=youtube\nSiguiente: cuando alguien ve pingüinos en tu tele. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "compras",
+      "ahorro"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando la pularda de navidad tiene seguro y alarma\nCompártelo con quien siempre firma sin leer 😂\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.",
+    "comentario": "Todo un mundo de apps, hecho para ti → https://neogestlab.com/?src=facebook"
+  },
+  "capitulo": 219,
+  "titulo_capitulo": "La pularda con seguro",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ]
+}
