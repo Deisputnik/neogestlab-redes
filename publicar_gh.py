@@ -1590,6 +1590,24 @@ def publicar_reel(cfg, video, post):
     return res
 
 
+def historia_de_publicacion(cfg, video=None, carpeta=None):
+    """Norma del dueño (22/12/2026): toda publicación nueva de Instagram sale también en la historia. Nunca lanza."""
+    try:
+        if video:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
+            import facebook
+            cid = _subir_directo(cfg, {"media_type": "STORIES", "upload_type": "resumable"},
+                                 facebook.video_para_historia(video), intentos=2)
+            mid = api(cfg, f"{cfg['ig_user_id']}/media_publish", "POST", creation_id=cid)["id"]
+        else:
+            mid = publicar_historia(cfg, carpeta, {})["media_id"]
+        log(f"historia de Instagram publicada ({mid})")
+        return {"estado": "publicada", "media_id": mid}
+    except Exception as e:
+        log(f"historia de Instagram no publicada (la publicación sí): {str(e)[-160:]}")
+        return {"estado": "error", "error": str(e)[-200:]}
+
+
 def puede_publicar(carpeta):
     """Solo permite publicar con Calidad aprobada y nota mínima, o con aprobación expresa del dueño.
     29/11/2026: una pieza con eps.json (El Jambo) o spec.json nunca se publica sin vídeo real (video_externo, o
@@ -2001,6 +2019,7 @@ def publicar_pendientes(cfg):
             if post.get("tipo") in ("carrusel", "imagen"):
                 res = publicar_carrusel(cfg, carpeta, post)
                 res["publicado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+                res["historia"] = historia_de_publicacion(cfg, carpeta=carpeta)
                 res["facebook"] = publicar_en_facebook(carpeta, post, nombre, "foto")
                 quitar_imagenes(mover(carpeta, PUBLICADOS, res))
                 log(f"{nombre}: publicado {res.get('enlace')}")
@@ -2010,6 +2029,7 @@ def publicar_pendientes(cfg):
             res["publicado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             res["youtube"] = publicar_en_youtube(os.path.join(trabajo, post["asset"]), post, nombre)
             res["facebook"] = publicar_en_facebook(os.path.join(trabajo, post["asset"]), post, nombre, "reel")
+            res["historia"] = historia_de_publicacion(cfg, video=os.path.join(trabajo, post["asset"]))
             mover(carpeta, PUBLICADOS, res)
             # 23/11/2026: si YouTube o Facebook han fallado, el vídeo se queda en la release para que
             # reintentar_redes() lo vuelva a subir en las pasadas siguientes; se borra cuando ya está en las tres.

@@ -21,6 +21,12 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - LinkedIn y Google Business: sin dato.
 - Menos API: Calidad evalúa 4 piezas por pasada como máximo; Comunidad, 10 comentarios.
 
+### Historias: norma para todas las publicaciones (orden del dueño, 22-12-2026)
+- **Toda publicación nueva sale también en la historia (story) de su red**, en todas las cuentas y proyectos.
+- Instagram y Facebook: automático (`historia_de_publicacion` en `publicar_gh.py`; `historia_video` e `historia_foto` en `herramientas/facebook.py`). Máximo 60 s: si el vídeo dura más, la historia lleva los primeros 59 s. Un fallo de la historia no frena la publicación; queda en `resultado.json`.
+- En páginas publicadas a mano: opción «Compartir siempre reels en historia».
+- YouTube no tiene historias. TikTok: Zernio no documenta historias de TikTok; pendiente de vía automática.
+
 ### Reglas de contenido y marca (§0, §5)
 - Solo funciones de `equipo/hechos_verificados.json`; nada de clientes, reseñas, cifras ni precios inventados. Demos con datos ficticios.
 - La promo abre con lo que no hacen las demás (IA, cámara) y sigue ANTES/DESPUÉS.

@@ -22,3 +22,10 @@ Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 - Aprobados por el dueño: nombre «Filosofía en los huesos», foto, portada, textos y plató. Comprobado el 21/12/2026: ningún canal de YouTube con ese nombre en la búsqueda y @filosofiaenloshuesos sin ocupar.
 - Personalidad y voces: `rosendo/personalidad.md`.
 - Voz elegida (21/12/2026): Gemini `Fenrir` (voz 4). 3 Shorts montados en castellano y en inglés, con música original (rosendo/piloto/musica.py). Textos en rosendo/canal/publicacion.md. Canal en castellano montado como @filosofiaenloshuesos y Canal en inglés «Philosophy to the Bone» (@philosophytothebone). Estreno el 21/12/2026. Desde el 22/12/2026, 3 Shorts al día por canal en horas punta (es 13:30, 19:00 y 21:30; en 12:00, 17:00 y 20:00 de la costa este de EE. UU., hora de Madrid 18:00, 23:00 y 02:00); se bajará el ritmo al tener seguidores; manda rosendo/agenda.json.
+
+### Redes de «Filosofía en los huesos» (orden del dueño, 22/12/2026)
+
+- **Facebook:** https://www.facebook.com/profile.php?id=61597613082766 creada el 22/12/2026. Short 1 publicado; 2, 3 y 4 programados el 22/12 (13:30, 19:00 y 21:30) y 6 y 7 el 23/12 (13:30 y 19:00), a la vez que en YouTube. Etiqueta de IA activada. «Compartir siempre reels en historia» activado.
+- **Instagram y TikTok:** @filosofiaenloshuesos sin ocupar el 22/12/2026; cuentas pendientes de crear (contraseña y código los pone el dueño).
+- **Pendiente:** publicar en estas redes desde GitHub; de momento `rosendo/publica.py` solo sube a YouTube.
+- Toda publicación nueva sale también en la historia de su red (categoría 7).

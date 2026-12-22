@@ -14,6 +14,7 @@ Desde publicar_gh.py se llama tras publicar en Instagram; si falla, Instagram no
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.parse
@@ -161,6 +162,44 @@ def sin_permiso_comentar(exc):
     return "pages_manage_engagement" in t or "(#200)" in t
 
 
+MAX_HISTORIA = 59   # segundos: las historias de Instagram y Facebook admiten 60 como máximo
+
+
+def video_para_historia(video):
+    """El mismo vídeo si cabe en una historia; si dura más, una copia recortada (sin recodificar) a MAX_HISTORIA."""
+    d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
+                       capture_output=True, text=True, check=True).stdout.strip()
+    if float(d) <= MAX_HISTORIA + 0.9:
+        return video
+    corto = os.path.splitext(video)[0] + "_historia.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-t", str(MAX_HISTORIA), "-c", "copy",
+                    "-movflags", "+faststart", corto], check=True)
+    return corto
+
+
+def historia_video(video):
+    """Norma del dueño (22/12/2026): toda publicación nueva sale también en la historia. Nunca rompe la publicación."""
+    try:
+        medio = video_para_historia(video)
+        ini = graph(f"{PAGINA}/video_stories", "POST", upload_phase="start")
+        with open(medio, "rb") as f:
+            _peticion(ini["upload_url"], f.read(), {"Authorization": f"OAuth {_token()}", "offset": "0",
+                      "file_size": str(os.path.getsize(medio)), "Content-Type": "application/octet-stream"}, "POST", timeout=900)
+        d = graph(f"{PAGINA}/video_stories", "POST", upload_phase="finish", video_id=ini["video_id"])
+        return {"estado": "publicada", "id": d.get("post_id") or ini["video_id"]}
+    except Exception as e:
+        return {"estado": "error", "error": _limpio(e)[-200:]}
+
+
+def historia_foto(imagen):
+    """Historia con la primera imagen de una foto o carrusel. Nunca rompe la publicación."""
+    try:
+        d = graph(f"{PAGINA}/photo_stories", "POST", photo_id=_subir_foto(imagen, published="false")["id"])
+        return {"estado": "publicada", "id": d.get("post_id")}
+    except Exception as e:
+        return {"estado": "error", "error": _limpio(e)[-200:]}
+
+
 def publicar_reel(video, post):
     """Reel en la página (API de 3 fases: start → subida binaria → finish)."""
     if not credenciales_listas():
@@ -174,7 +213,7 @@ def publicar_reel(video, post):
     graph(f"{PAGINA}/video_reels", "POST", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
           description=texto_facebook(post), title=(post.get("texto", "").split("\n", 1)[0])[:100])
     return {"estado": "publicado", "video_id": vid, "enlace": f"https://www.facebook.com/reel/{vid}",
-            "comentario": comentar_primero(vid, post)}
+            "comentario": comentar_primero(vid, post), "historia": historia_video(video)}
 
 
 def _subir_foto(ruta, **extra):
@@ -202,12 +241,12 @@ def publicar_foto(carpeta, post):
         d = _subir_foto(imgs[0], caption=texto, published="true")
         pid = d.get("post_id") or d.get("id")
         return {"estado": "publicado", "post_id": pid, "enlace": f"https://www.facebook.com/{pid}",
-                "comentario": comentar_primero(pid, post)}
+                "comentario": comentar_primero(pid, post), "historia": historia_foto(imgs[0])}
     ids = [_subir_foto(i, published="false", temporary="true")["id"] for i in imgs]
     d = graph(f"{PAGINA}/feed", "POST", message=texto,
               attached_media=json.dumps([{"media_fbid": i} for i in ids]))
     return {"estado": "publicado", "post_id": d["id"], "enlace": f"https://www.facebook.com/{d['id']}",
-            "comentario": comentar_primero(d["id"], post)}
+            "comentario": comentar_primero(d["id"], post), "historia": historia_foto(imgs[0])}
 
 
 publicar_carrusel = publicar_foto
