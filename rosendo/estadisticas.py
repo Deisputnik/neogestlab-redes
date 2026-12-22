@@ -32,6 +32,7 @@ def main():
         ch = get(tok, "channels?part=snippet,statistics&mine=true")["items"][0]
         st = ch["statistics"]
         ids = [e["video_id"] for e in agenda["episodios"] if e["idioma"] == idioma and e.get("video_id")]
+        montaje = {e["video_id"]: e.get("montaje", "v2") for e in agenda["episodios"] if e.get("video_id")}   # sin campo = montaje anterior
         vids = []
         for i in range(0, len(ids), 50):
             lote = get(tok, f"videos?part=snippet,statistics,status&id={','.join(ids[i:i+50])}")["items"]
@@ -45,14 +46,14 @@ def main():
             "publicados": [{"id": v["id"], "titulo": v["snippet"]["title"],
                             "visitas": int(v["statistics"].get("viewCount", 0)),
                             "me_gusta": int(v["statistics"].get("likeCount", 0)),
-                            "comentarios": int(v["statistics"].get("commentCount", 0))} for v in publicados],
+                            "comentarios": int(v["statistics"].get("commentCount", 0)), "montaje": montaje.get(v["id"], "v2")} for v in publicados],
             "programados": sum(1 for v in vids if v["status"].get("publishAt")),
         }
         c = salida["canales"][idioma]
         print(f"{idioma} {c['canal']}: {c['suscriptores']} suscriptores · {c['visitas_totales']} visitas · "
               f"{len(publicados)} publicados · {c['programados']} programados")
         for v in c["publicados"]:
-            print(f"   {v['id']}  {v['visitas']} visitas · {v['me_gusta']} me gusta · {v['titulo'][:60]}")
+            print(f"   {v['id']}  {v['visitas']} visitas · {v['me_gusta']} me gusta · {v['montaje']} · {v['titulo'][:50]}")
     json.dump(salida, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

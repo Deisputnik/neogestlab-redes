@@ -26,13 +26,16 @@ words = [{"f": f, "w": w, "a": t[k][0], "b": t[k][1]} for k, (f, w) in enumerate
 fr = [(min(x["a"] for x in words if x["f"] == i), max(x["b"] for x in words if x["f"] == i)) for i in range(len(G["frases"]))]
 # ---------- imágenes (se cargan solo los planos que se usan) ----------
 import random, hashlib, re
+VERSION = "v3"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
+def suave(im):   # quita el ruido del render (Cycles) conservando los contornos: el dibujo queda limpio y sin temblor entre poses
+    return cv2.fastNlMeansDenoisingColored(im, None, 3, 3, 5, 15)
 def carga(cam):
-    base = cv2.imread(f"{R}/poses/{cam}_base.jpg"); h, w = base.shape[:2]
+    base = suave(cv2.imread(f"{R}/poses/{cam}_base.jpg")); h, w = base.shape[:2]
     x0, x1, y0, y1 = json.load(open(f"{R}/poses/{cam}.json"))
     out = {}; roi = None
     for n in sorted(os.listdir(R+"/poses")):
         if re.fullmatch(re.escape(cam) + r"_\d\d\.jpg", n):
-            c = cv2.imread(R+"/poses/"+n); ch, cw = c.shape[:2]
+            c = suave(cv2.imread(R+"/poses/"+n)); ch, cw = c.shape[:2]
             x = int(x0*w); y = max(h - int(y0*h) - ch, 0); cw = min(cw, w-x); ch = min(ch, h-y); c = c[:ch, :cw]
             m = np.ones((ch, cw), np.float32); F = 18
             ramp = np.linspace(0, 1, F, dtype=np.float32)
@@ -112,15 +115,15 @@ ini_pal = [[x_["a"] for x_ in words if x_["f"] == i] for i in range(len(fr))]
 for i in range(len(fr)):
     s0 = fr[i][0] if i else 0.0; s1 = fr[i+1][0] if i+1 < len(fr) else DUR
     if i: cortes.append(max(s0-0.12, 0))
-    partes = max(1, round((s1-s0)/2.7))
+    partes = max(1, round((s1-s0)/2.0))
     for p in range(1, partes):
         obj = s0 + (s1-s0)*p/partes
-        c = [t_ for t_ in ini_pal[i][1:] if t_ < s1-1.0]
+        c = [t_ for t_ in ini_pal[i][1:] if t_ < s1-0.8]
         if c: cortes.append(min(c, key=lambda t_: abs(t_-obj)) - 0.08)
 cortes = sorted(set(round(c_, 3) for c_ in cortes))
 lim = [0.0]
 for c_ in cortes[1:]:
-    if c_-lim[-1] >= 1.3 and DUR-c_ >= 1.3: lim.append(c_)
+    if c_-lim[-1] >= 1.05 and DUR-c_ >= 1.05: lim.append(c_)
 cortes = lim + [DUR]
 RNG = random.Random(SLUG)
 SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_plano", "picado", "medio", "lateral", "ojos", "contrapicado", "medio", "lateral_der", "general", "primer_plano", "picado"] if c in DISPONIBLES] or ["medio"]
@@ -134,8 +137,15 @@ for k in range(len(cortes)-1):
             if cam in ("ojos", "general") and dur > 2.3: continue
             if cam != PLANOS[-1]: break
     PLANOS.append(cam)
-    MOV.append("in" if k == 0 else RNG.choice(["in", "out", "pan", "in"]))
-print("planos:", [(PLANOS[k], MOV[k], round(cortes[k], 1)) for k in range(len(PLANOS))], flush=True)
+    MOV.append("in" if k == 0 else RNG.choice(["in", "out", "pan", "empuje", "diag", "giro", "orbita", "empuje"]))
+# transición en cada corte: fundido (lo normal), barrido de cámara, golpe de impacto o destello; nunca dos iguales seguidas salvo el fundido
+DURTR = {"fundido": 0.34, "barrido": 0.30, "golpe": 0.07, "destello": 0.30}
+TR = [("fundido", 0.0)]
+for k in range(1, len(PLANOS)):
+    t_ = RNG.choices(["fundido", "barrido", "golpe", "destello"], [40, 25, 20, 15])[0]
+    if t_ != "fundido" and TR[-1][0] == t_: t_ = "fundido"
+    TR.append((t_, DURTR[t_]))
+print("planos:", [(PLANOS[k], MOV[k], TR[k][0], round(cortes[k], 1)) for k in range(len(PLANOS))], flush=True)
 # ---------- textos ----------
 def font(s, w=800):
     f = ImageFont.truetype(R+"/piloto/Playfair.ttf", s); f.set_variation_by_axes([w]); return f
@@ -185,32 +195,75 @@ GANCHO = capa([linea(t) for t in G["gancho"]], 105, 88)
 FUENTES = {int(i): capa([[(t, CREMA)]], 170, 40, caja=True) for i, t in G.get("rotulos", {}).items()}
 F = G.get("fin", ["Filosofía", "en los huesos"])
 FIN = capa([[(F[0], CREMA)], [(F[1], ORO)]], 140, 104)
-TRANS = 0.32; SUBY = 1550
+SUBY = 1550
 fase = lambda p: p*p*(3-2*p)
-def plano(k, s, n, extra=0.0):
-    """Fotograma del plano k en el instante s; extra: zoom añadido durante el fundido."""
+BLANCO = np.full((H, W, 3), 255, np.uint8); CALIDO = np.full((H, W, 3), (235, 248, 255), np.uint8)
+def capa_completa(c):
+    pre, inv, y0, y1 = c; P = np.zeros((H, W, 3), np.uint8); I = np.full((H, W, 3), 255, np.uint8)
+    P[y0:y1] = pre; I[y0:y1] = inv; return P, I, (y0+y1)/2
+GP, GI, GCY = capa_completa(GANCHO)
+def pega_gancho(img, s):
+    """El titular entra de golpe (grande y asentándose en 0,22 s) y se queda fijo en pantalla."""
+    u = s/0.22
+    if u >= 1: pega(img, GANCHO); return
+    M = cv2.getRotationMatrix2D((W/2, GCY), 0, 1+0.45*(1-u)**2)
+    P = cv2.warpAffine(GP, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0))
+    I = cv2.warpAffine(GI, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(255, 255, 255))
+    img[:] = cv2.add(cv2.multiply(img, I, scale=1/255), P)
+def impacto(k, s):
+    """Fuerza 0..1 del golpe de cámara: el segundo 0 del vídeo y los cortes de tipo «golpe»."""
+    if k == 0: return max(0.0, 1-s/0.32)**2
+    if TR[k][0] == "golpe": return max(0.0, 1-(s-(cortes[k]-TR[k][1]/2))/0.30)**2
+    return 0.0
+def movimiento(k, s, extra, ox):
+    """Matriz de la cámara del plano k en el instante s."""
     cam = PLANOS[k]; p = min(max((s-cortes[k])/(cortes[k+1]-cortes[k]), 0), 1); e = 0.5*p + 0.5*fase(p)
-    img = pose(cam, balanceo(s, n), BOCA[min(n, N-1)])
-    mov = MOV[k]; dx = 0.0
-    if mov == "in": z = 1.0 + 0.07*e
-    elif mov == "out": z = 1.07 - 0.07*e
-    else: z = 1.045; dx = (-22 + 44*e)*(1 if k % 2 else -1)
-    if k == 0: z += 0.10*max(0, 1-s/0.35)
-    z *= 1 + extra
+    mov = MOV[k]; sg = 1 if k % 2 else -1; dx = dy = ang = 0.0
+    if mov == "in": z = 1.0 + 0.09*e
+    elif mov == "out": z = 1.09 - 0.09*e
+    elif mov == "pan": z = 1.075; dx = sg*(-34 + 68*e)
+    elif mov == "empuje": z = 1.0 + 0.15*(1-(1-p)**3)           # se lanza hacia la cara y frena
+    elif mov == "diag": z = 1.07; dx = sg*(-30 + 60*e); dy = -22 + 44*e
+    elif mov == "giro": z = 1.09 - 0.04*e; ang = sg*(-1.5 + 3.0*e)
+    else: z = 1.07 + 0.02*e; dx = -sg*30*math.cos(math.pi*p); dy = 14*math.sin(math.pi*p)   # órbita
+    u = impacto(k, s)
+    if k == 0: z += 0.20*(1-min(s/0.85, 1))**2.2               # gancho: arranca encima de la cara y se abre
+    z *= 1 + extra + 0.11*u*(0 if k == 0 else 1)
     cx, cy = cara(cam)
-    ang = 0.25*math.sin(2*math.pi*s/4.9+FASE[3])
+    ang += 0.25*math.sin(2*math.pi*s/4.9+FASE[3]) + 2.0*u*math.sin(2*math.pi*17*s)
     M = cv2.getRotationMatrix2D((cx, cy), ang, z)
-    M[0, 2] += dx + 5*math.sin(2*math.pi*s/3.1+FASE[4]) + 3*math.sin(2*math.pi*s/1.3+FASE[5])
-    M[1, 2] += 4*math.sin(2*math.pi*s/2.7+FASE[2])
-    return cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    M[0, 2] += ox + dx + 5*math.sin(2*math.pi*s/3.1+FASE[4]) + 3*math.sin(2*math.pi*s/1.3+FASE[5]) + 16*u*math.sin(2*math.pi*23*s)
+    M[1, 2] += dy + 4*math.sin(2*math.pi*s/2.7+FASE[2]) + 12*u*math.sin(2*math.pi*31*s+1)
+    return M
+def plano(k, s, n, extra=0.0, ox=0.0, desenfoque=False):
+    """Fotograma del plano k en el instante s. desenfoque: estela de movimiento (3 muestras) en lo rápido."""
+    img = pose(PLANOS[k], balanceo(s, n), BOCA[min(n, N-1)])
+    dts = (-0.008, 0.0, 0.008) if (desenfoque or impacto(k, s) > 0.05) else (0.0,)
+    acum = None
+    for j, dt in enumerate(dts):
+        f = cv2.warpAffine(img, movimiento(k, s+dt, extra, ox), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        acum = f if acum is None else cv2.addWeighted(acum, j/(j+1), f, 1/(j+1), 0)
+    return acum
 def cuadro(n):
     s = n/FPS
-    k = max(i for i in range(len(PLANOS)) if i == 0 or s >= cortes[i]-TRANS/2)
-    if k > 0 and s < cortes[k]+TRANS/2:  # fundido con zoom que sigue: el plano que sale se acerca, el que entra se asienta
-        w = fase((s-(cortes[k]-TRANS/2))/TRANS)
-        out = cv2.addWeighted(plano(k-1, s, n, 0.035*w), 1-w, plano(k, s, n, 0.035*(1-w)), w, 0)
+    k = max(i for i in range(len(PLANOS)) if i == 0 or s >= cortes[i]-TR[i][1]/2)
+    if k > 0 and s < cortes[k]+TR[k][1]/2:   # el plano que sale y el que entra se funden con un movimiento propio de cada tipo
+        tipo, d = TR[k]; w = fase((s-(cortes[k]-d/2))/d); eo, ei, oo, oi = 0.035*w, 0.035*(1-w), 0.0, 0.0
+        if tipo == "barrido": eo, ei, oo, oi = 0.05*w, 0.05*(1-w), -260*w, 260*(1-w)
+        elif tipo == "golpe": eo, ei = 0.03*w, 0.0
+        rap = tipo in ("barrido", "golpe")
+        out = cv2.addWeighted(plano(k-1, s, n, eo, oo, rap), 1-w, plano(k, s, n, ei, oi, rap), w, 0)
+        if tipo == "barrido":
+            kx = int(1 + 90*math.sin(math.pi*w)) | 1
+            if kx > 1: out = cv2.blur(out, (kx, 1))
+        elif tipo == "destello":
+            a = 0.62*math.sin(math.pi*w)**2; out = cv2.addWeighted(out, 1-a, CALIDO, a, 0)
     else: out = plano(k, s, n)
-    if s < fr[0][1]: pega(out, GANCHO)
+    if s < 1.0:   # gancho del segundo 0: color con más chispa que se asienta, y un destello en los primeros fotogramas
+        f = 1-s; out = cv2.convertScaleAbs(out, alpha=1+0.16*f, beta=-10*f)
+        a = 0.7*max(0.0, 1-s/0.15)
+        if a > 0: out = cv2.addWeighted(out, 1-a, BLANCO, a, 0)
+    if s < fr[0][1]: pega_gancho(out, s)
     for i, c in FUENTES.items():
         if fr[i][0] <= s <= fr[i][1]+0.3: pega(out, c)
     if s > V["segundos"]-0.1: pega(out, FIN)
@@ -224,9 +277,14 @@ def cuadro(n):
 if len(sys.argv) > 1:
     hoja = [cv2.resize(cuadro(int(float(x)*FPS)), (360, 640)) for x in sys.argv[2:]]
     cv2.imwrite("hoja.jpg", np.hstack(hoja)); sys.exit()
-import musica; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav")
-MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[v][m]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=48000[a]"
-ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO, "-i", f"/tmp/{SLUG}_musica.wav",
+import musica, sfx; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav")
+# efectos de sonido: impacto en el segundo 0 y uno en cada corte, colocado para que su punto fuerte caiga sobre el corte
+AVANCE = {"fundido": 0.10, "barrido": 0.22, "golpe": 0.07, "destello": 0.05}
+EV = [(0.0, "gancho", 1.0)] + [(cortes[k]-AVANCE[TR[k][0]], TR[k][0], 1.0) for k in range(1, len(PLANOS))]
+sfx.guarda(sfx.pista(EV, DUR), f"/tmp/{SLUG}_sfx.wav")
+print("montaje", VERSION, "· efectos:", [(round(t_, 2), n_) for t_, n_, _ in EV], flush=True)
+MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[3:a]aresample=48000[fx];[v][m][fx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=48000[a]"
+ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO, "-i", f"/tmp/{SLUG}_musica.wav", "-i", f"/tmp/{SLUG}_sfx.wav",
     "-filter_complex", MEZCLA, "-map", "0:v", "-map", "[a]", "-t", f"{N/FPS:.3f}", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
 for n in range(N): ff.stdin.write(cuadro(n).tobytes())
 ff.stdin.close()

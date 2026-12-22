@@ -26,6 +26,7 @@ ZONA = ZoneInfo("Europe/Madrid")
 # 3 al día por canal en horas punta (orden del dueño, 22/12/2026; se bajará al tener seguidores).
 # es: 13:30, 19:00 y 21:30 en España. en: 12:00, 17:00 y 20:00 de la costa este de EE. UU. (hora de Madrid).
 HORAS = {"es": ((13, 30), (19, 0), (21, 30)), "en": ((2, 0), (18, 0), (23, 0))}
+MONTAJE = "v3"           # versión del montaje (planos en movimiento, transiciones con efecto, gancho del segundo 0); se guarda para comparar métricas
 ANTELACION = 3            # días: lo que se deja programado por adelantado
 
 
@@ -276,13 +277,13 @@ def main(simular):
                 if vid in viejos:
                     raise RuntimeError("la versión nueva coincide con una anterior: no se retira nada")
                 # Primero se guarda la versión nueva; solo después se retiran las anteriores (si la subida falla, no se toca nada).
-                e.update(estado="programado", video_id=vid, anteriores=viejos)
+                e.update(estado="programado", video_id=vid, anteriores=viejos, montaje=MONTAJE)
                 guardar(agenda)
                 for v in viejos:
                     retirar(tok, v)
             else:
                 vid = previos.get(e["titulo"]) or subir(tok, producir(e["slug"]), e)
-                e.update(estado="programado", video_id=vid)
+                e.update(estado="programado", video_id=vid, montaje=MONTAJE)
                 guardar(agenda)
             print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")
         except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
