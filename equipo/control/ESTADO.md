@@ -1,12 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 02:08 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-22 02:09 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 5.4 | R7 |
-| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 9.9 | R2 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 33.9 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 5.3 | R7 |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 9.8 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 33.8 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
