@@ -21,7 +21,7 @@
   "motor": "estudio-actions",
   "motor_voz": "voz_disenada",
   "texto": "Cuando el portal se convierte en zona de bajas emisiones\nMándaselo al vecino que ya sabes.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vecinos #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Life of Riley\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
-  "cuando": "2026-12-22T08:30:00+01:00",
+  "cuando": "2026-12-22T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
   "_fuentes": [
     "noticia real: «Entra en vigor este jueves: España modifica la normativa de las ZBE y obliga a los ayuntamientos a demostrar que sancionan a los conductores» (Artículo 14, ES, 2026-11-24) https://www.articulo14.es/economia/entra-en-vigor-este-jueves-espana-modifica-la-normativa-de-las-zbe-y-obliga-a-los-ayuntamientos-a-demostrar-que-sancionan-a-los-conductores-20261124.html"
@@ -48,5 +48,12 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
-  ]
+  ],
+  "_cuando_original": "2026-12-22T08:30:00+01:00",
+  "_reprogramado": {
+    "veces": 1,
+    "ultima": "2026-12-22T06:10:43Z",
+    "de": "2026-12-22T08:30:00+01:00",
+    "motivo": "sin vídeo: sale en 1.3 h"
+  }
 }

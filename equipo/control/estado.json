@@ -1,25 +1,19 @@
 {
- "hora_utc": "2026-12-22 02:10 UTC",
+ "hora_utc": "2026-12-22 06:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-21T21:11:26Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
+   "hora": "2026-12-22T06:10:43Z",
+   "regla": "R12",
+   "accion": "reprogramar 671_jambo_zona_bajas_emisiones_portal",
    "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "671_jambo_zona_bajas_emisiones_portal"
    ],
-   "resultado": "lanzado"
+   "resultado": "movida: 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h"
   },
   {
-   "hora": "2026-12-21T22:13:38Z",
+   "hora": "2026-12-22T06:10:43Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -28,14 +22,21 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-21T23:14:58Z",
+   "hora": "2026-12-22T06:10:43Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-22T00:29:04Z",
    "regla": "R2",
@@ -102,36 +103,63 @@
     "671_jambo_zona_bajas_emisiones_portal"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T06:10:43Z",
+   "regla": "R12",
+   "accion": "reprogramar 671_jambo_zona_bajas_emisiones_portal",
+   "piezas": [
+    "671_jambo_zona_bajas_emisiones_portal"
+   ],
+   "resultado": "movida: 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h"
+  },
+  {
+   "hora": "2026-12-22T06:10:43Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T06:10:43Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "671_jambo_zona_bajas_emisiones_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 5.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "668_promo_todo_un_mundo_voz",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 9.8,
-   "motivo": "renderizada hace 2.9 h sin calidad.json vigente",
+   "horas_para_salir": 5.8,
+   "motivo": "renderizada hace 6.9 h sin calidad.json vigente",
    "regla": "R2"
+  },
+  {
+   "pieza": "671_jambo_zona_bajas_emisiones_portal",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 14.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "669_promo_menos_papeleo",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 33.8,
-   "motivo": "renderizada hace 2.9 h sin calidad.json vigente",
+   "horas_para_salir": 29.8,
+   "motivo": "renderizada hace 6.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -279,13 +307,6 @@
  "reprogramadas": [
   {
    "hora": "2026-12-01T15:53:50Z",
-   "pieza": "554_jambo_grupo_whatsapp_vecinos",
-   "de": "2026-12-01T19:40:00+01:00",
-   "a": "2026-12-02T12:40:00+01:00",
-   "motivo": "capacidad de voz: no cabe a su hora con la cuota real de las claves"
-  },
-  {
-   "hora": "2026-12-01T15:53:50Z",
    "pieza": "546_jambo_devolucion_paquete_ropa",
    "de": "2026-12-01T21:30:00+01:00",
    "a": "2026-12-03T21:30:00+01:00",
@@ -416,6 +437,13 @@
    "de": "2026-12-10T14:30:00+01:00",
    "a": "2026-12-17T16:30:00+01:00",
    "motivo": "sin vídeo: su hora pasó hace 2.1 h"
+  },
+  {
+   "hora": "2026-12-22T06:10:43Z",
+   "pieza": "671_jambo_zona_bajas_emisiones_portal",
+   "de": "2026-12-22T08:30:00+01:00",
+   "a": "2026-12-22T21:30:00+01:00",
+   "motivo": "sin vídeo: sale en 1.3 h"
   }
  ],
  "capacidad_voz": {
@@ -481,10 +509,10 @@
   "R1:render_piezas.yml": "2026-12-21T08:52:04Z",
   "R4:ciclo.yml": "2026-12-22T00:56:49Z",
   "R7:render_episodios.yml": "2026-12-22T01:12:43Z",
-  "R8:guionista_gemini.yml": "2026-12-22T00:29:04Z",
+  "R8:guionista_gemini.yml": "2026-12-22T06:10:43Z",
   "R2:calidad_api.yml": "2026-12-22T00:29:04Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-22T01:18:10Z"
+  "R13:render_rehechos.yml": "2026-12-22T06:10:43Z"
  }
 }
