@@ -1,0 +1,37 @@
+name: Guionista · El Jambo vía API de Anthropic (desde el 01/01/2027)
+
+# Orden del dueño 22/12/2026: «el 1 de enero usamos la API que se renueva». Releva a la tarea programada de Claude, que se apaga ese día.
+# Lo lanza reloj.yml a las 08:37 (3 guiones) y a las 14:37 (2). Antes de esa fecha el script termina sin gastar nada.
+on:
+  workflow_dispatch:
+
+permissions: { contents: write }
+
+concurrency: { group: guionista-claude-api, cancel-in-progress: false }
+
+jobs:
+  guionista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet anthropic
+      - name: Escribir, validar y pasar el crítico
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 herramientas/guionista_claude_api.py
+      - name: Guardar y subir
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add equipo/
+          git diff --cached --quiet && { echo "Sin guiones nuevos"; exit 0; }
+          git commit -m "Guionista API: sketches nuevos"
+          for i in 1 2 3 4 5; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase --autostash origin main; sleep $((i * 3))
+          done
+          exit 1

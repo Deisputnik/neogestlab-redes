@@ -6,6 +6,8 @@ Nada de «solicita» ni «pide tu prueba gratuita» en vídeos, textos, comentar
 
 **5 capítulos de El Jambo al día en todas las redes hasta que el dueño diga lo contrario** (08:30, 16:30, 19:40, 21:30 y 23:10), más «¿Sabías que?» (11:30) y promo (13:40); los rehechos siguen aparte. Sustituye a los 3 capítulos al día. Topes: 8 al día en Facebook y en YouTube. El guionista escribe 3 por la mañana y 2 por la tarde.
 
+**Desde el 01/01/2027 se usa la API de Anthropic, que se renueva ese día.** El guionista pasa solo de la tarea programada de Claude a `guionista_claude_api.yml` (08:37 y 14:37; mismo encargo, validador y crítico) y Calidad vuelve a Anthropic, con Gemini de respaldo si falla (`calidad_respaldo.json` → `forzar_hasta`).
+
 ## 0. Principios
 1. **Todo vive en GitHub Actions.** El PC del dueño puede estar apagado. Claude (sesiones, tareas programadas, Claude Code) no hace vídeos ni opera la cola.
 2. **Nada de Base44 en producción.** El render va en Actions con HyperFrames y un motor propio del repo. Base44 solo aloja el enlace de prueba gratuita (§5).

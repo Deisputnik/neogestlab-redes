@@ -55,11 +55,14 @@ PAUSA_S = float(os.environ.get("CALIDAD_GEMINI_PAUSA_S", "4"))
 
 
 # ---------------------------------------------------------------------------------------------------- interruptor y activación
-def leer_modo(ruta=None):
-    """«auto» (defecto, también si el fichero falta o está mal), «off» o «forzar»."""
+def leer_modo(ruta=None, hoy=None):
+    """«auto» (defecto, también si el fichero falta o está mal), «off» o «forzar». «forzar_hasta» (AAAA-MM-DD): desde ese día «forzar» pasa a «auto»."""
     try:
         with open(ruta or RUTA_MODO, encoding="utf-8") as f:
-            m = str((json.load(f) or {}).get("modo", "auto")).strip().lower()
+            d = json.load(f) or {}
+        m = str(d.get("modo", "auto")).strip().lower()
+        if m == "forzar" and d.get("forzar_hasta") and str(hoy or datetime.date.today()) >= d["forzar_hasta"]:
+            m = "auto"
     except Exception:
         return "auto"
     return m if m in ("auto", "off", "forzar") else "auto"
