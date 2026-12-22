@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 13:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-22 13:12 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,7 +10,7 @@
 | 669_promo_menos_papeleo | sin_nota | Calidad | 22.8 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T13:10:59Z · R13 · lanzar render_rehechos.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T08:53:10Z · R2 · lanzar calidad_api.yml · lanzado
