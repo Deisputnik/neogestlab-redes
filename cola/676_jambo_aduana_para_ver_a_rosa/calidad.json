@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
@@ -27,5 +27,9 @@
   "render": "2026-12-22T23:44:50+00:00",
   "respaldo": {
     "modelo": "gemini-3.7-flash"
-  }
+  },
+  "aprobado_anterior": true,
+  "nota_anterior": 95,
+  "caducado": "2026-12-22T23:52:53+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-22T23:52:53+00:00"
 }
