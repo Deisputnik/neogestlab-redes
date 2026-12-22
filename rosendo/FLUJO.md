@@ -24,3 +24,8 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 - Se produce y programa con 3 días de antelación (`ANTELACION`). Subir cuesta 1 unidad de cuota de YouTube (límite propio de 100 al día): 6 al día caben de sobra.
 - Los guiones los repone la tarea programada «Rosendo · guiones» hasta cubrir 7 días (21 por idioma).
 - Al tener seguidores, bajar el ritmo: quitar horas de `HORAS`.
+
+## Planos y movimiento suave (22/12/2026)
+- 8 planos: primer_plano, medio, lateral, lateral_der, contrapicado, picado, ojos, general (cámaras en `3d/estancia.blend`; las 4 nuevas las añade `3d/camaras_extra.py`).
+- Poses de un plano nuevo: workflow «Rosendo · renderizar poses de un plano» (`poses.yml`, dispara a mano con `camaras` separadas por comas; en paralelo, ~10 min) o `python rosendo/piloto/poses.py <camara>` en local (~17 min). Se bajan los artefactos a `rosendo/poses/`.
+- `monta.py`: boca y cabeza continuas (interpolación por flujo óptico entre poses, sin dobles contornos), balanceo suave de cabeza que depende de la energía de la voz, cortes cada ~2,7 s con fundido de 0,32 s entre planos (zoom que sigue), movimiento de cámara «in/out/pan» y balanceo de mano. Los planos que falten en `poses/` se ignoran.
