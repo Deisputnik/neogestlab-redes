@@ -1,0 +1,15 @@
+name: Meta · cuándo caduca el permiso
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 herramientas/caducidad_meta.py
+        env:
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
