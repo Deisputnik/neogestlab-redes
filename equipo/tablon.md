@@ -2467,3 +2467,5 @@ Puntos clave:
 2026-12-22 06:37 UTC · Calidad (API) · evaluadas 1 piezas: 671_jambo_zona_bajas_emisiones_portal rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.2 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 07:03 UTC · Calidad (API) · evaluadas 1 piezas: 671_jambo_zona_bajas_emisiones_portal rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.2 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 07:34 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (8 al día, 0 sin render todavía) · nada
+2026-12-22 07:51 UTC · Guionista Claude (tarea programada) · 2 guardados, 0 rechazados por el validador
+- 2026-12-22 · Guionista Claude (1.ª pasada): caps. 212 «Angulas de Navidad» (crítico 91/120, PASA; noticia OCU +8,6 % alimentos navideños) y 213 «Tarifa plana de calor» (94/120, PASA; noticia luz +15,6 % megavatio hora) guardados. Cap. 211 (compra de 2021, 86/120) descartado tras 2 vueltas.
