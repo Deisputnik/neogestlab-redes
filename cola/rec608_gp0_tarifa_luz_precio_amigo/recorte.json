@@ -1,0 +1,150 @@
+{
+  "episodio": "608_jambo_tarifa_luz_precio_amigo",
+  "tramo": "golpe_primero",
+  "clave": "608_jambo_tarifa_luz_precio_amigo:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 10,
+  "ini_s": 21.58,
+  "fin_s": 55.4,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "608_jambo_tarifa_luz_precio_amigo",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 973,
+    "variante": {
+      "zoom": 1.036,
+      "dx": 1,
+      "dy": -1,
+      "saturacion": 1.04,
+      "brillo": -0.01,
+      "tempo": 1.03
+    },
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      21.58,
+      26.24
+    ],
+    [
+      0.0,
+      55.4
+    ]
+  ],
+  "golpe": 4,
+  "medidas": {
+    "lufs": -14.2,
+    "pico_dbfs": -1.1,
+    "duracion_s": 58.33,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.67
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-22T16:44:35+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "felipe",
+      "e": "gancho",
+      "texto": "¿Quién ha firmado esta caldera, Rosa?",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 1.52
+    },
+    {
+      "idx": 1,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "Felipe Lotas, regalar aquí solo regala disgustos el casero.",
+      "risa": false,
+      "t0": 2.42,
+      "t1": 5.44
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "Con tres dientes veo más que tú con treinta. Te han timado.",
+      "risa": false,
+      "t0": 8.74,
+      "t1": 12.16
+    },
+    {
+      "idx": 3,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! ¡Pero qué dices, loco! Solo hoy: dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 13.1,
+      "t1": 19.56
+    },
+    {
+      "idx": 4,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "¡Esa caldera incluía un seguro de dos años obligatorios!",
+      "risa": true,
+      "t0": 21.66,
+      "t1": 25.0
+    },
+    {
+      "idx": 5,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Seguro de muelas en el recibo! ¡Que lo resuelva el Neo!",
+      "risa": false,
+      "t0": 26.44,
+      "t1": 29.56
+    },
+    {
+      "idx": 6,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Nos van a embargar hasta los rulos por tu culpa!",
+      "risa": false,
+      "t0": 30.26,
+      "t1": 32.56
+    },
+    {
+      "idx": 7,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera. Dos años: setecientos veinte. Eléctrica contenta.",
+      "risa": false,
+      "t0": 33.26,
+      "t1": 42.34
+    },
+    {
+      "idx": 8,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Precio de amigo suele esconder la cuenta más cara.",
+      "risa": false,
+      "t0": 43.04,
+      "t1": 46.2
+    },
+    {
+      "idx": 9,
+      "h": "sindy",
+      "e": "pregunta",
+      "texto": "Si los patos no se mojan, ¿para qué se bañan?",
+      "risa": false,
+      "t0": 47.16,
+      "t1": 49.58
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Esa no la resuelvo.",
+      "risa": false,
+      "t0": 50.46,
+      "t1": 51.62
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "episodio": "647_jambo_cartas_banco_sin_abrir",
+  "tramo": "golpe_primero",
+  "clave": "647_jambo_cartas_banco_sin_abrir:rehecho:golpe_primero",
+  "lo": 0,
+  "hi": 12,
+  "ini_s": 34.24,
+  "fin_s": 62.27,
+  "rehecho": {
+    "formula": "golpe_primero",
+    "episodio": "647_jambo_cartas_banco_sin_abrir",
+    "duracion_s": [
+      47.0,
+      80.0
+    ],
+    "se_queda_original_pct": null,
+    "vistas_original": 938,
+    "variante": {
+      "zoom": 1.063,
+      "dx": 1,
+      "dy": 1,
+      "saturacion": 1.1,
+      "brillo": 0.01,
+      "tempo": 1.02
+    },
+    "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
+  },
+  "segmentos_s": [
+    [
+      34.24,
+      38.84
+    ],
+    [
+      0.0,
+      62.27
+    ]
+  ],
+  "golpe": 7,
+  "medidas": {
+    "lufs": -14.7,
+    "pico_dbfs": -1.6,
+    "duracion_s": 65.6,
+    "ancho": 1080,
+    "alto": 1920,
+    "teaser_s": 4.6
+  },
+  "estructura": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s.",
+  "generado": "2026-12-22T16:44:35+00:00",
+  "escenas": [
+    {
+      "idx": 0,
+      "h": "conchaqueton",
+      "e": "gancho",
+      "texto": "¡Nos han cortado el agua del recibo, Ramón!",
+      "risa": false,
+      "t0": 0.0,
+      "t1": 2.84
+    },
+    {
+      "idx": 1,
+      "h": "felipe",
+      "e": "gag",
+      "texto": "Lo vi en Tok Tok. Tres meses sin pagar no es nada.",
+      "risa": false,
+      "t0": 3.28,
+      "t1": 6.78
+    },
+    {
+      "idx": 2,
+      "h": "sindy",
+      "e": "gag",
+      "texto": "¡Debes cuatro recibos por aplazar todo siempre!",
+      "risa": true,
+      "t0": 8.16,
+      "t1": 10.64
+    },
+    {
+      "idx": 3,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "Eso lo arreglamos la semana que viene. Tenéis razón.",
+      "risa": false,
+      "t0": 12.38,
+      "t1": 17.26
+    },
+    {
+      "idx": 4,
+      "h": "padre",
+      "e": "gag",
+      "texto": "Eso es del corasón, vesino. El frío da sustos.",
+      "risa": false,
+      "t0": 18.52,
+      "t1": 21.4
+    },
+    {
+      "idx": 5,
+      "h": "rosa",
+      "e": "gag",
+      "texto": "¡Cómeme los huevos! ¡Paga el agua o a la calle!",
+      "risa": false,
+      "t0": 22.76,
+      "t1": 25.26
+    },
+    {
+      "idx": 6,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! ¡Pero qué dices, loco! Vendo garrafas. Dame algo, por mis hijos.",
+      "risa": false,
+      "t0": 26.12,
+      "t1": 33.4
+    },
+    {
+      "idx": 7,
+      "h": "conchaqueton",
+      "e": "gag",
+      "texto": "¡Pero si metí los billetes del recibo en Ramón!",
+      "risa": true,
+      "t0": 34.32,
+      "t1": 37.58
+    },
+    {
+      "idx": 8,
+      "h": "jambo",
+      "e": "gag",
+      "texto": "¡Qué pasa, loco! Se han deshecho los billetes ahí.",
+      "risa": false,
+      "t0": 39.04,
+      "t1": 43.04
+    },
+    {
+      "idx": 9,
+      "h": "neo",
+      "e": "remate",
+      "texto": "Dato: el recibo del agua suma doscientos euros arruinados.",
+      "risa": false,
+      "t0": 44.06,
+      "t1": 47.76
+    },
+    {
+      "idx": 10,
+      "h": "neo",
+      "e": "cierre",
+      "texto": "Aplazar las deudas engorda la cuenta del agua.",
+      "risa": false,
+      "t0": 48.72,
+      "t1": 51.38
+    },
+    {
+      "idx": 11,
+      "h": "jambo",
+      "e": "pregunta",
+      "texto": "¿Si me lavo la cara con lluvia le debo dinero al ayuntamiento?",
+      "risa": false,
+      "t0": 52.59,
+      "t1": 56.52
+    },
+    {
+      "idx": 12,
+      "h": "neo",
+      "e": "pregunta",
+      "texto": "Sin créditos de uso.",
+      "risa": false,
+      "t0": 56.52,
+      "t1": 58.44
+    }
+  ]
+}
