@@ -8,7 +8,7 @@ Nunca usa el permiso de Neogest Lab. Sin permiso, ese idioma se salta sin gastar
   python3 rosendo/publica.py            # hace lo pendiente
   python3 rosendo/publica.py --simular  # dice qué haría, sin voz, sin montaje y sin subir
 """
-import datetime as dt
+import time, datetime as dt
 import json
 import os
 import subprocess
@@ -111,7 +111,10 @@ def retirar(tok, vid):
         "privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}).encode()
     youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
                       {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
-    s = (estado_videos(tok, [vid]).get(vid) or {}).get("status", {})
+    for _ in range(3):
+        s = (estado_videos(tok, [vid]).get(vid) or {}).get("status", {})
+        if not s.get("publishAt"): break
+        time.sleep(6)
     if s.get("publishAt"):
         raise RuntimeError(f"la versión anterior {vid} sigue programada: quítala a mano en YouTube Studio")
 
@@ -157,6 +160,19 @@ def reprogramar(tok, vid, d):
                       {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}, metodo="PUT")
 
 
+def inventario(tok, lista, agenda):
+    """Imprime todo lo que hay en el canal y marca lo que la agenda no conoce (para detectar duplicados)."""
+    _, _, c = youtube._peticion(f"{youtube.API}/playlistItems?part=snippet&maxResults=50&playlistId={lista}",
+                                cabeceras={"Authorization": f"Bearer {tok}"})
+    items = json.loads(c).get("items", [])
+    ids = [x["snippet"]["resourceId"]["videoId"] for x in items]
+    conocidos = {v for e in agenda["episodios"] for v in [e.get("video_id"), *e.get("anteriores", [])] if v}
+    for v, d in (estado_videos(tok, ids) if ids else {}).items():
+        s = d.get("status", {})
+        t = next((x["snippet"]["title"] for x in items if x["snippet"]["resourceId"]["videoId"] == v), "?")
+        print(f"inventario {v} {'agenda' if v in conocidos else 'FUERA-DE-AGENDA'} {s.get('privacyStatus')} {s.get('publishAt', '-')} {s.get('uploadStatus')} {t[:50]}")
+
+
 def revisar(agenda, ahora):
     """Comprueba en cada canal que lo «programado» existe, no está rechazado y tiene su fecha. Devuelve los fallos."""
     fallos = 0
@@ -170,6 +186,8 @@ def revisar(agenda, ahora):
             if handle.lower() != esperado.lower():
                 raise RuntimeError(f"el permiso es del canal {handle}, no de {esperado}")
             previos = ya_subidos(tok, subidas)
+            try: inventario(tok, subidas, agenda)
+            except Exception as ex: print(f"::warning::inventario {i}: {ex}")
             mios = [e for e in agenda["episodios"] if e["idioma"] == i and e["estado"] == "programado"
                     and fecha(e["fecha"]) > ahora - dt.timedelta(days=7)]
             for e in mios:
@@ -200,7 +218,8 @@ def revisar(agenda, ahora):
                         print(f"::warning::revisión {i} {e['slug']}: {motivo(v)}")
                     print(f"revisión {i} {e['slug']}: OK {e['fecha']} {s.get('uploadStatus')} https://youtube.com/shorts/{e['video_id']}")
             # Las versiones sustituidas no pueden quedar programadas: saldrían dos veces.
-            viejos = [v for e in agenda["episodios"] if e["idioma"] == i for v in e.get("anteriores", [])]
+            actuales = {e.get("video_id") for e in agenda["episodios"]}  # nunca se retira un vídeo que sigue vigente
+            viejos = [v for e in agenda["episodios"] if e["idioma"] == i for v in e.get("anteriores", []) if v not in actuales]
             for v, d in (estado_videos(tok, viejos) if viejos else {}).items():
                 s = d.get("status", {})
                 if s.get("privacyStatus") != "private" or s.get("publishAt"):
@@ -249,16 +268,21 @@ def main(simular):
                 continue
             tok, previos, subidas = canales[i]
             if e["estado"] == "rehacer":
-                viejos = e.setdefault("anteriores", [])
-                if e["video_id"] not in viejos:
+                viejos = list(e.get("anteriores", []))
+                if e.get("video_id") and e["video_id"] not in viejos:
                     viejos.append(e["video_id"])
                 vid = otros_ids(tok, subidas, e["titulo"], viejos) or subir(tok, producir(e["slug"]), e)
+                if vid in viejos:
+                    raise RuntimeError("la versión nueva coincide con una anterior: no se retira nada")
+                # Primero se guarda la versión nueva; solo después se retiran las anteriores (si la subida falla, no se toca nada).
+                e.update(estado="programado", video_id=vid, anteriores=viejos)
+                guardar(agenda)
                 for v in viejos:
                     retirar(tok, v)
             else:
                 vid = previos.get(e["titulo"]) or subir(tok, producir(e["slug"]), e)
-            e.update(estado="programado", video_id=vid)
-            guardar(agenda)
+                e.update(estado="programado", video_id=vid)
+                guardar(agenda)
             print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")
         except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
             fallos += 1
