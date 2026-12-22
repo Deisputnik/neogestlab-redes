@@ -3,7 +3,7 @@
   "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente ejecución en el formato «¿Sabías que?». Apertura en frío con título fijo claro en el segundo 0, verificación documental rigurosa citada y respetada sin mencionar nombres prohibidos en voz, ritmo visual dinámico y animaciones correctas. Niveles técnicos de audio impecables (-14.3 LUFS y pico en -1.24 dBFS), música de Kevin MacLeod debidamente atribuida, remate cómico en evidenciación y cierre característico con la pregunta del Jambo y el «Sin créditos de uso». La tarjeta de marca final 2026 y las insignias cumplen al 100% el estándar.",
+  "comentario": "Excelente adaptación al formato «¿Sabías que?». Apertura en frío con título fijo claro y bien posicionado, verificación rigurosa con múltiples fuentes fiables y dato verificado bien integrado en el humor de los personajes sin citar nombres vetados en voz. El ritmo visual y los cambios de plano son ágiles, niveles de audio en norma (-14.3 LUFS y pico -1.24 dBFS) con la música de Kevin MacLeod correctamente atribuida, remate seco de Neo y cierre clásico de la tostadora con «Sin créditos de uso». Cierre de marca y tarjeta oficial 2026 impecables.",
   "risas_detectadas": [
     {
       "frase": "Era culpa de los botones, tenían pelusa y sudor de victoria.",
@@ -11,21 +11,21 @@
     },
     {
       "frase": "Aquel videojuego daba beneficios, tus berrinches solo daban vergüenza.",
-      "mecanismo": "verdad que nadie quería oír"
+      "mecanismo": "literalidad y contraste"
     },
     {
       "frase": "¿Si programo la tostadora me darán quinientos dólares?",
-      "mecanismo": "el que saca tajada del desastre"
+      "mecanismo": "lógica absurda y sacar tajada"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el fotograma 0 con el título fijo completo y la pregunta intrigante de Sindy con cifra y objeto concreto, captando de inmediato la curiosidad."
+    "por_que": "Abre en el segundo 0 con el título fijo completo y la pregunta intrigante de Sindy sobre la venta del videojuego, planteando una curiosidad real con dinero de por medio."
   },
-  "fecha": "2026-12-22T01:38:30Z",
+  "fecha": "2026-12-22T01:41:09Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-22T01:17:46+00:00",
   "respaldo": {
-    "modelo": "gemini-flash-latest"
+    "modelo": "gemini-3.8-flash"
   }
 }
