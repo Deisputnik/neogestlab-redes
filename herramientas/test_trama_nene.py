@@ -32,6 +32,9 @@ class Trama(unittest.TestCase):
         self.assertEqual(T.validar(bien), [])
         self.assertTrue(T.validar(ep(220, ["jambo", "sindy", "jambo"], 1, "Rosa, guapa", protagonista="jambo")))
 
+    def test_el_montaje_admite_las_mismas_replicas_del_padre(self):
+        self.assertEqual([T.tope_padre({"capitulo": c, "protagonista": p}) for c, p in ((220, "jambo"), (221, "jambo"), (229, "padre"))], [3, 2, 4])
+
     def test_guino(self):
         self.assertEqual(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "El Nene se ha peinado, que viene Rosa")), [])
         self.assertTrue(T.validar(ep(221, ["felipe", "sindy", "felipe"], 2, "Hoy hay patatas")))

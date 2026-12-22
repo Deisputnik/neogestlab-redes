@@ -385,7 +385,8 @@ def validar(g, escenas, titulos, slugs, difs):
         except Exception:
             tope_padre = FS.PADRE_MAX_REPLICAS
         if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: si protagoniza el padre, hasta 4 réplicas y puede abrir
-            tope_padre = 4 if g.get("protagonista") == "padre" else 2
+            import trama_nene as TN
+            tope_padre = TN.tope_padre(g)
             m.extend(x for x in FS.validar_padre(escenas, tope_padre) if not (g.get("protagonista") == "padre" and "no abre ni remata" in x))
             m.extend(FS.validar_cabra(escenas))
         else:

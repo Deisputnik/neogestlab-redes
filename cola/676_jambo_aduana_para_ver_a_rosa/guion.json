@@ -33,28 +33,68 @@
       "h": "jambo",
       "emo": "sorpresa",
       "t": "¡Qué pasa, loco! ¿Cinco pavos por traerle un regalo a Rosa?",
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Qué pasa, loco! ¿Cinco pavos por traerle un regalo a Rosa?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "chulea",
       "t": "Aduana, nene. Cada regalo, sinco euros. Mírale, Rosa: ni se peina.",
-      "por_que_hace_gracia": "Le pone aduana a su hija y de paso critica al Nene."
+      "por_que_hace_gracia": "Le pone aduana a su hija y de paso critica al Nene.",
+      "v": "Aduana, nene. Cada regalo, sinco euros. Mírale, Rosa: ni se peina.",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      },
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Toma. Y que no lo abra hasta Nochebuena, joder.",
-      "por_que_hace_gracia": "Paga sin protestar: algo trama."
+      "por_que_hace_gracia": "Paga sin protestar: algo trama.",
+      "v": "Toma. Y que no lo abra hasta Nochebuena, joder.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "susurra",
       "t": "Pesa poquísimo… ¿Y no traes otro, Nene? Digo yo.",
-      "por_que_hace_gracia": "Pide otro regalo para que él se quede; de paso siembra que no pesa."
+      "por_que_hace_gracia": "Pide otro regalo para que él se quede; de paso siembra que no pesa.",
+      "v": "Pesa poquísimo… ¿Y no traes otro, Nene? Digo yo.",
+      "risa": false,
+      "p": [
+        "rosa",
+        "padre"
+      ]
     },
     {
       "e": "gag",
@@ -62,14 +102,36 @@
       "emo": "chulea",
       "t": "¡Seis más, hostia! De uno en uno, que se disfrutan.",
       "por_que_hace_gracia": "Sube el juego: siete regalos y siete peajes, encantado de pagar.",
-      "risa": true
+      "risa": true,
+      "v": "¡Seis más, hostia! De uno en uno, que se disfrutan.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "chulea",
       "t": "¿Siete? Mejor un bono, nene: treinta euros, entrada libre.",
-      "por_que_hace_gracia": "La avaricia le puede: vende la entrada que quería cerrar."
+      "por_que_hace_gracia": "La avaricia le puede: vende la entrada que quería cerrar.",
+      "v": "¿Siete? Mejor un bono, nene: treinta euros, entrada libre.",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "gag",
@@ -77,7 +139,12 @@
       "emo": "ironia",
       "t": "¡Qué pasa, loco! Pagado. ¿Me siento al lado de Rosa?",
       "por_que_hace_gracia": "Ya está dentro, con permiso del padre.",
-      "set": "salon3d"
+      "set": "salon3d",
+      "v": "¡Qué pasa, loco! Pagado. ¿Me siento al lado de Rosa?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -86,35 +153,73 @@
       "t": "Papá… los siete regalos están vacíos.",
       "por_que_hace_gracia": "Revelación: no venía a traer nada, venía a verla.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "Papá… los siete regalos están vacíos.",
+      "p": [
+        "rosa",
+        "padre"
+      ]
     },
     {
       "e": "gag",
       "h": "padre",
       "emo": "grita",
       "t": "¿Vasíos? ¿Y a qué viene? ¡Coño! ¿Y quién me hase la sena?",
-      "por_que_hace_gracia": "Lo entiende en directo y se le escapa su miedo: quedarse solo."
+      "por_que_hace_gracia": "Lo entiende en directo y se le escapa su miedo: quedarse solo.",
+      "v": "¿Vasíos? ¿Y a qué viene? ¡Coño! ¿Y quién me hase la sena?",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
     },
     {
       "e": "remate",
       "h": "jambo",
       "emo": "seco",
       "t": "Tranquilo, nene, te la hago yo. Bono de cenas: treinta euros.",
-      "por_que_hace_gracia": "Le revende el bono al mismo precio, recupera el dinero y se queda a cenar con Rosa."
+      "por_que_hace_gracia": "Le revende el bono al mismo precio, recupera el dinero y se queda a cenar con Rosa.",
+      "v": "Tranquilo, nene, te la hago yo. Bono de cenas: treinta euros.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "moraleja",
       "h": "neo",
       "emo": "seco",
       "t": "La gente prevé gastar 176 euros en regalos para Nochebuena. Vacíos salen más baratos.",
-      "por_que_hace_gracia": "Dato frío que cierra el juego."
+      "por_que_hace_gracia": "Dato frío que cierra el juego.",
+      "v": "La gente prevé gastar 176 euros en regalos para Nochebuena. Vacíos salen más baratos.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
     },
     {
       "e": "absurdo",
       "h": "jambo",
       "emo": "susurra",
       "t": "Un secreto… ¿Sabías que la miel no caduca?",
-      "por_que_hace_gracia": "Verdad tonta contada como misterio."
+      "por_que_hace_gracia": "Verdad tonta contada como misterio.",
+      "v": "Un secreto… ¿Sabías que la miel no caduca?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "remates_descartados": [
@@ -125,8 +230,6 @@
   ],
   "_guion_v9": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-22T23:33:44Z",
-  "_motivo_descarte": "el padre de Rosa tiene 3 réplicas (máx 2): la serie no gira en torno a él ni a Rosa (salvo en el capítulo que protagoniza)",
-  "_descartado": "2026-12-22T23:34Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-22T23:33:44Z"
 }

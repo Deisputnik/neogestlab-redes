@@ -1,0 +1,132 @@
+{
+  "slug": "aduana-para-ver-a-rosa",
+  "set": "portal",
+  "hora": 21,
+  "protagonista": "jambo",
+  "noticia": {
+    "titular": "El gasto navideño previsto vuelve a subir: 818 euros por persona, según una encuesta de OCU",
+    "pais": "ES",
+    "fecha": "2026-12-10",
+    "fuente": "OCU",
+    "url": "https://www.ocu.org/consumo-familia/compras-online/noticias/gastos-navidad-encuesta",
+    "dato": "176 euros"
+  },
+  "capitulo": 220,
+  "titulo_capitulo": "La aduana de Rosa",
+  "titulo_fijo": "CUANDO SU PADRE TE COBRA POR VERLA",
+  "juego": "El padre cobra un arancel por cada regalo que el Nene le trae a Rosa, y el Nene trae cada vez más regalos encantado de pagar.",
+  "premisa_una_frase": "Un padre que no quiere que se acerquen a su hija cobra por cada regalo y acaba vendiendo la entrada que quería cerrar.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "familia",
+  "chiste_base": "El que pone una aduana para que no pase nadie acaba vendiendo un bono de entrada.",
+  "resumen": "El padre cobra por cada regalo para Rosa y le vende al Nene un bono de entrada; Rosa descubre que están vacíos y el Nene le revende al padre un bono de cenas para quedarse.",
+  "por_que_funcionara": "Todo el mundo conoce al padre celoso y el agobio de los regalos de Nochebuena; el conflicto está en marcha desde la primera frase.",
+  "giro": "Los siete regalos están vacíos: el Nene solo venía a ver a Rosa.",
+  "moraleja": "Lo que vale no viene en la caja.",
+  "trama": {
+    "paso": "Rosa le pide otro regalo para que no se vaya y él paga por verla con cajas vacías",
+    "escena": 4
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "t": "¡Qué pasa, loco! ¿Cinco pavos por traerle un regalo a Rosa?",
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "t": "Aduana, nene. Cada regalo, sinco euros. Mírale, Rosa: ni se peina.",
+      "por_que_hace_gracia": "Le pone aduana a su hija y de paso critica al Nene."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Toma. Y que no lo abra hasta Nochebuena, joder.",
+      "por_que_hace_gracia": "Paga sin protestar: algo trama."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "susurra",
+      "t": "Pesa poquísimo… ¿Y no traes otro, Nene? Digo yo.",
+      "por_que_hace_gracia": "Pide otro regalo para que él se quede; de paso siembra que no pesa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¡Seis más, hostia! De uno en uno, que se disfrutan.",
+      "por_que_hace_gracia": "Sube el juego: siete regalos y siete peajes, encantado de pagar.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "t": "¿Siete? Mejor un bono, nene: treinta euros, entrada libre.",
+      "por_que_hace_gracia": "La avaricia le puede: vende la entrada que quería cerrar."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¡Qué pasa, loco! Pagado. ¿Me siento al lado de Rosa?",
+      "por_que_hace_gracia": "Ya está dentro, con permiso del padre.",
+      "set": "salon3d"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "Papá… los siete regalos están vacíos.",
+      "por_que_hace_gracia": "Revelación: no venía a traer nada, venía a verla.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¿Vasíos? ¿Y a qué viene? ¡Coño! ¿Y quién me hase la sena?",
+      "por_que_hace_gracia": "Lo entiende en directo y se le escapa su miedo: quedarse solo."
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "Tranquilo, nene, te la hago yo. Bono de cenas: treinta euros.",
+      "por_que_hace_gracia": "Le revende el bono al mismo precio, recupera el dinero y se queda a cenar con Rosa."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "La gente prevé gastar 176 euros en regalos para Nochebuena. Vacíos salen más baratos.",
+      "por_que_hace_gracia": "Dato frío que cierra el juego."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Un secreto… ¿Sabías que la miel no caduca?",
+      "por_que_hace_gracia": "Verdad tonta contada como misterio."
+    }
+  ],
+  "remates_descartados": [
+    "El bono es tuyo, nene, pero la silla es mía.",
+    "Ni hablar, papá. Es mío… digo, del Nene.",
+    "Devoluciones, nene, solo con el tique.",
+    "Pues ahora quiero yo el de quince visitas."
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-22T23:33:44Z",
+  "_montado_como": "676_jambo_aduana_para_ver_a_rosa",
+  "_montado": "2026-12-22T23:36Z"
+}

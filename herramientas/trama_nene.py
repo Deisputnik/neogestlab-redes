@@ -40,6 +40,11 @@ def protagonista(c):
     return PROTAS[(c - k["desde_capitulo"]) // k["cada"] % len(PROTAS)] if centrado(c) else None
 
 
+def tope_padre(ep):
+    """Réplicas máximas del padre en un sketch. ÚNICA definición: la usan el validador (sketch_v11) y el montaje (montar_episodio)."""
+    return 4 if ep.get("protagonista") == "padre" else 3 if centrado(ep.get("capitulo")) else 2
+
+
 def nivel(c):
     """Aspecto del Nene en ese capítulo: 0 = como siempre … 6 = arreglado del todo."""
     return max([a["nivel"] for a in config()["aspecto"] if isinstance(c, int) and c >= a["desde"]], default=0)

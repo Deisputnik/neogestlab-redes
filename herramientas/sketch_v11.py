@@ -217,7 +217,7 @@ def validar(ep):
             vecinos = {esc[j].get("h") for j in (i - 1, i + 1) if 0 <= j < len(esc)}
             if e.get("h") != "rosa" or "jambo" not in vecinos:
                 m.append("«¡Cómeme los huevos!» solo lo dice Rosa y solo al Nene (justo después o antes de una réplica suya)")
-    m.extend(x for x in FS.validar_padre(esc, 4 if prota == "padre" else 3 if TN.centrado(cap) else 2) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
+    m.extend(x for x in FS.validar_padre(esc, TN.tope_padre(ep)) if not (prota == "padre" and "no abre ni remata" in x))   # si protagoniza, puede abrir
     # 19/12/2026 (orden del dueño, ya vigente desde el 22/11): hablan como en la calle, con tacos; Neo es el único fino
     voz_calle = " ".join(G._norm(str(e.get("t") or "")) for e in esc if e.get("h") != "neo")
     if len(TACOS.findall(voz_calle)) < 3:
