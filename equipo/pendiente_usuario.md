@@ -12,3 +12,4 @@
 - Calidad en respaldo Gemini (21/12/2026): revisar saldo/clave de Anthropic.
 - Requiere revisión (21/12/2026): la clave ELEVENLABS_API_KEY_2 (cuenta ajreparcion) responde 401 en los renders desde la noche del 20/12; mientras tanto solo se usa la cuenta darbishf. Crear una clave nueva en https://elevenlabs.io/app/settings/api-keys y ponerla en https://github.com/Deisputnik/neogestlab-redes/settings/secrets/actions.
 - Calidad en respaldo Gemini (22/12/2026): revisar saldo/clave de Anthropic.
+- URGENTE (22/12/2026): el permiso de Meta está anulado desde las 03:09 (código 190/460). Renovar `PAGE_TOKEN` y, si también falla, `FACEBOOK_PAGE_TOKEN`: pasos en equipo/respaldo/LEEME.md. Mientras tanto las piezas esperan en cola/ y salen en YouTube.

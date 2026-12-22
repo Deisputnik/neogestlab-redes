@@ -106,6 +106,7 @@ Se ven y se cambian en: repositorio → **Settings** → **Secrets and variables
 2. Elige la aplicación de Neogest Lab, genera un **token de usuario** con los permisos de publicar en Instagram y administrar la página (los que ya tenía el token anterior) y alárgalo a **larga duración** (unos 60 días) con la herramienta «Depurador de tokens» → «Ampliar token de acceso».
    **Generar siempre desde la app de Meta «NeogestLab» (id 1115594928129027)**, con estos permisos marcados: `read_insights`, `pages_show_list`, `pages_read_engagement`, `pages_read_user_content`, `pages_manage_posts`, `pages_manage_engagement`, `business_management`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `instagram_manage_insights`, `instagram_manage_messages`. Sin los `instagram_*` Instagram falla con el código 10 (pasó el 21/12/2026). La app antigua «Publicador NSLQHV» ya no se usa.
 3. Pega el resultado en el secreto `PAGE_TOKEN` (y en `FACEBOOK_PAGE_TOKEN` si también ha caducado). `herramientas/token_pagina.py` convierte solo un token de usuario en el token de la página.
+   Mientras está caído (desde 22/12/2026), las piezas esperan en `cola/` hasta 4 días sin gastar intentos, salen ya en YouTube y lo que cayó en `errores/` solo por esto vuelve solo.
 4. Cómo saber que caducó: `registro.log` muestra líneas **«AVISO TOKEN»** y no sale nada en Instagram/Facebook. Después de renovarlo, lanza a mano el workflow `ciclo.yml` (Actions → Run workflow).
 
 ### Renovar las credenciales de YouTube

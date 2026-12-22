@@ -147,6 +147,8 @@ def planificar(ahora=None):
     huecos, maximo = huecos_de_hoy(ahora)
     pub = publicadas_hoy(ahora)
     cola = cola_reels()
+    if any(p.get("_espera_token") for _, _, p in cola):   # 22/12/2026: permiso de Meta caído; el hueco no está libre y mover piezas solo las retrasa
+        return []
     hoy = ahora.astimezone(MADRID).date()
     # instantes ya ocupados hoy: publicadas + aprobadas de cola con hora de hoy
     ocupados = list(pub) + [c for c, d, p in cola if aprobada(d) and c.astimezone(MADRID).date() == hoy]

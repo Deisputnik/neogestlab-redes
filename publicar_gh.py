@@ -92,6 +92,12 @@ class ErrorAPI(Exception):
 
 
 _TOKEN_AVISADO = set()
+ESPERA_TOKEN_MAX = timedelta(days=4)   # lo que aguanta en cola/ una pieza parada solo por el permiso de Meta
+
+
+def es_fallo_token(error):
+    """22/12/2026: el permiso de Meta está anulado o caducado (o le faltan permisos). Es un fallo de la cuenta, no de la pieza."""
+    return bool(re.search(r"código (190|102)\b|subcódigo 46[0-9]|Error validating access token", str(error)))
 
 
 def aviso_token(servicio, detalle):
@@ -1967,12 +1973,46 @@ def reintentar_redes(cfg):
             gh("release", "delete-asset", RELEASE, post["asset"], "-y", check=False)
 
 
+def recuperar_por_token():
+    """22/12/2026 (bug real: 668 y 663 acabaron en errores/ al anularse el permiso de Meta): lo que cayó solo por el permiso vuelve a cola/."""
+    vueltas = []
+    for carpeta in sorted(glob.glob(os.path.join(ERRORES, "*"))):
+        res = leer_json(os.path.join(carpeta, "resultado.json"), {}) or {}
+        post = leer_json(os.path.join(carpeta, "post.json"), {}) or {}
+        destino = os.path.join(COLA, os.path.basename(carpeta))
+        if not es_fallo_token(res.get("error")) or not post.get("cuando") or os.path.exists(destino):
+            continue
+        if datetime.now(timezone.utc) - leer_fecha(post["cuando"]) > ESPERA_TOKEN_MAX:
+            continue
+        post.pop("_intentos", None)
+        post["_espera_token"] = True
+        escribir_json(os.path.join(carpeta, "post.json"), post)
+        os.remove(os.path.join(carpeta, "resultado.json"))
+        shutil.move(carpeta, destino)
+        log(f"{os.path.basename(carpeta)}: vuelve a cola/; solo falló el permiso de Meta")
+        vueltas.append(os.path.basename(carpeta))
+    return vueltas
+
+
+def esperar_token(carpeta, post, nombre, video=None):
+    """El permiso de Meta falla: la pieza espera en cola/ sin gastar intentos y, si es un reel, sale ya en YouTube (una sola vez)."""
+    post["_espera_token"] = True
+    if video and not post.get("_youtube_hecho") and os.path.exists(video):
+        res = publicar_en_youtube(video, post, nombre)
+        if res.get("estado") == "publicado":
+            res.setdefault("publicado", datetime.now(timezone.utc).isoformat(timespec="seconds"))
+            post["_youtube_hecho"] = res
+    escribir_json(os.path.join(carpeta, "post.json"), post)
+    log(f"{nombre}: espera el permiso de Meta sin gastar intento" + (" (YouTube ya publicado)" if post.get("_youtube_hecho") else ""))
+
+
 def publicar_pendientes(cfg):
     ahora = datetime.now(timezone.utc)
     sin_cdn = None  # si las imágenes no son públicas, carruseles e historias esperan sin gastar intentos
     # 12/12/2026 (orden del dueño: los rehechos van INDEPENDIENTES del flujo normal): en cada pasada sale como mucho un reel del flujo normal
     # (capítulo, promo, «¿Sabías que?»…) Y, además, como mucho un rehecho. Un rehecho nunca ocupa el sitio del reel normal ni espera detrás de él.
     reel_normal_hecho = rehecho_hecho = False
+    token_caido = False   # 22/12/2026: con el permiso de Meta caído se sigue publicando en YouTube y no se gastan intentos
     for cuando, carpeta, post in capitulos_primero(carpetas_cola()):
         if cuando > ahora or not (post.get("renderizado") or post.get("tipo") in ("carrusel", "imagen", "historia")):
             continue
@@ -1982,7 +2022,9 @@ def publicar_pendientes(cfg):
         if post.get("tipo") == "recorte" and not recortes_activos():
             continue   # interruptor apagado: el recorte espera en cola/ (caduca a las 36 h como cualquier pieza)
         nombre = os.path.basename(carpeta)
-        if ahora - cuando > timedelta(hours=36):
+        if token_caido and (post.get("_youtube_hecho") or post.get("tipo") in ("carrusel", "imagen", "historia")):
+            continue
+        if ahora - cuando > (ESPERA_TOKEN_MAX if post.get("_espera_token") else timedelta(hours=36)):
             mover(carpeta, ERRORES, {"error": "Caducado: más de 36 h después de su hora"})
             log(f"{nombre}: caducado, movido a errores/")
             continue
@@ -2006,6 +2048,10 @@ def publicar_pendientes(cfg):
                 sin_cdn = str(e)
                 log(f"{nombre}: espera sin gastar intento (y el resto de carruseles e historias de esta pasada): {e}")
             except Exception as e:
+                if es_fallo_token(e):
+                    token_caido = True
+                    esperar_token(carpeta, post, nombre)
+                    continue
                 intentos = post.get("_intentos", 0) + 1
                 post["_intentos"] = intentos
                 escribir_json(os.path.join(carpeta, "post.json"), post)
@@ -2027,7 +2073,7 @@ def publicar_pendientes(cfg):
             gh("release", "download", RELEASE, "-p", post["asset"], "-D", trabajo, "--clobber")
             res = publicar_reel(cfg, os.path.join(trabajo, post["asset"]), post)
             res["publicado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            res["youtube"] = publicar_en_youtube(os.path.join(trabajo, post["asset"]), post, nombre)
+            res["youtube"] = post.get("_youtube_hecho") or publicar_en_youtube(os.path.join(trabajo, post["asset"]), post, nombre)
             res["facebook"] = publicar_en_facebook(os.path.join(trabajo, post["asset"]), post, nombre, "reel")
             res["historia"] = historia_de_publicacion(cfg, video=os.path.join(trabajo, post["asset"]))
             mover(carpeta, PUBLICADOS, res)
@@ -2041,6 +2087,16 @@ def publicar_pendientes(cfg):
             log(f"{nombre}: espera sin gastar intento (y el resto de carruseles e historias de esta pasada): {e}")
             continue
         except Exception as e:
+            if es_fallo_token(e):
+                token_caido, ya_en_youtube = True, bool(post.get("_youtube_hecho"))
+                esperar_token(carpeta, post, nombre, os.path.join(trabajo, post.get("asset") or "-"))
+                if ya_en_youtube or not post.get("_youtube_hecho"):
+                    continue   # no ha salido nada: el hueco de esta pasada sigue libre para la siguiente pieza
+                if post.get("rehecho"):
+                    rehecho_hecho = True
+                else:
+                    reel_normal_hecho = True
+                continue
             intentos = post.get("_intentos", 0) + 1
             post["_intentos"] = intentos
             escribir_json(os.path.join(carpeta, "post.json"), post)
@@ -2207,7 +2263,7 @@ def ciclo():
         os.makedirs(d, exist_ok=True)
     # 8/11/2026: primero se publica lo que ya toca y después se renderiza (renderizar tarda minutos por reel
     # y retrasaba las publicaciones); al final otra pasada de publicar por si algo se renderizó con hora pasada.
-    pasos = [("liberar re-render", lambda _cfg: liberar_rerender()), ("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
+    pasos = [("liberar re-render", lambda _cfg: liberar_rerender()), ("recuperar por permiso", lambda _cfg: recuperar_por_token()), ("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
              ("publicar", publicar_pendientes), ("reintento de redes", reintentar_redes), ("atrasos", publicar_atrasos),
              ("comentarios", responder_comentarios)]
     if estadisticas_viejas() or os.environ.get("FORZAR_ESTADISTICAS"):
