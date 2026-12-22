@@ -2519,4 +2519,4 @@ Puntos clave:
 2026-12-22 21:40 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
 2026-12-22 21:40 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
 
-2026-12-22 22:03 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (7 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-22 22:03 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (7 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-22 22:55 UTC · Calidad (API) · evaluadas 1 piezas: 813_gestion_integral_7d_traer_datos_v2 aprobada (95) [respaldo Gemini]: Excelente promo de la app Gestión Integral 7D con estructura ANTES/DESPUÉS bien ejecutada. Gancho claro en los primeros segundos, tomas reales con la etiqueta de demo/datos ficticios, voz ElevenLabs con buen ritmo, fuentes verificadas en post.json y tarjeta de cierre con la marca oficial 2026. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
