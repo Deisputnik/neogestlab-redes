@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 14:06 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-22 14:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 6.4 | R4 |
-| 674_jambo_pularda_con_alarma | sin_render | Supervisor | 25.4 | R4 |
-| 675_jambo_tele_pingueinos_sindy | sin_render | Supervisor | 28.6 | R4 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 6.3 | R2 |
+| 674_jambo_pularda_con_alarma | sin_nota | Calidad | 25.3 | R2 |
+| 675_jambo_tele_pingueinos_sindy | sin_render | Supervisor | 28.5 | R4 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-22T14:10:09Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T11:10:46Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T11:10:46Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-22T12:10:32Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:09:30Z · R2 · lanzar calidad_api.yml · lanzado
@@ -22,6 +21,7 @@
 - 2026-12-22T13:54:28Z · R6 · montar_episodio.py · montado
 - 2026-12-22T13:54:28Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:55:53Z · R7 · lanzar render_episodios.yml · lanzado
+- 2026-12-22T14:10:09Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
