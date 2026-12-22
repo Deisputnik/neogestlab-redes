@@ -36,14 +36,24 @@ x0 = max(min(p.x for p in pts) - 0.04, 0); x1 = min(max(p.x for p in pts) + 0.04
 y0 = max(min(p.y for p in pts) - 0.025, 0); y1 = min(max(p.y for p in pts) + 0.025, 1)
 box = [x0, x1, y0, y1]
 json.dump(box, open(f"{out}/{cam}.json", "w"))
+# centro de la cara (normalizado, y hacia abajo) para centrar el zoom de cada plano
+pon(0, 1); cp = []
+for o in [head] + list(descend(head)):
+    if o.type in ("MESH", "CURVE"): cp += [w2c(S, S.camera, o.matrix_world @ Vector(c)) for c in o.bound_box]
+json.dump([round((min(p.x for p in cp)+max(p.x for p in cp))/2, 4), round(1-(min(p.y for p in cp)+max(p.y for p in cp))/2, 4)], open(f"{out}/{cam}_cara.json", "w"))
+if len(sys.argv) > 2 and sys.argv[2] == "cara": sys.exit()
 def pinta(nombre, borde):
     S.render.use_border = borde; S.render.use_crop_to_border = borde
     if borde:
         S.render.border_min_x, S.render.border_max_x, S.render.border_min_y, S.render.border_max_y = x0, x1, y0, y1
     t = time.time(); S.render.filepath = f"{out}/{nombre}.png"; bpy.ops.render.render(write_still=True)
     print("HECHO", nombre, round(time.time() - t), "s", box, flush=True)
-NH = 3 if cam == "medio" else 2
+# (poses de cabeza, niveles de boca); los planos viejos conservan lo que ya tenían
+NH, NM = {"medio": (3,4), "primer_plano": (2,4), "general": (2,4), "ojos": (3,1)}.get(cam, (3,4))
 pon(0, 0); pinta(f"{cam}_base", False)
 for h in range(NH):
-    for m in range(4):
-        pon(h, m); pinta(f"{cam}_{h}{m}", True)
+    for m in range(NM):
+        pon(h, m if NM > 1 else 1); pinta(f"{cam}_{h}{m}", True)
+import cv2, glob
+for f in glob.glob(f"{out}/{cam}_*.png"):
+    cv2.imwrite(f[:-4] + ".jpg", cv2.imread(f), [cv2.IMWRITE_JPEG_QUALITY, 92]); os.remove(f)
