@@ -2180,13 +2180,34 @@ def estadisticas_viejas(horas=6):
 
 
 # ---------------------------------------------------------------- principal
+def liberar_rerender():
+    """22/12/2026 (bug real: 4 capítulos parados y 2 huecos perdidos el 21/12): pedir un re-render con «renderizado»: false dejando
+    «_video_externo_usado» bloqueaba la pieza para siempre: los renderizadores la saltaban (ya tenía vídeo) y el ciclo no la publicaba
+    (sin renderizar). «renderizado» false + «_video_externo_usado» solo puede ser un re-render pedido: se quita el vídeo antiguo para que
+    render_episodios.yml / render_piezas.yml la hagan de nuevo, y se caduca su Calidad (era de otro vídeo)."""
+    liberadas = []
+    for _, carpeta, post in carpetas_cola():
+        if post.get("renderizado") or post.get("video_externo") or not post.get("_video_externo_usado"):
+            continue
+        if not (os.path.exists(os.path.join(carpeta, "eps.json")) or os.path.exists(os.path.join(carpeta, "spec.json"))):
+            continue   # sin eps.json ni spec.json nadie podría volver a hacer el vídeo: no se toca
+        for k in ("_video_externo_usado", "asset", "_intentos_render"):
+            post.pop(k, None)
+        escribir_json(os.path.join(carpeta, "post.json"), post)
+        caducar_calidad(carpeta, "re-render pedido")
+        nombre = os.path.basename(carpeta)
+        log(f"{nombre}: re-render pedido; se libera para que lo haga el renderizador")
+        liberadas.append(nombre)
+    return liberadas
+
+
 def ciclo():
     cfg = cargar_config()
     for d in (COLA, PUBLICADOS, REVISION, ERRORES, ORIGINALES):
         os.makedirs(d, exist_ok=True)
     # 8/11/2026: primero se publica lo que ya toca y después se renderiza (renderizar tarda minutos por reel
     # y retrasaba las publicaciones); al final otra pasada de publicar por si algo se renderizó con hora pasada.
-    pasos = [("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
+    pasos = [("liberar re-render", lambda _cfg: liberar_rerender()), ("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
              ("publicar", publicar_pendientes), ("reintento de redes", reintentar_redes), ("atrasos", publicar_atrasos),
              ("comentarios", responder_comentarios)]
     if estadisticas_viejas() or os.environ.get("FORZAR_ESTADISTICAS"):
