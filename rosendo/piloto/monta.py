@@ -115,7 +115,7 @@ ini_pal = [[x_["a"] for x_ in words if x_["f"] == i] for i in range(len(fr))]
 for i in range(len(fr)):
     s0 = fr[i][0] if i else 0.0; s1 = fr[i+1][0] if i+1 < len(fr) else DUR
     if i: cortes.append(max(s0-0.12, 0))
-    partes = max(1, round((s1-s0)/2.0))
+    partes = max(1, round((s1-s0)/2.6))
     for p in range(1, partes):
         obj = s0 + (s1-s0)*p/partes
         c = [t_ for t_ in ini_pal[i][1:] if t_ < s1-0.8]
@@ -123,7 +123,7 @@ for i in range(len(fr)):
 cortes = sorted(set(round(c_, 3) for c_ in cortes))
 lim = [0.0]
 for c_ in cortes[1:]:
-    if c_-lim[-1] >= 1.05 and DUR-c_ >= 1.05: lim.append(c_)
+    if c_-lim[-1] >= 1.5 and DUR-c_ >= 1.5: lim.append(c_)
 cortes = lim + [DUR]
 RNG = random.Random(SLUG)
 SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_plano", "picado", "medio", "lateral", "ojos", "contrapicado", "medio", "lateral_der", "general", "primer_plano", "picado"] if c in DISPONIBLES] or ["medio"]
@@ -142,7 +142,7 @@ for k in range(len(cortes)-1):
 DURTR = {"fundido": 0.34, "barrido": 0.30, "golpe": 0.07, "destello": 0.30}
 TR = [("fundido", 0.0)]
 for k in range(1, len(PLANOS)):
-    t_ = RNG.choices(["fundido", "barrido", "golpe", "destello"], [40, 25, 20, 15])[0]
+    t_ = RNG.choices(["fundido", "barrido", "golpe", "destello"], [55, 18, 15, 12])[0]
     if t_ != "fundido" and TR[-1][0] == t_: t_ = "fundido"
     TR.append((t_, DURTR[t_]))
 print("planos:", [(PLANOS[k], MOV[k], TR[k][0], round(cortes[k], 1)) for k in range(len(PLANOS))], flush=True)

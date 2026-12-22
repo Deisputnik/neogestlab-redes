@@ -31,8 +31,8 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 - `monta.py`: boca y cabeza continuas (interpolación por flujo óptico entre poses, sin dobles contornos), balanceo suave de cabeza que depende de la energía de la voz, cortes cada ~2,7 s con fundido de 0,32 s entre planos (zoom que sigue), movimiento de cámara «in/out/pan» y balanceo de mano. Los planos que falten en `poses/` se ignoran.
 
 ## Montaje v3 (22/12/2026): más planos, transiciones con sonido y gancho del segundo 0
-- **Planos:** cortes cada ~2 s (antes ~3 s) y 7 movimientos de cámara (acercar, alejar, barrido lateral, empuje, diagonal, giro, órbita). Estela de movimiento en lo rápido.
+- **Planos:** cortes cada ~2,6 s (v3 inicial: 2 s; ajustado a menos cortes a petición del dueño) y 7 movimientos de cámara (acercar, alejar, barrido lateral, empuje, diagonal, giro, órbita). Estela de movimiento en lo rápido.
 - **Dibujo más suave:** `suave()` quita el ruido del render al cargar cada pose (NLM), sin perder contornos; warp bicúbico.
-- **Transiciones** (una por corte, nunca dos iguales seguidas salvo el fundido): fundido 40 %, barrido de cámara 25 %, golpe de impacto 20 %, destello 15 %. Cada una lleva su efecto de sonido propio, sintetizado en `piloto/sfx.py` (sin muestras ajenas ni licencias).
+- **Transiciones** (una por corte, nunca dos iguales seguidas salvo el fundido): fundido 55 %, barrido de cámara 18 %, golpe de impacto 15 %, destello 12 %. Cada una lleva su efecto de sonido propio, sintetizado en `piloto/sfx.py` (sin muestras ajenas ni licencias).
 - **Gancho del segundo 0:** impacto sonoro, destello en los primeros fotogramas, cámara que arranca encima de la cara y se abre, sacudida, color con más chispa y el titular que entra de golpe y queda fijo.
 - **Métricas:** cada vídeo guarda `montaje` en `agenda.json` (v3 desde hoy; sin campo = v2). `estadisticas.json` lo incluye para comparar visitas y retención entre versiones.
