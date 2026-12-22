@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-22 17:58 UTC",
+ "hora_utc": "2026-12-22 18:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 13 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 8)"
+  "R13: ya hay 7 rehechos en cola (objetivo 8)"
  ],
  "historial": [
   {
@@ -108,48 +108,31 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "rec620_ex0_paquete_vecino_custodia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 37.5,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "rechazada",
+   "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.5,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "rec639_ex0_devolucion_abrigo_etiqueta_escondida",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 44.7,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 39.3,
+   "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
+   "regla": "ninguna"
   },
   {
    "pieza": "rec647_gp0_cartas_banco_sin_abrir",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 46.7,
-   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "horas_para_salir": 46.5,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 4
+   "rechazada": 1,
+   "sin_nota": 1
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
