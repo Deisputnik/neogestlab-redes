@@ -34,7 +34,7 @@ CENTRO = "https://centro-de-contenido-apps-2f0a3cd6.base44.app"
 # 12/11/2026 (dueño: «en Facebook se pueden subir reels de forma masiva»): Facebook hasta 12 al día; YouTube sigue en 6 por la cuota.
 # 27/11/2026 (orden del dueño, biblia §11.3 punto 6): Facebook baja a 4 al día EN TOTAL (ciclo + atrasos): con 12 al día cada reel
 # se quedaba en 0-6 visualizaciones. Prueba de 2 semanas; Analista compara visualizaciones medias por reel.
-MAX_POR_CANAL = {"facebook": 4, "youtube": 6}
+MAX_POR_CANAL = {"facebook": 8, "youtube": 8}   # 22/12/2026 (orden del dueño): 5 capítulos + ¿Sabías que? + promo en cada red. videos.insert ya no gasta 1.600 unidades: 100 subidas/día por proyecto (developers.google.com)
 MAX_DIA, HORA_INI, HORA_FIN, SEPARACION_MIN, NOTA_MIN = 6, 9, 22, 60, 90
 COLAS = {c: os.path.join(RAIZ, "atrasos", f"{c}.json") for c in ("facebook", "youtube")}
 

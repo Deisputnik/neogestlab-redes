@@ -12,7 +12,7 @@ Uso:
 
 Desde publicar_gh.py se llama a subir_short(video, post) justo después de publicar el reel en Instagram,
 antes de borrar el vídeo de la release. Si falla, Instagram no se ve afectado: el error queda en resultado.json.
-Cuota de la API: cada subida gasta 1.600 de 10.000 unidades diarias → máx. ~6 subidas al día.
+Cuota de la API (comprobada 22/12/2026): videos.insert tiene cubo propio, 100 subidas al día por proyecto (antes 1.600 de 10.000 unidades).
 """
 import json
 import os

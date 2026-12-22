@@ -27,7 +27,7 @@ import guino_pais as GP
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
-N_POR_PASADA = 2   # 19/12/2026: 3 capítulos nuevos al día con 2 pasadas (el crítico descarta los flojos)
+N_POR_PASADA = 3   # 22/12/2026: 5 capítulos nuevos al día con 2 pasadas (3 + 2) (el crítico descarta los flojos)
 FUENTE = "claude"
 
 
@@ -200,7 +200,8 @@ def preparar(n=None, rehacer=None):
     tarde = datetime.datetime.now(datetime.timezone.utc).hour >= 12
     # 20/12/2026 (orden del dueño): EXACTAMENTE 3 capítulos nuevos al día = 2 en la pasada de la mañana + 1 en la de la tarde.
     # Los rehechos van aparte (herramientas/rehechos.py, 5 al día); el guionista ya no rehace antiguos salvo que se le pida (--rehacer).
-    n = min(n or N_POR_PASADA, hueco, 1 if tarde else 2)
+    # 22/12/2026 (orden del dueño): 5 al día hasta nueva orden = 3 por la mañana + 2 por la tarde (el número pedido en la tarea ya no limita).
+    n = min(max(n or 0, 2 if tarde else N_POR_PASADA), hueco)
     cap0 = G._siguiente_capitulo()
     if rehacer is None:
         rehacer = False
