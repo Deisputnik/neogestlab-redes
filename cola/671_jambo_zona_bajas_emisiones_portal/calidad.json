@@ -1,15 +1,31 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1"
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Pieza excelente. Corrige perfectamente el volumen de audio (−14.59 LUFS) con respecto al render anterior. El sketch v11 funciona con ritmo, conflicto claro desde el segundo cero y remate impecable. Marca 2026 e historia totalmente coherentes.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder, nene, si solo la he usado dos días, coño!",
+      "mecanismo": "desvergüenza con nombre de estrategia / excusa de compra abandonada"
+    },
+    {
+      "frase": "Y su freidora de aire, cojones: huele a croqueta.",
+      "mecanismo": "literalidad de la norma llevada al absurdo cotidiano"
+    },
+    {
+      "frase": "Por fin tengo una multa cobrada que enseñar. La mía.",
+      "mecanismo": "el que cae en su propia trampa por la burocracia"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-22T07:03:38Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío en los primeros 2 segundos con una cantidad concreta (200 euros por la bici) y conflicto directo."
+  },
+  "fecha": "2026-12-22T15:00:01Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-22T06:39:24+00:00",
-  "aprobado_anterior": false,
-  "nota_anterior": 75,
-  "caducado": "2026-12-22T14:08:10+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-22T14:08:10+00:00"
+  "render": "2026-12-22T14:08:10+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }

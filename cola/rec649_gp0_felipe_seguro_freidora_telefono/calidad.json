@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Rehecho 'golpe_primero' impecable. El avance abre en frío con el giro de Felipe ('Puse el seguro a nombre del suegro') y da paso al episodio completo sin problemas de audio ni encuadre. LUFS -14.5 dB, pico -1.9 dBFS, tipografía y logo 2026 oficial correctos en badge y cierre. Texto del post cumple la estructura en 3 líneas, hashtags y cierres de Instagram/YouTube.",
+  "comentario": "Rehecho 'golpe_primero' excelente. Abre en frío con el avance del giro de la freidora a nombre del suegro y prosigue con el episodio íntegro. Medidas de audio (-14.5 LUFS, pico -1.9 dBFS), encuadre, logotipo 2026 en badge y tarjeta final impecables. Texto del post cumple la estructura requerida, atribución musical y cierres.",
   "risas_detectadas": [
     {
       "frase": "¡Puse el seguro de esa freidora a nombre del suegro!",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el segundo cero en mitad del lío con el golpe del giro y la acusación directa por la factura del seguro de la freidora."
+    "por_que": "Abre en el segundo cero con el golpe del giro en el avance, planteando inmediatamente el conflicto económico de la freidora."
   },
-  "fecha": "2026-12-22T14:42:00Z",
+  "fecha": "2026-12-22T15:06:07Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T14:46:10+00:00",
   "respaldo": {
-    "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-22T14:46:10+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-22T14:46:10+00:00"
+    "modelo": "gemini-3.6-flash"
+  }
 }
