@@ -3,9 +3,7 @@ name: Rosendo · Instagram, TikTok y Facebook
 on:
   workflow_dispatch:
     inputs: { simular: { type: boolean, default: false } }
-  workflow_run: { workflows: ["Rosendo · vídeos para las otras redes"], types: [completed] }
-  schedule:
-    - cron: "52 6,12,13,18,19,20,21 * * *"
+  workflow_run: { workflows: ["Rosendo · vídeos para las otras redes", "Redes vía Zernio · tercera vía TikTok"], types: [completed] }
 permissions:
   contents: read
 concurrency: { group: rosendo-redes, cancel-in-progress: false }
@@ -20,4 +18,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY_ROSENDO: ${{ secrets.BUFFER_API_KEY_ROSENDO }}
           BUFFER_API_KEY_ROSENDO_2: ${{ secrets.BUFFER_API_KEY_ROSENDO_2 }}
-        run: python3 rosendo/redes.py ${{ inputs.simular && '--simular' || '' }}
+          ORIGEN: ${{ github.event.workflow_run.name }}
+          RELOJ: "Redes vía Zernio · tercera vía TikTok"
+        run: |
+          # El cron de GitHub no se dispara en este repo: el pulso es la pasada horaria de TikTok, y aquí solo se trabaja a estas horas (UTC) para no gastar el cupo de Buffer.
+          if [ "$ORIGEN" = "$RELOJ" ]; then case "$(date -u +%H)" in 07|13|14|18|19|21) ;; *) echo "no toca"; exit 0;; esac; fi
+          python3 rosendo/redes.py ${{ inputs.simular && '--simular' || '' }}
