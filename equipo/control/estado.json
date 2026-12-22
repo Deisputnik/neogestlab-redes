@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-22 18:10 UTC",
+ "hora_utc": "2026-12-22 19:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 13 min (mínimo 25))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)"
  ],
@@ -112,27 +112,17 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 39.3,
+   "horas_para_salir": 38.3,
    "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "rec647_gp0_cartas_banco_sin_abrir",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 46.5,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
-   "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 1
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -141,7 +131,7 @@
   "aprobadas": 9
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 5,
   "guiones_pendientes": 0,
   "montadas": []
  },
