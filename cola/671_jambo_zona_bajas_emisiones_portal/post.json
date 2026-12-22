@@ -44,7 +44,7 @@
   },
   "capitulo": 210,
   "titulo_capitulo": "Zona de bajas emisiones",
-  "renderizado": false,
+  "renderizado": "2026-12-22T06:36:52+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
@@ -58,10 +58,11 @@
   },
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/671_jambo_zona_bajas_emisiones_portal.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/671_jambo_zona_bajas_emisiones_portal_corto.mp4"
   },
   "_duracion_s": 59.3,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "671_jambo_zona_bajas_emisiones_portal.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/671_jambo_zona_bajas_emisiones_portal.mp4"
 }
