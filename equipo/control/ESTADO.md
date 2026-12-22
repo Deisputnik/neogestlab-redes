@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 09:01 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-22 10:10 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 816_gps_andaluz_viaje_en_directo | sin_render | Supervisor | 3.6 | R1 |
-| 671_jambo_zona_bajas_emisiones_portal | rechazada | Creador | 11.5 | ninguna |
-| 672_jambo_angulas_con_pipas | sin_nota | Calidad | 13.1 | R2 |
-| 673_jambo_tarifa_plana_de_calor | sin_nota | Calidad | 22.5 | R2 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 27.0 | R2 |
+| 816_gps_andaluz_viaje_en_directo | sin_nota | Calidad | 2.5 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | rechazada | Creador | 10.3 | ninguna |
+| 672_jambo_angulas_con_pipas | sin_nota | Calidad | 12.0 | R2 |
+| 673_jambo_tarifa_plana_de_calor | sin_nota | Calidad | 21.3 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 25.8 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -44,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 95625 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.62 días al ciclo siguiente · caben ≈ 136 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 95625 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.58 días al ciclo siguiente · caben ≈ 136 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

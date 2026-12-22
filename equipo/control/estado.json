@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-22 09:01 UTC",
+ "hora_utc": "2026-12-22 10:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1002 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1071 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -108,19 +109,19 @@
  "atascos": [
   {
    "pieza": "816_gps_andaluz_viaje_en_directo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 3.6,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R1"
+   "horas_para_salir": 2.5,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "671_jambo_zona_bajas_emisiones_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 11.5,
+   "horas_para_salir": 10.3,
    "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
    "regla": "ninguna"
   },
@@ -129,8 +130,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 13.1,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 12.0,
+   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -138,8 +139,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 22.5,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 21.3,
+   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -147,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 27.0,
-   "motivo": "renderizada hace 9.8 h sin calidad.json vigente",
+   "horas_para_salir": 25.8,
+   "motivo": "renderizada hace 10.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -156,8 +157,7 @@
   "paradas": 5,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 3,
-   "sin_render": 1
+   "sin_nota": 4
   },
   "con_accion_auto": 4,
   "sin_solucion_auto": 0
@@ -165,7 +165,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 7
+  "aprobadas": 6
  },
  "cola": {
   "neo_futuros": 4,
