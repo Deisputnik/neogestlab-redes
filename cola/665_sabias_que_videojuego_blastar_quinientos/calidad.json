@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente adaptación al formato «¿Sabías que?». Apertura en frío con título fijo claro, verificación rigurosa con múltiples fuentes fiables y dato bien integrado en la dinámica cómica de los personajes sin mencionar nombres vetados en voz. Ritmo visual adecuado, niveles de audio en norma (-14.3 LUFS, pico -1.24 dBFS), remate seco de Neo y cierre clásico de la tostadora con «Sin créditos de uso». Cierre de marca y tarjeta oficial 2026 impecables.",
+  "risas_detectadas": [
+    {
+      "frase": "Era culpa de los botones, tenían pelusa y sudor de victoria.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Aquel videojuego daba beneficios, tus berrinches solo daban vergüenza.",
+      "mecanismo": "literalidad y contraste"
+    },
+    {
+      "frase": "¿Si programo la tostadora me darán quinientos dólares?",
+      "mecanismo": "lógica absurda y sacar tajada"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Abre en el segundo 0 con el título fijo completo y la pregunta intrigante de Sindy sobre la venta del videojuego, planteando una curiosidad real con dinero de por medio."
+  },
+  "fecha": "2026-12-22T01:00:22Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.7-flash"
+  }
+}
