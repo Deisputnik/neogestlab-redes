@@ -1,0 +1,104 @@
+{
+  "slug": "facebook_color_azul",
+  "set": "bar",
+  "hora": 13,
+  "titulo_fijo": "FACEBOOK ES AZUL POR EL DALTONISMO DE SU CREADOR",
+  "moraleja": "Cada uno pinta la vida según la ve.",
+  "titular_post": "¿Sabías que Facebook es azul porque su creador no distingue el rojo ni el verde?",
+  "resumen": "Neo explica por qué la red social es azul y Felipe descubre que sus deudas no son daltónicas.",
+  "hecho_id": "facebook_azul_daltonismo",
+  "pregunta_final": {
+    "jambo": "¿Si me pongo gafas azules me entero mejor de tus cosas?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que Facebook es azul por puro daltonismo?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "El azul calma el estómago vacío. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: en dos mil diez su creador confirmó que el azul es el color que mejor distingue.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Como tú en la barra, que jamás distingues los números rojos.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Yo distingo los verdes, pero se me escapan de la cartera.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "enfado",
+      "risa": false
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "El daltonismo explica el diseño, pero no tus cuentas pendientes.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": true
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cada uno pinta la vida según la ve.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "The New Yorker (2010)",
+    "CBS News",
+    "Gizmodo"
+  ],
+  "hecho_dato": "Facebook es azul porque Mark Zuckerberg es daltónico para el rojo y el verde: él mismo contó en 2010 a The New Yorker que el azul es el color que mejor ve.",
+  "fuente": "gemini",
+  "generado": "2026-12-22T00:32:20Z"
+}
