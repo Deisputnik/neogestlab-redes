@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-22 22:50 UTC",
+ "hora_utc": "2026-12-22 22:54 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T22:50:25Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "813_gestion_integral_7d_traer_datos_v2"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)"
@@ -121,8 +111,8 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 17.7,
-   "motivo": "episodio sin vídeo todavía (sin render)",
+   "horas_para_salir": 17.6,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
   {
@@ -130,7 +120,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 34.7,
+   "horas_para_salir": 34.6,
    "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
    "regla": "ninguna"
   }
