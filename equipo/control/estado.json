@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-22 20:10 UTC",
+ "hora_utc": "2026-12-22 20:31 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T20:10:34Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)"
@@ -121,7 +111,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 37.3,
+   "horas_para_salir": 37.0,
    "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
    "regla": "ninguna"
   }
@@ -137,10 +127,10 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 9
+  "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 5,
+  "neo_futuros": 4,
   "guiones_pendientes": 0,
   "montadas": []
  },
