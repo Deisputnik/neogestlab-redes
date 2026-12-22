@@ -1,0 +1,53 @@
+{
+ "tipo": "reel",
+ "compartir_en_feed": true,
+ "prueba_no_seguidores": false,
+ "app": "Gestión Integral 7D",
+ "app_slug": "gestion-integral-7d",
+ "publico": "Autónomos y pymes de cualquier sector",
+ "motor": "hyperframes-actions",
+ "portada_ms": 0,
+ "_nota_dueno": "Promo montada el 08/12/2026 por orden del dueño con recursos que ya existen en la Biblioteca de Neogest Studio: sin generar nada con Gemini y sin gastar ElevenLabs. La voz se renderiza sola cuando se renueve la suscripción (14/12/2026).",
+ "_fuentes": [
+  "Ficha Producto del Centro (código de la app por MCP, 14/11/2026) y comprobación del 08/12/2026 por lectura de código (Base44, solo lectura, app 6ac607e743d526b624cc6fda): «Traer mis datos» (src/lib/importacionDatos.js y menú /importar: proveedores, artículos, descuentos, stock inicial y facturas pendientes) y «Tarifas y descuentos» (menú /tarifas: precios por tarifa de cliente, descuentos de venta y de compra, probador de precio). Cadena presupuesto → pedido → albarán → factura y enlace de pago: equipo/hechos_verificados.json → gestion-integral-7d.",
+  "prohibido_afirmar respetado: sin Verifactu, sin contabilidad ni impuestos, sin integraciones con ERP o contabilidad externa (se habla de importar un archivo que subes tú), sin medios de pago concretos. Precio y prueba de la pieza (19 €/usuario/mes en mensual, 15 € en anual, prueba de 7 días sin tarjeta): equipo/hechos_verificados.json → gestion-integral-7d, «Precios para promociones» (orden del dueño 08/12/2026; código de la app src/lib/planes.js: precioMensual 19, precioAnual 15, DIAS_PRUEBA = 7). Tomas reales de Neogest Studio (toma-presupuesto, toma-factura: entorno «Neogest Lab · Pruebas», datos ficticios).",
+  "«Traer mis datos» (/importar) y «Tarifas y descuentos» (/tarifas) constan ya en equipo/hechos_verificados.json → gestion-integral-7d (código de la app, 08/12/2026). No se ha podido fechar qué mejoras de la app son las más recientes."
+ ],
+ "monetizacion": {
+  "objetivo": "visita_perfil",
+  "oferta": "catálogo en neogestlab.com (texto del post)",
+  "paso_embudo": "alcance → visita al perfil → web"
+ },
+ "voz": {
+  "motor": "elevenlabs",
+  "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+  "modelo": "eleven_multilingual_v2"
+ },
+ "_voz_caracteres": 519,
+ "_datos_demo": "Tomas reales de la Biblioteca de Neogest Studio con datos ficticios (toma-presupuesto, toma-factura) más clips genéricos (gemini-11, flow-6). Las pantallas de «Traer mis datos» y «Tarifas y descuentos» no están grabadas: la voz las nombra sobre clip genérico, sin enseñar una pantalla que no sea la suya.",
+ "_clips_biblioteca": "gemini-11-almacen, flow-6-solucion-portatil, toma-presupuesto, toma-factura",
+ "texto": "¿Cambias de programa y empiezas de cero?\nMándaselo a ese autónomo que sigue pasando clientes y artículos a mano.\n¿Cuántos artículos tienes en tu catálogo? Dilo con un número.\nGestión Integral 7D trae tus datos desde un archivo de tu otro programa con «Traer mis datos» (proveedores, artículos, descuentos y stock), te deja fijar precios por tarifa de cliente con descuentos de venta y de compra, y sigue del presupuesto al pedido, el albarán y la factura con su enlace de pago. Desde 15 € por usuario y mes en plan anual (19 € en mensual), con 7 días de prueba sin tarjeta.\nTodo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestion-integral-7d&src=instagram\nVoz generada por IA.\n#gestionintegral7d #autonomos #pymes #NeogestLab",
+ "cuando": "2026-12-23T17:30:00+01:00",
+ "gancho": "¿Cambias de programa y empiezas de cero?",
+ "titulo_fijo": "¿Cambias de programa y empiezas de cero?",
+ "formato": "Promo de app ANTES/DESPUÉS (orden del dueño 08/12/2026): gancho → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca de Neogest Studio con texto animado; voz Martin Osborne.",
+ "comentario_fijado": "¿Cuántos artículos tienes en tu catálogo? Dilo con un número.",
+ "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
+ "youtube": {
+  "titulo": "Cambias de programa y empiezas de cero 😅 #Shorts",
+  "descripcion": "Gestión Integral 7D: «Traer mis datos» desde un archivo de tu otro programa, tarifas y descuentos por cliente y la cadena presupuesto, pedido, albarán y factura con enlace de pago. Desde 15 €/usuario/mes en anual, con 7 días de prueba. Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestion-integral-7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
+  "etiquetas": [
+   "#gestionintegral7d",
+   "#autonomos",
+   "#pymes"
+  ]
+ },
+ "facebook": {
+  "texto": "¿Cambias de programa y empiezas de cero?\nCompártelo con ese autónomo que pasa los datos a mano 😂\n¿Cuántos artículos tienes en tu catálogo? Dilo con un número.\nVoz generada por IA.\n#gestionintegral7d #autonomos #pymes"
+ },
+ "tiktok": {
+  "omitir": true
+ },
+ "sustituye": "813_gestion_integral_7d_traer_datos",
+ "_nota_creador": "Sustituye a 813_gestion_integral_7d_traer_datos (frase retirada, 22/12/2026); repite su texto a propósito: el antiguo se borra."
+}
