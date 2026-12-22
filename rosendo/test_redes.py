@@ -65,3 +65,17 @@ def test_dos_cuentas_no_repiten_red(monkeypatch):
     monkeypatch.setattr(r, "leer_cola", lambda org, canales, ahora: {c: {} for c in canales})
     vistas = {"tiktok"}
     assert r.cuenta({"episodios": []}, t("2026-12-22T18:40"), (), True, vistas) == 0 and vistas == {"tiktok"}
+
+
+def test_leer_cola_sin_filtro_de_fecha_que_devuelve_cero(monkeypatch):
+    pedidos = []
+
+    def gql(c, **v):
+        pedidos.append(v["i"])
+        return {"posts": {"edges": [{"node": {"channelId": "fb", "dueAt": "2026-12-23T20:30:00.000Z", "status": "scheduled"}}],
+                          "pageInfo": {"hasNextPage": False, "endCursor": None}}}
+    monkeypatch.setattr(r, "gql", gql)
+    cola = r.leer_cola("o", ["fb"], t("2026-12-22T18:40"))
+    assert "startDate" not in pedidos[0]["filter"]
+    p = r.plan({"episodios": [ep("b", "2026-12-23T21:30")]}, {"fb": "facebook"}, cola, t("2026-12-22T18:40"), ("b",))
+    assert [x[2] for x in p] == ["story"]

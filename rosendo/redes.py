@@ -59,14 +59,15 @@ def leer_cola(org, canales, ahora):
     while True:
         d = gql("""query($i: PostsInput!, $a: String) { posts(first: 100, after: $a, input: $i) {
                    edges { node { channelId dueAt status } } pageInfo { hasNextPage endCursor } } }""",
-                a=cursor, i={"organizationId": org, "filter": {"channelIds": list(canales), "status": ["scheduled", "sending", "sent", "error"],
-                             "startDate": (ahora - dt.timedelta(days=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}})["posts"]
+                a=cursor, i={"organizationId": org, "filter": {"channelIds": list(canales), "status": ["scheduled", "sending", "sent", "error"]},
+                             "sort": [{"field": "dueAt", "direction": "desc"}]})["posts"]   # sin startDate: con ese filtro Buffer devuelve 0 (22/12/2026)
         for n in (e["node"] for e in d["edges"]):
             if n["dueAt"]:
                 m = dt.datetime.fromisoformat(n["dueAt"].replace("Z", "+00:00")).replace(second=0, microsecond=0)
                 if cola[n["channelId"]].get(m) in (None, "error"):   # si a esa hora hay algo bueno, manda lo bueno
                     cola[n["channelId"]][m] = n["status"]
-        if not d["pageInfo"]["hasNextPage"]:
+        ultimo = next((e["node"]["dueAt"] for e in reversed(d["edges"]) if e["node"]["dueAt"]), "")
+        if not d["pageInfo"]["hasNextPage"] or ultimo < (ahora - dt.timedelta(days=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"):
             return cola
         cursor = d["pageInfo"]["endCursor"]
 
