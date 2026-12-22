@@ -1,18 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 01:42 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-22 02:07 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 10.3 | R2 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 34.3 | R2 |
-| 670_sabias_que_facebook_color_azul | sin_nota | Calidad | 56.8 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 5.4 | R7 |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 9.9 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 33.9 | R2 |
+| 670_sabias_que_facebook_color_azul | sin_nota | Calidad | 56.4 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-22T02:07:48Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-21T19:48:35Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-21T21:11:26Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-21T22:13:38Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-21T23:14:58Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -22,6 +22,7 @@
 - 2026-12-22T00:56:49Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-22T01:12:43Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-22T01:18:10Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-22T02:07:48Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -42,7 +43,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-22 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98060 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.93 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.1 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98060 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.91 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

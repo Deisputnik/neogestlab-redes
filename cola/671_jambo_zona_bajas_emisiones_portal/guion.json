@@ -1,0 +1,192 @@
+{
+  "slug": "zona-bajas-emisiones-portal",
+  "set": "portal",
+  "hora": 21,
+  "protagonista": "jambo",
+  "capitulo": 210,
+  "titulo_capitulo": "Zona de bajas emisiones",
+  "noticia": {
+    "titular": "Entra en vigor este jueves: España modifica la normativa de las ZBE y obliga a los ayuntamientos a demostrar que sancionan a los conductores",
+    "pais": "ES",
+    "fecha": "2026-11-24",
+    "fuente": "Artículo 14",
+    "url": "https://www.articulo14.es/economia/entra-en-vigor-este-jueves-espana-modifica-la-normativa-de-las-zbe-y-obliga-a-los-ayuntamientos-a-demostrar-que-sancionan-a-los-conductores-20261124.html",
+    "dato": "200 euros"
+  },
+  "titulo_fijo": "CUANDO EL PORTAL SE CONVIERTE EN ZONA DE BAJAS EMISIONES",
+  "juego": "El Inspector necesita demostrar que multa; el Nene, multado, señala a otros que emiten hasta señalar el coche viejo del propio Inspector.",
+  "premisa_una_frase": "Obligado a demostrar que multa, el Inspector multa al Nene, y el Nene le señala todo lo que emite en el portal, hasta su propio coche.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "El que aplica la norma al pie de la letra acaba siendo la mejor prueba de que funciona.",
+  "resumen": "Multado el Nene, señala la moto y la freidora del padre de Rosa para librarse y acaba señalando el coche viejo del propio Inspector, que se multa para tener una multa cobrada que enseñar.",
+  "por_que_funcionara": "Cualquiera conoce las zonas de bajas emisiones y su multa de 200 euros; que ahora haya que demostrar que se cobra es noticia.",
+  "giro": "El coche viejo que lleva años en el portal es del propio Inspector.",
+  "moraleja": "La norma vale también para quien la aplica.",
+  "remates_descartados": [
+    "Multa anulada, caballero, por falta de avisos.",
+    "Doscientos euros. Pero con recibo, que me lo exige el ayuntamiento.",
+    "Pues que el coche se multe solo, es lo mismo.",
+    "Caballero, usted ha denunciado a un vecino. Yo."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "t": "¡Qué pasa, loco! ¿Doscientos por mi bici, hostia, y ese coche echando humo?",
+      "p": [
+        "jambo",
+        "inspector"
+      ],
+      "plano": "medio",
+      "por_que_hace_gracia": "Planta el coche del fondo y el juego: lo multan a él y no al que contamina.",
+      "v": "¡Qué pasa, loco! ¿Doscientos por mi bici, hostia, y ese coche echando humo?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Zona de bajas emisiones, caballero. Debo demostrar que multo.",
+      "por_que_hace_gracia": "El funcionario necesita multas: la noticia. Pasa por alto el coche.",
+      "v": "Zona de bajas emisiones, caballero. Debo demostrar que multo.",
+      "risa": false,
+      "p": [
+        "inspector"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "tutu"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Pues multe a quien emite: la moto de ese señor.",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "Primera subida: el Nene se libra señalando a otro (apuro: improvisa).",
+      "v": "Pues multe a quien emite: la moto de ese señor.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¡Joder, nene, si solo la he usado dos días, coño!",
+      "risa": true,
+      "por_que_hace_gracia": "El padre y sus compras abandonadas a los dos días.",
+      "v": "¡Joder, nene, si solo la he usado dos días, coño!",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Y su freidora de aire, cojones: huele a croqueta.",
+      "set": "cocina3d",
+      "p": [
+        "jambo"
+      ],
+      "por_que_hace_gracia": "Segunda subida: la norma al pie de la letra llega a las croquetas.",
+      "v": "Y su freidora de aire, cojones: huele a croqueta.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Y ese coche del fondo, Inspector, echando humo desde 2009.",
+      "set": "portal",
+      "giro": true,
+      "risa": true,
+      "por_que_hace_gracia": "Revelación: el coche plantado en la primera réplica es del propio Inspector.",
+      "v": "Y ese coche del fondo, Inspector, echando humo desde 2009.",
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "dolido",
+      "t": "Ese… es el mío. Pero es anterior.",
+      "por_que_hace_gracia": "El Inspector intenta librarse por la letra pequeña.",
+      "v": "Ese… es el mío. Pero es anterior.",
+      "risa": false,
+      "p": [
+        "inspector"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Pronto pago, cien euros. Por fin tengo una multa cobrada que enseñar. La mía.",
+      "set": "portal",
+      "p": [
+        "inspector",
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Inversión: el que multa se enseña su propia multa como la mejor prueba.",
+      "v": "Pronto pago, cien euros. Por fin tengo una multa cobrada que enseñar. La mía.",
+      "risa": false
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: multa de 200 euros en zona de bajas emisiones. La norma, también para quien multa.",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica.",
+      "v": "Dato: multa de 200 euros en zona de bajas emisiones. La norma, también para quien multa.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los wombats hacen caca en forma de cubo?",
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más.",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los wombats hacen caca en forma de cubo?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "_fuente": "claude",
+  "_generado": "2026-12-22T01:55:34Z"
+}

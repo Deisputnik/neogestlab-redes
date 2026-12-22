@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "671_jambo_zona_bajas_emisiones_portal",
+    "set": "portal",
+    "hora": 21,
+    "moraleja": "La norma vale también para quien la aplica.",
+    "titulo_fijo": "CUANDO EL PORTAL SE CONVIERTE EN ZONA DE BAJAS EMISIONES",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! ¿Doscientos por mi bici, hostia, y ese coche echando humo?",
+        "t": "¡Qué pasa, loco! ¿Doscientos por mi bici, hostia, y ese coche echando humo?",
+        "p": [
+          "jambo",
+          "inspector"
+        ],
+        "emo": "sorpresa",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Zona de bajas emisiones, caballero. Debo demostrar que multo.",
+        "t": "Zona de bajas emisiones, caballero. Debo demostrar que multo.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "tutu"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Pues multe a quien emite: la moto de ese señor.",
+        "t": "Pues multe a quien emite: la moto de ese señor.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Joder, nene, si solo la he usado dos días, coño!",
+        "t": "¡Joder, nene, si solo la he usado dos días, coño!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "grita",
+        "risa": true,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Y su freidora de aire, cojones: huele a croqueta.",
+        "t": "Y su freidora de aire, cojones: huele a croqueta.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "set": "cocina3d",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Y ese coche del fondo, Inspector, echando humo desde 2009.",
+        "t": "Y ese coche del fondo, Inspector, echando humo desde 2009.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "set": "portal",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Ese… es el mío. Pero es anterior.",
+        "t": "Ese… es el mío. Pero es anterior.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "inspector",
+        "v": "Pronto pago, cien euros. Por fin tengo una multa cobrada que enseñar. La mía.",
+        "t": "Pronto pago, cien euros. Por fin tengo una multa cobrada que enseñar. La mía.",
+        "p": [
+          "inspector",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "primerplano",
+        "set": "portal",
+        "risa": false
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Dato: multa de 200 euros en zona de bajas emisiones. La norma, también para quien multa.",
+        "t": "Dato: multa de 200 euros en zona de bajas emisiones. La norma, también para quien multa.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los wombats hacen caca en forma de cubo?",
+        "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los wombats hacen caca en forma de cubo?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "capitulo": 210,
+    "titulo_capitulo": "Zona de bajas emisiones",
+    "sin_casa": true,
+    "noticia_titular": "Entra en vigor este jueves: España modifica la normativa de las ZBE y obliga (ES)"
+  }
+]
