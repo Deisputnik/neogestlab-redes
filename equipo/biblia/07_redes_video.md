@@ -45,8 +45,14 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 
 ### Cierres (§3)
 - Obligatorio: «Todo un mundo de apps, hecho para ti.» y enlace `https://neogestlab.com/?src=instagram|facebook|youtube|tiktok|linkedin|google`; sin «By Neogest Lab» debajo en el cierre de vídeo. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
-- Excepciones: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia»; Recepcionista 24h (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Quiero conocerla» (neogestlab.com).
+- Excepciones (Factura7D ya NO: usa el cierre de marca; «dos facturas al mes» retirado el 22-12-2026): Recepcionista 24h (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Quiero conocerla» (neogestlab.com).
 - Prohibido: «comenta X y te envío», «palabra clave → DM». Nunca escribir a quien no lo pidió (LSSI art. 21).
+
+### Retirada de «Pide tu prueba gratuita» en lo publicado (aprobada el 22-12-2026, activa)
+- **Textos:** YouTube 40 y Facebook 25 al día (descripciones y comentarios propios), sin quitar cupo a las publicaciones.
+- **Vídeos:** se rehacen por orden de vistas dentro de los 4 rehechos diarios (primero estos); las promos de app, de una en una. El antiguo se borra solo con el sustituto publicado y comprobado en esa misma red; cada borrado queda en `equipo/retirada_frase/borrados.csv`.
+- **Factura7D:** ya no dice «dos facturas al mes»; cierra con «Todo un mundo de apps, hecho para ti.».
+- **Automatismo:** `herramientas/retirada_frase.py`, workflow `retirada_frase.yml` (11:20); apagar con `activo: false` en `equipo/control/retirada_frase.json`.
 
 ### Personajes de El Jambo
 Fuente para el guionista: `equipo/guionista_claude/reparto.md` (fichas cortas); versión larga en `equipo/personajes/<nombre>.md`. Ficción de humor sin víctimas reales, colectivos ni sustancias. No se inventa pasado: lo que falta lo pone el dueño.

@@ -86,6 +86,7 @@ jobs:
           toca guionista_gemini.yml 09:15 12:15 15:15 18:15   # 23/11: 4 pasadas; si Gemini falla en una, la siguiente lo recupera (el script no pide nada si ya hay 8 guiones esperando)
           toca guionista_claude_api.yml 08:37 14:37   # 22/12/2026: guionista por API desde el 01/01/2027 (antes de esa fecha termina sin gastar)
           toca creador_api.yml 10:51 16:51
+          toca retirada_frase.yml 11:20   # 22/12/2026: tanda diaria de la frase retirada (textos, promos y borrado con sustituto)
           toca rescate_guion_api.yml 08:41 11:41 14:41 17:41 20:41   # 10/12/2026: reescribe guiones rechazados por gancho/remate/voz (sin candidatas no llama a la API)
 
           # 23/11/2026 (orden del dueño: «los mismos 5 vídeos en las 3 redes»): TikTok en espejo de Instagram. Cada hora se

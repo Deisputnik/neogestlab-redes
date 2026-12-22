@@ -130,6 +130,8 @@ def candidatos(cfg, estado):
         res = leer(carpeta + "resultado.json", {})
         if nombre in hechos or nombre in excluir or post.get("tipo") not in ("reel", "recorte"):
             continue
+        if post.get("sustituye") and (post.get("tiktok") or {}).get("omitir"):
+            continue   # sustituto por la frase retirada: el antiguo sigue en TikTok, no se duplica
         if post.get("tipo") == "recorte" and ((post.get("tiktok") or {}).get("omitir") or not _recortes_activos()):
             continue                                   # 30/11/2026: los recortes de El Jambo solo van a TikTok si su ficha lo permite y el interruptor está activo
         if not cal.get("aprobado") or not res.get("media_id"):

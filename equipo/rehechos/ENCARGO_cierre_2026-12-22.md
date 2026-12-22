@@ -1,6 +1,12 @@
 # ENCARGO · Rehacer lo publicado con «prueba gratuita» (orden del dueño 22/12/2026)
 
-**Estado: PREPARADO, NO EJECUTAR.** Decisión del dueño: no borrar, no despublicar y no republicar todavía.
+**Estado: APROBADO Y ACTIVO (dueño, 22/12/2026).** Lo ejecuta solo `herramientas/retirada_frase.py` (workflow `retirada_frase.yml`, el Reloj lo lanza a las 11:20; los rehechos, dentro de `render_rehechos.yml`). Seguimiento: `equipo/retirada_frase/` (`videos.json`, `textos.json`, `borrados.csv`); interruptor y ritmo: `equipo/control/retirada_frase.json`.
+
+Reglas aprobadas:
+1. Textos ya publicados en YouTube y Facebook (y comentarios propios con enlace): por tandas diarias (40 y 25), nunca de golpe.
+2. Vídeos con la frase dentro: se rehacen por orden de vistas al ritmo normal de rehechos. El antiguo se BORRA solo cuando el sustituto está publicado y comprobado en esa misma red (≥ 6 h, desde el 23/12); cada borrado queda en `borrados.csv`. Sin sustituto publicado no se borra.
+3. Factura7D: «dos facturas al mes» fuera; usa el cierre de marca.
+4. Guiones de `revisar/` sobre una «prueba gratis» trampa: a `descartados/`.
 
 Cómo rehacer: (1) episodios y rehechos «tarjeta»: `python3 herramientas/cierre_nuevo.py original.mp4 nuevo.mp4` (0 créditos; el mp4 original está en la release «render» si no se ha borrado). (2) Promos «voz/rotulo»: corregir la última escena del spec (está en el historial de git, `cola/<pieza>/spec.json`) y re-renderizar; voz del cierre = id `cierre_marca` del banco, grabado una sola vez.
 
@@ -140,7 +146,7 @@ Cómo rehacer: (1) episodios y rehechos «tarjeta»: `python3 herramientas/cierr
 
 Sin comprobar (no queda spec ni guion de voz): 801, 802, 805 y 806 (Recepcionista) y 711, 715 (promos). Mirarlos antes de darlos por limpios. Fuera del repo: vídeos del Centro de Contenido / neogestlab.com (Base44).
 
-## B. Textos publicados corregibles sin borrar (PREPARADO, no ejecutado)
+## B. Textos publicados corregibles sin borrar (ACTIVO, por tandas)
 Texto nuevo: sustituir la línea de la prueba gratuita por «Todo un mundo de apps, hecho para ti. https://neogestlab.com/?src=<red>».
 
 - YouTube, descripción (API videos.update o Studio): b7kYchvVHuU, gtZnk2N09Bg, 7nH6rKmmtpY, GdHsPshcksA, N9W-_mGZJG8, 3CI5rdd3aMo, CCEMENV7YZ8, lAAj5ae8Gh4, IUKQL8Ar36Y, v5_E_xTumvc, apA-VWbKNzc, WI9VsyFqNEU, C-CxSMj1Reg, 53TU1gy1PHg, i1aR6R5WTn4, dVQVoUf4FKk, s1YOl1enMXE, 9hwAKNfHNII, wuZwTBF78Es, vJwMlZLlCvc, 47eKuNV6Xx4, BxSIKLz99Qs, PGW0YYEHN6o, aRVrNGuEfPM, f2Y99K0xcXQ, XdwRrgUi88M, _2Bw-okPUIw, ePc-GdLK4MU, RUO1B9K2ExU, iGtHkcEO2EA, lSs0EHju45Q, OQN9Eiw1Mz8, BhIWelI27T0, bzXP0HBB0xk, nKHtaGdLJpE, 32JDbqZ77BM, 1Sdy7e-KWI0, YRxyaeINlg0, FS_qpgcg4j8, blNQAKRCkLQ, bphxDfXaN2E, 2oaWNaBerkE, 4MR4vkM07Bs, bq0JpZDPtbI, lZ7cvvrXQUQ, WJJZnhtbKnc, 4YbBSEZprR0, ngm260ddZak, xVoSx2hG0vE, _6poQkQr_EY, 35u7yMnSfs4, zUgBbbZhBNw, i5hz21VvRqI, XJ1lpH--hLE, Xqnw9eJU1k4, cLQRhDda44I, _fuZioNe6Qc, OugBH7R32Pw, CqKvS7yvdf4, -qbqQ04R-tE, 6SucGzKaVeI, 6TeT5sIEVwc, XyUGGVoZu98, BY8jCfbmnaQ, _jC_c-6eJVM, 32fYPRkmYow, 0cQv2tMLZbY, GyFMIG-Vzng, ad_0fLbQTCE, FhSaoaekTHs, xSsBSu3Ry4Y, iiuzu7npctg, IxtVFSzbc_4, O0_AW7BGXDU, meDBk7YFX4k, uRxfMY6HDYs, 1Mg4flBac0s, Oa2Wf36pEhU, 2Mi8ypW0XeU, cPymfBJx0Ls, Bv9cDoLR4FQ, juYlym9jvzs, iCyFzrDtW_s, 34dtQ-Q1aPE, boNzR6C4czA, t35cEqRq9rU, rP8hyFLlc-g, FUHcZwCGjrA, vx5JkLKR4eY, 7ZDZjU6H6MY, MsP9bziUifk, cE4BQgK2oBQ, ewKEslo58KQ, 1mUM42qRsWc, CdXp4s1ocHM, W31q8WVPZBo, Vle_j7ZadjM, ReJ2GW25fYQ, fBFwSLfkOFo, bfm_zwZpqFo, UVsYHsi4u68, U2a2nWvjlEg, LOvQAAiN_2E, xaa5fTAntec, 3KsTa1U0Br4, 6KLcMY3uLrA, DNOwwood3Wg, 7LDEpV6MU44, pHmABu6jqXA, lWwYe356SL4, QUNoZwCNt-0, qJRz-I3V3E8, f6QjTuzrBkY, Ffcb0zDn79k, 1Oxk_rA9QPA, 7jGxKqowlPk, arMgbzmnro4, _OseKpHjmYM, tsmF9CycwPQ, 4yT2Lf_VkzQ, Ydc1T7sMQQ4, 3e9ALDW9AbI, Yuu88nHxI0c, 7v3RgUku78M, 2OZkBQ0hw_A, MJ5wOk_1_Ng, 8zuAH0Bj__Q, 3NQcIqVpjYE, QRah1G4C1fw, wWQyyAz1zVk, 2pifsUmCL1k, KICroh2qzv4, mF7dSYBQH4k, 9g712YErFEo, 9-f5Z1qIEsA, MviFlK-AY7A, E4oHxwKPigI, gkhKvyqkcVo, SHkZYIl4ayc, 7NMNjh66ZTI, 8qkZP54xp28, fHjxDi6hJrc, T_P9UFudir8, Om19Vv9KZPM, swe1-LQD_aA, tClV8gdz_VY, tphNebYxSp0, GrJRzUlDYDY, ao0TEpTeO2s, ay3ZCCykHSM, TD3YjogBek4, v3Q4titua2Q, FFnGXOb04-I, BYqCQmsR9-4, iRk05l4-ENU, OFxmwjrm1dY, VO_mF4uiGbs, XGVQtH7SwlA

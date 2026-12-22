@@ -20,6 +20,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from frase_retirada import limpiar  # noqa: E402
+
 PAGINA = "1437632859434095"
 GRAPH = "https://graph.facebook.com/v27.0"
 GRAPH_VIDEO = "https://rupload.facebook.com/video-upload/v27.0"
@@ -119,7 +122,7 @@ def texto_facebook(post):
         t += f"\n\n{SEGUIR}"
     if "By Neogest Lab" not in t:
         t += "\nBy Neogest Lab"
-    return re.sub(r"\n{3,}", "\n\n", t).strip()[:60000]
+    return limpiar(re.sub(r"\n{3,}", "\n\n", t).strip(), "facebook")[:60000]
 
 
 def texto_primer_comentario(post):
@@ -127,7 +130,7 @@ def texto_primer_comentario(post):
     post["facebook"]["comentario"] lo sustituye. None si la pieza no lleva producto."""
     fb = post.get("facebook") or {}
     if fb.get("comentario"):
-        return str(fb["comentario"])[:2000]
+        return limpiar(str(fb["comentario"]), "facebook")[:2000]
     if not tiene_producto(post):
         return None
     if _slug(post) or post.get("app") or post.get("tipo") == "video_centro":

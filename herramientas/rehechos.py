@@ -37,6 +37,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cierre_nuevo as CN  # noqa: E402
 import recortes as R  # noqa: E402
+import retirada_frase as RF  # noqa: E402
 
 RAIZ = R.RAIZ
 REGISTRO = os.path.join(RAIZ, "equipo", "rehechos", "registro.json")
@@ -309,11 +310,13 @@ def generar(max_n, simular):
     log("Flops con vídeo disponible: %d · huecos libres: %d · se harán hasta %d" % (len(flops), len(huecos), n_obj))
     for slug, se, vistas in flops[:10]:
         log("  %s · %s · %d vistas" % (slug, ("se queda %.1f %%" % se) if se is not None else "SIN VISTAS", vistas))
-    if simular or n_obj <= 0 or not flops:
+    if simular or n_obj <= 0:
         return 0
     trabajo = tempfile.mkdtemp(prefix="rehechos_")
     creados = 0
     try:
+        # 22/12/2026 (plan aprobado): primero se sustituyen, por vistas, los vídeos publicados con la frase retirada
+        creados = RF.generar_rehechos([h for h, _, _ in huecos[:n_obj]], trabajo)
         idx = 0
         for slug, se, vistas in flops:
             if creados >= n_obj or idx >= 10:

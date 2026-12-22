@@ -21,3 +21,7 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 16. **Voz y dibujo de los personajes nuevos** (Ojo Pollo, Anfeta, Ruskis, niño, madre de Felipe): hasta que existan solo se citan.
 17. **GPS Libre:** `hechos_verificados.json`, la DIRECTIVA y otros textos del repo de redes aún la llaman «GPS Andaluz».
 18. **Mercado de YouTube (México, Argentina, Colombia) frente a promos de apps españolas:** regla aplicada el 19-12-2026; decidir el 02-01-2027 con vistas/h por formato si se mantiene y si se crea contenido propio para Latinoamérica (jerga neutra, apps genéricas).
+19. **Vídeos de neogestlab.com y del Centro con la frase:** 14 `.srt` en `public/videos` la llevan y otros 2 dicen «Prueba gratis». Rehacerlos cuando Base44 vuelva a permitir editar (créditos de integración, previsiblemente desde el 24-12-2026).
+20. **Pieza 809 (retenida en `revision/`):** lleva la frase en voz y tarjeta; no publicarla así.
+21. **Instagram y TikTok:** la API no permite editar el pie ya publicado. 73 publicaciones de Instagram la llevan solo en el pie (vídeo sin la frase): quedan hasta que se decida editarlas a mano en la app o borrarlas. TikTok no se edita ni borra por API. Sin comprobar que el token de Meta permita borrar en Instagram.
+22. **Sin comprobar si llevan la frase:** 801, 802, 805, 806, 711 y 715. La retirada los trata como «voz» y recorta solo si la oye.

@@ -3,7 +3,7 @@ Misión: SOLO arreglar texto y metadata de `post.json` de piezas que Calidad rec
 
 ## Qué arreglas
 - Precio no autorizado, afirmación sin fuente, función no verificada (quítala), cierre prohibido («comenta X y te envío», «palabra clave → DM»), atribución musical duplicada o ausente, falta de bloque `youtube`, `avance_siguiente` o `comentario_fijado`.
-- Cierre del post: «Todo un mundo de apps, hecho para ti.» con `https://neogestlab.com/?app=<slug>&src=<canal>` (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios) (Factura7D: «Pruébala gratis: 2 facturas al mes, sin permanencia»). En Facebook el enlace NO va en el texto.
+- Cierre del post: «Todo un mundo de apps, hecho para ti.» con `https://neogestlab.com/?app=<slug>&src=<canal>` (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios). En Facebook el enlace NO va en el texto.
 - Texto por red (biblia `equipo/serie_jambo.md` §11): línea 1 la situación con el colectivo (= `titulo_fijo`, ≤ 10 palabras); línea 2 «Mándaselo a…» («Compártelo con… 😂» en Facebook); línea 3 pregunta que se contesta con una palabra o cifra; 3-5 hashtags (Facebook ≤ 3). Nunca la palabra «Moraleja» ni el reparto entero.
 - `youtube`: título ≤ 45 caracteres + « #Shorts» (colectivo + situación + emoji; sin «IA», «app», «Neogest» ni nombres de personajes); descripción con `src=youtube`, «Web: neogestlab.com» y «By Neogest Lab»; ≤ 3 hashtags.
 - Sin textos repetidos de otras piezas; español de España.

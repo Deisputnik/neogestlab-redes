@@ -22,6 +22,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from frase_retirada import limpiar  # noqa: E402
+
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
 API = "https://www.googleapis.com/youtube/v3"
@@ -136,7 +139,7 @@ def metadatos(post):
     return {
         "snippet": {
             "title": _limpiar(titulo, 100),
-            "description": _limpiar(desc, 4900),
+            "description": _limpiar(limpiar(desc, "youtube"), 4900),
             "tags": [t for t in etiquetas if t.lower() != "shorts"][:15],
             "categoryId": str(yt.get("categoria", "28")),  # 28 = Ciencia y tecnología
             "defaultLanguage": "es", "defaultAudioLanguage": "es",

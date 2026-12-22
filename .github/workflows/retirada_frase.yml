@@ -1,0 +1,54 @@
+name: Frase retirada · tanda diaria (textos, promos y borrado con sustituto)
+
+# 22/12/2026 (plan aprobado por el dueño): herramientas/retirada_frase.py. Lo lanza el Reloj una vez al día (11:20 Madrid, con el
+# cupo de YouTube ya renovado). Topes en equipo/control/retirada_frase.json. Ningún vídeo se borra sin sustituto publicado y comprobado.
+on:
+  workflow_dispatch:
+    inputs:
+      youtube: { description: "Máx. textos de YouTube (vacío = el del control)", required: false, default: "" }
+      facebook: { description: "Máx. textos de Facebook (vacío = el del control)", required: false, default: "" }
+
+permissions: { contents: write }
+
+concurrency: { group: retirada-frase, cancel-in-progress: false }
+
+jobs:
+  tanda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+      FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v4
+      - name: Textos
+        run: python3 herramientas/retirada_frase.py textos ${{ inputs.youtube != '' && format('--youtube={0}', inputs.youtube) || '' }} ${{ inputs.facebook != '' && format('--facebook={0}', inputs.facebook) || '' }}
+      - name: Borrado con sustituto
+        if: ${{ !cancelled() }}
+        run: python3 herramientas/retirada_frase.py borrar
+      - name: Siguiente promo con spec
+        if: ${{ !cancelled() }}
+        run: python3 herramientas/retirada_frase.py promos
+      - name: Guardar
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add -A -- equipo/retirada_frase cola
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Frase retirada: tanda diaria"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main || true
+            if git rebase -q -X theirs origin/main; then
+              git push -q origin HEAD:main && exit 0
+            else
+              git rebase --abort || true
+            fi
+            sleep $((5 * i))
+          done
+          git push -q origin "HEAD:rescate/retirada-${GITHUB_RUN_ID}" && echo "::error::Cambios en la rama rescate" || echo "::error::No se pudo guardar"
+          exit 1

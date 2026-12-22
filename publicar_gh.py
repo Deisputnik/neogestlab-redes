@@ -35,6 +35,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
 from cierre_nuevo import necesita_cierre, poner_cierre
+from frase_retirada import limpiar
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 COLA = os.path.join(BASE, "cola")
@@ -1510,7 +1511,7 @@ def _subir_directo(cfg, params, video, intentos=2, espera=20):
 
 def publicar_reel(cfg, video, post):
     params = {"media_type": "REELS", "upload_type": "resumable",
-              "caption": con_atribucion(pie_instagram(post.get("texto", "")), post.get("motor_voz")),
+              "caption": con_atribucion(pie_instagram(limpiar(post.get("texto", ""), "instagram")), post.get("motor_voz")),
               "share_to_feed": "true" if post.get("compartir_en_feed", True) else "false"}
     if post.get("portada_ms") is not None:
         params["thumb_offset"] = str(int(post["portada_ms"]))
@@ -1675,7 +1676,7 @@ def publicar_carrusel(cfg, carpeta, post):
             return api(cfg, f"{cfg['ig_user_id']}/media", "POST", image_url=url_directa_release(nombre), **extra)["id"]
 
     if len(urls) == 1:
-        r = {"id": contenedor_imagen(urls[0], caption=pie_instagram(post.get("texto", "")))}
+        r = {"id": contenedor_imagen(urls[0], caption=pie_instagram(limpiar(post.get("texto", ""), "instagram")))}
         cid = r["id"]
     else:
         hijos = []
@@ -1684,7 +1685,7 @@ def publicar_carrusel(cfg, carpeta, post):
             esperar_contenedor(cfg, h, max_seg=300)
             hijos.append(h)
         cid = api(cfg, f"{cfg['ig_user_id']}/media", "POST", media_type="CAROUSEL",
-                  children=",".join(hijos), caption=pie_instagram(post.get("texto", "")))["id"]
+                  children=",".join(hijos), caption=pie_instagram(limpiar(post.get("texto", ""), "instagram")))["id"]
     esperar_contenedor(cfg, cid, max_seg=300)
     mid = api(cfg, f"{cfg['ig_user_id']}/media_publish", "POST", creation_id=cid)["id"]
     enlace = ""
@@ -1808,6 +1809,8 @@ def publicar_en_youtube(video, post, nombre):
             hechas, _ = atrasos._publicadas_hoy("youtube")
             if not _recortes_mod().hay_cupo_recorte(hechas, atrasos.MAX_POR_CANAL["youtube"], _recortes_mod().capitulos_pendientes_hoy(datetime.now(timezone.utc))):
                 log(f"{nombre}: YouTube omitido para el recorte (se deja sitio a los capítulos de hoy)")
+                if post.get("sustituye"):   # un sustituto tiene que salir: queda como error para que se reintente
+                    return {"estado": "error", "error": "sin cupo hoy"}
                 return {"estado": "omitido", "motivo": "tope diario de YouTube reservado a los capítulos"}
         res = youtube.subir_short(video, post)
         log(f"{nombre}: YouTube {res.get('estado')} {res.get('enlace', '')}")
@@ -1834,6 +1837,8 @@ def publicar_en_facebook(medio, post, nombre, tipo):
             if post.get("tipo") == "recorte" and not _recortes_mod().hay_cupo_recorte(
                     hechas, atrasos.MAX_POR_CANAL["facebook"], _recortes_mod().capitulos_pendientes_hoy(datetime.now(timezone.utc))):
                 log(f"{nombre}: Facebook omitido para el recorte (se deja sitio a los capítulos de hoy)")
+                if post.get("sustituye"):   # un sustituto tiene que salir: queda como error para que se reintente
+                    return {"estado": "error", "error": "sin cupo hoy"}
                 return {"estado": "omitido", "motivo": "tope diario de Facebook reservado a los capítulos"}
         except Exception as e:
             log(f"{nombre}: no se pudo comprobar el tope de Facebook, se publica igual: {str(e)[-120:]}")
@@ -1933,7 +1938,7 @@ def reintentar_redes(cfg):
         candidatas = []
         for carpeta, r in publicadas:
             post = leer_json(os.path.join(carpeta, "post.json")) or {}
-            if post.get("tipo", "reel") != "reel" or not r.get("media_id") or canal not in _redes_pendientes(r, post):
+            if (post.get("tipo", "reel") != "reel" and not post.get("sustituye")) or not r.get("media_id") or canal not in _redes_pendientes(r, post):
                 continue
             try:
                 t = _fecha_utc(r["publicado"])
