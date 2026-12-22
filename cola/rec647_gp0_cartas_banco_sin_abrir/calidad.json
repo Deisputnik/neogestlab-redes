@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente rehecho en fórmula golpe_primero. El enganche en el segundo cero funciona adecuadamente con el avance del giro, la historia mantiene su coherencia cómica integral y los parámetros de audio (-14.81 LUFS, pico -1.62 dBFS) junto con los cierres y marca 2026 cumplen plenamente la directiva.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Debes cuatro recibos por aplazar todo siempre!",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "¡Pero si metí los billetes del recibo en Ramón!",
+      "mecanismo": "lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca de inmediato en mitad de la situación del corte de agua e impago del recibo sin saludos ni rodeos."
+  },
+  "fecha": "2026-12-22T17:43:25Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
