@@ -36,15 +36,17 @@ CANALES_YT = {   # slug: (marca, usuario, secreto del permiso para la retención
     "moneybaby-youtube": ("moneybaby", "moneybabykids", None),
 }
 HORAS_MAX = {"neogest-instagram": 36, "neogest-youtube": 36, "neogest-tiktok": 36, "neogest-facebook": 36,
-             "rosendo-youtube-es": 36, "rosendo-youtube-en": 36, "moneybaby-youtube": 168}
+             "rosendo-youtube-es": 36, "rosendo-youtube-en": 36, "rosendo-instagram": 36, "rosendo-tiktok": 36, "rosendo-facebook": 36,
+             "moneybaby-youtube": 168}
 NOMBRES = {"neogest-instagram": "Instagram de Neogest Lab", "neogest-youtube": "YouTube de Neogest Lab", "neogest-tiktok": "TikTok de Neogest Lab",
            "neogest-facebook": "Facebook de Neogest Lab", "rosendo-youtube-es": "YouTube de Rosendo (español)",
-           "rosendo-youtube-en": "YouTube de Rosendo (inglés)", "moneybaby-youtube": "YouTube de Moneybaby"}
+           "rosendo-youtube-en": "YouTube de Rosendo (inglés)", "rosendo-instagram": "Instagram de Rosendo", "rosendo-tiktok": "TikTok de Rosendo",
+           "rosendo-facebook": "Facebook de Rosendo", "moneybaby-youtube": "YouTube de Moneybaby"}
 
 
 def limpiar(txt):
     t = _limpiar(txt)
-    for k in ("PAGE_TOKEN", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES", "YOUTUBE_REFRESH_TOKEN_ROSENDO_EN", "YOUTUBE_CLIENT_ID"):
+    for k in ("PAGE_TOKEN", "BUFFER_API_KEY_ROSENDO", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES", "YOUTUBE_REFRESH_TOKEN_ROSENDO_EN", "YOUTUBE_CLIENT_ID"):
         if os.environ.get(k):
             t = t.replace(os.environ[k], "***")
     return t
@@ -307,6 +309,114 @@ def facebook(por_slug):
     return canal, posts, []
 
 
+# ------------------------------------------------------------------ Rosendo: Instagram, Facebook y TikTok (22/12/2026, todo gratis)
+IG_NEOGEST = "17841400403112257"
+GRAPH = "https://graph.facebook.com/v27.0/"
+
+
+def graph(ruta, token, **q):
+    return http_json(GRAPH + ruta + "?" + urllib.parse.urlencode({**q, "access_token": token}))
+
+
+def total(d, campo):
+    return ((d.get(campo) or {}).get("summary") or {}).get("total_count")
+
+
+def pendiente(slug, nota):
+    """Canal sin permiso todavía: no es un error ni genera aviso."""
+    marca, red = slug.split("-")[:2]
+    return {"slug": slug, "marca": marca, "red": red, "conexion": "pendiente", "nota_conexion": nota, "seguidores": None, "visitas_total": None, "publicaciones_total": None}, [], []
+
+
+def rosendo_instagram():
+    """Business Discovery: datos públicos de una cuenta profesional leídos con el permiso de Neogest Lab. No necesita permiso de Rosendo."""
+    campos = "id,caption,timestamp,media_type,media_product_type,like_count,comments_count,view_count,permalink"
+    posts, cursor, cuenta = [], "", {}
+    for _ in range(10):
+        r = graph(IG_NEOGEST, os.environ["PAGE_TOKEN"], fields=f"business_discovery.username(filosofiaenloshuesos){{followers_count,media_count,media.limit(50){cursor}{{{campos}}}}}")
+        cuenta = r["business_discovery"]
+        m = cuenta.get("media") or {}
+        for p in m.get("data", []):
+            posts.append({"canal": "rosendo-instagram", "marca": "rosendo", "red": "instagram", "id_red": p["id"], "titulo": (p.get("caption") or "").split("\n")[0][:200],
+                          "url": p.get("permalink"), "publicado": iso(p.get("timestamp")), "formato": "Reel" if p.get("media_product_type") == "REELS" else "Imagen o carrusel",
+                          "vistas": p.get("view_count"), "me_gusta": p.get("like_count"), "comentarios": p.get("comments_count")})
+        sig = ((m.get("paging") or {}).get("cursors") or {}).get("after")
+        if not sig or len(posts) >= (cuenta.get("media_count") or 0):
+            break
+        cursor = f".after({sig})"
+    return resumen_canal("rosendo-instagram", "instagram", posts, cuenta.get("followers_count"), cuenta.get("media_count"), marca="rosendo"), posts, []
+
+
+def rosendo_facebook():
+    """Se activa sola en cuanto la página de Rosendo esté marcada en el permiso de la app NeogestLab de Meta."""
+    slug = "rosendo-facebook"
+    paginas = graph("me/accounts", os.environ["PAGE_TOKEN"], fields="id,name,followers_count,access_token", limit=100).get("data", [])
+    pag = next((x for x in paginas if "filosof" in (x.get("name") or "").lower()), None)
+    if not pag:
+        return pendiente(slug, "Falta marcar esta página en el permiso de la app NeogestLab de Facebook. Al hacerlo se conecta sola.")
+    tok, posts, error = pag["access_token"], [], ""
+    r = graph(f"{pag['id']}/video_reels", tok, fields="id,description,created_time,length,permalink_url,likes.summary(true).limit(0),comments.summary(true).limit(0)", limit=100)
+    for d in r.get("data", []):
+        vistas = seg = None
+        for met in ("blue_reels_play_count", "post_video_avg_time_watched"):
+            try:
+                for it in graph(f"{d['id']}/video_insights", tok, metric=met).get("data", []):
+                    v = (it.get("values") or [{}])[0].get("value")
+                    if isinstance(v, (int, float)):
+                        vistas, seg = (vistas, v / 1000) if "avg_time" in met else (v, seg)
+            except Exception as e:
+                error = limpiar(e)[:160]
+        url, dur = d.get("permalink_url") or "", d.get("length")
+        posts.append({"canal": slug, "marca": "rosendo", "red": "facebook", "id_red": d["id"], "titulo": (d.get("description") or "").split("\n")[0][:200],
+                      "url": "https://www.facebook.com" + url if url.startswith("/") else url, "publicado": iso(d.get("created_time")), "formato": "Reel", "duracion_s": dur,
+                      "vistas": vistas, "me_gusta": total(d, "likes"), "comentarios": total(d, "comments"), "ver_medio_s": seg,
+                      "pct_visto": round(min(seg / dur, 1) * 100, 1) if seg and dur else None})
+    canal = resumen_canal(slug, "facebook", posts, pag.get("followers_count"), marca="rosendo")
+    if posts and all(p["vistas"] is None for p in posts):
+        canal.update(conexion="parcial", nota_conexion="Facebook no da las visitas de sus vídeos. " + error)
+    return canal, posts, []
+
+
+CONSULTA_BUFFER = """query($org: OrganizationId!, $canal: ChannelId!, $desde: String) {
+  posts(first: 50, after: $desde, input: {organizationId: $org, filter: {status: [sent], channelIds: [$canal]}}) {
+    edges { node { id text sentAt externalLink metrics { type value } } } pageInfo { endCursor hasNextPage } } }"""
+
+
+def buffer(consulta, **variables):
+    r = http_json("https://api.buffer.com", json.dumps({"query": consulta, "variables": variables}).encode(),
+                  {"Content-Type": "application/json", "User-Agent": "neogest-redes", "Authorization": "Bearer " + os.environ["BUFFER_API_KEY_ROSENDO"].strip()}, "POST")
+    if r.get("errors"):
+        raise RuntimeError("Buffer: " + "; ".join(e.get("message", "") for e in r["errors"])[:250])
+    return r["data"]
+
+
+def rosendo_tiktok():
+    slug = "rosendo-tiktok"
+    if not (os.environ.get("BUFFER_API_KEY_ROSENDO") or "").strip():
+        return pendiente(slug, "Falta la clave gratuita de Buffer (BUFFER_API_KEY_ROSENDO en GitHub). Al ponerla se conecta sola.")
+    canal_b = None
+    for org in buffer("query { account { organizations { id } } }")["account"]["organizations"]:
+        for c in buffer("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }", o=org["id"])["channels"]:
+            if c["service"] == "tiktok":
+                canal_b = (org["id"], c["id"])
+    if not canal_b:
+        raise RuntimeError("esa clave de Buffer no tiene ningún TikTok conectado")
+    posts, desde = [], None
+    for _ in range(10):
+        r = buffer(CONSULTA_BUFFER, org=canal_b[0], canal=canal_b[1], desde=desde)["posts"]
+        for n in (e["node"] for e in r["edges"]):
+            m = {x["type"]: x["value"] for x in n.get("metrics") or []}
+            posts.append({"canal": slug, "marca": "rosendo", "red": "tiktok", "id_red": n["id"], "titulo": (n.get("text") or "").split("\n")[0][:200], "url": n.get("externalLink"),
+                          "publicado": iso(n.get("sentAt")), "formato": "Short", "vistas": m.get("views"), "me_gusta": m.get("reactions", m.get("likes")),
+                          "comentarios": m.get("comments"), "compartidos": m.get("shares"), "guardados": m.get("saves")})
+        if not r["pageInfo"]["hasNextPage"]:
+            break
+        desde = r["pageInfo"]["endCursor"]
+    canal = resumen_canal(slug, "tiktok", posts, None, marca="rosendo", conexion="parcial" if posts and all(p["vistas"] is None for p in posts) else "ok",
+                          nota_conexion="Vía Buffer: lo publicado desde Buffer, sin número de seguidores.")
+    return canal, posts, []
+
+
 # ------------------------------------------------------------------ identificación y envío
 def permiso():
     """Token OIDC de este workflow (dura minutos: se pide uno nuevo en cada envío)."""
@@ -340,6 +450,8 @@ def calcular_avisos(canales, posts, fuentes_mal):
         av.append({"clave": f"fuente|{k}", "nivel": "alto", "titulo": f"No se pueden leer los datos: {NOMBRES.get(k, k)}", "detalle": e[:500], "canal": k if k in NOMBRES else None})
     for c in canales:
         s = c["slug"]
+        if c["conexion"] == "pendiente":
+            continue
         ult = max((p["publicado"] for p in posts if p["canal"] == s and p.get("publicado")), default=None)
         c["ultima_publicacion"], c["ultima_lectura"] = ult, iso(ahora())
         if c["conexion"] == "parcial":
@@ -370,11 +482,15 @@ def main():
     tareas["neogest-instagram"] = lambda: instagram(por_id, por_texto, por_slug)
     tareas["neogest-tiktok"] = lambda: tiktok(por_id, por_texto, por_slug)
     tareas["neogest-facebook"] = lambda: facebook(por_slug)
+    tareas["rosendo-instagram"], tareas["rosendo-facebook"], tareas["rosendo-tiktok"] = rosendo_instagram, rosendo_facebook, rosendo_tiktok
     canales, posts, lecturas, fuentes, mal = [], [], [], {}, {}
     for slug, f in tareas.items():
         try:
             c, p, l = f()
             canales.append(c)
+            if c["conexion"] == "pendiente":
+                fuentes[NOMBRES[slug]] = "Por conectar: " + c["nota_conexion"]
+                continue
             posts += p
             hoy = ahora().astimezone(MADRID).date().isoformat()
             if not any(x["fecha"] == hoy and x.get("visitas_total") is not None for x in l):

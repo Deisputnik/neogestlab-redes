@@ -38,4 +38,6 @@ jobs:
           YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
           YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          BUFFER_API_KEY_ROSENDO: ${{ secrets.BUFFER_API_KEY_ROSENDO }}   # clave personal gratuita de Buffer, solo lectura
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
