@@ -1,20 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 06:10 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-22 06:34 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 5.8 | R2 |
-| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 14.3 | R7 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 29.8 | R2 |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 5.4 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 13.9 | R4 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 29.4 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T06:10:43Z · R12 · reprogramar 671_jambo_zona_bajas_emisiones_portal · movida: 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
-- 2026-12-22T06:10:43Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-22T06:10:43Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-22T06:34:12Z · R4 · lanzar ciclo.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T00:29:04Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T00:29:04Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T00:51:58Z · R6 · montar_episodio.py · montado
 - 2026-12-22T00:56:49Z · R4 · lanzar ciclo.yml · lanzado
@@ -24,6 +21,7 @@
 - 2026-12-22T06:10:43Z · R12 · reprogramar 671_jambo_zona_bajas_emisiones_portal · movida: 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
 - 2026-12-22T06:10:43Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T06:10:43Z · R13 · lanzar render_rehechos.yml · lanzado
+- 2026-12-22T06:34:12Z · R4 · lanzar ciclo.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -44,7 +42,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-22 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98060 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.74 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.2 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 97387 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.73 días al ciclo siguiente · caben ≈ 139 capítulos enteros (≈ 6.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
