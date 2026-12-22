@@ -1,21 +1,8 @@
 {
- "hora_utc": "2026-12-22 14:58 UTC",
+ "hora_utc": "2026-12-22 15:08 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T14:58:49Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "671_jambo_zona_bajas_emisiones_portal",
-    "rec650_ex0_concha_derrama_ramon_estufas",
-    "rec649_gp0_felipe_seguro_freidora_telefono",
-    "675_jambo_tele_pingueinos_sindy"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
@@ -123,8 +110,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 7.2,
-   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
+   "horas_para_salir": 7.0,
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -132,8 +119,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 16.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 16.4,
+   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -141,8 +128,26 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.5,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 18.4,
+   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec636_ex0_ruido_vecino_taller_patio",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 23.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "rec646_gp0_padre_maquina_churros_capricho",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 25.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -150,17 +155,17 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 77.5,
-   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
+   "horas_para_salir": 77.4,
+   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 6,
   "por_tipo": {
-   "sin_nota": 4
+   "sin_nota": 6
   },
-  "con_accion_auto": 4,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

@@ -1,16 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 14:58 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-22 15:08 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.2 | R2 |
-| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.5 | R2 |
-| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.5 | R2 |
-| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.5 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.0 | R2 |
+| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.4 | R2 |
+| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.4 | R2 |
+| rec636_ex0_ruido_vecino_taller_patio | sin_nota | Calidad | 23.5 | R2 |
+| rec646_gp0_padre_maquina_churros_capricho | sin_nota | Calidad | 25.5 | R2 |
+| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.4 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T14:58:49Z · R2 · lanzar calidad_api.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T12:10:32Z · R2 · lanzar calidad_api.yml · lanzado
@@ -43,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.38 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.37 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
