@@ -22,6 +22,16 @@ VOCES = {"rosa": "es-es-podcaster-5", "felipe": "voice_8cpbu1bdppu8", "sindy": "
 DIA_GASTO = "2026-12-01"
 AHORA = dt.datetime(2026, 12, 1, 15, 5, tzinfo=UTC)   # 16:05 en Madrid; el reinicio de cuota es el 2/12 a las 08:00 UTC
 
+REALES = list(M.HUECOS)
+
+
+def setUpModule():   # la lógica de huecos se prueba con una parrilla de 5 capítulos; la real está en REALES
+    M.HUECOS[:] = ["08:30", "16:30", "19:40", "21:30", "23:10"]
+
+
+def tearDownModule():
+    M.HUECOS[:] = REALES
+
 
 def gasto(k1=0, k2=0, k3=0, fecha=DIA_GASTO, sin_voz_23=True):
     sv = ["voice_8cpbu1bdppu8", "voice_jsbas0g97111", "voice_mtya9dgnf5nm"] if sin_voz_23 else []

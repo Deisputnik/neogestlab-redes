@@ -27,7 +27,8 @@ import guino_pais as GP
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
-N_POR_PASADA = 3   # 22/12/2026: 5 capítulos nuevos al día con 2 pasadas (3 + 2) (el crítico descarta los flojos)
+N_POR_PASADA = 2   # por pasada como mucho; el crítico descarta los flojos
+RESERVA_NUEVOS = 3   # 22/12/2026 tarde (orden del dueño): sale 1 capítulo nuevo al día; se escribe solo hasta tener 3 en reserva
 FUENTE = "claude"
 
 
@@ -186,6 +187,20 @@ Sitcom de verdad, humor NEGRO, realista y crítico con moraleja (hipocresía, tr
 """
 
 
+def capitulos_en_cola():
+    """Capítulos nuevos de El Jambo en cola/ que aún no han salido y no son de hoy (los de hoy no son reserva)."""
+    manana = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=1)).date() + datetime.timedelta(days=1)
+    salida = []
+    for ruta in glob.glob(os.path.join(RAIZ, "cola", "[0-9]*_jambo_*", "post.json")):
+        try:
+            p = json.load(open(ruta, encoding="utf-8"))
+            if not p.get("rehecho") and datetime.datetime.fromisoformat(p["cuando"]).date() >= manana:
+                salida.append(os.path.basename(os.path.dirname(ruta)))
+        except Exception:
+            continue
+    return salida
+
+
 def preparar(n=None, rehacer=None):
     os.makedirs(G.PENDIENTES, exist_ok=True)
     pausa = os.path.join(RAIZ, "equipo", "control", "GUIONISTA_CLAUDE_PAUSADO")
@@ -197,11 +212,15 @@ def preparar(n=None, rehacer=None):
     if hueco <= 0:
         print(f"NO HACE FALTA: ya hay {len(esperando)} guiones esperando en pendientes/ (tope {G.MAX_EN_ESPERA}). Termina sin escribir nada.")
         return 0
-    tarde = datetime.datetime.now(datetime.timezone.utc).hour >= 12
+    listos = capitulos_en_cola()
+    if len(listos) + len(esperando) >= RESERVA_NUEVOS:
+        print(f"NO HACE FALTA: hay {len(listos) + len(esperando)} capítulos nuevos en reserva y sale 1 al día (orden del dueño 22/12/2026). Termina sin escribir nada.")
+        return 0
     # 20/12/2026 (orden del dueño): EXACTAMENTE 3 capítulos nuevos al día = 2 en la pasada de la mañana + 1 en la de la tarde.
     # Los rehechos van aparte (herramientas/rehechos.py, 5 al día); el guionista ya no rehace antiguos salvo que se le pida (--rehacer).
     # 22/12/2026 (orden del dueño): 5 al día hasta nueva orden = 3 por la mañana + 2 por la tarde (el número pedido en la tarea ya no limita).
-    n = min(max(n or 0, 2 if tarde else N_POR_PASADA), hueco)
+    # 22/12/2026 tarde (orden del dueño): 1 nuevo al día y el resto rehechos: el número pedido en la tarea no manda, manda la reserva.
+    n = min(N_POR_PASADA, RESERVA_NUEVOS - len(listos) - len(esperando), hueco)
     cap0 = G._siguiente_capitulo()
     if rehacer is None:
         rehacer = False

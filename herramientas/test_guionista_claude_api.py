@@ -35,11 +35,15 @@ class GuionistaApi(unittest.TestCase):
         self.assertEqual(c.llamadas, [])
 
     def test_encargo_real_quita_los_pasos_de_archivos(self):
-        with mock.patch.object(GC, "_en_espera", return_value=[]):
+        with mock.patch.object(GC, "_en_espera", return_value=[]), mock.patch.object(GC, "capitulos_en_cola", return_value=[]):
             p = A.encargo()
         self.assertIn("ENCARGO: escribe", p)
         self.assertNotIn("/tmp/guiones.json", p)
         self.assertTrue(p.endswith(A.FINAL))
+
+    def test_con_tres_capitulos_en_reserva_no_escribe(self):
+        with mock.patch.object(GC, "_en_espera", return_value=["a"]), mock.patch.object(GC, "capitulos_en_cola", return_value=["b", "c"]):
+            self.assertIsNone(A.encargo())
 
     def test_pausa_validador_critico_y_descarte(self):
         malo, bueno, flojo = {"slug": "a", "mal": 1}, {"slug": "a"}, {"slug": "b"}

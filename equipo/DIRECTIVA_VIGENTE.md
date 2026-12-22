@@ -4,7 +4,7 @@ Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la c
 ## ORDEN DEL DUEÑO 22/12/2026 (manda sobre todo lo que contradiga abajo)
 Nada de «solicita» ni «pide tu prueba gratuita» en vídeos, textos, comentarios, respuestas ni perfiles: da desconfianza. Cierre fijo: «Todo un mundo de apps, hecho para ti.» y el enlace https://neogestlab.com (con ?src=<red>). Lo demás lo verán en la web.
 
-**5 capítulos de El Jambo al día en todas las redes hasta que el dueño diga lo contrario** (08:30, 16:30, 19:40, 21:30 y 23:10), más «¿Sabías que?» (11:30) y promo (13:40); los rehechos siguen aparte. Sustituye a los 3 capítulos al día. Topes: 8 al día en Facebook y en YouTube. El guionista escribe 3 por la mañana y 2 por la tarde.
+**5 capítulos de El Jambo al día en todas las redes hasta que el dueño diga lo contrario: 1 nuevo (21:30) y 4 rehechos** (orden de la tarde del 22/12/2026: «uno nuevo al día, el resto rehacemos»), más «¿Sabías que?» (11:30) y promo (13:40). Topes: 8 al día en Facebook y en YouTube. El guionista escribe solo hasta tener 3 nuevos en reserva. Los rehechos se eligen por retención y vistas aunque falte la métrica de Studio.
 
 **Desde el 01/01/2027 se usa la API de Anthropic, que se renueva ese día.** El guionista pasa solo de la tarea programada de Claude a `guionista_claude_api.yml` (08:37 y 14:37; mismo encargo, validador y crítico) y Calidad vuelve a Anthropic, con Gemini de respaldo si falla (`calidad_respaldo.json` → `forzar_hasta`).
 

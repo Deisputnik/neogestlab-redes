@@ -82,5 +82,18 @@ class Interruptor(unittest.TestCase):
         self.assertFalse(ok)
 
 
+class RespaldoPorRetencion(unittest.TestCase):
+    def test_sin_metrica_de_studio_elige_por_retencion_y_vistas(self):
+        import datetime as dt
+        import rehechos as H
+        ahora = dt.datetime(2026, 12, 22, 15, tzinfo=dt.timezone.utc)
+        viejo, nuevo = ahora - dt.timedelta(days=9), ahora - dt.timedelta(days=1)
+        slugs = ["600_jambo_a", "601_jambo_b", "602_jambo_c", "603_jambo_d", "604_jambo_e", "605_jambo_f_yt"]
+        pub = {s: viejo for s in slugs}; pub["603_jambo_d"] = nuevo
+        piezas = [{"slug": "600_jambo_a", "m": {"ret_50": 30, "vistas": 5}}, {"slug": "601_jambo_b", "m": {"ret_50": 10, "vistas": 900}}, {"slug": "602_jambo_c", "m": {"vistas": 1}}]
+        r = H.elegir_por_retencion(piezas, pub, {}, {"604_jambo_e": {}}, {s + ".mp4" for s in slugs}, ahora)
+        self.assertEqual([x[0] for x in r], ["601_jambo_b", "600_jambo_a", "602_jambo_c"])
+
+
 if __name__ == "__main__":
     unittest.main()

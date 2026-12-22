@@ -131,6 +131,33 @@ def elegir_sin_vistas(datos, cfg, hechos, assets):
     return out
 
 
+def elegir_por_retencion(piezas, publicados, cfg, hechos, assets, ahora):
+    """Respaldo (22/12/2026): si YouTube Studio no da «% que se queda», se eligen por retención a mitad de vídeo (ret_50) y, sin ella, por menos
+    vistas. Solo capítulos publicados hace ≥ `respaldo_min_dias` y nunca rehechos. publicados: {slug: fecha}. [(slug, None, vistas)], peor primero."""
+    dias, m = float(cfg.get("respaldo_min_dias", 4)), {str(p.get("slug")): p.get("m") or {} for p in piezas or []}
+    out = []
+    for slug, fecha in publicados.items():
+        if not re.match(r"\d{3}_jambo_", slug) or slug.endswith("_yt") or slug in hechos or (slug + ".mp4") not in assets:
+            continue
+        if (ahora - fecha).total_seconds() < dias * 86400:
+            continue
+        r, v = m.get(slug, {}).get("ret_50"), m.get(slug, {}).get("vistas")
+        out.append(((0, float(r)) if r is not None else (1, float(v)) if v is not None else (2, 0.0), slug, int(v or 0)))
+    out.sort()
+    return [(slug, None, v) for _, slug, v in out]
+
+
+def fechas_publicadas():
+    salida = {}
+    for f in glob.glob(os.path.join(R.PUBLICADOS, "*_jambo_*", "resultado.json")):
+        try:
+            t = dt.datetime.fromisoformat(str((R.leer_json(f, {}) or {}).get("publicado")))
+            salida[os.path.basename(os.path.dirname(f))] = t if t.tzinfo else t.replace(tzinfo=R.UTC)
+        except ValueError:
+            continue
+    return salida
+
+
 def variante(slug):
     """Parámetros de la VARIANTE anti-duplicado de un rehecho (deterministas por episodio): las redes comparan huella visual y de audio, así que el
     rehecho nunca sale idéntico al original: zoom 3,5-6,4 % con recorte desplazado, color distinto y ritmo 2-4 % más rápido (el audio igual)."""
@@ -265,6 +292,9 @@ def generar(max_n, simular):
     flops = sin + [f for f in flops if f[0] not in {x[0] for x in sin}]
     vetados = set((cfg.get("musica_reclamada") or {}).get("episodios") or [])   # 21/12/2026: música reclamada por Content ID → nunca se reutiliza su vídeo
     flops = [f for f in flops if f[0] not in vetados]
+    if len(flops) < int(cfg["max_por_ejecucion"]):
+        ya = {x[0] for x in flops} | vetados
+        flops += [f for f in elegir_por_retencion(piezas, fechas_publicadas(), cfg, hechos, assets, ahora) if f[0] not in ya]
     segunda = set()
     if len(flops) < int(cfg["max_por_ejecucion"]):   # 20/12/2026 (orden del dueño: «5 rehechos al día, con nueva estrategia»): se acabaron los flops nuevos →
         for slug, sl in elegir_segunda_vuelta(hechos, cfg, assets, ahora):   # segunda vuelta con la OTRA fórmula a los ya rehechos hace ≥ 7 días

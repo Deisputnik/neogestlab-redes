@@ -185,7 +185,7 @@ def planificar(ahora=None):
             if not choque:
                 break
             nuevo = max(choque) + dt.timedelta(minutes=SEPARACION_MIN)
-        if nuevo.astimezone(MADRID).hour >= 22:
+        if not 8 <= nuevo.astimezone(MADRID).hour < 22 or nuevo >= cand[0]:   # 22/12/2026: solo se adelanta, nunca se retrasa (la 666 pasó de las 16:30 a las 00:50)
             continue  # nada de publicar de noche; se intenta mañana por la mañana
         cambios.append((cand[1], nuevo, hueco))
         movidas.add(cand[1])

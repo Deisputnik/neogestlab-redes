@@ -23,6 +23,16 @@ RAIZ_REAL = os.path.dirname(AQUI)
 VOCES = {"rosa": "es-es-podcaster-5", "felipe": "voice_8cpbu1bdppu8", "sindy": "voice_mtya9dgnf5nm", "jambo": "voice_jsbas0g97111"}
 AHORA = dt.datetime(2026, 12, 1, 15, 5, tzinfo=UTC)   # 16:05 en Madrid
 
+REALES = list(M.HUECOS)
+
+
+def setUpModule():   # la lógica de huecos se prueba con una parrilla de 5 capítulos; la real está en REALES
+    M.HUECOS[:] = ["08:30", "16:30", "19:40", "21:30", "23:10"]
+
+
+def tearDownModule():
+    M.HUECOS[:] = REALES
+
 
 def madrid_iso(dia, hhmm):
     return M.madrid_a_utc(dia, hhmm).isoformat(timespec="seconds")
@@ -72,7 +82,7 @@ class Repo:
 
 class ParrillaCoherente(unittest.TestCase):
     def test_huecos_de_jambo_y_sabias_que_son_los_de_la_directiva(self):
-        self.assertEqual(M.HUECOS, ["08:30", "16:30", "19:40", "21:30", "23:10"])   # 22/12/2026: 5 capítulos nuevos al día
+        self.assertEqual(REALES, ["21:30"])   # 22/12/2026 tarde: 1 capítulo nuevo al día y 4 rehechos
         self.assertEqual(M.HUECOS_SABIAS_QUE, ["11:30"])
         self.assertEqual(M.HUECO_PROMO, "13:40")
         for h in ("11:30", "13:40", "12:40", "14:30"):
@@ -82,7 +92,7 @@ class ParrillaCoherente(unittest.TestCase):
         with open(os.path.join(RAIZ_REAL, "equipo", "plan.json"), encoding="utf-8") as f:
             par = json.load(f)["parrilla_diaria"]
         horas = sorted(h["hora"] for h in par["huecos"])
-        self.assertEqual(horas, sorted(M.HUECOS + M.HUECOS_SABIAS_QUE + [M.HUECO_PROMO]))
+        self.assertEqual(horas, sorted(REALES + M.HUECOS_SABIAS_QUE + [M.HUECO_PROMO]))
         mins = sorted(int(h[:2]) * 60 + int(h[3:]) for h in horas)
         for a, b in zip(mins, mins[1:]):
             self.assertGreaterEqual(b - a, par["minimo_minutos_entre_piezas_del_mismo_canal"])
