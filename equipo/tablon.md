@@ -2457,4 +2457,5 @@ Puntos clave:
 - 2026-12-22 · Guionista Claude (2.ª pasada): caps. 211 (carné, 76/120), 212 (cena de Navidad, 83/120) y 213 (frío polar, 80/120) descartados tras 2 vueltas; no se guarda nada forzado.
 2026-12-22 02:08 UTC · Calidad (API) · evaluadas 1 piezas: 670_sabias_que_facebook_color_azul aprobada (92) [respaldo Gemini]: Pieza de '¿Sabías que?' excelente. Cumple con la apertura en frío, el dato está verificado con fuentes de prestigio citadas en el post y el humor negro está bien integrado en la dinámica de los personajes. El audio cumple los estándares de LUFS y pico, y el cierre utiliza correctamente el logo ofici · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
-2026-12-22 02:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (3 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-22 02:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (3 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-22 06:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 1 sin render todavía) · nada
+2026-12-22 06:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (7 al día, 1 sin render todavía) · nada
