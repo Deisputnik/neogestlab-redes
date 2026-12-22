@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 14:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-22 14:15 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 6.3 | R2 |
-| 674_jambo_pularda_con_alarma | sin_nota | Calidad | 25.3 | R2 |
-| 675_jambo_tele_pingueinos_sindy | sin_render | Supervisor | 28.5 | R4 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 6.2 | R2 |
+| 674_jambo_pularda_con_alarma | sin_nota | Calidad | 54.2 | R2 |
+| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 78.2 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T14:10:09Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T11:10:46Z · R13 · lanzar render_rehechos.yml · lanzado
