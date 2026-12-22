@@ -2454,3 +2454,4 @@ Puntos clave:
 2026-12-22 01:41 UTC · Calidad (API) · evaluadas 1 piezas: 665_sabias_que_videojuego_blastar_quinientos aprobada (93) [respaldo Gemini]: Excelente adaptación al formato «¿Sabías que?». Apertura en frío con título fijo claro y bien posicionado, verificación rigurosa con múltiples fuentes fiables y dato verificado bien integrado en el humor de los personajes sin citar nombres vetados en voz. El ritmo visual y los cambios de plano son á · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 01:55 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 - 2026-12-22 · Guionista Claude: cap. 210 «Zona de bajas emisiones» guardado (crítico 94/120, PASA). Cap. 208 (88/120) y 209 (76/120) descartados tras 2 vueltas.
+- 2026-12-22 · Guionista Claude (2.ª pasada): caps. 211 (carné, 76/120), 212 (cena de Navidad, 83/120) y 213 (frío polar, 80/120) descartados tras 2 vueltas; no se guarda nada forzado.
