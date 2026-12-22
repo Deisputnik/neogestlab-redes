@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Programa en Buffer los episodios de Rosendo en español para Instagram, TikTok y Facebook, con su historia.
+
+Misma hora que YouTube (rosendo/agenda.json) e historia 15 min después (norma del dueño: toda publicación nueva va a stories;
+TikTok no admite historias desde Buffer). Los vídeos salen de la release «rosendo» (rosendo/medios.py).
+No guarda estado: mira lo que ya hay en Buffer a esa hora, así que repetir la pasada nunca duplica.
+Si una publicación falla, la repite 1 h después y, si vuelve a fallar, 2 h después.
+
+  BUFFER_API_KEY_ROSENDO=… python3 rosendo/redes.py [--simular]
+"""
+import base64, datetime as dt, json, os, subprocess, sys, urllib.error, urllib.request
+from zoneinfo import ZoneInfo
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+ZONA = ZoneInfo("Europe/Madrid")
+MARCA = "filosofiaenloshuesos"
+REDES = ("instagram", "tiktok", "facebook")
+MAX_EN_COLA = 10          # plan gratuito: 10 programadas por canal
+DIAS = 4
+REINTENTOS = (0, 60, 120)  # minutos
+HISTORIA = 15
+
+
+def pedir(url, cuerpo, cabeceras):
+    r = urllib.request.Request(url, cuerpo, {"Authorization": "Bearer " + os.environ["BUFFER_API_KEY_ROSENDO"].strip(),
+                                             "User-Agent": "neogestlab-redes", **cabeceras}, method="POST")
+    try:
+        with urllib.request.urlopen(r, timeout=300) as s:
+            return json.loads(s.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Buffer {e.code}: {e.read()[:300].decode(errors='replace')}") from None
+
+
+def gql(consulta, **variables):
+    r = pedir("https://api.buffer.com", json.dumps({"query": consulta, "variables": variables}).encode(),
+              {"Content-Type": "application/json"})
+    if r.get("errors"):
+        raise RuntimeError("Buffer: " + "; ".join(e.get("message", "?") for e in r["errors"])[:300])
+    return r["data"]
+
+
+def es_nuestro(canal):
+    """Solo los canales de Rosendo: nunca se toca otro canal conectado a Buffer."""
+    n = (canal.get("name") or "").lower()
+    n = "".join(c for c in n.replace("í", "i") if c.isalnum())
+    return canal["service"] in REDES and n == MARCA
+
+
+def leer_cola(org, canales, ahora):
+    """{canal: {minuto UTC: estado}} de lo programado, enviado o fallido desde ayer."""
+    cola, cursor = {c: {} for c in canales}, None
+    while True:
+        d = gql("""query($i: PostsInput!, $a: String) { posts(first: 100, after: $a, input: $i) {
+                   edges { node { channelId dueAt status } } pageInfo { hasNextPage endCursor } } }""",
+                a=cursor, i={"organizationId": org, "filter": {"channelIds": list(canales), "status": ["scheduled", "sending", "sent", "error"],
+                             "startDate": (ahora - dt.timedelta(days=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}})["posts"]
+        for n in (e["node"] for e in d["edges"]):
+            if n["dueAt"]:
+                m = dt.datetime.fromisoformat(n["dueAt"].replace("Z", "+00:00")).replace(second=0, microsecond=0)
+                if cola[n["channelId"]].get(m) in (None, "error"):   # si a esa hora hay algo bueno, manda lo bueno
+                    cola[n["channelId"]][m] = n["status"]
+        if not d["pageInfo"]["hasNextPage"]:
+            return cola
+        cursor = d["pageInfo"]["endCursor"]
+
+
+def hueco(base, ocupado, ahora):
+    """Hora a la que falta programar, o None si ya está hecho o se ha pasado el plazo."""
+    for m in REINTENTOS:
+        h = base + dt.timedelta(minutes=m)
+        estado = ocupado.get(h.astimezone(dt.timezone.utc))
+        if estado and estado != "error":
+            return None
+        if not estado and h > ahora + dt.timedelta(minutes=10):
+            return h
+    return None
+
+
+def plan(agenda, canales, cola, ahora, hay):
+    """[(episodio, canal, tipo, hora)] que faltan, lo más próximo primero y sin pasar del tope de cada canal."""
+    libres = {c: MAX_EN_COLA - sum(s in ("scheduled", "sending") for s in cola[c].values()) for c in canales}
+    faltan = []
+    for e in agenda["episodios"]:
+        base = dt.datetime.fromisoformat(e["fecha"]).replace(tzinfo=ZONA)
+        if e["idioma"] != "es" or e["estado"] != "programado" or e["slug"] not in hay \
+                or not ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
+            continue
+        for c, red in canales.items():
+            for tipo, mas in (("reel", 0), ("story", HISTORIA)):
+                if tipo == "story" and red == "tiktok":
+                    continue
+                h = hueco(base + dt.timedelta(minutes=mas), cola[c], ahora)
+                if h:
+                    faltan.append((e, c, tipo, h))
+    salida = []
+    for x in sorted(faltan, key=lambda x: x[3]):
+        if libres[x[1]] > 0:
+            libres[x[1]] -= 1
+            salida.append(x)
+    return salida
+
+
+def texto(e):
+    t = e["titulo"] + ("" if e["titulo"][-1] in ".?!" else ".") + " " + e["descripcion"].replace(" #shorts", "")
+    return t[:2100]
+
+
+def entrada(e, canal, red, tipo, hora, activo):
+    meta = {"instagram": {"type": tipo, "shouldShareToFeed": tipo == "reel", "isAiGenerated": True},
+            "facebook": {"type": tipo}, "tiktok": {"isAiGenerated": True}}[red]
+    return {"channelId": canal, "text": "" if tipo == "story" else texto(e), "schedulingType": "automatic", "mode": "customScheduled",
+            "dueAt": hora.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+            "assets": [{"video": {"id": activo}}], "metadata": {red: meta}}
+
+
+def subir(slug, org):
+    ruta = f"/tmp/{slug}.mp4"
+    subprocess.run(["gh", "release", "download", "rosendo", "-p", f"{slug}.mp4", "-O", ruta, "--clobber"], check=True)
+    datos, b64 = open(ruta, "rb").read(), lambda s: base64.b64encode(s.encode()).decode()
+    return pedir("https://uploads.buffer.com/uploads", datos, {
+        "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream", "Upload-Length": str(len(datos)),
+        "Upload-Metadata": f"filename {b64(slug + '.mp4')},organizationId {b64(org)}"})["id"]
+
+
+def main(simular):
+    if not os.environ.get("BUFFER_API_KEY_ROSENDO", "").strip():
+        print("::warning::falta el secreto BUFFER_API_KEY_ROSENDO: no se programa nada en Instagram, TikTok ni Facebook de Rosendo")
+        return 0
+    agenda, ahora = json.load(open(os.path.join(RAIZ, "agenda.json"), encoding="utf-8")), dt.datetime.now(ZONA)
+    hay = {n[:-4] for n in subprocess.run(["gh", "release", "view", "rosendo", "--json", "assets", "-q", ".assets[].name"],
+                                          capture_output=True, text=True, check=True).stdout.split() if n.endswith(".mp4")}
+    canales, org_de = {}, {}
+    for o in gql("query { account { organizations { id } } }")["account"]["organizations"]:
+        for c in gql("query($i: ChannelsInput!) { channels(input: $i) { id name service } }", i={"organizationId": o["id"]})["channels"]:
+            if es_nuestro(c):
+                canales[c["id"]], org_de[c["id"]] = c["service"], o["id"]
+    for red in REDES:
+        if red not in canales.values():
+            print(f"::warning::{red}: el canal de Rosendo no está conectado a Buffer")
+    if not canales:
+        return 1
+    cola = {}
+    for org in set(org_de.values()):
+        cola.update(leer_cola(org, [c for c in canales if org_de[c] == org], ahora))
+    activos, fallos = {}, 0
+    for e, c, tipo, h in plan(agenda, canales, cola, ahora, hay):
+        que = f"{canales[c]} {tipo} {e['slug']} {h:%d/%m %H:%M}"
+        if simular:
+            print("haría:", que)
+            continue
+        try:
+            k = (e["slug"], org_de[c])
+            activos[k] = activos.get(k) or subir(*k)
+            r = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
+                       ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
+                    i=entrada(e, c, canales[c], tipo, h, activos[k]))["createPost"]
+            if "post" not in r:
+                raise RuntimeError(r.get("message"))
+            print("programado:", que)
+        except Exception as ex:   # un fallo no frena a los demás
+            fallos += 1
+            print(f"::error::{que}: {ex}")
+    return 1 if fallos else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main("--simular" in sys.argv))

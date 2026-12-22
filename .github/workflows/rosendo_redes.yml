@@ -1,0 +1,22 @@
+name: Rosendo · Instagram, TikTok y Facebook
+# Programa en Buffer lo que falta (reel + historia) a la misma hora que YouTube y repite lo que haya fallado.
+on:
+  workflow_dispatch:
+    inputs: { simular: { type: boolean, default: false } }
+  workflow_run: { workflows: ["Rosendo · vídeos para las otras redes"], types: [completed] }
+  schedule:
+    - cron: "52 6,12,13,18,19,20,21 * * *"
+permissions:
+  contents: read
+concurrency: { group: rosendo-redes, cancel-in-progress: false }
+jobs:
+  redes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          BUFFER_API_KEY_ROSENDO: ${{ secrets.BUFFER_API_KEY_ROSENDO }}
+        run: python3 rosendo/redes.py ${{ inputs.simular && '--simular' || '' }}
