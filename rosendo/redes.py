@@ -19,10 +19,17 @@ MAX_EN_COLA = 10          # plan gratuito: 10 programadas por canal
 DIAS = 4
 REINTENTOS = (0, 60, 120)  # minutos
 HISTORIA = 15
+# Hasta esa hora Facebook ya tiene los reels programados desde la propia página: aquí no se repiten.
+DESDE = {"facebook": dt.datetime(2026, 12, 23, 20, 0, tzinfo=ZONA)}
+# Los canales están repartidos en dos cuentas de Buffer: una clave por cuenta.
+CLAVES = ("BUFFER_API_KEY_ROSENDO", "BUFFER_API_KEY_ROSENDO_2")
+
+
+CLAVE = {"valor": ""}   # la de la cuenta con la que se trabaja en cada momento
 
 
 def pedir(url, cuerpo, cabeceras):
-    r = urllib.request.Request(url, cuerpo, {"Authorization": "Bearer " + os.environ["BUFFER_API_KEY_ROSENDO"].strip(),
+    r = urllib.request.Request(url, cuerpo, {"Authorization": "Bearer " + CLAVE["valor"],
                                              "User-Agent": "neogestlab-redes", **cabeceras}, method="POST")
     try:
         with urllib.request.urlopen(r, timeout=300) as s:
@@ -86,6 +93,8 @@ def plan(agenda, canales, cola, ahora, hay):
                 or not ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
             continue
         for c, red in canales.items():
+            if red in DESDE and base < DESDE[red]:
+                continue
             for tipo, mas in (("reel", 0), ("story", HISTORIA)):
                 if tipo == "story" and red == "tiktok":
                     continue
@@ -123,22 +132,35 @@ def subir(slug, org):
 
 
 def main(simular):
-    if not os.environ.get("BUFFER_API_KEY_ROSENDO", "").strip():
+    claves = [v for v in (os.environ.get(k, "").strip() for k in CLAVES) if v]
+    if not claves:
         print("::warning::falta el secreto BUFFER_API_KEY_ROSENDO: no se programa nada en Instagram, TikTok ni Facebook de Rosendo")
         return 0
     agenda, ahora = json.load(open(os.path.join(RAIZ, "agenda.json"), encoding="utf-8")), dt.datetime.now(ZONA)
     hay = {n[:-4] for n in subprocess.run(["gh", "release", "view", "rosendo", "--json", "assets", "-q", ".assets[].name"],
                                           capture_output=True, text=True, check=True).stdout.split() if n.endswith(".mp4")}
+    vistas, fallos = set(), 0
+    for n, clave in enumerate(claves, 1):
+        CLAVE["valor"] = clave
+        try:
+            fallos += cuenta(agenda, ahora, hay, simular, vistas)
+        except Exception as ex:   # una cuenta con fallo no frena a la otra
+            fallos += 1
+            print(f"::error::cuenta {n} de Buffer: {ex}")
+    for red in REDES:
+        if red not in vistas:
+            print(f"::warning::{red}: ninguna clave de Buffer da acceso al canal de Rosendo")
+    return 1 if fallos else 0
+
+
+def cuenta(agenda, ahora, hay, simular, vistas):
+    """Programa lo que falta en los canales de Rosendo de una cuenta de Buffer. Devuelve los fallos."""
     canales, org_de = {}, {}
     for o in gql("query { account { organizations { id } } }")["account"]["organizations"]:
         for c in gql("query($i: ChannelsInput!) { channels(input: $i) { id name service } }", i={"organizationId": o["id"]})["channels"]:
-            if es_nuestro(c):
+            if es_nuestro(c) and c["service"] not in vistas:   # si una red está en las dos cuentas, solo se usa una
                 canales[c["id"]], org_de[c["id"]] = c["service"], o["id"]
-    for red in REDES:
-        if red not in canales.values():
-            print(f"::warning::{red}: el canal de Rosendo no está conectado a Buffer")
-    if not canales:
-        return 1
+                vistas.add(c["service"])
     cola = {}
     for org in set(org_de.values()):
         cola.update(leer_cola(org, [c for c in canales if org_de[c] == org], ahora))
@@ -163,5 +185,3 @@ def main(simular):
     return 1 if fallos else 0
 
 
-if __name__ == "__main__":
-    sys.exit(main("--simular" in sys.argv))

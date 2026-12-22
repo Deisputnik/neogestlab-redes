@@ -51,3 +51,17 @@ def test_solo_canales_de_rosendo():
 
 def test_texto_sin_shorts():
     assert r.texto(ep("a", "2026-12-23T21:30")) == "T. D #a\n\nIA."
+
+
+def test_facebook_no_repite_lo_programado_en_la_pagina():
+    e = [ep("a", "2026-12-23T19:00"), ep("b", "2026-12-23T21:30")]
+    p = r.plan({"episodios": e}, {"fb": "facebook"}, {"fb": {}}, t("2026-12-22T18:40"), ("a", "b"))
+    assert [(x[0]["slug"], x[2]) for x in p] == [("b", "reel"), ("b", "story")]
+
+
+def test_dos_cuentas_no_repiten_red(monkeypatch):
+    monkeypatch.setattr(r, "gql", lambda c, **v: {"account": {"organizations": [{"id": "o"}]}} if "account" in c else
+                        {"channels": [{"id": "x", "name": "filosofiaenloshuesos", "service": "tiktok"}]} if "channels(" in c else 1 / 0)
+    monkeypatch.setattr(r, "leer_cola", lambda org, canales, ahora: {c: {} for c in canales})
+    vistas = {"tiktok"}
+    assert r.cuenta({"episodios": []}, t("2026-12-22T18:40"), (), True, vistas) == 0 and vistas == {"tiktok"}

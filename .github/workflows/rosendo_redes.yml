@@ -19,4 +19,5 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           BUFFER_API_KEY_ROSENDO: ${{ secrets.BUFFER_API_KEY_ROSENDO }}
+          BUFFER_API_KEY_ROSENDO_2: ${{ secrets.BUFFER_API_KEY_ROSENDO_2 }}
         run: python3 rosendo/redes.py ${{ inputs.simular && '--simular' || '' }}
