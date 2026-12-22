@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 02:07 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-22 02:08 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,10 +7,9 @@
 | 671_jambo_zona_bajas_emisiones_portal | sin_render | Supervisor | 5.4 | R7 |
 | 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 9.9 | R2 |
 | 669_promo_menos_papeleo | sin_nota | Calidad | 33.9 | R2 |
-| 670_sabias_que_facebook_color_azul | sin_nota | Calidad | 56.4 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-22T02:07:48Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T21:11:26Z · R13 · lanzar render_rehechos.yml · lanzado
