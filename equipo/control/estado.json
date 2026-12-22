@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-22 01:33 UTC",
+ "hora_utc": "2026-12-22 01:38 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -112,7 +112,7 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 10.4,
-   "motivo": "renderizada hace 2.3 h sin calidad.json vigente",
+   "motivo": "renderizada hace 2.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -121,25 +121,16 @@
    "rol": "Calidad",
    "urgencia": 2,
    "horas_para_salir": 34.4,
-   "motivo": "renderizada hace 2.3 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "665_sabias_que_videojuego_blastar_quinientos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 32.9,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "motivo": "renderizada hace 2.4 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 3
+   "sin_nota": 2
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

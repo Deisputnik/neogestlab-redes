@@ -1,12 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 01:33 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
+Última pasada: 2026-12-22 01:38 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 10.4 | R2 |
 | 669_promo_menos_papeleo | sin_nota | Calidad | 34.4 | R2 |
-| 665_sabias_que_videojuego_blastar_quinientos | sin_nota | Calidad | 32.9 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -42,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-22 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98060 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.94 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.1 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 98060 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.93 días al ciclo siguiente · caben ≈ 140 capítulos enteros (≈ 6.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
