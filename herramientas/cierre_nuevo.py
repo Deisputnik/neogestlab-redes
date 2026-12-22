@@ -10,6 +10,7 @@ import os
 import subprocess
 import sys
 
+MOTORES = ("estudio-actions", "neogest-studio")
 DURACION = 3.0                      # lo que dura la escena promo_empresa()
 # Clip fijo de marca (3 s, sin audio), sacado del cierre de la promo 669.
 CLIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "recursos", "cierre_mundo.mp4")
@@ -18,12 +19,13 @@ CLIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "recursos", "cie
 def necesita_cierre(post, carpeta):
     """¿La pieza de esta carpeta es un episodio largo (o su rehecho completo) al que aún no se le ha puesto el cierre?"""
     post = post or {}
-    if post.get("_cierre_corregido") or post.get("_video_externo_usado"):
+    if post.get("_cierre_corregido"):
         return False
     if post.get("rehecho"):
         return post["rehecho"].get("formula") == "golpe_primero"
+    # OJO: los episodios del estudio también llevan «_video_externo_usado» (el render entra como vídeo externo): se mira el motor.
     return (str(post.get("formato") or "").startswith("Serie El Jambo") and post.get("tipo") != "recorte"
-            and os.path.exists(os.path.join(carpeta, "eps.json")))
+            and post.get("motor") in MOTORES and os.path.exists(os.path.join(carpeta, "eps.json")))
 
 
 def poner_cierre(entrada, salida, clip=CLIP):

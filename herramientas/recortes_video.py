@@ -118,7 +118,7 @@ def _logo_de_la_promo(fotograma):
 
 
 def tarjeta_png(ruta, fotograma_promo=None):
-    """Tarjeta de cierre MÍNIMA (1,6 s por defecto: el recorte acaba en el remate): logo oficial 2026, «By Neogest Lab» y la llamada a ver el episodio completo en el perfil (sin URL en pantalla).
+    """Tarjeta de cierre MÍNIMA (1,6 s por defecto: el recorte acaba en el remate): logo oficial 2026, «Todo un mundo de apps, hecho para ti.» y la llamada a ver el episodio completo en el perfil (sin URL en pantalla).
     El logo se toma de la promo final del episodio (nítido y exacto); si no se puede, del kit del repo."""
     from PIL import Image, ImageChops, ImageDraw, ImageFilter
     img = Image.new("RGB", (W, H), FONDO)
@@ -141,9 +141,9 @@ def tarjeta_png(ruta, fotograma_promo=None):
     for x in range(W):                           # barra superior turquesa → verde, como en los vídeos del canal
         t = x / (W - 1)
         d.line([(x, 0), (x, 7)], fill=tuple(int(a + (b - a) * t) for a, b in zip(TURQUESA, VERDE)))
-    f1 = _fuente(54, "SemiBold")
-    t1 = "By Neogest Lab"
-    d.text(((W - d.textlength(t1, font=f1)) / 2, 1085), t1, font=f1, fill=(255, 255, 255))
+    f1 = _fuente(52, "SemiBold")   # 22/12/2026: cierre vigente, sin «By Neogest Lab»
+    for i, t1 in enumerate(("Todo un mundo de apps,", "hecho para ti.")):
+        d.text(((W - d.textlength(t1, font=f1)) / 2, 1060 + i * 68), t1, font=f1, fill=(255, 255, 255))
     bx0, by0, bx1, by1 = 110, 1220, W - 110, 1480
     boton = Image.new("RGB", (bx1 - bx0, by1 - by0))
     bd = ImageDraw.Draw(boton)
@@ -504,7 +504,7 @@ def construir_post(slug, info, esc, tr, cfg, cuando, redes, url, ident):
         "formato": base.get("formato", "Serie El Jambo"),
         "publico": base.get("publico", "barrio"),
         "portada_ms": 500,                 # el gancho con el título fijo ya entero
-        "monetizacion": base.get("monetizacion") or {"objetivo": "visita_perfil", "oferta": "catálogo en neogestlab.com (texto del post)",
+        "monetizacion": (base.get("monetizacion") if "prueba gratuita" not in str(base.get("monetizacion")).lower() else None) or {"objetivo": "visita_perfil", "oferta": "catálogo en neogestlab.com (texto del post)",
                                                      "paso_embudo": "alcance → visita al perfil → web"},
         "musica": credito_libre(slug),
         "musica_atribucion_requerida": True,

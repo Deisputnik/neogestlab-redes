@@ -1,6 +1,6 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
 import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
-import { FONT, GRADIENT, LOGO_URL, PALETTE, FIRMA } from "./brand";
+import { FONT, GRADIENT, LOGO_URL, PALETTE } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
 import { voiceEnvelope } from "./audio";
@@ -537,14 +537,6 @@ function drawOutro(ctx, scene, lt, W, H, cache) {
     ctx.clip();
     ctx.drawImage(logo, -lw / 2, -lh / 2, lw, lh);
   }
-  ctx.restore();
-  ctx.save();
-  const size = Math.round(Math.min(W, H) * 0.042);
-  ctx.font = `600 ${size}px ${FONT}, sans-serif`;
-  ctx.textAlign = "center";
-  ctx.globalAlpha = easeOut(clamp((lt - 0.5) / 0.6));
-  ctx.fillStyle = "#e8ebf5";
-  ctx.fillText(FIRMA, W / 2, H * 0.6);
   ctx.restore();
 }
 

@@ -35,6 +35,7 @@ import tempfile
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cierre_nuevo as CN  # noqa: E402
 import recortes as R  # noqa: E402
 
 RAIZ = R.RAIZ
@@ -368,6 +369,10 @@ def generar(max_n, simular):
                           "dur": round(total + fin - ini, 2)}
                     medidas = montar_golpe_primero(video, teaser, info["titulo_fijo"], salida, trabajo)
                     rango = [float(x) for x in cfg["formulas"]["golpe_primero"]["duracion_s"]]
+                if formula == "golpe_primero":   # 22/12/2026: el mp4 de la release «render» acaba en la tarjeta antigua
+                    con_cierre = os.path.join(trabajo, ident + "_cierre.mp4")
+                    CN.poner_cierre(salida, con_cierre)
+                    os.replace(con_cierre, salida)
                 var = variar_video(salida, os.path.join(trabajo, "var", ident + ".mp4"), slug + ("#2" if slug in segunda else ""))   # anti-duplicado: nunca idéntico al original
                 salida = os.path.join(trabajo, "var", ident + ".mp4")
                 extra = {k: v for k, v in medidas.items() if k == "teaser_s"}
@@ -382,6 +387,8 @@ def generar(max_n, simular):
                     redes = dict(redes, tiktok=False)   # TikTok pide ≤ 25 s: lo cubre expres_directo
                 url = "https://github.com/%s/releases/download/%s/%s.mp4" % (R.REPO, R.RELEASE_VIDEO, ident)
                 post = RV.construir_post(slug, info, esc, tr, cfg, hora, redes, url, ident)
+                if formula == "golpe_primero":
+                    post["_cierre_corregido"] = ahora.isoformat(timespec="seconds")
                 post["rehecho"] = {"formula": formula, "episodio": slug, "duracion_s": rango, "se_queda_original_pct": se, "vistas_original": vistas, "variante": var,
                                    "hipotesis": cfg["formulas"][formula].get("descripcion", "")}
                 post["formula"] = "Rehecho de El Jambo que sabe · " + formula

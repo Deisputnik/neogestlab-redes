@@ -580,7 +580,8 @@ def _g_texto(layer, d, sc, t):
         dp.rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=PANEL + (235,), outline=CORAL + (255,), width=4)
         pl.alpha_composite(pill, ((w - pill.width) // 2, (h - pill.height) // 2))
         pegar(layer, pl, W / 2, yy, alfa=a, esc=0.9 + 0.1 * eback((t - 0.6) / 0.35))
-        pegar(layer, _firma(), W / 2, yy + h / 2 + 120, alfa=e3((t - 0.9) / 0.4))
+        if _logo_oficial() is not None:   # 22/12/2026: cierre de vídeo sin «By Neogest Lab»
+            pegar(layer, _logo_oficial(), W / 2, yy + h / 2 + 120, alfa=e3((t - 0.9) / 0.4))
     if sc.estilo_d == "giro":    # destello al revelar
         a = max(0.0, 1 - (t - 0.2) / 0.45)
         if a > 0:
