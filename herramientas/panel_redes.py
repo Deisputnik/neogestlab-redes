@@ -52,7 +52,7 @@ def pieza_de(por_id, posts):
 
 def limpiar(txt):
     t = _limpiar(txt)
-    for k in ("PAGE_TOKEN", "BUFFER_API_KEY_ROSENDO", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES", "YOUTUBE_REFRESH_TOKEN_ROSENDO_EN", "YOUTUBE_CLIENT_ID"):
+    for k in ("PAGE_TOKEN", "BUFFER_API_KEY_ROSENDO", "BUFFER_API_KEY_ROSENDO_2", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES", "YOUTUBE_REFRESH_TOKEN_ROSENDO_EN", "YOUTUBE_CLIENT_ID"):
         if os.environ.get(k):
             t = t.replace(os.environ[k], "***")
     return t
@@ -359,7 +359,7 @@ def rosendo_facebook():
     paginas = graph("me/accounts", os.environ["PAGE_TOKEN"], fields="id,name,followers_count,access_token", limit=100).get("data", [])
     pag = next((x for x in paginas if "filosof" in (x.get("name") or "").lower()), None)
     if not pag:
-        return pendiente(slug, "Falta marcar esta página en el permiso de la app NeogestLab de Facebook. Al hacerlo se conecta sola.")
+        return rosendo_buffer("facebook")   # sin el permiso de Meta: lo publicado desde Buffer
     tok, posts, error = pag["access_token"], [], ""
     r = graph(f"{pag['id']}/video_reels", tok, fields="id,description,created_time,length,permalink_url,likes.summary(true).limit(0),comments.summary(true).limit(0)", limit=100)
     for d in r.get("data", []):
@@ -383,44 +383,66 @@ def rosendo_facebook():
     return canal, posts, []
 
 
+CLAVES_BUFFER = ("BUFFER_API_KEY_ROSENDO", "BUFFER_API_KEY_ROSENDO_2")   # los canales están repartidos en dos cuentas (rosendo/redes.py)
 CONSULTA_BUFFER = """query($org: OrganizationId!, $canal: ChannelId!, $desde: String) {
-  posts(first: 50, after: $desde, input: {organizationId: $org, filter: {status: [sent], channelIds: [$canal]}}) {
+  posts(first: 50, after: $desde, input: {organizationId: $org, filter: {status: [sent], channelIds: [$canal]}, sort: [{field: dueAt, direction: desc}]}) {
     edges { node { id text sentAt externalLink metrics { type value } } } pageInfo { endCursor hasNextPage } } }"""
 
 
-def buffer(consulta, **variables):
+def buffer(clave, consulta, **variables):
     r = http_json("https://api.buffer.com", json.dumps({"query": consulta, "variables": variables}).encode(),
-                  {"Content-Type": "application/json", "User-Agent": "neogest-redes", "Authorization": "Bearer " + os.environ["BUFFER_API_KEY_ROSENDO"].strip()}, "POST")
+                  {"Content-Type": "application/json", "User-Agent": "neogest-redes", "Authorization": "Bearer " + clave}, "POST")
     if r.get("errors"):
         raise RuntimeError("Buffer: " + "; ".join(e.get("message", "") for e in r["errors"])[:250])
     return r["data"]
 
 
-def rosendo_tiktok():
-    slug = "rosendo-tiktok"
-    if not (os.environ.get("BUFFER_API_KEY_ROSENDO") or "").strip():
-        return pendiente(slug, "Falta la clave gratuita de Buffer (BUFFER_API_KEY_ROSENDO en GitHub). Al ponerla se conecta sola.")
-    canal_b = None
-    for org in buffer("query { account { organizations { id } } }")["account"]["organizations"]:
-        for c in buffer("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }", o=org["id"])["channels"]:
-            if c["service"] == "tiktok":
-                canal_b = (org["id"], c["id"])
-    if not canal_b:
-        raise RuntimeError("esa clave de Buffer no tiene ningún TikTok conectado")
+def canal_buffer(red):
+    """(clave, organización, canal) del canal de Rosendo de esa red, buscando en todas las cuentas; None si no hay ninguna clave."""
+    claves = [c for c in ((os.environ.get(k) or "").strip() for k in CLAVES_BUFFER) if c]
+    fallos = []
+    for clave in claves:
+        try:
+            for org in buffer(clave, "query { account { organizations { id } } }")["account"]["organizations"]:
+                for c in buffer(clave, "query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }", o=org["id"])["channels"]:
+                    nombre = "".join(x for x in (c.get("name") or "").lower().replace("í", "i") if x.isalnum())
+                    if c["service"] == red and nombre == "filosofiaenloshuesos":
+                        return clave, org["id"], c["id"]
+        except Exception as e:   # una cuenta con fallo no tapa a la otra
+            fallos.append(limpiar(e)[:150])
+    if claves:
+        raise RuntimeError(f"ninguna clave de Buffer da acceso a este canal. {' '.join(fallos)}".strip())
+    return None
+
+
+def rosendo_buffer(red):
+    slug = f"rosendo-{red}"
+    donde = canal_buffer(red)
+    if not donde:
+        return pendiente(slug, "Falta la clave gratuita de Buffer en GitHub. Al ponerla se conecta sola.")
+    clave, org, canal_b = donde
     posts, desde = [], None
     for _ in range(10):
-        r = buffer(CONSULTA_BUFFER, org=canal_b[0], canal=canal_b[1], desde=desde)["posts"]
+        r = buffer(clave, CONSULTA_BUFFER, org=org, canal=canal_b, desde=desde)["posts"]
         for n in (e["node"] for e in r["edges"]):
+            if not (n.get("text") or "").strip():   # las historias van sin texto (rosendo/redes.py) y no son un vídeo más
+                continue
             m = {x["type"]: x["value"] for x in n.get("metrics") or []}
-            posts.append({"canal": slug, "marca": "rosendo", "red": "tiktok", "id_red": n["id"], "titulo": (n.get("text") or "").split("\n")[0][:200], "url": n.get("externalLink"),
-                          "publicado": iso(n.get("sentAt")), "formato": "Short", "vistas": m.get("views"), "me_gusta": m.get("reactions", m.get("likes")),
-                          "comentarios": m.get("comments"), "compartidos": m.get("shares"), "guardados": m.get("saves")})
+            seg = m.get("averageTimeWatched")
+            posts.append({"canal": slug, "marca": "rosendo", "red": red, "id_red": n["id"], "titulo": n["text"].split("\n")[0][:200], "url": n.get("externalLink"),
+                          "publicado": iso(n.get("sentAt")), "formato": "Short", "vistas": m.get("views"), "me_gusta": m.get("likes", m.get("reactions")),
+                          "comentarios": m.get("comments"), "compartidos": m.get("shares"), "guardados": m.get("saves"), "alcance": m.get("reach"), "ver_medio_s": seg})
         if not r["pageInfo"]["hasNextPage"]:
             break
         desde = r["pageInfo"]["endCursor"]
-    canal = resumen_canal(slug, "tiktok", posts, None, marca="rosendo", conexion="parcial" if posts and all(p["vistas"] is None for p in posts) else "ok",
-                          nota_conexion="Vía Buffer: lo publicado desde Buffer, sin número de seguidores.")
-    return canal, posts, []
+    tipos = sorted({k for p in posts for k in ("vistas", "me_gusta", "comentarios", "compartidos", "guardados", "alcance", "ver_medio_s") if p[k] is not None})
+    print(f"Buffer {red}: datos que da = {', '.join(tipos) or 'ninguno todavía'}")
+    nota = "Vía Buffer: solo lo publicado desde Buffer y sin número de seguidores." + ("" if any(p["vistas"] is not None for p in posts) else " Buffer aún no ha dado visitas.")
+    return resumen_canal(slug, red, posts, None, marca="rosendo", nota_conexion=nota), posts, []
+
+
+def rosendo_tiktok():
+    return rosendo_buffer("tiktok")
 
 
 # ------------------------------------------------------------------ identificación y envío
