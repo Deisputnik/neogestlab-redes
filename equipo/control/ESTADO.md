@@ -1,11 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 14:43 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-22 14:46 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 5.8 | R2 |
-| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.8 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.4 | R2 |
+| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.7 | R2 |
+| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.7 | R2 |
+| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.7 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -41,7 +43,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.39 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 94156 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 22.38 días al ciclo siguiente · caben ≈ 134 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
