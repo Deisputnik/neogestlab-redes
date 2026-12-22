@@ -2528,3 +2528,5 @@ Puntos clave:
 2026-12-22 23:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-22 23:53 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 23:54 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-22 23:59 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-22 23:59 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
