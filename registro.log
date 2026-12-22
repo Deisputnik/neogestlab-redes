@@ -1,10 +1,3 @@
-2026-12-16 15:12 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-16 17:11  642_jambo_paquete_abierto_devolucion_rota: publicando…
-2026-12-16 17:11  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-16 17:12  publicado por video_url desde la URL pública del vídeo (la subida directa falló)
-2026-12-16 17:12  642_jambo_paquete_abierto_devolucion_rota: YouTube publicado https://youtube.com/shorts/f2Y99K0xcXQ
-2026-12-16 17:12  642_jambo_paquete_abierto_devolucion_rota: Facebook publicado https://www.facebook.com/reel/2676040246190534
-2026-12-16 17:12  642_jambo_paquete_abierto_devolucion_rota: publicado https://www.instagram.com/reel/DhBANlbNJpt/
 2026-12-16 17:39 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-16 19:07  Control de audio: OK; duración 62.1 s; avisos: ["voz distinta del guion: faltan ['vendo', 'tejas'], sobran ['vendote', 'esas'] (rehacer esas frases)"]
 2026-12-16 19:07  650_jambo_concha_derrama_ramon_estufas: control de audio del vídeo externo: aprobado=True LUFS=-13.8 pico=-1.4
@@ -601,3 +594,7 @@
 2026-12-22 23:03 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-22 23:42 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-22 23:43 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-23 00:45  676_jambo_aduana_para_ver_a_rosa: vídeo externo masterizado en el ciclo (LUFS -14.7, pico -1.3 -> -14 / -1,5)
+2026-12-23 00:47  Control de audio: OK; duración 65.27 s; avisos: ["voz distinta del guion: faltan ['sinco', 'mirale'], sobran ['cinco', 'mirala'] (rehacer esas frases)"]
+2026-12-23 00:47  676_jambo_aduana_para_ver_a_rosa: control de audio del vídeo externo: aprobado=True LUFS=-14.3 pico=-1.3
+2026-12-23 00:47  676_jambo_aduana_para_ver_a_rosa: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
