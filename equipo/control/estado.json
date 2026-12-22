@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-22 08:56 UTC",
+ "hora_utc": "2026-12-22 09:01 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 997 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1002 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -107,20 +107,11 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "668_promo_todo_un_mundo_voz",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 3,
-   "horas_para_salir": -1.4,
-   "motivo": "renderizada hace 9.7 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "816_gps_andaluz_viaje_en_directo",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.7,
+   "horas_para_salir": 3.6,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R1"
   },
@@ -129,46 +120,46 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 11.6,
+   "horas_para_salir": 11.5,
    "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
    "regla": "ninguna"
   },
   {
    "pieza": "672_jambo_angulas_con_pipas",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 13.2,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 13.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "673_jambo_tarifa_plana_de_calor",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 22.6,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 22.5,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "669_promo_menos_papeleo",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 27.1,
-   "motivo": "renderizada hace 9.7 h sin calidad.json vigente",
+   "horas_para_salir": 27.0,
+   "motivo": "renderizada hace 9.8 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 5,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 2,
-   "sin_render": 3
+   "sin_nota": 3,
+   "sin_render": 1
   },
-  "con_accion_auto": 5,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
