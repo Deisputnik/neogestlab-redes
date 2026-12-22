@@ -1,0 +1,27 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho en versión exprés impecable. El recorte de 17.43 s mantiene la coherencia narrativa (conflicto -> giro -> remate de Neo), la sonorización y LUFS están perfectamente ajustados a norma, y la tarjeta de cierre cumple con la marca 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Adentro venían mis botas de piel.",
+      "mecanismo": "el que saca tajada"
+    },
+    {
+      "frase": "Dato: el vecino entregó las botas usadas y cobró dos euros.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío con Sindy exigiendo saber quién tiene sus botas secuestradas."
+  },
+  "fecha": "2026-12-22T18:01:59Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T17:14:35+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
