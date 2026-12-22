@@ -64,8 +64,7 @@
     ]
   },
   "_nota_creador": "Generado por herramientas/rehechos.py (ffmpeg sobre el vídeo ya publicado; sin Gemini ni ElevenLabs).",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec647_gp0_cartas_banco_sin_abrir.mp4",
-  "renderizado": false,
+  "renderizado": "2026-12-22T17:52:37+00:00",
   "rehecho": {
     "formula": "golpe_primero",
     "episodio": "647_jambo_cartas_banco_sin_abrir",
@@ -85,5 +84,8 @@
     },
     "hipotesis": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
   },
-  "_duracion_s": 65.6
+  "_duracion_s": 65.6,
+  "_master_ciclo": "2026-12-22T17:52:03+00:00: LUFS -14.7 / pico -1.6 -> loudnorm -14 / -1,5",
+  "asset": "rec647_gp0_cartas_banco_sin_abrir.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/rec647_gp0_cartas_banco_sin_abrir.mp4"
 }
