@@ -1,7 +1,9 @@
 name: Panel de redes (métricas a la app privada)
 
 # Orden del dueño 22/12/2026: app privada «Neogest Redes» con todos los canales. Cada 6 h lee las métricas (herramientas/panel_redes.py)
-# y las envía a la app. Solo lectura: no publica, no escribe en el repo y no toca el flujo de publicación.
+# y las envía a la app. No publica ni toca la cola.
+# 22/12/2026: después, una vez al día, el ENTRENADOR (herramientas/entrenador.py) saca lecciones con esas métricas y las deja donde las leen los
+# guionistas: equipo/formula/ y el bloque FÓRMULA de rosendo/personalidad.md. Gemini gratis una vez por semana; sin Claude.
 # La app comprueba la identidad de ESTE archivo en main (OIDC): si se renombra o se mueve, hay que cambiarlo también en la app
 # (src/lib/github-oidc.server.js) y en las funciones resumenRedes (Centro) y resumenAltas (Gestión Integral 7D).
 on:
@@ -10,10 +12,10 @@ on:
     - cron: "37 4,10,16,22 * * *"
   push:
     branches: [main]
-    paths: ["herramientas/panel_redes.py", ".github/workflows/panel_redes.yml"]
+    paths: ["herramientas/panel_redes.py", "herramientas/entrenador.py", ".github/workflows/panel_redes.yml"]
 
 permissions:
-  contents: read
+  contents: write
   id-token: write
 
 concurrency:
@@ -29,7 +31,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 herramientas/panel_redes.py
+      - run: python3 herramientas/panel_redes.py --volcar /tmp/posts.json
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -41,3 +43,29 @@ jobs:
           PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
           BUFFER_API_KEY_ROSENDO: ${{ secrets.BUFFER_API_KEY_ROSENDO }}   # clave personal gratuita de Buffer, solo lectura
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      - name: Entrenador (lecciones y prueba en marcha)
+        run: python3 herramientas/entrenador.py /tmp/posts.json || echo "::warning::el Entrenador ha fallado; se conservan las lecciones anteriores"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+      - name: Guardar lecciones
+        run: |
+          git config user.name "panel-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -- equipo/formula rosendo/personalidad.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Entrenador: lecciones de las métricas [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((5 * i))
+          done
+          echo "::warning::No se pudieron guardar las lecciones; se reintenta en la próxima pasada"

@@ -44,6 +44,12 @@ NOMBRES = {"neogest-instagram": "Instagram de Neogest Lab", "neogest-youtube": "
            "rosendo-facebook": "Facebook de Rosendo", "moneybaby-youtube": "YouTube de Moneybaby"}
 
 
+def pieza_de(por_id, posts):
+    """Une cada publicación con su carpeta de publicados/ (la usa entrenador.py; la app la ignora)."""
+    for p in posts:
+        p.setdefault("pieza", (por_id.get(p["id_red"]) or {}).get("slug") if p["marca"] == "neogest" else None)
+
+
 def limpiar(txt):
     t = _limpiar(txt)
     for k in ("PAGE_TOKEN", "BUFFER_API_KEY_ROSENDO", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES", "YOUTUBE_REFRESH_TOKEN_ROSENDO_EN", "YOUTUBE_CLIENT_ID"):
@@ -211,7 +217,7 @@ def posts_zernio(plataforma, slug, por_id, por_texto, por_slug):
             avg, dur = a.get("igReelsAvgWatchTime"), a.get("videoDurationSeconds")
             seg = avg / 1000 if avg else None
             titulo = (p.get("content") or "").split("\n")[0].strip()
-            posts[idr] = {"canal": slug, "marca": "neogest", "red": plataforma, "id_red": str(idr), "titulo": (pz["titulo"] if pz else titulo)[:200],
+            posts[idr] = {"pieza": pz["slug"] if pz else None, "canal": slug, "marca": "neogest", "red": plataforma, "id_red": str(idr), "titulo": (pz["titulo"] if pz else titulo)[:200],
                           "url": (p.get("platformPostUrl") or "").split("?")[0], "publicado": iso(p.get("publishedAt")),
                           "formato": pz["formato"] if pz else ("Otro" if p.get("mediaType") == "video" else "Imagen o carrusel"), "app": pz["app"] if pz else None,
                           "duracion_s": dur or None, "vistas": a.get("views"), "me_gusta": a.get("likes"), "comentarios": a.get("comments"),
@@ -517,6 +523,10 @@ def main():
     for k, v in fuentes.items():   # solo recuentos: este registro es público
         print(f"{k}: {v}")
     print(f"avisos: {len(avisos)}")
+    pieza_de(por_id, posts)
+    if "--volcar" in sys.argv:   # para herramientas/entrenador.py, en el mismo trabajo; nunca se sube al repo
+        with open(sys.argv[sys.argv.index("--volcar") + 1], "w", encoding="utf-8") as f:
+            json.dump(posts, f, ensure_ascii=False)
     if simular:
         return 0
     enviar(APP, {"canales": canales})

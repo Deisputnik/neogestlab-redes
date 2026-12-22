@@ -50,6 +50,14 @@ def _casos_titulos():
     return out
 
 
+def _formula():
+    """Lo aprendido de las métricas (equipo/formula/jambo.md, lo escribe herramientas/entrenador.py cada día); si aún no existe, las lecciones claras de retención."""
+    try:
+        return open(os.path.join(RAIZ, "equipo", "formula", "jambo.md"), encoding="utf-8").read().split("\n\n", 1)[1].strip()
+    except (OSError, IndexError):
+        return _datos_retencion()
+
+
 def _datos_retencion():
     """Lo que dicen los datos propios (equipo/retencion_semana.md, lo escribe retencion.py): solo lecciones con diferencia clara + mejores/peores ganchos."""
     try:
@@ -253,6 +261,10 @@ Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente cono
 - Nada de nombrar políticos, partidos, empresas o personas reales: la noticia se cuenta como hecho («ha subido la papa», «la ley dice…»), y la crítica va contra la situación, no contra un nombre.
 - Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. La moraleja de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
 - La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
+
+## 0c. LO QUE DICEN NUESTRAS MÉTRICAS (orden del dueño 22/12/2026: aprender de los errores y dar con la fórmula)
+Aplícalo al elegir situación, gancho y momento del giro. Si choca con el formato, el reparto o la tabla de este encargo, mandan esos. En "por_que_funcionara" di qué lección o prueba aplicas. No copies los vídeos citados.
+{_formula()}
 
 {bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
 {tabla}
