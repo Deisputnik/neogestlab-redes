@@ -1,0 +1,45 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "GPS Andaluz",
+  "app_slug": "gps-andaluz",
+  "publico": "Conductores (ocio y humor andaluz)",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.gps-andaluz (07/12/2026): compartir el viaje en directo (enlace; sin cuenta ni instalar nada), aviso de descanso a las 2 horas con gasolineras y cafeterías, recuerda dónde aparcaste, avisos por voz de radares fijos y de tramo con su límite y de obras y retenciones en tiempo real.",
+    "prohibido_afirmar respetado: sin «gratis»/«sin registro», sin gasolina más barata, sin ZBE, sin comparativas ni «el mejor». Clips reutilizados de publicados/807_gps_andaluz_novedades_v2 (render/fondos)."
+  ],
+  "monetizacion": {
+    "objetivo": "solicitud",
+    "oferta": "Prueba gratuita de GPS Andaluz (sin tarjeta, sin datos bancarios y sin compromiso)",
+    "paso_embudo": "alcance → visita al perfil → clic en el enlace (/solicitar?app=gps-andaluz&src=…)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_datos_demo": "Clips de render/fondos con datos de demostración; los de descanso y avisos llevan la etiqueta «EJEMPLO · datos de demostración».",
+  "texto": "¿Te preguntan «¿por dónde vas?» cada diez minutos?\nMándaselo a quien te pregunta dónde estás en cada viaje.\n¿Con qué te quedas: viaje en directo, descanso o avisos? Dilo con una palabra.\nGPS Andaluz te deja compartir tu viaje en directo con un enlace: tu familia ve por dónde vas, a qué hora llegas y cuántos km quedan, sin cuenta ni instalar nada. Además te avisa para descansar a las dos horas, te recuerda dónde aparcaste y te da avisos por voz de radares con su límite, obras y retenciones.\nPide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gps-andaluz&src=instagram\nVoz generada por IA.\n#gpsandaluz #andalucia #conducir #NeogestLab",
+  "cuando": "2026-12-22T13:40:00+01:00",
+  "gancho": "¿Te preguntan «¿por dónde vas?» cada diez minutos?",
+  "titulo_fijo": "¿Te preguntan «¿por dónde vas?» cada diez minutos?",
+  "formato": "Promo de app ANTES/DESPUÉS: gancho → el problema de siempre → la app lo resuelve → cierre de prueba gratuita; clips de render/fondos con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Con qué te quedas: viaje en directo, descanso o avisos? Dilo con una palabra.",
+  "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
+  "youtube": {
+    "omitir": true,
+    "titulo": "¿Te preguntan por dónde vas? 🚗 #Shorts",
+    "descripcion": "GPS Andaluz: comparte tu viaje en directo con un enlace (sin cuenta ni instalar nada), aviso de descanso a las dos horas, dónde aparcaste y avisos por voz de radares, obras y retenciones. Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso → https://centro-de-contenido-apps-2f0a3cd6.base44.app/solicitar?app=gps-andaluz&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#gpsandaluz",
+      "#andalucia",
+      "#conducir"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Te preguntan «¿por dónde vas?» cada diez minutos?\nCompártelo con quien te pregunta dónde estás en cada viaje 😂\n¿Con qué te quedas: viaje en directo, descanso o avisos? Dilo con una palabra.\nVoz generada por IA.\n#gpsandaluz #andalucia #conducir"
+  }
+}
