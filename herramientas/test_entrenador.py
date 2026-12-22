@@ -62,7 +62,7 @@ class Prueba(unittest.TestCase):
         self.assertEqual(self.cerrar([1] * 6)["historial"][0]["estado"], "funciona")
         self.assertEqual(self.cerrar([-1] * 6)["historial"][0]["estado"], "descartada")
         self.assertEqual(self.cerrar([0.1] * 6)["historial"][0]["estado"], "sin efecto claro")
-        self.assertEqual(self.cerrar([1] * 3, dias=15)["historial"][0]["estado"], "sin datos suficientes")
+        self.assertEqual(self.cerrar([1] * 3, dias=29)["historial"][0]["estado"], "sin datos suficientes")
 
     def test_sigue_y_no_cuenta_lo_anterior(self):
         self.assertEqual(self.cerrar([1] * 3)["prueba"]["hechos"], 3)

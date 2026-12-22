@@ -30,7 +30,7 @@ RAIZ = ap.RAIZ
 UTC = dt.timezone.utc
 VECINOS, MIN_EDAD_H, PERMUTACIONES = 12, 48, 2000
 SUBE, BAJA, N_CONF, N_PISTA = 1.3, 0.77, 8, 5
-OBJETIVO, DIAS_PRUEBA, DESCANSO = 6, 14, 30
+OBJETIVO, DIAS_PRUEBA, DESCANSO = 6, 28, 30   # 28 días: hoy sale 1 capítulo nuevo al día y solo la mitad lleva la prueba
 VENTANA = {"neogest": 30, "jambo": 30}   # días que cuentan: el formato cambia rápido y lo de noviembre ya no enseña; el resto, 60
 NOMBRE = {"formato": "formato", "formato_guion": "tipo de guion", "gancho_tipo": "tipo de gancho", "ambito": "tema", "protagonista": "protagonista", "palabras_gancho": "palabras del gancho",
           "franja_giro": "momento del giro", "n_escenas": "número de escenas", "franja_duracion": "duración", "app": "app", "formato_promo": "formato de promo", "gancho_forma": "arranque",
