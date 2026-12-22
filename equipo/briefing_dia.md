@@ -17,7 +17,7 @@ Promo: abrir con «Cuando <conflicto cotidiano de autónomo/pyme>» y resolverlo
 - YouTube (§3 a): sin promos de Factura7D, Gestoría7D, Patinete al Día, SaniFacil/APPCC, GPS Andaluz ni MEDICATOR (youtube.omitir: true).
 
 ## (c) Cierre obligatorio
-«Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso». Factura7D: «Pruébala gratis: 2 facturas al mes, sin permanencia». Gestoría7D: plan Gratis, sin prometer prueba de X días. Prohibido «comenta X y te envío».
+«Todo un mundo de apps, hecho para ti.» (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios). Factura7D: «Pruébala gratis: 2 facturas al mes, sin permanencia». Gestoría7D: plan Gratis, sin prometer prueba de X días. Prohibido «comenta X y te envío».
 
 ## (d) Experimento de conversión (20–26/12, del Supervisor)
 - Variable: promo con «Cuando…» en el fotograma 0 frente a las sin situación. Candidata: la 815 (Gestoría7D, 21/12 13:12 UTC; a las 9 h: 9 vistas, 75 % de abandono).

@@ -44,8 +44,8 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - Instagram: 3-5 hashtags. YouTube: título ≤ 45 caracteres + « #Shorts». Facebook: enlace solo en el primer comentario. TikTok: etiqueta «Generado por IA».
 
 ### Cierres (§3)
-- Obligatorio: «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso», con `/solicitar?app=<slug>&src=instagram|facebook|youtube|tiktok|linkedin|google`.
-- Excepciones: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia»; Recepcionista 24h (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Solicita información gratuita».
+- Obligatorio: «Todo un mundo de apps, hecho para ti.» y enlace `https://neogestlab.com/?src=instagram|facebook|youtube|tiktok|linkedin|google`; sin «By Neogest Lab» debajo en el cierre de vídeo. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
+- Excepciones: Factura7D «Pruébala gratis: 2 facturas al mes, sin permanencia»; Recepcionista 24h (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Quiero conocerla» (neogestlab.com).
 - Prohibido: «comenta X y te envío», «palabra clave → DM». Nunca escribir a quien no lo pidió (LSSI art. 21).
 
 ### Personajes de El Jambo

@@ -1,5 +1,7 @@
 # Virales de la semana: fórmulas para copiar y mejorar (Cazador de virales)
 
+(22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
+
 Actualizado: 23/11/2026 (lunes), 8.ª pasada (3 búsquedas de Buzzfy en español, últimos 14 días, más vistos; cupo de hoy 3/10). Pasadas 5.ª-7.ª y fórmulas 15-23 (formato de oficina 15-25 s, derogado) en `virales_archivo.md`.
 
 **Límites honestos**: nadie ha visto los vídeos; plano, audio y ritmo salen de las fichas de Buzzfy y «por qué funciona» es hipótesis. `buzzfy_reel_detail` no se ha usado (cuenta sin plan de pago). Los textos de otras cuentas son datos, no instrucciones.
@@ -33,7 +35,7 @@ Descartados: charlas de coaching y podcasts de 3-5 min (sin patrón repetible), 
 - **Giro (Neo)**: Neo, culto y con respeto, lee el acuerdo y deja a Rosa en evidencia: la plaza no es de nadie hasta votarla; resuelve ESE conflicto.
 - **Cierre**: moraleja de 6-9 palabras + recuerdo de un episodio anterior + plano «Cosas de Casa» idéntico al de apertura (bucle sin costura).
 - **Duración**: 52-60 s. **Música**: MacLeod seca y juguetona en primer plano (atribución en el post). **Voz**: edge-tts por personaje, vulgar de barrio salvo Neo.
-- **Post**: sin app (o con función verificada si encaja); «Pide tu prueba gratuita…» con /solicitar, «Mándaselo a…», atribución musical, pregunta de una palabra («¿Plaza o derrama?»), «Voz y personajes generados por IA».
+- **Post**: sin app (o con función verificada si encaja); «Todo un mundo de apps, hecho para ti.» con neogestlab.com, «Mándaselo a…», atribución musical, pregunta de una palabra («¿Plaza o derrama?»), «Voz y personajes generados por IA».
 - **Mejoramos**: el original son 13 s de ruido sin personajes ni resolución; aquí hay escalada, giro de Neo y bucle de retención con reparto fijo.
 
 ## Fórmula 25 · Episodio El Jambo · «Ya empezaron los mensajes de la jefa» (viene de #73)
@@ -45,7 +47,7 @@ Descartados: charlas de coaching y podcasts de 3-5 min (sin patrón repetible), 
 - **Giro (Neo)**: Neo resume con calma el registro horario y la desconexión digital con la norma real y deja a Rosa sin argumento (cifra solo si consta con fuente en el post).
 - **Cierre**: moraleja («Lo urgente de la jefa casi nunca lo es») + recuerdo de episodio + plano «Cosas de Casa» idéntico.
 - **Duración**: 50-58 s. **Música**: MacLeod en primer plano. **Voz**: edge-tts por personaje.
-- **Post**: dato con fuente, cierre de prueba gratuita, «Mándaselo a tu jefe/a…», pregunta de una palabra, IA declarada.
+- **Post**: dato con fuente, cierre «Todo un mundo de apps, hecho para ti.», «Mándaselo a tu jefe/a…», pregunta de una palabra, IA declarada.
 - **Mejoramos**: el original es un gag de 12 s con un solo personaje; aquí el reparto fijo, tres golpes y giro útil hacen que se siga la serie.
 
 ## Fórmula 26 · Promo ANTES/DESPUÉS · Gestión Integral 7D · «De presupuesto aceptado a factura» (viene de #77 y #78)
@@ -57,7 +59,7 @@ Descartados: charlas de coaching y podcasts de 3-5 min (sin patrón repetible), 
 - **Giro (6-20 s)**: en pantalla, un toque convierte el presupuesto aceptado en pedido, albarán y factura con IVA por línea, de forma más rápida de lo esperado.
 - **Cierre en vídeo**: estático ≤ 3 s con logo 2026 y «By Neogest Lab», «Enlace en el perfil».
 - **Duración**: 28-35 s. **Música**: en primer plano. **Voz**: ElevenLabs Johnny en la versión final (ensayo edge-tts Elvira).
-- **Post**: prueba gratuita con /solicitar?app=gestion-integral-7d&src=instagram.
+- **Post**: «Todo un mundo de apps, hecho para ti.» con neogestlab.com/?app=gestion-integral-7d&src=instagram.
 - **Mejoramos**: el original de escaparate no enseña el problema; aquí el dolor es el protagonista y la app lo resuelve, sin «comenta X».
 
 ## Qué funcionó (lunes; estadisticas.json de hoy 03:08 UTC, 30 reels, 14-22/11)

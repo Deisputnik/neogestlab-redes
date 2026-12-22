@@ -10,7 +10,7 @@ Orden del dueño 02/12/2026 («me parece bien»): UN solo vídeo de prueba con e
 2. «En Gestión Integral 7D, el presupuesto pasa a pedido con un clic.»
 3. «Sale el albarán, se descuenta el stock y facturas con las mismas líneas.»
 4. «Y le mandas el enlace de pago.»
-5. «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso.»
+5. «Todo un mundo de apps, hecho para ti.» (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
 
 ## Tomas
 - Toma 1 (Gemini/Flow, 9:16, ~6 s): autónomo de unos 45 años, personaje ORIGINAL (no copiar ningún anuncio ni marca), estilo 3D animado cálido, en un taller-oficina, mirando con gesto cansado una mesa con papeles de presupuestos. Sin texto, sin marcas, sin logos, sin cara real.

@@ -54,7 +54,7 @@ Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_
 3. **Base44 sin gastar créditos:** se edita el código por MCP, nunca el builder; al terminar se publica siempre y se comprueba que carga (categoría 8).
 4. **AjReparacion Gestión (AJ Sistema) original es intocable:** demos y capturas solo en AJ Sistema DEMO y en los entornos de pruebas (categoría 6).
 5. **Ninguna app se presenta para un solo sector.** Español de España, tono cercano y claro.
-6. **Cierres:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso», con las excepciones de la categoría 7. Nunca «comenta X y te envío».
+6. **Cierres:** «Todo un mundo de apps, hecho para ti.», con las excepciones de la categoría 7. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios) Nunca «comenta X y te envío».
 7. **Autonomía:** se hace todo sin preguntar y se entrega informe; al dueño solo se le pide lo que no se puede hacer (claves, decisiones). Las credenciales las introduce él.
 8. **Modelos y gasto:** lo mecánico en Haiku, lo demás en Sonnet, Opus solo si Sonnet no basta; Fable solo para desatascar la producción y publicación de vídeos. Solo herramientas gratuitas; única excepción de pago, ElevenLabs.
 9. **Cierre obligatorio de cada trabajo:** repaso de Google Play, RGPD y legales antes de darlo por acabado (categoría 6).

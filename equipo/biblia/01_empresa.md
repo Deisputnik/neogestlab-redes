@@ -5,7 +5,7 @@
 - **Neogest Lab** es la empresa de David Marín. Desarrolla y publica apps propias en **Base44** y hace **páginas web a medida** para cualquier negocio o afición. También ofrece automatización con IA y sistemas de gestión a medida.
 - Objetivo comercial: generar apps viables para comercializar.
 - Toda app lleva la firma **«By Neogest Lab»** y conserva su nombre de producto («Gestión Integral 7D» es una app, no la empresa).
-- **Posicionamiento (regla del dueño, 8-11-2026):** ninguna app se presenta centrada en un solo sector. Todo se vende adaptable a medida para cualquier negocio, emprendedor o necesidad, con CTA «Solicita información gratuita» (formulario /solicitar del Centro) cuando aplique.
+- **Posicionamiento (regla del dueño, 8-11-2026):** ninguna app se presenta centrada en un solo sector. Todo se vende adaptable a medida para cualquier negocio, emprendedor o necesidad, con CTA «Quiero conocerla» a la web (neogestlab.com) cuando aplique. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
 - **Diferenciación (10-11-2026):** Neogest Lab hace software a medida y personalizado y debe ir un paso más allá que los demás del nicho.
 - **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
 

@@ -3,7 +3,7 @@
 
 ### neogestlab.com
 Es el Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6).
-- **Página pública «/»:** hero con vídeo de 7D, cifras, catálogo «¿Qué necesitas resolver?», un día en el taller, beneficios, Planes y precios (publicada el 6-12-2026, 7 filas), Servicios, pasos, bloque «Pide tu prueba gratuita» («Sin tarjeta, sin datos bancarios y sin compromiso»), contacto y WhatsApp fijo.
+- **Página pública «/»:** hero con vídeo de 7D, cifras, catálogo «¿Qué necesitas resolver?», un día en el taller, beneficios, Planes y precios (publicada el 6-12-2026, 7 filas), Servicios, pasos, bloque «Pide tu prueba gratuita» («Sin tarjeta, sin datos bancarios y sin compromiso»), contacto y WhatsApp fijo. El bloque «Pide tu prueba gratuita» queda por retirar: cierre «Todo un mundo de apps, hecho para ti.» (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios).
 - **Rutas públicas:** /solicitar, /demo, /tiktok, /ir/:slug y legales. **Privada:** /panel (login).
 - **Planes:** 7D, Factura7D, Gestoría7D, SaniFacil, Bandeja Autónoma, Secretario y apps gratuitas. Si cambia un precio, editar `PlanesEstudio.jsx`.
 - **WhatsApp fijo:** 601 30 75 91.
@@ -20,6 +20,6 @@ Web real del taller (AJ Web, 6a28f87ed486ec55c40122d6, según el catálogo; ver 
 - IA/asistente telefónico desde 1.490 € + 39 €/mes.
 - Sistema de gestión a medida desde 2.900 €.
 - Mantenimiento 49 €/mes (web) o 99 €/mes (web + sistema + automatizaciones).
-- CTA: «Solicita información gratuita» (/solicitar).
+- CTA: «Quiero conocerla» a la web (neogestlab.com).
 
 Fuentes: claude/contexto-neogest-lab.md; claude/revision-apps-2026-12-06.md; claude/ideas/plan-precios-suscripciones-neogest-2026-12-06.md

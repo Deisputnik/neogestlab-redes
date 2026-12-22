@@ -1,4 +1,6 @@
 <!-- Categoría de la Biblia de Neogest Lab. Índice: BIBLIA_NEOGEST_LAB.md -->
+
+(22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
 ## 3 (continuación). Catálogo de aplicaciones: fichas
 
 ### 3.2 Fichas
@@ -11,7 +13,7 @@
 - **Lo diferencial:** sin dato en promos_diferenciales (solo «sacar de hechos_verificados»: IA, cámara, enlaces de pago, automatizaciones).
 - **Planes y precios:** 19 €/usuario/mes; 15 €/usuario/mes anual (180 €/usuario/año); soporte prioritario y formación 49 €/empresa/mes; implantación opcional 690 €; máx. 50 usuarios; prueba 7 días sin tarjeta ni permanencia.
 - **Prohibido afirmar:** Verifactu/certificado (su FAQ dice que NO sustituye a un sistema certificado); planes múltiples.
-- **CTA:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso».
+- **CTA:** «Todo un mundo de apps, hecho para ti.»
 - **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
 
 #### Factura7D Verifactu
@@ -44,7 +46,7 @@
 - **Lo diferencial:** sin dato.
 - **Planes y precios (sin IVA, sin cobro implementado):** Esencial 79 €/mes (69 anual), alta 290 €; Pro 129 (109), alta 490 €; Negocio desde 199 (169), alta desde 1.190 €; A medida con presupuesto.
 - **Prohibido afirmar:** WhatsApp/Gmail operativos sin conectar; envío autónomo; funcionamiento sin motor; prueba gratuita; verificado con clientes reales.
-- **CTA:** «Solicita información gratuita».
+- **CTA:** «Quiero conocerla» (neogestlab.com).
 - **Notas:** motor externo (Pipecat). Prueba de voz real pendiente.
 
 #### Neogest Taller
@@ -88,7 +90,7 @@
 - **Lo diferencial:** sin dato.
 - **Planes y precios:** gratuita.
 - **Prohibido afirmar:** «gratis» o «sin registro»; «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor».
-- **CTA:** «Pide tu prueba gratuita: sin tarjeta, sin datos bancarios y sin compromiso».
+- **CTA:** «Todo un mundo de apps, hecho para ti.»
 - **Notas:** gancho viral.
 
 #### MEDICATOR
@@ -164,7 +166,7 @@
 - **Lo diferencial:** sin dato.
 - **Planes y precios:** sistema a medida desde 2.900 € (ver 5).
 - **Prohibido afirmar:** nada sacado de la original.
-- **CTA:** «Solicita información gratuita».
+- **CTA:** «Quiero conocerla» (neogestlab.com).
 - **Notas:** original intocable; demos, capturas y marca solo en AJ Sistema DEMO.
 
 #### Centro de Contenido Apps y AJ Web
@@ -183,7 +185,7 @@
 - **Funciones comprobadas:** las que anuncia IONOS (24/7, desvío, calendario, resumen por correo); asistente de demostración del taller.
 - **Planes y precios:** sin precio fijado; no inventar. Propuesta: alta 290 €; Ilimitado 190 €/mes; 100 llamadas 150 €/mes; pack con web alta 990 € y 229 €/mes.
 - **Prohibido afirmar:** nombrar al proveedor; usar el número directo del asistente (+34 941 681 571); llamadas de clientes.
-- **CTA:** «Solicita información gratuita».
+- **CTA:** «Quiero conocerla» (neogestlab.com).
 - **Notas:** contrato a nombre del cliente. Sin confirmar si IONOS permite revender.
 
 #### Soporte por tickets (módulo común)

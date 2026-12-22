@@ -144,7 +144,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
 5. **Descripción**:
    - Primera línea: la situación en una frase con el colectivo («Para todos los que alguna vez han…»).
    - Segunda línea: «Más episodios de El Jambo que sabe 👉 lista de la serie».
-   - Después, la prueba gratuita (`/solicitar?…&src=youtube`), «Web: neogestlab.com» y «By Neogest Lab».
+   - Después, «Todo un mundo de apps, hecho para ti.» (`https://neogestlab.com/?src=youtube`), «Web: neogestlab.com» y «By Neogest Lab». (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
    - Como mucho 3 hashtags: #humor, el del colectivo (#autonomos, #cuñados, #vecinos…) y #shorts.
 6. **Serie y orden**:
    - Cada episodio entra en la lista de reproducción «El Jambo que sabe», en orden.
@@ -206,7 +206,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Línea 2: a quién mandárselo.
    - Línea 3: la pregunta para comentar, que se contesta con una cifra o con una palabra.
    - Línea 4 (desde el 04/12/2026): «Siguiente: …» (campo `avance_siguiente`) y «Sigue @neogestlab para no perdértelo»: la petición de seguir.
-   - Después, la prueba gratuita y los avisos de IA y ficción.
+   - Después, «Todo un mundo de apps, hecho para ti.» y los avisos de IA y ficción.
    - Nunca la palabra «Moraleja» (tampoco en el texto del post, igual que en el vídeo, §3).
    - Nunca el reparto entero («Rosa, Felipe, Sindy, Jambo…»): nadie lo conoce y le quita sitio al gancho.
    - 3-5 hashtags: #humor o #humornegro, el del colectivo (#autonomos, #cuñados, #vecinos, #hosteleria…) y #serieeljambo.
@@ -237,7 +237,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Línea 2: «Compártelo con [quien sea] 😂».
    - Línea 3: la pregunta que se contesta con una cifra o con una experiencia.
    - Sin la palabra «Moraleja» ni el reparto entero. Como mucho 3 hashtags.
-4. **El enlace de la prueba gratuita va en el primer comentario de la página, no en el texto del post.** Así el post se ve como contenido y no como anuncio. Lo publica `facebook.py` nada más salir el reel. Se compara durante 2 semanas el alcance con enlace en el texto y sin él.
+4. **El enlace a neogestlab.com va en el primer comentario de la página, no en el texto del post.** Así el post se ve como contenido y no como anuncio. Lo publica `facebook.py` nada más salir el reel. Se compara durante 2 semanas el alcance con enlace en el texto y sin él.
 5. **Comentarios**: se contestan todos en la primera hora (`comunidad.yml`). Una conversación en los comentarios es la señal que más empuja a un reel en Facebook. Además, los que comparte el propio dueño desde su perfil personal (David Marín) cuentan como reparto real: 1 o 2 por semana, los mejores.
 6. **Volumen (aprobado por el dueño el 27/11 noche)**: **4 reels al día como mucho en Facebook, en total** (los del ciclo y los atrasos juntos).
    - Está en el código: `MAX_POR_CANAL` de `herramientas/atrasos.py` y el tope de `publicar_en_facebook` en `publicar_gh.py`. Lo que pasa del tope se marca como «omitido» y no se sube.
@@ -281,7 +281,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
 El sistema trabaja en un solo bucle, cada semana, hasta encontrar la fórmula que crece **y** trae dinero. Nadie da nada por cierto sin cifras.
 
 **Cómo se puede ganar dinero hoy** (requisitos leídos el 27/11/2026 en fuentes oficiales o publicadas; hay que volver a comprobarlos antes de usarlos):
-- **Negocio propio (la vía real a corto plazo)**: los vídeos llevan a la prueba gratuita de Gestión Integral 7D, a las apps y a webs a medida. La métrica que manda es la de la DIRECTIVA §9: altas en prueba. Hoy el embudo está en 0 € y 0 solicitudes (`equipo/monetizacion.md`).
+- **Negocio propio (la vía real a corto plazo)**: los vídeos llevan a neogestlab.com (Gestión Integral 7D, las apps y webs a medida). La métrica que manda es la de la DIRECTIVA §9: altas en prueba. Hoy el embudo está en 0 € y 0 solicitudes (`equipo/monetizacion.md`).
 - **YouTube (Programa de Partners)**: hoy pide 1.000 suscriptores y 4.000 horas de visualización en 12 meses, o 1.000 suscriptores y 10 millones de visualizaciones de Shorts en 90 días. Desde el 1/2/2027, los nuevos necesitan 8.000 horas o 20 millones de visualizaciones de Shorts. Hay un nivel previo de 500 suscriptores para la financiación de fans. Tenemos 216 suscriptores.
 - **TikTok (Programa de Recompensas para Creadores)**: 10.000 seguidores, 100.000 visualizaciones en los últimos 30 días, y solo cobran los vídeos de 1 minuto o más. Hoy estamos lejos. Cuando la cuenta pase de 5.000 seguidores, se prueba una versión de más de 1 minuto para TikTok, sin tocar la regla de la versión corta del §11.4 hasta entonces.
 - **Facebook**: la página vuelve a ser de tipo «Creador» (27/11) para tener las herramientas de monetización. Los requisitos se leen en el panel para creadores antes de dar ninguna cifra.
@@ -417,7 +417,7 @@ Orden literal: «pasamos todo a Eleven de momento durante un mes»; «vamos a ga
 - **Generador (10/12/2026):** `python3 herramientas/guionista_gemini.py --formato sabias_que` (código en `herramientas/formato_serie.py`; lo lanza solo el workflow `guionista_gemini.yml` (paso «Pedir 1 «¿Sabías que?»», tras el del Jambo) en cada pasada del Reloj, pero el script solo genera **1 guion al día**: si hoy ya existe uno (en `pendientes/` o ya montado/descartado) o no queda ningún hecho verificado libre, termina limpio sin llamar a Gemini; sin hechos lo anota en `tablon.md` una vez al día). Cero invención garantizada por código:
   - **Banco de datos verificados** `equipo/sabias_que_hechos.json`: cada hecho trae `id`, `dato`, `estado: "verificado"`, `verificado_el` y **≥ 2 fuentes** con nombre. El Guionista escribe el guion SOLO sobre un hecho libre (sin `usado_en`) y lo marca como usado. **Sin hecho verificado libre no se genera pieza** y lo dice en `tablon.md`; el modelo nunca escribe las fuentes: el código las copia a `_fuentes` de `post.json`.
   - Validador: gancho «¿Sabías que…?» de ≤ 8 palabras como primera escena; Neo da el dato con «Dato: …» y **toda cifra que dice Neo (con letra o dígitos) tiene que estar en el hecho** (`cifras_permitidas`); Felipe dice «Lo vi en Tok Tok»; reaccionan Felipe y Sindy; 72-108 palabras de cuerpo (≈ 45-70 s con el final) y ≤ 125 con la pregunta final; un único remate de Neo y el cierre con moraleja de bar (6-9 palabras); 1-3 golpes con `risa`; `titular_post` («¿Sabías que …?», primera línea del post); `pregunta_final` Jambo + Neo «Sin créditos de uso.»; padre y cabra con las mismas reglas. Hasta 2 rondas de corrección con los motivos.
-  - Montaje: `montar_episodio.py` crea `NNN_sabias_que_<slug>` (sin «jambo» en el nombre, como el piloto 903, para no pasar por los controles de capítulo/caso real del Jambo), re-valida contra el banco, fija `casa_pos: 1` y `casa_dur: 0.7`, programa en el **hueco de las 11:30** y escribe un `post.json` con la forma del 903 (`#sabiasque`, cierre de prueba gratuita, comentario fijado con la pregunta del Jambo). El validador de autocrítica del Jambo no lo toca.
+  - Montaje: `montar_episodio.py` crea `NNN_sabias_que_<slug>` (sin «jambo» en el nombre, como el piloto 903, para no pasar por los controles de capítulo/caso real del Jambo), re-valida contra el banco, fija `casa_pos: 1` y `casa_dur: 0.7`, programa en el **hueco de las 11:30** y escribe un `post.json` con la forma del 903 (`#sabiasque`, cierre «Todo un mundo de apps, hecho para ti.», comentario fijado con la pregunta del Jambo). El validador de autocrítica del Jambo no lo toca.
   - **Parrilla de huecos en el código (11/12/2026):** los Jambo van solo a los 4 huecos de Jambo (`montar_episodio.HUECOS` = 08:30, 16:30, 19:40, 21:30), el «¿Sabías que?» solo al 11:30 (`HUECOS_SABIAS_QUE`) y el 13:40 es de las promos; `reprogramar.py` elige el hueco según el formato de la pieza y conserva el orden relativo dentro de cada formato.
   - **Respaldo intacto:** si a las 11:30 no hay pieza «¿Sabías que?» aprobada, el siguiente Jambo aprobado ocupa el hueco. `relevo.py` ahora distingue el formato: el 11:30 vacío lo ocupa primero un «¿Sabías que?» aprobado con vídeo (aunque esté programado otro día; máx. 1 al día) y solo si no hay ninguno, el siguiente Jambo/promo aprobado; el resto de huecos nunca se rellenan con un «¿Sabías que?».
   - Datos nuevos: añadir al banco un hecho comprobado en 2 fuentes abiertas; hoy hay el de los chicles (usado por el piloto 903) y el del primer cajero automático (Barclays, Enfield, 27/06/1967; Barclays y Guinness World Records), libre.
