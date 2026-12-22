@@ -2495,3 +2495,4 @@ Puntos clave:
 2026-12-22 14:05 UTC · Guionista Claude · crítico: cap.219 «La pularda con seguro» 93/120 PASA (guardado); cap.218 «La estufa enchufada» 84/120 (ESCALADA+GIRO 14, REMATE 13) tras 2 vueltas: descartado
 2026-12-22 13:55 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (9 al día, 0 sin render todavía) · nada
 2026-12-22 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2026-12-22 14:15 UTC · Calidad (API) · evaluadas 2 piezas: 674_jambo_pularda_con_alarma SIN calidad.json nuevo (sin veredicto de Gemini (se reintenta en la pasada siguiente): sin tiempo en esta pasada (gemini-3.5-flash: TimeoutError)) · 675_jambo_tele_pingueinos_sindy SIN calidad.json nuevo (sin veredicto de Gemini (se reintenta en la pasada siguiente): sin tiempo en esta pasada (gemini-3.6-flash: TimeoutError)) · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
