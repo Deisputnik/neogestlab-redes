@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Rehecho exprés excelente. El gancho en el segundo cero plantea un conflicto claro con cifra, el giro se entiende perfectamente sin contexto previo y el remate de Neo cierra con precisión. Cumple con audio, duraciones, estructura de post y pie de marca 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío con una pregunta directa sobre quién manchó un abrigo de 300 € que querían devolver."
+  },
+  "fecha": "2026-12-22T17:15:00Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
+}
