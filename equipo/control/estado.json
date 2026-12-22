@@ -1,22 +1,12 @@
 {
- "hora_utc": "2026-12-22 06:34 UTC",
+ "hora_utc": "2026-12-22 06:35 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T06:34:12Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "671_jambo_zona_bajas_emisiones_portal"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 1 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 855 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 856 min (mínimo 1200))"
  ],
  "historial": [
   {
