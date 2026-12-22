@@ -1,22 +1,24 @@
 {
- "hora_utc": "2026-12-22 16:44 UTC",
+ "hora_utc": "2026-12-22 17:10 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 107 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "semaforo": "ÁMBAR",
+ "acciones": [
   {
-   "hora": "2026-12-22T13:09:30Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-22T17:10:40Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "669_promo_menos_papeleo"
+    "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-22T13:09:30Z",
    "regla": "R10",
@@ -101,15 +103,63 @@
     "rehechos: 4 rehechos en cola de un objetivo de 8"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T17:10:40Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "rec620_ex0_paquete_vecino_custodia",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 38.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 40.3,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec639_ex0_devolucion_abrigo_etiqueta_escondida",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 45.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  },
+  {
+   "pieza": "rec647_gp0_cartas_banco_sin_abrir",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 47.5,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 4,
+  "por_tipo": {
+   "sin_render": 4
+  },
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -118,7 +168,7 @@
   "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 7,
+  "neo_futuros": 6,
   "guiones_pendientes": 0,
   "montadas": []
  },
@@ -449,7 +499,7 @@
   "R1:render_piezas.yml": "2026-12-22T08:53:10Z",
   "R4:ciclo.yml": "2026-12-22T08:56:18Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
-  "R8:guionista_gemini.yml": "2026-12-22T14:10:09Z",
+  "R8:guionista_gemini.yml": "2026-12-22T17:10:40Z",
   "R2:calidad_api.yml": "2026-12-22T14:58:49Z",
   "R10:aprendizaje.yml": "2026-12-22T13:09:30Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
