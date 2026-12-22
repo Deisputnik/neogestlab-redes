@@ -289,9 +289,9 @@ def main(simular):
         except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
             if "uploadLimitExceeded" in str(ex):  # tope diario de subidas de YouTube: no se insiste, se reintenta en la siguiente pasada
                 canales[i] = None
-                if e["estado"] == "rehacer":
-                    print(f"::warning::{i} {e['slug']}: YouTube ha llegado al tope de subidas; se queda el vídeo anterior y se reintenta mañana")
-                    continue
+                queda = "se queda el vídeo anterior" if e["estado"] == "rehacer" else "el episodio sigue pendiente"
+                print(f"::warning::{i} {e['slug']}: YouTube ha llegado al tope de subidas; {queda} y se reintenta en la siguiente pasada")
+                continue
             fallos += 1
             canales.setdefault(i, None)
             print(f"::error::{i} {e['slug']}: {ex}")
