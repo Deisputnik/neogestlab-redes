@@ -2491,3 +2491,5 @@ Puntos clave:
 2026-12-22 13:20 UTC · Guionista Claude · crítico: cap.215 «La Navidad de alquiler» 91/120 PASA (guardado); cap.214 «El sueldo de Rosa» 90/120 con REMATE 14 tras 2 vueltas: descartado
 2026-12-22 13:26 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-22 14:10 UTC · Guionista Claude · crítico: cap.217 «El perfil de los pingüinos» 92/120 PASA (guardado); cap.216 «El carnet en la nube» 80/120 REMATE 14 tras 2 vueltas: descartado
+2026-12-22 13:48 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2026-12-22 14:05 UTC · Guionista Claude · crítico: cap.219 «La pularda con seguro» 93/120 PASA (guardado); cap.218 «La estufa enchufada» 84/120 (ESCALADA+GIRO 14, REMATE 13) tras 2 vueltas: descartado

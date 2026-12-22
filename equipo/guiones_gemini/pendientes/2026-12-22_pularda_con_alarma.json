@@ -1,0 +1,126 @@
+{
+  "slug": "pularda-con-alarma",
+  "set": "cocina3d",
+  "hora": 22,
+  "protagonista": "padre",
+  "capitulo": 219,
+  "titulo_capitulo": "La pularda con seguro",
+  "noticia": {
+    "titular": "La OCU detecta una subida del 8,6% en los alimentos frescos navideños: la mayor desde 2018",
+    "pais": "ES",
+    "fecha": "2026-12-04",
+    "fuente": "Qué!",
+    "url": "https://www.que.es/2026/12/04/precios-alimentos-navidad-ocu/",
+    "dato": "8,6 %"
+  },
+  "titulo_fijo": "CUANDO LA PULARDA DE NAVIDAD TIENE SEGURO Y ALARMA",
+  "juego": "El padre de Rosa trata la pularda de Navidad como una joya: alarma, caja fuerte y seguro, porque ha subido un setenta y dos por ciento.",
+  "premisa_una_frase": "Con la cena de Navidad por las nubes, un hombre que le pone precio a todo guarda la pularda como una inversión en vez de comérsela.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "compras",
+  "chiste_base": "Lo caro se protege como un lujo: el padre asegura la cena y acaba cenando de gorra.",
+  "resumen": "El padre de Rosa guarda una pularda en una caja fuerte con seguro; Rosa revela que es de cartón y que la buena se la cenó ella; él aplaude el cartón y acaba cenando en casa de Felipe.",
+  "por_que_funcionara": "Todo el mundo ha visto subir la cena de Navidad y la pularda con un 72 % más es un chiste de supermercado reconocible.",
+  "giro": "Rosa revela que la pularda es de cartón y que la buena se la cenó ella el sábado.",
+  "moraleja": "El pollo tiene seguro; tu bolsillo, no.",
+  "remates_descartados": [
+    "Mejor de cartón: ni caduca ni baja de precio. Inversión perfecta.",
+    "Pues cenamos la póliza, hija: viene con lazo.",
+    "Lo barato sale caro, hijo. Y lo caro, también.",
+    "Si ya está comida, que se la quede el seguro."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Papá, has puesto alarma a la pularda, joder!",
+      "p": [
+        "rosa",
+        "padre"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "t": "La pularda ha subido un setenta y dos por ciento. Es una inversión.",
+      "por_que_hace_gracia": "El padre le pone precio a la cena: primera subida del juego, lo caro como lujo."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Es un pollo gordo, no un diamante, coño!",
+      "por_que_hace_gracia": "Rosa dice lo obvio, como el espectador."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "t": "Rosa, a la caja fuerte. No se abre hasta valer el doble.",
+      "por_que_hace_gracia": "Segunda subida: de la alarma a la caja fuerte; y siembra que nadie la abre."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "p": [
+        "felipe",
+        "padre",
+        "rosa"
+      ],
+      "t": "Vecino, si no se abre, cenáis en mi casa. Pongo el turrón.",
+      "por_que_hace_gracia": "Felipe, que no sabe decir que no, invita a cenar: siembra el remate."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "t": "Vesino, la cena se mira, no se come. Tiene seguro.",
+      "por_que_hace_gracia": "Tercera subida: el padre prefiere proteger a comer."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "t": "¡Es de cartón, papá, joder! ¡La buena me la cené yo el sábado!",
+      "por_que_hace_gracia": "Giro: la inversión protegida era de cartón y la cena de verdad se la comió Rosa a escondidas."
+    },
+    {
+      "e": "remate",
+      "h": "padre",
+      "emo": "chulea",
+      "plano": "primerplano",
+      "t": "¿Cartón? Perfecto, no caduca. Rosa, el abrigo: cenamos con Felipe.",
+      "por_que_hace_gracia": "Inversión: aplaude el cartón como mejor inversión y se invita a cenar de gorra en casa del vecino."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Dato: alimentos frescos de Navidad, un 8,6 % más, máximo desde 2018; la pularda, un 72 %. Tú, sin seguro.",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "plano": "primerplano",
+      "t": "¡Qué pasa, loco! Un secreto… ¿Sabías que el frisbee se llama así por una pastelería?",
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto, sin explicar nada más."
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-22T13:48:49Z"
+}
