@@ -1,0 +1,23 @@
+name: Rosendo diagnóstico Buffer
+on: { push: { branches: [rosendo-redes-diag] } }
+permissions: { contents: read }
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { BUFFER_API_KEY_ROSENDO: "${{ secrets.BUFFER_API_KEY_ROSENDO }}" }
+        run: |
+          cd rosendo && python3 - <<'P'
+          import os, redes as r, datetime as dt
+          r.CLAVE["valor"]=os.environ["BUFFER_API_KEY_ROSENDO"].strip()
+          for o in r.gql("query { account { organizations { id } } }")["account"]["organizations"]:
+              cs=r.gql("query($i: ChannelsInput!) { channels(input: $i) { id name service } }", i={"organizationId":o["id"]})["channels"]
+              print([(c["name"],c["service"],c["id"]) for c in cs])
+              Q="query($i: PostsInput!) { posts(first: 100, input: $i) { edges { node { id channelId dueAt status createdAt error { message } } } pageInfo { hasNextPage } } }"
+              ids=[c["id"] for c in cs]
+              sd=(dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+              for f in ({"channelIds":ids},{"channelIds":ids,"status":["scheduled","sending","sent","error"]},{"channelIds":ids,"status":["scheduled","sending","sent","error"],"startDate":sd}):
+                  e=r.gql(Q,i={"organizationId":o["id"],"filter":f})["posts"]["edges"]
+                  print(sorted(f),len(e)); [print("  ",x["node"]) for x in e[:12]]
+          P
