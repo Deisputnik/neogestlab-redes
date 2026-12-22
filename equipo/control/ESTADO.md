@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 23:53 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-22 23:54 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 676_jambo_aduana_para_ver_a_rosa | sin_nota | Calidad | 20.6 | R2 |
+| 676_jambo_aduana_para_ver_a_rosa | rechazada | Creador | 20.6 | ninguna |
 | rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 33.6 | ninguna |
 
 ## Acciones de esta pasada
