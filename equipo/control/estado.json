@@ -1,21 +1,11 @@
 {
- "hora_utc": "2026-12-22 13:55 UTC",
+ "hora_utc": "2026-12-22 14:06 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-22T13:55:53Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "674_jambo_pularda_con_alarma",
-    "675_jambo_tele_pingueinos_sindy"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 106 min (mínimo 120))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 116 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
@@ -116,47 +106,36 @@
  "atascos": [
   {
    "pieza": "671_jambo_zona_bajas_emisiones_portal",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 6.6,
-   "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "669_promo_menos_papeleo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 22.1,
-   "motivo": "renderizada hace 14.7 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": 6.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "674_jambo_pularda_con_alarma",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 25.6,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 25.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "675_jambo_tele_pingueinos_sindy",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 28.6,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 4,
+  "paradas": 3,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_nota": 1,
-   "sin_render": 2
+   "sin_render": 3
   },
   "con_accion_auto": 3,
   "sin_solucion_auto": 0
