@@ -28,7 +28,7 @@ MADRID = ZoneInfo("Europe/Madrid")
 YT = "https://www.googleapis.com/youtube/v3"
 ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports?"
 TIKTOK_PROMOCIONADO = "7715900567536569633"   # con publicidad de pago: fuera de todo análisis (regla del dueño)
-VENTANA_FB_DIAS = 30
+VENTANA_FB_DIAS = 360
 CANALES_YT = {   # slug: (marca, usuario, secreto del permiso para la retención)
     "neogest-youtube": ("neogest", "neogestlab", "YOUTUBE_REFRESH_TOKEN"),
     "rosendo-youtube-es": ("rosendo", "filosofiaenloshuesos", "YOUTUBE_REFRESH_TOKEN_ROSENDO_ES"),
@@ -299,8 +299,7 @@ def facebook(por_slug):
                       "duracion_s": dur, "vistas": vistas, "me_gusta": ((d.get("likes") or {}).get("summary") or {}).get("total_count"),
                       "comentarios": ((d.get("comments") or {}).get("summary") or {}).get("total_count"),
                       "ver_medio_s": seg, "pct_visto": round(min(seg / dur, 1) * 100, 1) if seg and dur else None})
-    # Sin total de la página: sumar solo 30 días daría una caída falsa cada día, así que no se da visitas_total.
-    canal = resumen_canal("neogest-facebook", "facebook", posts, entero(pag.get("followers_count") or pag.get("fan_count")), sum(1 for p in por_slug.values() if p["facebook"]), visitas_total=None)
+    canal = resumen_canal("neogest-facebook", "facebook", posts, entero(pag.get("followers_count") or pag.get("fan_count")), len(posts))
     if posts and sin_vistas == len(posts):
         canal.update(conexion="parcial", nota_conexion="Facebook da seguidores, me gusta y comentarios, pero no las visitas. " + error)
     elif not posts and piezas:
