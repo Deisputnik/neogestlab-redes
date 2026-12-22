@@ -1,11 +1,12 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 01:38 UTC · semáforo: ÁMBAR · reserva: OK (4 aprobadas)
+Última pasada: 2026-12-22 01:40 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 10.4 | R2 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 34.4 | R2 |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 10.3 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 34.3 | R2 |
+| 670_sabias_que_facebook_color_azul | sin_nota | Calidad | 56.8 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)

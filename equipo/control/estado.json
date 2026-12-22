@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-22 01:38 UTC",
+ "hora_utc": "2026-12-22 01:40 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -111,7 +111,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 10.4,
+   "horas_para_salir": 10.3,
    "motivo": "renderizada hace 2.4 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -120,23 +120,32 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 34.4,
+   "horas_para_salir": 34.3,
    "motivo": "renderizada hace 2.4 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "670_sabias_que_facebook_color_azul",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 56.8,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 3,
   "por_tipo": {
-   "sin_nota": 2
+   "sin_nota": 3
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 4
+  "aprobadas": 7
  },
  "cola": {
   "neo_futuros": 2,
