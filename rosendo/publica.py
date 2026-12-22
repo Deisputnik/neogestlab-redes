@@ -66,7 +66,8 @@ def pendientes(agenda, ahora):
             e["fecha"] = siguiente_hueco(ahora, ocupadas, e["idioma"]).strftime("%Y-%m-%dT%H:%M")
         if fecha(e["fecha"]) <= ahora + dt.timedelta(days=ANTELACION):
             salida.append(e)
-    return sorted(salida, key=lambda e: e["fecha"])
+    # YouTube limita las subidas al día: primero los huecos vacíos y después rehacer lo que ya tiene versión programada (22/12/2026)
+    return sorted(salida, key=lambda e: (e["estado"] == "rehacer", e["fecha"]))
 
 
 def acceso(idioma):

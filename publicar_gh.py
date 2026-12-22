@@ -1170,13 +1170,14 @@ def renderizar(cfg, carpeta, post):
         descargar(externo, video)
         # 21/11/2026 (Calidad, orden del dueño «sin cuellos de botella»): si el vídeo externo llega fuera de -14 LUFS ±1 o
         # con pico real > -1 dB, el ciclo lo masteriza aquí (solo audio: loudnorm a -14 LUFS / pico -1,5; vídeo copiado),
+        # 22/12/2026 (671): el margen de aquí es más estrecho que el de Calidad (±1); con -15,0 justo pasaba aquí y Calidad medía -15,2.
         # porque las sesiones no pueden subir mp4 corregidos a la release y eso dejaba piezas buenas bloqueadas días.
         try:
             r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", video, "-af", "ebur128=peak=true", "-f", "null", "-"],
                                capture_output=True, text=True, timeout=180).stderr
             m_l = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); m_p = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)
             lufs0 = float(m_l[-1]) if m_l else None; pico0 = float(m_p[-1]) if m_p else None
-            if (pico0 is not None and pico0 > -1.0) or (lufs0 is not None and not (-15.0 <= lufs0 <= -13.0)):
+            if (pico0 is not None and pico0 > -1.0) or (lufs0 is not None and not (-14.6 <= lufs0 <= -13.4)):
                 mast = video + ".master.mp4"
                 subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", video, "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "copy",
                                 "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-c:a", "aac", "-b:a", "192k",
