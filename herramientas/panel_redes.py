@@ -430,7 +430,7 @@ def rosendo_buffer(red):
             m = {x["type"]: x["value"] for x in n.get("metrics") or []}
             seg = m.get("averageTimeWatched")
             posts.append({"canal": slug, "marca": "rosendo", "red": red, "id_red": n["id"], "titulo": n["text"].split("\n")[0][:200], "url": n.get("externalLink"),
-                          "publicado": iso(n.get("sentAt")), "formato": "Short", "vistas": m.get("views"), "me_gusta": m.get("likes", m.get("reactions")),
+                          "publicado": iso(n.get("sentAt")), "formato": "Short" if red == "tiktok" or "/reel/" in (n.get("externalLink") or "") else "Publicación", "vistas": m.get("views"), "me_gusta": m.get("likes", m.get("reactions")),
                           "comentarios": m.get("comments"), "compartidos": m.get("shares"), "guardados": m.get("saves"), "alcance": m.get("reach"), "ver_medio_s": seg})
         if not r["pageInfo"]["hasNextPage"]:
             break
