@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-22 23:36 UTC",
+ "hora_utc": "2026-12-22 23:41 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-22T23:41:49Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "676_jambo_aduana_para_ver_a_rosa"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T13:54:28Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "675_jambo_tele_pingueinos_sindy"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-22T13:54:28Z",
    "regla": "R2",
@@ -102,6 +102,15 @@
     "813_gestion_integral_7d_traer_datos_v2"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T23:41:49Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "676_jambo_aduana_para_ver_a_rosa"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -112,7 +121,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 33.9,
+   "horas_para_salir": 33.8,
    "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
    "regla": "ninguna"
   },
@@ -121,9 +130,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.9,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 44.8,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
@@ -470,7 +479,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
-  "R4:ciclo.yml": "2026-12-22T08:56:18Z",
+  "R4:ciclo.yml": "2026-12-22T23:41:49Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
   "R8:guionista_gemini.yml": "2026-12-22T22:10:41Z",
   "R2:calidad_api.yml": "2026-12-22T14:58:49Z",
