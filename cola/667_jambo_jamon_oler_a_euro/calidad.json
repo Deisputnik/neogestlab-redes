@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 94,
+  "aprobado": true,
+  "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente adaptación del formato Sketch v11. El juego cómico (cobrar un euro por agujero de nariz para oler el jamón) es único, claro, escala limpiamente y se resuelve con el Nene aplicándole a Felipe su propia norma. Apertura en frío con impacto desde el segundo cero, ritmo dinámico, voces bien calibradas de ElevenLabs, remate de Neo con la cifra oficial integrada y cierre de marca y plantilla técnica impecables.",
+  "comentario": "Excelente adaptación del formato Sketch v11. El juego cómico (cobrar un euro por agujero de nariz para oler el jamón de Navidad ante la subida de precios) es único, claro, escala limpiamente y se resuelve con el Nene aplicándole a Felipe su propia norma tras haberse cenado el jamón. Apertura en frío impecable desde el segundo cero, ritmo ágil, mezcla de audio y niveles LUFS en norma (-14.5 LUFS, pico -1.2 dBFS), remate de Neo con la cifra oficial y cierre de marca y tarjeta comercial conformes a la directiva vigente.",
   "risas_detectadas": [
     {
       "frase": "Precio de colega: un euro por agujero de nariz, hostia.",
@@ -16,19 +16,20 @@
     {
       "frase": "Dos euros, loco, uno por agujero: tu norma.",
       "mecanismo": "recuperación"
+    },
+    {
+      "frase": "Huele, loco: el jamón está en mi aliento. El hueso, de regalo.",
+      "mecanismo": "el que saca tajada del desastre"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
     "por_que": "Arranca en el segundo cero en mitad del lío con una frase contundente de 7 palabras («¡Oler el jamón cuesta un euro, joder!») planteando el absurdo económico de inmediato."
   },
-  "fecha": "2026-12-22T01:10:30Z",
+  "fecha": "2026-12-22T01:19:09Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T01:13:39+00:00",
   "respaldo": {
-    "modelo": "gemini-3.8-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-22T01:17:03+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-22T01:17:03+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
