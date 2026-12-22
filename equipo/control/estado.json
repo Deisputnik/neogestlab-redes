@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-22 06:35 UTC",
+ "hora_utc": "2026-12-22 06:39 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 1 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 856 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 860 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -111,34 +111,33 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 5.4,
-   "motivo": "renderizada hace 7.3 h sin calidad.json vigente",
+   "horas_para_salir": 0.8,
+   "motivo": "renderizada hace 7.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
    "pieza": "671_jambo_zona_bajas_emisiones_portal",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 13.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 13.8,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "669_promo_menos_papeleo",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 29.4,
-   "motivo": "renderizada hace 7.3 h sin calidad.json vigente",
+   "horas_para_salir": 29.3,
+   "motivo": "renderizada hace 7.4 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
   "paradas": 3,
   "por_tipo": {
-   "sin_nota": 2,
-   "sin_render": 1
+   "sin_nota": 3
   },
   "con_accion_auto": 3,
   "sin_solucion_auto": 0
