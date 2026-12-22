@@ -1,0 +1,19 @@
+name: Rosendo · descripción de los canales
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 rosendo/canal_textos.py
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}

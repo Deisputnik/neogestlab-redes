@@ -6,7 +6,7 @@
 **Identificador:** @filosofiaenloshuesos
 
 **Descripción:**
-Rosendo lleva siglos muerto y por fin ha tenido tiempo de leer. Desde su sillón responde a los líos de hoy (el grupo de WhatsApp, el visto sin respuesta, la alarma pospuesta) con ideas de Aristóteles, Séneca, Epicteto y compañía. Cada idea, con su obra y su pasaje. Shorts nuevos los lunes, miércoles y viernes.
+Rosendo lleva siglos muerto y por fin ha tenido tiempo de leer. Desde su sillón responde a los líos de hoy (el grupo de WhatsApp, el visto sin respuesta, la alarma pospuesta) con ideas de Aristóteles, Séneca, Epicteto y compañía. Cada idea, con su obra y su pasaje. Shorts nuevos todos los días.
 Rosendo es un personaje de ficción creado con IA.
 
 **Palabras clave:** filosofía, filosofía para la vida, estoicismo, Aristóteles, Séneca, Epicteto, Marco Aurelio, sabiduría, reflexiones, filósofos

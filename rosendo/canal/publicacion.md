@@ -1,7 +1,7 @@
 # Publicación de los 3 primeros Shorts (21-12-2026)
 
 Canal en castellano: @deisputnik514 («Filosofía en los huesos»). Canal en inglés: canal nuevo de la misma cuenta («Philosophy to the Bone»).
-Ritmo: lunes, miércoles y viernes. Categoría Educación. Audiencia: no es contenido para niños. Sin tacos en título ni miniatura.
+Ritmo: 3 al día por canal (orden del dueño, 22/12/2026). Categoría Educación. Audiencia: no es contenido para niños. Sin tacos en título ni miniatura.
 
 ## Castellano
 1. **Tu propósito dura 3 días (y Aristóteles lo sabía)** — Un día bueno no te arregla la vida, y uno malo no te la hunde. Ética a Nicómaco, I, 7 y II, 1. ¿Cuántos días te duró el último? #filosofia #aristoteles #habitos #shorts
@@ -16,6 +16,6 @@ Ritmo: lunes, miércoles y viernes. Categoría Educación. Audiencia: no es cont
 ## Canal en inglés
 **Name:** Philosophy to the Bone
 **Handle (a confirmar al crearlo):** @philosophytothebone
-**Description:** Rosendo has been dead for centuries and finally found time to read. From his armchair he takes on today's messes (the group chat, the unanswered message, the snoozed alarm) with Aristotle, Seneca, Epictetus and friends. Every idea comes with its book and passage. New Shorts Monday, Wednesday and Friday. Rosendo is a fictional character made with AI.
+**Description:** Rosendo has been dead for centuries and finally found time to read. From his armchair he takes on today's messes (the group chat, the unanswered message, the snoozed alarm) with Aristotle, Seneca, Epictetus and friends. Every idea comes with its book and passage. New Shorts every day. Rosendo is a fictional character made with AI.
 **Keywords:** philosophy, stoicism, Aristotle, Seneca, Epictetus, Marcus Aurelius, wisdom, life advice, philosophers
 **Imágenes:** canal/avatar_canal.png y canal/banner_english.jpg
