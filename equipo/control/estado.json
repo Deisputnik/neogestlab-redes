@@ -1,42 +1,23 @@
 {
- "hora_utc": "2026-12-22 11:10 UTC",
+ "hora_utc": "2026-12-22 12:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-22T11:10:46Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2026-12-22T12:10:32Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
    "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T11:10:46Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
+    "669_promo_menos_papeleo"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1131 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1191 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T08:10:44Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "672_jambo_angulas_con_pipas"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-22T08:10:44Z",
    "regla": "R6",
@@ -120,17 +101,35 @@
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T12:10:32Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "669_promo_menos_papeleo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "663_sabias_que_pringles_inventor_bote",
+   "tipo": "aprobada_vencida",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -1.7,
+   "motivo": "aprobada y con la hora pasada sin publicar",
+   "regla": "ninguna"
+  },
+  {
    "pieza": "671_jambo_zona_bajas_emisiones_portal",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 9.3,
+   "horas_para_salir": 8.3,
    "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
    "regla": "ninguna"
   },
@@ -139,14 +138,15 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 24.8,
-   "motivo": "renderizada hace 11.9 h sin calidad.json vigente",
+   "horas_para_salir": 23.8,
+   "motivo": "renderizada hace 12.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 3,
   "por_tipo": {
+   "aprobada_vencida": 1,
    "rechazada": 1,
    "sin_nota": 1
   },
@@ -156,7 +156,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 6
+  "aprobadas": 9
  },
  "cola": {
   "neo_futuros": 4,
@@ -491,7 +491,7 @@
   "R4:ciclo.yml": "2026-12-22T08:56:18Z",
   "R7:render_episodios.yml": "2026-12-22T01:12:43Z",
   "R8:guionista_gemini.yml": "2026-12-22T11:10:46Z",
-  "R2:calidad_api.yml": "2026-12-22T08:53:10Z",
+  "R2:calidad_api.yml": "2026-12-22T12:10:32Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-22T11:10:46Z"
