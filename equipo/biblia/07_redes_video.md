@@ -70,7 +70,7 @@ Ejemplo: `equipo/guionista_claude/ejemplo_v11.json`; validador `herramientas/ske
 - **Final en tres golpes:** remate (≤ 16 palabras, idealmente una inversión) → moraleja de Neo con la cifra real → «¿Sabías que…?» absurdo pero cierto del Nene, en susurro y sin coletilla.
 - 65-120 palabras de voz; 1-2 cambios de estancia a mitad, con el plano de la casa (nunca al principio).
 - Todos hablan de calle, con tacos (Neo es el único fino); cuando discuten, gritan; en el fondo todos se quieren y acaba bien; rollito sutil Nene-Rosa con el padre celoso en medio; «¡Cómeme los huevos!» solo de Rosa al Nene, muy de vez en cuando.
-- **Guionista:** hasta el 1-1-2027 escribe la tarea programada «Guionista de Claude» (Sonnet, 08:37 y 14:37 de Madrid): 2 guiones por la mañana y 1 por la tarde. El guionista de Gemini está en pausa para los capítulos (`equipo/control/GUIONISTA_GEMINI_PAUSADO`).
+- **Guionista:** hasta el 1-1-2027 escribe la tarea programada «Guionista de Claude» (Sonnet, 08:37 y 14:37 de Madrid): 3 guiones por la mañana y 2 por la tarde. El guionista de Gemini está en pausa para los capítulos (`equipo/control/GUIONISTA_GEMINI_PAUSADO`).
 - **Crítico** (`equipo/guionista_claude/critico.md`): 6 criterios de 20 puntos; PASA con ≥ 90/120, ninguno por debajo de 13, SE ENTIENDE ≥ 15 y REMATE ≥ 15; máximo 2 vueltas.
 - La nota de Calidad no predice la retención ni las vistas (medido en 44 episodios): los umbrales se ajustan con datos.
 
