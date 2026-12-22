@@ -33,6 +33,9 @@ import urllib.request
 import wave
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
+from cierre_nuevo import necesita_cierre, poner_cierre
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 COLA = os.path.join(BASE, "cola")
 PUBLICADOS = os.path.join(BASE, "publicados")
@@ -1955,6 +1958,8 @@ def reintentar_redes(cfg):
                 if not url:
                     raise ErrorAPI("el vídeo ya no está en la release e Instagram no da media_url")
                 descargar(url, video)
+            else:   # si viene de Instagram (rama de arriba) es lo ya publicado; el de la release puede llevar el cierre antiguo
+                cierre_vigente(video, post, carpeta)
             log(f"{nombre}: reintento de {canal} ({int(previo.get('_reintentos', 0)) + 1}/{REINTENTOS_RED}; antes: {previo.get('estado')})")
             res = publicar_en_youtube(video, post, nombre) if canal == "youtube" else publicar_en_facebook(video, post, nombre, "reel")
         except Exception as e:
@@ -2005,6 +2010,21 @@ def esperar_token(carpeta, post, nombre, video=None):
             post["_youtube_hecho"] = res
     escribir_json(os.path.join(carpeta, "post.json"), post)
     log(f"{nombre}: espera el permiso de Meta sin gastar intento" + (" (YouTube ya publicado)" if post.get("_youtube_hecho") else ""))
+
+
+def cierre_vigente(ruta, post, carpeta):
+    """22/12/2026 (orden del dueño: «pide tu prueba gratuita» en ningún sitio): antes de subir un episodio a ninguna red, sus últimos
+    3 s pasan a ser el cierre vigente (herramientas/cierre_nuevo.py). El vídeo corregido sustituye al de la release «cola».
+    Si falla, lanza: es preferible no publicar a publicar la frase retirada."""
+    if not necesita_cierre(post, carpeta):
+        return
+    nuevo = ruta + ".cierre.mp4"
+    poner_cierre(ruta, nuevo)
+    os.replace(nuevo, ruta)
+    gh("release", "upload", RELEASE, ruta, "--clobber")
+    post["_cierre_corregido"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    escribir_json(os.path.join(carpeta, "post.json"), post)
+    log(f"{os.path.basename(carpeta)}: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)")
 
 
 def publicar_pendientes(cfg):
@@ -2072,6 +2092,7 @@ def publicar_pendientes(cfg):
                 log(f"{nombre}: publicado {res.get('enlace')}")
                 continue
             gh("release", "download", RELEASE, "-p", post["asset"], "-D", trabajo, "--clobber")
+            cierre_vigente(os.path.join(trabajo, post["asset"]), post, carpeta)
             res = publicar_reel(cfg, os.path.join(trabajo, post["asset"]), post)
             res["publicado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             res["youtube"] = post.get("_youtube_hecho") or publicar_en_youtube(os.path.join(trabajo, post["asset"]), post, nombre)
