@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-22 01:14 UTC",
+ "hora_utc": "2026-12-22 01:18 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-21T19:10:47Z",
+   "hora": "2026-12-22T01:18:10Z",
    "regla": "R13",
    "accion": "lanzar render_rehechos.yml",
    "piezas": [
     "rehechos: 0 rehechos en cola de un objetivo de 10"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-21T19:48:35Z",
    "regla": "R8",
@@ -101,6 +102,15 @@
     "670_sabias_que_facebook_color_azul"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T01:18:10Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 0 rehechos en cola de un objetivo de 10"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,8 +121,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 9.3,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 9.2,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -120,7 +130,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 10.8,
+   "horas_para_salir": 10.7,
    "motivo": "renderizada hace 2.0 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -129,8 +139,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 14.3,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 14.2,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -143,21 +153,21 @@
    "regla": "R2"
   },
   {
+   "pieza": "669_promo_menos_papeleo",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 34.7,
+   "motivo": "renderizada hace 2.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "665_sabias_que_videojuego_blastar_quinientos",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 33.3,
+   "horas_para_salir": 33.2,
    "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "669_promo_menos_papeleo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 34.8,
-   "motivo": "renderizada hace 2.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -165,9 +175,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 57.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 57.2,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
@@ -520,6 +530,6 @@
   "R2:calidad_api.yml": "2026-12-22T00:29:04Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-21T23:14:58Z"
+  "R13:render_rehechos.yml": "2026-12-22T01:18:10Z"
  }
 }
