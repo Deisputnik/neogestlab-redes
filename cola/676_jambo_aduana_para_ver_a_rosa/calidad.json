@@ -1,11 +1,32 @@
 {
   "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS"
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente episodio en formato SKETCH v11. El conflicto de la aduana navideña escala de forma limpia y divertida con mecanismos cómicos claros. Apertura en frío impecable, plano de casa a mitad bien integrado y remate con dato frío y cierre de susurro del Nene. Técnicamente perfecto en niveles de audio (-14.38 LUFS, -1.28 dBFS pico) y gráfica oficial 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Aduana, nene. Cada regalo, sinco euros.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "¡Seis más, hostia! De uno en uno, que se disfrutan.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¿Siete? Mejor un bono, nene: treinta euros, entrada libre.",
+      "mecanismo": "el que saca tajada del desastre"
+    }
   ],
   "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
   "fecha": "2026-12-22T23:54:29Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-22T23:52:53+00:00"
+  "render": "2026-12-22T23:44:50+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.7-flash"
+  },
+  "aprobado_anterior": true,
+  "nota_anterior": 95,
+  "caducado": "2026-12-22T23:55:27+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-22T23:55:27+00:00"
 }
