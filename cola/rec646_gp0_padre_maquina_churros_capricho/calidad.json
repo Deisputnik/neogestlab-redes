@@ -1,13 +1,13 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente rehecho con la fórmula 'golpe_primero'. El teaser inicial abre con fuerza, los niveles de audio (-13.98 LUFS, peak -1.2 dBFS) están perfectamente ajustados, el logo oficial 2026 y la tarjeta de cierre cumplen al 100% el estándar.",
+  "comentario": "Excelente rehecho con la fórmula 'golpe_primero'. El teaser inicial abre con fuerza desde el segundo cero con el título fijo en pantalla, la narrativa mantiene coherencia de principio a fin, la sonoridad (-13.98 LUFS, pico -1.2 dBFS) está en rango perfecto y la marca e insignia 2026 cumplen todos los requisitos del estándar.",
   "risas_detectadas": [
     {
       "frase": "¡Esta churrera nesesita tressientos voltios para ensender la lus!",
-      "mecanismo": "exageración absurda de desastre doméstico"
+      "mecanismo": "lógica absurda defendida en serio"
     },
     {
       "frase": "Dato: la churrera costó ochenta euros. Exige una subestación eléctrica.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el segundo cero en mitad del lío con la sorpresa de la potencia requerida por el trasto y el título en pantalla."
+    "por_que": "Abre en el segundo 0 con el avance del golpe del giro sobre los requerimientos de la churrera y el título fijo de la situación."
   },
-  "fecha": "2026-12-22T14:43:30Z",
+  "fecha": "2026-12-22T15:12:25Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T15:07:33+00:00",
   "respaldo": {
     "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-22T15:07:33+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-22T15:07:33+00:00"
+  }
 }
