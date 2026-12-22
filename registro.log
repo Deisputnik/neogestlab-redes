@@ -1,3 +1,4 @@
+2026-12-15 12:14  Control de audio: OK; duración 64.3 s; avisos: ["voz distinta del guion: faltan ['papa', 'tressientos'], sobran ['trescientos'] (rehacer esas frases)"]
 2026-12-15 12:14  646_jambo_padre_maquina_churros_capricho: control de audio del vídeo externo: aprobado=True LUFS=-13.8 pico=-1.4
 2026-12-15 12:14  646_jambo_padre_maquina_churros_capricho: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-15 11:15 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
@@ -586,15 +587,14 @@
 2026-12-22 15:46  Control de audio: FALLA voz distinta del guion: faltan [], sobran ['puse', 'el', 'seguro', 'de', 'esa', 'freidora', 'a', 'nombre', 'del', 'suegro'] (rehacer esas frases); duración 62.6 s
 2026-12-22 15:46  rec649_gp0_felipe_seguro_freidora_telefono: control de audio del vídeo externo: aprobado=False LUFS=-14.4 pico=-1.9
 2026-12-22 15:46  rec649_gp0_felipe_seguro_freidora_telefono: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-22 15:59  Control de audio: FALLA voz distinta del guion: faltan ['con', 'esta', 'radial', 'se', 'caen', 'las', 'muelas', 'solas', 'que', 'ahorro', 'en', 'dentista', 'rosa', 'como', 'vibra', 'tanto', 'tu', 'puerta', 'si', 'la', 'obra', 'esta', 'abajo', 'que', 'pasa', 'loco', 'vendo', 'tapones', 'por', 'si', 'esa', 'obra', 'vive', 'c; duración 18.6 s
-2026-12-22 15:59  rec636_ex0_ruido_vecino_taller_patio: control de audio del vídeo externo: aprobado=False LUFS=-13.9 pico=-2.0
-2026-12-22 15:59  rec636_ex0_ruido_vecino_taller_patio: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-22 16:00  Control de audio: FALLA voz distinta del guion: faltan ['tressientos', 'sin', 'creditos', 'de', 'uso'], sobran ['esta', 'churrera', 'necesita', 'trescientos', 'voltios', 'para', 'encender', 'la', 'luz', 'trescientos'] (rehacer esas frases); duración 66.87 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 8 palabras, ahora 5)']
-2026-12-22 16:00  rec646_gp0_padre_maquina_churros_capricho: control de audio del vídeo externo: aprobado=False LUFS=-13.9 pico=-1.2
-2026-12-22 16:01  rec646_gp0_padre_maquina_churros_capricho: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-22 16:01  816_gps_andaluz_viaje_en_directo: publicando…
-2026-12-22 16:01  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-22 16:02  publicado por video_url desde la URL pública del vídeo (la subida directa falló)
-2026-12-22 16:02  816_gps_andaluz_viaje_en_directo: Facebook publicado https://www.facebook.com/reel/1894617905058379
-2026-12-22 16:03  historia de Instagram publicada (18126238391522510)
-2026-12-22 16:03  816_gps_andaluz_viaje_en_directo: publicado https://www.instagram.com/reel/DhQU9JIQD6J/
+2026-12-22 14:44 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-22 16:04  816_gps_andaluz_viaje_en_directo: publicando…
+2026-12-22 16:04  816_gps_andaluz_viaje_en_directo: fallo al publicar 1/3: gh release download cola: no assets match the file pattern
+2026-12-22 16:05  Control de audio: FALLA voz distinta del guion: faltan ['con', 'esta', 'radial', 'se', 'caen', 'las', 'muelas', 'solas', 'que', 'ahorro', 'en', 'dentista', 'rosa', 'como', 'vibra', 'tanto', 'tu', 'puerta', 'si', 'la', 'obra', 'esta', 'abajo', 'que', 'pasa', 'loco', 'vendo', 'tapones', 'por', 'si', 'esa', 'obra', 'vive', 'c; duración 18.6 s
+2026-12-22 16:05  rec636_ex0_ruido_vecino_taller_patio: control de audio del vídeo externo: aprobado=False LUFS=-13.9 pico=-2.0
+2026-12-22 16:05  rec636_ex0_ruido_vecino_taller_patio: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-22 16:07  Control de audio: FALLA voz distinta del guion: faltan ['tressientos', 'sin', 'creditos', 'de', 'uso'], sobran ['esta', 'churrera', 'necesita', 'trescientos', 'voltios', 'para', 'encender', 'la', 'luz', 'trescientos'] (rehacer esas frases); duración 66.87 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 8 palabras, ahora 5)']
+2026-12-22 16:07  rec646_gp0_padre_maquina_churros_capricho: control de audio del vídeo externo: aprobado=False LUFS=-13.9 pico=-1.2
+2026-12-22 16:07  rec646_gp0_padre_maquina_churros_capricho: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-22 16:07  816_gps_andaluz_viaje_en_directo: publicando…
+2026-12-22 16:07  816_gps_andaluz_viaje_en_directo: fallo al publicar 2/3: gh release download cola: no assets match the file pattern
