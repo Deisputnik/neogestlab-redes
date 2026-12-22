@@ -182,6 +182,8 @@ def cuenta(agenda, ahora, hay, simular, vistas):
         except Exception as ex:   # un fallo no frena a los demás
             fallos += 1
             print(f"::error::{que}: {ex}")
-    return 1 if fallos else 0
+    return fallos
 
 
+if __name__ == "__main__":
+    sys.exit(main("--simular" in sys.argv))
