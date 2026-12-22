@@ -26,6 +26,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -1459,6 +1460,8 @@ def url_directa_release(nombre):
 
 def _externo_publico(post):
     """URL pública del MISMO fichero que hay en la release (los vídeos de Neogest Studio se suben tal cual, byte a byte)."""
+    if (post or {}).get("_cierre_corregido"):
+        return None   # 22/12/2026: la URL original lleva el cierre retirado; la versión buena está en la release «cola» (667 salió con el antiguo)
     u = (post or {}).get("_video_externo_usado") or (post or {}).get("video_externo")
     return u if isinstance(u, str) and u.startswith("https://") else None
 
@@ -1601,14 +1604,65 @@ def publicar_reel(cfg, video, post):
     return res
 
 
+def _historia_por_url(cfg, medio):
+    """Plan B (22/12/2026: 666 y 671 se quedaron sin historia): se cuelga el mismo fichero en la release y lo descarga Instagram."""
+    copia = os.path.splitext(medio)[0] + "_hist_url.mp4"
+    shutil.copy(medio, copia)
+    gh("release", "upload", RELEASE, copia, "--clobber")
+    try:
+        return crear_contenedor_url(cfg, {"media_type": "STORIES"}, copia)
+    finally:
+        gh("release", "delete-asset", RELEASE, os.path.basename(copia), "-y", check=False)
+
+
+def reintentar_historias(cfg):
+    """Repite la historia de Instagram que falló en lo publicado en las últimas 20 h: una por pasada, 3 intentos como mucho."""
+    ahora = datetime.now(timezone.utc)
+    for f in sorted(glob.glob(os.path.join(PUBLICADOS, "*", "resultado.json"))):
+        res = leer_json(f) or {}
+        h = res.get("historia")
+        if not (isinstance(h, dict) and h.get("estado") == "error" and res.get("publicado")) or h.get("intentos", 1) >= 4 \
+                or ahora - _fecha_utc(res["publicado"]) > timedelta(hours=20):
+            continue
+        carpeta = os.path.dirname(f)
+        post = leer_json(os.path.join(carpeta, "post.json")) or {}
+        if not post.get("asset"):
+            continue
+        trabajo = tempfile.mkdtemp()
+        try:
+            ruta = os.path.join(trabajo, os.path.basename(post["asset"]))
+            gh("release", "download", RELEASE, "-p", post["asset"], "-D", trabajo, "--clobber", check=False)
+            if not os.path.exists(ruta):
+                url = post.get("_video_externo_usado") or ""
+                if not url.startswith("https://"):
+                    continue
+                urllib.request.urlretrieve(url, ruta)
+                post.pop("_cierre_corregido", None)   # el original siempre lleva el cierre retirado
+            if necesita_cierre(post, carpeta):
+                poner_cierre(ruta, ruta + ".cierre.mp4")
+                os.replace(ruta + ".cierre.mp4", ruta)
+            nueva = historia_de_publicacion(cfg, video=ruta)
+            nueva["intentos"] = h.get("intentos", 1) + 1
+            res["historia"] = nueva
+            escribir_json(f, res)
+            log(f"{os.path.basename(carpeta)}: historia repetida: {nueva['estado']}")
+        finally:
+            shutil.rmtree(trabajo, ignore_errors=True)
+        return
+
+
 def historia_de_publicacion(cfg, video=None, carpeta=None):
     """Norma del dueño (22/12/2026): toda publicación nueva de Instagram sale también en la historia. Nunca lanza."""
     try:
         if video:
             sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
             import facebook
-            cid = _subir_directo(cfg, {"media_type": "STORIES", "upload_type": "resumable"},
-                                 facebook.video_para_historia(video), intentos=2)
+            medio = facebook.video_para_historia(video)
+            try:
+                cid = _subir_directo(cfg, {"media_type": "STORIES", "upload_type": "resumable"}, medio, intentos=2)
+            except ErrorAPI as e:
+                log(f"historia: subida directa fallida ({str(e)[-120:]}); se prueba por URL")
+                cid = _historia_por_url(cfg, medio)
             mid = api(cfg, f"{cfg['ig_user_id']}/media_publish", "POST", creation_id=cid)["id"]
         else:
             mid = publicar_historia(cfg, carpeta, {})["media_id"]
@@ -2291,7 +2345,7 @@ def ciclo():
     # 8/11/2026: primero se publica lo que ya toca y después se renderiza (renderizar tarda minutos por reel
     # y retrasaba las publicaciones); al final otra pasada de publicar por si algo se renderizó con hora pasada.
     pasos = [("liberar re-render", lambda _cfg: liberar_rerender()), ("recuperar por permiso", lambda _cfg: recuperar_por_token()), ("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
-             ("publicar", publicar_pendientes), ("reintento de redes", reintentar_redes), ("atrasos", publicar_atrasos),
+             ("publicar", publicar_pendientes), ("reintento de redes", reintentar_redes), ("reintento de historias", reintentar_historias), ("atrasos", publicar_atrasos),
              ("comentarios", responder_comentarios)]
     if estadisticas_viejas() or os.environ.get("FORZAR_ESTADISTICAS"):
         pasos.append(("estadísticas", actualizar_estadisticas))

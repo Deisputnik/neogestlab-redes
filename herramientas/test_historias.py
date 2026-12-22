@@ -69,6 +69,37 @@ class Historias(unittest.TestCase):
         with self._duracion(30), mock.patch.object(publicar_gh, "_subir_directo", side_effect=RuntimeError("no")):
             self.assertEqual(publicar_gh.historia_de_publicacion(cfg, video=self.video)["estado"], "error")
 
+    def test_instagram_por_url_si_falla_la_subida_directa(self):
+        with self._duracion(30), mock.patch.object(publicar_gh, "_subir_directo", side_effect=publicar_gh.ErrorAPI("ProcessingFailedError")), \
+                mock.patch.object(publicar_gh, "gh") as gh, mock.patch.object(publicar_gh, "crear_contenedor_url", return_value="c") as url, \
+                mock.patch.object(publicar_gh, "api", return_value={"id": "m"}):
+            self.assertEqual(publicar_gh.historia_de_publicacion({"ig_user_id": "7"}, video=self.video)["estado"], "publicada")
+        self.assertEqual(url.call_args[0][1], {"media_type": "STORIES"})
+        self.assertEqual([c[0][1] for c in gh.call_args_list], ["upload", "delete-asset"])
+        os.remove(os.path.splitext(self.video)[0] + "_hist_url.mp4")
+
+    def test_con_cierre_corregido_no_se_usa_la_url_original(self):
+        p = {"_video_externo_usado": "https://x/a.mp4"}
+        self.assertEqual(publicar_gh._externo_publico(p), "https://x/a.mp4")
+        self.assertIsNone(publicar_gh._externo_publico(dict(p, _cierre_corregido="hoy")))
+
+    def test_reintento_de_historia(self):
+        import datetime as dt
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            c = os.path.join(d, "671_x")
+            os.makedirs(c)
+            ahora = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+            json.dump({"publicado": ahora, "historia": {"estado": "error"}}, open(c + "/resultado.json", "w"))
+            json.dump({"asset": "a.mp4", "_video_externo_usado": "https://x/a.mp4"}, open(c + "/post.json", "w"))
+            with mock.patch.object(publicar_gh, "PUBLICADOS", d), mock.patch.object(publicar_gh, "gh"), \
+                    mock.patch.object(publicar_gh.urllib.request, "urlretrieve"), mock.patch.object(publicar_gh, "necesita_cierre", return_value=False), \
+                    mock.patch.object(publicar_gh, "historia_de_publicacion", side_effect=lambda *a, **k: {"estado": "publicada"}) as h:
+                publicar_gh.reintentar_historias({})
+                publicar_gh.reintentar_historias({})
+            self.assertEqual(h.call_count, 1)
+            self.assertEqual(json.load(open(c + "/resultado.json"))["historia"], {"estado": "publicada", "intentos": 2})
+
 
 if __name__ == "__main__":
     unittest.main()
