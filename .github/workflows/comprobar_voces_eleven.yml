@@ -15,6 +15,29 @@ jobs:
       - uses: actions/checkout@v4
       - name: Elegir cuenta de ElevenLabs
         run: python3 herramientas/elegir_eleven.py
+      - name: Diagnóstico de cada clave (solo código y motivo del error; nunca la clave)
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          for nombre, var in (("ELEVENLABS_API_KEY", "ELEVEN_KEY_A"), ("ELEVENLABS_API_KEY_2", "ELEVEN_KEY_B"), ("ELEVENLABS_API_KEY_3", "ELEVEN_KEY_C")):
+              k = os.environ.get(var, "")
+              if not k:
+                  print(f"{nombre}: VACÍA"); continue
+              print(f"{nombre}: longitud {len(k)}, prefijo sk_ {k.startswith('sk_')}, espacios o saltos {k != k.strip()}")
+              for ruta in ("user/subscription", "voices", "models"):
+                  try:
+                      d = json.load(urllib.request.urlopen(urllib.request.Request("https://api.elevenlabs.io/v1/" + ruta, headers={"xi-api-key": k.strip()}), timeout=20))
+                      extra = f" {d.get('tier')} {d.get('character_count')}/{d.get('character_limit')}" if ruta.startswith("user") else ""
+                      print(f"  {ruta}: OK{extra}")
+                  except urllib.error.HTTPError as e:
+                      try:
+                          det = json.loads(e.read()).get("detail") or {}
+                      except Exception:
+                          det = {}
+                      print(f"  {ruta}: HTTP {e.code} {(det.get('status') or det.get('code')) if isinstance(det, dict) else ''} {str(det.get('message') if isinstance(det, dict) else det).replace(k, '***')[:160]}")
+                  except Exception as e:
+                      print(f"  {ruta}: {type(e).__name__}")
+          PY
       - name: Comprobar voces
         run: |
           python3 - <<'PY'
