@@ -1,19 +1,18 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 14:46 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-22 14:58 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.4 | R2 |
-| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.7 | R2 |
-| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.7 | R2 |
-| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.7 | R2 |
+| 671_jambo_zona_bajas_emisiones_portal | sin_nota | Calidad | 7.2 | R2 |
+| rec650_ex0_concha_derrama_ramon_estufas | sin_nota | Calidad | 16.5 | R2 |
+| rec649_gp0_felipe_seguro_freidora_telefono | sin_nota | Calidad | 18.5 | R2 |
+| 675_jambo_tele_pingueinos_sindy | sin_nota | Calidad | 77.5 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-22T14:58:49Z · R2 · lanzar calidad_api.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T11:10:46Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-22T12:10:32Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:09:30Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:09:30Z · R10 · lanzar aprendizaje.yml · lanzado
@@ -23,6 +22,7 @@
 - 2026-12-22T13:54:28Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T13:55:53Z · R7 · lanzar render_episodios.yml · lanzado
 - 2026-12-22T14:10:09Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-22T14:58:49Z · R2 · lanzar calidad_api.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h

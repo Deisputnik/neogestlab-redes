@@ -1,22 +1,25 @@
 {
- "hora_utc": "2026-12-22 14:46 UTC",
+ "hora_utc": "2026-12-22 14:58 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-22T14:58:49Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "671_jambo_zona_bajas_emisiones_portal",
+    "rec650_ex0_concha_derrama_ramon_estufas",
+    "rec649_gp0_felipe_seguro_freidora_telefono",
+    "675_jambo_tele_pingueinos_sindy"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T11:10:46Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 0 rehechos en cola de un objetivo de 10"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-22T12:10:32Z",
    "regla": "R2",
@@ -98,6 +101,18 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T14:58:49Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "671_jambo_zona_bajas_emisiones_portal",
+    "rec650_ex0_concha_derrama_ramon_estufas",
+    "rec649_gp0_felipe_seguro_freidora_telefono",
+    "675_jambo_tele_pingueinos_sindy"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,8 +123,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 7.4,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 7.2,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -117,8 +132,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 16.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 16.5,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -126,8 +141,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 18.5,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -135,8 +150,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 77.7,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 77.5,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -486,7 +501,7 @@
   "R4:ciclo.yml": "2026-12-22T08:56:18Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
   "R8:guionista_gemini.yml": "2026-12-22T14:10:09Z",
-  "R2:calidad_api.yml": "2026-12-22T13:54:28Z",
+  "R2:calidad_api.yml": "2026-12-22T14:58:49Z",
   "R10:aprendizaje.yml": "2026-12-22T13:09:30Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-22T13:10:59Z"
