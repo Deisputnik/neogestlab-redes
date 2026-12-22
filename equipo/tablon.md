@@ -2487,3 +2487,5 @@ Puntos clave:
 2026-12-22 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 
 2026-12-22 13:12 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (3 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-22 13:15 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2026-12-22 13:20 UTC · Guionista Claude · crítico: cap.215 «La Navidad de alquiler» 91/120 PASA (guardado); cap.214 «El sueldo de Rosa» 90/120 con REMATE 14 tras 2 vueltas: descartado

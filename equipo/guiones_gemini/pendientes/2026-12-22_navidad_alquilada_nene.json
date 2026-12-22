@@ -1,0 +1,134 @@
+{
+  "slug": "navidad-alquilada-nene",
+  "set": "salon3d",
+  "hora": 16,
+  "protagonista": "jambo",
+  "capitulo": 215,
+  "titulo_capitulo": "La Navidad de alquiler",
+  "noticia": {
+    "titular": "La OCU cifra en 818 euros el gasto navideño previsto por persona, un 3% más que el año anterior",
+    "pais": "ES",
+    "fecha": "2026-12-10",
+    "fuente": "Demócrata",
+    "url": "https://www.democrata.es/economia/la-ocu-cifra-en-818-euros-el-gasto-navideno-previsto-por-persona-un-3-mas-que-el-ano-anterior/",
+    "dato": "818 euros"
+  },
+  "titulo_fijo": "CUANDO LA NAVIDAD TE SALE POR 818 EUROS",
+  "juego": "El Nene alquila la Navidad por horas (regalos, papel, cuñado) y el padre de Rosa descubre que los regalos son sus compras abandonadas.",
+  "premisa_una_frase": "El Nene vende Navidad barata alquilando regalos que se abren, se fotografían y se devuelven, y el cliente acaba pagando lo mismo.",
+  "gancho_tipo": "conflicto_en_marcha",
+  "ambito": "barrio",
+  "chiste_base": "Alquilar la Navidad para ahorrar acaba costando exactamente lo que cuesta comprarla.",
+  "resumen": "El Nene alquila regalos, papel y hasta cuñado por horas; el padre de Rosa reconoce su canoa abandonada y el almacén devuelve la factura a ochocientos dieciocho.",
+  "por_que_funcionara": "Todos hemos visto el gasto de Navidad subir y buscado trucos para ahorrar que no ahorran.",
+  "giro": "Los regalos alquilados son las compras abandonadas del padre de Rosa, guardadas en el trastero del Nene.",
+  "moraleja": "Ahorrar en Navidad también se cobra.",
+  "remates_descartados": [
+    "Nene, te devuelvo la canoa y tú me devuelves la Navidad del año pasado.",
+    "La Navidad la paga quien la sufre, nene, no quien la alquila.",
+    "Felipe, tu cuñado ya está alquilado a otro, ahora se queda solo el tuyo.",
+    "Cinco euros la hora, nene, pero la cena se factura aparte."
+  ],
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "t": "¡Qué pasa, loco! La Navidad cuesta ochocientos dieciocho euros por cabeza: te la alquilo.",
+      "emo": "chulea",
+      "p": [
+        "jambo",
+        "felipe"
+      ],
+      "plano": "medio"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "¿Alquilar Navidad? ¡Los regalos se regalan, joder!",
+      "emo": "grita",
+      "por_que_hace_gracia": "Felipe pregunta lo que el espectador piensa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "t": "Tengo canoa, freidora y moto: abren, foto, y me lo devuelves.",
+      "emo": "chulea",
+      "por_que_hace_gracia": "Primera subida: regalo alquilado y siembra de la canoa."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "¿Y la cara de sorpresa? Yo la pongo fatal.",
+      "emo": "sorpresa",
+      "por_que_hace_gracia": "El normal pone el problema de un regalo alquilado: la cara de sorpresa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "t": "Cara de sorpresa alquilada: cinco euros, lágrima incluida.",
+      "emo": "chulea",
+      "risa": true,
+      "por_que_hace_gracia": "Segunda subida: alquila hasta la cara de sorpresa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "t": "¿Y Nochebuena? Cena, villancicos y cuñado, por horas.",
+      "emo": "chulea",
+      "por_que_hace_gracia": "Tercera subida: alquila el cuñado."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Vale, firmo. Me llevo la canoa para Nochebuena, joder.",
+      "emo": "sorpresa",
+      "set": "pasillo3d",
+      "p": [
+        "felipe",
+        "padre"
+      ],
+      "por_que_hace_gracia": "Felipe firma sin pensarlo y se lleva la canoa, que es lo que mueve la escena."
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "t": "¡Nene, esa canoa es mía! ¡Te la dejé en el trastero, coño!",
+      "emo": "grita",
+      "giro": true,
+      "risa": true,
+      "por_que_hace_gracia": "Giro: los regalos eran las compras abandonadas del padre."
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "t": "Dos años de almacén: ochocientos dieciocho. Justo lo que costaba la Navidad.",
+      "emo": "chulea",
+      "set": "salon3d",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Inversión: el Nene pasa al padre una factura de almacén que cuesta justo lo que costaba la Navidad."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "t": "Dato: la OCU prevé 818 euros de gasto navideño por persona. Alquilarla no la abarata.",
+      "emo": "seco",
+      "por_que_hace_gracia": "Neo pone la cifra real y la crítica."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que los caracoles tienen miles de dientes?",
+      "emo": "susurra",
+      "plano": "primerplano",
+      "por_que_hace_gracia": "Verdad tonta contada como un gran secreto."
+    }
+  ],
+  "_guion_v9": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-22T13:15:48Z"
+}
