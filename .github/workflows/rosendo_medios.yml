@@ -1,0 +1,22 @@
+name: Rosendo · vídeos para las otras redes
+# Deja en la release «rosendo» el mp4 de los próximos episodios en español (voz ya guardada en el repo: coste 0) para Instagram, Facebook y TikTok.
+on:
+  workflow_dispatch:
+  workflow_run: { workflows: ["Rosendo · producir y programar"], types: [completed] }
+permissions:
+  contents: write
+concurrency: { group: rosendo-medios, cancel-in-progress: false }
+jobs:
+  medios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet faster-whisper mido numpy opencv-python-headless pillow
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fluidsynth fluid-soundfont-gm
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 rosendo/medios.py
