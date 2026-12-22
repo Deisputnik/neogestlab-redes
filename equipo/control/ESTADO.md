@@ -1,19 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-22 00:56 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
+Última pasada: 2026-12-22 01:01 UTC · semáforo: ROJO · reserva: ALERTA (2 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 663_sabias_que_pringles_inventor_bote | sin_render | Supervisor | 9.6 | R4 |
-| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 11.1 | R2 |
-| 666_jambo_cena_casera_codigo_de_barras | sin_render | Supervisor | 14.6 | R4 |
-| 667_jambo_jamon_oler_a_euro | sin_render | Supervisor | 17.7 | R4 |
-| 665_sabias_que_videojuego_blastar_quinientos | sin_render | Supervisor | 33.6 | R4 |
-| 669_promo_menos_papeleo | sin_nota | Calidad | 35.1 | R2 |
-| 670_sabias_que_facebook_color_azul | sin_render | Supervisor | 57.6 | R7 |
+| 663_sabias_que_pringles_inventor_bote | sin_nota | Calidad | 9.5 | R2 |
+| 668_promo_todo_un_mundo_voz | sin_nota | Calidad | 11.0 | R2 |
+| 666_jambo_cena_casera_codigo_de_barras | sin_nota | Calidad | 14.5 | R2 |
+| 669_promo_menos_papeleo | sin_nota | Calidad | 35.0 | R2 |
+| 670_sabias_que_facebook_color_azul | sin_render | Supervisor | 57.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-22T00:56:49Z · R4 · lanzar ciclo.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-21T17:17:44Z · R8 · lanzar guionista_gemini.yml · lanzado
