@@ -36,39 +36,65 @@
       "emo": "chulea",
       "t": "¡Qué pasa, loco! Angulas de Navidad, Rosa: 132 euros los cien gramos.",
       "p": [
-        "jambo",
-        "rosa",
-        "sindy"
+        "jambo"
       ],
-      "plano": "medio"
+      "plano": "medio",
+      "v": "¡Qué pasa, loco! Angulas de Navidad, Rosa: 132 euros los cien gramos.",
+      "risa": false
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "chulea",
       "t": "¡Qué dices, coño! ¡Dos platos! ¡Mi padre las quiere para presumir!",
-      "por_que_hace_gracia": "Rosa, pija, compra sin mirar el precio."
+      "por_que_hace_gracia": "Rosa, pija, compra sin mirar el precio.",
+      "v": "¡Qué dices, coño! ¡Dos platos! ¡Mi padre las quiere para presumir!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "Rosa, joder, eso no son angulas, son…",
-      "por_que_hace_gracia": "Sindy empieza la verdad que se le atasca."
+      "por_que_hace_gracia": "Sindy empieza la verdad que se le atasca.",
+      "v": "Rosa, joder, eso no son angulas, son…",
+      "risa": false,
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "¡Pipas de importación, Sindy! Gratis. Mastica.",
-      "por_que_hace_gracia": "El Nene la tapa con pipas, el objeto de Sindy."
+      "por_que_hace_gracia": "El Nene la tapa con pipas, el objeto de Sindy.",
+      "v": "¡Pipas de importación, Sindy! Gratis. Mastica.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "ironia",
       "t": "Son gu… Hostia, qué buenas están estas pipas.",
-      "por_que_hace_gracia": "Segunda vez: la verdad se le atasca por las pipas."
+      "por_que_hace_gracia": "Segunda vez: la verdad se le atasca por las pipas.",
+      "v": "Son gu… Hostia, qué buenas están estas pipas.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -78,10 +104,16 @@
       "por_que_hace_gracia": "Tercera subida: el soborno crece.",
       "set": "cocina3d",
       "p": [
-        "jambo",
-        "sindy",
-        "rosa"
-      ]
+        "jambo"
+      ],
+      "v": "Bolsa grande, Sindy. Y el saco entero si te callas hasta enero.",
+      "risa": false,
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "gag",
@@ -90,7 +122,11 @@
       "t": "¿Un saco? Nene, ¿tan caro es callarme?",
       "por_que_hace_gracia": "Giro: el silencio tiene precio.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "¿Un saco? Nene, ¿tan caro es callarme?",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "remate",
@@ -99,14 +135,23 @@
       "t": "Pues mi silencio sube: 132 euros los cien gramos, como las angulas.",
       "por_que_hace_gracia": "Inversión: Sindy cobra su silencio al precio de las angulas.",
       "risa": true,
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "Pues mi silencio sube: 132 euros los cien gramos, como las angulas.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "moraleja",
       "h": "neo",
       "emo": "seco",
       "t": "Dato: los alimentos navideños suben un 8,6 %, la mayor subida desde 2018. Hasta el silencio cotiza al alza.",
-      "por_que_hace_gracia": "Neo pone la cifra real."
+      "por_que_hace_gracia": "Neo pone la cifra real.",
+      "v": "Dato: los alimentos navideños suben un 8,6 %, la mayor subida desde 2018. Hasta el silencio cotiza al alza.",
+      "risa": false,
+      "p": [
+        "neo"
+      ]
     },
     {
       "e": "absurdo",
@@ -114,11 +159,16 @@
       "emo": "susurra",
       "t": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la gula del súper no lleva ni una angula?",
       "por_que_hace_gracia": "Se descubre la palabra que Sindy no pudo terminar.",
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la gula del súper no lleva ni una angula?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "_guion_v9": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-22T07:51:21Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-22T07:51:21Z"
 }

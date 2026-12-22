@@ -1,0 +1,52 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "musica": {
+    "titulo": "Monkeys Spinning Monkeys",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Monkeys Spinning Monkeys\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "Cuando te venden una tarifa plana de calor\nMándaselo a ese de tu casa que siempre lo lía.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vidadecasa #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Monkeys Spinning Monkeys\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-23T08:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "noticia real: «La factura de la luz podría subir hasta un 64% en diciembre: cuánto pagarás con tarifa regulada» (Qué!, ES, 2026-12-08) https://www.que.es/2026/12/08/factura-luz-diciembre-subida-64/"
+  ],
+  "_comprobado": "Sketch de humor de ficción a partir de la noticia real «La factura de la luz podría subir hasta un 64% en diciembre: cuánto pagarás con tarifa regulada» (Qué!, 2026-12-08, https://www.que.es/2026/12/08/factura-luz-diciembre-subida-64/). Cifra real citada: 15,6 %. Personajes y situación inventados.",
+  "comentario_fijado": "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Cuando te venden una tarifa plana de calor 🏠 #Shorts",
+    "descripcion": "Humor negro de ficción: Concha, helada, contrata el calor del Nene con promesas cada vez mayores; Sindy lee la letra pequeña: solo vale en verano. Concha paga entonces la semana que viene, pero de julio. Todo un mundo de apps, hecho para ti: https://neogestlab.com/?src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "casa",
+      "familia"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando te venden una tarifa plana de calor\nCompártelo con ese de tu casa que siempre lo lía 😂\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.",
+    "comentario": "Todo un mundo de apps, hecho para ti → https://neogestlab.com/?src=facebook"
+  },
+  "capitulo": 213,
+  "titulo_capitulo": "Tarifa plana de calor",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ]
+}

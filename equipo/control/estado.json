@@ -1,10 +1,28 @@
 {
- "hora_utc": "2026-12-22 07:33 UTC",
+ "hora_utc": "2026-12-22 08:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-22T07:33:48Z",
+   "hora": "2026-12-22T08:10:44Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "672_jambo_angulas_con_pipas"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T08:10:44Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "673_jambo_tarifa_plana_de_calor"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T08:10:44Z",
    "regla": "R2",
    "accion": "lanzar calidad_api.yml",
    "piezas": [
@@ -15,40 +33,12 @@
   }
  ],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 914 min (mínimo 1200))"
+  "R13 render_rehechos.yml: no se lanza (la última se lanzó hace 120 min (mínimo 120))",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 951 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T00:51:58Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "670_sabias_que_facebook_color_azul"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-22T00:56:49Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "663_sabias_que_pringles_inventor_bote",
-    "666_jambo_cena_casera_codigo_de_barras",
-    "667_jambo_jamon_oler_a_euro",
-    "665_sabias_que_videojuego_blastar_quinientos"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T01:12:43Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "670_sabias_que_facebook_color_azul"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-22T01:18:10Z",
    "regla": "R13",
@@ -112,6 +102,34 @@
     "669_promo_menos_papeleo"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-22T08:10:44Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "672_jambo_angulas_con_pipas"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T08:10:44Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "673_jambo_tarifa_plana_de_calor"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-22T08:10:44Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "668_promo_todo_un_mundo_voz",
+    "669_promo_menos_papeleo"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -122,8 +140,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 3,
-   "horas_para_salir": -0.1,
-   "motivo": "renderizada hace 8.3 h sin calidad.json vigente",
+   "horas_para_salir": -0.7,
+   "motivo": "renderizada hace 8.9 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -131,27 +149,46 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 12.9,
+   "horas_para_salir": 12.3,
    "motivo": "MECÁNICO volumen -15.2 LUFS fuera de −14 ±1",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "672_jambo_angulas_con_pipas",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 14.0,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "673_jambo_tarifa_plana_de_calor",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 23.3,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "669_promo_menos_papeleo",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 28.4,
-   "motivo": "renderizada hace 8.3 h sin calidad.json vigente",
+   "horas_para_salir": 27.8,
+   "motivo": "renderizada hace 8.9 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 5,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 2
+   "sin_nota": 2,
+   "sin_render": 2
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 4,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -160,9 +197,12 @@
   "aprobadas": 7
  },
  "cola": {
-  "neo_futuros": 2,
+  "neo_futuros": 4,
   "guiones_pendientes": 0,
-  "montadas": []
+  "montadas": [
+   "672_jambo_angulas_con_pipas",
+   "673_jambo_tarifa_plana_de_calor"
+  ]
  },
  "expiradas": [
   {
@@ -430,7 +470,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-22 08:00 UTC",
+  "reinicio_utc": "2026-12-23 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
@@ -492,7 +532,7 @@
   "R4:ciclo.yml": "2026-12-22T06:34:12Z",
   "R7:render_episodios.yml": "2026-12-22T01:12:43Z",
   "R8:guionista_gemini.yml": "2026-12-22T06:10:43Z",
-  "R2:calidad_api.yml": "2026-12-22T07:33:48Z",
+  "R2:calidad_api.yml": "2026-12-22T08:10:44Z",
   "R10:aprendizaje.yml": "2026-12-20T08:53:34Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-22T06:10:43Z"
