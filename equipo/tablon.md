@@ -2535,3 +2535,5 @@ Puntos clave:
 2026-12-23 00:23 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa SIN calidad.json nuevo (sin veredicto de Gemini (se reintenta en la pasada siguiente): sin tiempo en esta pasada (gemini-3.8-flash: TimeoutError)) · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-23 00:43 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-23 01:21 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+
+2026-12-23 01:22 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (8 comentarios tratados), 0 leads nuevos · nada · nada del dueño
