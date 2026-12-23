@@ -1163,6 +1163,35 @@ def guion_sin_musica(guion, trabajo):
     return copia
 
 
+def masterizar_externo(video):
+    """Deja el vídeo en -14 LUFS y con el pico por debajo de -1 dBFS, midiendo el RESULTADO. Devuelve (LUFS inicial, pico inicial, resultado o None).
+    23/12/2026 (676): el AAC sube el pico tras loudnorm (pedido -1,5, medido -0,76) y Calidad rechazaba la pieza; pedir más margen a
+    loudnorm bajaba el volumen a -15,2. Ahora: ganancia medida + limitador, corrigiendo ambos con lo medido. Se queda el mejor intento."""
+    def fallo(l, p):
+        return max(0.0, (p if p is not None else -9) + 1.0) + max(0.0, abs((l if l is not None else -14.0) + 14.0) - 0.6)
+    lufs0, pico0 = _lufs_pico(video)
+    if fallo(lufs0, pico0) == 0 or lufs0 is None:
+        return lufs0, pico0, None
+    ganancia, techo, mejor = -14.0 - lufs0, -2.0, None
+    mast, bueno = video + ".master.mp4", video + ".mejor.mp4"
+    for _ in range(5):
+        subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", video, "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "copy",
+                        "-af", f"volume={ganancia:.2f}dB,aresample=192000,alimiter=limit={10 ** (techo / 20):.4f}:level=false:attack=5:release=60,aresample=48000",
+                        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", mast], check=True, capture_output=True, timeout=600)
+        l, p = _lufs_pico(mast)
+        if mejor is None or fallo(l, p) < fallo(*mejor):
+            mejor = (l, p)
+            os.replace(mast, bueno)
+        if fallo(l, p) == 0:
+            break
+        if l is not None:
+            ganancia += -14.0 - l
+        if p is not None and p > -1.0:
+            techo -= p + 1.3
+    os.replace(bueno, video)
+    return lufs0, pico0, mejor
+
+
 def renderizar(cfg, carpeta, post):
     nombre = os.path.basename(carpeta)
     trabajo = os.path.join("/tmp", "render_" + nombre)
@@ -1178,18 +1207,10 @@ def renderizar(cfg, carpeta, post):
         # 22/12/2026 (671): el margen de aquí es más estrecho que el de Calidad (±1); con -15,0 justo pasaba aquí y Calidad medía -15,2.
         # porque las sesiones no pueden subir mp4 corregidos a la release y eso dejaba piezas buenas bloqueadas días.
         try:
-            r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", video, "-af", "ebur128=peak=true", "-f", "null", "-"],
-                               capture_output=True, text=True, timeout=180).stderr
-            m_l = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); m_p = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)
-            lufs0 = float(m_l[-1]) if m_l else None; pico0 = float(m_p[-1]) if m_p else None
-            if (pico0 is not None and pico0 > -1.0) or (lufs0 is not None and not (-14.6 <= lufs0 <= -13.4)):
-                mast = video + ".master.mp4"
-                subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", video, "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "copy",
-                                "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-c:a", "aac", "-b:a", "192k",
-                                "-movflags", "+faststart", mast], check=True, capture_output=True, timeout=600)
-                os.replace(mast, video)
-                post["_master_ciclo"] = f"{datetime.now(timezone.utc).isoformat(timespec='seconds')}: LUFS {lufs0} / pico {pico0} -> loudnorm -14 / -1,5"
-                log(f"{nombre}: vídeo externo masterizado en el ciclo (LUFS {lufs0}, pico {pico0} -> -14 / -1,5)")
+            lufs0, pico0, final = masterizar_externo(video)
+            if final is not None:
+                post["_master_ciclo"] = f"{datetime.now(timezone.utc).isoformat(timespec='seconds')}: LUFS {lufs0} / pico {pico0} -> {final[0]} / {final[1]}"
+                log(f"{nombre}: vídeo externo masterizado en el ciclo (LUFS {lufs0}, pico {pico0} -> {final[0]} / {final[1]})")
         except Exception as e:
             log(f"{nombre}: máster del vídeo externo no disponible ({str(e)[-120:]}); se sube tal cual")
         # 18/11/2026 (Mejora, petición de Calidad 15/11): control de audio también sobre el mp4 externo. Informativo: no bloquea
