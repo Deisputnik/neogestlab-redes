@@ -13,3 +13,4 @@
 - Requiere revisión (21/12/2026): la clave ELEVENLABS_API_KEY_2 (cuenta ajreparcion) responde 401 en los renders desde la noche del 20/12; mientras tanto solo se usa la cuenta darbishf. Crear una clave nueva en https://elevenlabs.io/app/settings/api-keys y ponerla en https://github.com/Deisputnik/neogestlab-redes/settings/secrets/actions.
 - Calidad en respaldo Gemini (22/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (23/12/2026): revisar saldo/clave de Anthropic.
+- Requiere decisión (23/12/2026): las promos siguen sin tirar: 669 (empresa, 12:11 UTC) 7 vistas en Instagram y 1 en YouTube; 813v2 (Gestión Integral 7D, 16:36 UTC) 4 y 0, frente a una mediana de 131 vistas en Instagram y 790-940 de los Jambo en YouTube el mismo día. ¿Se mantiene el experimento de formatos de promo del 21/12 o se aplica §12.3 (promo como reel propio descartado) y la promo pasa a ser solo los 3 s finales de los reels que ya tiran?

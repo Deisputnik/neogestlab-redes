@@ -322,7 +322,12 @@ def con_atribucion(texto, motor):
 # Experimento de monetización 06–12/12/2026 (§0.9): Instagram no hace clicable una URL escrita en el pie (0 toques de enlace
 # con la URL puesta), así que en Instagram el pie dice «Enlace en el perfil.» y el enlace medible es el de la bio (src=bio).
 # Solo cambia lo que se envía a Instagram: post["texto"] no se toca, porque YouTube y Facebook sacan de él su enlace clicable.
-_URL_PIE_IG = re.compile(r"[ \t]*(?:→|->)?[ \t]*https?://(?:\S*/solicitar|neogestlab\.com/)\?\S*")
+_URL_PIE_IG = re.compile(
+    r"[ \t]*(?:→|->)?[ \t]*https?://(?:\S*/solicitar|neogestlab\.com/)\?\S*"
+    # dominio desnudo (23/12/2026, promos 668 y 669): «Conócelas en neogestlab.com» / «neogestlab.com» a secas; tampoco es clicable
+    r"|[ \t]*(?:\b(?:en|visita|web)\b[ \t]*:?[ \t]*|→[ \t]*)?(?<![\w./@-])neogestlab\.com(?![\w./?@-])",
+    re.IGNORECASE,
+)
 
 
 def pie_instagram(texto):
