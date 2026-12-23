@@ -1,36 +1,8 @@
 {
- "hora_utc": "2026-12-23 11:10 UTC",
+ "hora_utc": "2026-12-23 12:10 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-23T11:10:42Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
-   "piezas": [
-    "rec608_gp0_tarifa_luz_precio_amigo"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-23T11:10:42Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-23T11:10:42Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "VERDE",
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 6 rehechos en cola (objetivo 8)"
@@ -129,23 +101,11 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 22.3,
-   "motivo": "renderizada hace 17.9 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_nota": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
