@@ -8,9 +8,7 @@ Uso: python3 herramientas/redes_zernio.py tiktok [--simular]
 
 A diferencia de Metricool, la API de Zernio SÍ publica/programa de verdad (no solo borrador):
 POST https://zernio.com/api/v1/posts con scheduledFor (fecha exacta) + platforms:[{platform,
-accountId}]. Sin ajustes de tiktokSettings el post pasa validate_post sin avisos (comprobado en
-vivo el 21/11/2026), así que no se fuerzan privacy_level/consentimientos a mano: si Zernio los
-exige algún día, el error de la API lo dirá y se añade entonces (cero alucinaciones).
+accountId}] + tiktokSettings con la etiqueta de contenido generado por IA (AJUSTES_TIKTOK, 23/12/2026).
 
 Reutiliza TAL CUAL la selección de piezas, el texto por canal y la subida a la release pública
 «redes» de herramientas/redes_buffer.py (misma fuente de verdad, canal nuevo: equipo/zernio/).
@@ -34,6 +32,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from redes_buffer import RAIZ, candidatos, huecos_libres, leer, escribir, texto_canal, medio_publico  # noqa: E402
 
 ZERNIO = "https://zernio.com/api/v1"
+# 23/12/2026: TikTok puso él mismo la etiqueta «Generado con IA» a un vídeo que habíamos subido sin declararlo. Se declara siempre al publicar
+# (voz y personajes sintéticos), como ya hacía la vía de Buffer. Los demás campos son los que exige Zernio al enviar tiktokSettings.
+AJUSTES_TIKTOK = {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
+                  "content_preview_confirmed": True, "express_consent_given": True, "video_made_with_ai": True}
 
 
 def _pedir(metodo, ruta, api_key, cuerpo=None):
@@ -154,8 +156,16 @@ def crear_post(api_key, account_id, texto, cuando_iso, url):
         "mediaItems": [{"type": "video", "url": url}],
         "scheduledFor": cuando_iso,
         "platforms": [{"platform": "tiktok", "accountId": account_id}],
+        "tiktokSettings": AJUSTES_TIKTOK,
     }
-    r = _pedir("POST", "/posts", api_key, cuerpo)
+    try:
+        r = _pedir("POST", "/posts", api_key, cuerpo)
+    except RuntimeError as e:   # un 400/422 no crea nada: si TikTok o Zernio cambian los ajustes, el vídeo sale igual que antes en vez de atascarse
+        if not re.search(r"HTTP (400|422)\b", str(e)):
+            raise
+        print("AVISO zernio: ajustes de TikTok rechazados; se publica sin ellos:", str(e)[:200])
+        cuerpo.pop("tiktokSettings")
+        r = _pedir("POST", "/posts", api_key, cuerpo)
     post = r.get("post") or r.get("data") or r
     pid = r.get("id") or post.get("id") or post.get("_id")
     if not pid:
