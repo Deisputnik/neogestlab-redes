@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-23 07:51 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-23 08:10 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 25.6 | ninguna |
+| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 25.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-23T07:51:15Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T16:43:06Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -37,10 +37,10 @@
 - 2026-12-22T06:10:43Z · 671_jambo_zona_bajas_emisiones_portal · 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Hoy (hasta el reinicio de cuota, 2026-12-24 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 91631 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 21.67 días al ciclo siguiente · caben ≈ 130 capítulos enteros (≈ 6.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 91631 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 21.66 días al ciclo siguiente · caben ≈ 130 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
