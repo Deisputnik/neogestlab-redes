@@ -1,0 +1,105 @@
+{
+  "slug": "amazon_casi_cadabra",
+  "set": "salon3d",
+  "hora": 18,
+  "titulo_fijo": "AMAZON SE IBA A LLAMAR CADABRA",
+  "moraleja": "Nunca pongas un nombre que suene a susto.",
+  "titular_post": "¿Sabías que Amazon se iba a llamar Cadabra hasta que su abogado lo entendió mal por teléfono?",
+  "resumen": "Neo cuenta que Amazon nació como Cadabra en un garaje y Felipe relaciona la magia con lo rápido que vuela su sueldo.",
+  "hecho_id": "amazon_se_iba_a_llamar_cadabra",
+  "pregunta_final": {
+    "jambo": "Si grito abracadabra en un garaje, ¿me llega un paquete gratis?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que Amazon casi se llama Cadabra?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "grita",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Claro, porque desaparece tu sueldo por arte de magia. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: En mil novecientos noventa y cuatro nació en un garaje como Cadabra; su abogado entendía cadáver.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Normal, dices Cadabra sin vocalizar y el abogado te cuelga con miedo.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Mi cuñado intentó magia en su garaje y también acabó llamando a un abogado.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "sorpresa",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Cambiaron Cadabra a tiempo, aunque tu cuenta siga haciendo magia.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Nunca pongas un nombre que suene a susto.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "CNBC",
+    "History.com",
+    "Business Insider",
+    "libro «The Everything Store» de Brad Stone"
+  ],
+  "hecho_dato": "Amazon nació en 1994 en un garaje con el nombre de Cadabra, por «abracadabra». Lo cambiaron porque, por teléfono, su abogado lo entendía como «cadáver».",
+  "fuente": "gemini",
+  "generado": "2026-12-23T00:14:28Z"
+}

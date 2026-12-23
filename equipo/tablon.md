@@ -2530,3 +2530,4 @@ Puntos clave:
 2026-12-22 23:54 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 23:59 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-22 23:59 UTC · Calidad (API) · evaluadas 1 piezas: 676_jambo_aduana_para_ver_a_rosa rechazada (75) [respaldo Gemini]: MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-23 00:14 UTC · Guionista Gemini · formato ¿Sabías que? sobre amazon_se_iba_a_llamar_cadabra: 1 guion en equipo/guiones_gemini/pendientes/2026-12-23_sabias_que_amazon_casi_cadabra.json
