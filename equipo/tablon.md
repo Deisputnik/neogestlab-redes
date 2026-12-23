@@ -2551,4 +2551,4 @@ Puntos clave:
 2026-12-23 11:15 UTC · Calidad (API) · evaluadas 1 piezas: rec608_gp0_tarifa_luz_precio_amigo aprobada (92) [respaldo Gemini]: Rehecho golpe_primero correctamente estructurado. Abre en frío con el avance del conflicto (4,6 s) y el título fijo desde el fotograma 0, seguido del episodio íntegro. Buen ritmo, audio en −14,28 LUFS y −1,1 dBFS pico, y excelente hilo causal en el guion. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-23 12:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 
-2026-12-23 12:58 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-23 12:58 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-23 12:58 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
