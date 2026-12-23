@@ -3,7 +3,8 @@
 
 Misma hora que YouTube (rosendo/agenda.json) e historia 15 min después (norma del dueño: toda publicación nueva va a stories;
 TikTok no admite historias desde Buffer). Los vídeos salen de la release «rosendo» (rosendo/medios.py).
-También las segundas versiones («rehechos» de la agenda, ver rosendo/segundas.py), a las 09:30, 11:30 y 16:30.
+También las segundas versiones («rehechos» de la agenda, ver rosendo/segundas.py), a las 09:30, 11:30 y 16:30,
+y las fotos con frase (rosendo/fotos.py) a las 08:15 y 15:00.
 No guarda estado: mira lo que ya hay en Buffer a esa hora, así que repetir la pasada nunca duplica.
 Si una publicación falla, la repite 1 h después y, si vuelve a fallar, 2 h después.
 
@@ -11,6 +12,8 @@ Si una publicación falla, la repite 1 h después y, si vuelve a fallar, 2 h des
 """
 import base64, datetime as dt, json, os, subprocess, sys, urllib.error, urllib.request
 from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fotos
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 ZONA = ZoneInfo("Europe/Madrid")
@@ -89,15 +92,15 @@ def plan(agenda, canales, cola, ahora, hay):
     """[(episodio, canal, tipo, hora)] que faltan, lo más próximo primero y sin pasar del tope de cada canal."""
     libres = {c: MAX_EN_COLA - sum(s in ("scheduled", "sending") for s in cola[c].values()) for c in canales}
     faltan = []
-    for e in agenda["episodios"] + agenda.get("rehechos", []):
+    for e in agenda["episodios"] + agenda.get("rehechos", []) + agenda.get("fotos", []):
         base = dt.datetime.fromisoformat(e["fecha"]).replace(tzinfo=ZONA)
-        if e["idioma"] != "es" or e["estado"] != "programado" or e["slug"] not in hay \
+        if e["idioma"] != "es" or e["estado"] != "programado" or (e["slug"] not in hay and "foto" not in e) \
                 or not ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
             continue
         for c, red in canales.items():
             if (red in DESDE and base < DESDE[red]) or red not in e.get("redes", REDES):
                 continue
-            for tipo, mas in (("reel", 0), ("story", HISTORIA)):
+            for tipo, mas in (("post" if "foto" in e else "reel", 0), ("story", HISTORIA)):
                 if tipo == "story" and red == "tiktok":
                     continue
                 h = hueco(base + dt.timedelta(minutes=mas), cola[c], ahora)
@@ -117,20 +120,23 @@ def texto(e):
 
 
 def entrada(e, canal, red, tipo, hora, activo):
-    meta = {"instagram": {"type": tipo, "shouldShareToFeed": tipo == "reel", "isAiGenerated": True},
+    meta = {"instagram": {"type": tipo, "shouldShareToFeed": tipo != "story", "isAiGenerated": True},
             "facebook": {"type": tipo}, "tiktok": {"isAiGenerated": True}}[red]
     return {"channelId": canal, "text": "" if tipo == "story" else texto(e), "schedulingType": "automatic", "mode": "customScheduled",
             "dueAt": hora.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
-            "assets": [{"video": {"id": activo}}], "metadata": {red: meta}}
+            "assets": [{"image" if "foto" in e else "video": {"id": activo}}], "metadata": {red: meta}}
 
 
-def subir(slug, org):
-    ruta = f"/tmp/{slug}.mp4"
-    subprocess.run(["gh", "release", "download", "rosendo", "-p", f"{slug}.mp4", "-O", ruta, "--clobber"], check=True)
+def subir(slug, org, foto=None, historia=False):
+    ruta = f"/tmp/{slug}.jpg" if foto else f"/tmp/{slug}.mp4"
+    if foto:
+        fotos.dibuja(foto, historia, ruta)
+    else:
+        subprocess.run(["gh", "release", "download", "rosendo", "-p", f"{slug}.mp4", "-O", ruta, "--clobber"], check=True)
     datos, b64 = open(ruta, "rb").read(), lambda s: base64.b64encode(s.encode()).decode()
     return pedir("https://uploads.buffer.com/uploads", datos, {
         "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream", "Upload-Length": str(len(datos)),
-        "Upload-Metadata": f"filename {b64(slug + '.mp4')},organizationId {b64(org)}"})["id"]
+        "Upload-Metadata": f"filename {b64(os.path.basename(ruta))},organizationId {b64(org)}"})["id"]
 
 
 def main(simular):
@@ -139,6 +145,10 @@ def main(simular):
         print("::warning::falta el secreto BUFFER_API_KEY_ROSENDO: no se programa nada en Instagram, TikTok ni Facebook de Rosendo")
         return 0
     agenda, ahora = json.load(open(os.path.join(RAIZ, "agenda.json"), encoding="utf-8")), dt.datetime.now(ZONA)
+    try:
+        agenda["fotos"] = fotos.entradas(agenda)
+    except Exception as ex:   # sin fotos, los vídeos salen igual
+        print(f"::warning::fotos: {ex}")
     hay = {n[:-4] for n in subprocess.run(["gh", "release", "view", "rosendo", "--json", "assets", "-q", ".assets[].name"],
                                           capture_output=True, text=True, check=True).stdout.split() if n.endswith(".mp4")}
     vistas, fallos = set(), 0
@@ -177,8 +187,8 @@ def cuenta(agenda, ahora, hay, simular, vistas):
             print("haría:", que)
             continue
         try:
-            k = (e["slug"], org_de[c])
-            activos[k] = activos.get(k) or subir(*k)
+            k = (e["slug"], org_de[c], e.get("foto") and tipo)   # la historia de una foto es otra imagen (vertical)
+            activos[k] = activos.get(k) or subir(e["slug"], org_de[c], e.get("foto"), tipo == "story")
             r = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
                        ... on PostActionSuccess { post { id } } ... on MutationError { message } } }""",
                     i=entrada(e, c, canales[c], tipo, h, activos[k]))["createPost"]

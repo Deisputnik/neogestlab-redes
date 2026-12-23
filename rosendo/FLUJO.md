@@ -42,3 +42,10 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 - **«Sígueme»** en los últimos segundos (`sigue` en el guion para cambiar el texto). Limitador al final de la mezcla: el golpe del segundo 0 distorsionaba.
 - **Rehechos** (`segundas.py`, `rehechos.json`): 3 al día (09:30, 11:30 y 16:30) en Instagram, TikTok y Facebook, con historia. Se rehace cada episodio en español a los 2 días de salir: misma voz (coste 0) con otro titular, otro plano, otros cortes, música nueva (swing, tango o misterio) y un 6 % más de ritmo. En YouTube no: su tope de subidas es para los nuevos.
 - **Al escribir guiones nuevos:** añadir en `rehechos.json` → `versiones` el titular (2 líneas de 18 letras como mucho) y el título de su segunda versión. Lo que ya funciona en una red se apunta en `funciona`; lo atado a una fecha, en `no`.
+- **Fotos** (`fotos.py`, `fotos.json`; orden del dueño, 24/12/2026): 2 al día (08:15 y 15:00) en Instagram y Facebook, con historia. Resumen del vídeo en una frase con guasa y aplicado a hoy, con el autor nombrado. La imagen dice «La idea, de X. El chiste, de Rosendo»: nunca se presenta como cita literal. Hay 28, hasta el 07/01/2027: **con cada guion nuevo se añade su frase**.
+
+## Qué funciona (revisión del 24/12/2026; muestras pequeñas, orientativo)
+- **Corto:** en YouTube, Facebook y TikTok de Neogest Lab, lo de menos de 45 s es lo que más se ve por hora (3 a 7 veces la media, 3-7 vídeos por red); en Instagram, lo de más de 60 s queda por debajo de la mitad de la media. Rosendo: 30-42 s, no más.
+- **Arranque:** mejor un lío ya en marcha que una pregunta abierta (diferencia pequeña).
+- **Tema:** dinero, vecinos y fechas señaladas (derrama, pularda, jamón) son los mejores de El Jambo. En Rosendo gana «Tu propósito dura 3 días» (587 en TikTok; el resto, 190-254).
+- **Fallo común:** casi nadie comparte, guarda ni comenta. Por eso el «Sígueme» y las fotos, que son lo más fácil de compartir.

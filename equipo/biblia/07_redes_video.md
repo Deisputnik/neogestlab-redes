@@ -37,7 +37,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - **SaniFacil:** se está rehaciendo; no se promociona ni se prometen sus funciones hasta actualizar `hechos_verificados.json`.
 
 ### Formatos (§3)
-- **Episodio de El Jambo, 45-65 s:** formato sketch (ver abajo); silencios ≤ 0,6 s; promo de 3 s al final. Todo plano de la casa por fuera dura 0,7 s (nunca dos seguidos). Versión corta ≤ 25 s para TikTok y 1 de cada 5 en YouTube.
+- **Episodio de El Jambo, 40-50 s (desde el 24/12/2026; antes 45-65):** formato sketch (ver abajo); silencios ≤ 0,6 s; promo de 3 s al final. Todo plano de la casa por fuera dura 0,7 s (nunca dos seguidos). Versión corta ≤ 25 s para TikTok y 1 de cada 5 en YouTube.
 - **Promo de app, 25-45 s** (TikTok ≤ 20 s): silencios ≤ 1,5 s; cierre ≤ 3 s con logo 2026 y «By Neogest Lab»; «Enlace en el perfil», nunca la URL.
 - **Reel de datos, corto:** cifra con fuente oficial verificada.
 - Todo: −14 LUFS, pico −1 dB.
@@ -75,7 +75,7 @@ Ejemplo: `equipo/guionista_claude/ejemplo_v11.json`; validador `herramientas/ske
 - **Noticia real** de los últimos 45 días como chispa (vivienda, comida, sueldos, trámites, consumo, leyes, tecnología; de cualquier país), con rótulo del titular desde el segundo 0. Prohibidos los sucesos con víctimas y nombrar personas, partidos o empresas reales.
 - **UN juego** absurdo entre 2-3 personajes que escala tres veces, con giro (revelación o inversión) en el último tercio; Neo solo habla en la moraleja. Título «CUANDO…».
 - **Final en tres golpes:** remate (≤ 16 palabras, idealmente una inversión) → moraleja de Neo con la cifra real → «¿Sabías que…?» absurdo pero cierto del Nene, en susurro y sin coletilla.
-- 65-120 palabras de voz; 1-2 cambios de estancia a mitad, con el plano de la casa (nunca al principio).
+- 65-90 palabras de voz (24/12/2026: lo que dura menos de 45 s es lo que más se ve en YouTube, Facebook y TikTok); 1-2 cambios de estancia a mitad, con el plano de la casa (nunca al principio).
 - Todos hablan de calle, con tacos (Neo es el único fino); cuando discuten, gritan; en el fondo todos se quieren y acaba bien; trama Nene-Rosa con el padre en medio en todos los capítulos (ver Personajes); «¡Cómeme los huevos!» solo de Rosa al Nene, muy de vez en cuando.
 - **Guionista:** hasta el 1-1-2027 escribe la tarea programada «Guionista de Claude» (Sonnet, 08:37 y 14:37 de Madrid): 3 guiones por la mañana y 2 por la tarde. Desde el 1-1-2027 lo releva solo `guionista_claude_api.yml`, con la API de Anthropic, a las mismas horas; Calidad vuelve también a esa API, con Gemini de respaldo. El guionista de Gemini está en pausa para los capítulos (`equipo/control/GUIONISTA_GEMINI_PAUSADO`).
 - **Crítico** (`equipo/guionista_claude/critico.md`): 6 criterios de 20 puntos; PASA con ≥ 90/120, ninguno por debajo de 13, SE ENTIENDE ≥ 15 y REMATE ≥ 15; máximo 2 vueltas.
