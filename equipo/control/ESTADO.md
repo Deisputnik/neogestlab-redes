@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-23 05:40 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-23 05:41 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,7 +7,7 @@
 | rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 27.8 | ninguna |
 
 ## Acciones de esta pasada
-- 2026-12-23T05:40:44Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-22T14:58:49Z · R2 · lanzar calidad_api.yml · lanzado
