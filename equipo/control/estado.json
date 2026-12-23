@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-23 00:00 UTC",
+ "hora_utc": "2026-12-23 00:06 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -108,19 +108,19 @@
  "atascos": [
   {
    "pieza": "676_jambo_aduana_para_ver_a_rosa",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 20.5,
-   "motivo": "MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS",
-   "regla": "ninguna"
+   "horas_para_salir": 20.4,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 33.5,
+   "horas_para_salir": 33.4,
    "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
    "regla": "ninguna"
   }
@@ -128,9 +128,10 @@
  "piezas": {
   "paradas": 2,
   "por_tipo": {
-   "rechazada": 2
+   "rechazada": 1,
+   "sin_render": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
