@@ -2546,3 +2546,4 @@ Puntos clave:
 
 2026-12-23 09:16 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (9 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-23 10:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
 2026-12-23 09:16 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (9 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-23 10:16 UTC · Creador (API, piloto texto) · revisadas 1 de 1 piezas rechazadas: rec608_gp0_tarifa_luz_precio_amigo arreglada: He acortado el título de YouTube a 42 caracteres, cumpliendo con el límite de 45. No requiere nuevo renderizado. · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
+2026-12-23 11:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
