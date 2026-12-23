@@ -165,6 +165,10 @@ def cuenta(agenda, ahora, hay, simular, vistas):
     cola = {}
     for org in set(org_de.values()):
         cola.update(leer_cola(org, [c for c in canales if org_de[c] == org], ahora))
+    for c, red in canales.items():   # resumen para revisar cada red de un vistazo
+        n = {k: sorted(m for m, x in cola[c].items() if x == k) for k in ("sent", "scheduled", "error")}
+        print(f"{red}: {len(n['sent'])} publicados, {len(n['scheduled'])} programados" + (f" hasta {n['scheduled'][-1].astimezone(ZONA):%d/%m %H:%M}" if n["scheduled"] else "")
+              + (", con error: " + ", ".join(f"{m.astimezone(ZONA):%d/%m %H:%M}" for m in n["error"]) if n["error"] else ""))
     activos, fallos = {}, 0
     for e, c, tipo, h in plan(agenda, canales, cola, ahora, hay):
         que = f"{canales[c]} {tipo} {e['slug']} {h:%d/%m %H:%M}"
