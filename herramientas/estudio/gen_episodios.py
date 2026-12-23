@@ -320,7 +320,7 @@ async def main():
             elif neo_eleven:
                 # Sin audio local: render.mjs --final genera la voz con el secreto de la app y pone la duración real (durationAuto).
                 txt = e["v"].replace("*", ""); dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
-                voice = {"text": RE.pronunciar_marca(e["v"]), "provider": "elevenlabs", "voiceId": NEO_VOICE_ID, "model": "eleven_multilingual_v2",
+                voice = {"text": RE.pronunciar_marca(e.get("voz_tts") or e["v"]), "display": e["v"].replace("*", ""), "provider": "elevenlabs", "voiceId": NEO_VOICE_ID, "model": "eleven_multilingual_v2",
                          "stability": 0.45, "style": 0.45, "speed": 1.0, "speaker": "neo", "offset": 0.05, "tail": 0.12}
             else:
                 if hecho:
@@ -439,7 +439,7 @@ async def main():
             print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
         else:
             print(n, "corto: NO generado (falta gancho o remate en el guion)")
-        scenes.append(promo_empresa())   # último plano: la promo (sin casa de cierre desde el 27/11 noche)
+        if not ep.get("sin_promo"): scenes.append(promo_empresa())   # último plano: la promo (sin casa de cierre desde el 27/11 noche)
         spec = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
                 **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
