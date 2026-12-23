@@ -2557,4 +2557,4 @@ Puntos clave:
 2026-12-23 14:51 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-23 15:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 
-2026-12-23 15:54 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-23 15:54 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-23 16:10 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
