@@ -43,6 +43,22 @@ class PieInstagram(unittest.TestCase):
         t = "Mira el ejemplo: https://ajreparacion.com"
         self.assertEqual(P.pie_instagram(t), t)
 
+    def test_dominio_desnudo_se_cambia_por_enlace_en_el_perfil(self):
+        # promos 668 y 669 del 22 y 23/12/2026: salieron con «neogestlab.com» en el pie y sin «Enlace en el perfil.»
+        r = P.pie_instagram("Menos papeleo, más tiempo para lo tuyo.\nneogestlab.com\n#NeogestLab\nBy Neogest Lab")
+        self.assertNotIn("neogestlab.com", r)
+        self.assertEqual(r, "Menos papeleo, más tiempo para lo tuyo.\nEnlace en el perfil.\n#NeogestLab\nBy Neogest Lab")
+        r = P.pie_instagram("Todo un mundo de apps. Conócelas en neogestlab.com\n#NeogestLab")
+        self.assertNotIn("neogestlab.com", r)
+        self.assertEqual(r.lower().count("enlace en el perfil"), 1)
+
+    def test_dominio_desnudo_no_duplica_ni_toca_otros_dominios(self):
+        r = P.pie_instagram("Enlace en el perfil.\nneogestlab.com")
+        self.assertEqual(r.lower().count("enlace en el perfil"), 1)
+        self.assertNotIn("neogestlab.com", r)
+        t = "Escríbenos a hola@neogestlab.com o en otroneogestlab.com.es"
+        self.assertEqual(P.pie_instagram(t), t)
+
     def test_la_cola_real_sale_sin_url_y_con_el_cierre(self):
         for ruta in glob.glob(os.path.join(RAIZ, "cola", "*", "post.json")):
             with open(ruta, encoding="utf-8") as f:
