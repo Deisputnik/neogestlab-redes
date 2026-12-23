@@ -1,42 +1,41 @@
 {
- "hora_utc": "2026-12-23 10:10 UTC",
+ "hora_utc": "2026-12-23 11:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "rec608_gp0_tarifa_luz_precio_amigo"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 5 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1171 min (mínimo 1200))"
+  "R13: ya hay 6 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-22T16:43:06Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 8"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T17:10:40Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-22T20:10:34Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-22T22:10:41Z",
    "regla": "R8",
@@ -99,6 +98,33 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R2",
+   "accion": "lanzar calidad_api.yml",
+   "piezas": [
+    "rec608_gp0_tarifa_luz_precio_amigo"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-23T11:10:42Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -106,20 +132,20 @@
  "atascos": [
   {
    "pieza": "rec608_gp0_tarifa_luz_precio_amigo",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 23.3,
-   "motivo": "El título de YouTube en post.json («Cuando tu cuñado cambia la luz (completo) #Shorts») tiene 49 caracteres, superando e",
-   "regla": "ninguna"
+   "horas_para_salir": 22.3,
+   "motivo": "renderizada hace 17.9 h sin calidad.json vigente",
+   "regla": "R2"
   }
  ],
  "piezas": {
   "paradas": 1,
   "por_tipo": {
-   "rechazada": 1
+   "sin_nota": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -459,9 +485,9 @@
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-22T23:41:49Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
-  "R8:guionista_gemini.yml": "2026-12-23T07:51:15Z",
-  "R2:calidad_api.yml": "2026-12-22T14:58:49Z",
-  "R10:aprendizaje.yml": "2026-12-22T13:09:30Z",
+  "R8:guionista_gemini.yml": "2026-12-23T11:10:42Z",
+  "R2:calidad_api.yml": "2026-12-23T11:10:42Z",
+  "R10:aprendizaje.yml": "2026-12-23T11:10:42Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-22T16:43:06Z"
  }
