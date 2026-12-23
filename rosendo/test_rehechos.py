@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 R = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [R, os.path.join(R, "piloto")]
 import apertura  # noqa: E402
-import rehechos as H  # noqa: E402
+import segundas as H  # noqa: E402
 
 Z = ZoneInfo("Europe/Madrid")
 D = {"funciona": {"01_a": ["tiktok"]}, "no": ["03_c"], "versiones": {"01_a": {"gancho": ["x"], "titulo": "Nuevo"}}}
@@ -42,3 +42,8 @@ def test_datos_y_plano_distinto_del_original():
         assert len(v["titulo"]) <= 100 and all(len(re.sub(r"\\*", "", x)) <= 18 for x in v["gancho"]), s
         nuevo = apertura.elige(s + "_r1", ag, apertura.CAMARAS)[0]
         assert nuevo not in ("primer_plano", apertura.elige(s, ag, apertura.CAMARAS)[0]), s
+
+
+def test_publica_carga_este_modulo():
+    import publica  # noqa: F401  (añade herramientas/ a la ruta: ahí hay otro rehechos.py)
+    assert __import__("segundas").planifica is H.planifica

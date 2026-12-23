@@ -301,8 +301,8 @@ def main(simular):
             print(f"::error::{i} {e['slug']}: {ex}")
     fallos += revisar(agenda, ahora)
     try:   # segundas versiones de lo que no despega, para Instagram, TikTok y Facebook
-        import rehechos
-        for r in rehechos.planifica(agenda, ahora):
+        import segundas
+        for r in segundas.planifica(agenda, ahora):
             print(f"rehecho: {r['slug']} → {r['fecha']} ({', '.join(r['redes'])})")
     except Exception as ex:
         fallos += 1

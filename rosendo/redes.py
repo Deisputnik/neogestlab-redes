@@ -3,7 +3,7 @@
 
 Misma hora que YouTube (rosendo/agenda.json) e historia 15 min después (norma del dueño: toda publicación nueva va a stories;
 TikTok no admite historias desde Buffer). Los vídeos salen de la release «rosendo» (rosendo/medios.py).
-También las segundas versiones («rehechos» de la agenda, ver rosendo/rehechos.py), a las 09:30, 11:30 y 16:30.
+También las segundas versiones («rehechos» de la agenda, ver rosendo/segundas.py), a las 09:30, 11:30 y 16:30.
 No guarda estado: mira lo que ya hay en Buffer a esa hora, así que repetir la pasada nunca duplica.
 Si una publicación falla, la repite 1 h después y, si vuelve a fallar, 2 h después.
 

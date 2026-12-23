@@ -4,7 +4,7 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1080, 1920, 30
 R = os.path.dirname(os.path.abspath(__file__)) + "/.."; SLUG = sys.argv[1]; del sys.argv[1]
-BASE = SLUG[:-3] if SLUG.endswith("_r1") else SLUG; REHECHO = BASE != SLUG   # <slug>_r1 = segunda versión (rosendo/rehechos.py)
+BASE = SLUG[:-3] if SLUG.endswith("_r1") else SLUG; REHECHO = BASE != SLUG   # <slug>_r1 = segunda versión (rosendo/segundas.py)
 G = json.load(open(f"{R}/guiones/{BASE}.json", encoding="utf-8")); V = json.load(open(f"{R}/voces/episodios/{BASE}.json", encoding="utf-8"))
 AUDIO = f"{R}/voces/episodios/{BASE}.mp3"
 if REHECHO:   # misma voz con un 6 % más de ritmo (sin cambiar el tono) y titular nuevo
