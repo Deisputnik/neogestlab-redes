@@ -1,16 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-23 02:18 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-23 05:40 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 31.2 | ninguna |
+| rec608_gp0_tarifa_luz_precio_amigo | rechazada | Creador | 27.8 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-23T05:40:44Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-22T14:10:09Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-22T14:58:49Z · R2 · lanzar calidad_api.yml · lanzado
 - 2026-12-22T16:43:06Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-22T17:10:40Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -20,6 +19,7 @@
 - 2026-12-22T23:41:49Z · R4 · lanzar ciclo.yml · lanzado
 - 2026-12-23T00:12:05Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-23T02:16:29Z · R8 · lanzar guionista_gemini.yml · lanzado
+- 2026-12-23T05:40:44Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -40,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-23 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 93384 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 21.9 días al ciclo siguiente · caben ≈ 133 capítulos enteros (≈ 6.1 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 91631 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 21.76 días al ciclo siguiente · caben ≈ 130 capítulos enteros (≈ 6.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
