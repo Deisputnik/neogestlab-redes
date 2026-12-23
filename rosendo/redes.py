@@ -57,12 +57,15 @@ def es_nuestro(canal):
     return canal["service"] in REDES and n == MARCA
 
 
+IDS = {}   # (canal, minuto UTC) -> id de Buffer, para poder apartar lo más lejano
+
+
 def leer_cola(org, canales, ahora):
     """{canal: {minuto UTC: estado}} de lo programado, enviado o fallido desde ayer."""
     cola, cursor = {c: {} for c in canales}, None
     while True:
         d = gql("""query($i: PostsInput!, $a: String) { posts(first: 100, after: $a, input: $i) {
-                   edges { node { channelId dueAt status } } pageInfo { hasNextPage endCursor } } }""",
+                   edges { node { id channelId dueAt status } } pageInfo { hasNextPage endCursor } } }""",
                 a=cursor, i={"organizationId": org, "filter": {"channelIds": list(canales), "status": ["scheduled", "sending", "sent", "error"]},
                              "sort": [{"field": "dueAt", "direction": "desc"}]})["posts"]   # sin startDate: con ese filtro Buffer devuelve 0 (22/12/2026)
         for n in (e["node"] for e in d["edges"]):
@@ -70,6 +73,7 @@ def leer_cola(org, canales, ahora):
                 m = dt.datetime.fromisoformat(n["dueAt"].replace("Z", "+00:00")).replace(second=0, microsecond=0)
                 if cola[n["channelId"]].get(m) in (None, "error"):   # si a esa hora hay algo bueno, manda lo bueno
                     cola[n["channelId"]][m] = n["status"]
+                    IDS[(n["channelId"], m)] = n.get("id")
         ultimo = next((e["node"]["dueAt"] for e in reversed(d["edges"]) if e["node"]["dueAt"]), "")
         if not d["pageInfo"]["hasNextPage"] or ultimo < (ahora - dt.timedelta(days=1)).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"):
             return cola
@@ -88,28 +92,55 @@ def hueco(base, ocupado, ahora):
     return None
 
 
-def plan(agenda, canales, cola, ahora, hay):
-    """[(episodio, canal, tipo, hora)] que faltan, lo más próximo primero y sin pasar del tope de cada canal."""
-    libres = {c: MAX_EN_COLA - sum(s in ("scheduled", "sending") for s in cola[c].values()) for c in canales}
-    faltan = []
+def candidatos(agenda, ahora, hay):
+    """Todo lo que toca publicar en los próximos días: vídeos nuevos, segundas versiones y fotos."""
     for e in agenda["episodios"] + agenda.get("rehechos", []) + agenda.get("fotos", []):
         base = dt.datetime.fromisoformat(e["fecha"]).replace(tzinfo=ZONA)
-        if e["idioma"] != "es" or e["estado"] != "programado" or (e["slug"] not in hay and "foto" not in e) \
-                or not ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
-            continue
+        if e["idioma"] == "es" and e["estado"] == "programado" and (e["slug"] in hay or "foto" in e) \
+                and ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
+            yield e, base
+
+
+def tipos(e, red, base):
+    if (red in DESDE and base < DESDE[red]) or red not in e.get("redes", REDES):
+        return ()
+    return (("post" if "foto" in e else "reel", 0),) + ((("story", HISTORIA),) if red != "tiktok" else ())
+
+
+def faltan(agenda, canales, cola, ahora, hay):
+    f = []
+    for e, base in candidatos(agenda, ahora, hay):
         for c, red in canales.items():
-            if (red in DESDE and base < DESDE[red]) or red not in e.get("redes", REDES):
-                continue
-            for tipo, mas in (("post" if "foto" in e else "reel", 0), ("story", HISTORIA)):
-                if tipo == "story" and red == "tiktok":
-                    continue
+            for tipo, mas in tipos(e, red, base):
                 h = hueco(base + dt.timedelta(minutes=mas), cola[c], ahora)
                 if h:
-                    faltan.append((e, c, tipo, h))
-    salida = []
-    for x in sorted(faltan, key=lambda x: x[3]):
-        if libres[x[1]] > 0:
-            libres[x[1]] -= 1
+                    f.append((e, c, tipo, h))
+    return sorted(f, key=lambda x: x[3])
+
+
+def libres(cola, c):
+    return MAX_EN_COLA - sum(s in ("scheduled", "sending") for s in cola[c].values())
+
+
+def apartar(agenda, canales, cola, ahora, hay):
+    """[(canal, minuto UTC)] que conviene quitar de la cola llena para que quepa algo más próximo. Solo lo que esta misma tarea sabe volver a programar."""
+    quitar, f = [], faltan(agenda, canales, cola, ahora, hay)
+    for c, red in canales.items():
+        rehacibles = {(base + dt.timedelta(minutes=mas)).astimezone(dt.timezone.utc) for e, base in candidatos(agenda, ahora, hay) for _, mas in tipos(e, red, base)}
+        lejos = sorted((m for m, s in cola[c].items() if s == "scheduled" and m in rehacibles), reverse=True)
+        for x in [x for x in f if x[1] == c][max(libres(cola, c), 0):]:
+            if not lejos or lejos[0] <= x[3] + dt.timedelta(hours=1):
+                break
+            quitar.append((c, lejos.pop(0)))
+    return quitar
+
+
+def plan(agenda, canales, cola, ahora, hay):
+    """[(episodio, canal, tipo, hora)] que faltan, lo más próximo primero y sin pasar del tope de cada canal."""
+    quedan, salida = {c: libres(cola, c) for c in canales}, []
+    for x in faltan(agenda, canales, cola, ahora, hay):
+        if quedan[x[1]] > 0:
+            quedan[x[1]] -= 1
             salida.append(x)
     return salida
 
@@ -181,6 +212,14 @@ def cuenta(agenda, ahora, hay, simular, vistas):
         print(f"{red}: {len(n['sent'])} publicados, {len(n['scheduled'])} programados" + (f" hasta {n['scheduled'][-1].astimezone(ZONA):%d/%m %H:%M}" if n["scheduled"] else "")
               + (", con error: " + ", ".join(f"{m.astimezone(ZONA):%d/%m %H:%M}" for m in n["error"]) if n["error"] else ""))
     activos, fallos = {}, 0
+    for c, m in apartar(agenda, canales, cola, ahora, hay):   # la cola gratuita es de 10: lo próximo va antes que lo lejano
+        print(f"{'haría: apartar' if simular else 'apartado'}: {canales[c]} {m.astimezone(ZONA):%d/%m %H:%M} (se vuelve a programar más adelante)")
+        if not simular:
+            r = gql("mutation($i: DeletePostInput!) { deletePost(input: $i) { ... on DeletePostSuccess { id } ... on MutationError { message } } }", i={"id": IDS[(c, m)]})["deletePost"]
+            if "id" not in r:
+                print(f"::warning::{canales[c]}: no se pudo apartar ({r.get('message')})")
+                continue
+        del cola[c][m]
     for e, c, tipo, h in plan(agenda, canales, cola, ahora, hay):
         que = f"{canales[c]} {tipo} {e['slug']} {h:%d/%m %H:%M}"
         if simular:

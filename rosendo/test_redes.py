@@ -79,3 +79,22 @@ def test_leer_cola_sin_filtro_de_fecha_que_devuelve_cero(monkeypatch):
     assert "startDate" not in pedidos[0]["filter"]
     p = r.plan({"episodios": [ep("b", "2026-12-23T21:30")]}, {"fb": "facebook"}, cola, t("2026-12-22T18:40"), ("b",))
     assert [x[2] for x in p] == ["story"]
+
+
+def test_lo_proximo_desplaza_a_lo_lejano_solo_si_se_puede_reponer():
+    u = lambda x: t(x).astimezone(dt.timezone.utc)
+    lejanos = [ep(f"l{i}", f"2026-12-26T{10 + i}:00") for i in range(9)]
+    cola = {"tk": {**{u(e["fecha"]): "scheduled" for e in lejanos}, u("2026-12-26T23:00"): "scheduled"}}   # el de las 23:00 no es nuestro
+    a = {"episodios": lejanos + [ep("ya", "2026-12-25T09:30"), ep("ya2", "2026-12-25T11:30")]}
+    hay = {e["slug"] for e in a["episodios"]}
+    q = r.apartar(a, {"tk": "tiktok"}, cola, t("2026-12-25T01:00"), hay)
+    assert q == [("tk", u("2026-12-26T18:00")), ("tk", u("2026-12-26T17:00"))]
+    for _, m in q:
+        del cola["tk"][m]
+    assert [x[0]["slug"] for x in r.plan(a, {"tk": "tiktok"}, cola, t("2026-12-25T01:00"), hay)] == ["ya", "ya2"]
+
+
+def test_con_la_cola_al_dia_no_se_aparta_nada():
+    e = [ep(f"n{i}", f"2026-12-25T{10 + i}:00") for i in range(12)]
+    cola = {"tk": {t(x["fecha"]).astimezone(dt.timezone.utc): "scheduled" for x in e[:10]}}
+    assert r.apartar({"episodios": e}, {"tk": "tiktok"}, cola, t("2026-12-25T01:00"), {x["slug"] for x in e}) == []
