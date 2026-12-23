@@ -1,15 +1,31 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO pico real -0.76 dBFS por encima de −1 dBFS"
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Sketch v11 impecable. Gancho potente desde el segundo cero con conflicto económico, excelente escalada del juego cómico de la aduana y remate redondo devolviendo el sablazo con el bono de cenas. Corrección de audio y marca 2026 perfectas.",
+  "risas_detectadas": [
+    {
+      "frase": "¿Siete? Mejor un bono, nene: treinta euros, entrada libre.",
+      "mecanismo": "desvergüenza con nombre de estrategia / avaricia del padre"
+    },
+    {
+      "frase": "Papá... los siete regalos están vacíos.",
+      "mecanismo": "giro de situación al descubrirse el engaño inocente"
+    },
+    {
+      "frase": "Tranquilo, nene, te la hago yo. Bono de cenas: treinta euros.",
+      "mecanismo": "el que saca tajada devolviendo la estafa"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-22T23:59:47Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en mitad del lío con una cifra y conflicto de peaje ('¿Cinco pavos por traerle un regalo a Rosa?') que despierta curiosidad sobre el plan del Nene."
+  },
+  "fecha": "2026-12-23T00:16:36Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-22T23:55:27+00:00",
-  "aprobado_anterior": false,
-  "nota_anterior": 75,
-  "caducado": "2026-12-23T00:11:21+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-23T00:11:21+00:00"
+  "render": "2026-12-23T00:11:21+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
 }
