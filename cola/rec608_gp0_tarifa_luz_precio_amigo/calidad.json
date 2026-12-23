@@ -1,0 +1,29 @@
+{
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "La tarjeta de cierre del vídeo (t=57.13s, t=58.08s) incluye el rótulo prohibido 'Pide tu prueba gratuita' (orden del dueño 22/12/2026: retirado de todos los sitios; su presencia en voz, rótulo o texto es motivo de rechazo)."
+  ],
+  "como_arreglarlo": "CREADOR: re-renderizar el vídeo con la tarjeta de cierre oficial 2026 que solo incluya el logo y la frase 'Todo un mundo de apps, hecho para ti.', eliminando el rótulo 'Pide tu prueba gratuita' y 'By Neogest Lab'.",
+  "comentario": "El montaje del rehecho bajo la fórmula golpe_primero cumple duraciones, sincronía y audio (-14.2 LUFS, -1.1 dBFS), pero debe corregirse la tarjeta de cierre para cumplir con la directiva de marca vigente del 22/12/2026.",
+  "risas_detectadas": [
+    {
+      "frase": "Con tres dientes veo más que tú con treinta. Te han timado.",
+      "mecanismo": "comparación imposible"
+    },
+    {
+      "frase": "Dato: la luz no es gratis. Suma treinta euros al mes por esa caldera. Dos años: setecientos veinte. Eléctrica contenta.",
+      "mecanismo": "literalidad y cifra exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Abre en el segundo cero con el golpe del giro en mitad del conflicto económico ('¡Esa caldera incluía un seguro de dos años obligatorios!')."
+  },
+  "fecha": "2026-12-23T11:13:56Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-22T17:15:05+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
