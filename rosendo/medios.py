@@ -11,7 +11,7 @@ def gh(*a):
 
 
 def pendientes(agenda, ahora, hay):
-    return [e for e in sorted(agenda["episodios"], key=lambda e: e["fecha"]) if e["idioma"] == "es" and e["estado"] == "programado"
+    return [e for e in sorted(agenda["episodios"] + agenda.get("rehechos", []), key=lambda e: e["fecha"]) if e["idioma"] == "es" and e["estado"] == "programado"
             and P.fecha(e["fecha"]) > ahora and e["slug"] + ".mp4" not in hay]
 
 
@@ -22,7 +22,7 @@ def main():
     hay = set(gh("release", "view", R, "--json", "assets", "-q", ".assets[].name").stdout.split())
     for e in pendientes(agenda, ahora, hay):
         try:
-            v = P.producir(e["slug"])
+            v = P.producir(e["slug"]) if "de" not in e else P.montar(e["slug"])   # los rehechos usan la voz del original
             destino = f"/tmp/{e['slug']}.mp4"
             if os.path.abspath(v) != destino:
                 os.replace(v, destino)
@@ -32,7 +32,7 @@ def main():
         except Exception as ex:
             fallos += 1
             print(f"::error::{e['slug']}: {ex}")
-    for e in agenda["episodios"]:
+    for e in agenda["episodios"] + agenda.get("rehechos", []):
         if e["slug"] + ".mp4" in hay and P.fecha(e["fecha"]) < ahora - dt.timedelta(days=3):
             gh("release", "delete-asset", R, e["slug"] + ".mp4", "-y")
     return 1 if fallos else 0

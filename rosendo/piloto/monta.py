@@ -4,8 +4,15 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 W, H, FPS = 1080, 1920, 30
 R = os.path.dirname(os.path.abspath(__file__)) + "/.."; SLUG = sys.argv[1]; del sys.argv[1]
-G = json.load(open(f"{R}/guiones/{SLUG}.json", encoding="utf-8")); V = json.load(open(f"{R}/voces/episodios/{SLUG}.json", encoding="utf-8"))
-AUDIO = f"{R}/voces/episodios/{SLUG}.mp3"; DUR = V["segundos"] + 1.0; N = int(DUR*FPS)
+BASE = SLUG[:-3] if SLUG.endswith("_r1") else SLUG; REHECHO = BASE != SLUG   # <slug>_r1 = segunda versión (rosendo/rehechos.py)
+G = json.load(open(f"{R}/guiones/{BASE}.json", encoding="utf-8")); V = json.load(open(f"{R}/voces/episodios/{BASE}.json", encoding="utf-8"))
+AUDIO = f"{R}/voces/episodios/{BASE}.mp3"
+if REHECHO:   # misma voz con un 6 % más de ritmo (sin cambiar el tono) y titular nuevo
+    G["gancho"] = json.load(open(f"{R}/rehechos.json", encoding="utf-8"))["versiones"].get(BASE, {}).get("gancho", G["gancho"])
+    RITMO = 1.06; subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", AUDIO, "-af", f"atempo={RITMO}", f"/tmp/{SLUG}_voz.wav"], check=True)
+    AUDIO = f"/tmp/{SLUG}_voz.wav"; V["segundos"] /= RITMO
+    for p_ in V["palabras"]: p_["a"] /= RITMO; p_["b"] /= RITMO
+DUR = V["segundos"] + 1.0; N = int(DUR*FPS)
 # ---------- tiempos de cada palabra del guion ----------
 norm = lambda w: "".join(c for c in unicodedata.normalize("NFD", w.lower()) if c.isalnum())
 sw = [(i, w) for i, f in enumerate(G["frases"]) for w in f.split()]
@@ -26,7 +33,7 @@ words = [{"f": f, "w": w, "a": t[k][0], "b": t[k][1]} for k, (f, w) in enumerate
 fr = [(min(x["a"] for x in words if x["f"] == i), max(x["b"] for x in words if x["f"] == i)) for i in range(len(G["frases"]))]
 # ---------- imágenes (se cargan solo los planos que se usan) ----------
 import random, hashlib, re
-VERSION = "v3"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
+VERSION = "v4"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
 def suave(im):   # quita el ruido del render (Cycles) conservando los contornos: el dibujo queda limpio y sin temblor entre poses
     return cv2.fastNlMeansDenoisingColored(im, None, 3, 3, 5, 15)
 def carga(cam):
@@ -127,10 +134,13 @@ for c_ in cortes[1:]:
 cortes = lim + [DUR]
 RNG = random.Random(SLUG)
 SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_plano", "picado", "medio", "lateral", "ojos", "contrapicado", "medio", "lateral_der", "general", "primer_plano", "picado"] if c in DISPONIBLES] or ["medio"]
+# apertura y portada distintas en cada capítulo (24/12/2026): en la cuadrícula del perfil todos parecían el mismo vídeo
+import apertura
+CAM0, ACENTO = apertura.elige(SLUG, f"{R}/agenda.json", DISPONIBLES)
 off = RNG.randrange(len(SEQ)); PLANOS = []; MOV = []
 for k in range(len(cortes)-1):
     dur = cortes[k+1]-cortes[k]
-    if k == 0: cam = "primer_plano" if "primer_plano" in DISPONIBLES else SEQ[0]
+    if k == 0: cam = CAM0 or SEQ[0]
     else:
         for _ in range(len(SEQ)):
             cam = SEQ[off % len(SEQ)]; off += 1
@@ -184,16 +194,18 @@ def subt(gi, activa, sy=1400):
         while ImageDraw.Draw(Image.new("L", (1,1))).textlength(" ".join(w for w, _ in lin[0]), font=font(size)) > 960: size -= 3
         cache[(gi, activa, sy)] = capa(lin, sy, size)
     return cache[(gi, activa, sy)]
-def linea(t):  # *palabras* entre asteriscos van en oro
+def linea(t, oro_=ORO):  # *palabras* entre asteriscos van en oro (o en el color del capítulo)
     out, oro = [], False
     for p in t.split():
-        if p.startswith("*"): oro = True
-        out.append((p.strip("*"), ORO if oro else CREMA))
-        if p.endswith("*"): oro = False
+        limpio = p.replace("*", "")
+        if "*" in p.lstrip("¿¡«(\"")[:1]: oro = True
+        out.append((limpio, oro_ if oro else CREMA))
+        if "*" in p[1:]: oro = False   # el asterisco de cierre puede ir seguido de signos: «*sofá*?»
     return out
-GANCHO = capa([linea(t) for t in G["gancho"]], 105, 88)
+GANCHO = capa([linea(t, ACENTO) for t in G["gancho"]], 105, 88)
 FUENTES = {int(i): capa([[(t, CREMA)]], 170, 40, caja=True) for i, t in G.get("rotulos", {}).items()}
 F = G.get("fin", ["Filosofía", "en los huesos"])
+SIGUE = capa([[(G.get("sigue") or ("Follow me: a new sage every day" if BASE.endswith("_en") else "Sígueme: cada día, un sabio nuevo"), ORO)]], 262, 50, caja=True)   # pide seguir (orden del dueño, 24/12/2026: ganar seguidores)
 FIN = capa([[(F[0], CREMA)], [(F[1], ORO)]], 140, 104)
 SUBY = 1550
 fase = lambda p: p*p*(3-2*p)
@@ -245,6 +257,7 @@ def plano(k, s, n, extra=0.0, ox=0.0, desenfoque=False):
         acum = f if acum is None else cv2.addWeighted(acum, j/(j+1), f, 1/(j+1), 0)
     return acum
 def cuadro(n):
+    if n == 0: return portada()
     s = n/FPS
     k = max(i for i in range(len(PLANOS)) if i == 0 or s >= cortes[i]-TR[i][1]/2)
     if k > 0 and s < cortes[k]+TR[k][1]/2:   # el plano que sale y el que entra se funden con un movimiento propio de cada tipo
@@ -267,6 +280,7 @@ def cuadro(n):
     for i, c in FUENTES.items():
         if fr[i][0] <= s <= fr[i][1]+0.3: pega(out, c)
     if s > V["segundos"]-0.1: pega(out, FIN)
+    elif s > V["segundos"]-3.6: pega(out, SIGUE)
     for gi, g in enumerate(GR):
         ini = words[g[0]]["a"]-0.05; fin = words[g[-1]]["b"]+0.18
         if gi+1 < len(GR): fin = min(fin, words[GR[gi+1][0]]["a"]-0.05)
@@ -274,16 +288,19 @@ def cuadro(n):
             act = [k2 for k2 in g if words[k2]["a"] <= s+0.03]
             pega(out, subt(gi, act[-1] if act else g[0], SUBY)); break
     return out
+def portada():
+    """Fotograma 0 limpio (sin destello, con el titular asentado): es el que muchas redes ponen de portada."""
+    out = plano(0, 0.95, int(0.95*FPS)); pega(out, GANCHO); return out
 if len(sys.argv) > 1:
     hoja = [cv2.resize(cuadro(int(float(x)*FPS)), (360, 640)) for x in sys.argv[2:]]
     cv2.imwrite("hoja.jpg", np.hstack(hoja)); sys.exit()
-import musica, sfx; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav")
+import musica, sfx; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav", estilo=1 + int(SLUG[:2]) % 3 if REHECHO else 0)
 # efectos de sonido: impacto en el segundo 0 y uno en cada corte, colocado para que su punto fuerte caiga sobre el corte
 AVANCE = {"fundido": 0.10, "barrido": 0.22, "golpe": 0.07, "destello": 0.05}
 EV = [(0.0, "gancho", 1.0)] + [(cortes[k]-AVANCE[TR[k][0]], TR[k][0], 1.0) for k in range(1, len(PLANOS))]
 sfx.guarda(sfx.pista(EV, DUR), f"/tmp/{SLUG}_sfx.wav")
 print("montaje", VERSION, "· efectos:", [(round(t_, 2), n_) for t_, n_, _ in EV], flush=True)
-MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[3:a]aresample=48000[fx];[v][m][fx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=48000[a]"
+MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[3:a]aresample=48000[fx];[v][m][fx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=192000,alimiter=limit=0.72:level=false:attack=2:release=50,aresample=48000[a]"   # el limitador evita que el golpe del segundo 0 distorsione
 ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO, "-i", f"/tmp/{SLUG}_musica.wav", "-i", f"/tmp/{SLUG}_sfx.wav",
     "-filter_complex", MEZCLA, "-map", "0:v", "-map", "[a]", "-t", f"{N/FPS:.3f}", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
 for n in range(N): ff.stdin.write(cuadro(n).tobytes())

@@ -26,7 +26,7 @@ ZONA = ZoneInfo("Europe/Madrid")
 # 3 al día por canal en horas punta (orden del dueño, 22/12/2026; se bajará al tener seguidores).
 # es: 13:30, 19:00 y 21:30 en España. en: 12:00, 17:00 y 20:00 de la costa este de EE. UU. (hora de Madrid).
 HORAS = {"es": ((13, 30), (19, 0), (21, 30)), "en": ((2, 0), (18, 0), (23, 0))}
-MONTAJE = "v3"           # versión del montaje (planos en movimiento, transiciones con efecto, gancho del segundo 0); se guarda para comparar métricas
+MONTAJE = "v4"           # versión del montaje (planos en movimiento, transiciones con efecto, gancho del segundo 0); se guarda para comparar métricas
 ANTELACION = 3            # días: lo que se deja programado por adelantado
 
 
@@ -143,6 +143,10 @@ def producir(slug):
     """Devuelve la ruta del vídeo montado; genera la voz solo si no existe."""
     if not os.path.exists(os.path.join(RAIZ, "voces", "episodios", f"{slug}.json")):
         subprocess.run([sys.executable, os.path.join(RAIZ, "voces", "episodio.py"), slug], cwd=REPO, check=True)
+    return montar(slug)
+
+
+def montar(slug):
     subprocess.run([sys.executable, os.path.join(RAIZ, "piloto", "monta.py"), slug], cwd="/tmp", check=True)
     return f"/tmp/{slug}.mp4"
 
@@ -296,6 +300,13 @@ def main(simular):
             canales.setdefault(i, None)
             print(f"::error::{i} {e['slug']}: {ex}")
     fallos += revisar(agenda, ahora)
+    try:   # segundas versiones de lo que no despega, para Instagram, TikTok y Facebook
+        import rehechos
+        for r in rehechos.planifica(agenda, ahora):
+            print(f"rehecho: {r['slug']} → {r['fecha']} ({', '.join(r['redes'])})")
+    except Exception as ex:
+        fallos += 1
+        print(f"::error::rehechos: {ex}")
     guardar(agenda)
     return 1 if fallos else 0
 

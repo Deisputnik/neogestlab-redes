@@ -3,6 +3,7 @@
 
 Misma hora que YouTube (rosendo/agenda.json) e historia 15 min después (norma del dueño: toda publicación nueva va a stories;
 TikTok no admite historias desde Buffer). Los vídeos salen de la release «rosendo» (rosendo/medios.py).
+También las segundas versiones («rehechos» de la agenda, ver rosendo/rehechos.py), a las 09:30, 11:30 y 16:30.
 No guarda estado: mira lo que ya hay en Buffer a esa hora, así que repetir la pasada nunca duplica.
 Si una publicación falla, la repite 1 h después y, si vuelve a fallar, 2 h después.
 
@@ -88,13 +89,13 @@ def plan(agenda, canales, cola, ahora, hay):
     """[(episodio, canal, tipo, hora)] que faltan, lo más próximo primero y sin pasar del tope de cada canal."""
     libres = {c: MAX_EN_COLA - sum(s in ("scheduled", "sending") for s in cola[c].values()) for c in canales}
     faltan = []
-    for e in agenda["episodios"]:
+    for e in agenda["episodios"] + agenda.get("rehechos", []):
         base = dt.datetime.fromisoformat(e["fecha"]).replace(tzinfo=ZONA)
         if e["idioma"] != "es" or e["estado"] != "programado" or e["slug"] not in hay \
                 or not ahora - dt.timedelta(hours=3) < base < ahora + dt.timedelta(days=DIAS):
             continue
         for c, red in canales.items():
-            if red in DESDE and base < DESDE[red]:
+            if (red in DESDE and base < DESDE[red]) or red not in e.get("redes", REDES):
                 continue
             for tipo, mas in (("reel", 0), ("story", HISTORIA)):
                 if tipo == "story" and red == "tiktok":
