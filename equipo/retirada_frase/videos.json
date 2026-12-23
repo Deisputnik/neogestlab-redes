@@ -3,22 +3,26 @@
   {
    "pieza": "586_jambo_inquilino_del_pasillo",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec586_rn_inquilino_del_pasillo"
   },
   {
    "pieza": "623_jambo_alquiler_sofa_por_horas",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec623_rn_alquiler_sofa_por_horas"
   },
   {
    "pieza": "620_jambo_paquete_vecino_custodia",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec620_rn_paquete_vecino_custodia"
   },
   {
    "pieza": "598_jambo_mensaje_urgente_paquete_timo",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec598_rn_mensaje_urgente_paquete_timo"
   },
   {
    "pieza": "592_jambo_devolucion_sarten_catorce_dias",
@@ -338,7 +342,7 @@
   {
    "pieza": "813_gestion_integral_7d_traer_datos",
    "metodo": "spec",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "813_gestion_integral_7d_traer_datos_v2"
   },
   {
