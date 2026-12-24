@@ -1,0 +1,43 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "GH PLUS · Gestión Hogar",
+  "app_slug": "gh-plus",
+  "publico": "Cualquier hogar o familia",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "_fuentes": [
+    "equipo/hechos_verificados.json → gh-plus (16 hechos verificados, ficha 10-11/11): dinero disponible del mes, avisos de pagos vencidos (rojo) y próximos (naranja) con «Marcar pagado», leer con la cámara (siempre se revisa antes de guardar). prohibido_afirmar respetado: sin Google Play, sin asesoría financiera, sin confeti/medallas. Sin capturas de la app: solo clips genéricos de la Biblioteca ya usados en promos publicadas; no se muestra ninguna pantalla con datos reales."
+  ],
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "texto": "Cuando el recibo vence y ni te enteras.\nMándaselo a quien se entera de los recibos cuando ya han vencido.\n¿Cuántos pagos tienes al mes? Dilo con un número.\nGH PLUS · Gestión Hogar enseña tu dinero disponible del mes (saldo menos pendientes), avisa de los pagos vencidos en rojo y de los próximos en naranja con botón «Marcar pagado», y lee recibos con la cámara (tú revisas antes de guardar).\nTodo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gh-plus&src=instagram\nVoz generada por IA.\n#ghplus #gestionhogar #finanzasdelhogar #NeogestLab",
+  "cuando": "2026-12-24T13:40:00+01:00",
+  "gancho": "Cuando el recibo vence y ni te enteras.",
+  "titulo_fijo": "Cuando el recibo vence y ni te enteras.",
+  "formato": "Promo de app ANTES/DESPUÉS: gancho «Cuando…» → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Cuántos pagos tienes al mes? Dilo con un número.",
+  "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
+  "youtube": {
+    "titulo": "Cuando el recibo vence y no te enteras #Shorts",
+    "descripcion": "GH PLUS · Gestión Hogar enseña tu dinero disponible del mes (saldo menos pendientes), avisa de los pagos vencidos en rojo y de los próximos en naranja con botón «Marcar pagado», y lee recibos con la cámara (tú revisas antes de guardar). Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gh-plus&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#ghplus",
+      "#gestionhogar",
+      "#finanzas"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando el recibo vence y ni te enteras.\nCompártelo con quien se entera de los recibos tarde 😂\n¿Cuántos pagos tienes al mes? Dilo con un número.\nVoz generada por IA.\n#ghplus #gestionhogar #finanzasdelhogar",
+    "comentario": "Todo un mundo de apps, hecho para ti. → https://neogestlab.com/?app=gh-plus&src=facebook"
+  }
+}
