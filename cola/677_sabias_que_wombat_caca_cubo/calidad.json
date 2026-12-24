@@ -3,7 +3,7 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio del formato '¿Sabías que?'. Cumple perfectamente con los requisitos: apertura en frío con título visible desde t=0, dato verificado con fuentes fiables en post.json (Universidad de Tasmania, Georgia Tech, Soft Matter 2021), risas bien construidas sobre el comportamiento absurdo de Felipe (Tetris y tabiques), enseñanza bien integrada y remate final con la pregunta del Jambo. El audio cumple LUFS (-14.34) y pico (-1.25 dBFS). La marca y el cierre respetan el estándar 2026 sin URLs en la tarjeta final.",
+  "comentario": "Excelente episodio del formato '¿Sabías que?'. Cumple perfectamente con los estándares de la serie: apertura en frío desde el fotograma 0 con título claro, dato científico verificado (Premio Ig Nobel 2019 / Soft Matter), buena dinamización con los personajes (Felipe con el Tetris y el tabique) y remate característico con la pregunta del Jambo. Parámetros técnicos impecables (-14.34 LUFS, -1.25 dBFS de pico, sin silencios) y marca/cierre ajustados a la normativa 2026.",
   "risas_detectadas": [
     {
       "frase": "A mí me hace reír pensar en Felipe jugando al Tetris con eso.",
@@ -12,17 +12,13 @@
     {
       "frase": "Con cuatro de esos te haces un tabique fino en el pasillo.",
       "mecanismo": "Lógica absurda defendida en serio"
-    },
-    {
-      "frase": "¿Si me trago un dado podré cagar como los wombats?",
-      "mecanismo": "Literalidad"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca inmediatamente en t=0 con el título fijo 'LOS WOMBATS HACEN CACA EN FORMA DE CUBO' y la frase de gancho sobre el dato curioso."
+    "por_que": "Abre inmediatamente en el fotograma 0 con el título visual 'LOS WOMBATS HACEN CACA EN FORMA DE CUBO' y la locución directa '¿Sabías que los wombats cagan en cubo?'."
   },
-  "fecha": "2026-12-24T06:12:04Z",
+  "fecha": "2026-12-24T06:13:11Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-24T02:06:53+00:00",
   "respaldo": {
