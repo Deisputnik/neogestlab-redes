@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-24 22:10 UTC",
+ "hora_utc": "2026-12-24 22:23 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [
   {
-   "hora": "2026-12-24T22:10:47Z",
-   "regla": "R2",
-   "accion": "lanzar calidad_api.yml",
+   "hora": "2026-12-24T22:23:07Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "819_te_afecta_mascotas"
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
@@ -18,15 +18,6 @@
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-24T11:10:50Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-24T11:10:50Z",
    "regla": "R10",
@@ -107,27 +98,24 @@
     "819_te_afecta_mascotas"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-24T22:23:07Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "819_te_afecta_mascotas",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 38.5,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_nota": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -467,7 +455,7 @@
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-24T19:02:47Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
-  "R8:guionista_gemini.yml": "2026-12-24T20:11:17Z",
+  "R8:guionista_gemini.yml": "2026-12-24T22:23:07Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-24T11:10:50Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
