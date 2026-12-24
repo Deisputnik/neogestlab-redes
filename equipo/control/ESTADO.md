@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-24 12:36 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-24 12:39 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 807_gps_andaluz_novedades_v2_v2 | rechazada | Creador | 27.9 | ninguna |
+| 807_gps_andaluz_novedades_v2_v2 | rechazada | Creador | 27.8 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)
