@@ -17,6 +17,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import recortes as R  # noqa: E402
+import marca as M  # noqa: E402  norma «oscuro pero propio»
 import formato_serie as FS  # noqa: E402  10/12/2026: final nuevo (pregunta_final)
 
 RAIZ = R.RAIZ
@@ -120,15 +121,13 @@ def _logo_de_la_promo(fotograma):
 def tarjeta_png(ruta, fotograma_promo=None):
     """Tarjeta de cierre MÍNIMA (1,6 s por defecto: el recorte acaba en el remate): logo oficial 2026, «Todo un mundo de apps, hecho para ti.» y la llamada a ver el episodio completo en el perfil (sin URL en pantalla).
     El logo se toma de la promo final del episodio (nítido y exacto); si no se puede, del kit del repo."""
-    from PIL import Image, ImageChops, ImageDraw, ImageFilter
+    from PIL import Image, ImageChops, ImageDraw
     img = Image.new("RGB", (W, H), FONDO)
-    brillo = Image.new("RGB", (W, H), (0, 0, 0))
-    ImageDraw.Draw(brillo).ellipse((W // 2 - 560, 470, W // 2 + 560, 1150), fill=(10, 70, 96))
-    img = ImageChops.add(img, brillo.filter(ImageFilter.GaussianBlur(120)))
+    M.pistas(ImageDraw.Draw(img), W, H)
     caja = _logo_de_la_promo(fotograma_promo) if fotograma_promo else None
     if caja is not None:
         mascara = Image.new("L", caja.size, 0)
-        ImageDraw.Draw(mascara).rounded_rectangle((0, 0, caja.width - 1, caja.height - 1), radius=48, fill=255)
+        ImageDraw.Draw(mascara).rounded_rectangle((0, 0, caja.width - 1, caja.height - 1), radius=M.RADIO, fill=255)
         img.paste(caja, (CAJA_LOGO[0], 560), mascara)
     else:
         logo = Image.open(LOGO).convert("RGB")
@@ -138,28 +137,19 @@ def tarjeta_png(ruta, fotograma_promo=None):
         capa.paste(logo, ((W - ancho) // 2, 470))
         img = ImageChops.screen(img, capa)
     d = ImageDraw.Draw(img)
-    for x in range(W):                           # barra superior turquesa → verde, como en los vídeos del canal
-        t = x / (W - 1)
-        d.line([(x, 0), (x, 7)], fill=tuple(int(a + (b - a) * t) for a, b in zip(TURQUESA, VERDE)))
+    d.rectangle((0, 0, W, 7), fill=TURQUESA)     # barra superior, como en los vídeos del canal
     f1 = _fuente(52, "SemiBold")   # 22/12/2026: cierre vigente, sin «By Neogest Lab»
     for i, t1 in enumerate(("Todo un mundo de apps,", "hecho para ti.")):
         d.text(((W - d.textlength(t1, font=f1)) / 2, 1060 + i * 68), t1, font=f1, fill=(255, 255, 255))
     bx0, by0, bx1, by1 = 110, 1220, W - 110, 1480
-    boton = Image.new("RGB", (bx1 - bx0, by1 - by0))
-    bd = ImageDraw.Draw(boton)
-    for x in range(boton.width):
-        t = x / (boton.width - 1)
-        bd.line([(x, 0), (x, boton.height)], fill=tuple(int(a + (b - a) * t) for a, b in zip(TURQUESA, VERDE)))
-    mascara = Image.new("L", boton.size, 0)
-    ImageDraw.Draw(mascara).rounded_rectangle((0, 0, boton.width - 1, boton.height - 1), radius=46, fill=255)
-    img.paste(boton, (bx0, by0), mascara)
+    d.rounded_rectangle((bx0, by0, bx1, by1), radius=M.RADIO, fill=TURQUESA)
     d = ImageDraw.Draw(img)
     f2 = _fuente(66, "ExtraBold")
     for i, linea in enumerate(("Episodio completo", "en el perfil")):
         d.text(((W - d.textlength(linea, font=f2)) / 2, by0 + 38 + i * 100), linea, font=f2, fill=FONDO)
     f3 = _fuente(46, "SemiBold")
     t3 = "@neogestlab"
-    d.text(((W - d.textlength(t3, font=f3)) / 2, 1560), t3, font=f3, fill=(190, 215, 225))
+    d.text(((W - d.textlength(t3, font=f3)) / 2, 1560), t3, font=f3, fill=M.GRIS)
     img.save(ruta)
     return ruta
 
@@ -191,7 +181,7 @@ def hook_png(texto, ruta):
     alto_l = int(tam * 1.22)
     alto = alto_l * len(lineas) + 70
     y0 = 215
-    d.rounded_rectangle((70, y0, W - 70, y0 + alto), radius=34, fill=(8, 12, 22, 215))
+    M.placa(d, (70, y0, W - 70, y0 + alto), filo=True)
     for i, l in enumerate(lineas):
         d.text(((W - d.textlength(l, font=f)) / 2, y0 + 35 + i * alto_l), l, font=f, fill=(255, 255, 255, 255))
     img.save(ruta)

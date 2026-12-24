@@ -2,6 +2,7 @@
 // Cada personaje se dibuja con los pies en (x, y) y una altura h. Boca sincronizada con la voz (open 0..1).
 
 import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2.js";
+import { PALETTE, RADIO, PISTA } from "./brand.js";
 import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, geometriaPiernas, extremidad } from "./animacion.js";
 
 const INK = "#161824";
@@ -876,14 +877,16 @@ export const NOMBRES_COMPLETOS = {
 export function drawNombreTag(ctx, x, y, who, alpha, S) {
   if (alpha <= 0) return;
   const nombre = NOMBRES_COMPLETOS[who] || who;
-  const ficha = CHARACTERS[who] || {};
-  const color = ficha.shirt || ficha.body || "#13305A";
   ctx.save();
   ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
   ctx.font = `800 ${28 * S}px Montserrat, sans-serif`;
   const w = ctx.measureText(nombre).width + 32 * S;
-  rr(ctx, x - w / 2, y - 20 * S, w, 40 * S, 10 * S);
-  fillStroke(ctx, color, 2 * S);
+  rr(ctx, x - w / 2, y - 20 * S, w, 40 * S, (RADIO / 2) * S);
+  ctx.fillStyle = PALETTE.azul;
+  ctx.fill();
+  ctx.strokeStyle = PALETTE.azulClaro;
+  ctx.lineWidth = PISTA * S;
+  ctx.stroke();
   ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
   ctx.fillText(nombre, x, y + 1 * S);
   ctx.restore();

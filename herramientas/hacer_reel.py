@@ -6,6 +6,7 @@ Solo Pillow + numpy + ffmpeg (subprocess). Fuentes: DejaVu del sistema; si hay
 fuentes opcionales en ./fonts (Oswald*.ttf, SpecialElite*.ttf) se usan."""
 import sys, os, re, json, math, random, shutil, subprocess, tempfile, wave, time, glob, hashlib
 import numpy as np
+import marca as M   # norma «oscuro pero propio»: paleta, Montserrat y placas
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
@@ -33,6 +34,9 @@ _fc = {}
 def font(path, size):
     k = (path, size)
     if k not in _fc:
+        if path == M.MONT:
+            _fc[k] = M.fuente(size)
+            return _fc[k]
         f = ImageFont.truetype(path, size)
         if "wght" in path.lower() or "oswald" in path.lower():
             try: f.set_variation_by_axes([700])
@@ -340,7 +344,7 @@ def modo_suave():
 def modo_alegre():
     """Musica mayor y viva (dibujo y app)."""
     return MODO["dibujo"] or MODO["app"] or MODO["sketch"]
-AMARILLO = (255, 212, 0)
+AMARILLO = M.TURQUESA   # palabra activa (nombre antiguo)
 # 15/11/2026 (Mejora, control de audio): hueco ENTRE frases = RESPIRO_VOZ (+ la cola de ruido que deja recortar_silencios, hasta 2 x 0,12 s,
 # que silencedetect a -45 dB cuenta como silencio). Con 0,35 s el hueco medido salia en 0,59-0,62 s (limite 0,6 s) y el control rechazaba
 # piezas buenas al azar; con 0,15 s sale en ~0,3-0,4 s (objetivo 0,3). RESPIRO_GIRO = pausa extra antes de una escena «giro».
@@ -348,7 +352,7 @@ RESPIRO_VOZ = 0.15   # >= 0,15: así la frase cabe sin atempo (hueco de mezcla =
 RESPIRO_GIRO = 0.05
 WPS_HUMANO = 2.6          # palabras por segundo de la voz (misma cifra que usa main() para la duracion minima)
 CACHE_IMG = os.path.expanduser("~/.cache/expedientes/imagenes")
-FUENTE_SUB = DJV + "DejaVuSans-Bold.ttf"
+FUENTE_SUB = M.MONT
 
 ULTIMAS_FOTOS = {"fotos": None}   # fotos de la ultima escena con foto real (respaldo si una descarga falla)
 
@@ -519,18 +523,11 @@ import atexit
 atexit.register(lambda: [shutil.rmtree(d, ignore_errors=True) for d in CLIP_DIRS])
 
 def fondo_neutro(style, rng):
-    """Fondo neutro (degradado oscuro con un foco suave) cuando una escena no lleva fotos."""
-    tint = {"gancho": (24, 18, 18), "archivo": (20, 20, 18), "evidencia": (16, 19, 22),
-            "giro": (26, 16, 18), "cierre": (18, 20, 18)}[style]
-    sw, sh = 135, 240
-    yy, xx = np.mgrid[0:sh, 0:sw].astype(np.float32)
-    cx = sw * (0.5 + rng.uniform(-0.15, 0.15)); cy = sh * (0.45 + rng.uniform(-0.08, 0.08))
-    r = np.sqrt(((xx - cx) / sw) ** 2 + ((yy - cy) / sh) ** 2)
-    glow = np.clip(1.0 - r * 1.6, 0.0, 1.0) ** 1.3
-    grad = 1.0 - 0.35 * (yy / sh)
-    a = np.array(tint, np.float32)[None, None, :] * (0.7 + 1.1 * glow[..., None]) * grad[..., None]
-    tw, th = int(W * 1.10) + 2, int(H * 1.10) + 2
-    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).resize((tw, th), Image.BICUBIC)
+    """Fondo de marca (azul noche liso con pistas) cuando una escena no lleva fotos."""
+    rng.uniform(0, 1); rng.uniform(0, 1)   # mismas tiradas que antes: el resto del guion no cambia de movimiento
+    im = Image.new("RGB", (int(W * 1.10) + 2, int(H * 1.10) + 2), M.FONDO)
+    M.pistas(ImageDraw.Draw(im), *im.size)
+    return im
 
 def trocear_subtitulos(texto, maxw=4):
     """Grupos de 2-4 palabras; corta en los signos de puntuacion para respetar las pausas de la voz."""
@@ -626,10 +623,8 @@ class Subtitulos:
                 f, size, lines = wrap_fit(texto, FUENTE_SUB, maxw=W - SAFE_L - SAFE_R - 40, maxlines=2, smax=58, smin=46)
         lh = int(size * 1.18); total = len(lines) * lh
         im = Image.new("RGBA", (W, total + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        stroke = max(5, size // 12)
-        c_fill = self.estilo.get("fill", (255, 255, 255)); c_stroke = self.estilo.get("stroke", (0, 0, 0))
-        c_act = self.estilo.get("activo", AMARILLO); c_enf = self.estilo.get("enfasis", ROJO_ENFASIS)
-        if self.estilo: stroke = max(3, size // int(self.estilo.get("grosor", 18)))
+        ancho = max(self.probe.textlength(l, font=f) for l in lines)   # placa plana común, sin contorno ni sombra
+        M.placa(d, [(W - ancho) / 2 - 28, 30 - size * 0.12, (W + ancho) / 2 + 28, 30 + total + size * 0.08])
         space = self.probe.textlength(" ", font=f)
         idx = 0
         base_global = 0 if self.entero else self.starts[gi]
@@ -639,16 +634,15 @@ class Subtitulos:
             x = (W - (sum(widths) + space * (len(ws) - 1))) / 2
             for j, w in enumerate(ws):
                 if not self.entero and idx > activo: break
-                sw = stroke
                 if (base_global + idx) in self.enfasis:
-                    col = c_enf                   # palabra con enfasis: en rojo (tambien cuando es la activa)
-                    if self.estilo.get("marca"):  # ...o, con "marca", tinta sobre un resaltado de rotulador cian
+                    col = M.VERDE                 # dato destacado
+                    if self.estilo.get("marca"):  # ...o, con "marca", sobre un resaltado turquesa
                         d.rounded_rectangle([x - 10, 30 + i * lh + size * 0.06, x + widths[j] + 10, 30 + i * lh + size * 1.1],
-                                            10, fill=CIAN + (235,))
-                        sw = 0
+                                            10, fill=CIAN + (255,))
+                        col = M.FONDO
                 else:
-                    col = c_act if (not self.entero and idx == activo) else c_fill
-                d.text((x, 30 + i * lh), w, font=f, fill=col + (255,), stroke_width=sw, stroke_fill=c_stroke + (255,))
+                    col = AMARILLO if (not self.entero and idx == activo) else M.BLANCO
+                d.text((x, 30 + i * lh), w, font=f, fill=col + (255,))
                 x += widths[j] + space; idx += 1
         cy_ef = self.estilo.get("cy", TEXT_CY)
         if self.estilo.get("bottom_max"): cy_ef = min(cy_ef, self.estilo["bottom_max"] - total / 2)   # el texto nunca baja de esa y
@@ -657,13 +651,13 @@ class Subtitulos:
 
 def rotulo_humano(texto):
     """Rotulo corto fijo arriba (p. ej. «1936 · Tasmania»), dentro de la zona segura."""
-    f = font(DJV + "DejaVuSansCondensed-Bold.ttf", 46)
+    f = font(M.MONT, 42)
     probe = ImageDraw.Draw(Image.new("L", (4, 4)))
     texto = texto.strip()[:48]
     tw = probe.textlength(texto, font=f)
     im = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x0 = int((W - tw) / 2) - 26
-    d.rounded_rectangle([x0, 14, x0 + tw + 52, 96], 16, fill=(0, 0, 0, 140))
+    M.placa(d, [x0, 14, x0 + tw + 52, 96], filo=True)
     d.text((W / 2, 55), texto, font=f, anchor="mm", fill=(255, 255, 255, 255))
     return im
 
@@ -767,14 +761,14 @@ def render_frame_humano(fi, sc, noise, rg):
 # (muneco de palo que se agobia). Por escena: "dibujo": {"personajes", "accion", "objeto", "pantalla", "invitados",
 # "pizarra", "flecha", "antes_despues"} + "texto" (rotulo arriba), "cifra", "lista", "sello" y subtitulos palabra a
 # palabra de la propia "voz" (palabra activa y enfasis *asi* en cian: un unico acento).
-PAPEL = (248, 244, 232)
-TINTA = (28, 26, 24)
-CIAN = (0, 184, 217)
+PAPEL = M.FONDO_CLARO
+TINTA = M.FONDO   # tinta de los dibujos: azul noche
+CIAN = M.TURQUESA
 CIAN_CLARO = (190, 236, 244)
 # 7/11 (Mejora, 2.ª sesion): letra redondeada Poppins (OFL, en ./fonts) para rotulos, pizarra, lista y paneles;
 # si falta la fuente, DejaVu como antes. Los subtitulos siguen con FUENTE_SUB (legibilidad).
-F_DIB = find_font(["Poppins-Bold.ttf", DJV + "DejaVuSans-Bold.ttf"])
-F_DIB_C = find_font(["Poppins-Bold.ttf", DJV + "DejaVuSansCondensed-Bold.ttf"])
+F_DIB = M.MONT
+F_DIB_C = M.MONT
 F_DIB_MONO = DJV + "DejaVuSansMono-Bold.ttf"
 SUB_CY_DIB = 1030          # centro de la banda de subtitulos (entre el objeto y los personajes)
 SUELO_DIB = 1500           # linea de suelo de los personajes
@@ -783,17 +777,9 @@ DIB_PREV = {"pers": set()} # personajes de la escena anterior (para la animacion
 _papel = {}
 
 def papel_img(seed):
-    """Fondo de papel claro con textura suave (fija por semilla)."""
+    """Lienzo claro y liso de los modos dibujados (sin textura ni viñeta)."""
     if seed not in _papel:
-        rg = np.random.default_rng(seed + 777)
-        low = Image.fromarray(np.clip(128 + rg.normal(0, 40, (H // 16, W // 16)), 0, 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
-        low = (np.asarray(low, dtype=np.float32) - 128) / 128 * 5.0
-        fino = rg.normal(0, 2.2, (H, W)).astype(np.float32)
-        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-        vig = 1 - 0.06 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
-        base = np.array(PAPEL, np.float32)[None, None, :] * vig[:, :, None]
-        a = base + (low + fino)[:, :, None] * np.array([1.0, 0.9, 0.7], np.float32)
-        _papel[seed] = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+        _papel[seed] = Image.new("RGB", (W, H), PAPEL)
     return _papel[seed]
 
 def _wob(rng, amp): return rng.uniform(-amp, amp)
@@ -1295,8 +1281,8 @@ def sello_dibujo_img(txt):
         bw, bh = tw + 100, int(size * 1.25) + 50
         im = Image.new("RGBA", (bw + 24, bh + 24), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         rng = random.Random(len(txt))
-        rect_mano(d, 12, 12, bw + 12, bh + 12, rng, 12, relleno=PAPEL + (235,), col=col + (255,), radio=18, amp=2.5)
-        d.text(((bw + 24) // 2, (bh + 24) // 2), txt, font=f, fill=col + (255,), anchor="mm")
+        M.placa(d, [12, 12, bw + 12, bh + 12], filo=True, color=col)
+        d.text(((bw + 24) // 2, (bh + 24) // 2), txt, font=f, fill=M.BLANCO + (255,), anchor="mm")
         _sello_dib[txt] = im.rotate(-7, expand=True, resample=Image.BICUBIC)
     return _sello_dib[txt]
 
@@ -1307,12 +1293,10 @@ def rotulo_dibujo(texto, grande=False):
     lh = int(size * 1.15)
     im = Image.new("RGBA", (W, lh * len(lines) + 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     rng = random.Random(len(texto))
-    probe = d
+    ancho = max(d.textlength(l, font=f) for l in lines)   # una sola placa para todas las líneas
+    M.placa(d, [(W - ancho) / 2 - 22, 20 - size * 0.02, (W + ancho) / 2 + 22, 20 + (len(lines) - 1) * lh + size * 1.14], filo=True)
     for i, ln in enumerate(lines):
-        tw = probe.textlength(ln, font=f); x0 = (W - tw) / 2; y = 20 + i * lh
-        # marcador cian detras (ligeramente inclinado)
-        d.polygon([(x0 - 14, y + size * 0.45), (x0 + tw + 14, y + size * 0.40), (x0 + tw + 10, y + size * 1.02), (x0 - 18, y + size * 1.06)], fill=CIAN + (110,))
-        d.text((x0, y), ln, font=f, fill=TINTA + (255,))
+        d.text(((W - d.textlength(ln, font=f)) / 2, 20 + i * lh), ln, font=f, fill=M.BLANCO + (255,))
     return im
 
 def hablando(sub, t):
@@ -1573,15 +1557,6 @@ def audio_tramo(path, inicio, dur, vel, nsamp):
     return out
 
 _app_cache = {}
-def banda_oscura():
-    """Degradado oscuro translucido tras el texto grande del gancho (video vertical)."""
-    if "banda" not in _app_cache:
-        yy = np.arange(H, dtype=np.float32)
-        a = np.clip(1 - np.abs(yy - 740) / 420, 0, 1) ** 0.8 * 165
-        arr = np.zeros((H, W, 4), np.uint8); arr[..., 3] = a.astype(np.uint8)[:, None]
-        _app_cache["banda"] = Image.fromarray(arr, "RGBA")
-    return _app_cache["banda"]
-
 _ISOTIPOS = {}
 
 def isotipo_marca(vertical, lado=44):
@@ -1602,15 +1577,13 @@ def isotipo_marca(vertical, lado=44):
 
 def pie_neogest(d, vertical, img=None):
     """Pie «By Neogest Lab» con el isotipo N de la marca 2026, dentro de la zona segura, abajo a la derecha."""
-    f = font(DJV + "DejaVuSans-Bold.ttf", 30)
+    f = font(M.MONT, 28)
     txt = "By Neogest Lab"
     tw = d.textlength(txt, font=f); y = 1548; x1 = W - SAFE_R
     x0 = x1 - tw
-    if vertical:
-        d.text((x0, y), txt, font=f, fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 220))
-    else:
-        d.text((x0, y), txt, font=f, fill=TINTA + (255,))
-    ico = isotipo_marca(vertical)
+    M.placa(d, [x0 - 70, y - 14, x1 + 16, y + 48])
+    d.text((x0, y), txt, font=f, fill=M.BLANCO + (255,))
+    ico = isotipo_marca(True)
     if ico is not None and img is not None:
         img.paste(ico, (int(x0 - ico.width - 12), y + 18 - ico.height // 2), ico)
 
@@ -1619,9 +1592,8 @@ def enmarcar_apaisado(fr, seed, rng):
     img = papel_img(seed).copy(); d = ImageDraw.Draw(img, "RGBA")
     fw, fh = fr.size
     x0 = (W - fw) // 2; y0 = APP_VID_CY - fh // 2
-    d.rounded_rectangle([x0 + 10, y0 + 14, x0 + fw + 10, y0 + fh + 14], 12, fill=TINTA + (70,))
+    d.rounded_rectangle([x0 - 10, y0 - 10, x0 + fw + 10, y0 + fh + 10], M.RADIO, fill=M.MARINO)
     img.paste(fr, (x0, y0))
-    rect_mano(d, x0 - 6, y0 - 6, x0 + fw + 6, y0 + fh + 6, rng, 10, radio=14, amp=2.0)
     return img
 
 # ---- empuje de camara en tramos quietos (plantilla; 12/11/2026 tarde, peticion de Calidad por 406: B5)
@@ -1777,8 +1749,6 @@ def render_frame_app(fi, sc, noise, rg, seed):
     d = ImageDraw.Draw(img, "RGBA")
     # ---- gancho: texto grande (entra con un pequeno "pop")
     if sc.grande is not None:
-        if sobre_video and not plant:
-            img.paste(banda_oscura(), (0, 0), banda_oscura())
         cp = sc.grande.capa(t)
         if cp:
             timg, ty = cp
