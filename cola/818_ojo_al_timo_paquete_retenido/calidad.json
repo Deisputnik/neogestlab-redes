@@ -1,0 +1,11 @@
+{
+  "aprobado": false,
+  "nota": 75,
+  "motivos": [
+    "MECÁNICO control_audio.json aprobado=false (el audio no coincide con el guion o incumple medidas): falta el giro (escena «remate»)"
+  ],
+  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
+  "fecha": "2026-12-24T13:40:37Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-24T13:39:21+00:00"
+}
