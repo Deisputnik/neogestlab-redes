@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-24 00:46 UTC · semáforo: VERDE · reserva: OK (4 aprobadas)
+Última pasada: 2026-12-24 00:48 UTC · semáforo: VERDE · reserva: OK (4 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,7 +7,7 @@
 | (ninguna) | | | | |
 
 ## Acciones de esta pasada
-- 2026-12-24T00:46:51Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-23T07:51:15Z · R8 · lanzar guionista_gemini.yml · lanzado
