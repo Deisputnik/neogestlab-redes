@@ -300,7 +300,8 @@ def validar_cabra(escenas):
 
 # ------------------------------------------------------------------------------------------------ 4. «¿SABÍAS QUE?»
 FORMATO_SABIAS_QUE = "sabias_que"
-SABIAS_MIN_VOZ, SABIAS_MAX_VOZ = 72, 108      # palabras del cuerpo (pilotos: 79 → 48 s; 102 → 63 s): 45-70 s con la pregunta final
+SABIAS_OBJETIVO = 90   # 24/12/2026: lo que se pide a los guiones nuevos (42-58 s; lo de más de 60 s se ve un 26 % menos); el tope de abajo se mantiene para no tirar guiones ya hechos
+SABIAS_MIN_VOZ, SABIAS_MAX_VOZ = 66, 108      # palabras del cuerpo (pilotos: 79 → 48 s; 102 → 63 s): 42-70 s con la pregunta final
 SABIAS_MAX_TOTAL = 125                         # cuerpo + pregunta final + respuesta de Neo (≈ 70 s)
 SABIAS_MAX_GANCHO = 8                          # «¿Sabías que…?» en menos de 3 s
 SABIAS_CASA_POS, SABIAS_CASA_DUR = 1, 0.7      # la casa justo tras la frase, 0,7 s (DIRECTIVA §4)
@@ -399,7 +400,7 @@ def validar_sabias_que(ep, hecho, usadas_titulos=()):
                 m.append(f"escena {i}: Neo dice cifras que no están en el hecho verificado «{hecho.get('id')}»: {', '.join(ajenas)} (cero invención)")
     voz = sum(palabras(e.get("t")) for e in escenas)
     if not (SABIAS_MIN_VOZ <= voz <= SABIAS_MAX_VOZ):
-        m.append(f"{voz} palabras de voz en el cuerpo (deben ser entre {SABIAS_MIN_VOZ} y {SABIAS_MAX_VOZ} para durar 45-70 s)")
+        m.append(f"{voz} palabras de voz en el cuerpo (deben ser entre {SABIAS_MIN_VOZ} y {SABIAS_MAX_VOZ} para durar 42-70 s)")
     if any(palabras(e.get("t")) > 20 for e in escenas):
         m.append("alguna réplica pasa de 20 palabras: reacciones cortas, el dato en una frase")
     tf = ep.get("titulo_fijo")

@@ -3,7 +3,7 @@
 Única versión vigente. **La v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche») añade el §18 (oficio de comedia, segundo cero, actualidad con humor inteligente) y el manual `equipo/manual_humor.md`, que manda en cómo se escribe cada chiste; cambia las coletillas (§5 y §13) y precisa la línea roja de política (§4).** La v7 (orden del dueño 30/11/2026) añade personalidades profundas y orígenes (§13), la pregunta existencial de Sindy (§14), capítulos y continuidad (§15), casos reales (§16) y la prueba de la explicación y las risas marcadas (§17). Manda `equipo/DIRECTIVA_VIGENTE.md`; esta biblia es la regla de El Jambo (personajes, formato, tono, reglas por red). El historial está en git.
 
 ## LO QUE MANDA
-- Una comedia de barrio de 45-70 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
+- Una comedia de barrio de 40-50 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
 - **Primero la risa (v8):** cada episodio se escribe con la fórmula de `equipo/manual_humor.md` (§18): acusación o misterio en el segundo cero, un solo juego cómico, golpes con mecanismo, giro que cambia el culpable y remate de Neo con dato en tres tiempos. Un guion que cumple todas las casillas y no tiene chistes se rechaza.
 - Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja» y es un refrán de bar con mala leche, nunca un consejo de folleto.
 - Apertura en frío: fotograma 0 = la escena del lío con `titulo_fijo` (≤ 10 palabras) y la frase más fuerte en los 2 primeros segundos; después el primer golpe y 1,6 s de la casa por fuera con el título del capítulo (desde el 04/12/2026; antes iba justo tras el gancho); cierre con remate de Neo y promo de 3 s, sin plano de casa.
@@ -15,7 +15,7 @@
 - Todo se produce en GitHub Actions; el vídeo se borra tras publicar (directiva §7).
 
 ## 1. Qué es la serie
-Una comedia de barrio de 45-70 s, de humor negro sobre lo cotidiano, al estilo de las comedias americanas de casa. Una inteligencia artificial, Neo, resuelve los líos de la casa y de la vida diaria. Quien la ve tiene que pensar «eso me pasa a mí» y «anda, para eso sirve la IA».
+Una comedia de barrio de 40-50 s, de humor negro sobre lo cotidiano, al estilo de las comedias americanas de casa. Una inteligencia artificial, Neo, resuelve los líos de la casa y de la vida diaria. Quien la ve tiene que pensar «eso me pasa a mí» y «anda, para eso sirve la IA».
 
 ## 2. De qué van los episodios
 - De cada tanda de guiones, **como mucho uno** va de trabajo, negocio o papeleo. El resto son líos de casa y de vida cotidiana, cada uno de un ámbito distinto (campo `ambito`):
@@ -150,7 +150,7 @@ Cada red premia cosas distintas. El episodio (guion, render y patrón del §6) e
    - Cada episodio entra en la lista de reproducción «El Jambo que sabe», en orden.
    - Cuando un episodio continúa otro, el anterior lleva como «vídeo relacionado» el siguiente. Así quien termina uno pasa al otro.
    - Las historias que dan para más se cortan en partes («Parte 1 / Parte 2»): es lo que mejor nos ha funcionado en YouTube.
-7. **Duración (aprobado por el dueño el 27/11/2026)**: el episodio sigue siendo de 45-70 s (§6) en todas las redes. Además, en YouTube se prueba una **versión corta de 20-35 s en 1 de cada 5 episodios**: con la misma apertura en frío del §6, 3 golpes, el remate de Neo y la promo de 3 s. Funciona así:
+7. **Duración (aprobado por el dueño el 27/11/2026)**: el episodio es de 40-50 s desde el 24/12/2026 (antes 45-70) en todas las redes. Además, en YouTube se prueba una **versión corta de 20-35 s en 1 de cada 5 episodios**: con la misma apertura en frío del §6, 3 golpes, el remate de Neo y la promo de 3 s. Funciona así:
    - `post.json` lleva `"youtube": {"corto": true}`. La versión corta es la misma que se hace para TikTok en todos los episodios (§11.4).
    - Ese segundo render es el que se sube a YouTube; Instagram, Facebook y TikTok publican el largo.
    - A los 7 días se comparan en `equipo/virales_semana.md` las vistas, los me gusta y los comentarios de los cortos con la media de los largos de la misma semana.
@@ -412,7 +412,7 @@ Orden literal: «pasamos todo a Eleven de momento durante un mes»; «vamos a ga
 
 ## 19. «¿Sabías que?» (orden del dueño 10/12/2026; piloto C aprobado, programado en `cola/903_piloto_c_sabias_que_chicles`)
 - Una publicación al día por canal (hueco de las 11:30): **historia curiosa y real que engancha**, para variar la serie. Cero invención: el dato se comprueba y la fuente va anotada en `post.json` (`_fuentes`).
-- **Estructura (45-70 s):** el vídeo abre directamente con la frase «¿Sabías que…?» (gancho ≤ 3 s, título fijo desde el fotograma 0); la casa entra justo después (0,7 s); Neo da el dato con «Dato: …» (año, lugar, cifra); Felipe (con «Lo vi en Tok Tok») y Sindy reaccionan; los chistes son ficción y se distinguen del dato; remate de Neo, enseñanza de bar y el final de siempre (Jambo pregunta absurda + Neo «Sin créditos de uso.»).
+- **Estructura (42-58 s):** el vídeo abre directamente con la frase «¿Sabías que…?» (gancho ≤ 3 s, título fijo desde el fotograma 0); la casa entra justo después (0,7 s); Neo da el dato con «Dato: …» (año, lugar, cifra); Felipe (con «Lo vi en Tok Tok») y Sindy reaccionan; los chistes son ficción y se distinguen del dato; remate de Neo, enseñanza de bar y el final de siempre (Jambo pregunta absurda + Neo «Sin créditos de uso.»).
 - Piloto: el primer producto escaneado con código de barras fue un paquete de 10 chicles Wrigley's Juicy Fruit, el 26/06/1974 en un supermercado Marsh de Troy (Ohio), por 67 céntimos (GS1, Smithsonian, Supermarket News).
 - **Generador (10/12/2026):** `python3 herramientas/guionista_gemini.py --formato sabias_que` (código en `herramientas/formato_serie.py`; lo lanza solo el workflow `guionista_gemini.yml` (paso «Pedir 1 «¿Sabías que?»», tras el del Jambo) en cada pasada del Reloj, pero el script solo genera **1 guion al día**: si hoy ya existe uno (en `pendientes/` o ya montado/descartado) o no queda ningún hecho verificado libre, termina limpio sin llamar a Gemini; sin hechos lo anota en `tablon.md` una vez al día). Cero invención garantizada por código:
   - **Banco de datos verificados** `equipo/sabias_que_hechos.json`: cada hecho trae `id`, `dato`, `estado: "verificado"`, `verificado_el` y **≥ 2 fuentes** con nombre. El Guionista escribe el guion SOLO sobre un hecho libre (sin `usado_en`) y lo marca como usado. **Sin hecho verificado libre no se genera pieza** y lo dice en `tablon.md`; el modelo nunca escribe las fuentes: el código las copia a `_fuentes` de `post.json`.

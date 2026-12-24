@@ -104,7 +104,7 @@ PATRONES_EMBUDO = [
 ]
 CIERRES = ("todo un mundo de apps, hecho para ti",
            "quiero conocerla", "app gratis", "pruébala gratis")   # las apps gratuitas (MEDICATOR, Patinete al Día…) cierran con «gratis»
-DURACION = {"jambo": (45.0, 70.0), "recorte": (15.0, 25.0), "promo": (25.0, 45.0)}
+DURACION = {"jambo": (38.0, 70.0), "recorte": (15.0, 25.0), "promo": (25.0, 45.0)}
 TOLERANCIA_S = 0.5
 
 

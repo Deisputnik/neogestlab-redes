@@ -172,7 +172,7 @@ Un chiste funciona así: la preparación te hace entender la situación de una m
 - PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
 - PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
 - Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
-- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. Voz total 65-90 palabras (24/12/2026: en las cuatro redes lo que dura menos de 45 s es lo que más se ve): si sobra una réplica, quítala.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 9 a 11 escenas. Voz total 65-90 palabras (24/12/2026: en las cuatro redes lo que dura menos de 45 s es lo que más se ve): si sobra una réplica, quítala.
 - DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
 - FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
 - EL NENE Y ROSA SE GUSTAN y el padre lo impide (orden del dueño 23/12/2026): es la trama de fondo de la serie y se nota en cada capítulo.
@@ -312,6 +312,8 @@ def guardar(ruta, solo_comprobar=False):
         motivos = SK.validar(ep)
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > 95: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a 90 como mucho (40-50 s); quita la réplica que menos gracia tenga"]
+        n_esc = len(ep.get("escenas") or [])
+        if n_esc > 11: motivos = [*motivos, f"{n_esc} escenas: 11 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
         if motivos:
             rechazados.append((ep.get("slug") or f"#{i}", motivos))
             continue

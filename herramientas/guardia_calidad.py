@@ -33,7 +33,7 @@ import version_guion as vg  # noqa: E402
 PUBLICADOS = os.path.join(RAIZ, "publicados")
 ESTANDAR = os.path.join(RAIZ, "equipo", "estandar_calidad.md")
 NOTA_MIN = 90
-DURACION_S = (40.0, 70.0)
+DURACION_S = (38.0, 70.0)   # 24/12/2026: objetivo 40-50 s; se admite hasta 70 por los ya hechos
 # 04/12/2026: tope de palabras de voz con el que se escribieron los guiones ANTIGUOS (anteriores a la biblia v7). El 30/11/2026 el Guionista bajó
 # MAX_PALABRAS_VOZ de 170 a 112 para los guiones v7; aplicar 112 a episodios antiguos ya publicados (550, 552, 557: 115-121 palabras, nota 92-93)
 # daba «regresión» en cualquier PR según qué tres episodios fueran los últimos publicados. Lo publicado no se puede cambiar: se mide con su regla.

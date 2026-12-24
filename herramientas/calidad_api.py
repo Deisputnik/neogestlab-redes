@@ -463,7 +463,7 @@ BLOQUE_REHECHO = (
 )
 
 # 30/11/2026 (recortes de El Jambo, herramientas/recortes.py): un recorte NO es un episodio. Este bloque va en el contexto de las piezas de
-# tipo «recorte» y manda sobre las reglas de episodio (duración 45-70 s, remate, promo final de 3 s...).
+# tipo «recorte» y manda sobre las reglas de episodio (duración 38-70 s, remate, promo final de 3 s...).
 # 04/12/2026 (PR 77, recortes exprés): el recorte ya no es UN tramo «Así empieza» sino la versión exprés (gancho → golpe del giro → remate de
 # Neo) hecha con varios tramos unidos; el salto entre escenas es lo esperado y «Episodio completo en el perfil» pasa a opcional.
 BLOQUE_RECORTE = (
@@ -472,7 +472,7 @@ BLOQUE_RECORTE = (
     "orden: gancho (la primera frase, con el título fijo del episodio en pantalla desde el fotograma 0) → el golpe del giro → remate de Neo (→ la "
     "enseñanza solo si cabe), unidos con un fundido de audio de 40 ms. El SALTO de imagen y de escena entre tramos es LO ESPERADO: no es un fallo de "
     "montaje, de ritmo ni de continuidad, y que falten los golpes intermedios no es motivo de rechazo. No lleva plano de la casa, pregunta existencial "
-    "ni promo, y ya no lleva el rótulo «Así empieza». Por tanto NO apliques: duración de 45-70 s, casa por fuera tras el gancho, pregunta existencial, "
+    "ni promo, y ya no lleva el rótulo «Así empieza». Por tanto NO apliques: duración de 38-70 s, casa por fuera tras el gancho, pregunta existencial, "
     "promo de 3 s al final ni los bloques V1-V8 de episodio (cierre = tarjeta corta). SÍ exige, y rechaza si falla: (1) 15-25 s en total y 1080x1920; "
     "(2) audio a −14 LUFS (±1) y pico real ≤ −1 dBFS, sin silencios largos; (3) el primer fotograma es la escena del gancho con el título fijo ya "
     "entero en pantalla (no hace falta ningún otro texto añadido); (4) ni el principio, ni el final, ni ninguna unión entre tramos cortan una palabra a "
@@ -521,7 +521,7 @@ def _bloque_version_v7(guion, eps, post):
                 "pregunta_final, avance_siguiente, gancho_favorito ni coletilla fija de Jambo, y eso es CORRECTO. Lo valida su propio código (sketch_v11). "
                 "Es correcto también: noticia real como chispa, tacos y lenguaje de calle (Neo fino), gritos en las discusiones, plano de la casa a mitad, "
                 "y el final golpe → moraleja de Neo con la cifra → «¿Sabías que…?» del Nene en susurro (esa última escena no es «algo después del remate»). "
-                "Evalúa con todo lo demás igual de estricto (audio, 45-70 s, marca, voces, que se entienda y haga gracia, texto del post, nota mínima 90). "
+                "Evalúa con todo lo demás igual de estricto (audio, 38-70 s, marca, voces, que se entienda y haga gracia, texto del post, nota mínima 90). "
                 "No cites V1-V7 en motivos.\n\n")
     if vg.es_v7(guion):
         faltas = vg.comprobaciones_pieza(guion, eps, post)
@@ -535,7 +535,7 @@ def _bloque_version_v7(guion, eps, post):
     return ("VERSIÓN DEL GUION: ANTIGUO (generado %s, anterior al corte v7 %s; sin campos de la biblia v7). Los bloqueos V1-V7 NO SE APLICAN a esta pieza: "
             "NO la rechaces ni bajes nota por falta de caso_id/_fuentes de caso real, pregunta existencial final, risa:true, capitulo/titulo_capitulo, "
             "gancho_favorito ni por la coletilla antigua de Jambo. Evalúa con el estándar anterior (v10 + FORMATO VIGENTE): todo lo demás sigue igual de "
-            "estricto (audio pico ≤ −1 dBFS y −14 LUFS, 45-70 s, apertura en frío, marca, humor, voces, texto del post, moraleja prohibida en voz, "
+            "estricto (audio pico ≤ −1 dBFS y −14 LUFS, 38-70 s, apertura en frío, marca, humor, voces, texto del post, moraleja prohibida en voz, "
             "nota mínima 90). No cites V1-V7 ni «biblia v7» en motivos ni en como_arreglarlo.\n\n") % (gen, vg.V7_CORTE)
 
 
@@ -739,8 +739,8 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
 # sobre cualquier duración o ejemplo antiguo que aparezca en estandar_calidad.md o lecciones_calidad.md.
 FORMATO_VIGENTE = (
     "FORMATO VIGENTE (manda sobre TODO lo que leas abajo si choca; DIRECTIVA §5, biblia v5.2): los episodios de El Jambo que sabe "
-    "(slug con 'jambo', guion con set 'salon') son sitcom de barrio de 45-70 s. Los límites de 20, 25, 30 o 35 s de las órdenes "
-    "del 13/11 y 15/11 y el Jambo de oficina de 15-25 s están DERROGADOS: nunca rechaces un episodio de 45-70 s por duración, "
+    "(slug con 'jambo', guion con set 'salon') son sitcom de barrio de 38-70 s. Los límites de 20, 25, 30 o 35 s de las órdenes "
+    "del 13/11 y 15/11 y el Jambo de oficina de 15-25 s están DERROGADOS: nunca rechaces un episodio de 38-70 s por duración, "
     "y las lecciones antiguas de 502-515 que citan 20 s no valen. Desde el 27/11 noche hay APERTURA EN FRÍO: el vídeo empieza en el lío (escena del gancho con un título grande ≤ 10 palabras "
     "desde el fotograma 0), luego el primer golpe y a continuación 1,6 s de la casa por fuera con el título del capítulo (desde el 04/12/2026; los episodios anteriores la llevan justo tras el gancho y también valen), y termina con el remate de Neo y la promo de 3 s, SIN plano de "
     "casa al cierre. Rechaza el episodio producido desde el 28/11 que abra con la casa o con un texto que no sea la situación; lo "
@@ -763,7 +763,7 @@ BLOQUE_VERSION_GUION = (
     "VERSIÓN DE GUION (manda sobre los bloques V1-V7 de abajo): cada episodio de El Jambo llega con una línea «VERSIÓN DEL GUION: v7» o «VERSIÓN DEL "
     "GUION: ANTIGUO». Los bloqueos V1-V7 (caso real, pregunta existencial, explicación del golpe, risas marcadas, capítulos, coletilla «Dame algo, por mis "
     "hijos», favorito) son BLOQUEANTES solo en piezas v7. En piezas ANTIGUAS no se exigen ni bajan nota (el guion se escribió y su voz se grabó antes "
-    "de la biblia v7: rechazarlo desperdicia la cuota de voz), pero TODO lo demás se aplica igual de estricto: audio pico ≤ −1 dBFS y −14 LUFS, 45-70 s, "
+    "de la biblia v7: rechazarlo desperdicia la cuota de voz), pero TODO lo demás se aplica igual de estricto: audio pico ≤ −1 dBFS y −14 LUFS, 38-70 s, "
     "apertura en frío, marca y cierre, humor, voces, texto del post, «moraleja» prohibida, nota mínima 90. En piezas v7 la comprobación mecánica del "
     "mensaje es definitiva."
 )
