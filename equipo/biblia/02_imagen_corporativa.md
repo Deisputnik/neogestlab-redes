@@ -28,7 +28,7 @@ Decidido por el dueño el 24-12-2026 tras ver sus apps: «son todas iguales visu
 3. **El circuito de la «N» como estructura**, no como adorno: pistas finas (1-2 px) turquesa con nodos redondos que salen del isotipo de la cabecera y recorren la página uniendo secciones. Cada título cuelga de un nodo. Los pasos numerados son nodos de una misma pista. Sobrio y preciso, como una placa de circuito impreso; sin animaciones llamativas.
 4. **Placas, no tarjetas:** superficies planas marino, esquinas de 6 px, un filo de pista y un nodo en una esquina. Sin sombra.
 5. **Botones rectangulares macizos** (6 px). Principal: turquesa con texto oscuro. Secundario: borde de pista. Foco turquesa bien visible.
-6. **Isotipo «N» de circuitos + «By Neogest Lab»** pequeño en cabecera y en el pie, siempre en el mismo sitio. Prohibido el logo antiguo «NL» neón.
+6. **Isotipo «N» de circuitos + «By Neogest Lab»** pequeño en cabecera y en el pie, siempre en el mismo sitio. Prohibido el logo antiguo «NL» neón. El isotipo «N» va siempre plano (sin cuadrado de fondo ni brillo), también en la intro de las apps. Cada app usa su propio icono como logo de plataforma.
 7. **Interior:** el mismo lenguaje en el armazón común (cabecera, menú como pista con nodos, placas, tablas, formularios, estados vacíos) a través de los tokens del tema y los componentes compartidos. Los documentos imprimibles (facturas, partes, hojas) siguen en blanco.
 
 #### Lo propio de cada app
@@ -100,7 +100,8 @@ Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, Copiloto Pro 
 Cada app mantiene su logo de producto (7D, Studio Beats PRO «S-B neón», GH PLUS) junto a la marca de empresa 2026.
 
 ### Iconos
-- Corporativo: isotipo con resplandor turquesa sobre azul noche (`icono-*.png` del kit).
+- Corporativo: desde el 24-12-2026 el isotipo «N» va siempre plano, sin cuadrado de fondo ni brillo, también en la intro (los `icono-*.png` anteriores del kit llevan resplandor turquesa sobre azul noche).
+- Cada app usa su propio icono como logo de plataforma; la carpeta `marca-planeta` de Neogest Studio ya no es la fuente de los iconos.
 - Desde el 24-12-2026 las apps llevan icono plano de la misma familia: fondo #071226, símbolo en trazo de circuito turquesa con nodos y un acento verde. Los iconos que pinta la web están en `public/apps/<slug>.webp` de la web.
 
 ### Kit público

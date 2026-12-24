@@ -14,6 +14,7 @@
 - **Planes y precios:** 19 €/usuario/mes; 15 €/usuario/mes anual (180 €/usuario/año); soporte prioritario y formación 49 €/empresa/mes; implantación opcional 690 €; máx. 50 usuarios; prueba 7 días sin tarjeta ni permanencia.
 - **Prohibido afirmar:** Verifactu/certificado (su FAQ dice que NO sustituye a un sistema certificado); planes múltiples.
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
+- **Android:** dentro de una app de Android (paquete `com.neogestlab.*`) no se muestran planes ni precios. Aún no hay app de Android publicada: no afirmar que existe.
 - **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
 
 #### Factura7D (antes Factura7D Verifactu)
@@ -25,6 +26,7 @@
 - **Planes y precios (sin IVA):** Gratis 2 facturas completas/mes; Autónomo 14,90 €/mes (12,90 anual) + alta 29 €; Pro 29,90 (24,90) + alta 49 €. Sin prueba de X días: el gancho es el plan Gratis.
 - **Prohibido afirmar:** que las facturas son «Verifactu» o llevan QR; «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
 - **CTA:** plan Gratis (sin dato de fórmula literal).
+- **Material retirado (24-12-2026):** en la web se han retirado el vídeo corto de la ficha y la voz del primer paso de la demo porque mencionaban QR y VERI*FACTU; no reutilizar ese material hasta regrabarlo. Siguen valiendo las reglas de arriba: no afirmar envío a la AEAT, leyenda VERI*FACTU ni QR.
 - **Notas:** Google Play: no hay constancia de publicación. Obligación futura (Verifactu): antes del 6-10-2028 (categoría 8b, «Lista legal», punto 13); no citar fechas de 2027.
 
 #### Gestoría7D
@@ -32,6 +34,7 @@
 - **Para quién:** particulares, autónomos, sociedades/pymes y gestorías.
 - **Estado:** operativa; se promociona desde 15-11-2026.
 - **Funciones comprobadas:** libros con lectura IA que el usuario confirma; modelos 303, 130, 111, 115, 390 (347, 180, 190 informativos); calendario fiscal; Renta, alquileres, trámites; sociedades (202, 200); nóminas (hasta 5 trabajadores); banco; multicliente (50 clientes) y portal; importa de Factura7D.
+- **Calendario laboral:** festivos nacionales de 2026 y de 2027 (2027: 10 fechas, Resolución de 8-10-2026 de la Dirección General de Trabajo, BOE-A-2026-21254). No lleva festivos autonómicos ni locales: no afirmar que los incluye.
 - **Lo diferencial:** lectura IA de facturas/tickets; notificaciones oficiales con resumen, plazo y borrador; conciliación de extracto (CSV, Excel, Norma 43).
 - **Planes y precios (sin IVA):** Gratis (modo prueba con topes); Particular 3,90 €/mes (3,25 anual); Autónomo 9,90 (8,25), 60 lecturas IA; Sociedad/Pyme 24,90 (20,75), 150; Gestoría desde 49 (40,75), 500, activación manual.
 - **Prohibido afirmar:** presentar ante AEAT/SS/SEPE; sustituir al gestor; que la AEAT acepta sus ficheros; Google Play; pago con tarjeta.
@@ -67,6 +70,7 @@
 - **Funciones comprobadas:** entrada por Gmail, formulario embebible o webhook (Zapier/Make/n8n); extrae importe, fecha, nombre, correo; registra, responde con plantilla o avisa; pide aprobación si la confianza es baja; reglas, plantillas, RGPD.
 - **Lo diferencial:** sin dato.
 - **Planes y precios (sin IVA, aprobados 6-12-2026):** Demo gratis 15 mensajes/mes; Esencial 24 €/mes (240/año) 300 msg; Profesional 49 (490) 1.500 + IA 300; Negocio 99 (990) 5.000 + IA 1.500.
+- **Android:** dentro de una app de Android (paquete `com.neogestlab.*`) no se muestran planes ni precios. Aún no hay app de Android publicada: no afirmar que existe.
 - **Prohibido afirmar:** cobro online; lectura de WhatsApp; IA sin aprobación en dudosos; cifras de ahorro.
 - **CTA:** «Prueba» = plan Demo, no la frase «prueba gratuita sin tarjeta».
 - **Notas:** ficha de repo sin la URL rellenada.
@@ -84,6 +88,7 @@
 
 #### Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026)
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
+- **Nombre:** el visible en la app y en la web es «Copiloto Pro GPS». En la plataforma la app figura como «GPS Libre» y sus archivos de marca como «gps-andaluz». Pendiente de que el dueño decida el nombre definitivo; hasta entonces, en textos y vídeos se usa «Copiloto Pro GPS».
 - **Para quién:** conductores; tono de ocio y humor.
 - **Estado:** v2 publicada el 7-12-2026; se puede promocionar.
 - **Funciones comprobadas (7-12-2026):** búsqueda de sitios y rutas; favoritos; voz andaluza (3 acentos); modo guía turístico; compartir el viaje en directo; avisos de radares y de tráfico; avisos de otros conductores; aviso de zonas de bajas emisiones y de descanso; recuerda dónde aparcaste; música y radio; mapas y capas; rutas privadas con login y consentimiento RGPD. Detalle literal en `equipo/hechos_verificados.json` (`apps.gps-andaluz`).
@@ -142,6 +147,7 @@
 #### Insultator
 - **Qué es:** soundboard de humor.
 - **Para quién:** público general, sin cuenta.
+- **Lema:** «Humor sin anestesia» (recuperado el 24-12-2026).
 - **Estado:** operativa; 6 capturas reales.
 - **Funciones comprobadas:** categorías, buscador, favoritos, atajos, volumen, packs, Loop Studio, voz del navegador; admin sube voces.
 - **Lo diferencial:** sin dato.
