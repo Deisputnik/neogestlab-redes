@@ -57,9 +57,31 @@ def _craneo(col):
     bm.to_mesh(me); bm.free()
     viejo = next(x for x in col.all_objects if x.name.split(".")[0] == "cr"); viejo.data = me; bpy.data.objects.remove(o)
 
+def _mano_libro(col):
+    """Mano que sujeta el libro: los dedos rodean el canto y se apoyan por fuera de la tapa (antes la atravesaban y parecían huesos sueltos)."""
+    from mathutils import Vector
+    libro, raiz, hueso = bpy.data.objects["cover"], bpy.data.objects["Rosendo"], bpy.data.materials["bone"]
+    for o in [x for x in raiz.children if x.name.split(".")[0] in ("ph", "j1", "j2", "palmL")]: bpy.data.objects.remove(o)
+    M = libro.matrix_world.copy(); esc = M.to_scale()
+    P = lambda x, y, z: M @ Vector((x/esc.x, y/esc.y, z/esc.z))   # medidas del libro: tapa en y=-0,11; canto izquierdo en x=-0,43
+    def pieza(nombre, bm):
+        o = _objeto(col, nombre, [bm], hueso)
+        for p in o.data.polygons: p.use_smooth = True
+        o.parent = raiz; o.matrix_parent_inverse = raiz.matrix_world.inverted()
+    def falange(a, b, r):
+        eje = b-a; pieza("dedo", _elipsoide((a+b)/2, (r, r, eje.length/2+r*0.4), eje.to_track_quat("Z", "Y").to_euler(), 48))
+        cil = bmesh.new(); bmesh.ops.create_cone(cil, segments=48, radius1=r, radius2=r*0.94, depth=eje.length)
+        from mathutils import Matrix
+        cil.transform(Matrix.LocRotScale((a+b)/2, eje.to_track_quat("Z", "Y"), Vector((1, 1, 1)))); pieza("dedo", cil)
+        for c, k in ((a, 1.35), (b, 1.28)): pieza("nudillo", _elipsoide(c, (r*k,)*3, seg=48))
+    for z, largo in ((0.27, 0.0), (0.10, 0.04), (-0.07, 0.03), (-0.23, -0.03)):
+        a, b, c = P(-0.525, -0.150, z), P(-0.335, -0.178, z+0.012), P(-0.150+largo, -0.170, z)
+        falange(a, b, 0.043); falange(b, c, 0.038)
+    pieza("palma", _elipsoide(P(-0.565, -0.040, 0.02), (0.105, 0.135, 0.33), M.to_euler(), 96))
+
 def aplica():
     col = bpy.data.collections["Rosendo"]
-    bpy.context.view_layer.update(); _muelas(col); _craneo(col)
+    bpy.context.view_layer.update(); _muelas(col); _craneo(col); _mano_libro(col)
     boca = bpy.data.materials["socket"].copy(); boca.name = "boca"   # interior de la boca casi negro: antes parecía una pieza marrón suelta
     boca.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.012, 0.005, 0.004, 1); bpy.data.objects["mouth"].data.materials[0] = boca
     bpy.data.objects["cuffR"].data.bevel_depth = 0.224   # el puño tapa del todo la manga (antes se mordían)
@@ -73,6 +95,7 @@ def aplica():
             for md in o.modifiers:
                 if md.type == "BEVEL": md.segments = 8
                 if md.type == "BEVEL" and n in ("tu", "tl", "muela"): md.width = 0.040
+            if n in ("dedo", "nudillo", "palma"): continue
             if n == "cr": continue   # ya viene terminado de _craneo
             if n == "t1":   # chaqueta: se borran los bultos de la unión de piezas
                 s = o.modifiers.new("alisa", "SMOOTH"); s.factor = 0.5; s.iterations = 30

@@ -53,6 +53,7 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 ## Dibujo y montaje v5 (24/12/2026, orden del dueño)
 - **Dibujo:** `3d/acabado.py` suaviza el modelo al cargarlo (cráneo rehecho en fino, chaqueta sin bultos, puño limpio) y le pone **dos muelas más**, una a cada lado al fondo de la fila de arriba. Poses a 1080x1920 (antes 810 estirado), 128 muestras: ~70 min en paralelo con `poses.yml`.
 - **Mano:** se mueve como pieza rígida (`piloto/mano.py` saca su silueta en cada plano). Si se repintan las poses de un plano o se añade uno, **ejecutar también `mano.py <camara>`**.
+- **Libro:** la mano lo rodea por fuera de la tapa (`acabado._mano_libro`). Para retocar solo esa zona: `piloto/parche.py <camaras>` (1-2 min por plano) y subir `REMONTAR`.
 - **Subtítulos:** palabra a palabra, con fondo suave, en el hueco libre de cada plano (`SUBY` en `monta.py`): nunca sobre cara, manos ni libro.
 - **Segundo 0:** cinco entradas distintas (`apertura.ENTRADAS`), que se cruzan con 7 planos y 5 colores.
 - `medios.py` → `REMONTAR`: subir esa hora cuando cambie el dibujo, para rehacer lo que aún dé tiempo.
