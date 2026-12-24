@@ -155,9 +155,11 @@
         "Recuerda dónde aparcaste: al llegar pregunta si apunta el coche y deja una P en el mapa (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
         "Música gratis mientras conduces: radios españolas en directo sin cuenta, YouTube, SoundCloud y Spotify; la música baja sola cuando habla el GPS (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
         "Voces con acento andaluz; nueva voz MATEO 2 (gaditana) (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
-        "Mapas nuevos: callejero, satélite, relieve y noche; capas de cargadores eléctricos, carriles bici, transporte público y senderismo; la flecha va pegada a la carretera (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)"
+        "Mapas nuevos: callejero, satélite, relieve y noche; capas de cargadores eléctricos, carriles bici, transporte público y senderismo; la flecha va pegada a la carretera (07/12/2026, fuente: publicado y probado en ruta-mia-alma.base44.app)",
+        "Navegación GPS con indicaciones por voz (24/12/2026, fuente: comprobado en el código de la app 6ad8699bb2abc8b652033c8e: src/lib/avisos.js, src/lib/capasExtra.js, src/hooks/useAvisos.js)",
+        "Avisos por voz de radares fijos y de tramo (datos de OpenStreetMap) y de radares móviles que marca la comunidad (24/12/2026, fuente: comprobado en el código de la app 6ad8699bb2abc8b652033c8e: src/lib/avisos.js, src/lib/capasExtra.js, src/hooks/useAvisos.js)"
       ],
-      "prohibido_afirmar": ["\"gratis\"/\"sin registro\"", "\"gasolina más barata\" (la fuente oficial no responde; mientras no funcione)", "ZBE: multas u horarios (solo las zonas que constan en OpenStreetMap)", "compararse con marcas concretas o «el mejor»"],
+      "prohibido_afirmar": ["\"gratis\"/\"sin registro\"", "\"gasolina más barata\" (la fuente oficial no responde; mientras no funcione)", "ZBE: multas u horarios (solo las zonas que constan en OpenStreetMap)", "compararse con marcas concretas o «el mejor»", "prometer que avisa de TODOS los radares, que evita multas o cualquier cifra o cobertura de radares"],
       "cta": "Todo un mundo de apps, hecho para ti.",
       "nota": "07/12/2026: orden del dueño, v2 publicada: ya se puede promocionar (promo 807_gps_andaluz_novedades_v2). Decir «ZBE» en voz como «zona de bajas emisiones»."
     },

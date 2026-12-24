@@ -87,11 +87,12 @@
 - **Para quién:** conductores; tono de ocio y humor.
 - **Estado:** v2 publicada el 7-12-2026; se puede promocionar.
 - **Funciones comprobadas (7-12-2026):** búsqueda de sitios y rutas; favoritos; voz andaluza (3 acentos); modo guía turístico; compartir el viaje en directo; avisos de radares y de tráfico; avisos de otros conductores; aviso de zonas de bajas emisiones y de descanso; recuerda dónde aparcaste; música y radio; mapas y capas; rutas privadas con login y consentimiento RGPD. Detalle literal en `equipo/hechos_verificados.json` (`apps.gps-andaluz`).
+- **Comprobado en el código (24-12-2026; `src/lib/avisos.js`, `src/lib/capasExtra.js`, `src/hooks/useAvisos.js`):** navegación GPS con indicaciones por voz; avisos por voz de radares fijos y de tramo (datos de OpenStreetMap) y de radares móviles que marca la comunidad.
 - **Lo diferencial:** sin dato.
 - **Planes y precios:** gratuita.
-- **Prohibido afirmar:** «gratis» o «sin registro»; «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor».
+- **Prohibido afirmar:** «gratis» o «sin registro»; «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor»; que avisa de TODOS los radares, que evita multas o cualquier cifra o cobertura de radares.
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
-- **Notas:** gancho viral.
+- **Notas:** gancho viral. El precio es gratuito, pero la prohibición de usar «gratis» como reclamo sigue sin cambios (anotado el 24-12-2026, pendiente de que el dueño decida).
 
 #### MEDICATOR
 - **Qué es:** citas médicas y medicación para personas mayores.
