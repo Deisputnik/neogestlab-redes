@@ -19,7 +19,7 @@ Esta es la **biblia índice**. El contenido está repartido por categorías en d
 | N.º | Categoría | Qué contiene | Léela cuando… | Archivo (`equipo/biblia/` en el repo; `claude/biblia/` en el proyecto) |
 |---|---|---|---|---|
 | 1 | Empresa | Quién es Neogest Lab, contacto público, webs y redes de un vistazo, plan de empresa y costes, dedicación del dueño | Presentas la empresa o necesitas un dato de contacto | `01_empresa.md` |
-| 2 | Imagen corporativa | Logo 2026, paleta, Montserrat, firma, intro, estilo gráfico, iconos, kit | Creas cualquier cosa con marca (app, vídeo, post, documento) | `02_imagen_corporativa.md` |
+| 2 | Imagen corporativa | Logo 2026, lenguaje visual, paleta, Montserrat, firma, intro, estilo gráfico, iconos, kit | Creas cualquier cosa con marca (app, vídeo, post, documento) | `02_imagen_corporativa.md` |
 | 3a | Catálogo: tabla | Todas las apps con ID, URL, tipo, estado y prioridad; lo que no se promociona | Buscas una app, su ID o su estado | `03a_catalogo_tabla.md` |
 | 3b | Catálogo: fichas | Ficha de cada app: funciones comprobadas, precios, lo prohibido afirmar, CTA | Escribes algo sobre una app concreta | `03b_fichas_apps.md` |
 | 4 | Webs | neogestlab.com, ajreparacion.com y servicios a medida | Tocas o mencionas una web | `04_webs.md` |
@@ -59,3 +59,29 @@ Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_
 8. **Modelos y gasto:** lo mecánico en Haiku, lo demás en Sonnet, Opus solo si Sonnet no basta; Fable solo para desatascar la producción y publicación de vídeos. Solo herramientas gratuitas; única excepción de pago, ElevenLabs.
 9. **Cierre obligatorio de cada trabajo:** repaso de Google Play, RGPD y legales antes de darlo por acabado (categoría 6).
 10. **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
+
+## 4. Cambios del 24-12-2026
+
+### Imagen corporativa: lenguaje visual «oscuro pero propio» (manda desde el 24-12-2026)
+
+Orden del dueño (24-12-2026): «son todas iguales visualmente, no resaltan por nuestra marca, se nota que siguen un patrón de IA». Eligió estilo «oscuro pero propio», «solo colores Neogest», en portadas y por dentro. Vio dos pilotos publicados (Ojo al Timo y Neogest Oficios) y dijo «Sí, a todas». La norma completa está en `02_imagen_corporativa.md`. Resumen:
+
+- Se elimina el molde de IA: texto en degradado, brillos, cristal, píldoras, rejillas de tarjetas con icono, antetítulos en versalitas, frases de plantilla.
+- Firma común: paleta Neogest y nada más (fondo #071226 macizo, marino #13305A, turquesa #12B8C8, verde #8DC63F; rojo y ámbar solo como estado); Montserrat con títulos 800/900 enormes en color plano; el circuito de la «N» como estructura (pistas finas con nodos que unen secciones); placas planas de 6 px con filo; botones rectangulares macizos; isotipo «N» + «By Neogest Lab» en cabecera y pie.
+- Lo propio de cada app es su composición y su contenido: la portada es el producto (o un ejemplo fiel marcado «Ejemplo»), nunca una rejilla de iconos.
+- Documentos imprimibles (facturas, partes, hojas) siguen en blanco.
+
+Aplicado y publicado el 24-12-2026 en: Ojo al Timo, Neogest Oficios, Neogest Bandeja, Gestoría7D, Gestión Integral 7D, Factura7D, Pastillero al Día, Casa al Día, Studio Beats PRO, Beats Studio, Insultator, Patinete al Día, SaniFacil, CajaSegura IA, Copiloto Pro GPS, Neogest Studio, Neogest Redes y la web neogestlab.com.
+No aplicado a propósito: AjReparacion Gestión, Son Nasi Gestión y AJ Sistema DEMO (debe seguir fiel al original para demos y capturas).
+Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de redes (solo se rehízo la promo 818 de Ojo al Timo).
+
+### Nombres comerciales
+
+- «Factura7D Verifactu» pasa a **Factura7D** a secas (la app no envía registros a Hacienda). Sus facturas ya no imprimen «VERI*FACTU» ni QR; hay un interruptor en el código para volver a mostrarlos el día que envíe.
+- Vigentes desde el 24-12-2026: Pastillero al Día (antes MEDICATOR), Casa al Día (antes GH PLUS · Gestión Hogar), Neogest Oficios (antes Neogest Taller), Neogest Bandeja (antes Bandeja Autónoma), Neogest a Medida (antes AJ Sistema, de cara al público), Neogest Recepcionista 24h, Factura7D.
+- Las direcciones de las apps no cambian.
+- El GPS se llama «Copiloto Pro GPS»; en el panel de Base44 aún figura «GPS Libre». Sigue pendiente decidir el nombre: se parece al de CoPilot GPS, un navegador que se vende en España.
+
+### Web
+
+- Las notas internas de producto de la web ya no están en la entidad `Producto`, sino en `ProductoInterno` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.

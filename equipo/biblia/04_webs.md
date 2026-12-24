@@ -8,6 +8,7 @@ Es el Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6).
 - **Planes:** 7D, Factura7D, Gestoría7D, SaniFacil, Bandeja Autónoma, Secretario y apps gratuitas. Si cambia un precio, editar `PlanesEstudio.jsx`.
 - **WhatsApp fijo:** 601 30 75 91.
 - **Intro de marca:** no en la home (tapaba la web de ventas).
+- **Notas internas (24-12-2026):** Las notas internas de producto de la web ya no están en la entidad `Producto`, sino en `ProductoInterno` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.
 
 ### ajreparacion.com
 Web real del taller (AJ Web, 6a28f87ed486ec55c40122d6, según el catálogo; ver la duda 1 de la sección 10) y muestra real de web a medida.

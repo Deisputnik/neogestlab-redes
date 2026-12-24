@@ -9,6 +9,59 @@
 - La versión para fondo oscuro (texto claro) necesita placa #071226 sobre fondo claro.
 - **Prohibido el logo antiguo «NL» neón** y la paleta azul/magenta/coral asociada: sustituir donde aparezca. En el repo de redes lo vigila `herramientas/comprobar_logo.py`. No usar el logo de Studio Beats PRO como referencia.
 
+### Lenguaje visual «oscuro pero propio» (24-12-2026; manda sobre lo que contradiga en este documento)
+
+Decidido por el dueño el 24-12-2026 tras ver sus apps: «son todas iguales visualmente, no resaltan por nuestra marca, se nota que siguen un patrón de IA». Eligió: estilo **oscuro pero propio**, **solo colores Neogest**, en **portadas y por dentro**. Vio los dos pilotos publicados y dijo: «Sí, a todas».
+
+#### Qué se elimina (el molde de IA)
+
+- Texto en degradado, fondos con brillos o manchas de luz, sombras con resplandor, cristal translúcido.
+- Botones y etiquetas en píldora.
+- Rejillas de tarjetas con icono de línea y tres palabras.
+- Antetítulos en versalitas con rayita, frases de plantilla («Todo lo que necesitas…», «Potencia tu…»).
+- Iconos decorativos que no informan.
+
+#### Firma común (lo que comparten todas las apps)
+
+1. **Paleta, solo esta:** fondo #071226 macizo; marino #13305A para placas y superficies; turquesa #12B8C8 para la acción principal y las pistas; verde #8DC63F solo para «hecho/correcto» y un dato destacado; texto blanco y gris claro con contraste AA. Rojo y ámbar solo como estados (error, aviso), nunca decoración.
+2. **Montserrat** como única familia. Títulos 800/900, muy grandes, interletrado apretado, color plano.
+3. **El circuito de la «N» como estructura**, no como adorno: pistas finas (1-2 px) turquesa con nodos redondos que salen del isotipo de la cabecera y recorren la página uniendo secciones. Cada título cuelga de un nodo. Los pasos numerados son nodos de una misma pista. Sobrio y preciso, como una placa de circuito impreso; sin animaciones llamativas.
+4. **Placas, no tarjetas:** superficies planas marino, esquinas de 6 px, un filo de pista y un nodo en una esquina. Sin sombra.
+5. **Botones rectangulares macizos** (6 px). Principal: turquesa con texto oscuro. Secundario: borde de pista. Foco turquesa bien visible.
+6. **Isotipo «N» de circuitos + «By Neogest Lab»** pequeño en cabecera y en el pie, siempre en el mismo sitio. Prohibido el logo antiguo «NL» neón.
+7. **Interior:** el mismo lenguaje en el armazón común (cabecera, menú como pista con nodos, placas, tablas, formularios, estados vacíos) a través de los tokens del tema y los componentes compartidos. Los documentos imprimibles (facturas, partes, hojas) siguen en blanco.
+
+#### Lo propio de cada app
+
+Cada app se distingue por su **composición y su contenido**, no por el color:
+
+- La portada **es el producto**: el componente real o un ejemplo fiel con datos inventados y marcados como «Ejemplo». Nunca una rejilla de iconos.
+- Un titular con la voz de quien la usa, concreto, sin frases de plantilla.
+- La pista dibuja el recorrido propio de esa app (del mensaje al veredicto, de la llamada a la factura…).
+- Cero invención: solo funciones y precios que existen en el código. En Android no se muestran planes ni precios. La frase «Pide tu prueba gratuita» está retirada.
+
+#### Referencias ya publicadas (leer su código y reutilizar)
+
+- **Neogest Oficios** — app 6b11f24b09248d4f5a943bd2: `src/index.css`, `tailwind.config.js`, `src/components/Marca*`, `src/components/landing/{LandingPage,ParteEjemplo}`, `src/components/Layout*`, `src/components/auth/AuthLayout*`.
+- **Ojo al Timo** — app 6b2d0296806c84cfc69dc917: `src/index.css`, `tailwind.config.js`, `Marco`, `piezas`, `routes/index`.
+
+Los dos deben verse hermanos de cualquier app nueva: mismas pistas, nodos, placas y botones. Copia los valores (grosores, radios, tamaños de nodo) en vez de inventar otros.
+
+#### Límites de cada encargo
+
+- Solo capa visual: CSS, clases y marcado. Nada de rutas, entidades, funciones de servidor, lógica, textos legales ni claves de almacenamiento.
+- Móvil primero: correcto a 360 px, sin cortes ni desbordes. Letra grande en apps para mayores.
+- Sin fuentes ni imágenes de servidores externos.
+- Pantallas de acceso en español.
+- No quitar la intro de marca; comprobar que no choca.
+- Punto de restauración antes y después; lint y build; «compila» no es «probado»: decir qué se vio y qué no.
+
+#### Dónde está aplicado
+
+- Aplicado y publicado el 24-12-2026 en: Ojo al Timo, Neogest Oficios, Neogest Bandeja, Gestoría7D, Gestión Integral 7D, Factura7D, Pastillero al Día, Casa al Día, Studio Beats PRO, Beats Studio, Insultator, Patinete al Día, SaniFacil, CajaSegura IA, Copiloto Pro GPS, Neogest Studio, Neogest Redes y la web neogestlab.com.
+- No aplicado a propósito: AjReparacion Gestión, Son Nasi Gestión y AJ Sistema DEMO (debe seguir fiel al original para demos y capturas).
+- Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de redes (solo se rehízo la promo 818 de Ojo al Timo).
+
 ### Paleta 2026
 | Color | Hex |
 |---|---|

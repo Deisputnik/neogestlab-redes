@@ -16,16 +16,16 @@
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
 - **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
 
-#### Factura7D Verifactu
-- **Qué es:** facturación preparada para Verifactu.
+#### Factura7D (antes Factura7D Verifactu)
+- **Qué es:** facturación para autónomos y pymes; no envía registros a la AEAT.
 - **Para quién:** autónomos y pymes.
 - **Estado:** operativa, PWA/Android.
-- **Funciones comprobadas:** facturas con huella SHA-256 encadenada y QR tributario; «Verificar integridad»; rectificativas, tickets F2 y sustitución F3; retención IRPF y exenciones de IVA; clientes; exportación CSV/JSON; envío opcional a Gestoría7D.
-- **Lo diferencial:** huella encadenada, QR y verificación en un clic.
+- **Funciones comprobadas:** facturas con huella SHA-256 encadenada; «Verificar integridad»; rectificativas, tickets F2 y sustitución F3; retención IRPF y exenciones de IVA; clientes; exportación CSV/JSON; envío opcional a Gestoría7D.
+- **Lo diferencial:** huella encadenada y verificación en un clic.
 - **Planes y precios (sin IVA):** Gratis 2 facturas completas/mes; Autónomo 14,90 €/mes (12,90 anual) + alta 29 €; Pro 29,90 (24,90) + alta 49 €. Sin prueba de X días: el gancho es el plan Gratis.
-- **Prohibido afirmar:** «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
+- **Prohibido afirmar:** que las facturas son «Verifactu» o llevan QR; «envía a la AEAT» (`ENVIO_AEAT_ACTIVO = false`); «certificada/homologada»; integración con 7D como hecho («próximamente»); pagos online; precios 5,90/12,90; «10 facturas».
 - **CTA:** plan Gratis (sin dato de fórmula literal).
-- **Notas:** Google Play: no hay constancia de publicación. Plazo vigente de Verifactu: antes del 6-10-2028 (categoría 8b, «Lista legal», punto 13); no citar fechas de 2027.
+- **Notas:** Google Play: no hay constancia de publicación. Obligación futura (Verifactu): antes del 6-10-2028 (categoría 8b, «Lista legal», punto 13); no citar fechas de 2027.
 
 #### Gestoría7D
 - **Qué es:** «tu gestoría en una app»: calcula y prepara, presenta el usuario.
@@ -40,7 +40,7 @@
 
 #### Neogest Secretario
 - **Qué es:** panel del asistente de voz y texto «secretario total» del dueño del negocio.
-- **Para quién:** autónomos y pymes (no atiende al público: eso es Recepcionista 24h).
+- **Para quién:** autónomos y pymes (no atiende al público: eso es Neogest Recepcionista 24h).
 - **Estado:** en lanzamiento con demostración guiada de 30 min; sin prueba gratuita; panel en desarrollo; probado solo en pruebas propias.
 - **Funciones comprobadas:** Inicio, Chat, Aprobaciones, Bandeja con triaje, Contactos y leads, Agenda, Aprendizaje, Configuración; MFA; nada externo sale sin proponer, leer literal y confirmar; permisos 0-3.
 - **Lo diferencial:** sin dato.
@@ -49,7 +49,7 @@
 - **CTA:** «Quiero conocerla» (neogestlab.com).
 - **Notas:** motor externo (Pipecat). Prueba de voz real pendiente.
 
-#### Neogest Taller
+#### Neogest Oficios (antes Neogest Taller)
 - **Qué es:** gestión de talleres pequeños, multi-taller.
 - **Para quién:** talleres pequeños.
 - **Estado:** sin planes, precios, Stripe ni prueba; demo en preparación (encargo 712).
@@ -60,7 +60,7 @@
 - **CTA:** «Probar ahora» (landing).
 - **Notas:** solo con demo y ficha.
 
-#### Bandeja Autónoma
+#### Neogest Bandeja (antes Bandeja Autónoma)
 - **Qué es:** clasifica y procesa correos y formularios y ejecuta la acción.
 - **Para quién:** negocios con correo y formularios entrantes (sin dato de segmento).
 - **Estado:** la más madura de las nuevas; sin cobro online.
@@ -94,7 +94,7 @@
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
 - **Notas:** gancho viral. El precio es gratuito, pero la prohibición de usar «gratis» como reclamo sigue sin cambios (anotado el 24-12-2026, pendiente de que el dueño decida).
 
-#### MEDICATOR
+#### Pastillero al Día (antes MEDICATOR)
 - **Qué es:** citas médicas y medicación para personas mayores.
 - **Para quién:** mayores y cuidadores.
 - **Estado:** operativa; demo con usuario ficticio «Carmen».
@@ -104,7 +104,7 @@
 - **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; modo cuidador como función disponible; avisos garantizados al móvil o a familiares; el ciclo no es método anticonceptivo.
 - **CTA:** sin dato.
 
-#### GH PLUS · Gestión Hogar
+#### Casa al Día (antes GH PLUS · Gestión Hogar)
 - **Qué es:** finanzas del hogar.
 - **Para quién:** particulares y parejas.
 - **Estado:** PWA v1.0.0.
@@ -159,7 +159,7 @@
 - **CTA:** sin dato.
 - **Notas:** no usar su logo como referencia de marca.
 
-#### AJ Sistema (AjReparacion Gestión)
+#### Neogest a Medida (antes AJ Sistema; AjReparacion Gestión)
 - **Qué es:** sistema de gestión del taller, comercializado como sistema a medida.
 - **Para quién:** negocios que quieran un sistema a medida.
 - **Estado:** en uso real con datos sensibles.
@@ -179,7 +179,7 @@
 - **Prohibido afirmar:** cualquier función hasta inspeccionar vía MCP.
 - **Notas (riesgos):** CajaSegura: proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` (`config.json`, `proxy.js`) por revisar por credenciales de cámaras. Son Nasi: PIN solo en cliente (`PinLock.jsx`); `CopiaSeguridad.jsx` monta servidor local.
 
-#### Recepcionista 24h (servicio)
+#### Neogest Recepcionista 24h (antes Recepcionista 24h; servicio)
 - **Qué es:** asistente telefónico con IA (IONOS) contratado, configurado y mantenido por Neogest Lab para cada cliente.
 - **Para quién:** negocios que quieren que les cojan el teléfono.
 - **Estado:** precios propuestos por Claude, pendientes de confirmar por el dueño. Producto del Centro 6afb421703366f1f7ba05d58.

@@ -1,7 +1,7 @@
 {
   "_fuente": "Centro de Contenido Apps (Base44, appId 6ae5244d4e2b32702f0a3cd6), entidad Producto. Compilado el 20/11/2026 a partir de equipo/catalogo_apps.md (8/11), equipo/novedades_apps.md (11/11) y equipo/funciones_vistosas.md (12/11), ya verificados por el Creador/Mejora contra Base44. Lo que NO esté aquí no se afirma.",
   "_mantenimiento": "Mejora y Centro añaden o actualizan una app en cada pasada que verifique algo nuevo en pantalla o en código confirmado; nunca borran una app sin anotar el motivo. Comunidad (API, FB/YouTube) y Creador (API) leen este archivo en vez del MCP de Base44, que no existe fuera de Claude Code.",
-  "_actualizado": "2026-12-08",
+  "_actualizado": "2026-12-24",
   "apps": {
     "ojo-al-timo": {
       "nombre": "Ojo al Timo",
@@ -48,7 +48,8 @@
       "cta": "Todo un mundo de apps, hecho para ti."
     },
     "aj-sistema-demo": {
-      "nombre": "AJ Sistema DEMO (AjReparacion Gestión, copia de demostración)",
+      "nombre": "Neogest a Medida (copia de demostración)",
+      "_nombre_anterior": "antes AJ Sistema, de cara al público",
       "url": "https://aj-reparacion-gestion-copy-61ad5afb.base44.app",
       "estado": "beta · DEMO multisector publicada 8/11, comprobada por el Estratega",
       "publico": "Cualquier negocio (taller, peluquería, bar, tienda…)",
@@ -76,7 +77,8 @@
       "cta": "Todo un mundo de apps, hecho para ti."
     },
     "medicator": {
-      "nombre": "MEDICATOR",
+      "nombre": "Pastillero al Día",
+      "_nombre_anterior": "antes MEDICATOR",
       "url": "https://medicator-6e36ab92.base44.app",
       "estado": "activo (43 hechos verificados)",
       "publico": "Personas mayores y quien los cuida",
@@ -118,7 +120,8 @@
       "cta": "Todo un mundo de apps, hecho para ti."
     },
     "gh-plus": {
-      "nombre": "GH PLUS · Gestión Hogar",
+      "nombre": "Casa al Día",
+      "_nombre_anterior": "antes GH PLUS · Gestión Hogar",
       "url": "https://gestion-hogar-c9185d78.base44.app",
       "estado": "activo (16 hechos verificados, ficha 10-11/11)",
       "publico": "Cualquier hogar o familia",
@@ -227,7 +230,8 @@
       "_verificado": "ficha Producto del Centro y código de la app por MCP, 4/12/2026"
     },
     "neogest-taller": {
-      "nombre": "Neogest Taller",
+      "nombre": "Neogest Oficios",
+      "_nombre_anterior": "antes Neogest Taller",
       "url": "https://neogest-taller-5a943bd2.base44.app",
       "estado": "beta",
       "publico": "Talleres pequeños de reparación y autónomos",
@@ -282,7 +286,8 @@
       "_verificado": "código de la app por MCP, 6/12/2026; comprobar que la URL responde antes de enlazarla"
     },
     "bandeja-autonoma": {
-      "nombre": "Bandeja Autónoma",
+      "nombre": "Neogest Bandeja",
+      "_nombre_anterior": "antes Bandeja Autónoma",
       "url": "",
       "estado": "completa",
       "publico": "Negocios que reciben facturas, leads y consultas por correo o formulario",
@@ -305,7 +310,7 @@
       "estado": "en lanzamiento",
       "publico": "Dueños de negocio que quieren un asistente de voz y texto para gestionar su día",
       "hechos_verificados": [
-        "Panel de control del asistente de voz y texto del dueño del negocio; no atiende al público (eso es Recepcionista 24h)",
+        "Panel de control del asistente de voz y texto del dueño del negocio; no atiende al público (eso es Neogest Recepcionista 24h)",
         "Chat y voz, aprobaciones de acciones, bandeja con triaje, contactos y leads, agenda, aprendizaje, actividad y configuración de conectores",
         "Login con MFA",
         "Nada sale sin confirmar: niveles de permiso 0 a 3",
@@ -319,18 +324,19 @@
       "_verificado": "código de la app por MCP, 6/12/2026"
     },
     "factura7d-verifactu": {
-      "nombre": "Factura7D Verifactu",
+      "nombre": "Factura7D",
+      "_nombre_anterior": "antes Factura7D Verifactu",
       "url": "https://factura7d-verifactu.base44.app",
       "estado": "activo",
       "publico": "Autónomos y pymes de cualquier sector",
       "hechos_verificados": [
         "Numeración correlativa por serie y año; huella SHA-256 encadenada al emitir o anular; «Verificar integridad» comprueba huellas, encadenamiento y que no haya huecos (ficha Producto, código 14/11/2026; botón comprobado en src/routes/_authed/registro.jsx, 08/12/2026)",
-        "IVA al 21, 10, 4 y 0 %, retención de IRPF con total a pagar y QR tributario con la leyenda VERI*FACTU (ficha Producto)",
-        "Preparada para Verifactu (nunca certificada, homologada ni «envía a la AEAT»)",
+        "IVA al 21, 10, 4 y 0 % y retención de IRPF con total a pagar (ficha Producto)",
         "Precios para promociones (orden del dueño 08/12/2026 «usa precios según producto y mercado»; todos sin IVA salvo que se indique): Plan Gratis de 2 facturas completas al mes, sin permanencia; Autónomo 14,90 €/mes (12,90 €/mes en anual) más alta de 29 €; Pro 29,90 €/mes (24,90 € en anual) más alta de 49 €, más IVA. Fuente: código de la app src/lib/fmt.js (LIMITE_GRATIS_MES = 2, PLANES), 08/12/2026."
       ],
       "prohibido_afirmar": [
         "que envía los registros a la AEAT (en preparación)",
+        "que las facturas son «Verifactu» o llevan QR tributario",
         "que está certificada u homologada por la AEAT",
         "la integración con Gestión Integral 7D como hecho (es «próximamente»)",
         "pagos online de los planes",
@@ -343,7 +349,7 @@
     }
   },
   "sin_ficha_o_pendiente_de_verificar": [
-    "Recepcionista 24h", "Factura7D Verifactu", "Neogest Studio",
+    "Neogest Recepcionista 24h", "Neogest Studio",
     "Centro de Contenido Apps (es el hub del perfil, no se promociona como producto aparte)"
   ],
   "regla_comunidad": "Si preguntan por una app que no está en 'apps' arriba, responder solo con «Todo un mundo de apps, hecho para ti.» y el enlace https://neogestlab.com, sin inventar ninguna función."
