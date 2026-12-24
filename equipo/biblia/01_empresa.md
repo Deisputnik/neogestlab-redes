@@ -10,7 +10,7 @@
 - **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
 
 ### Relación con el taller
-ajreparacion.com es la web real del taller AJ Reparación y la muestra real de lo que Neogest Lab hace como web a medida. La app AJ Sistema (AjReparacion Gestión) está en uso real en el taller y se comercializa como sistema de gestión a medida.
+ajreparacion.com es la web real del taller AJ Reparación y la muestra real de lo que Neogest Lab hace como web a medida. La app Neogest a Medida (antes AJ Sistema; AjReparacion Gestión) está en uso real en el taller y se comercializa como sistema de gestión a medida.
 
 ### Contacto público
 | Dato | Valor |

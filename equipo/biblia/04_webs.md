@@ -5,7 +5,7 @@
 Es el Centro de Contenido Apps (Base44 6ae5244d4e2b32702f0a3cd6).
 - **Página pública «/»:** hero con vídeo de 7D, cifras, catálogo «¿Qué necesitas resolver?», un día en el taller, beneficios, Planes y precios (publicada el 6-12-2026, 7 filas), Servicios, pasos, bloque «Pide tu prueba gratuita» («Sin tarjeta, sin datos bancarios y sin compromiso»), contacto y WhatsApp fijo. El bloque «Pide tu prueba gratuita» queda por retirar: cierre «Todo un mundo de apps, hecho para ti.» (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios).
 - **Rutas públicas:** /solicitar, /demo, /tiktok, /ir/:slug y legales. **Privada:** /panel (login).
-- **Planes:** 7D, Factura7D, Gestoría7D, SaniFacil, Bandeja Autónoma, Secretario y apps gratuitas. Si cambia un precio, editar `PlanesEstudio.jsx`.
+- **Planes:** 7D, Factura7D, Gestoría7D, SaniFacil, Neogest Bandeja (antes Bandeja Autónoma), Secretario y apps gratuitas. Si cambia un precio, editar `PlanesEstudio.jsx`.
 - **WhatsApp fijo:** 601 30 75 91.
 - **Intro de marca:** no en la home (tapaba la web de ventas).
 - **Notas internas (24-12-2026):** Las notas internas de producto de la web ya no están en la entidad `Producto`, sino en `ProductoInterno` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.

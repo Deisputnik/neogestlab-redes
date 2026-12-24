@@ -7,9 +7,9 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 2. **ElevenLabs.** La clave de la cuenta ajreparcion (`ELEVENLABS_API_KEY_2`) responde 401 en las pasadas de render desde la noche del 20-12; funcionaba ese mismo día. Además, las instrucciones del proyecto siguen diciendo «voz Johnny» y «tope de 20.000 caracteres»: lo vigente es la categoría 7 (Martin Osborne narra, Johnny es solo Neo, dos cuentas).
 3. **Cobro en Gestoría7D.** `hechos_verificados.json` dice «operativa con pagos (Stripe)»; la ficha y los precios, que faltan las claves y solo se pide el plan. No afirmar pago con tarjeta.
 4. **Fichas desfasadas.** `claude/apps/factura7d-verifactu.md` (3 facturas; 5,90 y 12,90 €) y los topes del plan Gratis de `claude/apps/gestoria7d.md` no coinciden con el catálogo, que es el que vale.
-5. **Recepcionista 24h.** La ficha dice sin precio aprobado (solo propuesta); la DIRECTIVA §5 permite «desde 150 € al mes». Confirmar. Sin confirmar tampoco si el proveedor permite la reventa.
+5. **Neogest Recepcionista 24h (antes Recepcionista 24h).** La ficha dice sin precio aprobado (solo propuesta); la DIRECTIVA §5 permite «desde 150 € al mes». Confirmar. Sin confirmar tampoco si el proveedor permite la reventa.
 6. **Apps sin inspeccionar ni ficha:** Secretario Taller (6b19ac6075bc19e8feb86780) y Laboratorio de Vídeo (6b2054cf582a289c0f62f3c8).
-7. **Entornos de pruebas que faltan:** GH PLUS (requiere visto bueno del dueño), Factura7D, Gestoría7D, SaniFacil, Bandeja Autónoma, Secretario, Neogest Studio; la licencia del entorno de 7D está vencida.
+7. **Entornos de pruebas que faltan:** Casa al Día (antes GH PLUS) (requiere visto bueno del dueño), Factura7D, Gestoría7D, SaniFacil, Neogest Bandeja (antes Bandeja Autónoma), Secretario, Neogest Studio; la licencia del entorno de 7D está vencida.
 8. **Verificación visual del estilo 2026:** falta comprobar a ojo la mayoría de las apps, y en todas la vista móvil y el modo claro. Las capturas anteriores al 6-12-2026 hay que rehacerlas.
 9. **Seguridad y RGPD abiertos:** ver «Pendientes y riesgos abiertos» de la sección 6.
 10. **Sin URL pública documentada:** Insultator y AJ Sistema.

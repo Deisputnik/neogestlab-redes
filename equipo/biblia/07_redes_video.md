@@ -31,7 +31,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - Solo funciones de `equipo/hechos_verificados.json`; nada de clientes, reseñas, cifras ni precios inventados. Demos con datos ficticios.
 - La promo abre con lo que no hacen las demás (IA, cámara) y sigue ANTES/DESPUÉS.
 - **Promos del hueco de 13:40 (órdenes del 21-12-2026):** rotación de formatos, uno al día, marcado en `post.json` → `formato_promo`: `personajes` (la presentan los personajes con sus voces), `mezcla_dibujo_real`, `formula_copiada` (gancho de las 3 mejores piezas), `clasica` (grupo de control), `realista_flow` (tomas realistas de Flow/Gemini unidas) y `mezcla_centro` (remezcla del material ya acumulado). Se quedan los que más retengan (`equipo/retencion_semana.md`). Detalle: DIRECTIVA §10.
-- MEDICATOR: «consulta la base de datos oficial de la AEMPS» (nunca «avalada»), sin consejos médicos ni «IA».
+- Pastillero al Día (antes MEDICATOR): «consulta la base de datos oficial de la AEMPS» (nunca «avalada»), sin consejos médicos ni «IA».
 - Logo 2026: isotipo «N» de circuitos + «NEOGEST LAB»; Montserrat; «By Neogest Lab». PROHIBIDO el logo «NL» neón.
 - Métrica: altas en prueba gratuita de Gestión Integral 7D. Enlaces con `src=<red>`.
 - **SaniFacil:** se está rehaciendo; no se promociona ni se prometen sus funciones hasta actualizar `hechos_verificados.json`.
@@ -45,7 +45,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 
 ### Cierres (§3)
 - Obligatorio: «Todo un mundo de apps, hecho para ti.» y enlace `https://neogestlab.com/?src=instagram|facebook|youtube|tiktok|linkedin|google`; sin «By Neogest Lab» debajo en el cierre de vídeo. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
-- Excepciones (Factura7D ya NO: usa el cierre de marca; «dos facturas al mes» retirado el 22-12-2026): Recepcionista 24h (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), AJ Sistema y servicios a medida «Quiero conocerla» (neogestlab.com).
+- Excepciones (Factura7D ya NO: usa el cierre de marca; «dos facturas al mes» retirado el 22-12-2026): Neogest Recepcionista 24h (antes Recepcionista 24h) (sin precio fijado: no se cita precio; sin nombrar al proveedor), Neogest Secretario (decidido el 7-12-2026), Neogest a Medida (antes AJ Sistema) y servicios a medida «Quiero conocerla» (neogestlab.com).
 - Prohibido: «comenta X y te envío», «palabra clave → DM». Nunca escribir a quien no lo pidió (LSSI art. 21).
 
 ### Retirada de «Pide tu prueba gratuita» en lo publicado (aprobada el 22-12-2026, activa)
@@ -89,7 +89,7 @@ Fuente: YouTube Studio (capturas del dueño, 28 días hasta el 17-12-2026) y `cl
 - Audiencia mensual 21,7 mil, en subida fuerte desde mediados de diciembre; +55 suscriptores en 28 días (Studio marca +358 %). El 98,0 % son usuarios nuevos, el 2,0 % ocasionales y menos del 0,1 % habituales; los suscriptores aportan el 0,3 % del tiempo de visualización.
 - Quién ve: México 29,2 %, Argentina 11,8 %, Colombia 6,6 % (España no entra entre los tres primeros). 25-34 años 39,4 %, 35-44 25,7 %, 18-24 12,1 %, 13-17 4,5 %. Mujeres 59,7 %. Móvil 59,0 %, televisión 30,7 % (covisionado 1,48), tableta 8,4 %. El 98,9 % de las visualizaciones es sin subtítulos.
 - Qué funciona: 4 de los 5 más vistos entre usuarios nuevos empiezan por «Cuando…» (el primero, 3,2 mil). Los canales que más ve esta audiencia son de humor de sketches: Ale&Key (1,2 mil suscriptores) y Jurado Popular (55).
-- Ajustes aplicados (reversibles; se miden hasta el 02-01-2027), en `DIRECTIVA_VIGENTE.md`: (1) YouTube no recibe promos de apps que dependen de España (Factura7D/Verifactu, Gestoría7D, Patinete al Día, SaniFacil, Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026), MEDICATOR; se marcan con `youtube.omitir: true`); ese hueco lo ocupa el siguiente Jambo o «¿Sabías que?» aprobado; Gestión Integral 7D, Secretario y Neogest Taller sí; (2) títulos «Cuando…» con situación universal, ≤ 45 caracteres + « #Shorts» y la palabra clave en los primeros 16; (3) descripción con «Suscríbete y mañana, el siguiente episodio.» y el avance del siguiente; (4) subtítulos en zona segura y humor apto para ver en familia.
+- Ajustes aplicados (reversibles; se miden hasta el 02-01-2027), en `DIRECTIVA_VIGENTE.md`: (1) YouTube no recibe promos de apps que dependen de España (Factura7D/Verifactu, Gestoría7D, Patinete al Día, SaniFacil, Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026), Pastillero al Día; se marcan con `youtube.omitir: true`); ese hueco lo ocupa el siguiente Jambo o «¿Sabías que?» aprobado; Gestión Integral 7D, Secretario y Neogest Oficios (antes Neogest Taller) sí; (2) títulos «Cuando…» con situación universal, ≤ 45 caracteres + « #Shorts» y la palabra clave en los primeros 16; (3) descripción con «Suscríbete y mañana, el siguiente episodio.» y el avance del siguiente; (4) subtítulos en zona segura y humor apto para ver en familia.
 - No se hace por falta de evidencia: pista de subtítulos aparte ni mover horarios (el 97 % del tráfico es del feed de Shorts; sin muestra para decidir).
 - Medición: `retencion.py` lee la YouTube Analytics API (desde el 21-12-2026) → `equipo/retencion_semana.md` y `datos/retencion.json`; `datos/youtube_studio/` queda de respaldo.
 
@@ -125,7 +125,7 @@ Fuente: YouTube Studio (capturas del dueño, 28 días hasta el 17-12-2026) y `cl
 - El validador de rescate valida el guion sin las escenas `pregunta` y sin los avisos «capítulo usado» / «pregunta repetida» / «coletilla reciente» que la pieza se provoca a sí misma.
 
 ### Apps: prioridad
-Orden vigente (estrategia del 6-12-2026): Gestión Integral 7D (vender) + Factura7D (gancho Verifactu) + Gestoría7D → Patinete al Día (hasta el 22-1-2027) → Copiloto Pro GPS → MEDICATOR y GH PLUS → AJ Sistema y webs a medida → Bandeja Autónoma, Secretario y Neogest Taller (Taller solo con demo y ficha, sin precio) → resto. La directiva no fija otro orden.
+Orden vigente (estrategia del 6-12-2026): Gestión Integral 7D (vender) + Factura7D (gancho Verifactu) + Gestoría7D → Patinete al Día (hasta el 22-1-2027) → Copiloto Pro GPS → Pastillero al Día y Casa al Día (antes GH PLUS) → Neogest a Medida y webs a medida → Neogest Bandeja (antes Bandeja Autónoma), Secretario y Neogest Oficios (Oficios solo con demo y ficha, sin precio) → resto. La directiva no fija otro orden.
 
 ### Qué se le pide al dueño
 Sin avisos (§8). Solo una línea en `equipo/pendiente_usuario.md` si falta algo que solo él puede dar: claves, `PAGE_TOKEN` de Meta, credenciales de YouTube, decisiones, crear LinkedIn y Google Business.

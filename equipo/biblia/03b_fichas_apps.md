@@ -90,9 +90,9 @@
 - **Comprobado en el código (24-12-2026; `src/lib/avisos.js`, `src/lib/capasExtra.js`, `src/hooks/useAvisos.js`):** navegación GPS con indicaciones por voz; avisos por voz de radares fijos y de tramo (datos de OpenStreetMap) y de radares móviles que marca la comunidad.
 - **Lo diferencial:** sin dato.
 - **Planes y precios:** gratuita.
-- **Prohibido afirmar:** «gratis» o «sin registro»; «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor»; que avisa de TODOS los radares, que evita multas o cualquier cifra o cobertura de radares.
+- **Prohibido afirmar:** «sin registro» (nunca); «gasolina más barata»; multas u horarios de zonas de bajas emisiones; comparaciones con marcas o «el mejor»; que avisa de TODOS los radares, que evita multas o cualquier cifra o cobertura de radares.
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
-- **Notas:** gancho viral. El precio es gratuito, pero la prohibición de usar «gratis» como reclamo sigue sin cambios (anotado el 24-12-2026, pendiente de que el dueño decida).
+- **Notas:** gancho viral. SÍ se puede decir «gratis» (es gratuita pero pide cuenta) y NUNCA «sin registro» (nota de la ficha del producto, 24-12-2026).
 
 #### Pastillero al Día (antes MEDICATOR)
 - **Qué es:** citas médicas y medicación para personas mayores.
@@ -100,6 +100,7 @@
 - **Estado:** operativa; demo con usuario ficticio «Carmen».
 - **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, copia de seguridad, alergias, consentimiento RGPD.
 - **Lo diferencial:** cámara escanea la caja y trae datos de CIMA (AEMPS); lectura de recetas e informes en el móvil (en las promos no se dice «IA»: lo manda la directiva, sección 7); alerta roja de alergias y de componentes repetidos; modo «Muy fácil».
+- **Avisos:** el programador funciona desde el 24-12-2026 (probado: la app responde bien a cada vuelta). Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
 - **Planes y precios:** gratuita.
 - **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; modo cuidador como función disponible; avisos garantizados al móvil o a familiares; el ciclo no es método anticonceptivo.
 - **CTA:** sin dato.
@@ -110,6 +111,7 @@
 - **Estado:** PWA v1.0.0.
 - **Funciones comprobadas:** saldo y dinero disponible, gastos fijos, nóminas/pagas extra/embargos, préstamos, importación CSV, recibos, escaneo, gasto de hijos, hogar compartido con código, MFA.
 - **Lo diferencial:** sin dato.
+- **Avisos:** el programador funciona desde el 24-12-2026 (probado: la app responde bien a cada vuelta). Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
 - **Planes y precios:** gratis, sin precio definido.
 - **Prohibido afirmar:** conexión bancaria (solo CSV).
 - **CTA:** sin dato.
