@@ -19,7 +19,7 @@
   },
   "musica_atribucion_requerida": true,
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "¿Sabías que los wombats hacen caca en forma de cubo y ganaron un premio?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: \"Monkeys Spinning Monkeys\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
   "cuando": "2026-12-25T11:30:00+01:00",
   "formula": "El Jambo que sabe v7 · ¿Sabías que?",
@@ -47,5 +47,13 @@
   "gancho_favorito": "¿Sabías que los wombats cagan en cubo?",
   "titulo_fijo": "LOS WOMBATS HACEN CACA EN FORMA DE CUBO",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 484 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/677_sabias_que_wombat_caca_cubo.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/677_sabias_que_wombat_caca_cubo_corto.mp4"
+  },
+  "_duracion_s": 43.2,
+  "voz_neo": "elevenlabs"
 }
