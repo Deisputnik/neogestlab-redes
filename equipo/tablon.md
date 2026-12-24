@@ -2574,3 +2574,5 @@ Puntos clave:
 2026-12-23 21:57 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-23 22:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-24 00:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-24 00:54 UTC · Guionista Gemini · formato ¿Sabías que? sobre wombat_caca_en_cubos: 1 guion en equipo/guiones_gemini/pendientes/2026-12-24_sabias_que_wombat_caca_cubo.json
+
+2026-12-24 01:54 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
