@@ -8,9 +8,10 @@ bpy.ops.wm.open_mainfile(filepath=d + "/estancia.blend")
 S = bpy.context.scene
 with bpy.data.libraries.load(d + "/rosendo.blend") as (src, dst): dst.collections = ["Rosendo"]
 S.collection.children.link(dst.collections[0])
+sys.path.insert(0, d); import acabado; acabado.aplica()
 S.camera = bpy.data.objects[cam]
-C = S.cycles; C.samples = 28; C.use_adaptive_sampling = True; C.adaptive_threshold = 0.06; C.use_denoising = True; C.max_bounces = 5; C.sample_clamp_indirect = 8
-W, H = 810, 1440; S.render.resolution_x, S.render.resolution_y = W, H; S.render.use_persistent_data = True
+C = S.cycles; C.samples = 128; C.use_adaptive_sampling = True; C.adaptive_threshold = 0.02; C.use_denoising = True; C.max_bounces = 5; C.sample_clamp_indirect = 8
+W, H = 1080, 1920; S.render.resolution_x, S.render.resolution_y = W, H; S.render.use_persistent_data = True
 S.render.image_settings.file_format = "PNG"
 O = bpy.data.objects; head, jaw, hand = O["Cabeza"], O["Mandibula"], O["BrazoGesto"]
 base = {o: o.rotation_euler.copy() for o in (head, jaw, hand)}
@@ -56,4 +57,4 @@ for h in range(NH):
         pon(h, m if NM > 1 else 1); pinta(f"{cam}_{h}{m}", True)
 import cv2, glob
 for f in glob.glob(f"{out}/{cam}_*.png"):
-    cv2.imwrite(f[:-4] + ".jpg", cv2.imread(f), [cv2.IMWRITE_JPEG_QUALITY, 92]); os.remove(f)
+    cv2.imwrite(f[:-4] + ".jpg", cv2.imread(f), [cv2.IMWRITE_JPEG_QUALITY, 95]); os.remove(f)

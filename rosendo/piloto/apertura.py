@@ -25,3 +25,13 @@ def elige(slug, agenda, disponibles):
     else:
         n = orden(slug, agenda)
     return (cams[n % len(cams)] if cams else None), COLORES[n % len(COLORES)]
+
+
+# Cómo entra la imagen en el segundo 0 (24/12/2026): con una sola entrada, todos los vídeos parecían el mismo al empezar.
+ENTRADAS = ["abre", "barrido", "sube", "acerca", "gira"]
+SONIDO = {"abre": "gancho", "barrido": "barrido", "sube": "destello", "acerca": "gancho", "gira": "golpe"}
+
+
+def entrada(slug, agenda):
+    n = orden(slug[:-3], agenda) + 2 if slug.endswith("_r1") else orden(slug, agenda)
+    return ENTRADAS[(n + n//5) % 5]   # se cruza con los 5 colores para no ir siempre emparejados

@@ -20,3 +20,10 @@ def test_siete_seguidos_distintos():
 def test_fuera_de_agenda_y_sin_planos():
     assert A.elige("99_nada", "/no/existe", ["medio"])[0] == "medio"
     assert A.elige("99_nada", "/no/existe", [])[0] is None
+
+
+def test_la_entrada_tambien_cambia():
+    ag = os.path.join(R, "agenda.json")
+    eps = sorted((e["fecha"], e["slug"]) for e in json.load(open(ag, encoding="utf-8"))["episodios"] if e["idioma"] == "es")
+    s = [A.entrada(x, ag) for _, x in eps]
+    assert all(a != b for a, b in zip(s, s[1:])) and set(s) == set(A.ENTRADAS) == set(A.SONIDO)

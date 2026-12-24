@@ -33,7 +33,7 @@ words = [{"f": f, "w": w, "a": t[k][0], "b": t[k][1]} for k, (f, w) in enumerate
 fr = [(min(x["a"] for x in words if x["f"] == i), max(x["b"] for x in words if x["f"] == i)) for i in range(len(G["frases"]))]
 # ---------- imágenes (se cargan solo los planos que se usan) ----------
 import random, hashlib, re
-VERSION = "v4"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
+VERSION = "v5"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
 def suave(im):   # quita el ruido del render (Cycles) conservando los contornos: el dibujo queda limpio y sin temblor entre poses
     return cv2.fastNlMeansDenoisingColored(im, None, 3, 3, 5, 15)
 def carga(cam):
@@ -137,6 +137,7 @@ SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_pl
 # apertura y portada distintas en cada capítulo (24/12/2026): en la cuadrícula del perfil todos parecían el mismo vídeo
 import apertura
 CAM0, ACENTO = apertura.elige(SLUG, f"{R}/agenda.json", DISPONIBLES)
+ENTRADA = apertura.entrada(SLUG, f"{R}/agenda.json")
 off = RNG.randrange(len(SEQ)); PLANOS = []; MOV = []
 for k in range(len(cortes)-1):
     dur = cortes[k+1]-cortes[k]
@@ -160,12 +161,12 @@ print("planos:", [(PLANOS[k], MOV[k], TR[k][0], round(cortes[k], 1)) for k in ra
 def font(s, w=800):
     f = ImageFont.truetype(R+"/piloto/Playfair.ttf", s); f.set_variation_by_axes([w]); return f
 ORO, CREMA = (226,176,92), (250,244,230)
-def capa(lineas, y, size, colores=None, caja=False):
+def capa(lineas, y, size, colores=None, caja=False, fondo=205):
     """lineas: lista de listas de (palabra, color). Devuelve (rgb BGR premultiplicado, inv alfa, y0, y1)."""
     im = Image.new("RGBA", (W, H), (0,0,0,0)); d = ImageDraw.Draw(im); f = font(size); yy = y
     for lin in lineas:
         esp = d.textlength(" ", font=f); ancho = sum(d.textlength(p, font=f) for p, _ in lin) + esp*(len(lin)-1); x = (W-ancho)/2
-        if caja: d.rounded_rectangle((x-28, yy-8, x+ancho+28, yy+size*1.38), 22, fill=(12,9,9,205))
+        if caja: d.rounded_rectangle((x-28, yy-8, x+ancho+28, yy+size*1.38), 22, fill=(12,9,9,fondo))
         for p, col in lin:
             d.text((x, yy), p, font=f, fill=col+(255,), stroke_width=0 if caja else max(5, size//11), stroke_fill=(14,8,6,255)); x += d.textlength(p, font=f)+esp
         yy += int(size*1.4)
@@ -187,12 +188,14 @@ def grupos():
             g.append(cur); cur = []
     return g
 GR = grupos(); cache = {}
+# Altura de los subtítulos en cada plano (24/12/2026): en el hueco entre la mano y el libro, sin pisar cara, manos ni libro, y por encima de los textos de TikTok
+SUBY = {"medio": 1200, "lateral": 1200, "lateral_der": 1200, "general": 1200, "contrapicado": 1525, "picado": 1525, "primer_plano": 1590, "ojos": 1590}
 def subt(gi, activa, sy=1400):
     if (gi, activa, sy) not in cache:
         lin = [[(words[k]["w"], ORO if k == activa else CREMA) for k in GR[gi]]]
-        size = 82
-        while ImageDraw.Draw(Image.new("L", (1,1))).textlength(" ".join(w for w, _ in lin[0]), font=font(size)) > 960: size -= 3
-        cache[(gi, activa, sy)] = capa(lin, sy, size)
+        size = 78
+        while ImageDraw.Draw(Image.new("L", (1,1))).textlength(" ".join(w for w, _ in lin[0]), font=font(size)) > 860: size -= 3
+        cache[(gi, activa, sy)] = capa(lin, sy, size, caja=True, fondo=150)
     return cache[(gi, activa, sy)]
 def linea(t, oro_=ORO):  # *palabras* entre asteriscos van en oro (o en el color del capítulo)
     out, oro = [], False
@@ -207,7 +210,6 @@ FUENTES = {int(i): capa([[(t, CREMA)]], 170, 40, caja=True) for i, t in G.get("r
 F = G.get("fin", ["Filosofía", "en los huesos"])
 SIGUE = capa([[(G.get("sigue") or ("Follow me: a new sage every day" if BASE.endswith("_en") else "Sígueme: cada día, un sabio nuevo"), ORO)]], 262, 50, caja=True)   # pide seguir (orden del dueño, 24/12/2026: ganar seguidores)
 FIN = capa([[(F[0], CREMA)], [(F[1], ORO)]], 140, 104)
-SUBY = 1550
 fase = lambda p: p*p*(3-2*p)
 BLANCO = np.full((H, W, 3), 255, np.uint8); CALIDO = np.full((H, W, 3), (235, 248, 255), np.uint8)
 def capa_completa(c):
@@ -215,10 +217,13 @@ def capa_completa(c):
     P[y0:y1] = pre; I[y0:y1] = inv; return P, I, (y0+y1)/2
 GP, GI, GCY = capa_completa(GANCHO)
 def pega_gancho(img, s):
-    """El titular entra de golpe (grande y asentándose en 0,22 s) y se queda fijo en pantalla."""
+    """El titular entra con la imagen (cada entrada a su manera) en 0,22 s y se queda fijo en pantalla."""
     u = s/0.22
     if u >= 1: pega(img, GANCHO); return
-    M = cv2.getRotationMatrix2D((W/2, GCY), 0, 1+0.45*(1-u)**2)
+    q = (1-u)**2
+    M = cv2.getRotationMatrix2D((W/2, GCY), -14*q if ENTRADA == "gira" else 0, 1 + (0.45*q if ENTRADA in ("abre", "gira") else -0.35*q if ENTRADA == "acerca" else 0))
+    if ENTRADA == "barrido": M[0, 2] += 900*q
+    elif ENTRADA == "sube": M[1, 2] -= 420*q
     P = cv2.warpAffine(GP, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0))
     I = cv2.warpAffine(GI, M, (W, H), flags=cv2.INTER_LINEAR, borderValue=(255, 255, 255))
     img[:] = cv2.add(cv2.multiply(img, I, scale=1/255), P)
@@ -239,7 +244,13 @@ def movimiento(k, s, extra, ox):
     elif mov == "giro": z = 1.09 - 0.04*e; ang = sg*(-1.5 + 3.0*e)
     else: z = 1.07 + 0.02*e; dx = -sg*30*math.cos(math.pi*p); dy = 14*math.sin(math.pi*p)   # órbita
     u = impacto(k, s)
-    if k == 0: z += 0.20*(1-min(s/0.85, 1))**2.2               # gancho: arranca encima de la cara y se abre
+    if k == 0:                                                 # segundo 0: cinco entradas distintas (apertura.ENTRADAS)
+        q = (1-min(s/0.85, 1))**2.2
+        if ENTRADA == "abre": z += 0.20*q                      # arranca encima de la cara y se abre
+        elif ENTRADA == "barrido": z += 0.24*q; dx += 130*q    # llega de lado
+        elif ENTRADA == "sube": z += 0.22*q; dy += 150*q       # asoma desde abajo
+        elif ENTRADA == "acerca": z += 0.16*fase(min(s/0.6, 1))*(1-fase(min(max(s-1.4, 0)/1.2, 1)))   # se te echa encima y luego se retira
+        else: z += 0.24*q; ang += 7*q                          # entra torcida y se endereza
     z *= 1 + extra + 0.11*u*(0 if k == 0 else 1)
     cx, cy = cara(cam)
     ang += 0.25*math.sin(2*math.pi*s/4.9+FASE[3]) + 2.0*u*math.sin(2*math.pi*17*s)
@@ -274,7 +285,7 @@ def cuadro(n):
     else: out = plano(k, s, n)
     if s < 1.0:   # gancho del segundo 0: color con más chispa que se asienta, y un destello en los primeros fotogramas
         f = 1-s; out = cv2.convertScaleAbs(out, alpha=1+0.16*f, beta=-10*f)
-        a = 0.7*max(0.0, 1-s/0.15)
+        a = 0.7*max(0.0, 1-s/0.15) if ENTRADA == "abre" else 0
         if a > 0: out = cv2.addWeighted(out, 1-a, BLANCO, a, 0)
     if s < fr[0][1]: pega_gancho(out, s)
     for i, c in FUENTES.items():
@@ -286,7 +297,8 @@ def cuadro(n):
         if gi+1 < len(GR): fin = min(fin, words[GR[gi+1][0]]["a"]-0.05)
         if ini <= s < fin:
             act = [k2 for k2 in g if words[k2]["a"] <= s+0.03]
-            pega(out, subt(gi, act[-1] if act else g[0], SUBY)); break
+            medio_ = (ini+fin)/2; kp = max(i for i in range(len(PLANOS)) if i == 0 or medio_ >= cortes[i])   # no salta de sitio a mitad de frase
+            pega(out, subt(gi, act[-1] if act else g[0], SUBY.get(PLANOS[kp], 1590))); break
     return out
 def portada():
     """Fotograma 0 limpio (sin destello, con el titular asentado): es el que muchas redes ponen de portada."""
@@ -297,7 +309,7 @@ if len(sys.argv) > 1:
 import musica, sfx; musica.compone(int(SLUG[:2]), DUR, V["segundos"], f"/tmp/{SLUG}_musica.wav", estilo=1 + int(SLUG[:2]) % 3 if REHECHO else 0)
 # efectos de sonido: impacto en el segundo 0 y uno en cada corte, colocado para que su punto fuerte caiga sobre el corte
 AVANCE = {"fundido": 0.10, "barrido": 0.22, "golpe": 0.07, "destello": 0.05}
-EV = [(0.0, "gancho", 1.0)] + [(cortes[k]-AVANCE[TR[k][0]], TR[k][0], 1.0) for k in range(1, len(PLANOS))]
+EV = [(0.0, apertura.SONIDO[ENTRADA], 1.0)] + [(cortes[k]-AVANCE[TR[k][0]], TR[k][0], 1.0) for k in range(1, len(PLANOS))]
 sfx.guarda(sfx.pista(EV, DUR), f"/tmp/{SLUG}_sfx.wav")
 print("montaje", VERSION, "· efectos:", [(round(t_, 2), n_) for t_, n_, _ in EV], flush=True)
 MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[3:a]aresample=48000[fx];[v][m][fx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=192000,alimiter=limit=0.72:level=false:attack=2:release=50,aresample=48000[a]"   # el limitador evita que el golpe del segundo 0 distorsione

@@ -4,7 +4,10 @@
 - **Habla al espectador de tú, a la cara.** Nunca «hola a todos».
 - **Carácter:** cascarrabias cariñoso, sarcástico, se ríe de estar muerto.
 - **Lenguaje vulgar de vez en cuando** (coño, joder, hostia), sin perder el hilo: 1 o 2 por Short. Nunca contra personas ni colectivos o creencias, nunca en título, miniatura o descripción, nunca dentro de una cita.
-- **Gancho en el segundo 1:** empieza con una pulla al espectador o con una historia ya en marcha.
+- **Tono fijo (orden del dueño, 24/12/2026: «me encanta»):** filosofía + actualidad + ironía, las tres en cada guion.
+- **Segundo 1 (orden del dueño, 24/12/2026):** la primera frase llama la atención **directamente al espectador, de tú**, ya en sus primeras palabras. Nunca se empieza contando la vida de otro.
+- **Que no parezca siempre el mismo vídeo:** el tipo de arranque rota y nunca se repite en dos guiones seguidos: pillada («te he visto…»), reto («te reto a…»), pregunta incómoda, orden («¡suelta ese móvil!»), acusación con pruebas («seis tazas en tu mesa…»), aviso («esta noche vas a…»). Tampoco se repiten las dos primeras palabras de otro guion.
+- **Coherencia:** un solo hilo. La situación del arranque es la misma que explica el filósofo, vuelve en el «tú hoy» y se cierra en el remate. Si al quitar el arranque la historia se entiende igual, el arranque no vale.
 - **Fuentes reales:** autor, obra y pasaje. Sin fuente comprobada, no sale.
 - **Coletilla (propuesta):** «Anda, siéntate. Yo ya no tengo prisa.»
 
