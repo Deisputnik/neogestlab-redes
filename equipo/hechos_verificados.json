@@ -3,6 +3,30 @@
   "_mantenimiento": "Mejora y Centro añaden o actualizan una app en cada pasada que verifique algo nuevo en pantalla o en código confirmado; nunca borran una app sin anotar el motivo. Comunidad (API, FB/YouTube) y Creador (API) leen este archivo en vez del MCP de Base44, que no existe fuera de Claude Code.",
   "_actualizado": "2026-12-08",
   "apps": {
+    "ojo-al-timo": {
+      "nombre": "Ojo al Timo",
+      "url": "https://ojo-al-timo-c69dc917.base44.app",
+      "estado": "activo (comprobado en pantalla el 24/12/2026, sin cuenta)",
+      "publico": "Cualquier persona, familia, negocio o asociación",
+      "hechos_verificados": [
+        "Detector «¿Es estafa?»: pegas un mensaje o enlace, lo revisa en tu propio aparato y responde «Indicios claros de estafa», «Dudoso» o «Sin indicios conocidos», con los motivos y qué hacer",
+        "No guarda lo que se analiza; el texto no se envía a ningún sitio y no abre los enlaces",
+        "Muestra el 017, la línea de ayuda en ciberseguridad de INCIBE",
+        "Chequeo de 10 minutos (preguntas de sí o no; nota y plan)",
+        "Palabra clave familiar",
+        "Guía «Cómo leer una carta oficial»",
+        "Es gratuita; lo anterior funciona sin crear cuenta"
+      ],
+      "prohibido_afirmar": [
+        "que usa IA (la función existe pero está apagada)",
+        "que detecta todas las estafas",
+        "que algo «es seguro»",
+        "garantías de cualquier tipo",
+        "cualquier función con cuenta (no probada con sesión iniciada)"
+      ],
+      "cta": "Todo un mundo de apps, hecho para ti.",
+      "nota": "Mensajes de ejemplo siempre ficticios y marcados como ejemplo."
+    },
     "gestion-integral-7d": {
       "nombre": "Gestión Integral 7D",
       "url": "https://flashy-seven-flow-pro.base44.app",
