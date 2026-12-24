@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-24 08:54 UTC · semáforo: VERDE · reserva: OK (5 aprobadas)
+Última pasada: 2026-12-24 08:59 UTC · semáforo: ÁMBAR · reserva: OK (5 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 817_gh_plus_recibo_vence_y_ni_te_enteras | sin_render | Supervisor | 3.7 | R1 |
 
 ## Acciones de esta pasada
 - (ninguna)
