@@ -2627,3 +2627,5 @@ Puntos clave:
 2026-12-24 21:28 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 2026-12-24 21:28 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 2026-12-24 21:33 UTC · Calidad (API) · evaluadas 1 piezas: 819_te_afecta_mascotas aprobada (95) [respaldo Gemini]: Excelente reel informativo de datos. Gancho directo, fuente oficial BOE-A-2026-23763 correctamente verificada y citada, parámetros de audio perfectos (-14 LUFS, -1.67 dB peak), pie de post estructurado conforme a la directiva y cierre impecable con la marca oficial 2026. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+
+2026-12-24 22:05 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
