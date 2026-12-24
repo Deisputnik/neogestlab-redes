@@ -1,0 +1,323 @@
+{
+ "slug": "devolucion-abrigo-etiqueta-escondida",
+ "set": "dormitorio3d",
+ "hora": 11,
+ "moraleja": "Estrenar gratis deja manchas que no cubre la garantía",
+ "recuerdo": "Rosa intentando devolver una freidora llena de grasa",
+ "titulo_fijo": "CUANDO INTENTAS DEVOLVER ROPA USADA EL DÍA TRECE",
+ "gancho_tipo": "pregunta_abierta",
+ "promesa": "¿Aceptará la tienda la devolución del abrigo?",
+ "giro": "El abrigo tiene manchas de salsa de una boda a la que fue Rosa",
+ "marca": false,
+ "nombre_completo_dicho": "sindy",
+ "por_que_funcionara": "La picaresca de devolver ropa cara tras un evento es un meme recurrente de gran impacto.",
+ "ambito": "compras",
+ "chiste_base": "Una persona intenta devolver ropa de fiesta en el día límite → la etiqueta sigue puesta pero huele a banquete.",
+ "resumen": "Rosa intenta devolver un abrigo caro antes de que venza el plazo, pero Neo delata que lo usó en un banquete.",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "rosa",
+   "emo": "pregunta",
+   "t": "¿Quién manchó este abrigo de trescientos euros?",
+   "p": [
+    "rosa",
+    "padre"
+   ],
+   "plano": "medio",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "v": "¿Quién manchó este abrigo de trescientos euros?",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "emo": "ironia",
+   "risa": true,
+   "t": "Huele a fritanga barata en la solapa, querida.",
+   "por_que_hace_gracia": "Destapa la trampa inmediatamente mediante un olor a comida barata en ropa cara.",
+   "v": "Huele a fritanga barata en la solapa, querida.",
+   "p": [
+    "sindy"
+   ],
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": -1,
+    "adorno": "fiesta"
+   }
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "chulea",
+   "set": "salon2",
+   "p": [
+    "felipe",
+    "jambo"
+   ],
+   "t": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+   "por_que_hace_gracia": "El cuñado propone un remedio casero absurdo para estafar a la tienda.",
+   "v": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "chulea",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano",
+   "t": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+   "por_que_hace_gracia": "Ofrece servicios ilegales de lavandería por unos céntimos con total descaro.",
+   "v": "¡Qué pasa, loco! ¡Pero qué dices, loco! Borro manchas por dos pelas.",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": 1,
+    "adorno": "cono_obra"
+   }
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "cansado",
+   "p": [
+    "padre",
+    "rosa"
+   ],
+   "plano": "medio",
+   "t": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+   "por_que_hace_gracia": "Usa sus problemas cardíacos para desvincularse de la estafa familiar con la ropa.",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "v": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "grita",
+   "giro": true,
+   "risa": true,
+   "p": [
+    "rosa",
+    "padre"
+   ],
+   "t": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+   "por_que_hace_gracia": "Confiesa que usó el abrigo para aparentar en una boda antes de devolverlo.",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "v": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": -1,
+    "adorno": "flores"
+   }
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "susurra",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano",
+   "t": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+   "por_que_hace_gracia": "Aprovecha la confesión del fraude para pedir limosna sin ninguna vergüenza.",
+   "v": "¡Pero qué dices, loco! Dame algo, por mis hijos.",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "emo": "enfado",
+   "p": [
+    "sindy",
+    "felipe"
+   ],
+   "t": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+   "por_que_hace_gracia": "El pánico a que los descubran devolviendo prendas usadas genera tensión cómica.",
+   "v": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+   "risa": false
+  },
+  {
+   "e": "remate",
+   "h": "neo",
+   "emo": "seco",
+   "p": [
+    "neo",
+    "rosa"
+   ],
+   "plano": "primerplano",
+   "t": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+   "por_que_hace_gracia": "El asistente sentencia el fracaso total de la picaresca con datos objetivos.",
+   "v": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+   "risa": false
+  },
+  {
+   "e": "cierre",
+   "h": "neo",
+   "t": "Estrenar gratis deja manchas que no cubre la garantía",
+   "emo": "normal",
+   "v": "Estrenar gratis deja manchas que no cubre la garantía",
+   "risa": false,
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "pregunta",
+   "h": "jambo",
+   "v": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+   "t": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+   "p": [
+    "jambo",
+    "neo"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "plano": "medio"
+  },
+  {
+   "e": "pregunta",
+   "h": "neo",
+   "v": "Sin créditos de uso.",
+   "t": "Sin créditos de uso.",
+   "p": [
+    "neo",
+    "jambo"
+   ],
+   "emo": "seco",
+   "risa": false,
+   "plano": "medio"
+  }
+ ],
+ "capitulo": 160,
+ "titulo_capitulo": "Etiqueta en el banquete",
+ "avance_siguiente": "Siguiente: el requerimiento por ruidos que destapó una carpintería en el baño.",
+ "origen_revelado": "Rosa conserva todas las bolsas de tiendas caras para usarlas como equipaje.",
+ "caso_real": {
+  "caso_id": "cr10",
+  "tipo_fuente": "nota informativa de arbitraje de consumo",
+  "resumen": "Límites legales del derecho de desistimiento en compras online cuando las prendas presentan evidencias de uso indebido."
+ },
+ "pregunta_final": {
+  "id": "",
+  "tema": "ropa y garantías",
+  "texto": "¿Si devuelvo unos calcetines con agujero, me reembolsan el aire?",
+  "respuesta_neo": "Sin créditos de uso."
+ },
+ "coletillas": {
+  "jambo": "Dame algo, por mis hijos",
+  "felipe": "Lo vi en Tok Tok",
+  "padre": "¡Eso es un problema de mi corasón!"
+ },
+ "gancho_favorito": "¿Eres de los que estrenan con etiqueta escondida o de los que guardan el ticket?",
+ "golpes_humor_negro": [
+  {
+   "escena": 2,
+   "frase": "Huele a fritanga barata en la solapa, querida.",
+   "por_que_incomoda": "Expone con crueldad la cutrez de fingir lujo cuando hueles a comida barata."
+  },
+  {
+   "escena": 8,
+   "frase": "¡Ese dinero ya no vuelve, nos van a pillar todos!",
+   "por_que_incomoda": "Muestra la desesperación financiera por perder dinero en engaños de poca monta."
+  }
+ ],
+ "siembra": {
+  "palabra": "abrigo"
+ },
+ "memoria_nueva": [
+  {
+   "tipo": "objeto",
+   "texto": "El abrigo manchado de Rosa colgado en el perchero"
+  }
+ ],
+ "premisa_una_frase": "Rosa intenta devolver un abrigo lujoso antes de que expire el plazo, pero Neo demuestra que lo manchó en un banquete.",
+ "_guion_v9": true,
+ "coletillas_nuevas": {
+  "jambo": "Dame algo, por mis hijos",
+  "felipe": "Lo vi en Tok Tok",
+  "padre": "¡Eso es un problema de mi corasón!"
+ },
+ "_reparaciones": 1,
+ "_autocritica_calidad": {
+  "riesgo_rechazo": false,
+  "motivos": [],
+  "arreglo_sugerido": "",
+  "fuente": "gemini",
+  "fecha": "2026-12-14T08:33:47Z",
+  "risa": {
+   "golpes_con_mecanismo": [
+    {
+     "frase": "Huele a fritanga barata en la solapa, querida.",
+     "mecanismo": "verdad que nadie queria oir"
+    },
+    {
+     "frase": "Con vinagre blanco sale la grasa. Lo vi en Tok Tok.",
+     "mecanismo": "logica absurda defendida en serio"
+    },
+    {
+     "frase": "Borro manchas por dos pelas.",
+     "mecanismo": "el que saca tajada"
+    },
+    {
+     "frase": "¡Eso es un problema de mi corasón, tanta vergüensa con esa ropa!",
+     "mecanismo": "desverguenza con nombre de estrategia"
+    },
+    {
+     "frase": "¡El abrigo lo manché con salsa en el banquete del domingo!",
+     "mecanismo": "desverguenza con nombre de estrategia"
+    },
+    {
+     "frase": "Dato: el abrigo huele a gambas y la tienda cerró hace media hora.",
+     "mecanismo": "literalidad y cifra exacta"
+    }
+   ],
+   "gancho_pregunta_abierta": true
+  },
+  "hilo": {
+   "escenas_que_no_avanzan": [],
+   "premisa": "Rosa intenta devolver un abrigo caro tras haberlo usado y manchado en un banquete."
+  }
+ },
+ "_reparado_de_revisar": "2026-12-14T08:33:47Z",
+ "_fuente": "gemini",
+ "_generado": "2026-12-12T18:17:23Z"
+}

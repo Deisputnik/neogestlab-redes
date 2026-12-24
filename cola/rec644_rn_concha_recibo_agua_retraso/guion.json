@@ -1,0 +1,303 @@
+{
+ "slug": "concha-recibo-agua-retraso",
+ "set": "portal",
+ "hora": 19,
+ "moraleja": "Aplazar una deuda no la mata, solo la engorda.",
+ "recuerdo": "Como cuando se retrasó el recibo de la luz comunitaria.",
+ "titulo_fijo": "CUANDO APLAZAS LOS PAGOS HASTA QUE TE CORTAN TODO",
+ "bucle_visual": "",
+ "gancho_tipo": "amenaza_con_plazo",
+ "promesa": "¿Podrá Concha evitar el corte del agua sin pagar nada?",
+ "giro": "Concha no pagó porque desvió el dinero para comprarse una manta eléctrica.",
+ "marca": false,
+ "nombre_completo_dicho": "conchaqueton",
+ "por_que_funcionara": "El humor sobre morosidad cotidiana y avisos de corte genera identificación inmediata.",
+ "ambito": "dinero_de_casa",
+ "chiste_base": "Concha pospone el pago del agua de la comunidad y se descubre que se gastó las cuotas en calentarse.",
+ "resumen": "Concha evita pagar el recibo comunal del agua dando largas, hasta que Neo demuestra que se gastó el fondo en una manta.",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "rosa",
+   "emo": "enfado",
+   "t": "¡Concha, paga el recibo del agua!",
+   "p": [
+    "rosa",
+    "padre"
+   ],
+   "plano": "general",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "v": "¡Concha, paga el recibo del agua!",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "llora",
+   "p": [
+    "conchaqueton",
+    "rosa"
+   ],
+   "plano": "medio",
+   "t": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+   "por_que_hace_gracia": "Usa las cartas guardadas como excusa para escaquearse de la deuda.",
+   "v": "Escondí las cartas del banco por frío. Eso lo arreglamos la semana que viene.",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "seco",
+   "set": "salon2",
+   "p": [
+    "padre",
+    "rosa"
+   ],
+   "plano": "medio",
+   "t": "Ahorrar agua es sano pal corasón, hija.",
+   "por_que_hace_gracia": "El padre minimiza la falta de un servicio vital diciendo que daña la salud.",
+   "cast": {
+    "padre": {
+     "x": 0.46,
+     "flip": true
+    },
+    "rosa": {
+     "x": 0.63,
+     "flip": true,
+     "scale": 0.94,
+     "detras": true
+    }
+   },
+   "v": "Ahorrar agua es sano pal corasón, hija.",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": 1,
+    "adorno": "flores"
+   }
+  },
+  {
+   "e": "gag",
+   "h": "sindy",
+   "emo": "grita",
+   "p": [
+    "sindy",
+    "conchaqueton"
+   ],
+   "plano": "medio",
+   "t": "¡Estás dejando temblando la cuenta comunitaria!",
+   "por_que_hace_gracia": "Sindy ataca directo el agujero financiero del bloque.",
+   "v": "¡Estás dejando temblando la cuenta comunitaria!",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "chulea",
+   "p": [
+    "felipe",
+    "conchaqueton"
+   ],
+   "plano": "medio",
+   "t": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+   "por_que_hace_gracia": "Felipe inventa una protección jurídica absurda para sentirse enterado.",
+   "v": "Cortar el grifo es ilegal. Lo vi en Tok Tok.",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "cansado",
+   "p": [
+    "conchaqueton",
+    "felipe"
+   ],
+   "plano": "medio",
+   "t": "Tengo los huesos helados y la manta puesta.",
+   "por_que_hace_gracia": "Concha insiste en su frío crónico para no pagar la cuota.",
+   "v": "Tengo los huesos helados y la manta puesta.",
+   "risa": false
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "chulea",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano",
+   "t": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+   "por_que_hace_gracia": "El Pintas ofrece ayuda pidiendo limosna.",
+   "v": "¡Qué pasa, loco! Dame algo, por mis hijos.",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": -1,
+    "adorno": "auriculares"
+   }
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "sorpresa",
+   "giro": true,
+   "risa": true,
+   "p": [
+    "conchaqueton",
+    "sindy"
+   ],
+   "plano": "medio",
+   "t": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!",
+   "por_que_hace_gracia": "Concha confiesa haber gastado el dinero común en su manta.",
+   "v": "¡Pero qué dices, loco! ¡Usé el dinero del agua en mi manta!"
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "grita",
+   "p": [
+    "jambo",
+    "conchaqueton"
+   ],
+   "plano": "medio",
+   "t": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
+   "por_que_hace_gracia": "El Pintas reacciona intentando vender cubos para el agua.",
+   "v": "¡Pero qué dices, loco! ¡Qué pasa, loco! Vendo cubos.",
+   "risa": false,
+   "cabra": {
+    "f0": 0.04,
+    "f1": 0.96,
+    "dir": 1,
+    "adorno": "tutu"
+   }
+  },
+  {
+   "e": "remate",
+   "h": "neo",
+   "emo": "seco",
+   "p": [
+    "neo",
+    "conchaqueton"
+   ],
+   "plano": "primerplano",
+   "t": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+   "por_que_hace_gracia": "Neo deja en evidencia el fraude con plazos y cifras implacables.",
+   "v": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+   "risa": false
+  },
+  {
+   "e": "cierre",
+   "h": "neo",
+   "t": "Aplazar una deuda no la mata, solo la engorda.",
+   "emo": "normal",
+   "v": "Aplazar una deuda no la mata, solo la engorda.",
+   "risa": false,
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "pregunta",
+   "h": "jambo",
+   "v": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+   "t": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+   "p": [
+    "jambo",
+    "neo"
+   ],
+   "emo": "chulea",
+   "risa": false,
+   "plano": "medio"
+  },
+  {
+   "e": "pregunta",
+   "h": "neo",
+   "v": "Sin créditos de uso.",
+   "t": "Sin créditos de uso.",
+   "p": [
+    "neo",
+    "jambo"
+   ],
+   "emo": "seco",
+   "risa": false,
+   "plano": "medio"
+  }
+ ],
+ "capitulo": 185,
+ "titulo_capitulo": "La manta comunitaria",
+ "avance_siguiente": "El Pintas monta un puesto clandestino en el rellano para vender candados.",
+ "origen_revelado": "Concha admite que lleva aplazando facturas desde antes de que pusieran el ascensor.",
+ "caso_real": {
+  "caso_id": "cr15",
+  "tipo_fuente": "nota informativa de administradores de fincas",
+  "resumen": "Avisos de interrupción de suministros generales por impagos reiterados en comunidades modestas."
+ },
+ "pregunta_final": {
+  "id": "",
+  "tema": "deudas",
+  "texto": "¿Si pago con billetes del parchís la deuda se vuelve un juego?",
+  "respuesta_neo": "Sin créditos de uso."
+ },
+ "coletillas": {
+  "jambo": "Dame algo, por mis hijos",
+  "felipe": "Lo vi en Tok Tok",
+  "conchaqueton": "Eso lo arreglamos la semana que viene."
+ },
+ "gancho_favorito": "¿Eres de los que pagan el primer día o de los que piden prórroga eterna?",
+ "golpes_humor_negro": [
+  {
+   "escena": 3,
+   "frase": "Ahorrar agua es sano pal corasón, hija.",
+   "por_que_incomoda": "Normaliza la privación de agua potable como si fuera una recomendación médica trivial."
+  },
+  {
+   "escena": 10,
+   "frase": "Dato: el recibo del agua vencerá mañana. La manta costó noventa euros.",
+   "por_que_incomoda": "Expone con total crudeza la inminencia de un corte de suministro por insolvencia."
+  }
+ ],
+ "siembra": {
+  "palabra": "agua"
+ },
+ "memoria_nueva": [
+  {
+   "tipo": "deuda",
+   "texto": "Concha debe noventa euros del agua que gastó en su manta eléctrica."
+  }
+ ],
+ "premisa_una_frase": "Concha Quetón pone en riesgo el suministro de agua del bloque tras gastarse el dinero común en una manta térmica.",
+ "protagonista": "conchaqueton",
+ "lio_del_protagonista": "Concha aplaza el pago del recibo del agua hasta el límite del corte para no admitir en qué se lo gastó.",
+ "aporta": {
+  "rosa": "Presiona con el ultimátum del corte y le exige el dinero en el acto.",
+  "felipe": "Inventa una ley falsa para convencerse de que no les cortarán el grifo.",
+  "padre": "Apoya no gastar alegando que el agua afecta al corazón.",
+  "jambo": "Se ofrece a acarrear agua robada de los parques cobrando por el porte.",
+  "sindy": "Revisa los paquetes de Concha y destapa la compra de la manta térmica.",
+  "neo": "Certifica la fecha inexorable del corte de suministro y el desvío de fondos."
+ },
+ "continuidad": "Retoma las cartas del banco que Concha ocultaba según el avance del capítulo anterior.",
+ "_guion_v9": true,
+ "_guion_v10": true,
+ "coletillas_nuevas": {
+  "jambo": "Dame algo, por mis hijos",
+  "felipe": "Lo vi en Tok Tok",
+  "conchaqueton": "Eso lo arreglamos la semana que viene."
+ },
+ "corregido_en_ronda": 1,
+ "_fuente": "gemini",
+ "_generado": "2026-12-15T08:04:02Z"
+}
