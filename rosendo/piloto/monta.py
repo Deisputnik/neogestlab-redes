@@ -170,7 +170,7 @@ for c_ in cortes[1:]:
     if c_-lim[-1] >= 1.5 and DUR-c_ >= 1.5: lim.append(c_)
 cortes = lim + [DUR]
 RNG = random.Random(SLUG)
-SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_plano", "picado", "medio", "lateral", "ojos", "contrapicado", "medio", "lateral_der", "general", "primer_plano", "picado"] if c in DISPONIBLES] or ["medio"]
+SEQ = [c for c in ["lateral", "medio", "contrapicado", "lateral_der", "primer_plano", "general", "picado", "medio", "lateral", "ojos", "contrapicado", "medio", "lateral_der", "general", "primer_plano", "picado"] if c in DISPONIBLES] or ["medio"]
 # apertura y portada distintas en cada capítulo (24/12/2026): en la cuadrícula del perfil todos parecían el mismo vídeo
 import apertura
 CAM0, ACENTO = apertura.elige(SLUG, f"{R}/agenda.json", DISPONIBLES)
@@ -186,6 +186,9 @@ for k in range(len(cortes)-1):
             if cam != PLANOS[-1]: break
     PLANOS.append(cam)
     MOV.append("in" if k == 0 else RNG.choice(["in", "out", "pan", "empuje", "diag", "giro", "orbita", "empuje"]))
+if "general" in DISPONIBLES and "general" not in PLANOS and len(PLANOS) > 5:   # en todos los vídeos se le ve entero una vez, con sus zapatillas
+    medio_ = [k for k in range(2, len(PLANOS)-2)]; k = min(medio_, key=lambda k: cortes[k+1]-cortes[k]); PLANOS[k] = "general"; MOV[k] = "empuje"
+    if PLANOS[k-1] == PLANOS[k+1]: PLANOS[k+1] = next(c for c in SEQ if c not in (PLANOS[k-1], "general", "ojos", PLANOS[min(k+2, len(PLANOS)-1)]))
 # transición en cada corte: fundido (lo normal), barrido de cámara, golpe de impacto o destello; nunca dos iguales seguidas salvo el fundido
 DURTR = {"fundido": 0.34, "barrido": 0.30, "golpe": 0.07, "destello": 0.30}
 TR = [("fundido", 0.0)]
@@ -226,7 +229,7 @@ def grupos():
     return g
 GR = grupos(); cache = {}
 # Altura de los subtítulos en cada plano (24/12/2026): en el hueco entre la mano y el libro, sin pisar cara, manos ni libro, y por encima de los textos de TikTok
-SUBY = {"medio": 1200, "lateral": 1200, "lateral_der": 1200, "general": 1200, "contrapicado": 1525, "picado": 1525, "primer_plano": 1590, "ojos": 1425}
+SUBY = {"medio": 1200, "lateral": 1200, "lateral_der": 1200, "general": 1620, "contrapicado": 1525, "picado": 1525, "primer_plano": 1590, "ojos": 1425}
 def subt(gi, activa, sy=1400):
     if (gi, activa, sy) not in cache:
         lin = [[(words[k]["w"], ORO if k == activa else CREMA) for k in GR[gi]]]

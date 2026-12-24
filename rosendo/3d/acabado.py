@@ -79,9 +79,81 @@ def _mano_libro(col):
         falange(a, b, 0.043); falange(b, c, 0.038)
     pieza("palma", _elipsoide(P(-0.565, -0.040, 0.02), (0.105, 0.135, 0.33), M.to_euler(), 96))
 
+def _piernas(col):
+    """Piernas de hueso (orden del dueño, 24/12/2026): salen de la chaqueta y van cruzadas, en postura cómoda."""
+    from mathutils import Matrix, Vector
+    raiz, hueso = bpy.data.objects["Rosendo"], bpy.data.materials["bone"]
+    piezas = []
+    pieza = piezas.append
+    def funde():
+        """Une lo acumulado en un solo hueso, sin costuras."""
+        o = _objeto(col, "pierna", list(piezas), hueso); piezas.clear()
+        m = o.modifiers.new("r", "REMESH"); m.mode = "VOXEL"; m.voxel_size = 0.014
+        m = o.modifiers.new("s", "SMOOTH"); m.factor = 0.6; m.iterations = 28
+        o.data = _fija(o); o.modifiers.clear()
+        for p in o.data.polygons: p.use_smooth = True
+        o.parent = raiz; o.matrix_parent_inverse = raiz.matrix_world.inverted()
+    def bola(c, r): pieza(_elipsoide(c, r if isinstance(r, tuple) else (r,)*3, seg=64))
+    def cana(a, b, r0, r1=None):
+        """Hueso largo: estrecho en el centro y ancho en los extremos."""
+        a, b = Vector(a), Vector(b); eje = b-a; r1 = r1 or r0; bm = bmesh.new(); N, K = 24, 48; aros = []
+        q = eje.to_track_quat("Z", "Y")
+        for i in range(N+1):
+            t = i/N; r = (r0*(1-t)+r1*t)*(1 + 0.55*abs(2*t-1)**4); c = a+eje*t
+            aros.append([bm.verts.new(c + q @ Vector((math.cos(2*math.pi*k/K)*r, math.sin(2*math.pi*k/K)*r, 0))) for k in range(K)])
+        for u, v in zip(aros, aros[1:]):
+            for k in range(K): bm.faces.new((u[k], u[(k+1) % K], v[(k+1) % K], v[k]))
+        bm.faces.new(aros[0][::-1]); bm.faces.new(aros[-1]); pieza(bm); bola(a, r0*1.55); bola(b, r1*1.55)   # extremos redondeados, como en un hueso de verdad
+    # (cadera, rodilla, tobillo, hacia dónde mira el pie): la derecha apoya en la alfombra y la izquierda cruza por encima, relajada
+    cuadros, borrego, suela = _telas_zapatilla()
+    for cadera, rodilla, tobillo, mira in (((0.46, 0.15, -0.74), (0.54, -1.42, -0.80), (0.38, -1.46, -2.50), (0.02, -1, 0)),
+                                           ((-0.30, 0.15, -0.60), (0.66, -1.64, -0.36), (1.02, -2.16, -1.86), (0.42, -0.86, -0.22))):
+        R_, T_ = Vector(rodilla), Vector(tobillo); baja = (T_-R_).normalized(); muslo = (R_-Vector(cadera)).normalized()
+        lado = baja.cross(muslo).normalized()   # eje de la bisagra de la rodilla
+        cana(cadera, rodilla, 0.150, 0.150)
+        for d in (-0.105, 0.105): bola(R_+lado*d, 0.195)
+        bola(R_+(muslo-baja*0.35).normalized()*0.175, 0.115); funde()   # rótula
+        cana(R_+baja*0.16, T_, 0.122, 0.105); cana(R_+baja*0.30+lado*0.165, T_+lado*0.125, 0.052); funde()
+        f = Vector(mira).normalized(); s = f.cross(Vector((0, 0, 1))).normalized(); u = s.cross(f).normalized(); q = Matrix((s, -f, u)).transposed().to_euler()
+        L = lambda i, j, k: T_ + s*i + f*j + u*k   # medidas del pie: lado, delante, arriba
+        def tela(nombre, partes, mat, liso):
+            o = _objeto(col, "pierna", [_elipsoide(L(*c), r, q, 96) for c, r in partes], mat)
+            m = o.modifiers.new("r", "REMESH"); m.mode = "VOXEL"; m.voxel_size = 0.014
+            m = o.modifiers.new("s", "SMOOTH"); m.factor = 0.6; m.iterations = liso
+            o.data = _fija(o); o.modifiers.clear()
+            for p in o.data.polygons: p.use_smooth = True
+            o.parent = raiz; o.matrix_parent_inverse = raiz.matrix_world.inverted()
+        tela("empeine", [((0, 0.42, -0.15), (0.265, 0.36, 0.175)), ((0, 0.12, -0.10), (0.245, 0.34, 0.20)), ((0, -0.13, -0.10), (0.225, 0.22, 0.19))], cuadros, 25)
+        tela("suela", [((0, 0.40, -0.275), (0.285, 0.41, 0.055)), ((0, 0.12, -0.275), (0.25, 0.40, 0.055)), ((0, -0.12, -0.275), (0.245, 0.26, 0.055))], suela, 8)
+        tela("cuello", [((math.cos(t)*0.185, -0.02+math.sin(t)*0.185, 0.045+0.035*math.sin(t)), (0.085, 0.085, 0.075)) for t in [2*math.pi*i/20 for i in range(20)]], borrego, 4)
+
+def _telas_zapatilla():
+    """Paño de cuadros, borreguito y suela de goma."""
+    def nuevo(nombre, color, rug, bulto=None):
+        m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree; p = nt.nodes["Principled BSDF"]
+        p.inputs["Base Color"].default_value = (*color, 1); p.inputs["Roughness"].default_value = rug
+        if bulto:
+            t = nt.nodes.new("ShaderNodeTexNoise"); t.inputs["Scale"].default_value = bulto[0]; c = nt.nodes.new("ShaderNodeTexCoord")
+            b = nt.nodes.new("ShaderNodeBump"); b.inputs["Strength"].default_value = bulto[1]; b.inputs["Distance"].default_value = 0.04
+            nt.links.new(c.outputs["Object"], t.inputs["Vector"]); nt.links.new(t.outputs["Fac"], b.inputs["Height"]); nt.links.new(b.outputs["Normal"], p.inputs["Normal"])
+        return m
+    c = nuevo("cuadros", (0.20, 0.02, 0.02), 0.9); nt = c.node_tree; p = nt.nodes["Principled BSDF"]; co = nt.nodes.new("ShaderNodeTexCoord"); ant = None
+    for eje, col_ in (("X", (0.012, 0.022, 0.075, 1)), ("Y", (0.012, 0.022, 0.075, 1)), ("X", (0.62, 0.45, 0.20, 1)), ("Y", (0.62, 0.45, 0.20, 1))):
+        fina = col_[0] > 0.5
+        w = nt.nodes.new("ShaderNodeTexWave"); w.bands_direction = eje; w.wave_profile = "SIN"; w.inputs["Scale"].default_value = 1.6; w.inputs["Phase Offset"].default_value = math.pi if fina else 0
+        r = nt.nodes.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].position = 0.985 if fina else 0.55; r.color_ramp.elements[1].position = 0.992 if fina else 0.60
+        k = nt.nodes.new("ShaderNodeMix"); k.data_type = "RGBA"; k.inputs[7].default_value = col_
+        g = nt.nodes.new("ShaderNodeMath"); g.operation = "MULTIPLY"; g.inputs[1].default_value = 0.85 if fina else 0.6
+        nt.links.new(co.outputs["Object"], w.inputs["Vector"]); nt.links.new(w.outputs["Fac"], r.inputs["Fac"]); nt.links.new(r.outputs["Color"], g.inputs[0]); nt.links.new(g.outputs["Value"], k.inputs[0])
+        if ant: nt.links.new(ant.outputs[2], k.inputs[6])
+        else: k.inputs[6].default_value = (0.20, 0.02, 0.02, 1)
+        ant = k
+    nt.links.new(ant.outputs[2], p.inputs["Base Color"])
+    return c, nuevo("borrego", (0.78, 0.70, 0.55), 1.0, (22, 0.9)), nuevo("suela", (0.10, 0.055, 0.03), 0.7)
+
 def aplica():
     col = bpy.data.collections["Rosendo"]
-    bpy.context.view_layer.update(); _muelas(col); _craneo(col); _mano_libro(col)
+    bpy.context.view_layer.update(); _muelas(col); _craneo(col); _mano_libro(col); _piernas(col)
     boca = bpy.data.materials["socket"].copy(); boca.name = "boca"   # interior de la boca casi negro: antes parecía una pieza marrón suelta
     boca.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.012, 0.005, 0.004, 1); bpy.data.objects["mouth"].data.materials[0] = boca
     bpy.data.objects["cuffR"].data.bevel_depth = 0.224   # el puño tapa del todo la manga (antes se mordían)
@@ -95,7 +167,7 @@ def aplica():
             for md in o.modifiers:
                 if md.type == "BEVEL": md.segments = 8
                 if md.type == "BEVEL" and n in ("tu", "tl", "muela"): md.width = 0.040
-            if n in ("dedo", "nudillo", "palma"): continue
+            if n in ("dedo", "nudillo", "palma", "pierna"): continue
             if n == "cr": continue   # ya viene terminado de _craneo
             if n == "t1":   # chaqueta: se borran los bultos de la unión de piezas
                 s = o.modifiers.new("alisa", "SMOOTH"); s.factor = 0.5; s.iterations = 30

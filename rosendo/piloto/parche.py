@@ -1,4 +1,4 @@
-"""python3 parche.py <camara...> — repinta solo la zona del libro y la mano que lo sujeta (no se mueven) y la pega en la base y en todas las poses.
+"""python3 parche.py [piernas] <camara...> — repinta solo la zona del libro y la mano que lo sujeta, o la de las piernas (no se mueven), y la pega en la base y en todas las poses.
 Sirve para retocar esa zona sin volver a pintar los planos enteros (~3 min por plano en local)."""
 import bpy, glob, json, os, re, sys
 import cv2, numpy as np
@@ -6,15 +6,17 @@ from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view as w2c
 aqui = os.path.dirname(os.path.abspath(__file__)); d = aqui + "/../3d"; out = aqui + "/../poses"
 W, H = 1080, 1920
+CAMS = [c for c in sys.argv[1:] if c != "piernas"]
+ZONA, MARGEN = (("pierna",), 90) if "piernas" in sys.argv else (("cover", "pages", "dedo", "nudillo", "palma"), 45)
 bpy.ops.wm.open_mainfile(filepath=d + "/estancia.blend"); S = bpy.context.scene
 with bpy.data.libraries.load(d + "/rosendo.blend") as (a, b): b.collections = ["Rosendo"]
 S.collection.children.link(b.collections[0]); sys.path.insert(0, d); import acabado; acabado.aplica(); bpy.context.view_layer.update()
 C = S.cycles; C.samples = 128; C.use_adaptive_sampling = True; C.adaptive_threshold = 0.02; C.use_denoising = True; C.max_bounces = 5; C.sample_clamp_indirect = 8   # como poses.py
 S.render.resolution_x, S.render.resolution_y = W, H; S.render.use_border = S.render.use_crop_to_border = True; S.render.image_settings.file_format = "PNG"
-objs = [o for o in bpy.data.objects if o.name.split(".")[0] in ("cover", "pages", "dedo", "nudillo", "palma")]
-for cam in sys.argv[1:]:
+objs = [o for o in bpy.data.objects if o.name.split(".")[0] in ZONA]
+for cam in CAMS:
     S.camera = bpy.data.objects[cam]
-    P = [w2c(S, S.camera, o.matrix_world @ Vector(c)) for o in objs for c in o.bound_box]; m = 45
+    P = [w2c(S, S.camera, o.matrix_world @ Vector(c)) for o in objs for c in o.bound_box]; m = MARGEN
     x0, x1 = max(int(min(p.x for p in P)*W)-m, 0), min(int(max(p.x for p in P)*W)+m, W)
     y0, y1 = max(int((1-max(p.y for p in P))*H)-m, 0), min(int((1-min(p.y for p in P))*H)+m, H)
     if x1-x0 < 60 or y1-y0 < 60: print("fuera de cuadro", cam); continue
