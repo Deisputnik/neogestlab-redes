@@ -17,6 +17,7 @@
 
 - **Créditos de Base44 (medido el 24-12-2026).** Trabajar por el MCP no gasta créditos de mensajes (el constructor y el chat de IA siguen prohibidos), pero **sí gasta créditos de integración**: cada operación sobre una app (leer un archivo, ejecutar un comando, crear un punto de restauración, consultar el estado o los esquemas) consume de media unos 0,3 créditos. Medición: 12 operaciones = 3,75 créditos en una app de pruebas; sin operar, 0. Es una sola medición.
 - El plan Builder tiene 10.000 créditos de integración al mes y renueva el día 24. El 24-12-2026, primer día del ciclo, una jornada de obras en 25 apps gastó unos 1.250. Si los créditos se agotan, Base44 cancela los flujos programados de todas las apps hasta la renovación (ocurrió del 23-12 al 24-12-2026).
+- **Funciones backend:** guardar una función backend no siempre la despliega. Comprobado el 24-12-2026 en una app: hasta que se publicó, la versión publicada siguió con el código anterior. Tras cambiar una función, publica y comprueba el resultado en la app publicada.
 - Por eso, en cualquier sesión que toque apps de Base44:
   1. Agrupa lecturas y comandos; no explores a ciegas ni releas lo ya leído.
   2. No lances agentes que relean una app entera por MCP si no es imprescindible.

@@ -88,7 +88,7 @@
 
 #### Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026)
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
-- **Nombre:** el visible en la app y en la web es «Copiloto Pro GPS». En la plataforma la app figura como «GPS Libre» y sus archivos de marca como «gps-andaluz». Pendiente de que el dueño decida el nombre definitivo; hasta entonces, en textos y vídeos se usa «Copiloto Pro GPS».
+- **Nombre:** «Copiloto Pro GPS», definitivo (decisión del dueño, 24-12-2026). En la plataforma ya se llama así. Las direcciones internas (`/ir/gps-andaluz`, archivos `gps-andaluz-*`) se conservan a propósito para no romper enlaces ya publicados.
 - **Para quién:** conductores; tono de ocio y humor.
 - **Estado:** v2 publicada el 7-12-2026; se puede promocionar.
 - **Funciones comprobadas (7-12-2026):** búsqueda de sitios y rutas; favoritos; voz andaluza (3 acentos); modo guía turístico; compartir el viaje en directo; avisos de radares y de tráfico; avisos de otros conductores; aviso de zonas de bajas emisiones y de descanso; recuerda dónde aparcaste; música y radio; mapas y capas; rutas privadas con login y consentimiento RGPD. Detalle literal en `equipo/hechos_verificados.json` (`apps.gps-andaluz`).

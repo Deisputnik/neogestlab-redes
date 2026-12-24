@@ -51,7 +51,7 @@ Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_
 
 1. **Cero invención:** solo funciones y precios comprobados en el código o en la app real.
 2. **Marca 2026 en todo:** isotipo «N» de circuitos + «NEOGEST LAB», Montserrat, firma «By Neogest Lab». Prohibido el logo antiguo «NL» neón (categoría 2).
-3. **Base44 sin gastar créditos de mensajes:** se edita el código por MCP, nunca el builder; el MCP sí gasta créditos de integración, así que se agrupan las operaciones (categoría 8); al terminar se publica siempre y se comprueba que carga (categoría 8).
+3. **Base44 sin gastar créditos de mensajes:** se edita el código por MCP, nunca el builder; el MCP sí gasta créditos de integración, así que se agrupan las operaciones (categoría 8); al terminar se publica siempre y se comprueba que carga (categoría 8). Ojo: guardar una función backend no siempre la despliega. Comprobado el 24-12-2026 en una app: hasta que se publicó, la versión publicada siguió con el código anterior. Tras cambiar una función, publica y comprueba el resultado en la app publicada.
 4. **AjReparacion Gestión (AJ Sistema) original es intocable:** demos y capturas solo en AJ Sistema DEMO y en los entornos de pruebas (categoría 6).
 5. **Ninguna app se presenta para un solo sector.** Español de España, tono cercano y claro.
 6. **Cierres:** «Todo un mundo de apps, hecho para ti.», con las excepciones de la categoría 7 (Factura7D ya no es excepción). Lo publicado con la frase se está sustituyendo (categoría 7). (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios) Nunca «comenta X y te envío».
@@ -81,7 +81,7 @@ Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de red
 - «Factura7D Verifactu» pasa a **Factura7D** a secas (la app no envía registros a Hacienda). Sus facturas ya no imprimen «VERI*FACTU» ni QR; hay un interruptor en el código para volver a mostrarlos el día que envíe.
 - Vigentes desde el 24-12-2026: Pastillero al Día (antes MEDICATOR), Casa al Día (antes GH PLUS · Gestión Hogar), Neogest Oficios (antes Neogest Taller), Neogest Bandeja (antes Bandeja Autónoma), Neogest a Medida (antes AJ Sistema, de cara al público), Neogest Recepcionista 24h, Factura7D.
 - Las direcciones de las apps no cambian.
-- El GPS se llama «Copiloto Pro GPS» en la app y en la web; en la plataforma aún figura «GPS Libre» y sus archivos de marca como «gps-andaluz». Sigue pendiente decidir el nombre: se parece al de CoPilot GPS, un navegador que se vende en España.
+- El GPS se llama «Copiloto Pro GPS»: nombre definitivo (decisión del dueño, 24-12-2026). En la plataforma ya se llama así. Las direcciones internas (`/ir/gps-andaluz`, archivos `gps-andaluz-*`) se conservan a propósito para no romper enlaces ya publicados.
 
 ### Web
 

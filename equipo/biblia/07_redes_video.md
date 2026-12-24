@@ -40,6 +40,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - **Episodio de El Jambo, 40-50 s (desde el 24/12/2026; antes 45-65):** formato sketch (ver abajo); silencios ≤ 0,6 s; promo de 3 s al final. Todo plano de la casa por fuera dura 0,7 s (nunca dos seguidos). Versión corta ≤ 25 s para TikTok y 1 de cada 5 en YouTube.
 - **Promo de app, 25-45 s** (TikTok ≤ 20 s): silencios ≤ 1,5 s; cierre ≤ 3 s con logo 2026 y «By Neogest Lab»; «Enlace en el perfil», nunca la URL.
 - **Reel de datos, corto:** cifra con fuente oficial verificada.
+  - En cola: `819_te_afecta_mascotas` para el 26-12-2026 a las 13:40 (Real Decreto 986/2026, BOE-A-2026-23763; datos comprobados en el texto consolidado). Es la primera pieza de modo «datos».
 - Todo: −14 LUFS, pico −1 dB.
 - Instagram: 3-5 hashtags. YouTube: título ≤ 45 caracteres + « #Shorts». Facebook: enlace solo en el primer comentario. TikTok: etiqueta «Generado por IA».
 
