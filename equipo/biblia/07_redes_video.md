@@ -41,8 +41,16 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 - **Promo de app, 25-45 s** (TikTok ≤ 20 s): silencios ≤ 1,5 s; cierre ≤ 3 s con logo 2026 y «By Neogest Lab»; «Enlace en el perfil», nunca la URL.
 - **Reel de datos, corto:** cifra con fuente oficial verificada.
   - En cola: `819_te_afecta_mascotas` para el 26-12-2026 a las 13:40 (Real Decreto 986/2026, BOE-A-2026-23763; datos comprobados en el texto consolidado). Es la primera pieza de modo «datos».
+- **Serie «Te afecta» (reels de datos, hueco de las 13:40):** un cambio legal o de plazos que afecta a negocios o familias. Dato comprobado en fuente oficial (BOE, AEAT, CNMC, MITECO, EUR-Lex), con la fuente escrita en pantalla. Segunda comprobación independiente antes de enseñarlo. Cada vídeo se enseña al dueño antes de encolarlo. Primero en cola: 819 (mascotas, 26-12).
+- **Promos de apps: capturas reales** de la app publicada (entorno de pruebas, datos ficticios), nunca tarjetas dibujadas que la imiten.
 - Todo: −14 LUFS, pico −1 dB.
 - Instagram: 3-5 hashtags. YouTube: título ≤ 45 caracteres + « #Shorts». Facebook: enlace solo en el primer comentario. TikTok: etiqueta «Generado por IA».
+
+### Plantillas de vídeo (24-12-2026)
+- **Norma visual:** desde el commit `372a82b`, todas las plantillas (estudio de episodios, HyperFrames de promos y datos, recortes y modos antiguos en Python) siguen «oscuro pero propio»: fondo #071226, placas marino #13305A, turquesa #12B8C8, verde #8DC63F, Montserrat, placas planas, sin degradados ni brillos. Paleta común de los modos en Python: `herramientas/marca.py`.
+- **Decorados 3D sin cartel:** los 12 ya no llevan «NEOGEST LAB» en la pared; la marca va solo en el logotipo de esquina y en el cierre.
+- **Probar un cambio de plantillas sin publicar:** rama + petición de cambios (corren solas las pruebas y la guardia de marca) y render en borrador con `laboratorio_episodio.yml` y `laboratorio_render.yml`, sobre la rama y con `definitivo: false`. No gasta ElevenLabs, no toca la cola ni publica; el resultado queda en la versión «laboratorio». Se fusiona solo si los dos salen bien y se han visto los fotogramas.
+- **Cambiar el vídeo de una pieza ya encolada:** antes, guardar en la versión «render» una copia del vídeo aprobado con otro nombre (el ciclo sobrescribe el archivo con el nombre de la pieza). Subir el mp4 nuevo con OTRO nombre, poner su dirección en `video_externo` de `post.json` y quitar `renderizado`, `asset` y `_video_externo_usado`. El ciclo lo descarga, lo masteriza y caduca la nota de Calidad, que vuelve a evaluar.
 
 ### Cierres (§3)
 - Obligatorio: «Todo un mundo de apps, hecho para ti.» y enlace `https://neogestlab.com/?src=instagram|facebook|youtube|tiktok|linkedin|google`; sin «By Neogest Lab» debajo en el cierre de vídeo. (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)

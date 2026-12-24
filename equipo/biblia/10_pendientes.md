@@ -28,4 +28,8 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 23. **Factura7D:** regrabar el vídeo corto de la ficha y la voz del paso 1 de su demo (retirados el 24-12-2026 porque mencionaban QR y VERI*FACTU).
 24. **Capturas de demostración de pantallas de dentro:** 43 siguen con el aspecto antiguo; hace falta sesión en entornos de pruebas.
 25. **Capturas de Google Play de Casa al Día:** 8, con el nombre antiguo.
-26. **Plantillas de vídeo de redes:** aplicarles la norma visual del 24-12-2026.
+26. **Plantillas de vídeo de redes:** aplicarles la norma visual del 24-12-2026. Hecho (categoría 7); quedan los puntos 27 a 30.
+27. **Recortes y modos antiguos en Python:** con la norma visual, pero sin probar en vídeo completo.
+28. **Cierre con la bola del mundo** (`cierre_mundo.mp4`): sigue con el aspecto antiguo; por rehacer.
+29. **Decorados 2D:** sin revisar si llevan cartel de marca.
+30. **«Te afecta»:** cinco vídeos (820 a 824) hechos, a la espera del sí del dueño para encolarlos.
