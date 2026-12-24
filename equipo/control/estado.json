@@ -1,18 +1,10 @@
 {
- "hora_utc": "2026-12-24 10:11 UTC",
+ "hora_utc": "2026-12-24 11:10 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 84 min (mínimo 120))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1185 min (mínimo 1200))"
- ],
- "historial": [
+ "semaforo": "VERDE",
+ "acciones": [
   {
-   "hora": "2026-12-23T11:10:42Z",
+   "hora": "2026-12-24T11:10:50Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -21,14 +13,20 @@
    "resultado": "lanzado"
   },
   {
-   "hora": "2026-12-23T11:10:42Z",
+   "hora": "2026-12-24T11:10:50Z",
    "regla": "R10",
    "accion": "lanzar aprendizaje.yml",
    "piezas": [
     "aprendizaje diario"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 6 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-23T14:10:45Z",
    "regla": "R8",
@@ -100,27 +98,33 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-24T11:10:50Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-24T11:10:50Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "817_gh_plus_recibo_vence_y_ni_te_enteras",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 2.5,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -460,9 +464,9 @@
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-22T23:41:49Z",
   "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
-  "R8:guionista_gemini.yml": "2026-12-24T06:11:03Z",
+  "R8:guionista_gemini.yml": "2026-12-24T11:10:50Z",
   "R2:calidad_api.yml": "2026-12-23T11:10:42Z",
-  "R10:aprendizaje.yml": "2026-12-23T11:10:42Z",
+  "R10:aprendizaje.yml": "2026-12-24T11:10:50Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-23T17:10:50Z"
  }
