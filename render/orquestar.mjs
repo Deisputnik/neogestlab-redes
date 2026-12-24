@@ -19,8 +19,12 @@ for (const n of pend) try {
   const mp4 = `${w}/${n}.mp4`;
   ex('npx', ['--yes', 'hyperframes@0.9.106', 'render', '-o', mp4], { cwd: `${w}/out`, stdio: 'inherit' });
   ex('ffprobe', ['-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=codec_type', '-of', 'csv=p=0', mp4]);
-  ex('gh', ['release', 'upload', 'render', mp4, '--clobber', '-R', REPO]);
   const pj = `cola/${n}/post.json`, p = JSON.parse(fs.readFileSync(pj, 'utf8'));
+  if (p.cierre_mundo) {   // cierre vigente con la bola del mundo (orden del dueño 22/12/2026) en los últimos 3 s, antes de que Calidad lo vea
+    ex('python3', [`${here}/../herramientas/cierre_nuevo.py`, mp4, `${w}/cierre.mp4`], { stdio: 'inherit' });
+    fs.renameSync(`${w}/cierre.mp4`, mp4); p._cierre_corregido = new Date().toISOString();
+  }
+  ex('gh', ['release', 'upload', 'render', mp4, '--clobber', '-R', REPO]);
   p.video_externo = `https://github.com/${REPO}/releases/download/render/${n}.mp4`; p.motor = 'hyperframes-actions';
   const r = JSON.parse(o.trim().split('\n').pop()); p.voz_render = r.eleven_escenas ? `elevenlabs ${r.eleven_caracteres} caracteres` : 'elevenlabs (frases ya generadas, 0 caracteres nuevos)'; delete p._espera_voz; delete p._espera_voz_desde; delete p._rerender_isotipo;
   fs.writeFileSync(pj, JSON.stringify(p, null, 2) + '\n'); console.log('OK', n);
