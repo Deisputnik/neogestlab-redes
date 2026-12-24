@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-24 21:29 UTC",
+ "hora_utc": "2026-12-24 21:32 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -108,7 +108,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 39.2,
+   "horas_para_salir": 39.1,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
