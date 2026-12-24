@@ -2621,3 +2621,4 @@ Puntos clave:
 2026-12-24 19:06 UTC · Calidad (API) · evaluadas 1 piezas: 818_ojo_al_timo_paquete_retenido aprobada (95) [respaldo Gemini]: Promo impecable de 'Ojo al Timo'. Cumple la estructura ANTES/DESPUÉS de app, duración adecuada (25.8s), niveles de audio correctos (-14 LUFS, pico -1.7 dBFS), voz ElevenLabs y marca/cierre oficial 2026 con el isotipo N de circuitos. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-24 19:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-24 19:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (10 al día, 0 sin render todavía) · nada
+2026-12-24 20:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
