@@ -5,6 +5,9 @@ on:
       camaras:
         description: "Cámaras separadas por comas (ej. lateral_der,picado)"
         required: true
+      guardar:
+        description: "si = al terminar guarda los planos en main y remonta los vídeos pendientes"
+        default: "no"
 permissions:
   contents: read
 jobs:
@@ -30,8 +33,29 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install --quiet bpy==5.3.1 numpy opencv-python-headless
       - run: cd rosendo/piloto && python poses.py ${{ matrix.cam }}
+      - if: matrix.cam != 'ojos'
+        run: cd rosendo/piloto && python mano.py ${{ matrix.cam }}
       - uses: actions/upload-artifact@v4
         with:
           name: poses-${{ matrix.cam }}
           path: rosendo/poses/${{ matrix.cam }}*
           retention-days: 3
+  guardar:
+    needs: poses
+    if: inputs.guardar == 'si'
+    runs-on: ubuntu-latest
+    permissions: { contents: write, actions: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/planos }
+      - run: pip install --quiet opencv-python-headless pytest mido numpy pillow
+      - run: python3 rosendo/piloto/guarda_poses.py /tmp/planos $(echo '${{ inputs.camaras }}' | tr ',' ' ') && python3 -m pytest -q rosendo
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A rosendo && git commit -qm "Rosendo: planos pintados de nuevo"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git fetch -q origin main && test -z "$(git diff origin/main -- rosendo/poses)"
+          gh workflow run rosendo_medios.yml --ref main

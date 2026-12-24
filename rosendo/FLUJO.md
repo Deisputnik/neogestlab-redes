@@ -54,6 +54,8 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 - **Dibujo:** `3d/acabado.py` suaviza el modelo al cargarlo (cráneo rehecho en fino, chaqueta sin bultos, puño limpio) y le pone **dos muelas más**, una a cada lado al fondo de la fila de arriba. Poses a 1080x1920 (antes 810 estirado), 128 muestras: ~70 min en paralelo con `poses.yml`.
 - **Mano:** se mueve como pieza rígida (`piloto/mano.py` saca su silueta en cada plano). Si se repintan las poses de un plano o se añade uno, **ejecutar también `mano.py <camara>`**.
 - **Libro:** la mano lo rodea por fuera de la tapa (`acabado._mano_libro`). Para retocar solo esa zona: `piloto/parche.py <camaras>` (1-2 min por plano) y subir `REMONTAR`.
+- **Cadera** (`acabado._pelvis`): asoma bajo la chaqueta, que se corta a la altura de la cintura (`_chaqueta`).
+- **Cinco poses de cabeza** por plano (la 3 y la 4, a medio giro) para que dientes y gafas no se vean dobles. Repintar todo: `poses.yml` con `camaras` = las 8 y `guardar` = si (~2 h; guarda y remonta solo).
 - **Piernas** (orden del dueño, 24/12/2026): de hueso, cruzadas en postura cómoda y con zapatillas de cuadros de estar por casa (`acabado._piernas`; retoque con `parche.py piernas <camaras>`). Cada vídeo lleva al menos un plano general para que se le vea entero.
 - **Subtítulos:** palabra a palabra, con fondo suave, en el hueco libre de cada plano (`SUBY` en `monta.py`): nunca sobre cara, manos ni libro.
 - **Segundo 0:** cinco entradas distintas (`apertura.ENTRADAS`), que se cruzan con 7 planos y 5 colores.

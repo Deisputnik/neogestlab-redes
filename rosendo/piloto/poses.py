@@ -17,6 +17,7 @@ O = bpy.data.objects; head, jaw, hand = O["Cabeza"], O["Mandibula"], O["BrazoGes
 base = {o: o.rotation_euler.copy() for o in (head, jaw, hand)}
 #        cabeza (x: asiente, y: ladea, z: gira)        mano (y)
 CAB = [((0.0, 0.0, 0.0), 0.0), ((0.07, -0.09, 0.10), -0.07), ((-0.05, 0.08, -0.09), 0.08)]
+CAB += [(tuple(x/2 for x in r), m/2) for r, m in CAB[1:]]   # 3 y 4: a medio camino de la 1 y la 2 (24/12/2026): así dientes y gafas no se ven dobles al girar
 BOCA = [-0.06, 0.02, 0.10, 0.19]
 def pon(h, m):
     r, mr = CAB[h]
@@ -49,8 +50,8 @@ def pinta(nombre, borde):
         S.render.border_min_x, S.render.border_max_x, S.render.border_min_y, S.render.border_max_y = x0, x1, y0, y1
     t = time.time(); S.render.filepath = f"{out}/{nombre}.png"; bpy.ops.render.render(write_still=True)
     print("HECHO", nombre, round(time.time() - t), "s", box, flush=True)
-# (poses de cabeza, niveles de boca); los planos viejos conservan lo que ya tenían
-NH, NM = {"medio": (3,4), "primer_plano": (2,4), "general": (2,4), "ojos": (3,1)}.get(cam, (3,4))
+# (poses de cabeza, niveles de boca)
+NH, NM = (5, 1) if cam == "ojos" else (5, 4)
 pon(0, 0); pinta(f"{cam}_base", False)
 for h in range(NH):
     for m in range(NM):

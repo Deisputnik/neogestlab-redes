@@ -88,24 +88,24 @@ def interp(C, A, B, key, w):
 # ---------- la mano que gesticula es una pieza rígida: se separa del fondo y se mueve entera (el flujo óptico deshacía el dedo) ----------
 _MANO = {}
 def capas_mano(cam, D, roi):
-    ruta = f"{R}/poses/mano.json"; mov = json.load(open(ruta)).get(cam) if os.path.exists(ruta) else None
-    if not mov: return None
-    rx0, rx1, ry0, ry1 = roi
-    alfa = [cv2.imread(f"{R}/poses/{cam}_mano{i}.png", 0)[ry0:ry1, rx0:rx1] for i in range(3)]
+    ruta = f"{R}/poses/{cam}_mano.json"
+    if not os.path.exists(ruta): return None
+    mov = json.load(open(ruta)); n = len(mov)+1; rx0, rx1, ry0, ry1 = roi
+    alfa = [cv2.imread(f"{R}/poses/{cam}_mano{i}.png", 0)[ry0:ry1, rx0:rx1] for i in range(n)]
     tapa = [cv2.dilate((a > 4).astype(np.uint8), np.ones((9, 9), np.uint8)) for a in alfa]
+    T = np.float64([[1, 0, -rx0], [0, 1, -ry0], [0, 0, 1]]); aff = [np.eye(3)] + [T @ np.vstack([np.float64(mov[str(i)]), [0, 0, 1]]) @ np.linalg.inv(T) for i in range(1, n)]
     capas = {}
-    for i in (1, 2):
-        if f"{i}0" not in D and f"{i}1" not in D: continue
-        T = np.float32([[1, 0, -rx0], [0, 1, -ry0], [0, 0, 1]]); M = T @ np.vstack([np.float32(mov[str(i)]), [0, 0, 1]]) @ np.linalg.inv(T)
-        A, B = D["00"], D[f"{i}0"]; capas[i] = dict(M=M, limpia=[])
-        for X, Y, tx, ty in ((A, B, tapa[0], tapa[i]), (B, A, tapa[i], tapa[0])):   # fondo sin mano: lo que tapa en una pose se ve en la otra; el resto se rellena
+    for p, q in ((0, 1), (0, 2), (0, 3), (3, 1), (0, 4), (4, 2)):
+        if f"{p}0" not in D or f"{q}0" not in D or max(p, q) >= n or (n > 3 and (p, q) in ((0, 1), (0, 2))): continue
+        A, B = D[f"{p}0"], D[f"{q}0"]; capas[p, q] = dict(M=aff[q] @ np.linalg.inv(aff[p]), limpia=[])
+        for X, Y, tx, ty in ((A, B, tapa[p], tapa[q]), (B, A, tapa[q], tapa[p])):   # fondo sin mano: lo que tapa en una pose se ve en la otra; el resto se rellena
             f = X.copy(); ve = (tx > 0) & (ty == 0); f[ve] = Y[ve]; nudo = ((tx > 0) & (ty > 0)).astype(np.uint8)
             ys, xs = np.where(nudo); y0, y1, x0, x1 = max(ys.min()-12, 0), ys.max()+13, max(xs.min()-12, 0), xs.max()+13
             f[y0:y1, x0:x1] = cv2.inpaint(f[y0:y1, x0:x1], nudo[y0:y1, x0:x1], 5, cv2.INPAINT_TELEA)
-            capas[i]["limpia"].append((tx > 0, f))
+            capas[p, q]["limpia"].append((tx > 0, f))
     return dict(alfa=alfa, capas=capas)
 def interp_mano(C, A, B, i, key, w):
-    """Como interp, pero con la mano aparte: el fondo por flujo óptico y la mano entera girando de una pose a la otra."""
+    """Como interp, pero con la mano aparte: el fondo por flujo óptico y la mano entera girando de la pose i[0] a la i[1]."""
     K = _MANO.get(C["cam"])
     if not K or i not in K["capas"] or w < 0.03 or w > 0.97: return interp(C, A, B, key, w)
     c = K["capas"][i]; fondos = []
@@ -115,7 +115,7 @@ def interp_mano(C, A, B, i, key, w):
     h_, w_ = out.shape[:2]; I3 = np.eye(3); ida = I3 + w*(c["M"]-I3); vuelta = ida @ np.linalg.inv(c["M"])
     def capa_(X, a, m):
         al = cv2.warpAffine(a, m[:2], (w_, h_), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); return cv2.warpAffine(X, m[:2], (w_, h_), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE), al
-    ca, aa = capa_(A, K["alfa"][0], ida); cb, ab = capa_(B, K["alfa"][i], vuelta)
+    ca, aa = capa_(A, K["alfa"][i[0]], ida); cb, ab = capa_(B, K["alfa"][i[1]], vuelta)
     mano = cv2.addWeighted(ca, 1-w, cb, w, 0); al = cv2.cvtColor(cv2.addWeighted(aa, 1-w, ab, w, 0), cv2.COLOR_GRAY2BGR)
     return cv2.add(cv2.multiply(mano, al, scale=1/255), cv2.multiply(out, 255-al, scale=1/255))
 CARA = {"medio": (540, 700), "primer_plano": (540, 800)}
@@ -147,10 +147,14 @@ def mezcla_boca(C, h, v):
     if nm == 1 or i >= nm-1: return D[f"{h}{min(i, nm-1)}"]
     return interp(C, D[f"{h}{i}"], D[f"{h}{i+1}"], ("b", h, i), v-i)
 def pose(cam, u, v):
-    C = imgs(cam); nh, nm = C["nh"], C["nm"]; A = mezcla_boca(C, 0, v); w = abs(u)
+    C = imgs(cam); nh, nm = C["nh"], C["nm"]; w = min(abs(u), 1.0); A = None
     if nh > 1 and w >= 0.03:
-        h1 = 1 if (u >= 0 or nh == 2) else 2; mi = min(max(int(round(v)), 0), nm-1)
-        A = interp_mano(C, A, mezcla_boca(C, h1, v), h1, ("h", h1, mi), w)
+        lejos = 1 if (u >= 0 or nh == 2) else 2; mi = min(max(int(round(v)), 0), nm-1)
+        p, q = 0, lejos
+        if nh >= 5:   # con pose intermedia: dos tramos cortos en vez de uno largo
+            p, q, w = (0, lejos+2, 2*w) if w <= 0.5 else (lejos+2, lejos, 2*w-1)
+        A = interp_mano(C, mezcla_boca(C, p, v), mezcla_boca(C, q, v), (p, q), ("h", p, q, mi), w)
+    else: A = mezcla_boca(C, 0, v)
     rx0, rx1, ry0, ry1 = C["roi"]; out = C["lienzo"].copy(); out[ry0:ry1, rx0:rx1] = A
     return out
 # ---------- guion de planos: cortes por frase y dentro de las frases largas ----------

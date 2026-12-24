@@ -45,7 +45,7 @@ def _craneo(col):
     r = o.modifiers.new("r", "REMESH"); r.mode = "VOXEL"; r.voxel_size = 0.016
     a = o.modifiers.new("s", "SMOOTH"); a.factor = 0.6; a.iterations = 45
     o.data = _fija(o); o.modifiers.clear()
-    HUECOS = [((sx*0.38,-0.97,HZ+0.02),(0.30,0.40,0.31),(0,0,0)) for sx in (-1, 1)] + [((sx*0.065,-0.99,HZ-0.34),(0.085,0.22,0.135),(0,math.radians(-sx*28),0)) for sx in (-1, 1)]
+    HUECOS = [((sx*0.38,-1.12,HZ+0.015),(0.292,0.70,0.300),(0,0,0)) for sx in (-1, 1)] + [((sx*0.065,-0.99,HZ-0.34),(0.085,0.22,0.135),(0,math.radians(-sx*28),0)) for sx in (-1, 1)]
     for h in HUECOS:
         c = _objeto(col, "corte", [_elipsoide(*h)], hueco)
         b = o.modifiers.new("b", "BOOLEAN"); b.object = c; b.operation = "DIFFERENCE"; b.solver = "EXACT"; b.material_mode = "TRANSFER"
@@ -106,8 +106,8 @@ def _piernas(col):
         bm.faces.new(aros[0][::-1]); bm.faces.new(aros[-1]); pieza(bm); bola(a, r0*1.55); bola(b, r1*1.55)   # extremos redondeados, como en un hueso de verdad
     # (cadera, rodilla, tobillo, hacia dónde mira el pie): la derecha apoya en la alfombra y la izquierda cruza por encima, relajada
     cuadros, borrego, suela = _telas_zapatilla()
-    for cadera, rodilla, tobillo, mira in (((0.46, 0.15, -0.74), (0.54, -1.42, -0.80), (0.38, -1.46, -2.50), (0.02, -1, 0)),
-                                           ((-0.30, 0.15, -0.60), (0.66, -1.64, -0.36), (1.02, -2.16, -1.86), (0.42, -0.86, -0.22))):
+    for cadera, rodilla, tobillo, mira in (((0.52, -0.02, -0.72), (0.54, -1.42, -0.80), (0.38, -1.46, -2.50), (0.02, -1, 0)),
+                                           ((-0.52, -0.02, -0.68), (0.66, -1.64, -0.36), (1.02, -2.16, -1.86), (0.42, -0.86, -0.22))):
         R_, T_ = Vector(rodilla), Vector(tobillo); baja = (T_-R_).normalized(); muslo = (R_-Vector(cadera)).normalized()
         lado = baja.cross(muslo).normalized()   # eje de la bisagra de la rodilla
         cana(cadera, rodilla, 0.150, 0.150)
@@ -126,6 +126,62 @@ def _piernas(col):
         tela("empeine", [((0, 0.42, -0.15), (0.265, 0.36, 0.175)), ((0, 0.12, -0.10), (0.245, 0.34, 0.20)), ((0, -0.13, -0.10), (0.225, 0.22, 0.19))], cuadros, 25)
         tela("suela", [((0, 0.40, -0.275), (0.285, 0.41, 0.055)), ((0, 0.12, -0.275), (0.25, 0.40, 0.055)), ((0, -0.12, -0.275), (0.245, 0.26, 0.055))], suela, 8)
         tela("cuello", [((math.cos(t)*0.185, -0.02+math.sin(t)*0.185, 0.045+0.035*math.sin(t)), (0.085, 0.085, 0.075)) for t in [2*math.pi*i/20 for i in range(20)]], borrego, 4)
+
+def _pelvis(col):
+    """Cadera de hueso (orden del dueño, 24/12/2026): alas abiertas, pubis e isquiones; asoma entre el bajo de la chaqueta y el asiento."""
+    raiz, hueso = bpy.data.objects["Rosendo"], bpy.data.materials["bone"]
+    P = [((0, 0.34, -0.42), (0.26, 0.14, 0.32), (0.15, 0, 0)), ((0, 0.32, -0.70), (0.15, 0.11, 0.20), (0.4, 0, 0))]   # sacro
+    for sx in (-1, 1):
+        P += [((sx*0.52, 0.02, -0.42), (0.40, 0.12, 0.34), (0.20, sx*0.35, sx*0.45)),   # ala, abierta hacia fuera
+              ((sx*0.72, 0.0, -0.34), (0.19, 0.12, 0.23), (0.2, sx*0.3, sx*0.2)),        # cresta
+              ((sx*0.54, -0.04, -0.70), (0.21, 0.21, 0.20), (0, 0, 0)),                  # cotilo
+              ((sx*0.28, -0.20, -0.72), (0.27, 0.105, 0.10), (0, 0, sx*0.45)),           # rama del pubis
+              ((sx*0.09, -0.30, -0.76), (0.11, 0.095, 0.13), (0, 0, 0)),
+              ((sx*0.24, -0.20, -0.87), (0.20, 0.10, 0.085), (0, 0, sx*0.35)),
+              ((sx*0.40, -0.04, -0.85), (0.14, 0.17, 0.12), (0, 0, 0))]                  # isquion
+    for z in (-0.02, -0.17): P.append(((0, 0.16, z), (0.21, 0.19, 0.062), (0, 0, 0)))    # últimas lumbares
+    P.append(((0, 0.20, -0.12), (0.12, 0.12, 0.30), (0, 0, 0)))
+    o = _objeto(col, "pelvis", [_elipsoide(*x, seg=80) for x in P], hueso)
+    m = o.modifiers.new("r", "REMESH"); m.mode = "VOXEL"; m.voxel_size = 0.014
+    m = o.modifiers.new("s", "SMOOTH"); m.factor = 0.6; m.iterations = 30
+    o.data = _fija(o); o.modifiers.clear()
+    for p in o.data.polygons: p.use_smooth = True
+    o.parent = raiz; o.matrix_parent_inverse = raiz.matrix_world.inverted()
+
+def _chaqueta(col):
+    """Bajo de la chaqueta a la altura de la cadera, con dobladillo; mangas de una pieza (sin costura en el codo) y bolsillo de verdad."""
+    t = next(o for o in col.all_objects if o.name.split(".")[0] == "t1")
+    m = t.modifiers.new("alisa", "SMOOTH"); m.factor = 0.5; m.iterations = 30
+    m = t.modifiers.new("fino", "SUBSURF"); m.levels = 1; m.render_levels = 1
+    t.data = _fija(t); t.modifiers.clear()
+    bm = bmesh.new(); bm.from_mesh(t.data)
+    corte = bmesh.ops.bisect_plane(bm, geom=bm.verts[:]+bm.edges[:]+bm.faces[:], plane_co=(0, 0.2, -0.11), plane_no=(0, 0.10, -1), clear_outer=True)
+    aro = [v for v in corte["geom_cut"] if isinstance(v, bmesh.types.BMVert)]; bm.to_mesh(t.data)
+    borde = sorted((v.co.copy() for v in aro), key=lambda c: math.atan2(c.y-0.2, c.x)); bm.free()
+    m = t.modifiers.new("grosor", "SOLIDIFY"); m.thickness = 0.05; m.offset = -1
+    for p in t.data.polygons: p.use_smooth = True
+    c = bpy.data.curves.new("bajo", "CURVE"); c.dimensions = "3D"; c.bevel_depth = 0.034; c.bevel_resolution = 12; sp = c.splines.new("POLY")   # dobladillo
+    paso = borde[::max(1, len(borde)//160)]; sp.points.add(len(paso)-1); sp.use_cyclic_u = True
+    for q, v in zip(sp.points, paso): q.co = (*v, 1)
+    c.materials.append(bpy.data.materials["jacket"]); b = bpy.data.objects.new("bajo", c); col.objects.link(b); b.parent = t.parent; b.matrix_parent_inverse = t.matrix_parent_inverse
+    for a, z in (("armL", "armL2"), ("armR", "armR2")):
+        A, Z = bpy.data.objects[a], bpy.data.objects[z]
+        for o in (A, Z): o.data.resolution_u = o.data.render_resolution_u = 40; o.data.bevel_resolution = 16
+        bms = []
+        for o in (A, Z):
+            me = _fija(o); bm = bmesh.new(); bm.from_mesh(me); bm.transform(o.matrix_world); bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-4); bmesh.ops.holes_fill(bm, edges=bm.edges[:]); bms.append(bm)
+        codo = Z.matrix_world @ Z.data.splines[0].bezier_points[0].co; bms.append(_elipsoide(codo, (0.262,)*3, seg=64))
+        o = _objeto(col, "manga", bms, bpy.data.materials["jacket"])
+        m = o.modifiers.new("r", "REMESH"); m.mode = "VOXEL"; m.voxel_size = 0.018
+        m = o.modifiers.new("s", "SMOOTH"); m.factor = 0.6; m.iterations = 25
+        o.data = _fija(o); o.modifiers.clear()
+        for p in o.data.polygons: p.use_smooth = True
+        o.parent = A.parent; o.matrix_parent_inverse = A.parent.matrix_world.inverted()
+        bpy.data.objects.remove(A); bpy.data.objects.remove(Z)
+    bpy.data.objects["btn"].location.z = 0.30; bpy.data.objects["btn.001"].location.z = 0.05
+    bpy.data.objects["pocket"].data.bevel_depth = 0.048   # vivo del bolsillo; el bolígrafo sale de detrás en vez de cruzarlo
+    bpy.data.objects["pen"].location.z += 0.085; bpy.data.objects["pen"].location.x += 0.09; bpy.data.objects["pen"].location.y += 0.035
+    bpy.data.objects["pen"].rotation_euler.y = 0.12
 
 def _telas_zapatilla():
     """Paño de cuadros, borreguito y suela de goma."""
@@ -153,7 +209,7 @@ def _telas_zapatilla():
 
 def aplica():
     col = bpy.data.collections["Rosendo"]
-    bpy.context.view_layer.update(); _muelas(col); _craneo(col); _mano_libro(col); _piernas(col)
+    bpy.context.view_layer.update(); _muelas(col); _craneo(col); _mano_libro(col); _pelvis(col); _piernas(col); _chaqueta(col)
     boca = bpy.data.materials["socket"].copy(); boca.name = "boca"   # interior de la boca casi negro: antes parecía una pieza marrón suelta
     boca.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.012, 0.005, 0.004, 1); bpy.data.objects["mouth"].data.materials[0] = boca
     bpy.data.objects["cuffR"].data.bevel_depth = 0.224   # el puño tapa del todo la manga (antes se mordían)
@@ -167,11 +223,9 @@ def aplica():
             for md in o.modifiers:
                 if md.type == "BEVEL": md.segments = 8
                 if md.type == "BEVEL" and n in ("tu", "tl", "muela"): md.width = 0.040
-            if n in ("dedo", "nudillo", "palma", "pierna"): continue
+            if n in ("dedo", "nudillo", "palma", "pierna", "pelvis", "manga", "t1"): continue
             if n == "cr": continue   # ya viene terminado de _craneo
-            if n == "t1":   # chaqueta: se borran los bultos de la unión de piezas
-                s = o.modifiers.new("alisa", "SMOOTH"); s.factor = 0.5; s.iterations = 30
-            if n == "t1" or len(o.data.vertices) > 100:
+            if len(o.data.vertices) > 100:
                 d = o.modifiers.new("fino", "SUBSURF"); d.levels = 0; d.render_levels = 1
             else:   # paneles y dientes: caras planas limpias con el canto redondeado
                 o.modifiers.new("normales", "WEIGHTED_NORMAL")
