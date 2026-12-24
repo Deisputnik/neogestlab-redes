@@ -4,6 +4,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publica as P
 
 R = "rosendo"
+REMONTAR = "2026-12-24T12:00:00Z"   # los montados antes de esta hora llevan el dibujo viejo: se rehacen si aún faltan más de 30 h para que salgan (los más próximos ya están en la cola de Buffer)
+
+
+def viejos(agenda, ahora, creados):
+    """Nombres de los mp4 con el dibujo anterior que da tiempo a cambiar."""
+    limite = ahora + dt.timedelta(hours=30)
+    return {e["slug"] + ".mp4" for e in agenda["episodios"] + agenda.get("rehechos", [])
+            if creados.get(e["slug"] + ".mp4", REMONTAR) < REMONTAR and P.fecha(e["fecha"]) > limite}
 
 
 def gh(*a):
@@ -19,7 +27,8 @@ def main():
     agenda, ahora, fallos = json.load(open(P.AGENDA, encoding="utf-8")), dt.datetime.now(P.ZONA), 0
     if gh("release", "view", R).returncode:
         gh("release", "create", R, "--prerelease", "--title", R, "--notes", "Vídeos de Rosendo para Instagram, Facebook y TikTok.")
-    hay = set(gh("release", "view", R, "--json", "assets", "-q", ".assets[].name").stdout.split())
+    creados = dict(x.split() for x in gh("release", "view", R, "--json", "assets", "-q", '.assets[]|"\\(.name) \\(.createdAt)"').stdout.splitlines())
+    hay = set(creados) - viejos(agenda, ahora, creados)
     for e in pendientes(agenda, ahora, hay):
         try:
             v = P.producir(e["slug"]) if "de" not in e else P.montar(e["slug"])   # los rehechos usan la voz del original
