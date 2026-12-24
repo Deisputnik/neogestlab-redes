@@ -2589,4 +2589,4 @@ Puntos clave:
 2026-12-24 08:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-24 10:10 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
 
-2026-12-24 10:13 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-24 10:13 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-24 10:14 UTC · Calidad (API) · evaluadas 1 piezas: 817_gh_plus_recibo_vence_y_ni_te_enteras aprobada (95) [respaldo Gemini]: Promo impecable de GH PLUS en formato ANTES/DESPUÉS. Cumple perfectamente la duración (29,4 s), parámetros de audio (-14,4 LUFS, pico -1,03 dBFS, silencios < 1,0 s), motor ElevenLabs, presencia constante del logo 2026 y estructura del post en 3 líneas con pregunta numérica. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
