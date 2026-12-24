@@ -15,7 +15,7 @@ Promo: abrir con «Cuando <conflicto cotidiano de autónomo/pyme>» y resolverlo
 - YouTube: descripción con src=youtube. TikTok: src=tiktok. LinkedIn: src=linkedin. Google: src=google.
 - Facebook: el enlace NO va en el texto; solo en el primer comentario con src=facebook.
 - Humor sin app: los 3 s finales son de gestion-integral-7d.
-- YouTube (§3 a): sin promos de Factura7D, Gestoría7D, Patinete al Día, SaniFacil/APPCC, GPS Andaluz ni MEDICATOR (youtube.omitir: true).
+- YouTube (§3 a): sin promos de Factura7D, Gestoría7D, Patinete al Día, SaniFacil/APPCC, GPS Lab Pro ni MEDICATOR (youtube.omitir: true).
 
 ## (c) Cierre obligatorio
 «Todo un mundo de apps, hecho para ti.» (orden del dueño 22/12/2026, vigente en DIRECTIVA §0 y §3: retira «Pide tu prueba gratuita…» y «dos facturas al mes»; prevalece sobre el texto antiguo de la tarea). Factura7D, el mismo cierre. Gestoría7D: sin prometer prueba de X días. Sin precios de Gestión Integral 7D. Prohibido «comenta X y te envío».
