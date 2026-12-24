@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-24 08:59 UTC",
+ "hora_utc": "2026-12-24 10:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 12 min (mínimo 20))",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 12 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 84 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 7 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1113 min (mínimo 1200))"
+  "R13: ya hay 6 rehechos en cola (objetivo 8)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1185 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -110,7 +110,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 3.7,
+   "horas_para_salir": 2.5,
    "motivo": "episodio sin vídeo todavía (sin render)",
    "regla": "R1"
   }
