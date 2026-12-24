@@ -100,7 +100,7 @@
 - **Estado:** operativa; demo con usuario ficticio «Carmen».
 - **Funciones comprobadas:** Mis pastillas, calendario de citas (imprimir mes), hoja para el médico, escáner de código de barras, lectura de parte, farmacia, constantes, copia de seguridad, alergias, consentimiento RGPD.
 - **Lo diferencial:** cámara escanea la caja y trae datos de CIMA (AEMPS); lectura de recetas e informes en el móvil (en las promos no se dice «IA»: lo manda la directiva, sección 7); alerta roja de alergias y de componentes repetidos; modo «Muy fácil».
-- **Avisos:** el programador funciona desde el 24-12-2026 (probado: la app responde bien a cada vuelta). Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
+- **Avisos:** GitHub Actions no sirve de reloj para esta cuenta: el 24-12-2026 no disparó ni una vez lo programado en más de 5 horas. Por decisión del dueño («base44 cada 20 min»), el reloj está en Base44: flujo «Avisos Pastillero al Día» cada 20 minutos y «Avisos Casa al Día» una vez al día a las 08:10 (Europe/Madrid). Verificado con dos ejecuciones programadas reales el 24-12-2026 (19:00 y 19:20 UTC). Coste medido: 0,2 créditos por ejecución (unos 440 al mes Pastillero, unos 6 Casa al Día). El repositorio `Deisputnik/avisos-apps` queda de respaldo. Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
 - **Planes y precios:** gratuita.
 - **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; modo cuidador como función disponible; avisos garantizados al móvil o a familiares; el ciclo no es método anticonceptivo.
 - **CTA:** sin dato.
@@ -111,7 +111,7 @@
 - **Estado:** PWA v1.0.0.
 - **Funciones comprobadas:** saldo y dinero disponible, gastos fijos, nóminas/pagas extra/embargos, préstamos, importación CSV, recibos, escaneo, gasto de hijos, hogar compartido con código, MFA.
 - **Lo diferencial:** sin dato.
-- **Avisos:** el programador funciona desde el 24-12-2026 (probado: la app responde bien a cada vuelta). Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
+- **Avisos:** el reloj está en Base44 (flujo «Avisos Casa al Día», una vez al día a las 08:10, Europe/Madrid) desde el 24-12-2026. Falta ver llegar un aviso real a un móvil: hasta entonces, no prometer avisos en publicidad.
 - **Planes y precios:** gratis, sin precio definido.
 - **Prohibido afirmar:** conexión bancaria (solo CSV).
 - **CTA:** sin dato.

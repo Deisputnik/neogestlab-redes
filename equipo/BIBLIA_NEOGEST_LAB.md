@@ -70,6 +70,7 @@ Orden del dueño (24-12-2026): «son todas iguales visualmente, no resaltan por 
 - Firma común: paleta Neogest y nada más (fondo #071226 macizo, marino #13305A, turquesa #12B8C8, verde #8DC63F; rojo y ámbar solo como estado); Montserrat con títulos 800/900 enormes en color plano; el circuito de la «N» como estructura (pistas finas con nodos que unen secciones); placas planas de 6 px con filo; botones rectangulares macizos; isotipo «N» + «By Neogest Lab» en cabecera y pie.
 - Lo propio de cada app es su composición y su contenido: la portada es el producto (o un ejemplo fiel marcado «Ejemplo»), nunca una rejilla de iconos.
 - Documentos imprimibles (facturas, partes, hojas) siguen en blanco.
+- Desde el 24-12-2026 las apps llevan icono plano de la misma familia: fondo #071226, símbolo en trazo de circuito turquesa con nodos y un acento verde. Los iconos que pinta la web están en `public/apps/<slug>.webp` de la web.
 
 Aplicado y publicado el 24-12-2026 en: Ojo al Timo, Neogest Oficios, Neogest Bandeja, Gestoría7D, Gestión Integral 7D, Factura7D, Pastillero al Día, Casa al Día, Studio Beats PRO, Beats Studio, Insultator, Patinete al Día, SaniFacil, CajaSegura IA, Copiloto Pro GPS, Neogest Studio, Neogest Redes y la web neogestlab.com.
 No aplicado a propósito: AjReparacion Gestión, Son Nasi Gestión y AJ Sistema DEMO (debe seguir fiel al original para demos y capturas).

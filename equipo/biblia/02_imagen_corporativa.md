@@ -101,8 +101,7 @@ Cada app mantiene su logo de producto (7D, Studio Beats PRO «S-B neón», GH PL
 
 ### Iconos
 - Corporativo: isotipo con resplandor turquesa sobre azul noche (`icono-*.png` del kit).
-- Producto nuevo: cuadrado redondeado (rx 112 sobre 512), fondo #071226→#13305A, pictograma de línea (trazo 26 px) en degradado #12B8C8→#8DC63F, sin texto; 512 px PNG + 192 px WebP; generador `marca-kit/generar-iconos.cjs`.
-- Las 18 apps del Centro usan el icono neón oscuro (`?v=2`; originales en `public/apps/originales/`).
+- Desde el 24-12-2026 las apps llevan icono plano de la misma familia: fondo #071226, símbolo en trazo de circuito turquesa con nodos y un acento verde. Los iconos que pinta la web están en `public/apps/<slug>.webp` de la web.
 
 ### Kit público
 https://flashy-seven-flow-pro.base44.app/marca-2026/ (alojado en 7D, `public/marca-2026/`): `neogest-lab-transparente.webp`, `neogest-lab-color.webp`, `neogest-lab.webp`, `neogest-simbolo.webp`, isotipos `nl2026-isotipo-*.png/.svg`, `icono-1024/512/192/180/48/32.png`, `og-neogest-lab.jpg`, `intro-neogest.js`, `rebrand.cjs`. Iconos de producto: https://centro-de-contenido-apps-2f0a3cd6.base44.app/marca-neogest/iconos/
