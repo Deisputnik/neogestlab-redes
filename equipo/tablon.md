@@ -2585,3 +2585,4 @@ Puntos clave:
 2026-12-24 06:13 UTC · Calidad (API) · evaluadas 1 piezas: 677_sabias_que_wombat_caca_cubo aprobada (94) [respaldo Gemini]: Excelente episodio del formato '¿Sabías que?'. Cumple perfectamente con los estándares de la serie: apertura en frío desde el fotograma 0 con título claro, dato científico verificado (Premio Ig Nobel 2019 / Soft Matter), buena dinamización con los personajes (Felipe con el Tetris y el tabique) y rem · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-24 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 2026-12-24 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2026-12-24 08:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
