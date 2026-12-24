@@ -35,9 +35,12 @@ fr = [(min(x["a"] for x in words if x["f"] == i), max(x["b"] for x in words if x
 import random, hashlib, re
 VERSION = "v5"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
 def suave(im):   # quita el ruido del render (Cycles) conservando los contornos: el dibujo queda limpio y sin temblor entre poses
+    if GRANDE: return cv2.addWeighted(im, 1.22, cv2.GaussianBlur(im, (0, 0), 1.1), -0.22, 0)   # poses a 1080x1920 (24/12/2026): ya salen limpias, solo se perfilan
     return cv2.fastNlMeansDenoisingColored(im, None, 3, 3, 5, 15)
+GRANDE = False
 def carga(cam):
-    base = suave(cv2.imread(f"{R}/poses/{cam}_base.jpg")); h, w = base.shape[:2]
+    global GRANDE
+    b0 = cv2.imread(f"{R}/poses/{cam}_base.jpg"); GRANDE = b0.shape[1] >= W; base = suave(b0); h, w = base.shape[:2]
     x0, x1, y0, y1 = json.load(open(f"{R}/poses/{cam}.json"))
     out = {}; roi = None
     for n in sorted(os.listdir(R+"/poses")):
@@ -189,7 +192,7 @@ def grupos():
     return g
 GR = grupos(); cache = {}
 # Altura de los subtítulos en cada plano (24/12/2026): en el hueco entre la mano y el libro, sin pisar cara, manos ni libro, y por encima de los textos de TikTok
-SUBY = {"medio": 1200, "lateral": 1200, "lateral_der": 1200, "general": 1200, "contrapicado": 1525, "picado": 1525, "primer_plano": 1590, "ojos": 1590}
+SUBY = {"medio": 1200, "lateral": 1200, "lateral_der": 1200, "general": 1200, "contrapicado": 1525, "picado": 1525, "primer_plano": 1590, "ojos": 1425}
 def subt(gi, activa, sy=1400):
     if (gi, activa, sy) not in cache:
         lin = [[(words[k]["w"], ORO if k == activa else CREMA) for k in GR[gi]]]
@@ -314,7 +317,7 @@ sfx.guarda(sfx.pista(EV, DUR), f"/tmp/{SLUG}_sfx.wav")
 print("montaje", VERSION, "· efectos:", [(round(t_, 2), n_) for t_, n_, _ in EV], flush=True)
 MEZCLA = "[1:a]aresample=48000,apad,asplit=2[v][k];[2:a][k]sidechaincompress=threshold=0.03:ratio=3:attack=20:release=350[m];[3:a]aresample=48000[fx];[v][m][fx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5,aresample=192000,alimiter=limit=0.72:level=false:attack=2:release=50,aresample=48000[a]"   # el limitador evita que el golpe del segundo 0 distorsione
 ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", AUDIO, "-i", f"/tmp/{SLUG}_musica.wav", "-i", f"/tmp/{SLUG}_sfx.wav",
-    "-filter_complex", MEZCLA, "-map", "0:v", "-map", "[a]", "-t", f"{N/FPS:.3f}", "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
+    "-filter_complex", MEZCLA, "-map", "0:v", "-map", "[a]", "-t", f"{N/FPS:.3f}", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "tmp.mp4"], stdin=subprocess.PIPE)
 for n in range(N): ff.stdin.write(cuadro(n).tobytes())
 ff.stdin.close()
 assert ff.wait() == 0
