@@ -22,7 +22,7 @@ for (const n of pend) try {
   const pj = `cola/${n}/post.json`, p = JSON.parse(fs.readFileSync(pj, 'utf8'));
   if (p.cierre_mundo) {   // cierre vigente con la bola del mundo (orden del dueño 22/12/2026) en los últimos 3 s, antes de que Calidad lo vea
     ex('python3', [`${here}/../herramientas/cierre_nuevo.py`, mp4, `${w}/cierre.mp4`], { stdio: 'inherit' });
-    fs.renameSync(`${w}/cierre.mp4`, mp4); p._cierre_corregido = new Date().toISOString();
+    fs.renameSync(`${w}/cierre.mp4`, mp4);
   }
   ex('gh', ['release', 'upload', 'render', mp4, '--clobber', '-R', REPO]);
   p.video_externo = `https://github.com/${REPO}/releases/download/render/${n}.mp4`; p.motor = 'hyperframes-actions';
