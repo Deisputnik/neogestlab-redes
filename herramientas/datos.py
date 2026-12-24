@@ -28,18 +28,15 @@ hr = None          # módulo hacer_reel (Subtitulos, parsear_enfasis, W, H, FPS.
 ENSAYO = False     # --ensayo: salta la puerta de la ficha y pinta la marca de agua
 AQUI = os.path.dirname(os.path.abspath(__file__))
 MONT = os.path.join(AQUI, "fonts", "Montserrat-VF.ttf")
+import marca as M
 
 W, H, FPS = 1080, 1920, 30
-# Fondo: azul noche que acaba en un azul de marca #3F5FB6 oscurecido (13/11/2026; el acento sigue teniendo ≥ 4,5:1).
-BG0, BG1 = (10, 14, 26), (36, 52, 108)
-CORAL = (235, 134, 98)   # Coral #EB8662: acento de la llamada a la acción del cierre
-# Paleta de marca Neogest Lab (13/11/2026): Azul claro #3982CF y Rosa #CC4689 (antes cian #22E1FF y magenta #FF2BD6).
-# Los nombres CIAN/MAG se conservan para no tocar el resto del módulo.
-CIAN, MAG = (57, 130, 207), (204, 70, 137)
+# Norma «oscuro pero propio» (herramientas/marca.py). Los nombres CIAN/MAG/CORAL se conservan para no tocar el resto del módulo.
+CIAN, MAG, CORAL = M.TURQUESA, M.VERDE, M.TURQUESA   # verde solo como dato destacado
 BLANCO = (255, 255, 255)
-GRIS = (160, 174, 210)
-PANEL = (22, 32, 68)
-OSCURO = (8, 12, 28)
+GRIS = M.GRIS
+PANEL = M.MARINO
+OSCURO = M.FONDO
 SUB_CY = 1445           # banda de subtítulos (encima de la interfaz de Instagram)
 PIE_Y = 1306            # y del pie «Fuente: …»
 TIPOS = ("contador", "barras", "linea", "comparar", "porcentaje", "ranking", "texto")
@@ -486,54 +483,18 @@ CELDA = 90
 _bg = {}
 
 
-def _fondo_base():
-    if "base" in _bg:
-        return
-    yy = np.linspace(0, 1, H)[:, None, None]
-    base = np.array(BG0)[None, None, :] * (1 - yy) + np.array(BG1)[None, None, :] * yy
-    base = np.repeat(base, W, axis=1).astype(np.float32)
-    ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
-    for (cx, cy, r, col, a) in ((180, 360, 900, CIAN, 0.07), (940, 1560, 950, MAG, 0.07)):
-        k = np.clip(1 - np.hypot(xs - cx, ys - cy) / r, 0, 1) ** 2 * a
-        base += k[:, :, None] * np.array(col)[None, None, :]
-    vig = np.clip(1 - (np.hypot((xs - W / 2) / (W * 0.85), (ys - H / 2) / (H * 0.78))) ** 2 * 0.55, 0.45, 1)
-    base *= vig[:, :, None]
-    _bg["base"] = np.clip(base, 0, 255).astype(np.int16)
-    # rejilla: máscara más alta que la pantalla para desplazarla sin costuras
-    m = np.zeros((H + CELDA, W), np.float32)
-    m[::CELDA, :] = 1.0
-    m[1::CELDA, :] = 0.5
-    m[:, ::CELDA] = np.maximum(m[:, ::CELDA], 1.0)
-    m[:, 1::CELDA] = np.maximum(m[:, 1::CELDA], 0.5)
-    fade = np.clip(1 - (np.hypot((xs - W / 2) / (W * 0.8), (ys - H / 2) / (H * 0.75))) ** 2 * 0.9, 0.15, 1)
-    fade = np.vstack([fade, fade[:CELDA]])
-    _bg["rej"] = (m * fade * 26.0)[:, :, None] * np.array([0.35, 0.6, 1.0], np.float32)[None, None, :]
-    _bg["rej"] = _bg["rej"].astype(np.int16)
-
-
 def fondo(fi):
-    _fondo_base()
-    oy = int((fi * 0.9) % CELDA)          # rejilla que sube despacio
-    arr = _bg["base"] + _bg["rej"][CELDA - oy:CELDA - oy + H]
-    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+    """Azul noche liso con las pistas de la «N» (sin degradado, viñeta ni rejilla)."""
+    if "base" not in _bg:
+        im = Image.new("RGB", (W, H), M.FONDO)
+        M.pistas(ImageDraw.Draw(im), W, H)
+        _bg["base"] = im
+    return _bg["base"].copy()
 
 
 # ---------------------------------------------------------------- piezas comunes de la escena
 def decoracion(layer, d, sc, t):
-    """Anillos que respiran y partículas que suben: movimiento constante pero discreto, detrás de los gráficos."""
-    cx, cy = W / 2, 800
-    for k in range(3):
-        ph = (t * 0.35 + k / 3.0) % 1.0
-        r = 260 + 480 * ph
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(34, 225, 255, int(46 * (1 - ph))), width=3)
-    rg = random.Random(sc.idx * 7 + 5)
-    for k in range(14):
-        x0, v, ph0, r0 = rg.uniform(70, 1010), rg.uniform(30, 90), rg.uniform(0, 1), rg.uniform(3, 7)
-        y = H - ((t * v + ph0 * H) % (H + 100)) + 20
-        a = int(80 * min(1, y / 300, (H - y) / 300)) if 0 < y < H else 0
-        if a > 0:
-            col = CIAN if k % 3 else MAG
-            d.ellipse([x0 - r0, y - r0, x0 + r0, y + r0], fill=col + (a,))
+    """Sin anillos ni partículas: la estructura son las pistas del fondo."""
 
 
 def cabecera(layer, sc, t):
@@ -546,7 +507,7 @@ def cabecera(layer, sc, t):
     pegar(layer, im, W / 2, top + im.height / 2 + (1 - k) * 36, alfa=k)
     barra = int(140 * k)
     yb = top + im.height + 4
-    ImageDraw.Draw(layer).rounded_rectangle([W / 2 - barra / 2, yb, W / 2 + barra / 2, yb + 5], 3, fill=MAG + (255,))
+    ImageDraw.Draw(layer).rounded_rectangle([W / 2 - barra / 2, yb, W / 2 + barra / 2, yb + 5], 3, fill=CIAN + (255,))
 
 
 def _glow_ring(d, cx, cy, r, w, col, a):
@@ -577,15 +538,11 @@ def _g_texto(layer, d, sc, t):
         yy = y0 + lins * sc.t_lh + 90 + pill.height / 2
         w, h = pill.width + 70, pill.height + 40
         pl = Image.new("RGBA", (w, h), (0, 0, 0, 0)); dp = ImageDraw.Draw(pl)
-        dp.rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=PANEL + (235,), outline=CORAL + (255,), width=4)
+        M.placa(dp, [0, 0, w - 1, h - 1])
         pl.alpha_composite(pill, ((w - pill.width) // 2, (h - pill.height) // 2))
         pegar(layer, pl, W / 2, yy, alfa=a, esc=0.9 + 0.1 * eback((t - 0.6) / 0.35))
         if _logo_oficial() is not None:   # 22/12/2026: cierre de vídeo sin «By Neogest Lab»
             pegar(layer, _logo_oficial(), W / 2, yy + h / 2 + 120, alfa=e3((t - 0.9) / 0.4))
-    if sc.estilo_d == "giro":    # destello al revelar
-        a = max(0.0, 1 - (t - 0.2) / 0.45)
-        if a > 0:
-            d.ellipse([W / 2 - 520, 800 - 520, W / 2 + 520, 800 + 520], fill=MAG + (int(36 * a),))
 
 
 LOGO_URL = os.environ.get("NL_LOGO_URL") or "https://media.base44.com/images/public/6ae5244d4e2b32702f0a3cd6/711454aae_neogestlab-logo-2026.webp"
@@ -780,17 +737,7 @@ def _g_barras(layer, d, sc, t):
             hb = 58
             ww = int(wbar) + 24
             tile = Image.new("RGBA", (ww, hb), (0, 0, 0, 0)); dt = ImageDraw.Draw(tile)
-            dt.rounded_rectangle([0, 0, int(wbar) - 1 + 12, hb - 1], 16, fill=col + (235 if dest else 200,))
-            ov = Image.new("RGBA", tile.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
-            do.rounded_rectangle([8, 7, int(wbar) + 4, 19], 6, fill=(255, 255, 255, 55))
-            if p >= 1.0:   # destello que recorre la barra
-                sx = ((t * 0.7 + i * 0.23) % 1.6 - 0.3) * (wbar + 80)
-                if 0 < sx < wbar:
-                    do.polygon([(sx, 0), (sx + 26, 0), (sx + 6, hb), (sx - 20, hb)], fill=(255, 255, 255, 70 if dest else 40))
-            tile.alpha_composite(ov)
-            mask = Image.new("L", tile.size, 0)
-            ImageDraw.Draw(mask).rounded_rectangle([0, 0, int(wbar) - 1 + 12, hb - 1], 16, fill=255)
-            tile.putalpha(ImageChops.multiply(tile.getchannel("A"), mask))
+            dt.rounded_rectangle([0, 0, int(wbar) - 1 + 12, hb - 1], 12, fill=(col if dest else M.MARINO) + (255,), outline=col + (255,), width=M.PISTA)
             layer.paste(tile, (x0 - 6, int(y + 50)), tile)
         vt = valor_txt(it, it["valor"] * p)
         im = txt(vt, 54, "Black", BLANCO if dest else (222, 232, 250), borde=5)
@@ -870,10 +817,7 @@ def _g_comparar(layer, d, sc, t):
         h = max(56, mh * it["valor"] / vmax) * max(0.0, p)
         if h > 3:
             tile = Image.new("RGBA", (bw, int(h) + 2), (0, 0, 0, 0)); dt = ImageDraw.Draw(tile)
-            dt.rounded_rectangle([0, 0, bw - 1, int(h)], 26, fill=cols[i] + (225,))
-            ov = Image.new("RGBA", tile.size, (0, 0, 0, 0))
-            ImageDraw.Draw(ov).rounded_rectangle([16, 16, 60, max(24, int(h) - 14)], 14, fill=(255, 255, 255, 45))
-            tile.alpha_composite(ov)
+            dt.rounded_rectangle([0, 0, bw - 1, int(h)], M.RADIO, fill=cols[i] + (255,))
             layer.paste(tile, (x0, int(yb - h)), tile)
         v = it["valor"] * pc
         im = txt(valor_txt(it, v), 76, "Black", BLANCO, maxw=bw + 80, maxlin=1, borde=6)
@@ -893,7 +837,7 @@ def _g_comparar(layer, d, sc, t):
             im = txt(s, 92, "Black", BLANCO, borde=7)
             w, h = im.width + 80, im.height + 36
             pl = Image.new("RGBA", (w, h), (0, 0, 0, 0)); dp = ImageDraw.Draw(pl)
-            dp.rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=OSCURO + (240,), outline=MAG + (255,), width=6)
+            M.placa(dp, [0, 0, w - 1, h - 1], filo=True, color=MAG)
             pl.alpha_composite(im, ((w - im.width) // 2, (h - im.height) // 2))
             pegar(layer, pl, 540, 560, alfa=min(1.0, p * 2), esc=0.6 + 0.4 * eback(p))
 
@@ -988,7 +932,7 @@ def _g_ranking(layer, d, sc, t):
         y = y0 + pos * pitch
         top = pos == 0
         x0, x1 = 70 + dx, 1010 + dx
-        d.rounded_rectangle([x0, y, x1, y + rowh], 28, fill=PANEL + (235,), outline=(MAG if top else CIAN) + (255 if top else 140,), width=5 if top else 3)
+        d.rounded_rectangle([x0, y, x1, y + rowh], M.RADIO, fill=PANEL + (255,), outline=(MAG if top else CIAN) + (255,), width=5 if top else 3)
         cxb, cyb = x0 + 66, y + rowh / 2
         d.ellipse([cxb - 40, cyb - 40, cxb + 40, cyb + 40], fill=(MAG if top else CIAN) + (255,))
         pegar(layer, txt(str(pos + 1), 54, "Black", OSCURO), cxb, cyb - 1)
@@ -1069,7 +1013,7 @@ def _chrome(img, sc, t, fi):
         im = txt("ENSAYO · DATOS FICTICIOS", 32, "Black", BLANCO)
         w, h = im.width + 36, im.height + 12
         pl = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        ImageDraw.Draw(pl).rounded_rectangle([0, 0, w - 1, h - 1], h // 2, fill=(210, 20, 90, 235), outline=BLANCO + (255,), width=3)
+        ImageDraw.Draw(pl).rounded_rectangle([0, 0, w - 1, h - 1], M.RADIO, fill=(210, 20, 90, 255), outline=BLANCO + (255,), width=3)
         pl.alpha_composite(im, (18, 6))
         img.paste(pl, (1020 - w, 258 - h // 2), pl)
 
@@ -1085,11 +1029,6 @@ def render_frame(fi, sc, noise, rg, seed):
     cont = camara(layer, sc, t, lf)
     img = fondo(fi)
     img.paste(cont, (0, 0), cont)
-    # resplandor neón: el contenido, reducido, desenfocado y sumado
-    peq = cont.resize((W // 4, H // 4), Image.BOX)
-    base = Image.new("RGBA", peq.size, (0, 0, 0, 255))
-    peq = Image.alpha_composite(base, peq).convert("RGB").filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)
-    img = ImageChops.add(img, peq.point(lambda v: int(v * 0.5)))
     # pie de fuente y subtítulos (fijos, dentro de la zona segura)
     if sc.pie:
         pi = _pie(sc)
