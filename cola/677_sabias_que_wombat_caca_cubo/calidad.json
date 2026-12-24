@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente episodio de la serie '¿Sabías que?'. Cumple perfectamente con el formato: apertura en frío con título grande desde t=0, dato real verificado de fuentes fiables (Universidad de Tasmania, Georgia Tech, Soft Matter 2021), golpes cómicos bien encajados en los personajes (Felipe con el Tetris y el tabique), y cierre con la pregunta absurda del Jambo. El audio está calibrado a -14.34 LUFS y -1.25 dBFS de pico, sin silencios. El cierre y la marca cumplen estrictamente la plantilla 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "A mí me hace reír pensar en Felipe jugando al Tetris con eso.",
+      "mecanismo": "Comparación imposible"
+    },
+    {
+      "frase": "Con cuatro de esos te haces un tabique fino en el pasillo.",
+      "mecanismo": "Lógica absurda defendida en serio"
+    },
+    {
+      "frase": "¿Si me trago un dado podré cagar como los wombats?",
+      "mecanismo": "Literalidad"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca inmediatamente en el fotograma 0 con la pregunta directa '¿Sabías que los wombats cagan en cubo?' respaldada por el rótulo titular visible en pantalla."
+  },
+  "fecha": "2026-12-24T02:00:26Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
