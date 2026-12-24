@@ -372,6 +372,24 @@ def borrar():
 
 # ---------------------------------------------------------------- textos del sustituto
 
+# Nombres de app que han cambiado: un sustituto nunca sale con el anterior (24/12/2026: GPS Andaluz/GPS Libre → Copiloto Pro GPS).
+NOMBRES = (("GPS Andaluz", "Copiloto Pro GPS"), ("GPS Libre", "Copiloto Pro GPS"), ("#gpsandaluz", "#copilotoprogps"),
+           ("/gps_v2_compartir.mp4", "/gps_v2_compartir_cpg.mp4"))   # la grabación mostraba el nombre antiguo
+
+
+def nombre_vigente(obj):
+    """Copia de obj (dict/list/str) con los nombres vigentes en todos sus textos."""
+    if isinstance(obj, str):
+        for viejo, nuevo in NOMBRES:
+            obj = obj.replace(viejo, nuevo)
+        return obj
+    if isinstance(obj, list):
+        return [nombre_vigente(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: (v if k.startswith("_") else nombre_vigente(v)) for k, v in obj.items()}
+    return obj
+
+
 
 def post_sustituto(post, slug, red_ids):
     """Copia del post original sin la frase y sin restos del render. Las redes donde no había original se omiten."""
@@ -395,6 +413,9 @@ def post_sustituto(post, slug, red_ids):
     nuevo["tiktok"] = {"omitir": True}   # TikTok no deja borrar el antiguo por API: no se duplica
     nuevo["sustituye"] = slug
     nuevo["_nota_creador"] = "Sustituye a %s (frase retirada, 22/12/2026); repite su texto a propósito: el antiguo se borra." % slug
+    nuevo = nombre_vigente(nuevo)
+    if nuevo.get("app") == "Copiloto Pro GPS":
+        nuevo["youtube"]["omitir"] = True   # DIRECTIVA: YouTube no recibe promos de Copiloto Pro GPS
     return nuevo
 
 
@@ -419,7 +440,7 @@ def spec_sin_frase(spec):
         if malos:
             buenos.append(dict(malos[0], text=CIERRE))
         e["texts"] = buenos
-    return spec, n
+    return nombre_vigente(spec), n
 
 
 def cuando_libre(ahora):

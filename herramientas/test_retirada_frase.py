@@ -113,6 +113,21 @@ class Videos(unittest.TestCase):
         self.assertEqual(nuevo["scenes"][0]["voice"]["text"], F.CIERRE + " Enlace en el perfil.")
         self.assertEqual([t["text"] for t in nuevo["scenes"][0]["texts"]], ["App", F.CIERRE])
 
+    def test_sustituto_usa_el_nombre_vigente(self):
+        post = {"app": "GPS Andaluz", "app_slug": "gps-andaluz", "texto": "GPS Andaluz estrena. #gpsandaluz",
+                "youtube": {"titulo": "GPS Andaluz"}}
+        nuevo = F.post_sustituto(post, "816_gps_andaluz_x", {"instagram": "1", "youtube": "2"})
+        self.assertEqual(nuevo["texto"], "Copiloto Pro GPS estrena. #copilotoprogps")
+        self.assertEqual(nuevo["app_slug"], "gps-andaluz")
+        self.assertEqual(nuevo["sustituye"], "816_gps_andaluz_x")
+        self.assertTrue(nuevo["youtube"]["omitir"])
+        spec = {"scenes": [{"texts": [{"text": "GPS Andaluz"}], "voice": {"text": "Con GPS Libre"},
+                            "background": {"url": "https://x/gps_v2_compartir.mp4"}}]}
+        texto = json.dumps(F.nombre_vigente(spec), ensure_ascii=False)
+        self.assertNotIn("GPS Andaluz", texto)
+        self.assertNotIn("GPS Libre", texto)
+        self.assertIn("gps_v2_compartir_cpg.mp4", texto)
+
     def test_inicio_frase(self):
         pal = [(w, float(i), i + 1.0) for i, w in enumerate("Felipe acepta una prueba gratis y paga . Pide tu prueba gratuita".split())]
         self.assertEqual(F.inicio_frase(pal, 12.0), 8.0)
