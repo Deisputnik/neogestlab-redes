@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-24 14:51 UTC",
+ "hora_utc": "2026-12-24 14:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-24T14:51:34Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 5 rehechos en cola (objetivo 8)"
@@ -117,7 +107,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.8,
+   "horas_para_salir": 21.7,
    "motivo": "MECÁNICO control_audio.json aprobado=false (el audio no coincide con el guion o incumple medidas): falta el giro (escena",
    "regla": "ninguna"
   }
