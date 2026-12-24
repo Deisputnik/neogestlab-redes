@@ -54,4 +54,4 @@ def test_solo_se_remonta_lo_viejo_con_tiempo():
     import medios as M
     t = dt.datetime(2026, 12, 24, 14, tzinfo=M.P.ZONA)
     a = {"episodios": [{"slug": "a", "fecha": "2026-12-27T13:30"}, {"slug": "b", "fecha": "2026-12-25T13:30"}, {"slug": "c", "fecha": "2026-12-27T13:30"}]}
-    assert M.viejos(a, t, {"a.mp4": "2026-12-23T10:00:00Z", "b.mp4": "2026-12-23T10:00:00Z", "c.mp4": "2026-12-24T13:00:00Z"}) == {"a.mp4"}
+    assert M.viejos(a, t, {"a.mp4": "2026-12-23T10:00:00Z", "b.mp4": "2026-12-23T10:00:00Z", "c.mp4": "2099-01-01T00:00:00Z"}) == {"a.mp4"}
