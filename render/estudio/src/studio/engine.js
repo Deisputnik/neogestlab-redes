@@ -230,7 +230,7 @@ export const TEXT_STYLES = {
   hook: { weight: 800, size: 0.072, color: "#ffffff", lh: 1.15 },
 };
 
-function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
+function drawTextBlock(ctx, item, lt, sceneDur, W, H, marca) {
   const st = TEXT_STYLES[item.style] || TEXT_STYLES.title;
   const start = Number(item.start ?? 0);
   const end = item.end != null && item.end !== "" ? Number(item.end) : sceneDur;
@@ -248,10 +248,23 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
   const { lines, space } = layoutWords(ctx, tokenize(item.text), maxW);
   const lineH = size * st.lh;
   const blockH = lines.length * lineH;
-  const cy = H * (item.y ?? 0.5);
-  let y0 = cy - blockH / 2 + size * 0.85;
+  let cy = H * (item.y ?? 0.5);
   const align = item.align || "center";
   const anim = item.anim || "pop";
+
+  // placa plana detrás de todo rótulo (un emoji suelto va sin placa)
+  const widest = Math.max(0, ...lines.map((l) => l.reduce((a, w) => a + w.width, 0) + space * (l.length - 1)));
+  const padX = size * 0.6, padY = size * 0.35;
+  const bw = widest + padX * 2, bh = blockH + padY * 2 - size * (st.lh - 1);
+  const bx = align === "center" ? W / 2 - bw / 2 : W * 0.07 - padX;
+  const conPlaca = lines.length > 0 && !/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+$/u.test(String(item.text || ""));
+  // la placa no pisa el logotipo de la esquina: si coinciden, baja hasta quedar debajo
+  if (conPlaca && marca) {
+    const hueco = base * 0.015;
+    const chocaX = marca.izquierda ? bx < marca.x + marca.w + hueco : bx + bw > marca.x - hueco;
+    if (chocaX && cy - bh / 2 < marca.y + marca.h + hueco) cy = marca.y + marca.h + hueco + bh / 2;
+  }
+  let y0 = cy - blockH / 2 + size * 0.85;
 
   let alpha = pOut, dy = 0, sc = 1;
   if (anim === "fade") alpha *= easeOut(pIn);
@@ -267,12 +280,7 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
   const typeChars = anim === "typewriter" ? Math.floor(local * 28) : Infinity;
   const wordsShown = anim === "words" ? Math.floor(local / 0.18) + 1 : Infinity;
 
-  // placa plana detrás de todo rótulo
-  const widest = Math.max(...lines.map((l) => l.reduce((a, w) => a + w.width, 0) + space * (l.length - 1)));
-  const padX = size * 0.6, padY = size * 0.35;
-  const bw = widest + padX * 2, bh = blockH + padY * 2 - size * (st.lh - 1);
-  const bx = align === "center" ? W / 2 - bw / 2 : W * 0.07 - padX;
-  if (lines.length) drawPlate(ctx, bx, cy - bh / 2, bw, bh, Math.min(W, H) / 1080);
+  if (conPlaca) drawPlate(ctx, bx, cy - bh / 2, bw, bh, Math.min(W, H) / 1080);
 
   let count = 0, chars = 0;
   for (const line of lines) {
@@ -623,17 +631,23 @@ function drawCaptionEmoji(ctx, scene, lt, W, H, cfg) {
   ctx.restore();
 }
 
-function drawWatermark(ctx, W, H, cache, cfg) {
-  if (!cfg || cfg.watermark === false) return;
-  const logo = cache.get(LOGO_URL);
-  if (!logo) return;
+// Caja del logotipo de esquina (la usan el propio logotipo y los rótulos para no pisarlo).
+function cajaMarca(W, H, cfg) {
+  if (!cfg || cfg.watermark === false) return null;
   const w = Math.min(W, H) * 0.2;
   const h = w * (600 / 1100);
   const m = Math.min(W, H) * 0.04;
-  ctx.save();
-  ctx.globalAlpha = cfg.watermarkOpacity ?? 0.9;
   const x = cfg.watermarkPos === "left" ? m : W - w - m;
   const y = m * (H > W ? 1.6 : 1);
+  return { x, y, w, h, izquierda: cfg.watermarkPos === "left" };
+}
+function drawWatermark(ctx, W, H, cache, cfg) {
+  const caja = cajaMarca(W, H, cfg);
+  const logo = caja && cache.get(LOGO_URL);
+  if (!logo) return;
+  const { x, y, w, h } = caja;
+  ctx.save();
+  ctx.globalAlpha = cfg.watermarkOpacity ?? 0.9;
   roundRect(ctx, x, y, w, h, RADIO * (Math.min(W, H) / 1080));
   ctx.fillStyle = PALETTE.fondo;
   ctx.fill();
@@ -829,7 +843,8 @@ function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   drawOverlays(ctx, scene.overlays, lt, W, H);
   const cap = chapterOf(item, spec); if (cap) drawChapterTitle(ctx, cap, lt, dur, W, H);
   const sinRisa = risaSilenciada(spec, scene); // sin risa:true no se pinta ni suena la risa
-  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H); });
+  const marca = scene.kind === "outro" ? null : cajaMarca(W, H, spec.brand);
+  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H, marca); });
   drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
   drawSubtitles(ctx, scene, lt, W, H, spec.subtitles);
 }

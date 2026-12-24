@@ -43,7 +43,7 @@ spec.scenes.forEach((sc, i) => {
     const y = Math.round((tx.y ?? 0.4) * H), tid = `${id}t${k}`, st = t + (tx.start || 0);
     inner += `<div id="${tid}" class="clip tx ${tx.style||'subtitle'}" data-start="${st}" data-duration="${Math.max(0.5, d - (tx.start||0))}" data-track-index="${n++}" style="top:${y}px">${fmt(tx.text)}</div>`;
     // 04/12/2026 (orden del dueño: retención en el segundo cero): el texto que arranca en t=0 ya está en pantalla en el fotograma 0, sin fundido de entrada.
-    if (st > 0) js += `tl.fromTo("#${tid}",{opacity:0,y:30,xPercent:-50},{opacity:1,y:0,xPercent:-50,duration:0.25,ease:"power3.out"},${st});`;
+    if (st > 0) js += `tl.fromTo("#${tid}",{opacity:0,y:30,x:0,xPercent:-50},{opacity:1,y:0,x:0,xPercent:-50,duration:0.25,ease:"power3.out"},${st});`;
   });
   (sc.overlays || []).forEach((ov, k) => {
     const oid = `${id}o${k}`;
@@ -58,7 +58,9 @@ spec.scenes.forEach((sc, i) => {
 });
 if (spec.brand?.watermark !== false) html += `<div class="clip wm" data-start="0" data-duration="${tCierre}" data-track-index="${n++}">By Neogest Lab</div>`;
 html += `<img class="clip iso" src="media/isotipo.png" alt="" data-start="0" data-duration="${t}" data-track-index="${n++}">`;
-html += `<div class="clip cierre" data-start="${tCierre}" data-duration="${t - tCierre}" data-track-index="${n++}"><img src="media/isotipo.png" alt=""><span>Todo un mundo de apps, hecho para ti.</span></div>`;
+// cierre solo (última escena sin rótulos ni vídeo detrás): al centro, no abajo con media pantalla vacía
+const ult = spec.scenes.at(-1) || {}, cierreSolo = !(ult.texts || []).length && !(ult.overlays || []).length && ult.background?.type !== 'video';
+html += `<div class="clip cierre${cierreSolo ? ' solo' : ''}" data-start="${tCierre}" data-duration="${t - tCierre}" data-track-index="${n++}"><img src="media/isotipo.png" alt=""><span>Todo un mundo de apps, hecho para ti.</span></div>`;
 const css = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;height:${H}px;overflow:hidden;background:#071226}
 #root{position:relative;width:${W}px;height:${H}px;font-family:Montserrat,Arial,sans-serif}
 .clip{position:absolute}.bgv,.grad,.dim{left:0;top:0;width:100%;height:100%}.bgv{object-fit:cover}.dim{background:#000}
@@ -66,7 +68,7 @@ const css = `*{margin:0;padding:0;box-sizing:border-box}html,body{width:${W}px;h
 .tx{left:50%;transform:translateX(-50%);width:max-content;max-width:980px;text-align:center;color:#fff;font-weight:800;background:${C.azul};border:${PISTA}px solid ${C.azulClaro};border-radius:${R}px;padding:14px 30px}
 .tx::before{content:'';position:absolute;left:-11px;top:-11px;width:19px;height:19px;border-radius:50%;background:${C.azulClaro}}
 .tx b{color:${C.rosa}}.hook{font-size:84px;line-height:1.1;font-weight:900}.subtitle{font-size:50px}.badge{font-size:34px}
-.iso{right:40px;top:80px;width:120px;height:107px}.cierre{left:0;width:100%;top:1440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;color:#fff;font-size:46px;font-weight:800}.cierre img{width:220px;height:196px}
+.iso{right:40px;top:80px;width:120px;height:107px}.cierre{left:0;width:100%;top:1440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;color:#fff;font-size:46px;font-weight:800}.cierre img{width:220px;height:196px}.cierre.solo{top:760px}
 .cierre span{background:${C.azul};border-radius:${R}px;padding:14px 30px;white-space:nowrap}
 .ov{transform:translate(-50%,-50%)}.wm{right:30px;bottom:40px;color:#fff;font-size:28px;font-weight:700;background:${C.azul};border-radius:${R}px;padding:8px 18px}`;
 fs.writeFileSync(path.join(outDir,'index.html'),`<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=${W}, height=${H}"><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>${css}</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="${t}" data-width="${W}" data-height="${H}">${html}</div><script>const tl=gsap.timeline({paused:true});${js}window.__timelines["main"]=tl;tl.seek(0);</script></body></html>`);
