@@ -82,7 +82,7 @@
 - **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
 - **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
 
-#### GPS Libre
+#### Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026)
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
 - **Para quién:** conductores; tono de ocio y humor.
 - **Estado:** v2 publicada el 7-12-2026; se puede promocionar.

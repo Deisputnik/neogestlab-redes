@@ -13,7 +13,7 @@ Prioridad = orden de la «Estrategia de marketing» de `contexto-neogest-lab.md`
 | Factura7D Verifactu | 6af77614f92db82358294131 | https://factura7d-verifactu.base44.app | Producto de pago (plan Gratis) | Operativa, PWA/Android; no envía a la AEAT | 1 (gancho Verifactu) |
 | Gestoría7D | 6af85ffb11c53a971e795a2d | https://gestoria7-d-1e795a2d.base44.app | Producto de pago (plan Gratis) | Operativa; en promoción | 1 |
 | Patinete al Día | 6b0a9e2e51d6903e5f6b9504 | https://patinete-al-dia-5f6b9504.base44.app | Gratuita | Publicada | 2 (hasta 22-1-2027) |
-| GPS Libre | 6ad8699bb2abc8b652033c8e | https://ruta-mia-alma.base44.app | Gratuita (gancho viral) | v2 publicada (7-12-2026) | 3 |
+| Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026) | 6ad8699bb2abc8b652033c8e | https://ruta-mia-alma.base44.app | Gratuita (gancho viral) | v2 publicada (7-12-2026) | 3 |
 | MEDICATOR | 6ae67de2f75ccdad6e36ab92 | https://medicator-6e36ab92.base44.app | Gratuita | Operativa | 4 |
 | GH PLUS · Gestión Hogar | 6ae705e57f4fee62c9185d78 | https://gestion-hogar-c9185d78.base44.app | Gratuita | PWA v1.0.0 | 4 |
 | AJ Sistema (AjReparacion Gestión) | 698ebd645b1870b1a0a9be3b | sin dato | Sistema a medida (se comercializa; solo demos en la DEMO) | En uso real; intocable | 5 |

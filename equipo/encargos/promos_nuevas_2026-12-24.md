@@ -1,6 +1,7 @@
 # Promos de app: por qué no tiran y cinco formatos nuevos (24/12/2026, Supervisor)
 Pedido del dueño (23/12 noche): rehacer las promos para que no sean todas iguales, entender por qué no funcionan y apoyarse en lo que funciona de verdad. Hechos medidos y suposiciones van separados; con N pequeño nada es regla. No cambia la DIRECTIVA: son propuestas para el productor del hueco de 13:40 y para el dueño.
 **Nombre (orden del dueño 24/12/2026): «GPS Andaluz» pasa a llamarse «GPS Lab Pro»** (no es comercial). En este documento se usa el nombre nuevo; los datos medidos antes de hoy llevan el nombre antiguo entre paréntesis. Falta aplicarlo en `hechos_verificados.json`, `DIRECTIVA_VIGENTE.md`, `lexico_control.json` y en la propia app (ver §9).
+**Actualización (24/12/2026): el nombre definitivo es «Copiloto Pro GPS» (antes GPS Andaluz / GPS Libre).** Donde este documento dice «GPS Lab Pro», en piezas nuevas se escribe y se dice «Copiloto Pro GPS».
 
 ## 1. Qué dicen nuestros datos
 | Dato (fuente) | Valor |

@@ -50,7 +50,7 @@ Se cumple en TODA app nueva o rehecha: textos legales, casillas, bajas y exporta
 | App | Entorno |
 |---|---|
 | Gestión Integral 7D | Empresa «Entorno de pruebas Neogest»; demo.7d.neogest@example.com (empleado); la licencia de prueba venció el 30-11-2026: renovarla antes de usarlo |
-| GPS Libre | demo.gps.neogest@example.com (5 favoritos andaluces) |
+| Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026) | demo.gps.neogest@example.com (5 favoritos andaluces) |
 | Studio Beats PRO | demo.beats.neogest@example.com (nivel 7) |
 | AJ Sistema | App «AJ Sistema DEMO»; demo.ajsistema.neogest@example.com (admin); PIN y usuario de la demo en `claude/entornos-de-pruebas.md` |
 | MEDICATOR | Usuario ficticio «Carmen» |

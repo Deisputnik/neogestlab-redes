@@ -11,7 +11,7 @@
 | Neogest Secretario | Esencial 79 (69) + alta 290 · Pro 129 (109) + alta 490 · Negocio desde 199 (169) + alta desde 1.190 · A medida |
 | Bandeja Autónoma | Demo gratis · 24 · 49 · 99 €/mes |
 | Servicios a medida | Web desde 790 € · IA/asistente telefónico desde 1.490 € + 39 €/mes · sistema desde 2.900 € · mantenimiento 49 / 99 €/mes |
-| Gratuitas | GH PLUS, Patinete al Día, MEDICATOR, Insultator, GPS Libre, Studio Beats PRO |
+| Gratuitas | GH PLUS, Patinete al Día, MEDICATOR, Insultator, Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026), Studio Beats PRO |
 
 Extras del Secretario (propuesta): usuario 12 €/mes; WhatsApp 15 €/mes; cámara 15 €/mes; integración CRM/ERP desde 490 €; formación 60 €/h; pack de uso 15 €. Pack Gestión (7D + Factura7D + Secretario): −10 % si es anual.
 
