@@ -123,7 +123,7 @@ A2. Gancho flojo en los 2 primeros segundos (sin problema real del público, sin
 A3. Cualquier afirmación (voz, rótulos o texto) fuera de hechos_verificados de la entidad Producto o dentro de prohibido_afirmar.
 A4. Datos reales de clientes en pantalla (nombres, teléfonos, matrículas, importes de terceros).
 A5. Más de 45 s.
-A6. El post no dice que es «nuestra app». También: app no «activo», GPS Andaluz sin voces grabadas, AjReparacion Gestión original, AJ Sistema DEMO, afirmaciones de salud en MEDICATOR.
+A6. El post no dice que es «nuestra app». También: app no «activo», GPS Lab Pro (antes GPS Andaluz) sin voces grabadas, AjReparacion Gestión original, AJ Sistema DEMO, afirmaciones de salud en MEDICATOR.
 El resto de la puntuación (100 puntos, mínimo 75) se aplica igual, cambiando «modo dibujo» por «demo clara de la app».
 
 ## Serie «El Jambo que sabe», biblia v7 (orden del dueño 30/11/2026)
