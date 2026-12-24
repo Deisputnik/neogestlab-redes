@@ -1,0 +1,97 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "Cambia la identificación de mascotas",
+ "gancho_corto": "Cambia la identificación de mascotas",
+ "datos": [
+  {
+   "id": "vigor",
+   "valor": 2,
+   "unidad": "de enero de 2027",
+   "etiqueta": "Entrada en vigor (disp. final 3.ª)",
+   "fuente": "BOE-A-2026-23763 (Real Decreto 986/2026)",
+   "url": "https://boe.es/buscar/pdf/2026/BOE-A-2026-23763-consolidado.pdf",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "edad",
+   "valor": 3,
+   "unidad": "meses",
+   "etiqueta": "Edad máxima para el microchip de perros, gatos no comunitarios y hurones (art. 5.4)",
+   "fuente": "BOE-A-2026-23763 (Real Decreto 986/2026)",
+   "url": "https://boe.es/buscar/pdf/2026/BOE-A-2026-23763-consolidado.pdf",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "titular",
+   "valor": 3,
+   "unidad": "días hábiles",
+   "etiqueta": "Plazo para comunicar el cambio de titular (art. 4.8)",
+   "fuente": "BOE-A-2026-23763 (Real Decreto 986/2026)",
+   "url": "https://boe.es/buscar/pdf/2026/BOE-A-2026-23763-consolidado.pdf",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "Cambia la identificación de mascotas",
+   "voz": "El dos de enero de dos mil veintisiete cambia la identificación de mascotas.",
+   "duracion": 4.45,
+   "datos": [
+    "vigor"
+   ]
+  },
+  {
+   "grafico": "texto",
+   "texto": "Sistema único",
+   "voz": "Entra en vigor un sistema único para animales de compañía.",
+   "duracion": 3.67,
+   "datos": [
+    "vigor"
+   ]
+  },
+  {
+   "grafico": "texto",
+   "texto": "Antes de los 3 meses",
+   "voz": "Perros, gatos y hurones, con microchip.",
+   "duracion": 3.0,
+   "datos": [
+    "edad"
+   ]
+  },
+  {
+   "grafico": "texto",
+   "texto": "Aves listadas: anilla",
+   "voz": "Las aves de las especies que marque la norma, con anilla.",
+   "duracion": 3.66
+  },
+  {
+   "grafico": "texto",
+   "texto": "Vale si se lee",
+   "voz": "Si ya estaba identificado, su dispositivo vale mientras se pueda leer.",
+   "duracion": 4.2
+  },
+  {
+   "grafico": "texto",
+   "texto": "Cambio de titular: 3 días hábiles",
+   "voz": "Pide que se lo lean en tu próxima visita al veterinario.",
+   "duracion": 2.95,
+   "datos": [
+    "titular"
+   ]
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "duracion": 2.97,
+   "estilo": "cierre"
+  }
+ ]
+}
