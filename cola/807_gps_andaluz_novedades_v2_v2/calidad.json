@@ -1,6 +1,6 @@
 {
-  "aprobado": true,
-  "nota": 95,
+  "aprobado": false,
+  "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
   "comentario": "Promo de app perfectamente ejecutada. Estructura ANTES/DESPUÉS muy clara con capturas reales de la app Copiloto Pro GPS v2, voz de ElevenLabs excelente, parámetros de audio en norma (-14.51 LUFS, pico -1.17 dBFS), duraciones y silencios en regla (42.4s) y tarjeta final con la marca oficial 2026.",
@@ -9,5 +9,9 @@
   "render": "2026-12-24T12:33:59+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  }
+  },
+  "aprobado_anterior": true,
+  "nota_anterior": 94,
+  "caducado": "2026-12-24T12:35:32+00:00",
+  "motivo_caducidad": "vídeo externo subido 2026-12-24T12:35:32+00:00"
 }
