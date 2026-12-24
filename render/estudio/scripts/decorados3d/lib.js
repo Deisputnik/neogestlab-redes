@@ -474,18 +474,6 @@ export function cortinas(B, xc, ancho, y0, y1, color, z, abierta = 0.28) {
   B.cyl(0.016, ancho + 0.2, 0x7a4a2a, xc, y1 + 0.02, z + 0.03, { rot: [0, 0, Math.PI / 2], rough: 0.35, metal: 0.3, ao: false });
   for (const s of [-1, 1]) B.sph(0.03, 0xe8c36a, xc + s * (ancho / 2 + 0.11), y1 + 0.02, z + 0.03, { metal: 0.6, rough: 0.3 });
 }
-// Rótulo de marca (texto) en marco con luz
-export function placa(B, w, h, x, y, z, o = {}) {
-  const g = B.grupo(x, y, z, o.ry || 0);
-  B.box(w, h, 0.035, o.marco ?? 0x2a2f45, 0, -h / 2, 0, { parent: g, r: 0.014, rough: 0.35, metal: 0.3 });
-  const t = ctex(512, Math.round(512 * h / w), (c, cw, ch) => {
-    const gr = c.createLinearGradient(0, 0, cw, ch); gr.addColorStop(0, o.fondo || "#10162b"); gr.addColorStop(1, tono(parseInt((o.fondo || "#10162b").slice(1), 16), 1.7)); c.fillStyle = gr; c.fillRect(0, 0, cw, ch);
-    c.fillStyle = o.texto || "#69e6ff"; c.textAlign = "center"; c.textBaseline = "middle"; c.shadowColor = o.texto || "#69e6ff"; c.shadowBlur = 14;
-    c.font = `800 ${Math.round(cw * 0.115)}px Montserrat, "Arial Black", Arial, sans-serif`; c.fillText("NEOGEST LAB", cw / 2, ch * 0.5);
-  });
-  B.plano(w * 0.92, h * 0.82, t, 0, 0, 0.019, { parent: g });
-  return g;
-}
 // Interruptor y enchufe
 export function interruptor(B, x, y, z, ry = 0) { const g = B.grupo(x, y, z, ry); B.box(0.08, 0.08, 0.012, 0xfdf8ee, 0, -0.04, 0, { parent: g, r: 0.012, ao: false, cast: false }); B.box(0.025, 0.04, 0.01, 0xe6dccb, 0, -0.06, 0.008, { parent: g, r: 0.005, ao: false, cast: false }); }
 // Ventana ya integrada en habitacion(); esto añade una puerta con marco. o: {color, marco, pomo}
