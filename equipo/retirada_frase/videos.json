@@ -343,12 +343,18 @@
    "pieza": "813_gestion_integral_7d_traer_datos",
    "metodo": "spec",
    "estado": "publicado",
-   "sustituto": "813_gestion_integral_7d_traer_datos_v2"
+   "sustituto": "813_gestion_integral_7d_traer_datos_v2",
+   "borrados": {
+    "youtube": "2026-12-24T11:11:02+00:00",
+    "facebook": "2026-12-24T11:11:02+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "metodo": "spec",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "807_gps_andaluz_novedades_v2_v2"
   },
   {
    "pieza": "674_jambo_pularda_con_alarma",
