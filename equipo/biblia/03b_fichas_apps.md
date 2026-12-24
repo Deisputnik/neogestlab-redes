@@ -177,9 +177,9 @@
 
 #### CajaSegura IA, Son Nasi Gestión
 - **Qué es:** apps por documentar; funciones sin inspeccionar.
-- **Estado:** estilo 2026 aplicado el 6-12-2026; sin demo.
+- **Estado:** estilo 2026 aplicado el 6-12-2026; sin demo; en pruebas, no promocionar.
 - **Prohibido afirmar:** cualquier función hasta inspeccionar vía MCP.
-- **Notas (riesgos):** CajaSegura: proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` (`config.json`, `proxy.js`) por revisar por credenciales de cámaras. Son Nasi: PIN solo en cliente (`PinLock.jsx`); `CopiaSeguridad.jsx` monta servidor local.
+Notas internas de riesgo: en la Biblia privada de Neogest Lab (no se publican en este repositorio).
 
 #### Neogest Recepcionista 24h (antes Recepcionista 24h; servicio)
 - **Qué es:** asistente telefónico con IA (IONOS) contratado, configurado y mantenido por Neogest Lab para cada cliente.

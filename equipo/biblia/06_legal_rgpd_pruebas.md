@@ -40,7 +40,7 @@ Se cumple en TODA app nueva o rehecha: textos legales, casillas, bajas y exporta
 3. Páginas legales de CajaSegura IA y Secretario no públicas (uso interno).
 4. Desactivar en Base44 el contador de visitas de neogestlab.com (cookie `base44_referrer_origin`).
 5. El dueño debe revisar los textos redactados por Claude (contratos, plazos, baja de 7D).
-6. **Seguridad:** IBAN en claro en 7D; PIN de 4 dígitos en Son Nasi; proxy `tuyaHlsProxy` abierto y carpeta `camera-proxy/` en CajaSegura IA (comprobar credenciales de cámaras); originales públicos de Gestoría7D siguen accesibles por enlace.
+6. Notas internas de riesgo: en la Biblia privada de Neogest Lab (no se publican en este repositorio).
 7. Son Nasi Gestión se despliega en la URL `aj-reparacion-gestion-copy`: comprobar que es la app prevista.
 
 ### AJ Sistema original intocable

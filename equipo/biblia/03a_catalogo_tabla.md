@@ -28,8 +28,8 @@ Prioridad = orden de la «Estrategia de marketing» de `contexto-neogest-lab.md`
 | Neogest Studio | 6af862101565c330cf06389f | https://neogest-studio-cf06389f.base44.app | Herramienta interna | Con login; no se vende | Interna |
 | Secretario Taller | 6b19ac6075bc19e8feb86780 | sin dato | Entorno interno (el Secretario crea ahí pequeñas apps y agentes de prueba; aprobado el 9-12-2026) | Sin inspeccionar | Interna, no promocionar |
 | Laboratorio de Vídeo · By Neogest Lab | 6b2054cf582a289c0f62f3c8 | sin dato | Herramienta interna (código en `laboratorio/` del repo de redes) | Sin ficha | Interna, no promocionar |
-| CajaSegura IA | 6a801c8eceb85c58ee317628 | https://safe-till-watch.base44.app | Por documentar; uso interno en el taller | Riesgos de seguridad pendientes | Tras inspeccionar |
-| Son Nasi Gestión | 6ad1e720b32aea517d51be38 | https://aj-reparacion-gestion-copy-7d51be38.base44.app | Por documentar | PIN solo en cliente | Tras inspeccionar |
+| CajaSegura IA | 6a801c8eceb85c58ee317628 | https://safe-till-watch.base44.app | Por documentar; uso interno en el taller | En pruebas; no promocionar | Tras inspeccionar |
+| Son Nasi Gestión | 6ad1e720b32aea517d51be38 | https://aj-reparacion-gestion-copy-7d51be38.base44.app | Por documentar | En pruebas; no promocionar | Tras inspeccionar |
 | Neogest Recepcionista 24h (antes Recepcionista 24h) | Producto del Centro 6afb421703366f1f7ba05d58 (no es app Base44) | `/solicitar?app=recepcionista-24h&src=<canal>` | Servicio | Sin precio fijado | sin dato |
 | Beats Studio · AJ Sistema DEMO | ver 3.3 | sin dato | Plantilla vacía / copia de demos | No promocionar | Ninguna |
 
