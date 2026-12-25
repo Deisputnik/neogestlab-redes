@@ -31,7 +31,7 @@ export const CHARACTERS = {
   // Personajes nuevos (25/12/2026, en audición: dibujados pero ningún guion puede usarlos todavía).
   ojopollo: { label: "El Ojo Pollo (amigo del Nene)", kind: "human", pants: "#2f3440", shoes: "#d9d6cc", skin: "#dca883", shirt: "#5c6b3f", tie: null, hair: "#20181a", belly: 0.82, alto: 1.1, capucha: true, prismaticos: true, ojoGrande: true },
   anfeta: { label: "El Anfeta (amigo del Nene)", kind: "human", pants: "#232a44", shoes: "#f2f2f2", skin: "#e9b791", shirt: "#e8791f", tie: null, hair: "#b5521c", belly: 0.74, alto: 0.95, chandal: true, cinta: true, tupe: true },
-  ruskis: { label: "El Ruskis (amigo del Nene)", kind: "human", pants: "#33333b", shoes: "#14141a", skin: "#d3a079", shirt: "#8a6a3f", tie: null, hair: "#2b2320", belly: 1.28, gabardina: true, gorraPlana: true, gafasSol: true, carpeta: true },
+  ruskis: { label: "El Ruskis (amigo del Nene)", kind: "human", pants: "#5a1f33", shoes: "#f2f2f2", skin: "#d3a079", shirt: "#6e2440", tie: null, hair: "#2b2320", belly: 1.28, chandalRuskis: true, mangaLarga: true, franjas: "#e8e4d8", gorraPlana: true, gafasSol: true, rinonera: true },
   nino: { label: "El niño del bloque", kind: "human", pants: "#3f5f8f", shoes: "#c0392b", skin: "#f0c39b", shirt: "#d6b13a", tie: null, hair: "#4a3020", belly: 0.8, alto: 0.7, cabezon: 1.2, gafasRedondas: true, mochila: true, bermudas: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
@@ -422,6 +422,7 @@ function drawArm(ctx, u, st, s, sx, sy, o) {
   const L = extremidad(s, a, f, o.A * u, o.B * u);
   ctx.save(); ctx.translate(sx, sy);
   miembro(ctx, [[0, 0, L.ex, L.ey, o.w * u, o.upper], [L.ex, L.ey, L.hx, L.hy, o.w2 * u, o.fore]], 1.7 * u);
+  if (o.franja) { ctx.strokeStyle = o.franja; ctx.lineWidth = 1.7 * u; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(L.ex, L.ey); ctx.lineTo(L.hx * 0.9 + L.ex * 0.1, L.hy * 0.9 + L.ey * 0.1); ctx.stroke(); }
   if (o.upper !== o.fore) {   // puño de la manga
     const d = Math.hypot(L.ex, L.ey) || 1, nx = L.ey / d * o.w * 0.55 * u, ny = -L.ex / d * o.w * 0.55 * u;
     ctx.strokeStyle = INK; ctx.lineWidth = 1.4 * u; ctx.beginPath(); ctx.moveTo(L.ex + nx, L.ey + ny); ctx.lineTo(L.ex - nx, L.ey - ny); ctx.stroke();
@@ -444,6 +445,7 @@ function drawLegs(ctx, c, u, st, hipY, L) {
       ctx.beginPath(); ctx.moveTo(-w * 0.63, largo - 3.2 * u); ctx.lineTo(w * 0.63, largo - 3.2 * u); ctx.stroke(); ctx.restore();
     } else {
       miembro(ctx, [[g.hx * u, g.hy * u, g.kx * u, g.ky * u, w, pant], [g.kx * u, g.ky * u, g.fx * u, g.fy * u, w * 0.95, pant]], 1.8 * u);
+      if (c.franjas) { ctx.strokeStyle = c.franjas; ctx.lineWidth = 1.7 * u; ctx.lineCap = "round"; ctx.lineJoin = "round"; const ox = g.s * w * 0.26; ctx.beginPath(); ctx.moveTo(g.hx * u + ox, g.hy * u); ctx.lineTo(g.kx * u + ox, g.ky * u); ctx.lineTo(g.fx * u + ox, g.fy * u - 2 * u); ctx.stroke(); }
     }
     ctx.save(); ctx.translate(g.fx * u + g.s * 2.6 * u, -2.2 * u); ctx.rotate(g.shoeRot);
     ctx.beginPath(); ctx.ellipse(0, 0, (human ? 8.2 : 7) * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, shoe, 1.8 * u);
@@ -517,10 +519,11 @@ function accTorso(ctx, u, b, c) {
     ctx.fillStyle = "#fff"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 12 * u, -41 * u); ctx.lineTo(k * 16 * u, -40 * u); ctx.lineTo(k * 20 * u * b, -3 * u); ctx.lineTo(k * 16 * u * b, -3 * u); ctx.closePath(); ctx.fill(); ctx.stroke(); });
     rr(ctx, -1.8 * u, -35 * u, 3.6 * u, 5 * u, 1.5 * u); fillStroke(ctx, "#d9d9e0", 1 * u);
   }
-  if (c.gabardina) {
-    ctx.beginPath(); ctx.moveTo(-23 * u * b, -20 * u); ctx.lineTo(-25 * u * b, 14 * u); ctx.lineTo(-3 * u, 14 * u); ctx.lineTo(0, -12 * u); ctx.lineTo(3 * u, 14 * u); ctx.lineTo(25 * u * b, 14 * u); ctx.lineTo(23 * u * b, -20 * u); ctx.closePath(); fillStroke(ctx, c.shirt, 1.8 * u);
-    [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 8 * u, -42 * u); ctx.lineTo(k * 17 * u, -34 * u); ctx.lineTo(k * 4 * u, -20 * u); ctx.lineTo(0, -28 * u); ctx.closePath(); fillStroke(ctx, "#6f5230", 1.4 * u); });
-    rr(ctx, -23 * u * b, -11 * u, 46 * u * b, 6 * u, 2 * u); fillStroke(ctx, "#5a4025", 1.4 * u); rr(ctx, -4 * u, -12 * u, 8 * u, 8 * u, 1.5 * u); fillStroke(ctx, "#d4af37", 1.2 * u);
+  if (c.chandalRuskis) {   // chaqueta de chándal entreabierta: camiseta blanca, cadena y cuello subido
+    ctx.beginPath(); ctx.moveTo(-8 * u, -42 * u); ctx.lineTo(0, -23 * u); ctx.lineTo(8 * u, -42 * u); ctx.closePath(); fillStroke(ctx, "#f4f1ea", 1.4 * u);
+    ctx.strokeStyle = "#d4af37"; ctx.lineWidth = 1.8 * u; ctx.beginPath(); ctx.moveTo(-5.5 * u, -41 * u); ctx.quadraticCurveTo(0, -27 * u, 5.5 * u, -41 * u); ctx.stroke(); ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u;
+    [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 8 * u, -43 * u); ctx.lineTo(k * 15 * u, -40 * u); ctx.lineTo(k * 9 * u, -33 * u); ctx.lineTo(k * 3.5 * u, -32 * u); ctx.closePath(); fillStroke(ctx, c.shirt, 1.4 * u); });
+    ctx.beginPath(); ctx.moveTo(0, -23 * u); ctx.lineTo(0, -1 * u); ctx.stroke();
   }
   if (c.capucha) {
     rr(ctx, -13 * u, -17 * u, 26 * u, 11 * u, 4 * u); ctx.stroke();
@@ -540,12 +543,14 @@ function accDelante(ctx, u, c) {   // lo que lleva en la mano: va por delante de
     ctx.fillStyle = "#3a2a1c"; [[-3, 5], [1, 7], [3, 4]].forEach(([x, y]) => { ctx.beginPath(); ctx.ellipse(x * u, y * u, 1.1 * u, 1.9 * u, 0.5, 0, Math.PI * 2); ctx.fill(); });
     ctx.restore();
   }
-  if (!c.carpeta) return;
-  ctx.save(); ctx.translate(-25 * u, -16 * u); ctx.rotate(-0.16); ctx.lineJoin = "round";
-  rr(ctx, -10 * u, -14 * u, 19 * u, 25 * u, 1.5 * u); fillStroke(ctx, "#f4f1e6", 1.5 * u);
-  rr(ctx, -12 * u, -10 * u, 20 * u, 23 * u, 2 * u); fillStroke(ctx, "#c9a14a", 1.7 * u);
-  ctx.strokeStyle = "#a3231f"; ctx.lineWidth = 1.5 * u; ctx.beginPath(); ctx.arc(-2 * u, 2 * u, 5.5 * u, 0, Math.PI * 2); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-7 * u, 2 * u); ctx.lineTo(3 * u, 0); ctx.stroke();
-  ctx.restore();
+  if (c.rinonera) {
+    ctx.save(); ctx.lineJoin = "round"; const b = c.belly || 1;
+    ctx.beginPath(); ctx.moveTo(-23.5 * u * b, -15 * u); ctx.quadraticCurveTo(0, -9 * u, 23.5 * u * b, -15 * u); ctx.lineTo(23 * u * b, -10.5 * u); ctx.quadraticCurveTo(0, -4.5 * u, -23 * u * b, -10.5 * u); ctx.closePath(); fillStroke(ctx, "#15161c", 1.3 * u);
+    rr(ctx, -15 * u, -17 * u, 30 * u, 17 * u, 7 * u); fillStroke(ctx, "#23252e", 1.8 * u);
+    ctx.strokeStyle = "#d9d9e0"; ctx.lineWidth = 1.3 * u; ctx.beginPath(); ctx.moveTo(-11 * u, -10.5 * u); ctx.quadraticCurveTo(0, -8 * u, 11 * u, -10.5 * u); ctx.stroke();
+    rr(ctx, 8.5 * u, -11.5 * u, 3 * u, 5 * u, 1 * u); fillStroke(ctx, "#d4af37", 0.9 * u);
+    ctx.restore();
+  }
 }
 function accCapuchaAtras(ctx, u, c) {
   ctx.lineJoin = "round"; ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.7 * u;
@@ -592,7 +597,7 @@ function drawHuman(ctx, c, u, st) {
   if (nene >= 2) c = { ...c, shirt: CAMISETA_NENE[nene] };
   const b = c.belly || 1;
   const manga = c.suit ? "#3a3e4b" : c.shirt;
-  const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit ? manga : c.skin, handFill: c.skin });
+  const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit || c.mangaLarga ? manga : c.skin, franja: c.franjas, handFill: c.skin });
   if (c.scruffy && nene < 5) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
   accAtras(ctx, u, c);
   brazoHum(-1); // brazo lejano, detrás del torso
