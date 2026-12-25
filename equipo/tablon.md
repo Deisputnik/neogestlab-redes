@@ -2639,3 +2639,4 @@ Puntos clave:
 2026-12-25 01:50 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 0 sin render todavía) · nada
 
 2026-12-25 01:52 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-25 02:34 UTC · Guionista Gemini · formato ¿Sabías que? sobre mentos_coca_cola_geiser: 1 guion en equipo/guiones_gemini/pendientes/2026-12-25_sabias_que_mentos_cola_geiser.json
+2026-12-25 06:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 0 sin render todavía) · nada
