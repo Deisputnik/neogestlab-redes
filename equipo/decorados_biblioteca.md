@@ -6,3 +6,4 @@ Cada decorado se crea UNA vez y se reutiliza siempre; no se regenera para cada e
 - Hechos y dados de alta en `SETS_3D` (19/12/2026): `salonreal`, `cocinareal`, `dormitorioreal`, `banoreal` (día y noche). Generados con vidIQ (gpt_image_2_6, 12 créditos por imagen, créditos gratuitos) y pasados por el acabado común.
 - Pendientes (se generan con los créditos diarios gratuitos de vidIQ, 20 al día): `pasilloreal_noche` (el día ya está guardado), `portalreal_dia` y `portalreal_noche`. Se dan de alta en `SETS_3D` cuando existan su día y su noche.
 - Los decorados 3D de dibujo siguen como reserva. Cada decorado se hace UNA vez y se guarda para siempre: no se regenera para cada episodio.
+- 25/12/2026 · Generados con Gemini (cuenta darbish) y pasados por el acabado común: `pasilloreal_noche`, `portalreal_dia` (además aclarado, gamma 0,72), `portalreal_noche` y `callereal_dia`. Sin dar de alta en `SETS_3D`: pendientes del visto bueno del dueño. A `callereal` le falta la noche.
