@@ -1,6 +1,6 @@
-> Aprobado por el dueño el 21/12/2026. Pendiente de aplicar en el canal.
+> Aprobado por el dueño el 21/12/2026 y aplicado en el canal.
 
-# Textos del canal (propuesta, pendiente del visto bueno del dueño)
+# Textos del canal
 
 **Nombre:** Filosofía en los huesos
 **Identificador:** @filosofiaenloshuesos
@@ -14,3 +14,10 @@ Rosendo es un personaje de ficción creado con IA.
 **Listas:** Aristóteles en los huesos · Estoicos sin carne · Sócrates y Confucio · Vivir mejor
 
 **Categoría:** Educación · **Idioma:** español (España) · **País:** España
+
+## Perfiles (25/12/2026, orden del dueño: más profesionales)
+- **Lema:** «Sabios antiguos, líos de hoy» / «Ancient sages, modern messes».
+- **Instagram:** Rosendo lleva siglos muerto y por fin tiene tiempo de leer 💀📚 / Sabios antiguos, líos de hoy / Vídeos nuevos cada día. (La etiqueta «Perfil generado con IA» la pone Instagram; más de ~117 letras y se corta con «más».)
+- **TikTok:** Sabios antiguos, líos de hoy 💀📚 / Vídeos nuevos cada día · Hecho con IA (máximo 80).
+- **Facebook (por aplicar):** misma presentación que Instagram, foto `avatar_canal.png` y portada `portada_facebook.jpg`.
+- **Imágenes:** foto verde en español (`avatar_canal.png`) y granate en inglés (`avatar_english.png`); portadas `banner_canal.jpg` y `banner_english.jpg`. Se rehacen con `3d/canal_arte.py` y luego `canal/perfiles.py`.
