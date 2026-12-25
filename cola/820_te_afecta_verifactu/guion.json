@@ -1,0 +1,86 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "Verifactu pasa al 6-10-2028",
+ "gancho_corto": "Verifactu: ahora es el 6-10-2028",
+ "datos": [
+  {
+   "id": "fecha",
+   "valor": 6,
+   "unidad": "de octubre de 2028",
+   "etiqueta": "Nueva fecha límite de adaptación (RDL 43/2026, disp. final 1.ª, que cambia la disp. final 4.ª del RD 1007/2023; 24 meses desde el 6-10-2026)",
+   "fuente": "BOE-A-2026-24701 (Real Decreto-ley 43/2026)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "conv",
+   "valor": 22,
+   "unidad": "de diciembre",
+   "etiqueta": "Convalidación por la Diputación Permanente del Congreso (publicada el 24-12-2026)",
+   "fuente": "BOE-A-2026-27040",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "Verifactu: 6-10-2028",
+   "voz": "El plazo de Verifactu pasa al seis de octubre de dos mil veintiocho.",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 4.28
+  },
+  {
+   "grafico": "texto",
+   "texto": "Convalidado por el Congreso",
+   "voz": "Lo fija un real decreto ley de noviembre, ya convalidado por el Congreso.",
+   "datos": [
+    "conv"
+   ],
+   "duracion": 4.12
+  },
+  {
+   "grafico": "texto",
+   "texto": "2027 ya no vale",
+   "voz": "Si tenías apuntado dos mil veintisiete, esa fecha ya no vale.",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 4.25
+  },
+  {
+   "grafico": "texto",
+   "texto": "Programa adaptado antes",
+   "voz": "Si facturas con un programa, tiene que estar adaptado antes de ese día.",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 4.78
+  },
+  {
+   "grafico": "texto",
+   "texto": "Factura electrónica: otra obligación",
+   "voz": "Ojo: la factura electrónica es otra obligación, con sus propias fechas.",
+   "duracion": 4.94
+  },
+  {
+   "grafico": "texto",
+   "texto": "Actualiza tu calendario",
+   "voz": "Cambia la nota y guárdate este vídeo.",
+   "duracion": 2.18
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "estilo": "cierre",
+   "duracion": 2.74
+  }
+ ]
+}

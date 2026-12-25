@@ -1,0 +1,85 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "Envases: nuevos productores, fecha límite",
+ "gancho_corto": "Envases: ¿ahora eres productor?",
+ "datos": [
+  {
+   "id": "aplica",
+   "valor": 12,
+   "unidad": "de agosto de 2026",
+   "etiqueta": "Aplicación del Reglamento (UE) 2025/40 y nueva definición de productor",
+   "fuente": "MITECO, Registro de Productores de Producto, sección envases",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/registro-productores-producto/registro-productores-producto-seccion-envases.html",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "plazo",
+   "valor": 31,
+   "unidad": "de enero de 2027",
+   "etiqueta": "Plazo de inscripción para quien pasa a ser productor con la nueva definición",
+   "fuente": "MITECO, Registro de Productores de Producto, sección envases",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/registro-productores-producto/registro-productores-producto-seccion-envases.html",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "anual",
+   "valor": 31,
+   "unidad": "de marzo",
+   "etiqueta": "Declaración anual de envases (RD 1055/2022, art. 16.2)",
+   "fuente": "BOE-A-2022-22690 (Real Decreto 1055/2022)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22690",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "Envases: cambia quién es productor",
+   "voz": "Desde el doce de agosto de dos mil veintiséis se aplica el reglamento europeo de envases, y cambia quién es productor.",
+   "datos": [
+    "aplica"
+   ],
+   "duracion": 7.05
+  },
+  {
+   "grafico": "texto",
+   "texto": "Con excepción para microempresas",
+   "voz": "Afecta a fabricantes, importadores y marcas propias, con una excepción para microempresas.",
+   "datos": [
+    "aplica"
+   ],
+   "duracion": 4.04
+  },
+  {
+   "grafico": "texto",
+   "texto": "Inscripción, sistema y declaración",
+   "voz": "Toca inscribirse, cumplir con un sistema, propio o colectivo, y declarar cada año.",
+   "datos": [
+    "anual"
+   ],
+   "duracion": 5.07
+  },
+  {
+   "grafico": "texto",
+   "texto": "Nuevo productor: hasta el 31-1-2027",
+   "voz": "Si acabas de pasar a ser productor, tienes hasta el treinta y uno de enero de dos mil veintisiete para inscribirte.",
+   "datos": [
+    "plazo"
+   ],
+   "duracion": 9.69
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "estilo": "cierre",
+   "duracion": 2.74
+  }
+ ]
+}

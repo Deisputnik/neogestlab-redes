@@ -1,0 +1,89 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "Tu asistente con IA tiene que presentarse",
+ "gancho_corto": "Si es una IA, hay que avisar",
+ "datos": [
+  {
+   "id": "fecha",
+   "valor": 2,
+   "unidad": "de agosto de 2026",
+   "etiqueta": "Fecha de aplicación general (art. 113)",
+   "fuente": "Reglamento (UE) 2024/1689 (DOUE-L-2024-81079)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "art",
+   "valor": 50,
+   "unidad": "artículo",
+   "etiqueta": "Obligaciones de transparencia (art. 50.1 y 50.5)",
+   "fuente": "Reglamento (UE) 2024/1689 (DOUE-L-2024-81079)",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81079",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "Si es una IA, hay que avisar",
+   "voz": "Desde el dos de agosto de dos mil veintiséis, si hablas con una inteligencia artificial,",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 5.45
+  },
+  {
+   "grafico": "texto",
+   "texto": "Salvo que sea evidente",
+   "voz": "tienen que informarte, salvo que resulte evidente.",
+   "datos": [
+    "art"
+   ],
+   "duracion": 3.74
+  },
+  {
+   "grafico": "texto",
+   "texto": "En el primer contacto",
+   "voz": "Y como muy tarde, en el primer contacto.",
+   "datos": [
+    "art"
+   ],
+   "duracion": 2.75
+  },
+  {
+   "grafico": "texto",
+   "texto": "Artículo 50",
+   "voz": "Lo dice el artículo cincuenta del reglamento europeo.",
+   "datos": [
+    "art"
+   ],
+   "duracion": 3.29
+  },
+  {
+   "grafico": "texto",
+   "texto": "Obliga a quien lo crea",
+   "voz": "La obligación es de quien crea el sistema.",
+   "datos": [
+    "art"
+   ],
+   "duracion": 2.48
+  },
+  {
+   "grafico": "texto",
+   "texto": "Comprueba que se presenta",
+   "voz": "Si tu negocio usa un asistente, comprueba que se presenta.",
+   "duracion": 3.83
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "estilo": "cierre",
+   "duracion": 2.74
+  }
+ ]
+}
