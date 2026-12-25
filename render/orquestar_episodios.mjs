@@ -100,7 +100,9 @@ for (const id of pendientes) {
     // las voces deben cubrir TODAS las réplicas que no son de Neo (si no, gen_episodios.py caería a edge-tts): si faltan, se borran y se regeneran
     const vj = REPARTO === 'eleven' ? {} : leer(`cola/${id}/voces/${n}_voces.json`);
     const eps0 = leer(`cola/${id}/eps.json`); const ep0 = Array.isArray(eps0) ? eps0[0] : eps0;
-    const faltan = REPARTO === 'eleven' ? [] : (ep0.escenas || []).map((e, i) => [e, i]).filter(([e, i]) => e.h && e.h !== 'neo' && e.v && !vj[`${n}_${i}`]).map(([, i]) => i);
+    // invitados (herramientas/invitados.py): con su voz en invitado.json no necesitan entrada aquí; sin ella, la frase la dice otro y sí la necesita
+    let inv = {}; try { inv = leer(`cola/${id}/voces/invitado.json`).replicas || {}; } catch { /* sin invitados */ }
+    const faltan = REPARTO === 'eleven' ? [] : (ep0.escenas || []).map((e, i) => [e, i]).filter(([e, i]) => e.h && e.h !== 'neo' && e.v && !inv[`${n}_${i}`] && !vj[`${n}_${i}`]).map(([, i]) => i);
     if (faltan.length) { fs.rmSync(`cola/${id}/voces`, { recursive: true, force: true }); limpiarVoces(id); esperaVoz(id, `voces Gemini incompletas (faltan las réplicas ${faltan.join(',')}); se regeneran`); esperas++; continue; }
     const prefabF = REPARTO === 'eleven' ? '' : `${w}/out/${n}_voces.json`;
     const r = renderizar(id, w, n, mp4, true, prefabF);

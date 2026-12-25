@@ -194,7 +194,8 @@ def voice_spec(quien, escena, c, claras):
 
 
 def lineas(ep):
-    return [e for e in (ep.get("escenas") or []) if e.get("h") and e.get("v")]
+    import invitados as INV   # un invitado cuenta como su relevo (cobertura y coste por lo alto); su propia voz no es de ElevenLabs
+    return [e for e in (INV.efectivo(ep).get("escenas") or []) if e.get("h") and e.get("v")]
 
 
 def cubiertos(ep, c=None):

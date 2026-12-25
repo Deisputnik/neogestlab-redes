@@ -26,6 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS  # noqa: E402
 import guionista_gemini as G  # noqa: E402
 import trama_nene as TN  # noqa: E402
+import invitados as INV  # noqa: E402
 
 HABLANTES_MIN, HABLANTES_MAX = 2, 3          # sin contar a Neo
 ESCENAS_MIN, ESCENAS_MAX = 9, 12   # 19/12/2026 (3.ª): + moraleja de Neo + «¿Sabías que…?» absurdo del Nene
@@ -228,6 +229,7 @@ def validar(ep):
         m.append("insulto contra un colectivo (origen, orientación, discapacidad): prohibido; los tacos sí, los insultos a colectivos no")
     if any(re.search(r"\bmoralej", str(e.get("t") or ""), re.I) for e in esc):
         m.append("la palabra «moraleja» no se dice")
+    m.extend(INV.validar(ep))   # 25/12/2026: invitados (turno por capítulo, réplicas y sitio)
     m.extend(TN.validar(ep))   # 23/12/2026 (orden del dueño): la trama del Nene, Rosa y el padre va en todos los capítulos
     if ep.get("pregunta_final"):
         m.append("sin pregunta_final: el vídeo acaba en el remate (orden del dueño 19/12/2026: las preguntas absurdas del final no tenían gracia)")

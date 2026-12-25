@@ -47,6 +47,7 @@ if REPARTO_ELEVEN:
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from trama_nene import nivel_de as ASPECTO_NENE   # 23/12/2026: aspecto del Nene según el capítulo (por defecto 0)
+import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
@@ -67,7 +68,8 @@ PLANOS = ("medio", "primerplano", "general")   # valores válidos del campo opci
 # además de la etiqueta en pantalla al entrar cada personaje, que a veces pasa desapercibida,
 # el reparto completo se repite siempre al final como créditos de cine).
 NOMBRES = {"rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes", "neo": "Neo",
-           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector"}
+           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector",
+           "ojopollo": "El Ojo Pollo", "anfeta": "El Anfeta", "ruskis": "El Ruskis", "nino": "El niño del bloque"}
 
 # ---------------------------------------------------------------------------------------------------------
 # EXPRESIVIDAD DE VOZ v6 (23/11/2026, orden del dueño: «haz que mejoren las expresiones de voz»).
@@ -299,6 +301,9 @@ async def main():
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
         bg0 = bg; estancia = ep["set"]; cambios = 0   # 27/11/2026: una escena puede traer su propio "set" (otra estancia de la casa)
         tipo = {}   # 29/11/2026: id de escena -> tipo del guion (gancho/gag/remate/cierre), para montar la versión corta de TikTok
+        # 25/12/2026: invitados. Con su voz lista (invitado.json junto a las demás) hablan ellos; si no, dice la frase otro y no salen.
+        inv = INV.leer_audio(OUT, n)
+        ep["escenas"] = INV.efectivo(ep, set(inv))["escenas"]
         vistos = {}  # dict en vez de set para conservar el orden de aparición (créditos finales)
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
@@ -308,9 +313,11 @@ async def main():
             bg = bg0 if estancia == ep["set"] else {**bg0, "set": estancia}
             accion = e["a"].get(e["h"], "habla") if e.get("a") else "habla"
             path = f"{OUT}/{n}_{i}.mp3"; hecho = PREFAB.get(f"{n}_{i}")
+            invitado = e["h"] in INV.INVITADOS   # tras `efectivo`, solo quedan los que tienen audio
+            if invitado: hecho = inv[i]; path = f"{OUT}/{hecho['archivo']}"
             neo_eleven = e["h"] == "neo" and NEO_ELEVEN   # 28/11/2026 (DIRECTIVA §6 punto 2): Neo SIEMPRE con ElevenLabs Johnny
-            reparto_el = REPARTO_ELEVEN and e["h"] != "neo" and RE.voz_de(e["h"], RE_CFG) is not None
-            if REPARTO_ELEVEN and e["h"] != "neo" and not reparto_el:
+            reparto_el = REPARTO_ELEVEN and not invitado and e["h"] != "neo" and RE.voz_de(e["h"], RE_CFG) is not None
+            if REPARTO_ELEVEN and not invitado and e["h"] != "neo" and not reparto_el:
                 raise SystemExit("reparto ElevenLabs: «%s» no tiene voz elegida (el capítulo no se mezcla con otro motor)" % e["h"])
             if reparto_el:
                 # Sin audio local: eleven_neo.mjs (pregenerar_neo.mjs / render.mjs --final) genera la voz con caché por hash y pone la duración real (durationAuto).
