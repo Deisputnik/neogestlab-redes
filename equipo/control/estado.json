@@ -1,23 +1,14 @@
 {
- "hora_utc": "2026-12-25 06:11 UTC",
+ "hora_utc": "2026-12-25 07:00 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-25T06:11:08Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-25T07:00:36Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "678_sabias_que_mentos_cola_geiser"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-25T06:11:08Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
    ],
    "resultado": "lanzado"
   }
@@ -27,15 +18,6 @@
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-24T17:10:49Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 8"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-24T19:02:47Z",
    "regla": "R4",
@@ -116,6 +98,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-25T07:00:36Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "678_sabias_que_mentos_cola_geiser"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -126,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 28.3,
+   "horas_para_salir": 27.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -135,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 102.5,
+   "horas_para_salir": 101.7,
    "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
    "regla": "ninguna"
   }
@@ -155,11 +146,9 @@
   "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 3,
+  "neo_futuros": 2,
   "guiones_pendientes": 0,
-  "montadas": [
-   "678_sabias_que_mentos_cola_geiser"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -487,7 +476,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-24T19:02:47Z",
-  "R7:render_episodios.yml": "2026-12-22T13:55:53Z",
+  "R7:render_episodios.yml": "2026-12-25T07:00:36Z",
   "R8:guionista_gemini.yml": "2026-12-25T06:11:08Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-24T11:10:50Z",
