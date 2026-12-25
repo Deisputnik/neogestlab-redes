@@ -2661,3 +2661,5 @@ Puntos clave:
 2026-12-25 12:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 0 sin render todavía) · nada
 2026-12-25 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 0 sin render todavía) · nada
 2026-12-25 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (18 al día, 0 sin render todavía) · nada
+
+2026-12-25 13:55 UTC · Guionista Claude (mañana) · 0 sketches guardados: caps. 221 «El contador tapado» (luz regulada +43 %, Artículo 14) y 222 «Nochebuena a escote» (cesta navideña +8,7 %, Qué!) pasan el validador pero el crítico los deja en 70/120 y 83/120 tras 2 vueltas (SE ENTIENDE y REMATE bajo 15, escalada floja): descartados, no se guarda nada forzado · la siguiente pasada reintenta 221 y 222
