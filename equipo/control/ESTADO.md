@@ -1,14 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-25 00:29 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-25 00:31 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 821_te_afecta_factura_electronica | sin_render | Supervisor | 84.2 | R4 |
-| 824_te_afecta_envases | sin_render | Supervisor | 156.2 | R4 |
+| 820_te_afecta_verifactu | sin_nota | Calidad | 60.1 | R2 |
+| 821_te_afecta_factura_electronica | sin_nota | Calidad | 84.1 | R2 |
+| 824_te_afecta_envases | sin_render | Supervisor | 156.1 | R4 |
 
 ## Acciones de esta pasada
-- 2026-12-25T00:29:24Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-24T13:38:00Z · R4 · lanzar ciclo.yml · lanzado
