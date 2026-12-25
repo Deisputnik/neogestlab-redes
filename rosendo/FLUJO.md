@@ -66,3 +66,8 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 - **Fotos:** renglones parejos, sin palabras sueltas (`fotos.parte`).
 - **Perfiles:** foto, portadas y textos en `canal/textos.md`. Hechos: YouTube español e inglés, Instagram, TikTok y Facebook. En Instagram se activó guardar las historias en el archivo, para poder hacer destacadas.
 - **Instalaciones en GitHub:** siempre con `herramientas/instalar_apt.sh` (tope de tiempo y reintentos); una instalación colgada paró los vídeos 55 minutos el 25/12.
+
+## Acabado de calidad (25/12/2026, aprobado por el dueño)
+- `3d/calidad.py` se aplica después de `acabado.aplica()` en `poses.py`, `mano.py` y `parche.py`: contraluces, hueso con poro, sombras de contacto, ojos y lentes, pana y cuero, suelo sin puntos, cielo degradado y dos apliques. `canal_arte.py` (banner) no lo usa.
+- Las 8 cámaras se repintaron el 25/12 (run 51804443391, ~3 h). Los vídeos que salen a partir del 27/12 en Instagram, TikTok y Facebook se remontaron con ellas; lo ya subido o en cola conserva el dibujo anterior.
+- Vuelta atrás: poses anteriores en la rama `respaldo-rosendo-antes-calidad`; `git revert 49168955`, `git checkout origin/respaldo-rosendo-antes-calidad -- rosendo/poses`, subir `REMONTAR` en `medios.py` y lanzar `rosendo_medios.yml`.
