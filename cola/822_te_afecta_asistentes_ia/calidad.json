@@ -1,16 +1,15 @@
 {
   "aprobado": false,
-  "nota": 95,
-  "motivos": [],
-  "como_arreglarlo": "",
-  "comentario": "Reel informativo de datos perfectamente ejecutado sobre la normativa europea de IA (Reglamento UE 2024/1689). Fuentes oficiales verificadas, ritmo visual constante con rótulos de soporte claro, parámetros de audio dentro del rango (-14.04 LUFS, pico -1.58 dBFS), pie de post estructurado correctamente según la biblia vigente y tarjeta de cierre con la marca oficial 2026.",
-  "fecha": "2026-12-25T00:09:00Z",
+  "nota": 82,
+  "motivos": [
+    "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es')."
+  ],
+  "como_arreglarlo": "CREADOR: Rehacer o editar la locución de voz para eliminar las palabras sobrantes en la locución ('inteligencia hasta artificial' -> 'inteligencia artificial' y 'Lo dice es el artículo' -> 'Lo dice el artículo').",
+  "comentario": "Reel informativo de datos muy bien presentado con fuentes de normativa UE verificadas y tarjeta de cierre oficial 2026. Sin embargo, no se aprueba al no pasar el control de audio automatizado por discrepancias en la locución.",
+  "fecha": "2026-12-25T00:40:46Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-25T00:39:04+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-25T00:39:04+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-25T00:39:04+00:00"
+  }
 }
