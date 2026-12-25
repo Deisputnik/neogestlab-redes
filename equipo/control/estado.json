@@ -1,10 +1,11 @@
 {
- "hora_utc": "2026-12-25 00:37 UTC",
+ "hora_utc": "2026-12-25 00:39 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 8 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -104,6 +105,24 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "822_te_afecta_asistentes_ia",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 108.0,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "823_te_afecta_mensajes_falsos",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 132.0,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "824_te_afecta_envases",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -114,17 +133,18 @@
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 3,
   "por_tipo": {
+   "sin_nota": 2,
    "sin_render": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 3,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 9
+  "aprobadas": 10
  },
  "cola": {
   "neo_futuros": 2,
