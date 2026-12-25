@@ -2666,4 +2666,4 @@ Puntos clave:
 2026-12-25 13:57 UTC · Desarrollo (sesión) · A/B de retención propuesto en PR (hueco tras la primera frase: capítulos pares 0,2 s; equipo/ab_retencion_2026-12-25.md), activo al fusionar · Estratega: no concluir hasta 8 medidos por variante
 2026-12-25 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 
-2026-12-25 14:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-25 14:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-25 14:22 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
