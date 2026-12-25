@@ -2638,4 +2638,4 @@ Puntos clave:
 2026-12-25 00:49 UTC · Calidad (API) · evaluadas 1 piezas: 824_te_afecta_envases aprobada (95) [respaldo Gemini]: Reel de datos informativo excelente. Se ha corregido adecuadamente la tarjeta de cierre eliminando la firma 'By Neogest Lab' al final y limpiando los subtítulos, cumpliendo estrictamente con la directiva vigente del 22/12/2026. Audio, fuentes y legibilidad perfectos. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-25 01:50 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 0 sin render todavía) · nada
 
-2026-12-25 01:52 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-25 01:52 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-25 02:34 UTC · Guionista Gemini · formato ¿Sabías que? sobre mentos_coca_cola_geiser: 1 guion en equipo/guiones_gemini/pendientes/2026-12-25_sabias_que_mentos_cola_geiser.json
