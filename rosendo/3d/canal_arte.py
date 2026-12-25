@@ -1,4 +1,4 @@
-"""Imágenes de los perfiles a partir del plató 3D: avatar, figura (Rosendo recortado) y sala (fondo). Uso: python3 canal_arte.py <carpeta_salida> [avatar] [figura] [sala] [prueba]
+"""Imágenes de los perfiles a partir del plató 3D: avatar, figura (Rosendo recortado) y sala (fondo). Uso: python3 canal_arte.py <carpeta_salida> [avatar] [figura] [sala] [giros] [prueba]
 Luego canal/perfiles.py las monta. En grande, ~25 min en local."""
 import bpy, sys, os
 from mathutils import Vector
@@ -39,6 +39,13 @@ if "figura" in que:   # Rosendo en su sillón, recortado, mirando hacia donde ir
     giro = O["Cabeza"].rotation_euler.copy(); O["Cabeza"].rotation_euler.z += 0.16; O["Cabeza"].rotation_euler.y += 0.04; O["Mandibula"].rotation_euler.x += 0.03
     pinta("figura", (1.2,-20.0,3.0), (0.05,0,1.15), 83, "VERTICAL", (0,-1.0,3.1), 0.8, 1200, 1920, 128)
     O["Cabeza"].rotation_euler = giro; O["Mandibula"].rotation_euler.x -= 0.03
+if "giros" in que:   # la misma figura con la cabeza en 5 giros y una con la boca abierta: canal/banner_video.py las anima
+    oculta(lambda o: o not in suyos and base(o) not in SILLON)
+    giro = O["Cabeza"].rotation_euler.copy(); boca = O["Mandibula"].rotation_euler.x
+    for nombre, dz, db in [("giro0", -0.02, 0.03), ("giro1", 0.07, 0.03), ("giro2", 0.16, 0.03), ("giro3", 0.25, 0.03), ("giro4", 0.34, 0.03), ("boca", 0.16, 0.12)]:
+        O["Cabeza"].rotation_euler = giro; O["Cabeza"].rotation_euler.z += dz; O["Cabeza"].rotation_euler.y += 0.04; O["Mandibula"].rotation_euler.x = boca + db
+        pinta(nombre, (1.2,-20.0,3.0), (0.05,0,1.15), 83, "VERTICAL", (0,-1.0,3.1), 0.8, 750, 1200, 96)
+    O["Cabeza"].rotation_euler = giro; O["Mandibula"].rotation_euler.x = boca
 if "avatar" in que:   # retrato de estudio: solo Rosendo, sin sala ni mano; el fondo lo pone perfiles.py
     oculta(lambda o: o not in suyos or o in mano)
     for o in mano: o.hide_render = True

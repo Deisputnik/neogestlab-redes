@@ -5,6 +5,7 @@ Esta sección es un resumen. Para producir o publicar contenido manda siempre el
 
 ### Cuentas (§5)
 - Instagram @neogestlab · YouTube NeogestLab (@neogestlab, ID `UCEDMuvCre43IhS0sR6aNEew`) · Facebook página «Neogestlab» (ID `1437632859434095`) · TikTok @neogestlab (sin punto).
+- **YouTube, perfil (25/12/2026):** el canal se llama «Neogest Lab | Apps e IA» y su banner es de vídeo: la bola del mundo girando, sola y en bucle de 12 s (`herramientas/banner_bola.py`). Un banner de vídeo no lleva letras ni logo: en ordenador YouTube enseña solo la franja de arriba con el nombre del canal encima a la izquierda, y en móvil el centro con la foto de perfil encima. Se elige en Studio entre los vídeos horizontales del canal (vale uno oculto). En televisores se sigue viendo el banner de imagen. Facebook solo admite foto de portada; Instagram y TikTok no tienen banner.
 - «@neogest.lab» (con punto) es OTRA cuenta: nunca se publica ahí. LinkedIn y Google Business los crea el dueño (§8).
 - Las lleva el equipo de agentes del repo `Deisputnik/neogestlab-redes`.
 - Todo el sistema de redes vive en GitHub (Actions) y funciona con el PC del dueño apagado; los vídeos no se hacen a mano con Claude (orden del 29-11-2026).
