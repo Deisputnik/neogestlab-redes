@@ -1,21 +1,12 @@
 {
- "hora_utc": "2026-12-25 07:00 UTC",
+ "hora_utc": "2026-12-25 07:36 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-25T07:00:36Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "678_sabias_que_mentos_cola_geiser"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 8)"
+  "R13: ya hay 7 rehechos en cola (objetivo 8)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1029 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -113,37 +104,27 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "678_sabias_que_mentos_cola_geiser",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 27.5,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "822_te_afecta_asistentes_ia",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 101.7,
+   "horas_para_salir": 101.1,
    "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "rechazada": 1,
-   "sin_render": 1
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 2,
