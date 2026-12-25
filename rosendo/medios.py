@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publica as P
 
 R = "rosendo"
-REMONTAR = "2026-12-24T19:15:56Z"   # los montados antes de esta hora llevan el dibujo viejo: se rehacen si aún faltan más de 30 h para que salgan (los más próximos ya están en la cola de Buffer)
+REMONTAR = "2026-12-25T18:04:59Z"   # los montados antes de esta hora llevan la portada vieja (25/12/2026: portadas pensadas para la rejilla del perfil): se rehacen si aún faltan más de 30 h para que salgan (los más próximos ya están en la cola de Buffer)
 
 
 def viejos(agenda, ahora, creados):

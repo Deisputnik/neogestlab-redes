@@ -43,6 +43,17 @@ def entradas(agenda):
              + "\n\nRosendo es un personaje de ficción creado con IA."} for k, f in calendario() if f["de"] in eps]
 
 
+def parte(palabras, mide, ancho):
+    """Reparte las palabras en líneas; una palabra de una letra («y», «a», «o») nunca se queda colgando al final de la línea."""
+    lineas, cur = [], []
+    for w in palabras:
+        if cur and mide(cur + [w]) > ancho:
+            cola = [cur.pop()] if len(cur) > 1 and len(cur[-1][0].strip("¿¡«(")) == 1 else []
+            lineas.append(cur); cur = cola
+        cur.append(w)
+    return lineas + [cur]
+
+
 def dibuja(foto, historia, salida):
     from PIL import Image, ImageDraw, ImageFont
     n = [f["de"] for f in datos()["fotos"]].index(foto["de"]); W, H = 1080, 1920 if historia else 1350
@@ -64,12 +75,12 @@ def dibuja(foto, historia, salida):
         palabras.append((p.replace("*", ""), color if oro else CREMA))
         if "*" in p[1:]: oro = False
     for t in range(92, 50, -2):
-        f = letra(t); lineas, cur = [], []
-        for w in palabras:
-            if cur and d.textlength(" ".join(x for x, _ in cur + [w]), font=f) > W - 150: lineas.append(cur); cur = []
-            cur.append(w)
-        lineas.append(cur)
+        f = letra(t); mide = lambda lin: d.textlength(" ".join(x for x, _ in lin), font=f); lineas = parte(palabras, mide, W - 150)
         if len(lineas) <= 4: break
+    for ancho in range(W - 150, 300, -10):   # mismas líneas, pero parejas: sin palabras sueltas al final
+        otra = parte(palabras, mide, ancho)
+        if len(otra) > len(lineas) or max(map(mide, otra)) > W - 150: break
+        lineas = otra
     alto = int(t * 1.26); fondo = H - (330 if historia else 70); y = fondo - 120 - alto * len(lineas)
     for lin in lineas:
         esp = d.textlength(" ", font=f); x = (W - sum(d.textlength(w, font=f) for w, _ in lin) - esp * (len(lin) - 1)) / 2

@@ -149,6 +149,7 @@ def rasgos_pieza(slug, guion, post, resultado, tz=None):
     return {
         "tipo": "jambo" if es_jambo else "promo_o_otro",
         "capitulo": guion.get("capitulo") or guion.get("parte"),
+        "ab_pausa": post.get("ab_pausa"),   # 25/12/2026: variante A/B del hueco tras la primera frase (equipo/ab_retencion_2026-12-25.md)
         "protagonista": protagonista(guion),
         "ambito": guion.get("ambito"),
         "gancho_tipo": guion.get("gancho_tipo"),

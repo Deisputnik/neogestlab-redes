@@ -25,6 +25,6 @@ Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · r
 ## Qué dicen las métricas (léelo antes de escribir)
 Base: 6 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
-LOS QUE MÁS: «Diógenes contra el cajón de los cables. Diógenes vio a un ni» (1,2×) · «800 contactos y nadie para la mudanza. Las tres clases de am» (1,2×) · «Ni el emperador de Roma quería madrugar. Suena la alarma y e» (1,0×)
-LOS QUE MENOS: «No mandes ese audio al grupo de vecinos. Enfadarse es fácil.» (0,96×) · «Te han dejado en visto y Sócrates se ríe. Saludas y no te co» (0,99×) · «Tu propósito dura 3 días (y Aristóteles lo sabía). Un día bu» (0,99×)
+LOS QUE MÁS: «Diógenes contra el cajón de los cables. Diógenes vio a un ni» (1,2×) · «800 contactos y nadie para la mudanza. Las tres clases de am» (1,1×) · «Ni el emperador de Roma quería madrugar. Suena la alarma y e» (1,0×)
+LOS QUE MENOS: «No mandes ese audio al grupo de vecinos. Enfadarse es fácil.» (0,96×) · «Tu propósito dura 3 días (y Aristóteles lo sabía). Un día bu» (0,98×) · «Te han dejado en visto y Sócrates se ríe. Saludas y no te co» (1,0×)
 <!-- FORMULA:FIN -->

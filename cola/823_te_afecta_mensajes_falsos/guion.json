@@ -1,0 +1,77 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "SMS falsos: el bloqueo no lo cubre todo",
+ "gancho_corto": "SMS falsos: el bloqueo no lo cubre todo",
+ "datos": [
+  {
+   "id": "fecha",
+   "valor": 15,
+   "unidad": "de septiembre de 2026",
+   "etiqueta": "Inicio del bloqueo (Orden TDF/149/2025, arts. 7.2 y 8.3 y disp. final 3.ª.3)",
+   "fuente": "CNMC, nota de prensa de 1-9-2026",
+   "url": "https://www.cnmc.es/prensa/registro-alias-llamamiento-20260901",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "alias",
+   "valor": 15,
+   "unidad": "de septiembre",
+   "etiqueta": "El registro solo afecta a los alias de SMS/MMS/RCS",
+   "fuente": "CNMC Blog, 27-3-2026",
+   "url": "https://blog.cnmc.es/2026/03/27/sms-de-tu-banco-o-de-una-empresa-de-paqueteria-siete-claves-para-entender-el-nuevo-registro-de-alias/",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "El bloqueo no lo cubre todo",
+   "voz": "Desde el quince de septiembre de dos mil veintiséis",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 3.14
+  },
+  {
+   "grafico": "texto",
+   "texto": "Se bloquea: remitente sin registrar",
+   "voz": "se bloquean los mensajes con un nombre de remitente sin registrar.",
+   "datos": [
+    "fecha"
+   ],
+   "duracion": 4.4
+  },
+  {
+   "grafico": "texto",
+   "texto": "No cubre llamadas, correo ni mensajería",
+   "voz": "Ojo: ese filtro no cubre llamadas, correos ni aplicaciones de mensajería.",
+   "datos": [
+    "alias"
+   ],
+   "duracion": 5.1
+  },
+  {
+   "grafico": "texto",
+   "texto": "Que llegue no lo hace auténtico",
+   "voz": "Que un aviso te llegue no significa que sea de verdad.",
+   "duracion": 3.65
+  },
+  {
+   "grafico": "texto",
+   "texto": "No pulses y comprueba",
+   "voz": "Ante la duda, no pulses ningún enlace y compruébalo por los canales oficiales de la empresa.",
+   "duracion": 5.28
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "estilo": "cierre",
+   "duracion": 2.74
+  }
+ ]
+}

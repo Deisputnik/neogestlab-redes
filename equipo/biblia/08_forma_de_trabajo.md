@@ -43,6 +43,7 @@ Detalle en `claude/biblia/08b_procedimientos_apps.md` (sección «Buenas prácti
 ### Nube y repositorio
 - Todo corre en la nube: nada depende del ordenador del dueño. Excepciones: la cola de Gemini, que se procesa cuando su PC está encendido, y los comentarios de Instagram, que corren en su PC de 17 a 20 h.
 - Para escribir en `Deisputnik/neogestlab-redes`: llamar antes a `add_repo` con acceso de escritura y usar las herramientas de GitHub por MCP; ante un 401 o 403, repetir `add_repo` y reintentar una vez. No se dice que el acceso está resuelto sin un push que haya funcionado. Vía alternativa: el editor web de GitHub.
+- **GitHub desde las sesiones:** las peticiones de cambios se abren y se fusionan por la API REST (`gh api repos/<dueño>/<repo>/pulls ...`); `gh pr create` no funciona en las sesiones. Los flujos se lanzan con `gh workflow run ... --ref <rama>`.
 
 ### Gasto
 - Solo herramientas y canales gratuitos. Única excepción de pago: ElevenLabs. En redes, desde el 14-12-2026 y hasta el 1-1-2027 la API de Anthropic está sin acceso: Calidad, Rescate de guion, Creador y Comunidad usan Gemini (gratis).

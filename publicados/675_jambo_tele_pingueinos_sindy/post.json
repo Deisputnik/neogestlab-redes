@@ -1,0 +1,62 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "musica": {
+    "titulo": "Life of Riley",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Life of Riley\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "Cuando alguien ve pingüinos en tu tele\nMándaselo al vecino que ya sabes.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vecinos #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Life of Riley\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-25T21:30:00+01:00",
+  "formula": "El Jambo que sabe v5.3",
+  "_fuentes": [
+    "noticia real: «Las operadoras españolas detallan fecha y cuantía de sus incrementos de tarifas en 2027» (Mobile World Live, ES, 2026-12-04) https://www.mobileworldlive.com/spanish/las-operadoras-espanolas-detallan-fecha-y-cuantia-de-sus-incrementos-de-tarifas-en-2027/"
+  ],
+  "_comprobado": "Sketch de humor de ficción a partir de la noticia real «Las operadoras españolas detallan fecha y cuantía de sus incrementos de tarifas en 2027» (Mobile World Live, 2026-12-04, https://www.mobileworldlive.com/spanish/las-operadoras-espanolas-detallan-fecha-y-cuantia-de-sus-incrementos-de-tarifas-en-2027/). Cifra real citada: 3,2 %. Personajes y situación inventados.",
+  "comentario_fijado": "¿Os ha pasado algo parecido? Contadlo aquí abajo 👇 ¿Y quién ha estado mejor?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Cuando alguien ve pingüinos en tu tele 🏘️ #Shorts",
+    "descripcion": "Humor negro de ficción: Felipe busca al intruso de su tele de pago; Sindy suelta verdades hasta que el perfil de los pingüinos se llama Felipe y ella confiesa que se lo callaba por el capítulo cuatro. Todo un mundo de apps, hecho para ti: https://neogestlab.com/?src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "humornegro",
+      "vecinos",
+      "barrio"
+    ]
+  },
+  "facebook": {
+    "texto": "Cuando alguien ve pingüinos en tu tele\nCompártelo con el vecino que ya sabes 😂\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.",
+    "comentario": "Todo un mundo de apps, hecho para ti → https://neogestlab.com/?src=facebook"
+  },
+  "capitulo": 217,
+  "titulo_capitulo": "El perfil de los pingüinos",
+  "renderizado": "2026-12-22T14:11:58+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_avisos_montaje": [
+    "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 626 caracteres)",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/675_jambo_tele_pingueinos_sindy_corto.mp4"
+  },
+  "_duracion_s": 57.8,
+  "voz_neo": "elevenlabs",
+  "asset": "675_jambo_tele_pingueinos_sindy.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/675_jambo_tele_pingueinos_sindy.mp4",
+  "_cierre_corregido": "2026-12-25T20:52:26+00:00"
+}

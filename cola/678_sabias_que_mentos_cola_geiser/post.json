@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo — ¿Sabías que?",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "musica": {
+    "titulo": "Sneaky Snitch",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "estudio-actions",
+  "motor_voz": "voz_eleven",
+  "texto": "¿Sabías que echar Mentos en cola light crea un géiser por pura física?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-26T11:30:00+01:00",
+  "formula": "El Jambo que sabe v7 · ¿Sabías que?",
+  "_fuentes": [
+    "Scientific American",
+    "Journal of Chemical Education (2020)",
+    "Indiana Public Media"
+  ],
+  "_comprobado": "Dato verificado (mentos_coca_cola_geiser): Si echas caramelos Mentos en una botella de refresco de cola light, sale un géiser de espuma: no es química, es física. La superficie rugosa del caramelo hace que el gas del refresco forme burbujas de golpe. Fuentes: Scientific American; Journal of Chemical Education (2020); Indiana Public Media. El humor y los personajes son de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si me ducho con cola light y Mentos, ahorro en champú?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Los mentos en cola light crean un géiser #Shorts",
+    "descripcion": "¿Sabías que echar Mentos en cola light crea un géiser por pura física? Neo explica por qué los Mentos forman un géiser en cola light y Felipe quiere usarlo para despegar del sofá. Todo un mundo de apps, hecho para ti: https://neogestlab.com/?src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "sabiasque",
+      "curiosidades",
+      "serieeljambo"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Sabías que echar Mentos en cola light crea un géiser por pura física?\nCompártelo con alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.",
+    "comentario": "Todo un mundo de apps, hecho para ti → https://neogestlab.com/?src=facebook"
+  },
+  "gancho_favorito": "¿Sabías que unos Mentos provocan un géiser?",
+  "titulo_fijo": "LOS MENTOS EN COLA LIGHT CREAN UN GÉISER",
+  "renderizado": "2026-12-25T07:12:38+00:00",
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 449 caracteres)",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/678_sabias_que_mentos_cola_geiser_corto.mp4"
+  },
+  "_duracion_s": 40.5,
+  "voz_neo": "elevenlabs",
+  "asset": "678_sabias_que_mentos_cola_geiser.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/678_sabias_que_mentos_cola_geiser.mp4"
+}

@@ -34,11 +34,13 @@ PERSONAJES = tuple(NOMBRES)
 SK_SUELO = 1330            # y del suelo de los personajes
 SK_SUB_CY = 1445           # banda de subtítulos (por encima de la interfaz de Instagram)
 SK_SEG = 2.7               # segundos entre cortes de cámara dentro de una escena
-FONDO_SERIO = (22, 24, 29)
+import marca as M
+FONDO_SERIO = M.FONDO
 # Primer fotograma (Calidad v8.1, B7; 11/11/2026): fondo plano saturado que corta el feed, primer plano de cara en el
 # fotograma 0 con zoom-out de golpe y texto gigante de 3-6 palabras. Se apaga con "fondo": false / "primer_plano": false.
-FONDOS = {"amarillo": (255, 214, 10), "cian": (30, 205, 235), "rojo": (240, 70, 60), "naranja": (255, 150, 30)}
-ACTIVO_SOBRE_FONDO = (200, 20, 60)   # palabra activa del subtítulo sobre fondo saturado (el cian no se lee sobre amarillo)
+# Los guiones siguen pidiendo «amarillo», «cian»…: fuera de la paleta, así que todos van sobre el lienzo claro de marca.
+FONDOS = {k: M.FONDO_CLARO for k in ("amarillo", "cian", "rojo", "naranja")}
+ACTIVO_SOBRE_FONDO = M.TURQUESA   # palabra de acento de los rótulos (sobre placa marino)
 PP_ZOOM = 2.0       # zoom de la cara en el fotograma 0
 PP_DUR = 0.7        # s que tarda en abrirse al plano normal
 GC_FIN = 0.95       # s hasta que el texto gigante se ha ido
@@ -511,7 +513,7 @@ def _globo(img, d, x, y_bajo, nombre, texto, col, k):
     _R(dc, x0, y0, x0 + tw, y1, rng, 7, relleno=(255, 255, 255), radio=26, amp=1.4)
     dc.polygon([(x - 20, y1 - 3), (x + 20, y1 - 3), (x + 4, y_bajo + 12)], fill=(255, 255, 255))
     _T(dc, [(x - 20, y1), (x + 4, y_bajo + 12), (x + 20, y1)], rng, 7, hr.TINTA, 1.0)
-    dc.rounded_rectangle([x0 + 14, y0 + 12, x0 + tw - 14, y0 + 58], radius=18, fill=_c(col))
+    dc.rounded_rectangle([x0 + 14, y0 + 12, x0 + tw - 14, y0 + 58], radius=M.RADIO // 2, fill=_c(M.MARINO))
     dc.text((x0 + tw / 2, y0 + 35), nombre.upper(), font=f1, fill=(255, 255, 255), anchor="mm")
     if texto:
         dc.text((x0 + tw / 2, y0 + 84), texto, font=f2, fill=hr.TINTA, anchor="mm")
@@ -535,13 +537,15 @@ def _gancho_gigante(img, texto, t, y_ini=400, fijo=False):
     # palabra de acento: la primera dentro de «» (o con asterisco); si no hay, la última
     ac = next((i for i, w in enumerate(pal) if "«" in w or "»" in w or "*" in w), len(pal) - 1)
     idx = 0
+    ancho = max(dc.textlength(l, font=f) for l in lines)   # una sola placa para todas las líneas
+    M.placa(dc, [(hr.W - ancho) / 2 - 26, y0 + 10 - size * 0.02, (hr.W + ancho) / 2 + 26, y0 + 10 + (len(lines) - 1) * lh + lh * 0.98], filo=True)
     for li, ln in enumerate(lines):
         ws = ln.split()
         wtot = dc.textlength(ln, font=f)
         x = (hr.W - wtot) / 2
         for w in ws:
-            col = ACTIVO_SOBRE_FONDO if idx == ac else hr.TINTA
-            dc.text((x, y0 + 10 + li * lh), w.replace("*", ""), font=f, fill=col + (255,), stroke_width=12, stroke_fill=(255, 255, 255, 255))
+            col = ACTIVO_SOBRE_FONDO if idx == ac else M.BLANCO
+            dc.text((x, y0 + 10 + li * lh), w.replace("*", ""), font=f, fill=col + (255,))
             x += dc.textlength(w + " ", font=f)
             idx += 1
     k = min(1.0, t / 0.16)
@@ -562,7 +566,7 @@ def _cartel(img, texto, col, t):
     h = lh * len(lines) + 56
     cap = Image.new("RGBA", (w + 24, h + 24), (0, 0, 0, 0)); dc = ImageDraw.Draw(cap, "RGBA")
     rng = random.Random(len(texto))
-    _R(dc, 12, 12, w + 12, h + 12, rng, 9, relleno=_c(col), radio=18, amp=2.0)
+    M.placa(dc, [12, 12, w + 12, h + 12], filo=True)
     for i, ln in enumerate(lines):
         dc.text(((w + 24) // 2, 12 + 28 + lh * i + lh // 2), ln, font=f, fill=(255, 255, 255), anchor="mm")
     cap = cap.rotate(-3, expand=True, resample=Image.BICUBIC)
@@ -579,13 +583,13 @@ def _contador(img, texto, valor, valor_prev, t_cambio, t, y0=352):
     f = hr.font(hr.F_DIB_C, 36)
     fn = hr.font(hr.F_DIB, 68)
     y1 = y0 + 88
-    d.rounded_rectangle([60, y0, hr.W - 60, y1], radius=26, fill=(255, 255, 255, 230), outline=hr.TINTA + (255,), width=5)
-    d.text((92, (y0 + y1) / 2), texto.upper() + ":", font=f, fill=hr.TINTA, anchor="lm")
+    M.placa(d, [60, y0, hr.W - 60, y1], filo=True)
+    d.text((92, (y0 + y1) / 2), texto.upper() + ":", font=f, fill=M.BLANCO, anchor="lm")
     k = max(0.0, min(1.0, (t - t_cambio) / 0.35)) if t_cambio is not None else 1.0
     esc = 1.0 + 0.55 * math.sin(math.pi * k) if (valor != valor_prev and t_cambio is not None) else 1.0
     num = str(valor)
     nf = hr.font(hr.F_DIB, int(68 * esc))
-    d.text((hr.W - 100, (y0 + y1) / 2), num, font=nf, fill=ACENTO["jupillo"], anchor="rm")
+    d.text((hr.W - 100, (y0 + y1) / 2), num, font=nf, fill=M.TURQUESA, anchor="rm")
 
 
 def _serio(sc, t):
@@ -830,11 +834,13 @@ def _gancho_ui(img, sc, t, y0=170):
         cap = Image.new("RGBA", (hr.W, hr.H), (0, 0, 0, 0)); dc = ImageDraw.Draw(cap, "RGBA")
         ac = next((i for i, w in enumerate(pal) if "«" in w or "»" in w or "*" in w), len(pal) - 1)
         idx = 0
+        ancho = max(dc.textlength(l, font=f) for l in lines)
+        M.placa(dc, [(hr.W - ancho) / 2 - 26, y0 + 10 - size * 0.02, (hr.W + ancho) / 2 + 26, y0 + 10 + (len(lines) - 1) * lh + lh * 0.98], filo=True)
         for li, ln in enumerate(lines):
             x = (hr.W - dc.textlength(ln, font=f)) / 2
             for w in ln.split():
-                col = ACTIVO_SOBRE_FONDO if idx == ac else hr.TINTA
-                dc.text((x, y0 + 10 + li * lh), w.replace("*", ""), font=f, fill=col + (255,), stroke_width=10, stroke_fill=(255, 255, 255, 255))
+                col = ACTIVO_SOBRE_FONDO if idx == ac else M.BLANCO
+                dc.text((x, y0 + 10 + li * lh), w.replace("*", ""), font=f, fill=col + (255,))
                 x += dc.textlength(w + " ", font=f); idx += 1
         sc._cache["hook"] = (cap, y0 + (lh * len(lines)) / 2)
     cap, cy = sc._cache["hook"]
@@ -851,7 +857,9 @@ def _marca_serie(img, sc):
         return
     d = ImageDraw.Draw(img, "RGBA")
     f = hr.font(hr.F_DIB_C, 30)
-    d.text((hr.W // 2, 112), sc.marca_serie, font=f, fill=(255, 255, 255, 235), anchor="mm", stroke_width=3, stroke_fill=(20, 24, 48, 235))
+    ancho = d.textlength(sc.marca_serie, font=f) / 2 + 22
+    M.placa(d, [hr.W // 2 - ancho, 88, hr.W // 2 + ancho, 136])
+    d.text((hr.W // 2, 112), sc.marca_serie, font=f, fill=M.BLANCO, anchor="mm")
 
 
 def _render_ui(fi, sc, noise, t, seed=0):

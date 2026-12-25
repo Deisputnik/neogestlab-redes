@@ -33,7 +33,7 @@ words = [{"f": f, "w": w, "a": t[k][0], "b": t[k][1]} for k, (f, w) in enumerate
 fr = [(min(x["a"] for x in words if x["f"] == i), max(x["b"] for x in words if x["f"] == i)) for i in range(len(G["frases"]))]
 # ---------- imágenes (se cargan solo los planos que se usan) ----------
 import random, hashlib, re
-VERSION = "v5"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
+VERSION = "v6"   # versión del montaje: se guarda en la agenda para comparar métricas entre versiones
 def suave(im):   # quita el ruido del render (Cycles) conservando los contornos: el dibujo queda limpio y sin temblor entre poses
     if GRANDE: return cv2.addWeighted(im, 1.22, cv2.GaussianBlur(im, (0, 0), 1.1), -0.22, 0)   # poses a 1080x1920 (24/12/2026): ya salen limpias, solo se perfilan
     return cv2.fastNlMeansDenoisingColored(im, None, 3, 3, 5, 15)
@@ -344,9 +344,31 @@ def cuadro(n):
             medio_ = (ini+fin)/2; kp = max(i for i in range(len(PLANOS)) if i == 0 or medio_ >= cortes[i])   # no salta de sitio a mitad de frase
             pega(out, subt(gi, act[-1] if act else g[0], SUBY.get(PLANOS[kp], 1590))); break
     return out
+# ---------- portada (fotograma 0) ----------
+# Instagram y TikTok ponen el primer fotograma de portada y en la rejilla del perfil recortan a 3:4 (se ve de y=240 a y=1680): todo va dentro de esa zona (25/12/2026).
+ZONA = (240, 1680); CARA_PORTADA = {"primer_plano": (0.90, 1150), "contrapicado": (0.98, 1150), "picado": (1.04, 1130), "ojos": (1.0, 1180), "general": (1.62, 1110)}   # plano: (zoom, altura de la cara)
+def rotula(img, lineas, y, tam, aire):
+    """Letra de portada: borde fino y sombra suave (en vez del borde grueso de los rótulos del vídeo)."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = font(tam); esp = d.textlength(" ", font=f)
+    for lin in lineas:
+        x = (W - sum(d.textlength(p, font=f) for p, _ in lin) - esp*(len(lin)-1))/2
+        for p, col in lin: d.text((x, y), p, font=f, fill=col+(255,), stroke_width=2, stroke_fill=(14, 8, 6, 255)); x += d.textlength(p, font=f)+esp
+        y += int(tam*aire)
+    a = np.array(im).astype(np.float32); al = a[..., 3:]/255; so = cv2.GaussianBlur(np.roll(al[..., 0], int(tam*0.04), 0), (0, 0), tam*0.11)[..., None]
+    img[:] = np.clip(img*(1-np.clip(so*1.25, 0, 0.85))*(1-al) + a[..., 2::-1]*al, 0, 255).astype(np.uint8)
 def portada():
-    """Fotograma 0 limpio (sin destello, con el titular asentado): es el que muchas redes ponen de portada."""
-    out = plano(0, 0.95, int(0.95*FPS)); pega(out, GANCHO); return out
+    """Autor, titular grande y la cara de Rosendo debajo. Se lee entero en la rejilla del perfil y cada capítulo tiene la suya (plano y color de apertura.py)."""
+    z, yc = CARA_PORTADA.get(CAM0, (1.16, 1110)); cx, cy = cara(CAM0); img = pose(CAM0, (0, 0.5, -0.5)[int(FASE[0]*100) % 3], 2)   # poses pintadas tal cual, sin mezclar: nitidez máxima
+    M = np.float32([[z, 0, W/2-z*cx], [0, z, yc-z*cy]]); out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+    tam = 144   # el titular, lo más grande que quepa a lo ancho
+    while max(ImageDraw.Draw(Image.new("L", (1, 1))).textlength(" ".join(p for p, _ in linea(t)), font=font(tam)) for t in G["gancho"]) > 960: tam -= 2
+    y0 = ZONA[0]+112; pie = y0 + int(tam*1.16)*len(G["gancho"])
+    yy = np.arange(H, dtype=np.float32); sombra = np.clip((pie+230-yy)/(pie+230-ZONA[0]), 0, 1)**0.8*0.86; sombra = np.maximum(sombra, np.clip((yy-1420)/500, 0, 1)*0.5)
+    out = (out*(1-sombra)[:, None, None] + np.float32((10, 7, 8))*sombra[:, None, None]).astype(np.uint8)
+    rotula(out, [linea(t, ACENTO) for t in G["gancho"]], y0, tam, 1.16)
+    autor = next(iter(G.get("rotulos", {"0": ""}).values())).split(" · ")[0]
+    if autor: rotula(out, [[("\u200a".join(autor.upper()), ACENTO)]], ZONA[0]+44, 54, 1)
+    return out
 if len(sys.argv) > 1:
     hoja = [cv2.resize(cuadro(int(float(x)*FPS)), (360, 640)) for x in sys.argv[2:]]
     cv2.imwrite("hoja.jpg", np.hstack(hoja)); sys.exit()

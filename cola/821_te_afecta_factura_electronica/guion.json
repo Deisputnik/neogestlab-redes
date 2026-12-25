@@ -1,0 +1,95 @@
+{
+ "modo": "datos",
+ "titulo_fijo": "Factura electrónica: cuál es tu fecha",
+ "gancho_corto": "Factura electrónica: ¿2027 o 2028?",
+ "datos": [
+  {
+   "id": "grandes",
+   "valor": 6,
+   "unidad": "de octubre de 2027",
+   "etiqueta": "Más de 8 millones de euros de volumen de operaciones en 2025 (disp. final 4.ª.1.a; 12 meses desde el 6-10-2026)",
+   "fuente": "BOE-A-2026-7295 (Real Decreto 238/2026)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7295",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "umbral",
+   "valor": 8,
+   "unidad": "millones de euros",
+   "etiqueta": "Umbral de volumen de operaciones (disp. final 4.ª.1.a)",
+   "fuente": "BOE-A-2026-7295 (Real Decreto 238/2026)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7295",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "resto",
+   "valor": 6,
+   "unidad": "de octubre de 2028",
+   "etiqueta": "Resto de empresarios y profesionales (disp. final 4.ª.1.b; 24 meses)",
+   "fuente": "BOE-A-2026-7295 (Real Decreto 238/2026)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-7295",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  },
+  {
+   "id": "orden",
+   "valor": 5,
+   "unidad": "de octubre de 2026",
+   "etiqueta": "Publicación de la orden que inicia el cómputo (en vigor al día siguiente)",
+   "fuente": "BOE-A-2026-20587 (Orden HAC/1028/2026)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20587",
+   "anio": 2026,
+   "estado": "verificado",
+   "comprobado": "2026-12-24"
+  }
+ ],
+ "escenas": [
+  {
+   "grafico": "texto",
+   "texto": "¿2027 o 2028?",
+   "voz": "Factura electrónica entre empresas y autónomos: hay dos fechas.",
+   "datos": [
+    "grandes",
+    "resto"
+   ],
+   "duracion": 4.07
+  },
+  {
+   "grafico": "texto",
+   "texto": "Más de 8 millones: 6-10-2027",
+   "voz": "Si en dos mil veinticinco facturaste más de ocho millones de euros, te toca el seis de octubre de dos mil veintisiete.",
+   "datos": [
+    "umbral",
+    "grandes"
+   ],
+   "duracion": 6.92
+  },
+  {
+   "grafico": "texto",
+   "texto": "El resto: 6-10-2028",
+   "voz": "Para el resto, el seis de octubre de dos mil veintiocho.",
+   "datos": [
+    "resto"
+   ],
+   "duracion": 4.19
+  },
+  {
+   "grafico": "texto",
+   "texto": "Pregunta en tu gestoría",
+   "voz": "Apunta la tuya y pregunta en tu gestoría qué vas a necesitar.",
+   "duracion": 3.77
+  },
+  {
+   "grafico": "texto",
+   "texto": "Todo un mundo de apps, hecho para ti.",
+   "voz": "Todo un mundo de apps, hecho para ti.",
+   "estilo": "cierre",
+   "duracion": 2.74
+  }
+ ]
+}

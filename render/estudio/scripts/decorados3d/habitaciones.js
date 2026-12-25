@@ -1,6 +1,6 @@
 // Las estancias de la casa (cada una recibe el Constructor B y construye día o noche según B.noche).
 import * as THREE from "three";
-import { BACK, ALTO, rng, ctex, tono, habitacion, cuadro, reloj, libros, planta, florero, cojin, lamparaMesa, lamparaPie, colgante, cortinas, placa, interruptor, puerta, taza,
+import { BACK, ALTO, rng, ctex, tono, habitacion, cuadro, reloj, libros, planta, florero, cojin, lamparaMesa, lamparaPie, colgante, cortinas, interruptor, puerta, taza,
   texTarima, texCamino, texHidraulica, texBaldosa, texAzulejo, texPapel, texAlfombra, texCielo, texCalle, texArte, luces } from "./lib.js";
 
 // ---------- atrezo con gracia ----------
@@ -102,10 +102,9 @@ function salon3d(B) {
   planta(B, 1.4, 0.6, BACK + 0.28, { tipo: "cactus", s: 0.5 }); florero(B, 0.6, 0.6, BACK + 0.28, { color: 0xe8b64a, s: 0.9 });
   // lámpara de pie en la esquina derecha
   lamparaPie(B, 1.55, BACK + 0.3, { h: 1.5 });
-  // balda sobre la tele, rótulo de marca, reloj y platos
+  // balda sobre la tele, reloj y platos
   B.box(1.0, 0.04, 0.2, 0x8a5430, tx - 0.1, 1.48, BACK + 0.12, { r: 0.015, rough: 0.5 });
   libros(B, 0.5, 1.52, BACK + 0.14, 7, { seed: 5, alto: 0.24 }); botijo(B, 1.0, 1.52, BACK + 0.14); florero(B, 1.2, 1.52, BACK + 0.14, { color: 0x2f7f8f, s: 0.8 });
-  placa(B, 0.66, 0.3, 0.95, 2.28, BACK + 0.04);
   reloj(B, 0.42, 2.0, BACK + 0.05, 0.12);
   platoDeco(B, 0.62, 1.2, BACK + 0.05, 0.09, 0x2f7f8f, 0xe8b64a); platoDeco(B, 0.86, 1.14, BACK + 0.05, 0.07, 0xc24e3a, 0x2f7f8f); platoDeco(B, 1.1, 1.2, BACK + 0.05, 0.085, 0xe8b64a, 0x2f7f8f);
   // paredes laterales: marcos y guitarra
@@ -187,12 +186,11 @@ function cocina3d(B) {
   // jamón ibérico en su jamonero, frutero y cacerolas colgadas
   jamon(B, -1.28, 0.925, BACK + 0.36, 0.2);
   frutero(B, 0.6, 0.925, BACK + 0.45, 0.8);
-  // nevera redonda con nota de marca e imanes
+  // nevera redonda con imanes
   const fx = 1.13, fc = 0xf6efe0;
   B.box(0.74, 1.88, 0.66, fc, fx, 0, BACK + 0.36, { r: 0.07, seg: 5, rough: 0.28, metal: 0.1 });
   B.box(0.7, 0.012, 0.02, 0x9aa3ad, fx, 1.32, BACK + 0.695, { r: 0.004, cast: false, ao: false });
   B.box(0.03, 0.4, 0.04, 0xdfe5ec, fx - 0.28, 1.4, BACK + 0.715, { r: 0.014, metal: 0.9, rough: 0.2, ao: false }); B.box(0.03, 0.62, 0.04, 0xdfe5ec, fx - 0.28, 0.5, BACK + 0.715, { r: 0.014, metal: 0.9, rough: 0.2, ao: false });
-  placa(B, 0.42, 0.18, fx + 0.04, 1.78, BACK + 0.695, { marco: 0xe8c36a });
   notas(B, fx - 0.15, 1.2, BACK + 0.698, [0xf6e05a, 0xf08ab0, 0x7fd0e8, 0xffffff, 0xa6e07a], 0);
   [[fx + 0.2, 1.05, 0xd9534f], [fx - 0.2, 0.78, 0x4f9db5], [fx + 0.1, 0.9, 0xe8b64a]].forEach(([x, y, c]) => imán(B, x, y, BACK + 0.7, c));
   B.box(0.72, 0.5, 0.4, cab, fx, 1.95, BACK + 0.22, { r: 0.015, rough: 0.45 }); B.box(0.66, 0.44, 0.012, tono(cab, 1.12), fx, 1.98, BACK + 0.42, { r: 0.008, cast: false, ao: false }); B.cyl(0.011, 0.12, 0xe8e2d4, fx - 0.3, 2.1, BACK + 0.44, { metal: 0.8, rough: 0.25, ao: false });
@@ -250,7 +248,6 @@ function dormitorio3d(B) {
   // guirnalda de luces sobre el cabecero y marcos
   for (let i = 0; i <= 14; i++) { const t = i / 14, x = 0.35 + t * 1.2, y = 2.18 - Math.sin(t * Math.PI) * 0.1 - (t > 0.5 ? 0 : 0) ; const c = [0xffd27a, 0xff8f8f, 0x9fe0ff, 0xb6f09a][i % 4]; B.sph(0.016, c, x, y, BACK + 0.04, { em: noche ? c : 0x000000, emi: noche ? 2.2 : 0.0, ao: false, cast: false }); if (noche) B.halo(x, y, BACK + 0.06, 0.17, ["255,210,120", "255,140,140", "150,220,255", "180,240,150"][i % 4], 0.8); }
   cuadro(B, 0.5, 0.36, 0.98, 1.78, BACK + 0.04, { arte: "barco", marco: 0xfff8ea, metal: 0 });
-  placa(B, 0.5, 0.24, 1.35, 1.38, BACK + 0.04);
   cuadro(B, 0.28, 0.36, -0.55, 2.0, BACK + 0.035, { arte: "flores", marco: 0xe8c36a });
   // repisa con peluches y planta sobre la mesilla
   planta(B, -0.42, 0.0, BACK + 0.15, { tipo: "ficus", s: 0.55, maceta: 0xe8b64a });
@@ -306,7 +303,6 @@ function bano3d(B) {
   B.lathe([[0, 0], [0.12, 0], [0.19, 0.2], [0.2, 0.4], [0.0, 0.4]], 0xfafdfe, ix, 0, BACK + 0.4, { rough: 0.12 }); B.cyl(0.19, 0.04, 0xe8f2f5, ix, 0.4, BACK + 0.4, { rt: 0.2, ao: false, rough: 0.12 }); B.cyl(0.14, 0.012, 0x7fcde0, ix, 0.44, BACK + 0.4, { rt: 0.14, ao: false, cast: false, op: 0.85 });
   // botiquín con rótulo, rollo de papel y toalla colgada
   B.box(0.46, 0.56, 0.12, 0xffffff, ix, 1.25, BACK + 0.06, { r: 0.03, rough: 0.3 }); B.box(0.4, 0.5, 0.012, 0xd6ecf3, ix, 1.28, BACK + 0.126, { r: 0.01, ao: false, cast: false, rough: 0.1 });
-  placa(B, 0.5, 0.24, ix, 2.2, BACK + 0.04);
   B.cyl(0.05, 0.1, 0xffffff, 1.17, 0.5, BACK + 0.07, { rot: [0, 0, Math.PI / 2], ao: false }).position.set(1.1, 0.62, BACK + 0.08);
   toalla(B, 0.72, 0.96, BACK + 0.04, 0xf0a8c0, 0.3, 0.52); B.cyl(0.018, 0.36, 0xdfe5ec, 0.72, 1.5, BACK + 0.05, { rot: [0, 0, Math.PI / 2], metal: 0.9, ao: false, cast: false });
   // ventana: macetita y colgante
@@ -345,13 +341,12 @@ function pasillo3d(B) {
   lamparaMesa(B, lx, 0.8, zc + 0.02, { base: 0xe8b64a, pantalla: 0xfff0c0, s: 0.8 });
   const gal = [[-0.62, 1.6, 0.34, 0.44, "retrato", 0xe8c36a], [-0.25, 1.62, 0.3, 0.3, "flores", 0xfff8ea], [0.12, 1.65, 0.42, 0.32, "paisaje", 0x8a5430], [-0.45, 1.98, 0.3, 0.34, "abstracto", 0xe8c36a], [-0.05, 1.99, 0.36, 0.26, "barco", 0xfff8ea]];
   gal.forEach(([dz, y, w, h, arte, marco], i) => cuadro(B, w, h, -0.995, y + 0.45 * (i > 2 ? 1 : 0) - (i > 2 ? 0.06 : 0), -0.55 + dz * 1.4 - 1.5 + 1.5 * 0, { ry: Math.PI / 2, arte, marco, metal: 0.2, seed: i + 2 }));
-  // derecha: puerta de habitación, percha con abrigo, y cuadro de marca
+  // derecha: puerta de habitación, percha con abrigo
   puerta(B, 0.985, -1.25, -Math.PI / 2, { w: 0.82, h: 2.05, color: 0xc9a06a, marco: 0xfff8ec });
   B.box(0.04, 0.1, 0.9, 0x6f4222, 0.975, 1.6, -2.6, { r: 0.015, rough: 0.5 }); [0, 1, 2].forEach((i) => B.sph(0.025, 0xe8c36a, 0.93, 1.62, -2.9 + i * 0.3, { metal: 0.8, rough: 0.3, ao: false }));
   B.box(0.16, 0.85, 0.42, 0x3f6f8f, 0.88, 0.74, -2.6, { r: 0.05, seg: 4, tela: true, ao: false }); B.sph(0.09, 0x3f6f8f, 0.88, 1.58, -2.6, { ao: false });
   B.box(0.1, 0.95, 0.46, 0xd9534f, 0.89, 0.62, -2.9, { r: 0.04, seg: 4, tela: true, ao: false });
   B.box(0.14, 0.12, 0.34, 0xe8b64a, 0.9, 1.69, -2.3, { r: 0.04, seg: 4, tela: true, ao: false, rot: [0, 0, 0.2] });
-  placa(B, 0.55, 0.26, 0.985, 2.05, -2.0, { ry: -Math.PI / 2 });
   // plafones con halo
   [-0.4, -2.3].forEach((z) => { B.cyl(0.2, 0.07, 0xfdf6e0, 0, ALTO - 0.07, z, { em: noche ? 0xffe2a0 : 0xfff6dc, emi: noche ? 1.2 : 0.55, cast: false, ao: false, rough: 0.5 }); if (noche) B.halo(0, ALTO - 0.2, z, 0.8, "255,210,140", 0.4); });
   // primer término: zapatero, zapatillas, paragüero, planta
@@ -384,10 +379,9 @@ function portal3d(B) {
   B.box(0.84, 0.94, 0.14, 0x3b4147, 0, 0.96, 0.07, { parent: bz, r: 0.01, metal: 0.6, rough: 0.35, ao: false });
   const col = [0xe8b64a, 0xd9694a, 0x4f9db5, 0x6dbb7a];
   for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { const x = -0.315 + i * 0.21, y = 0.99 + j * 0.22; B.box(0.19, 0.2, 0.02, col[(i + j) % 4], x, y, 0.15, { parent: bz, r: 0.008, metal: 0.55, rough: 0.35, ao: false, cast: false }); B.box(0.12, 0.012, 0.012, 0x14171f, x, y + 0.13, 0.165, { parent: bz, ao: false, cast: false }); B.box(0.07, 0.035, 0.004, 0xfffaf0, x, y + 0.045, 0.165, { parent: bz, ao: false, cast: false }); B.sph(0.008, 0xdfe5ec, x + 0.06, y + 0.025, 0.168, { parent: bz, ao: false, cast: false }); }
-  // tablón de anuncios con avisos, y rótulo de marca
+  // tablón de anuncios con avisos
   B.box(0.84, 0.44, 0.03, 0x8a5430, -1.06, 1.98, fondo + 0.02, { r: 0.012, rough: 0.5 }); B.box(0.78, 0.38, 0.012, 0xc99a5b, -1.06, 2.01, fondo + 0.04, { r: 0.004, ao: false, cast: false, rough: 1 });
   notas(B, -1.38, 2.35, fondo + 0.05, [0xfffaf0, 0xf6e05a, 0xffffff, 0x9fe0ff, 0xf5a3c0, 0xfffaf0, 0xb6f09a], 0, 0.15);
-  placa(B, 0.56, 0.24, 0.0, 1.72, fondo + 0.115);
   // escalera a la derecha: peldaños que suben hacia el fondo con barandilla de hierro y pasamanos de madera
   const sx = 1.15, nS = 10, run = 0.23, rise = 0.15;
   for (let i = 0; i < nS; i++) {

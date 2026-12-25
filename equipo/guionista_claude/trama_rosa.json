@@ -1,36 +1,31 @@
 {
- "_nota": "Trama Nene-Rosa-padre (orden del dueño 23/12/2026). La leen herramientas/trama_nene.py (guion y validador) y el motor de dibujo (aspecto del Nene). Para ir más deprisa o más despacio, cambiar «desde» (número de capítulo). Sale 1 capítulo nuevo al día.",
+ "_nota": "Trama Nene-Rosa-padre (orden del dueño 23/12/2026). La leen herramientas/trama_nene.py (guion y validador) y el motor de dibujo (aspecto del Nene). Para ir más deprisa o más despacio, cambiar «desde» (número de capítulo). Sale 1 capítulo nuevo al día. Desde «educado_desde» (orden del 25/12/2026) el Nene habla con más educación, sobre todo a Rosa, y el padre se mete en medio siempre que coinciden los tres.",
  "desde_capitulo": 220,
  "cada": 3,
  "aspecto": [
   {
    "nivel": 1,
-   "desde": 224,
-   "cambio": "se ha duchado: ya no lleva mosca ni manchas en la camiseta"
+   "desde": 221,
+   "cambio": "se ha duchado y ha lavado y cosido la camiseta: sin mosca, manchas ni rotos"
   },
   {
    "nivel": 2,
-   "desde": 240,
+   "desde": 233,
    "cambio": "estrena camiseta, sin rotos y del color que le gusta a Rosa"
   },
   {
    "nivel": 3,
-   "desde": 260,
+   "desde": 248,
    "cambio": "se ha afeitado la barba de varios días y tiene menos ojeras"
   },
   {
    "nivel": 4,
-   "desde": 285,
-   "cambio": "duerme bien: ojos abiertos y sin ojeras"
+   "desde": 268,
+   "cambio": "duerme bien y se peina: ojos abiertos, sin ojeras y la melena recogida"
   },
   {
    "nivel": 5,
-   "desde": 310,
-   "cambio": "se ha recogido la melena"
-  },
-  {
-   "nivel": 6,
-   "desde": 340,
+   "desde": 293,
    "cambio": "pelo corto y peinado y polo con cuello: ya no parece un pintas"
   }
  ],
@@ -57,5 +52,6 @@
   }
  ],
  "_final": "Orden del dueño 23/12/2026: el final es que acaben juntos, poco a poco. «desde» de esa fase queda en null hasta que el dueño diga cuándo; mientras tanto no se besan ni se declaran.",
- "voz": "Más adelante el dueño grabará una voz normal para el Nene, para convertirlo poco a poco en un chico atractivo. Hasta entonces, la voz clonada de siempre. No cambiarla por otra."
+ "voz": "Más adelante el dueño grabará una voz normal para el Nene, para convertirlo poco a poco en un chico atractivo. Hasta entonces, la voz clonada de siempre. No cambiarla por otra.",
+ "educado_desde": 221
 }

@@ -1,6 +1,6 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
-import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
-import { FONT, GRADIENT, LOGO_URL, PALETTE } from "./brand";
+import { isSet3d, precargarDecorado3d, esNoche3d, falloDecorado3d } from "./decorados3d.js";
+import { FONT, LOGO_URL, PALETTE, RADIO, PISTA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
 import { voiceEnvelope } from "./audio";
@@ -76,11 +76,6 @@ export class MediaCache {
 }
 
 // ---------- utilidades de dibujo ----------
-function linearGradient(ctx, x0, y0, x1, y1, colors) {
-  const g = ctx.createLinearGradient(x0, y0, x1, y1);
-  colors.forEach((c, i) => g.addColorStop(colors.length === 1 ? 0 : i / (colors.length - 1), c));
-  return g;
-}
 function roundRect(ctx, x, y, w, h, r) {
   ctx.beginPath();
   ctx.moveTo(x + r, y);
@@ -142,7 +137,7 @@ function drawClicks(ctx, clicks, lt, tf, size) {
       ctx.beginPath();
       ctx.arc(px, py, size * (0.3 + 1.4 * easeOut(p)), 0, Math.PI * 2);
       ctx.lineWidth = size * 0.18 * (1 - p);
-      ctx.strokeStyle = `rgba(235,134,98,${0.9 * (1 - p)})`;
+      ctx.strokeStyle = `rgba(18,184,200,${0.9 * (1 - p)})`;
       ctx.stroke();
     }
     // puntero
@@ -151,8 +146,6 @@ function drawClicks(ctx, clicks, lt, tf, size) {
     ctx.beginPath();
     ctx.arc(px, py, size * (dt >= 0 && dt < 0.15 ? 0.32 : 0.4), 0, Math.PI * 2);
     ctx.fillStyle = "rgba(255,255,255,0.92)";
-    ctx.shadowColor = "rgba(0,0,0,0.5)";
-    ctx.shadowBlur = size * 0.4;
     ctx.fill();
     ctx.lineWidth = size * 0.08;
     ctx.strokeStyle = PALETTE.magenta;
@@ -161,7 +154,40 @@ function drawClicks(ctx, clicks, lt, tf, size) {
   }
 }
 
-// Texto con *palabras resaltadas* en degradado corporativo.
+// Placa plana de la norma «oscuro pero propio»: marino, radio 6 px (en vídeo ×3), sin sombra; con filo de pista y nodo en la esquina.
+function drawPlate(ctx, x, y, w, h, S, { filo = true } = {}) {
+  ctx.save();
+  roundRect(ctx, x, y, w, h, RADIO * S);
+  ctx.fillStyle = PALETTE.azul;
+  ctx.fill();
+  if (filo) {
+    ctx.strokeStyle = PALETTE.azulClaro;
+    ctx.lineWidth = PISTA * S;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(x, y, PISTA * 3 * S, 0, Math.PI * 2);
+    ctx.fillStyle = PALETTE.azulClaro;
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
+// Fondo de marca: azul noche liso y pistas finas con nodos, como la «N» de circuitos.
+function drawCircuit(ctx, W, H) {
+  const S = Math.min(W, H) / 1080;
+  ctx.save();
+  ctx.fillStyle = PALETTE.fondo;
+  ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = ctx.strokeStyle = PALETTE.azul;
+  ctx.lineWidth = PISTA * S;
+  for (const [x0, x1, y] of [[0, 0.22, 0.09], [1, 0.79, 0.17], [0, 0.34, 0.86], [1, 0.64, 0.92]]) {
+    ctx.beginPath(); ctx.moveTo(x0 * W, y * H); ctx.lineTo(x1 * W, y * H); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x1 * W, y * H, PISTA * 3 * S, 0, Math.PI * 2); ctx.fill();
+  }
+  ctx.restore();
+}
+
+// Texto con *palabras resaltadas* en turquesa.
 function tokenize(text) {
   const out = [];
   String(text || "").split(/\n/).forEach((line, li) => {
@@ -197,14 +223,14 @@ function layoutWords(ctx, tokens, maxW) {
 
 export const TEXT_STYLES = {
   title: { weight: 800, size: 0.088, color: "#ffffff", lh: 1.12 },
-  subtitle: { weight: 600, size: 0.052, color: "#e8ebf5", lh: 1.25 },
-  badge: { weight: 700, size: 0.04, color: "#ffffff", lh: 1.2, pill: true },
-  caption: { weight: 500, size: 0.036, color: "#cfd5e6", lh: 1.3 },
-  number: { weight: 800, size: 0.2, color: "#ffffff", lh: 1, gradient: true },
-  hook: { weight: 800, size: 0.072, color: "#ffffff", lh: 1.15, box: true },
+  subtitle: { weight: 600, size: 0.052, color: "#ffffff", lh: 1.25 },
+  badge: { weight: 700, size: 0.04, color: "#ffffff", lh: 1.2 },
+  caption: { weight: 500, size: 0.036, color: "#ffffff", lh: 1.3 },
+  number: { weight: 800, size: 0.2, color: "#ffffff", lh: 1, accent: true },
+  hook: { weight: 800, size: 0.072, color: "#ffffff", lh: 1.15 },
 };
 
-function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
+function drawTextBlock(ctx, item, lt, sceneDur, W, H, marca) {
   const st = TEXT_STYLES[item.style] || TEXT_STYLES.title;
   const start = Number(item.start ?? 0);
   const end = item.end != null && item.end !== "" ? Number(item.end) : sceneDur;
@@ -222,10 +248,23 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
   const { lines, space } = layoutWords(ctx, tokenize(item.text), maxW);
   const lineH = size * st.lh;
   const blockH = lines.length * lineH;
-  const cy = H * (item.y ?? 0.5);
-  let y0 = cy - blockH / 2 + size * 0.85;
+  let cy = H * (item.y ?? 0.5);
   const align = item.align || "center";
   const anim = item.anim || "pop";
+
+  // placa plana detrás de todo rótulo (un emoji suelto va sin placa)
+  const widest = Math.max(0, ...lines.map((l) => l.reduce((a, w) => a + w.width, 0) + space * (l.length - 1)));
+  const padX = size * 0.6, padY = size * 0.35;
+  const bw = widest + padX * 2, bh = blockH + padY * 2 - size * (st.lh - 1);
+  const bx = align === "center" ? W / 2 - bw / 2 : W * 0.07 - padX;
+  const conPlaca = lines.length > 0 && !/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+$/u.test(String(item.text || ""));
+  // la placa no pisa el logotipo de la esquina: si coinciden, baja hasta quedar debajo
+  if (conPlaca && marca) {
+    const hueco = base * 0.015;
+    const chocaX = marca.izquierda ? bx < marca.x + marca.w + hueco : bx + bw > marca.x - hueco;
+    if (chocaX && cy - bh / 2 < marca.y + marca.h + hueco) cy = marca.y + marca.h + hueco + bh / 2;
+  }
+  let y0 = cy - blockH / 2 + size * 0.85;
 
   let alpha = pOut, dy = 0, sc = 1;
   if (anim === "fade") alpha *= easeOut(pIn);
@@ -241,21 +280,7 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
   const typeChars = anim === "typewriter" ? Math.floor(local * 28) : Infinity;
   const wordsShown = anim === "words" ? Math.floor(local / 0.18) + 1 : Infinity;
 
-  // fondo (pill / caja)
-  const widest = Math.max(...lines.map((l) => l.reduce((a, w) => a + w.width, 0) + space * (l.length - 1)));
-  if (st.pill || st.box || item.box) {
-    const padX = size * 0.6, padY = size * 0.35;
-    const bw = widest + padX * 2, bh = blockH + padY * 2 - size * (st.lh - 1);
-    const bx = align === "center" ? W / 2 - bw / 2 : W * 0.07 - padX;
-    const by = cy - bh / 2;
-    ctx.save();
-    ctx.shadowColor = "rgba(0,0,0,0.35)";
-    ctx.shadowBlur = size * 0.6;
-    roundRect(ctx, bx, by, bw, bh, st.pill ? bh / 2 : size * 0.35);
-    ctx.fillStyle = st.pill ? linearGradient(ctx, bx, by, bx + bw, by, GRADIENT) : (item.boxColor || "rgba(11,13,18,0.78)");
-    ctx.fill();
-    ctx.restore();
-  }
+  if (conPlaca) drawPlate(ctx, bx, cy - bh / 2, bw, bh, Math.min(W, H) / 1080);
 
   let count = 0, chars = 0;
   for (const line of lines) {
@@ -276,14 +301,7 @@ function drawTextBlock(ctx, item, lt, sceneDur, W, H) {
         ctx.globalAlpha *= wp;
         ctx.translate(0, (1 - easeOut(wp)) * size * 0.4);
       }
-      ctx.shadowColor = "rgba(0,0,0,0.55)";
-      ctx.shadowBlur = size * 0.25;
-      ctx.shadowOffsetY = size * 0.06;
-      if (word.hl || st.gradient) {
-        ctx.fillStyle = linearGradient(ctx, x, 0, x + word.width, 0, GRADIENT);
-      } else {
-        ctx.fillStyle = item.color || st.color;
-      }
+      ctx.fillStyle = word.hl || st.accent ? PALETTE.azulClaro : item.color || st.color;
       ctx.fillText(txt, x, y0);
       ctx.restore();
       x += word.width + space;
@@ -327,21 +345,17 @@ function drawSubtitles(ctx, scene, lt, W, H, cfg) {
   const framed = scene.background?.frame && (scene.background.type === "image" || scene.background.type === "video");
   const stage = scene.background?.type === "set";
   const cy = H * (cfg?.y || (stage ? (H > W ? (scene.cuerpo !== false ? CUERPO_SUBS_Y : 0.875) : 0.9) : framed ? (H > W ? 0.84 : 0.9) : (H > W ? 0.7 : 0.82)));
-  const active1 = cfg?.activeColor || style.active;
+  const active1 = style.active;
   ctx.globalAlpha = style.groupPop ? groupIn : 1;
   lines.forEach((line, li) => {
     const lw = line.reduce((a, w) => a + ctx.measureText(w.txt).width, 0) + space * (line.length - 1);
     let x = W / 2 - lw / 2;
     const y = cy + (li - (lines.length - 1) / 2) * size * 1.18;
-    // caja de fondo de todo el grupo
-    if (style.groupBox && li === 0) {
-      const bw = Math.max(...lines.map((l) => l.reduce((a, w) => a + ctx.measureText(w.txt).width, 0) + space * (l.length - 1))) + size * 0.9;
+    // placa plana detrás de todo el grupo
+    if (li === 0) {
+      const bw = Math.max(...lines.map((l) => l.reduce((a, w) => a + ctx.measureText(w.txt).width, 0) + space * (l.length - 1))) + size * 1.2;
       const bh = lines.length * size * 1.18 + size * 0.4;
-      ctx.save();
-      roundRect(ctx, W / 2 - bw / 2, cy - bh / 2 - size * 0.32, bw, bh, size * 0.3);
-      ctx.fillStyle = style.groupBox;
-      ctx.fill();
-      ctx.restore();
+      drawPlate(ctx, W / 2 - bw / 2, cy - bh / 2 - size * 0.32, bw, bh, base / 1080, { filo: false });
     }
     for (const w of line) {
       const ww = ctx.measureText(w.txt).width;
@@ -353,22 +367,13 @@ function drawSubtitles(ctx, scene, lt, W, H, cfg) {
       const s = active ? 1 + (style.popScale ?? 0.12) * pop : 1;
       ctx.scale(s, s);
       if (active && style.wordBox) {
-        roundRect(ctx, -ww / 2 - size * 0.18, -size * 0.86, ww + size * 0.36, size * 1.12, size * 0.2);
+        roundRect(ctx, -ww / 2 - size * 0.18, -size * 0.86, ww + size * 0.36, size * 1.12, RADIO * (base / 1080));
         ctx.fillStyle = active1;
         ctx.fill();
       }
-      if (style.stroke) {
-        ctx.lineJoin = "round";
-        ctx.lineWidth = size * style.stroke;
-        ctx.strokeStyle = "rgba(0,0,0,0.9)";
-        ctx.strokeText(w.txt, -ww / 2, 0);
-      }
-      if (style.glow && active) { ctx.shadowColor = active1; ctx.shadowBlur = size * 0.6; }
-      else if (style.shadow) { ctx.shadowColor = "rgba(0,0,0,0.7)"; ctx.shadowBlur = size * 0.3; ctx.shadowOffsetY = size * 0.06; }
       const hidden = style.reveal && !active && !past;
       ctx.globalAlpha *= hidden ? 0.35 : 1;
-      ctx.fillStyle = active ? (style.wordBox ? style.activeText || "#ffffff" : active1) : (style.base || "#ffffff");
-      if (active && style.gradient) ctx.fillStyle = linearGradient(ctx, -ww / 2, 0, ww / 2, 0, GRADIENT);
+      ctx.fillStyle = active ? (style.wordBox ? PALETTE.fondo : active1) : "#ffffff";
       ctx.fillText(w.txt, -ww / 2, 0);
       ctx.restore();
       x += ww + space;
@@ -378,38 +383,25 @@ function drawSubtitles(ctx, scene, lt, W, H, cfg) {
 }
 
 // Estilos de subtítulos (inspirados en los más usados en reels: karaoke, caja, neón, revelado, limpio)
+// Todos comparten placa marino, texto blanco y palabra activa en turquesa (norma «oscuro pero propio»); cambia el ritmo de cada uno.
 export const CAPTION_STYLES = {
-  karaoke: { label: "Karaoke (palabra activa en color)", active: PALETTE.coral, stroke: 0.16, upper: true },
-  caja: { label: "Caja de color en la palabra", active: PALETTE.azul, wordBox: true, stroke: 0, shadow: true, upper: true, popScale: 0.08 },
-  neon: { label: "Neón de marca", active: PALETTE.azulClaro, glow: true, gradient: true, stroke: 0.1, upper: true },
-  revelado: { label: "Revelado progresivo", active: "#FFE14D", reveal: true, stroke: 0.14, upper: true },
-  limpio: { label: "Limpio con fondo", active: PALETTE.coral, groupBox: "rgba(11,13,18,0.72)", stroke: 0, weight: 700, upper: false, sizeMul: 0.8, popScale: 0.04 },
-  amarillo: { label: "Amarillo viral", active: "#FFE14D", stroke: 0.18, upper: true, popScale: 0.18, groupPop: true },
+  karaoke: { label: "Karaoke (palabra activa en color)", active: PALETTE.azulClaro, upper: true },
+  caja: { label: "Caja de color en la palabra", active: PALETTE.azulClaro, wordBox: true, upper: true, popScale: 0.08 },
+  neon: { label: "Palabra activa en turquesa", active: PALETTE.azulClaro, upper: true },
+  revelado: { label: "Revelado progresivo", active: PALETTE.azulClaro, reveal: true, upper: true },
+  limpio: { label: "Limpio con fondo", active: PALETTE.azulClaro, weight: 700, upper: false, sizeMul: 0.8, popScale: 0.04 },
+  amarillo: { label: "Viral (palabra activa grande)", active: PALETTE.azulClaro, upper: true, popScale: 0.18, groupPop: true },
 };
 
 function drawBackground(ctx, scene, lt, dur, W, H, cache, absT) {
   const bg = scene.background || { type: "gradient" };
   const p = clamp(lt / Math.max(dur, 0.01));
   ctx.save();
-  // base degradado corporativo animado ("aurora")
   if (bg.type === "color") {
     ctx.fillStyle = bg.color || PALETTE.fondo;
     ctx.fillRect(0, 0, W, H);
   } else {
-    ctx.fillStyle = linearGradient(ctx, 0, 0, 0, H, [bg.color1 || PALETTE.fondo2, bg.color2 || PALETTE.fondo]);
-    ctx.fillRect(0, 0, W, H);
-    const blobs = bg.colors || [PALETTE.azul, PALETTE.magenta, PALETTE.azulClaro];
-    blobs.forEach((c, i) => {
-      const a = absT * 0.25 + i * 2.1;
-      const bx = W * (0.5 + 0.42 * Math.cos(a));
-      const by = H * (0.45 + 0.34 * Math.sin(a * 0.8 + i));
-      const r = Math.max(W, H) * 0.42;
-      const g = ctx.createRadialGradient(bx, by, 0, bx, by, r);
-      g.addColorStop(0, c + "70");
-      g.addColorStop(1, c + "00");
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, W, H);
-    });
+    drawCircuit(ctx, W, H);
   }
 
   const el = (bg.type === "image" || bg.type === "video") ? cache.get(bg.url) : null;
@@ -447,12 +439,6 @@ function drawBackground(ctx, scene, lt, dur, W, H, cache, absT) {
       }
     }
   }
-  // viñeta
-  const v = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.75);
-  v.addColorStop(0, "rgba(0,0,0,0)");
-  v.addColorStop(1, "rgba(0,0,0,0.45)");
-  ctx.fillStyle = v;
-  ctx.fillRect(0, 0, W, H);
   ctx.restore();
 }
 
@@ -466,15 +452,11 @@ function drawDevice(ctx, el, frame, lt, W, H, bg) {
     const x = W / 2 - w / 2;
     const y = H * (bg.deviceY ?? (W > H ? 0.5 : 0.47)) - h / 2 + float + (1 - enter) * H * 0.3;
     const r = w * 0.13;
-    ctx.shadowColor = "rgba(0,0,0,0.6)";
-    ctx.shadowBlur = w * 0.18;
-    ctx.shadowOffsetY = w * 0.06;
     roundRect(ctx, x - w * 0.035, y - w * 0.035, w * 1.07, h + w * 0.07, r * 1.15);
-    ctx.fillStyle = "#0d0f15";
+    ctx.fillStyle = PALETTE.azul;
     ctx.fill();
-    ctx.shadowColor = "transparent";
     ctx.lineWidth = w * 0.012;
-    ctx.strokeStyle = linearGradient(ctx, x, y, x + w, y + h, GRADIENT);
+    ctx.strokeStyle = PALETTE.azulClaro;
     ctx.stroke();
     ctx.save();
     roundRect(ctx, x, y, w, h, r);
@@ -496,19 +478,16 @@ function drawDevice(ctx, el, frame, lt, W, H, bg) {
     const h = w * 0.625;
     const x = W / 2 - w / 2;
     const y = H * (bg.deviceY ?? 0.47) - h / 2 + float + (1 - enter) * H * 0.3;
-    ctx.shadowColor = "rgba(0,0,0,0.6)";
-    ctx.shadowBlur = w * 0.08;
     roundRect(ctx, x - w * 0.02, y - w * 0.02, w * 1.04, h + w * 0.04, w * 0.025);
-    ctx.fillStyle = "#0d0f15";
+    ctx.fillStyle = PALETTE.azul;
     ctx.fill();
-    ctx.shadowColor = "transparent";
     ctx.save();
     roundRect(ctx, x, y, w, h, w * 0.012);
     ctx.clip();
     drawCover(ctx, el, x, y, w, h, 1, 0, bg.scrollY ? -1 + 2 * easeInOut(clamp(lt / 5)) : 0);
     ctx.restore();
     roundRect(ctx, x - w * 0.08, y + h + w * 0.02, w * 1.16, w * 0.03, w * 0.012);
-    ctx.fillStyle = linearGradient(ctx, x, 0, x + w, 0, ["#2a2f40", "#3a4157", "#2a2f40"]);
+    ctx.fillStyle = PALETTE.azul;
     ctx.fill();
   }
   ctx.restore();
@@ -519,42 +498,25 @@ function drawOutro(ctx, scene, lt, W, H, cache) {
   const p = easeOut(clamp(lt / 0.8));
   ctx.save();
   if (logo) {
-    // el logo oficial es una tarjeta clara: se presenta como tarjeta con esquinas redondeadas y halo de marca
+    // el logo oficial se presenta en placa plana, sin halo (no se redibuja)
     const lw = Math.min(W * 0.78, H * 0.9 * (1100 / 600) * 0.45);
     const lh = lw * (600 / 1100);
     const s = 0.85 + 0.15 * backOut(clamp(lt / 0.7));
     ctx.globalAlpha = p;
     ctx.translate(W / 2, H * 0.42);
     ctx.scale(s, s);
-    ctx.save();
-    ctx.shadowColor = PALETTE.magenta;
-    ctx.shadowBlur = lw * 0.12 * (0.7 + 0.3 * Math.sin(lt * 3));
-    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, lw * 0.05);
-    ctx.fillStyle = PALETTE.fondo;
-    ctx.fill();
-    ctx.restore();
-    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, lw * 0.05);
+    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, RADIO * (Math.min(W, H) / 1080));
     ctx.clip();
     ctx.drawImage(logo, -lw / 2, -lh / 2, lw, lh);
   }
   ctx.restore();
 }
 
-// Intro corporativa (1,2-1,6 s): tarjeta del logo con barrido de luz y firma.
+// Intro corporativa (1,2-1,6 s): logo en placa plana y firma.
 function drawIntro(ctx, lt, dur, W, H, cache) {
   ctx.save();
-  ctx.fillStyle = PALETTE.fondo;
-  ctx.fillRect(0, 0, W, H);
+  drawCircuit(ctx, W, H);
   const p = clamp(lt / dur);
-  // destellos de marca
-  GRADIENT.forEach((c, i) => {
-    const r = Math.max(W, H) * (0.2 + 0.5 * easeOut(clamp(lt / 0.9 - i * 0.1)));
-    const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, r);
-    g.addColorStop(0, c + "55");
-    g.addColorStop(1, c + "00");
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, W, H);
-  });
   const logo = cache.get(LOGO_URL);
   if (logo) {
     const lw = Math.min(W * 0.7, H * 0.7 * 1.83 * 0.5);
@@ -564,23 +526,9 @@ function drawIntro(ctx, lt, dur, W, H, cache) {
     ctx.globalAlpha = clamp(lt / 0.25) * (p > 0.85 ? 1 - (p - 0.85) / 0.15 : 1);
     ctx.translate(W / 2, H / 2);
     ctx.scale(s, s);
-    ctx.shadowColor = PALETTE.magenta;
-    ctx.shadowBlur = lw * 0.15;
-    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, lw * 0.05);
-    ctx.fillStyle = PALETTE.fondo;
-    ctx.fill();
-    ctx.shadowColor = "transparent";
-    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, lw * 0.05);
+    roundRect(ctx, -lw / 2, -lh / 2, lw, lh, RADIO * (Math.min(W, H) / 1080));
     ctx.clip();
     ctx.drawImage(logo, -lw / 2, -lh / 2, lw, lh);
-    // barrido de luz
-    const sx = -lw + 2.2 * lw * easeInOut(clamp((lt - 0.35) / 0.6));
-    const sg = ctx.createLinearGradient(sx - lw * 0.15, 0, sx + lw * 0.15, 0);
-    sg.addColorStop(0, "rgba(255,255,255,0)");
-    sg.addColorStop(0.5, "rgba(255,255,255,0.65)");
-    sg.addColorStop(1, "rgba(255,255,255,0)");
-    ctx.fillStyle = sg;
-    ctx.fillRect(-lw / 2, -lh / 2, lw, lh);
     ctx.restore();
   }
   ctx.restore();
@@ -597,13 +545,11 @@ function drawOverlays(ctx, list, lt, W, H) {
     const p = clamp((lt - start) / (o.dur || 0.45));
     const out = end === Infinity ? 1 : clamp((end - lt) / 0.2);
     const x = (o.x ?? 0.5) * W, y = (o.y ?? 0.5) * H;
-    const color = o.color || PALETTE.coral;
+    const color = o.color || PALETTE.azulClaro;
     ctx.save();
     ctx.globalAlpha = out;
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
-    ctx.shadowColor = "rgba(0,0,0,0.45)";
-    ctx.shadowBlur = base * 0.012;
     if (o.type === "circle") {
       const rx = (o.w ?? 0.3) * W / 2, ry = (o.h ?? 0.08) * H / 2;
       ctx.strokeStyle = color;
@@ -685,24 +631,27 @@ function drawCaptionEmoji(ctx, scene, lt, W, H, cfg) {
   ctx.restore();
 }
 
-function drawWatermark(ctx, W, H, cache, cfg) {
-  if (!cfg || cfg.watermark === false) return;
-  const logo = cache.get(LOGO_URL);
-  if (!logo) return;
+// Caja del logotipo de esquina (la usan el propio logotipo y los rótulos para no pisarlo).
+function cajaMarca(W, H, cfg) {
+  if (!cfg || cfg.watermark === false) return null;
   const w = Math.min(W, H) * 0.2;
   const h = w * (600 / 1100);
   const m = Math.min(W, H) * 0.04;
-  ctx.save();
-  ctx.globalAlpha = cfg.watermarkOpacity ?? 0.9;
   const x = cfg.watermarkPos === "left" ? m : W - w - m;
   const y = m * (H > W ? 1.6 : 1);
-  ctx.shadowColor = "rgba(0,0,0,0.45)";
-  ctx.shadowBlur = w * 0.08;
-  roundRect(ctx, x, y, w, h, w * 0.08);
+  return { x, y, w, h, izquierda: cfg.watermarkPos === "left" };
+}
+function drawWatermark(ctx, W, H, cache, cfg) {
+  const caja = cajaMarca(W, H, cfg);
+  const logo = caja && cache.get(LOGO_URL);
+  if (!logo) return;
+  const { x, y, w, h } = caja;
+  ctx.save();
+  ctx.globalAlpha = cfg.watermarkOpacity ?? 0.9;
+  roundRect(ctx, x, y, w, h, RADIO * (Math.min(W, H) / 1080));
   ctx.fillStyle = PALETTE.fondo;
   ctx.fill();
-  ctx.shadowColor = "transparent";
-  roundRect(ctx, x, y, w, h, w * 0.08);
+  roundRect(ctx, x, y, w, h, RADIO * (Math.min(W, H) / 1080));
   ctx.clip();
   ctx.drawImage(logo, x, y, w, h);
   ctx.restore();
@@ -712,9 +661,9 @@ function drawProgress(ctx, t, total, W, H, cfg) {
   if (!cfg?.progress) return;
   const h = Math.max(6, H * 0.004);
   ctx.save();
-  ctx.fillStyle = "rgba(255,255,255,0.15)";
+  ctx.fillStyle = PALETTE.azul;
   ctx.fillRect(0, 0, W, h);
-  ctx.fillStyle = linearGradient(ctx, 0, 0, W, 0, GRADIENT);
+  ctx.fillStyle = PALETTE.azulClaro;
   ctx.fillRect(0, 0, W * clamp(t / total), h);
   ctx.restore();
 }
@@ -782,7 +731,9 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.translate(tx, ty);
     ctx.scale(s, s);
   }
-  drawSet(ctx, bg.set || "oficina", W, H, absT, { night: isSet3d(bg.set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
+  // 25/12/2026: si la foto del decorado no cargó, se pinta el decorado de dibujo equivalente (`bg.respaldo`).
+  const set = bg.respaldo && isSet3d(bg.set) && falloDecorado3d(bg.set, esNoche3d(bg)) ? bg.respaldo : bg.set;
+  drawSet(ctx, set || "oficina", W, H, absT, { night: isSet3d(set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
   const open = mouthOpen(scene, lt, cache);
   const forma = mouthForma(scene, lt);
   const talk = talkLevel(scene, lt);
@@ -831,7 +782,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
       drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
     }
   }
-  drawForeground(ctx, bg.set || "oficina", W, H);
+  drawForeground(ctx, set || "oficina", W, H);
   ctx.restore();
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del
   // zoom de cámara, para que un primer plano no la recorte (corrección orden del dueño 20/11 noche).
@@ -875,14 +826,13 @@ function drawChapterTitle(ctx, c, lt, dur, W, H) {
   const lh = tSize * 1.15, kSize = Math.round(30 * S);
   const bh = kSize * 1.6 + lines.length * lh + 44 * S, bw = Math.min(maxW, Math.max(...lines.map((l) => ctx.measureText(l.map((t) => t.w).join(" ")).width), 300 * S) + 90 * S);
   const x0 = W / 2 - bw / 2, y0 = H * 0.115;
-  ctx.fillStyle = "rgba(7,18,38,0.62)"; roundRect(ctx, x0, y0, bw, bh, 26 * S); ctx.fill();
-  ctx.strokeStyle = "rgba(18,184,200,0.8)"; ctx.lineWidth = 3 * S; ctx.stroke();
+  drawPlate(ctx, x0, y0, bw, bh, S);
   ctx.font = `700 ${kSize}px ${FONT}, sans-serif`; ctx.fillStyle = PALETTE.azulClaro;
   if ("letterSpacing" in ctx) ctx.letterSpacing = `${Math.round(5 * S)}px`;
   ctx.fillText(`CAPÍTULO ${c.n}`, W / 2, y0 + 22 * S + kSize);
   if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
-  ctx.font = `800 ${tSize}px ${FONT}, sans-serif`; ctx.fillStyle = "#ffffff"; ctx.lineJoin = "round"; ctx.strokeStyle = "#071226"; ctx.lineWidth = 7 * S;
-  lines.forEach((l, i) => { const t = l.map((w) => w.w).join(" "), y = y0 + 22 * S + kSize * 1.6 + tSize * 0.85 + i * lh; ctx.strokeText(t, W / 2, y); ctx.fillText(t, W / 2, y); });
+  ctx.font = `800 ${tSize}px ${FONT}, sans-serif`; ctx.fillStyle = "#ffffff";
+  lines.forEach((l, i) => { const t = l.map((w) => w.w).join(" "), y = y0 + 22 * S + kSize * 1.6 + tSize * 0.85 + i * lh; ctx.fillText(t, W / 2, y); });
   ctx.restore();
 }
 
@@ -895,7 +845,8 @@ function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   drawOverlays(ctx, scene.overlays, lt, W, H);
   const cap = chapterOf(item, spec); if (cap) drawChapterTitle(ctx, cap, lt, dur, W, H);
   const sinRisa = risaSilenciada(spec, scene); // sin risa:true no se pinta ni suena la risa
-  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H); });
+  const marca = scene.kind === "outro" ? null : cajaMarca(W, H, spec.brand);
+  (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H, marca); });
   drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
   drawSubtitles(ctx, scene, lt, W, H, spec.subtitles);
 }
@@ -921,6 +872,7 @@ export class Renderer {
     for (const s of this.spec.scenes || []) {
       const bg = s.background;
       if (bg?.type === "set" && isSet3d(bg.set)) jobs.push(precargarDecorado3d(bg.set, esNoche3d(bg))); // decorados 3D: esperar a la imagen
+      if (bg?.type === "set" && isSet3d(bg.respaldo)) jobs.push(precargarDecorado3d(bg.respaldo, esNoche3d(bg)));
       if (bg?.url && (bg.type === "image" || bg.type === "video")) jobs.push(this.cache.load(bg.url, bg.type));
     }
     try { await document.fonts.load(`800 80px ${FONT}`); await document.fonts.load(`600 40px ${FONT}`); } catch { /* fuentes del sistema */ }
@@ -987,7 +939,7 @@ export class Renderer {
         ctx.save();
         ctx.globalAlpha = tr === "flash" ? 0.75 * (1 - Math.abs(p * 2 - 1)) : 0.9;
         if (tr === "flash") { ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H); }
-        else { ctx.fillStyle = linearGradient(ctx, 0, 0, W, 0, GRADIENT); ctx.fillRect(W * p - 12, 0, 24, H); }
+        else { ctx.fillStyle = PALETTE.azulClaro; ctx.fillRect(W * p - 12, 0, 24, H); }
         ctx.restore();
       }
     } else {

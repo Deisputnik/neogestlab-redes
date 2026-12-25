@@ -8,7 +8,7 @@ bpy.ops.wm.open_mainfile(filepath=d + "/estancia.blend")
 S = bpy.context.scene
 with bpy.data.libraries.load(d + "/rosendo.blend") as (src, dst): dst.collections = ["Rosendo"]
 S.collection.children.link(dst.collections[0])
-sys.path.insert(0, d); import acabado; acabado.aplica()
+sys.path.insert(0, d); import acabado; acabado.aplica(); import calidad; calidad.aplica()
 S.camera = bpy.data.objects[cam]
 C = S.cycles; C.samples = 128; C.use_adaptive_sampling = True; C.adaptive_threshold = 0.02; C.use_denoising = True; C.max_bounces = 5; C.sample_clamp_indirect = 8
 W, H = 1080, 1920; S.render.resolution_x, S.render.resolution_y = W, H; S.render.use_persistent_data = True

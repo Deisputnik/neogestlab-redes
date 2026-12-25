@@ -46,7 +46,9 @@ if REPARTO_ELEVEN:
     RE_CFG = RE.config()
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-from trama_nene import nivel_para as ASPECTO_NENE   # 23/12/2026: aspecto del Nene según el capítulo
+from trama_nene import nivel_de as ASPECTO_NENE   # 23/12/2026: aspecto del Nene según el capítulo (por defecto 0)
+import decorados_reales as DR   # 25/12/2026: decorados de foto en los capítulos nuevos (con respaldo de dibujo)
+import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
@@ -67,7 +69,8 @@ PLANOS = ("medio", "primerplano", "general")   # valores válidos del campo opci
 # además de la etiqueta en pantalla al entrar cada personaje, que a veces pasa desapercibida,
 # el reparto completo se repite siempre al final como créditos de cine).
 NOMBRES = {"rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes", "neo": "Neo",
-           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector"}
+           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector",
+           "ojopollo": "El Ojo Pollo", "anfeta": "El Anfeta", "ruskis": "El Ruskis", "nino": "El niño del bloque"}
 
 # ---------------------------------------------------------------------------------------------------------
 # EXPRESIVIDAD DE VOZ v6 (23/11/2026, orden del dueño: «haz que mejoren las expresiones de voz»).
@@ -299,6 +302,9 @@ async def main():
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
         bg0 = bg; estancia = ep["set"]; cambios = 0   # 27/11/2026: una escena puede traer su propio "set" (otra estancia de la casa)
         tipo = {}   # 29/11/2026: id de escena -> tipo del guion (gancho/gag/remate/cierre), para montar la versión corta de TikTok
+        # 25/12/2026: invitados. Con su voz lista (invitado.json junto a las demás) hablan ellos; si no, dice la frase otro y no salen.
+        inv = INV.leer_audio(OUT, n)
+        ep["escenas"] = INV.efectivo(ep, set(inv))["escenas"]
         vistos = {}  # dict en vez de set para conservar el orden de aparición (créditos finales)
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
@@ -308,9 +314,11 @@ async def main():
             bg = bg0 if estancia == ep["set"] else {**bg0, "set": estancia}
             accion = e["a"].get(e["h"], "habla") if e.get("a") else "habla"
             path = f"{OUT}/{n}_{i}.mp3"; hecho = PREFAB.get(f"{n}_{i}")
+            invitado = e["h"] in INV.INVITADOS   # tras `efectivo`, solo quedan los que tienen audio
+            if invitado: hecho = inv[i]; path = f"{OUT}/{hecho['archivo']}"
             neo_eleven = e["h"] == "neo" and NEO_ELEVEN   # 28/11/2026 (DIRECTIVA §6 punto 2): Neo SIEMPRE con ElevenLabs Johnny
-            reparto_el = REPARTO_ELEVEN and e["h"] != "neo" and RE.voz_de(e["h"], RE_CFG) is not None
-            if REPARTO_ELEVEN and e["h"] != "neo" and not reparto_el:
+            reparto_el = REPARTO_ELEVEN and not invitado and e["h"] != "neo" and RE.voz_de(e["h"], RE_CFG) is not None
+            if REPARTO_ELEVEN and not invitado and e["h"] != "neo" and not reparto_el:
                 raise SystemExit("reparto ElevenLabs: «%s» no tiene voz elegida (el capítulo no se mezcla con otro motor)" % e["h"])
             if reparto_el:
                 # Sin audio local: eleven_neo.mjs (pregenerar_neo.mjs / render.mjs --final) genera la voz con caché por hash y pone la duración real (durationAuto).
@@ -420,7 +428,11 @@ async def main():
         # 29/11/2026 (orden del dueño, biblia §11.4): versión corta ≤ 25 s para TikTok/YouTube Shorts (`tiktok.video_corto`): gancho con
         # su titulo_fijo + 2-3 golpes + remate de Neo (+ moraleja si cabe), SIN casa, SIN transiciones de estancia y SIN promo de 3 s. Mismo
         # guion y mismas voces: se renderiza igual (`render.mjs <n>_corto.json <mp4> --final`). El largo no cambia.
+        DR.aplicar(ep, scenes)   # antes de la versión corta, que copia estas escenas
         import copy
+        # 25/12/2026: A/B del hueco tras la primera frase. Aquí solo se ETIQUETA el spec; el recorte lo hace render.mjs (ab_pausa.mjs) con el audio real.
+        _cfg_ab = FS.ab_pausa_config(); _var = FS.ab_pausa(ep["slug"], ep.get("capitulo"), _cfg_ab)
+        ab = {"ab_pausa": _var, "ab_hueco_s": float(_cfg_ab.get("hueco_b_s", 0.2))} if _var else {}
         LIM_CORTO = float(os.environ.get("CORTO_MAX", "24.5"))
         gs = [sc for sc in scenes if tipo.get(sc["id"]) == "gancho"][:1]; rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
         cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre", "pregunta")]   # la pregunta existencial (v7) nunca es un «golpe» del corto
@@ -434,7 +446,7 @@ async def main():
             corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
             for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
             spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
-                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep.get("capitulo"))}
+                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), **ab}
             json.dump(spec_c, open(f"{OUT}/{n}_corto.json", "w"), ensure_ascii=False)
             print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
         else:
@@ -443,7 +455,8 @@ async def main():
         spec = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
                 **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
-        spec["aspecto_nene"] = ASPECTO_NENE(ep.get("capitulo"))   # 23/12/2026: el Nene se arregla poco a poco por Rosa
+        spec.update(ab)
+        spec["aspecto_nene"] = ASPECTO_NENE(ep)   # 23/12/2026: el Nene se arregla poco a poco por Rosa
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas", f"· Neo ElevenLabs: {ELEVEN_CHARS} caracteres (renderizar con --final)" if NEO_ELEVEN else "· Neo con voz de respaldo (NEO_VOZ)")
 
 asyncio.run(main())

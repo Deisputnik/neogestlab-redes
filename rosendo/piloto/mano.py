@@ -10,7 +10,7 @@ MANO = [0.0, -0.07, 0.08, -0.035, 0.04]   # igual que CAB en poses.py
 W, H = 1080, 1920
 bpy.ops.wm.open_mainfile(filepath=d + "/estancia.blend"); S = bpy.context.scene
 with bpy.data.libraries.load(d + "/rosendo.blend") as (a, b): b.collections = ["Rosendo"]
-S.collection.children.link(b.collections[0]); sys.path.insert(0, d); import acabado; acabado.aplica()
+S.collection.children.link(b.collections[0]); sys.path.insert(0, d); import acabado; acabado.aplica(); import calidad; calidad.aplica()
 O = bpy.data.objects; h = O["BrazoGesto"]; b0 = h.rotation_euler.y; brazo = set(h.children_recursive)
 for o in S.objects:
     if o.type in ("MESH", "CURVE"): o.is_holdout = o not in brazo

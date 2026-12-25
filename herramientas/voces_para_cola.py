@@ -32,6 +32,7 @@ PERSISTENCIA PARCIAL (29/11/2026, tras el run 46298926844: ningún episodio comp
 import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import invitados as INV   # 25/12/2026: personajes invitados (voz propia, con relevo si falla)
 import gemini_claves as GC   # 30/11/2026: varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
 
 RAIZ = os.getcwd()
@@ -250,16 +251,21 @@ def repartir(ids):
 
 
 # ------------------------------------------------------------------------------------------------ persistencia parcial
+def leer_eps_crudo(n):
+    eps = json.load(open(f"cola/{n}/eps.json", encoding="utf-8"))
+    return eps[0] if isinstance(eps, list) else eps
+
+
 def cargar_ep(n):
     eps = json.load(open(f"cola/{n}/eps.json", encoding="utf-8"))
     ep = dict(eps[0] if isinstance(eps, list) else eps)
     ep["slug"] = n   # el orquestador busca <NNN>_ = n[:3]; voces_gemini.py nombra por slug[:3]
-    return ep
+    return INV.efectivo(ep, INV.con_audio(n))   # invitado sin voz: su frase la dice otro (y se le pide a ese)
 
 
 def necesarias(ep):
     """Índices de escena que llevan voz Gemini (Neo va con ElevenLabs)."""
-    return [i for i, e in enumerate(ep["escenas"]) if e.get("h") and e.get("v") and (e["h"] != "neo" or not NEO_ELEVEN)]
+    return [i for i, e in enumerate(ep["escenas"]) if e.get("h") and e.get("v") and e["h"] not in INV.INVITADOS and (e["h"] != "neo" or not NEO_ELEVEN)]
 
 
 def sello(e, voces):
@@ -410,6 +416,8 @@ def main():
     ids = pendientes()
     if not ids:
         print("voces_para_cola: ningún episodio pendiente sin voces."); return
+    # voz de los invitados (nunca con la clave 1; si falla, el capítulo sigue igual)
+    INV.preparar_voces(ids, leer_eps_crudo, hash_guion, gh)
     # 0) reparto de ElevenLabs (04/12/2026): los capítulos que van con ElevenLabs salen de aquí; también restaura la caché completa de los de Gemini
     ids = repartir(ids)
     # 1) lo ya generado para este guion (caché completa) no vuelve a gastar cuota

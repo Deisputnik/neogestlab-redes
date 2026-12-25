@@ -17,6 +17,7 @@ import re
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TRIO = ("jambo", "rosa", "padre")
+TACOS = re.compile(r"\b(joder|jodid[oa]s?|hostia\w*|ostia\w*|cono|cojon\w*|cabron\w*|mierda\w*|gilipoll\w*|put[oa]s?|me cago|capull\w*|carajo)\b")
 PROTAS = ("jambo", "rosa", "jambo", "padre")
 
 
@@ -46,7 +47,7 @@ def tope_padre(ep):
 
 
 def nivel(c):
-    """Aspecto del Nene en ese capítulo: 0 = como siempre … 6 = arreglado del todo."""
+    """Aspecto del Nene en ese capítulo: 0 = como siempre … 5 = arreglado del todo."""
     return max([a["nivel"] for a in config()["aspecto"] if isinstance(c, int) and c >= a["desde"]], default=0)
 
 
@@ -63,7 +64,8 @@ def _guiones():
 
 def fase(c):
     """Fase de la historia en ese capítulo. La última («juntos») no empieza hasta que el dueño le ponga capítulo."""
-    return [f for f in config()["fases"] if f["desde"] and c >= f["desde"]][-1]
+    fs = config()["fases"]
+    return ([f for f in fs if f["desde"] and c >= f["desde"]] or fs[:1])[-1]
 
 
 def nivel_para(capitulo=None):
@@ -71,6 +73,22 @@ def nivel_para(capitulo=None):
     if not isinstance(capitulo, int):
         capitulo = max((g["capitulo"] for g in _guiones()), default=0)
     return nivel(capitulo)
+
+
+def nivel_de(ep):
+    """Nivel con el que se dibuja un episodio. Por defecto 0 (lo rehecho y lo que no lleva número no cambia);
+    «aspecto_nene» en el episodio manda; el «¿Sabías que?» sigue al último capítulo escrito."""
+    if isinstance(ep.get("aspecto_nene"), int):
+        return ep["aspecto_nene"]
+    if ep.get("rehecho_de"):
+        return 0
+    if isinstance(ep.get("capitulo"), int):
+        return nivel(ep["capitulo"])
+    return nivel_para() if "sabias_que" in str(ep.get("slug") or "") else 0
+
+
+EDUCACION = """EL NENE HABLA MEJOR (25/12/2026, manda sobre «todos hablan mal»): más educado y con menos tacos; con Rosa atento, cuida las palabras y a veces se le escapa el barrio.
+Si coinciden los tres, el padre SIEMPRE se mete en medio justo tras el gesto, cada vez de otra forma."""
 
 
 def pasos_recientes(k=6):
@@ -83,22 +101,24 @@ def bloque(cap0, n):
     lin = []
     for c in range(cap0, cap0 + n):
         niv = nivel(c)
-        como = "el pintas de siempre: melena, mosca, manchas, ojeras" if not niv else " + ".join(asp[i]["cambio"] for i in range(1, niv + 1))
-        estrena = f" ESTRENA CAMBIO: {asp[niv]['cambio']}. Alguien lo nota, él lo niega («es que se ha roto el espejo») y el público sabe que es por Rosa." if any(a["desde"] == c for a in asp.values()) else ""
+        como = "el pintas de siempre" if not niv else f"etapa {niv} de 5"
+        estrena = f" ESTRENA CAMBIO: {asp[niv]['cambio']}. Él lo niega." if any(a["desde"] == c for a in asp.values()) else ""
         if centrado(c):
             lin.append(f"- Cap. {c}: CAPÍTULO DE LA TRAMA. Hablan solo el Nene, Rosa y el padre (más la moraleja de Neo). La noticia es la excusa: el Nene la usa para acercarse a Rosa, "
                        f"ella le sigue el juego a escondidas y el padre se mete en medio (mínimo 2 réplicas): critica al Nene para que a ella no le guste e intenta impedirlo. Aspecto del Nene: {como}.{estrena}")
         else:
-            lin.append(f"- Cap. {c}: GUIÑO. Una sola réplica del sketch, sin salirse del juego, deja ver que el Nene y Rosa se gustan (si no salen, otro lo comenta: «el Nene se ha peinado, que viene Rosa»). Aspecto del Nene: {como}.{estrena}")
+            lin.append(f"- Cap. {c}: GUIÑO. Aspecto del Nene: {como}.{estrena}")
     previos = "\n".join(f"- cap. {c}: {p}" for c, p in pasos_recientes()) or "- (todavía ninguno: este es el primero)"
-    return f"""## 4b. LA TRAMA DE FONDO: EL NENE, ROSA Y SU PADRE (orden del dueño 23/12/2026; OBLIGATORIA, la comprueba el código)
-Se gustan los dos y ninguno lo dice. El padre se entromete siempre y CRITICA AL NENE delante de Rosa para quitárselo de la cabeza (la pinta, el dinero, los negocios, que no se peina). Su verdadero miedo es que ella se vaya con él y quedarse solo: ¿quién se va a ocupar de él? De vez en cuando se le escapa con una pregunta práctica («¿y a mí quién me hase la sena?»), nunca como discurso. El Nene se va arreglando poco a poco, POR ELLA, y nunca lo reconoce.
-Cómo se nota: regalo de cartón que ella guarda en el bolso, excusa tonta para verla, Rosa dulce en cuanto el padre se gira, los dos hablando a la vez, el padre mandándola a por algo («Rosa, el bolso») o cobrándole al Nene por mirarla. Con gracia y ternura: nunca cursi, nunca sexual.
-MEDIDA (orden del dueño 23/12/2026: «sutil y poco a poco, pero que se note»): un gesto o una frase que el público pilla y ellos no reconocen. Si alguien lo explica en voz alta, te has pasado; si se puede quitar sin que nadie lo eche de menos, te has quedado corto.
-ADÓNDE VA (no lo cuentes ni lo adelantes): acabarán juntos, pero muy poco a poco. Antes Rosa tiene que madurar y plantarle cara a su padre.
+    return f"""## 4b. LA TRAMA DE FONDO: EL NENE, ROSA Y SU PADRE (OBLIGATORIA, la comprueba el código)
+Se gustan los dos y ninguno lo dice. El padre CRITICA AL NENE delante de Rosa para quitárselo de la cabeza (pinta, dinero, negocios). Su verdadero miedo es que ella se vaya con él y quedarse solo: ¿quién se va a ocupar de él? De vez en cuando se le escapa con una pregunta práctica («¿y a mí quién me hase la sena?»), nunca como discurso. El Nene se va arreglando poco a poco, POR ELLA, y nunca lo reconoce.
+Cómo se nota: regalo de cartón que ella guarda en el bolso, excusa tonta para verla, Rosa dulce en cuanto el padre se gira, los dos hablando a la vez, el padre mandándola a por algo («Rosa, el bolso») o cobrándole al Nene por mirarla. Con ternura: nunca cursi ni sexual.
+MEDIDA, «sutil y poco a poco, pero que se note»: un gesto o una frase que el público pilla y ellos no reconocen. Si alguien lo explica en voz alta, te has pasado; si se puede quitar sin que nadie lo eche de menos, te has quedado corto.
+{EDUCACION}
+ADÓNDE VA (no lo adelantes): acabarán juntos, pero muy poco a poco. Antes Rosa tiene que madurar y plantarle cara a su padre.
 FASE ACTUAL, «{fase(cap0)['nombre']}»: {fase(cap0)['regla']}.
 Límites: todavía no se besan ni se declaran. Avanza un pasito respecto a lo anterior y no lo repitas:
 {previos}
+GUIÑO = una sola réplica, sin salirse del juego, deja ver que se gustan (si no salen, otro lo comenta: «el Nene se ha peinado, que viene Rosa»).
 {chr(10).join(lin)}
 Rellena en cada sketch "trama": {{"paso": "qué pasa entre ellos en este capítulo, 6-25 palabras", "escena": número de la escena donde se nota (1 = gancho; no vale la moraleja ni el «¿Sabías que…?»)}}.
 """
@@ -108,13 +128,33 @@ def _norm(t):
     return str(t or "").lower().translate(str.maketrans("áéíóúü", "aeiouu"))
 
 
+def validar_trato(ep):
+    """Orden del 25/12/2026: el Nene, educado con Rosa (se le puede escapar el barrio una vez) y el padre en medio si coinciden los tres."""
+    c, desde = ep.get("capitulo"), config().get("educado_desde")
+    if ep.get("rehecho_de") or not desde or not isinstance(c, int) or c < desde:
+        return []
+    m, esc = [], [e for e in ep.get("escenas") or [] if isinstance(e, dict)]
+    bastos = [e for e in esc if e.get("h") == "jambo" and re.search(r"\brosa\b", _norm(e.get("t"))) and TACOS.search(_norm(e.get("t")).replace("ñ", "n"))]
+    if len(bastos) > 1:
+        m.append("el Nene habla a Rosa con educación (orden del 25/12): como mucho se le escapa el barrio una vez en lo que le dice a ella")
+    t = ep.get("trama")
+    i = t.get("escena") if isinstance(t, dict) else None
+    if {"jambo", "rosa", "padre"} <= {e.get("h") for e in esc} and isinstance(i, int) and 1 <= i <= len(esc):
+        if not any(e.get("h") == "padre" for e in esc[i - 1:i + 2]):
+            m.append(f"coinciden los tres: el padre tiene que meterse en medio justo en la escena {i} de la trama o en las dos siguientes")
+    return m
+
+
 def validar(ep):
     c = ep.get("capitulo")
-    if ep.get("rehecho_de") or not activa(c):
+    if ep.get("rehecho_de"):
         return []
-    m, esc, t = [], [e for e in ep.get("escenas") or [] if isinstance(e, dict)], ep.get("trama")
+    previos = validar_trato(ep)
+    if not activa(c):
+        return previos
+    m, esc, t = previos, [e for e in ep.get("escenas") or [] if isinstance(e, dict)], ep.get("trama")
     if not isinstance(t, dict) or not 6 <= len(str(t.get("paso") or "").split()) <= 25:
-        return ['falta "trama": {paso (6-25 palabras), escena}: la historia del Nene, Rosa y su padre avanza en todos los capítulos']
+        return previos + ['falta "trama": {paso (6-25 palabras), escena}: la historia del Nene, Rosa y su padre avanza en todos los capítulos']
     i = t.get("escena")
     if not isinstance(i, int) or isinstance(i, bool) or not 1 <= i <= len(esc) - 2:
         m.append("trama.escena: número de la escena donde se nota (ni la moraleja ni el «¿Sabías que…?»)")

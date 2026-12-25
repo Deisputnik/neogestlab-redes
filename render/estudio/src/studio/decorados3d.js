@@ -14,6 +14,10 @@ export const SETS_3D = [
   ["cocinareal", "Cocina real (foto: damero, nevera y ventana)"],
   ["dormitorioreal", "Dormitorio real (foto: cama, armario y ventana)"],
   ["banoreal", "Baño real (foto: bañera, lavabo e inodoro)"],
+  // 25/12/2026. callereal solo tiene día (de noche gen_episodios.py deja el dibujo).
+  ["pasilloreal", "Pasillo real (foto: puerta de entrada y consola)"],
+  ["portalreal", "Portal real (foto: buzones, puerta de cristal y escalera)"],
+  ["callereal", "Calle real (foto: calle de barrio con acera)"],
 ];
 // Decorados con FOTO del Laboratorio de Vídeo (15/12/2026): `foto_<id>`; laboratorio/decorados_foto.py deja su PNG de dibujo (_dia/_noche) en dist/decorados3d/ antes del render. El flujo nunca los usa.
 export const isSet3d = (set) => SETS_3D.some(([id]) => id === set) || /^foto_[a-z0-9]{3,20}$/.test(String(set || ""));
@@ -31,6 +35,21 @@ export const esNoche3d = (bg = {}) => {
 const rutaImg = (set, night) => `/decorados3d/${set}_${night ? "noche" : "dia"}.${/real$/.test(set) ? "jpg" : "png"}`;
 const imgs = new Map(); // url -> { img, promesa }
 
+// 25/12/2026: la foto se desenfoca (sigma 3) y se oscurece un 5 % UNA vez al cargar, para que los dibujos destaquen. Si algo falla, la foto tal cual.
+function suavizar(im) {
+  try {
+    const c = document.createElement("canvas");
+    c.width = im.naturalWidth; c.height = im.naturalHeight;
+    const g = c.getContext("2d");
+    g.filter = "blur(3px) brightness(0.95)";
+    g.drawImage(im, -9, -9, c.width + 18, c.height + 18); // margen: el desenfoque no deja el borde transparente
+    return c;
+  } catch { return im; }
+}
+
+// ¿La foto ya se intentó cargar y no hay imagen? El motor pinta entonces el decorado de dibujo (`background.respaldo`).
+export const falloDecorado3d = (set, night) => !imgs.get(rutaImg(set, !!night))?.img;
+
 // Precarga la imagen (la espera engine.prepare antes de renderizar). Devuelve una promesa que nunca rechaza.
 export function precargarDecorado3d(set, night) {
   const url = rutaImg(set, !!night);
@@ -38,7 +57,7 @@ export function precargarDecorado3d(set, night) {
     const e = { img: null, promesa: null };
     e.promesa = new Promise((res) => {
       const im = new Image();
-      im.onload = () => { e.img = im; res(im); };
+      im.onload = () => { e.img = /real$/.test(set) ? suavizar(im) : im; res(im); };
       im.onerror = () => { console.error("Decorado 3D sin cargar:", url); res(null); };
       im.src = url;
     });
@@ -53,7 +72,8 @@ export function drawSet3d(ctx, set, W, H, opt = {}) {
   precargarDecorado3d(set, opt.night);
   const im = imgs.get(url).img;
   if (!im) { ctx.fillStyle = opt.night ? "#2a2236" : "#d9b98c"; ctx.fillRect(0, 0, W, H); return true; }
-  const k = Math.max(W / im.naturalWidth, H / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
+  const iw = im.naturalWidth || im.width, ih = im.naturalHeight || im.height;
+  const k = Math.max(W / iw, H / ih), w = iw * k, h = ih * k;
   ctx.drawImage(im, (W - w) / 2, (H - h) / 2, w, h);
   return true;
 }

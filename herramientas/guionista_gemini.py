@@ -31,6 +31,8 @@ import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_K
 import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mecánicas compartidas con la autocrítica
 import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
 import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
+import trama_nene as TN   # 25/12/2026: trato del Nene y juego con Rosa y el padre
+import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -69,7 +71,7 @@ MODELOS = [
 N_POR_DEFECTO = 4   # 2 pasadas al día x 4 = hasta 8 borradores para cubrir 5 episodios diarios tras el filtro del validador
 # 21/11/2026 (orden del dueño): Jambo Reseco vuelve al reparto del formato de barrio/salon
 # (tio chungo, de poca confianza, mal hablado) - ver equipo/serie_jambo.md.
-PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector"}   # 19/12/2026: + vecino inspector
+PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector", "ojopollo", "anfeta", "ruskis", "nino"}   # 25/12: invitados (reglas en invitados.py)   # 19/12/2026: + vecino inspector
 #   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
 ESTILOS_VALIDOS = {"gancho", "gag", "remate", "cierre"}
 # 19/11/2026: rechazo mecánico de lo que más se parece a "declaración de postura" en vez de
@@ -715,7 +717,7 @@ P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
       PERSONALIDAD DE FELIPE (orden del dueño 13/12/2026; sale en el chiste cuando encaje, no en cada réplica): es buenísima persona y NO SABE DECIR QUE NO: a todo
       responde «sí» («Claro, sí, sí, ahora mismo») y así se mete en los líos de los demás. Siempre le toman el pelo y él no se entera o lo perdona. Tiene una NOVIA
       asiática que le GRITA delante de la gente (puede salir solo mencionada, «mi novia me ha gritado en el súper», o como voz que se oye; ternura, nunca burla de su
-      origen, su acento ni su aspecto: el ridículo es de Felipe por no plantarse, no de ella). Se tira GASES todo el rato (chiste de olor: los demás se apartan, Neo lo mide;
+      origen, su acento ni su aspecto: el ridículo es de Felipe por no plantarse, no de ella). Tiene barba, usa bermudas, va despeinado y es un desastre con la tecnología (lo que toca se rompe). Cuando se disculpa dice «Te pido disculpas» (una coletilla por episodio). Los GASES son solo de apoyo, 1 de cada 3 episodios (chiste de olor: los demás se apartan, Neo lo mide;
       nada explícito ni asqueroso, sin onomatopeyas). Encuentra en la BASURA cosas que no sirven para nada, pero para él sí sirven (un enchufe roto, un zapato suelto, medio
       paraguas): tiene algo de Diógenes y lo guarda todo «por si acaso». Conserva su coletilla y su aire de enterado: sentencia con seguridad, pero luego dice que sí a lo contrario.
     - CONCHA QUETÓN es una MUJER (femenino en todo lo que digan de ella y ella de sí misma; voz de señora mayor).
@@ -955,7 +957,10 @@ def _prompt(n, v9=None):
     manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
     # el §8 (v9) es la documentación de la mejora: lo que el modelo necesita ya va en `_bloque_v9`; así `PROMPT_V9 = False` devuelve el prompt de antes tal cual
     manual_humor = manual_humor.split("\n## 8. v9")[0].rstrip() + "\n"
-    return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
+    return f"""{TN.EDUCACION}
+Esto manda también sobre los apartados de abajo que digan que el Nene es mal hablado.
+{INV.encargo(cap0, n)}
+Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
 PRIORIDAD: los apartados G a O del final (órdenes del dueño del 27/11/2026) y la biblia v5.3 MANDAN sobre cualquier regla o
@@ -1659,6 +1664,7 @@ def _validar(ep, final_antiguo_ok=False):
     motivos.extend(_validar_v7(ep, escenas, gags, remate, final_antiguo_ok))   # 30/11/2026: biblia v7; 10/12/2026: final nuevo
     if HG.es_v9(ep):   # 11/12/2026: guiones v9 (gancho, hilo, giro = risa, guiño de país, personas reales); solo añade motivos
         motivos.extend(_validar_v9(ep, escenas, gags))
+    motivos.extend(INV.validar(ep))   # 25/12/2026: invitados
     return motivos
 
 
@@ -1888,7 +1894,7 @@ cifras que Neo puede decir (las del dato): {', '.join(sorted(FS.cifras_permitida
 REGLAS (las comprueba un validador mecánico; lo que no cumpla vuelve rechazado):
 1. Gancho (primera escena, "e":"gancho"): empieza por «¿Sabías que…?» y tiene {FS.SABIAS_MAX_GANCHO} palabras como máximo; lo dice Sindy, Felipe o Rosa, nunca Neo.
 2. Neo da el dato en una réplica que empieza por «Dato:» y SOLO con cifras del hecho verificado. Las cifras van escritas con letra («mil novecientos setenta y cuatro»), porque la voz las lee así. Si el dato no trae un número, Neo no inventa ninguno.
-3. Felipe reacciona y dice una vez su coletilla «Lo vi en Tok Tok» (en broma, afirmando una tontería). Sindy reacciona con ironía de bar. Rosa, Concha (mujer) y el padre de Rosa pueden salir, sin protagonismo.
+3. Felipe reacciona y dice una vez su coletilla «Lo vi en Tok Tok» (en broma, afirmando una tontería). Si cabe, una réplica más enseña otro rasgo suyo (no sabe decir que no, rompe el aparato que toca o saca algo de la basura). Sindy reacciona con ironía de bar. Rosa, Concha (mujer) y el padre de Rosa pueden salir, sin protagonismo.
 4. Entre {FS.SABIAS_MIN_VOZ} y {FS.SABIAS_OBJETIVO} palabras de voz sumando las escenas del cuerpo; ninguna réplica de más de 20 palabras (mejor 6-14). Estilos: un gancho, varios "gag", UN "remate" de Neo y el "cierre" al final con la moraleja de bar (6-9 palabras, sin la palabra «moraleja»).
 5. Entre 1 y 3 golpes con "risa": true. Cada escena lleva "emo" (grita, enfado, sorpresa, ironia, chulea, cansado, susurra, miedo, llora, rie, seco, pregunta, normal) y "p" (1-2 personajes en plano, con el que habla).
 6. FINAL: "pregunta_final": {{"jambo": pregunta absurda pero original de {FS.MIN_PALABRAS_PREGUNTA_FINAL}-{FS.MAX_PALABRAS_PREGUNTA_FINAL} palabras entre ¿? sobre el tema del dato, sin política, religión, enfermedades ni muertes, "neo": EXACTAMENTE «{FS.FRASE_NEO_FINAL}»}}. No escribas las escenas del final: las añade el código.

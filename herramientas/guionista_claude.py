@@ -25,6 +25,7 @@ import sketch_v11 as SK
 import protagonista as PR
 import guino_pais as GP
 import trama_nene as TN
+import invitados as INV
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
@@ -86,6 +87,54 @@ MODOS_PINTAS = ["negocio", "apuro"]
 GAGS_CONCHA = ["su frío tiene consecuencias (cambia algo en el episodio)", "el plazo imposible («la semana que viene del año que viene»)", "Ramón reacciona (se ve su respuesta, sin hablar)"]
 GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
                "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
+
+
+# 25/12/2026 (queja del dueño: «la personalidad nueva de Felipe no se ha aplicado»): el gag asignado por código y los rasgos solo vivían en
+# bloque_pintas, que el formato SKETCH v11 no usa, y nada lo comprobaba. Ahora van en la sección 4c del encargo y los exige validar_felipe.
+RASGOS_FELIPE = (   # mismo orden que GAGS_FELIPE; se buscan en lo que se dice en el sketch (sin tildes ni mayúsculas)
+    r"tok ?tok",
+    r"\b(si|vale|claro|hecho|venga)\b|decir que no",
+    r"basura|contenedor|reciclaje",
+    r"tengo hambre|comprar ahora|mi novia|te pido disculpas",
+    r"\brot[oa]s?\b|romp|fundi|chispa|petad|revent|explot|apagad|bloquead|colgad|quemad|averia|estropea|cargado",
+)
+
+
+def gag_felipe(cap):
+    """Índice del gag principal de Felipe en ese capítulo. (cap // 5 + cap) para que rote también en los capítulos en los que protagoniza
+    (la rotación de protagonistas cae cada 5 y con cap % 5 le tocaría siempre el mismo)."""
+    return (cap // 5 + cap) % len(GAGS_FELIPE)
+
+
+def bloque_felipe(cap0, n):
+    lin = [f"- Cap. {c}: gag principal de Felipe = {GAGS_FELIPE[gag_felipe(c)]}{' · puede llevar además UN chiste suave de gases, de apoyo' if c % 3 == 0 else ''}"
+           for c in range(cap0, cap0 + n)]
+    return """## 4c. FELIPE (orden del dueño 19/12/2026; obligatorio y lo comprueba el código)
+Si Felipe sale, se le tiene que reconocer: barba, bermudas, despeinado (eso ya lo pone el dibujo), buenísima persona. Si es el PROTAGONISTA, el juego del sketch nace de su gag asignado (llevado a la noticia). Si solo acompaña, al menos una réplica suya muestra UN rasgo (no sabe decir que no, rompe el aparato que toca, saca algo de la basura, el grito de su novia citado, o una coletilla).
+Una sola coletilla por sketch: «Lo vi en Tok Tok» o «Te pido disculpas». La novia no tiene voz propia: su grito se cita dentro de una réplica. No hay copa abollada.
+""" + "\n".join(lin) + "\n"
+
+
+def validar_felipe(ep):
+    """Motivos si Felipe sale sin su personalidad. Solo al escribir guiones NUEVOS (guardar y guionista de la API): no toca lo ya en cola."""
+    esc = [e for e in ep.get("escenas") or [] if isinstance(e, dict)]
+    suyas = [G._norm(str(e.get("t") or "")) for e in esc if e.get("h") == "felipe"]
+    if not suyas:
+        return []
+    todo, m = " ".join(G._norm(str(e.get("t") or "")) for e in esc), []
+    if "copa abollada" in todo:
+        m.append("la copa abollada de Felipe está eliminada")
+    fel = " ".join(suyas)
+    if re.search(r"tok ?tok", fel) and "te pido disculpas" in fel:
+        m.append("Felipe: una sola coletilla por sketch («Lo vi en Tok Tok» o «Te pido disculpas»)")
+    cap = ep.get("capitulo")
+    if ep.get("protagonista") == "felipe" and isinstance(cap, int):
+        i = gag_felipe(cap)
+        if not re.search(RASGOS_FELIPE[i], todo):
+            m.append(f"Felipe protagoniza y no se ve su gag asignado: {GAGS_FELIPE[i]}")
+    elif not any(re.search(r, fel) for r in RASGOS_FELIPE):
+        m.append("Felipe sale sin ningún rasgo suyo (sección 4c): dale una réplica en la que no sepa decir que no, rompa un aparato, saque algo de la basura, cite a su novia o suelte su coletilla")
+    return m
 
 
 HILOS_SERIE = ("el café del Nene y Concha", "el secreto de Sindy", "el Nene y Rosa con su padre en medio")
@@ -175,7 +224,7 @@ Un chiste funciona así: la preparación te hace entender la situación de una m
 - Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 9 a 11 escenas. Voz total 65-90 palabras (24/12/2026: en las cuatro redes lo que dura menos de 45 s es lo que más se ve): si sobra una réplica, quítala.
 - DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
 - FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
-- EL NENE Y ROSA SE GUSTAN y el padre lo impide (orden del dueño 23/12/2026): es la trama de fondo de la serie y se nota en cada capítulo.
+- El Nene, Rosa y su padre: sección 4b.
 - DISCUSIONES (orden del dueño 19/12/2026): cuando discuten, GRITAN: pon "emo": "grita" en esas réplicas (o "enfado" si es rabia contenida). El montaje las hace gritar de verdad. Neo nunca grita.
 - REGISTRO (orden del dueño, vigente desde el 22/11): todos hablan MAL, como en la calle: tacos y vulgarismos naturales (joder, coño, hostia, cojones, me cago en…, puto, chaval), al menos 3 repartidos. Es cambiar palabras finas por las de la calle sin perder la coherencia. Neo es el ÚNICO fino. Prohibidos los insultos contra colectivos (origen, orientación, discapacidad).
 - FINAL (orden del dueño 19/12/2026): 1) "remate": el golpe, lo dice quien tenga la gracia (≤16 palabras), idealmente una INVERSIÓN: la solución del problema se convierte en otro problema igual (la bombilla arreglada = «reforma», otra subida). 2) "moraleja": Neo, fino, con la cifra real de la noticia y la crítica en una frase (≤22 palabras). 3) "absurdo": el Nene cierra con «¿Sabías que…?» de un dato ABSURDO PERO CIERTO contado como un GRAN SECRETO, en susurro (modelo: «¡Qué pasa, loco! Te cuento un secreto… ¿Sabías que la piscina del Titanic sigue llena de agua?»). Sin guiño ni coletilla después: el dato solo, y se acaba (≤20 palabras). Ejemplo completo: equipo/guionista_claude/borradores/2026-12-19_prueba_bombilla.json.
@@ -271,14 +320,15 @@ Aplícalo al elegir situación, gancho y momento del giro. Si choca con el forma
 {tabla}
 
 {TN.bloque(cap0, n)}
-## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste)
+{bloque_felipe(cap0, n)}
+{INV.encargo(cap0, n)}## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
 {_leer('reparto.md')}
 
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
 Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), trama{{paso, escena}} (sección 4b), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
-«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
+«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo; y el invitado del capítulo si la tabla INVITADOS lo nombra. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 EJEMPLO VÁLIDO (escrito antes de la sección 4b: le falta "trama", que en el tuyo es obligatoria):
 {json.dumps(ej11, ensure_ascii=False)}
 
@@ -309,7 +359,7 @@ def guardar(ruta, solo_comprobar=False):
             continue
         ep["_guion_v9"] = True
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = SK.validar(ep)
+        motivos = [*SK.validar(ep), *validar_felipe(ep)]
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > 95: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a 90 como mucho (40-50 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])

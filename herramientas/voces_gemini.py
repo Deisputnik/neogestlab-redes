@@ -26,7 +26,9 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 CARACTER = {"rosa": "bossy, theatrical", "felipe": "smug know-it-all, laid-back", "sindy": "cheeky, streetwise, fast",
             "neo": "calm, polite, composed", "conchaqueton": "whiny, wheedling",
             "jambo": "real unacted street talk, raw documentary feel, thin nasal voice, weary pestering tone of someone asking a favour, southern Andalusian working-class accent, never theatrical, never sing-song, never cartoonish, speaks slowly and clearly, the laziness lives in the pauses and the intonation, not in mumbling, every word fully pronounced, no swallowed syllables, crisp consonants, perfectly intelligible",
-            "cliente": "impatient"}
+            "cliente": "impatient",
+            # 25/12/2026: invitados (herramientas/invitados.py)
+            "ojopollo": "dry, deadpan, barely moves his mouth", "anfeta": "hyper, rushed, jumpy", "ruskis": "calm, smooth street salesman"}
 RITMO = "fast, lively sitcom pace"
 
 
