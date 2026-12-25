@@ -122,6 +122,9 @@ for (const id of pendientes) {
     p.renderizado = false; p.motor = 'estudio-actions';
     p._duracion_s = Math.round(d * 10) / 10;
     if (corto) p.tiktok = { ...(p.tiktok || {}), video_corto: corto };
+    // A/B de retención: la variante que de verdad lleva este vídeo (la escribe render.mjs); un re-render fuera de la prueba la borra
+    let ab = {}; try { ab = leer(`${mp4}.qc.json`); } catch { /* sin qc: fuera de la prueba */ }
+    if (ab.ab_pausa) { p.ab_pausa = ab.ab_pausa; p.ab_hueco_s = ab.ab_hueco_s; } else { delete p.ab_pausa; delete p.ab_hueco_s; }
     p.motor_voz = REPARTO === 'eleven' ? 'voz_eleven' : 'voz_disenada'; p.voz_neo = 'elevenlabs';
     if (REPARTO === 'eleven') { p._reparto_voz = 'eleven'; delete p._voz_nota; }
     delete p._voz_nota; delete p._espera_voz; delete p._espera_voz_desde; delete p._espera_voz_pasadas; delete p._espera_voz_primera;

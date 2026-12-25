@@ -442,3 +442,26 @@ def aplicar_formato_sabias_que(ep, hecho):
     ep["hecho_id"] = hecho.get("id")
     ep["hecho_dato"] = str(hecho.get("dato") or "").strip()
     return ep
+
+
+# ---------------------------------------------------------------- A/B de retención (25/12/2026, equipo/ab_retencion_2026-12-25.md)
+AB_PAUSA_CONFIG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "equipo", "control", "ab_pausa.json")
+
+
+def ab_pausa_config(ruta=None):
+    """Interruptor de la prueba. Sin fichero o ilegible = apagada."""
+    try:
+        with open(ruta or AB_PAUSA_CONFIG, encoding="utf-8") as f:
+            c = json.load(f)
+        return c if isinstance(c, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def ab_pausa(slug, capitulo, config=None):
+    """Variante del hueco tras la primera frase: capítulo par «B», impar «A». None = fuera de la prueba (apagada, no es del Jambo o sin número)."""
+    c = ab_pausa_config() if config is None else config
+    if c.get("activo") is not True or "_jambo_" not in str(slug) or not isinstance(capitulo, int) or isinstance(capitulo, bool):
+        return None
+    return "B" if capitulo % 2 == 0 else "A"
+
