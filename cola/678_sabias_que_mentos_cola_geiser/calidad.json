@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio en formato '¿Sabías que?'. Apertura en frío perfecta con título fijo y gancho científico claro, fuentes verificadas en post.json, golpes de humor ágiles entre Felipe y Sindy, remate seco de Neo y cierre impecable con la pregunta de Jambo y marca oficial 2026.",
+  "comentario": "Pieza excelente en formato '¿Sabías que?'. Apertura en frío impecable con el título fijo visible desde el primer fotograma, fuentes científicas verificadas, buen ritmo cósmico y diálogo fluido con voces de ElevenLabs. La tarjeta de cierre y el texto del post cumplen con la normativa de marca 2026.",
   "risas_detectadas": [
     {
       "frase": "Entonces, si me los trago con cola light, ¿despego del sofá?",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero con la pregunta de curiosidad directa '¿Sabías que unos Mentos provocan un géiser?' con el título fijo visible."
+    "por_que": "Arranca en el segundo cero con la pregunta de curiosidad directa '¿Sabías que unos Mentos provocan un géiser?' con el título fijo visible en pantalla."
   },
-  "fecha": "2026-12-25T07:07:27Z",
+  "fecha": "2026-12-25T07:14:08Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-25T07:12:38+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-25T07:12:38+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-25T07:12:38+00:00"
+  }
 }
