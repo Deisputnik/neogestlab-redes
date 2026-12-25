@@ -1,12 +1,12 @@
 {
- "hora_utc": "2026-12-25 07:36 UTC",
+ "hora_utc": "2026-12-25 07:37 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1029 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1030 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -108,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 101.1,
+   "horas_para_salir": 101.0,
    "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
    "regla": "ninguna"
   }
