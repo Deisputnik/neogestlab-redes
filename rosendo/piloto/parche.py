@@ -10,7 +10,7 @@ CAMS = [c for c in sys.argv[1:] if c != "piernas"]
 ZONA, MARGEN = (("pierna",), 90) if "piernas" in sys.argv else (("cover", "pages", "dedo", "nudillo", "palma"), 45)
 bpy.ops.wm.open_mainfile(filepath=d + "/estancia.blend"); S = bpy.context.scene
 with bpy.data.libraries.load(d + "/rosendo.blend") as (a, b): b.collections = ["Rosendo"]
-S.collection.children.link(b.collections[0]); sys.path.insert(0, d); import acabado; acabado.aplica(); bpy.context.view_layer.update()
+S.collection.children.link(b.collections[0]); sys.path.insert(0, d); import acabado; acabado.aplica(); import calidad; calidad.aplica(); bpy.context.view_layer.update()
 C = S.cycles; C.samples = 128; C.use_adaptive_sampling = True; C.adaptive_threshold = 0.02; C.use_denoising = True; C.max_bounces = 5; C.sample_clamp_indirect = 8   # como poses.py
 S.render.resolution_x, S.render.resolution_y = W, H; S.render.use_border = S.render.use_crop_to_border = True; S.render.image_settings.file_format = "PNG"
 objs = [o for o in bpy.data.objects if o.name.split(".")[0] in ZONA]
