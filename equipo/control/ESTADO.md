@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-25 00:04 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-25 00:06 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 820_te_afecta_verifactu | sin_render | Supervisor | 60.6 | R4 |
-| 821_te_afecta_factura_electronica | sin_render | Supervisor | 84.6 | R4 |
+| 820_te_afecta_verifactu | sin_nota | Calidad | 60.6 | R2 |
+| 821_te_afecta_factura_electronica | sin_nota | Calidad | 84.6 | R2 |
 | 822_te_afecta_asistentes_ia | sin_render | Supervisor | 108.6 | R4 |
 | 823_te_afecta_mensajes_falsos | sin_render | Supervisor | 132.6 | R4 |
 | 824_te_afecta_envases | sin_render | Supervisor | 156.6 | R4 |
