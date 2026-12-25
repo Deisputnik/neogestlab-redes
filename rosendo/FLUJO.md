@@ -64,5 +64,5 @@ Cómo sacar cada uno: <https://developers.google.com/oauthplayground> → rueda 
 ## Perfiles y portadas, montaje v6 (25/12/2026, orden del dueño: perfiles más profesionales)
 - **Portada de cada vídeo** (`portada()` en `monta.py`, fotograma 0): autor, titular grande y la cara debajo, todo dentro del recorte 3:4 de la rejilla de Instagram y TikTok (y de 240 a 1680). Antes se cortaba la primera línea del titular.
 - **Fotos:** renglones parejos, sin palabras sueltas (`fotos.parte`).
-- **Perfiles:** foto, portadas y textos en `canal/textos.md`. Hechos: YouTube español e inglés, Instagram y TikTok. En Instagram se activó guardar las historias en el archivo, para poder hacer destacadas.
+- **Perfiles:** foto, portadas y textos en `canal/textos.md`. Hechos: YouTube español e inglés, Instagram, TikTok y Facebook. En Instagram se activó guardar las historias en el archivo, para poder hacer destacadas.
 - **Instalaciones en GitHub:** siempre con `herramientas/instalar_apt.sh` (tope de tiempo y reintentos); una instalación colgada paró los vídeos 55 minutos el 25/12.
