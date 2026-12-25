@@ -738,6 +738,9 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
 # (351: «40,1 s > 20 s»; 353: la foto de la casa con gancho = intro obligatoria). Este bloque va PRIMERO en el prompt y manda
 # sobre cualquier duración o ejemplo antiguo que aparezca en estandar_calidad.md o lecciones_calidad.md.
 FORMATO_VIGENTE = (
+    "DECORADOS DE FOTO (orden del dueño 25/12/2026): en los capítulos nuevos del Jambo los fondos (salón, cocina, dormitorio, baño, pasillo, portal y "
+    "calle) son de aspecto fotográfico, algo desenfocados, con los personajes dibujados delante. Es el estilo vigente: no rechaces ni bajes la nota "
+    "por mezclar foto y dibujo, ni porque el mismo capítulo tenga algún fondo dibujado (terraza, bar, calle de noche). "
     "FORMATO VIGENTE (manda sobre TODO lo que leas abajo si choca; DIRECTIVA §5, biblia v5.2): los episodios de El Jambo que sabe "
     "(slug con 'jambo', guion con set 'salon') son sitcom de barrio de 38-70 s. Los límites de 20, 25, 30 o 35 s de las órdenes "
     "del 13/11 y 15/11 y el Jambo de oficina de 15-25 s están DERROGADOS: nunca rechaces un episodio de 38-70 s por duración, "

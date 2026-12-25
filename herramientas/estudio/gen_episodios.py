@@ -47,6 +47,7 @@ if REPARTO_ELEVEN:
 EPS = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from trama_nene import nivel_de as ASPECTO_NENE   # 23/12/2026: aspecto del Nene según el capítulo (por defecto 0)
+import decorados_reales as DR   # 25/12/2026: decorados de foto en los capítulos nuevos (con respaldo de dibujo)
 import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
@@ -427,6 +428,7 @@ async def main():
         # 29/11/2026 (orden del dueño, biblia §11.4): versión corta ≤ 25 s para TikTok/YouTube Shorts (`tiktok.video_corto`): gancho con
         # su titulo_fijo + 2-3 golpes + remate de Neo (+ moraleja si cabe), SIN casa, SIN transiciones de estancia y SIN promo de 3 s. Mismo
         # guion y mismas voces: se renderiza igual (`render.mjs <n>_corto.json <mp4> --final`). El largo no cambia.
+        DR.aplicar(ep, scenes)   # antes de la versión corta, que copia estas escenas
         import copy
         # 25/12/2026: A/B del hueco tras la primera frase. Aquí solo se ETIQUETA el spec; el recorte lo hace render.mjs (ab_pausa.mjs) con el audio real.
         _cfg_ab = FS.ab_pausa_config(); _var = FS.ab_pausa(ep["slug"], ep.get("capitulo"), _cfg_ab)

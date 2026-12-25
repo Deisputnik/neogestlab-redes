@@ -1,5 +1,5 @@
 // Motor de render de Neogest Studio: dibuja cualquier instante del vídeo en un canvas.
-import { isSet3d, precargarDecorado3d, esNoche3d } from "./decorados3d.js";
+import { isSet3d, precargarDecorado3d, esNoche3d, falloDecorado3d } from "./decorados3d.js";
 import { FONT, LOGO_URL, PALETTE, RADIO, PISTA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
@@ -731,7 +731,9 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     ctx.translate(tx, ty);
     ctx.scale(s, s);
   }
-  drawSet(ctx, bg.set || "oficina", W, H, absT, { night: isSet3d(bg.set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
+  // 25/12/2026: si la foto del decorado no cargó, se pinta el decorado de dibujo equivalente (`bg.respaldo`).
+  const set = bg.respaldo && isSet3d(bg.set) && falloDecorado3d(bg.set, esNoche3d(bg)) ? bg.respaldo : bg.set;
+  drawSet(ctx, set || "oficina", W, H, absT, { night: isSet3d(set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
   const open = mouthOpen(scene, lt, cache);
   const forma = mouthForma(scene, lt);
   const talk = talkLevel(scene, lt);
@@ -780,7 +782,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
       drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
     }
   }
-  drawForeground(ctx, bg.set || "oficina", W, H);
+  drawForeground(ctx, set || "oficina", W, H);
   ctx.restore();
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del
   // zoom de cámara, para que un primer plano no la recorte (corrección orden del dueño 20/11 noche).
@@ -870,6 +872,7 @@ export class Renderer {
     for (const s of this.spec.scenes || []) {
       const bg = s.background;
       if (bg?.type === "set" && isSet3d(bg.set)) jobs.push(precargarDecorado3d(bg.set, esNoche3d(bg))); // decorados 3D: esperar a la imagen
+      if (bg?.type === "set" && isSet3d(bg.respaldo)) jobs.push(precargarDecorado3d(bg.respaldo, esNoche3d(bg)));
       if (bg?.url && (bg.type === "image" || bg.type === "video")) jobs.push(this.cache.load(bg.url, bg.type));
     }
     try { await document.fonts.load(`800 80px ${FONT}`); await document.fonts.load(`600 40px ${FONT}`); } catch { /* fuentes del sistema */ }
