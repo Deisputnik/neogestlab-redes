@@ -34,5 +34,9 @@ Hasta el 09/12 era un pícaro pasota y arrastrado. Desde el 10/12 es un timador 
 - **Trato con el padre de Rosa:** se llaman «nene» el uno al otro («¿Qué pasa, nene?»).
 
 ## Cambios del 23/12/2026 (orden del dueño)
-- **Se arregla poco a poco por Rosa.** A la larga deja de ser un pintas. Seis niveles según el capítulo, en `equipo/guionista_claude/trama_rosa.json`: ducha (224), camiseta nueva (240), afeitado (260), sin ojeras (285), melena recogida (310) y pelo corto con polo (340). Lo dibuja el motor (`aspecto_nene`) y lo cuenta el guion. Él siempre lo niega.
-- Sustituye a la idea de que sea siempre el más desaliñado. No cambian su forma de hablar, su labia ni que sea el más listo.
+- **Se arregla poco a poco por Rosa.** A la larga deja de ser un pintas. Cinco etapas según el capítulo, en `equipo/guionista_claude/trama_rosa.json` (calendario del 25/12/2026): ducha (221), camiseta nueva (233), afeitado (248), ojos abiertos y melena recogida (268) y pelo corto con polo (293). Lo dibuja el motor (`aspecto_nene`) y lo cuenta el guion. Él siempre lo niega.
+- Sustituye a la idea de que sea siempre el más desaliñado. No cambian su labia ni que sea el más listo; la forma de hablar se suaviza desde el 25/12/2026 (abajo).
+
+## Cambios del 25/12/2026 (orden del dueño)
+- **Habla con más educación, sobre todo con Rosa:** con ella es atento y cuida las palabras; se le nota el esfuerzo y a veces se le escapa el barrio. Sigue siendo él (gracia, labia, «¡Qué pasa, loco!»). Manda sobre lo anterior que le pida hablar mal. La voz no se toca: el dueño pondrá una suya en ElevenLabs.
+- **El juego con Rosa:** siempre que coinciden los tres, su padre se mete en medio.

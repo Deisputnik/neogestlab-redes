@@ -35,11 +35,11 @@ export const CHARACTERS = {
   nino: { label: "El niño del bloque", kind: "human", pants: "#3f5f8f", shoes: "#c0392b", skin: "#f0c39b", shirt: "#d6b13a", tie: null, hair: "#4a3020", belly: 0.8, alto: 0.7, cabezon: 1.2, gafasRedondas: true, mochila: true, bermudas: true },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },
 };
-// Aspecto del Nene (orden del dueño 23/12/2026: se va arreglando poco a poco, por Rosa). 0 = el pintas de siempre … 6 = arreglado.
-// 1 sin mosca ni manchas · 2 camiseta nueva sin roto · 3 afeitado y menos ojeras · 4 ojos abiertos · 5 melena recogida · 6 pelo corto y polo.
+// Aspecto del Nene (órdenes del dueño 23 y 25/12/2026: se va arreglando poco a poco, por Rosa). 0 = el pintas de siempre … 5 = arreglado.
+// 1 sin mosca, manchas ni roto, camiseta lavada · 2 camiseta nueva · 3 afeitado y menos ojeras · 4 ojos abiertos y melena recogida · 5 pelo corto y polo.
 let nivelNene = 0;
-export function configurarAspectoNene(n) { nivelNene = Math.min(6, Math.max(0, Math.round(Number(n) || 0))); }
-const CAMISETA_NENE = { 2: "#3f7f86", 3: "#3f7f86", 4: "#3f7f86", 5: "#2f6f9a", 6: "#f3efe4" };
+export function configurarAspectoNene(n) { nivelNene = Math.min(5, Math.max(0, Math.round(Number(n) || 0))); }
+const CAMISETA_NENE = { 1: "#75828f", 2: "#3f7f86", 3: "#3f7f86", 4: "#2f6f9a", 5: "#f3efe4" };
 // Personajes NUEVOS del Laboratorio de Vídeo (14/12/2026): solo se registran si el spec trae `personajes_extra`; sin él, nada cambia en el flujo.
 // aspecto = {piel, camisa, pelo, pantalon, zapatos, gafas, calvo, mujer, barriga, bigote, corbata}; siempre humanos, con los colores elegidos.
 export function registrarPersonajes(extra) {
@@ -594,11 +594,11 @@ function accCabeza(ctx, u, c) {
 function drawHuman(ctx, c, u, st) {
   const { expr, blink, t, lookX } = st;
   const nene = c.scruffy ? nivelNene : 0;
-  if (nene >= 2) c = { ...c, shirt: CAMISETA_NENE[nene] };
+  if (nene >= 1) c = { ...c, shirt: CAMISETA_NENE[nene] };
   const b = c.belly || 1;
   const manga = c.suit ? "#3a3e4b" : c.shirt;
   const brazoHum = (s) => drawArm(ctx, u, st, s, s * 21 * u * b, -37 * u, { A: 15, B: 14, w: 10.5, w2: 8.6, hand: 5, upper: manga, fore: c.suit || c.mangaLarga ? manga : c.skin, franja: c.franjas, handFill: c.skin });
-  if (c.scruffy && nene < 5) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
+  if (c.scruffy && nene < 4) drawMelenaAtras(ctx, c, u, st); // melena larga que cae por detrás de los hombros
   accAtras(ctx, u, c);
   brazoHum(-1); // brazo lejano, detrás del torso
   // torso
@@ -641,7 +641,7 @@ function drawHuman(ctx, c, u, st) {
     // cuello de la camiseta dado de sí (desde el nivel 2, en su sitio)
     ctx.beginPath(); ctx.moveTo(-9 * u, -42 * u); ctx.quadraticCurveTo(0, (nene >= 2 ? -36 : -30) * u, 9 * u, -42 * u); ctx.closePath();
     fillStroke(ctx, c.skin, 1.4 * u);
-    if (nene >= 6) {
+    if (nene >= 5) {
       // polo: solapas del cuello y dos botones
       [-1, 1].forEach((k) => { ctx.beginPath(); ctx.moveTo(k * 10 * u, -43 * u); ctx.lineTo(k * 1.2 * u, -35 * u); ctx.lineTo(k * 9 * u, -31 * u); ctx.lineTo(k * 14 * u, -40 * u); ctx.closePath(); fillStroke(ctx, "#2f6f9a", 1.3 * u); });
       ctx.fillStyle = INK; [-29, -24].forEach((y) => { ctx.beginPath(); ctx.arc(0, y * u, 1.1 * u, 0, Math.PI * 2); ctx.fill(); });
@@ -654,7 +654,7 @@ function drawHuman(ctx, c, u, st) {
     ctx.fillStyle = "rgba(30,30,30,0.35)";
     ctx.beginPath(); ctx.ellipse(12 * u, -27 * u, 3.2 * u, 2.2 * u, -0.3, 0, Math.PI * 2); ctx.fill();
   }
-  if (c.scruffy && nene < 2) {
+  if (c.scruffy && nene < 1) {
     // roto con la piel asomando
     ctx.beginPath(); ctx.moveTo(-15 * u, -14 * u); ctx.lineTo(-11 * u, -17 * u); ctx.lineTo(-9 * u, -13 * u); ctx.lineTo(-12 * u, -9 * u); ctx.lineTo(-16 * u, -11 * u); ctx.closePath();
     fillStroke(ctx, c.skin, 1.1 * u);
@@ -756,11 +756,11 @@ function drawHuman(ctx, c, u, st) {
     // que deja libres cejas y ojos, y dos mechones laterales que enmarcan la cara y caen sobre los hombros. Mismo color de pelo del personaje.
     const sw = st.melenaSway * u;
     ctx.fillStyle = c.hair; ctx.strokeStyle = INK; ctx.lineWidth = 1.3 * u; ctx.lineJoin = "round";
-    if (nene === 5) {
+    if (nene === 4) {
       // coleta: asoma por un lado de la nuca y se mueve con la cabeza
       ctx.beginPath(); ctx.moveTo(17 * u, -76 * u); ctx.quadraticCurveTo(34 * u + sw * 0.4, -74 * u, 30 * u + sw, -44 * u); ctx.quadraticCurveTo(24 * u + sw * 0.6, -56 * u, 19 * u, -64 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
     }
-    if (nene >= 6) {
+    if (nene >= 5) {
       // pelo corto con raya al lado
       ctx.beginPath(); ctx.moveTo(-20 * u, -62 * u); ctx.bezierCurveTo(-25 * u, -90 * u, 22 * u, -94 * u, 20.5 * u, -62 * u);
       ctx.quadraticCurveTo(18 * u, -72 * u, 12 * u, -75 * u); ctx.quadraticCurveTo(0, -72 * u, -10 * u, -77 * u); ctx.quadraticCurveTo(-17 * u, -73 * u, -20 * u, -62 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
@@ -768,12 +768,12 @@ function drawHuman(ctx, c, u, st) {
     ctx.beginPath(); ctx.moveTo(-21 * u, -58 * u); ctx.bezierCurveTo(-30 * u, -92 * u, 30 * u, -92 * u, 21 * u, -58 * u);
     ctx.lineTo(19 * u, -66 * u); ctx.quadraticCurveTo(10 * u, -78 * u, 0, -76 * u); ctx.quadraticCurveTo(-10 * u, -78 * u, -19 * u, -66 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
     }
-    if (nene < 5) [-1, 1].forEach((k) => {
+    if (nene < 4) [-1, 1].forEach((k) => {
       ctx.beginPath(); ctx.moveTo(k * 18 * u, -70 * u); ctx.lineTo(k * 27 * u, -60 * u); ctx.lineTo(k * (31 * u) + sw * 0.5 * 1, -42 * u);
       ctx.lineTo(k * 29 * u + sw, -27 * u); ctx.lineTo(k * 24 * u + sw * 0.8, -36 * u); ctx.lineTo(k * 21.5 * u + sw * 0.4, -48 * u); ctx.lineTo(k * 18.6 * u, -58 * u); ctx.closePath(); ctx.fill(); ctx.stroke();
     });
     ctx.strokeStyle = "rgba(255,255,255,0.24)"; ctx.lineWidth = 1.3 * u; ctx.lineCap = "round";
-    if (nene < 5) [[-10, -88, -16, -72], [0, -90, -4, -78], [10, -88, 15, -72]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
+    if (nene < 4) [[-10, -88, -16, -72], [0, -90, -4, -78], [10, -88, 15, -72]].forEach(([x1, y1, x2, y2]) => { ctx.beginPath(); ctx.moveTo(x1 * u, y1 * u); ctx.lineTo(x2 * u, y2 * u); ctx.stroke(); });
     // párpados caídos: tapan la mitad de arriba del ojo siempre (no cuando se sorprende)
     if (expr !== "sorprendido" && nene < 4) {
       [-1, 1].forEach((s) => {

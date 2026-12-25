@@ -21,7 +21,7 @@ class GuionistaClaude(unittest.TestCase):
         txt = buf.getvalue()
         if txt.startswith("NO HACE FALTA"):
             return
-        self.assertLess(len(txt), 30000)
+        self.assertLess(len(txt), 30800)   # 25/12/2026: +trato del Nene y juego con el padre (antes 30000; peor caso medido ~30300)
         self.assertIn("PROTAGONISTA", txt)
 
 

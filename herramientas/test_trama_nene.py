@@ -51,9 +51,22 @@ class Trama(unittest.TestCase):
     def test_el_final_no_llega_sin_orden_del_dueno(self):
         self.assertEqual([T.fase(c)["nombre"] for c in (220, 300, 340, 5000)], ["tonteo", "Rosa madura", "Rosa se enfrenta a su padre", "Rosa se enfrenta a su padre"])
 
+    def test_por_defecto_sin_cambio_de_aspecto(self):
+        self.assertEqual([T.nivel_de(e) for e in ({}, {"capitulo": 217}, {"capitulo": 300, "rehecho_de": "x"}, {"capitulo": 221}, {"aspecto_nene": 0, "capitulo": 300})], [0, 0, 0, 1, 0])
+
+    def test_el_nene_educado_con_rosa(self):
+        malo = {"capitulo": 221, "escenas": [{"h": "jambo", "t": "Joder, Rosa"}, {"h": "jambo", "t": "Rosa, hostia"}]}
+        self.assertTrue(T.validar_trato(malo))
+        self.assertEqual(T.validar_trato({**malo, "capitulo": 220}), [])
+
+    def test_el_padre_se_mete_en_medio(self):
+        esc = [{"h": h, "t": "hola"} for h in ("jambo", "rosa", "felipe", "sindy", "padre")]
+        self.assertTrue(T.validar_trato({"capitulo": 221, "escenas": esc, "trama": {"escena": 1}}))
+        self.assertEqual(T.validar_trato({"capitulo": 221, "escenas": esc, "trama": {"escena": 3}}), [])
+
     def test_aspecto_solo_mejora(self):
         n = [T.nivel(c) for c in range(200, 400)]
-        self.assertEqual((n[0], n[-1]), (0, 6))
+        self.assertEqual((n[0], n[-1]), (0, 5))
         self.assertEqual(n, sorted(n))
         self.assertTrue(all(b - a <= 1 for a, b in zip(n, n[1:])))
 

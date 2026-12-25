@@ -31,6 +31,7 @@ import gemini_claves as GC   # 30/11/2026: varias claves de Gemini (GEMINI_API_K
 import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mecánicas compartidas con la autocrítica
 import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
 import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
+import trama_nene as TN   # 25/12/2026: trato del Nene y juego con Rosa y el padre
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -955,7 +956,10 @@ def _prompt(n, v9=None):
     manual_humor = _leer(MANUAL_HUMOR) or "(falta equipo/manual_humor.md)"
     # el §8 (v9) es la documentación de la mejora: lo que el modelo necesita ya va en `_bloque_v9`; así `PROMPT_V9 = False` devuelve el prompt de antes tal cual
     manual_humor = manual_humor.split("\n## 8. v9")[0].rstrip() + "\n"
-    return f"""Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
+    return f"""{TN.EDUCACION}
+Esto manda también sobre los apartados de abajo que digan que el Nene es mal hablado.
+
+Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
 PRIORIDAD: los apartados G a O del final (órdenes del dueño del 27/11/2026) y la biblia v5.3 MANDAN sobre cualquier regla o
