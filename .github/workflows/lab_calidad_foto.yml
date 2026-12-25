@@ -1,0 +1,23 @@
+name: Laboratorio · Calidad con decorados de foto
+on:
+  push:
+    branches: [lab-calidad-foto]
+permissions:
+  contents: read
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: command -v ffprobe || bash herramientas/instalar_apt.sh ffmpeg
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: python3 laboratorio/calidad_foto/evaluar.py
