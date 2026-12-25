@@ -1,14 +1,13 @@
 {
- "hora_utc": "2026-12-25 09:42 UTC",
+ "hora_utc": "2026-12-25 10:11 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 45 min (mínimo 120))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 74 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1155 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1184 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -104,32 +103,11 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "822_te_afecta_asistentes_ia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 99.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "824_te_afecta_envases",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 147.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 2,
-  "por_tipo": {
-   "sin_nota": 2
-  },
-  "con_accion_auto": 2,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
