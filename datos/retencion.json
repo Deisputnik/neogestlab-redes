@@ -1,40 +1,40 @@
 {
- "generado": "2026-12-25T11:17:20+00:00",
+ "generado": "2026-12-25T14:27:56+00:00",
  "modo": "YouTube Analytics API",
  "metrica": "ret_3s",
  "fuentes": {
-  "youtube_analytics": "ok (76 vídeos con curva de 80 candidatos; 4 sin datos aún)",
+  "youtube_analytics": "ok (75 vídeos con curva de 80 candidatos; 5 sin datos aún)",
   "youtube_studio": "foto del 2026-12-19 disponible (no se usa: hay API)"
  },
  "faltan": null,
  "excluidas": 0,
- "nota_llm": "redactado por gemini-flash-latest con las cifras reales",
+ "nota_llm": "redactado por gemini-3.5-flash con las cifras reales",
  "reglas": [
-  "- momento del giro = «15-30 s»: retención a los 3 s 106.2% frente a 110.0% en el resto (-3.8; N=33 vs 25; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
-  "- momento del giro = «>30 s»: retención a los 3 s 110.2% frente a 107.0% en el resto (+3.2; N=16 vs 42; N aceptable; dentro del ruido) → repetirlo.",
-  "- escenario = «salon3d»: retención a los 3 s 110.3% frente a 107.2% en el resto (+3.1; N=13 vs 45; N aceptable; dentro del ruido) → repetirlo.",
-  "- tipo de pieza = «jambo»: retención a los 3 s 108.3% frente a 105.6% en el resto (+2.7; N=49 vs 9; N aceptable; dentro del ruido) → repetirlo.",
-  "- tipo de pieza = «sabias_que»: retención a los 3 s 105.6% frente a 108.3% en el resto (-2.7; N=9 vs 49; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
-  "- momento del giro = «<15 s»: retención a los 3 s 109.7% frente a 107.5% en el resto (+2.2; N=9 vs 49; N aceptable; dentro del ruido) → repetirlo.",
-  "- protagonista = «jambo»: retención a los 3 s 109.1% frente a 107.5% en el resto (+1.6; N=13 vs 45; N aceptable; dentro del ruido) → repetirlo.",
-  "- franja horaria = «tarde(13-17)»: retención a los 3 s 108.9% frente a 107.4% en el resto (+1.6; N=19 vs 39; N aceptable; dentro del ruido) → repetirlo.",
-  "- escenario = «salon2»: retención a los 3 s 106.7% frente a 108.1% en el resto (-1.4; N=9 vs 49; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
-  "- escenario = «portal»: retención a los 3 s 106.7% frente a 108.1% en el resto (-1.3; N=8 vs 50; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
-  "- nº de escenas = «9-11»: retención a los 3 s 107.4% frente a 108.5% en el resto (-1.2; N=33 vs 25; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
-  "- nº de escenas = «≥12»: retención a los 3 s 108.5% frente a 107.4% en el resto (+1.2; N=25 vs 33; N aceptable; dentro del ruido) → repetirlo.",
-  "- cabra = «sin cabra»: retención a los 3 s 108.6% frente a 107.5% en el resto (+1.1; N=21 vs 37; N aceptable; dentro del ruido) → repetirlo.",
-  "- cabra = «con cabra»: retención a los 3 s 107.5% frente a 108.6% en el resto (-1.1; N=37 vs 21; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
-  "- ámbito = «barrio»: retención a los 3 s 107.1% frente a 108.1% en el resto (-1.0; N=12 vs 35; N aceptable; dentro del ruido) → evitarlo o cambiarlo."
+  "- momento del giro = «15-30 s»: retención a los 3 s 106.3% frente a 110.0% en el resto (-3.7; N=32 vs 25; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
+  "- momento del giro = «>30 s»: retención a los 3 s 110.2% frente a 107.0% en el resto (+3.2; N=16 vs 41; N aceptable; dentro del ruido) → repetirlo.",
+  "- escenario = «salon3d»: retención a los 3 s 110.3% frente a 107.2% en el resto (+3.0; N=13 vs 44; N aceptable; dentro del ruido) → repetirlo.",
+  "- tipo de pieza = «jambo»: retención a los 3 s 108.4% frente a 105.6% en el resto (+2.8; N=48 vs 9; N aceptable; dentro del ruido) → repetirlo.",
+  "- tipo de pieza = «sabias_que»: retención a los 3 s 105.6% frente a 108.4% en el resto (-2.8; N=9 vs 48; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
+  "- momento del giro = «<15 s»: retención a los 3 s 109.7% frente a 107.6% en el resto (+2.1; N=9 vs 48; N aceptable; dentro del ruido) → repetirlo.",
+  "- protagonista = «jambo»: retención a los 3 s 109.1% frente a 107.6% en el resto (+1.6; N=13 vs 44; N aceptable; dentro del ruido) → repetirlo.",
+  "- franja horaria = «tarde(13-17)»: retención a los 3 s 108.9% frente a 107.4% en el resto (+1.5; N=19 vs 38; N aceptable; dentro del ruido) → repetirlo.",
+  "- escenario = «portal»: retención a los 3 s 106.7% frente a 108.1% en el resto (-1.4; N=8 vs 49; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
+  "- cabra = «sin cabra»: retención a los 3 s 108.8% frente a 107.5% en el resto (+1.3; N=20 vs 37; N aceptable; dentro del ruido) → repetirlo.",
+  "- cabra = «con cabra»: retención a los 3 s 107.5% frente a 108.8% en el resto (-1.3; N=37 vs 20; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
+  "- escenario = «salon2»: retención a los 3 s 106.9% frente a 108.1% en el resto (-1.2; N=8 vs 49; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
+  "- nº de escenas = «9-11»: retención a los 3 s 107.4% frente a 108.5% en el resto (-1.1; N=32 vs 25; N aceptable; dentro del ruido) → evitarlo o cambiarlo.",
+  "- nº de escenas = «≥12»: retención a los 3 s 108.5% frente a 107.4% en el resto (+1.1; N=25 vs 32; N aceptable; dentro del ruido) → repetirlo.",
+  "- ámbito = «barrio»: retención a los 3 s 107.1% frente a 108.2% en el resto (-1.1; N=12 vs 34; N aceptable; dentro del ruido) → evitarlo o cambiarlo."
  ],
  "grupos": [
   {
    "rasgo": "tipo",
    "valor": "jambo",
-   "n": 49,
-   "media": 108.3,
+   "n": 48,
+   "media": 108.4,
    "resto_n": 9,
    "resto_media": 105.6,
-   "diff": 2.7,
+   "diff": 2.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -43,9 +43,9 @@
    "valor": "sabias_que",
    "n": 9,
    "media": 105.6,
-   "resto_n": 49,
-   "resto_media": 108.3,
-   "diff": -2.7,
+   "resto_n": 48,
+   "resto_media": 108.4,
+   "diff": -2.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -54,20 +54,20 @@
    "valor": "36-50 s",
    "n": 7,
    "media": 106.5,
-   "resto_n": 51,
+   "resto_n": 50,
    "resto_media": 108.1,
-   "diff": -1.5,
+   "diff": -1.6,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "franja_duracion",
    "valor": "51-60 s",
-   "n": 26,
-   "media": 107.4,
+   "n": 25,
+   "media": 107.5,
    "resto_n": 32,
    "resto_media": 108.3,
-   "diff": -0.9,
+   "diff": -0.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -76,9 +76,9 @@
    "valor": ">60 s",
    "n": 22,
    "media": 108.0,
-   "resto_n": 36,
-   "resto_media": 107.8,
-   "diff": 0.2,
+   "resto_n": 35,
+   "resto_media": 107.9,
+   "diff": 0.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -87,20 +87,20 @@
    "valor": "≤35 s",
    "n": 3,
    "media": 114.3,
-   "resto_n": 55,
-   "resto_media": 107.5,
-   "diff": 6.8,
+   "resto_n": 54,
+   "resto_media": 107.6,
+   "diff": 6.7,
    "fiabilidad": "N pequeño (<8)",
    "senal": "diferencia clara"
   },
   {
    "rasgo": "n_escenas",
    "valor": "9-11",
-   "n": 33,
+   "n": 32,
    "media": 107.4,
    "resto_n": 25,
    "resto_media": 108.5,
-   "diff": -1.2,
+   "diff": -1.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -109,17 +109,17 @@
    "valor": "≥12",
    "n": 25,
    "media": 108.5,
-   "resto_n": 33,
+   "resto_n": 32,
    "resto_media": 107.4,
-   "diff": 1.2,
+   "diff": 1.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "palabras_gancho",
    "valor": "≤8",
-   "n": 53,
-   "media": 107.6,
+   "n": 52,
+   "media": 107.7,
    "resto_n": 5,
    "resto_media": 110.4,
    "diff": -2.7,
@@ -131,8 +131,8 @@
    "valor": "9-14",
    "n": 5,
    "media": 110.4,
-   "resto_n": 53,
-   "resto_media": 107.6,
+   "resto_n": 52,
+   "resto_media": 107.7,
    "diff": 2.7,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -140,11 +140,11 @@
   {
    "rasgo": "franja_giro",
    "valor": "15-30 s",
-   "n": 33,
-   "media": 106.2,
+   "n": 32,
+   "media": 106.3,
    "resto_n": 25,
    "resto_media": 110.0,
-   "diff": -3.8,
+   "diff": -3.7,
    "fiabilidad": "N aceptable",
    "senal": "diferencia clara"
   },
@@ -153,7 +153,7 @@
    "valor": ">30 s",
    "n": 16,
    "media": 110.2,
-   "resto_n": 42,
+   "resto_n": 41,
    "resto_media": 107.0,
    "diff": 3.2,
    "fiabilidad": "N aceptable",
@@ -164,20 +164,20 @@
    "valor": "<15 s",
    "n": 9,
    "media": 109.7,
-   "resto_n": 49,
-   "resto_media": 107.5,
-   "diff": 2.2,
+   "resto_n": 48,
+   "resto_media": 107.6,
+   "diff": 2.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "cabra",
    "valor": "sin cabra",
-   "n": 21,
-   "media": 108.6,
+   "n": 20,
+   "media": 108.8,
    "resto_n": 37,
    "resto_media": 107.5,
-   "diff": 1.1,
+   "diff": 1.3,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -186,9 +186,9 @@
    "valor": "con cabra",
    "n": 37,
    "media": 107.5,
-   "resto_n": 21,
-   "resto_media": 108.6,
-   "diff": -1.1,
+   "resto_n": 20,
+   "resto_media": 108.8,
+   "diff": -1.3,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -197,9 +197,9 @@
    "valor": "pasillo3d",
    "n": 3,
    "media": 106.1,
-   "resto_n": 55,
+   "resto_n": 54,
    "resto_media": 108.0,
-   "diff": -1.9,
+   "diff": -2.0,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
   },
@@ -208,9 +208,9 @@
    "valor": "salon3d",
    "n": 13,
    "media": 110.3,
-   "resto_n": 45,
+   "resto_n": 44,
    "resto_media": 107.2,
-   "diff": 3.1,
+   "diff": 3.0,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -219,8 +219,8 @@
    "valor": "cocina2",
    "n": 6,
    "media": 108.2,
-   "resto_n": 52,
-   "resto_media": 107.8,
+   "resto_n": 51,
+   "resto_media": 107.9,
    "diff": 0.3,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -230,7 +230,7 @@
    "valor": "cocina3d",
    "n": 9,
    "media": 108.5,
-   "resto_n": 49,
+   "resto_n": 48,
    "resto_media": 107.8,
    "diff": 0.7,
    "fiabilidad": "N aceptable",
@@ -239,7 +239,18 @@
   {
    "rasgo": "escenario",
    "valor": "salon2",
-   "n": 9,
+   "n": 8,
+   "media": 106.9,
+   "resto_n": 49,
+   "resto_media": 108.1,
+   "diff": -1.2,
+   "fiabilidad": "N aceptable",
+   "senal": "dentro del ruido"
+  },
+  {
+   "rasgo": "escenario",
+   "valor": "portal",
+   "n": 8,
    "media": 106.7,
    "resto_n": 49,
    "resto_media": 108.1,
@@ -249,22 +260,11 @@
   },
   {
    "rasgo": "escenario",
-   "valor": "portal",
-   "n": 8,
-   "media": 106.7,
-   "resto_n": 50,
-   "resto_media": 108.1,
-   "diff": -1.3,
-   "fiabilidad": "N aceptable",
-   "senal": "dentro del ruido"
-  },
-  {
-   "rasgo": "escenario",
    "valor": "bar",
    "n": 6,
    "media": 105.9,
-   "resto_n": 52,
-   "resto_media": 108.1,
+   "resto_n": 51,
+   "resto_media": 108.2,
    "diff": -2.3,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -272,11 +272,11 @@
   {
    "rasgo": "protagonista",
    "valor": "sindy",
-   "n": 28,
-   "media": 107.9,
+   "n": 27,
+   "media": 108.0,
    "resto_n": 30,
    "resto_media": 107.8,
-   "diff": 0.1,
+   "diff": 0.2,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -285,9 +285,9 @@
    "valor": "rosa",
    "n": 4,
    "media": 111.0,
-   "resto_n": 54,
-   "resto_media": 107.6,
-   "diff": 3.4,
+   "resto_n": 53,
+   "resto_media": 107.7,
+   "diff": 3.3,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
   },
@@ -296,8 +296,8 @@
    "valor": "felipe",
    "n": 7,
    "media": 106.1,
-   "resto_n": 51,
-   "resto_media": 108.1,
+   "resto_n": 50,
+   "resto_media": 108.2,
    "diff": -2.1,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -307,8 +307,8 @@
    "valor": "jambo",
    "n": 13,
    "media": 109.1,
-   "resto_n": 45,
-   "resto_media": 107.5,
+   "resto_n": 44,
+   "resto_media": 107.6,
    "diff": 1.6,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
@@ -318,7 +318,7 @@
    "valor": "conchaqueton",
    "n": 4,
    "media": 104.9,
-   "resto_n": 54,
+   "resto_n": 53,
    "resto_media": 108.1,
    "diff": -3.2,
    "fiabilidad": "N pequeño (<8)",
@@ -329,9 +329,9 @@
    "valor": "salud_y_citas",
    "n": 4,
    "media": 106.3,
-   "resto_n": 43,
-   "resto_media": 108.0,
-   "diff": -1.7,
+   "resto_n": 42,
+   "resto_media": 108.1,
+   "diff": -1.8,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
   },
@@ -340,9 +340,9 @@
    "valor": "dinero_de_casa",
    "n": 9,
    "media": 108.5,
-   "resto_n": 38,
-   "resto_media": 107.7,
-   "diff": 0.8,
+   "resto_n": 37,
+   "resto_media": 107.8,
+   "diff": 0.7,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -351,8 +351,8 @@
    "valor": "casa",
    "n": 5,
    "media": 110.5,
-   "resto_n": 42,
-   "resto_media": 107.5,
+   "resto_n": 41,
+   "resto_media": 107.6,
    "diff": 2.9,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -362,9 +362,9 @@
    "valor": "compras",
    "n": 12,
    "media": 107.3,
-   "resto_n": 35,
-   "resto_media": 108.0,
-   "diff": -0.7,
+   "resto_n": 34,
+   "resto_media": 108.1,
+   "diff": -0.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -373,20 +373,20 @@
    "valor": "barrio",
    "n": 12,
    "media": 107.1,
-   "resto_n": 35,
-   "resto_media": 108.1,
-   "diff": -1.0,
+   "resto_n": 34,
+   "resto_media": 108.2,
+   "diff": -1.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "gancho_tipo",
    "valor": "pregunta_abierta",
-   "n": 12,
-   "media": 107.2,
+   "n": 11,
+   "media": 107.3,
    "resto_n": 35,
    "resto_media": 108.1,
-   "diff": -0.9,
+   "diff": -0.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -395,9 +395,9 @@
    "valor": "conflicto_en_marcha",
    "n": 23,
    "media": 107.9,
-   "resto_n": 24,
-   "resto_media": 107.8,
-   "diff": 0.1,
+   "resto_n": 23,
+   "resto_media": 107.9,
+   "diff": 0.0,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -406,8 +406,8 @@
    "valor": "afirmacion_imposible",
    "n": 5,
    "media": 110.8,
-   "resto_n": 42,
-   "resto_media": 107.5,
+   "resto_n": 41,
+   "resto_media": 107.6,
    "diff": 3.3,
    "fiabilidad": "N pequeño (<8)",
    "senal": "dentro del ruido"
@@ -417,7 +417,7 @@
    "valor": "amenaza_con_plazo",
    "n": 7,
    "media": 106.7,
-   "resto_n": 40,
+   "resto_n": 39,
    "resto_media": 108.1,
    "diff": -1.4,
    "fiabilidad": "N pequeño (<8)",
@@ -428,20 +428,20 @@
    "valor": "tarde(13-17)",
    "n": 19,
    "media": 108.9,
-   "resto_n": 39,
+   "resto_n": 38,
    "resto_media": 107.4,
-   "diff": 1.6,
+   "diff": 1.5,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
   {
    "rasgo": "franja_hora",
    "valor": "noche(18-23)",
-   "n": 22,
-   "media": 107.3,
+   "n": 21,
+   "media": 107.4,
    "resto_n": 36,
    "resto_media": 108.2,
-   "diff": -0.9,
+   "diff": -0.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -450,9 +450,9 @@
    "valor": "mañana(8-12)",
    "n": 17,
    "media": 107.4,
-   "resto_n": 41,
+   "resto_n": 40,
    "resto_media": 108.1,
-   "diff": -0.6,
+   "diff": -0.7,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   }
@@ -461,7 +461,7 @@
   {
    "rasgo": "tipo",
    "valor": "jambo",
-   "n": 57,
+   "n": 56,
    "media": 15.1,
    "resto_n": 19,
    "resto_media": 8.3,
@@ -474,9 +474,9 @@
    "valor": "sabias_que",
    "n": 11,
    "media": 13.6,
-   "resto_n": 65,
+   "resto_n": 64,
    "resto_media": 13.3,
-   "diff": 0.3,
+   "diff": 0.4,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -485,7 +485,7 @@
    "valor": "promo_o_otro",
    "n": 8,
    "media": 0.9,
-   "resto_n": 68,
+   "resto_n": 67,
    "resto_media": 14.8,
    "diff": -13.9,
    "fiabilidad": "N aceptable",
@@ -496,7 +496,7 @@
    "valor": "36-50 s",
    "n": 9,
    "media": 13.6,
-   "resto_n": 59,
+   "resto_n": 58,
    "resto_media": 15.0,
    "diff": -1.5,
    "fiabilidad": "N aceptable",
@@ -505,7 +505,7 @@
   {
    "rasgo": "franja_duracion",
    "valor": "51-60 s",
-   "n": 27,
+   "n": 26,
    "media": 15.6,
    "resto_n": 41,
    "resto_media": 14.3,
@@ -518,7 +518,7 @@
    "valor": ">60 s",
    "n": 27,
    "media": 16.0,
-   "resto_n": 41,
+   "resto_n": 40,
    "resto_media": 14.0,
    "diff": 2.0,
    "fiabilidad": "N aceptable",
@@ -529,7 +529,7 @@
    "valor": "≤35 s",
    "n": 5,
    "media": 6.6,
-   "resto_n": 63,
+   "resto_n": 62,
    "resto_media": 15.5,
    "diff": -8.9,
    "fiabilidad": "N pequeño (<8)",
@@ -538,7 +538,7 @@
   {
    "rasgo": "n_escenas",
    "valor": "9-11",
-   "n": 35,
+   "n": 34,
    "media": 15.7,
    "resto_n": 33,
    "resto_media": 13.9,
@@ -551,7 +551,7 @@
    "valor": "≥12",
    "n": 33,
    "media": 13.9,
-   "resto_n": 35,
+   "resto_n": 34,
    "resto_media": 15.7,
    "diff": -1.8,
    "fiabilidad": "N aceptable",
@@ -560,7 +560,7 @@
   {
    "rasgo": "palabras_gancho",
    "valor": "≤8",
-   "n": 62,
+   "n": 61,
    "media": 14.5,
    "resto_n": 6,
    "resto_media": 17.7,
@@ -573,7 +573,7 @@
    "valor": "9-14",
    "n": 6,
    "media": 17.7,
-   "resto_n": 62,
+   "resto_n": 61,
    "resto_media": 14.5,
    "diff": 3.1,
    "fiabilidad": "N pequeño (<8)",
@@ -582,7 +582,7 @@
   {
    "rasgo": "franja_giro",
    "valor": "15-30 s",
-   "n": 37,
+   "n": 36,
    "media": 15.1,
    "resto_n": 31,
    "resto_media": 14.5,
@@ -595,7 +595,7 @@
    "valor": ">30 s",
    "n": 19,
    "media": 15.7,
-   "resto_n": 49,
+   "resto_n": 48,
    "resto_media": 14.5,
    "diff": 1.3,
    "fiabilidad": "N aceptable",
@@ -606,7 +606,7 @@
    "valor": "<15 s",
    "n": 12,
    "media": 12.4,
-   "resto_n": 56,
+   "resto_n": 55,
    "resto_media": 15.3,
    "diff": -2.9,
    "fiabilidad": "N aceptable",
@@ -615,8 +615,8 @@
   {
    "rasgo": "cabra",
    "valor": "sin cabra",
-   "n": 22,
-   "media": 15.5,
+   "n": 21,
+   "media": 15.6,
    "resto_n": 46,
    "resto_media": 14.5,
    "diff": 1.1,
@@ -628,8 +628,8 @@
    "valor": "con cabra",
    "n": 46,
    "media": 14.5,
-   "resto_n": 22,
-   "resto_media": 15.5,
+   "resto_n": 21,
+   "resto_media": 15.6,
    "diff": -1.1,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
@@ -639,7 +639,7 @@
    "valor": "pasillo3d",
    "n": 3,
    "media": 15.0,
-   "resto_n": 65,
+   "resto_n": 64,
    "resto_media": 14.8,
    "diff": 0.2,
    "fiabilidad": "N pequeño (<8)",
@@ -650,7 +650,7 @@
    "valor": "salon3d",
    "n": 13,
    "media": 17.3,
-   "resto_n": 55,
+   "resto_n": 54,
    "resto_media": 14.2,
    "diff": 3.1,
    "fiabilidad": "N aceptable",
@@ -661,7 +661,7 @@
    "valor": "cocina2",
    "n": 7,
    "media": 13.3,
-   "resto_n": 61,
+   "resto_n": 60,
    "resto_media": 15.0,
    "diff": -1.7,
    "fiabilidad": "N pequeño (<8)",
@@ -672,7 +672,7 @@
    "valor": "cocina3d",
    "n": 13,
    "media": 14.4,
-   "resto_n": 55,
+   "resto_n": 54,
    "resto_media": 14.9,
    "diff": -0.5,
    "fiabilidad": "N aceptable",
@@ -681,7 +681,7 @@
   {
    "rasgo": "escenario",
    "valor": "salon2",
-   "n": 10,
+   "n": 9,
    "media": 15.1,
    "resto_n": 58,
    "resto_media": 14.8,
@@ -694,7 +694,7 @@
    "valor": "portal",
    "n": 10,
    "media": 13.5,
-   "resto_n": 58,
+   "resto_n": 57,
    "resto_media": 15.1,
    "diff": -1.6,
    "fiabilidad": "N aceptable",
@@ -705,7 +705,7 @@
    "valor": "bar",
    "n": 7,
    "media": 12.7,
-   "resto_n": 61,
+   "resto_n": 60,
    "resto_media": 15.1,
    "diff": -2.4,
    "fiabilidad": "N pequeño (<8)",
@@ -714,7 +714,7 @@
   {
    "rasgo": "protagonista",
    "valor": "sindy",
-   "n": 31,
+   "n": 30,
    "media": 15.1,
    "resto_n": 37,
    "resto_media": 14.6,
@@ -727,7 +727,7 @@
    "valor": "rosa",
    "n": 5,
    "media": 14.8,
-   "resto_n": 63,
+   "resto_n": 62,
    "resto_media": 14.8,
    "diff": -0.0,
    "fiabilidad": "N pequeño (<8)",
@@ -738,7 +738,7 @@
    "valor": "felipe",
    "n": 7,
    "media": 16.3,
-   "resto_n": 61,
+   "resto_n": 60,
    "resto_media": 14.7,
    "diff": 1.6,
    "fiabilidad": "N pequeño (<8)",
@@ -749,7 +749,7 @@
    "valor": "jambo",
    "n": 17,
    "media": 15.4,
-   "resto_n": 51,
+   "resto_n": 50,
    "resto_media": 14.6,
    "diff": 0.7,
    "fiabilidad": "N aceptable",
@@ -760,7 +760,7 @@
    "valor": "conchaqueton",
    "n": 5,
    "media": 12.4,
-   "resto_n": 63,
+   "resto_n": 62,
    "resto_media": 15.0,
    "diff": -2.6,
    "fiabilidad": "N pequeño (<8)",
@@ -771,7 +771,7 @@
    "valor": "padre",
    "n": 3,
    "media": 10.0,
-   "resto_n": 65,
+   "resto_n": 64,
    "resto_media": 15.0,
    "diff": -5.0,
    "fiabilidad": "N pequeño (<8)",
@@ -782,7 +782,7 @@
    "valor": "salud_y_citas",
    "n": 4,
    "media": 14.8,
-   "resto_n": 51,
+   "resto_n": 50,
    "resto_media": 14.7,
    "diff": 0.0,
    "fiabilidad": "N pequeño (<8)",
@@ -793,7 +793,7 @@
    "valor": "dinero_de_casa",
    "n": 11,
    "media": 14.9,
-   "resto_n": 44,
+   "resto_n": 43,
    "resto_media": 14.7,
    "diff": 0.2,
    "fiabilidad": "N aceptable",
@@ -804,7 +804,7 @@
    "valor": "casa",
    "n": 6,
    "media": 15.5,
-   "resto_n": 49,
+   "resto_n": 48,
    "resto_media": 14.6,
    "diff": 0.9,
    "fiabilidad": "N pequeño (<8)",
@@ -815,8 +815,8 @@
    "valor": "compras",
    "n": 14,
    "media": 13.8,
-   "resto_n": 41,
-   "resto_media": 15.0,
+   "resto_n": 40,
+   "resto_media": 15.1,
    "diff": -1.3,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
@@ -826,7 +826,7 @@
    "valor": "barrio",
    "n": 13,
    "media": 15.4,
-   "resto_n": 42,
+   "resto_n": 41,
    "resto_media": 14.5,
    "diff": 0.9,
    "fiabilidad": "N aceptable",
@@ -835,11 +835,11 @@
   {
    "rasgo": "gancho_tipo",
    "valor": "pregunta_abierta",
-   "n": 13,
-   "media": 13.3,
+   "n": 12,
+   "media": 13.2,
    "resto_n": 42,
    "resto_media": 15.2,
-   "diff": -1.9,
+   "diff": -2.0,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -848,8 +848,8 @@
    "valor": "conflicto_en_marcha",
    "n": 27,
    "media": 15.6,
-   "resto_n": 28,
-   "resto_media": 13.9,
+   "resto_n": 27,
+   "resto_media": 13.8,
    "diff": 1.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
@@ -859,7 +859,7 @@
    "valor": "afirmacion_imposible",
    "n": 6,
    "media": 17.8,
-   "resto_n": 49,
+   "resto_n": 48,
    "resto_media": 14.3,
    "diff": 3.5,
    "fiabilidad": "N pequeño (<8)",
@@ -870,7 +870,7 @@
    "valor": "amenaza_con_plazo",
    "n": 9,
    "media": 12.0,
-   "resto_n": 46,
+   "resto_n": 45,
    "resto_media": 15.3,
    "diff": -3.3,
    "fiabilidad": "N aceptable",
@@ -892,7 +892,7 @@
    "valor": "tarde(13-17)",
    "n": 27,
    "media": 11.4,
-   "resto_n": 49,
+   "resto_n": 48,
    "resto_media": 14.4,
    "diff": -3.0,
    "fiabilidad": "N aceptable",
@@ -901,11 +901,11 @@
   {
    "rasgo": "franja_hora",
    "valor": "noche(18-23)",
-   "n": 26,
+   "n": 25,
    "media": 13.9,
    "resto_n": 50,
    "resto_media": 13.1,
-   "diff": 0.9,
+   "diff": 0.8,
    "fiabilidad": "N aceptable",
    "senal": "dentro del ruido"
   },
@@ -914,7 +914,7 @@
    "valor": "mañana(8-12)",
    "n": 23,
    "media": 15.0,
-   "resto_n": 53,
+   "resto_n": 52,
    "resto_media": 12.6,
    "diff": 2.4,
    "fiabilidad": "N aceptable",
@@ -923,7 +923,7 @@
  ],
  "guinos": {
   "n_con": 6,
-  "n_sin": 70,
+  "n_sin": 69,
   "por_pais": {
    "AR": {
     "piezas": [
@@ -934,12 +934,12 @@
     "n": 3,
     "fiabilidad": "N pequeño (<8)",
     "peso_pais_con_guino_pct": 12.6,
-    "peso_pais_sin_guino_pct": 15.5,
+    "peso_pais_sin_guino_pct": 15.6,
     "pct_visto_pais_con": 22.8,
-    "pct_visto_pais_sin": 37.4,
+    "pct_visto_pais_sin": 37.8,
     "n_comparado": [
      1,
-     42
+     41
     ],
     "metodo": "API por vídeo y país"
    },
@@ -960,12 +960,12 @@
     "n": 1,
     "fiabilidad": "muy poco fiable (N<3)",
     "peso_pais_con_guino_pct": 100.0,
-    "peso_pais_sin_guino_pct": 46.3,
+    "peso_pais_sin_guino_pct": 46.2,
     "pct_visto_pais_con": 66.7,
     "pct_visto_pais_sin": 32.3,
     "n_comparado": [
      1,
-     49
+     48
     ],
     "metodo": "API por vídeo y país"
    },
@@ -981,6 +981,22 @@
    }
   },
   "estado": "6 piezas con guiño a 4 países (N pequeño mientras no haya ≥8)."
+ },
+ "ab_pausa": {
+  "A": {
+   "n": 0,
+   "ret_8s": null,
+   "n_t50": 0,
+   "t50_s": null
+  },
+  "B": {
+   "n": 0,
+   "ret_8s": null,
+   "n_t50": 0,
+   "t50_s": null
+  },
+  "listo": false,
+  "min_por_variante": 8
  },
  "canal_api": {
   "paises": {
@@ -1240,6 +1256,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 37,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "salud_y_citas",
     "gancho_tipo": "pregunta_abierta",
@@ -1374,6 +1391,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 62,
+    "ab_pausa": null,
     "protagonista": "rosa",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -1508,6 +1526,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 69,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "salud_y_citas",
     "gancho_tipo": "afirmacion_imposible",
@@ -1642,6 +1661,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 65,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "trabajo",
     "gancho_tipo": "conflicto_en_marcha",
@@ -1776,6 +1796,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 60,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "casa",
     "gancho_tipo": "pregunta_abierta",
@@ -1910,6 +1931,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 59,
+    "ab_pausa": null,
     "protagonista": "rosa",
     "ambito": "compras",
     "gancho_tipo": "amenaza_con_plazo",
@@ -2044,6 +2066,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 67,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "compras",
     "gancho_tipo": "pregunta_abierta",
@@ -2168,140 +2191,6 @@
    ]
   },
   {
-   "slug": "604_jambo_decimo_lavadora_loteria",
-   "publicado": "2026-12-09T17:11:50+00:00",
-   "ids": {
-    "instagram": "18138327973744994",
-    "youtube": "_jC_c-6eJVM",
-    "facebook": "1024837537350711"
-   },
-   "rasgos": {
-    "tipo": "jambo",
-    "capitulo": 88,
-    "protagonista": "sindy",
-    "ambito": "familia",
-    "gancho_tipo": "pregunta_abierta",
-    "escenario": "salon2",
-    "hora_publicacion": 18,
-    "franja_hora": "noche(18-23)",
-    "duracion_s": 53.1,
-    "franja_duracion": "51-60 s",
-    "pregunta_existencial": true,
-    "caso_real": true,
-    "coletilla": true,
-    "nombre_completo_dicho": "conchaqueton",
-    "n_escenas": "9-11",
-    "palabras_gancho": "≤8",
-    "franja_giro": "15-30 s",
-    "guino_pais": null,
-    "cabra": "sin cabra",
-    "formato_promo": null,
-    "formula_rehecho": null,
-    "t_giro_s": 18.2,
-    "n_escenas_num": 11,
-    "palabras_gancho_num": 8
-   },
-   "m": {
-    "ret_50": 18.3,
-    "ret_final": 5.5,
-    "ret_3s": 105.2,
-    "ret_10s": 43.6,
-    "caida_max_pts": 14.3,
-    "caida_max_ratio": 0.11,
-    "caida_max_t_s": 5.9,
-    "relativa_media": 0.45,
-    "vistas": 820,
-    "vistas_interesadas": 328,
-    "duracion_media_s": 15,
-    "pct_visto": 28.3,
-    "interesadas_pct": 40.0,
-    "duracion_s": 54.0,
-    "fuente": "api"
-   },
-   "curva": [
-    [
-     0.05,
-     1.052
-    ],
-    [
-     0.1,
-     0.872
-    ],
-    [
-     0.15,
-     0.552
-    ],
-    [
-     0.2,
-     0.412
-    ],
-    [
-     0.25,
-     0.323
-    ],
-    [
-     0.3,
-     0.265
-    ],
-    [
-     0.35,
-     0.232
-    ],
-    [
-     0.4,
-     0.213
-    ],
-    [
-     0.45,
-     0.204
-    ],
-    [
-     0.5,
-     0.183
-    ],
-    [
-     0.55,
-     0.168
-    ],
-    [
-     0.6,
-     0.137
-    ],
-    [
-     0.65,
-     0.134
-    ],
-    [
-     0.7,
-     0.128
-    ],
-    [
-     0.75,
-     0.113
-    ],
-    [
-     0.8,
-     0.107
-    ],
-    [
-     0.85,
-     0.098
-    ],
-    [
-     0.9,
-     0.091
-    ],
-    [
-     0.95,
-     0.082
-    ],
-    [
-     1,
-     0.055
-    ]
-   ]
-  },
-  {
    "slug": "605_jambo_calefaccion_central_contador",
    "publicado": "2026-12-12T16:12:18+00:00",
    "ids": {
@@ -2312,6 +2201,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 89,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -2446,6 +2336,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 92,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "pregunta_abierta",
@@ -2580,6 +2471,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 90,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "compras",
     "gancho_tipo": "amenaza_con_plazo",
@@ -2714,6 +2606,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 91,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "afirmacion_imposible",
@@ -2848,6 +2741,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 93,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -2982,6 +2876,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 94,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "compras",
     "gancho_tipo": "amenaza_con_plazo",
@@ -3116,6 +3011,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 96,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "trabajo",
     "gancho_tipo": "conflicto_en_marcha",
@@ -3250,6 +3146,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 95,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "afirmacion_imposible",
@@ -3384,6 +3281,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 110,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": "salud_y_citas",
     "gancho_tipo": "amenaza_con_plazo",
@@ -3518,6 +3416,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 111,
+    "ab_pausa": null,
     "protagonista": "rosa",
     "ambito": "casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -3652,6 +3551,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 145,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -3786,6 +3686,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 168,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "amenaza_con_plazo",
@@ -3920,6 +3821,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 167,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -4054,6 +3956,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 131,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "casa",
     "gancho_tipo": "afirmacion_imposible",
@@ -4188,6 +4091,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -4318,6 +4222,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -4452,6 +4357,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 171,
+    "ab_pausa": null,
     "protagonista": "rosa",
     "ambito": "casa",
     "gancho_tipo": "pregunta_abierta",
@@ -4586,6 +4492,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -4720,6 +4627,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 170,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "pregunta_abierta",
@@ -4854,6 +4762,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 175,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "barrio",
     "gancho_tipo": "pregunta_abierta",
@@ -4988,6 +4897,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 152,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -5033,6 +4943,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 150,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -5167,6 +5078,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 160,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "pregunta_abierta",
@@ -5301,6 +5213,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 177,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "amenaza_con_plazo",
@@ -5346,6 +5259,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 178,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -5480,6 +5394,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 180,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -5614,6 +5529,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -5716,6 +5632,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 185,
+    "ab_pausa": null,
     "protagonista": "conchaqueton",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "amenaza_con_plazo",
@@ -5850,6 +5767,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 182,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": "salud_y_citas",
     "gancho_tipo": "conflicto_en_marcha",
@@ -5984,6 +5902,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 184,
+    "ab_pausa": null,
     "protagonista": "padre",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -6118,6 +6037,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 188,
+    "ab_pausa": null,
     "protagonista": "conchaqueton",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -6252,6 +6172,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -6386,6 +6307,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 191,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": "compras",
     "gancho_tipo": "pregunta_abierta",
@@ -6520,6 +6442,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 193,
+    "ab_pausa": null,
     "protagonista": "conchaqueton",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "amenaza_con_plazo",
@@ -6618,6 +6541,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 194,
+    "ab_pausa": null,
     "protagonista": "rosa",
     "ambito": "casa",
     "gancho_tipo": "conflicto_en_marcha",
@@ -6663,6 +6587,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -6708,6 +6633,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": null,
     "gancho_tipo": null,
@@ -6842,6 +6768,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 197,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -6936,6 +6863,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 201,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": "vivienda",
     "gancho_tipo": "conflicto_en_marcha",
@@ -7070,6 +6998,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 202,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -7204,6 +7133,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -7338,6 +7268,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 203,
+    "ab_pausa": null,
     "protagonista": "conchaqueton",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -7472,6 +7403,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -7606,6 +7538,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 205,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -7740,6 +7673,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -7784,6 +7718,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 207,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -7918,6 +7853,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 206,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -8052,6 +7988,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8097,6 +8034,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8141,6 +8079,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 210,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "barrio",
     "gancho_tipo": "conflicto_en_marcha",
@@ -8275,6 +8214,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 219,
+    "ab_pausa": null,
     "protagonista": "padre",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -8409,6 +8349,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 220,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "familia",
     "gancho_tipo": "conflicto_en_marcha",
@@ -8453,6 +8394,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8498,6 +8440,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8543,6 +8486,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8588,6 +8532,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8633,6 +8578,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8678,6 +8624,7 @@
    "rasgos": {
     "tipo": "promo_o_otro",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": null,
     "ambito": null,
     "gancho_tipo": null,
@@ -8722,6 +8669,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": null,
     "gancho_tipo": null,
@@ -8856,6 +8804,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "felipe",
     "ambito": null,
     "gancho_tipo": null,
@@ -8990,6 +8939,7 @@
    "rasgos": {
     "tipo": "sabias_que",
     "capitulo": null,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": null,
     "gancho_tipo": null,
@@ -9124,6 +9074,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 14,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "ocio_y_viajes",
     "gancho_tipo": "afirmacion_imposible",
@@ -9258,6 +9209,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 14,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "ocio_y_viajes",
     "gancho_tipo": "afirmacion_imposible",
@@ -9303,6 +9255,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 20,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "pregunta_abierta",
@@ -9437,6 +9390,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 23,
+    "ab_pausa": null,
     "protagonista": "sindy",
     "ambito": "barrio",
     "gancho_tipo": "pregunta_abierta",
@@ -9571,6 +9525,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 175,
+    "ab_pausa": null,
     "protagonista": "jambo",
     "ambito": "barrio",
     "gancho_tipo": "pregunta_abierta",
@@ -9615,6 +9570,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 184,
+    "ab_pausa": null,
     "protagonista": "padre",
     "ambito": "compras",
     "gancho_tipo": "conflicto_en_marcha",
@@ -9659,6 +9615,7 @@
    "rasgos": {
     "tipo": "jambo",
     "capitulo": 193,
+    "ab_pausa": null,
     "protagonista": "conchaqueton",
     "ambito": "dinero_de_casa",
     "gancho_tipo": "amenaza_con_plazo",
