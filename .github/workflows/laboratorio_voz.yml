@@ -32,7 +32,7 @@ jobs:
       - name: Herramientas (edge-tts, ffmpeg)
         run: |
           pip install -q edge-tts
-          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          bash herramientas/instalar_apt.sh ffmpeg
       - name: Generar la voz
         run: python3 laboratorio/voz_prueba.py "/tmp/voz_$ID.mp3"
       - name: Subir a la release «laboratorio» y limpiar pruebas viejas

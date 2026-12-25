@@ -38,7 +38,7 @@ jobs:
       - name: Herramientas
         if: steps.hay.outputs.n != '0'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat >/dev/null
+          bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat
           pip install -q edge-tts   # solo para escenas que el spec no asigna a ElevenLabs; Martin/Johnny nunca caen a edge
       - name: Caché de frases de ElevenLabs de las promos
         if: steps.hay.outputs.n != '0'
