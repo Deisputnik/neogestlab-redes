@@ -4,7 +4,7 @@
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -104,6 +104,15 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "824_te_afecta_envases",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 155.9,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "822_te_afecta_asistentes_ia",
    "tipo": "rechazada",
    "rol": "Creador",
@@ -111,22 +120,13 @@
    "horas_para_salir": 107.9,
    "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "824_te_afecta_envases",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 155.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
   "paradas": 2,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 1
+   "sin_nota": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
@@ -134,7 +134,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 9
  },
  "cola": {
   "neo_futuros": 2,
