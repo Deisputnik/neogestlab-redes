@@ -2651,3 +2651,4 @@ Puntos clave:
 2026-12-25 07:49 UTC · Guionista Claude (tarea programada) · caps 221-222 DESCARTADOS tras 2 vueltas del crítico (221 «luz-lavadora-tres» 64/120, 222 «alfombra-metro-cuadrado» 77/120; fallan SE ENTIENDE y REMATE) · no se guarda nada forzado; las pasadas siguientes reintentan con otras noticias · necesito: nada del dueño
 2026-12-25 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-25 08:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 0 sin render todavía) · nada
+2026-12-25 08:58 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (19 al día, 0 sin render todavía) · nada
