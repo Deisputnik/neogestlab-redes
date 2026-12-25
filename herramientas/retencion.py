@@ -32,7 +32,8 @@ import urllib.parse
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-import aprendizaje as ap  # noqa: E402
+import aprendizaje as ap
+import formato_serie as FS  # noqa: E402
 
 RAIZ = ap.RAIZ
 UTC = dt.timezone.utc
@@ -564,6 +565,11 @@ def construir_md(res, texto_llm, nota_llm, ahora):
         L.append(f"- {k}: {v}")
     if res["faltan"]:
         L.append("- FALTA para ver la curva de retención real: " + res["faltan"])
+    ab = res.get("ab_pausa")
+    if ab and (ab["A"]["n"] or ab["B"]["n"]):
+        L.append(f"## A/B pausa tras la primera frase ({'muestra completa' if ab['listo'] else 'sin concluir: faltan hasta ' + str(ab['min_por_variante']) + ' por variante'})")
+        for v, d in (("A", ab["A"]), ("B", ab["B"])):
+            L.append(f"- {v}: N={d['n']} · retención a 8 s {d['ret_8s']} % · pierde el 50 % en {d['t50_s']} s (N={d['n_t50']})")
     mj, pj = res["mejores"], res["peores"]
     if mj:
         L.append("## Mejores y peores piezas por gancho")
@@ -632,6 +638,31 @@ def seccion_promos(piezas, metrica):
             "ganchos": [{"slug": p["slug"], "titulo": p["titulo"][:60], "valor": _r(p["m"][metrica])} for p in top]}
 
 
+def segundo_50(curva, dur):
+    """Segundo (interpolado) en que la retención baja del 50 %; None si no baja."""
+    c = sorted(curva)
+    for i, (r, v) in enumerate(c):
+        if v < 0.5:
+            r0, v0 = c[i - 1] if i else (r, v)
+            return (r0 + (r - r0) * (v0 - 0.5) / (v0 - v) if v0 > v else r) * dur
+    return None
+
+
+def resumen_ab(piezas, minimo=None):
+    """A/B del hueco tras la primera frase (equipo/ab_retencion_2026-12-25.md): retención a 8 s y segundo en que se pierde el 50 %."""
+    minimo = minimo or FS.ab_pausa_config().get("min_por_variante", 8)
+    out = {}
+    for var in ("A", "B"):
+        ps = [(p["curva"], p["m"]["duracion_s"]) for p in piezas
+              if p["rasgos"].get("ab_pausa") == var and p.get("curva") and (p["m"].get("duracion_s") or 0) > 8]
+        r8 = [valor_en(sorted(c), 8 / d) * 100 for c, d in ps]
+        t50 = [t for t in (segundo_50(c, d) for c, d in ps) if t is not None]
+        out[var] = {"n": len(ps), "ret_8s": _r(media(r8)) if r8 else None, "n_t50": len(t50), "t50_s": _r(media(t50)) if t50 else None}
+    out["listo"] = all(out[v]["n"] >= minimo for v in ("A", "B"))
+    out["min_por_variante"] = minimo
+    return out
+
+
 def analizar(piezas, fuentes, hay_api, canal, studio, n_total, excluidas, faltan):
     metrica, nombre, unidad = elegir_metrica(piezas)
     gs = grupos(piezas, metrica) if metrica else []
@@ -644,7 +675,7 @@ def analizar(piezas, fuentes, hay_api, canal, studio, n_total, excluidas, faltan
     return {"modo": modo, "metrica": metrica, "metrica_nombre": nombre, "unidad": unidad, "n_piezas": con, "n_total": n_total, "excluidas": excluidas,
             "reglas": rg, "reglas_tiempo": rg2, "grupos": gs, "grupos_tiempo": gs2, "mejores": mj, "peores": pj, "fuentes": fuentes, "faltan": faltan,
             "guinos": analisis_guinos([p for p in piezas if p["m"]], metrica) if metrica else analisis_guinos([], metrica),
-            "canal_resumen": resumen_canal(canal, studio), "promos": seccion_promos(piezas, metrica)}
+            "canal_resumen": resumen_canal(canal, studio), "ab_pausa": resumen_ab(piezas), "promos": seccion_promos(piezas, metrica)}
 
 
 def main(argv=None):
@@ -683,7 +714,7 @@ def main(argv=None):
     os.makedirs(os.path.dirname(SALIDA_JSON), exist_ok=True)
     salida = {"generado": ahora.isoformat(timespec="seconds"), "modo": res["modo"], "metrica": res["metrica"], "fuentes": fuentes, "faltan": faltan,
               "excluidas": excluidas, "nota_llm": nota, "reglas": res["reglas"], "grupos": res["grupos"], "grupos_tiempo": res["grupos_tiempo"],
-              "guinos": res["guinos"], "canal_api": canal, "mejores": res["mejores"], "peores": res["peores"],
+              "guinos": res["guinos"], "ab_pausa": res["ab_pausa"], "canal_api": canal, "mejores": res["mejores"], "peores": res["peores"],
               "piezas": [{"slug": p["slug"], "publicado": p["publicado"], "ids": p["ids"], "rasgos": p["rasgos"], "m": p["m"], "curva": p.get("curva")}
                          for p in piezas if p["m"]]}
     with open(SALIDA_JSON, "w", encoding="utf-8") as f:

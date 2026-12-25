@@ -81,6 +81,14 @@ if (HAY_EL) {
   if (!r.ok) { motivoEL(r.motivo); console.error(`ElevenLabs: ${r.motivo}. El vídeo espera con su voz (no se usa otra).`); fin(r.code); }
 }
 
+// A/B de retención (ab_pausa.mjs): con las voces ya en ASSETS. Si algo falla, el vídeo sale como siempre y fuera de la prueba.
+let ab = { ab_pausa: null, ab_hueco_s: null };
+try {
+  const { aplicarPausa, tramoAudible } = await import("./ab_pausa.mjs");
+  ab = aplicarPausa(spec, (s) => tramoAudible(`${ASSETS}/${s.voice.url.split("/").pop()}`));
+  if (spec.ab_pausa) console.log(`A/B pausa: variante ${ab.ab_pausa ?? "no aplicada"}, hueco tras la primera frase ${ab.ab_hueco_s ?? "-"} s`);
+} catch (e) { console.error("A/B pausa no aplicada:", e.message); }
+
 // Sincronía de labios (Rhubarb): visemas por réplica con caché por hash del audio; si falla, la boca va por envolvente como antes.
 try {
   const { anotarVisemas } = await import("./visemas.mjs");
@@ -107,7 +115,7 @@ try {
   console.log(`\nMáster: ${m.lufs} LUFS · pico ${m.pico} dBFS · ${m.MB} MB`);
   res.master = m;
 } catch (e) { console.error("MÁSTER NO APLICADO (el vídeo saldrá con el pico del render):", e.message); }
-writeFileSync(`${outPath}.qc.json`, JSON.stringify({ qc: res.qc, voices: res.voices, duration: res.duration, master: res.master }, null, 2));
+writeFileSync(`${outPath}.qc.json`, JSON.stringify({ qc: res.qc, voices: res.voices, duration: res.duration, master: res.master, ...ab }, null, 2));
 console.log(`\nOK ${outPath} · ${res.duration.toFixed(1)} s de vídeo · renderizado en ${res.seconds} s`);
 for (const q of res.qc) console.log(q.error ? `Escena ${q.scene}: Whisper no disponible` : `Escena ${q.scene}: ${q.ok ? "✔" : "✘"} ${q.score} %${q.ok ? "" : " — faltan: " + q.missing.join(", ")} · se oye: «${q.heard}»`);
 
