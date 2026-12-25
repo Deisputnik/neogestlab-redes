@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-25 00:42 UTC",
+ "hora_utc": "2026-12-25 00:43 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -108,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 108.0,
+   "horas_para_salir": 107.9,
    "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
    "regla": "ninguna"
   },
@@ -117,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 156.0,
+   "horas_para_salir": 155.9,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
