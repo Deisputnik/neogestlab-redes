@@ -1,11 +1,10 @@
 {
- "hora_utc": "2026-12-25 00:39 UTC",
+ "hora_utc": "2026-12-25 00:42 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -106,21 +105,12 @@
  "atascos": [
   {
    "pieza": "822_te_afecta_asistentes_ia",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
    "horas_para_salir": 108.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
-   "pieza": "823_te_afecta_mensajes_falsos",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 132.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "motivo": "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es').",
+   "regla": "ninguna"
   },
   {
    "pieza": "824_te_afecta_envases",
@@ -133,12 +123,12 @@
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
-   "sin_nota": 2,
+   "rechazada": 1,
    "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
