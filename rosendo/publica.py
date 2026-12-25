@@ -26,7 +26,7 @@ ZONA = ZoneInfo("Europe/Madrid")
 # 3 al día por canal en horas punta (orden del dueño, 22/12/2026; se bajará al tener seguidores).
 # es: 13:30, 19:00 y 21:30 en España. en: 12:00, 17:00 y 20:00 de la costa este de EE. UU. (hora de Madrid).
 HORAS = {"es": ((13, 30), (19, 0), (21, 30)), "en": ((2, 0), (18, 0), (23, 0))}
-MONTAJE = "v5"           # versión del montaje (planos en movimiento, transiciones con efecto, gancho del segundo 0); se guarda para comparar métricas
+MONTAJE = "v6"           # versión del montaje (planos en movimiento, transiciones con efecto, gancho del segundo 0); se guarda para comparar métricas
 ANTELACION = 3            # días: lo que se deja programado por adelantado
 
 
