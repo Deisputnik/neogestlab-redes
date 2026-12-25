@@ -1,0 +1,15 @@
+{
+  "aprobado": false,
+  "nota": 85,
+  "motivos": [
+    "La tarjeta de cierre del vídeo (t=28.35s) incluye la firma 'By Neogest Lab' debajo del lema, incumpliendo la directiva del 22/12/2026 que prohíbe incluir dicha firma en el cierre.",
+    "Los subtítulos palabra a palabra continúan activos durante la tarjeta de cierre, superponiendo de nuevo 'Todo un mundo de apps, hecho para ti.' en la parte inferior."
+  ],
+  "como_arreglarlo": "CREADOR: rehacer el renderizado del vídeo (render.mjs) asegurando que la plantilla de cierre no muestre 'By Neogest Lab' y desactivando los subtítulos en el tramo final de la tarjeta de marca.",
+  "comentario": "Excelente reel de datos informativos con fuentes oficiales del MITECO y la UE correctamente estructuradas. Únicamente requiere corregir la tarjeta de cierre según la directiva vigente.",
+  "fecha": "2026-12-25T00:10:47Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
