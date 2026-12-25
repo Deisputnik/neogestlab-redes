@@ -1,10 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-24 23:15 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-25 00:04 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 818_ojo_al_timo_paquete_retenido | sin_nota | Calidad | 13.4 | R2 |
+| 820_te_afecta_verifactu | sin_render | Supervisor | 60.6 | R4 |
+| 821_te_afecta_factura_electronica | sin_render | Supervisor | 84.6 | R4 |
+| 822_te_afecta_asistentes_ia | sin_render | Supervisor | 108.6 | R4 |
+| 823_te_afecta_mensajes_falsos | sin_render | Supervisor | 132.6 | R4 |
+| 824_te_afecta_envases | sin_render | Supervisor | 156.6 | R4 |
 
 ## Acciones de esta pasada
 - (ninguna)
@@ -40,7 +44,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-25 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 90678 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 20.03 días al ciclo siguiente · caben ≈ 129 capítulos enteros (≈ 6.5 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 90678 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 20.0 días al ciclo siguiente · caben ≈ 129 capítulos enteros (≈ 6.5 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
