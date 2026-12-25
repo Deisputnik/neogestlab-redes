@@ -1,10 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-25 09:40 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-25 09:42 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 822_te_afecta_asistentes_ia | sin_render | Supervisor | 99.0 | R4 |
+| 822_te_afecta_asistentes_ia | sin_nota | Calidad | 99.0 | R2 |
+| 824_te_afecta_envases | sin_nota | Calidad | 147.0 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
