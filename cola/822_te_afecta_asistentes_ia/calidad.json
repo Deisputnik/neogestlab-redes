@@ -1,19 +1,13 @@
 {
-  "aprobado": false,
-  "nota": 82,
-  "motivos": [
-    "Fallo en control_audio: la locución incluye palabras no presentes en el guion ('hasta' y 'es')."
-  ],
-  "como_arreglarlo": "CREADOR: Rehacer o editar la locución de voz para eliminar las palabras sobrantes en la locución ('inteligencia hasta artificial' -> 'inteligencia artificial' y 'Lo dice es el artículo' -> 'Lo dice el artículo').",
-  "comentario": "Reel informativo de datos muy bien presentado con fuentes de normativa UE verificadas y tarjeta de cierre oficial 2026. Sin embargo, no se aprueba al no pasar el control de audio automatizado por discrepancias en la locución.",
-  "fecha": "2026-12-25T00:40:46Z",
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente reel informativo de datos. Tras el re-render se subsanó la discrepancia de audio (control_audio aprobado sin bloqueos), las fuentes del Reglamento (UE) 2024/1689 están adecuadamente citadas y verificadas, los niveles de audio (-14 LUFS / -1.7 dB pico) son impecables y la tarjeta de cierre incluye el logo oficial 2026 de Neogest Lab sin URL en pantalla.",
+  "fecha": "2026-12-25T09:42:56Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-25T00:39:04+00:00",
+  "render": "2026-12-25T09:41:20+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": false,
-  "nota_anterior": 82,
-  "caducado": "2026-12-25T09:41:20+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-25T09:41:20+00:00"
+  }
 }
