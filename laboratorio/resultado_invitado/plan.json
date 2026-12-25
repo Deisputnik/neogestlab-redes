@@ -1,0 +1,41 @@
+{
+ "slug": "lote",
+ "personajes": {
+  "ojopollo": {
+   "modelo": "gemini-3.8-flash-tts",
+   "voz": "voice_72ytyzypifvc",
+   "clave": 2,
+   "archivo": "lote_ojopollo.wav",
+   "segundos": 2.03,
+   "frases": 1
+  },
+  "anfeta": {
+   "modelo": "gemini-3.8-flash-tts",
+   "voz": "voice_cl2qfsdi3f48",
+   "clave": 2,
+   "archivo": "lote_anfeta.wav",
+   "segundos": 1.87,
+   "frases": 1
+  },
+  "ruskis": {
+   "modelo": "gemini-3.8-flash-tts",
+   "voz": "voice_38yce22do3c7",
+   "clave": 2,
+   "archivo": "lote_ruskis.wav",
+   "segundos": 2.92,
+   "frases": 1
+  }
+ },
+ "claves": {
+  "usadas": {
+   "2": 3
+  },
+  "agotadas": [],
+  "invalidas": [],
+  "sin_voz": {},
+  "presentes": [
+   2,
+   3
+  ]
+ }
+}
