@@ -32,4 +32,6 @@ Puntos en los que las fuentes se contradicen o falta un dato. Hasta que se resue
 27. **Recortes y modos antiguos en Python:** con la norma visual, pero sin probar en vídeo completo.
 28. **Cierre con la bola del mundo** (`cierre_mundo.mp4`): sigue con el aspecto antiguo; por rehacer.
 29. **Decorados 2D:** sin revisar si llevan cartel de marca.
-30. **«Te afecta»:** cinco vídeos (820 a 824) hechos, a la espera del sí del dueño para encolarlos.
+30. **«Te afecta» 822 y 824:** la voz se ha grabado de nuevo y falta subir esas dos versiones a la versión «render» (necesita el Chrome del dueño); 820, 821 y 823 están aprobados.
+31. **Duda abierta para el dueño, la firma en el cierre:** la directiva de redes (formato «Promo de app») y la regla 11 del estándar de Calidad todavía dicen que la tarjeta de cierre lleva «By Neogest Lab»; el código y Calidad aplican desde el 22-12-2026 el cierre sin firma. Hay que dejar un solo criterio escrito.
+32. **Vídeo 819 (mascotas):** conserva el cierre antiguo, con firma y subtítulo; aprobado por Calidad, no se ha tocado.
