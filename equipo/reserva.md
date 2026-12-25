@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-25 00:44 UTC · aprobadas con vídeo en cola: 9 · estado: OK
+Actualizado: 2026-12-25 01:50 UTC · aprobadas con vídeo en cola: 10 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 677_sabias_que_wombat_caca_cubo · sale 2026-12-25 11:30
@@ -11,3 +11,4 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 820_te_afecta_verifactu · sale 2026-12-27 13:40
 - 821_te_afecta_factura_electronica · sale 2026-12-28 13:40
 - 823_te_afecta_mensajes_falsos · sale 2026-12-30 13:40
+- 824_te_afecta_envases · sale 2026-12-31 13:40
