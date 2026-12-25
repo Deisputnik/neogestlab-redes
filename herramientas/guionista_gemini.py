@@ -32,6 +32,7 @@ import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mec
 import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
 import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
 import trama_nene as TN   # 25/12/2026: trato del Nene y juego con Rosa y el padre
+import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -70,7 +71,7 @@ MODELOS = [
 N_POR_DEFECTO = 4   # 2 pasadas al día x 4 = hasta 8 borradores para cubrir 5 episodios diarios tras el filtro del validador
 # 21/11/2026 (orden del dueño): Jambo Reseco vuelve al reparto del formato de barrio/salon
 # (tio chungo, de poca confianza, mal hablado) - ver equipo/serie_jambo.md.
-PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector"}   # 19/12/2026: + vecino inspector
+PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector", "ojopollo", "anfeta", "ruskis", "nino"}   # 25/12: invitados (reglas en invitados.py)   # 19/12/2026: + vecino inspector
 #   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
 ESTILOS_VALIDOS = {"gancho", "gag", "remate", "cierre"}
 # 19/11/2026: rechazo mecánico de lo que más se parece a "declaración de postura" en vez de
@@ -958,7 +959,7 @@ def _prompt(n, v9=None):
     manual_humor = manual_humor.split("\n## 8. v9")[0].rstrip() + "\n"
     return f"""{TN.EDUCACION}
 Esto manda también sobre los apartados de abajo que digan que el Nene es mal hablado.
-
+{INV.encargo(cap0, n)}
 Eres el guionista de la serie de humor "El Jambo que sabe" (Instagram @neogestlab,
 Neogest Lab). Español de España, humor negro de lo cotidiano: los líos de una casa de barrio que resuelve una
 inteligencia artificial, NUNCA contra personas reales ni colectivos.
@@ -1663,6 +1664,7 @@ def _validar(ep, final_antiguo_ok=False):
     motivos.extend(_validar_v7(ep, escenas, gags, remate, final_antiguo_ok))   # 30/11/2026: biblia v7; 10/12/2026: final nuevo
     if HG.es_v9(ep):   # 11/12/2026: guiones v9 (gancho, hilo, giro = risa, guiño de país, personas reales); solo añade motivos
         motivos.extend(_validar_v9(ep, escenas, gags))
+    motivos.extend(INV.validar(ep))   # 25/12/2026: invitados
     return motivos
 
 

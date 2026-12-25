@@ -12,6 +12,9 @@ Entorno: MAX_PIEZAS (4), PIEZA, ELEVENLABS_API_KEY, ELEVEN_CACHE. Pruebas: GEN_E
 """
 import datetime as dt, json, os, re, shutil, subprocess, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import invitados as INV
+
 RAIZ = os.getcwd()
 DEST = os.environ.get("LISTOS_DIR", "/tmp/listos")
 GEN = os.environ.get("GEN_EPISODIOS", "herramientas/estudio/gen_episodios.py")
@@ -55,7 +58,8 @@ def voces_completas(n):
     vj = leer(f)
     eps = leer(f"cola/{n}/eps.json")
     ep = eps[0] if isinstance(eps, list) else eps
-    faltan = [i for i, e in enumerate(ep.get("escenas") or []) if e.get("h") and e.get("h") != "neo" and e.get("v") and f"{n3}_{i}" not in vj]
+    ep = INV.efectivo(ep, INV.con_audio(n))
+    faltan = [i for i, e in enumerate(ep.get("escenas") or []) if e.get("h") and e.get("h") != "neo" and e.get("h") not in INV.INVITADOS and e.get("v") and f"{n3}_{i}" not in vj]
     return (not faltan), f"faltan las réplicas {faltan}" if faltan else ""
 
 
@@ -129,6 +133,7 @@ def preparar(solo="", maximo=4):
         shutil.rmtree(f"/tmp/pre/{n}", ignore_errors=True)
         os.makedirs(out)
         env = {**os.environ, "NEO_VOZ": "elevenlabs", "ELEVEN_TIPO": "episodios"}
+        INV.copiar(n, out)
         if rep == "eleven":   # reparto entero con ElevenLabs: sin voces de Gemini ni VOCES_PREFAB
             env["REPARTO_VOZ"] = "eleven"
         else:
@@ -163,6 +168,7 @@ def preparar(solo="", maximo=4):
             open(f"{DEST}/{n}/voces/reparto_eleven.txt", "w").write("eleven\n")
         else:
             shutil.copytree(f"cola/{n}/voces", f"{DEST}/{n}/voces")
+        INV.copiar(n, f"{DEST}/{n}/voces")
         open(f"{DEST}/{n}/reparto.txt", "w").write(rep + "\n")
         listos.append(n)
     json.dump(listos, open(f"{DEST}/listos.json", "w"))

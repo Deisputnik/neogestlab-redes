@@ -25,6 +25,7 @@ import sketch_v11 as SK
 import protagonista as PR
 import guino_pais as GP
 import trama_nene as TN
+import invitados as INV
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
@@ -320,14 +321,14 @@ Aplícalo al elegir situación, gancho y momento del giro. Si choca con el forma
 
 {TN.bloque(cap0, n)}
 {bloque_felipe(cap0, n)}
-## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
+{INV.encargo(cap0, n)}## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
 {_leer('reparto.md')}
 
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
 Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), trama{{paso, escena}} (sección 4b), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
-«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
+«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo; y el invitado del capítulo si la tabla INVITADOS lo nombra. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 EJEMPLO VÁLIDO (escrito antes de la sección 4b: le falta "trama", que en el tuyo es obligatoria):
 {json.dumps(ej11, ensure_ascii=False)}
 
