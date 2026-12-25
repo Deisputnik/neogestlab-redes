@@ -1,0 +1,149 @@
+{
+  "slug": "mentos_cola_geiser",
+  "set": "salon3d",
+  "hora": 18,
+  "titulo_fijo": "LOS MENTOS EN COLA LIGHT CREAN UN GÉISER",
+  "moraleja": "Quien va lleno de gas, explota al mínimo roce.",
+  "titular_post": "¿Sabías que echar Mentos en cola light crea un géiser por pura física?",
+  "resumen": "Neo explica por qué los Mentos forman un géiser en cola light y Felipe quiere usarlo para despegar del sofá.",
+  "hecho_id": "mentos_coca_cola_geiser",
+  "pregunta_final": {
+    "jambo": "¿Si me ducho con cola light y Mentos, ahorro en champú?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que unos Mentos provocan un géiser?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "grita",
+      "risa": false,
+      "v": "¿Sabías que unos Mentos provocan un géiser?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Porque llevan pólvora dulce dentro. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Porque llevan pólvora dulce dentro. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: lo rugoso del Mentos forma burbujas de golpe en cola light. Es física.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: lo rugoso del Mentos forma burbujas de golpe en cola light. Es física."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Entonces, si me los trago con cola light, ¿despego del sofá?",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "sorpresa",
+      "risa": true,
+      "v": "Entonces, si me los trago con cola light, ¿despego del sofá?",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Tú no subes ni usando la botella de mochila.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Tú no subes ni usando la botella de mochila."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "La física hace el géiser; el sofá ya es culpa tuya.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "La física hace el géiser; el sofá ya es culpa tuya."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien va lleno de gas, explota al mínimo roce.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Quien va lleno de gas, explota al mínimo roce."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si me ducho con cola light y Mentos, ahorro en champú?",
+      "t": "¿Si me ducho con cola light y Mentos, ahorro en champú?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Scientific American",
+    "Journal of Chemical Education (2020)",
+    "Indiana Public Media"
+  ],
+  "hecho_dato": "Si echas caramelos Mentos en una botella de refresco de cola light, sale un géiser de espuma: no es química, es física. La superficie rugosa del caramelo hace que el gas del refresco forme burbujas de golpe.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-25T02:34:32Z"
+}
