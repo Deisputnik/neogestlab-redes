@@ -88,6 +88,54 @@ GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "�
                "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
 
+# 25/12/2026 (queja del dueño: «la personalidad nueva de Felipe no se ha aplicado»): el gag asignado por código y los rasgos solo vivían en
+# bloque_pintas, que el formato SKETCH v11 no usa, y nada lo comprobaba. Ahora van en la sección 4c del encargo y los exige validar_felipe.
+RASGOS_FELIPE = (   # mismo orden que GAGS_FELIPE; se buscan en lo que se dice en el sketch (sin tildes ni mayúsculas)
+    r"tok ?tok",
+    r"\b(si|vale|claro|hecho|venga)\b|decir que no",
+    r"basura|contenedor|reciclaje",
+    r"tengo hambre|comprar ahora|mi novia|te pido disculpas",
+    r"\brot[oa]s?\b|romp|fundi|chispa|petad|revent|explot|apagad|bloquead|colgad|quemad|averia|estropea|cargado",
+)
+
+
+def gag_felipe(cap):
+    """Índice del gag principal de Felipe en ese capítulo. (cap // 5 + cap) para que rote también en los capítulos en los que protagoniza
+    (la rotación de protagonistas cae cada 5 y con cap % 5 le tocaría siempre el mismo)."""
+    return (cap // 5 + cap) % len(GAGS_FELIPE)
+
+
+def bloque_felipe(cap0, n):
+    lin = [f"- Cap. {c}: gag principal de Felipe = {GAGS_FELIPE[gag_felipe(c)]}{' · puede llevar además UN chiste suave de gases, de apoyo' if c % 3 == 0 else ''}"
+           for c in range(cap0, cap0 + n)]
+    return """## 4c. FELIPE (orden del dueño 19/12/2026; obligatorio y lo comprueba el código)
+Si Felipe sale, se le tiene que reconocer: barba, bermudas, despeinado (eso ya lo pone el dibujo), buenísima persona. Si es el PROTAGONISTA, el juego del sketch nace de su gag asignado (llevado a la noticia). Si solo acompaña, al menos una réplica suya muestra UN rasgo (no sabe decir que no, rompe el aparato que toca, saca algo de la basura, el grito de su novia citado, o una coletilla).
+Una sola coletilla por sketch: «Lo vi en Tok Tok» o «Te pido disculpas». La novia no tiene voz propia: su grito se cita dentro de una réplica. No hay copa abollada.
+""" + "\n".join(lin) + "\n"
+
+
+def validar_felipe(ep):
+    """Motivos si Felipe sale sin su personalidad. Solo al escribir guiones NUEVOS (guardar y guionista de la API): no toca lo ya en cola."""
+    esc = [e for e in ep.get("escenas") or [] if isinstance(e, dict)]
+    suyas = [G._norm(str(e.get("t") or "")) for e in esc if e.get("h") == "felipe"]
+    if not suyas:
+        return []
+    todo, m = " ".join(G._norm(str(e.get("t") or "")) for e in esc), []
+    if "copa abollada" in todo:
+        m.append("la copa abollada de Felipe está eliminada")
+    fel = " ".join(suyas)
+    if re.search(r"tok ?tok", fel) and "te pido disculpas" in fel:
+        m.append("Felipe: una sola coletilla por sketch («Lo vi en Tok Tok» o «Te pido disculpas»)")
+    cap = ep.get("capitulo")
+    if ep.get("protagonista") == "felipe" and isinstance(cap, int):
+        i = gag_felipe(cap)
+        if not re.search(RASGOS_FELIPE[i], todo):
+            m.append(f"Felipe protagoniza y no se ve su gag asignado: {GAGS_FELIPE[i]}")
+    elif not any(re.search(r, fel) for r in RASGOS_FELIPE):
+        m.append("Felipe sale sin ningún rasgo suyo (sección 4c): dale una réplica en la que no sepa decir que no, rompa un aparato, saque algo de la basura, cite a su novia o suelte su coletilla")
+    return m
+
+
 HILOS_SERIE = ("el café del Nene y Concha", "el secreto de Sindy", "el Nene y Rosa con su padre en medio")
 
 
@@ -271,7 +319,8 @@ Aplícalo al elegir situación, gancho y momento del giro. Si choca con el forma
 {tabla}
 
 {TN.bloque(cap0, n)}
-## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste)
+{bloque_felipe(cap0, n)}
+## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
 {_leer('reparto.md')}
 
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
@@ -309,7 +358,7 @@ def guardar(ruta, solo_comprobar=False):
             continue
         ep["_guion_v9"] = True
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = SK.validar(ep)
+        motivos = [*SK.validar(ep), *validar_felipe(ep)]
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > 95: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a 90 como mucho (40-50 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])

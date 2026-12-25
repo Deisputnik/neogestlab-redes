@@ -11,7 +11,8 @@ export const CHARACTERS = {
   // Ropa de ir por casa (orden del dueño 21/11 madrugada): sin corbata ni traje de oficina,
   // acorde al set "salón". Rosa en bata/casual, Felipe en camiseta vieja, Sindy en chándal.
   rosa: { label: "Rosa Melano (jefa, humana)", kind: "human", pants: "#3c3a52", shoes: "#2b2230", skin: "#e8b48c", shirt: "#9c4f72", tie: null, hair: "#241418", belly: 0.92 },
-  felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", pants: "#46505e", shoes: "#3a2c22", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05 },
+  // Felipe (orden del dueño 13/12 y 19/12/2026): barba, bermudas y despeinado (rasgos barba/bermudas/despeinado).
+  felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", pants: "#b4553a", shoes: "#3a2c22", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05, barba: "#6b4428", bermudas: true, despeinado: true },
   sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", pants: "#2f5f86", shoes: "#e9e6e0", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true },
   neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
   cliente: { label: "Cliente (humano)", kind: "human", pants: "#2b2f3b", shoes: "#14151b", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
@@ -402,8 +403,19 @@ function drawLegs(ctx, c, u, st, hipY, L) {
   const human = c.kind === "human";
   const pant = human ? c.pants || "#3d4350" : c.body2, shoe = human ? c.shoes || "#222" : c.body, w = (human ? 11 : 6.4) * u;
   geometriaPiernas({ human, hipY: hipY / u, pieY: -3 }).forEach((g) => {
-    limb(ctx, g.hx * u, g.hy * u, g.kx * u, g.ky * u, w, pant, 1.8 * u);
-    limb(ctx, g.kx * u, g.ky * u, g.fx * u, g.fy * u, w * 0.95, pant, 1.8 * u);
+    if (c.bermudas) {
+      // bermudas: pierna al aire desde la cadera y el pantalón hasta la rodilla, con el bajo marcado
+      limb(ctx, g.hx * u, g.hy * u, g.kx * u, g.ky * u, w * 0.72, c.skin, 1.8 * u);
+      limb(ctx, g.kx * u, g.ky * u, g.fx * u, g.fy * u, w * 0.72, c.skin, 1.8 * u);
+      const largo = Math.hypot(g.kx - g.hx, g.ky - g.hy) * 0.9 * u;
+      ctx.save(); ctx.translate(g.hx * u, g.hy * u); ctx.rotate(Math.atan2(g.ky - g.hy, g.kx - g.hx) - Math.PI / 2);
+      ctx.fillStyle = pant; ctx.strokeStyle = INK; ctx.lineWidth = 1.8 * u; ctx.lineJoin = "round";
+      ctx.beginPath(); ctx.moveTo(-w * 0.55, -3 * u); ctx.lineTo(w * 0.55, -3 * u); ctx.lineTo(w * 0.66, largo); ctx.lineTo(-w * 0.66, largo); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(-w * 0.63, largo - 3.2 * u); ctx.lineTo(w * 0.63, largo - 3.2 * u); ctx.stroke(); ctx.restore();
+    } else {
+      limb(ctx, g.hx * u, g.hy * u, g.kx * u, g.ky * u, w, pant, 1.8 * u);
+      limb(ctx, g.kx * u, g.ky * u, g.fx * u, g.fy * u, w * 0.95, pant, 1.8 * u);
+    }
     ctx.save(); ctx.translate(g.fx * u + g.s * 2.6 * u, -2.2 * u); ctx.rotate(g.shoeRot);
     ctx.beginPath(); ctx.ellipse(0, 0, (human ? 8.2 : 7) * u, 4 * u, 0, 0, Math.PI * 2); fillStroke(ctx, shoe, 1.8 * u);
     ctx.restore();
@@ -424,6 +436,27 @@ function drawMelenaAtras(ctx, c, u, st) {
   ctx.closePath(); ctx.fill(); ctx.stroke();
   ctx.strokeStyle = "rgba(255,255,255,0.2)"; ctx.lineWidth = 1.4 * u; ctx.lineCap = "round";
   [-20, -10, 0, 10, 20].forEach((x, i) => { ctx.beginPath(); ctx.moveTo(x * u, -76 * u); ctx.quadraticCurveTo(x * 1.3 * u + sw * 0.3, -50 * u, x * 1.2 * u + sw * (0.6 + i * 0.05), -16 * u); ctx.stroke(); });
+  ctx.restore();
+}
+
+// barba de Felipe: cerrada, de patilla a patilla, con la boca despejada para que se lea al hablar
+function barbaPoblada(ctx, u, color) {
+  ctx.save(); ctx.lineJoin = "round"; ctx.fillStyle = color; ctx.strokeStyle = INK; ctx.lineWidth = 1.6 * u;
+  ctx.beginPath(); ctx.moveTo(-19 * u, -65 * u);
+  [[-21, -53], [-18.5, -45], [-15.5, -45.5], [-12.5, -39], [-8, -41], [-3.5, -36.5], [1, -40], [6, -37.5], [9.5, -41.5], [14.5, -40], [15.5, -45.5], [19.5, -46], [20.5, -54], [19, -65]].forEach(([x, y]) => ctx.lineTo(x * u, y * u));
+  ctx.lineTo(16 * u, -63 * u); ctx.quadraticCurveTo(13 * u, -52 * u, 7 * u, -54.5 * u); ctx.quadraticCurveTo(0, -57 * u, -7 * u, -54.5 * u); ctx.quadraticCurveTo(-13 * u, -52 * u, -16 * u, -63 * u);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.ellipse(0, -49.3 * u, 8.6 * u, 4.6 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "#e9b48f"; ctx.fill();
+  ctx.restore();
+}
+// pelo sin peinar de Felipe: mechones disparados en la coronilla y un remolino a un lado
+function pelosRevueltos(ctx, u, color) {
+  ctx.save(); ctx.lineJoin = "round"; ctx.fillStyle = color; ctx.strokeStyle = INK; ctx.lineWidth = 1.5 * u;
+  ctx.beginPath(); ctx.moveTo(-18 * u, -72 * u);
+  [[-27, -80], [-17, -80], [-20, -93], [-9, -85], [-6, -97], [1, -86], [9, -95], [10, -84], [23, -89], [16, -79], [26, -73], [18, -71]].forEach(([x, y]) => ctx.lineTo(x * u, y * u));
+  ctx.quadraticCurveTo(10 * u, -80 * u, -1 * u, -77 * u); ctx.lineTo(-4 * u, -70 * u); ctx.lineTo(-8 * u, -77 * u); ctx.quadraticCurveTo(-14 * u, -77 * u, -18 * u, -72 * u);
+  ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(3 * u, -92 * u); ctx.quadraticCurveTo(9 * u, -106 * u, 17 * u, -101 * u); ctx.stroke();
   ctx.restore();
 }
 
@@ -552,6 +585,7 @@ function drawHuman(ctx, c, u, st) {
   ctx.beginPath();
   ctx.ellipse(0, -62 * u, 19 * u, 21 * u, 0, 0, Math.PI * 2);
   ctx.lineWidth = 2 * u; ctx.strokeStyle = INK; ctx.stroke();
+  if (c.despeinado) pelosRevueltos(ctx, u, c.hair);
   // nariz
   ctx.beginPath();
   ctx.ellipse(0, -56 * u, 3.2 * u, 2.6 * u, 0, 0, Math.PI * 2);
@@ -612,6 +646,7 @@ function drawHuman(ctx, c, u, st) {
     }
   }
   if (c.mofletes) { ctx.fillStyle = "rgba(215,105,95,0.30)"; [-1, 1].forEach((k) => { ctx.beginPath(); ctx.ellipse(k * 12.5 * u, -53 * u, 5 * u, 3.4 * u, 0, 0, Math.PI * 2); ctx.fill(); }); }
+  if (c.barba) barbaPoblada(ctx, u, c.barba);
   if (c.nuevo) rasgosBarba(ctx, u, c.nuevo, c);
   const caraFoto = c.nuevo && c.nuevo.cara && carasImg.get(c.nuevo.cara)?.img;
   if (caraFoto) {
