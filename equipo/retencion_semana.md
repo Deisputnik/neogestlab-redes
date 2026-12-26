@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 26/12/2026 11:18 UTC · fuente: YouTube Analytics API · 74 piezas con retención de 272 publicadas (excluidas: 0).
+Generado 26/12/2026 13:51 UTC · fuente: YouTube Analytics API · 74 piezas con retención de 275 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - tipo de pieza = «jambo»: retención a los 3 s 109.2% frente a 104.6% en el resto (+4.7; N=45 vs 9; N aceptable; diferencia clara) → repetirlo.
@@ -39,16 +39,5 @@ Retención de las promos: promos N=0 frente a resto N=54 (muy poco fiable: hacen
 - VE: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 103.3 con guiño vs 108.7 sin él.
 ## Audiencia por país (% de vistas): México 29.0 · Argentina 12.5 · Colombia 6.8 · Chile 6.3 · EE. UU. 6.3 · Perú 5.4 · Venezuela 4.9 · Ecuador 4.1
 ## Canal: origen del tráfico (API): SHORTS 98.0 % · YT_SEARCH 1.2 % · ADVERTISING 0.4 % · YT_CHANNEL 0.2 %
-## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
-Aquí tienes el análisis de retención enfocado en la serie *El Jambo que sabe*:
-### POR QUÉ
-*   **Adelantar el giro capta la atención inmediata**: La hipótesis es que ubicar el momento del giro a «<15 s» eleva la retención a los 3 s al 114.5% frente al 107.1% del resto (N=10 vs 44), posiblemente porque resolver la premisa rápido engancha al espectador antes de que decida hacer *scroll*. Por el contrario, esperar al tramo «15-30 s» cae al 106.3% (N=28 vs 26).
-*   **La esencia cómica del personaje funciona mejor que lo divulgativo**: El formato «jambo» logra un 109.2% de retención a los 3 s frente al 104.6% del resto (N=45 vs 9) y alcanza 14.7 s vistos de media frente a 7.6 s (N=54 vs 20). La causa probable es que la audiencia busca comedia pura de barrio y desconecta cuando se pasa al formato «sabias_que» (104.6% a los 3 s; N=9 vs 45) o «promo_o_otro» (apenas 0.8 s vistos de media; N=9 vs 65).
-*   **Urgencia e identificación en el arranque**: Los ganchos de «amenaza_con_plazo» obtienen un 111.2% de retención a los 3 s frente al 108.9% del resto (N=8 vs 36), y el ámbito «dinero_de_casa» sube al 112.7% (N=9 vs 35). La hipótesis es que plantear una cuenta atrás económica o doméstica crea una tensión cómica inmediata que frena el frote del pulgar.
-*   **Pérdida de interés en formatos largos**: Los Shorts con duración «>60 s» caen a un 106.6% a los 3 s frente al 109.8% del resto (N=23 vs 31), lo que sugiere que si el planteamiento inicial se percibe denso o estirado, la retención sufre desde los primeros segundos.
-*   **Rendimiento de guiños internacionales sin muestra suficiente**: Los guiños probados en Bolivia (104.7% frente a 108.7%; N=1), México (66.7% de visualización en el país frente a 34.4%; N=1) y Venezuela (103.3% frente a 108.7%; N=1) arrojan datos al ser N<3 **muy poco fiable** para sacar conclusiones definitivas de guion.
----
-### QUÉ PROBAR ESTA SEMANA (para el Guionista)
-*   **Gancho de urgencia doméstica**: Arrancar el Short metiendo de lleno al personaje en una «amenaza_con_plazo» (retención a los 3 s del 111.2%, N=8 vs 36) sobre temas de «dinero_de_casa» (112.7% a los 3 s, N=9 vs 35) desde el segundo 1 (ej. una factura a punto de vencer o un corte de luz inminente).
-*   **Giro ultra temprano**: Diseñar la escaleta para meter el momento del giro a «<15 s» (retención a los 3 s del 114.5%, N=10 vs 44), evitando estirar la presentación hasta la franja «15-30 s» (106.3% a los 3 s, N=28 vs 26).
-*   **Priorizar pieza tipo «jambo» y cortar promos**: Escribir exclusivamente piezas con la estructura de sketch puro de «jambo» (14.7 s vistos de media, N=54 vs 20) y desechar ganchos explicativos tipo «sabias_que» (104.6% a los 3 s, N=9 vs 45) o cuñas promocionales (0.8 s vistos de media, N=9 vs 65).
+## Por qué y qué probar (sin LLM (The read operation timed out): solo estadística)
+Solo estadística: lo anterior es asociación, no causa.

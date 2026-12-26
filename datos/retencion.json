@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T11:18:41+00:00",
+ "generado": "2026-12-26T13:51:43+00:00",
  "modo": "YouTube Analytics API",
  "metrica": "ret_3s",
  "fuentes": {
@@ -8,7 +8,7 @@
  },
  "faltan": null,
  "excluidas": 0,
- "nota_llm": "redactado por gemini-3.5-flash con las cifras reales",
+ "nota_llm": "sin LLM (The read operation timed out): solo estadística",
  "reglas": [
   "- tipo de pieza = «jambo»: retención a los 3 s 109.2% frente a 104.6% en el resto (+4.7; N=45 vs 9; N aceptable; diferencia clara) → repetirlo.",
   "- tipo de pieza = «sabias_que»: retención a los 3 s 104.6% frente a 109.2% en el resto (-4.7; N=9 vs 45; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
