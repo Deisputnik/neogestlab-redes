@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-26 12:11 UTC",
+ "hora_utc": "2026-12-26 13:11 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
-  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 5 rehechos en cola (objetivo 8)"
  ],
@@ -102,29 +101,17 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "815_gestoria7d_ticket_en_el_pantalon_v2",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 28.3,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 9
  },
  "cola": {
   "neo_futuros": 1,
