@@ -2720,3 +2720,5 @@ Puntos clave:
 2026-12-26 13:16 UTC · Calidad (API) · evaluadas 1 piezas: 815_gestoria7d_ticket_en_el_pantalon_v2 aprobada (97) [respaldo Gemini]: Promo impecable de la app Gestoría7D bajo la fórmula ANTES/DESPUÉS. Cumple íntegramente las especificaciones técnicas (35 s, -14.3 LUFS, pico -0.97 dBFS), voz ElevenLabs, isotipo de circuitos 2026 visible, datos contrastados con hechos verificados y texto del post con la estructura requerida. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-26 13:19 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-26 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2026-12-26 14:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
+2026-12-26 14:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
