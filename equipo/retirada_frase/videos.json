@@ -56,7 +56,7 @@
   {
    "pieza": "571_jambo_terraza_en_alquiler",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec571_rn_terraza_en_alquiler"
   },
   {
@@ -92,22 +92,26 @@
   {
    "pieza": "595_jambo_comida_caducada_tupper",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec595_rn_comida_caducada_tupper"
   },
   {
    "pieza": "577_jambo_mama_movil_roto",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec577_rn_mama_movil_roto"
   },
   {
    "pieza": "593_jambo_dieta_milagro_bascula_trucada",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec593_rn_dieta_milagro_bascula_trucada"
   },
   {
    "pieza": "573_jambo_gimnasio_socio_del_mes",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec573_rn_gimnasio_socio_del_mes"
   },
   {
    "pieza": "590_jambo_cobro_misterioso_plataforma",
