@@ -2700,3 +2700,4 @@ Puntos clave:
 2026-12-26 07:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
 
 2026-12-26 07:50 UTC · Guionista Claude · caps. 221-222: 2 sketches descartados tras 2 vueltas con el crítico (piso-baja-tok-tok, noticia vivienda usada 7,3 % nov-2026: 81/120; sin-cobertura-portal, noticia CNMC 72,8 % problemas de internet móvil: 87/120; mínimo 90). Validador de código OK en ambos; fallo: remate/escalada flojos. No se guarda nada forzado · nada del dueño
+2026-12-26 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
