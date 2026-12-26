@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-26 15:11 UTC",
+ "hora_utc": "2026-12-26 15:17 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [
-  {
-   "hora": "2026-12-26T15:11:08Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 8"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
  ],
