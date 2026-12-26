@@ -1,0 +1,210 @@
+{
+ "brand": {
+  "watermark": true
+ },
+ "scenes": [
+  {
+   "duration": 3.6,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/fc9bda771_gemini-15-oficina-noche.mp4",
+    "trimStart": 1,
+    "dim": 0.35
+   },
+   "texts": [
+    {
+     "text": "Cuando tienes una melodía en la cabeza y *no sabes cómo sacarla*",
+     "style": "hook",
+     "y": 0.34
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Cuando tienes una melodía en la cabeza y no sabes cómo sacarla."
+   }
+  },
+  {
+   "duration": 4.6,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+    "trimStart": 1,
+    "dim": 0.35
+   },
+   "texts": [
+    {
+     "text": "ANTES",
+     "style": "badge",
+     "y": 0.2
+    },
+    {
+     "text": "Ideas sueltas en el móvil",
+     "style": "subtitle",
+     "y": 0.32
+    },
+    {
+     "text": "*Sin terminar*",
+     "style": "hook",
+     "y": 0.44,
+     "start": 0.8
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Ideas sueltas en el móvil que nunca llegan a canción."
+   }
+  },
+  {
+   "duration": 8.0,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+    "trimStart": 1,
+    "dim": 0.4
+   },
+   "texts": [
+    {
+     "text": "DESPUÉS",
+     "style": "badge",
+     "y": 0.18
+    },
+    {
+     "text": "*Studio Beats PRO*",
+     "style": "hook",
+     "y": 0.27
+    },
+    {
+     "text": "Tu canción en 4 pasos",
+     "style": "subtitle",
+     "y": 0.4,
+     "start": 0.5
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Con Studio Bits Pro creas tu canción en cuatro pasos: eliges estilo, tono y modo, y tienes un beat al instante, con botón Otra idea."
+   }
+  },
+  {
+   "duration": 5.2,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/8d0a697c6_gemini-11-almacen.mp4",
+    "trimStart": 4,
+    "dim": 0.4
+   },
+   "texts": [
+    {
+     "text": "Grabar voz",
+     "style": "badge",
+     "y": 0.2
+    },
+    {
+     "text": "*Graba tu voz* encima",
+     "style": "hook",
+     "y": 0.3
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Después grabas tu voz encima."
+   }
+  },
+  {
+   "duration": 8.0,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+    "trimStart": 3,
+    "dim": 0.4
+   },
+   "texts": [
+    {
+     "text": "Terminar canción",
+     "style": "badge",
+     "y": 0.2
+    },
+    {
+     "text": "*Mezcla y máster* automáticos",
+     "style": "hook",
+     "y": 0.3
+    },
+    {
+     "text": "Afinación opcional",
+     "style": "subtitle",
+     "y": 0.46,
+     "start": 1.8
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Y con Terminar canción, la mezcla y el máster son automáticos, con afinación opcional."
+   }
+  },
+  {
+   "duration": 5.6,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/fc9bda771_gemini-15-oficina-noche.mp4",
+    "trimStart": 3,
+    "dim": 0.35
+   },
+   "texts": [
+    {
+     "text": "Exporta en *WAV, FLAC o MP3*",
+     "style": "hook",
+     "y": 0.28
+    },
+    {
+     "text": "Y también por stems",
+     "style": "subtitle",
+     "y": 0.42,
+     "start": 0.8
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "La exportas en WAV, FLAC o MP3, o por stems."
+   }
+  },
+  {
+   "duration": 5.0,
+   "background": {
+    "type": "video",
+    "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+    "trimStart": 4,
+    "dim": 0.55
+   },
+   "texts": [
+    {
+     "text": "Studio Beats PRO",
+     "style": "hook",
+     "y": 0.24
+    },
+    {
+     "text": "Enlace en el perfil",
+     "style": "badge",
+     "y": 0.4,
+     "start": 0.2
+    },
+    {
+     "text": "Todo un mundo de apps, hecho para ti.",
+     "style": "subtitle",
+     "y": 0.52,
+     "start": 0.6
+    }
+   ],
+   "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "D7dkYvH17OKLgp4SLulf",
+    "text": "Todo un mundo de apps, hecho para ti. Enlace en el perfil."
+   }
+  }
+ ]
+}
