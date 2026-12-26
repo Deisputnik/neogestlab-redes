@@ -1,13 +1,14 @@
 {
- "hora_utc": "2026-12-26 08:38 UTC",
+ "hora_utc": "2026-12-26 08:54 UTC",
  "modo": "real",
- "semaforo": "VERDE",
+ "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 2 min (mínimo 120))",
+  "R1 render_piezas.yml: no se lanza (la última se lanzó hace 18 min (mínimo 20))",
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 18 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 7 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1098 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1114 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -103,11 +104,23 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "825_studio_beats_pro_cancion_en_cuatro_pasos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 147.8,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 1,
+  "por_tipo": {
+   "sin_render": 1
+  },
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
