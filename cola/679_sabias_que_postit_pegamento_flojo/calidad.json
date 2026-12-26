@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente episodio en formato '¿Sabías que?'. Cumple apertura en frío desde el fotograma cero, fuentes históricas verificadas (NPR, History, Lemelson-MIT), logo oficial 2026 en marca y cierre, audio perfectamente equilibrado (-14.69 LUFS, pico -2.23 dBFS) y texto de post con la estructura requerida.",
+  "risas_detectadas": [
+    {
+      "frase": "Eso explica por qué tus notas de la compra acaban siempre en el suelo.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "Pues yo saqué pegamento de la basura para la tostadora y saltaron los plomos.",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "El Post-it se despega sin dejar marca; tu tostadora dejó humo.",
+      "mecanismo": "literalidad y comparación seca"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero con la pregunta del Post-it y el título fijo visible en pantalla."
+  },
+  "fecha": "2026-12-26T01:11:54Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
