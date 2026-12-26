@@ -1,14 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-26 11:11 UTC · semáforo: VERDE · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-26 12:11 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 815_gestoria7d_ticket_en_el_pantalon_v2 | sin_render | Supervisor | 28.3 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-26T11:11:10Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-26T11:11:10Z · R10 · lanzar aprendizaje.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-25T17:10:49Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -41,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-27 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 89286 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 18.53 días al ciclo siguiente · caben ≈ 127 capítulos enteros (≈ 6.9 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 89286 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 18.49 días al ciclo siguiente · caben ≈ 127 capítulos enteros (≈ 6.9 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

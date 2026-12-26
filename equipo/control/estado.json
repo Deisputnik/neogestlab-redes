@@ -1,30 +1,12 @@
 {
- "hora_utc": "2026-12-26 11:11 UTC",
+ "hora_utc": "2026-12-26 12:11 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [
-  {
-   "hora": "2026-12-26T11:11:10Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-26T11:11:10Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "ÁMBAR",
+ "acciones": [],
  "notas": [
+  "R1 render_piezas.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 6 rehechos en cola (objetivo 8)"
+  "R13: ya hay 5 rehechos en cola (objetivo 8)"
  ],
  "historial": [
   {
@@ -120,11 +102,23 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "815_gestoria7d_ticket_en_el_pantalon_v2",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 28.3,
+   "motivo": "episodio sin vídeo todavía (sin render)",
+   "regla": "R1"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 1,
+  "por_tipo": {
+   "sin_render": 1
+  },
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
