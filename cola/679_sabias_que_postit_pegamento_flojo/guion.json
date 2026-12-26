@@ -21,7 +21,8 @@
         "felipe"
       ],
       "emo": "grita",
-      "risa": false
+      "risa": false,
+      "v": "¿Sabías que el Post-it era pegamento fallido?"
     },
     {
       "e": "gag",
@@ -32,7 +33,14 @@
         "sindy"
       ],
       "emo": "chulea",
-      "risa": false
+      "risa": false,
+      "v": "Eso es porque los hacen con saliva. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
@@ -43,7 +51,8 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "Dato: En mil novecientos sesenta y ocho crearon un pegamento flojo y Art Fry lo usó como marcapáginas."
     },
     {
       "e": "gag",
@@ -54,7 +63,14 @@
         "felipe"
       ],
       "emo": "ironia",
-      "risa": true
+      "risa": true,
+      "v": "Eso explica por qué tus notas de la compra acaban siempre en el suelo.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "gag",
@@ -65,7 +81,8 @@
         "sindy"
       ],
       "emo": "sorpresa",
-      "risa": true
+      "risa": true,
+      "v": "Pues yo saqué pegamento de la basura para la tostadora y saltaron los plomos."
     },
     {
       "e": "remate",
@@ -76,7 +93,8 @@
         "felipe"
       ],
       "emo": "seco",
-      "risa": false
+      "risa": false,
+      "v": "El Post-it se despega sin dejar marca; tu tostadora dejó humo."
     },
     {
       "e": "cierre",
@@ -87,7 +105,34 @@
         "sindy"
       ],
       "emo": "normal",
-      "risa": false
+      "risa": false,
+      "v": "Si algo pega mal, véndelo como invento."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si uso pegamento flojo en las suelas, camino flotando?",
+      "t": "¿Si uso pegamento flojo en las suelas, camino flotando?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
     }
   ],
   "formato": "sabias_que",
@@ -99,6 +144,6 @@
     "Lemelson-MIT (Instituto Tecnológico de Massachusetts)"
   ],
   "hecho_dato": "En 1968, el químico Spencer Silver, de 3M, creó un pegamento tan flojo que se despegaba sin dejar marca. Años después, Art Fry, que cantaba en el coro de su iglesia, lo usó para que los marcapáginas no se le cayeran del libro de cánticos. Los Post-it salieron a la venta en 1980.",
-  "fuente": "gemini",
-  "generado": "2026-12-26T00:27:24Z"
+  "_fuente": "gemini",
+  "_generado": "2026-12-26T00:27:24Z"
 }
