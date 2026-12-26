@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-26 01:05 UTC",
+ "hora_utc": "2026-12-26 01:13 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-26T01:05:54Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "679_sabias_que_postit_pegamento_flojo"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "VERDE",
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
@@ -111,33 +101,11 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "rec598_rn_mensaje_urgente_paquete_timo",
-   "tipo": "aprobada_vencida",
-   "rol": "Supervisor",
-   "urgencia": 3,
-   "horas_para_salir": -2.6,
-   "motivo": "aprobada y con la hora pasada sin publicar",
-   "regla": "ninguna"
-  },
-  {
-   "pieza": "679_sabias_que_postit_pegamento_flojo",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 33.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 2,
-  "por_tipo": {
-   "aprobada_vencida": 1,
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
