@@ -2694,3 +2694,4 @@ Puntos clave:
 
 2026-12-26 01:46 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-26 01:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
 2026-12-26 02:21 UTC · Calidad (API) · evaluadas 1 piezas: 679_sabias_que_postit_pegamento_flojo aprobada (94) [respaldo Gemini]: Excelente episodio en formato '¿Sabías que?'. Cumple apertura en frío desde el fotograma cero, fuentes históricas verificadas (NPR, History.com, Lemelson-MIT), marca oficial 2026 perfecta en el cierre, valores de audio impecables (-14.69 LUFS, pico -2.23 dBFS) y texto del post con la estructura norm · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-26 06:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
