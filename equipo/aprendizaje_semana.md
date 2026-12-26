@@ -1,68 +1,68 @@
 # Aprendizaje de la semana (qué funciona en cada red y por qué)
-Generado: 25/12/2026 14:21 UTC · 265 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
+Generado: 26/12/2026 11:11 UTC · 272 piezas publicadas (últimos 60 días) · lo escribe `herramientas/aprendizaje.py`.
 Métrica: vistas por hora desde la publicación (piezas de menos de 6 h no cuentan; favorece a las recientes porque el alcance se concentra al principio). Con N pequeño es orientativo, nunca una regla.
-Fuentes: instagram: ok (30 piezas, estadisticas.json de 2026-12-25T08:11:03+00:00) · youtube: ok Data API (190 vídeos) · youtube_analytics: ok (173 vídeos con retención) · facebook: ok (155 vídeos) · errores: Facebook HTTP 400: {"error":{"message":"Unsupported get request. Object with ID '4132114810425386' does not exist, cannot be loaded due to m · tiktok: ok Zernio (177 de 185 posts unidos a piezas)
+Fuentes: instagram: ok (30 piezas, estadisticas.json de 2026-12-26T06:11:09+00:00) · youtube: ok Data API (192 vídeos) · youtube_analytics: ok (176 vídeos con retención) · facebook: ok (156 vídeos) · errores: Facebook HTTP 400: {"error":{"message":"Unsupported get request. Object with ID '4695209274077109' does not exist, cannot be loaded due to m · tiktok: ok Zernio (179 de 187 posts unidos a piezas)
 
-## Instagram · N=30 · media 2.39 vistas/h · 30.4 % visto de media
+## Instagram · N=30 · media 3.58 vistas/h · 27.7 % visto de media
 Ganadores (rasgo → vistas/h):
-- nombre_completo_dicho = sindy: N=2, 5.68 vistas/h (2.37× la media), 46.0 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- escenario = salon3d: N=2, 5.32 vistas/h (2.22× la media), 10.1 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- franja_duracion = >60s: N=6, 4.38 vistas/h (1.83× la media), 18.9 % visto, 0.0 comentarios de media · N pequeño (<8)
+- nombre_completo_dicho = felipe: N=2, 13.32 vistas/h (3.72× la media), 14.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- escenario = salon2: N=5, 8.54 vistas/h (2.39× la media), 21.0 % visto, 0.0 comentarios de media · N pequeño (<8)
+- gancho_tipo = pregunta_abierta: N=5, 7.18 vistas/h (2.01× la media), 39.0 % visto, 0.0 comentarios de media · N pequeño (<8)
 Perdedores:
-- tipo = promo_o_otro: N=7, 0.56 vistas/h (0.23× la media), 0.0 comentarios de media · N pequeño (<8)
-- franja_hora = tarde(13-17): N=11, 1.56 vistas/h (0.65× la media), 46.5 % visto, 0.0 comentarios de media · N aceptable
-- escenario = bar: N=4, 1.72 vistas/h (0.72× la media), 29.3 % visto, 0.0 comentarios de media · N pequeño (<8)
-Mejores piezas: «CUANDO TU SILENCIO VALE UN SACO DE PIPAS» 6.63/h · «CUANDO EL VECINO TE SECUESTRA EL PAQUETE» 6.11/h
-Peores piezas: «CUANDO COMPARTES EL DÉCIMO SIN PAPELES» 0.1/h · «¿Ya te tomaste la pastilla de hoy?» 0.18/h
+- escenario = bar: N=3, 1.21 vistas/h (0.34× la media), 26.2 % visto, 0.0 comentarios de media · N pequeño (<8)
+- protagonista = padre: N=2, 1.69 vistas/h (0.47× la media), 27.8 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- tipo = promo_o_otro: N=7, 1.71 vistas/h (0.48× la media), 0.0 comentarios de media · N pequeño (<8)
+Mejores piezas: «CUANDO TE LLEGA EL SMS DEL PAQUETE SIN C» 24.31/h · «CUANDO ALQUILAS EL SOFÁ POR HORAS» 8.98/h
+Peores piezas: «Menos papeleo, más tiempo para lo tuyo. » 0.14/h · «FACEBOOK ES AZUL POR EL DALTONISMO DE SU» 0.27/h
 
-## Youtube · N=189 · media 2.64 vistas/h · 35.8 % visto de media
+## Youtube · N=190 · media 2.68 vistas/h · 36.0 % visto de media
 Ganadores (rasgo → vistas/h):
-- escenario = dormitorio3d: N=2, 28.67 vistas/h (10.87× la media), 24.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- capitulo = 160: N=2, 28.67 vistas/h (10.87× la media), 24.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- franja_duracion = <45s: N=11, 15.72 vistas/h (5.96× la media), 48.0 % visto, 0.0 comentarios de media · N aceptable
+- escenario = dormitorio3d: N=2, 16.24 vistas/h (6.05× la media), 24.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- capitulo = 160: N=2, 16.24 vistas/h (6.05× la media), 24.6 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
+- franja_duracion = <45s: N=12, 13.1 vistas/h (4.88× la media), 55.7 % visto, 0.0 comentarios de media · N aceptable
 Perdedores:
-- tipo = promo_o_otro: N=31, 0.05 vistas/h (0.02× la media), 29.3 % visto, 0.0 comentarios de media · N aceptable
-- franja_hora = madrugada(0-7): N=4, 0.12 vistas/h (0.05× la media), 47.3 % visto, 0.0 comentarios de media · N pequeño (<8)
-- escenario = salon: N=11, 0.2 vistas/h (0.07× la media), 44.1 % visto, 0.0 comentarios de media · N aceptable
-Mejores piezas: «CUANDO INTENTAS DEVOLVER ROPA USADA EL D» 52.71/h · «FACEBOOK ES AZUL POR EL DALTONISMO DE SU» 35.28/h
-Peores piezas: «CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CH» 0.0/h · «POV: preguntan el precio de un tinte a l» 0.0/h
+- capitulo = 145: N=2, 0.06 vistas/h (0.02× la media), 0.0 comentarios de media · muy poco fiable (N<3)
+- tipo = promo_o_otro: N=31, 0.05 vistas/h (0.02× la media), 27.3 % visto, 0.0 comentarios de media · N aceptable
+- franja_hora = madrugada(0-7): N=5, 0.09 vistas/h (0.03× la media), 47.3 % visto, 0.0 comentarios de media · N pequeño (<8)
+Mejores piezas: «CUANDO ALQUILAS EL SOFÁ POR HORAS» 50.37/h · «LOS WOMBATS HACEN CACA EN FORMA DE CUBO» 41.6/h
+Peores piezas: «CUANDO TU CUÑADO CAMBIA LA LUZ POR UN CH» 0.0/h · «CUANDO TE LLEGA EL SMS DEL PAQUETE SIN C» 0.0/h
 
-## Facebook · N=153 · media 0.0 vistas/h · 20.4 % visto de media
+## Facebook · N=156 · media 0.0 vistas/h · 19.1 % visto de media
 Ganadores (rasgo → vistas/h):
-- capitulo = 145: N=2, 0.03 vistas/h (8.98× la media), 49.4 % visto, 0.5 comentarios de media · muy poco fiable (N<3)
-- capitulo = 188: N=2, 0.02 vistas/h (6.55× la media), 4.5 % visto, 0.5 comentarios de media · muy poco fiable (N<3)
-- capitulo = 91: N=2, 0.02 vistas/h (5.38× la media), 14.6 % visto, 0.5 comentarios de media · muy poco fiable (N<3)
+- capitulo = 145: N=2, 0.02 vistas/h (8.2× la media), 49.4 % visto, 1.0 comentarios de media · muy poco fiable (N<3)
+- capitulo = 188: N=2, 0.01 vistas/h (5.05× la media), 4.5 % visto, 0.5 comentarios de media · muy poco fiable (N<3)
+- capitulo = 91: N=2, 0.01 vistas/h (5.0× la media), 14.6 % visto, 0.5 comentarios de media · muy poco fiable (N<3)
 Perdedores:
 - capitulo = 184: N=2, 0.0 vistas/h (0.0× la media), 0.5 comentarios de media · muy poco fiable (N<3)
 - capitulo = 37: N=2, 0.0 vistas/h (0.0× la media), 0.0 comentarios de media · muy poco fiable (N<3)
 - franja_hora = madrugada(0-7): N=6, 0.0 vistas/h (0.0× la media), 0.17 comentarios de media · N pequeño (<8)
-Mejores piezas: «CUANDO EL VECINO TE SECUESTRA EL PAQUETE» 0.07/h · «CUANDO TU SILENCIO VALE UN SACO DE PIPAS» 0.06/h
+Mejores piezas: «CUANDO EL VECINO TE SECUESTRA EL PAQUETE» 0.04/h · «CUANDO TU SILENCIO VALE UN SACO DE PIPAS» 0.03/h
 Peores piezas: «CUANDO DEJAS LA DERRAMA PARA LA SEMANA Q» 0.0/h · «CUANDO COMPRAS UN TRASTO QUE NO VAS A US» 0.0/h
 
-## Tiktok · N=176 · media 0.25 vistas/h · 5.8 % visto de media
+## Tiktok · N=179 · media 0.26 vistas/h · 5.7 % visto de media
 Ganadores (rasgo → vistas/h):
-- franja_duracion = <45s: N=4, 1.37 vistas/h (5.44× la media), 7.3 % visto, 0.0 comentarios de media · N pequeño (<8)
-- protagonista = padre: N=2, 0.67 vistas/h (2.64× la media), 29.8 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- ambito = compras: N=18, 0.66 vistas/h (2.61× la media), 8.1 % visto, 0.0 comentarios de media · N aceptable
+- franja_duracion = <45s: N=5, 1.37 vistas/h (5.27× la media), 6.3 % visto, 0.0 comentarios de media · N pequeño (<8)
+- escenario = salon3d: N=17, 0.68 vistas/h (2.63× la media), 9.9 % visto, 0.0 comentarios de media · N aceptable
+- coletilla = False: N=8, 0.6 vistas/h (2.3× la media), 15.9 % visto, 0.0 comentarios de media · N aceptable
 Perdedores:
 - escenario = terraza: N=2, 0.01 vistas/h (0.02× la media), 0.0 % visto, 0.0 comentarios de media · muy poco fiable (N<3)
-- nombre_completo_dicho = felipe: N=22, 0.07 vistas/h (0.3× la media), 8.4 % visto, 0.0 comentarios de media · N aceptable
-- escenario = salon: N=8, 0.08 vistas/h (0.31× la media), 0.1 % visto, 0.0 comentarios de media · N aceptable
-Mejores piezas: «CUANDO EL CHOLLO DE INTERNET LLEGA EN TA» 4.92/h · «CUANDO TU SILENCIO VALE UN SACO DE PIPAS» 4.42/h
+- nombre_completo_dicho = felipe: N=22, 0.07 vistas/h (0.27× la media), 8.4 % visto, 0.0 comentarios de media · N aceptable
+- gancho_tipo = amenaza_con_plazo: N=12, 0.07 vistas/h (0.28× la media), 2.7 % visto, 0.0 comentarios de media · N aceptable
+Mejores piezas: «CUANDO EL CHOLLO DE INTERNET LLEGA EN TA» 4.71/h · «CUANDO ALGUIEN VE PINGÜINOS EN TU TELE» 4.7/h
 Peores piezas: «La respuesta de Neo: «Hacer deberes ajen» 0.0/h · «Así empieza: cuando te cambian la clave » 0.0/h
 
-## Por qué y recomendaciones para el Guionista (redactado por gemini-3.5-flash con los números reales)
+## Por qué y recomendaciones para el Guionista (redactado por gemini-3.7-flash con los números reales)
 ### POR QUÉ
-* **Instagram (N=30):** Planteamos como hipótesis que la narrativa de desarrollo más extenso en vídeos de franja de duración ">60s" (N=6, vph 4.38) retiene mejor el interés que el contenido de tipo "promo_o_otro" (N=7, vph 0.56), el cual fracasa al ser percibido como puramente publicitario. Asimismo, el rasgo de nombrar a "sindy" (N=2, vph 5.68, muy poco fiable) o usar el escenario "salon3d" (N=2, vph 5.32, muy poco fiable) muestra repuntes puntuales pero con datos aún insuficientes.
-* **Instagram (horarios y escenarios):** La hipótesis para explicar la caída en publicaciones de la franja "tarde(13-17)" (N=11, vph 1.56) y en el escenario "bar" (N=4, vph 1.72) es que compiten en horas de menor atención activa en la plataforma con una escenografía que destaca menos visualmente.
-* **YouTube (N=189):** La hipótesis del gran rendimiento de la duración "<45s" (N=11, vph 15.72, pct_visto 48.0%) y del escenario "dormitorio3d" (N=2, vph 28.67, muy poco fiable) es que el algoritmo de Shorts premia el ritmo rápido y la retención inicial, desplomando radicalmente piezas de tipo "promo_o_otro" (N=31, vph 0.05).
-* **YouTube (horarios y escenarios desfavorables):** Es hipótesis que publicar en "madrugada(0-7)" (N=4, vph 0.12) penaliza el empuje inicial del vídeo por falta de audiencia conectada, mientras que el escenario "salon" (N=11, vph 0.2) resulta narrativamente plano para el espectador de YouTube.
-* **Facebook (N=153):** Como hipótesis, el consumo en Facebook es extremadamente residual (vph_medio 0.0), pero la duración "<45s" (N=8, vph 0.02, pct_visto 38.9%) logra algo de tracción frente al estancamiento absoluto del escenario "salon" (N=11, vph 0.0, pct_visto 12.2%).
-* **Facebook (capítulos concretos):** Es hipótesis que episodios específicos como el capitulo "145" (N=2, vph 0.03, pct_visto 49.4%, muy poco fiable) captaron un nicho de retención puntual gracias a su temática, mientras que publicar en la franja "madrugada(0-7)" (N=6, vph 0.0) anula por completo cualquier distribución.
+* **Ganchos en pregunta abierta en Instagram:** Planteamos la hipótesis de que abrir el sketch con una interpelación directa retiene mejor a la audiencia frente al scroll rápido, alcanzando un 39.0% de porcentaje visto medio y 7.18 VPH (frente a la media de 3.58 de la red) con $N=5$.
+* **Formato comprimido en YouTube:** La hipótesis es que la duración en la franja «<45s» se adapta mucho mejor al consumo ágil del feed de Shorts, disparando el rendimiento a 13.1 VPH y un 55.7% de porcentaje visto medio con una relación de 4.88 respecto a la media de 2.68 VPH ($N=12$).
+* **Rechazo al contenido promocional:** La hipótesis detrás de las caídas más acusadas es que el espectador desconecta inmediatamente cuando detecta un tono publicitario directo («promo_o_otro»), desplomándose a 0.05 VPH en YouTube ($N=31$) y a 1.71 VPH en Instagram ($N=7$).
+* **Agotamiento del bar y el salón clásico:** Planteamos la hipótesis de que las localizaciones repetitivas restan dinamismo visual al gag; el escenario «bar» cae a 1.21 VPH en Instagram ($N=3$) y el «salon» tradicional baja a 0.19 VPH en YouTube ($N=11$) y 0.0 VPH en Facebook ($N=11$), funcionando mejor variantes como «salon2» (8.54 VPH en Instagram, $N=5$).
+* **Retención mínima en Facebook ligada a la brevedad:** En una red con tracción prácticamente nula (media de 0.0 VPH sobre $N=156$), la hipótesis es que solo los vídeos de la franja «<45s» logran arañar algo de interacción con un 38.9% de porcentaje visto y 0.89 comentarios ($N=9$).
+* **Picos aislados en rasgos con muestra reducida:** La hipótesis de que menciones como el nombre «felipe» en Instagram (13.32 VPH, $N=2$) o el escenario «dormitorio3d» en YouTube (16.24 VPH, $N=2$) sean catalizadores de éxito debe tomarse con cautela por ser datos muy poco fiables ($N<3$).
 ---
 ### RECOMENDACIONES
-1. **Escribir sketches de ritmo rápido por debajo de 45 segundos ("<45s") para YouTube Shorts.** Es la franja con mejor rendimiento claro en YouTube (N=11, vph 15.72 y 48.0% visto medio). Rediseña los remates para que ocurran antes del segundo 45.
-2. **Eliminar del todo los guiones con estructura puramente promocional ("promo_o_otro").** Este formato cae drásticamente tanto en YouTube (N=31, vph 0.05) como en Instagram (N=7, vph 0.56). Si hay que promocionar algo, debe integrarse orgánicamente dentro de la trama de barrio.
-3. **Desarrollar guiones más largos (">60s") especificamente orientados a Instagram.** En Instagram (N=6), la franja de más de 60 segundos rinde por encima de la media de la red con un vph de 4.38 (frente al vph_medio de 2.39). Escribe tramas con más de una vuelta de tuerca para esta red.
-4. **Sustituir o reubicar las escenas escritas en el escenario "salon".** El escenario "salon" rinde muy por debajo de la media en YouTube (N=11, vph 0.2) y Facebook (N=11, vph 0.0). Cambia la localización de las reuniones de los personajes a otros entornos de barrio o formatos 3D.
-5. **Priorizar ganchos de inicio basados en "pregunta_abierta" o "conflicto_en_marcha" en los ámbitos de "compras" y "barrio".** Son las fórmulas que sostienen los vídeos con mejores métricas absolutas, como el slug "rec639_ex0_devolucion_abrigo_etiqueta_escondida" (vph 52.71, 1235 vistas) en YouTube o "rec620_ex0_paquete_vecino_custodia" (vph 6.11, 188 vistas) en Instagram.
+1. **Escribir ganchos iniciales basados en preguntas abiertas:** Priorizar arranques donde el personaje lance una pregunta cotidiana y directa en los primeros dos segundos (estilo «gancho_tipo: pregunta_abierta»), aprovechando que este patrón promedia 7.18 VPH y 39.0% de porcentaje visto en Instagram.
+2. **Condensar los sketches a menos de 45 segundos:** Escribir tramas con menos rodeos y remates más tempranos para encajar en la franja «<45s», que es la más eficiente en YouTube (13.1 VPH y 55.7% de porcentaje visto) y la única que sostiene la retención en Facebook (38.9% visto).
+3. **Eliminar el enfoque de sketch corporativo o venta directa:** Dejar de escribir piezas de tipo publicitario evidente («promo_o_otro»), que se hunden a 0.05 VPH en YouTube y 1.71 VPH en Instagram; si hay patrocinio o mensaje externo, debe integrarse obligatoriamente dentro del conflicto cómico de barrio.
+4. **Potenciar las tramas de picaresca y enredos domésticos:** Escribir más situaciones sobre supervivencia económica casera (como «CUANDO ALQUILAS EL SOFÁ POR HORAS», que logró 50.37 VPH y 1021 vistas en YouTube y 8.98 VPH en Instagram), situando al Jambo en conflictos vecinales o del hogar.
+5. **Reducir escenas en el bar y renovar los decorados habituales:** Escribir menos secuencias ambientadas en el «bar» (1.21 VPH en Instagram) y en el «salon» tradicional (0.19 VPH en YouTube), trasladando los diálogos a otros puntos de la casa como «salon2» (8.54 VPH en Instagram) para refrescar la puesta en escena.
