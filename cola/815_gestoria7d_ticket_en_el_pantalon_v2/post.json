@@ -1,54 +1,56 @@
 {
- "tipo": "reel",
- "compartir_en_feed": true,
- "prueba_no_seguidores": false,
- "app": "Gestoría7D",
- "app_slug": "gestoria7d",
- "publico": "Particulares, autónomos, sociedades y gestorías",
- "motor": "hyperframes-actions",
- "portada_ms": 0,
- "formato_promo": "formula_copiada",
- "_nota_dueno": "Promo diaria del hueco de 13:40 montada el 21/12/2026 por el productor diario (orden del dueño 20/12/2026). Formato «fórmula copiada» de la rotación (orden 21/12/2026): arranque «Cuando…» como las piezas que más retienen en retencion_semana.md. Clips genéricos de la Biblioteca ya usados en promos publicadas.",
- "_fuentes": [
-  "equipo/hechos_verificados.json → apps.gestoria7d: libros de ingresos y gastos con lectura de facturas y tickets que el usuario confirma; modelos 303 y 130; calendario fiscal con avisos; importa facturas de Factura7D; plan Gratis (modo prueba con topes); calcula y prepara, presenta el usuario. Sin precios ni «prueba de X días»."
- ],
- "_comprobado": "21/12/2026: cada función de la voz y los rótulos sale de hechos_verificados.json → gestoria7d. No se enseña pantalla de la app (clips genéricos).",
- "monetizacion": {
-  "objetivo": "visita_perfil",
-  "oferta": "catálogo en neogestlab.com (texto del post)",
-  "paso_embudo": "alcance → visita al perfil → web"
- },
- "voz": {
-  "motor": "elevenlabs",
-  "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
-  "modelo": "eleven_multilingual_v2"
- },
- "_voz_caracteres": 508,
- "_clips_biblioteca": "gemini-20-facturas-plazo, flow-1-problema-papeleo, flow-6-solucion-portatil, gemini-15-oficina-noche",
- "texto": "Cuando el ticket aparece en el pantalón.\nMándaselo a quien guarda los tickets en los bolsillos.\n¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.\nGestoría7D lee tus facturas y tickets (tú confirmas los datos), los lleva a tu libro de ingresos y gastos, calcula los modelos 303 y 130, te avisa de los plazos en el calendario fiscal e importa facturas de Factura7D. Calcula y prepara; presentas tú. Plan Gratis en modo prueba, con topes.\nTodo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=instagram\nVoz generada por IA.\n#gestoria7d #autonomos #tickets #NeogestLab",
- "cuando": "2026-12-27T17:30:00+01:00",
- "gancho": "Cuando el ticket aparece en el pantalón.",
- "titulo_fijo": "Cuando el ticket aparece en el pantalón.",
- "formato": "Promo de app ANTES/DESPUÉS: gancho «Cuando…» → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca con texto animado; voz Martin Osborne.",
- "comentario_fijado": "¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.",
- "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
- "youtube": {
-  "titulo": "Cuando el ticket aparece en el pantalón #Shorts",
-  "descripcion": "Gestoría7D lee tus facturas y tickets (tú confirmas los datos), los lleva a tu libro de ingresos y gastos, calcula los modelos 303 y 130, te avisa de los plazos en el calendario fiscal e importa facturas de Factura7D. Calcula y prepara; presentas tú. Plan Gratis en modo prueba, con topes. Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
-  "etiquetas": [
-   "#gestoria7d",
-   "#autonomos",
-   "#tickets"
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "app": "Gestoría7D",
+  "app_slug": "gestoria7d",
+  "publico": "Particulares, autónomos, sociedades y gestorías",
+  "motor": "hyperframes-actions",
+  "portada_ms": 0,
+  "formato_promo": "formula_copiada",
+  "_nota_dueno": "Promo diaria del hueco de 13:40 montada el 21/12/2026 por el productor diario (orden del dueño 20/12/2026). Formato «fórmula copiada» de la rotación (orden 21/12/2026): arranque «Cuando…» como las piezas que más retienen en retencion_semana.md. Clips genéricos de la Biblioteca ya usados en promos publicadas.",
+  "_fuentes": [
+    "equipo/hechos_verificados.json → apps.gestoria7d: libros de ingresos y gastos con lectura de facturas y tickets que el usuario confirma; modelos 303 y 130; calendario fiscal con avisos; importa facturas de Factura7D; plan Gratis (modo prueba con topes); calcula y prepara, presenta el usuario. Sin precios ni «prueba de X días»."
   ],
-  "omitir": true
- },
- "facebook": {
-  "texto": "Cuando el ticket aparece en el pantalón.\nCompártelo con quien guarda los tickets en los bolsillos 😂\n¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.\nVoz generada por IA.\n#gestoria7d #autonomos #tickets",
-  "comentario": "Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=facebook"
- },
- "tiktok": {
-  "omitir": true
- },
- "sustituye": "815_gestoria7d_ticket_en_el_pantalon",
- "_nota_creador": "Sustituye a 815_gestoria7d_ticket_en_el_pantalon (frase retirada, 22/12/2026); repite su texto a propósito: el antiguo se borra."
+  "_comprobado": "21/12/2026: cada función de la voz y los rótulos sale de hechos_verificados.json → gestoria7d. No se enseña pantalla de la app (clips genéricos).",
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Martin Osborne D7dkYvH17OKLgp4SLulf",
+    "modelo": "eleven_multilingual_v2"
+  },
+  "_voz_caracteres": 508,
+  "_clips_biblioteca": "gemini-20-facturas-plazo, flow-1-problema-papeleo, flow-6-solucion-portatil, gemini-15-oficina-noche",
+  "texto": "Cuando el ticket aparece en el pantalón.\nMándaselo a quien guarda los tickets en los bolsillos.\n¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.\nGestoría7D lee tus facturas y tickets (tú confirmas los datos), los lleva a tu libro de ingresos y gastos, calcula los modelos 303 y 130, te avisa de los plazos en el calendario fiscal e importa facturas de Factura7D. Calcula y prepara; presentas tú. Plan Gratis en modo prueba, con topes.\nTodo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=instagram\nVoz generada por IA.\n#gestoria7d #autonomos #tickets #NeogestLab",
+  "cuando": "2026-12-27T17:30:00+01:00",
+  "gancho": "Cuando el ticket aparece en el pantalón.",
+  "titulo_fijo": "Cuando el ticket aparece en el pantalón.",
+  "formato": "Promo de app ANTES/DESPUÉS: gancho «Cuando…» → el problema de siempre → la app lo resuelve → cierre. Clips de la Biblioteca con texto animado; voz Martin Osborne.",
+  "comentario_fijado": "¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.",
+  "avance_siguiente": "Siguiente: más novedades de las apps de Neogest Lab",
+  "youtube": {
+    "titulo": "Cuando el ticket aparece en el pantalón #Shorts",
+    "descripcion": "Gestoría7D lee tus facturas y tickets (tú confirmas los datos), los lleva a tu libro de ingresos y gastos, calcula los modelos 303 y 130, te avisa de los plazos en el calendario fiscal e importa facturas de Factura7D. Calcula y prepara; presentas tú. Plan Gratis en modo prueba, con topes. Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=youtube · Web: neogestlab.com · By Neogest Lab",
+    "etiquetas": [
+      "#gestoria7d",
+      "#autonomos",
+      "#tickets"
+    ],
+    "omitir": true
+  },
+  "facebook": {
+    "texto": "Cuando el ticket aparece en el pantalón.\nCompártelo con quien guarda los tickets en los bolsillos 😂\n¿Dónde acaban tus tickets: bolsillo, cajón o carpeta? Dilo con una palabra.\nVoz generada por IA.\n#gestoria7d #autonomos #tickets",
+    "comentario": "Todo un mundo de apps, hecho para ti. https://neogestlab.com/?app=gestoria7d&src=facebook"
+  },
+  "tiktok": {
+    "omitir": true
+  },
+  "sustituye": "815_gestoria7d_ticket_en_el_pantalon",
+  "_nota_creador": "Sustituye a 815_gestoria7d_ticket_en_el_pantalon (frase retirada, 22/12/2026); repite su texto a propósito: el antiguo se borra.",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/815_gestoria7d_ticket_en_el_pantalon_v2.mp4",
+  "voz_render": "elevenlabs (frases ya generadas, 0 caracteres nuevos)"
 }
