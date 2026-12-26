@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio en formato '¿Sabías que?'. Cumple apertura en frío desde el fotograma cero, fuentes históricas verificadas (NPR, History, Lemelson-MIT), logo oficial 2026 en marca y cierre, audio perfectamente equilibrado (-14.69 LUFS, pico -2.23 dBFS) y texto de post con la estructura requerida.",
+  "comentario": "Excelente episodio en formato '¿Sabías que?'. Cumple apertura en frío desde el fotograma cero, fuentes históricas verificadas (NPR, History.com, Lemelson-MIT), marca oficial 2026 perfecta en el cierre, valores de audio impecables (-14.69 LUFS, pico -2.23 dBFS) y texto del post con la estructura normativa.",
   "risas_detectadas": [
     {
       "frase": "Eso explica por qué tus notas de la compra acaban siempre en el suelo.",
@@ -15,20 +15,17 @@
     },
     {
       "frase": "El Post-it se despega sin dejar marca; tu tostadora dejó humo.",
-      "mecanismo": "literalidad y comparación seca"
+      "mecanismo": "comparación seca / literalidad"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero con la pregunta del Post-it y el título fijo visible en pantalla."
+    "por_que": "Arranca inmediatamente en el segundo cero con la pregunta sobre el Post-it y el rotulo fijo visible."
   },
-  "fecha": "2026-12-26T01:11:54Z",
+  "fecha": "2026-12-26T02:21:17Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-26T02:00:40+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-26T02:00:40+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-26T02:00:40+00:00"
+  }
 }
