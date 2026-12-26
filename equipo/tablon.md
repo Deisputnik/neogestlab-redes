@@ -2707,4 +2707,4 @@ Puntos clave:
 2026-12-26 09:15 UTC · Calidad (API) · evaluadas 1 piezas: 825_studio_beats_pro_cancion_en_cuatro_pasos aprobada (94) [respaldo Gemini]: Promo impecable de Studio Beats PRO. Cumple perfectamente la estructura ANTES/DESPUÉS, la duración (35,1 s), los niveles de audio (-14,5 LUFS, pico -1,4 dBFS), el motor de voz ElevenLabs y los hechos verificados de la app. El logo oficial 2026 y la tarjeta de cierre final cumplen toda la normativa d · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-26 10:10 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
 
-2026-12-26 10:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-26 10:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-26 10:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
