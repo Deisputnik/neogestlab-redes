@@ -9,13 +9,13 @@
   {
    "pieza": "623_jambo_alquiler_sofa_por_horas",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec623_rn_alquiler_sofa_por_horas"
   },
   {
    "pieza": "620_jambo_paquete_vecino_custodia",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec620_rn_paquete_vecino_custodia"
   },
   {
@@ -51,22 +51,26 @@
   {
    "pieza": "596_jambo_fianza_habitacion_balcon",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec596_rn_fianza_habitacion_balcon"
   },
   {
    "pieza": "607_jambo_paquete_devolucion_caja_vacia",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec607_rn_paquete_devolucion_caja_vacia"
   },
   {
    "pieza": "606_jambo_comunidad_grupo_whatsapp_derrama",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec606_rn_comunidad_grupo_whatsapp_derrama"
   },
   {
    "pieza": "649_jambo_felipe_seguro_freidora_telefono",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec649_rn_felipe_seguro_freidora_telefono"
   },
   {
    "pieza": "595_jambo_comida_caducada_tupper",
@@ -357,7 +361,7 @@
   {
    "pieza": "807_gps_andaluz_novedades_v2",
    "metodo": "spec",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "807_gps_andaluz_novedades_v2_v2"
   },
   {
