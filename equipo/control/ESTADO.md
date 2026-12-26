@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-26 15:17 UTC · semáforo: VERDE · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-26 15:28 UTC · semáforo: VERDE · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
