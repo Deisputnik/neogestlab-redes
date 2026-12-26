@@ -10,7 +10,7 @@
   h1 { font-size:22px; margin:0 0 4px; }
   h2 { font-size:16px; margin:28px 0 8px; color:#b8bcc6; }
   .sem { display:flex; align-items:center; gap:14px; padding:18px; border-radius:12px; background:#181b22; }
-  .luz { width:44px; height:44px; border-radius:50%; background:#2ecc71; box-shadow:0 0 18px #2ecc71; }
+  .luz { width:44px; height:44px; border-radius:50%; background:#f0a500; box-shadow:0 0 18px #f0a500; }
   .sub { color:#9aa0ad; font-size:13px; }
   table { width:100%; border-collapse:collapse; font-size:13px; background:#181b22; border-radius:10px; overflow:hidden; }
   th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #262a33; vertical-align:top; }
@@ -23,20 +23,20 @@
 <body>
 <main>
   <h1>Centro de control · Neogest Lab</h1>
-  <div class="sub">Última pasada: 2026-12-25 22:13 UTC · modo: real</div>
+  <div class="sub">Última pasada: 2026-12-26 00:25 UTC · modo: real</div>
 
   <div class="sem" style="margin-top:16px">
     <div class="luz"></div>
     <div>
-      <div style="font-size:18px;font-weight:700">VERDE</div>
+      <div style="font-size:18px;font-weight:700">ÁMBAR</div>
       <div class="sub">Reserva: OK · aprobadas con vídeo: 8 ·
-      piezas paradas: 0 ·
+      piezas paradas: 1 ·
       sin solución automática: 0</div>
     </div>
   </div>
 
   <h2>Capacidad de voz de Gemini (hoy / mañana)</h2>
-  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-26 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 90223 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 19.07 días al ciclo siguiente · caben ≈ 128 capítulos enteros (≈ 6.8 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
+  <ul><li>Hoy (hasta el reinicio de cuota, 2026-12-26 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios</li><li>Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)</li><li>Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1</li><li>Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 90223 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 18.98 días al ciclo siguiente · caben ≈ 128 capítulos enteros (≈ 6.8 al día)</li><li>Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno</li></ul>
 
   <h2>Reprogramadas (en vez de expirar)</h2>
   <table>
@@ -47,16 +47,16 @@
   <h2>Piezas paradas</h2>
   <table>
     <tr><th>Pieza</th><th>Tipo</th><th>Rol</th><th>Urgencia</th><th>Sale (h)</th><th>Acción automática</th><th>Motivo</th></tr>
-    <tr><td colspan="7" class="vacio">(ninguna)</td></tr>
+    <tr><td>rec598_rn_mensaje_urgente_paquete_timo</td><td>aprobada_vencida</td><td>Supervisor</td><td>3</td><td>-1.9</td><td>ninguna</td><td>aprobada y con la hora pasada sin publicar</td></tr>
   </table>
 
   <h2>Piezas por tipo</h2>
-  <ul><li>(ninguno)</li></ul>
+  <ul><li>aprobada_vencida: 1</li></ul>
 
   <h2>Últimas 10 acciones</h2>
   <table>
     <tr><th>Hora (UTC)</th><th>Regla</th><th>Acción</th><th>Piezas</th><th>Resultado</th></tr>
-    <tr><td>2026-12-25T22:13:04Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T20:10:54Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T17:10:49Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T14:10:51Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T11:10:56Z</td><td>R10</td><td>lanzar aprendizaje.yml</td><td>aprendizaje diario</td><td>lanzado</td></tr><tr><td>2026-12-25T11:10:56Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T07:00:36Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>678_sabias_que_mentos_cola_geiser</td><td>lanzado</td></tr><tr><td>2026-12-25T06:11:08Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T06:11:08Z</td><td>R6</td><td>montar_episodio.py</td><td>678_sabias_que_mentos_cola_geiser</td><td>montado</td></tr><tr><td>2026-12-25T02:33:07Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr>
+    <tr><td>2026-12-26T00:25:10Z</td><td>R13</td><td>lanzar render_rehechos.yml</td><td>rehechos: 4 rehechos en cola de un objetivo de 8</td><td>lanzado</td></tr><tr><td>2026-12-26T00:25:10Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T22:13:04Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T20:10:54Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T17:10:49Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T14:10:51Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T11:10:56Z</td><td>R10</td><td>lanzar aprendizaje.yml</td><td>aprendizaje diario</td><td>lanzado</td></tr><tr><td>2026-12-25T11:10:56Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr><tr><td>2026-12-25T07:00:36Z</td><td>R7</td><td>lanzar render_episodios.yml</td><td>678_sabias_que_mentos_cola_geiser</td><td>lanzado</td></tr><tr><td>2026-12-25T06:11:08Z</td><td>R8</td><td>lanzar guionista_gemini.yml</td><td>0 guiones</td><td>lanzado</td></tr>
   </table>
 
   <h2>Sin solución automática</h2>
