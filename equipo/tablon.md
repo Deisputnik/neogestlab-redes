@@ -2746,4 +2746,4 @@ Puntos clave:
 2026-12-27 00:46 UTC · Guionista Gemini · formato ¿Sabías que? sobre nutrias_duermen_cogidas_patas: 1 guion en equipo/guiones_gemini/pendientes/2026-12-27_sabias_que_nutrias_cogidas_patas.json
 2026-12-27 02:28 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 1 sin render todavía) · nada
 
-2026-12-27 02:34 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-27 02:34 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-27 02:37 UTC · Calidad (API) · evaluadas 1 piezas: 680_sabias_que_nutrias_cogidas_patas aprobada (94) [respaldo Gemini]: Excelente episodio en formato «¿Sabías que?». Cumple la apertura en frío, las fuentes oficializadas (Discover Magazine y Seattle Aquarium), audio perfecto (-13.87 LUFS, pico -1.16 dBFS), tarjeta de cierre con el logo oficial 2026 e interacciones de humor bien ajustadas. · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño

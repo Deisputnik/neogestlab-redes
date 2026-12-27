@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente episodio en formato «¿Sabías que?». Cumple la apertura en frío, las fuentes oficializadas (Discover Magazine y Seattle Aquarium), audio perfecto (-13.87 LUFS, pico -1.16 dBFS), tarjeta de cierre con el logo oficial 2026 e interacciones de humor bien ajustadas.",
+  "risas_detectadas": [
+    {
+      "frase": "Igual que tú con la cerveza, que te sueltas y vas a la deriva.",
+      "mecanismo": "comparacion_imposible"
+    },
+    {
+      "frase": "Yo agarro el vaso porque no sé decir que no al camarero.",
+      "mecanismo": "desverguenza_con_nombre_de_estrategia"
+    },
+    {
+      "frase": "Las nutrias duermen cogidas de las patas; tú solo coges la merluza.",
+      "mecanismo": "literalidad_y_cifra_exacta"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca desde el fotograma 0 en mitad de la situación con título fijo claro y la pregunta curiosa de Sindy."
+  },
+  "fecha": "2026-12-27T02:37:47Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
