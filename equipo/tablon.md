@@ -2751,3 +2751,4 @@ Puntos clave:
 2026-12-27 06:13 UTC · Calidad (API) · evaluadas 1 piezas: 680_sabias_que_nutrias_cogidas_patas aprobada (94) [respaldo Gemini]: Excelente episodio en formato «¿Sabías que?». Cumple la apertura en frío con título visible desde el primer fotograma, fuentes científicas acreditadas (Discover Magazine y Seattle Aquarium), parámetros de audio óptimos (-13.87 LUFS, pico -1.16 dBFS), tarjeta de cierre con el logo oficial 2026 y el t · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-27 06:20 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-27 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
+2026-12-27 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
