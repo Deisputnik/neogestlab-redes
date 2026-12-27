@@ -1,0 +1,103 @@
+{
+  "slug": "nutrias_cogidas_patas",
+  "set": "bar",
+  "hora": 20,
+  "titulo_fijo": "LAS NUTRIAS MARINAS DUERMEN COGIDAS DE LAS PATAS",
+  "moraleja": "Si duermes sin agarrarte, la corriente te lleva.",
+  "titular_post": "¿Sabías que a veces las nutrias marinas duermen cogidas de las patas?",
+  "resumen": "Neo explica que las nutrias marinas duermen cogidas de las patas y Felipe acaba comparándolo con no soltar el vaso en el bar.",
+  "hecho_id": "nutrias_duermen_cogidas_patas",
+  "pregunta_final": {
+    "jambo": "¿Si me duermo agarrado al camarero, cuento como nutria marina?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que algunas nutrias duermen cogidas de patas?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Claro, para no perder las chanclas. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: a veces se cogen de las patas para no separarse a la deriva.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Igual que tú con la cerveza, que te sueltas y vas a la deriva.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Yo agarro el vaso porque no sé decir que no al camarero.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "enfado",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Las nutrias duermen cogidas de las patas; tú solo coges la merluza.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si duermes sin agarrarte, la corriente te lleva.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Discover Magazine",
+    "Seattle Aquarium"
+  ],
+  "hecho_dato": "A veces las nutrias marinas duermen cogidas de las patas para no separarse a la deriva del grupo con el que descansan. No es lo más habitual: casi siempre se mantienen juntas con un simple contacto de cuerpo.",
+  "fuente": "gemini",
+  "generado": "2026-12-27T00:46:09Z"
+}

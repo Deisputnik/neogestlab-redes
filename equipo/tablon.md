@@ -2743,3 +2743,4 @@ Puntos clave:
 2026-12-26 20:57 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-26 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-26 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-26 22:45 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+2026-12-27 00:46 UTC · Guionista Gemini · formato ¿Sabías que? sobre nutrias_duermen_cogidas_patas: 1 guion en equipo/guiones_gemini/pendientes/2026-12-27_sabias_que_nutrias_cogidas_patas.json
