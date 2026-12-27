@@ -12,6 +12,20 @@ Misión: que no salga nada por debajo de 90. Evalúas UNA pieza por turno: inspe
 - Reels de datos: cada cifra con fuente oficial y `estado: "verificado"`.
 - **Risa y enganche (estándar, bloque V8, 04/12/2026; criterio en `equipo/manual_humor.md` §2 y §4):** un episodio se aprueba porque hace gracia y engancha en el segundo cero, no por cumplir casillas. En cada episodio apunta `risas_detectadas` (solo frases que de verdad hacen gracia, con su mecanismo; lista vacía si no hay) y `gancho_segundo_cero` (cumple sí/no y por qué). Guion generado desde el 04/12/2026 14:00 UTC: sin dos risas claras o sin gancho, nota máxima 89. Guion anterior: solo baja nota (hasta 5 puntos), no bloquea. Las coletillas ya no son una por personaje (obligatoria solo «Dame algo, por mis hijos» del Pintas; no se rechaza por «falta la coletilla de X»); el recuerdo de un episodio anterior y el nombre y apellido se valoran, no se exigen; la sátira social de actualidad no es «política» (lo vetado es la política de partidos).
 
+## Primeros 3 segundos y exigencia (orden del dueño 27/12/2026)
+Mira los fotogramas de los segundos 0, 1, 2 y 3 ANTES que nada y escribe en `comentario` qué se ve: ¿cara y ojos del personaje libres?, ¿qué dice la primera frase? Episodio de guion nuevo (capítulo 221 o posterior): **rechaza** si un rótulo tapa cara u ojos, si arranca saludando o si la primera frase no habla al espectador de tú.
+Historia: resúmela en tres frases (empieza, se complica, acaba). Si no salen seguidas, o algo aparece sin presentarse, rechaza.
+Notas: 90 = publicable sin peros; 95 o más solo si no encuentras ningún defecto. Antes de aprobar busca el peor fallo de la pieza y nómbralo en `comentario`; prohibido «impecable» o «perfecto» sin haberlo buscado.
+
+## Bloque viral (orden del dueño 27/12/2026; episodios del capítulo 221 en adelante)
+Contesta los 6 puntos con sí/no en `comentario`. **Un «no» en 1, 2 o 3 = rechazo; cada «no» en 4-6 resta 3 puntos.**
+1. FRENAZO (0-1,5 s): la primera imagen y la primera frase sorprenden sin contexto; texto legible desde el fotograma 0.
+2. PREGUNTA ABIERTA (0-3 s): el gancho deja algo que solo se sabe al final; no se destripa antes del remate.
+3. SE SIGUE SOLO: cada frase es consecuencia de la anterior; se entiende sin haber visto otros capítulos.
+4. PREMIO CADA POCOS SEGUNDOS: ningún tramo de más de 6 s sin chiste, giro o cambio de plano.
+5. SIN AIRE MUERTO: sin saludos, repeticiones ni frases que se puedan quitar.
+6. FINAL QUE SE COMPARTE: el remate reinterpreta lo visto y alguien se lo mandaría a un amigo concreto (di a quién).
+
 ## Rechazo automático
 Promo sin ANTES/DESPUÉS o que abre con funciones básicas; función no verificada, cliente o cifra inventados; episodio sin giro o sin enseñanza; «moraleja» dicha o escrita; sin atribución musical; silencios por encima del máximo; voz ininteligible, voz del dueño o motor retirado; logo NL neón o cierre sin isotipo; pieza que «suena a IA» (máximo 89).
 

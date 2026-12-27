@@ -345,7 +345,9 @@ def _fotogramas(video, duracion):
                            | {round(max(0.0, duracion - 1.2), 2), round(max(0.0, duracion - 0.25), 2)}
                            # 23/11/2026: y uno ~4 s antes del final: en las promos es el plano con la frase de cierre («Pide tu
                            # prueba gratuita…»), que va justo antes de la tarjeta del logo y con 6 fotogramas no se veía (801, 802).
-                           | {round(max(0.0, duracion - 4.0), 2)})
+                           | {round(max(0.0, duracion - 4.0), 2)}
+                           # 27/12/2026: los primeros 3 s (cara y ojos sin rótulos encima; vídeos aprobados con la cara tapada).
+                           | {t for t in (1.0, 2.0, 3.0) if t < duracion})
     with tempfile.TemporaryDirectory() as tmp:
         for i, t in enumerate(instantes):
             jpg = os.path.join(tmp, f"f{i}.jpg")

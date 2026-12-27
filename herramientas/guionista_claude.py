@@ -143,6 +143,28 @@ Una sola coletilla por sketch: «Lo vi en Tok Tok» o «Te pido disculpas». La 
 """ + "\n".join(lin) + "\n"
 
 
+ESPECTADOR = re.compile(r"\b(tu|tus|te|ti|contigo|oye|mira|tienes|eres|imagina|recuerdas|acuerdas|levanta)\b")
+
+
+def bloque_gancho():
+    return """## 4d. TÉCNICA ROSENDO (orden del dueño 27/12/2026; el gancho lo comprueba el código)
+SEGUNDO 1: sin saludos ni coletillas delante. La primera frase va DIRECTA AL ESPECTADOR, de tú, ya en sus primeras palabras («¿Te acuerdas…?», «Oye, tú:…», «¿Tú también…?»), y a la vez dice qué pasa raro. No repitas el arranque ni las dos primeras palabras del sketch anterior (rota: pregunta incómoda, pillada, reto, orden, aviso).
+UN SOLO HILO: la situación del gancho es la que sube, gira y se remata. Si quitando el gancho se entiende igual, el gancho no vale.
+CADENA: cada réplica es consecuencia de la anterior (se unen con «y por eso» o «pero», nunca con «y además»). Nadie sabe ni trae nada que no se haya presentado. Quien no vio capítulos anteriores lo entiende entero; en una «parte 2», el gancho recuerda en una frase de qué iba.
+ENGANCHE (lo puntúa Calidad): el gancho abre una pregunta que solo se contesta en el remate; un golpe o sorpresa cada 2-3 réplicas; sobra toda frase que se pueda quitar.
+PRUEBA: resume el sketch en tres frases (empieza, se complica, acaba). Si no salen seguidas, reescribe.
+"""
+
+
+def validar_gancho(ep):
+    """Solo para guiones NUEVOS: el primer segundo habla al espectador."""
+    esc = ep.get("escenas") or []
+    t = G._norm(str((esc[0] if esc and isinstance(esc[0], dict) else {}).get("t") or ""))
+    if re.match(r"\W*que pasa,? loco", t):
+        return ["el gancho no empieza saludando («¡Qué pasa, loco!»): el segundo 1 va al espectador; el saludo, más adelante (sección 4d)"]
+    return [] if ESPECTADOR.search(t) else ["el gancho (escena 1) tiene que hablarle directamente al espectador, de tú (sección 4d)"]
+
+
 def validar_felipe(ep):
     """Motivos si Felipe sale sin su personalidad. Solo al escribir guiones NUEVOS (guardar y guionista de la API): no toca lo ya en cola."""
     esc = [e for e in ep.get("escenas") or [] if isinstance(e, dict)]
@@ -249,7 +271,7 @@ Un chiste funciona así: la preparación te hace entender la situación de una m
 - PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
 - PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
 - Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
-- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 8 a 10 escenas. Voz total 65-75 palabras, nunca más de 78 (orden del dueño 27/12/2026: el vídeo dura MENOS DE 45 s): si sobra una réplica, quítala.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 9 a 10 escenas. Voz total 65-75 palabras, nunca más de 78 (orden del dueño 27/12/2026: el vídeo dura MENOS DE 45 s): si sobra una réplica, quítala.
 - DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
 - FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
 - El Nene, Rosa y su padre: sección 4b.
@@ -357,7 +379,7 @@ Aplícalo al elegir situación, gancho y momento del giro. Si choca con el forma
 {tabla}
 
 {TN.bloque(cap0, n)}
-{bloque_felipe(cap0, n)}
+{bloque_gancho()}{bloque_felipe(cap0, n)}
 {INV.encargo(cap0, n)}## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
 {_leer('reparto.md')}
 
@@ -396,7 +418,7 @@ def guardar(ruta, solo_comprobar=False):
             continue
         ep["_guion_v9"] = True
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = [*SK.validar(ep), *validar_felipe(ep)]
+        motivos = [*SK.validar(ep), *validar_felipe(ep), *validar_gancho(ep)]
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])

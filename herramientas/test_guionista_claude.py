@@ -22,7 +22,7 @@ class GuionistaClaude(unittest.TestCase):
         txt = buf.getvalue()
         if txt.startswith("NO HACE FALTA"):
             return
-        self.assertLess(len(txt), 30800)   # 25/12/2026: +trato del Nene y juego con el padre (antes 30000; peor caso medido ~30300)
+        self.assertLess(len(txt), 31800)   # 27/12/2026: +técnica Rosendo (sección 4d)
         self.assertIn("PROTAGONISTA", txt)
 
 
