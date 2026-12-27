@@ -16,35 +16,66 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "grita",
-      "t": "¡Hostia! ¡Hay un tío en mi bañera!"
+      "t": "¡Hostia! ¡Hay un tío en mi bañera!",
+      "v": "¡Hostia! ¡Hay un tío en mi bañera!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "t": "¡Shh! Que paga setecientos.",
-      "por_que_hace_gracia": "defiende al que duerme"
+      "por_que_hace_gracia": "defiende al que duerme",
+      "v": "¡Shh! Que paga setecientos.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¿Pero cómo ha entrado?",
-      "por_que_hace_gracia": "pregunta lo lógico"
+      "por_que_hace_gracia": "pregunta lo lógico",
+      "v": "¿Pero cómo ha entrado?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Me diste las llaves para regar las plantas.",
-      "por_que_hace_gracia": "explica cómo entró"
+      "por_que_hace_gracia": "explica cómo entró",
+      "v": "Me diste las llaves para regar las plantas.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "grita",
       "t": "¡No tengo plantas!",
-      "por_que_hace_gracia": "desmonta la excusa"
+      "por_que_hace_gracia": "desmonta la excusa",
+      "v": "¡No tengo plantas!",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -52,14 +83,29 @@
       "emo": "chulea",
       "t": "Por eso me sobraba tiempo.",
       "por_que_hace_gracia": "da la vuelta a la excusa",
-      "risa": true
+      "risa": true,
+      "v": "Por eso me sobraba tiempo.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "enfado",
       "t": "Pues ahora mismo lo echo, coño.",
-      "por_que_hace_gracia": "quiere cortar el negocio"
+      "por_que_hace_gracia": "quiere cortar el negocio",
+      "v": "Pues ahora mismo lo echo, coño.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "gag",
@@ -67,14 +113,24 @@
       "emo": "seco",
       "t": "No me funes: tiene contrato firmado por la dueña.",
       "por_que_hace_gracia": "no se le puede echar",
-      "giro": true
+      "giro": true,
+      "v": "No me funes: tiene contrato firmado por la dueña.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¿Rosa?",
-      "por_que_hace_gracia": "la dueña es su mujer"
+      "por_que_hace_gracia": "la dueña es su mujer",
+      "v": "¿Rosa?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -82,28 +138,53 @@
       "emo": "seco",
       "t": "Setecientos, Felipe. Tú pones doscientos y encima te quejas.",
       "por_que_hace_gracia": "ella está en el negocio",
-      "risa": true
+      "risa": true,
+      "v": "Setecientos, Felipe. Tú pones doscientos y encima te quejas.",
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "dolido",
       "t": "¿Y yo dónde me ducho?",
-      "por_que_hace_gracia": "se queda sin baño"
+      "por_que_hace_gracia": "se queda sin baño",
+      "v": "¿Y yo dónde me ducho?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
       "t": "En casa de tu madre.",
-      "por_que_hace_gracia": "le echa a la bañera de otra"
+      "por_que_hace_gracia": "le echa a la bañera de otra",
+      "v": "En casa de tu madre.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "remate",
       "h": "felipe",
       "emo": "susurra",
       "t": "¿Mamá? ¿Un tío en tu bañera? ¡Shh! ¿Cuánto paga?",
-      "por_que_hace_gracia": "acaba como el Nene, con su misma frase"
+      "por_que_hace_gracia": "acaba como el Nene, con su misma frase",
+      "v": "¿Mamá? ¿Un tío en tu bañera? ¡Shh! ¿Cuánto paga?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     }
   ],
   "remates_descartados": [
@@ -116,6 +197,6 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-27T22:32:53Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-27T22:32:53Z"
 }
