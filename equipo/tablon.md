@@ -2765,3 +2765,4 @@ Puntos clave:
 2026-12-27 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
 
 2026-12-27 13:16 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-27 UTC · Guionista Claude (tarea programada) · caps 221-222: 0 guardados. Descartados tras 2 vueltas: «piso-turistico-vetado» (El Español 21-12, veto de pisos turísticos; crítico 76/120, REMATE 13, SE ENTIENDE 14) y «langostino-con-alarma» (Qué! 22-12, cesta navideña +8,7 %; crítico 82-90/120 según pasada, última 82, REMATE 13, SE ENTIENDE 13) · nada del dueño
