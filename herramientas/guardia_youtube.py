@@ -172,7 +172,7 @@ def republicar():
 def etiquetar_ia(token, videos, maximo=None):
     """Orden del dueño (27/12/2026): ningún vídeo sin la etiqueta de contenido creado con IA. Repasa los ya subidos.
     videos.update sustituye todo «status», así que se reenvían los campos que ya tenía."""
-    maximo = int(os.environ.get("IA_MAX") or 20) if maximo is None else maximo   # 50 unidades de cuota por vídeo
+    maximo = int(os.environ.get("IA_MAX") or 30) if maximo is None else maximo   # 50 unidades de cuota por vídeo
     # La lista de YouTube no devuelve el campo aunque esté puesto: se lleva la cuenta con la respuesta de cada cambio.
     ruta = os.path.join(RAIZ, "equipo", "control", "youtube_etiqueta_ia.json")
     puestos = set(_json(ruta, {}).get("puestos", []))

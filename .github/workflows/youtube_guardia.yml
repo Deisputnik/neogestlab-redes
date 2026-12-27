@@ -9,7 +9,7 @@ on:
     inputs:
       ia_max:
         description: "Máximo de vídeos a etiquetar (0 = solo contar)"
-        default: "20"
+        default: "30"
   schedule:
     - cron: "23 7,13,19 * * *"
 

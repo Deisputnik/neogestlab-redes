@@ -152,3 +152,5 @@ Medios de pago concretos; enlace nuevo de SaniFacil.
 
 - **MÚSICA (21/12/2026, orden del dueño «quita la música de todos»):** solo Kevin MacLeod con crédito CC BY en el post; prohibida toda la biblioteca Pixabay del estudio (Content ID). Los rehechos quitan la música original con Demucs. Detalle en DIRECTIVA_VIGENTE.md.
 Fuentes: `equipo/DIRECTIVA_VIGENTE.md` y órdenes del dueño registradas hasta el 21-12-2026.
+
+- **Etiqueta de IA obligatoria (27/12/2026):** toda publicación, en cualquier canal, va marcada como contenido creado con IA, también las ya subidas. Meta dejó de recomendar desde el 02/12/2026 el contenido realista con IA sin etiqueta (según fuentes del sector).
