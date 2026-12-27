@@ -1,0 +1,27 @@
+name: Etiqueta de IA en lo ya publicado
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  etiquetar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Etiquetar
+        env:
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN || secrets.PAGE_TOKEN }}
+        run: python3 herramientas/etiqueta_ia.py
+      - name: Guardar
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add equipo/control/sin_etiqueta_ia.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Informe de etiqueta de IA"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((5*i)); done
+          exit 1
