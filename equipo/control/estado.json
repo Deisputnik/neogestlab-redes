@@ -1,16 +1,16 @@
 {
- "hora_utc": "2026-12-27 01:47 UTC",
+ "hora_utc": "2026-12-27 02:28 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-27T01:47:22Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-27T02:28:25Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "680_sabias_que_nutrias_cogidas_patas"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
@@ -18,15 +18,6 @@
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-26T06:10:56Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-26T11:11:10Z",
    "regla": "R8",
@@ -107,6 +98,15 @@
     "680_sabias_que_nutrias_cogidas_patas"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-27T02:28:25Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "680_sabias_que_nutrias_cogidas_patas"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -117,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 32.7,
+   "horas_para_salir": 32.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -136,11 +136,9 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
-  "montadas": [
-   "680_sabias_que_nutrias_cogidas_patas"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -468,7 +466,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-24T19:02:47Z",
-  "R7:render_episodios.yml": "2026-12-26T01:05:54Z",
+  "R7:render_episodios.yml": "2026-12-27T02:28:25Z",
   "R8:guionista_gemini.yml": "2026-12-27T00:44:10Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-26T11:11:10Z",
