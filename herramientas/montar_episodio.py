@@ -681,6 +681,8 @@ def construir_eps(g, escenas, nombre):
           "escenas": [{k: e[k] for k in CLAVES_ESCENA if k in e and e[k] not in (None, "")} for e in escenas]}   # `escenas` ya trae las de la pregunta existencial (guion["escenas"])
     if "_sabias_que" not in nombre:   # 25/12/2026 (orden del dueño): los capítulos NUEVOS del Jambo se renderizan con decorados de foto (decorados_reales.py)
         ep["decorados"] = "real"
+    if str(g.get("atrezo") or "").strip():   # 27/12/2026: atrezo dibujado en la estancia del capítulo (render/estudio/src/studio/atrezo.js)
+        ep["atrezo"] = str(g["atrezo"]).strip()
     if isinstance(g.get("capitulo"), int):   # 30/11/2026: gen_episodios.py los copia al spec y el motor pinta «CAPÍTULO N» + título junto a la casa por fuera
         ep["capitulo"] = g["capitulo"]
         if g.get("titulo_capitulo"):

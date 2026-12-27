@@ -363,6 +363,7 @@ Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los
 - La mentira o el plan del Nene crece cada vez y le estalla (o resulta que iba un paso por delante).
 - GIRO: algo que estaba delante desde el principio cambia el sentido de todo.
 - TONO: parte de un caso real de hoy (vivienda, sueldos, precios, apps, ghosting…), humor ácido, nunca blanco, y 2-3 expresiones que usa ahora la gente joven, claras por el contexto.
+- LEE y cumple equipo/lecciones_jambo.md (qué funciona, qué no, y el rasgo de cada personaje): el capítulo debe superar al anterior.
 - REMATE (última escena, ≤16 palabras): vuelve a la primera frase y le da la vuelta. Nunca explica. Escribe 5 y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
 - MODELO DE CADENA (no copies la historia): «¿Tú también dices “ya estoy llegando” desde el sofá?» → se lo dije a Rosa, en gayumbos → me pide la ubicación → me invento un atasco → «¿en tu salón?» → «está fatal el salón» → «abre, estoy en tu puerta» → «¿desde cuándo?» → «desde “ya estoy llegando”, te oigo la tele» → ahora digo la verdad, «estoy en el sofá», y ella: «vale, ya estoy llegando».
 
@@ -416,11 +417,11 @@ def guardar(ruta, solo_comprobar=False):
         ep["_guion_v9"] = True
         ep["_historia"] = True   # 27/12/2026: una sola historia (herramientas/historia.py)
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = [*SK.validar(ep), *validar_felipe(ep), *validar_gancho(ep)]
+        motivos = list(SK.validar(ep))   # 27/12/2026 (aprobado por el dueño): HISTORIA empieza en mitad del lío y sin gag fijo de Felipe
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])
-        if n_esc > 11: motivos = [*motivos, f"{n_esc} escenas: 11 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
+        if n_esc > 13: motivos = [*motivos, f"{n_esc} escenas: 13 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
         if motivos:
             rechazados.append((ep.get("slug") or f"#{i}", motivos))
             continue

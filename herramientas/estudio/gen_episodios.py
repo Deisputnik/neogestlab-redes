@@ -336,13 +336,15 @@ async def main():
                 else:
                     words = await tts(e["v"], e["h"], path, accion, e.get("emo")); dur = (words[-1]["e"] if words else 1.0) + 0.05
                 voice = {"text": e["v"], "provider": "edge", "speaker": e["h"] or "narrador", "url": path, "duration": dur, "words": words, "offset": 0.05, "tail": 0.12}
+            # 27/12/2026: campo «atrezo» del guion, solo en la estancia del capítulo; la primera escena lo estrena (p. ej. la cortina se abre)
+            atrezo = {"atrezo": {"tipo": ep["atrezo"], "abre": i == 0}} if ep.get("atrezo") and estancia == ep["set"] else {}
             if e["e"] == "cierre":
                 _hab = [x.get("h") for x in ep["escenas"] if x.get("h") not in (None, "neo") and x.get("e") != "pregunta"]   # 19/12/2026: el cierre con el protagonista del capítulo (antes Felipe fijo, aunque no saliera)
                 _prota = max(set(_hab), key=_hab.count) if _hab else "felipe"
                 cierre_cast = [{"who": _prota, "x": 0.3, "expr": "cansado"}, {"who": "neo", "x": 0.72, "expr": "feliz"}]
                 for cc in cierre_cast:
                     if cc["who"] not in vistos: cc["intro"] = True; vistos[cc["who"]] = True
-                scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, "characters": cierre_cast, "shot": "general", "voice": voice,
+                scenes.append({"id": uid(), "duration": dur + 0.6, **({"durationAuto": True, "pad": 0.6} if neo_eleven else {}), "transition": "zoom", "background": bg, **atrezo, "characters": cierre_cast, "shot": "general", "voice": voice,
                                "texts": [{"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "y": 0.12, "sfx": "impacto"}] + ([] if re.sub(r"\W+", " ", e["t"]).strip().lower() == re.sub(r"\W+", " ", ep["moraleja"]).strip().lower() else [{"id": uid(), "text": e["t"], "style": "hook", "anim": "pop", "start": 0.5, "y": 0.26}])}); tipo[scenes[-1]["id"]] = "cierre"; continue  # 29/11: sin caja central si repite la moraleja (rechazo de 537: tres rótulos con la misma frase)
             p = e["p"] or [e["h"]]; xs = {}
             if "felipe" in p: xs["felipe"] = 0.3
@@ -367,7 +369,7 @@ async def main():
             # BUG corregido 20/11 noche (4.ª pasada): la duración estaba fijada a 0.4s sin importar el audio real,
             # así que la escena cambiaba antes de que acabara el audio Y antes de que la etiqueta de nombre
             # (fade de 1.1s en engine.js) llegara a mostrarse. Ahora dura lo que dura el audio + margen.
-            sc = {"id": uid(), "duration": dur + 0.35, "transition": "slide" if i else "none", "background": bg, "characters": cast, "voice": voice, "shot": ["auto", "medio", "primerplano", "auto", "general"][i % 5], "texts": []}
+            sc = {"id": uid(), "duration": dur + 0.35, "transition": "slide" if i else "none", "background": bg, **atrezo, "characters": cast, "voice": voice, "shot": ["auto", "medio", "primerplano", "auto", "general"][i % 5], "texts": []}
             if i >= 1 and e["e"] == "gag" and e["h"] != "neo":
                 sc["overlays"] = [{"id": uid(), "type": "emoji", "text": EMO[i % len(EMO)], "x": 0.82 if xs.get(e["h"], 0.3) < 0.5 else 0.18, "y": 0.32, "start": 0.25, "size": 0.12}]
             if neo_eleven: sc["durationAuto"] = True; sc["pad"] = 0.35   # la duración real la fija render.mjs con el audio de ElevenLabs

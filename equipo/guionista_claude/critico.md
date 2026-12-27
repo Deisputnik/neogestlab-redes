@@ -17,3 +17,5 @@ Salida: tabla breve por guion (slug, 6 notas, total, PASA/REESCRIBE, fallos). Na
 FILTRO DE CALIDAD (27/12/2026): pasa además el «Bloque viral» de equipo/roles/calidad.md (6 puntos sí/no). Si falla el 1, 2 o 3, REESCRIBE aunque las notas lleguen.
 
 27/12/2026 (orden del dueño): El Jambo se escribe a partir de casos reales de hoy, con humor ácido (nada de humor blanco) y expresiones que usa ahora la gente joven (2 o 3 por capítulo, que se entiendan por el contexto). Ácido contra quien abusa o se aprovecha, no contra quien lo sufre. Si suena a humor blanco o la historia no se sigue a la primera: REESCRIBE.
+
+Antes de puntuar lee equipo/lecciones_jambo.md: si repite un fallo apuntado o es peor que el capítulo 221, REESCRIBE.

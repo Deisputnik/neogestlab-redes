@@ -4,6 +4,7 @@ import { FONT, LOGO_URL, PALETTE, RADIO, PISTA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
 import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
 import { voiceEnvelope } from "./audio";
+import { drawAtrezo } from "./atrezo.js";
 
 export const FORMATS = { "9:16": [1080, 1920], "16:9": [1920, 1080], "1:1": [1080, 1080] };
 export const TRANSITION = 0.5;
@@ -784,6 +785,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   }
   drawForeground(ctx, set || "oficina", W, H);
   ctx.restore();
+  drawAtrezo(ctx, scene, lt, W, H, absT); // atrezo del capítulo (campo «atrezo» del guion); sin él no pinta nada
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del
   // zoom de cámara, para que un primer plano no la recorte (corrección orden del dueño 20/11 noche).
   if (introChars.length) {

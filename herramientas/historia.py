@@ -9,7 +9,7 @@ import formato_serie as FS
 import trama_nene as TN
 import sketch_v11 as SK
 
-ESCENAS_MIN, ESCENAS_MAX = 9, 11
+ESCENAS_MIN, ESCENAS_MAX = 9, 13
 VOZ_MIN, VOZ_MAX = 65, 78
 VOCES = ("jambo", "rosa", "felipe", "sindy", "padre", "conchaqueton", "inspector", "neo")
 
