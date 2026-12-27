@@ -72,7 +72,12 @@ def _datos_retencion():
             out.append(ln.split("(+")[0].split("(-")[0].strip() + "→ " + ln.rsplit("→", 1)[1].strip())
         elif ln.startswith(("Mejores:", "Peores:")):
             out.append(ln.strip())
-    return "\n".join(out[:10]) or "(sin lecciones claras todavía)"
+    try:   # 27/12/2026: qué trae gente nueva (herramientas/motor_crecimiento.py)
+        with open(os.path.join(RAIZ, "equipo", "motor_crecimiento.md"), encoding="utf-8") as f:
+            out = out[:10] + [ln.strip() for ln in f if ln.startswith(("REPETIR", "NO REPETIR", "Cada guion"))]
+    except OSError:
+        pass
+    return "\n".join(out) or "(sin lecciones claras todavía)"
 
 
 OFICIOS_PINTAS = [

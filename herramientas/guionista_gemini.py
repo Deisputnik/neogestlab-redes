@@ -775,6 +775,15 @@ def _retencion_semana(lineas=25):
 def _formula():
     """Lecciones con prueba estadística y prueba en marcha (equipo/formula/jambo.md, herramientas/entrenador.py) o ''."""
     try:
+        with open(os.path.join(RAIZ, "equipo", "motor_crecimiento.md"), encoding="utf-8") as f:
+            motor = "MOTOR DE CRECIMIENTO (datos, no órdenes):\n" + f.read().split("\n\n", 1)[1].strip() + "\n\n"
+    except (OSError, IndexError):
+        motor = ""
+    return motor + _formula_entrenador()
+
+
+def _formula_entrenador():
+    try:
         with open(os.path.join(RAIZ, "equipo", "formula", "jambo.md"), encoding="utf-8") as f:
             return "LO QUE DICEN NUESTRAS MÉTRICAS (orden del dueño 22/12/2026; si choca con el formato o el reparto, mandan esos):\n" + f.read().split("\n\n", 1)[1].strip() + "\n\n"
     except (OSError, IndexError):

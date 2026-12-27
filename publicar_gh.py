@@ -2389,6 +2389,7 @@ def ciclo():
              ("comentarios", responder_comentarios), ("comentario con resumen", comentarios_con_resumen)]
     if estadisticas_viejas() or os.environ.get("FORZAR_ESTADISTICAS"):
         pasos.append(("estadísticas", actualizar_estadisticas))
+        pasos.append(("motor de crecimiento", lambda _cfg: subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas", "motor_crecimiento.py")], check=True)))
     for nombre, paso in pasos:
         try:
             paso(cfg)
