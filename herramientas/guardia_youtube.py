@@ -173,26 +173,31 @@ def etiquetar_ia(token, videos, maximo=None):
     """Orden del dueño (27/12/2026): ningún vídeo sin la etiqueta de contenido creado con IA. Repasa los ya subidos.
     videos.update sustituye todo «status», así que se reenvían los campos que ya tenía."""
     maximo = int(os.environ.get("IA_MAX") or 20) if maximo is None else maximo   # 50 unidades de cuota por vídeo
-    sin = sum(1 for v in videos if not (v.get("status") or {}).get("containsSyntheticMedia"))
-    _log(f"YOUTUBE: {sin} de {len(videos)} vídeos sin etiqueta de IA antes de esta pasada")
+    # La lista de YouTube no devuelve el campo aunque esté puesto: se lleva la cuenta con la respuesta de cada cambio.
+    ruta = os.path.join(RAIZ, "equipo", "control", "youtube_etiqueta_ia.json")
+    puestos = set(_json(ruta, {}).get("puestos", []))
+    pendientes = [v for v in videos if v["id"] not in puestos and not (v.get("status") or {}).get("containsSyntheticMedia")]
     hechos = 0
-    for v in videos:
+    for v in pendientes[:maximo]:
         st = v.get("status") or {}
-        if st.get("containsSyntheticMedia") or hechos >= maximo:
-            continue
         nuevo = {k: st[k] for k in ("privacyStatus", "publishAt", "license", "embeddable", "publicStatsViewable",
                                     "selfDeclaredMadeForKids") if k in st}
         nuevo["containsSyntheticMedia"] = True
         cuerpo = json.dumps({"id": v["id"], "status": nuevo}).encode()
         try:
-            youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
-                              {"Authorization": "Bearer " + token, "Content-Type": "application/json"}, "PUT")
-            hechos += 1
+            _, _, resp = youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
+                                           {"Authorization": "Bearer " + token, "Content-Type": "application/json"}, "PUT")
         except Exception as e:   # p. ej. cuota agotada: se sigue en la próxima pasada
             _log(f"YOUTUBE: no se pudo poner la etiqueta de IA en {v['id']}: {str(e)[:160]}")
             break
+        if not (json.loads(resp).get("status") or {}).get("containsSyntheticMedia"):
+            _log(f"YOUTUBE: {v['id']} aceptó el cambio pero no confirma la etiqueta de IA: {resp[:200]!r}")
+            break
+        puestos.add(v["id"])
+        hechos += 1
     if hechos:
-        _log(f"YOUTUBE: etiqueta de IA puesta en {hechos} vídeo(s) ya subidos")
+        _guardar(ruta, {"puestos": sorted(puestos)})
+    _log(f"YOUTUBE: etiqueta de IA confirmada en {hechos}; quedan {len(pendientes) - hechos} de {len(videos)}")
     return hechos
 
 
