@@ -171,6 +171,9 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           FORZAR_ESTADISTICAS: ${{ inputs.forzar_estadisticas && '1' || '' }}
           TZ: Europe/Madrid

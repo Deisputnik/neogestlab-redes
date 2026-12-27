@@ -2293,6 +2293,20 @@ def responder_comentarios(cfg, maximo=15):
         log(f"Comentarios respondidos: {enviados}")
 
 
+def comentarios_con_resumen(cfg):
+    """Orden del dueño (27/12/2026): comentario con resumen, pregunta e invitación en cada vídeo (herramientas/comentario_resumen.py)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "herramientas"))
+    import comentario_resumen
+
+    def instagram(mid, texto):
+        r = api(cfg, f"{mid}/comments", "POST", message=texto)
+        hechos = set(leer_json(RESPONDIDOS, []) or [])   # que el respondedor no conteste a nuestro propio comentario
+        if r.get("id"):
+            escribir_json(RESPONDIDOS, sorted(hechos | {r["id"]}))
+
+    comentario_resumen.comentar(instagram, log=log)
+
+
 # ---------------------------------------------------------------- estadísticas
 METRICAS_REEL = ["reach", "views", "saved", "shares", "comments", "likes", "total_interactions",
                  "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
@@ -2372,7 +2386,7 @@ def ciclo():
     # y retrasaba las publicaciones); al final otra pasada de publicar por si algo se renderizó con hora pasada.
     pasos = [("liberar re-render", lambda _cfg: liberar_rerender()), ("recuperar por permiso", lambda _cfg: recuperar_por_token()), ("publicar", publicar_pendientes), ("renderizar", renderizar_pendientes),
              ("publicar", publicar_pendientes), ("reintento de redes", reintentar_redes), ("reintento de historias", reintentar_historias), ("atrasos", publicar_atrasos),
-             ("comentarios", responder_comentarios)]
+             ("comentarios", responder_comentarios), ("comentario con resumen", comentarios_con_resumen)]
     if estadisticas_viejas() or os.environ.get("FORZAR_ESTADISTICAS"):
         pasos.append(("estadísticas", actualizar_estadisticas))
     for nombre, paso in pasos:

@@ -60,6 +60,10 @@ Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_
 9. **Cierre obligatorio de cada trabajo:** repaso de Google Play, RGPD y legales antes de darlo por acabado (categoría 6).
 10. **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
 
+## Cambio del 27-12-2026: comentario en cada vídeo y mejora continua
+- Todo vídeo, en todos los canales, lleva un comentario con resumen, pregunta e invitación a comentar.
+- Vídeos, perfiles, descripciones e historias se mejoran sin parar según las estadísticas. Detalle: `DIRECTIVA_VIGENTE.md`.
+
 ## 4. Cambios del 24-12-2026
 
 ### Imagen corporativa: lenguaje visual «oscuro pero propio» (manda desde el 24-12-2026)

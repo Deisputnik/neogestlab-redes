@@ -22,6 +22,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from frase_retirada import limpiar  # noqa: E402
+from comentario_resumen import texto_comentario  # noqa: E402
 
 PAGINA = "1437632859434095"
 GRAPH = "https://graph.facebook.com/v27.0"
@@ -131,11 +132,15 @@ def texto_primer_comentario(post):
     fb = post.get("facebook") or {}
     if fb.get("comentario"):
         return limpiar(str(fb["comentario"]), "facebook")[:2000]
+    # 27/12/2026 (orden del dueño): todo vídeo lleva resumen + pregunta + invitación; el enlace, solo si hay producto.
+    comentario = limpiar(texto_comentario(post), "facebook")
     if not tiene_producto(post):
-        return None
+        return comentario[:2000]
     if _slug(post) or post.get("app") or post.get("tipo") == "video_centro":
-        return f"Todo un mundo de apps, hecho para ti → {enlace_facebook(post)}"
-    return "Mira el ejemplo de web a medida: https://ajreparacion.com · Escribe WEB y te hago una maqueta gratis, sin compromiso."
+        enlace = f"Todo un mundo de apps, hecho para ti → {enlace_facebook(post)}"
+    else:
+        enlace = "Mira el ejemplo de web a medida: https://ajreparacion.com"
+    return f"{comentario[:1700]}\n\n{enlace}"
 
 
 def comentar_primero(objeto_id, post):
