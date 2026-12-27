@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-27 09:24 UTC",
+ "hora_utc": "2026-12-27 10:10 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 7 rehechos en cola (objetivo 8)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1177 min (mínimo 1200))"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-26T15:11:08Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
+   "hora": "2026-12-27T10:10:47Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
    "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 8"
+    "aprendizaje diario"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 7 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-26T17:10:56Z",
    "regla": "R8",
@@ -96,6 +96,15 @@
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-27T10:10:47Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
    ],
    "resultado": "lanzado"
   }
@@ -448,7 +457,7 @@
   "R7:render_episodios.yml": "2026-12-27T02:28:25Z",
   "R8:guionista_gemini.yml": "2026-12-27T08:10:56Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
-  "R10:aprendizaje.yml": "2026-12-26T11:11:10Z",
+  "R10:aprendizaje.yml": "2026-12-27T10:10:47Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-26T15:11:08Z"
  }
