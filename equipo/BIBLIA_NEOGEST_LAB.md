@@ -90,3 +90,5 @@ Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de red
 ### Web
 
 - Las notas internas de producto de la web ya no están en la entidad `Producto`, sino en `ProductoInterno` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.
+
+**27-12-2026 (tarde), orden del dueño:** vídeos de menos de 45 s en todas las redes; «Parte 2» de los 3 mejores capítulos; promos 2 por semana (martes y viernes, 13:40) en lugar de 1 al día.

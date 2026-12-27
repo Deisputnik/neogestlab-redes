@@ -10,6 +10,11 @@ Nada de «solicita» ni «pide tu prueba gratuita» en vídeos, textos, comentar
 
 **Desde el 01/01/2027 se usa la API de Anthropic, que se renueva ese día.** El guionista pasa solo de la tarea programada de Claude a `guionista_claude_api.yml` (08:37 y 14:37; mismo encargo, validador y crítico) y Calidad vuelve a Anthropic, con Gemini de respaldo si falla (`calidad_respaldo.json` → `forzar_hasta`).
 
+## ORDEN DEL DUEÑO 27/12/2026 (tarde) · vídeos cortos, «Parte 2» y promos 2 por semana
+- **Todo vídeo nuevo dura menos de 45 s** (manda sobre «45-70 s» y «40-50 s» de abajo): El Jambo 65-75 palabras (máx. 78), «¿Sabías que?» 60-80; rehechos solo exprés (15-25 s).
+- **«Parte 2»** de los 3 capítulos con mejor puntuación (`equipo/parte2.json`, lo llena `motor_crecimiento.py`): el guionista la escribe primero y el montaje la saca antes que el resto.
+- **Promos: 2 por semana, martes y viernes a las 13:40** (sustituye a «una promo al día»). Lo aplica `herramientas/cupo_promos.py` en cada ciclo; el resto de días ese hueco lo ocupa otra pieza.
+
 ## ORDEN DEL DUEÑO 27/12/2026 · comentario en cada vídeo y mejora continua (todos los canales y vídeos)
 - Todo vídeo publicado lleva un comentario con **resumen del vídeo + su pregunta + invitación a comentar**. Lo pone solo `herramientas/comentario_resumen.py` (ciclo: Instagram, YouTube, TikTok y Rosendo) y `herramientas/facebook.py`. El Creador puede escribir `resumen` y `pregunta` en post.json; si faltan, se sacan de la pieza. Estado y errores: `equipo/comentarios_resumen.json`. Sustituye a la regla de que el comentario de YouTube/Facebook fuera solo pregunta o solo enlace.
 - **No se para de mejorar** hasta las mejores métricas posibles: vídeos, perfiles, descripciones, historias, comentarios y horarios se revisan con las estadísticas. Cada semana: qué funcionó, qué se cambia y con qué número se comprobará.

@@ -1,3 +1,4 @@
+from unittest import mock
 import io, json, os, sys, unittest, contextlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guionista_claude as C
@@ -16,7 +17,7 @@ class GuionistaClaude(unittest.TestCase):
 
     def test_el_encargo_es_corto(self):
         buf = io.StringIO()
-        with contextlib.redirect_stdout(buf):
+        with mock.patch.object(C, "_parte2_pendiente", return_value=None), contextlib.redirect_stdout(buf):
             C.preparar(2)
         txt = buf.getvalue()
         if txt.startswith("NO HACE FALTA"):

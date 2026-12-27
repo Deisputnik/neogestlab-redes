@@ -738,7 +738,7 @@ def main(argv):
     ficheros = [os.path.abspath(a) for a in args] or sorted(glob.glob(os.path.join(PENDIENTES, "*.json")))
     if not args:
         # 13/12/2026: los guiones con el padre de Rosa se montan ANTES que los antiguos sin padre (orden estable: dentro de cada grupo, por antigüedad)
-        ficheros.sort(key=lambda f: 0 if guion_con_padre(leer(f)) else 1)
+        ficheros.sort(key=lambda f: (0 if (leer(f) or {}).get("parte2_de") else 1, 0 if guion_con_padre(leer(f)) else 1))
     if not ficheros:
         print("montar_episodio: no hay guiones en pendientes/")
         return 0

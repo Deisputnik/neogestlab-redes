@@ -272,6 +272,13 @@ class SabiasQue(unittest.TestCase):
         aislar(self)
         self.tmp = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.tmp, True)
+        tope = mock.patch.object(FS, "SABIAS_MAX_VOZ", 108)   # guion de ejemplo largo, anterior al tope de 45 s (27/12/2026)
+        tope.start()
+        self.addCleanup(tope.stop)
+
+    def test_tope_de_45_segundos(self):
+        with mock.patch.object(FS, "SABIAS_MAX_VOZ", 80):
+            self.assertIn("menos de 45 s", " ".join(gg._validar_sabias_que(guion_sabias(), HECHO)))
 
     def banco(self, hechos):
         ruta = os.path.join(self.tmp, "hechos.json")

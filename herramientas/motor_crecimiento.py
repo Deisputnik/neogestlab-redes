@@ -2,6 +2,7 @@
 """Motor de crecimiento (orden del dueño 27/12/2026: conseguir seguidores). Puntúa cada reel por lo que hace que lo vea gente
 nueva (compartidos, guardados, comentarios, me gusta por persona alcanzada, y segundos vistos) y escribe qué repetir y qué dejar
 en equipo/motor_crecimiento.md, que leen los guionistas. Solo lee estadisticas.json: coste cero. Nada de bots ni seguidores comprados."""
+import glob
 import json
 import os
 from datetime import datetime, timezone
@@ -34,9 +35,36 @@ def informe(datos):
     return "\n".join(lineas)
 
 
+def parte2(datos, raiz=None):
+    """Apunta en equipo/parte2.json los capítulos del top 3 que aún no tienen «Parte 2» (orden del dueño 27/12/2026)."""
+    raiz = raiz or RAIZ
+    ids = {}
+    for f in glob.glob(os.path.join(raiz, "publicados", "*jambo*", "resultado.json")):
+        try:
+            with open(f, encoding="utf-8") as h:
+                mid = json.load(h).get("media_id")
+        except Exception:
+            continue
+        if mid:
+            ids[str(mid)] = os.path.basename(os.path.dirname(f))
+    mejores = sorted(((puntos(p.get("metricas") or {}), ids.get(str(p.get("id")))) for p in datos.get("posts", []) if ids.get(str(p.get("id")))),
+                     key=lambda x: x[0] if x[0] is not None else -1, reverse=True)
+    ruta = os.path.join(raiz, "equipo", "parte2.json")
+    try:
+        with open(ruta, encoding="utf-8") as h:
+            estado = json.load(h)
+    except Exception:
+        estado = {"pendientes": [], "hechas": []}
+    estado["pendientes"] = [s for p, s in mejores[:3] if p is not None and s not in estado["hechas"]]
+    with open(ruta, "w", encoding="utf-8") as h:
+        json.dump(estado, h, ensure_ascii=False, indent=2)
+    return estado["pendientes"]
+
+
 def main():
     with open(os.path.join(RAIZ, "estadisticas.json"), encoding="utf-8") as f:
         datos = json.load(f)
+    parte2(datos)
     texto = informe(datos)
     if not texto:
         return

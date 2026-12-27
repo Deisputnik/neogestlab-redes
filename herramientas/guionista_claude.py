@@ -29,6 +29,7 @@ import invitados as INV
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
+MAX_VOZ_NUEVOS = 78   # 27/12/2026 (orden del dueño): menos de 45 s (≈ 0,53 s por palabra medidos)
 N_POR_PASADA = 2   # por pasada como mucho; el crítico descarta los flojos
 RESERVA_NUEVOS = 3   # 22/12/2026 tarde (orden del dueño): sale 1 capítulo nuevo al día; se escribe solo hasta tener 3 en reserva
 FUENTE = "claude"
@@ -38,6 +39,28 @@ def _en_espera():
     ahora = datetime.datetime.now().timestamp()
     return [f for f in os.listdir(G.PENDIENTES)
             if f.endswith(".json") and (ahora - G._generado_ts(os.path.join(G.PENDIENTES, f))) / 3600 < 36]
+
+
+def _parte2_pendiente():
+    try:
+        with open(os.path.join(RAIZ, "equipo", "parte2.json"), encoding="utf-8") as f:
+            return next((s for s in json.load(f).get("pendientes", []) if os.path.exists(os.path.join(RAIZ, "publicados", s, "post.json"))), None)
+    except Exception:
+        return None
+
+
+def _marcar_parte2(slug):
+    ruta = os.path.join(RAIZ, "equipo", "parte2.json")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            estado = json.load(f)
+    except Exception:
+        return
+    if slug in estado.get("pendientes", []):
+        estado["pendientes"].remove(slug)
+        estado.setdefault("hechas", []).append(slug)
+        with open(ruta, "w", encoding="utf-8") as f:
+            json.dump(estado, f, ensure_ascii=False, indent=2)
 
 
 def _leer(nombre):
@@ -226,7 +249,7 @@ Un chiste funciona así: la preparación te hace entender la situación de una m
 - PRUEBA DEL REMATE: (a) si se entiende sin lo anterior, es un chiste suelto: malo; (b) si al oírlo recuerdas el gancho y lo ves de otra forma: bueno; (c) ¿se lo contarías a un amigo en el bar? Si no, cámbialo.
 - PROCESO OBLIGATORIO: escribe 5 remates de tipos distintos (revelación, inversión, literal llevado al extremo, cifra que da la vuelta, frase del personaje) y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
 - Humor NEGRO = sin piedad con la situación y con el poder (precios, caseros, trámites, hipocresía), nunca con víctimas ni colectivos. Lo dice todo con cara seria: cuanto más serio el personaje, más gracia.
-- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 9 a 11 escenas. Voz total 65-90 palabras (24/12/2026: en las cuatro redes lo que dura menos de 45 s es lo que más se ve): si sobra una réplica, quítala.
+- Réplicas cortas (≤13 palabras; el Nene ≤15) que se entiendan oídas una vez. De 8 a 10 escenas. Voz total 65-75 palabras, nunca más de 78 (orden del dueño 27/12/2026: el vídeo dura MENOS DE 45 s): si sobra una réplica, quítala.
 - DECORADOS (orden del dueño 19/12/2026): 1 o 2 cambios de estancia A MITAD del sketch ("set" en la escena; nunca en las dos primeras ni en la moraleja/absurdo); el montaje mete ahí el plano de la casa por fuera.
 - FAMILIA (orden del dueño 19/12/2026): en el fondo todos se quieren. Se gritan y se pelean, pero el capítulo acaba bien: tras el golpe llega la conclusión (moraleja) y nadie queda mal de verdad.
 - El Nene, Rosa y su padre: sección 4b.
@@ -271,19 +294,20 @@ def preparar(n=None, rehacer=None):
         print("NO HACE FALTA: guionista en pausa por orden del dueño hasta aprobar el formato (equipo/control/GUIONISTA_CLAUDE_PAUSADO). Termina sin escribir nada.")
         return 0
     esperando = _en_espera()
+    segunda = _parte2_pendiente()
     hueco = G.MAX_EN_ESPERA - len(esperando)
     if hueco <= 0:
         print(f"NO HACE FALTA: ya hay {len(esperando)} guiones esperando en pendientes/ (tope {G.MAX_EN_ESPERA}). Termina sin escribir nada.")
         return 0
     listos = capitulos_en_cola()
-    if len(listos) + len(esperando) >= RESERVA_NUEVOS:
+    if len(listos) + len(esperando) >= RESERVA_NUEVOS and not segunda:
         print(f"NO HACE FALTA: hay {len(listos) + len(esperando)} capítulos nuevos en reserva y sale 1 al día (orden del dueño 22/12/2026). Termina sin escribir nada.")
         return 0
     # 20/12/2026 (orden del dueño): EXACTAMENTE 3 capítulos nuevos al día = 2 en la pasada de la mañana + 1 en la de la tarde.
     # Los rehechos van aparte (herramientas/rehechos.py, 5 al día); el guionista ya no rehace antiguos salvo que se le pida (--rehacer).
     # 22/12/2026 (orden del dueño): 5 al día hasta nueva orden = 3 por la mañana + 2 por la tarde (el número pedido en la tarea ya no limita).
     # 22/12/2026 tarde (orden del dueño): 1 nuevo al día y el resto rehechos: el número pedido en la tarea no manda, manda la reserva.
-    n = min(N_POR_PASADA, RESERVA_NUEVOS - len(listos) - len(esperando), hueco)
+    n = max(min(N_POR_PASADA, RESERVA_NUEVOS - len(listos) - len(esperando), hueco), 1)
     cap0 = G._siguiente_capitulo()
     if rehacer is None:
         rehacer = False
@@ -307,7 +331,15 @@ Elige UNO de estos capítulos ya publicados, los de peor resultado, y reescríbe
 {lista}
 
 """
-    p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de 40-50 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
+    bloque_parte2 = ""
+    if segunda:
+        o = json.load(open(os.path.join(RAIZ, "publicados", segunda, "post.json"), encoding="utf-8"))
+        bloque_parte2 = f"""## 0a. EL PRIMER SKETCH DE ESTA TANDA ES LA «PARTE 2» DE UNO DE LOS 3 MEJORES (orden del dueño 27/12/2026)
+Original: «{o.get('titulo_capitulo') or segunda}». Texto publicado: {str(o.get('texto') or '')[:400]}
+Misma situación y personajes con un giro nuevo, que se entienda sin ver el primero; título «CUANDO…» nuevo que acabe en «(parte 2)». Pon "rehecho_de": "{segunda}" y "parte2_de": "{segunda}" (así la noticia es opcional).
+
+"""
+    p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de menos de 45 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
 Formato SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, no hace gracia»). Un código estricto lo valida y te dice qué falla.
 
 ## 0. PRIMERO, LA NOTICIA (orden del dueño 19/12/2026)
@@ -321,7 +353,7 @@ Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente cono
 Aplícalo al elegir situación, gancho y momento del giro. Si choca con el formato, el reparto o la tabla de este encargo, mandan esos. En "por_que_funcionara" di qué lección o prueba aplicas. No copies los vídeos citados.
 {_formula()}
 
-{bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
+{bloque_parte2}{bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
 {tabla}
 
 {TN.bloque(cap0, n)}
@@ -366,7 +398,7 @@ def guardar(ruta, solo_comprobar=False):
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
         motivos = [*SK.validar(ep), *validar_felipe(ep)]
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
-        if n_voz > 95: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a 90 como mucho (40-50 s); quita la réplica que menos gracia tenga"]
+        if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])
         if n_esc > 11: motivos = [*motivos, f"{n_esc} escenas: 11 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
         if motivos:
@@ -383,6 +415,7 @@ def guardar(ruta, solo_comprobar=False):
             json.dump(ep, f, ensure_ascii=False, indent=2)
         G._marcar_pregunta(ep, nombre[:-5])
         G._actualizar_memoria(ep)
+        _marcar_parte2(ep.get("parte2_de"))
         guardados.append(nombre)
     for nombre in guardados:
         print(nombre if solo_comprobar else f"GUARDADO: {nombre}")

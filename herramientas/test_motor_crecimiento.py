@@ -15,3 +15,12 @@ def test_informe():
     t = mc.informe({"posts": posts})
     assert "«Video 7»" in t.split("\n")[0] and "«Video 0»" in t.split("\n")[1]
     assert mc.informe({"posts": posts[:2]}) == ""
+
+
+def test_parte2(tmp_path):
+    import json
+    d = tmp_path / "publicados" / "1_jambo_a"
+    d.mkdir(parents=True)
+    (tmp_path / "equipo").mkdir()
+    (d / "resultado.json").write_text(json.dumps({"media_id": "9"}))
+    assert mc.parte2({"posts": [{"id": "9", "metricas": {"reach": 100, "likes": 3}}]}, str(tmp_path)) == ["1_jambo_a"]

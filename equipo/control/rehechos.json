@@ -33,19 +33,19 @@
   "umbral_se_queda_pct": 36.7,
   "min_vistas": 300,
   "formulas": {
-    "golpe_primero": {
-      "duracion_s": [
-        47.0,
-        80.0
-      ],
-      "descripcion": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
-    },
     "expres_directo": {
       "duracion_s": [
         15.0,
         25.0
       ],
       "descripcion": "Versión exprés: gancho → golpe del giro → remate (acaba en el remate, sin casa ni promo). Hipótesis: quien salta en 3 s ve el chiste entero."
+    },
+    "_golpe_primero_retirado_27_12": {
+      "duracion_s": [
+        47.0,
+        80.0
+      ],
+      "descripcion": "Abre con el golpe del giro (2-6 s, título fijo en pantalla) y sigue con el episodio ÍNTEGRO desde el principio. Hipótesis: el gancho «afirmación imposible» retiene +4,5 pts frente a «pregunta abierta» y las piezas largas (>50 s) retienen más que las ≤35 s."
     }
   },
   "veredicto": {
@@ -99,5 +99,6 @@
     "vetar_todo_lo_anterior_a": "2026-12-21"
   },
   "respaldo_min_dias": 4,
-  "_cambio_2026_12_22": "Orden del dueño («uno nuevo al día, el resto rehacemos»): 1 capítulo nuevo (21:30) + 4 rehechos al día en todas las redes. Sin «% que se queda» de Studio se eligen por retención a mitad de vídeo y vistas (antes no salía ninguno)."
+  "_cambio_2026_12_22": "Orden del dueño («uno nuevo al día, el resto rehacemos»): 1 capítulo nuevo (21:30) + 4 rehechos al día en todas las redes. Sin «% que se queda» de Studio se eligen por retención a mitad de vídeo y vistas (antes no salía ninguno).",
+  "_cambio_2026_12_27": "Orden del dueño: vídeos de menos de 45 s. Solo expres_directo (15-25 s); golpe_primero (47-80 s) retirado."
 }

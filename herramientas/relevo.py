@@ -27,6 +27,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS   # noqa: E402  (HORA_SABIAS_QUE, es_sabias_que: una sola definición)
+import cupo_promos
 UTC = dt.timezone.utc
 try:
     from zoneinfo import ZoneInfo
@@ -168,6 +169,8 @@ def planificar(ahora=None):
         cand = None
         for quiere_sabias in ((True, False) if es_sabias and not sabias_hoy(ahora, cola) else (False,)):
             for c, d, p in sorted(cola, key=lambda x: (0 if con_padre(x[1]) else 1, x[0])):   # 13/12/2026: primero los nuevos (con padre)
+                if cupo_promos.es_promo(d, p):
+                    continue   # 27/12/2026: las promos solo salen martes y viernes (cupo_promos.py)
                 if d in movidas or not listo(p) or not aprobada(d) or FS.es_sabias_que(os.path.basename(d)) != quiere_sabias:
                     continue
                 if c.astimezone(MADRID).date() == hoy and c <= ahora + dt.timedelta(minutes=ANTELACION_MIN):

@@ -42,7 +42,7 @@ class GuionistaApi(unittest.TestCase):
         self.assertTrue(p.endswith(A.FINAL))
 
     def test_con_tres_capitulos_en_reserva_no_escribe(self):
-        with mock.patch.object(GC, "_en_espera", return_value=["a"]), mock.patch.object(GC, "capitulos_en_cola", return_value=["b", "c"]):
+        with mock.patch.object(GC, "_en_espera", return_value=["a"]), mock.patch.object(GC, "capitulos_en_cola", return_value=["b", "c"]), mock.patch.object(GC, "_parte2_pendiente", return_value=None):
             self.assertIsNone(A.encargo())
 
     def test_pausa_validador_critico_y_descarte(self):
