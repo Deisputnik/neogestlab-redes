@@ -169,9 +169,34 @@ def republicar():
     _guardar(REPUBLICAR, datos)
 
 
+def etiquetar_ia(token, videos, maximo=40):
+    """Orden del dueño (27/12/2026): ningún vídeo sin la etiqueta de contenido creado con IA. Repasa los ya subidos.
+    videos.update sustituye todo «status», así que se reenvían los campos que ya tenía."""
+    hechos = 0
+    for v in videos:
+        st = v.get("status") or {}
+        if st.get("containsSyntheticMedia") or hechos >= maximo:
+            continue
+        nuevo = {k: st[k] for k in ("privacyStatus", "publishAt", "license", "embeddable", "publicStatsViewable",
+                                    "selfDeclaredMadeForKids") if k in st}
+        nuevo["containsSyntheticMedia"] = True
+        cuerpo = json.dumps({"id": v["id"], "status": nuevo}).encode()
+        try:
+            youtube._peticion(f"{youtube.API}/videos?part=status", cuerpo,
+                              {"Authorization": "Bearer " + token, "Content-Type": "application/json"}, "PUT")
+            hechos += 1
+        except Exception as e:   # p. ej. cuota agotada: se sigue en la próxima pasada
+            _log(f"YOUTUBE: no se pudo poner la etiqueta de IA en {v['id']}: {str(e)[:160]}")
+            break
+    if hechos:
+        _log(f"YOUTUBE: etiqueta de IA puesta en {hechos} vídeo(s) ya subidos")
+    return hechos
+
+
 def revisar():
     token = youtube.token_acceso()
     videos = videos_del_canal(token)
+    etiquetar_ia(token, videos)
     previo = {b["video_id"] for b in _json(SALIDA, {}).get("bloqueados", [])}
     sospechosos = []
     marcados = {}

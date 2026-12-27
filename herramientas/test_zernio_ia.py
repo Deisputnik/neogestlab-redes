@@ -26,9 +26,9 @@ class IA(unittest.TestCase):
         pid, c = self._crear([{"id": "1"}])
         self.assertIs(c[0]["tiktokSettings"]["video_made_with_ai"], True)
 
-    def test_si_rechaza_los_ajustes_sale_sin_ellos(self):
-        pid, c = self._crear([RuntimeError("Zernio POST /posts: HTTP 400 — x"), {"id": "2"}])
-        self.assertEqual((pid, "tiktokSettings" in c[1]), ("2", False))
+    def test_si_rechaza_los_ajustes_no_sale_sin_etiqueta(self):
+        with self.assertRaises(RuntimeError):
+            self._crear([RuntimeError("Zernio POST /posts: HTTP 400 — x"), {"id": "2"}])
 
     def test_otro_error_no_repite(self):
         with self.assertRaises(RuntimeError):

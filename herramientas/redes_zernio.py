@@ -158,14 +158,7 @@ def crear_post(api_key, account_id, texto, cuando_iso, url):
         "platforms": [{"platform": "tiktok", "accountId": account_id}],
         "tiktokSettings": AJUSTES_TIKTOK,
     }
-    try:
-        r = _pedir("POST", "/posts", api_key, cuerpo)
-    except RuntimeError as e:   # un 400/422 no crea nada: si TikTok o Zernio cambian los ajustes, el vídeo sale igual que antes en vez de atascarse
-        if not re.search(r"HTTP (400|422)\b", str(e)):
-            raise
-        print("AVISO zernio: ajustes de TikTok rechazados; se publica sin ellos:", str(e)[:200])
-        cuerpo.pop("tiktokSettings")
-        r = _pedir("POST", "/posts", api_key, cuerpo)
+    r = _pedir("POST", "/posts", api_key, cuerpo)   # sin la etiqueta de IA no se publica (27/12/2026): el error queda anotado
     post = r.get("post") or r.get("data") or r
     pid = r.get("id") or post.get("id") or post.get("_id")
     if not pid:

@@ -192,6 +192,17 @@ def api(cfg, ruta, metodo="GET", **params):
     url = f"{GRAPH}/{cfg['version']}/{ruta}"
     if metodo == "GET":
         return peticion(url + "?" + urllib.parse.urlencode(params))
+    # 27/12/2026 (orden del dueño): todo lo que sube a Instagram lleva la etiqueta oficial de contenido creado con IA.
+    # En un carrusel va solo en el contenedor principal, nunca en las imágenes sueltas.
+    if ruta.endswith("/media") and not params.get("is_carousel_item"):
+        try:
+            return peticion(url, metodo, datos=dict(params, is_ai_generated="true"))
+        except ErrorAPI as e:
+            if not re.search(r"is_ai_generated|Invalid parameter", str(e)):
+                raise
+            r = peticion(url, metodo, datos=params)   # si sin ella también falla, el error sigue su curso
+            log(f"AVISO: Instagram rechazó la etiqueta de IA; marcarla a mano ({str(e)[-160:]})")
+            return r
     return peticion(url, metodo, datos=params)
 
 

@@ -185,6 +185,18 @@ def video_para_historia(video):
     return corto
 
 
+def terminar_subida(borde, **datos):
+    """Fase final de reel o historia con la etiqueta de contenido creado con IA (orden del dueño, 27/12/2026)."""
+    try:
+        return graph(f"{PAGINA}/{borde}", "POST", upload_phase="finish", is_ai_generated="true", **datos)
+    except Exception as e:
+        if not re.search(r"is_ai_generated|Invalid parameter", str(e)):
+            raise
+        r = graph(f"{PAGINA}/{borde}", "POST", upload_phase="finish", **datos)
+        print("AVISO facebook: rechazó la etiqueta de IA; marcarla a mano:", _limpio(e)[-160:])
+        return r
+
+
 def historia_video(video):
     """Norma del dueño (22/12/2026): toda publicación nueva sale también en la historia. Nunca rompe la publicación."""
     try:
@@ -193,7 +205,7 @@ def historia_video(video):
         with open(medio, "rb") as f:
             _peticion(ini["upload_url"], f.read(), {"Authorization": f"OAuth {_token()}", "offset": "0",
                       "file_size": str(os.path.getsize(medio)), "Content-Type": "application/octet-stream"}, "POST", timeout=900)
-        d = graph(f"{PAGINA}/video_stories", "POST", upload_phase="finish", video_id=ini["video_id"])
+        d = terminar_subida("video_stories", video_id=ini["video_id"])
         return {"estado": "publicada", "id": d.get("post_id") or ini["video_id"]}
     except Exception as e:
         return {"estado": "error", "error": _limpio(e)[-200:]}
@@ -218,7 +230,7 @@ def publicar_reel(video, post):
     with open(video, "rb") as f:
         _peticion(destino, f.read(), {"Authorization": f"OAuth {_token()}", "offset": "0", "file_size": str(tam),
                                       "Content-Type": "application/octet-stream"}, "POST", timeout=900)
-    graph(f"{PAGINA}/video_reels", "POST", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+    terminar_subida("video_reels", video_id=vid, video_state="PUBLISHED",
           description=texto_facebook(post), title=(post.get("texto", "").split("\n", 1)[0])[:100])
     return {"estado": "publicado", "video_id": vid, "enlace": f"https://www.facebook.com/reel/{vid}",
             "comentario": comentar_primero(vid, post), "historia": historia_video(video)}
