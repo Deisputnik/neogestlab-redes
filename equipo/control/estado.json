@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-27 02:28 UTC",
+ "hora_utc": "2026-12-27 02:29 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-27T02:28:25Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "680_sabias_que_nutrias_cogidas_patas"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"

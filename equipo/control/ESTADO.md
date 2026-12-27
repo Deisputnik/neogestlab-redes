@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-27 02:28 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-27 02:29 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,7 +7,7 @@
 | 680_sabias_que_nutrias_cogidas_patas | sin_render | Supervisor | 32.0 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-27T02:28:25Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-26T11:11:10Z · R8 · lanzar guionista_gemini.yml · lanzado
