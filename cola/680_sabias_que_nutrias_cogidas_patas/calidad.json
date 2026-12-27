@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio en formato «¿Sabías que?». Cumple la apertura en frío, las fuentes oficializadas (Discover Magazine y Seattle Aquarium), audio perfecto (-13.87 LUFS, pico -1.16 dBFS), tarjeta de cierre con el logo oficial 2026 e interacciones de humor bien ajustadas.",
+  "comentario": "Pieza excelente en formato «¿Sabías que?». Apertura en frío perfecta desde el fotograma 0 con el título fijo del hecho curioso, fuentes citadas y verificadas (Discover Magazine, Seattle Aquarium), diálogos ágiles con humor y comparaciones, audio en norma (-13.87 LUFS, pico -1.16 dBFS) y tarjeta final con logo oficial 2026 correctamente insertada.",
   "risas_detectadas": [
     {
       "frase": "Igual que tú con la cerveza, que te sueltas y vas a la deriva.",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca desde el fotograma 0 en mitad de la situación con título fijo claro y la pregunta curiosa de Sindy."
+    "por_que": "Arranca desde el fotograma 0 en mitad de la situación con título fijo claro y la pregunta curiosa «¿Sabías que algunas nutrias duermen cogidas de patas?»."
   },
-  "fecha": "2026-12-27T02:37:47Z",
+  "fecha": "2026-12-27T06:11:47Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-27T02:55:18+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-27T02:55:18+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-27T02:55:18+00:00"
+  }
 }
