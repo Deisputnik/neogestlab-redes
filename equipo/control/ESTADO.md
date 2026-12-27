@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-27 02:53 UTC · semáforo: VERDE · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-27 02:55 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 680_sabias_que_nutrias_cogidas_patas | sin_nota | Calidad | 31.6 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-27T02:53:31Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-26T11:11:10Z · R10 · lanzar aprendizaje.yml · lanzado
