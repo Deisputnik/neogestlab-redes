@@ -16,3 +16,5 @@ Salida: una tabla breve por sketch (slug, 6 notas, total, PASA/REESCRIBE, fallos
 
 
 CALIBRACIÓN: el dueño aprobó como bueno el ejemplo equipo/guionista_claude/ejemplo_v11.json («La bombilla fundida»): un sketch de ese nivel PASA. No exijas más que eso; exige que se entienda, que tenga un golpe de verdad y que no repita el remate de otro capítulo.
+
+FILTRO DE CALIDAD (orden del dueño 27/12/2026: «que todos trabajen para que Calidad apruebe a la primera»): pasa además el «Bloque viral» de equipo/roles/calidad.md (6 puntos sí/no). Si falla el 1, 2 o 3, REESCRIBE aunque las notas lleguen.
