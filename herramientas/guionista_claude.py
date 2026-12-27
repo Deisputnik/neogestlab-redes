@@ -334,15 +334,6 @@ def preparar(n=None, rehacer=None):
     if rehacer is None:
         rehacer = False
     cands = candidatos_rehacer(3) if rehacer else []
-    ej = json.load(open(os.path.join(DIR, "ejemplo.json"), encoding="utf-8"))
-    guino, _pesos = GP.bloque_prompt(cap0, n)
-    libres = []
-    try:
-        libres = [f"{p['id']}: {p['texto']}" for p in G._preguntas_libres(8)]
-    except Exception:
-        pass
-    ej11 = json.load(open(os.path.join(DIR, "ejemplo_v11.json"), encoding="utf-8"))
-    ej11["capitulo"] = cap0
     protas = {c: TN.protagonista(c) or PR.protagonista(c) for c in range(cap0, cap0 + n)}
     tabla = "\n".join(f"- capítulo {c}: PROTAGONISTA = {PR.NOMBRE.get(p, p)} (\"protagonista\": \"{p}\")" for c, p in protas.items())
     bloque_rehacer = ""
@@ -358,45 +349,50 @@ Elige UNO de estos capítulos ya publicados, los de peor resultado, y reescríbe
         o = json.load(open(os.path.join(RAIZ, "publicados", segunda, "post.json"), encoding="utf-8"))
         bloque_parte2 = f"""## 0a. EL PRIMER SKETCH DE ESTA TANDA ES LA «PARTE 2» DE UNO DE LOS 3 MEJORES (orden del dueño 27/12/2026)
 Original: «{o.get('titulo_capitulo') or segunda}». Texto publicado: {str(o.get('texto') or '')[:400]}
-Misma situación y personajes con un giro nuevo, que se entienda sin ver el primero; título «CUANDO…» nuevo que acabe en «(parte 2)». Pon "rehecho_de": "{segunda}" y "parte2_de": "{segunda}" (así la noticia es opcional).
+Misma situación y personajes con un giro nuevo, que se entienda sin ver el primero; título «CUANDO…» nuevo que acabe en «(parte 2)». Pon "rehecho_de": "{segunda}" y "parte2_de": "{segunda}" .
 
 """
-    p = f"""ENCARGO: escribe {n} SKETCHES de humor de «El Jambo que sabe» (Shorts verticales de menos de 45 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
-Formato SKETCH v11 (orden del dueño 19/12/2026: «no se entiende nada, cada personaje va a su historia, no hace gracia»). Un código estricto lo valida y te dice qué falla.
+    p = f"""ENCARGO: escribe {n} HISTORIAS de humor de «El Jambo que sabe» (Shorts verticales de menos de 45 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
+Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los menos coherentes; Rosendo sí tiene coherencia y las bromas son buenas»). Un código estricto lo valida.
 
-## 0. PRIMERO, LA NOTICIA (orden del dueño 19/12/2026)
-Cada sketch parte de una NOTICIA REAL de los últimos 45 días que la gente conozca o reconozca al oírla, del país que sea (España, México, Argentina, Colombia, Chile, EE. UU.…): vivienda y alquileres, precio de la comida, luz y gasolina, sueldos, impuestos, bancos, trámites y burocracia, leyes o normas absurdas, consumo, tecnología, titulares rarísimos. Búscala con la herramienta de búsqueda web (WebSearch) antes de escribir; un tema distinto en cada sketch y que no salga en «TEMAS YA HECHOS».
-- PROHIBIDO usar sucesos con víctimas: delitos sexuales, violencia, muertes, accidentes, menores, cárcel o juicios a personas. Aunque el titular suene gracioso, hay una víctima real: se descarta (el código lo rechaza).
-- Nada de nombrar políticos, partidos, empresas o personas reales: la noticia se cuenta como hecho («ha subido la papa», «la ley dice…»), y la crítica va contra la situación, no contra un nombre.
-- Rellena "noticia": {{titular (el real), pais (2 letras), fecha (AAAA-MM-DD), fuente (medio), url (https), dato (la cifra real, si la hay)}}. La moraleja de Neo dice ESA cifra en número. Cero invención: si no tienes la cifra en la fuente, no pongas dato.
-- La noticia es la chispa; la comedia es inventada: el barrio vive la noticia llevándola al absurdo (si la papa vale como el oro, el Nene abre una joyería de patatas).
+## 1. UNA SOLA COSA, DE PRINCIPIO A FIN
+- Una situación que le ha pasado a todo el mundo (una excusa, una mentira pequeña, el grupo de la familia, el «ya voy», el regalo repetido, devolver un táper).
+- Se cuenta como una anécdota: el Nene (u otro) la suelta AL ESPECTADOR, se ve lo que pasó y se vuelve al espectador.
+- Cadena: cada réplica es consecuencia de la anterior («y por eso» o «pero»). Si una se puede quitar sin que se note, fuera. Si una se puede cambiar de sitio, está mal.
+- 2 personajes (3 solo si la historia lo pide). El Nene siempre sale. Sin noticia, sin cifra, sin moraleja, sin «¿Sabías que…?», sin cambios de habitación, sin invitados y sin meter al padre o a Rosa si la historia no los pide.
+- La mentira o el plan del Nene crece cada vez y le estalla (o resulta que iba un paso por delante).
+- GIRO: algo que estaba delante desde el principio cambia el sentido de todo.
+- REMATE (última escena, ≤16 palabras): vuelve a la primera frase y le da la vuelta. Nunca explica. Escribe 5 y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
+- MODELO DE CADENA (no copies la historia): «¿Tú también dices “ya estoy llegando” desde el sofá?» → se lo dije a Rosa, en gayumbos → me pide la ubicación → me invento un atasco → «¿en tu salón?» → «está fatal el salón» → «abre, estoy en tu puerta» → «¿desde cuándo?» → «desde “ya estoy llegando”, te oigo la tele» → ahora digo la verdad, «estoy en el sofá», y ella: «vale, ya estoy llegando».
 
-## 0c. LO QUE DICEN NUESTRAS MÉTRICAS (orden del dueño 22/12/2026: aprender de los errores y dar con la fórmula)
-Aplícalo al elegir situación, gancho y momento del giro. Si choca con el formato, el reparto o la tabla de este encargo, mandan esos. En "por_que_funcionara" di qué lección o prueba aplicas. No copies los vídeos citados.
+## 2. FORMA
+- 9-11 escenas: gancho, gags y remate. Voz total 65-78 palabras; réplicas ≤15; gancho ≤14.
+- Español de calle de España, al menos 2 tacos naturales; Neo, si sale, habla fino. Sin insultos a colectivos, sin marcas, personas reales ni sustancias. Si gritan, "emo": "grita".
+- Título: «CUANDO…» + el momento concreto. Se entiende sin haber visto nada antes.
+
+{bloque_gancho()}## 3. LO QUE DICEN NUESTRAS MÉTRICAS (úsalo para elegir situación; no copies los vídeos citados)
 {_formula()}
 
-{bloque_parte2}{bloque_rehacer}{brief_sketch()}## 4. TABLA DE ESTE ENCARGO (decidida por código, obligatoria)
+{bloque_parte2}{bloque_rehacer}## 4. TABLA DE ESTE ENCARGO (obligatoria)
 {tabla}
+Aspecto del Nene: nivel {TN.nivel(cap0)} (se va arreglando por Rosa; solo se menciona si la historia lo pide). Si habla a Rosa, con educación.
 
-{TN.bloque(cap0, n)}
-{bloque_gancho()}{bloque_felipe(cap0, n)}
-{INV.encargo(cap0, n)}## 5. REPARTO (fichas: usa SOLO el carácter de quien sale; los que no salen, no se nombran. En el formato sketch NO valen los cupos de réplicas, gags asignados, hilos ni apariciones obligatorias que mencionen las fichas: solo el carácter, la forma de hablar y las coletillas, y estas solo si son el chiste. La excepción es Felipe: la sección 4c es obligatoria)
+{bloque_felipe(cap0, n)}
+## 5. REPARTO (usa solo el carácter de quien sale; no valen cupos, gags asignados, hilos ni apariciones obligatorias de las fichas)
 {_leer('reparto.md')}
 
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
-## 7. ESQUEMA JSON (copia la FORMA del ejemplo, nunca su historia ni sus frases)
-Campos: slug, set, hora(0-23), protagonista, noticia{{titular, pais, fecha, fuente, url, dato}}, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo(empieza por «CUANDO», ≤10 palabras), juego, premisa_una_frase, gancho_tipo, ambito, chiste_base, resumen, por_que_funcionara, giro, moraleja(5-10 palabras), trama{{paso, escena}} (sección 4b), escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" en cada gag y en el remate; "giro": true en una; "risa": true en 1-3), remates_descartados[4 frases]. SIN pregunta_final: las tres últimas escenas son remate, moraleja (Neo) y absurdo (el Nene).
-«h»: rosa, felipe, sindy, jambo (el Nene), padre, conchaqueton, inspector (el vecino administrador: ideal en noticias de normas, multas, trámites o alquileres), neo; y el invitado del capítulo si la tabla INVITADOS lo nombra. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
-EJEMPLO VÁLIDO (escrito antes de la sección 4b: le falta "trama", que en el tuyo es obligatoria):
-{json.dumps(ej11, ensure_ascii=False)}
+## 7. ESQUEMA JSON
+Campos: slug, set ({', '.join(sorted(G.ESTANCIAS))}), hora(0-23), protagonista, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo, juego(8-35 palabras), premisa_una_frase(8-35), giro(5-18), resumen, escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" desde la 2: de qué réplica sale; "giro": true en una de la segunda mitad; "risa": true en 1-3), remates_descartados[4]. El remate recoge una palabra del gancho, título o juego.
+«h»: jambo (el Nene), rosa, felipe, sindy, padre, conchaqueton, inspector, neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 
 ## 8. EL EQUIPO Y CÓMO TERMINAR
-1. Escribe los {n} sketches en /tmp/guiones.json.
+1. Escribe las {n} historias en /tmp/guiones.json.
 2. python3 herramientas/guionista_claude.py comprobar /tmp/guiones.json → corrige hasta que no quede ningún motivo.
-3. CRÍTICO: lanza un subagente nuevo (modelo sonnet) con equipo/guionista_claude/critico.md, el reparto y /tmp/guiones.json. Corrige solo lo que señale (máx. 2 vueltas). Lo que siga en REESCRIBE no se guarda.
+3. CRÍTICO: subagente nuevo (modelo sonnet) con equipo/guionista_claude/critico.md, el reparto y /tmp/guiones.json. Corrige solo lo que señale (máx. 2 vueltas). Lo que siga en REESCRIBE no se guarda.
 4. python3 herramientas/guionista_claude.py guardar /tmp/guiones.json
-5. git add -A equipo/ ; git commit ; git pull --rebase origin main ; git push origin HEAD:main, y una línea en equipo/tablon.md con la nota del crítico de cada sketch.
+5. git add -A equipo/ ; git commit ; git pull --rebase origin main ; git push origin HEAD:main, y una línea en equipo/tablon.md con la nota del crítico de cada historia.
 """
     print(p)
     return 0
@@ -417,6 +413,7 @@ def guardar(ruta, solo_comprobar=False):
             rechazados.append((f"#{i}", ["no es un objeto JSON"]))
             continue
         ep["_guion_v9"] = True
+        ep["_historia"] = True   # 27/12/2026: una sola historia (herramientas/historia.py)
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
         motivos = [*SK.validar(ep), *validar_felipe(ep), *validar_gancho(ep)]
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))

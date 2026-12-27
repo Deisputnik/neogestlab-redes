@@ -136,6 +136,10 @@ def _guardar(ruta, ep):
 
 
 def main(argv):
+    # 27/12/2026: con Gemini en pausa los capítulos nuevos son HISTORIA; reparar borradores de revisar/ resucitaría el formato antiguo.
+    if os.path.exists(os.path.join(RAIZ, "equipo", "control", "GUIONISTA_GEMINI_PAUSADO")):
+        print("Reparar guiones: en pausa (formato antiguo de El Jambo).")
+        return 0
     cand = candidatos()
     if not cand:
         print("Reparar guiones: nada en revisar/ que reparar.")

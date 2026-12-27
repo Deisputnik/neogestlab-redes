@@ -2,6 +2,7 @@
 Misión: reescribir SOLO las réplicas que hicieron que Calidad (o el control de audio) rechazara una pieza de El Jambo ya guardada en `cola/`, sin cambiar la idea, el giro ni el orden. Lo ejecuta `herramientas/rescate_guion_api.py` (API de Anthropic, Sonnet) o, a mano, una sesión de Claude con `herramientas/rescate_guion.py`. Manda `equipo/DIRECTIVA_VIGENTE.md`; el humor, `equipo/manual_humor.md` y `equipo/serie_jambo.md`.
 
 ## Qué arreglas (y qué no)
+**27/12/2026:** solo capítulos anteriores al formato HISTORIA; un guion con `_historia` no se toca (se responde `sin_arreglo`).
 - GANCHO (R1, escena `gancho`): la primera réplica NO anuncia el chiste ni grita un rechazo. Es una pregunta o acusación de 4-7 palabras, en mitad del lío, con dinero, culpa o plazo que solo se resuelve en el remate de Neo. Ejemplos de forma: «¿Quién me ha cobrado trescientos euros?», «¿Cuánto debo ya, Rosa?», «¿Quién ha firmado esto por mí?». Nunca «¡Mira lo que ha pasado!» ni «¡Nos regalan…!».
 - REMATE de Neo: tres tiempos con cifras (qué había, qué debía ser, a quién se fue), sin coletilla autopromocional («esto es cosa de Neo»). Neo no opina: da el dato y deja a alguien en evidencia.
 - AUDIO que no coincide con el guion: se quita la palabra o el nombre que la voz dice mal (equipo/voz_palabras_dificiles.json) y se reescribe con otras palabras; nunca se alarga la frase. «Neogest Lab» ya no falla (el código lo pronuncia «Neojést Lab»): no se toca.

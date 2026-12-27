@@ -335,14 +335,14 @@ def validar(g, escenas, titulos, slugs, difs):
         return ["sin escenas"]
     if escenas[0].get("e") != "gancho":
         m.append("la primera escena no es el gancho")
-    if not any(e.get("e") in ("remate", "moraleja") and e.get("h") == "neo" for e in escenas):   # 19/12/2026: en el sketch Neo dice la moraleja tras el golpe
+    if not g.get("_historia") and not any(e.get("e") in ("remate", "moraleja") and e.get("h") == "neo" for e in escenas):   # 19/12/2026: en el sketch Neo dice la moraleja tras el golpe
         m.append("falta el remate de Neo")
     if not any(e.get("h") == "jambo" for e in escenas) and not (g.get("_guion_v11") or g.get("juego")):   # 19/12/2026: en el sketch el Nene puede no salir (cierra con la pregunta final)
         m.append("Jambo no dice ninguna réplica")
     tf = str(g.get("titulo_fijo") or "")
     if not tf.strip() or palabras(tf) > 10:
         m.append("falta titulo_fijo o pasa de 10 palabras")
-    if not g.get("moraleja"):
+    if not g.get("moraleja") and not g.get("_historia"):
         m.append("falta moraleja")
     if not g.get("giro"):
         if any(e.get("giro") for e in escenas):
@@ -397,6 +397,8 @@ def validar(g, escenas, titulos, slugs, difs):
         tope = TOPE_PALABRAS.get(e.get("h"), 14)
         if e.get("e") in ("remate", "moraleja", "absurdo"):
             tope = max(tope, 20)
+        if g.get("_historia"):   # 27/12/2026: historia.py admite réplicas de hasta 15 palabras
+            tope = max(tope, 15)
         if e.get("e") != "cierre" and palabras(e["v"]) > tope + 4:
             m.append(f"réplica de {e.get('h')} de {palabras(e['v'])} palabras (tope {tope}); el Guionista debe recortarla")
             break
@@ -672,7 +674,7 @@ def construir_guion(g, escenas):
 
 
 def construir_eps(g, escenas, nombre):
-    ep = {"slug": nombre, "set": g["set"], "hora": int(g.get("hora") or 19), "moraleja": str(g["moraleja"]).strip(),
+    ep = {"slug": nombre, "set": g["set"], "hora": int(g.get("hora") or 19), "moraleja": str(g.get("moraleja") or "").strip(),
           "titulo_fijo": str(g["titulo_fijo"]).strip(),
           "escenas": [{k: e[k] for k in CLAVES_ESCENA if k in e and e[k] not in (None, "")} for e in escenas]}   # `escenas` ya trae las de la pregunta existencial (guion["escenas"])
     if "_sabias_que" not in nombre:   # 25/12/2026 (orden del dueño): los capítulos NUEVOS del Jambo se renderizan con decorados de foto (decorados_reales.py)

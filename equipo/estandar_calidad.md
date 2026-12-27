@@ -2,18 +2,25 @@
 
 Lo mantiene el agente de CALIDAD (lo revisa cada lunes estudiando reels virales de IA y trucos). Creador lee esto antes de producir. Ningún reel se publica si no pasa este estándar.
 
+## LO QUE MANDA HOY (27/12/2026; si algo de abajo dice otra cosa, está DEROGADO)
+- **Formato HISTORIA** (guiones con `_historia`, capítulos nuevos de El Jambo): una sola historia, 2-3 personajes, 9-11 escenas, 65-78 palabras, remate que da la vuelta a la primera frase. No se exige noticia, cifra, moraleja, remate de Neo, «¿Sabías que…?», casa por fuera, estancias, invitados, trama, guiño de Rosa o de país, reparto completo, coletillas, nombre y apellido ni recuerdo. No aplican V1-V7, V10 ni las estructuras de v11.
+- Primer segundo: habla al espectador de tú, sin saludo ni rótulos sobre la cara (`equipo/roles/calidad.md`).
+- **Todo vídeo nuevo dura menos de 45 s** (un capítulo de 30-44 s es correcto).
+- Cierre: «Todo un mundo de apps, hecho para ti.».
+
 ## DIRECTRICES DEL 19/12/2026 (orden del dueño; mandan sobre lo de abajo)
 - Tono: sitcom de verdad, humor NEGRO, realista y crítico con moraleja; contra la situación y el poder, nunca contra colectivos ni víctimas. Humor blanco o suave baja nota.
 - El Jambo se llama «el Nene» (también «el Pintas» en piezas antiguas: no es fallo en vídeos ya hechos). Es el más listo aunque no lo parezca. «¡Qué pasa, loco!» ≥2 y «Dame algo, por mis hijos» son suyos y no bajan nota.
-- Roles (fichas: equipo/guionista_claude/reparto.md): padre de Rosa y el Nene se llaman «nene»; padre con «Papazon» y caprichos; Felipe con novia citada y «Te pido disculpas»; Sindy con pipas; Concha con Ramón; Neo remata con moraleja crítica y dato frío. Los personajes nuevos (Ruskis, Anfeta, Ojo Pollo, vecino inspector, niño, madre de Felipe) solo se citan: si hablan o salen, rechazo.
+- [DEROGADO 27/12 en formato HISTORIA] Roles (fichas: equipo/guionista_claude/reparto.md): padre de Rosa y el Nene se llaman «nene»; padre con «Papazon» y caprichos; Felipe con novia citada y «Te pido disculpas»; Sindy con pipas; Concha con Ramón; Neo remata con moraleja crítica y dato frío. Los personajes nuevos (Ruskis, Anfeta, Ojo Pollo, vecino inspector, niño, madre de Felipe) solo se citan: si hablan o salen, rechazo.
 - Viralidad: la primera frase es la más fuerte y el protagonista sale en primer plano; el remate invita a comentar; una frase corta repetible.
 - Rehechos: llevan una variante visual (zoom, color, ritmo un 2-4 % más rápido); es intencionada y NO baja nota técnica.
-- **Formato SKETCH v11** (episodios cuyo guion trae "juego"; orden del dueño 19/12/2026): un solo juego absurdo que escala tres veces entre 2-3 personajes. Desde 19/12 (aprobado): plano de casa a mitad, tacos (Neo no), gritos en discusiones, final golpe → moraleja de Neo → «¿Sabías que…?» del Nene (correcto). NO es fallo que no salgan todos, que no haya guiño de país, hilo del capítulo anterior ni coletillas de cada personaje (el bloque V10 de «salen todos» no se aplica). SÍ es fallo grave: que no se entienda a la primera qué pasa, que una réplica no conteste a la anterior, que haya dos historias o que el giro no salga del juego.
+- [DEROGADO 27/12 en formato HISTORIA] **Formato SKETCH v11** (episodios cuyo guion trae "juego"; orden del dueño 19/12/2026): un solo juego absurdo que escala tres veces entre 2-3 personajes. Desde 19/12 (aprobado): plano de casa a mitad, tacos (Neo no), gritos en discusiones, final golpe → moraleja de Neo → «¿Sabías que…?» del Nene (correcto). NO es fallo que no salgan todos, que no haya guiño de país, hilo del capítulo anterior ni coletillas de cada personaje (el bloque V10 de «salen todos» no se aplica). SÍ es fallo grave: que no se entienda a la primera qué pasa, que una réplica no conteste a la anterior, que haya dos historias o que el giro no salga del juego.
 - Calidad mínima para publicar: 90. Ninguna pieza se aprueba solo por cumplir casillas: tiene que hacer gracia y enganchar.
 
 Versión 12 (04/12/2026, bloque V8 «Risa y enganche» de El Jambo: ver la sección siguiente). Versión 10 (19/11/2026, bloqueo del logo antiguo y pie con el isotipo 2026). Versión 9 (15/11/2026, «parece hecho por humanos», ver sección v9). Versión 8 (10/11/2026, retención y envíos; ver sección v8). Versión 6 (7/11/2026, serie de apps). Versión 5 (6/11/2026 20:35, Estratega, por la NUEVA ESTRATEGIA del usuario: IA fácil en dibujos animados doodle). Sustituye a la v4 (misterios reales con fotos y vídeo real). Base: algoritmo de Instagram 2026 (compartidos por mensaje, guardados y retención pesan más que los likes; contenido original) e informe Buzzfy «AI & tech» de 6/11 (en cuentas pequeñas funcionan los ganchos de pregunta, número o mini historia / antes-después en los primeros 2 s).
 
 ## V10 (14/12/2026): PROTAGONISTA, REPARTO COMPLETO Y CONTINUIDAD en «El Jambo que sabe» (solo guiones con `_guion_v10: true`; se SUMA a V8 y no cambia la nota mínima de 90)
+> **DEROGADO 27/12** para guiones con `_historia` (solo vale para piezas anteriores).
 Orden del dueño (14/12/2026): «los guiones siguen sin entenderse, cada personaje va a lo suyo, no hay nexo entre ellos; cada episodio debe centrarse en un personaje y el resto aportan, deben salir todos, rotar los protagonistas, enganchar, tener continuidad entre episodios, situaciones reales de humor». Qué se comprueba en el GUION (Autocrítica) y en el VÍDEO (Calidad), además de lo mecánico que ya valida `herramientas/protagonista.py`:
 - P1. **Un lío con dueño**: el episodio trata del problema del protagonista (`protagonista`, `lio_del_protagonista`); un espectador que no conoce la serie lo resume en una frase y sabe de quién es el problema.
 - P2. **Se contestan**: cada réplica responde, contradice o empeora la anterior y nombra a quien se dirige. Una ocurrencia suelta (aunque tenga gracia) que podría estar en otro capítulo, o una frase que un niño de doce años no entiende a la primera, cuenta como réplica rota.
@@ -38,6 +45,7 @@ Qué se comprueba (Autocrítica en el GUION, antes de gastar voz y render; Calid
 **Salida:** el `calidad.json` de cada episodio lleva `risas_detectadas` (lista de `{"frase", "mecanismo"}`; vacía si no hay ninguna) y `gancho_segundo_cero` (`{"cumple": true/false, "por_que": "..."}`). Cada pieza llega a Calidad con una línea «RISA Y ENGANCHE…» que dice si V8 bloquea o solo baja nota.
 
 ## v11 (22/11/2026): FORMATO VIGENTE DE EL JAMBO (manda sobre cualquier duración, gancho o ritmo anteriores en piezas de la serie; la nota mínima sigue en 90)
+> **DEROGADO 27/12** para guiones con `_historia` (solo vale para piezas anteriores).
 Para episodios de El Jambo que sabe (biblia v5.3, DIRECTIVA §5) NO se aplican: «20 s / 25 s / 30 s / 35 s» (órdenes del 13/11 y 15/11, derogadas), «B5 gancho ≤ 3 s» sobre la foto de la casa, ni la estructura de 5 tiempos de oficina. Se aplica:
 - Duración 38-70 s (objetivo 40-50 desde el 24/12/2026), 1080x1920, −14 LUFS, pico ≤ −1 dB, silencios ≤ 0,6 s dentro de la voz.
 - Apertura en frío (orden del dueño 27/11 noche; vale para lo producido desde el 28/11): el primer fotograma es la escena del lío con el título grande de la situación (≤ 10 palabras) y la frase más fuerte se oye en los 2 primeros segundos; la casa por fuera, con el título del capítulo, va después del primer golpe (desde el 04/12/2026; antes iba justo tras el gancho y también vale); el vídeo termina con el remate de Neo y la promo de 3 s, sin plano de casa al cierre. Abrir con la casa o con un texto que no sea la situación es motivo de rechazo.
@@ -127,6 +135,7 @@ A6. El post no dice que es «nuestra app». También: app no «activo», Copilot
 El resto de la puntuación (100 puntos, mínimo 75) se aplica igual, cambiando «modo dibujo» por «demo clara de la app».
 
 ## Serie «El Jambo que sabe», biblia v7 (orden del dueño 30/11/2026)
+> **DEROGADO 27/12** para guiones con `_historia` (solo vale para piezas anteriores).
 Se suma a todo lo anterior; no baja ningún criterio técnico (Calidad ≥ 90). Bloqueos propios de cada episodio:
 V1. Sin caso real verificado (caso_id de equipo/casos_reales.md) o con marcas, organismos o nombres propios en voz.
 V2. Sin final entero en voz: desde el 10/12/2026 el Jambo hace una pregunta absurda pero original (5-14 palabras, `pregunta_final`) y Neo responde «Sin créditos de uso.»; las piezas con guion anterior (pregunta de Sindy y «Sin datos suficientes.») siguen valiendo con su final. Total de voz por encima de 135 palabras en El Jambo (125 en «¿Sabías que?»).

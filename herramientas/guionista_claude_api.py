@@ -74,7 +74,7 @@ def fallos_validador(lote):
         if not isinstance(ep, dict):
             out[f"#{i}"] = ["no es un objeto JSON"]
             continue
-        ep["_guion_v9"] = ep["_guion_v11"] = True
+        ep["_guion_v9"] = ep["_guion_v11"] = ep["_historia"] = True
         motivos = [*SK.validar(ep), *GC.validar_felipe(ep), *GC.validar_gancho(ep)]
         if motivos:
             out[ep.get("slug") or f"#{i}"] = motivos

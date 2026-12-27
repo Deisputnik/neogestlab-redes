@@ -1,4 +1,6 @@
 # Neo · origen (biblia v7, 30/11/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 **Cierre fijo desde el 10/12/2026 (pilotos aprobados):** en el último golpe del episodio el Jambo le hace una pregunta absurda pero original y Neo responde siempre con la misma frase seca, como una IA que se queda sin sesión: **«Sin créditos de uso.»** (emoción `seco`). Sustituye a «Sin datos suficientes.» en ese puesto.
 Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
 

@@ -108,6 +108,16 @@ DURACION = {"jambo": (38.0, 70.0), "recorte": (15.0, 25.0), "promo": (25.0, 45.0
 TOLERANCIA_S = 0.5
 
 
+def rango_jambo(pid, guion):
+    """27/12/2026 (orden del dueño): lo nuevo dura menos de 45 s (formato HISTORIA y «¿Sabías que?»). Los capítulos anteriores conservan 38-70 s."""
+    if isinstance(guion, dict) and guion.get("_historia"):
+        return (25.0, 45.0)
+    if "sabias_que" in str(pid):
+        nuevo = str((guion or {}).get("_generado") or (guion or {}).get("generado") or "") >= "2026-12-27"
+        return (25.0, 45.0 if nuevo else 70.0)
+    return DURACION["jambo"]
+
+
 def categoria(pid, post):
     if (post or {}).get("tipo") == "recorte":
         return "rehecho" if (post or {}).get("rehecho") else "recorte"   # 12/12/2026: rehechos (herramientas/rehechos.py), con su propio rango de duración por fórmula
@@ -202,12 +212,12 @@ def reglas_texto(pid, post, guion, eps, control_audio):
     return motivos
 
 
-def reglas_video(pid, post, datos):
+def reglas_video(pid, post, datos, guion=None):
     """Rechazos deterministas con las medidas de `inspeccionar_video` (duración, LUFS/pico, silencios). `datos` = su primer resultado."""
     motivos = []
     cat = categoria(pid, post)
     dur = datos.get("duracion_s")
-    rango = DURACION.get(cat)
+    rango = rango_jambo(pid, guion) if cat == "jambo" else DURACION.get(cat)
     if cat == "rehecho":   # el rango lo fija la fórmula (equipo/control/rehechos.json → formulas.<f>.duracion_s, copiado a post.json → rehecho.duracion_s)
         try:
             rango = tuple(float(x) for x in (post.get("rehecho") or {}).get("duracion_s"))
@@ -427,7 +437,7 @@ def evaluar_pieza(cliente, sistema, pid, inspeccionar=None, limite=None):
     except Exception as e:
         res["resumen"] = "sin veredicto: vídeo no disponible (%s)" % GC.redactar(str(e))[:160]
         return res
-    m = reglas_video(pid, post, datos_video)
+    m = reglas_video(pid, post, datos_video, guion)
     if m:
         return escribir(_rechazo_mecanico(m))
     # 3) Gemini con el mismo prompt, contexto y reglas V7/V8 que Anthropic

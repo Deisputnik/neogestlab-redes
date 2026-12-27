@@ -1,4 +1,6 @@
 # Concha Quetón · origen (biblia v7, 30/11/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 **Es una mujer** (corregido el 10/12/2026: se dibujaba como hombre con gafas y tenía voz de mujer). Dibujo: moño, pestañas, blusa verde azulado y sin corbata; voz Granny (`M9RTtrzRACmbUzsEMq8p`).
 Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
 

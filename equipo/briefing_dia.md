@@ -25,7 +25,7 @@ Promo: abrir con «Cuando <conflicto cotidiano de autónomo o pyme>» y resolver
 - Regla: se mantiene si ≥ 1 toque de enlace o visitas ≥ 0,5 % del alcance semanal Y ≥ 1 solicitar_vista src=bio de gestion-integral-7d orgánica (fuera de ráfagas e internas). Si no, se descarta y el 30/12 se dejan de publicar promos como reel propio (§12.3); la app con mejor tasa entra como 3 s finales en reels que superen 120 vistas.
 
 ## (e) Corregir hoy (incumplimientos del Supervisor 26/12)
-- Ayer no hubo promo de app (§0.9 pide una al día en el hueco de 13:40; lo ocupó un reel informativo). Hoy, si la directiva mantiene promos propias, UNA en ese hueco con gancho «Cuando…»; máximo una.
+- Promos: 2 por semana, martes y viernes a las 13:40 (orden del 27/12/2026); los demás días no se prepara promo.
 - Reel informativo sin app: no ocupar el hueco de promo.
 - Pie de Instagram: nunca dominio ni URL, solo «Enlace en el perfil.».
 - Funciones solo de gestion-integral-7d: presupuesto→pedido→albarán numerado (descuenta stock)→factura con IVA por línea; PDF; enlace de pago; cartera ABC; importar catálogo; «Traer mis datos»; «Tarifas y descuentos»; agentes IA que proponen y el usuario aprueba.

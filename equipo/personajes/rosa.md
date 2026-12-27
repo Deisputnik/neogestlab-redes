@@ -1,4 +1,6 @@
 # Rosa Melano · identidad (orden del dueño, 10/12/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 Identidad dada por el dueño; sustituye a cualquier origen anterior de Rosa. Ficción de humor: sin víctimas reales, sin colectivos, sin sustancias. El humor sale de sus contradicciones y la gente tiene que poder quererla.
 
 ## Quién es

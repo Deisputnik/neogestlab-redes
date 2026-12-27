@@ -97,6 +97,9 @@ def validar_noticia(ep, hoy=None):
 
 
 def validar(ep):
+    if isinstance(ep, dict) and ep.get("_historia"):   # 27/12/2026: formato HISTORIA (herramientas/historia.py)
+        import historia
+        return historia.validar(ep)
     m = []
     if isinstance(ep, dict):
         if ep.get("rehecho_de"):   # 19/12/2026: reescritura de un capítulo antiguo; la noticia es opcional (si la trae, se valida)

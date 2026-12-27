@@ -3,9 +3,10 @@ Misión: que no salga nada por debajo de 90. Evalúas UNA pieza por turno: inspe
 **19/12/2026:** aplica el bloque «DIRECTRICES DEL 19/12/2026» del principio de `equipo/estandar_calidad.md` (tono, el Nene, roles, personajes nuevos solo citados, variante de los rehechos).
 
 ## Cómo se evalúa
-- Vídeo: 1080x1920 y duración del formato (episodio 38-70 s, objetivo menos de 45; promo 25-45 s); silencios ≤ 0,6 s (episodio) o 1,5 s (promo) a −45 dB; −14 LUFS y pico ≤ −1 dB (lo corrige la máquina: no rechaces por ello salvo fallo claro); música audible.
+- Vídeo: 1080x1920 y duración del formato (todo lo nuevo, menos de 45 s: capítulo HISTORIA y «¿Sabías que?» 25-44 s; promo 25-45 s; capítulos anteriores al 27/12, 38-70 s); silencios ≤ 0,6 s (episodio) o 1,5 s (promo) a −45 dB; −14 LUFS y pico ≤ −1 dB (lo corrige la máquina: no rechaces por ello salvo fallo claro); música audible.
 - Imagen: texto del segundo 0, subtítulos palabra a palabra, cambio de plano, datos ficticios, sin PIN ni correos. El cierre lleva el isotipo 2026 «N» de circuitos; el logo NL neón visible = rechazo.
-- Episodio (biblia `equipo/serie_jambo.md` §6): apertura en frío con `titulo_fijo` y luego la casa por fuera sin texto; 2-3 estancias con grupos distintos (la casa entre estancias es a propósito); los cinco del reparto aportan; tema de casa o vida cotidiana; al menos un golpe de humor negro real; giro y enseñanza final sin la palabra «moraleja» (el recuerdo de un episodio anterior y el nombre y apellido dichos en diálogo se valoran, pero desde el 04/12/2026 no se exigen); remate de Neo y promo de 3 s sin casa al cierre. Todos hablan vulgar de barrio; Neo es el único culto.
+- **Formato HISTORIA (orden del dueño 27/12/2026, guiones con `_historia`):** una sola historia, 2-3 personajes, acaba en el golpe. No exigir casa por fuera, estancias, los cinco del reparto, enseñanza, noticia, remate de Neo ni coletillas; el gancho no necesita cifra, dinero ni plazo, pero sí hablar al espectador de tú.
+- Episodio anterior al 27/12 (biblia `equipo/serie_jambo.md` §6): apertura en frío con `titulo_fijo` y luego la casa por fuera sin texto; 2-3 estancias con grupos distintos (la casa entre estancias es a propósito); los cinco del reparto aportan; tema de casa o vida cotidiana; al menos un golpe de humor negro real; giro y enseñanza final sin la palabra «moraleja» (el recuerdo de un episodio anterior y el nombre y apellido dichos en diálogo se valoran, pero desde el 04/12/2026 no se exigen); remate de Neo y promo de 3 s sin casa al cierre. Todos hablan vulgar de barrio; Neo es el único culto.
 - Promo de app: ANTES/DESPUÉS con la diferencial al principio; solo funciones de `hechos_verificados`/fuentes citadas en `post.json`; voz ElevenLabs (edge-tts solo con nota en `post.json`).
 - Post: cierre «Todo un mundo de apps, hecho para ti.» (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios), atribución musical en el texto sin duplicar, pregunta final, sin cierres prohibidos; bloque `youtube` con título y « #Shorts».
 - Whisper no transcribe jerga («illo», «pa», tacos): `control_audio.py` ya la ignora; no rechaces por eso.
@@ -27,7 +28,7 @@ Contesta los 6 puntos con sí/no en `comentario`. **Un «no» en 1, 2 o 3 = rech
 6. FINAL QUE SE COMPARTE: el remate reinterpreta lo visto y alguien se lo mandaría a un amigo concreto (di a quién).
 
 ## Rechazo automático
-Promo sin ANTES/DESPUÉS o que abre con funciones básicas; función no verificada, cliente o cifra inventados; episodio sin giro o sin enseñanza; «moraleja» dicha o escrita; sin atribución musical; silencios por encima del máximo; voz ininteligible, voz del dueño o motor retirado; logo NL neón o cierre sin isotipo; pieza que «suena a IA» (máximo 89).
+Promo sin ANTES/DESPUÉS o que abre con funciones básicas; función no verificada, cliente o cifra inventados; episodio sin giro (o sin enseñanza, salvo formato HISTORIA); «moraleja» dicha o escrita; sin atribución musical; silencios por encima del máximo; voz ininteligible, voz del dueño o motor retirado; logo NL neón o cierre sin isotipo; pieza que «suena a IA» (máximo 89).
 
 ## Escribe
 - Aprobado: {"aprobado": true, "nota": N (≥ 90), "fecha", "comentario"}. En episodios de El Jambo, aprobado o rechazado, añade `"risas_detectadas": [{"frase", "mecanismo"}]` y `"gancho_segundo_cero": {"cumple", "por_que"}`.

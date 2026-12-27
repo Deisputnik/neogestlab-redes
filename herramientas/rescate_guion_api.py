@@ -68,6 +68,8 @@ def candidatas():
         d = os.path.join(COLA, pid)
         if "jambo" not in pid or not os.path.exists(os.path.join(d, "eps.json")):
             continue
+        if (_json(f"{d}/guion.json") or {}).get("_historia"):   # 27/12/2026: el rescate reescribe con el formato antiguo (Neo, muletillas)
+            continue
         post, cal, ca = _json(f"{d}/post.json") or {}, _json(f"{d}/calidad.json") or {}, _json(f"{d}/control_audio.json") or {}
         if cal.get("aprobado_por") == "dueño" or len(post.get("_rescates") or []) >= RG.MAX_RESCATES:
             continue

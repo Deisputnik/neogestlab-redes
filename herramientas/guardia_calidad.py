@@ -10,7 +10,7 @@ de forma mecánica, que el estándar y las comprobaciones actuales NO los habrí
   2. contexto que recibe Calidad (calidad_api._bloque_version): «ANTIGUO … NO SE APLICAN» o «v7 … BLOQUEANTES» según la versión;
   3. comprobaciones previas a Calidad (pre_entrega.py): 0 ERRORES;
   4. límites mecánicos del formato vigente sobre el guion (los mismos que usa el Guionista): 80-112 palabras de voz, 5-8 golpes, ≥ 8 escenas, gancho
-     primero y remate, título fijo ≤ 10 palabras, Jambo habla, sin la palabra «moraleja» en voz; duración estimada 40-70 s si se conoce.
+     primero y remate, título fijo ≤ 10 palabras, Jambo habla, sin la palabra «moraleja» en voz; duración 38-70 s (formato HISTORIA: 25-45 s) si se conoce.
      El tope de 112 palabras nació con la biblia v7 (30/11/2026; antes era 170): solo se exige a los guiones v7. Un guion ANTIGUO (mismo criterio
      que V1-V7: version_guion.es_v7) ya publicado no se puede reescribir, así que se mide con el tope con el que se escribió (170);
   5. el propio estándar (equipo/estandar_calidad.md): sigue declarando el ámbito de V1-V7 (guion antiguo exento), la nota mínima 90 y su versión.
@@ -151,7 +151,10 @@ def comprobar(m):
             f.append("un rechazo V1-V7 sobre un guion antiguo ya no se reintenta (acción %s): bloquearía un episodio preparado" % accion)
     # 2. lo que lee Calidad
     t = _bloque_calidad(m)
-    if vg.es_sketch(g):   # 20/12/2026: formato sketch aprobado: Calidad debe recibir su propio bloque (sin V1-V7)
+    if g.get("_historia"):   # 27/12/2026: el formato HISTORIA lleva su propio bloque
+        if "HISTORIA" not in t:
+            f.append("el contexto de Calidad ya no reconoce el formato HISTORIA")
+    elif vg.es_sketch(g):   # 20/12/2026: formato sketch aprobado: Calidad debe recibir su propio bloque (sin V1-V7)
         if "SKETCH v11" not in t:
             f.append("el contexto de Calidad ya no reconoce el formato sketch aprobado")
     elif es7 and "BLOQUEANTES" not in t:
@@ -169,8 +172,9 @@ def comprobar(m):
     # 4. límites del formato vigente
     f += _limites_guion(g, es7)
     dur, _ = pre_entrega.duracion_s(m["dir"], g) if hasattr(pre_entrega, "duracion_s") else (None, "")
-    if dur is not None and not DURACION_S[0] <= dur <= DURACION_S[1]:
-        f.append(f"duración {dur:.0f} s fuera de {DURACION_S[0]:.0f}-{DURACION_S[1]:.0f} s")
+    lo, hi = (25.0, 45.0) if g.get("_historia") else DURACION_S   # 27/12/2026: formato HISTORIA, menos de 45 s
+    if dur is not None and not lo <= dur <= hi:
+        f.append(f"duración {dur:.0f} s fuera de {lo:.0f}-{hi:.0f} s")
     return f
 
 

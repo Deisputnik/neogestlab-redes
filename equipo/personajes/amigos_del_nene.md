@@ -1,4 +1,6 @@
 # Amigos del Nene · el Ruskis, el Anfeta y el Ojo Pollo (orden del dueño, 19/12/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 Apodos de barrio dados por el dueño. Ficción de humor sitcom: sin víctimas reales, sin colectivos, sin burla de ningún origen ni aspecto; el apodo es solo un apodo y no se hace ninguna referencia a sustancias.
 
 ## Estado

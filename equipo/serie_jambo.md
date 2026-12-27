@@ -2,7 +2,15 @@
 
 Única versión vigente. **La v8 (orden del dueño 04/12/2026: «no me parecen graciosos ni con enganche») añade el §18 (oficio de comedia, segundo cero, actualidad con humor inteligente) y el manual `equipo/manual_humor.md`, que manda en cómo se escribe cada chiste; cambia las coletillas (§5 y §13) y precisa la línea roja de política (§4).** La v7 (orden del dueño 30/11/2026) añade personalidades profundas y orígenes (§13), la pregunta existencial de Sindy (§14), capítulos y continuidad (§15), casos reales (§16) y la prueba de la explicación y las risas marcadas (§17). Manda `equipo/DIRECTIVA_VIGENTE.md`; esta biblia es la regla de El Jambo (personajes, formato, tono, reglas por red). El historial está en git.
 
-## LO QUE MANDA
+## LO QUE MANDA HOY (27/12/2026; si algo de abajo dice otra cosa, está DEROGADO)
+- **Capítulos nuevos de El Jambo: formato HISTORIA** (`herramientas/historia.py`; guiones con `_historia`): una sola historia contada al espectador, 2 personajes (3 como mucho), 9-11 escenas, 65-78 palabras, acaba en un remate que da la vuelta a la primera frase. NO son obligatorios noticia, cifra, moraleja, remate de Neo, «¿Sabías que…?» final, cambios de estancia, casa por fuera, invitados, trama del padre, guiño de Rosa, guiño de país, reparto completo, coletillas ni recuerdo de episodios.
+- El primer segundo habla al espectador de tú, sin saludos ni rótulos que tapen la cara (`equipo/roles/calidad.md`, «Primeros 3 segundos»).
+- **Todo vídeo nuevo dura menos de 45 s** (también «¿Sabías que?»; rehechos solo exprés de 15-25 s).
+- Cada día: 1 capítulo nuevo (21:30) + 4 rehechos + 1 «¿Sabías que?» (11:30). Promos: 2 por semana, martes y viernes a las 13:40. «Parte 2» de los 3 mejores capítulos. Comentario en cada vídeo publicado.
+- Cierre: «Todo un mundo de apps, hecho para ti.». Nunca «Pide tu prueba gratuita».
+- Lo de abajo sirve como carácter de los personajes, adaptación por red e historia de la serie; su estructura de episodio (§3, §6, §13-§18) está DEROGADA 27/12.
+
+## LO QUE MANDA (DEROGADO 27/12 donde choque con «Lo que manda hoy»)
 - Una comedia de barrio de 40-50 s, humor negro de lo cotidiano; Neo (la IA) resuelve los líos de la casa y la vida diaria.
 - **Primero la risa (v8):** cada episodio se escribe con la fórmula de `equipo/manual_humor.md` (§18): acusación o misterio en el segundo cero, un solo juego cómico, golpes con mecanismo, giro que cambia el culpable y remate de Neo con dato en tres tiempos. Un guion que cumple todas las casillas y no tiene chistes se rechaza.
 - Neo sale en TODOS los episodios y el remate (giro + enseñanza) es suyo. La enseñanza nunca se dice ni se escribe con la palabra «moraleja» y es un refrán de bar con mala leche, nunca un consejo de folleto.
@@ -30,6 +38,7 @@ Una comedia de barrio de 40-50 s, de humor negro sobre lo cotidiano, al estilo d
 - A veces el lío nace de que alguien usa o se inventa una aplicación de IA genérica y ficticia que sale mal, hasta que llega Neo. Nunca se nombran aplicaciones reales, ni de Neogest Lab ni de terceros.
 
 ## 3. Cómo se construye la historia
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 - **Punto de partida**: un chiste o una situación de humor ACTUAL (la de los vídeos cortos, memes y grupos de mensajes) o una noticia de estos días, convertidos en un lío de la casa. Prohibido el chiste rancio y copiar el número de un cómico. De una noticia nunca se nombra a personas, partidos, empresas ni tragedias reales, ni se da un dato suyo como cierto. El chiste que se adapta va en `chiste_base`.
 - **Una sola idea** por episodio. El gancho deja claro quién quiere qué y cuál es el problema; cada golpe es consecuencia del anterior; el remate se pilla a la primera sin conocer la serie.
 - **Final con enseñanza**: el episodio deja una enseñanza clara que sale de lo visto, pero **la palabra «moraleja» no se dice ni se escribe nunca** en el vídeo. El campo del guion se sigue llamando `moraleja` y es una frase de 6-9 palabras que podría decir cualquiera en la barra de un bar.
@@ -58,13 +67,14 @@ Si una réplica la podría decir otro personaje sin que se note, está mal escri
   - *Lo que nunca*: nadie dice «Jambo» en voz (la voz sintética lo lee mal): se le llama «el Pintas», «el Piezas», «el Reseco», «este», «el vecino». No dice la enseñanza final ni «Que lo resuelva el Neo». No se nombra, se enseña ni se describe ninguna sustancia, dosis ni consumo; nada de sobredosis, enfermedad ni muerte; nadie le llama «yonqui» ni «drogadicto»; no se le marca de ninguna etnia ni colectivo; no dice que tiene sueño. El chiste es su cara dura, jamás la adicción de la gente real.
 - **Neo**. La inteligencia artificial de la casa, un prototipo de Neogest Lab. Culto, seco y tranquilo: no opina, resuelve con hechos y deja en evidencia a quien se lo merece. Entra en el remate.
 - **Frase de la serie**: «Que lo resuelva el Neo», la dice Felipe o Sindy justo antes del remate.
-- **Todos aportan**: Rosa, Felipe, Sindy, Jambo y Neo tienen al menos una réplica en cada episodio, y cada una empuja la historia con lo que solo ese personaje haría (Rosa manda, Felipe la lía sentenciando, Sindy lo destapa, Jambo saca tajada, Neo lo resuelve).
-- **Memoria**: se acuerdan de lo que les pasó en episodios anteriores (deudas, rencores, normas de Rosa, meteduras de pata de Felipe) y lo sacan con un detalle concreto. El Guionista recibe la lista de lo ocurrido y no inventa pasados que no estén en ella; el campo `recuerdo` dice cuál usa.
-- **Nombres y apellidos**: no hay créditos, así que se dicen en el diálogo. En cada episodio alguien llama a otro por su nombre y apellido una vez, con naturalidad (una bronca, pasar lista, con sorna), y se va rotando a quién le toca (`nombre_completo_dicho`). El nombre nunca es la primera palabra de una frase. Además, cada personaje muestra su nombre y apellido en una etiqueta la primera vez que aparece.
+- **Todos aportan**: (DEROGADO 27/12) Rosa, Felipe, Sindy, Jambo y Neo tienen al menos una réplica en cada episodio, y cada una empuja la historia con lo que solo ese personaje haría (Rosa manda, Felipe la lía sentenciando, Sindy lo destapa, Jambo saca tajada, Neo lo resuelve).
+- **Memoria**: (DEROGADO 27/12) se acuerdan de lo que les pasó en episodios anteriores (deudas, rencores, normas de Rosa, meteduras de pata de Felipe) y lo sacan con un detalle concreto. El Guionista recibe la lista de lo ocurrido y no inventa pasados que no estén en ella; el campo `recuerdo` dice cuál usa.
+- **Nombres y apellidos**: (DEROGADO 27/12) no hay créditos, así que se dicen en el diálogo. En cada episodio alguien llama a otro por su nombre y apellido una vez, con naturalidad (una bronca, pasar lista, con sorna), y se va rotando a quién le toca (`nombre_completo_dicho`). El nombre nunca es la primera palabra de una frase. Además, cada personaje muestra su nombre y apellido en una etiqueta la primera vez que aparece.
 - **Coletillas (v8)**: solo cuando SON el chiste de la réplica. Como mucho la del Pintas y dos más por episodio (`coletillas` apunta las usadas); meter una por personaje para cumplir está prohibido, porque dejaba los guiones sin gracia. La del Pintas («Dame algo, por mis hijos») es fija y va siempre detrás de una petición que sale del lío de ese episodio, nunca sola. El banco del §13 es una despensa, no una obligación.
 - *Bit* (la esfera dorada) no pertenece a esta serie: vive en los vídeos de trucos de aplicaciones.
 
 ## 6. El patrón fijo de cada episodio
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 1. **Apertura en frío** (orden del dueño 27/11 noche, por los datos del §11.2):
    - El primer fotograma es la escena del gancho, en mitad del lío.
    - Encima va el título fijo (`titulo_fijo`): la situación con el colectivo que se reconoce («CUANDO TU JEFA FICHA POR DOS»), en grande y con 10 palabras como mucho.
@@ -311,6 +321,7 @@ Todo lo demás (`virales_semana.md`, `monetizan.md`, `tecnicas_virales.md`, `for
 | Registro de jornada | Obligatorio para todas las empresas desde el 12/05/2019 | Estatuto de los Trabajadores, art. 34.9, Real Decreto-ley 8/2019 | Información general, no asesoramiento legal. |
 
 ## 13. Personalidades y orígenes (v7, orden del dueño 30/11/2026)
+> **DEROGADO 27/12**: coletillas y reparto obligatorio. El carácter de cada personaje sigue valiendo.
 Objetivo: que el espectador QUIERA a los personajes y cada uno tenga un favorito. Cada personaje reacciona distinto ante el MISMO problema (ejemplo: «sube el recibo»). Los orígenes completos y su revelación gradual están en `equipo/personajes/<nombre>.md` (versión corta ≤ 120 palabras y larga). Se suelta un trozo por capítulo (réplica o flashback de 3-5 s, campo `origen_revelado`). Sin tragedias reales, sin colectivos, sin sustancias.
 **Rosa Melano:** manda su identidad vigente de `equipo/personajes/rosa.md` (10-12-2026) sobre su columna de esta tabla, que se rehará cuando el dueño cierre el reparto.
 
@@ -335,6 +346,7 @@ Objetivo: que el espectador QUIERA a los personajes y cada uno tenga un favorito
 Cada réplica debe poder decirla solo ese personaje; un chiste que funciona igual en boca de otro, se reescribe.
 
 ## 14. La pregunta existencial de Sindy (v7)
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 > **Sustituida el 10/12/2026 por orden del dueño** (pilotos aprobados): el golpe final ya no es de Sindy. Lo hace el **Jambo** con una pregunta sin sentido pero original y **Neo responde «Sin créditos de uso.»** (§6 punto 7; el generador y el validador ya están adaptados, campo `pregunta_final`). Lo que sigue describe el formato antiguo y se aplica solo a lo ya publicado y a su rescate de guion.
 - La adopta SINDY ENTES, la única que dice verdades sin filtro. Va como GOLPE FINAL: tras el remate de Neo y la enseñanza, antes de la promo de 3 s (≈ 4-6 s, el episodio no pasa de 70 s). Sindy (plano medio) la dice; Neo responde en seco que esa no la resuelve: «Sin datos suficientes.» o una variante («Esa no la resuelvo.», «No hay datos para esa.»).
 - Es el cebo del comentario fijado: el comentario fijado de todas las redes es la pregunta + «¿Quién es tu favorito?».
@@ -342,6 +354,7 @@ Cada réplica debe poder decirla solo ese personaje; un chiste que funciona igua
 - Campo del guion antiguo: `pregunta_existencial: {"id", "texto", "respuesta_neo"}` (los guiones nuevos usan `pregunta_final`, §6 punto 7; el banco `preguntas_existenciales.json` sigue marcando las preguntas ya usadas).
 
 ## 15. Capítulos y continuidad (v7)
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 - Cada episodio es un «Capítulo N» (`capitulo`, número continuo desde el primero de la Temporada 2) con `titulo_capitulo` (≤ 6 palabras, gracioso, tipo título de sitcom: «Rosa manda aquí»). El render pinta el título al inicio y el número, discreto, en pantalla. Los episodios anteriores son la Temporada 1 y no llevan número.
 - Memoria viva (`equipo/memoria_serie.json` + resumen de episodios): deudas (el Pintas debe a todos; Concha, a todos con plazo), rencores (Rosa y el café de Concha), normas de Rosa (el termostato en diecisiete), objetos recurrentes (la regla de cocina de Rosa, Ramón la bolsa de Concha, el piloto de batería de Neo). Cada episodio recoge al menos uno con un detalle concreto (`recuerdo`) y deja uno nuevo (`memoria_nueva`).
 - Arco de temporada ligado al calendario real, con el orden de encadenado fijado en `equipo/arco_diciembre.md`: diciembre = frío y factura de calefacción, compras de Navidad y paquetes, cena de empresa y de familia, Lotería del 22/12, Nochebuena y Nochevieja; enero = Reyes, devoluciones, rebajas y la cuesta.
@@ -349,15 +362,18 @@ Cada réplica debe poder decirla solo ese personaje; un chiste que funciona igua
 - Cierre con `avance_siguiente` (6-14 palabras): enseña un trozo del próximo capítulo («Siguiente: …»). Los capítulos 1 a 6 presentan, en orden, a Rosa, Felipe, Sindy, el Pintas, Concha y Neo con la casa.
 
 ## 16. Actualidad y casos reales (v7)
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 - Cada episodio adapta un `caso_real` de `equipo/casos_reales.md` (o uno nuevo con fuente comprobada), ANONIMIZADO: `tipo_fuente` (por ejemplo, «nota de prensa de una asociación de consumidores») + `resumen` de una frase. Sin nombres de personas, empresas, partidos ni tragedias; sin datos inventados; cifras solo si están en el caso y como estimación de la fuente. La situación real se convierte en un lío de la casa; Neo lo resuelve con algo que una IA hace de verdad.
 - Se priorizan problemas del día a día con calendario: facturas de luz y gas en invierno, cita previa, suscripciones, paquetes y estafas por mensaje, comunidad de vecinos, rebajas y devoluciones, Lotería, cenas y reparto de gastos.
 
 ## 17. Prueba de la explicación, humor y risas (v7)
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 - Cada golpe (gag y remate) lleva `por_que_hace_gracia`: 1 frase de 5-25 palabras que explica el chiste a alguien que no conoce la serie. Si el chiste necesita más, o necesita saber de capítulos anteriores, se reescribe o se quita. Se lee cada golpe en voz alta: si al quitarle la gracia solo queda una queja, se sube; si solo lo entiende quien ha visto toda la serie, fuera.
 - Humor negro: al menos 2 golpes (`golpes_humor_negro`: escena, frase y `por_que_incomoda`), con el giro sembrado (`siembra`: palabra o cosa que aparece en el gancho o en los dos primeros golpes y vuelve en el golpe del giro).
 - Risas: solo en los golpes que el guion marca con `risa: true` (1 a 3 por episodio, en golpes de gracia, nunca tras réplicas informativas ni en el gancho). El montaje las convierte en `risas`; Calidad comprueba que cada risa cae en un golpe marcado.
 
 ## 18. Oficio de comedia, segundo cero y actualidad (v8, orden del dueño 04/12/2026)
+> **DEROGADO 27/12** como requisito de los capítulos nuevos (formato HISTORIA; ver «Lo que manda hoy»).
 Órdenes literales: «mejora los guiones… no me parecen graciosos ni con enganche, estudia vídeos del mismo nicho de humor virales y copiamos y mejoramos» · «humor negro, que impacte, que tenga retención en el segundo cero» · «entiende qué retiene y por qué… y aplícalo en la biblia, guiones, etc.» · «no te fijes en los nuestros, ya que no son un buen ejemplo» · «incide en humor de temas actuales, la vivienda, la bipolaridad social, el auge de la ultraderecha, etc., pero todo desde el humor inteligente».
 
 ### 18.1 Diagnóstico

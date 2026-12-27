@@ -365,6 +365,8 @@ def procesar_uno(ruta, api_key):
 
     if "_autocritica_calidad" in ep:
         return None
+    if ep.get("_historia"):   # 27/12/2026: el formato HISTORIA tiene su validador y su crítico; estas reglas son las del formato antiguo
+        return None
     if ep.get("formato") == "sabias_que":   # 10/12/2026: el «¿Sabías que?» tiene su propio validador (formato_serie.py) y su dato ya viene verificado; esta crítica es la del Jambo (giro, gancho de pregunta abierta)
         return None
 

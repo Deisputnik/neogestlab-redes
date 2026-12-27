@@ -1,5 +1,7 @@
 # Manual de humor de «El Jambo que sabe» (v8, 04/12/2026)
 
+**LO QUE MANDA HOY (27/12/2026):** capítulos nuevos en formato HISTORIA (`herramientas/historia.py`). De este manual vale cómo se escribe un chiste; queda DEROGADO 27/12 todo lo que exija noticia, remate de Neo con dato, enseñanza, coletillas, guiño de país, reparto completo o gancho sin hablar al espectador. Menos de 45 s.
+
 Orden del dueño (04/12/2026): «no me parecen graciosos ni con enganche… estudia vídeos del mismo nicho de humor virales y copiamos y mejoramos… humor negro, que impacte, retención en el segundo cero… humor de temas actuales (la vivienda, la bipolaridad social, el auge de los extremos), todo desde el humor inteligente».
 
 Este manual lo lee el Guionista en cada tanda (`herramientas/guionista_gemini.py` lo mete entero en el prompt) y la Autocrítica antes de gastar un render. Si choca con una regla de forma anterior, **manda este manual en cómo se escribe el chiste**; las líneas rojas de la biblia §4 no cambian.

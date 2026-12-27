@@ -8,6 +8,9 @@ Piezas con calidad.json: 1 · aprobadas: 0 (0 %) · nota media: 82.0
 ## Rechazadas ahora mismo
 - 709_patinete_al_dia_tutorial (82): Bloqueo 11 (isotipo obligatorio): en todos los fotogramas inspeccionados, incluidos los de cierre (t=44.9s, 47.7s, 48.65s), solo aparece el 
 
+## Lo que manda hoy (27/12/2026)
+En guiones con `_historia` no se aplica ninguna lección de abajo sobre caso real, pregunta final, coletillas, remate de Neo, enseñanza o número de palabras: una sola historia, el gancho habla al espectador y menos de 45 s.
+
 ## Lecciones fijas de la biblia v7 (30/11/2026; esta sección la conserva --stats)
 - Un chiste que no se sabe explicar en una frase (por_que_hace_gracia) no hace gracia: se reescribe o se quita.
 - Las risas solo suenan en las escenas marcadas risa:true (1-3 por episodio, en los golpes mas fuertes); nunca en toda la pieza.

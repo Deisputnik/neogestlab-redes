@@ -2786,3 +2786,6 @@ Puntos clave:
 2026-12-27 20:59 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 
 2026-12-27 21:29 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-27 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
+2026-12-27 21:29 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-27 22:13 UTC · Guionista Claude (tarea programada) · 3 guardados, 0 rechazados por el validador
+2026-12-27 22:20 UTC · Guionista Claude (sesión) · formato HISTORIA estrenado; crítico (2 rondas): ya_estoy_llegando 92, cinco_minutos 98, a_ver_si_quedamos 93 (sobre 120) · normas antiguas marcadas como derogadas

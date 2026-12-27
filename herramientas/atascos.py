@@ -130,7 +130,7 @@ def diagnosticar(ahora=None):
         rescate = False
         try:
             import rescate_guion_api as _ra
-            rescate = "jambo" in pid and any(k in " ".join(mot).lower() for k in _ra.CLAVES_GUION) and len(post.get("_rescates") or []) < _ra.RG.MAX_RESCATES
+            rescate = "jambo" in pid and not guion.get("_historia") and any(k in " ".join(mot).lower() for k in _ra.CLAVES_GUION) and len(post.get("_rescates") or []) < _ra.RG.MAX_RESCATES
         except Exception:
             pass
         out.append({**base, "tipo": "rechazada", "rol": "Rescate de guion" if rescate else "Creador", "urgencia": urg, "nota": cal.get("nota"),

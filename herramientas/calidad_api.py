@@ -499,6 +499,10 @@ def _es_jambo(pid, post):
 def _linea_v8(guion):
     """04/12/2026: si el bloque V8 «Risa y enganche» bloquea (guion v8) o solo baja nota (guion anterior al corte)."""
     gen = vg.fecha_generado(guion)
+    if isinstance(guion, dict) and guion.get("_historia"):   # 27/12/2026: en HISTORIA el gancho es «al espectador, de tú», sin coletillas obligatorias
+        return ("RISA Y ENGANCHE (formato HISTORIA): se piden dos risas claras con mecanismo en `risas_detectadas` y `gancho_segundo_cero` = la primera frase "
+                "habla al espectador de tú, sin saludo, y abre algo que solo se contesta en el remate (NO se exigen 4-7 palabras, ni dinero, culpa o plazo, "
+                "ni coletilla alguna, ni remate de Neo, ni enseñanza). Sin eso, nota máxima 89.\n\n")
     if es_v8(guion):
         return ("RISA Y ENGANCHE (bloque V8 del estándar): GUION v8 (generado %s, desde el corte %s). V8 ES BLOQUEANTE: sin dos risas claras con mecanismo "
                 "en `risas_detectadas` o con `gancho_segundo_cero.cumple`=false, la nota máxima es 89 aunque cumpla todas las casillas (lo aplica también el "
@@ -518,6 +522,11 @@ def _bloque_version(pid, post, guion, eps):
 
 def _bloque_version_v7(guion, eps, post):
     gen = vg.fecha_generado(guion)
+    if isinstance(guion, dict) and guion.get("_historia"):   # 27/12/2026: formato HISTORIA (orden del dueño)
+        return ("VERSIÓN DEL GUION: HISTORIA (formato ordenado por el dueño el 27/12/2026). Los bloqueos V1-V7 NO SE APLICAN. Es CORRECTO que no haya noticia, "
+                "cifra, moraleja, «¿Sabías que…?», remate de Neo, casa por fuera ni reparto completo: una sola historia entre 2-3 personajes que acaba en el golpe. "
+                "Exige que cada réplica sea consecuencia de la anterior y que la última dé la vuelta a la primera. Lo demás igual de estricto "
+                "(audio, menos de 45 s, marca, voces, que se entienda y haga gracia, texto del post, nota mínima 90).\n\n")
     if vg.es_sketch(guion):   # 20/12/2026: formato SKETCH aprobado por el dueño el 19/12 («La bombilla fundida»)
         return ("VERSIÓN DEL GUION: SKETCH v11 (formato APROBADO POR EL DUEÑO el 19/12/2026). Los bloqueos V1-V7 NO SE APLICAN: no hay caso_real, "
                 "pregunta_final, avance_siguiente, gancho_favorito ni coletilla fija de Jambo, y eso es CORRECTO. Lo valida su propio código (sketch_v11). "
@@ -740,6 +749,10 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
 # (351: «40,1 s > 20 s»; 353: la foto de la casa con gancho = intro obligatoria). Este bloque va PRIMERO en el prompt y manda
 # sobre cualquier duración o ejemplo antiguo que aparezca en estandar_calidad.md o lecciones_calidad.md.
 FORMATO_VIGENTE = (
+    "FORMATO HISTORIA (orden del dueño 27/12/2026; manda sobre TODO lo de abajo en las piezas cuyo «VERSIÓN DEL GUION» diga HISTORIA): una sola historia "
+    "entre 2-3 personajes, menos de 45 s (de 30 a 44 s es correcto), sin casa por fuera obligatoria, sin estancias, sin reparto completo, sin noticia, "
+    "moraleja, «¿Sabías que…?», remate de Neo, recuerdo ni coletillas obligatorias. No la rechaces ni bajes nota por nada de eso. "
+    "Todo episodio nuevo dura menos de 45 s. "
     "DECORADOS DE FOTO (orden del dueño 25/12/2026): en los capítulos nuevos del Jambo los fondos (salón, cocina, dormitorio, baño, pasillo, portal y "
     "calle) son de aspecto fotográfico, algo desenfocados, con los personajes dibujados delante. Es el estilo vigente: no rechaces ni bajes la nota "
     "por mezclar foto y dibujo, ni porque el mismo capítulo tenga algún fondo dibujado (terraza, bar, calle de noche). "

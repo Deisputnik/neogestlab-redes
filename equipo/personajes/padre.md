@@ -1,4 +1,6 @@
 # Padre de Rosa · identidad (orden del dueño, 10/12/2026; pilotos aprobados el 10/12/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 Identidad dada por el dueño. Ficción de humor: sin víctimas reales, sin colectivos, sin sustancias. Sin nombre propio todavía: en pantalla es «el padre de Rosa». Lo que pasa a la serie es su personalidad; su pasado NO se cuenta en pantalla.
 
 ## Aspecto

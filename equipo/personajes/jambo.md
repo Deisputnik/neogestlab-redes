@@ -1,4 +1,6 @@
 # Jambo Reseco, «el Pintas» o «el Piezas» · origen (biblia v7, 30/11/2026)
+
+> **27/12/2026:** la ficha define carácter. En los capítulos nuevos (formato HISTORIA) no obliga a salir, ni a coletillas, réplicas, gags, trama o moraleja.
 Sin tragedias reales, sin colectivos, sin sustancias. Ternura y humor: quien lo ve tiene que quererle.
 
 ## Versión corta (103 palabras)
