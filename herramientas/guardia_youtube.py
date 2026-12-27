@@ -169,9 +169,12 @@ def republicar():
     _guardar(REPUBLICAR, datos)
 
 
-def etiquetar_ia(token, videos, maximo=40):
+def etiquetar_ia(token, videos, maximo=None):
     """Orden del dueño (27/12/2026): ningún vídeo sin la etiqueta de contenido creado con IA. Repasa los ya subidos.
     videos.update sustituye todo «status», así que se reenvían los campos que ya tenía."""
+    maximo = int(os.environ.get("IA_MAX") or 20) if maximo is None else maximo   # 50 unidades de cuota por vídeo
+    sin = sum(1 for v in videos if not (v.get("status") or {}).get("containsSyntheticMedia"))
+    _log(f"YOUTUBE: {sin} de {len(videos)} vídeos sin etiqueta de IA antes de esta pasada")
     hechos = 0
     for v in videos:
         st = v.get("status") or {}

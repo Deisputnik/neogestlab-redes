@@ -6,6 +6,10 @@ name: YouTube · guardia de copyright y republicación
 #              hace público lo no listado solo si pasa la revisión. Ver herramientas/guardia_youtube.py.
 on:
   workflow_dispatch:
+    inputs:
+      ia_max:
+        description: "Máximo de vídeos a etiquetar (0 = solo contar)"
+        default: "20"
   schedule:
     - cron: "23 7,13,19 * * *"
 
@@ -24,6 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Republicar y revisar
         env:
+          IA_MAX: ${{ inputs.ia_max }}
           GH_TOKEN: ${{ github.token }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
