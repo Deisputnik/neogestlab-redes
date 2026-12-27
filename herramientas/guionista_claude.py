@@ -362,6 +362,7 @@ Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los
 - 2 personajes (3 solo si la historia lo pide). El Nene siempre sale. Sin noticia, sin cifra, sin moraleja, sin «¿Sabías que…?», sin cambios de habitación, sin invitados y sin meter al padre o a Rosa si la historia no los pide.
 - La mentira o el plan del Nene crece cada vez y le estalla (o resulta que iba un paso por delante).
 - GIRO: algo que estaba delante desde el principio cambia el sentido de todo.
+- TONO: parte de un caso real de hoy (vivienda, sueldos, precios, apps, ghosting…), humor ácido, nunca blanco, y 2-3 expresiones que usa ahora la gente joven, claras por el contexto.
 - REMATE (última escena, ≤16 palabras): vuelve a la primera frase y le da la vuelta. Nunca explica. Escribe 5 y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
 - MODELO DE CADENA (no copies la historia): «¿Tú también dices “ya estoy llegando” desde el sofá?» → se lo dije a Rosa, en gayumbos → me pide la ubicación → me invento un atasco → «¿en tu salón?» → «está fatal el salón» → «abre, estoy en tu puerta» → «¿desde cuándo?» → «desde “ya estoy llegando”, te oigo la tele» → ahora digo la verdad, «estoy en el sofá», y ella: «vale, ya estoy llegando».
 
