@@ -16,7 +16,6 @@ DESDE = datetime(2026, 12, 27, tzinfo=timezone.utc)
 VENTANA = timedelta(hours=72)
 INTENTOS = 3
 MAXIMO = 8          # comentarios nuevos por pasada
-INVITA = "👇 Te leemos en los comentarios."
 
 
 def _leer(ruta, defecto):
@@ -71,20 +70,35 @@ def resumen(post):
     return re.sub(r"^¿Sabías que[^?]*\?\s*", "", t).strip()
 
 
+# 27/12/2026 (orden del dueño): el comentario suena a persona y da pie a contestar. Nada de 📌/❓, resúmenes pegados ni hashtags.
+# Lo mejor es el campo «comentario», escrito para cada vídeo; si falta, entradilla corta + la pregunta + remate (varían por vídeo).
+ENTRADAS = ["Vale, sinceridad:", "Yo no digo nada, pero…", "Aquí más de uno se ha sentido señalado 😅", "Pregunta seria:",
+            "Venga, que esto hay que hablarlo.", "A ver quién lo confiesa:"]
+CIERRES = ["Te leo 👇", "Va, cuenta 👇", "Con una palabra me vale 👇", "El mejor lo contesto 👇", "Sin vergüenza, que estamos en confianza 😂"]
+ENTRADAS_EN = ["Okay, be honest:", "Not saying anything, but…", "Some of you just felt attacked 😅", "Serious question:"]
+CIERRES_EN = ["Tell me 👇", "One word is enough 👇", "Best answer gets a reply 👇"]
+
+
+def _humano(preg, ingles=False):
+    n = sum(map(ord, preg))
+    e, c = (ENTRADAS_EN, CIERRES_EN) if ingles else (ENTRADAS, CIERRES)
+    return f"{e[n % len(e)]} {preg}\n\n{c[(n // 7) % len(c)]}"
+
+
 def texto_comentario(post):
-    r = resumen(post)
-    return "\n\n".join(x for x in ((f"📌 {r}" if r else ""), f"❓ {pregunta(post)}", INVITA) if x)[:2000]
+    if post.get("comentario"):
+        return str(post["comentario"]).strip()[:2000]
+    return _humano(pregunta(post))[:2000]
 
 
 def texto_rosendo(episodio):
+    if episodio.get("comentario"):
+        return str(episodio["comentario"]).strip()[:2000]
     cuerpo = str(episodio.get("descripcion", "")).split("\n")[0]
     cuerpo = re.sub(r"\s*#\w+", "", cuerpo).strip()
-    frases = re.split(r"(?<=[.?!])\s+", cuerpo)
-    preg = " ".join(f for f in frases if "?" in f)
-    res = " ".join(f for f in frases if "?" not in f) or str(episodio.get("titulo", ""))
+    preg = " ".join(f for f in re.split(r"(?<=[.?!])\s+", cuerpo) if "?" in f)
     ingles = episodio.get("idioma") == "en"
-    preg = preg or ("What do you think?" if ingles else "¿Tú qué opinas?")
-    return f"📌 {res}\n\n❓ {preg}\n\n" + ("👇 Tell me in the comments." if ingles else "👇 Cuéntamelo en los comentarios.")
+    return _humano(preg or ("What do you think?" if ingles else "¿Tú qué opinas?"), ingles)
 
 
 def publicado(nombre):

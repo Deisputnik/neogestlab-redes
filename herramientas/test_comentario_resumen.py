@@ -13,13 +13,14 @@ POST = {"texto": "Cuando dices que sí\nMándaselo a quien firma.\n¿Quién es a
 
 def test_texto():
     t = cr.texto_comentario(POST)
-    assert t.startswith("📌 Felipe contrata un seguro.\n\n❓ ¿Quién es así en tu casa? Contesta con un nombre.")
-    assert "http" not in t and "perfil" not in t and t.endswith(cr.INVITA)
+    assert "¿Quién es así en tu casa? Contesta con un nombre." in t
+    assert "📌" not in t and "❓" not in t and "http" not in t and "perfil" not in t and "#" not in t
+    assert cr.texto_comentario({**POST, "comentario": "Yo soy el primero 😅 ¿Y tú?"}) == "Yo soy el primero 😅 ¿Y tú?"
 
 
 def test_rosendo():
     t = cr.texto_rosendo({"idioma": "es", "descripcion": "Un día no basta. ¿Cuántos duró? #filosofia\n\nFicción."})
-    assert "📌 Un día no basta." in t and "❓ ¿Cuántos duró?" in t and "#" not in t
+    assert "¿Cuántos duró?" in t and "#" not in t and "Un día no basta" not in t
 
 
 def test_no_repite(tmp_path, monkeypatch):

@@ -533,6 +533,7 @@ def construir_post(g, escenas, nnn, cuando, siguiente_titulo):
         "_fuentes": fuentes_caso(g),
         "_comprobado": comprobado_caso(g),
         "comentario_fijado": comentario_fijado(g, q),
+        "comentario": str(g.get("comentario") or "").strip(),
         "avance_siguiente": avance(g, siguiente_titulo),
         "youtube": {
             "titulo": titulo_youtube(tf, emoji),
@@ -611,6 +612,7 @@ def construir_post_sabias_que(g, nnn, cuando, siguiente_titulo):
         "cuando": cuando.isoformat(timespec="seconds"),
         "formula": "El Jambo que sabe v7 · ¿Sabías que?",
         "_fuentes": list(g.get("_fuentes") or []),
+        "comentario": str(g.get("comentario") or "").strip(),
         "_comprobado": f"Dato verificado ({g.get('hecho_id')}): {g.get('hecho_dato', '')} Fuentes: {'; '.join(g.get('_fuentes') or [])}. El humor y los personajes son de ficción.",
         "comentario_fijado": f"El Jambo pregunta: «{pf['texto']}» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías?",
         "avance_siguiente": sig,

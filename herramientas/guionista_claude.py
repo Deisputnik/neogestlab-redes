@@ -384,7 +384,7 @@ Aspecto del Nene: nivel {TN.nivel(cap0)} (se va arreglando por Rosa; solo se men
 ## 6. TEMAS YA HECHOS (no repitas situación): {', '.join(G._temas_recientes()[-14:])}
 
 ## 7. ESQUEMA JSON
-Campos: slug, set ({', '.join(sorted(G.ESTANCIAS))}), hora(0-23), protagonista, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo, juego(8-35 palabras), premisa_una_frase(8-35), giro(5-18), resumen, escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" desde la 2: de qué réplica sale; "giro": true en una de la segunda mitad; "risa": true en 1-3), remates_descartados[4]. El remate recoge una palabra del gancho, título o juego.
+Campos: slug, set ({', '.join(sorted(G.ESTANCIAS))}), hora(0-23), protagonista, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo, juego(8-35 palabras), premisa_una_frase(8-35), giro(5-18), resumen, escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" desde la 2: de qué réplica sale; "giro": true en una de la segunda mitad; "risa": true en 1-3), remates_descartados[4], comentario. "comentario" = lo que escribiría una persona bajo su vídeo (1-3 frases, coloquial, en primera persona: una confesión o pulla corta sobre la historia y una pregunta fácil de contestar en pocas palabras; sin hashtags, sin resumen de ficha, sin «en los comentarios»). El remate recoge una palabra del gancho, título o juego.
 «h»: jambo (el Nene), rosa, felipe, sindy, padre, conchaqueton, inspector, neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 
 ## 8. EL EQUIPO Y CÓMO TERMINAR
