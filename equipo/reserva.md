@@ -1,8 +1,7 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2026-12-28 11:10 UTC · aprobadas con vídeo en cola: 9 · estado: OK
+Actualizado: 2026-12-28 12:10 UTC · aprobadas con vídeo en cola: 8 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
-- 680_sabias_que_nutrias_cogidas_patas · sale 2026-12-28 11:30
 - 681_jambo_tio_en_la_banera · sale 2026-12-28 21:30
 - 682_sabias_que_pulpo_tres_corazones · sale 2026-12-29 11:30
 - 826_medicator_modo_muy_facil_escaner · sale 2026-12-29 13:40
