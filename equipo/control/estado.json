@@ -1,27 +1,8 @@
 {
- "hora_utc": "2026-12-28 00:56 UTC",
+ "hora_utc": "2026-12-28 00:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-28T00:56:33Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "681_jambo_tio_en_la_banera"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-28T00:56:33Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
@@ -126,7 +107,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -2.4,
+   "horas_para_salir": -2.5,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -135,7 +116,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 2,
-   "horas_para_salir": 19.6,
+   "horas_para_salir": 19.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }

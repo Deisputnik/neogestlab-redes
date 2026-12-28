@@ -1,15 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-28 00:56 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-28 00:57 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec649_rn_felipe_seguro_freidora_telefono | aprobada_vencida | Supervisor | -2.4 | ninguna |
-| 681_jambo_tio_en_la_banera | sin_render | Supervisor | 19.6 | R7 |
+| rec649_rn_felipe_seguro_freidora_telefono | aprobada_vencida | Supervisor | -2.5 | ninguna |
+| 681_jambo_tio_en_la_banera | sin_render | Supervisor | 19.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-28T00:56:33Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-28T00:56:33Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-27T10:10:47Z · R10 · lanzar aprendizaje.yml · lanzado
