@@ -1,14 +1,31 @@
 {
-  "aprobado": false,
-  "nota": 75,
-  "motivos": [
-    "MECÁNICO volumen -15.4 LUFS fuera de −14 ±1"
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "En los primeros 3 segundos se observa a Felipe en primer plano con los ojos y rostro despejados, arrancando sin saludos con el conflicto '¡Hostia! ¡Hay un tío en mi bañera!'. El formato HISTORIA se cumple a la perfección: 43 segundos de duración, 3 personajes (Felipe, el Nene y Rosa), un único conflicto de alquilar la bañera que escala brillantemente y finaliza con un remate redondo donde Felipe imita la conducta del Nene llamando a su madre. Audio corregido a −14.37 LUFS y pico a −1.94 dBFS. Marca oficial 2026 presente en todo momento y tarjeta de cierre correcta.",
+  "risas_detectadas": [
+    {
+      "frase": "Por eso me sobraba tiempo.",
+      "mecanismo": "lógica absurda defendida en serio al justificar la falta de plantas"
+    },
+    {
+      "frase": "Setecientos, Felipe. Tú pones doscientos y encima te quejas.",
+      "mecanismo": "desvergüenza con nombre de estrategia financiera doméstica"
+    },
+    {
+      "frase": "¿Mamá? ¿Un tío en tu bañera? ¡Shh! ¿Cuánto paga?",
+      "mecanismo": "recuperación y cierre circular adoptando el negocio del gorrón"
+    }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-28T01:12:42Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo 0 directamente en mitad del conflicto con el rótulo 'CUANDO HAY UN TÍO EN TU BAÑERA' y la frase de sorpresa de Felipe, abriendo un lío que solo se desvela y cierra al final."
+  },
+  "fecha": "2026-12-28T01:45:46Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "aprobado_anterior": false,
-  "nota_anterior": 75,
-  "caducado": "2026-12-28T01:44:36+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-28T01:44:36+00:00"
+  "render": "2026-12-28T01:44:36+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }
