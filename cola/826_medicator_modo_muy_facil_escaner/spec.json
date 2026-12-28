@@ -1,0 +1,195 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3.6,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 1,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "¿Le das un móvil a tu madre y *se agobia*?",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Le das un móvil a tu madre y se agobia?"
+      }
+    },
+    {
+      "duration": 4.6,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 3,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Menús y letra pequeña",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "*Demasiado lío*",
+          "style": "hook",
+          "y": 0.44,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Menús por todas partes y letra pequeña, para algo que debería ser sencillo."
+      }
+    },
+    {
+      "duration": 7.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 1,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*Pastillero al Día*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "Modo «Muy fácil»",
+          "style": "subtitle",
+          "y": 0.4,
+          "start": 0.5
+        },
+        {
+          "text": "Llamar a un familiar",
+          "style": "subtitle",
+          "y": 0.5,
+          "start": 2.2
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Pastillero al Día tiene modo Muy fácil y la opción de llamar a un familiar."
+      }
+    },
+    {
+      "duration": 6.4,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 3,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Escanea la caja",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Base de datos oficial de la *AEMPS*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Orientativo: no sustituye a tu médico",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Escanea la caja del medicamento y consulta la base de datos oficial de la AEMPS."
+      }
+    },
+    {
+      "duration": 7.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 4,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Constantes y hoja",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Gráfica de *30 días*",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Hoja «Para el médico»",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 2.0
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y tiene una gráfica de constantes de treinta días y una hoja para el médico."
+      }
+    },
+    {
+      "duration": 5.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 2,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "Pastillero al Día",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Todo un mundo de apps, hecho para ti.",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Todo un mundo de apps, hecho para ti. Enlace en el perfil."
+      }
+    }
+  ]
+}
