@@ -90,13 +90,13 @@
   {
    "pieza": "607_jambo_paquete_devolucion_caja_vacia",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec607_rn_paquete_devolucion_caja_vacia"
   },
   {
    "pieza": "606_jambo_comunidad_grupo_whatsapp_derrama",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec606_rn_comunidad_grupo_whatsapp_derrama"
   },
   {
@@ -132,22 +132,26 @@
   {
    "pieza": "590_jambo_cobro_misterioso_plataforma",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec590_rn_cobro_misterioso_plataforma"
   },
   {
    "pieza": "597_jambo_seguro_muerte_plazos",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec597_rn_seguro_muerte_plazos"
   },
   {
    "pieza": "636_jambo_ruido_vecino_taller_patio",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec636_rn_ruido_vecino_taller_patio"
   },
   {
    "pieza": "622_jambo_resguardo_tinte_bata_reclamacion",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec622_rn_resguardo_tinte_bata_reclamacion"
   },
   {
    "pieza": "608_jambo_tarifa_luz_precio_amigo",
@@ -418,7 +422,7 @@
   {
    "pieza": "815_gestoria7d_ticket_en_el_pantalon",
    "metodo": "spec",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "815_gestoria7d_ticket_en_el_pantalon_v2"
   },
   {
