@@ -1,11 +1,3 @@
-2026-12-24 20:04  818_ojo_al_timo_paquete_retenido: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-24 20:05  Estadísticas actualizadas (30 posts, 1597 seguidores)
-2026-12-24 19:05 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-24 21:38  672_jambo_angulas_con_pipas: publicando…
-2026-12-24 21:38  672_jambo_angulas_con_pipas: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
-2026-12-24 21:39  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-24 21:40  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
-2026-12-24 21:41  subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta con video_url
 2026-12-24 21:42  672_jambo_angulas_con_pipas: YouTube publicado https://youtube.com/shorts/iBAPfzgK3uA
 2026-12-24 21:42  672_jambo_angulas_con_pipas: Facebook publicado https://www.facebook.com/reel/2278401286421466
 2026-12-24 21:43  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
@@ -591,6 +583,14 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-28 22:09  comentario con resumen falló (rosendo:i0yPHqESCxo):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-28 22:10  comentario con resumen falló (rosendo:i0yPHqESCxo):     "reason": "insufficientPermissions"
       }
     ],
     "status": "PERMISSION_DENIED",
