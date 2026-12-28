@@ -2812,3 +2812,5 @@ Puntos clave:
 2026-12-28 09:14 UTC · Calidad (API) · evaluadas 1 piezas: 826_medicator_modo_muy_facil_escaner aprobada (94) [respaldo Gemini]: PRIMEROS 3 SEGUNDOS: Se observa un plano de detalle sobre una mesa de trabajo iluminada por un flexo con manos revisando papeles. El texto de gancho '¿Le das un móvil a tu madre y se agobia?' se lee perfectamente desde el fotograma 0 sin obstruir ninguna cara. EVALUACIÓN TÉCNICA Y DE CONTENIDO: La p · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-28 09:19 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-28 10:11 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
+2026-12-28 10:41 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+2026-12-28 10:41 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
