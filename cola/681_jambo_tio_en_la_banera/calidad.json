@@ -1,9 +1,9 @@
 {
   "aprobado": true,
-  "nota": 94,
+  "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "En los primeros 3 segundos se observa a Felipe en primer plano con los ojos y rostro despejados, arrancando sin saludos con el conflicto '¡Hostia! ¡Hay un tío en mi bañera!'. El formato HISTORIA se cumple a la perfección: 43 segundos de duración, 3 personajes (Felipe, el Nene y Rosa), un único conflicto de alquilar la bañera que escala brillantemente y finaliza con un remate redondo donde Felipe imita la conducta del Nene llamando a su madre. Audio corregido a −14.37 LUFS y pico a −1.94 dBFS. Marca oficial 2026 presente en todo momento y tarjeta de cierre correcta.",
+  "comentario": "En los primeros 3 segundos se observa a Felipe en primer plano con los ojos y rostro libres de rótulos, arrancando en frío sin saludos con el conflicto '¡Hostia! ¡Hay un tío en mi bañera!'. El formato HISTORIA se cumple a la perfección: 43 segundos de duración, 3 personajes (Felipe, el Nene y Rosa), un único hilo causal sobre el alquiler de la bañera que escala brillantemente y finaliza con un remate circular donde Felipe adopta el mismo negocio llamando a su madre. Audio técnico perfecto (−14.37 LUFS, pico −1.94 dBFS), marca oficial 2026 impecable y tarjeta de cierre correcta sin URL.",
   "risas_detectadas": [
     {
       "frase": "Por eso me sobraba tiempo.",
@@ -18,11 +18,14 @@
       "mecanismo": "recuperación y cierre circular adoptando el negocio del gorrón"
     }
   ],
-  "como_arreglarlo": "CREADOR: corregir lo mecánico indicado en motivos (audio/voz, duración, texto del post o campos v7) y volver a render; veredicto del respaldo por reglas en código, sin LLM.",
-  "fecha": "2026-12-28T01:12:42Z",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca inmediatamente en el fotograma 0 en mitad del conflicto sin saludos ('¡Hostia! ¡Hay un tío en mi bañera!') con el rótulo del título apelando de tú al espectador ('CUANDO HAY UN TÍO EN TU BAÑERA')."
+  },
+  "fecha": "2026-12-28T05:09:23Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "aprobado_anterior": false,
-  "nota_anterior": 75,
-  "caducado": "2026-12-28T01:46:56+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-28T01:46:56+00:00"
+  "render": "2026-12-28T01:46:56+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
 }

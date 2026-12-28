@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Inspección del vídeo y audio impecables: 40,0 s de duración, −14,38 LUFS y pico a −1,39 dBFS. En los primeros 3 segundos las caras de los personajes están completamente libres con el título fijo 'UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL' arriba sin tapar ojos. La estructura de '¿Sabías que?' se desarrolla con fluidez, combinando el dato científico verificado (fuentes Smithsonian y Live Science) con golpes cómicos efectivos. Isotipo y marca oficial 2026 presentes en todo momento y tarjeta de cierre correcta con 'Todo un mundo de apps, hecho para ti.'. Cumple los 6 puntos de viralidad.",
+  "risas_detectadas": [
+    {
+      "frase": "Como mi ex, que nadaba y se le paraba todo.",
+      "mecanismo": "Verdad que nadie quería oír / comparación absurda"
+    },
+    {
+      "frase": "Normal, con tres motores no le da el presupuesto.",
+      "mecanismo": "Lógica absurda defendida en serio"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo 0 con la pregunta curiosa '¿Sabías que el pulpo tiene sangre azul?' sobre el rótulo inicial, planteando una duda curiosa que se contesta con el dato."
+  },
+  "fecha": "2026-12-28T05:07:41Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
