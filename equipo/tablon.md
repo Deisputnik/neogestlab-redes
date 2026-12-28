@@ -2792,3 +2792,5 @@ Puntos clave:
 2026-12-27 22:32 UTC · Guionista Claude (tarea programada) · 0 guardados, 1 rechazados por el validador
 2026-12-27 22:32 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-28 00:56 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 1 sin render todavía) · nada
+
+2026-12-28 01:02 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
