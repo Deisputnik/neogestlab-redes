@@ -85,30 +85,47 @@
    "pieza": "596_jambo_fianza_habitacion_balcon",
    "metodo": "tarjeta",
    "estado": "publicado",
-   "sustituto": "rec596_rn_fianza_habitacion_balcon"
+   "sustituto": "rec596_rn_fianza_habitacion_balcon",
+   "borrados": {
+    "youtube": "2026-12-28T11:10:38+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "607_jambo_paquete_devolucion_caja_vacia",
    "metodo": "tarjeta",
    "estado": "publicado",
-   "sustituto": "rec607_rn_paquete_devolucion_caja_vacia"
+   "sustituto": "rec607_rn_paquete_devolucion_caja_vacia",
+   "borrados": {
+    "youtube": "2026-12-28T11:10:38+00:00",
+    "facebook": "2026-12-28T11:10:38+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "606_jambo_comunidad_grupo_whatsapp_derrama",
    "metodo": "tarjeta",
    "estado": "publicado",
-   "sustituto": "rec606_rn_comunidad_grupo_whatsapp_derrama"
+   "sustituto": "rec606_rn_comunidad_grupo_whatsapp_derrama",
+   "borrados": {
+    "youtube": "2026-12-28T11:10:38+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "649_jambo_felipe_seguro_freidora_telefono",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec649_rn_felipe_seguro_freidora_telefono"
+   "estado": "publicado",
+   "sustituto": "rec649_rn_felipe_seguro_freidora_telefono",
+   "borrados": {
+    "youtube": "2026-12-28T11:10:38+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "595_jambo_comida_caducada_tupper",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec595_rn_comida_caducada_tupper"
   },
   {
@@ -423,12 +440,17 @@
    "pieza": "815_gestoria7d_ticket_en_el_pantalon",
    "metodo": "spec",
    "estado": "publicado",
-   "sustituto": "815_gestoria7d_ticket_en_el_pantalon_v2"
+   "sustituto": "815_gestoria7d_ticket_en_el_pantalon_v2",
+   "borrados": {
+    "facebook": "2026-12-28T11:10:38+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "814_medicator_pastilla_de_hoy",
    "metodo": "spec",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "814_medicator_pastilla_de_hoy_v2"
   },
   {
    "pieza": "666_jambo_cena_casera_codigo_de_barras",
