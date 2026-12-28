@@ -1,45 +1,49 @@
 # Actualidad de la semana (ideas para guiones de El Jambo)
-Generado: 28/12/2026 10:11 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
+Generado: 28/12/2026 17:18 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
 Uso: el TITULAR es el único dato; el ángulo es solo una idea. Nunca nombrar personas, partidos, empresas ni tragedias, ni dar cifras como ciertas: se adapta la situación, no el dato.
-Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: error HTTPError
+Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
 
-1. **Cataluña multa con 720.000 euros a un gran tenedor de viviendas por incumplir el tope de alquileres**
+1. **Ana Boyer (37 años): "En Nochevieja solemos estar en Catar. Al no celebrar allí la noche de Reyes, los niños empiezan el colegio muy pronto. A veces, no hacemos**
+   - Fuente: Google Trends ES · https://www.instyle.es/celebrities/ana-boyer-nochevieja-catar_74529 · 28/12/2026
+   - Ángulo de casa (colegio y familia): Los deberes de mates los hace Felipe y la nota se la lleva el crío.
+   - Ámbito: familia
+2. **El Supremo obliga a Movistar y Yoigo a enviar gratis factura en papel salvo que el cliente solicite la electrónica**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMif0FVX3lxTFBjeXBBNXdhQW5SSnpWUUwwOFpMdTRsVFV2Sm9QeXhoZWI2WFhEX0hNLTdvVldtNXM4UHYzRUhaSkFGMVNEZ3hvV3NIbTZOVVJoN1o0UGduMmx4cGhNckh3WXhfT1hIVHFWNEhqZFd0Q1NKczFtdHd0dGZ1X1RmNTA?oc=5 · 28/12/2026
+   - Ángulo de casa (facturas y recibos): Llega un cargo que nadie reconoce y la casa se convierte en un juicio sumarísimo.
+   - Ámbito: dinero_de_casa
+3. **El Supremo obliga a Movistar y Yoigo a enviar las facturas en papel a sus clientes**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSHNMTFFpRGM5VlFINjQySm4xOG1sMGkxYTBtZk1kdVFhRDZtOTZLMW1LejFPMFFOaUl6d2NzclFRMjBjVk4tOUlPX2pjTTFvMGFua01uUnVUOFJyNW8yMWRBdFZwbmJ5QzFrcGNZRzExREExTE4xcFRPRTh2TWxHSFBSQV9sZHhlQURiWEpuZ1VJSWpuak40T1F0NldLdEtmMnU1R3BuTWVGU2xfbHh1aVRBczFKVWVwNktrS0dEcEN4U3FEUEFyQ1JqUC1UdmJGTVE?oc=5 · 28/12/2026
+   - Ángulo de casa (facturas y recibos): Llega un cargo que nadie reconoce y la casa se convierte en un juicio sumarísimo.
+   - Ámbito: dinero_de_casa
+4. **comparador energía**
+   - Fuente: Consumo (consumo.gob.es) · https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHczlYbUd1OXJ0YlhnT0U5dzJoMzNmNWJrX0hJOGpKeVNxUm84TmN6elR6cW1CZlBNU0lFNzdicm9VQ05uNDdINkhKYTBfUEtGMG9mcGN6Vnk5QUlURkpwYkNRS1B6QQ?oc=5 · 28/12/2026
+   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
+   - Ámbito: compras
+5. **compras online seguros**
+   - Fuente: Consumo (consumo.gob.es) · https://news.google.com/rss/articles/CBMia0FVX3lxTE1vTUU5M1dzT3RNdkZjUEVmNEh2WlZmYzRBVGlPMWRDeGtCYXpuaDZXZGNscm1EUkM4WDdZd3hWTUF3UXBXclhORlN1MzQ1cmNQRXFNbm5fa0o5T1NFSVhUZER4YjYxLVFWb25B?oc=5 · 28/12/2026
+   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
+   - Ámbito: compras
+6. **Confirmado | Las compañías no podrán cortar el suministro de agua, luz y gas a los hogares vulnerables hasta el 31 de enero de 2027**
+   - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMihgJBVV95cUxOQ18yTWp3a3ZLQlBsdmlTSGZJQUtGaXZYdGdSOGUyQUJhMTVEeGljQThHNWIzTXBNb1JOX3czdXpCLU5hdFVMZFN5TUljX3lpajBCZUxqbV9FSmItUWpHbFFvbEkwd0tMajFucWxxbzN1N2lid2tMWWVmbUNYd3ZJSHZIenoxNnR3a1VVbW1McDdHcC03bVpwcVdLTS1qR1JxeU1xYnRHOFEyX29lSk8xclkyU3VSS2dncDdmbTVCV05Qck5XTGJNU0E4WVZYN0M1N3ZSUFRVdFZjMHZYWmxkS2RrVmJxTHgyaTRCQVZFeDdQNDZLUGNocTZhaE9xcTZtSnFUU1Nn0gGgAkFVX3lxTE5obWxlMk9oNW5mdDVfTkF4dndoUk9TV3BmaFZLRUNPd1pydFFnY0h1ZndydkhBMjNTWHdXcjRKZVNCcW9kMFg3S1RvNkx2b3ZIa1A1ZUtBVV9nYWdoclZzSU40UHVFSU4yOHEyYWtvYVE5VFZNcFhiSzRObmFQMlp1LTFiMVV5VDhfenJvUkNDdDdhRWtiQWp5Tl9ZTGd5REx4YVhxN190bmNCMmJNSXN5TWlBSG90YXpUUU8wN01zX2VkdVhwZ1p5em5nZEVnZXRTdE5IZWZCRlZxNUk1MExNc0FhUVkzajB0ZmxudVkxNms0dUd0eGVKTENxeG9QZGZjRjFyMzZsb3pfekZ0cVRuSlpfamttQW1kSW5uRXV4ZA?oc=5 · 28/12/2026
+   - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
+   - Ámbito: dinero_de_casa
+7. **FACUA CyL logra que Nautalia Viajes compense a una familia con 945 euros por alojarles en hoteles de inferior categoría a la contratada**
+   - Fuente: FACUA · https://facua.org/noticias/facua-cyl-logra-que-nautalia-viajes-compense-a-una-familia-con-945-euros-por-alojarles-en-hoteles-de-inferior-categoria-a-la-contratada/ · 28/12/2026
+   - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
+   - Ámbito: ocio_y_viajes
+8. **Macrofiestas navideñas: OCU recomienda vigilar las medidas de seguridad y el aforo**
+   - Fuente: OCU · https://www.ocu.org/consumo-familia/derechos-consumidor/notas-de-prensa/macrofiestas · 28/12/2026
+   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
+   - Ámbito: familia
+9. **OCU aconseja llenar el depósito de gasolina antes de fin de año para evitar la previsible subida de 5 céntimos por litro**
+   - Fuente: OCU · https://www.ocu.org/consumo-familia/derechos-consumidor/notas-de-prensa/subidacarburantes · 28/12/2026
+   - Ángulo de casa (viajes y ocio): El plan del puente: todos opinan, nadie reserva y Neo recalcula la ruta por tercera vez.
+   - Ámbito: ocio_y_viajes
+10. **Cataluña multa con 720.000 euros a un gran tenedor de viviendas por incumplir el tope de alquileres**
    - Fuente: FACUA · https://facua.org/noticias/cataluna-multa-con-720-000-euros-a-un-gran-tenedor-de-viviendas-por-incumplir-el-tope-de-alquileres/ · 28/12/2026
    - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
    - Ámbito: compras
-2. **La AEMET alerta del cambio de tiempo en España para Nochevieja: lluvias, nieve y bajada de temperaturas**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMi4wFBVV95cUxONXk2VUdCU0xFWW9vbFRpcXBXcGUtVGRsenJybUJuQnRlbU5NeGZ2ZHlFZkwzQ2tycFNjUEZjdGJfT01tY3pvN2ZIRXhlWDhCNndKZm9mX09rRWdMb2F0LVB5VEpkcV9OaWtvRmY4c3VEQmVnWjJxUmJWbkkwY3lvUEFpMjJWcXRHd19CQ2V4YXZudnE0czFhM1o3ekphTVdYbks0SVhjOEJnMTVBa0x4X3hBTVZERERmRGo2bFJBYTdQaUx4NUxYRjY2LXVLWmZMbThqQ1R6eE1sX2hiREFrMC1lONIB9wFBVV95cUxPUElJTGM4My02ZVlSR3B6TG9lWHE0TXhmNnNTN1pVall2R2lPc1JQNkVGd2FNcVk3cUsxOWI1VjJJM2dEbl9XR0NvdVRVOFFIZzZGTVd0WWcweTNlczNaam5kZHZGOUNQT0tqeHMzczlhREdLM0ViQl9tUW95My1MaVowTUlWMEJiaWx2eXhyTWVra0NHLU84M1NQeEVWOW9wbVJ0MEdIejd0QXQ2NnJfY29TcVkzMXhEZ1oya3hQRkdteWVmRzNmMVB6bVBEcS1oV1lSQjBadVo2bWVKblVHa3dTRmNFSExnRF9HcjRPUTFLbXF2OW9Z?oc=5 · 28/12/2026
-   - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
-   - Ámbito: casa
-3. **AEMET descarta la DANA: nieblas, heladas y lluvia en el norte para Nochevieja**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnN4S25CaFVuU3NYN1RqcG12WjBjWGtnVERxZks1QmRNdWJ5WGk1alJLZExnamp0NnV1MGpnak9CNTJoTVVEYlRHZHo5UC1KR2VTeE5zc2Z5bm1EalVBazhMb0JHc3p3Q1pjUWdSNlQ4NWhsX3BpRGpJREdxRTNUeVpIdGQ3Y29qYjJiS2xVOTMtUFhkOUZtQW5DbElUekM4SWtocVZCbHBWV2Y4NkR0LURlZjZGeGFjdHFONkJ4bGFJSE5NZ2fSAcsBQVVfeXFMUEltMndRc1Q2YU0xV0lZTXdyTEUwZ2JMUFFueUhyc0owdWFpUE9mSER0N01YWVo3TlVla0hxZUQ5UWtEMlg3SkZnaUJXUUJYOTRMTmJLWTlXT2xtRndTQWp6cGhwZEk5MDJYWWdBOGZrOUlSRHBFMXVfSXZGd0J6eWhiaXJjTHNXbkRlZHpKTnRkRHdEeVlXZkY5bDdUbVBxSUtfVDZlTXdHcldmOXpTUXgydkxaQmEzM25GMWRDSk9GZnVNVGREcDZ4WTg?oc=5 · 28/12/2026
-   - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
-   - Ámbito: casa
-4. **Codex Alimentarius y la AESAN: normas internacionales para un comercio justo de alimentos seguros.**
-   - Fuente: AESAN (etiquetado) · https://news.google.com/rss/articles/CBMigAJBVV95cUxPSDlxb2t3dXFucDdmWUZpZEVfZm9IZ2puRU9UWFRDVmRKMjVVaUJua0FraHhrNERGcnR1ZFppQV9uOVFySjVBVHBXUkE3MV9kWmFQQU93aEE3bklzaE5GOGJzbDN3eFBVX09VNmx3eVRIdThKQ1cwbk9OZEJSdUhrZEw2QUJ0enFoWlJrSTNac1NTWjFRRGk0OGRxMlJmTi1XeVNnNzJhdWd0TmNNNzdrTzFQYm9fSUNRNkNnRWpuQlp1RHhKXzFuMGJfaDZCTGp2MHNzZ2FkOGxVNXFkTkZ3SXY0em9XZUxqMG5oRzFNRHoybHM2eFB5aFV2NW92bzl6?oc=5 · 27/12/2026
-   - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
-   - Ámbito: compras
-5. **Decathlon retira dos chalecos de flotabilidad de la marca Aquastic por riesgo de ahogamiento**
-   - Fuente: FACUA · https://facua.org/noticias/decathlon-retira-dos-chalecos-de-flotabilidad-de-la-marca-aquastic-por-riesgo-de-ahogamiento/ · 25/12/2026
-   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
-   - Ámbito: compras
-6. **Lugo tendrá aviso por niebla este viernes de Navidad**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGl2ekNWcUxnTVg2ZVNXQ1BfdkxweGZTY2NFS1VZNUtISkczT180ZklNYjRreE43ZG52cGtOWDlvY1hNNjloWkdhazlUOEQ3cm9xN0FEMnpxUFJRVFVVTjhtakltY0hJYXlPSDRLY3BKM1pKYXg4TUo2M1pXUTFOODRBQkVNYlB3T3ZEdGxoUUk5OWN2V1FTa2hlWG5RWlI0V1JIQW9EaUZlMHRSNDVTME15R2Z6dw?oc=5 · 24/12/2026
-   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
-   - Ámbito: familia
-7. **Decathlon retira un casco plegable de bicicleta de la marca Closca Loop por incumplir la normativa europea de seguridad**
-   - Fuente: FACUA · https://facua.org/noticias/decathlon-retira-un-casco-plegable-de-bicicleta-de-la-marca-closca-loop-por-incumplir-la-normativa-europea-de-seguridad/ · 24/12/2026
-   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
-   - Ámbito: compras
-8. **El mejor roscón de Reyes de la Navidad 2026**
-   - Fuente: OCU · https://www.ocu.org/alimentacion/dulces/informe/roscones · 23/12/2026
-   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
-   - Ámbito: familia
-9. **Tarifas eléctricas baratas que las compañías "ocultan"**
-   - Fuente: OCU · https://www.ocu.org/vivienda-y-energia/gas-luz/informe/tarifas-electricas-baratas · 22/12/2026
-   - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
-   - Ámbito: dinero_de_casa
-10. **¿Hace mejores fotos un móvil de 1.300 euros que uno de 250?**
-   - Fuente: OCU · https://www.ocu.org/tecnologia/telefono/noticias/fotos-movil-barato-o-gama-alta · 22/12/2026
-   - Ángulo de casa (móviles y tecnología): El móvil de la abuela hace algo raro y el grupo de la familia opina durante tres horas.
-   - Ámbito: casa
+11. **Aerotermia: instala ahora y ahorra en los próximos impuestos**
+   - Fuente: OCU · https://www.ocu.org/vivienda-y-energia/aerotermia/consejos/aerotermia-bonificaciones-fiscales · 28/12/2026
+   - Ángulo de casa (vecinos y comunidad): Junta de vecinos en el portal: todos echan balones fuera hasta que Neo ordena quién pagó qué.
+   - Ámbito: barrio
