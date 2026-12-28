@@ -1,6 +1,6 @@
 # 11 · Proyectos separados de Neogest Lab
 
-Versión del 21-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: no se mezclan.
+Versión del 28-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: no se mezclan.
 
 | Proyecto | Qué es | Canal y cuentas | Repo y archivos | Marca Neogest |
 |---|---|---|---|---|

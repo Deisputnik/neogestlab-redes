@@ -36,7 +36,7 @@ Se cumple en TODA app nueva o rehecha: textos legales, casillas, bajas y exporta
 
 ### Pendientes y riesgos abiertos
 1. Condiciones de desistimiento del pago de presupuestos (`/aceptar-presupuesto`): redactables por Claude, con revisión del dueño.
-2. Archivos subidos de Pastillero al Día (antes MEDICATOR) y Casa al Día (antes GH PLUS) no se pueden borrar al eliminar la cuenta (declarado en la política).
+2. Archivos subidos de Pastillero al Día y Casa al Día no se pueden borrar al eliminar la cuenta (declarado en la política).
 3. Páginas legales de CajaSegura IA y Secretario no públicas (uso interno).
 4. Desactivar en Base44 el contador de visitas de neogestlab.com (cookie `base44_referrer_origin`).
 5. El dueño debe revisar los textos redactados por Claude (contratos, plazos, baja de 7D).
@@ -50,13 +50,13 @@ Se cumple en TODA app nueva o rehecha: textos legales, casillas, bajas y exporta
 | App | Entorno |
 |---|---|
 | Gestión Integral 7D | Empresa «Entorno de pruebas Neogest»; demo.7d.neogest@example.com (empleado); la licencia de prueba venció el 30-11-2026: renovarla antes de usarlo |
-| Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026) | demo.gps.neogest@example.com (5 favoritos andaluces) |
+| Copiloto Pro GPS | demo.gps.neogest@example.com (5 favoritos andaluces) |
 | Studio Beats PRO | demo.beats.neogest@example.com (nivel 7) |
 | AJ Sistema | App «AJ Sistema DEMO»; demo.ajsistema.neogest@example.com (admin); PIN y usuario de la demo en `claude/entornos-de-pruebas.md` |
 | Pastillero al Día | Usuario ficticio «Carmen» |
 | ajreparacion.com | No necesita: todo es público |
 | Casa al Día | **Falta**: crear cuenta de pruebas requiere visto bueno del dueño |
-| Neogest Oficios (antes Neogest Taller) | Demo en preparación |
+| Neogest Oficios | Demo en preparación |
 | Factura7D, Gestoría7D, SaniFacil, Bandeja, Secretario, Neogest Studio, CajaSegura, Son Nasi | Sin entorno documentado |
 
 ### Casa al Día

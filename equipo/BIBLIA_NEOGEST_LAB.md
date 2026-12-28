@@ -1,6 +1,6 @@
 # Biblia de Neogest Lab: índice
 
-Versión del 21-12-2026 · By Neogest Lab
+Versión del 28-12-2026 · By Neogest Lab
 
 Esta es la **biblia índice**. El contenido está repartido por categorías en documentos aparte, para que cada tarea lea solo lo que necesita. **Lee esta página, elige la categoría y abre solo ese documento.**
 
@@ -54,41 +54,38 @@ Historial retirado de la biblia (solo consulta): `equipo/archivo/BIBLIA_archivo_
 3. **Base44 sin gastar créditos de mensajes:** se edita el código por MCP, nunca el builder; el MCP sí gasta créditos de integración, así que se agrupan las operaciones (categoría 8); al terminar se publica siempre y se comprueba que carga (categoría 8). Ojo: guardar una función backend no siempre la despliega. Comprobado el 24-12-2026 en una app: hasta que se publicó, la versión publicada siguió con el código anterior. Tras cambiar una función, publica y comprueba el resultado en la app publicada.
 4. **AjReparacion Gestión (AJ Sistema) original es intocable:** demos y capturas solo en AJ Sistema DEMO y en los entornos de pruebas (categoría 6).
 5. **Ninguna app se presenta para un solo sector.** Español de España, tono cercano y claro.
-6. **Cierres:** «Todo un mundo de apps, hecho para ti.», con las excepciones de la categoría 7 (Factura7D ya no es excepción). Lo publicado con la frase se está sustituyendo (categoría 7). (22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios) Nunca «comenta X y te envío».
+6. **Cierres:** «Todo un mundo de apps, hecho para ti.», con las excepciones de la categoría 7. Nunca «Pide tu prueba gratuita» ni «comenta X y te envío». Lo ya publicado con la frase se sustituye según la categoría 7.
 7. **Autonomía:** se hace todo sin preguntar y se entrega informe; al dueño solo se le pide lo que no se puede hacer (claves, decisiones). Las credenciales las introduce él.
 8. **Modelos y gasto:** lo mecánico en Haiku, lo demás en Sonnet, Opus solo si Sonnet no basta; Fable solo para desatascar la producción y publicación de vídeos. Solo herramientas gratuitas; única excepción de pago, ElevenLabs.
 9. **Cierre obligatorio de cada trabajo:** repaso de Google Play, RGPD y legales antes de darlo por acabado (categoría 6).
 10. **Métrica que manda:** altas en prueba gratuita de Gestión Integral 7D, no seguidores.
 
-## Cambio del 27-12-2026: comentario en cada vídeo y mejora continua
+## Normas recientes (detalle en la categoría 7 y en `DIRECTIVA_VIGENTE.md`)
 - Todo vídeo, en todos los canales, lleva un comentario con resumen, pregunta e invitación a comentar.
-- Vídeos, perfiles, descripciones e historias se mejoran sin parar según las estadísticas. Detalle: `DIRECTIVA_VIGENTE.md`.
+- Vídeos, perfiles, descripciones e historias se mejoran sin parar según las estadísticas.
+- Capítulos nuevos de El Jambo en formato historia (una sola historia, 2-3 personajes, sin noticia ni moraleja); el primer segundo habla al espectador; vídeos de menos de 45 s en todas las redes; «Parte 2» de los 3 mejores capítulos; promos 2 por semana (martes y viernes, 13:40).
 
-## 4. Cambios del 24-12-2026
+## 4. Imagen y nombres vigentes
 
-### Imagen corporativa: lenguaje visual «oscuro pero propio» (manda desde el 24-12-2026)
+### Imagen corporativa: lenguaje visual «oscuro pero propio»
 
-Orden del dueño (24-12-2026): «son todas iguales visualmente, no resaltan por nuestra marca, se nota que siguen un patrón de IA». Eligió estilo «oscuro pero propio», «solo colores Neogest», en portadas y por dentro. Vio dos pilotos publicados (Ojo al Timo y Neogest Oficios) y dijo «Sí, a todas». La norma completa está en `02_imagen_corporativa.md`. Resumen:
+La norma completa está en `02_imagen_corporativa.md`. Resumen:
 
 - Se elimina el molde de IA: texto en degradado, brillos, cristal, píldoras, rejillas de tarjetas con icono, antetítulos en versalitas, frases de plantilla.
 - Firma común: paleta Neogest y nada más (fondo #071226 macizo, marino #13305A, turquesa #12B8C8, verde #8DC63F; rojo y ámbar solo como estado); Montserrat con títulos 800/900 enormes en color plano; el circuito de la «N» como estructura (pistas finas con nodos que unen secciones); placas planas de 6 px con filo; botones rectangulares macizos; isotipo «N» + «By Neogest Lab» en cabecera y pie.
 - Lo propio de cada app es su composición y su contenido: la portada es el producto (o un ejemplo fiel marcado «Ejemplo»), nunca una rejilla de iconos.
 - Documentos imprimibles (facturas, partes, hojas) siguen en blanco.
-- Desde el 24-12-2026 las apps llevan icono plano de la misma familia: fondo #071226, símbolo en trazo de circuito turquesa con nodos y un acento verde. Los iconos que pinta la web están en `public/apps/<slug>.webp` de la web.
+- Las apps llevan icono plano de la misma familia: fondo #071226, símbolo en trazo de circuito turquesa con nodos y un acento verde. Los iconos que pinta la web están en `public/apps/<slug>.webp` de la web.
 
-Aplicado y publicado el 24-12-2026 en: Ojo al Timo, Neogest Oficios, Neogest Bandeja, Gestoría7D, Gestión Integral 7D, Factura7D, Pastillero al Día, Casa al Día, Studio Beats PRO, Beats Studio, Insultator, Patinete al Día, SaniFacil, CajaSegura IA, Copiloto Pro GPS, Neogest Studio, Neogest Redes y la web neogestlab.com.
 No aplicado a propósito: AjReparacion Gestión, Son Nasi Gestión y AJ Sistema DEMO (debe seguir fiel al original para demos y capturas).
-Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de redes (solo se rehízo la promo 818 de Ojo al Timo). Hecho el 24-12-2026 (categoría 7).
 
-### Nombres comerciales
+### Nombres vigentes (los antiguos solo aparecen aquí y en las direcciones de las apps)
 
-- «Factura7D Verifactu» pasa a **Factura7D** a secas (la app no envía registros a Hacienda). Sus facturas ya no imprimen «VERI*FACTU» ni QR; hay un interruptor en el código para volver a mostrarlos el día que envíe.
-- Vigentes desde el 24-12-2026: Pastillero al Día (antes MEDICATOR), Casa al Día (antes GH PLUS · Gestión Hogar), Neogest Oficios (antes Neogest Taller), Neogest Bandeja (antes Bandeja Autónoma), Neogest a Medida (antes AJ Sistema, de cara al público), Neogest Recepcionista 24h, Factura7D.
+- **Factura7D** (antes «Factura7D Verifactu»): la app no envía registros a Hacienda. Sus facturas ya no imprimen «VERI*FACTU» ni QR; hay un interruptor en el código para volver a mostrarlos el día que envíe.
+- Pastillero al Día (antes MEDICATOR), Casa al Día (antes GH PLUS · Gestión Hogar), Neogest Oficios (antes Neogest Taller), Neogest Bandeja (antes Bandeja Autónoma), Neogest a Medida (antes AJ Sistema, de cara al público), Neogest Recepcionista 24h, Factura7D.
 - Las direcciones de las apps no cambian.
-- El GPS se llama «Copiloto Pro GPS»: nombre definitivo (decisión del dueño, 24-12-2026). En la plataforma ya se llama así. Las direcciones internas (`/ir/gps-andaluz`, archivos `gps-andaluz-*`) se conservan a propósito para no romper enlaces ya publicados.
+- **Copiloto Pro GPS** (antes GPS Andaluz / GPS Libre): nombre definitivo. En la plataforma ya se llama así. Las direcciones internas (`/ir/gps-andaluz`, archivos `gps-andaluz-*`) se conservan a propósito para no romper enlaces ya publicados.
 
 ### Web
 
-- Las notas internas de producto de la web ya no están en la entidad `Producto`, sino en `ProductoInterno` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.
-
-**27-12-2026, órdenes del dueño:** capítulos nuevos de El Jambo en formato historia (una sola historia, 2-3 personajes, sin noticia ni moraleja); el primer segundo habla al espectador; vídeos de menos de 45 s en todas las redes; «Parte 2» de los 3 mejores capítulos; promos 2 por semana (martes y viernes, 13:40). Detalle: categoría 7.
+- Las notas internas de producto de la web están en la entidad `ProductoInterno`, no en `Producto` (solo administrador); la cadena de redes sigue usando `equipo/hechos_verificados.json`.

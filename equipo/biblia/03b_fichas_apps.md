@@ -1,6 +1,4 @@
 <!-- Categoría de la Biblia de Neogest Lab. Índice: BIBLIA_NEOGEST_LAB.md -->
-
-(22-12-2026, orden del dueño: se retira "Pide tu prueba gratuita" de todos los sitios)
 ## 3 (continuación). Catálogo de aplicaciones: fichas
 
 ### 3.2 Fichas
@@ -17,7 +15,7 @@
 - **Android:** dentro de una app de Android (paquete `com.neogestlab.*`) no se muestran planes ni precios. Aún no hay app de Android publicada: no afirmar que existe.
 - **Notas:** métrica que manda: altas en prueba. Precios en `src/lib/planes.js`.
 
-#### Factura7D (antes Factura7D Verifactu)
+#### Factura7D
 - **Qué es:** facturación para autónomos y pymes; no envía registros a la AEAT.
 - **Para quién:** autónomos y pymes.
 - **Estado:** operativa, PWA/Android.
@@ -52,7 +50,7 @@
 - **CTA:** «Quiero conocerla» (neogestlab.com).
 - **Notas:** motor externo (Pipecat). Prueba de voz real pendiente.
 
-#### Neogest Oficios (antes Neogest Taller)
+#### Neogest Oficios
 - **Qué es:** gestión de talleres pequeños, multi-taller.
 - **Para quién:** talleres pequeños.
 - **Estado:** sin planes, precios, Stripe ni prueba; demo en preparación (encargo 712).
@@ -63,7 +61,7 @@
 - **CTA:** «Probar ahora» (landing).
 - **Notas:** solo con demo y ficha.
 
-#### Neogest Bandeja (antes Bandeja Autónoma)
+#### Neogest Bandeja
 - **Qué es:** clasifica y procesa correos y formularios y ejecuta la acción.
 - **Para quién:** negocios con correo y formularios entrantes (sin dato de segmento).
 - **Estado:** la más madura de las nuevas; sin cobro online.
@@ -86,7 +84,7 @@
 - **CTA:** bloque a la prueba de 7D (sin tarjeta, sin datos bancarios y sin compromiso).
 - **Notas:** ventana fuerte hasta 22-1-2027; luego pieza post-plazo.
 
-#### Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026)
+#### Copiloto Pro GPS
 - **Qué es:** navegador con OpenStreetMap + OSRM e interfaz tipo Google Maps.
 - **Nombre:** «Copiloto Pro GPS», definitivo (decisión del dueño, 24-12-2026). En la plataforma ya se llama así. Las direcciones internas (`/ir/gps-andaluz`, archivos `gps-andaluz-*`) se conservan a propósito para no romper enlaces ya publicados.
 - **Para quién:** conductores; tono de ocio y humor.
@@ -99,7 +97,7 @@
 - **CTA:** «Todo un mundo de apps, hecho para ti.»
 - **Notas:** gancho viral. SÍ se puede decir «gratis» (es gratuita pero pide cuenta) y NUNCA «sin registro» (nota de la ficha del producto, 24-12-2026).
 
-#### Pastillero al Día (antes MEDICATOR)
+#### Pastillero al Día
 - **Qué es:** citas médicas y medicación para personas mayores.
 - **Para quién:** mayores y cuidadores.
 - **Estado:** operativa; demo con usuario ficticio «Carmen».
@@ -110,7 +108,7 @@
 - **Prohibido afirmar:** diagnóstico, «sustituye al médico», promesas de salud; modo cuidador como función disponible; avisos garantizados al móvil o a familiares; el ciclo no es método anticonceptivo.
 - **CTA:** sin dato.
 
-#### Casa al Día (antes GH PLUS · Gestión Hogar)
+#### Casa al Día
 - **Qué es:** finanzas del hogar.
 - **Para quién:** particulares y parejas.
 - **Estado:** PWA v1.0.0.
@@ -167,7 +165,7 @@
 - **CTA:** sin dato.
 - **Notas:** no usar su logo como referencia de marca.
 
-#### Neogest a Medida (antes AJ Sistema; AjReparacion Gestión)
+#### Neogest a Medida
 - **Qué es:** sistema de gestión del taller, comercializado como sistema a medida.
 - **Para quién:** negocios que quieran un sistema a medida.
 - **Estado:** en uso real con datos sensibles.
@@ -187,7 +185,7 @@
 - **Prohibido afirmar:** cualquier función hasta inspeccionar vía MCP.
 Notas internas de riesgo: en la Biblia privada de Neogest Lab (no se publican en este repositorio).
 
-#### Neogest Recepcionista 24h (antes Recepcionista 24h; servicio)
+#### Neogest Recepcionista 24h
 - **Qué es:** asistente telefónico con IA (IONOS) contratado, configurado y mantenido por Neogest Lab para cada cliente.
 - **Para quién:** negocios que quieren que les cojan el teléfono.
 - **Estado:** precios propuestos por Claude, pendientes de confirmar por el dueño. Producto del Centro 6afb421703366f1f7ba05d58.

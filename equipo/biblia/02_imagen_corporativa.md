@@ -60,7 +60,6 @@ Los dos deben verse hermanos de cualquier app nueva: mismas pistas, nodos, placa
 
 - Aplicado y publicado el 24-12-2026 en: Ojo al Timo, Neogest Oficios, Neogest Bandeja, Gestoría7D, Gestión Integral 7D, Factura7D, Pastillero al Día, Casa al Día, Studio Beats PRO, Beats Studio, Insultator, Patinete al Día, SaniFacil, CajaSegura IA, Copiloto Pro GPS, Neogest Studio, Neogest Redes y la web neogestlab.com.
 - No aplicado a propósito: AjReparacion Gestión, Son Nasi Gestión y AJ Sistema DEMO (debe seguir fiel al original para demos y capturas).
-- Pendiente: llevar el mismo lenguaje a las plantillas de vídeo del equipo de redes (solo se rehízo la promo 818 de Ojo al Timo). Hecho el 24-12-2026 (categoría 7).
 
 ### Paleta 2026
 | Color | Hex |
@@ -81,14 +80,14 @@ Los dos deben verse hermanos de cualquier app nueva: mismas pistas, nodos, placa
 **Solo la primera vez (orden del dueño, 9-12-2026):** la intro completa se muestra la primera vez en cada aparato, o si hace más de 7 días que no se ve; en el resto de cargas se salta, para no retrasar el uso diario (tardaba de 6 a 9 segundos en cada carga). No se elimina: es marca de la casa. Rige para todas las apps; la lógica va dentro del propio `intro-neogest.js` del kit para que todas se comporten igual.
 
 ### Estilo gráfico unificado (orden del dueño, 6-12-2026)
-Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, Copiloto Pro GPS (antes GPS Andaluz / GPS Libre; 24-12-2026), GH PLUS · Gestión Hogar, Insultator, Factura7D Verifactu, SaniFacil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA y Son Nasi Gestión. Gestoría7D, Secretario, Taller, Bandeja Autónoma y Patinete al Día ya lo cumplían.
+Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, Pastillero al Día, Copiloto Pro GPS, Casa al Día, Insultator, Factura7D, SaniFacil, Centro de Contenido Apps, Studio Beats PRO, Neogest Studio, CajaSegura IA y Son Nasi Gestión. Gestoría7D, Secretario, Neogest Oficios, Neogest Bandeja y Patinete al Día ya lo cumplían.
 
 **Estándar:** primario #13305A en claro y #12B8C8 en oscuro; verde #8DC63F para éxito; texto #404040; fondo oscuro #071226; Montserrat; radios 0.75rem; cabecera con logo 2026 (≈32 px) más nombre del producto; pie con «By Neogest Lab» y logo 2026; theme_color #13305A y background_color #071226. Modo oscuro con conmutador visible obligatorio en toda app.
 
 | App | Matiz |
 |---|---|
-| MEDICATOR | Botones con turquesa #0B7F8F y verde #4E8A1E (contraste AA); tarjetas de 28 px y ancho 640 px por accesibilidad |
-| GH PLUS | Escalas indigo/violet de Tailwind recoloreadas a rampa marino/turquesa |
+| Pastillero al Día | Botones con turquesa #0B7F8F y verde #4E8A1E (contraste AA); tarjetas de 28 px y ancho 640 px por accesibilidad |
+| Casa al Día | Escalas indigo/violet de Tailwind recoloreadas a rampa marino/turquesa |
 | Insultator | Conserva colores de categoría (#ff6b4a, #ffc93c, #4cc9f0, #b69cff, #3ddc97) |
 | Copiloto Pro GPS | Conserva colores de mapa, ruta y posición (verdes) |
 | Gestión Integral 7D | No toca `MarcaEmpresa` de cada cliente ni el ámbar de «urgente» |
@@ -97,7 +96,7 @@ Aplicado el 6-12-2026 en 12 apps: Gestión Integral 7D, MEDICATOR, Copiloto Pro 
 | Son Nasi Gestión | Paletas violet/purple/indigo remapeadas a turquesa y marino; temas «Neogest Oscuro» y «Neogest Claro»; PDFs en marino |
 
 ### Producto vs empresa
-Cada app mantiene su logo de producto (7D, Studio Beats PRO «S-B neón», GH PLUS) junto a la marca de empresa 2026.
+Cada app mantiene su logo de producto (7D, Studio Beats PRO «S-B neón», Casa al Día) junto a la marca de empresa 2026.
 
 ### Iconos
 - Corporativo: desde el 24-12-2026 el isotipo «N» va siempre plano, sin cuadrado de fondo ni brillo, también en la intro (los `icono-*.png` anteriores del kit llevan resplandor turquesa sobre azul noche).
