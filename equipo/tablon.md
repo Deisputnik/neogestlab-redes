@@ -2821,4 +2821,4 @@ Puntos clave:
 2026-12-28 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-28 13:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 
-2026-12-28 13:12 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-28 13:12 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-28 13:44 UTC · Calidad (API) · evaluadas 1 piezas: 814_medicator_pastilla_de_hoy_v2 aprobada (94) [respaldo Gemini]: Promo de MEDICATOR correctamente estructurada en formato ANTES/DESPUÉS. Gancho visual y sonoro directo desde el fotograma 0 («¿Ya te tomaste la pastilla de hoy?»), locución ElevenLabs limpia, avisos legales (orientativo, base de datos AEMPS) incluidos según hechos verificados y cierre conforme con e · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
