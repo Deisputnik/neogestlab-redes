@@ -1,14 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-28 05:01 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-28 06:10 UTC · semáforo: VERDE · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 682_sabias_que_pulpo_tres_corazones | sin_render | Supervisor | 29.5 | R7 |
+| (ninguna) | | | | |
 
 ## Acciones de esta pasada
-- 2026-12-28T05:01:44Z · R7 · lanzar render_episodios.yml · lanzado
-- 2026-12-28T05:01:44Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-27T17:23:26Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -41,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-28 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 88325 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 16.79 días al ciclo siguiente · caben ≈ 126 capítulos enteros (≈ 7.5 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 87924 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 16.74 días al ciclo siguiente · caben ≈ 125 capítulos enteros (≈ 7.5 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
