@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Inspección del vídeo y audio impecables: 40,0 s de duración, −14,38 LUFS y pico a −1,39 dBFS. En los primeros 3 segundos las caras de los personajes están completamente libres con el título fijo 'UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL' arriba sin tapar ojos. La estructura de '¿Sabías que?' se desarrolla con fluidez, combinando el dato científico verificado (fuentes Smithsonian y Live Science) con golpes cómicos efectivos. Isotipo y marca oficial 2026 presentes en todo momento y tarjeta de cierre correcta con 'Todo un mundo de apps, hecho para ti.'. Cumple los 6 puntos de viralidad.",
+  "comentario": "En los primeros 3 segundos se aprecian los rostros y ojos de los personajes perfectamente despejados, acompañados por el rótulo superior 'UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL' que no tapa ningún elemento clave. La locución arranca al instante. El vídeo dura 40,0 s con un nivel de sonoridad excelente (−14,38 LUFS, pico a −1,39 dBFS) y sin silencios molestos. La estructura del formato '¿Sabías que?' combina rigurosamente el hecho biológico verificado (fuentes Smithsonian y Live Science) con el humor característico del grupo. La tarjeta final y el isotipo oficial 2026 están correctamente implementados con el lema 'Todo un mundo de apps, hecho para ti.'. Cumple holgadamente las directrices de retención y viralidad.",
   "risas_detectadas": [
     {
       "frase": "Como mi ex, que nadaba y se le paraba todo.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo 0 con la pregunta curiosa '¿Sabías que el pulpo tiene sangre azul?' sobre el rótulo inicial, planteando una duda curiosa que se contesta con el dato."
+    "por_que": "Arranca en el fotograma 0 planteando la duda sobre si el pulpo tiene sangre azul, conectada con el título superior legible desde el primer instante."
   },
-  "fecha": "2026-12-28T05:07:41Z",
+  "fecha": "2026-12-28T06:16:56Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-28T06:12:27+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 95,
-  "caducado": "2026-12-28T06:12:27+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-28T06:12:27+00:00"
+  }
 }
