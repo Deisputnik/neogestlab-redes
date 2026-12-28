@@ -1,0 +1,103 @@
+{
+  "slug": "pulpo_tres_corazones",
+  "set": "bar",
+  "hora": 14,
+  "titulo_fijo": "UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL",
+  "moraleja": "Tener tres corazones no te ahorra los desengaños.",
+  "titular_post": "¿Sabías que el pulpo tiene tres corazones y su sangre es azul?",
+  "resumen": "Neo explica cómo funcionan los tres corazones del pulpo y Sindy se acuerda de su ex.",
+  "hecho_id": "pulpo_tres_corazones_sangre_azul",
+  "pregunta_final": {
+    "jambo": "¿Si me da un infarto me convierten en pulpo?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que el pulpo tiene sangre azul?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "pregunta",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Tienen alcurnia. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: El pulpo tiene tres corazones y sangre azul. Dos van a branquias y el tercero para al nadar.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Como mi ex, que nadaba y se le paraba todo.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Normal, con tres motores no le da el presupuesto.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "rie",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "El cobre hace azul su sangre, no la realeza.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Tener tres corazones no te ahorra los desengaños.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Smithsonian Magazine",
+    "Live Science"
+  ],
+  "hecho_dato": "Un pulpo tiene tres corazones y la sangre azul. Dos corazones llevan la sangre a las branquias y el tercero la reparte por el cuerpo, y se para cuando el pulpo nada. Es azul porque transporta el oxígeno con una proteína con cobre en vez de hierro, como la nuestra.",
+  "fuente": "gemini",
+  "generado": "2026-12-28T01:08:27Z"
+}

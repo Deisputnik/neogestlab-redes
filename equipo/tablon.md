@@ -2794,3 +2794,4 @@ Puntos clave:
 2026-12-28 00:56 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 1 sin render todavía) · nada
 
 2026-12-28 01:02 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2026-12-28 01:08 UTC · Guionista Gemini · formato ¿Sabías que? sobre pulpo_tres_corazones_sangre_azul: 1 guion en equipo/guiones_gemini/pendientes/2026-12-28_sabias_que_pulpo_tres_corazones.json
