@@ -1,11 +1,3 @@
-2026-12-24 13:52  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
-2026-12-24 13:53  historia de Instagram publicada (18119723234126764)
-2026-12-24 13:53  817_gh_plus_recibo_vence_y_ni_te_enteras: publicado https://www.instagram.com/reel/DhVPmL7MOLt/
-2026-12-24 14:39  Control de audio: FALLA falta el giro (escena «remate»); voz distinta del guion: faltan [], sobran ['te', 'piden', 'pagar', 'por', 'un', 'paquete', 'retenido', 'antes', 'de', 'pulsar', 'pega', 'el', 'mensaje', 'en', 'ojo', 'al', 'timo', 'te', 'dice', 'si', 'hay', 'indicios', 'claros', 'de', 'estafa', 'si', 'es', 'dudoso', ; duración 25.87 s
-2026-12-24 14:39  818_ojo_al_timo_paquete_retenido: control de audio del vídeo externo: aprobado=False LUFS=-14.0 pico=-1.7
-2026-12-24 14:39  818_ojo_al_timo_paquete_retenido: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-24 13:40 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-24 15:55  rec639_ex0_devolucion_abrigo_etiqueta_escondida: publicando…
 2026-12-24 15:55  rec639_ex0_devolucion_abrigo_etiqueta_escondida: YouTube publicado https://youtube.com/shorts/FGwD8vDFAfs
 2026-12-24 15:56  rec639_ex0_devolucion_abrigo_etiqueta_escondida: Facebook publicado https://www.facebook.com/reel/2988486694861631
 2026-12-24 15:57  historia de Instagram publicada (18131467472476690)
@@ -591,6 +583,14 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-28 19:56  comentario con resumen falló (rosendo:zRHmnEL3XJw):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-28 19:58  comentario con resumen falló (rosendo:zRHmnEL3XJw):     "reason": "insufficientPermissions"
       }
     ],
     "status": "PERMISSION_DENIED",
