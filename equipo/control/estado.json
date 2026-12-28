@@ -1,32 +1,32 @@
 {
- "hora_utc": "2026-12-28 01:47 UTC",
+ "hora_utc": "2026-12-28 05:01 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-28T05:01:44Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "682_sabias_que_pulpo_tres_corazones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-28T05:01:44Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-27T11:11:03Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-27T14:10:40Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-27T17:23:26Z",
    "regla": "R8",
@@ -98,6 +98,24 @@
     "682_sabias_que_pulpo_tres_corazones"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-28T05:01:44Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "682_sabias_que_pulpo_tres_corazones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-28T05:01:44Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -108,7 +126,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 32.7,
+   "horas_para_salir": 29.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -457,8 +475,8 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-22T22:50:25Z",
   "R4:ciclo.yml": "2026-12-24T19:02:47Z",
-  "R7:render_episodios.yml": "2026-12-28T00:56:33Z",
-  "R8:guionista_gemini.yml": "2026-12-28T00:56:33Z",
+  "R7:render_episodios.yml": "2026-12-28T05:01:44Z",
+  "R8:guionista_gemini.yml": "2026-12-28T05:01:44Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-27T10:10:47Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
