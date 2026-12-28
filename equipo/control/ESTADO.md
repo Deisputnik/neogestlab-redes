@@ -1,13 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-28 11:10 UTC · semáforo: VERDE · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-28 12:10 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 814_medicator_pastilla_de_hoy_v2 | sin_render | Supervisor | 28.3 | R1 |
 
 ## Acciones de esta pasada
-- 2026-12-28T11:10:46Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-27T23:55:19Z · R13 · lanzar render_rehechos.yml · lanzado
@@ -40,7 +40,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-29 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20 (no sirve 3 voces), clave 3: 20 (no sirve 3 voces)
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 87578 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 16.53 días al ciclo siguiente · caben ≈ 125 capítulos enteros (≈ 7.6 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-04) · saldo estimado 87578 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 16.49 días al ciclo siguiente · caben ≈ 125 capítulos enteros (≈ 7.6 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
