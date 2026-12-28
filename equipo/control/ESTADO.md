@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-28 01:42 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-28 01:43 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -8,7 +8,7 @@
 | 682_sabias_que_pulpo_tres_corazones | sin_render | Supervisor | 32.8 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-28T01:42:47Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-27T11:11:03Z · R8 · lanzar guionista_gemini.yml · lanzado

@@ -1,20 +1,11 @@
 {
- "hora_utc": "2026-12-28 01:42 UTC",
+ "hora_utc": "2026-12-28 01:43 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-28T01:42:47Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "682_sabias_que_pulpo_tres_corazones"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -146,11 +137,9 @@
   "aprobadas": 6
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
-  "montadas": [
-   "682_sabias_que_pulpo_tres_corazones"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
