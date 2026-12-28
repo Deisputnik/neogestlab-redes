@@ -2795,3 +2795,4 @@ Puntos clave:
 
 2026-12-28 01:02 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
 2026-12-28 01:08 UTC · Guionista Gemini · formato ¿Sabías que? sobre pulpo_tres_corazones_sangre_azul: 1 guion en equipo/guiones_gemini/pendientes/2026-12-28_sabias_que_pulpo_tres_corazones.json
+2026-12-28 01:12 UTC · Calidad (API) · evaluadas 1 piezas: 681_jambo_tio_en_la_banera rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.4 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
