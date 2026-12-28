@@ -1,0 +1,51 @@
+{
+  "tipo": "reel",
+  "compartir_en_feed": true,
+  "prueba_no_seguidores": false,
+  "formato": "Serie El Jambo — ¿Sabías que?",
+  "publico": "barrio",
+  "portada_ms": 0,
+  "monetizacion": {
+    "objetivo": "visita_perfil",
+    "oferta": "catálogo en neogestlab.com (texto del post)",
+    "paso_embudo": "alcance → visita al perfil → web"
+  },
+  "musica": {
+    "titulo": "Sneaky Snitch",
+    "autor": "Kevin MacLeod",
+    "licencia": "CC BY 4.0",
+    "url": "https://incompetech.com",
+    "atribucion": "Música: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0"
+  },
+  "musica_atribucion_requerida": true,
+  "motor": "estudio-actions",
+  "motor_voz": "voz_disenada",
+  "texto": "¿Sabías que el pulpo tiene tres corazones y su sangre es azul?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: \"Sneaky Snitch\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
+  "cuando": "2026-12-29T11:30:00+01:00",
+  "formula": "El Jambo que sabe v7 · ¿Sabías que?",
+  "_fuentes": [
+    "Smithsonian Magazine",
+    "Live Science"
+  ],
+  "comentario": "",
+  "_comprobado": "Dato verificado (pulpo_tres_corazones_sangre_azul): Un pulpo tiene tres corazones y la sangre azul. Dos corazones llevan la sangre a las branquias y el tercero la reparte por el cuerpo, y se para cuando el pulpo nada. Es azul porque transporta el oxígeno con una proteína con cobre en vez de hierro, como la nuestra. Fuentes: Smithsonian Magazine; Live Science. El humor y los personajes son de ficción.",
+  "comentario_fijado": "El Jambo pregunta: «¿Si me da un infarto me convierten en pulpo?» Neo ya se ha quedado sin créditos de uso. ¿Y tú, qué responderías?",
+  "avance_siguiente": "Siguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab",
+  "youtube": {
+    "titulo": "Un pulpo tiene tres corazones y sangre azul #Shorts",
+    "descripcion": "¿Sabías que el pulpo tiene tres corazones y su sangre es azul? Neo explica cómo funcionan los tres corazones del pulpo y Sindy se acuerda de su ex. Todo un mundo de apps, hecho para ti: https://neogestlab.com/?src=youtube\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab. Suscríbete y mañana, el siguiente episodio.\nWeb: neogestlab.com\nBy Neogest Lab",
+    "etiquetas": [
+      "sabiasque",
+      "curiosidades",
+      "serieeljambo"
+    ]
+  },
+  "facebook": {
+    "texto": "¿Sabías que el pulpo tiene tres corazones y su sangre es azul?\nCompártelo con alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.",
+    "comentario": "Todo un mundo de apps, hecho para ti → https://neogestlab.com/?src=facebook"
+  },
+  "gancho_favorito": "¿Sabías que el pulpo tiene sangre azul?",
+  "titulo_fijo": "UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL",
+  "renderizado": false,
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+}
