@@ -1,10 +1,9 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-28 01:45 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
+Última pasada: 2026-12-28 01:47 UTC · semáforo: ÁMBAR · reserva: OK (6 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 681_jambo_tio_en_la_banera | sin_nota | Calidad | 18.7 | R2 |
 | 682_sabias_que_pulpo_tres_corazones | sin_render | Supervisor | 32.7 | R7 |
 
 ## Acciones de esta pasada

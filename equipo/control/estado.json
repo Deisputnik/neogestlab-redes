@@ -1,11 +1,10 @@
 {
- "hora_utc": "2026-12-28 01:45 UTC",
+ "hora_utc": "2026-12-28 01:47 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -105,15 +104,6 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "681_jambo_tio_en_la_banera",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 2,
-   "horas_para_salir": 18.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "682_sabias_que_pulpo_tres_corazones",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -124,12 +114,11 @@
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "sin_nota": 1,
    "sin_render": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -138,7 +127,7 @@
   "aprobadas": 6
  },
  "cola": {
-  "neo_futuros": 0,
+  "neo_futuros": 1,
   "guiones_pendientes": 0,
   "montadas": []
  },
