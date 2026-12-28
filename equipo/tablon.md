@@ -2805,3 +2805,4 @@ Puntos clave:
 2026-12-28 06:16 UTC · Calidad (API) · evaluadas 1 piezas: 682_sabias_que_pulpo_tres_corazones aprobada (95) [respaldo Gemini]: En los primeros 3 segundos se aprecian los rostros y ojos de los personajes perfectamente despejados, acompañados por el rótulo superior 'UN PULPO TIENE TRES CORAZONES Y SANGRE AZUL' que no tapa ningún elemento clave. La locución arranca al instante. El vídeo dura 40,0 s con un nivel de sonoridad ex · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-28 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
 2026-12-28 07:58 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+2026-12-28 08:02 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
