@@ -1,25 +1,3 @@
-2026-12-23 01:08  676_jambo_aduana_para_ver_a_rosa: vídeo externo masterizado en el ciclo (LUFS -14.7, pico -1.3 -> -14.2 / -2.0)
-2026-12-23 01:11  Control de audio: OK; duración 65.2 s; avisos: ["voz distinta del guion: faltan ['sinco', 'mirale'], sobran ['cinco', 'mirales'] (rehacer esas frases)"]
-2026-12-23 01:11  676_jambo_aduana_para_ver_a_rosa: control de audio del vídeo externo: aprobado=True LUFS=-14.2 pico=-2.0
-2026-12-23 01:11  676_jambo_aduana_para_ver_a_rosa: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-23 00:12 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-23 00:18 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-23 03:17  Estadísticas actualizadas (30 posts, 1597 seguidores)
-2026-12-23 08:51  rec650_ex0_concha_derrama_ramon_estufas: publicando…
-2026-12-23 08:51  rec650_ex0_concha_derrama_ramon_estufas: YouTube publicado https://youtube.com/shorts/CN0E3N9yeoU
-2026-12-23 08:52  rec650_ex0_concha_derrama_ramon_estufas: Facebook publicado https://www.facebook.com/reel/4576932949283833
-2026-12-23 08:52  historia de Instagram publicada (18002116146049861)
-2026-12-23 08:52  rec650_ex0_concha_derrama_ramon_estufas: publicado https://www.instagram.com/reel/DhSIgSLREX7/
-2026-12-23 10:07  Estadísticas actualizadas (30 posts, 1597 seguidores)
-2026-12-23 11:10  rec649_gp0_felipe_seguro_freidora_telefono: publicando…
-2026-12-23 11:11  rec649_gp0_felipe_seguro_freidora_telefono: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
-2026-12-23 11:12  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-23 11:13  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
-2026-12-23 11:14  rec649_gp0_felipe_seguro_freidora_telefono: Facebook publicado https://www.facebook.com/reel/1107802498933956
-2026-12-23 11:15  historia de Instagram publicada (18135267991849880)
-2026-12-23 11:15  rec649_gp0_felipe_seguro_freidora_telefono: publicado https://www.instagram.com/reel/DhSYyz-veuU/
-2026-12-23 12:10  665_sabias_que_videojuego_blastar_quinientos: publicando…
-2026-12-23 12:11  665_sabias_que_videojuego_blastar_quinientos: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
 2026-12-23 12:12  665_sabias_que_videojuego_blastar_quinientos: YouTube publicado https://youtube.com/shorts/rH5erAw2nZ4
 2026-12-23 12:12  665_sabias_que_videojuego_blastar_quinientos: Facebook publicado https://www.facebook.com/reel/1927042798463123
 2026-12-23 12:13  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
@@ -599,3 +577,24 @@
 2026-12-28 12:16  comentario con resumen publicado: youtube:mLfJb6SEm0Q
 2026-12-28 13:10  681_jambo_tio_en_la_banera: RELEVO — aprobada adelantada al hueco 13:40 (sale 2026-12-28T13:54:41+01:00; original 2026-12-28T21:30:00+01:00)
 2026-12-28 12:13 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-28 14:38  681_jambo_tio_en_la_banera: publicando…
+2026-12-28 14:39  681_jambo_tio_en_la_banera: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
+2026-12-28 14:40  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
+2026-12-28 14:41  681_jambo_tio_en_la_banera: YouTube publicado https://youtube.com/shorts/o4Bxz73bcLU
+2026-12-28 14:41  681_jambo_tio_en_la_banera: Facebook publicado https://www.facebook.com/reel/1161144243465615
+2026-12-28 14:42  historia de Instagram publicada (18381528607245261)
+2026-12-28 14:42  681_jambo_tio_en_la_banera: publicado https://www.instagram.com/reel/DhfodyVJnHP/
+2026-12-28 14:42  814_medicator_pastilla_de_hoy_v2: control de audio del vídeo externo: aprobado=None LUFS=-14.1 pico=-1.0
+2026-12-28 14:42  814_medicator_pastilla_de_hoy_v2: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-28 14:42  comentario con resumen publicado: instagram:18150388723596934
+2026-12-28 14:42  comentario con resumen publicado: youtube:o4Bxz73bcLU
+2026-12-28 14:43  comentario con resumen publicado: tiktok:6b3251c029a7f3ecaab2d340
+2026-12-28 14:43  comentario con resumen falló (rosendo:5MR6OLk055M):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-28 14:43  Estadísticas actualizadas (30 posts, 1595 seguidores)
