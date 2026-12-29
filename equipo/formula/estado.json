@@ -1,6 +1,17 @@
 {
- "_ultima": "2026-12-29T20:21:48Z",
+ "_ultima": "2026-12-29T20:57:50Z",
  "jambo": {
+  "confirmadas": {},
+  "en_espera": {
+   "empezada": "2026-12-22T14:38:55Z",
+   "estado": "en marcha",
+   "hechos": 1,
+   "hipotesis": "Con tema «casa» se ve más de lo normal",
+   "motivo": "Es la pista más fuerte: 1,3 veces las visitas del resto en 13 vídeos.",
+   "publicados": 1,
+   "rasgo": "ambito",
+   "valor": "casa"
+  },
   "historial": [],
   "lectura": {
    "aciertos": [
@@ -19,30 +30,49 @@
     "Probar arranques donde el protagonista descubra una trampa de forma instantánea, replicando la estructura directa del vídeo del gimnasio."
    ]
   },
-  "prueba": {
-   "empezada": "2026-12-22T14:38:55Z",
-   "estado": "en marcha",
-   "hechos": 1,
-   "hipotesis": "Con tema «casa» se ve más de lo normal",
-   "motivo": "Es la pista más fuerte: 1,3 veces las visitas del resto en 13 vídeos.",
-   "publicados": 1,
-   "rasgo": "ambito",
-   "valor": "casa"
-  }
- },
- "moneybaby": {
-  "historial": [],
   "prueba": null
  },
+ "moneybaby": {
+  "confirmadas": {},
+  "historial": [],
+  "prueba": {
+   "empezada": "2026-12-29T20:57:50Z",
+   "estado": "en marcha",
+   "hechos": 0,
+   "hipotesis": "Con palabras del título «≤8» se ve más de lo normal",
+   "motivo": "Todavía no se ha probado (solo 0 vídeos así).",
+   "publicados": 0,
+   "rasgo": "titulo_largo",
+   "valor": "≤8"
+  }
+ },
  "neogest": {
+  "confirmadas": {
+   "formato=Promo de app": {
+    "detalle": "23 vídeos frente a 171",
+    "fecha": "2026-12-29",
+    "texto": "Formato «Promo de app»: 0,49 veces las visitas del resto"
+   }
+  },
   "historial": [],
   "prueba": null
  },
  "promos": {
+  "confirmadas": {},
   "historial": [],
-  "prueba": null
+  "prueba": {
+   "empezada": "2026-12-29T20:57:50Z",
+   "estado": "en marcha",
+   "hechos": 0,
+   "hipotesis": "Con palabras del título «≤8» se ve más de lo normal",
+   "motivo": "Es lo que más separa a favor de los mejores entre lo que queda sin probar (36 vídeos; pista, no demostrado).",
+   "publicados": 0,
+   "rasgo": "titulo_largo",
+   "valor": "≤8"
+  }
  },
  "rosendo_en": {
+  "confirmadas": {},
   "historial": [],
   "lectura": {
    "aciertos": [
@@ -73,6 +103,7 @@
   }
  },
  "rosendo_es": {
+  "confirmadas": {},
   "historial": [],
   "lectura": {
    "aciertos": [
@@ -103,7 +134,32 @@
   }
  },
  "sabias": {
+  "confirmadas": {},
   "historial": [],
+  "ideas": [
+   "El título del vídeo debe formularse como una afirmación y prescindir de signos de interrogación",
+   "El gancho inicial debe incluir el nombre propio de la marca o producto protagonista",
+   "El tema del guion no debe tratar sobre la invención inicial o versión pionera de una tecnología",
+   "La frase del dato debe prescindir de menciones a meses del año o días de la semana"
+  ],
+  "ideas_fecha": "2026-12-29T20:57:50Z",
+  "lectura": {
+   "aciertos": [
+    "Arrancar con una imagen muy reconocible y un dato directo como en el vídeo del videojuego o el del Post-it atrapa de golpe.",
+    "Soltar el primer remate cómico justo después del dato curioso, como ocurre con la mochila de cola y Mentos, mantiene el ritmo alto.",
+    "Plantear situaciones cotidianas y muy visuales desde la primera frase, tal como demuestra el guion sobre los SMS del banco."
+   ],
+   "errores": [
+    "Arrancar con premisas abstractas o líos conceptuales como en el vídeo del teflón confunde al espectador y pierde el interés de entrada.",
+    "Retrasar el golpe gracioso metiendo demasiado diálogo explicativo entre personajes, como sucede en el guion del primer banner de internet.",
+    "Utilizar premisas chocantes pero poco cotidianas desde el inicio, tal como demuestra el vídeo sobre las Pringles, frena el enganche inicial."
+   ],
+   "fecha": "2026-12-29T20:57:50Z",
+   "modelo": "gemini-3.5-flash",
+   "probar": [
+    "Lanzar la primera broma cotidiana justo tras la curiosidad inicial para asegurar que el remate llegue sin rodeos al espectador."
+   ]
+  },
   "prueba": {
    "empezada": "2026-12-29T20:21:48Z",
    "estado": "en marcha",

@@ -6,7 +6,6 @@ HAZ (demostrado): nada todavía.
 PISTAS (sin demostrar; úsalas para desempatar):
 - más: Tema «casa»: 1,4 veces las visitas del resto (14 vídeos frente a 75).
 - menos: Duración «>60 s»: 0,77 veces las visitas del resto (41 vídeos frente a 50).
-PRUEBA EN MARCHA: Con tema «casa» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar tema «casa» (valor interno: casa). Van 1 de 6.
 LOS QUE MÁS: «Cuando te escribe un hijo que no tienes» (8,0×) · «Cuando llevas trece días probando lo que ibas a devolver» (3,3×) · «Cuando tu jefa ficha las horas a su favor 💼 #Shorts» (2,7×)
 LOS QUE MENOS: «Cuando llega el sms falso del paquete 🛒 #Shorts» (0,30×) · «Cuando dices que sí a todo por teléfono» (0,32×) · «Cuando intentas devolver ropa usada el día trece» (0,33×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):

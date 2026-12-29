@@ -25,7 +25,7 @@ Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · r
 ## Qué dicen las métricas (léelo antes de escribir)
 Castellano e inglés tienen públicos distintos: cada guion usa solo su apartado.
 ### Guiones en castellano
-Base: 107 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 111 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
 PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 0 de 6.
 LOS QUE MÁS: «Ya no te sabes ni un teléfono (y Platón lo vio venir). La es» (8,0×) · «Lao Tse y tu agenda sin un solo hueco» (8,0×) · «Tu propósito dura 3 días (y Aristóteles lo sabía)» (6,0×)
