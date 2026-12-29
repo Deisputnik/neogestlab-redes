@@ -62,6 +62,12 @@ def _peticion(url, datos=None, cabeceras=None, metodo=None, timeout=120):
         raise RuntimeError(f"YouTube HTTP {e.code}: {cuerpo[:400]}") from None
 
 
+def sin_cupo(error):
+    """True si YouTube ha contestado que se acabó el cupo diario (403 «quota»). El texto del error va recortado y «quotaExceeded» no siempre cabe."""
+    t = str(error)
+    return "quotaExceeded" in t or ("HTTP 403" in t and "quota" in t.lower())
+
+
 def token_acceso():
     datos = urllib.parse.urlencode({
         "client_id": os.environ["YOUTUBE_CLIENT_ID"],

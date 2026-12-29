@@ -75,3 +75,14 @@ def test_revisar_corrige_la_hora_y_detecta_lo_que_falta(monkeypatch):
     assert p.revisar(a, ahora) == 1
     assert cambios == [("2", "2026-12-25T18:00:00Z")]
     assert a["episodios"][0]["video_id"] == "1"
+
+
+def test_sin_cupo_no_es_fallo(monkeypatch):
+    cupo = 'YouTube HTTP 403: {"error": {"message": "you have exceeded your <a href=\\"/youtube/data/getting-started#quota\\">quota</a>"'
+    assert p.youtube.sin_cupo(RuntimeError(cupo))
+    assert not p.youtube.sin_cupo(RuntimeError("YouTube HTTP 403: forbidden"))
+
+    def falla(idioma):
+        raise RuntimeError(cupo)
+    monkeypatch.setattr(p, "acceso", falla)
+    assert p.revisar({"canales": {"es": "@x", "en": "@y"}, "episodios": []}, t("2026-12-29T12:00")) == 0

@@ -58,4 +58,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except RuntimeError as ex:
+        if not youtube.sin_cupo(ex):
+            raise
+        print("::warning::sin cupo de YouTube por hoy: se conservan las cifras anteriores y se leen en la siguiente pasada")

@@ -236,6 +236,9 @@ def revisar(agenda, ahora):
             futuros = sorted(e["fecha"] for e in mios if fecha(e["fecha"]) > ahora)
             print(f"revisión {i} {handle}: {len(futuros)} programados, cubierto hasta {futuros[-1] if futuros else 'NADA'}")
         except Exception as ex:
+            if youtube.sin_cupo(ex):
+                print(f"::warning::revisión {i}: sin cupo de YouTube por hoy; se revisa en la siguiente pasada")
+                continue
             fallos += 1
             print(f"::error::revisión {i}: {ex}")
     return fallos
@@ -291,6 +294,9 @@ def main(simular):
                 guardar(agenda)
             print(f"{i} {e['slug']}: programado para {e['fecha']} (https://youtube.com/shorts/{vid})")
         except Exception as ex:  # un idioma o episodio con fallo no frena a los demás
+            if youtube.sin_cupo(ex):   # cupo diario de todo el proyecto: no es una avería; la siguiente pasada retoma lo que falte
+                print(f"::warning::{i} {e['slug']}: sin cupo de YouTube por hoy; se reintenta en la siguiente pasada")
+                break
             if "uploadLimitExceeded" in str(ex):  # tope diario de subidas de YouTube: no se insiste, se reintenta en la siguiente pasada
                 canales[i] = None
                 queda = "se queda el vídeo anterior" if e["estado"] == "rehacer" else "el episodio sigue pendiente"

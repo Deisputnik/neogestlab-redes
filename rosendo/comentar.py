@@ -223,7 +223,7 @@ def clasificar(error):
     t = str(error)
     if "commentsDisabled" in t or "videoNotFound" in t:
         return "saltar"
-    if "quotaExceeded" in t:
+    if "quotaExceeded" in t or ("403" in t and "#quota" in t):
         return "cupo"
     if "insufficientPermissions" in t or "insufficient authentication" in t.lower() or "invalid_grant" in t:
         return "permiso"
