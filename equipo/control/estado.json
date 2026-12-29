@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-29 04:00 UTC",
+ "hora_utc": "2026-12-29 06:09 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 8)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-28T11:10:46Z",
+   "hora": "2026-12-29T06:09:51Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-28T14:10:53Z",
    "regla": "R8",
@@ -91,6 +92,15 @@
   },
   {
    "hora": "2026-12-29T02:19:46Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-29T06:09:51Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
@@ -445,7 +455,7 @@
   "R1:render_piezas.yml": "2026-12-28T08:53:47Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
   "R7:render_episodios.yml": "2026-12-29T00:55:18Z",
-  "R8:guionista_gemini.yml": "2026-12-29T02:19:46Z",
+  "R8:guionista_gemini.yml": "2026-12-29T06:09:51Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-28T10:10:59Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
