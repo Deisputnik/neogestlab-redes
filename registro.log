@@ -1,11 +1,3 @@
-2026-12-27 09:14  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
-2026-12-27 09:15  historia de Instagram publicada (17955973926055356)
-2026-12-27 09:15  rec596_rn_fianza_habitacion_balcon: publicado https://www.instagram.com/reel/DhceIa3uAQM/
-2026-12-27 10:11  Estadísticas actualizadas (30 posts, 1598 seguidores)
-2026-12-27 12:11  679_sabias_que_postit_pegamento_flojo: publicando…
-2026-12-27 12:12  679_sabias_que_postit_pegamento_flojo: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
-2026-12-27 12:12  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-27 12:13  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
 2026-12-27 12:14  subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta con video_url
 2026-12-27 12:15  679_sabias_que_postit_pegamento_flojo: YouTube publicado https://youtube.com/shorts/j9qT280GqXs
 2026-12-27 12:15  679_sabias_que_postit_pegamento_flojo: Facebook publicado https://www.facebook.com/reel/1202524322152681
@@ -591,6 +583,14 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-29 19:49  comentario con resumen falló (rosendo:_bNaxtnL6sE):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-29 22:11  comentario con resumen falló (rosendo:jv5CdsBBOVM):     "reason": "insufficientPermissions"
       }
     ],
     "status": "PERMISSION_DENIED",
