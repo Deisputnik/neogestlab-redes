@@ -161,6 +161,31 @@ def fallo(paso, resp):
     sys.exit(f"FALLO en {paso}: código {err.get('code')} subcódigo {err.get('error_subcode')}: {err.get('message')}")
 
 
+def leer_conversaciones(llamar, total=25, por_pagina=10):
+    """Las `total` conversaciones más recientes, por páginas. Meta responde a veces «reduce the amount of data» (25 y 27/12/2026):
+    entonces se pide menos por página. Si falla ya con alguna página leída, se atiende lo leído."""
+    datos, despues = [], None
+    while len(datos) < total:
+        params = {"platform": "instagram", "limit": min(por_pagina, total - len(datos)),
+                  "fields": "updated_time,messages.limit(10){message,from,created_time}"}
+        if despues:
+            params["after"] = despues
+        st, r = llamar("me/conversations", params=params)
+        if st != 200:
+            if "reduce the amount of data" in str((r.get("error") or {}).get("message", "")) and por_pagina > 1:
+                por_pagina //= 2
+                continue
+            if datos:
+                break
+            return st, r
+        datos += r.get("data", [])
+        pagina = r.get("paging") or {}
+        despues = (pagina.get("cursors") or {}).get("after")
+        if not (pagina.get("next") and despues):
+            break
+    return 200, {"data": datos}
+
+
 def main():
     st, yo = llamar("me", params={"fields": "id,instagram_business_account{id,username}"})
     if st != 200:
@@ -174,9 +199,7 @@ def main():
         de = m.get("from") or {}
         return de.get("id") in mis_ids or (de.get("username") or "").lower() == mi_usuario
 
-    st, conv = llamar("me/conversations", params={
-        "platform": "instagram", "limit": 25,
-        "fields": "updated_time,messages.limit(10){message,from,created_time}"})
+    st, conv = leer_conversaciones(llamar)
     if st != 200:
         fallo("leer conversaciones", conv)
 
