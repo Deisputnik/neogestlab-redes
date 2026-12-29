@@ -2844,3 +2844,5 @@ Puntos clave:
 
 2026-12-28 22:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-28 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 2026-12-29 00:00 UTC · Guionista Gemini · formato ¿Sabías que? sobre plastico_de_burbujas_papel_pintado: 1 guion en equipo/guiones_gemini/pendientes/2026-12-29_sabias_que_burbujas_papel_pintado.json
+2026-12-29 00:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
+2026-12-29 00:47 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
