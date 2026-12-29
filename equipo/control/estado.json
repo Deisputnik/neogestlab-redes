@@ -1,22 +1,22 @@
 {
- "hora_utc": "2026-12-29 22:25 UTC",
+ "hora_utc": "2026-12-29 23:26 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 5 rehechos en cola (objetivo 8)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-29T02:19:46Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
+   "hora": "2026-12-29T23:26:53Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
    "piezas": [
-    "683_sabias_que_burbujas_papel_pintado"
+    "rehechos: 4 rehechos en cola de un objetivo de 8"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-29T02:19:46Z",
    "regla": "R8",
@@ -95,6 +95,15 @@
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
+   ],
+   "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-29T23:26:53Z",
+   "regla": "R13",
+   "accion": "lanzar render_rehechos.yml",
+   "piezas": [
+    "rehechos: 4 rehechos en cola de un objetivo de 8"
    ],
    "resultado": "lanzado"
   }
@@ -449,6 +458,6 @@
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-29T14:10:56Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
-  "R13:render_rehechos.yml": "2026-12-28T23:55:17Z"
+  "R13:render_rehechos.yml": "2026-12-29T23:26:53Z"
  }
 }
