@@ -8,7 +8,9 @@ Corre una vez al día dentro de panel_redes.yml, tras leer las métricas de todo
    haber mirado muchos rasgos (permutaciones + Benjamini-Hochberg, 10 %). «Pista» = N ≥ 5, p < 0,15. Lo demás NO se cuenta como lección.
 3. PRUEBA EN MARCHA: una por línea. El rasgo se detecta solo en lo publicado; con 6 vídeos nuevos de ≥ 48 h se decide y se apunta el resultado.
 4. LECTURA de los guiones mejores y peores con Gemini gratis (una vez por semana): siempre etiquetada como hipótesis; si inventa cifras, se tira.
-Escribe equipo/formula/{estado.json,jambo.md,promos.md}, el bloque FÓRMULA de rosendo/personalidad.md y manda todo a la app Neogest Redes.
+5. REGISTRO DIARIO (29/12/2026): equipo/mejora_diaria.md, una línea por serie y día (qué dicen los datos, qué se cambia y si funcionó); 30 días.
+Escribe equipo/formula/{estado.json,jambo.md,sabias.md,promos.md,moneybaby.md}, el bloque FÓRMULA de rosendo/personalidad.md (castellano e
+inglés por separado) y manda todo a la app Neogest Redes.
 No cambia horarios, cadencia, personajes ni reglas del dueño: son datos para quien escribe. Solo biblioteca estándar.
 Uso: python3 herramientas/entrenador.py posts.json [--sin-llm] [--simular] [--forzar]
 """
@@ -39,8 +41,10 @@ LINEAS = {
     "neogest": {"nombre": "Neogest Lab · formatos", "rasgos": ["formato"], "probar": []},
     "jambo": {"nombre": "El Jambo", "rasgos": ["formato_guion", "gancho_tipo", "ambito", "protagonista", "palabras_gancho", "franja_giro", "n_escenas", "franja_duracion"],
               "probar": ["gancho_tipo", "ambito", "palabras_gancho", "franja_giro"]},
+    "sabias": {"nombre": "¿Sabías que?", "rasgos": ["ambito", "protagonista", "palabras_gancho", "franja_duracion"], "probar": ["palabras_gancho"]},
     "promos": {"nombre": "Promos de apps", "rasgos": ["app", "formato_promo", "franja_duracion"], "probar": []},
-    "rosendo": {"nombre": "Rosendo", "rasgos": ["gancho_forma", "autor", "palabras_gancho", "franja_duracion"], "probar": ["gancho_forma", "palabras_gancho"]},
+    "rosendo_es": {"nombre": "Rosendo castellano", "rasgos": ["gancho_forma", "autor", "palabras_gancho", "franja_duracion"], "probar": ["gancho_forma", "palabras_gancho"]},
+    "rosendo_en": {"nombre": "Rosendo inglés", "rasgos": ["gancho_forma", "autor", "palabras_gancho", "franja_duracion"], "probar": ["gancho_forma", "palabras_gancho"]},
     "moneybaby": {"nombre": "Moneybaby", "rasgos": ["formato", "titulo_largo"], "probar": []},
 }
 LEGIBLE = {"conflicto_en_marcha": "conflicto en marcha", "afirmacion_imposible": "afirmación imposible", "amenaza_con_plazo": "amenaza con plazo", "pregunta_abierta": "pregunta abierta",
@@ -105,7 +109,7 @@ def reunir(posts):
             continue
         ros = (agenda.get(p["id_red"]) or agenda_titulo.get(ap.norm(p.get("titulo")))) if p["marca"] == "rosendo" else None
         clave = p.get("pieza") or (ros or {}).get("slug") or f"{p['canal']}|{p['id_red']}"
-        f = filas.setdefault(clave, {"clave": clave, "marca": p["marca"], "titulo": p.get("titulo"), "publicado": p["_f"], "notas": [], "aguantes": [], "redes": {}, "rasgos": {}})
+        f = filas.setdefault(clave, {"clave": clave, "marca": p["marca"], "idioma": (ros or {}).get("idioma") or ("en" if str(p["canal"]).endswith("-en") else "es"), "titulo": p.get("titulo"), "publicado": p["_f"], "notas": [], "aguantes": [], "redes": {}, "rasgos": {}})
         f["redes"][p["canal"]] = p.get("vistas")
         f["publicado"] = min(x for x in (f["publicado"], p["_f"]) if x) if (f["publicado"] or p["_f"]) else None
         if p["nota"] is not None:
@@ -119,6 +123,7 @@ def reunir(posts):
         if p["marca"] == "neogest":
             r.update({k: v for k, v in ((piezas_rt.get(clave) or {}).get("rasgos") or {}).items() if k in NOMBRE and k != "formato"})
             r["app"] = p.get("app")
+            f["rehecho"] = (ap.leer_json(os.path.join(RAIZ, "publicados", clave, "post.json"), {}) or {}).get("rehecho")
             g = leer_guion(clave)
             if g.get("escenas"):
                 r["formato_guion"] = "sketch de un solo juego" if g.get("juego") else "guion antiguo"
@@ -134,7 +139,8 @@ def reunir(posts):
         f["nota"] = statistics.mean(f["notas"]) if f["notas"] else None
         f["aguante"] = statistics.mean(f["aguantes"]) if f["aguantes"] else None
         t = f["rasgos"].get("formato")
-        f["linea"] = {"rosendo": "rosendo", "moneybaby": "moneybaby"}.get(f["marca"]) or ("jambo" if t == "Capítulo del Jambo" else "promos" if t == "Promo de app" else "otros")
+        f["linea"] = {"rosendo": "rosendo_" + ("en" if f["idioma"] == "en" else "es"), "moneybaby": "moneybaby"}.get(f["marca"]) or {
+            "Capítulo del Jambo": "jambo", "¿Sabías que?": "sabias", "Promo de app": "promos"}.get(t, "otros")
     return list(filas.values())
 
 
@@ -328,30 +334,87 @@ def escribir(textos, estado, ahora):
     carpeta = os.path.join(RAIZ, "equipo", "formula")
     os.makedirs(carpeta, exist_ok=True)
     cab = f"Lo escribe `herramientas/entrenador.py` cada día. Última: {ahora.astimezone(dt.timezone(dt.timedelta(hours=1))).strftime('%d/%m/%Y')}.\n\n"
-    for linea, fichero in (("jambo", "jambo.md"), ("promos", "promos.md")):
+    for linea, fichero in (("jambo", "jambo.md"), ("sabias", "sabias.md"), ("promos", "promos.md"), ("moneybaby", "moneybaby.md")):
         with open(os.path.join(carpeta, fichero), "w", encoding="utf-8") as fh:
             fh.write(f"# Fórmula · {LINEAS[linea]['nombre']}\n{cab}{textos[linea]}\n")
     with open(os.path.join(carpeta, "estado.json"), "w", encoding="utf-8") as fh:
         json.dump(estado, fh, ensure_ascii=False, indent=1, sort_keys=True)
     ruta = os.path.join(RAIZ, "rosendo", "personalidad.md")
     s = open(ruta, encoding="utf-8").read()
-    nuevo = f"{INI}\n## Qué dicen las métricas (léelo antes de escribir)\n{textos['rosendo']}\n{FIN}"
+    nuevo = (f"{INI}\n## Qué dicen las métricas (léelo antes de escribir)\nCastellano e inglés tienen públicos distintos: cada guion usa solo su apartado.\n"
+             f"### Guiones en castellano\n{textos['rosendo_es']}\n### Guiones en inglés\n{textos['rosendo_en']}\n{FIN}")
     s = re.sub(re.escape(INI) + r".*?" + re.escape(FIN), lambda _: nuevo, s, flags=re.S) if INI in s else s.rstrip() + "\n\n" + nuevo + "\n"
     open(ruta, "w", encoding="utf-8").write(s)
+
+
+IDIOMA_APP = {"rosendo_es": "ES · ", "rosendo_en": "EN · "}   # la pantalla de la app solo tiene un botón «rosendo»: se distingue en el texto
 
 
 def para_app(lecs, estado, filas, ahora):
     L, P = [], []
     for linea, ls in lecs.items():
-        L += [{"clave": f"{linea}|{clave_prueba(x)}", "linea": linea, "tipo": x["tipo"], "sentido": x["sentido"], "texto": x["texto"], "detalle": x["detalle"], "efecto": x["efecto"], "n": x["n"]} for x in ls]
+        app, pre = ("rosendo" if linea in IDIOMA_APP else linea), IDIOMA_APP.get(linea, "")
+        L += [{"clave": f"{linea}|{clave_prueba(x)}", "linea": app, "tipo": x["tipo"], "sentido": x["sentido"], "texto": pre + x["texto"], "detalle": x["detalle"], "efecto": x["efecto"], "n": x["n"]} for x in ls]
         e = estado[linea]
         for tipo, clave in (("acierto", "aciertos"), ("error", "errores"), ("idea", "probar")):
-            L += [{"clave": f"{linea}|{tipo}|{i}", "linea": linea, "tipo": tipo, "texto": s} for i, s in enumerate((e.get("lectura") or {}).get(clave, []))]
+            L += [{"clave": f"{linea}|{tipo}|{i}", "linea": app, "tipo": tipo, "texto": pre + s} for i, s in enumerate((e.get("lectura") or {}).get(clave, []))]
         for x in ([e["prueba"]] if e["prueba"] else []) + e["historial"][:10]:
-            P.append({"clave": f"{linea}|{clave_prueba(x)}|{x['empezada'][:10]}", "linea": linea, "hipotesis": x["hipotesis"], "motivo": x["motivo"], "estado": x["estado"], "hechos": x["hechos"],
+            P.append({"clave": f"{linea}|{clave_prueba(x)}|{x['empezada'][:10]}", "linea": app, "hipotesis": pre + x["hipotesis"], "motivo": x["motivo"], "estado": x["estado"], "hechos": x["hechos"],
                       "objetivo": OBJETIVO, "efecto": x.get("efecto"), "resultado": x.get("resultado"), "empezada": x["empezada"], "cerrada": x.get("cerrada")})
-    lineas = [{"linea": k, "nombre": v["nombre"], "valorados": sum(f["nota"] is not None for f in de_linea(filas, k, ahora))} for k, v in LINEAS.items()]
+    lineas = {}
+    for k, v in LINEAS.items():
+        app = "rosendo" if k in IDIOMA_APP else k
+        x = lineas.setdefault(app, {"linea": app, "nombre": "Rosendo" if app == "rosendo" else v["nombre"], "valorados": 0})
+        x["valorados"] += sum(f["nota"] is not None for f in de_linea(filas, k, ahora))
+    lineas = list(lineas.values())
     return {"lecciones": L, "pruebas": P, "lineas": lineas}
+
+
+# ------------------------------------------------------------------ registro diario
+DIARIO = ("jambo", "sabias", "promos", "rosendo_es", "rosendo_en", "moneybaby")
+DIAS_DIARIO = 30
+
+
+def linea_diaria(linea, lecs, estado, filas, ahora):
+    """Una línea: qué dicen los datos, qué se cambia y, si lo hay, si lo cambiado funcionó."""
+    e, val = estado[linea], sorted((f for f in filas if f["nota"] is not None), key=lambda f: f["nota"])
+    nombre = LINEAS[linea]["nombre"]
+    if not val:
+        return f"- {nombre}: sin vídeos valorables todavía; no se cambia nada."
+    t = [f"- {nombre}: {len(val)} valorados"]
+    if len(val) > 1:
+        t.append(f"mejor «{str(val[-1]['titulo'])[:50]}» ({coma(2 ** val[-1]['nota'])}×), peor «{str(val[0]['titulo'])[:50]}» ({coma(2 ** val[0]['nota'])}×)")
+    cambios = [f"{'más' if x['sentido'] == 'mas' else 'evitar'} {NOMBRE[x['rasgo']]} «{legible(x['valor'])}»" for x in lecs if x["tipo"] == "confirmada"][:3]
+    x = e["prueba"]
+    if x:
+        cambios.append(f"prueba {NOMBRE[x['rasgo']]} «{legible(x['valor'])}» ({x['hechos']} de {OBJETIVO})")
+    t.append("se cambia: " + ("; ".join(cambios) if cambios else "nada (no hay diferencias demostradas)"))
+    hechas = [h for h in e["historial"] if ap.fecha(h.get("cerrada")) and ahora - ap.fecha(h["cerrada"]) < dt.timedelta(days=7)]
+    if hechas:
+        h = hechas[0]
+        t.append(f"última prueba: {h['hipotesis']} → {h['estado']}")
+    return " · ".join(t) + "."
+
+
+def resumen_rehechos(filas, ahora):
+    """Cómo han ido los vídeos rehechos (post.json → rehecho) frente a lo normal de su canal."""
+    val = [f["nota"] for f in filas if f.get("rehecho") and f["nota"] is not None and f["publicado"] and f["publicado"] >= ahora - dt.timedelta(days=60)]
+    return f" Rehechos: {len(val)} valorados, {coma(2 ** statistics.mean(val))}× lo normal de su canal." if val else " Rehechos: ninguno valorable todavía."
+
+
+def anotar_diario(lineas, ahora):
+    ruta = os.path.join(RAIZ, "equipo", "mejora_diaria.md")
+    hoy = ahora.astimezone(dt.timezone(dt.timedelta(hours=1))).strftime("%d/%m/%Y")
+    try:
+        viejo = open(ruta, encoding="utf-8").read()
+    except OSError:
+        viejo = ""
+    dias = [d.strip() for d in re.split(r"^## ", viejo, flags=re.M)[1:]]
+    dias = [f"{hoy}\n" + "\n".join(lineas)] + [d for d in dias if not d.startswith(hoy)]
+    cab = ("# Mejora diaria\nLo escribe `herramientas/entrenador.py` una vez al día: por serie, qué dicen los datos, qué se cambia y si funcionó. "
+           f"«2×» = el doble de visitas que lo normal de su canal. Se guardan {DIAS_DIARIO} días.\n")
+    with open(ruta, "w", encoding="utf-8") as fh:
+        fh.write(cab + "".join(f"\n## {d}\n" for d in dias[:DIAS_DIARIO]))
 
 
 def main(argv=None):
@@ -359,21 +422,25 @@ def main(argv=None):
     ahora = dt.datetime.now(UTC)
     ruta_estado = os.path.join(RAIZ, "equipo", "formula", "estado.json")
     estado = ap.leer_json(ruta_estado, {}) or {}
+    if "rosendo" in estado:   # 29/12/2026: la fórmula común pasa a la del castellano; el inglés empieza la suya
+        estado["rosendo_es"] = estado.pop("rosendo")
     ultima = ap.fecha(estado.get("_ultima"))
     if ultima and ahora - ultima < dt.timedelta(hours=18) and "--forzar" not in argv:
         print("Ya ha corrido hoy; no hace falta.")
         return 0
     posts = puntuar(json.load(open(next(a for a in argv if not a.startswith("--")), encoding="utf-8")), ahora)
     filas = reunir(posts)
-    lecs, textos = {}, {}
+    lecs, textos, diario = {}, {}, []
     for linea in LINEAS:
         fl = de_linea(filas, linea, ahora)
         revisar_prueba(linea, fl, estado, ahora)
         lecs[linea] = lecciones(fl, linea)
         nueva_prueba(linea, fl, lecs[linea], estado, ahora)
-        if "--sin-llm" not in argv and linea in ("jambo", "rosendo"):
+        if "--sin-llm" not in argv and linea in ("jambo", "rosendo_es", "rosendo_en"):
             leer_guiones(fl, estado, linea, ahora)
         textos[linea] = bloque(linea, lecs[linea], estado, fl)
+        if linea in DIARIO:
+            diario.append(linea_diaria(linea, lecs[linea], estado, fl, ahora) + (resumen_rehechos(filas, ahora) if linea == "jambo" else ""))
         print(f"{linea}: {sum(f['nota'] is not None for f in fl)} valorados, {sum(x['tipo'] == 'confirmada' for x in lecs[linea])} confirmadas, {sum(x['tipo'] == 'pista' for x in lecs[linea])} pistas")
     estado["_ultima"] = ahora.strftime("%Y-%m-%dT%H:%M:%SZ")
     if "--simular" in argv:
@@ -381,6 +448,7 @@ def main(argv=None):
             print(f"\n===== {k}\n{t}")
         return 0
     escribir(textos, estado, ahora)
+    anotar_diario(diario, ahora)
     import panel_redes as pr
     pr.enviar(pr.APP, {"formula": para_app(lecs, estado, filas, ahora)})
     print("fórmula escrita y enviada a la app")

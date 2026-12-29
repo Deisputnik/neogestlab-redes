@@ -2,7 +2,9 @@ import datetime as dt
 import os
 import random
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import entrenador as E
@@ -72,6 +74,29 @@ class Prueba(unittest.TestCase):
         lec = [{"rasgo": "ambito", "valor": "casa", "sentido": "mas", "tipo": "pista", "dif": 1, "efecto": 2, "n": 9}]
         E.nueva_prueba("jambo", [fila(i, 1, ambito="casa") for i in range(12)], lec, {"jambo": e}, AHORA)
         self.assertIsNone(e["prueba"])
+
+
+class Series(unittest.TestCase):
+    def test_cada_serie_en_su_linea(self):
+        def post(marca, canal, formato, i, pieza=None):
+            return {"marca": marca, "canal": canal, "formato": formato, "id_red": i, "pieza": pieza, "titulo": i, "_f": AHORA, "nota": 0.5, "vistas": 1}
+        filas = E.reunir([post("neogest", "neogest-youtube", "¿Sabías que?", "a", "x_sabias_que_1"),
+                          post("rosendo", "rosendo-youtube-es", "Rosendo", "zz1"), post("rosendo", "rosendo-youtube-en", "Rosendo", "zz2")])
+        self.assertEqual(sorted(f["linea"] for f in filas), ["rosendo_en", "rosendo_es", "sabias"])
+        estado = {k: {"prueba": None, "historial": []} for k in E.LINEAS}
+        app = E.para_app({k: [] for k in E.LINEAS}, estado, filas, AHORA)
+        self.assertEqual([x["linea"] for x in app["lineas"]].count("rosendo"), 1)
+
+    def test_diario_una_entrada_por_dia_y_treinta_dias(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(E, "RAIZ", d):
+            os.mkdir(os.path.join(d, "equipo"))
+            for i in range(35):
+                E.anotar_diario([f"- El Jambo: día {i}"], AHORA + dt.timedelta(days=i))
+            E.anotar_diario(["- El Jambo: repetido"], AHORA + dt.timedelta(days=34))
+            s = open(os.path.join(d, "equipo", "mejora_diaria.md"), encoding="utf-8").read()
+        self.assertEqual(s.count("\n## "), 30)
+        self.assertIn("repetido", s)
+        self.assertNotIn("día 34", s)
 
 
 if __name__ == "__main__":
