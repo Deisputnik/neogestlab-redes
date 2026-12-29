@@ -160,7 +160,7 @@
  },
  "rosendo:9hTpdS_4th8": {
   "estado": "error",
-  "intentos": 2,
+  "intentos": 3,
   "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  },
  "instagram:18079198337769253": {
@@ -170,5 +170,10 @@
  "youtube:2wUiZog9E2U": {
   "estado": "publicado",
   "cuando": "2026-12-29T00:54:46+00:00"
+ },
+ "rosendo:jfF9NxRD1KU": {
+  "estado": "error",
+  "intentos": 1,
+  "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  }
 }
