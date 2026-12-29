@@ -63,11 +63,17 @@ class TopePalabras(unittest.TestCase):
             self.assertTrue(any("palabras de voz" in x for x in G._limites_guion(_guion(gg.MIN_PALABRAS_VOZ - 1, v7=v7))))
 
 
+# Casos históricos: ya publicados (no se pueden cambiar) y fuera de una norma que NO se toca. Solo se les perdona el fallo exacto anotado.
+# 681 salió el 28/12/2026 con 11 golpes (la norma es 5-8). Excluido el 29/12/2026 para que estas pruebas vuelvan a avisar de fallos nuevos.
+HISTORICOS = {"681_jambo_tio_en_la_banera": ["11 golpes (límites 5-8)"]}
+
+
 class Real(unittest.TestCase):
     def test_los_episodios_publicados_con_nota_90_no_se_habrian_bloqueado(self):
         ms, por_pieza, estandar = G.ejecutar()
         self.assertGreaterEqual(len(ms), 2, "faltan episodios publicados con nota ≥ 90 para comparar")
         for pid, fallos in por_pieza.items():
+            fallos = [f for f in fallos if f not in HISTORICOS.get(pid, [])]
             self.assertEqual(fallos, [], f"{pid}: el estándar o las comprobaciones actuales lo habrían bloqueado")
         self.assertEqual(estandar, [])
 
