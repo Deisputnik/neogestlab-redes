@@ -1,5 +1,5 @@
 {
- "_ultima": "2026-12-29T13:05:54Z",
+ "_ultima": "2026-12-29T20:21:48Z",
  "jambo": {
   "historial": [],
   "lectura": {
@@ -42,7 +42,37 @@
   "historial": [],
   "prueba": null
  },
- "rosendo": {
+ "rosendo_en": {
+  "historial": [],
+  "lectura": {
+   "aciertos": [
+    "Arrancar con una imagen cotidiana hiperconcreta, como en el vídeo del sofá y los contactos, conecta al instante con el espectador.",
+    "Usar una orden directa en el primer segundo, como en el vídeo del audio de WhatsApp, frena el avance y da claridad.",
+    "Conectar el hábito moderno antes de citar al filósofo, como en el vídeo de las estrellas de Kant, acelera el golpe."
+   ],
+   "errores": [
+    "Iniciar con escenas abstractas o lejanas, como la tormenta de Lucrecio, dificulta entender el tema a la primera.",
+    "Encadenar múltiples ejemplos del personaje histórico, como Diógenes tirando la taza y el plato, retrasa el golpe del vídeo.",
+    "Plantear preguntas abiertas y abstractas en el arranque, como en el vídeo del queso de Epicuro, resta impacto visual."
+   ],
+   "fecha": "2026-12-29T20:21:48Z",
+   "modelo": "gemini-3.5-flash",
+   "probar": [
+    "Lanzar una prohibición tajante al espectador en el arranque para presentar la idea filosófica de inmediato sin rodeos."
+   ]
+  },
+  "prueba": {
+   "empezada": "2026-12-29T20:21:48Z",
+   "estado": "en marcha",
+   "hechos": 0,
+   "hipotesis": "Con arranque «pulla al espectador» se ve más de lo normal",
+   "motivo": "Va por encima de la media en 5 vídeos y en los 10 últimos solo sale 4 veces.",
+   "publicados": 0,
+   "rasgo": "gancho_forma",
+   "valor": "pulla al espectador"
+  }
+ },
+ "rosendo_es": {
   "historial": [],
   "lectura": {
    "aciertos": [
@@ -64,12 +94,25 @@
   "prueba": {
    "empezada": "2026-12-26T11:19:53Z",
    "estado": "en marcha",
-   "hechos": 2,
+   "hechos": 0,
    "hipotesis": "Con arranque «pulla al espectador» se ve más de lo normal",
    "motivo": "Va por encima de la media en 3 vídeos y en los 10 últimos solo sale 1 vez.",
-   "publicados": 5,
+   "publicados": 1,
    "rasgo": "gancho_forma",
    "valor": "pulla al espectador"
+  }
+ },
+ "sabias": {
+  "historial": [],
+  "prueba": {
+   "empezada": "2026-12-29T20:21:48Z",
+   "estado": "en marcha",
+   "hechos": 0,
+   "hipotesis": "Con palabras del gancho «≤8» se ve más de lo normal",
+   "motivo": "Va por encima de la media en 15 vídeos y en los 10 últimos solo sale 10 veces.",
+   "publicados": 0,
+   "rasgo": "palabras_gancho",
+   "valor": "≤8"
   }
  }
 }
