@@ -187,9 +187,16 @@ jobs:
           # caducando a las 36 h (pasó con 406_peluqueria_web_asistente_reel). Los demás workflows empujan
           # a la vez, así que un rebase puede chocar: se aborta el rebase antes de reintentar (si no, el
           # siguiente intento arranca en estado conflictivo y vuelve a fallar) y se espera cada vez más.
+          # 29/12/2026: -X theirs no resuelve «borrado arriba y modificado aquí» (pasó con calidad.json el 22 y el 24/12 y el ciclo acabó en una
+          # rama de rescate). Si TODOS los choques son de ese tipo y de calidad.json (la nota se vuelve a calcular), se acepta el borrado y se sigue.
+          resolver_notas_borradas() {
+            choques=$(git status --porcelain | grep -E '^(DD|AU|UD|UA|DU|AA|UU) ') || return 1
+            if printf '%s\n' "$choques" | grep -qvE '^DU cola/[^/]+/calidad\.json$'; then return 1; fi
+            printf '%s\n' "$choques" | cut -c4- | xargs git rm -q -- && GIT_EDITOR=true git rebase --continue >/dev/null
+          }
           for i in 1 2 3 4 5; do
             git fetch -q origin main || true
-            if git rebase -q -X theirs origin/main; then
+            if git rebase -q -X theirs origin/main || resolver_notas_borradas; then
               git push -q origin HEAD:main && exit 0
             else
               git rebase --abort || true
