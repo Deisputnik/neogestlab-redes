@@ -1,14 +1,13 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-29 02:19 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-29 02:22 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 683_sabias_que_burbujas_papel_pintado | sin_render | Supervisor | 32.2 | R4 |
+| 683_sabias_que_burbujas_papel_pintado | sin_nota | Calidad | 32.1 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-29T02:19:46Z · R4 · lanzar ciclo.yml · lanzado
-- 2026-12-29T02:19:46Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-28T11:10:46Z · R8 · lanzar guionista_gemini.yml · lanzado
