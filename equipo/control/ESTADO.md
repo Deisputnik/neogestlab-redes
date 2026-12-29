@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-29 03:41 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-29 03:43 UTC · semáforo: VERDE · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 683_sabias_que_burbujas_papel_pintado | sin_nota | Calidad | 30.8 | R2 |
+| (ninguna) | | | | |
 
 ## Acciones de esta pasada
 - (ninguna)
