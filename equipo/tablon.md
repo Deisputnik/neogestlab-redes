@@ -2853,3 +2853,4 @@ Puntos clave:
 
 2026-12-29 02:46 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
 2026-12-29 03:03 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-29 03:42 UTC · Calidad (API) · evaluadas 1 piezas: 683_sabias_que_burbujas_papel_pintado aprobada (93) [respaldo Gemini]: Fotogramas 0-3s: Caras de los personajes libres, rótulo superior visible con la situación desde el fotograma 0 ('EL PLÁSTICO DE BURBUJAS IBA PARA PAPEL PINTADO'). Primera frase en el segundo 0 ('¿Sabías que las burbujas eran papel pintado?'). Cumple el formato ¿Sabías que?: dato histórico contrastad · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-29 06:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
