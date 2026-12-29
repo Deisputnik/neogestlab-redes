@@ -2860,3 +2860,4 @@ Puntos clave:
 2026-12-29 07:50 UTC · Guionista Claude (tarea programada) · 0 guardados: caps. 222 (parte 2 de 681, nota crítico 81/120) y 223 (86/120) descartados tras 2 vueltas (no llegan a 90; fallo común: remate sin vuelta y poca jerga joven)
 2026-12-29 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-29 08:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
+2026-12-29 09:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
