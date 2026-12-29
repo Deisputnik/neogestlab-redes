@@ -20,3 +20,4 @@
 - Calidad en respaldo Gemini (27/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (28/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (29/12/2026): revisar saldo/clave de Anthropic.
+- Requiere decisión (29/12/2026): el experimento de la bio (23-29/12) queda DESCARTADO por su regla (visitas al perfil 0,25 % frente al 0,5 % exigido, 0 toques de enlace, 0 `solicitar_vista` reales de gestion-integral-7d con `src=bio`). Siguiente paso escrito en `equipo/revision_monetizacion.md`: dejar las promos como reel propio y poner 3 s finales de Gestión Integral 7D en los reels Jambo. Hace falta tu OK para cambiar `plan.json`; mientras no lo des, el experimento no empieza. Aviso: la promo de hoy (Pastillero al Día) abrió con pregunta, no con «Cuando…», y sacó 13 vistas con 87,5 % de salto.
