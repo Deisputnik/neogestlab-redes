@@ -2872,3 +2872,5 @@ Puntos clave:
 2026-12-29 13:13 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-29 14:00 UTC · Guionista Claude · caps. 222 (parte 2 bañera, Sindy) y 223 (regalo, Rosa): 2 vueltas del crítico, ambos REESCRIBE (última nota 83/120 y 83/120; fallos: 222 entrada del Nene y giro sin sembrar; 223 gancho destripa el giro) · descartados, no se guarda nada · el próximo ciclo repite 222-223
 2026-12-29 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-29 14:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
+2026-12-29 15:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
+2026-12-29 15:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
