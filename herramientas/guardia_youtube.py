@@ -29,6 +29,7 @@ SALIDA = os.path.join(RAIZ, "equipo", "control", "youtube_bloqueados.json")
 ESPERA_H = 3          # horas que debe pasar un vídeo no listado sin marcas antes de hacerse público
 MAX_SUBIDAS = 2       # por pasada (cuota de YouTube: cada subida gasta 1.600 de 10.000 unidades diarias)
 MAX_PAGINAS = 12      # 600 vídeos del canal como mucho
+TOPE_IA_DIA = 60   # vídeos etiquetados al día como mucho (3.000 unidades de 10.000)
 
 
 def _json(ruta, defecto):
@@ -175,7 +176,13 @@ def etiquetar_ia(token, videos, maximo=None):
     maximo = int(os.environ.get("IA_MAX") or 30) if maximo is None else maximo   # 50 unidades de cuota por vídeo
     # La lista de YouTube no devuelve el campo aunque esté puesto: se lleva la cuenta con la respuesta de cada cambio.
     ruta = os.path.join(RAIZ, "equipo", "control", "youtube_etiqueta_ia.json")
-    puestos = set(_json(ruta, {}).get("puestos", []))
+    previo = _json(ruta, {})
+    puestos = set(previo.get("puestos", []))
+    # 29/12/2026: tope DIARIO (el 27/12 este repaso agotó el cupo de todo el proyecto y fallaron las pasadas de Rosendo). El día es el de
+    # YouTube, que renueva el cupo a medianoche del Pacífico.
+    dia = (_ahora() - dt.timedelta(hours=8)).strftime("%Y-%m-%d")
+    hoy = previo.get("hoy", 0) if previo.get("dia") == dia else 0
+    maximo = max(0, min(maximo, TOPE_IA_DIA - hoy))
     pendientes = [v for v in videos if v["id"] not in puestos and not (v.get("status") or {}).get("containsSyntheticMedia")]
     hechos = 0
     for v in pendientes[:maximo]:
@@ -196,7 +203,7 @@ def etiquetar_ia(token, videos, maximo=None):
         puestos.add(v["id"])
         hechos += 1
     if hechos:
-        _guardar(ruta, {"puestos": sorted(puestos)})
+        _guardar(ruta, {"puestos": sorted(puestos), "dia": dia, "hoy": hoy + hechos})
     _log(f"YOUTUBE: etiqueta de IA confirmada en {hechos}; quedan {len(pendientes) - hechos} de {len(videos)}")
     return hechos
 
@@ -242,4 +249,9 @@ if __name__ == "__main__":
     if not youtube.credenciales_listas():
         sys.exit("faltan YOUTUBE_CLIENT_ID / YOUTUBE_CLIENT_SECRET / YOUTUBE_REFRESH_TOKEN")
     orden = sys.argv[1] if len(sys.argv) > 1 else "revisar"
-    {"republicar": republicar, "revisar": revisar}.get(orden, lambda: sys.exit(__doc__))()
+    try:
+        {"republicar": republicar, "revisar": revisar}.get(orden, lambda: sys.exit(__doc__))()
+    except RuntimeError as ex:
+        if not youtube.sin_cupo(ex):
+            raise
+        print("::warning::sin cupo de YouTube por hoy: se revisa en la siguiente pasada")
