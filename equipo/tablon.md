@@ -2884,3 +2884,4 @@ Puntos clave:
 2026-12-29 18:18 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-29 18:18 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
 2026-12-29 19:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (12 al día, 0 sin render todavía) · nada
+2026-12-29 20:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
