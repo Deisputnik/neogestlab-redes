@@ -2857,3 +2857,4 @@ Puntos clave:
 
 2026-12-29 06:18 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-29 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
 2026-12-29 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (17 al día, 0 sin render todavía) · nada
+2026-12-29 07:50 UTC · Guionista Claude (tarea programada) · 0 guardados: caps. 222 (parte 2 de 681, nota crítico 81/120) y 223 (86/120) descartados tras 2 vueltas (no llegan a 90; fallo común: remate sin vuelta y poca jerga joven)
