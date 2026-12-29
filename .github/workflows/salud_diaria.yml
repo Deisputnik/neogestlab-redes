@@ -1,0 +1,38 @@
+name: Salud diaria
+
+# 29/12/2026 (orden del dueño): guardia diaria sin Claude. Resume en equipo/salud_diaria.md los fallos de las últimas 24 h de este repo y de
+# moneybaby, los vídeos sin salir y los datos parados. Lo lanza reloj.yml a las 07:52 (Madrid). No publica ni toca la cola.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: salud-diaria
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 herramientas/salud_diaria.py
+      - name: Guardar
+        run: |
+          git config user.name "expedientes-bot"
+          git config user.email "expedientes-bot@users.noreply.github.com"
+          git add equipo/salud_diaria.md equipo/tablon.md
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Salud diaria [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((5 * i))
+          done
+          exit 1
