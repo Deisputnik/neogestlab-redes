@@ -47,14 +47,9 @@ jobs:
       - name: Herramientas (ffmpeg, Pillow, Whisper local)
         if: steps.toca.outputs.n == '1' || inputs.max != ''
         run: |
-          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          # 29/12/2026: mismo instalador con cambio de servidor que el resto (un espejo colgado dejó los rehechos en rojo el 24/12)
           if ! command -v ffmpeg >/dev/null; then
-            ok=no
-            for i in 1 2 3; do
-              if sudo timeout 180 apt-get $APT update -qq && sudo timeout 180 apt-get $APT install -y -qq ffmpeg > /dev/null; then ok=si; break; fi
-              echo "apt intento $i fallido; reintento en 10 s"; sleep 10
-            done
-            [ "$ok" = si ] || { echo "No se pudo instalar ffmpeg"; exit 1; }
+            bash herramientas/instalar_apt.sh ffmpeg
           fi
           pip install --quiet pillow numpy faster-whisper
           # 21/12/2026: Demucs (CPU) para quitar la música Pixabay reclamada por Content ID de los vídeos originales

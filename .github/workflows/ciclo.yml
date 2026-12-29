@@ -79,21 +79,12 @@ jobs:
 
       - name: Herramientas de vídeo
         if: steps.trabajo.outputs.cola == 'si'
-        timeout-minutes: 12
+        timeout-minutes: 20
         run: |
-          # El espejo de apt a veces se cuelga y bloqueaba el ciclo hasta 60 min:
-          # cada intento tiene un tope de 3 min y se reintenta hasta 3 veces.
-          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20"
+          # 29/12/2026: el espejo de apt colgado tumbó 4 ciclos (23, 24 y 26/12) repitiendo tres veces contra el mismo servidor.
+          # instalar_apt.sh pone tope a cada intento y, si falla, cambia de servidor.
           if ! command -v ffmpeg >/dev/null || [ ! -d /usr/share/fonts/truetype/dejavu ]; then
-            ok=no
-            for i in 1 2 3; do
-              if sudo timeout 180 apt-get $APT update -qq && \
-                 sudo timeout 180 apt-get $APT install -y -qq ffmpeg fonts-dejavu-core > /dev/null; then
-                ok=si; break
-              fi
-              echo "apt intento $i fallido o colgado; reintento en 10 s"; sleep 10
-            done
-            [ "$ok" = si ] || { echo "No se pudo instalar ffmpeg"; exit 1; }
+            bash herramientas/instalar_apt.sh ffmpeg fonts-dejavu-core
           fi
           pip install --quiet pillow numpy
 
