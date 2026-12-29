@@ -381,9 +381,11 @@ def linea_diaria(linea, lecs, estado, filas, ahora):
     nombre = LINEAS[linea]["nombre"]
     if not val:
         return f"- {nombre}: sin vídeos valorables todavía; no se cambia nada."
+    def veces(n):   # la nota se corta en ±3 (8 veces)
+        return "8× o más" if n >= 3 else coma(2 ** n) + "×"
     t = [f"- {nombre}: {len(val)} valorados"]
     if len(val) > 1:
-        t.append(f"mejor «{str(val[-1]['titulo'])[:50]}» ({coma(2 ** val[-1]['nota'])}×), peor «{str(val[0]['titulo'])[:50]}» ({coma(2 ** val[0]['nota'])}×)")
+        t.append(f"mejor «{str(val[-1]['titulo'])[:50]}» ({veces(val[-1]['nota'])}), peor «{str(val[0]['titulo'])[:50]}» ({veces(val[0]['nota'])})")
     cambios = [f"{'más' if x['sentido'] == 'mas' else 'evitar'} {NOMBRE[x['rasgo']]} «{legible(x['valor'])}»" for x in lecs if x["tipo"] == "confirmada"][:3]
     x = e["prueba"]
     if x:
