@@ -1,0 +1,154 @@
+{
+  "slug": "burbujas_papel_pintado",
+  "set": "salon3d",
+  "hora": 19,
+  "titulo_fijo": "EL PLÁSTICO DE BURBUJAS IBA PARA PAPEL PINTADO",
+  "moraleja": "Si no vale de adorno, sirve de escudo.",
+  "titular_post": "¿Sabías que el plástico de burbujas nació como un intento fallido de papel pintado?",
+  "resumen": "Neo revela que el plástico de burbujas se creó para papel pintado y Felipe ya ha sacado un rollo del contenedor para el salón.",
+  "hecho_id": "plastico_de_burbujas_papel_pintado",
+  "pregunta_final": {
+    "jambo": "Si empapelo mi cuarto con burbujas, ¿me lo envuelven para regalo?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que las burbujas eran papel pintado?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "pregunta",
+      "risa": false,
+      "v": "¿Sabías que las burbujas eran papel pintado?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Claro, es gotelé hinchable. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Claro, es gotelé hinchable. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: en mil novecientos cincuenta y siete iba para pared y acabó embalando paquetes.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: en mil novecientos cincuenta y siete iba para pared y acabó embalando paquetes."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Normal que fracasara, nadie quiere paredes pidiendo pellizcos.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Normal que fracasara, nadie quiere paredes pidiendo pellizcos.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Tarde, ya saqué un rollo del contenedor para el salón.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "rie",
+      "risa": true,
+      "v": "Tarde, ya saqué un rollo del contenedor para el salón.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flotador"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Bien, es el único papel pintado que sobrevive a tus manos.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Bien, es el único papel pintado que sobrevive a tus manos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si no vale de adorno, sirve de escudo.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Si no vale de adorno, sirve de escudo."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "Si empapelo mi cuarto con burbujas, ¿me lo envuelven para regalo?",
+      "t": "Si empapelo mi cuarto con burbujas, ¿me lo envuelven para regalo?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Smithsonian Magazine: «The Accidental Invention of Bubble Wrap»",
+    "Wikipedia (inglés): «Bubble wrap»"
+  ],
+  "hecho_dato": "El plástico de burbujas iba para papel pintado. En 1957, Alfred Fielding y Marc Chavannes intentaban fabricar un papel de pared con relieve; como decoración fracasó y acabó sirviendo para embalar paquetes.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-29T00:00:56Z"
+}
