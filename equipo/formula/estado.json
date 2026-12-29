@@ -1,29 +1,28 @@
 {
- "_ultima": "2026-12-28T13:44:17Z",
+ "_ultima": "2026-12-29T13:05:54Z",
  "jambo": {
   "historial": [],
   "lectura": {
    "aciertos": [
-    "Abrir con un conflicto claro e insólito como en «Cuando te escribe un hijo que no tienes» engancha desde la primera frase.",
-    "Mostrar el fallo de un producto de inmediato como en «Cuando el chollo de internet llega en talla» facilita entender el chiste.",
-    "Colocar el giro cómico a mitad del diálogo como en «Cuando alquilas el sofá por horas» acelera la llegada del golpe de humor."
+    "Iniciar con una premisa absurda que se entiende a la primera, como ocurre en el gancho del vídeo del hijo que no tienes.",
+    "Anticipar el golpe cómico con un objeto visual muy reconocible, como la sartén con costra del vídeo sobre devolver cosas.",
+    "Plantear el conflicto central en la frase inicial para enganchar rápido, como sucede en el vídeo de la jefa que ficha."
    ],
    "errores": [
-    "Evitar inicios con conceptos financieros abstractos como en «Cuando en tu casa te retienen más que», pues impiden entender la premisa rápido.",
-    "Evitar saltos entre estufas y casquería como en «Cuando tu padre te controla el menú», ya que confunden el arranque.",
-    "No dilatar el conflicto con frases secundarias como en «Cuando llega el sms falso del paquete», retrasando el golpe final."
+    "Arrancar con dilemas confusos que entorpecen la comprensión inmediata, como se aprecia en el vídeo del seguro de la freidora.",
+    "Demorar el golpe cómico acumulando diálogos desordenados durante los primeros segundos, tal como ocurre en el vídeo de la ropa usada.",
+    "Usar un planteamiento repetitivo sin sorpresa inicial que desinfla el interés, como muestra el vídeo del paquete secuestrado por el vecino."
    ],
-   "fecha": "2026-12-22T14:38:55Z",
+   "fecha": "2026-12-29T13:05:54Z",
    "modelo": "gemini-3.5-flash",
    "probar": [
-    "Probar enredos de logística absurda como en «La boda del primo y no caben», donde la tensión crece rápidamente.",
-    "Probar remates donde la víctima se aprovecha del estafador como en «Cuando te escribe un hijo que no tienes», adelantando el golpe."
+    "Probar arranques donde el protagonista descubra una trampa de forma instantánea, replicando la estructura directa del vídeo del gimnasio."
    ]
   },
   "prueba": {
    "empezada": "2026-12-22T14:38:55Z",
    "estado": "en marcha",
-   "hechos": 0,
+   "hechos": 1,
    "hipotesis": "Con tema «casa» se ve más de lo normal",
    "motivo": "Es la pista más fuerte: 1,3 veces las visitas del resto en 13 vídeos.",
    "publicados": 1,
@@ -65,10 +64,10 @@
   "prueba": {
    "empezada": "2026-12-26T11:19:53Z",
    "estado": "en marcha",
-   "hechos": 0,
+   "hechos": 2,
    "hipotesis": "Con arranque «pulla al espectador» se ve más de lo normal",
    "motivo": "Va por encima de la media en 3 vídeos y en los 10 últimos solo sale 1 vez.",
-   "publicados": 3,
+   "publicados": 5,
    "rasgo": "gancho_forma",
    "valor": "pulla al espectador"
   }
