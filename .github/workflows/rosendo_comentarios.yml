@@ -1,0 +1,61 @@
+name: Rosendo · comentarios en canales grandes
+# Lo lanza el Reloj (aquí los cron propios no se disparan). Con comentarios/config.json → "activo": false no llama a ninguna API.
+on:
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Hace todo menos publicar: permisos, cuentas, cupo y comentarios de ejemplo"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: rosendo-comentarios
+  cancel-in-progress: false
+jobs:
+  comentar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Pruebas locales (simuladas)
+        run: python3 rosendo/comentarios/comprobar.py
+      - name: Comentar
+        env:
+          PRUEBA: ${{ inputs.prueba }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_ES }}
+          YOUTUBE_REFRESH_TOKEN_ROSENDO_EN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ROSENDO_EN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: |
+          if [ "$PRUEBA" = "true" ]; then python3 rosendo/comentar.py --prueba; else python3 rosendo/comentar.py; fi
+      - name: Guardar el registro
+        if: ${{ always() && !inputs.prueba }}
+        run: |
+          git diff --quiet -- rosendo/comentarios && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/reg && cp rosendo/comentarios/registro.json rosendo/comentarios/estado.json /tmp/reg/
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+            cp /tmp/reg/registro.json /tmp/reg/estado.json rosendo/comentarios/
+            python3 rosendo/comentar.py --tablon
+            git add rosendo/comentarios/registro.json rosendo/comentarios/estado.json equipo/tablon.md
+            git commit -qm "Rosendo: registro de comentarios" && git push -q && exit 0
+            sleep 20
+          done
+          exit 1
