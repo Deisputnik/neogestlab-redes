@@ -175,13 +175,13 @@
   {
    "pieza": "597_jambo_seguro_muerte_plazos",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec597_rn_seguro_muerte_plazos"
   },
   {
    "pieza": "636_jambo_ruido_vecino_taller_patio",
    "metodo": "tarjeta",
-   "estado": "en_cola",
+   "estado": "publicado",
    "sustituto": "rec636_rn_ruido_vecino_taller_patio"
   },
   {
@@ -217,27 +217,33 @@
   {
    "pieza": "570_jambo_whatsapp_comunidad_trastos",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec570_rn_whatsapp_comunidad_trastos"
   },
   {
    "pieza": "635_jambo_bombona_estufa_balcon_precinto",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "audio fuera de norma: {'lufs': -14.1, 'pico_dbfs': -0.1, 'duracion_s': 57.0, 'ancho': 1080, 'alto': 1920}"
   },
   {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec609_rn_armario_empotrado_alquiler"
   },
   {
    "pieza": "579_jambo_cita_previa_revendida",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec579_rn_cita_previa_revendida"
   },
   {
    "pieza": "588_jambo_permanencia_trampa_baja_imposible",
    "metodo": "tarjeta",
-   "estado": "pendiente"
+   "estado": "en_cola",
+   "sustituto": "rec588_rn_permanencia_trampa_baja_imposible"
   },
   {
    "pieza": "647_jambo_cartas_banco_sin_abrir",
