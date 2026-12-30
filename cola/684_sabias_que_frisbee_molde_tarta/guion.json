@@ -1,0 +1,142 @@
+{
+  "slug": "frisbee_molde_tarta",
+  "set": "salon3d",
+  "hora": 19,
+  "titulo_fijo": "EL FRISBEE NACIÓ COMO UN MOLDE DE TARTA",
+  "moraleja": "Si no lavas el molde, acaba volando solo.",
+  "titular_post": "¿Sabías que el frisbee nació porque unos universitarios se lanzaban moldes de tarta vacíos?",
+  "resumen": "Neo explica que el frisbee viene de los moldes vacíos de una pastelería y Felipe presume de sacar los suyos de la basura.",
+  "hecho_id": "frisbee_molde_de_tarta",
+  "pregunta_final": {
+    "jambo": "¿Si lanzo una tarta entera por el balcón, invento otro deporte?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que tu frisbee antes llevaba tarta dentro?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que tu frisbee antes llevaba tarta dentro?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Por eso el perro lo chupa. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Por eso el perro lo chupa. Lo vi en Tok Tok.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: universitarios de Connecticut lanzaban moldes de Frisbie y Wham-O cambió una letra.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: universitarios de Connecticut lanzaban moldes de Frisbie y Wham-O cambió una letra."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Por eso sacas moldes de la basura para jugar.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Por eso sacas moldes de la basura para jugar."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "¡Y planean genial aunque manchen el sofá de crema!",
+      "p": [
+        "felipe",
+        "neo"
+      ],
+      "emo": "enfado",
+      "risa": true,
+      "v": "¡Y planean genial aunque manchen el sofá de crema!"
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Si aún lleva tarta dentro, mejor no lo lances.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Si aún lleva tarta dentro, mejor no lo lances."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Si no lavas el molde, acaba volando solo.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Si no lavas el molde, acaba volando solo."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si lanzo una tarta entera por el balcón, invento otro deporte?",
+      "t": "¿Si lanzo una tarta entera por el balcón, invento otro deporte?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Mental Floss: «How an Empty Dessert Plate Inspired the Frisbee»",
+    "Wikipedia (inglés): «Frisbie Pie Company»"
+  ],
+  "hecho_dato": "El frisbee se llama así por una pastelería, la Frisbie Pie Company, de Connecticut. Los universitarios se lanzaban sus moldes de tarta vacíos para divertirse, y la juguetera Wham-O cambió una letra para bautizar su disco volador.",
+  "_fuente": "gemini",
+  "_generado": "2026-12-30T00:37:57Z"
+}
