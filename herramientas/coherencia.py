@@ -119,8 +119,9 @@ def prompt_comparar(ep, lectura):
 «{declarado}»
 Un espectador que solo ha visto el vídeo entiende esto:
 «{leido}»
-¿Es la MISMA historia? Compara protagonista, conflicto y hacia dónde va el final. Que use otras palabras, resuma, omita un detalle o añada
-alguno menor NO la cambia. Responde «false» solo si cuenta otro conflicto, se equivoca de quién hace qué o no ha pillado el giro. Responde SOLO un objeto JSON: {{"coincide": true/false, "diferencia": "una frase, o «ninguna»"}}"""
+¿Cuánto se parecen? «igual» = la misma historia. «parecida» = mismo protagonista y mismo conflicto, aunque el espectador resuma, se deje un
+matiz del giro o añada algún detalle. «otra» = cuenta otro conflicto, confunde quién hace qué o el final significa lo contrario.
+Responde SOLO un objeto JSON: {{"grado": "igual" | "parecida" | "otra", "diferencia": "una frase, o «ninguna»"}}"""
 
 
 def _json_de(texto):
@@ -155,7 +156,7 @@ def _gemini(http=None):
 
     def preguntar(prompt):
         body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192, "responseMimeType": "application/json"}}
+                "generationConfig": {"temperature": 0.0, "maxOutputTokens": 8192, "responseMimeType": "application/json"}}
         fallos = []
         for modelo in list(orden):
             if time.monotonic() > fin:
@@ -183,28 +184,37 @@ def _gemini(http=None):
 
 
 def motivos_de(lectura, comparacion):
-    """Lista de motivos de rechazo (vacía = aprobado). Un campo que falta cuenta como fallo."""
+    """Lista de motivos de rechazo (vacía = aprobado). Un campo que falta cuenta como fallo.
+    Con «cualquier pega rechaza» no pasaba ni el guion aprobado por el dueño («La bombilla fundida», 30/12/2026): la serie se habría quedado sin
+    capítulos. Rechazan los fallos de historia; una réplica suelta aislada y las cosas que se nombran y no se ven quedan como aviso (avisos_de)."""
     m = []
     if lectura.get("se_entiende") is not True:
         m.append(f"no se entiende a la primera: {lectura.get('explicacion')}")
-    if comparacion.get("coincide") is not True:
+    if comparacion.get("grado") not in ("igual", "parecida"):
         m.append(f"quien lo lee entiende otra historia: {comparacion.get('diferencia')}")
-    if lectura.get("replicas_sueltas"):
+    if len(lectura.get("replicas_sueltas") or []) >= 2:
         m.append(f"réplicas que no sirven a la historia: {', '.join(str(x) for x in lectura['replicas_sueltas'])}")
     if lectura.get("remate_cierra") is not True:
         m.append("el remate no cierra lo que abrió el arranque")
-    if lectura.get("falta_en_pantalla"):
-        m.append("se habla de algo como presente y no se ve: " + ", ".join(str(x) for x in lectura["falta_en_pantalla"]))
     if lectura.get("fuera_de_rol"):
         m.append("contra su papel: " + "; ".join(str(x) for x in lectura["fuera_de_rol"]))
     return m
+
+
+def avisos_de(lectura):
+    a = []
+    if len(lectura.get("replicas_sueltas") or []) == 1:
+        a.append(f"réplica floja: {lectura['replicas_sueltas'][0]}")
+    if lectura.get("falta_en_pantalla"):
+        a.append("se nombra como presente y no se ve: " + ", ".join(str(x) for x in lectura["falta_en_pantalla"]))
+    return a
 
 
 def evaluar(ep, preguntar=None):
     preguntar = preguntar or _gemini()
     lectura = _json_de(preguntar(prompt_lector(ep)))
     motivos = motivos_de(lectura, _json_de(preguntar(prompt_comparar(ep, lectura))))
-    return {"aprobado": not motivos, "motivos": motivos, "huella": huella(ep),
+    return {"aprobado": not motivos, "motivos": motivos, "avisos": avisos_de(lectura), "huella": huella(ep),
             "lectura": {k: lectura.get(k) for k in ("quien", "quiere", "impide", "acaba")},
             "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
 
@@ -302,7 +312,7 @@ def probar(salida, rutas, preguntar=None):
             juzgados += 1
             fuera += not v["aprobado"]
             filas.append(f"- {nombre}: " + ("APROBADO" if v["aprobado"] else "RECHAZADO · " + " | ".join(v["motivos"]))
-                         + f"\n  - El lector entendió: {v['lectura']}")
+                         + (f"\n  - Avisos (no rechazan): {' | '.join(v['avisos'])}" if v["avisos"] else "") + f"\n  - El lector entendió: {v['lectura']}")
         print(filas[-1], flush=True)
         escribir()
     return 0

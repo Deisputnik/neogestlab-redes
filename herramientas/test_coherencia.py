@@ -15,7 +15,7 @@ BIEN = {"se_entiende": True, "replicas_sueltas": [], "remate_cierra": True, "fal
 
 
 def responde(lectura, coincide=True):
-    return lambda p: json.dumps({"coincide": coincide} if p.startswith("El autor") else lectura)
+    return lambda p: json.dumps({"grado": "igual" if coincide else "otra"} if p.startswith("El autor") else lectura)
 
 
 class TestCoherencia(unittest.TestCase):
@@ -25,9 +25,12 @@ class TestCoherencia(unittest.TestCase):
     def test_cada_fallo_rechaza(self):
         self.assertTrue(CO.evaluar(EP, responde(BIEN))["aprobado"])
         self.assertFalse(CO.evaluar(EP, responde(BIEN, coincide=False))["aprobado"])
-        for campo, valor in (("se_entiende", False), ("replicas_sueltas", [2]), ("remate_cierra", False), ("falta_en_pantalla", ["regalo"]), ("fuera_de_rol", ["Rosa manda"])):
+        for campo, valor in (("se_entiende", False), ("replicas_sueltas", [2, 3]), ("remate_cierra", False), ("fuera_de_rol", ["Rosa manda"])):
             self.assertFalse(CO.evaluar(EP, responde({**BIEN, campo: valor}))["aprobado"], campo)
         self.assertFalse(CO.evaluar(EP, responde({}))["aprobado"])
+        aviso = CO.evaluar(EP, responde({**BIEN, "replicas_sueltas": [2], "falta_en_pantalla": ["bombilla"]}))
+        self.assertTrue(aviso["aprobado"])
+        self.assertEqual(len(aviso["avisos"]), 2)
 
     def test_un_guion_retocado_vuelve_a_pasar(self):
         ep = {**EP, "_coherencia": CO.evaluar(EP, responde(BIEN))}
