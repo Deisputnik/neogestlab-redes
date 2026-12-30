@@ -1,3 +1,10 @@
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-28 01:12 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-28 02:45  681_jambo_tio_en_la_banera: vídeo externo masterizado en el ciclo (LUFS -15.3, pico -1.5 -> -14.2 / -1.9)
+2026-12-28 02:46  Control de audio: OK; duración 43.0 s; avisos: ["voz distinta del guion: faltan ['shh'], sobran ['ya'] (rehacer esas frases)"]
 2026-12-28 02:46  681_jambo_tio_en_la_banera: control de audio del vídeo externo: aprobado=True LUFS=-14.2 pico=-1.9
 2026-12-28 02:46  681_jambo_tio_en_la_banera: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-28 02:46  comentario con resumen falló (rosendo:lvRJQuj0mCQ):     "reason": "insufficientPermissions"
@@ -587,14 +594,7 @@
 2026-12-30 16:20  686_jambo_salir_del_grupo_familiar: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-30 15:21 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-30 17:10  685_jambo_tio_banera_parte2_no_exigia_nada: RELEVO — aprobada adelantada al hueco 13:40 (sale 2026-12-30T17:18:58+01:00; original 2026-12-30T21:30:00+01:00)
-2026-12-30 17:35  685_jambo_tio_banera_parte2_no_exigia_nada: publicando…
-2026-12-30 17:36  685_jambo_tio_banera_parte2_no_exigia_nada: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
-2026-12-30 17:37  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-30 17:38  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
-2026-12-30 17:38  subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta con video_url
-2026-12-30 17:40  685_jambo_tio_banera_parte2_no_exigia_nada: YouTube publicado https://youtube.com/shorts/wKF6UEO1aEA
-2026-12-30 17:40  685_jambo_tio_banera_parte2_no_exigia_nada: Facebook publicado https://www.facebook.com/reel/1849416719503413
-2026-12-30 17:41  historia de Instagram publicada (18199454578400175)
-2026-12-30 17:41  685_jambo_tio_banera_parte2_no_exigia_nada: publicado https://www.instagram.com/reel/DhlGdUJz2qE/
-2026-12-30 17:41  comentario con resumen publicado: instagram:18155174479563098
-2026-12-30 17:41  comentario con resumen publicado: youtube:wKF6UEO1aEA
+2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: publicando…
+2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: fallo al publicar 1/3: gh release download cola: no assets match the file pattern
+2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: publicando…
+2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: fallo al publicar 2/3: gh release download cola: no assets match the file pattern
