@@ -2904,3 +2904,5 @@ Puntos clave:
 2026-12-30 06:12 UTC · Calidad (API) · evaluadas 1 piezas: 684_sabias_que_frisbee_molde_tarta aprobada (93) [respaldo Gemini]: Primeros 3s: Sindy arranca directamente preguntando sobre el origen del frisbee, con caras libres de rótulos y titular superior limpio desde el fotograma 0. Puntos virales: 1:Sí, 2:Sí, 3:Sí, 4:Sí, 5:Sí, 6:Sí (se comparte por lo curioso del dato). Formato '¿Sabías que?' impecable, fuentes verificadas · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-30 07:11 UTC · Salud diaria · 1 avisos en rojo · ver equipo/salud_diaria.md
 2026-12-30 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+
+2026-12-30 07:16 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
