@@ -52,6 +52,22 @@ class TestCoherencia(unittest.TestCase):
                 self.assertFalse(os.path.exists(ruta))
                 self.assertIn("coherencia", json.load(open(os.path.join(desc, "a.json")))["_motivo_descarte"])
 
+    def test_si_un_modelo_se_cuelga_pasa_al_siguiente(self):
+        import cliente_gemini as CG
+        llamados = []
+
+        def http(modelo, clave, body):
+            llamados.append(modelo)
+            if modelo == CO.MODELOS_LECTOR[0]:
+                raise TimeoutError("colgado")
+            return {"candidates": [{"content": {"parts": [{"text": "{}"}]}}]}
+
+        with mock.patch.object(CG, "_rotando", lambda m, b, h: h(m, "k", b)):
+            preguntar = CO._gemini(http)
+            preguntar("a")
+            preguntar("b")
+        self.assertEqual(llamados, [CO.MODELOS_LECTOR[0], CO.MODELOS_LECTOR[1], CO.MODELOS_LECTOR[1]])
+
     def test_la_version_corta_conserva_el_giro_y_el_final(self):
         golpes = ["g1", "g2", "giro", "g4", "g5", "g6"]
         self.assertEqual(FS.golpes_corto(golpes, ["giro"], lambda s: 3, 10), ["giro", "g5", "g6"])

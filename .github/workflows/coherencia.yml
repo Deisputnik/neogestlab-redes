@@ -32,7 +32,7 @@ jobs:
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           GUIONES: ${{ inputs.guiones }}
-        run: python3 herramientas/coherencia.py probar equipo/coherencia_prueba.md $GUIONES
+        run: python3 -u herramientas/coherencia.py probar equipo/coherencia_prueba.md $GUIONES
       - name: Guardar el informe
         run: |
           git config user.name "expedientes-bot"

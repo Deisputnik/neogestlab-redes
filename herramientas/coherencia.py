@@ -20,6 +20,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -131,18 +133,51 @@ def _json_de(texto):
         raise SinVeredicto(f"JSON roto: {e}")
 
 
-def _gemini():
+# Los que contestan antes van primero (3.7 y 3.8 casi siempre dan 503). El cliente común espera 150 s por intento: con eso la prueba
+# agotó los 20 minutos sin un solo veredicto (30/12/2026), así que aquí cada intento tiene su propio límite corto y hay un plazo total.
+MODELOS_LECTOR = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-flash-latest", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-3.7-flash"]
+ESPERA_INTENTO = 45
+
+
+def _http(modelo, clave, body):
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent", data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": clave}, method="POST")
+    with urllib.request.urlopen(req, timeout=ESPERA_INTENTO) as r:
+        return json.loads(r.read().decode())
+
+
+def _gemini(http=None):
     import cliente_gemini as CG
-    if not CG.hay_claves():
+    if not http and not CG.hay_claves():
         raise SinVeredicto("sin claves de Gemini")
-    cliente = CG.crear()
+    orden = list(MODELOS_LECTOR)
+    fin = time.monotonic() + float(os.environ.get("COHERENCIA_PLAZO") or 900)
 
     def preguntar(prompt):
-        try:
-            r = cliente.messages.create(max_tokens=4000, messages=[{"role": "user", "content": prompt}])
-        except Exception as e:
-            raise SinVeredicto(f"Gemini no responde: {str(e)[:200]}")
-        return "".join(b.text for b in r.content if b.type == "text")
+        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192, "responseMimeType": "application/json"}}
+        fallos = []
+        for modelo in list(orden):
+            if time.monotonic() > fin:
+                fallos.append("plazo agotado")
+                break
+            t = time.monotonic()
+            try:
+                data = CG._rotando(modelo, body, http or _http)
+                texto = "".join(x.get("text", "") for x in data["candidates"][0]["content"]["parts"] if not x.get("thought"))
+                if not texto.strip():
+                    raise ValueError("respuesta vacía")
+            except Exception as e:
+                fallos.append(f"{modelo}: {str(e)[:80]}")
+                print(f"  {modelo} falló en {time.monotonic() - t:.0f} s: {str(e)[:120]}", flush=True)
+                orden.remove(modelo)
+                orden.append(modelo)   # el que falla pasa al final para las siguientes preguntas
+                continue
+            print(f"  {modelo} contestó en {time.monotonic() - t:.0f} s", flush=True)
+            orden.remove(modelo)
+            orden.insert(0, modelo)
+            return texto
+        raise SinVeredicto("Gemini no responde: " + " · ".join(fallos)[:300])
 
     return preguntar
 
@@ -246,7 +281,14 @@ entregues ni uses nada que no esté; cuéntalo como algo que pasó o que está e
 def probar(salida, rutas, preguntar=None):
     """Informe sobre guiones ya hechos. No mueve ni cambia nada."""
     preguntar = preguntar or _gemini()
-    filas, fuera = [], 0
+    filas, fuera, juzgados = [], 0, 0
+
+    def escribir():   # tras cada guion: si la ejecución se corta, lo ya revisado no se pierde
+        os.makedirs(os.path.dirname(os.path.abspath(salida)), exist_ok=True)
+        with open(salida, "w", encoding="utf-8") as f:
+            f.write(f"# Prueba de coherencia sobre guiones ya hechos\n\nRechazados: {fuera} de {juzgados} con veredicto "
+                    f"({len(rutas)} pedidos).\n\n" + "\n".join(filas) + "\n")
+
     for ruta in rutas:
         ep = _leer_json(ruta)
         nombre = os.path.basename(os.path.dirname(ruta)) if ruta.endswith("guion.json") else os.path.basename(ruta)
@@ -256,13 +298,13 @@ def probar(salida, rutas, preguntar=None):
             v = evaluar(ep, preguntar)
         except SinVeredicto as e:
             filas.append(f"- {nombre}: SIN VEREDICTO ({e})")
-            continue
-        fuera += not v["aprobado"]
-        filas.append(f"- {nombre}: " + ("APROBADO" if v["aprobado"] else "RECHAZADO · " + " | ".join(v["motivos"])))
-    os.makedirs(os.path.dirname(os.path.abspath(salida)), exist_ok=True)
-    with open(salida, "w", encoding="utf-8") as f:
-        f.write(f"# Prueba de coherencia sobre guiones ya hechos\n\nRechazados: {fuera} de {len(rutas)}.\n\n" + "\n".join(filas) + "\n")
-    print("\n".join(filas))
+        else:
+            juzgados += 1
+            fuera += not v["aprobado"]
+            filas.append(f"- {nombre}: " + ("APROBADO" if v["aprobado"] else "RECHAZADO · " + " | ".join(v["motivos"]))
+                         + f"\n  - El lector entendió: {v['lectura']}")
+        print(filas[-1], flush=True)
+        escribir()
     return 0
 
 
