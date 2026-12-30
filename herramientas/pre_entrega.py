@@ -9,6 +9,8 @@ reenvío a una persona, sin enlace en el texto, sin venta dentro del vídeo, ró
 Los AVISOS no bloquean; los ERRORES se corrigen antes de entregar. Lo que Calidad rechaza dos veces por el mismo motivo
 se convierte aqui en una comprobacion nueva (ver equipo/BUCLE_APRENDIZAJE.md)."""
 import sys, os, re, json, glob, unicodedata, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # se ejecuta con -I
+import telefono
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def norm(s): return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
 def cargar(p):
@@ -65,6 +67,8 @@ def revisar(carpeta):
         if not post.get("comentario_fijado"): a.append("B8 falta comentario_fijado")
         if not post.get("avance_siguiente"): a.append("B8 falta avance_siguiente")
         esc = guion.get("escenas") or []
+        e.extend("TELÉFONO " + x for x in telefono.validar(esc))   # 30/12/2026: nadie habla solo: una llamada lleva móvil
+        a.extend("TELÉFONO " + x for x in telefono.avisos(esc))
         g = next((x for x in esc if x.get("estilo") in ("gancho", None) and x.get("texto")), None)
         txt = (guion.get("gancho_corto") or (g or {}).get("texto") or "")
         n = len(re.sub(r"[*¡!¿?«»]", "", txt).split())

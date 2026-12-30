@@ -383,6 +383,12 @@ def control(video, guion, post=None, tramos=None, wavs=None):
         # con "estilo" esta comprobación no encontraba nunca el giro y bloqueaba todos los episodios nuevos.
         if modo in ("", "sketch") and not any("remate" in (e.get("e"), e.get("estilo")) for e in esc):
             bloqueos.append("falta el giro (escena «remate»)")
+        # 30/12/2026: lo que contesta la otra persona del teléfono («responde»). Solo se oye si se pudo generar su voz: se compara con y sin
+        # esas frases y manda la lectura que menos discrepa.
+        con_otro = " ".join(" ".join(re.sub(r"\*", "", str(x)) for x in (e.get("v") or e.get("voz"), e.get("telefono") and e.get("responde")) if x) for e in esc)
+        if con_otro.split() != guion_txt.split():
+            if sum(map(len, verificar(con_otro, texto, jambo_txt=jambo_txt))) < sum(map(len, verificar(guion_txt, texto, jambo_txt=jambo_txt))):
+                guion_txt = con_otro
         faltan, sobran = verificar(guion_txt, texto, jambo_txt=jambo_txt)
         if faltan:
             # 12/12/2026 (617 y 613): el VAD de Whisper descarta a veces una réplica entera con voz real (la de Jambo tras una pausa de

@@ -12,10 +12,11 @@ import guionista_gemini as G
 import formato_serie as FS
 import trama_nene as TN
 import sketch_v11 as SK
+import telefono as TEL
 
 ESCENAS_MIN, ESCENAS_MAX = 9, 13
 VOZ_MIN, VOZ_MAX = 65, 78
-VOCES = ("jambo", "rosa", "felipe", "sindy", "padre", "conchaqueton", "inspector", "neo")
+VOCES = ("jambo", "rosa", "felipe", "sindy", "padre", "conchaqueton", "inspector", "neo", "novia")
 
 
 def validar(ep):
@@ -100,4 +101,7 @@ def validar(ep):
             m.append("«¡Cómeme los huevos!» solo lo dice Rosa y solo al Nene")
     m.extend(x for x in FS.validar_padre(esc, len(esc)) if not (prota == "padre" and "no abre ni remata" in x))
     m.extend(TN.validar_trato(ep))
+    m.extend(TEL.validar(esc))   # 30/12/2026: nadie habla solo por teléfono
+    if "novia" in distintos and not ({"novia", "felipe"} <= distintos):
+        m.append("la novia solo sale si la historia es de Felipe (él también habla)")
     return m

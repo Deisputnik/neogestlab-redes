@@ -32,6 +32,7 @@ PERSISTENCIA PARCIAL (29/11/2026, tras el run 46298926844: ningún episodio comp
 import datetime, glob, hashlib, json, os, shutil, subprocess, sys, tarfile, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import telefono as TEL   # 30/12/2026: voz del otro lado del teléfono
 import invitados as INV   # 25/12/2026: personajes invitados (voz propia, con relevo si falla)
 import gemini_claves as GC   # 30/11/2026: varias claves (GEMINI_API_KEY, GEMINI_API_KEY_2..10)
 
@@ -418,6 +419,7 @@ def main():
         print("voces_para_cola: ningún episodio pendiente sin voces."); return
     # voz de los invitados (nunca con la clave 1; si falla, el capítulo sigue igual)
     INV.preparar_voces(ids, leer_eps_crudo, hash_guion, gh)
+    TEL.preparar_voces(ids, leer_eps_crudo, hash_guion, gh)
     # 0) reparto de ElevenLabs (04/12/2026): los capítulos que van con ElevenLabs salen de aquí; también restaura la caché completa de los de Gemini
     ids = repartir(ids)
     # 1) lo ya generado para este guion (caché completa) no vuelve a gastar cuota

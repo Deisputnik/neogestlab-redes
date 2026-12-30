@@ -25,6 +25,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS   # noqa: E402  10/12/2026: final nuevo, padre de Rosa, cabra automática y «¿Sabías que?» (una sola definición)
+import telefono as TEL   # noqa: E402  30/12/2026: una llamada sin móvil marcado no se monta
 import coherencia as CO   # noqa: E402  30/12/2026: un guion HISTORIA no se monta sin pasar la prueba del lector a ciegas
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,7 +44,7 @@ HUECO_PROMO = "13:40"                      # promos de app: las programa el Crea
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
-CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast", "giro")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
+CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast", "giro", "telefono", "responde", "responde_voz")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
 URL_SOLICITAR = "https://neogestlab.com/?src={red}"
 CIERRE = "Todo un mundo de apps, hecho para ti"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
@@ -379,7 +380,7 @@ def validar(g, escenas, titulos, slugs, difs):
             m.append("la palabra «moraleja» aparece en la pregunta final")
         if not str(g.get("titulo_capitulo") or "").strip() or len(str(g["titulo_capitulo"]).split()) > 6:
             m.append("guion v7 sin titulo_capitulo (≤ 6 palabras)")
-        est = duracion_estimada(escenas, pe)
+        est = duracion_estimada(escenas, pe) + 2.5 * sum(1 for x in escenas if x.get("telefono") and x.get("responde"))
         try:   # 15/12/2026: tope de réplicas del padre según quién protagoniza (mismo criterio que el Guionista)
             import protagonista as PR
             tope_padre = PR.tope_replicas_padre(g)
@@ -394,6 +395,7 @@ def validar(g, escenas, titulos, slugs, difs):
             m.extend(FS.validar_padre(escenas, tope_padre) + FS.validar_cabra(escenas))
         if est > 72:
             m.append(f"duración estimada {est:.0f} s (> 72 s): el episodio no puede pasar de 70 s; recorta golpes")
+    m.extend(TEL.validar(escenas))   # 30/12/2026: llamadas con el móvil marcado
     for e in escenas:
         tope = TOPE_PALABRAS.get(e.get("h"), 14)
         if e.get("e") in ("remate", "moraleja", "absurdo"):
@@ -562,6 +564,7 @@ def validar_sabias_que(g, escenas, titulos, slugs, difs):
     if hecho is None:
         return [f"hecho_id {g.get('hecho_id')!r} no está en equipo/sabias_que_hechos.json: sin dato verificado no hay pieza (cero invención)"]
     m.extend(FS.validar_sabias_que({**g, "escenas": escenas}, hecho, titulos))
+    m.extend(TEL.validar(escenas))
     if slug_base(g.get("slug", "")) in slugs:
         m.append(f"duplicado: ya existe una pieza «{slug_base(g.get('slug', ''))}»")
     voz = norm(" ".join(e["v"] for e in escenas))

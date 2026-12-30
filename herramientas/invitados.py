@@ -22,9 +22,14 @@ INVITADOS = {
                "ficha": "amigo del Nene en chándal y riñonera; «importación» de cosas con papeles que no cuadran; tranquilo, comercial; sin burla de origen ni acento"},
     "nino": {"nombre": "El niño del bloque", "desde": 239, "max": 0, "voz": None,
              "ficha": "listo y callado; NO habla nunca: solo sale en «p» y reacciona con la cara"},
+    # 30/12/2026 (orden del dueño): la novia de Felipe, con voz propia. Sin turno («siempre»): sale cuando la historia la pide. Si su voz no está,
+    # el capítulo ESPERA («espera»): su bronca no la puede decir otro. Voz: catálogo de Google en castellano (telefono.candidatas).
+    "novia": {"nombre": "Vanesa Cabó", "desde": 0, "max": 5, "voz": "catalogo", "siempre": True, "espera": True,
+              "ficha": "novia de Felipe; mandona y sin una: le regaña, le exige y le deja en evidencia; él obedece"},
 }
 SUSTITUTOS = ("felipe", "rosa", "sindy", "conchaqueton")   # tienen voz en los dos motores (nunca el Nene: su voz va con ceceo)
 MAX_INTENTOS = 2
+MAX_INTENTOS_ESPERA = 8   # quien «espera» (la novia) reintenta en más pasadas
 CARPETA = "invitado"   # cola/<id>/invitado/ (ignorada por git); en el artefacto «listos» viaja dentro de voces/
 
 
@@ -72,7 +77,7 @@ def validar(ep):
         return m
     toca = turno(ep.get("capitulo"))
     for q in sorted(salen):
-        if q != toca:
+        if q != toca and not INVITADOS[q].get("siempre"):
             m.append(f"«{q}» no toca en el capítulo {ep.get('capitulo')} (invitado de este capítulo: {toca or 'ninguno'}): quítalo")
     for q in sorted(salen):
         suyas = [i for i, e in enumerate(esc) if e.get("h") == q]
@@ -137,6 +142,11 @@ def leer_audio(carpeta, n3):
         return {}
 
 
+def sin_voz_obligada(ep, con_audio=()):
+    """Escenas de quien no admite relevo («espera») y aún no tiene audio: el capítulo no se monta todavía."""
+    return [i for i, e in enumerate(ep.get("escenas") or []) if _habla(e) and INVITADOS[e["h"]].get("espera") and i not in con_audio]
+
+
 def con_audio(n):
     return set(leer_audio(f"cola/{n}/{CARPETA}", n[:3]))
 
@@ -191,7 +201,7 @@ def generar(n, ep, correr=_voces_gemini):
         estado = json.load(open(f"{d}/invitado.json", encoding="utf-8"))
     except Exception:
         estado = {}
-    if estado.get("intentos", 0) >= MAX_INTENTOS:
+    if estado.get("intentos", 0) >= (MAX_INTENTOS_ESPERA if any(INVITADOS[q].get("espera") for q in quienes) else MAX_INTENTOS):
         return False
     if not [h for h, _ in GC.leer_claves() if h != 1]:
         print("invitados: no hay clave de Gemini distinta de la 1; su frase la dirá otro personaje", flush=True)
@@ -207,7 +217,9 @@ def generar(n, ep, correr=_voces_gemini):
         modelos = json.load(open("equipo/voces_gemini/pedido.json", encoding="utf-8")).get("modelos")
     except Exception:
         modelos = None
-    pedido = {"modelos": modelos, "episodios": [solo], "voces": {q: [INVITADOS[q]["voz"]] for q in quienes},
+    import telefono as TEL
+    pedido = {"modelos": modelos, "episodios": [solo],
+              "voces": {q: TEL.candidatas(q) if INVITADOS[q]["voz"] == "catalogo" else [INVITADOS[q]["voz"]] for q in quienes},
               "estricto": quienes if estado["intentos"] > 1 else []}
     _guardar_json(f"{out}/pedido.json", pedido)
     copia = f"{out}/gasto.json"

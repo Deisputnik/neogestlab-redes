@@ -60,6 +60,7 @@ function renderizar(id, w, specNombre, mp4, usarEleven, prefab) {
   if (!fs.existsSync(`${out}/${specNombre}.json`)) {
     fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
     if (fs.existsSync(`cola/${id}/voces`)) for (const f of fs.readdirSync(`cola/${id}/voces`)) fs.copyFileSync(`cola/${id}/voces/${f}`, `${out}/${f}`);
+    if (fs.existsSync(`cola/${id}/telefono`)) for (const f of fs.readdirSync(`cola/${id}/telefono`)) fs.copyFileSync(`cola/${id}/telefono/${f}`, `${out}/${f}`);   // 30/12/2026: voz del otro lado del teléfono
     const g = correr('python3', ['herramientas/estudio/gen_episodios.py', `cola/${id}/eps.json`, out], env);
     if (g.code) return { ok: false, motivo: 'gen_episodios.py falló: ' + g.out.trim().split('\n').slice(-3).join(' | ').slice(0, 300) };
   }
@@ -102,6 +103,8 @@ for (const id of pendientes) {
     const eps0 = leer(`cola/${id}/eps.json`); const ep0 = Array.isArray(eps0) ? eps0[0] : eps0;
     // invitados (herramientas/invitados.py): con su voz en invitado.json no necesitan entrada aquí; sin ella, la frase la dice otro y sí la necesita
     let inv = {}; try { inv = leer(`cola/${id}/voces/invitado.json`).replicas || {}; } catch { /* sin invitados */ }
+    // 30/12/2026: la frase de la novia no la dice otro: sin su voz el capítulo espera
+    if ((ep0.escenas || []).some((e, i) => e.h === 'novia' && e.v && !inv[`${n}_${i}`])) { esperaVoz(id, 'gemini sin la voz de la novia (se reintenta en la siguiente pasada)'); esperas++; continue; }
     const faltan = REPARTO === 'eleven' ? [] : (ep0.escenas || []).map((e, i) => [e, i]).filter(([e, i]) => e.h && e.h !== 'neo' && e.v && !inv[`${n}_${i}`] && !vj[`${n}_${i}`]).map(([, i]) => i);
     if (faltan.length) { fs.rmSync(`cola/${id}/voces`, { recursive: true, force: true }); limpiarVoces(id); esperaVoz(id, `voces Gemini incompletas (faltan las réplicas ${faltan.join(',')}); se regeneran`); esperas++; continue; }
     const prefabF = REPARTO === 'eleven' ? '' : `${w}/out/${n}_voces.json`;

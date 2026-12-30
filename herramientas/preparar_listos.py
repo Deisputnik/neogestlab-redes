@@ -14,6 +14,7 @@ import datetime as dt, json, os, re, shutil, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import invitados as INV
+import telefono as TEL
 
 RAIZ = os.getcwd()
 DEST = os.environ.get("LISTOS_DIR", "/tmp/listos")
@@ -58,6 +59,9 @@ def voces_completas(n):
     vj = leer(f)
     eps = leer(f"cola/{n}/eps.json")
     ep = eps[0] if isinstance(eps, list) else eps
+    obligada = INV.sin_voz_obligada(ep, INV.con_audio(n))
+    if obligada:
+        return False, f"falta la voz de la novia en las réplicas {obligada}"
     ep = INV.efectivo(ep, INV.con_audio(n))
     faltan = [i for i, e in enumerate(ep.get("escenas") or []) if e.get("h") and e.get("h") != "neo" and e.get("h") not in INV.INVITADOS and e.get("v") and f"{n3}_{i}" not in vj]
     return (not faltan), f"faltan las réplicas {faltan}" if faltan else ""
@@ -134,6 +138,7 @@ def preparar(solo="", maximo=4):
         os.makedirs(out)
         env = {**os.environ, "NEO_VOZ": "elevenlabs", "ELEVEN_TIPO": "episodios"}
         INV.copiar(n, out)
+        TEL.copiar(n, out)
         if rep == "eleven":   # reparto entero con ElevenLabs: sin voces de Gemini ni VOCES_PREFAB
             env["REPARTO_VOZ"] = "eleven"
         else:
@@ -169,6 +174,7 @@ def preparar(solo="", maximo=4):
         else:
             shutil.copytree(f"cola/{n}/voces", f"{DEST}/{n}/voces")
         INV.copiar(n, f"{DEST}/{n}/voces")
+        TEL.copiar(n, f"{DEST}/{n}/voces")
         open(f"{DEST}/{n}/reparto.txt", "w").write(rep + "\n")
         listos.append(n)
     json.dump(listos, open(f"{DEST}/listos.json", "w"))

@@ -32,6 +32,7 @@ import hilo_guion as HG     # 11/12/2026 (v9): gancho y hilo, comprobaciones mec
 import guino_pais as GP     # 11/12/2026 (v9): guiños a la audiencia latinoamericana (determinista por capítulo) y personas reales prohibidas
 import protagonista as PR   # 14/12/2026: protagonista rotatorio, todos en escena y continuidad (orden del dueño)
 import trama_nene as TN   # 25/12/2026: trato del Nene y juego con Rosa y el padre
+import telefono as TEL   # 30/12/2026: llamadas por teléfono
 import invitados as INV   # 25/12/2026: personajes invitados
 import formato_serie as FS   # 10/12/2026: final nuevo (Jambo + «Sin créditos de uso.»), padre de Rosa, cabra y «¿Sabías que?» (lógica pura compartida)
 
@@ -71,7 +72,7 @@ MODELOS = [
 N_POR_DEFECTO = 4   # 2 pasadas al día x 4 = hasta 8 borradores para cubrir 5 episodios diarios tras el filtro del validador
 # 21/11/2026 (orden del dueño): Jambo Reseco vuelve al reparto del formato de barrio/salon
 # (tio chungo, de poca confianza, mal hablado) - ver equipo/serie_jambo.md.
-PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector", "ojopollo", "anfeta", "ruskis", "nino"}   # 25/12: invitados (reglas en invitados.py)   # 19/12/2026: + vecino inspector
+PERSONAJES_VALIDOS = {"rosa", "felipe", "sindy", "neo", "cliente", "conchaqueton", "jambo", "padre", "inspector", "ojopollo", "anfeta", "ruskis", "nino", "novia"}   # 30/12: + novia de Felipe   # 25/12: invitados (reglas en invitados.py)   # 19/12/2026: + vecino inspector
 #   # 10/12/2026: el padre de Rosa (voz Gaspar; 1-2 réplicas; formato_serie.py)
 ESTILOS_VALIDOS = {"gancho", "gag", "remate", "cierre"}
 # 19/11/2026: rechazo mecánico de lo que más se parece a "declaración de postura" en vez de
@@ -716,7 +717,7 @@ P8. REPARTO NUEVO (10/12/2026, pilotos aprobados; fichas en equipo/personajes/):
     - FELIPE: coletilla «Lo vi en Tok Tok» (sustituye a «de buena tinta»; solo cuando sea el chiste, como las demás).
       PERSONALIDAD DE FELIPE (orden del dueño 13/12/2026; sale en el chiste cuando encaje, no en cada réplica): es buenísima persona y NO SABE DECIR QUE NO: a todo
       responde «sí» («Claro, sí, sí, ahora mismo») y así se mete en los líos de los demás. Siempre le toman el pelo y él no se entera o lo perdona. Tiene una NOVIA
-      asiática que le GRITA delante de la gente (puede salir solo mencionada, «mi novia me ha gritado en el súper», o como voz que se oye; ternura, nunca burla de su
+      asiática que le GRITA delante de la gente (puede salir solo mencionada, «mi novia me ha gritado en el súper», o como voz que se oye, o ella en persona con «h»: «novia»; TELÉFONO: nadie habla solo, toda llamada lleva «telefono»: true y lo que contesta el otro va en «responde»; ternura, nunca burla de su
       origen, su acento ni su aspecto: el ridículo es de Felipe por no plantarse, no de ella). Tiene barba, usa bermudas, va despeinado y es un desastre con la tecnología (lo que toca se rompe). Cuando se disculpa dice «Te pido disculpas» (una coletilla por episodio). Los GASES son solo de apoyo, 1 de cada 3 episodios (chiste de olor: los demás se apartan, Neo lo mide;
       nada explícito ni asqueroso, sin onomatopeyas). Encuentra en la BASURA cosas que no sirven para nada, pero para él sí sirven (un enchufe roto, un zapato suelto, medio
       paraguas): tiene algo de Diógenes y lo guarda todo «por si acaso». Conserva su coletilla y su aire de enterado: sentencia con seguridad, pero luego dice que sí a lo contrario.
@@ -1674,6 +1675,7 @@ def _validar(ep, final_antiguo_ok=False):
     if HG.es_v9(ep):   # 11/12/2026: guiones v9 (gancho, hilo, giro = risa, guiño de país, personas reales); solo añade motivos
         motivos.extend(_validar_v9(ep, escenas, gags))
     motivos.extend(INV.validar(ep))   # 25/12/2026: invitados
+    motivos.extend(TEL.validar(escenas))   # 30/12/2026: una llamada lleva «telefono»: true
     return motivos
 
 
@@ -1969,6 +1971,7 @@ def _validar_sabias_que(ep, hecho):
         if e.get("h") and re.search(r"\bjambo\b", str(e.get("t", "")), re.I):
             motivos.append("una réplica dice «Jambo»: nadie pronuncia ese nombre")
     motivos.extend(FS.validar_sabias_que(ep, hecho, _titulos_usados()))
+    motivos.extend(TEL.validar(ep.get("escenas") or []))
     motivos.extend(_validar_hilo_sabias_que(ep, escenas))   # 11/12/2026 (v9): hilo y personas reales; solo añade
     pf = FS.final_de(ep)
     if pf and _norm(pf["texto"]) in _preguntas_usadas():

@@ -28,7 +28,12 @@ CARACTER = {"rosa": "bossy, theatrical", "felipe": "smug know-it-all, laid-back"
             "jambo": "real unacted street talk, raw documentary feel, thin nasal voice, weary pestering tone of someone asking a favour, southern Andalusian working-class accent, never theatrical, never sing-song, never cartoonish, speaks slowly and clearly, the laziness lives in the pauses and the intonation, not in mumbling, every word fully pronounced, no swallowed syllables, crisp consonants, perfectly intelligible",
             "cliente": "impatient",
             # 25/12/2026: invitados (herramientas/invitados.py)
-            "ojopollo": "dry, deadpan, barely moves his mouth", "anfeta": "hyper, rushed, jumpy", "ruskis": "calm, smooth street salesman"}
+            "ojopollo": "dry, deadpan, barely moves his mouth", "anfeta": "hyper, rushed, jumpy", "ruskis": "calm, smooth street salesman",
+            # 30/12/2026: la otra persona del teléfono (herramientas/telefono.py)
+            "telefono_mujer": "ordinary woman on a phone call, native Castilian Spanish accent from Spain, clear",
+            "telefono_hombre": "ordinary man on a phone call, native Castilian Spanish accent from Spain, clear",
+            "telefono_novia": "bossy demanding girlfriend on a phone call, sharp and fed up, native Castilian Spanish accent from Spain, clear",
+            "novia": "bossy, demanding, sharp, lets him get away with nothing, native Castilian Spanish accent from Spain"}
 RITMO = "fast, lively sitcom pace"
 
 

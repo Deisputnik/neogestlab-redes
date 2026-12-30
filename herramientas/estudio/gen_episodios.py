@@ -56,6 +56,7 @@ def _dibujo():   # 30/12/2026: interruptor del dibujo definitivo. equipo/control
     except (OSError, ValueError, AttributeError):
         return "nuevo"
 DIBUJO = _dibujo()
+import telefono as TEL   # 30/12/2026: móvil en la oreja y voz del otro lado
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
@@ -65,7 +66,7 @@ COSAS_DE_CASA_VIDEO = "https://media.base44.com/videos/public/6af862101565c330cf
 # voz base por personaje: (voz, rate% base, pitch Hz base)
 VOZ = {"rosa": ("es-ES-ElviraNeural", 0, -4), "felipe": ("es-ES-AlvaroNeural", -4, -2), "sindy": ("es-ES-XimenaNeural", 8, 4),
        "neo": ("es-ES-AlvaroNeural", 0, 0), "cliente": ("es-ES-AlvaroNeural", -4, -10),
-       "conchaqueton": ("es-ES-ElviraNeural", -6, 2), "jambo": ("es-ES-AlvaroNeural", -18, -12), None: ("es-ES-ElviraNeural", 0, 0)}
+       "conchaqueton": ("es-ES-ElviraNeural", -6, 2), "jambo": ("es-ES-AlvaroNeural", -18, -12), "novia": ("es-ES-XimenaNeural", 4, 0), None: ("es-ES-ElviraNeural", 0, 0)}
 # modulacion por emocion de la escena (orden del dueño 20/11 noche: mas expresividad)
 EXPR_MOD = {"habla": (0, 0), "desespera": (18, 10), "delega": (-12, -8), "presume": (10, 6), "fria": (-8, -10)}
 EXPR = {"habla": "neutral", "desespera": "enfadado", "delega": "cansado", "presume": "chulo", "fria": "neutral"}
@@ -76,7 +77,7 @@ PLANOS = ("medio", "primerplano", "general")   # valores válidos del campo opci
 # además de la etiqueta en pantalla al entrar cada personaje, que a veces pasa desapercibida,
 # el reparto completo se repite siempre al final como créditos de cine).
 NOMBRES = {"rosa": "Rosa Melano", "felipe": "Felipe Lotas", "sindy": "Sindy Entes", "neo": "Neo",
-           "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector",
+           "novia": "Vanesa Cabó", "conchaqueton": "Concha Quetón", "bit": "Bit", "cliente": "Cliente", "jambo": "Jambo Reseco", "padre": "Padre de Rosa", "inspector": "El Inspector",
            "ojopollo": "El Ojo Pollo", "anfeta": "El Anfeta", "ruskis": "El Ruskis", "nino": "El niño del bloque"}
 
 # ---------------------------------------------------------------------------------------------------------
@@ -313,6 +314,7 @@ async def main():
         # 25/12/2026: invitados. Con su voz lista (invitado.json junto a las demás) hablan ellos; si no, dice la frase otro y no salen.
         inv = INV.leer_audio(OUT, n)
         ep["escenas"] = INV.efectivo(ep, set(inv))["escenas"]
+        tel_audio = TEL.leer_audio(OUT, n)
         vistos = {}  # dict en vez de set para conservar el orden de aparición (créditos finales)
         for i, e in enumerate(ep["escenas"]):
             est = e.get("set") if e.get("set") in ESTANCIAS else estancia   # sin "set" de escena (o desconocido) se sigue en la estancia actual
@@ -374,6 +376,13 @@ async def main():
                 if w in merch: entry["merch"] = True   # 27/11/2026: camiseta con «NEOGEST LAB» (opcional; el estudio la dibuja solo en humanos)
                 if w not in vistos: entry["intro"] = True; vistos[w] = True
                 cast.append(entry)
+            # 30/12/2026: llamada: quien habla (o quien diga «telefono») lleva el móvil en la oreja mientras dura la frase
+            llama = e.get("telefono")
+            if llama:
+                quien_llama = llama if isinstance(llama, str) else e["h"]
+                for c_ in cast:
+                    if c_["who"] == quien_llama: c_["telefono"] = True
+                    elif c_["who"] != e["h"]: c_["expr"] = "neutral"   # quien escucha no gesticula delante del móvil
             # BUG corregido 20/11 noche (4.ª pasada): la duración estaba fijada a 0.4s sin importar el audio real,
             # así que la escena cambiaba antes de que acabara el audio Y antes de que la etiqueta de nombre
             # (fade de 1.1s en engine.js) llegara a mostrarse. Ahora dura lo que dura el audio + margen.
@@ -409,6 +418,14 @@ async def main():
                 if cb.get("adorno"): sc["cabra"]["adorno"] = cb["adorno"]
             scenes.append(sc); tipo[sc["id"]] = e["e"]
             if e.get("giro"): giros.append(sc)
+            # 30/12/2026: lo que contesta la otra persona: plano aparte, voz con efecto de teléfono, subtítulo y ondas en el móvil. Nadie mueve la boca.
+            otro = tel_audio.get(i) if llama and e.get("responde") else None
+            if otro:
+                quienes = [{**{k_: v_ for k_, v_ in c_.items() if k_ not in ("intro", "anim")}, "enter": False, **({"ondas": True} if c_.get("telefono") else {})} for c_ in cast]
+                voz_otro = {"text": e["responde"], "provider": "edge", "speaker": "telefono", "url": f"{OUT}/{otro['archivo']}", "duration": otro["duration"], "words": otro["words"], "offset": 0.05, "tail": 0.12}
+                rsc = {"id": uid(), "duration": otro["duration"] + 0.35, "transition": "none", "background": bg, **atrezo, "characters": quienes, "voice": voz_otro,
+                       "shot": "general" if len(quienes) > 1 else "medio", "texts": [], "respuesta_a": sc["id"]}
+                scenes.append(rsc); tipo[rsc["id"]] = "respuesta"
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).
         # 27/11/2026 noche (orden del dueño, datos de Instagram: con la casa al abrir se va el 57-100 % en los primeros segundos;
@@ -431,6 +448,7 @@ async def main():
             # primer golpe, no justo tras el gancho. Si la escena 2 ya cambia de estancia, su transición de casa hace de cabecera.
             pos = int(ep.get("casa_pos", 2)) if len(scenes) > int(ep.get("casa_pos", 2)) else 1   # 10/12/2026: "casa_pos": 1 = la casa justo tras el primer golpe (¿Sabías que?)
             if not ep.get("sin_casa") and not any(_es_plano_casa(s) for s in scenes[1:pos + 1]):   # 19/12/2026: "sin_casa" (formato sketch) = sin plano de casa a mitad; 10/12/2026: incluye la posición de inserción
+                if pos < len(scenes) and scenes[pos].get("respuesta_a"): pos += 1   # la casa nunca parte una llamada
                 scenes.insert(pos, bookend(dur=ep.get("casa_dur")))
         else:
             scenes.insert(0, bookend(hook=True, texto=titulo))
@@ -448,13 +466,14 @@ async def main():
         gs = [sc for sc in scenes if tipo.get(sc["id"]) == "gancho"][:1]; rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
         cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre", "pregunta", "moraleja", "absurdo")]   # la pregunta existencial (v7) nunca es un «golpe» del corto
         if gs and rem:
-            dsc = lambda sc: float(sc.get("duration", 0))
+            del_otro = lambda sc: [r for r in scenes if r.get("respuesta_a") == sc["id"]]
+            dsc = lambda sc: float(sc.get("duration", 0)) + sum(float(r["duration"]) for r in del_otro(sc))
             base = sum(map(dsc, gs + rem))
             elegidas = FS.golpes_corto(gol, giros, dsc, LIM_CORTO - base)   # el giro y lo que va pegado al remate
             base += sum(map(dsc, elegidas))
             if cie and base + dsc(cie[0]) <= LIM_CORTO: base += dsc(cie[0])
             else: cie = []
-            corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
+            corto_sc = copy.deepcopy([x for sc in gs + elegidas + rem + cie for x in [sc, *del_otro(sc)]])
             for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
             spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
                       "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), "dibujo": DIBUJO, **ab}

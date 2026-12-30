@@ -115,7 +115,7 @@ OFICIOS_PINTAS = [
 MODOS_PINTAS = ["negocio", "apuro"]
 GAGS_CONCHA = ["su frío tiene consecuencias (cambia algo en el episodio)", "el plazo imposible («la semana que viene del año que viene»)", "Ramón reacciona (se ve su respuesta, sin hablar)"]
 GAGS_FELIPE = ["sentencia («Lo vi en Tok Tok») y la realidad le desmiente", "«sí a todo» con una trampa que le compromete", "algo de la basura que sirve al desenlace",
-               "su novia (cita su grito con motivo concreto y Felipe se disculpa: «Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
+               "su novia manda: le regaña delante de la gente (sale ella, «h»: «novia», o le llama por teléfono) y él obedece («Te pido disculpas»)", "desastre con la tecnología (algo se rompe al tocarlo)"]
 
 
 # 25/12/2026 (queja del dueño: «la personalidad nueva de Felipe no se ha aplicado»): el gag asignado por código y los rasgos solo vivían en
@@ -183,6 +183,8 @@ def validar_felipe(ep):
         if not re.search(RASGOS_FELIPE[i], todo):
             m.append(f"Felipe protagoniza y no se ve su gag asignado: {GAGS_FELIPE[i]}")
     elif not any(re.search(r, fel) for r in RASGOS_FELIPE):
+        if any(isinstance(x, dict) and x.get("h") == "novia" for x in ep.get("escenas") or []):
+            return m
         m.append("Felipe sale sin ningún rasgo suyo (sección 4c): dale una réplica en la que no sepa decir que no, rompa un aparato, saque algo de la basura, cite a su novia o suelte su coletilla")
     return m
 
@@ -365,6 +367,8 @@ Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los
 - 2 personajes (3 solo si la historia lo pide). El Nene siempre sale. Sin noticia, sin cifra, sin moraleja, sin «¿Sabías que…?», sin cambios de habitación, sin invitados y sin meter al padre o a Rosa si la historia no los pide.
 - La mentira o el plan del Nene crece cada vez y le estalla (o resulta que iba un paso por delante).
 - GIRO: algo que estaba delante desde el principio cambia el sentido de todo.
+- TELÉFONO (orden del dueño 30/12/2026): nadie habla solo. Si alguien habla por teléfono, esa escena lleva "telefono": true (se le ve el móvil en la oreja). Si hace falta oír al otro, "responde": "frase de ≤9 palabras" y "responde_voz": "mujer", "hombre" o "novia" (máx. 3 por capítulo). Esas palabras no cuentan como escena.
+- NOVIA DE FELIPE (orden del dueño 30/12/2026): ahora tiene voz y dibujo («h»: «novia»). Manda, le regaña y le mete caña; Felipe es una marioneta: pide permiso, cambia lo que dice en cuanto aparece y se le van pegando sus frases. La gracia sale de su carácter, nunca de su origen ni de su acento.
 - TONO: parte de un caso real de hoy (vivienda, sueldos, precios, apps, ghosting…), humor ácido, nunca blanco, y 2-3 expresiones que usa ahora la gente joven, claras por el contexto.
 - LEE y cumple equipo/lecciones_jambo.md (qué funciona, qué no, y el rasgo de cada personaje): el capítulo debe superar al anterior.
 - REMATE (última escena, ≤16 palabras): vuelve a la primera frase y le da la vuelta. Nunca explica. Escribe 5 y quédate con el que más sorprenda; los otros 4 van en "remates_descartados".
@@ -390,7 +394,7 @@ Aspecto del Nene: nivel {TN.nivel(cap0)} (se va arreglando por Rosa; solo se men
 
 ## 7. ESQUEMA JSON
 Campos: slug, set ({', '.join(sorted(G.ESTANCIAS))}), hora(0-23), protagonista, capitulo, titulo_capitulo(≤6 palabras), titulo_fijo, juego(8-35 palabras), premisa_una_frase(8-35), giro(5-18), resumen, escenas[] (cada una: e, h, emo, t; "por_que_hace_gracia" desde la 2: de qué réplica sale; "giro": true en una de la segunda mitad; "risa": true en 1-3), remates_descartados[4], comentario. "comentario" = lo que escribiría una persona bajo su vídeo (1-3 frases, coloquial, en primera persona: una confesión o pulla corta sobre la historia y una pregunta fácil de contestar en pocas palabras; sin hashtags, sin resumen de ficha, sin «en los comentarios»). El remate recoge una palabra del gancho, título o juego.
-«h»: jambo (el Nene), rosa, felipe, sindy, padre, conchaqueton, inspector, neo. «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
+«h»: jambo (el Nene), rosa, felipe, sindy, padre, conchaqueton, inspector, neo, novia (solo con Felipe). Opcionales: "telefono", "responde", "responde_voz" (ver punto 2). «emo»: grita, ironia, chulea, seco, dolido, sorpresa, enfado, susurra, cansado.
 
 ## 8. EL EQUIPO Y CÓMO TERMINAR
 1. Escribe las {n} historias en /tmp/guiones.json.

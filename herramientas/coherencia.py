@@ -31,7 +31,7 @@ MEMORIA = os.path.join(RAIZ, "equipo", "memoria_jambo.md")
 # Lo único que el motor sabe dibujar además de los personajes y el decorado (render/estudio/src/studio/atrezo.js).
 ATREZOS = {"tio_banera": "un hombre desconocido dormido y roncando dentro de una bañera"}
 NOMBRES = {"jambo": "el Nene", "rosa": "Rosa", "felipe": "Felipe", "sindy": "Sindy", "padre": "Padre de Rosa", "conchaqueton": "Concha",
-           "inspector": "Inspector", "neo": "Neo"}
+           "inspector": "Inspector", "neo": "Neo", "novia": "la novia de Felipe"}
 COLETILLA_FINAL = ("moraleja", "absurdo", "cierre", "pregunta")   # formato antiguo: van detrás del remate y no son parte de la historia
 
 
@@ -54,6 +54,9 @@ def _historia(ep):
 def huella(ep):
     """Cambia si cambia cualquier cosa que el espectador ve u oye: un guion retocado tiene que volver a pasar la prueba."""
     d = [ep.get("titulo_fijo"), ep.get("set"), ep.get("atrezo"), [(e.get("h"), e.get("t"), e.get("set")) for e in ep.get("escenas") or [] if isinstance(e, dict)]]
+    llamadas = [(i, e.get("telefono"), e.get("responde"), e.get("responde_voz")) for i, e in enumerate(ep.get("escenas") or []) if isinstance(e, dict) and e.get("telefono")]
+    if llamadas:   # sin llamadas la huella es la de siempre
+        d.append(llamadas)
     return hashlib.sha1(json.dumps(d, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -72,7 +75,10 @@ def texto_ciego(ep):
         if e.get("set") and e["set"] != sitio:
             sitio = e["set"]
             lineas.append(f"(cambia el decorado a: {sitio})")
-        lineas.append(f"{i}. {NOMBRES.get(h, h)}: {e.get('t')}   [en pantalla: {', '.join(NOMBRES.get(x, x) for x in pantalla)}]")
+        movil = " [con el móvil en la oreja]" if e.get("telefono") else ""
+        lineas.append(f"{i}. {NOMBRES.get(h, h)}{movil}: {e.get('t')}   [en pantalla: {', '.join(NOMBRES.get(x, x) for x in pantalla)}]")
+        if e.get("telefono") and e.get("responde"):
+            lineas.append(f"   (se oye por el teléfono a la otra persona: {e['responde']})")
     return (f"RÓTULO INICIAL: {ep.get('titulo_fijo')}\nDECORADO (solo el fondo de una habitación): {ep.get('set')}\n"
             f"DIBUJADO ADEMÁS DE LOS PERSONAJES: {atrezo}\n" + "\n".join(lineas))
 
