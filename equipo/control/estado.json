@@ -1,14 +1,14 @@
 {
- "hora_utc": "2026-12-30 02:28 UTC",
+ "hora_utc": "2026-12-30 03:42 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [
   {
-   "hora": "2026-12-30T02:28:41Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
+   "hora": "2026-12-30T03:42:55Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "684_sabias_que_frisbee_molde_tarta"
+    "0 guiones"
    ],
    "resultado": "lanzado"
   }
@@ -18,15 +18,6 @@
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-29T11:11:05Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-29T14:10:56Z",
    "regla": "R8",
@@ -107,27 +98,24 @@
     "684_sabias_que_frisbee_molde_tarta"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-30T03:42:55Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "684_sabias_que_frisbee_molde_tarta",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 32.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -467,7 +455,7 @@
   "R1:render_piezas.yml": "2026-12-28T08:53:47Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
   "R7:render_episodios.yml": "2026-12-30T02:28:41Z",
-  "R8:guionista_gemini.yml": "2026-12-30T00:36:53Z",
+  "R8:guionista_gemini.yml": "2026-12-30T03:42:55Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-29T14:10:56Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
