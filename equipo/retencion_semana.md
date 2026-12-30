@@ -1,34 +1,30 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 29/12/2026 15:37 UTC · fuente: YouTube Analytics API · 67 piezas con retención de 294 publicadas (excluidas: 0).
+Generado 30/12/2026 11:51 UTC · fuente: YouTube Analytics API · 71 piezas con retención de 298 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
-- momento del giro = «15-30 s»: retención a los 3 s 106.2% frente a 112.4% en el resto (-6.2; N=21 vs 25; N aceptable; diferencia clara) → evitarlo o cambiarlo.
-- momento del giro = «<15 s»: retención a los 3 s 117.3% frente a 107.1% en el resto (+10.2; N=11 vs 35; N aceptable; dentro del ruido) → repetirlo.
-- tipo de gancho = «pregunta_abierta»: retención a los 3 s 117.1% frente a 108.6% en el resto (+8.5; N=8 vs 28; N aceptable; dentro del ruido) → repetirlo.
-- tipo de gancho = «conflicto_en_marcha»: retención a los 3 s 107.3% frente a 114.4% en el resto (-7.1; N=20 vs 16; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- franja horaria = «tarde(13-17)»: retención a los 3 s 114.4% frente a 107.4% en el resto (+7.0; N=14 vs 32; N aceptable; dentro del ruido) → repetirlo.
-- duración = «>60 s»: retención a los 3 s 106.1% frente a 111.7% en el resto (-5.6; N=18 vs 28; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- franja horaria = «noche(18-23)»: retención a los 3 s 106.3% frente a 111.4% en el resto (-5.2; N=17 vs 29; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- nº de escenas = «9-11»: retención a los 3 s 107.0% frente a 111.9% en el resto (-4.9; N=22 vs 24; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- nº de escenas = «≥12»: retención a los 3 s 111.9% frente a 107.0% en el resto (+4.9; N=24 vs 22; N aceptable; dentro del ruido) → repetirlo.
-- tipo de pieza = «jambo»: retención a los 3 s 110.5% frente a 106.1% en el resto (+4.3; N=36 vs 10; N aceptable; dentro del ruido) → repetirlo.
-- tipo de pieza = «sabias_que»: retención a los 3 s 106.1% frente a 110.5% en el resto (-4.3; N=10 vs 36; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- palabras del gancho = «≤8»: retención a los 3 s 110.4% frente a 106.1% en el resto (+4.3; N=37 vs 9; N aceptable; dentro del ruido) → repetirlo.
-- palabras del gancho = «9-14»: retención a los 3 s 106.1% frente a 110.4% en el resto (-4.3; N=9 vs 37; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
-- protagonista = «jambo»: retención a los 3 s 112.5% frente a 108.5% en el resto (+4.0; N=12 vs 34; N aceptable; dentro del ruido) → repetirlo.
-- fórmula del rehecho = «cierre_nuevo»: segundos vistos de media 5.4 s frente a 12.7 s en el resto (-7.3; N=11 vs 10; N aceptable; diferencia clara) → evitarlo o cambiarlo.
-- palabras del gancho = «≤8»: segundos vistos de media 12.2 s frente a 18.6 s en el resto (-6.4; N=51 vs 9; N aceptable; diferencia clara) → evitarlo o cambiarlo.
-- palabras del gancho = «9-14»: segundos vistos de media 18.6 s frente a 12.2 s en el resto (+6.4; N=9 vs 51; N aceptable; diferencia clara) → repetirlo.
-- cabra = «sin cabra»: segundos vistos de media 8.4 s frente a 14.3 s en el resto (-5.9; N=12 vs 48; N aceptable; diferencia clara) → evitarlo o cambiarlo.
+- momento del giro = «15-30 s»: retención a los 3 s 106.2% frente a 112.5% en el resto (-6.3; N=21 vs 25; N aceptable; diferencia clara) → evitarlo o cambiarlo.
+- momento del giro = «<15 s»: retención a los 3 s 117.7% frente a 107.1% en el resto (+10.6; N=11 vs 35; N aceptable; dentro del ruido) → repetirlo.
+- tipo de gancho = «conflicto_en_marcha»: retención a los 3 s 107.7% frente a 115.8% en el resto (-8.2; N=21 vs 13; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- franja horaria = «tarde(13-17)»: retención a los 3 s 114.7% frente a 107.8% en el resto (+6.9; N=12 vs 34; N aceptable; dentro del ruido) → repetirlo.
+- protagonista = «jambo»: retención a los 3 s 115.0% frente a 108.3% en el resto (+6.7; N=9 vs 37; N aceptable; dentro del ruido) → repetirlo.
+- duración = «>60 s»: retención a los 3 s 106.2% frente a 111.6% en el resto (-5.4; N=17 vs 29; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- nº de escenas = «9-11»: retención a los 3 s 107.3% frente a 112.5% en el resto (-5.2; N=25 vs 21; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- nº de escenas = «≥12»: retención a los 3 s 112.5% frente a 107.3% en el resto (+5.2; N=21 vs 25; N aceptable; dentro del ruido) → repetirlo.
+- palabras del gancho = «≤8»: retención a los 3 s 110.5% frente a 106.0% en el resto (+4.5; N=37 vs 9; N aceptable; dentro del ruido) → repetirlo.
+- palabras del gancho = «9-14»: retención a los 3 s 106.0% frente a 110.5% en el resto (-4.5; N=9 vs 37; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- franja horaria = «noche(18-23)»: retención a los 3 s 106.6% frente a 111.1% en el resto (-4.5; N=15 vs 31; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- tipo de pieza = «jambo»: retención a los 3 s 110.8% frente a 106.4% en el resto (+4.4; N=34 vs 12; N aceptable; dentro del ruido) → repetirlo.
+- tipo de pieza = «sabias_que»: retención a los 3 s 106.4% frente a 110.8% en el resto (-4.4; N=12 vs 34; N aceptable; dentro del ruido) → evitarlo o cambiarlo.
+- ámbito = «dinero_de_casa»: retención a los 3 s 114.0% frente a 109.6% en el resto (+4.3; N=9 vs 25; N aceptable; dentro del ruido) → repetirlo.
+- tipo de gancho = «conflicto_en_marcha»: segundos vistos de media 16.6 s frente a 8.5 s en el resto (+8.0; N=25 vs 24; N aceptable; diferencia clara) → repetirlo.
+- palabras del gancho = «≤8»: segundos vistos de media 11.8 s frente a 18.4 s en el resto (-6.6; N=55 vs 9; N aceptable; diferencia clara) → evitarlo o cambiarlo.
+- palabras del gancho = «9-14»: segundos vistos de media 18.4 s frente a 11.8 s en el resto (+6.6; N=9 vs 55; N aceptable; diferencia clara) → repetirlo.
+- duración = «>60 s»: segundos vistos de media 16.1 s frente a 11.3 s en el resto (+4.7; N=19 vs 45; N aceptable; diferencia clara) → repetirlo.
 
 
 
 ## Estado de las fuentes
-- youtube_analytics: ok (67 vídeos con curva de 80 candidatos; 11 sin datos aún) · errores: HTTP 500: {
-  "error": {
-    "code": 500,
-    "message": "Internal error encountered.",
-    "errors"
+- youtube_analytics: ok (71 vídeos con curva de 80 candidatos; 9 sin datos aún)
 - youtube_studio: foto del 2026-12-19 disponible (no se usa: hay API)
 ## Mejores y peores piezas por gancho
 Mejores: «CUANDO INTENTAS DEVOLVER ROPA USADA EL D» 159.1 (caída máx. a los 6.6 s) · «CUANDO DEJAS LA DERRAMA PARA LA SEMANA Q» 142.6 (caída máx. a los 21.0 s) · «CUANDO TE ATIENDEN EN TRES MINUTOS Y NAD» 126.7 (caída máx. a los 5.8 s)
@@ -36,22 +32,22 @@ Peores: «CUANDO SU PADRE TE COBRA POR VERLA» 100.0 (caída máx. a los 5.9 s) 
 ## Promos de app (para el productor del hueco de 13:40)
 Retención de las promos: promos N=0 frente a resto N=46 (muy poco fiable: hacen falta ≥3 de cada). Copiar el gancho de las que más retienen, no el de las que menos.
 ## Guiños a países (`guino_pais`)
-6 piezas con guiño a 4 países (N pequeño mientras no haya ≥8).
-- AR: peso del país 12.6 % con guiño vs 14.7 % sin él; % visto allí 22.8 vs 55.4 (N=1 vs 25; N pequeño (<8)).
-- BO: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 104.7 con guiño vs 110.1 sin él.
-- MX: peso del país 100.0 % con guiño vs 50.4 % sin él; % visto allí 66.7 vs 36.3 (N=1 vs 37; muy poco fiable (N<3)).
+5 piezas con guiño a 3 países (N pequeño mientras no haya ≥8).
+- AR: peso del país 12.6 % con guiño vs 16.5 % sin él; % visto allí 22.8 vs 55.1 (N=1 vs 26; N pequeño (<8)).
+- MX: peso del país 100.0 % con guiño vs 49.5 % sin él; % visto allí 66.7 vs 36.2 (N=1 vs 37; muy poco fiable (N<3)).
 - VE: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 103.2 con guiño vs 110.1 sin él.
-## Audiencia por país (% de vistas): México 28.9 · Argentina 12.6 · Colombia 6.8 · Chile 6.3 · EE. UU. 5.8 · Perú 5.5 · Venezuela 5.1 · Ecuador 4.2
-## Canal: origen del tráfico (API): SHORTS 98.3 % · YT_SEARCH 1.2 % · YT_CHANNEL 0.2 % · ADVERTISING 0.1 %
+## Audiencia por país (% de vistas): México 29.0 · Argentina 12.7 · Colombia 6.8 · Chile 6.2 · EE. UU. 5.7 · Perú 5.5 · Venezuela 5.1 · Ecuador 4.3
+## Canal: origen del tráfico (API): SHORTS 98.3 % · YT_SEARCH 1.2 % · YT_CHANNEL 0.2 % · YT_OTHER_PAGE 0.1 %
 ## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
+Aquí tienes el análisis de retención para el guionista de *El Jambo que sabe*, basado estrictamente en las métricas medidas:
 ### POR QUÉ
-* **Giro muy adelantado para enganchar:** Hipotetizamos que colocar el momento del giro en «<15 s» capta antes la atención (retención a los 3 s del 117.3%, N=11) frente a postergarlo a «15-30 s» (106.2%, N=21), ya que el espectador pierde el interés si la premisa tarda en resolverse.
-* **Gancho de pregunta vs. conflicto inicial:** La «pregunta_abierta» genera una curiosidad inmediata más fuerte a los 3 s (117.1%, N=8) que el «conflicto_en_marcha» (107.3%, N=20), aunque este último logra retener más tiempo total a medio plazo (15.7 s de media, N=25).
-* **Concisión en las palabras del gancho:** Usar «≤8» palabras en el arranque facilita la digestión rápida del Short (110.4% de retención a los 3 s, N=37), mientras que pasar a «9-14» palabras reduce la retención inicial al 106.1% (N=9), si bien estas últimas retienen más tiempo de media al avanzar el vídeo (18.6 s, N=9).
-* **Dinamismo visual desde el segundo uno:** Contar con «≥12» escenas favorece la retención a los 3 s (111.9%, N=24) frente a «9-11» escenas (107.0%, N=22), probablemente porque los cortes rápidos evitan que el usuario deslice el dedo al inicio.
-* **Fiabilidad de datos en guiños internacionales:** El impacto de los guiños en Bolivia (N=1), México (N=1) y Venezuela (N=1) es **muy poco fiable** al ser N<3. En Argentina contamos con N=3 piezas, pero la muestra global con guiño (N=6) sigue siendo reducida para concluir causalidad.
+* **Adelanto del giro:** Se plantea la hipótesis de que revelar el giro cómplice antes de los 15 s despierta una curiosidad inmediata en el espectador, lo que explica la alta retención a los 3 s del 117.7% frente al 107.1% (N=11 vs 35); en cambio, retrasarlo a la franja de 15-30 s provoca desconexiones tempranas (106.2% frente al 112.5%, N=21 vs 25).
+* **Compromiso entre gancho corto y permanencia:** Es posible que los ganchos directos de ≤8 palabras capturen mejor la atención en los primeros 3 s (110.5% frente al 106.0%, N=37 vs 9), aunque las frases iniciales más desarrolladas de 9-14 palabras logran sostener más tiempo la visualización a medio plazo (18.4 s de media frente a 11.8 s, N=9 vs 55).
+* **Ritmo de corte visual:** Se intuye que un montaje dinámico con ≥12 escenas ayuda a retener al usuario al inicio (112.5% a los 3 s frente al 107.3%, N=21 vs 25), mientras que un ritmo más estático de 9-11 escenas penaliza el enganche inicial (107.3% frente al 112.5%, N=25 vs 21).
+* **Conexión con el protagonista y entorno:** Es probable que centrar la pieza en el personaje del «jambo» (115.0% a los 3 s frente al 108.3%, N=9 vs 37) abordando situaciones cotidianas como «dinero_de_casa» (114.0% frente al 109.6%, N=9 vs 25) genere una identificación inmediata con la comedia de barrio.
+* **Impacto de guiños internacionales:** Los datos sobre la efectividad de los guiños a México (N=1) y Venezuela (N=1) resultan **muy poco fiable** (N<3) para establecer causas sólidas en este momento.
 ---
 ### QUÉ PROBAR ESTA SEMANA
-* **Gancho de arranque directo y giro temprano:** Escribir un gancho de tipo «pregunta_abierta» formulado con «≤8» palabras para disparar la retención inicial (117.1%, N=8 y 110.4%, N=37 respectivamente), activando el momento del giro en «<15 s» (117.3%, N=11).
-* **Ritmo picado y presencia del elemento recurrente:** Diseñar la estructura del guion con un ritmo dinámico de «≥12» escenas (111.9% a los 3 s, N=24) e incluir el elemento «con cabra» para asegurar el tiempo de permanencia medio (14.3 s frente a 8.4 s «sin cabra», N=48 vs 12).
-* **Temática de barrio y franja óptima:** Priorizar guiones del tipo de pieza «jambo» (110.5% retención a los 3 s, N=36) situados en el ámbito de «compras» (113.1%, N=9), programando la publicación en la franja de «tarde(13-17)» (114.4%, N=14) y evitando la fórmula de rehecho con «cierre_nuevo» (5.4 s de media, N=11).
+* **Aceleración del giro y gancho conciso:** Escribir un arranque directo de ≤8 palabras y ubicar el primer giro humorístico antes de los 15 s para asegurar el enganche inicial (aprovechando la marca del 117.7% de retención a los 3 s, N=11).
+* **Incremento del ritmo narrativo:** Estructurar la escaleta con al menos 12 escenas para mantener la dinamización visual desde el principio (buscando repetir el 112.5% de retención a los 3 s, N=21).
+* **Foco en el «jambo» y economía doméstica:** Diseñar la trama con el «jambo» de protagonista absoluto tratando temas de barrio como «dinero_de_casa» (114.0% a los 3 s, N=9) o «compras» (113.7% a los 3 s, N=8).
