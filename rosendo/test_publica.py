@@ -86,3 +86,17 @@ def test_sin_cupo_no_es_fallo(monkeypatch):
         raise RuntimeError(cupo)
     monkeypatch.setattr(p, "acceso", falla)
     assert p.revisar({"canales": {"es": "@x", "en": "@y"}, "episodios": []}, t("2026-12-29T12:00")) == 0
+
+
+def test_revisar_no_falla_si_sale_mientras_corre_la_pasada(monkeypatch):
+    """`ahora` es la hora de arranque: un vídeo que publica YouTube durante la pasada no es un fallo."""
+    hora = p.dt.datetime.now(p.ZONA).replace(second=0, microsecond=0) - p.dt.timedelta(minutes=1)
+    a = {"canales": {"es": "@x"}, "episodios": [{"slug": "s", "idioma": "es", "estado": "programado",
+         "video_id": "1", "titulo": "t", "fecha": hora.strftime("%Y-%m-%dT%H:%M")}]}
+    monkeypatch.setattr(p, "acceso", lambda i: "tok")
+    monkeypatch.setattr(p, "canal", lambda tok: ("@x", "lista"))
+    monkeypatch.setattr(p, "ya_subidos", lambda tok, l: {})
+    monkeypatch.setattr(p, "inventario", lambda *x: None)
+    monkeypatch.setattr(p, "estado_videos", lambda tok, ids: {
+        "1": {"status": {"privacyStatus": "public", "uploadStatus": "processed"}}})
+    assert p.revisar(a, hora - p.dt.timedelta(minutes=8)) == 0

@@ -211,7 +211,7 @@ def revisar(agenda, ahora):
                     mal = "no está en el canal"
                 elif s.get("uploadStatus") in ("failed", "rejected", "deleted"):
                     mal = f"{s['uploadStatus']} {s.get('rejectionReason') or s.get('failureReason') or ''}"
-                elif fecha(e["fecha"]) > ahora and not (
+                elif fecha(e["fecha"]) > ahora and not (s.get("privacyStatus") == "public" and fecha(e["fecha"]) <= dt.datetime.now(ZONA)) and not (
                         s.get("privacyStatus") == "private" and s.get("publishAt", "")[:16] == en_utc(fecha(e["fecha"]))[:16]):
                     mal = f"no está programado a su hora ({s.get('privacyStatus')}, {s.get('publishAt')})"
                 else:
