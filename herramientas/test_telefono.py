@@ -12,7 +12,7 @@ import telefono as TEL
 
 class Validador(unittest.TestCase):
     def test_llamada_sin_movil_se_rechaza(self):
-        for t in ("¿Diga?", "¿Me oyes? Estoy en el portal.", "No cuelgues, que te lo explico.", "Te estoy llamando desde el bar."):
+        for t in ("¿Diga?", "¿Me oyes? Estoy en el portal.", "No cuelgues, que te lo explico.", "Te estoy llamando desde el bar.", "¿Mamá? ¿Un tío en tu bañera?"):
             self.assertTrue(TEL.validar([{"h": "rosa", "v": t}]), t)
             self.assertFalse(TEL.validar([{"h": "rosa", "t": t, "telefono": True}]), t)
 

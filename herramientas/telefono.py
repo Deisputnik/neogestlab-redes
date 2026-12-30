@@ -27,7 +27,7 @@ FILTRO = "highpass=f=320,highpass=f=320,lowpass=f=3300,lowpass=f=3300,acompresso
 
 # Frases que por sí solas son una llamada en directo (sin «telefono» marcado = rechazo) y frases que solo lo sugieren (aviso).
 SEGURAS = re.compile(r"(¿\s*d[ií]game\b|¿\s*diga\b|qui[eé]n\s+llama\s*\?|\b(te|le|os)\s+estoy\s+llamando\b|¿\s*me\s+oyes\b|\bno\s+(me\s+)?cuelgues?\b|"
-                     r"\bte\s+cuelgo\b|\bal\s+aparato\b|\b(estoy|sigo|est[aá])\s+al\s+tel[eé]fono\b)", re.I)
+                     r"^\W*¿\s*mam[aá]\s*\?|\bte\s+cuelgo\b|\bal\s+aparato\b|\b(estoy|sigo|est[aá])\s+al\s+tel[eé]fono\b)", re.I)
 DUDOSAS = re.compile(r"(\bte\s+llamo\b|\bal\s+tel[eé]fono\b|¿\s*me\s+escuchas\b|\bse\s+corta\b|\bcuelgo\b)", re.I)
 
 
