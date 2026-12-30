@@ -1,16 +1,13 @@
 {
-  "aprobado": false,
-  "nota": 92,
+  "aprobado": true,
+  "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Promo de app con estructura ANTES/DESPUÉS bien planteada. El gancho arranca en el fotograma 0 con texto legible, voz ElevenLabs nítida y niveles de audio adecuados (-14.8 LUFS). Cierre correcto con isotipo oficial 2026 y afirmaciones alineadas con los hechos verificados de PlaymoCustoms.",
-  "fecha": "2026-12-30T08:58:55Z",
+  "comentario": "Promo de app PlaymoCustoms bien construida en estructura ANTES/DESPUÉS. Gancho claro y legible desde el fotograma 0 ('¿Y si tu foto fuera una figura de juguete?'). Voz de ElevenLabs nítida, datos alineados con los hechos verificados de la app (sin promesas no comprobadas), niveles de audio correctos (-14.8 LUFS, pico -1.2 dBFS) e isotipo oficial 2026 presente en todo el vídeo y cierre.",
+  "fecha": "2026-12-30T09:12:47Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-30T09:11:17+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2026-12-30T09:11:17+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-30T09:11:17+00:00"
+  }
 }
