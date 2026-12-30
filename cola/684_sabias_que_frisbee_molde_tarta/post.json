@@ -19,7 +19,7 @@
   },
   "musica_atribucion_requerida": true,
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "¿Sabías que el frisbee nació porque unos universitarios se lanzaban moldes de tarta vacíos?\nMándaselo a alguien que se lo va a creer a la primera.\n¿Qué te ha parecido? Cuéntalo con una palabra.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#sabiasque #curiosidades #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nCuriosidad real; humor de ficción con personajes inventados. Voz y personajes generados por IA\n\nMúsica: \"Fluffing a Duck\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
   "cuando": "2026-12-31T11:30:00+01:00",
   "formula": "El Jambo que sabe v7 · ¿Sabías que?",
@@ -47,5 +47,13 @@
   "gancho_favorito": "¿Sabías que tu frisbee antes llevaba tarta dentro?",
   "titulo_fijo": "EL FRISBEE NACIÓ COMO UN MOLDE DE TARTA",
   "renderizado": false,
-  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions)."
+  "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM) desde un guion «¿Sabías que?»; el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 449 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/684_sabias_que_frisbee_molde_tarta.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/684_sabias_que_frisbee_molde_tarta_corto.mp4"
+  },
+  "_duracion_s": 41.5,
+  "voz_neo": "elevenlabs"
 }
