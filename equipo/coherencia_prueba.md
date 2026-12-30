@@ -1,43 +1,44 @@
 # Prueba de coherencia sobre guiones ya hechos
 
-Rechazados: 9 de 14 con veredicto (14 pedidos).
+Rechazados: 7 de 14 con veredicto (14 pedidos).
 
-- ejemplo_v11.json: RECHAZADO · quien lo lee entiende otra historia: El espectador confunde los roles, atribuye al padre el papel de casero y añade personajes y motivaciones que no están en la premisa original.
-  - El lector entendió: {'quien': 'El Padre de Rosa', 'quiere': 'Subirle el alquiler a su inquilino Felipe', 'impide': 'Las quejas de Felipe sobre el mal estado del patio de luces', 'acaba': 'Aprovecha que su hija ha cambiado la bombilla para cobrarle a Felipe otro seis por ciento más por patio reformado'}
-- 685_jambo_tio_banera_parte2_no_exigia_nada: RECHAZADO · no se entiende a la primera: No se entiende quién es el personaje que ocupa la bañera ni por qué el Nene cobra por ello, ya que no se explica su relación con la situación. | réplicas que no sirven a la historia: 2, 9
-  - Avisos (no rechazan): se nombra como presente y no se ve: El personaje que está en la bañera, La toalla, Los auriculares
-  - El lector entendió: {'quien': 'Felipe', 'quiere': 'Ducharse en su propia bañera', 'impide': 'Un personaje desconocido que ocupa la bañera y exige cosas', 'acaba': 'Felipe acepta que el ocupante no le deje usar su bañera'}
-- 681_jambo_tio_en_la_banera: RECHAZADO · quien lo lee entiende otra historia: El espectador confunde los roles, atribuyendo a Felipe la propiedad de la bañera y a Rosa la complicidad, cuando el autor indica que Rosa es quien firma el contrato.
+- ejemplo_v11.json: APROBADO
+  - Avisos (no rechazan): se nombra como presente y no se ve: la bombilla
+  - El lector entendió: {'quien': 'Padre de Rosa', 'quiere': 'Subir el alquiler a Felipe bajo cualquier excusa', 'impide': 'La falta de mejoras reales en el piso', 'acaba': 'El padre de Rosa sube el alquiler a Felipe aprovechando que Rosa cambió la bombilla del patio'}
+- 685_jambo_tio_banera_parte2_no_exigia_nada: RECHAZADO · no se entiende a la primera: No se entiende quién es el personaje que ocupa la bañera ni por qué el Nene cobra por ello si no parece tener relación con la vivienda. | quien lo lee entiende otra historia: None | réplicas que no sirven a la historia: 2, 9
+  - Avisos (no rechazan): se nombra como presente y no se ve: La toalla mencionada, Los auriculares mencionados, El ocupante de la bañera
+  - El lector entendió: {'quien': 'Felipe', 'quiere': 'Ducharse en su propia bañera', 'impide': 'Un personaje desconocido que ocupa la bañera y Felipe no sabe imponerse', 'acaba': 'Felipe acepta que el ocupante no le deje ducharse'}
+- 681_jambo_tio_en_la_banera: APROBADO
   - Avisos (no rechazan): réplica floja: 6
   - El lector entendió: {'quien': 'Felipe', 'quiere': 'Echar a un desconocido de su bañera para poder usarla', 'impide': 'Un contrato de alquiler firmado por la dueña y la complicidad de El Nene y Rosa', 'acaba': 'Felipe acepta la situación y termina preguntando a su madre por un acuerdo similar'}
 - 673_jambo_tarifa_plana_de_calor: RECHAZADO · réplicas que no sirven a la historia: 2, 4, 6
   - Avisos (no rechazan): se nombra como presente y no se ve: Ramón, el contrato o papel de firma
   - El lector entendió: {'quien': 'Concha', 'quiere': 'conseguir calefacción barata para ella y Ramón', 'impide': 'la estafa del Nene y la restricción temporal de la tarifa', 'acaba': 'Concha pospone el pago al descubrir que la tarifa solo es válida en meses de verano'}
-- 675_jambo_tele_pingueinos_sindy: RECHAZADO · no se entiende a la primera: No se entiende por qué Rosa aparece de repente en el pasillo ni qué relación tiene con el conflicto de la televisión. | quien lo lee entiende otra historia: El espectador confunde al protagonista, atribuye una motivación errónea a Sindy y no comprende el giro final donde Felipe es el intruso.
+- 675_jambo_tele_pingueinos_sindy: RECHAZADO · no se entiende a la primera: No se entiende por qué Rosa aparece de repente en el pasillo ni qué relación tiene con el conflicto de la televisión.
   - Avisos (no rechazan): réplica floja: 4 | se nombra como presente y no se ve: el mando de la televisión, la televisión
   - El lector entendió: {'quien': 'Sindy', 'quiere': 'Averiguar quién está viendo pingüinos en la televisión de Felipe a las tres de la mañana', 'impide': 'La falta de lógica en la seguridad de la cuenta y la confusión sobre quién usa el perfil', 'acaba': 'Sindy revela que sabía lo que pasaba desde hace una semana pero prefirió terminar de ver su serie'}
-- 672_jambo_angulas_con_pipas: APROBADO
-  - Avisos (no rechazan): réplica floja: 1 | se nombra como presente y no se ve: las angulas/pipas que el Nene menciona y Sindy mastica
-  - El lector entendió: {'quien': 'El Nene y Sindy', 'quiere': 'El Nene quiere comprar el silencio de Sindy sobre el engaño de las angulas, y Sindy quiere sacar provecho económico de ello.', 'impide': 'La desconfianza inicial de Sindy y su posterior oportunismo al descubrir el engaño.', 'acaba': 'Sindy le exige al Nene que le pague por su silencio el mismo precio que costaban las angulas falsas.'}
-- 676_jambo_aduana_para_ver_a_rosa: RECHAZADO · quien lo lee entiende otra historia: El espectador inventa un final completamente distinto donde el Nene cobra al padre, ignorando el giro original sobre los regalos vacíos.
-  - Avisos (no rechazan): se nombra como presente y no se ve: los regalos que el Nene entrega, el dinero que el Nene entrega al padre
-  - El lector entendió: {'quien': 'el Nene', 'quiere': 'ver a Rosa y estar con ella', 'impide': 'el Padre de Rosa, que le cobra por cada interacción o regalo', 'acaba': 'el Nene le da la vuelta a la situación cobrándole al padre por hacerle la cena'}
-- 667_jambo_jamon_oler_a_euro: APROBADO
+- 672_jambo_angulas_con_pipas: RECHAZADO · réplicas que no sirven a la historia: 1, 2
+  - Avisos (no rechazan): se nombra como presente y no se ve: las angulas de Navidad, la bolsa de pipas
+  - El lector entendió: {'quien': 'El Nene y Sindy', 'quiere': 'El Nene quiere comprar el silencio de Sindy con pipas; Sindy quiere sacar provecho económico de su silencio', 'impide': 'La negociación sobre el valor del silencio de Sindy', 'acaba': 'Sindy exige que le paguen por su silencio el mismo precio que tienen las angulas mencionadas al principio'}
+- 676_jambo_aduana_para_ver_a_rosa: APROBADO
+  - Avisos (no rechazan): se nombra como presente y no se ve: los regalos mencionados en la réplica 3 y 8, el dinero entregado en la réplica 3, 5 y 7
+  - El lector entendió: {'quien': 'El Nene', 'quiere': 'Ver a Rosa y pasar tiempo con ella', 'impide': 'El padre de Rosa, que le cobra dinero por cada interacción o regalo', 'acaba': 'El Nene le da la vuelta a la situación cobrándole al padre por hacerle la cena'}
+- 667_jambo_jamon_oler_a_euro: RECHAZADO · quien lo lee entiende otra historia: El espectador confunde la dinámica de poder y el desenlace, atribuyendo al Nene una confesión y una oferta que no ocurren en el relato original.
   - Avisos (no rechazan): se nombra como presente y no se ve: el jamón, el dinero entregado
   - El lector entendió: {'quien': 'Felipe', 'quiere': 'recuperar su jamón', 'impide': 'el Nene, que le cobra por olerlo y luego se lo ha comido', 'acaba': 'el Nene confiesa que se ha comido el jamón y le ofrece el hueso'}
-- 671_jambo_zona_bajas_emisiones_portal: RECHAZADO · no se entiende a la primera: No se entiende por qué el Nene menciona una freidora de aire en una cocina si la discusión trata sobre emisiones en un portal, ni por qué el Padre de Rosa aparece de repente. | réplicas que no sirven a la historia: 4, 5
-  - Avisos (no rechazan): se nombra como presente y no se ve: la bici del Nene, el coche que echa humo, la moto del Padre de Rosa, la freidora de aire, el coche del fondo del Inspector
-  - El lector entendió: {'quien': 'El Nene', 'quiere': 'Evitar una multa o cuestionar la autoridad del Inspector', 'impide': 'La arbitrariedad del Inspector y la presencia de otros personajes que emiten humos o olores', 'acaba': 'El Inspector se multa a sí mismo para cumplir con su objetivo de cobrar una multa'}
+- 671_jambo_zona_bajas_emisiones_portal: RECHAZADO · réplicas que no sirven a la historia: 3, 4, 5
+  - El lector entendió: {'quien': 'el Nene', 'quiere': 'librarse de una situación o desviar la atención', 'impide': 'el Inspector que quiere poner una multa', 'acaba': 'el Inspector multándose a sí mismo con su propio coche'}
 - 674_jambo_pularda_con_alarma: APROBADO
   - Avisos (no rechazan): réplica floja: 5 | se nombra como presente y no se ve: la pularda, la caja fuerte
-  - El lector entendió: {'quien': 'Padre de Rosa', 'quiere': 'Proteger y revalorizar una pularda que considera una inversión financiera.', 'impide': 'La realidad de que la pularda es de cartón y que su hija ya se comió la auténtica.', 'acaba': 'El padre acepta que la pularda de cartón no caduca y decide ir a cenar a casa de Felipe.'}
-- 666_jambo_cena_casera_codigo_de_barras: APROBADO
-  - Avisos (no rechazan): se nombra como presente y no se ve: tapón del brick en la sopa, precio pegado en el culo del pavo, pestañita de plástico del flan
-  - El lector entendió: {'quien': 'Sindy y Rosa', 'quiere': 'Demostrar que su cena de Nochebuena es casera y no comprada', 'impide': 'La evidencia de que ambas han comprado comida precocinada y se han mentido mutuamente', 'acaba': 'Sindy admite que el flan que ella defendía como casero fue un regalo de Rosa, cerrando el círculo de mentiras'}
-- 662_jambo_luz_estufa_portal: RECHAZADO · quien lo lee entiende otra historia: El espectador confunde la trama al interpretar que Concha cobra al Inspector, cuando el giro es que el Inspector termina siendo quien necesita el calor de Ramón.
-  - Avisos (no rechazan): se nombra como presente y no se ve: La estufa en el portal, Ramón (la bolsa de agua caliente)
-  - El lector entendió: {'quien': 'El Inspector y Concha', 'quiere': 'El Inspector quiere cobrar por el uso de calor en zonas comunes y Concha quiere calentarse sin pagar', 'impide': 'La falta de dinero de Concha y la rigidez normativa del Inspector', 'acaba': 'Concha le aplica la misma lógica de cobro al Inspector cuando este intenta acercarse a Ramón'}
+  - El lector entendió: {'quien': 'Padre de Rosa', 'quiere': 'Proteger su inversión (la pularda) y obtener beneficio económico de ella', 'impide': 'La realidad de que la pularda es de cartón y ya fue consumida', 'acaba': 'El padre acepta la realidad de que la pularda es de cartón y decide ir a cenar a casa de Felipe'}
+- 666_jambo_cena_casera_codigo_de_barras: RECHAZADO · quien lo lee entiende otra historia: El espectador confunde los roles al atribuir a ambas la intención de demostrar que la otra miente, cuando el vídeo se centra en Sindy exponiendo a Rosa y el giro final revela que el flan de Sindy también es comprado.
+  - Avisos (no rechazan): réplica floja: 3 | se nombra como presente y no se ve: el tapón del brick en la sopa, el precio en el culo del pavo, la pestañita de plástico del flan
+  - El lector entendió: {'quien': 'Sindy y Rosa', 'quiere': 'Demostrar que la cena de la otra no es casera', 'impide': 'Que ambas han comprado comida precocinada y se acusan mutuamente', 'acaba': 'Sindy admite que el flan que presumía como casero fue un regalo de Rosa'}
+- 662_jambo_luz_estufa_portal: APROBADO
+  - Avisos (no rechazan): se nombra como presente y no se ve: La estufa en el portal, Ramón (la bolsa de agua)
+  - El lector entendió: {'quien': 'El Inspector y Concha', 'quiere': 'El Inspector cobrar por el uso de calor en zonas comunes y Concha obtener calor sin pagar', 'impide': 'La falta de dinero de Concha y la rigidez normativa del Inspector', 'acaba': 'Concha aplica la misma normativa del Inspector contra él para cobrarle por acercarse a Ramón'}
 - 660_jambo_atencion_cliente_gotera_inspector: APROBADO
-  - El lector entendió: {'quien': 'Sindy', 'quiere': 'que el Inspector arregle una gotera en su techo', 'impide': 'la burocracia absurda y la negativa del Inspector a actuar fuera de su protocolo', 'acaba': 'el Inspector registra la reclamación contra sí mismo, posponiendo la solución otros quince días'}
-- 686_jambo_salir_del_grupo_familiar: RECHAZADO · quien lo lee entiende otra historia: El espectador interpreta que el padre frustra el intento de escape de Rosa, mientras que el autor revela que el padre y el resto de la familia deseaban salir del grupo tanto como ella.
+  - Avisos (no rechazan): se nombra como presente y no se ve: La gotera o el agua cayendo del techo
+  - El lector entendió: {'quien': 'Sindy', 'quiere': 'Que el Inspector arregle una gotera en su techo', 'impide': 'La burocracia absurda y la negativa del Inspector a actuar fuera de sus protocolos', 'acaba': 'El Inspector registra la reclamación contra sí mismo, posponiendo la solución otros quince días'}
+- 686_jambo_salir_del_grupo_familiar: APROBADO
   - El lector entendió: {'quien': 'Rosa', 'quiere': 'Salir del grupo familiar de WhatsApp sin que se note o sin generar conflicto.', 'impide': 'La notificación pública de su salida y la reacción en cadena de sus familiares.', 'acaba': 'Su padre crea un nuevo grupo privado solo para ellos dos, anulando su intento de escapar del control familiar.'}
