@@ -273,5 +273,14 @@
  "youtube:qgnMGlKASIQ": {
   "estado": "publicado",
   "cuando": "2026-12-30T11:14:15+00:00"
+ },
+ "tiktok:6b34f4daaaddf6d2a1c45582": {
+  "estado": "publicado",
+  "cuando": "2026-12-30T13:11:06+00:00"
+ },
+ "rosendo:axpbG2MX1f0": {
+  "estado": "error",
+  "intentos": 1,
+  "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  }
 }
