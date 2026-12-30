@@ -3,8 +3,7 @@
 
 Un LECTOR A CIEGAS (Gemini gratis, en GitHub Actions; no depende de Claude) recibe solo lo que verá el espectador: título, réplicas, quién está
 en pantalla y qué hay dibujado. Nunca la premisa ni las explicaciones del autor. Cuenta la historia y después se compara con lo que declaró el
-guionista. Se rechaza si no se entiende, si no coincide, si sobra una réplica, si el remate no cierra el arranque, si se habla de algo como
-presente y no se ve, o si alguien actúa contra su papel. Vale igual para cualquier guionista: `montar_episodio.py` no monta un guion HISTORIA sin
+guionista. Se rechaza si no se entiende, si no coincide, si sobran réplicas, si el remate no cierra el arranque o si alguien actúa contra su papel (lo nombrado que no se ve queda de aviso). Vale igual para cualquier guionista: `montar_episodio.py` no monta un guion HISTORIA sin
 este aprobado. Sin veredicto (Gemini caído) el guion espera: nunca se aprueba por defecto.
 
 También da al guionista la memoria de la serie (equipo/memoria_jambo.md + los últimos capítulos, sacados de cola/ y publicados/).
@@ -113,7 +112,9 @@ Responde SOLO un objeto JSON:
 
 
 def prompt_comparar(ep, lectura):
-    declarado = f"{ep.get('premisa_una_frase')} Giro: {ep.get('giro')}"
+    # «juego» y «resumen» nombran a los personajes: solo con la premisa («el casero…») el comparador no sabía que el casero era el padre de Rosa
+    # y rechazaba «La bombilla fundida» aunque el lector la había entendido (30/12/2026). El lector a ciegas no ve nada de esto.
+    declarado = " ".join(str(ep.get(k)) for k in ("juego", "premisa_una_frase", "resumen") if ep.get(k)) + f" Giro: {ep.get('giro')}"
     leido = "; ".join(f"{k}: {lectura.get(k)}" for k in ("quien", "quiere", "impide", "acaba"))
     return f"""El autor de un vídeo de humor dice que cuenta esto:
 «{declarado}»
