@@ -20,28 +20,54 @@
       "e": "gancho",
       "h": "sindy",
       "emo": "seco",
-      "t": "¿Tú vivirías en una bañera? El de Felipe exige agua caliente."
+      "t": "¿Tú vivirías en una bañera? El de Felipe exige agua caliente.",
+      "v": "¿Tú vivirías en una bañera? El de Felipe exige agua caliente.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Dale lo que pida. Paga por adelantado.",
-      "por_que_hace_gracia": "El Nene vende la bañera y presiona a Felipe para que obedezca."
+      "por_que_hace_gracia": "El Nene vende la bañera y presiona a Felipe para que obedezca.",
+      "v": "Dale lo que pida. Paga por adelantado.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "dolido",
       "t": "Ya le di toalla y música. Duermo fuera.",
-      "por_que_hace_gracia": "Consecuencia visible: obedecer le echó de su propia casa."
+      "por_que_hace_gracia": "Consecuencia visible: obedecer le echó de su propia casa.",
+      "v": "Ya le di toalla y música. Duermo fuera.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
       "t": "¡Es tu casa! ¡Dile que no, joder, mazo fácil!",
-      "por_que_hace_gracia": "Sindy dice lo que el espectador piensa."
+      "por_que_hace_gracia": "Sindy dice lo que el espectador piensa.",
+      "v": "¡Es tu casa! ¡Dile que no, joder, mazo fácil!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
     },
     {
       "e": "gag",
@@ -49,14 +75,23 @@
       "emo": "dolido",
       "risa": true,
       "t": "Me mira y digo que sí.",
-      "por_que_hace_gracia": "Felipe no sabe decir que no y lo sabe."
+      "por_que_hace_gracia": "Felipe no sabe decir que no y lo sabe.",
+      "v": "Me mira y digo que sí.",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "grita",
       "t": "¡Pues se lo digo yo, coño!",
-      "por_que_hace_gracia": "Sindy sube la apuesta: lo dirá ella."
+      "por_que_hace_gracia": "Sindy sube la apuesta: lo dirá ella.",
+      "v": "¡Pues se lo digo yo, coño!",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
@@ -64,14 +99,30 @@
       "emo": "sorpresa",
       "giro": true,
       "t": "Felipe, está roncando. Con auriculares.",
-      "por_que_hace_gracia": "Giro: el tío no ha pedido nada; toda la obediencia de Felipe era en vano."
+      "por_que_hace_gracia": "Giro: el tío no ha pedido nada; toda la obediencia de Felipe era en vano.",
+      "v": "Felipe, está roncando. Con auriculares.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¿Y quién pidió la toalla?",
-      "por_que_hace_gracia": "Felipe lo entiende tarde: se lo pedía él."
+      "por_que_hace_gracia": "Felipe lo entiende tarde: se lo pedía él.",
+      "v": "¿Y quién pidió la toalla?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
     },
     {
       "e": "gag",
@@ -79,14 +130,23 @@
       "emo": "chulea",
       "risa": true,
       "t": "Tú. Y yo cobro doble: duerme sin molestar.",
-      "por_que_hace_gracia": "El Nene iba un paso por delante: cobra más porque el tío duerme."
+      "por_que_hace_gracia": "El Nene iba un paso por delante: cobra más porque el tío duerme.",
+      "v": "Tú. Y yo cobro doble: duerme sin molestar.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
       "h": "felipe",
       "emo": "dolido",
       "t": "Perdone, ¿puedo ducharme en mi bañera? …Dice que no. Gracias, perdone.",
-      "por_que_hace_gracia": "Felipe pregunta a un dormido, inventa un «no» del silencio y se disculpa: sigue sin saber decir que no, y devuelve el «exige» del gancho."
+      "por_que_hace_gracia": "Felipe pregunta a un dormido, inventa un «no» del silencio y se disculpa: sigue sin saber decir que no, y devuelve el «exige» del gancho.",
+      "v": "Perdone, ¿puedo ducharme en mi bañera? …Dice que no. Gracias, perdone.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     }
   ],
   "remates_descartados": [
@@ -99,6 +159,6 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-30T13:47:51Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-30T13:47:51Z"
 }

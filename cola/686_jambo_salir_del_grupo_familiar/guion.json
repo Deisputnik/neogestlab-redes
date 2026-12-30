@@ -18,35 +18,67 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "susurra",
-      "t": "¿Tú también has salido del grupo familiar a escondidas? Lo vieron treinta."
+      "t": "¿Tú también has salido del grupo familiar a escondidas? Lo vieron treinta.",
+      "v": "¿Tú también has salido del grupo familiar a escondidas? Lo vieron treinta.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "ironia",
       "t": "En mi móvil pone: «Rosa ha salido».",
-      "por_que_hace_gracia": "El Nene está en el grupo y ve el aviso: la huida no era secreta."
+      "por_que_hace_gracia": "El Nene está en el grupo y ve el aviso: la huida no era secreta.",
+      "v": "En mi móvil pone: «Rosa ha salido».",
+      "risa": false,
+      "p": [
+        "jambo",
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
       "t": "¡Qué cringe! ¿Y qué les digo, joder?",
-      "por_que_hace_gracia": "Rosa se da cuenta de que la han pillado."
+      "por_que_hace_gracia": "Rosa se da cuenta de que la han pillado.",
+      "v": "¡Qué cringe! ¿Y qué les digo, joder?",
+      "risa": false,
+      "p": [
+        "rosa"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "seco",
       "t": "Que te hackearon. Ya lo escribí yo. Cuela siempre.",
-      "por_que_hace_gracia": "El Nene da la excusa universal y ya la ha mandado."
+      "por_que_hace_gracia": "El Nene da la excusa universal y ya la ha mandado.",
+      "v": "Que te hackearon. Ya lo escribí yo. Cuela siempre.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "sorpresa",
       "t": "Mi tía: «¡A mí también!». Y se salió.",
-      "por_que_hace_gracia": "La excusa le sirve a la tía: escalada."
+      "por_que_hace_gracia": "La excusa le sirve a la tía: escalada.",
+      "v": "Mi tía: «¡A mí también!». Y se salió.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -54,7 +86,11 @@
       "emo": "chulea",
       "risa": true,
       "t": "Ahora sale tu primo. Y Paco. Van doce.",
-      "por_que_hace_gracia": "Cada pariente copia la excusa."
+      "por_que_hace_gracia": "Cada pariente copia la excusa.",
+      "v": "Ahora sale tu primo. Y Paco. Van doce.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -62,7 +98,12 @@
       "emo": "sorpresa",
       "giro": true,
       "t": "¡Coño, se están saliendo todos!",
-      "por_que_hace_gracia": "Giro: todos querían salir; la excusa de Rosa era la llave."
+      "por_que_hace_gracia": "Giro: todos querían salir; la excusa de Rosa era la llave.",
+      "v": "¡Coño, se están saliendo todos!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -70,14 +111,23 @@
       "emo": "ironia",
       "risa": true,
       "t": "Tu padre también. Dice que lo hackearon.",
-      "por_que_hace_gracia": "El padre usa la misma excusa para huir."
+      "por_que_hace_gracia": "El padre usa la misma excusa para huir.",
+      "v": "Tu padre también. Dice que lo hackearon.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
       "h": "rosa",
       "emo": "seco",
       "t": "Salí a escondidas y mi padre creó otro grupo: él y yo.",
-      "por_que_hace_gracia": "Se libra de treinta tíos y queda con el que la tiene a su servicio."
+      "por_que_hace_gracia": "Se libra de treinta tíos y queda con el que la tiene a su servicio.",
+      "v": "Salí a escondidas y mi padre creó otro grupo: él y yo.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     }
   ],
   "remates_descartados": [
@@ -90,6 +140,6 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-30T13:47:51Z"
+  "_fuente": "claude",
+  "_generado": "2026-12-30T13:47:51Z"
 }

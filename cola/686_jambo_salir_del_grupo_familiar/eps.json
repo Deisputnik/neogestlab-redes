@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "686_jambo_salir_del_grupo_familiar",
+    "set": "salon3d",
+    "hora": 21,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO SALES DEL GRUPO DE LA FAMILIA A ESCONDIDAS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Tú también has salido del grupo familiar a escondidas? Lo vieron treinta.",
+        "t": "¿Tú también has salido del grupo familiar a escondidas? Lo vieron treinta.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "En mi móvil pone: «Rosa ha salido».",
+        "t": "En mi móvil pone: «Rosa ha salido».",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Qué cringe! ¿Y qué les digo, joder?",
+        "t": "¡Qué cringe! ¿Y qué les digo, joder?",
+        "p": [
+          "rosa"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Que te hackearon. Ya lo escribí yo. Cuela siempre.",
+        "t": "Que te hackearon. Ya lo escribí yo. Cuela siempre.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Mi tía: «¡A mí también!». Y se salió.",
+        "t": "Mi tía: «¡A mí también!». Y se salió.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Ahora sale tu primo. Y Paco. Van doce.",
+        "t": "Ahora sale tu primo. Y Paco. Van doce.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Coño, se están saliendo todos!",
+        "t": "¡Coño, se están saliendo todos!",
+        "p": [
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Tu padre también. Dice que lo hackearon.",
+        "t": "Tu padre también. Dice que lo hackearon.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "remate",
+        "h": "rosa",
+        "v": "Salí a escondidas y mi padre creó otro grupo: él y yo.",
+        "t": "Salí a escondidas y mi padre creó otro grupo: él y yo.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "seco",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 223,
+    "titulo_capitulo": "El grupo de la familia",
+    "sin_casa": true
+  }
+]
