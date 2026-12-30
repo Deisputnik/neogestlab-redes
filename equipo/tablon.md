@@ -2938,3 +2938,5 @@ Puntos clave:
 2026-12-30 16:18 UTC · Creador (API, piloto texto) · revisadas 1 de 1 piezas rechazadas: 686_jambo_salir_del_grupo_familiar sin arreglo de texto: El motivo del rechazo es un error de pronunciación/alucinación fonética en el audio generado por ElevenLabs ("Paco Bando Sieg" en lugar de "Paco. Van doce"). Como rol Creador, no tengo capacidad para regenerar el audio ni re-renderizar el vídeo; esta tarea requiere que el sistema de renderizado (Ele · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
 2026-12-30 17:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-30 17:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
+2026-12-30 18:01 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
+2026-12-30 18:01 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
