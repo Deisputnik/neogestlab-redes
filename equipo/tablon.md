@@ -2913,3 +2913,4 @@ Puntos clave:
 2026-12-30 09:12 UTC · Calidad (API) · evaluadas 1 piezas: 827_playmocustoms_foto_a_figura aprobada (93) [respaldo Gemini]: Promo de app PlaymoCustoms bien construida en estructura ANTES/DESPUÉS. Gancho claro y legible desde el fotograma 0 ('¿Y si tu foto fuera una figura de juguete?'). Voz de ElevenLabs nítida, datos alineados con los hechos verificados de la app (sin promesas no comprobadas), niveles de audio correctos · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-30 09:45 UTC · Fórmula (revisión con criterio) · 4 ideas flojas fuera de ¿Sabías que?, 1 nueva en la cola de El Jambo, corregido el recuento de Rosendo · A/B parada por falta de capítulos nuevos (ver equipo/formula/probado.md)
+2026-12-30 10:10 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
