@@ -2914,3 +2914,4 @@ Puntos clave:
 
 2026-12-30 09:45 UTC · Fórmula (revisión con criterio) · 4 ideas flojas fuera de ¿Sabías que?, 1 nueva en la cola de El Jambo, corregido el recuento de Rosendo · A/B parada por falta de capítulos nuevos (ver equipo/formula/probado.md)
 2026-12-30 10:10 UTC · Creador (API, piloto texto) · sin piezas rechazadas por motivos de texto · nada
+2026-12-30 10:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (16 al día, 0 sin render todavía) · nada
