@@ -2949,3 +2949,4 @@ Puntos clave:
 2026-12-30 21:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
 2026-12-30 22:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
 2026-12-30 22:26 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
+2026-12-30 23:00 UTC · Estudio (Claude, orden del dueño) · dibujo definitivo de los personajes (manos, piernas, caras), móvil en la oreja en las llamadas + voz del otro lado, y la novia de Felipe con dibujo y voz (nombre provisional: Vanesa Cabó) · lo publicado no se toca; volver al dibujo anterior: equipo/control/dibujo.json
