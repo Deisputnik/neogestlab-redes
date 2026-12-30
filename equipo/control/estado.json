@@ -1,22 +1,23 @@
 {
- "hora_utc": "2026-12-30 07:10 UTC",
+ "hora_utc": "2026-12-30 08:10 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 8)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-29T14:10:56Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
+   "hora": "2026-12-30T08:10:56Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "aprendizaje diario"
+    "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 7 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-29T17:10:41Z",
    "regla": "R8",
@@ -97,6 +98,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-30T08:10:56Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -111,7 +121,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 7
+  "aprobadas": 8
  },
  "cola": {
   "neo_futuros": 0,
@@ -384,7 +394,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2026-12-30 08:00 UTC",
+  "reinicio_utc": "2026-12-31 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
@@ -445,7 +455,7 @@
   "R1:render_piezas.yml": "2026-12-28T08:53:47Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
   "R7:render_episodios.yml": "2026-12-30T02:28:41Z",
-  "R8:guionista_gemini.yml": "2026-12-30T06:10:50Z",
+  "R8:guionista_gemini.yml": "2026-12-30T08:10:56Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-29T14:10:56Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
