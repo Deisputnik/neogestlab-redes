@@ -444,3 +444,9 @@ Orden literal: «pasamos todo a Eleven de momento durante un mes»; «vamos a ga
 
 ## 20. Guiones v9 (11/12/2026)
 Gancho de 3-8 palabras con conflicto concreto, hilo (premisa de una frase, giro sembrado, remate que cierra el mismo hilo), humor trabajado, un guiño de país en ~1 de cada 4 episodios (nunca en el remate de Neo, el `titulo_fijo` ni el cierre) y ninguna evocación de personas reales. Reglas y datos en `equipo/manual_humor.md` §8; el patrón fijo del §6, las coletillas, el reparto y el cierre no cambian.
+
+## Orden del dueño 30/12/2026 · Nene, Rosa y el padre
+
+De vez en cuando (no en cada capítulo ni en cada frase; como mucho una) el Nene suelta una palabra culta para impresionar a Rosa («sublime», «efímero», «idiosincrasia»), sin dejar de ser él; a Rosa le empieza a gustar el Nene y le llama «Nene»; el padre se opone como siempre porque la necesita para que le haga los recados. Sin besos ni declaraciones mientras «juntos» no tenga fecha; la trama no es obligatoria en cada capítulo.
+
+Voz normal nueva del Nene: `YpygiB2ryiAIqF2LmXBU` (entra sola cuando una clave del repo pueda leerla; `voz_gemini.json` → `jambo.nueva`).

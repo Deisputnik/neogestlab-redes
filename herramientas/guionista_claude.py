@@ -384,7 +384,7 @@ Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los
 
 {bloque_parte2}{bloque_rehacer}## 4. TABLA DE ESTE ENCARGO (obligatoria)
 {tabla}
-Aspecto del Nene: nivel {TN.nivel(cap0)} (se va arreglando por Rosa; solo se menciona si la historia lo pide). Si habla a Rosa, con educación.
+Aspecto del Nene: nivel {TN.nivel(cap0)} (se va arreglando por Rosa; solo se menciona si la historia lo pide). Si habla a Rosa, con educación; de vez en cuando (no siempre) le cuela una palabra culta para impresionarla. Rosa le llama «Nene» y le va gustando; el padre se opone porque la necesita para los recados (orden del dueño 30/12/2026; solo si salen en la historia).
 
 {bloque_felipe(cap0, n)}
 ## 5. REPARTO (usa solo el carácter de quien sale; no valen cupos, gags asignados, hilos ni apariciones obligatorias de las fichas)

@@ -1,6 +1,7 @@
 {
  "_nota": "Trama Nene-Rosa-padre (orden del dueño 23/12/2026). 27/12/2026: en formato HISTORIA la trama NO es obligatoria (ni 1 de cada 3 ni guiño); solo valen el aspecto del Nene y la educación con Rosa. La leen herramientas/trama_nene.py (guion y validador) y el motor de dibujo (aspecto del Nene). Para ir más deprisa o más despacio, cambiar «desde» (número de capítulo). Sale 1 capítulo nuevo al día. Desde «educado_desde» (orden del 25/12/2026) el Nene habla con más educación, sobre todo a Rosa, y el padre se mete en medio siempre que coinciden los tres.",
  "desde_capitulo": 220,
+ "orden_30_12": "ORDEN DEL DUEÑO 30/12/2026: de vez en cuando (no en cada capítulo ni en cada frase; como mucho una) el Nene suelta una palabra culta para impresionar a Rosa («sublime», «efímero», «idiosincrasia»), sin dejar de ser él; a Rosa le empieza a gustar el Nene y le llama «Nene»; el padre se opone como siempre porque la necesita para que le haga los recados. Sin besos ni declaraciones mientras «juntos» no tenga fecha; la trama no es obligatoria en cada capítulo.",
  "cada": 3,
  "aspecto": [
   {
@@ -33,7 +34,7 @@
   {
    "desde": 220,
    "nombre": "tonteo",
-   "regla": "se gustan y lo niegan; el padre siempre llega a tiempo y Rosa le obedece"
+   "regla": "a Rosa le empieza a gustar el Nene y le llama «Nene»; los dos lo niegan; él le suelta alguna palabra culta para impresionarla; el padre se opone, la manda a hacer recados y ella obedece"
   },
   {
    "desde": 285,
@@ -52,6 +53,6 @@
   }
  ],
  "_final": "Orden del dueño 23/12/2026: el final es que acaben juntos, poco a poco. «desde» de esa fase queda en null hasta que el dueño diga cuándo; mientras tanto no se besan ni se declaran.",
- "voz": "Más adelante el dueño grabará una voz normal para el Nene, para convertirlo poco a poco en un chico atractivo. Hasta entonces, la voz clonada de siempre. No cambiarla por otra.",
+ "voz": "30/12/2026: el dueño ya ha grabado la voz normal (ElevenLabs, cuenta de ajreparacion, id YpygiB2ryiAIqF2LmXBU). Entra sola en los capítulos nuevos cuando una clave del repo pueda leerla (equipo/voz_gemini.json -> jambo.nueva); mientras, la anterior de respaldo.",
  "educado_desde": 221
 }
