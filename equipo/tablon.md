@@ -2927,3 +2927,4 @@ Puntos clave:
 2026-12-30 13:50 UTC · Crítico de El Jambo (guionista Claude) · cap. 222 «El tío de la bañera 2 (parte 2)» 95/120 PASA · cap. 223 «El grupo de la familia» 91/120 PASA · nada del dueño
 2026-12-30 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
 2026-12-30 14:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 0 sin render todavía) · nada
+2026-12-30 15:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (15 al día, 2 sin render todavía) · nada
