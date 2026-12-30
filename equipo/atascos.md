@@ -1,8 +1,9 @@
 # Atascos de la cola (generado por herramientas/atascos.py; no editar a mano)
-Actualizado: 2026-12-29 03:43 UTC · 0 piezas paradas.
+Actualizado: 2026-12-30 03:46 UTC · 1 piezas paradas.
 Regla (DIRECTIVA §7 bis): cada rol empieza su pasada por SUS filas de aquí, de arriba abajo.
 
-Sin atascos.
+Por rol: Calidad 1
 
 | Urgencia | Pieza | Sale | Tipo | Rol | Motivo | Arreglo |
 |---|---|---|---|---|---|---|
+| sale en < 72 h | 684_sabias_que_frisbee_molde_tarta | 2026-12-31T11:30:00+01:00 | sin_nota | Calidad | renderizada hace 0.0 h sin calidad.json vigente | la Calidad (API) corre cada hora desde reloj.yml; si pasa de 2 h, lanzar calidad_api.yml a mano |
