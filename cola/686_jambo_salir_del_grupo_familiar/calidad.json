@@ -1,9 +1,11 @@
 {
-  "aprobado": true,
-  "nota": 93,
-  "motivos": [],
-  "como_arreglarlo": "",
-  "comentario": "En los primeros 3 segundos se observa a Rosa en primer plano con la cara y los ojos completamente despejados; arranca directamente preguntando al espectador de tú sin ningún saludo previo. Evaluación del bloque viral: 1. FRENAZO: sí, gancho directo en situación de tensión doméstica con rótulo arriba; 2. PREGUNTA ABIERTA: sí, plantea qué pasará tras la pillada del grupo; 3. SE SIGUE SOLO: sí, la cadena lógica excusa-imitación-remate fluye perfectamente; 4. PREMIO CADA POCOS SEGUNDOS: sí, escalada cómica constante de parientes saliéndose; 5. SIN AIRE MUERTO: sí, sin pausas ni frases superfluas; 6. FINAL QUE SE COMPARTE: sí, ideal para enviar a familiares o amigos atrapados en grupos de WhatsApp. La historia es totalmente resumible en una frase causal, la marca 2026 es correcta y la calidad técnica de audio y vídeo impecable.",
+  "aprobado": false,
+  "nota": 82,
+  "motivos": [
+    "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo. Y Paco. Van doce', donde se escucha 'Paco Bando Sieg'."
+  ],
+  "como_arreglarlo": "CREADOR: re-renderizar o regenerar el audio de ElevenLabs para la frase del Nene de forma que pronuncie limpiamente 'Paco. Van doce' sin alucinaciones fonéticas.",
+  "comentario": "En los primeros 3 segundos se observa a Rosa en primer plano con la cara visible y dirigiéndose al espectador de tú. Evaluación del bloque viral: 1. FRENAZO: sí, gancho visual y hablado directo al lío; 2. PREGUNTA ABIERTA: sí, plantea qué pasará tras salirse del grupo; 3. SE SIGUE SOLO: sí, la escalada cómica de familiares imitando la excusa fluye perfectamente; 4. PREMIO CADA POCOS SEGUNDOS: sí, golpes continuos; 5. SIN AIRE MUERTO: sí, ritmo fluido sin pausas; 6. FINAL QUE SE COMPARTE: sí, ideal para enviar a miembros de grupos de WhatsApp familiares. Historia redonda y formato HISTORIA respetado, pero no puede aprobarse con fallo en control_audio.",
   "risas_detectadas": [
     {
       "frase": "Ahora sale tu primo. Y Paco. Van doce.",
@@ -20,10 +22,11 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase habla directamente al espectador de tú ('¿Tú también has salido del grupo familiar a escondidas?'), sin saludos, metiendo de lleno la situación y conflicto que se resuelve con la vuelta de tuerca al final."
+    "por_que": "La primera frase habla directamente al espectador de tú ('¿Tú también has salido del grupo familiar a escondidas?') sin saludos y abre la intriga que se resuelve al final."
   },
-  "fecha": "2026-12-30T15:17:22Z",
+  "fecha": "2026-12-30T15:22:03Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-30T15:20:23+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
   }
