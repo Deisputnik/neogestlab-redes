@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-30 01:19 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-30 01:20 UTC · semáforo: ÁMBAR · reserva: OK (7 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -7,7 +7,7 @@
 | 684_sabias_que_frisbee_molde_tarta | sin_render | Supervisor | 33.2 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-30T01:19:32Z · R6 · montar_episodio.py · montado
+- 2026-12-30T01:20:06Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
 - 2026-12-29T08:10:51Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -19,7 +19,7 @@
 - 2026-12-29T22:23:57Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-29T23:26:53Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-30T00:36:53Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-30T01:19:32Z · R6 · montar_episodio.py · montado
+- 2026-12-30T01:20:06Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
