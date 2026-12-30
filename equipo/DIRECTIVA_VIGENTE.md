@@ -17,6 +17,10 @@ Nada de «solicita» ni «pide tu prueba gratuita» en vídeos, textos, comentar
 
 **Desde el 01/01/2027 se usa la API de Anthropic, que se renueva ese día.** El guionista pasa solo de la tarea programada de Claude a `guionista_claude_api.yml` (08:37 y 14:37; mismo encargo, validador y crítico) y Calidad vuelve a Anthropic, con Gemini de respaldo si falla (`calidad_respaldo.json` → `forzar_hasta`).
 
+## ORDEN DEL DUEÑO 30/12/2026 · coherencia de las historias
+- Antes de montar, cada capítulo nuevo pasa la prueba del lector a ciegas (`herramientas/coherencia.py`, Gemini gratis, en `controlador.yml`): tiene que contar la misma historia que declaró el guionista, sin réplicas sueltas, con remate que cierre, sin hablar de cosas que no se ven y sin salirse de su papel. Sin veredicto, el guion espera.
+- Memoria de la serie y evolución de Felipe: `equipo/memoria_jambo.md`.
+
 ## ORDEN DEL DUEÑO 27/12/2026 (tarde) · vídeos cortos, «Parte 2» y promos 2 por semana
 - **Todo vídeo nuevo dura menos de 45 s** (manda sobre «45-70 s» y «40-50 s» de abajo): El Jambo 65-75 palabras (máx. 78), «¿Sabías que?» 60-80; rehechos solo exprés (15-25 s).
 - **«Parte 2»** de los 3 capítulos con mejor puntuación (`equipo/parte2.json`, lo llena `motor_crecimiento.py`): el guionista la escribe primero y el montaje la saca antes que el resto.

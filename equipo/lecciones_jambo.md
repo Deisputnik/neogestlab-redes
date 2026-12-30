@@ -16,13 +16,10 @@ Regla: cada capítulo tiene que ser mejor que el anterior. El guionista y el cr�
 - 27/12 · Meter un personaje sin motivo para estar allí (un inspector en una casa ajena).
 - 27/12 · Resolver con ingenio que hay que explicar.
 
-## Personajes: con qué se identifica el espectador
-Ninguno se abandona. 2 o 3 por capítulo; se rota el protagonista hasta saber con datos quién retiene.
-- Felipe: el que paga y traga; quien no sabe decir que no. Capítulos: 221. Retención: sin datos.
-- Nene: el listo sin un duro que le saca negocio a todo. Capítulos: 221. Retención: sin datos.
-- Rosa: la que lleva las cuentas y se apunta si hay dinero. Capítulos: 221. Retención: sin datos.
-- Sindy: joven con sueldo corto, alquiler imposible y móvil en la mano. Retención: sin datos.
-- Padre de Rosa: opina de todo y «en mis tiempos». Retención: sin datos.
-- Concha: la vecina que fía y se entera de todo. Retención: sin datos.
-- Vecino inspector: la norma y el papeleo; solo donde tenga motivo para estar. Retención: sin datos.
-- Neo: la IA que dice en seco lo que nadie quiere oír. Retención: sin datos.
+## Personajes
+Los papeles son los de `equipo/memoria_jambo.md` y `equipo/guionista_claude/reparto.md`; aquí solo se apuntan datos de retención. 2 o 3 por
+capítulo; se rota el protagonista hasta saber con datos quién retiene. Capítulos con dato: ninguno todavía.
+
+## Coherencia (orden del dueño 30/12/2026)
+- 30/12 · La «parte 2» de la bañera salió sin el hombre de la bañera: la parte 2 conserva lo que se veía y no contradice la primera.
+- 30/12 · Se hablaba de regalos, jamón o teléfono que no estaban en pantalla: lo que no se ve no se señala ni se entrega.
