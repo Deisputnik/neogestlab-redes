@@ -316,5 +316,10 @@
  "youtube:8y96hhF11XQ": {
   "estado": "publicado",
   "cuando": "2026-12-30T19:16:14+00:00"
+ },
+ "rosendo:0x0dwGz5veI": {
+  "estado": "error",
+  "intentos": 1,
+  "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  }
 }
