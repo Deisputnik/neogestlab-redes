@@ -47,9 +47,19 @@ jobs:
           path: /tmp/neogest-render/eleven-cache-piezas
           key: eleven-piezas-${{ github.run_id }}
           restore-keys: eleven-piezas-
+      - name: Recuperar las locuciones de ElevenLabs ya pagadas (archivo permanente)
+        if: steps.hay.outputs.n != '0'
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 herramientas/archivo_voces.py bajar /tmp/neogest-render/eleven-cache-piezas
       - name: Renderizar
         if: steps.hay.outputs.n != '0'
         run: node render/orquestar.mjs "${{ inputs.pieza }}"
+      - name: Archivar para siempre las locuciones de ElevenLabs
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 herramientas/archivo_voces.py subir /tmp/neogest-render/eleven-cache-piezas
       - name: Guardar la caché de ElevenLabs
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
         uses: actions/cache/save@v4

@@ -125,6 +125,11 @@ jobs:
           key: eleven-${{ github.run_id }}
           restore-keys: eleven-
 
+      - name: Recuperar las locuciones de ElevenLabs ya pagadas (archivo permanente)
+        if: steps.hay.outputs.n != '0'
+        continue-on-error: true
+        run: python3 herramientas/archivo_voces.py bajar /tmp/neogest-render/eleven-cache
+
       - name: Voces Gemini del reparto (rondas de reparación dentro del job; sin cuota o sin clave el episodio espera; nunca edge-tts)
         if: steps.hay.outputs.n != '0'
         continue-on-error: true
@@ -153,6 +158,11 @@ jobs:
         id: listos
         if: steps.hay.outputs.n != '0'
         run: python3 herramientas/preparar_listos.py
+
+      - name: Archivar para siempre las locuciones de ElevenLabs (no se vuelven a pagar, aunque se vuelva a dibujar el capítulo)
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        continue-on-error: true
+        run: python3 herramientas/archivo_voces.py subir /tmp/neogest-render/eleven-cache
 
       - name: Guardar la caché de ElevenLabs (también si algo falla después, porque ya está pagada)
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
