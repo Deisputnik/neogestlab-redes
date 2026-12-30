@@ -22,3 +22,13 @@ Las pruebas son de 6 vídeos: su resultado es una pista, no una demostración. �
 
 ## Moneybaby
 - Todavía nada.
+
+## Revisión con criterio
+### 30/12/2026
+- Pruebas cerradas que revisar: ninguna todavía.
+- Cola, ¿Sabías que?: fuera las 4 ideas de Gemini. Marca en el gancho (choca con norma); título sin interrogación (el guion exige preguntar en el texto del post); «no tratar sobre el invento inicial» (dos de los mejores, post-it y velcro, son de inventos); «sin meses ni días» (también lo cumplen 5 de los 7 peores).
+- Cola, El Jambo: entra «El lío del capítulo nace del móvil o de internet (wifi, mensaje, llamada o contraseña)». Pista: 6 de los 8 mejores y 2 de los 8 peores (91 vídeos). Espera a que acabe la A/B.
+- Resto de series: ningún patrón nuevo llega a 6 de los mejores y como mucho 2 de los peores; no se añade nada. Moneybaby: 60 vídeos, pero con muy pocas visitas; su fórmula no permite concluir.
+- A/B de El Jambo: desde el 25/12 solo 1 capítulo nuevo marcado (681, variante A) y ninguno B; medidos 0 y 0 (informe del 29/12). Causa: desde el 28/12 el crítico descarta todos los capítulos nuevos.
+- Arreglado: Facebook y TikTok de Rosendo contaban como vídeos aparte (título con texto detrás); las ideas sobre título ahora se miden con el título; lo descartado no vuelve a la cola y este apartado ya no se borra cada día.
+- Visitas de partida (mediana hoy de los vídeos publicados hace 7 a 21 días, sumando redes; no es exactamente a 7 días): El Jambo 1027 (55 vídeos); ¿Sabías que? 929.5 (10 vídeos); Promos de apps 42 (11 vídeos); Rosendo castellano 579.5 (6 vídeos); Rosendo inglés 10 (4 vídeos); Moneybaby 1 (50 vídeos).

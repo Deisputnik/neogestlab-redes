@@ -153,5 +153,33 @@ class Series(unittest.TestCase):
         self.assertNotIn("día 34", s)
 
 
+class Revision(unittest.TestCase):
+    def test_titulo_de_facebook_se_une_a_su_episodio(self):
+        ep = {"slug": "14_telefonos"}
+        por = {E.ap.norm("Ya no te sabes ni un teléfono"): ep}
+        self.assertIs(E.episodio_por_titulo(por, "Ya no te sabes ni un teléfono. La escritura producirá olvido"), ep)
+        self.assertIsNone(E.episodio_por_titulo(por, "Ya no te sabes ni un telefonillo"))
+        self.assertIsNone(E.episodio_por_titulo(por, None))
+
+    def test_una_idea_descartada_no_vuelve_a_la_cola(self):
+        estado = {"sabias": {"prueba": None, "historial": [], "ideas": ["a", "b"], "descartadas": ["a"]}}
+        self.assertNotIn("a", [c["valor"] for c in E.cola("sabias", [], [], estado)])
+
+    def test_la_revision_con_criterio_se_conserva(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "rosendo"))
+            open(os.path.join(d, "rosendo", "personalidad.md"), "w", encoding="utf-8").write("x\n")
+            textos = {k: "t" for k in E.LINEAS}
+            with mock.patch.object(E, "RAIZ", d):
+                E.escribir(textos, {}, AHORA)
+                ruta = os.path.join(d, "equipo", "formula", "probado.md")
+                open(ruta, "a", encoding="utf-8").write("\n## Revisión con criterio\n- nota\n")
+                E.escribir(textos, {}, AHORA)
+                E.escribir(textos, {}, AHORA)
+                s = open(ruta, encoding="utf-8").read()
+        self.assertEqual(s.count("## Revisión con criterio"), 1)
+        self.assertIn("- nota", s)
+
+
 if __name__ == "__main__":
     unittest.main()
