@@ -1,23 +1,24 @@
 {
- "hora_utc": "2026-12-30 03:46 UTC",
+ "hora_utc": "2026-12-30 06:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 4 min (mínimo 25))",
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 8 rehechos en cola (objetivo 8)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-29T14:10:56Z",
+   "hora": "2026-12-30T06:10:50Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 8)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-29T14:10:56Z",
    "regla": "R10",
@@ -98,6 +99,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-30T06:10:50Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -107,9 +117,9 @@
    "pieza": "684_sabias_que_frisbee_molde_tarta",
    "tipo": "sin_nota",
    "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 30.7,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "urgencia": 2,
+   "horas_para_salir": 28.3,
+   "motivo": "renderizada hace 2.4 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
@@ -458,7 +468,7 @@
   "R1:render_piezas.yml": "2026-12-28T08:53:47Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
   "R7:render_episodios.yml": "2026-12-30T02:28:41Z",
-  "R8:guionista_gemini.yml": "2026-12-30T03:42:55Z",
+  "R8:guionista_gemini.yml": "2026-12-30T06:10:50Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-29T14:10:56Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
