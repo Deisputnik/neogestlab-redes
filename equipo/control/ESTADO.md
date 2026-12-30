@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-30 03:43 UTC · semáforo: VERDE · reserva: OK (7 aprobadas)
+Última pasada: 2026-12-30 03:46 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 684_sabias_que_frisbee_molde_tarta | sin_nota | Calidad | 30.7 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
