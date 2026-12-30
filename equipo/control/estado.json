@@ -1,9 +1,10 @@
 {
- "hora_utc": "2026-12-30 19:10 UTC",
+ "hora_utc": "2026-12-30 19:25 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 75 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 5 rehechos en cola (objetivo 8)"
  ],
@@ -107,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 1,
-   "horas_para_salir": 25.3,
+   "horas_para_salir": 25.1,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   }
