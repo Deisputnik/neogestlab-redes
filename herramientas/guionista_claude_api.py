@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Guionista de El Jambo por la API de Anthropic, en GitHub Actions (orden del dueño 22/12/2026: «el 1 de enero usamos la API que se renueva»).
 
-Releva a la tarea programada «Guionista de El Jambo», que se apaga sola el 01/01/2027. Mismo encargo (guionista_claude.preparar), mismo validador
-(sketch_v11) y mismo crítico (equipo/guionista_claude/critico.md, en una llamada aparte que no ve el razonamiento). Antes de DESDE no hace nada.
+30/12/2026 (orden del dueño: la tarea programada de Claude sigue «hasta que ponga la API»): esta vía NO releva sola el 1/1. Solo actúa cuando
+además existe equipo/control/GUIONISTA_API_ACTIVO (se crea cuando el dueño diga que la API está puesta, apagando antes la tarea programada para
+no escribir por duplicado). Sin clave, sin crédito o con cualquier fallo de la API termina bien con un aviso: sigue escribiendo la tarea. Mismo encargo (guionista_claude.preparar), mismo validador
+(sketch_v11) y mismo crítico (equipo/guionista_claude/critico.md, en una llamada aparte que no ve el razonamiento). Antes de DESDE o sin el interruptor no hace nada.
 Un guion que no pasa el validador o el crítico se descarta: nunca se guarda forzado.
 
 Uso: python3 herramientas/guionista_claude_api.py     (ANTHROPIC_API_KEY en el entorno; lo lanza guionista_claude_api.yml)
@@ -21,6 +23,7 @@ import guionista_claude as GC
 import sketch_v11 as SK
 
 DESDE = dt.date(2027, 1, 1)
+INTERRUPTOR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "equipo", "control", "GUIONISTA_API_ACTIVO")
 MODELO = os.environ.get("GUIONISTA_MODELO", "claude-sonnet-5-6")
 MAX_TOKENS = 16000
 VUELTAS_VALIDADOR, VUELTAS_CRITICO = 3, 2
@@ -144,13 +147,20 @@ def main(hoy=None, cliente=None):
     if hoy < DESDE:
         print(f"Aún no toca: hasta el {DESDE:%d/%m/%Y} escribe la tarea programada de Claude.")
         return 0
-    if cliente is None:
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            print("::error::Falta el secreto ANTHROPIC_API_KEY")
-            return 1
-        import anthropic
-        cliente = anthropic.Anthropic(max_retries=4, timeout=600.0)
-    r = escribir(cliente)
+    if not os.path.exists(INTERRUPTOR):
+        print("La API aún no está puesta (no existe equipo/control/GUIONISTA_API_ACTIVO): escribe la tarea programada de Claude.")
+        return 0
+    try:
+        if cliente is None:
+            if not os.environ.get("ANTHROPIC_API_KEY"):
+                print("::warning::Falta el secreto ANTHROPIC_API_KEY: no escribo; no apagar la tarea programada de Claude")
+                return 0
+            import anthropic
+            cliente = anthropic.Anthropic(max_retries=4, timeout=600.0)
+        r = escribir(cliente)
+    except Exception as e:   # sin crédito, clave rechazada, caída: un aviso, nunca un flujo en rojo
+        print(f"::warning::La API de Anthropic no ha respondido ({type(e).__name__}: {str(e)[:200]}): no escribo; no apagar la tarea programada de Claude")
+        return 0
     if r is None:
         return 0
     aprobados, fuera = r

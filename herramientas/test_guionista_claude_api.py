@@ -34,6 +34,14 @@ class GuionistaApi(unittest.TestCase):
         self.assertEqual(A.main(dt.date(2026, 12, 31), c), 0)
         self.assertEqual(c.llamadas, [])
 
+    def test_sin_api_puesta_no_llama_ni_falla(self):
+        c = Cliente()
+        with mock.patch.object(A, "INTERRUPTOR", "/no/existe"):
+            self.assertEqual(A.main(dt.date(2027, 1, 2), c), 0)
+        self.assertEqual(c.llamadas, [])
+        with mock.patch.object(A, "INTERRUPTOR", __file__), mock.patch.object(A, "escribir", side_effect=RuntimeError("sin crédito")):
+            self.assertEqual(A.main(dt.date(2027, 1, 2), c), 0)
+
     def test_encargo_real_quita_los_pasos_de_archivos(self):
         with mock.patch.object(GC, "_en_espera", return_value=[]), mock.patch.object(GC, "capitulos_en_cola", return_value=[]):
             p = A.encargo()

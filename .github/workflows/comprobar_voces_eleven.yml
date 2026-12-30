@@ -3,6 +3,10 @@ name: Comprobar voces de ElevenLabs en la cuenta del repo
 # 13/12/2026: comprueba (gratis, sin generar audio) que los IDs de voz de equipo/voz_gemini.json existen en la cuenta de la clave del repo.
 on:
   workflow_dispatch:
+    inputs:
+      voz:
+        description: "voice_id que comprobar en las tres claves (además del reparto)"
+        default: "YpygiB2ryiAIqF2LmXBU"
 
 permissions: { contents: read }
 
@@ -13,6 +17,29 @@ jobs:
     env: { ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}", ELEVEN_KEY_C: "${{ secrets.ELEVENLABS_API_KEY_3 }}" }
     steps:
       - uses: actions/checkout@v4
+      - name: Voz, créditos y caducidad en cada clave (solo consulta, no gasta)
+        env: { VOZ: "${{ inputs.voz || 'YpygiB2ryiAIqF2LmXBU' }}" }
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, urllib.request, urllib.error
+          def get(k, ruta):
+              try:
+                  return 200, json.load(urllib.request.urlopen(urllib.request.Request("https://api.elevenlabs.io/v1/" + ruta, headers={"xi-api-key": k}), timeout=20))
+              except urllib.error.HTTPError as e:
+                  return e.code, {}
+              except Exception as e:
+                  return type(e).__name__, {}
+          for nombre, var in (("ELEVENLABS_API_KEY", "ELEVEN_KEY_A"), ("ELEVENLABS_API_KEY_2", "ELEVEN_KEY_B"), ("ELEVENLABS_API_KEY_3", "ELEVEN_KEY_C")):
+              k = os.environ.get(var, "").strip()
+              if not k:
+                  print(f"CUENTA {nombre}: VACÍA"); continue
+              c, s = get(k, "user/subscription")
+              r = s.get("next_character_count_reset_unix")
+              reinicio = dt.datetime.fromtimestamp(r, dt.timezone.utc).strftime("%d/%m/%Y %H:%M UTC") if r else "?"
+              resto = (s.get("character_limit") or 0) - (s.get("character_count") or 0)
+              cv, v = get(k, "voices/" + os.environ["VOZ"])
+              print(f"CUENTA {nombre}: suscripción {c} plan={s.get('tier')} usados={s.get('character_count')}/{s.get('character_limit')} quedan={resto} reinicio={reinicio} · voz {os.environ['VOZ']}: {cv} {v.get('name', '')} {v.get('category', '')} idioma={(v.get('labels') or {}).get('language')} acento={(v.get('labels') or {}).get('accent')}")
+          PY
       - name: Elegir cuenta de ElevenLabs
         run: python3 herramientas/elegir_eleven.py
       - name: Diagnóstico de cada clave (solo código y motivo del error; nunca la clave)

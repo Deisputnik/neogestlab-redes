@@ -101,7 +101,7 @@ jobs:
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
-        # 19/12/2026 (orden del dueño): los guiones de Gemini bajaron de calidad; hasta el 1/1/2027 los escribe la tarea programada de Claude
+        # 19/12/2026 (orden del dueño): los guiones de Gemini bajaron de calidad; los escribe la tarea programada de Claude (30/12/2026: hasta que el dueño ponga la API)
         # (herramientas/guionista_claude.py). Para volver a Gemini basta borrar equipo/control/GUIONISTA_GEMINI_PAUSADO.
         run: |
           if [ -f equipo/control/GUIONISTA_GEMINI_PAUSADO ]; then

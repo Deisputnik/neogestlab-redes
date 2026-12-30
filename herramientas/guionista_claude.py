@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Guionista de El Jambo que sabe con una tarea programada de Claude (orden del dueño, 19/12/2026).
 
-Sustituye TEMPORALMENTE (hasta el 1/1/2027, cuando vuelve la API de Claude) al guionista de Gemini. Misma regla de oro: los guiones los
+Sustituye al guionista de Gemini hasta que el dueño ponga la API (orden 30/12/2026; no hay apagado por fecha). Misma regla de oro: los guiones los
 valida el MISMO código que ya usa el flujo (`guionista_gemini._validar`: gancho, hilo, giro, humor, reparto, protagonista rotatorio,
 continuidad, padre, cabra, guiño de país, longitud). Lo único nuevo es el prompt: ~5.000 tokens en vez de ~57.000.
 

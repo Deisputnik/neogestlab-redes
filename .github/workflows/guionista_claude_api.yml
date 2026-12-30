@@ -1,7 +1,7 @@
-name: Guionista · El Jambo vía API de Anthropic (desde el 01/01/2027)
+name: Guionista · El Jambo vía API de Anthropic (apagado hasta que el dueño ponga la API)
 
-# Orden del dueño 22/12/2026: «el 1 de enero usamos la API que se renueva». Releva a la tarea programada de Claude, que se apaga ese día.
-# Lo lanza reloj.yml a las 08:37 (3 guiones) y a las 14:37 (2). Antes de esa fecha el script termina sin gastar nada.
+# 30/12/2026, orden del dueño: la tarea programada de Claude sigue «hasta que ponga la API». Este flujo termina sin gastar nada mientras no exista
+# equipo/control/GUIONISTA_API_ACTIVO (y nunca antes del 01/01/2027). Lo lanza reloj.yml a las 08:37 y a las 14:37.
 on:
   workflow_dispatch:
 
