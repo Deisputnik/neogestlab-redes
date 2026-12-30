@@ -67,8 +67,8 @@ def revisar(carpeta):
         if not post.get("comentario_fijado"): a.append("B8 falta comentario_fijado")
         if not post.get("avance_siguiente"): a.append("B8 falta avance_siguiente")
         esc = guion.get("escenas") or []
-        e.extend("TELÉFONO " + x for x in telefono.validar(esc))   # 30/12/2026: nadie habla solo: una llamada lleva móvil
-        a.extend("TELÉFONO " + x for x in telefono.avisos(esc))
+        # 30/12/2026: nadie habla solo. Aquí es AVISO (no bloquea piezas ya hechas, como el 681 y sus reposiciones); el rechazo está al montar el guion.
+        a.extend("TELÉFONO " + x for x in telefono.validar(esc) + telefono.avisos(esc))
         g = next((x for x in esc if x.get("estilo") in ("gancho", None) and x.get("texto")), None)
         txt = (guion.get("gancho_corto") or (g or {}).get("texto") or "")
         n = len(re.sub(r"[*¡!¿?«»]", "", txt).split())
