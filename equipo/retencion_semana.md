@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 30/12/2026 11:51 UTC · fuente: YouTube Analytics API · 71 piezas con retención de 298 publicadas (excluidas: 0).
+Generado 30/12/2026 14:51 UTC · fuente: YouTube Analytics API · 71 piezas con retención de 298 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - momento del giro = «15-30 s»: retención a los 3 s 106.2% frente a 112.5% en el resto (-6.3; N=21 vs 25; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -39,15 +39,14 @@ Retención de las promos: promos N=0 frente a resto N=46 (muy poco fiable: hacen
 ## Audiencia por país (% de vistas): México 29.0 · Argentina 12.7 · Colombia 6.8 · Chile 6.2 · EE. UU. 5.7 · Perú 5.5 · Venezuela 5.1 · Ecuador 4.3
 ## Canal: origen del tráfico (API): SHORTS 98.3 % · YT_SEARCH 1.2 % · YT_CHANNEL 0.2 % · YT_OTHER_PAGE 0.1 %
 ## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
-Aquí tienes el análisis de retención para el guionista de *El Jambo que sabe*, basado estrictamente en las métricas medidas:
 ### POR QUÉ
-* **Adelanto del giro:** Se plantea la hipótesis de que revelar el giro cómplice antes de los 15 s despierta una curiosidad inmediata en el espectador, lo que explica la alta retención a los 3 s del 117.7% frente al 107.1% (N=11 vs 35); en cambio, retrasarlo a la franja de 15-30 s provoca desconexiones tempranas (106.2% frente al 112.5%, N=21 vs 25).
-* **Compromiso entre gancho corto y permanencia:** Es posible que los ganchos directos de ≤8 palabras capturen mejor la atención en los primeros 3 s (110.5% frente al 106.0%, N=37 vs 9), aunque las frases iniciales más desarrolladas de 9-14 palabras logran sostener más tiempo la visualización a medio plazo (18.4 s de media frente a 11.8 s, N=9 vs 55).
-* **Ritmo de corte visual:** Se intuye que un montaje dinámico con ≥12 escenas ayuda a retener al usuario al inicio (112.5% a los 3 s frente al 107.3%, N=21 vs 25), mientras que un ritmo más estático de 9-11 escenas penaliza el enganche inicial (107.3% frente al 112.5%, N=25 vs 21).
-* **Conexión con el protagonista y entorno:** Es probable que centrar la pieza en el personaje del «jambo» (115.0% a los 3 s frente al 108.3%, N=9 vs 37) abordando situaciones cotidianas como «dinero_de_casa» (114.0% frente al 109.6%, N=9 vs 25) genere una identificación inmediata con la comedia de barrio.
-* **Impacto de guiños internacionales:** Los datos sobre la efectividad de los guiños a México (N=1) y Venezuela (N=1) resultan **muy poco fiable** (N<3) para establecer causas sólidas en este momento.
+* **Giro muy temprano en el guion**: Se plantea la hipótesis de que adelantar el momento del giro a «<15 s» engancha mejor al inicio (117.7% de retención a los 3 s frente a 107.1% en el resto, N=11 vs 35), mientras que demorarlo a los «15-30 s» hace perder el interés inicial (106.2% frente a 112.5%, N=21 vs 25).
+* **Concisión del mensaje inicial**: Como hipótesis, los ganchos de «≤8» palabras funcionan mejor para retener al espectador al arranque (110.5% a los 3 s frente a 106.0%, N=37 vs 9) porque no sobrecargan de información, a diferencia de los de «9-14» palabras (106.0% frente a 110.5%, N=9 vs 37).
+* **Ritmo visual picado**: Se sugiere la hipótesis de que estructurar el vídeo con «≥12» escenas genera un dinamismo que favorece la retención a los 3 s (112.5% frente a 107.3%, N=21 vs 25), superando los montajes de «9-11» escenas (107.3% frente a 112.5%, N=25 vs 21).
+* **Gancho de personaje y temática de barrio**: Es probable que situar al «jambo» como protagonista llame más la atención en los primeros segundos (115.0% de retención a los 3 s frente a 108.3%, N=9 vs 37), especialmente si se aborda el ámbito de «dinero_de_casa» (114.0% frente a 109.6%, N=9 vs 25).
+* **Muestra en guiños internacionales**: La hipótesis de rendimiento para los guiños en MX (N=1) y VE (N=1) es **muy poco fiable** por tener un volumen de datos insuficiente ($N<3$), mientras que en AR (N=3) la muestra sigue siendo pequeña.
 ---
 ### QUÉ PROBAR ESTA SEMANA
-* **Aceleración del giro y gancho conciso:** Escribir un arranque directo de ≤8 palabras y ubicar el primer giro humorístico antes de los 15 s para asegurar el enganche inicial (aprovechando la marca del 117.7% de retención a los 3 s, N=11).
-* **Incremento del ritmo narrativo:** Estructurar la escaleta con al menos 12 escenas para mantener la dinamización visual desde el principio (buscando repetir el 112.5% de retención a los 3 s, N=21).
-* **Foco en el «jambo» y economía doméstica:** Diseñar la trama con el «jambo» de protagonista absoluto tratando temas de barrio como «dinero_de_casa» (114.0% a los 3 s, N=9) o «compras» (113.7% a los 3 s, N=8).
+* **Ajuste de Giro y Gancho (Guionista)**: Diseñar un gancho directo verbal de «≤8» palabras (buscando repetir el 110.5% a los 3 s, N=37) y meter el primer giro narrativo antes de los primeros 15 segundos («<15 s», para replicar el 117.7% de retención, N=11).
+* **Ritmo de Escaleta (Guionista / Edición)**: Planificar la escaleta del Short para cortar a un ritmo más dinámico que alcance o supere las «≥12» escenas (apuntando al 112.5% a los 3 s, N=21) y evitar quedarse en el rango de «9-11» escenas (107.3%, N=25).
+* **Foco en Protagonista y Temática**: Priorizar al «jambo» como protagonista central de la pieza (115.0% a los 3 s, N=9) enfocado en tramas del ámbito «dinero_de_casa» (114.0% a los 3 s, N=9), evitando los formatos tipo «sabias_que» (106.4% a los 3 s, N=12).
