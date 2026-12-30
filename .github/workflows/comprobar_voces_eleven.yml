@@ -39,8 +39,8 @@ jobs:
               resto = (s.get("character_limit") or 0) - (s.get("character_count") or 0)
               cv, v = get(k, "voices/" + os.environ["VOZ"])
               print(f"CUENTA {nombre}: suscripción {c} plan={s.get('tier')} usados={s.get('character_count')}/{s.get('character_limit')} quedan={resto} reinicio={reinicio} · voz {os.environ['VOZ']}: {cv} {v.get('name', '')} {v.get('category', '')} idioma={(v.get('labels') or {}).get('language')} acento={(v.get('labels') or {}).get('accent')}")
-              # Claves sin permiso de lectura: petición de locución con texto VACÍO (la API la rechaza siempre, no puede cobrar). Se compara
-              # la voz nueva con una inventada: si el error es distinto, la clave conoce la voz.
+              # Claves sin permiso de lectura: petición de locución con texto VACÍO (0 caracteres, no hay nada que cobrar). Se compara la voz
+              # nueva con una inventada: 200 con la nueva y «voice_not_found» con la inventada = la clave tiene la voz y puede locutar.
               for etiqueta, vid in (("voz nueva", os.environ["VOZ"]), ("voz inventada", "AAAAAAAAAAAAAAAAAAAA")):
                   rq = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/" + vid, data=json.dumps({"text": "", "model_id": "eleven_multilingual_v2"}).encode(),
                                               headers={"xi-api-key": k, "Content-Type": "application/json"}, method="POST")

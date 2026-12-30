@@ -1,5 +1,6 @@
 """Pruebas del reparto de ElevenLabs como voz principal (04/12/2026): interruptor, decisión por capítulo, ajustes por emoción, texto del Pintas, saldo estimado. Sin red."""
 import datetime as dt, json, os, subprocess, sys, tempfile, unittest
+from unittest import mock
 
 HERR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERR)

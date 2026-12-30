@@ -107,7 +107,7 @@ Responde SOLO un objeto JSON:
  "quien": "quién protagoniza", "quiere": "qué quiere", "impide": "qué se lo impide", "acaba": "cómo acaba",
  "replicas_sueltas": [números de las réplicas que no vienen de lo anterior ni empujan esta historia, o cuyo sentido no se entiende],
  "remate_cierra": true/false (¿la última réplica resuelve o da la vuelta a lo que abrió la primera?),
- "falta_en_pantalla": ["persona, animal u objeto que la historia necesita VER porque se señala, se entrega, se usa o está delante, y no está en pantalla ni dibujado. No cuentes lo que solo se recuerda o se cuenta de otro sitio"],
+ "falta_en_pantalla": ["solo lo que alguien señala, enseña, entrega o manipula AHORA MISMO y sin verlo no se entiende la gracia, y no está en pantalla ni dibujado. NO cuentes: teléfonos móviles, cosas nombradas de pasada, lo que se recuerda o está en otro sitio, ni personas de las que solo se habla"],
  "fuera_de_rol": ["personaje y qué hace contra su papel"],
  "explicacion": "una frase: dónde te pierdes, o «nada»"}}"""
 
@@ -119,8 +119,8 @@ def prompt_comparar(ep, lectura):
 «{declarado}»
 Un espectador que solo ha visto el vídeo entiende esto:
 «{leido}»
-¿Es la MISMA historia (mismo protagonista, mismo conflicto y mismo final, aunque con otras palabras)? Si el espectador no ha pillado el giro
-o cuenta otro conflicto, no lo es. Responde SOLO un objeto JSON: {{"coincide": true/false, "diferencia": "una frase, o «ninguna»"}}"""
+¿Es la MISMA historia? Compara protagonista, conflicto y hacia dónde va el final. Que use otras palabras, resuma, omita un detalle o añada
+alguno menor NO la cambia. Responde «false» solo si cuenta otro conflicto, se equivoca de quién hace qué o no ha pillado el giro. Responde SOLO un objeto JSON: {{"coincide": true/false, "diferencia": "una frase, o «ninguna»"}}"""
 
 
 def _json_de(texto):
