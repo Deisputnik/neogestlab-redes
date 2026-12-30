@@ -4,7 +4,7 @@ import { exportMp4 } from "./studio/export.js";
 import { piperSpeak, whisperWords, alignScriptToWords, compareScript, estimateWords, PIPER_VOICES } from "./studio/voice.js";
 import { decodeBlob, audioBufferToWav } from "./studio/audio.js";
 import { totalDuration } from "./studio/engine.js";
-import { registrarPersonajes, configurarCalidad, configurarAspectoNene, precargarCaras } from "./studio/characters.js";
+import { registrarPersonajes, configurarCalidad, configurarAspectoNene, configurarDibujo, precargarCaras } from "./studio/characters.js";
 
 const toB64 = async (blob) => {
   const buf = new Uint8Array(await blob.arrayBuffer());
@@ -39,6 +39,7 @@ window.__render = async (input, opts = {}) => {
   const spec = structuredClone(input);
   configurarCalidad(spec.calidad_dibujo);   // solo el Laboratorio pide «mejorada»; sin la clave todo se dibuja como siempre
   configurarAspectoNene(spec.aspecto_nene);   // 23/12/2026: el Nene se arregla poco a poco por Rosa (herramientas/trama_nene.py)
+  configurarDibujo(spec.dibujo);   // 30/12/2026: dibujo definitivo («nuevo», por defecto) o «clasico» (equipo/control/dibujo.json)
   if (spec.personajes_extra) { registrarPersonajes(spec.personajes_extra); await precargarCaras(); }   // solo el Laboratorio de Vídeo añade personajes; el flujo no trae esta clave
   const t0 = performance.now();
   const { qc, voices } = await prepareVoices(spec, log);

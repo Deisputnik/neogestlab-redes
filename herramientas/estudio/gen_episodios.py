@@ -49,6 +49,13 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from trama_nene import nivel_de as ASPECTO_NENE   # 23/12/2026: aspecto del Nene según el capítulo (por defecto 0)
 import decorados_reales as DR   # 25/12/2026: decorados de foto en los capítulos nuevos (con respaldo de dibujo)
 import invitados as INV   # 25/12/2026: personajes invitados
+def _dibujo():   # 30/12/2026: interruptor del dibujo definitivo. equipo/control/dibujo.json {"version":"clasico"} vuelve al anterior
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "equipo", "control", "dibujo.json"), encoding="utf-8") as f:
+            return "clasico" if json.load(f).get("version") == "clasico" else "nuevo"
+    except (OSError, ValueError, AttributeError):
+        return "nuevo"
+DIBUJO = _dibujo()
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
 # a mano, ChatGPT/Sora). En cuanto exista la URL pública, ponla aquí UNA vez y todos los
@@ -450,7 +457,7 @@ async def main():
             corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
             for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
             spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
-                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), **ab}
+                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), "dibujo": DIBUJO, **ab}
             json.dump(spec_c, open(f"{OUT}/{n}_corto.json", "w"), ensure_ascii=False)
             print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
         else:
@@ -460,6 +467,7 @@ async def main():
                 "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
                 **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
         spec.update(ab)
+        spec["dibujo"] = DIBUJO
         spec["aspecto_nene"] = ASPECTO_NENE(ep)   # 23/12/2026: el Nene se arregla poco a poco por Rosa
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas", f"· Neo ElevenLabs: {ELEVEN_CHARS} caracteres (renderizar con --final)" if NEO_ELEVEN else "· Neo con voz de respaldo (NEO_VOZ)")
 
