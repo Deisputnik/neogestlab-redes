@@ -1,20 +1,11 @@
 {
- "hora_utc": "2026-12-30 22:36 UTC",
+ "hora_utc": "2026-12-30 22:55 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-30T22:36:19Z",
-   "regla": "R13",
-   "accion": "lanzar render_rehechos.yml",
-   "piezas": [
-    "rehechos: 4 rehechos en cola de un objetivo de 8"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)"
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
   {
@@ -116,7 +107,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 21.9,
+   "horas_para_salir": 21.6,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   }
