@@ -292,6 +292,20 @@ def cabra_auto(slug, escenas):
     return nuevas
 
 
+def golpes_corto(candidatos, escenas_giro, duracion, hueco, maximo=3):
+    """30/12/2026: qué golpes entran en la versión corta. Antes eran los PRIMEROS que cabían, y el giro (segunda mitad) se perdía: el
+    remate quedaba sin sentido. Ahora entra el giro y los que van pegados al remate, de atrás adelante. Devuelve en el orden original."""
+    orden = [s for s in candidatos if s in escenas_giro] + [s for s in reversed(candidatos) if s not in escenas_giro]
+    elegidas = []
+    for s in orden:
+        d = duracion(s)
+        if len(elegidas) >= maximo or d > hueco:
+            break
+        elegidas.append(s)
+        hueco -= d
+    return [s for s in candidatos if s in elegidas]
+
+
 def validar_cabra(escenas):
     """Motivos de rechazo: la cabra la pone el código; nadie la comenta ni la escribe."""
     return [f"escena {i}: la réplica habla de la cabra: nadie la comenta ni reacciona (la pone el render sola)"

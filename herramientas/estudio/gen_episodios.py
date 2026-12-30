@@ -301,6 +301,7 @@ async def main():
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
         bg0 = bg; estancia = ep["set"]; cambios = 0   # 27/11/2026: una escena puede traer su propio "set" (otra estancia de la casa)
+        giros = []   # 30/12/2026: escenas marcadas como giro; la versión corta no puede perderlo
         tipo = {}   # 29/11/2026: id de escena -> tipo del guion (gancho/gag/remate/cierre), para montar la versión corta de TikTok
         # 25/12/2026: invitados. Con su voz lista (invitado.json junto a las demás) hablan ellos; si no, dice la frase otro y no salen.
         inv = INV.leer_audio(OUT, n)
@@ -400,6 +401,7 @@ async def main():
                 sc["cabra"] = {"t0": t0_, "dur": dur_, "dir": cb.get("dir", 1)}
                 if cb.get("adorno"): sc["cabra"]["adorno"] = cb["adorno"]
             scenes.append(sc); tipo[sc["id"]] = e["e"]
+            if e.get("giro"): giros.append(sc)
         # v5.3 (22/11): los créditos van ANTES del plano de cierre; el ÚLTIMO plano del vídeo es la tarjeta
         # «Cosas de Casa» idéntica a la de apertura (Calidad rechazó 351/353 por acabar en créditos).
         # 27/11/2026 noche (orden del dueño, datos de Instagram: con la casa al abrir se va el 57-100 % en los primeros segundos;
@@ -437,12 +439,12 @@ async def main():
         ab = {"ab_pausa": _var, "ab_hueco_s": float(_cfg_ab.get("hueco_b_s", 0.2))} if _var else {}
         LIM_CORTO = float(os.environ.get("CORTO_MAX", "24.5"))
         gs = [sc for sc in scenes if tipo.get(sc["id"]) == "gancho"][:1]; rem = [sc for sc in scenes if tipo.get(sc["id"]) == "remate"][-1:]
-        cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre", "pregunta")]   # la pregunta existencial (v7) nunca es un «golpe» del corto
+        cie = [sc for sc in scenes if tipo.get(sc["id"]) == "cierre"][-1:]; gol = [sc for sc in scenes if tipo.get(sc["id"]) not in (None, "gancho", "remate", "cierre", "pregunta", "moraleja", "absurdo")]   # la pregunta existencial (v7) nunca es un «golpe» del corto
         if gs and rem:
             dsc = lambda sc: float(sc.get("duration", 0))
-            base = sum(map(dsc, gs + rem)); elegidas = []
-            for sc in gol:   # hasta 3 golpes, los primeros que quepan (la escalada va de menos a más; el remate cierra)
-                if len(elegidas) < 3 and base + dsc(sc) <= LIM_CORTO: elegidas.append(sc); base += dsc(sc)
+            base = sum(map(dsc, gs + rem))
+            elegidas = FS.golpes_corto(gol, giros, dsc, LIM_CORTO - base)   # el giro y lo que va pegado al remate
+            base += sum(map(dsc, elegidas))
             if cie and base + dsc(cie[0]) <= LIM_CORTO: base += dsc(cie[0])
             else: cie = []
             corto_sc = copy.deepcopy(gs + elegidas + rem + cie)
