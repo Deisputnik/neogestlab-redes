@@ -58,6 +58,18 @@ class Ajustes(unittest.TestCase):
 
 
 class Texto(unittest.TestCase):
+    def test_voz_nueva_del_nene_solo_si_la_cuenta_la_ve(self):
+        cfg = {**CFG, "voces": {**CFG["voces"], "jambo": {"id": "J", "nueva": "N"}}}
+        cl = RE.claras_de(EP_OK)
+        with mock.patch.dict(os.environ, {"ELEVEN_VOZ_NUEVA": ""}):
+            self.assertEqual(RE.voice_spec("jambo", EP_OK["escenas"][1], cfg, cl)["voiceId"], "J")
+        escena = {"h": "jambo", "v": "Dame algo, por mis hijos.", "emo": "normal"}
+        with mock.patch.dict(os.environ, {"ELEVEN_VOZ_NUEVA": "N"}):
+            s = RE.voice_spec("jambo", escena, cfg, cl)
+        self.assertEqual((s["voiceId"], s["speed"], s["stability"]), ("N", 1.0, 0.45))
+        self.assertNotIn("break", s["text"])
+        self.assertNotIn("miz", s["text"])
+
     def test_ceceo_solo_en_el_pintas_y_display_intacto(self):
         cl = RE.claras_de(EP_OK)
         j = RE.voice_spec("jambo", EP_OK["escenas"][1], CFG, cl)

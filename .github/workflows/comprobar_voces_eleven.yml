@@ -39,6 +39,22 @@ jobs:
               resto = (s.get("character_limit") or 0) - (s.get("character_count") or 0)
               cv, v = get(k, "voices/" + os.environ["VOZ"])
               print(f"CUENTA {nombre}: suscripción {c} plan={s.get('tier')} usados={s.get('character_count')}/{s.get('character_limit')} quedan={resto} reinicio={reinicio} · voz {os.environ['VOZ']}: {cv} {v.get('name', '')} {v.get('category', '')} idioma={(v.get('labels') or {}).get('language')} acento={(v.get('labels') or {}).get('accent')}")
+              # Claves sin permiso de lectura: petición de locución con texto VACÍO (la API la rechaza siempre, no puede cobrar). Se compara
+              # la voz nueva con una inventada: si el error es distinto, la clave conoce la voz.
+              for etiqueta, vid in (("voz nueva", os.environ["VOZ"]), ("voz inventada", "AAAAAAAAAAAAAAAAAAAA")):
+                  rq = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/" + vid, data=json.dumps({"text": "", "model_id": "eleven_multilingual_v2"}).encode(),
+                                              headers={"xi-api-key": k, "Content-Type": "application/json"}, method="POST")
+                  try:
+                      urllib.request.urlopen(rq, timeout=20); res = "200"
+                  except urllib.error.HTTPError as e:
+                      try:
+                          det = json.loads(e.read()).get("detail") or {}
+                      except Exception:
+                          det = {}
+                      res = f"{e.code} " + (f"{det.get('status') or det.get('code')} {str(det.get('message'))[:120]}" if isinstance(det, dict) else str(det)[:120])
+                  except Exception as e:
+                      res = type(e).__name__
+                  print(f"CUENTA {nombre}: locución vacía con {etiqueta}: {res.replace(k, '***')}")
           PY
       - name: Elegir cuenta de ElevenLabs
         run: python3 herramientas/elegir_eleven.py

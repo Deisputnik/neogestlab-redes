@@ -139,8 +139,17 @@ def activo(c=None, ahora=None, forzar=None):
     return hasta is None or (ahora or dt.datetime.now(UTC)) <= hasta
 
 
-def ajustes_voz(quien, emo):
+def voz_nueva_en_uso(quien, c=None):
+    """id de la voz nueva de `quien` si la cuenta elegida la ve (elegir_eleven.py exporta ELEVEN_VOZ_NUEVA); si no, None y sigue la anterior."""
+    v = ((config() if c is None else c).get("voces") or {}).get(quien)
+    n = v.get("nueva") if isinstance(v, dict) else None
+    return n if n and os.environ.get("ELEVEN_VOZ_NUEVA") == n else None
+
+
+def ajustes_voz(quien, emo, nueva=False):
     """{stability, style, speed} de una réplica según la emoción del guion y el personaje (valores de POR_EMO, velocidad dentro del rango de la API)."""
+    if nueva:   # voz normal (orden del dueño 30/12/2026): ajustes neutros, sin la velocidad ni la estabilidad pensadas para la voz de calle
+        return dict(POR_EMO.get(str(emo or "normal").lower(), POR_EMO["normal"]))
     tabla = AJUSTES_JAMBO if quien == "jambo" else POR_EMO
     a = dict(tabla.get(str(emo or "normal").lower(), tabla["normal"]))
     v = a["speed"] * FACTOR_VELOCIDAD.get(quien, 1.0)
@@ -154,15 +163,16 @@ def claras_de(ep):
     return VG.claras_de(ep)
 
 
-def texto_tts(quien, escena, claras):
+def texto_tts(quien, escena, claras, nueva=False):
     """Texto que va al TTS: el del guion (`voz_tts` si lo trae) con las mismas protecciones que la ruta de Gemini. El Pintas: ceceo y alargue SOLO aquí
     (el texto del guion, los subtítulos y el control de audio no cambian). El tope de 10 palabras por réplica del Pintas es regla del guion (pre_entrega.py)."""
     import voces_gemini as VG
     texto = str(escena.get("voz_tts") or escena["v"]).replace("*", "")
-    if quien == "jambo":
+    calle = quien == "jambo" and not nueva   # la voz nueva es normal: sin ceceo, sin alargue y sin pausa en la coletilla
+    if calle:
         texto = VG.alargar(VG.ceceo(texto, claras), claras)
     t = pronunciar_marca(" ".join(VG.despejar(f, claras) for f in VG.frases(texto)) or texto)
-    return pausa_coletilla(t) if quien == "jambo" else t
+    return pausa_coletilla(t) if calle else t
 
 
 PAUSA_COLETILLA = '<break time="0.4s" />'   # orden del dueño 10/12/2026: pequeño silencio antes de «por mis hijos»; 14/12/2026: 0,6 → 0,4 s (voz demasiado lenta)
@@ -176,6 +186,8 @@ def pausa_coletilla(texto):
 
 def voz_de(quien, c=None):
     c = config() if c is None else c
+    if voz_nueva_en_uso(quien, c):
+        return voz_nueva_en_uso(quien, c)
     v = (c.get("voces") or {}).get(quien)
     return v.get("id") if isinstance(v, dict) else v
 
@@ -183,8 +195,9 @@ def voz_de(quien, c=None):
 def voice_spec(quien, escena, c, claras):
     """Bloque `voice` de una escena del spec para `quien` (ElevenLabs, igual que el de Neo: render/estudio/scripts/eleven_neo.mjs lo genera con caché por hash).
     `display` = texto del guion para los subtítulos (el TTS del Pintas lleva ceceo)."""
-    a = ajustes_voz(quien, escena.get("emo"))
-    texto, modelo = texto_tts(quien, escena, claras), MODELO
+    nueva = bool(voz_nueva_en_uso(quien, c))
+    a = ajustes_voz(quien, escena.get("emo"), nueva)
+    texto, modelo = texto_tts(quien, escena, claras, nueva), MODELO
     etiqueta = etiqueta_grito(escena)
     if etiqueta:   # 19/12/2026 (orden del dueño: «cuando discuten tienen que alzar la voz, gritar»): con multilingual_v2 los ajustes no llegan a gritar
         texto, modelo = f"{etiqueta} " + re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip(), MODELO_GRITO
