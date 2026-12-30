@@ -1,0 +1,65 @@
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import coherencia as CO
+import formato_serie as FS
+
+EP = {"_historia": True, "titulo_fijo": "CUANDO PASA ALGO", "set": "salon3d", "premisa_una_frase": "SECRETO-DEL-AUTOR", "giro": "g",
+      "escenas": [{"e": "gancho", "h": "jambo", "t": "¿Tú también?", "por_que_hace_gracia": "SECRETO-DEL-AUTOR"}, {"e": "remate", "h": "rosa", "t": "Yo también."}]}
+BIEN = {"se_entiende": True, "replicas_sueltas": [], "remate_cierra": True, "falta_en_pantalla": [], "fuera_de_rol": []}
+
+
+def responde(lectura, coincide=True):
+    return lambda p: json.dumps({"coincide": coincide} if p.startswith("El autor") else lectura)
+
+
+class TestCoherencia(unittest.TestCase):
+    def test_el_lector_no_ve_las_explicaciones_del_autor(self):
+        self.assertNotIn("SECRETO-DEL-AUTOR", CO.prompt_lector(EP))
+
+    def test_cada_fallo_rechaza(self):
+        self.assertTrue(CO.evaluar(EP, responde(BIEN))["aprobado"])
+        self.assertFalse(CO.evaluar(EP, responde(BIEN, coincide=False))["aprobado"])
+        for campo, valor in (("se_entiende", False), ("replicas_sueltas", [2]), ("remate_cierra", False), ("falta_en_pantalla", ["regalo"]), ("fuera_de_rol", ["Rosa manda"])):
+            self.assertFalse(CO.evaluar(EP, responde({**BIEN, campo: valor}))["aprobado"], campo)
+        self.assertFalse(CO.evaluar(EP, responde({}))["aprobado"])
+
+    def test_un_guion_retocado_vuelve_a_pasar(self):
+        ep = {**EP, "_coherencia": CO.evaluar(EP, responde(BIEN))}
+        self.assertTrue(CO.aprobado(ep))
+        ep["escenas"] = ep["escenas"][:1]
+        self.assertFalse(CO.aprobado(ep))
+
+    def test_pendientes_sella_descarta_y_espera(self):
+        with tempfile.TemporaryDirectory() as d:
+            pend, desc = os.path.join(d, "p"), os.path.join(d, "d")
+            os.makedirs(pend)
+            ruta = os.path.join(pend, "a.json")
+            json.dump(EP, open(ruta, "w"))
+
+            def caido(p):
+                raise CO.SinVeredicto("caído")
+
+            with mock.patch.object(CO, "PENDIENTES", pend), mock.patch.object(CO, "DESCARTADOS", desc):
+                self.assertEqual(CO.revisar_pendientes(caido), 0)
+                self.assertFalse(CO.aprobado(json.load(open(ruta))))
+                CO.revisar_pendientes(responde({**BIEN, "remate_cierra": False}))
+                self.assertFalse(os.path.exists(ruta))
+                self.assertIn("coherencia", json.load(open(os.path.join(desc, "a.json")))["_motivo_descarte"])
+
+    def test_la_version_corta_conserva_el_giro_y_el_final(self):
+        golpes = ["g1", "g2", "giro", "g4", "g5", "g6"]
+        self.assertEqual(FS.golpes_corto(golpes, ["giro"], lambda s: 3, 10), ["giro", "g5", "g6"])
+        self.assertEqual(FS.golpes_corto(golpes, [], lambda s: 3, 7), ["g5", "g6"])
+
+    def test_la_memoria_entra_en_el_encargo(self):
+        self.assertIn("marioneta", CO.bloque_memoria())
+
+
+if __name__ == "__main__":
+    unittest.main()

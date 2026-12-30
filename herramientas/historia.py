@@ -4,6 +4,10 @@
 Una sola historia de principio a fin, contada al espectador, sin ingredientes obligatorios: ni noticia, ni cifra, ni moraleja de Neo, ni
 «¿Sabías que…?», ni cambios de estancia, ni invitados, ni trama del padre. Solo para guiones con "_historia": True (lo pone el código al guardar).
 """
+import json
+import os
+
+import coherencia as CO
 import guionista_gemini as G
 import formato_serie as FS
 import trama_nene as TN
@@ -30,6 +34,16 @@ def validar(ep):
         m.append(f"el capítulo {cap} ya está usado por otro guion: usa el número que te toca")
     if ep.get("noticia") is not None:
         m += SK.validar_noticia(ep)
+    if ep.get("atrezo") and ep["atrezo"] not in CO.ATREZOS:
+        m.append(f"atrezo «{ep['atrezo']}» no existe (disponibles: {', '.join(CO.ATREZOS)}): lo que no se puede dibujar no se dice que esté delante")
+    if ep.get("parte2_de"):   # 30/12/2026: la «parte 2» del 681 salió sin el hombre de la bañera
+        try:
+            with open(os.path.join(G.RAIZ, "publicados", str(ep["parte2_de"]), "guion.json"), encoding="utf-8") as f:
+                previo = json.load(f).get("atrezo")
+        except (OSError, ValueError):
+            previo = None
+        if previo and ep.get("atrezo") != previo:
+            m.append(f'la parte 2 conserva lo que se veía en la primera: pon "atrezo": "{previo}"')
     esc = ep.get("escenas")
     if not isinstance(esc, list) or not ESCENAS_MIN <= len(esc) <= ESCENAS_MAX or any(not isinstance(e, dict) for e in esc):
         return m + [f"escenas: entre {ESCENAS_MIN} y {ESCENAS_MAX} objetos"]

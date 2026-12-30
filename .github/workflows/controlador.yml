@@ -49,6 +49,22 @@ jobs:
         with:
           python-version: "3.11"
 
+      # 30/12/2026 (orden del dueño: coherencia): el lector a ciegas sella o descarta los guiones antes de que R6 los monte.
+      - name: Prueba de coherencia de los guiones pendientes
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+        run: timeout 240 python3 herramientas/coherencia.py pendientes
+
       - name: Controlador (reglas R1-R9; R6 monta episodios y R9 borra expiradas en cola/ antes del commit)
         run: python3 herramientas/controlador.py
 

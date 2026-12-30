@@ -75,7 +75,7 @@ def fallos_validador(lote):
             out[f"#{i}"] = ["no es un objeto JSON"]
             continue
         ep["_guion_v9"] = ep["_guion_v11"] = ep["_historia"] = True
-        motivos = [*SK.validar(ep), *GC.validar_felipe(ep), *GC.validar_gancho(ep)]
+        motivos = [*SK.validar(ep), *GC.validar_gancho(ep)]   # las mismas comprobaciones que la tarea programada (30/12/2026)
         if motivos:
             out[ep.get("slug") or f"#{i}"] = motivos
     return out
@@ -90,9 +90,14 @@ def pasa(n):
     return sum(v) >= 80 and min(v) >= 13 and v[0] >= 15 and v[-1] >= 15
 
 
+def sin_explicaciones(lote):
+    """El crítico lee lo que verá el espectador: con la premisa y el «por qué hace gracia» delante, entendía lo que el vídeo no contaba."""
+    return [{**{k: e.get(k) for k in ("slug", "titulo_fijo", "set", "atrezo")}, "escenas": [{k: x.get(k) for k in ("e", "h", "t", "p")} for x in e.get("escenas") or []]} for e in lote]
+
+
 def criticar(cliente, lote):
     """{slug: notas} del crítico, en una conversación nueva."""
-    p = (GC._leer("critico.md") + "\n\n# REPARTO\n" + GC._leer("reparto.md") + "\n\n# SKETCHES\n" + json.dumps(lote, ensure_ascii=False)
+    p = (GC._leer("critico.md") + "\n\n# REPARTO\n" + GC._leer("reparto.md") + "\n\n# SKETCHES\n" + json.dumps(sin_explicaciones(lote), ensure_ascii=False)
          + "\n\n# SALIDA\nEn lugar de la tabla, SOLO un bloque ```json con un array: [{\"slug\": …, " + ", ".join(f'"{c}": 0-20' for c in CRITERIOS)
          + ', "fallos": "escenas exactas y qué falla"}].')
     texto, _ = pedir(cliente, [{"role": "user", "content": p}])

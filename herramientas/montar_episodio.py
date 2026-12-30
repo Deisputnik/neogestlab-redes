@@ -25,6 +25,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS   # noqa: E402  10/12/2026: final nuevo, padre de Rosa, cabra automática y «¿Sabías que?» (una sola definición)
+import coherencia as CO   # noqa: E402  30/12/2026: un guion HISTORIA no se monta sin pasar la prueba del lector a ciegas
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GUIONES = os.path.join(RAIZ, "equipo", "guiones_gemini")
@@ -42,7 +43,7 @@ HUECO_PROMO = "13:40"                      # promos de app: las programa el Crea
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados"]
-CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
+CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast", "giro")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
 URL_SOLICITAR = "https://neogestlab.com/?src={red}"
 CIERRE = "Todo un mundo de apps, hecho para ti"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"
@@ -767,6 +768,9 @@ def main(argv):
         if not isinstance(g, dict):
             print(f"DESCARTADO {base}: no es JSON válido")
             mover(f, DESCARTADOS, None, dry)
+            continue
+        if g.get("_historia") and not CO.aprobado(g):   # 30/12/2026: sin veredicto espera en pendientes/; no se aprueba por defecto
+            print(f"ESPERA {base}: todavía no ha pasado la prueba de coherencia (herramientas/coherencia.py)")
             continue
         g, motivo_final = FS.migrar_final(g)   # 10/12/2026: borrador con el final antiguo de Sindy → final nuevo (o se descarta si la pregunta no cabe)
         sabias = g.get("formato") == FS.FORMATO_SABIAS_QUE

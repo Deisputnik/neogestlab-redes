@@ -22,6 +22,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guionista_gemini as G
 import sketch_v11 as SK
+import coherencia as CO
 import protagonista as PR
 import guino_pais as GP
 import trama_nene as TN
@@ -137,9 +138,8 @@ def gag_felipe(cap):
 def bloque_felipe(cap0, n):
     lin = [f"- Cap. {c}: gag principal de Felipe = {GAGS_FELIPE[gag_felipe(c)]}{' · puede llevar además UN chiste suave de gases, de apoyo' if c % 3 == 0 else ''}"
            for c in range(cap0, cap0 + n)]
-    return """## 4c. FELIPE (orden del dueño 19/12/2026; obligatorio y lo comprueba el código)
-Si Felipe sale, se le tiene que reconocer: barba, bermudas, despeinado (eso ya lo pone el dibujo), buenísima persona. Si es el PROTAGONISTA, el juego del sketch nace de su gag asignado (llevado a la noticia). Si solo acompaña, al menos una réplica suya muestra UN rasgo (no sabe decir que no, rompe el aparato que toca, saca algo de la basura, el grito de su novia citado, o una coletilla).
-Una sola coletilla por sketch: «Lo vi en Tok Tok» o «Te pido disculpas». La novia no tiene voz propia: su grito se cita dentro de una réplica. No hay copa abollada.
+    return """## 4c. FELIPE (solo si sale en la historia; sin gag obligatorio)
+Se le tiene que reconocer por su carácter y por cómo va con su novia (memoria de la serie). Lo de abajo es una sugerencia: úsalo solo si la historia lo pide. Una sola coletilla como mucho.
 """ + "\n".join(lin) + "\n"
 
 
@@ -347,14 +347,17 @@ Elige UNO de estos capítulos ya publicados, los de peor resultado, y reescríbe
     bloque_parte2 = ""
     if segunda:
         o = json.load(open(os.path.join(RAIZ, "publicados", segunda, "post.json"), encoding="utf-8"))
+        og = CO._leer_json(os.path.join(RAIZ, "publicados", segunda, "guion.json")) or {}
         bloque_parte2 = f"""## 0a. EL PRIMER SKETCH DE ESTA TANDA ES LA «PARTE 2» DE UNO DE LOS 3 MEJORES (orden del dueño 27/12/2026)
-Original: «{o.get('titulo_capitulo') or segunda}». Texto publicado: {str(o.get('texto') or '')[:400]}
-Misma situación y personajes con un giro nuevo, que se entienda sin ver el primero; título «CUANDO…» nuevo que acabe en «(parte 2)». Pon "rehecho_de": "{segunda}" y "parte2_de": "{segunda}" .
+Original: «{o.get('titulo_capitulo') or segunda}». Lo que se dijo y se vio, entero (atrezo: {og.get('atrezo') or 'ninguno'}; si tenía, pon el mismo en "atrezo"):
+{CO.guion_en_lineas(og)}
+Empieza donde acabó esa historia y no contradigas nada de ella. Misma situación y personajes con un giro nuevo, que se entienda sin ver el primero; título «CUANDO…» nuevo que acabe en «(parte 2)». Pon "rehecho_de": "{segunda}" y "parte2_de": "{segunda}" .
 
 """
     p = f"""ENCARGO: escribe {n} HISTORIAS de humor de «El Jambo que sabe» (Shorts verticales de menos de 45 s), capítulos {cap0} a {cap0 + n - 1}. Entrega un array JSON.
 Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los menos coherentes; Rosendo sí tiene coherencia y las bromas son buenas»). Un código estricto lo valida.
 
+{CO.bloque_memoria()}
 ## 1. UNA SOLA COSA, DE PRINCIPIO A FIN
 - Una situación que le ha pasado a todo el mundo (una excusa, una mentira pequeña, el grupo de la familia, el «ya voy», el regalo repetido, devolver un táper).
 - Se cuenta como una anécdota: el Nene (u otro) la suelta AL ESPECTADOR, se ve lo que pasó y se vuelve al espectador.
@@ -417,7 +420,7 @@ def guardar(ruta, solo_comprobar=False):
         ep["_guion_v9"] = True
         ep["_historia"] = True   # 27/12/2026: una sola historia (herramientas/historia.py)
         ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = list(SK.validar(ep))   # 27/12/2026 (aprobado por el dueño): HISTORIA empieza en mitad del lío y sin gag fijo de Felipe
+        motivos = [*SK.validar(ep), *validar_gancho(ep)]   # 27/12/2026 (aprobado por el dueño): sin gag fijo de Felipe; el gancho lo comprueba el código (4d)
         n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
         if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
         n_esc = len(ep.get("escenas") or [])
