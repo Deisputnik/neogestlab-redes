@@ -1,20 +1,3 @@
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
-2026-12-28 01:12 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
-2026-12-28 02:45  681_jambo_tio_en_la_banera: vídeo externo masterizado en el ciclo (LUFS -15.3, pico -1.5 -> -14.2 / -1.9)
-2026-12-28 02:46  Control de audio: OK; duración 43.0 s; avisos: ["voz distinta del guion: faltan ['shh'], sobran ['ya'] (rehacer esas frases)"]
-2026-12-28 02:46  681_jambo_tio_en_la_banera: control de audio del vídeo externo: aprobado=True LUFS=-14.2 pico=-1.9
-2026-12-28 02:46  681_jambo_tio_en_la_banera: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
-2026-12-28 02:46  comentario con resumen falló (rosendo:lvRJQuj0mCQ):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
 2026-12-28 02:46  comentario con resumen falló (rosendo:assj2rs4DL8):     "reason": "insufficientPermissions"
       }
     ],
@@ -598,3 +581,20 @@
 2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: fallo al publicar 1/3: gh release download cola: no assets match the file pattern
 2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: publicando…
 2026-12-30 17:42  685_jambo_tio_banera_parte2_no_exigia_nada: fallo al publicar 2/3: gh release download cola: no assets match the file pattern
+2026-12-30 18:11  rec903_rn_piloto_c_sabias_que_chicles: publicando…
+2026-12-30 18:11  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
+2026-12-30 18:12  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
+2026-12-30 18:13  rec903_rn_piloto_c_sabias_que_chicles: YouTube publicado https://youtube.com/shorts/DTGDS2Eb6Ak
+2026-12-30 18:14  rec903_rn_piloto_c_sabias_que_chicles: Facebook publicado https://www.facebook.com/reel/1160001890168745
+2026-12-30 18:15  historia de Instagram publicada (18236567980327331)
+2026-12-30 18:15  rec903_rn_piloto_c_sabias_que_chicles: publicado https://www.instagram.com/reel/DhlKXzpMAKt/
+2026-12-30 18:15  comentario con resumen publicado: instagram:18184673506451172
+2026-12-30 18:15  comentario con resumen publicado: youtube:DTGDS2Eb6Ak
+2026-12-30 18:15  comentario con resumen falló (rosendo:k60fIOTGNS4):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
