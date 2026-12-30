@@ -7,7 +7,7 @@
 | 684_sabias_que_frisbee_molde_tarta | sin_render | Supervisor | 33.2 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-30T01:20:06Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-29T08:10:51Z · R8 · lanzar guionista_gemini.yml · lanzado

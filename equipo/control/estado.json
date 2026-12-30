@@ -2,18 +2,9 @@
  "hora_utc": "2026-12-30 01:20 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-30T01:20:06Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "684_sabias_que_frisbee_molde_tarta"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 2 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -136,11 +127,9 @@
   "aprobadas": 7
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
-  "montadas": [
-   "684_sabias_que_frisbee_molde_tarta"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
