@@ -59,6 +59,7 @@ class GuionistaApi(unittest.TestCase):
 
     def test_liston_del_critico(self):
         self.assertTrue(A.pasa(nota("a", 15)))
+        self.assertTrue(A.pasa({**nota("a", 13), "se_entiende": 15, "remate": 15}))   # 82 de 120: desde el 30/12 basta con 80
         self.assertFalse(A.pasa({**nota("a", 18), "remate": 14}))
         self.assertFalse(A.pasa({}))
 

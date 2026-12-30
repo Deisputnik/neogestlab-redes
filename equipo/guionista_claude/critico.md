@@ -11,7 +11,7 @@ Puntúa de 0 a 20 seis criterios, cada uno con UNA línea citando la escena:
 5. SITUACIÓN Y PERSONAJES: ¿le ha pasado a cualquiera? ¿cada uno suena a su ficha y el «normal» reacciona como el espectador?
 6. REMATE (última escena): ¿obliga a ver el principio de otra forma? ¿lo contarías en el bar? ¿hay un descartado mejor? (dilo).
 
-Veredicto: PASA si el total es ≥ 90 (de 120), ningún criterio baja de 13, SE ENTIENDE y REMATE llegan a 15. Si no, REESCRIBE: escenas exactas y QUÉ falla; no propongas chistes.
+Veredicto: PASA si el total es ≥ 80 (de 120), ningún criterio baja de 13, SE ENTIENDE y REMATE llegan a 15. Si no, REESCRIBE: escenas exactas y QUÉ falla; no propongas chistes.
 Salida: tabla breve por guion (slug, 6 notas, total, PASA/REESCRIBE, fallos). Nada más.
 
 FILTRO DE CALIDAD (27/12/2026): pasa además el «Bloque viral» de equipo/roles/calidad.md (6 puntos sí/no). Si falla el 1, 2 o 3, REESCRIBE aunque las notas lleguen.

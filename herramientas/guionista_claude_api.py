@@ -82,12 +82,12 @@ def fallos_validador(lote):
 
 
 def pasa(n):
-    """Listón de critico.md: total >= 90, ningún criterio < 13, SE ENTIENDE y REMATE >= 15."""
+    """Listón de critico.md: total >= 80 (orden del dueño 30/12/2026), ningún criterio < 13, SE ENTIENDE y REMATE >= 15."""
     try:
         v = [float(n[c]) for c in CRITERIOS]
     except (KeyError, TypeError, ValueError):
         return False
-    return sum(v) >= 90 and min(v) >= 13 and v[0] >= 15 and v[-1] >= 15
+    return sum(v) >= 80 and min(v) >= 13 and v[0] >= 15 and v[-1] >= 15
 
 
 def criticar(cliente, lote):

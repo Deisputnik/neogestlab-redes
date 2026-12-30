@@ -96,7 +96,7 @@ Validador `herramientas/historia.py`; encargo `herramientas/guionista_claude.py`
 - 2 personajes (3 como mucho), 9-11 escenas, 65-78 palabras. Sin noticia, moraleja ni «¿Sabías que…?».
 - Todos hablan de calle, con tacos (Neo es el único fino). «¡Cómeme los huevos!» solo de Rosa al Nene, muy de vez en cuando.
 - **Guionista:** hasta el 1-1-2027, la tarea programada «Guionista de Claude»; desde entonces, `guionista_claude_api.yml`. El guionista de Gemini está en pausa para los capítulos (`equipo/control/GUIONISTA_GEMINI_PAUSADO`).
-- **Crítico:** 6 criterios de 20 puntos; PASA con ≥ 90/120, ninguno por debajo de 13, SE ENTIENDE ≥ 15 y REMATE ≥ 15; máximo 2 vueltas.
+- **Crítico:** 6 criterios de 20 puntos; PASA con ≥ 80/120, ninguno por debajo de 13, SE ENTIENDE ≥ 15 y REMATE ≥ 15; máximo 2 vueltas.
 - La nota de Calidad no predice la retención ni las vistas (medido en 44 episodios): los umbrales se ajustan con datos.
 
 ### Rehechos anti-duplicado (orden del dueño, 19-12-2026)
