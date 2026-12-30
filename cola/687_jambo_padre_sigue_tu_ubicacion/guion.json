@@ -15,28 +15,48 @@
       "e": "gancho",
       "h": "rosa",
       "emo": "ironia",
-      "t": "¿Tu padre también mira tu ubicación? Red flag."
+      "t": "¿Tu padre también mira tu ubicación? Red flag.",
+      "v": "¿Tu padre también mira tu ubicación? Red flag.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "cansado",
       "t": "Dice que se muere y quiere jarabe.",
-      "por_que_hace_gracia": "Explica por qué la vigila: la manda a un recado."
+      "por_que_hace_gracia": "Explica por qué la vigila: la manda a un recado.",
+      "v": "Dice que se muere y quiere jarabe.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Por cinco euros, tu móvil dice que estás en la farmacia.",
-      "por_que_hace_gracia": "Vende la solución al recado."
+      "por_que_hace_gracia": "Vende la solución al recado.",
+      "v": "Por cinco euros, tu móvil dice que estás en la farmacia.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "t": "Y tú, aquí conmigo. Sublime.",
-      "por_que_hace_gracia": "Su verdadero interés: que Rosa se quede con él."
+      "por_que_hace_gracia": "Su verdadero interés: que Rosa se quede con él.",
+      "v": "Y tú, aquí conmigo. Sublime.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -46,7 +66,18 @@
       "por_que_hace_gracia": "Ella usa la coartada que le ha vendido.",
       "telefono": true,
       "responde": "Pues yo te veo en el bingo.",
-      "responde_voz": "hombre"
+      "responde_voz": "hombre",
+      "v": "Sí, papá, en la farmacia.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "gag",
@@ -54,14 +85,24 @@
       "emo": "grita",
       "t": "¡Joder, Nene, me has puesto en el bingo!",
       "por_que_hace_gracia": "La coartada ha fallado.",
-      "risa": true
+      "risa": true,
+      "v": "¡Joder, Nene, me has puesto en el bingo!",
+      "p": [
+        "rosa",
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "seco",
       "t": "Perdona, es mi ubicación favorita.",
-      "por_que_hace_gracia": "El fallo delata dónde suele estar él."
+      "por_que_hace_gracia": "El fallo delata dónde suele estar él.",
+      "v": "Perdona, es mi ubicación favorita.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -71,7 +112,12 @@
       "por_que_hace_gracia": "Intenta negarlo y pregunta cómo puede saberlo.",
       "telefono": true,
       "responde": "Porque estoy yo, hija, y no estás.",
-      "responde_voz": "hombre"
+      "responde_voz": "hombre",
+      "v": "A ver, papá, ¿y cómo sabes que no estoy?",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -81,14 +127,29 @@
       "por_que_hace_gracia": "Se descubre que el enfermo está en el bingo.",
       "telefono": true,
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "¿Tú no te estabas muriendo, coño?",
+      "p": [
+        "rosa"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "remate",
       "h": "jambo",
       "emo": "chulea",
       "t": "Tranquila, es cliente: su ubicación sigue en la cama.",
-      "por_que_hace_gracia": "El padre ya pagaba el mismo truco."
+      "por_que_hace_gracia": "El padre ya pagaba el mismo truco.",
+      "v": "Tranquila, es cliente: su ubicación sigue en la cama.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "remates_descartados": [
@@ -101,6 +162,19 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-30T23:57:54Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "d209bc05dcfd9b26",
+    "lectura": {
+      "quien": "Rosa",
+      "quiere": "Engañar a su padre para que crea que está en la farmacia comprándole jarabe",
+      "impide": "El Nene se equivoca de ubicación y la pone en el bingo, donde casualmente se encuentra su padre",
+      "acaba": "Rosa descubre que su padre tampoco está enfermo en casa y el Nene revela que el padre también usa su servicio de falsa ubicación"
+    },
+    "fecha": "2026-12-30T23:58:34Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-30T23:57:54Z"
 }

@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "687_jambo_padre_sigue_tu_ubicacion",
+    "set": "salon3d",
+    "hora": 18,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO TU PADRE MIRA TU UBICACIÓN",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "rosa",
+        "v": "¿Tu padre también mira tu ubicación? Red flag.",
+        "t": "¿Tu padre también mira tu ubicación? Red flag.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Dice que se muere y quiere jarabe.",
+        "t": "Dice que se muere y quiere jarabe.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "cansado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Por cinco euros, tu móvil dice que estás en la farmacia.",
+        "t": "Por cinco euros, tu móvil dice que estás en la farmacia.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Y tú, aquí conmigo. Sublime.",
+        "t": "Y tú, aquí conmigo. Sublime.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Sí, papá, en la farmacia.",
+        "t": "Sí, papá, en la farmacia.",
+        "p": [
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "tutu"
+        },
+        "telefono": true,
+        "responde": "Pues yo te veo en el bingo.",
+        "responde_voz": "hombre"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Joder, Nene, me has puesto en el bingo!",
+        "t": "¡Joder, Nene, me has puesto en el bingo!",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Perdona, es mi ubicación favorita.",
+        "t": "Perdona, es mi ubicación favorita.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "A ver, papá, ¿y cómo sabes que no estoy?",
+        "t": "A ver, papá, ¿y cómo sabes que no estoy?",
+        "p": [
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "telefono": true,
+        "responde": "Porque estoy yo, hija, y no estás.",
+        "responde_voz": "hombre"
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¿Tú no te estabas muriendo, coño?",
+        "t": "¿Tú no te estabas muriendo, coño?",
+        "p": [
+          "rosa"
+        ],
+        "emo": "enfado",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flotador"
+        },
+        "giro": true,
+        "telefono": true
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "Tranquila, es cliente: su ubicación sigue en la cama.",
+        "t": "Tranquila, es cliente: su ubicación sigue en la cama.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 224,
+    "titulo_capitulo": "La ubicación falsa",
+    "sin_casa": true
+  }
+]

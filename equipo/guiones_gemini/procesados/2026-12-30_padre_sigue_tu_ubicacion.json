@@ -1,0 +1,121 @@
+{
+  "slug": "padre_sigue_tu_ubicacion",
+  "set": "salon3d",
+  "hora": 18,
+  "protagonista": "rosa",
+  "capitulo": 224,
+  "titulo_capitulo": "La ubicación falsa",
+  "titulo_fijo": "CUANDO TU PADRE MIRA TU UBICACIÓN",
+  "juego": "El Nene le falsea la ubicación a Rosa para que su padre crea que está en la farmacia.",
+  "premisa_una_frase": "Rosa quiere quedarse con el Nene y engaña a su padre fingiendo con la ubicación que está en la farmacia.",
+  "giro": "El padre, que se hacía el moribundo, está en el bingo.",
+  "resumen": "El Nene falsea la ubicación de Rosa, la coloca en el bingo por error y así se descubre que el padre no estaba enfermo.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¿Tu padre también mira tu ubicación? Red flag."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "cansado",
+      "t": "Dice que se muere y quiere jarabe.",
+      "por_que_hace_gracia": "Explica por qué la vigila: la manda a un recado."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Por cinco euros, tu móvil dice que estás en la farmacia.",
+      "por_que_hace_gracia": "Vende la solución al recado."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Y tú, aquí conmigo. Sublime.",
+      "por_que_hace_gracia": "Su verdadero interés: que Rosa se quede con él."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "susurra",
+      "t": "Sí, papá, en la farmacia.",
+      "por_que_hace_gracia": "Ella usa la coartada que le ha vendido.",
+      "telefono": true,
+      "responde": "Pues yo te veo en el bingo.",
+      "responde_voz": "hombre"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Joder, Nene, me has puesto en el bingo!",
+      "por_que_hace_gracia": "La coartada ha fallado.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "Perdona, es mi ubicación favorita.",
+      "por_que_hace_gracia": "El fallo delata dónde suele estar él."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "A ver, papá, ¿y cómo sabes que no estoy?",
+      "por_que_hace_gracia": "Intenta negarlo y pregunta cómo puede saberlo.",
+      "telefono": true,
+      "responde": "Porque estoy yo, hija, y no estás.",
+      "responde_voz": "hombre"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¿Tú no te estabas muriendo, coño?",
+      "por_que_hace_gracia": "Se descubre que el enfermo está en el bingo.",
+      "telefono": true,
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Tranquila, es cliente: su ubicación sigue en la cama.",
+      "por_que_hace_gracia": "El padre ya pagaba el mismo truco."
+    }
+  ],
+  "remates_descartados": [
+    "Normal que se muera: lleva tres cartones sin cantar.",
+    "El bingo no receta jarabe, pero quita todos los males.",
+    "Pues de farmacia nada, que te cante línea y te invite.",
+    "Si quieres, lo pongo en el hospital y le llevas flores."
+  ],
+  "comentario": "Yo le he puesto a mi madre que estaba en la biblioteca y me ha preguntado cuál. ¿Tú compartes ubicación en casa?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-30T23:57:54Z",
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "d209bc05dcfd9b26",
+    "lectura": {
+      "quien": "Rosa",
+      "quiere": "Engañar a su padre para que crea que está en la farmacia comprándole jarabe",
+      "impide": "El Nene se equivoca de ubicación y la pone en el bingo, donde casualmente se encuentra su padre",
+      "acaba": "Rosa descubre que su padre tampoco está enfermo en casa y el Nene revela que el padre también usa su servicio de falsa ubicación"
+    },
+    "fecha": "2026-12-30T23:58:34Z"
+  },
+  "_montado_como": "687_jambo_padre_sigue_tu_ubicacion",
+  "_montado": "2026-12-30T23:58Z"
+}
