@@ -1,0 +1,107 @@
+{
+  "slug": "escondido_tras_la_puerta",
+  "set": "pasillo3d",
+  "hora": 19,
+  "protagonista": "jambo",
+  "capitulo": 230,
+  "titulo_capitulo": "No hay nadie",
+  "titulo_fijo": "CUANDO LLAMAN A LA PUERTA Y NO ESTÁS",
+  "juego": "El Nene finge no estar en casa para no pagar la derrama al Inspector.",
+  "premisa_una_frase": "El Nene quiere esquivar la derrama del ascensor fingiendo que no está cuando el Inspector llama.",
+  "giro": "El ascensor está roto porque el Nene cobraba viajes dentro.",
+  "resumen": "El Nene se esconde del Inspector y acaba cobrándole entrada en su propia puerta.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Tú también te escondes cuando llaman a la puerta?"
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Caballero, sé que está. Le oigo masticar.",
+      "por_que_hace_gracia": "El escondite ya ha fallado."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Soy el contestador. Hable después del eructo.",
+      "por_que_hace_gracia": "Huida absurda.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Derrama del ascensor: noventa euros.",
+      "por_que_hace_gracia": "Va al grano."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "dolido",
+      "t": "El titular ha fallecido. Pruebe en primavera.",
+      "por_que_hace_gracia": "Sube la excusa."
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "enfado",
+      "t": "Pues el difunto tiene deuda, joder.",
+      "por_que_hace_gracia": "No se ablanda ni con muertos."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "enfado",
+      "t": "¡Ese ascensor está roto desde que nací, coño!",
+      "por_que_hace_gracia": "Se indigna y contesta en vivo."
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "chulea",
+      "t": "No. Desde que usted cobra viajes dentro.",
+      "por_que_hace_gracia": "Destapa el negocio.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Eran excursiones. Con parada en el segundo.",
+      "por_que_hace_gracia": "No lo niega.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Noventa euros. Abra.",
+      "por_que_hace_gracia": "Acorralado."
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Claro. Abrir la puerta: noventa euros.",
+      "por_que_hace_gracia": "Cobra justo lo que le piden."
+    }
+  ],
+  "remates_descartados": [
+    "El muerto no paga, pero el ascensor tampoco sube.",
+    "Vuelva cuando yo no esté, que es siempre.",
+    "Apúntelo a nombre del ascensor.",
+    "Le invito a subir andando, cinco euros."
+  ],
+  "comentario": "Yo he llegado a contener la respiración por un señor con una carpeta. ¿A quién no le abres tú?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-31T00:19:44Z"
+}

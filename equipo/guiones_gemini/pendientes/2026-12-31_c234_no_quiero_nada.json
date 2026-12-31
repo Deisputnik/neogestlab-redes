@@ -1,0 +1,106 @@
+{
+  "slug": "no_quiero_nada",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "rosa",
+  "capitulo": 234,
+  "titulo_capitulo": "El regalo de Rosa",
+  "titulo_fijo": "CUANDO DICES QUE NO QUIERES NADA",
+  "juego": "Rosa dice que no quiere nada por su cumpleaños y el Nene le hace caso.",
+  "premisa_una_frase": "Rosa dice que no quiere nada esperando un regalo y el Nene asegura traerle exactamente nada.",
+  "giro": "El Nene ha pagado al padre para que Rosa tenga la tarde libre.",
+  "resumen": "El Nene regala «nada» a Rosa y ese nada resulta ser una tarde sin recados.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¿Tú dices «no quiero nada» esperando un regalazo?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Nene, por mi cumple no quiero nada. Nada, ¿eh?",
+      "por_que_hace_gracia": "Suelta la trampa."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Perfecto. Justo lo que te traigo.",
+      "por_que_hace_gracia": "Le hace caso literal.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "¿Ni un detalle? ¡Qué rata eres, joder!",
+      "por_que_hace_gracia": "La trampa explota."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "Es un nada sublime. Edición limitada.",
+      "por_que_hace_gracia": "Vende el vacío."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "dolido",
+      "t": "Mi padre al menos me regala plancha, coño.",
+      "por_que_hace_gracia": "Su realidad es peor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Hoy no. Tu nada incluye la tarde libre.",
+      "por_que_hace_gracia": "El nada tiene contenido.",
+      "giro": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¿Sin recados? ¿Y eso cómo?",
+      "por_que_hace_gracia": "No se lo cree."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "He llegado a un acuerdo con tu padre.",
+      "por_que_hace_gracia": "Se intuye el precio."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "susurra",
+      "t": "Nene... ¿cuánto te ha costado?",
+      "por_que_hace_gracia": "Se ablanda."
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Nada. Treinta euros. Feliz cumpleaños.",
+      "por_que_hace_gracia": "Vuelve al nada, con precio.",
+      "risa": true
+    }
+  ],
+  "remates_descartados": [
+    "Nada con lazo, que es más caro.",
+    "El año que viene te regalo menos.",
+    "Nada de nada: como tú pedías.",
+    "Guarda el ticket del nada."
+  ],
+  "comentario": "Yo digo «no quiero nada» y luego miro la puerta toda la tarde. ¿Te han hecho caso alguna vez?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-31T00:19:44Z"
+}
