@@ -1,18 +1,8 @@
 {
- "hora_utc": "2026-12-31 22:53 UTC",
+ "hora_utc": "2026-12-31 22:55 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-31T22:53:09Z",
-   "regla": "R4",
-   "accion": "lanzar ciclo.yml",
-   "piezas": [
-    "707_jambo_hipnosis_reloj"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "semaforo": "VERDE",
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
@@ -111,23 +101,11 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "707_jambo_hipnosis_reloj",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 1439.9,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_render": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -136,7 +114,7 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 1,
+  "neo_futuros": 0,
   "guiones_pendientes": 4,
   "montadas": []
  },
