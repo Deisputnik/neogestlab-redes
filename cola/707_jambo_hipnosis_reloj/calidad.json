@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Primeros 3 s: Cara del Nene y del padre perfectamente visibles, el Nene habla directo al espectador diciendo '¿Tú te dejarías hipnotizar por este?'. Cumple perfectamente con el formato BUCLE y la directiva de HISTORIA (menos de 45 s, 2 personajes, sin créditos ni tarjeta final, enganche directo y empalme limpio al cerrar). Chequeo viral: 1. Frenazo: Sí (pregunta de tú desde el s 0); 2. Pregunta abierta: Sí; 3. Se sigue solo: Sí (historia causal limpia); 4. Premio regular: Sí (giro de la hipnosis); 5. Sin aire muerto: Sí (ritmo de 36,8 s); 6. Final compartible: Sí (humor de picaresca entre vecinos/familia).",
+  "risas_detectadas": [
+    {
+      "frase": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
+      "mecanismo": "El que saca tajada del desastre y giro absurdo de la hipnosis"
+    },
+    {
+      "frase": "Sí, nene. Pasa. Y hoy no pagas nada.",
+      "mecanismo": "Literalidad y obediencia absurda"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Apela al espectador de tú en el segundo 0 con la pregunta '¿Tú te dejarías hipnotizar por este?' mostrando al personaje."
+  },
+  "fecha": "2026-12-31T22:54:04Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
