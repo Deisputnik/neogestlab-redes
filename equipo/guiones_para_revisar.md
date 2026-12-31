@@ -2,6 +2,168 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `ubicacion_bingo_bucle` · 31/12/2026 19:11 UTC · texto 58484531e293eca9
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un chico intenta ayudar a una chica a engañar a su padre sobre su ubicación mediante una aplicación móvil. El plan falla cuando la chica descubre que su padre está en el mismo bingo donde ella ha sido teletransportada por error.",
+  "quiere": "Rosa quiere fingir que está en la farmacia para que su padre no sepa dónde está realmente.",
+  "impide": "El fallo técnico del móvil del Nene, que la envía a un bingo donde casualmente está su padre.",
+  "acaba": "Rosa descubre a su padre en el bingo, mientras el Nene intenta justificar el error con un dato sobre satélites.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La naturaleza del 'apaño' o aplicación que usa el Nene para falsear la ubicación."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que el padre, que supuestamente se estaba muriendo en casa, esté en el bingo.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles sobre la justificación del Nene y la teletransportación que no están en la descripción original, además de omitir el detalle del padre moribundo."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un chico intenta ayudar a una chica a engañar a su padre sobre su ubicación mediante una aplicación móvil. El plan falla cuando la chica descubre que su padre está en el mismo bingo donde ella ha sido teletransportada por error.",
+  "quiere": "Rosa quiere fingir que está en la farmacia para que su padre no sepa dónde está realmente.",
+  "impide": "El fallo técnico del móvil del Nene, que la envía a un bingo donde casualmente está su padre.",
+  "acaba": "Rosa descubre a su padre en el bingo, mientras el Nene intenta justificar el error con un dato sobre satélites.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La naturaleza del 'apaño' o aplicación que usa el Nene para falsear la ubicación."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que el padre, que supuestamente se estaba muriendo en casa, esté en el bingo.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles sobre la justificación del Nene y la teletransportación que no están en la descripción original, además de omitir el detalle del padre moribundo."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un chico intenta ayudar a una chica a engañar a su padre sobre su ubicación mediante una aplicación móvil. El plan falla cuando la chica descubre que su padre está en el mismo bingo donde ella ha sido teletransportada por error.",
+  "quiere": "Rosa quiere fingir que está en la farmacia para que su padre no sepa dónde está realmente.",
+  "impide": "El fallo técnico del móvil del Nene, que la envía a un bingo donde casualmente está su padre.",
+  "acaba": "Rosa descubre a su padre en el bingo, mientras el Nene intenta justificar el error con un dato sobre satélites.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La naturaleza del 'apaño' o aplicación que usa el Nene para falsear la ubicación."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que el padre, que supuestamente se estaba muriendo en casa, esté en el bingo.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles sobre la justificación del Nene y la teletransportación que no están en la descripción original, además de omitir el detalle del padre moribundo."
+ }
+}
+```
+
+## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:11 UTC · texto a02b9d2c6776dbb7
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector intenta cobrarle una multa a un hombre por romper un ascensor. El hombre se niega a pagar y le exige dinero al inspector por abrirle la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar el pago.",
+  "impide": "La negativa del Nene a pagar y su contraataque económico.",
+  "acaba": "El Nene ignora la situación y cuenta un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La avería del ascensor y la multa de noventa euros ya existen antes de empezar el vídeo."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite el giro final sobre el cobro de la puerta y añade un detalle inventado sobre un dato curioso que no ocurre en la descripción del autor."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector intenta cobrarle una multa a un hombre por romper un ascensor. El hombre se niega a pagar y le exige dinero al inspector por abrirle la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar el pago.",
+  "impide": "La negativa del Nene a pagar y su contraataque económico.",
+  "acaba": "El Nene ignora la situación y cuenta un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La avería del ascensor y la multa de noventa euros ya existen antes de empezar el vídeo."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite el giro final sobre el cobro de la puerta y añade un detalle inventado sobre un dato curioso que no ocurre en la descripción del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector intenta cobrarle una multa a un hombre por romper un ascensor. El hombre se niega a pagar y le exige dinero al inspector por abrirle la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar el pago.",
+  "impide": "La negativa del Nene a pagar y su contraataque económico.",
+  "acaba": "El Nene ignora la situación y cuenta un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La avería del ascensor y la multa de noventa euros ya existen antes de empezar el vídeo."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite el giro final sobre el cobro de la puerta y añade un detalle inventado sobre un dato curioso que no ocurre en la descripción del autor."
+ }
+}
+```
+
 ## Tanda del 31/12/2026 19:10 UTC
 
 ### CUANDO TE SALES DEL GRUPO FAMILIAR
