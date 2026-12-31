@@ -11,11 +11,12 @@ import formato_serie as FS
 
 EP = {"_historia": True, "titulo_fijo": "CUANDO PASA ALGO", "set": "salon3d", "premisa_una_frase": "SECRETO-DEL-AUTOR", "giro": "g",
       "escenas": [{"e": "gancho", "h": "jambo", "t": "¿Tú también?", "por_que_hace_gracia": "SECRETO-DEL-AUTOR"}, {"e": "remate", "h": "rosa", "t": "Yo también."}]}
-BIEN = {"se_entiende": True, "replicas_sueltas": [], "remate_cierra": True, "falta_en_pantalla": [], "fuera_de_rol": []}
+BIEN = {"se_entiende": True, "replicas_sueltas": [], "remate_cierra": True, "falta_en_pantalla": [], "fuera_de_rol": [], "golpe_funciona": True}
+VOCES = {"letras": {"A": "jambo", "B": "rosa"}, "suenan_distinto": True}
 
 
-def responde(lectura, coincide=True):
-    return lambda p: json.dumps({"grado": "igual" if coincide else "otra"} if p.startswith("El autor") else lectura)
+def responde(lectura, coincide=True, voces=VOCES):
+    return lambda p: json.dumps({"grado": "igual" if coincide else "otra"} if p.startswith("El autor") else voces if p.startswith("Guion de") else lectura)
 
 
 class TestCoherencia(unittest.TestCase):
@@ -31,6 +32,12 @@ class TestCoherencia(unittest.TestCase):
         aviso = CO.evaluar(EP, responde({**BIEN, "replicas_sueltas": [2], "falta_en_pantalla": ["bombilla"]}))
         self.assertTrue(aviso["aprobado"])
         self.assertEqual(len(aviso["avisos"]), 2)
+
+    def test_sin_gracia_o_voces_iguales_rechaza(self):
+        self.assertFalse(CO.evaluar(EP, responde({**BIEN, "golpe_funciona": False}))["aprobado"])
+        self.assertFalse(CO.evaluar(EP, responde(BIEN, voces={**VOCES, "suenan_distinto": False}))["aprobado"])
+        self.assertFalse(CO.evaluar(EP, responde(BIEN, voces={"letras": {"A": "rosa", "B": "jambo"}, "suenan_distinto": True}))["aprobado"])
+        self.assertNotIn("jambo:", CO.prompt_voces(EP).split("Estos son")[0])
 
     def test_un_guion_retocado_vuelve_a_pasar(self):
         ep = {**EP, "_coherencia": CO.evaluar(EP, responde(BIEN))}
