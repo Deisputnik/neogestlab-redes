@@ -81,3 +81,13 @@ def test_depende_de_algo_no_visto_no_vale_para_la_vida_diaria():
 def test_depende_de_algo_no_visto_si_vale_para_nombres_de_la_serie_sin_explicar():
     p = CO.prompt_lector_bucle(EP)
     assert "un nombre propio de la serie que nadie explica" in p and "algo que pasó antes, fuera de plano o en otro vídeo" in p
+
+
+def test_el_control_de_audio_acepta_el_giro_del_bucle():
+    """No puede bloquear un capítulo de bucle por no tener escena «remate» (pasó con la hipnosis, 707)."""
+    import control_audio as CA
+    assert CA.tiene_giro([{"e": "gancho"}, {"e": "gag"}, {"e": "gag", "giro": True}, {"e": "moraleja"}, {"e": "absurdo"}])
+    assert CA.tiene_giro([{"e": "gancho"}, {"e": "remate"}])
+    assert CA.tiene_giro([{"estilo": "remate"}])
+    assert not CA.tiene_giro([{"e": "gancho"}, {"e": "gag"}, {"e": "moraleja"}])
+    assert not CA.tiene_giro([])

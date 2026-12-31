@@ -354,6 +354,11 @@ def huecos_voz(tramos, wavs):
     return [[round(a, 2), round(float(e), 2), round(float(d), 2)] for a, (e, d) in zip(ini, fin) if a >= p0 - 0.05 and float(e) <= p1 + 0.05]
 
 
+def tiene_giro(esc):
+    """El capítulo tiene giro: una escena «remate» (estructura anterior) o una escena marcada con "giro" (estructura de bucle)."""
+    return any(isinstance(e, dict) and ("remate" in (e.get("e"), e.get("estilo")) or e.get("giro")) for e in (esc or []))
+
+
 def control(video, guion, post=None, tramos=None, wavs=None):
     g = json.load(open(guion, encoding="utf-8")) if isinstance(guion, str) else guion
     bloqueos, avisos = [], []
@@ -381,7 +386,10 @@ def control(video, guion, post=None, tramos=None, wavs=None):
         # de humor (modo sketch); las promos de app (ANTES/DESPUÉS) no tienen «remate» y se bloqueaban todas en falso.
         # 21/11/2026: la clave del tipo de escena es "e" (p. ej. "remate"), no "estilo" (gen_episodios.py);
         # con "estilo" esta comprobación no encontraba nunca el giro y bloqueaba todos los episodios nuevos.
-        if modo in ("", "sketch") and not any("remate" in (e.get("e"), e.get("estilo")) for e in esc):
+        # 31/12/2026: en la estructura de bucle (herramientas/bucle45.py) no hay escena «remate»: el giro es la escena marcada
+        # con "giro": true y el cierre son «moraleja» (Neo) y «absurdo» (el «¿Sabías que…?»). Sin esto se bloqueaba en falso
+        # todo capítulo nuevo (707, hipnosis: voz completa, 0 palabras de diferencia, y «falta el giro»).
+        if modo in ("", "sketch") and not tiene_giro(esc):
             bloqueos.append("falta el giro (escena «remate»)")
         # 30/12/2026: lo que contesta la otra persona del teléfono («responde»). Solo se oye si se pudo generar su voz: se compara con y sin
         # esas frases y manda la lectura que menos discrepa.
