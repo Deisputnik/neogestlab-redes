@@ -36,7 +36,7 @@ jobs:
     # dispara workflows de push) y con «[skip ci]»; además, un push hecho por el propio github-actions[bot] se ignora aquí.
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 20
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
