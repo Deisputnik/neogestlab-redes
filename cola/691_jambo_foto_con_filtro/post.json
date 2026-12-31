@@ -43,7 +43,7 @@
   },
   "capitulo": 227,
   "titulo_capitulo": "La foto de Rosa",
-  "renderizado": false,
+  "renderizado": "2026-12-31T01:20:50+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
@@ -57,5 +57,6 @@
   "voz_neo": "elevenlabs",
   "ab_pausa": "A",
   "ab_hueco_s": 0.89,
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro.mp4"
+  "asset": "691_jambo_foto_con_filtro.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro.mp4"
 }
