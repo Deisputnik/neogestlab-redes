@@ -1,0 +1,121 @@
+{
+ "set": "salon3d",
+ "hora": 19,
+ "_bucle": true,
+ "_historia": true,
+ "_guion_v11": true,
+ "generado": "2026-12-31T19:03:14Z",
+ "slug": "baja_telefono_ramon_bucle",
+ "protagonista": "conchaqueton",
+ "capitulo": 228,
+ "titulo_capitulo": "La baja",
+ "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL TELÉFONO",
+ "juego": "Concha quiere darse de baja del teléfono y Felipe le da trucos para librarse de la permanencia",
+ "premisa_una_frase": "Concha quiere darse de baja del teléfono sin pagar la permanencia y Felipe le propone hacerse la muerta",
+ "giro": "la línea acaba a nombre de una bolsa de agua",
+ "resumen": "Ni muerta la sueltan, así que Concha pone el teléfono a nombre de su bolsa de agua",
+ "moraleja": "Ni muerta se libra: paga la bolsa de agua.",
+ "bucle": "Tras el dato del primer móvil vuelve la pregunta de si has conseguido darte de baja",
+ "fuente_sabias": {
+  "dato": "La primera llamada desde un móvil de mano la hizo Martin Cooper a su rival Joel Engel en 1973",
+  "fuente": "IEEE Spectrum, primera llamada con un móvil",
+  "url": "https://spectrum.ieee.org/first-portable-telephone-call-made-40-years-ago-today"
+ },
+ "comentario": "¿Cuánto tardaste en darte de baja?",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "jambo",
+   "emo": "ironia",
+   "t": "Jefa, ¿tú has logrado dar de baja un teléfono?",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano"
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "cansado",
+   "t": "Ay, qué frío. Felipe, no me dan la baja.",
+   "p": [
+    "conchaqueton",
+    "felipe"
+   ],
+   "gesto": [
+    {
+     "quien": "conchaqueton",
+     "que": "movil"
+    }
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "chulea",
+   "t": "Perdone, lo vi en Tok Tok: hágase la muerta.",
+   "p": [
+    "felipe",
+    "conchaqueton"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "sorpresa",
+   "t": "La compañía: la muerta paga.",
+   "p": [
+    "conchaqueton",
+    "felipe"
+   ],
+   "risa": true,
+   "gesto": [
+    {
+     "quien": "conchaqueton",
+     "que": "telefono"
+    }
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "triste",
+   "t": "Perdón. Pues póngalo a nombre de otro.",
+   "p": [
+    "felipe",
+    "conchaqueton"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "conchaqueton",
+   "emo": "chulea",
+   "t": "Hecho: a nombre de mi bolsa de agua. Que la llamen.",
+   "p": [
+    "conchaqueton",
+    "felipe"
+   ],
+   "giro": true,
+   "risa": true
+  },
+  {
+   "e": "moraleja",
+   "h": "neo",
+   "emo": "seco",
+   "t": "Ni muerta se libra: paga la bolsa de agua.",
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "absurdo",
+   "h": "jambo",
+   "emo": "susurra",
+   "t": "¿Sabías que la primera llamada con un móvil fue a un rival?",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano"
+  }
+ ]
+}

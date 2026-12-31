@@ -4,7 +4,7 @@
  "_bucle": true,
  "_historia": true,
  "_guion_v11": true,
- "generado": "2026-12-31T18:12:00Z",
+ "generado": "2026-12-31T19:03:14Z",
  "slug": "hipnosis_reloj",
  "protagonista": "jambo",
  "capitulo": 229,
@@ -14,7 +14,7 @@
  "premisa_una_frase": "El padre de Rosa intenta hipnotizar al Nene para echarlo del rellano y acaba obedeciéndole",
  "giro": "el que se duerme es el padre y el Nene le da la orden",
  "resumen": "El padre prueba su curso con el Nene, se hipnotiza solo y acaba invitándolo a desayunar",
- "moraleja": "Compró un curso para echarlo y lo ha invitado a desayunar.",
+ "moraleja": "Compró un curso para echarlo y lo invitó a desayunar.",
  "bucle": "El Nene abre y el Nene cierra en primer plano: tras el dato vuelve a preguntar si te dejarías hipnotizar por este",
  "fuente_sabias": {
   "dato": "La palabra hipnosis viene de Hypnos, el dios griego del sueño, y es un estado que se parece al sueño pero en el que la persona sigue atendiendo",
@@ -36,10 +36,6 @@
    "plano": "primerplano",
    "gesto": [
     {
-     "quien": "padre",
-     "que": "reloj"
-    },
-    {
      "quien": "jambo",
      "que": "senala"
     }
@@ -49,7 +45,7 @@
    "e": "gag",
    "h": "padre",
    "emo": "chulea",
-   "t": "Curso de Papazon, cinco estrellas. A la de tres, olvidas dónde vivo.",
+   "t": "Curso de hipnosis por internet, cinco estrellas. A la de tres, olvidas dónde vivo.",
    "p": [
     "padre",
     "jambo"
@@ -81,7 +77,7 @@
    "e": "gag",
    "h": "padre",
    "emo": "cansado",
-   "t": "Uno… dos… qué sueño me entra…",
+   "t": "Uno… dos… qué sueño me entra a mí…",
    "p": [
     "padre",
     "jambo"
@@ -93,8 +89,7 @@
     },
     {
      "quien": "padre",
-     "que": "dormido",
-     "desde": 0.45
+     "que": "ojos_cerrados"
     }
    ]
   },
@@ -102,7 +97,7 @@
    "e": "gag",
    "h": "jambo",
    "emo": "susurra",
-   "t": "Y tres. Nene: mañana el pan os lo subo yo.",
+   "t": "Y tres. Dormido. Mañana os llevo yo el pan.",
    "p": [
     "jambo",
     "padre"
@@ -111,22 +106,22 @@
    "risa": true,
    "gesto": [
     {
+     "quien": "jambo",
+     "que": "reloj"
+    },
+    {
      "quien": "padre",
      "que": "dormido"
     },
     {
      "quien": "jambo",
-     "que": "reloj"
-    },
-    {
-     "quien": "jambo",
      "que": "reojo",
-     "desde": 0.55
+     "desde": 0.5
     },
     {
      "quien": "jambo",
      "que": "mano_al_pelo",
-     "desde": 0.55
+     "desde": 0.5
     }
    ]
   },
@@ -155,7 +150,7 @@
    "e": "moraleja",
    "h": "neo",
    "emo": "seco",
-   "t": "Compró un curso para echarlo y lo ha invitado a desayunar.",
+   "t": "Compró un curso para echarlo y lo invitó a desayunar.",
    "p": [
     "neo"
    ]
@@ -164,22 +159,12 @@
    "e": "absurdo",
    "h": "jambo",
    "emo": "susurra",
-   "t": "¿Sabías que «hipnosis» viene del dios del sueño… y el hipnotizado no duerme?",
+   "t": "¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?",
    "p": [
     "jambo",
     "padre"
    ],
-   "plano": "primerplano",
-   "gesto": [
-    {
-     "quien": "padre",
-     "que": "reloj"
-    },
-    {
-     "quien": "jambo",
-     "que": "senala"
-    }
-   ]
+   "plano": "primerplano"
   }
  ]
 }

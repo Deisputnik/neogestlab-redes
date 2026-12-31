@@ -4,7 +4,7 @@
  "_bucle": true,
  "_historia": true,
  "_guion_v11": true,
- "generado": "2026-12-31T18:12:00Z",
+ "generado": "2026-12-31T19:03:14Z",
  "slug": "salir_grupo_familiar_bucle",
  "protagonista": "rosa",
  "capitulo": 223,
@@ -15,7 +15,7 @@
  "giro": "el padre crea otro grupo solo para los dos",
  "resumen": "Rosa sale del grupo familiar, pone que la hackearon, se salen todos y su padre crea un grupo para ellos dos",
  "moraleja": "Huyó de treinta familiares y acabó a solas con su padre.",
- "bucle": "Tras el dato de los grupos vuelve la pregunta de si tú también te sales del grupo familiar",
+ "bucle": "Tras el dato de los grupos vuelve el Nene a preguntar si tú te sales del grupo familiar",
  "fuente_sabias": {
   "dato": "Un grupo de WhatsApp admite como máximo 1.024 personas",
   "fuente": "Xataka Android, «Los límites de WhatsApp»",
@@ -25,33 +25,18 @@
  "escenas": [
   {
    "e": "gancho",
-   "h": "rosa",
+   "h": "jambo",
    "emo": "ironia",
-   "t": "¿Tú también te sales del grupo familiar a escondidas?",
+   "t": "¿Tú te sales del grupo familiar a escondidas? Mira esta.",
    "p": [
+    "jambo",
     "rosa"
    ],
    "plano": "primerplano",
    "gesto": [
     {
-     "quien": "rosa",
-     "que": "movil"
-    }
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "seco",
-   "t": "A escondidas no: pone «Rosa ha salido».",
-   "p": [
-    "jambo",
-    "rosa"
-   ],
-   "gesto": [
-    {
      "quien": "jambo",
-     "que": "ensena_movil"
+     "que": "senala"
     }
    ]
   },
@@ -59,12 +44,18 @@
    "e": "gag",
    "h": "rosa",
    "emo": "sorpresa",
-   "t": "¡Qué cringe! ¿Y qué digo, joder?",
+   "t": "¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?",
    "p": [
     "rosa",
     "jambo"
    ],
-   "risa": true
+   "risa": true,
+   "gesto": [
+    {
+     "quien": "rosa",
+     "que": "ensena_movil"
+    }
+   ]
   },
   {
    "e": "gag",
@@ -112,13 +103,7 @@
     "jambo"
    ],
    "giro": true,
-   "risa": true,
-   "gesto": [
-    {
-     "quien": "rosa",
-     "que": "movil"
-    }
-   ]
+   "risa": true
   },
   {
    "e": "moraleja",
@@ -139,6 +124,5 @@
    ],
    "plano": "primerplano"
   }
- ],
- "_retenida": "rechazado por el control de bucle (abre Rosa y cierra el Nene) y la prueba de la hipnosis no salió (31/12/2026)"
+ ]
 }
