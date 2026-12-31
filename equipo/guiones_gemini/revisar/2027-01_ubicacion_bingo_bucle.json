@@ -1,0 +1,144 @@
+{
+ "set": "salon3d",
+ "hora": 19,
+ "_bucle": true,
+ "_historia": true,
+ "_guion_v11": true,
+ "generado": "2026-12-31T18:16:44Z",
+ "slug": "ubicacion_bingo_bucle",
+ "protagonista": "rosa",
+ "capitulo": 224,
+ "titulo_capitulo": "La ubicación",
+ "titulo_fijo": "CUANDO TU PADRE MIRA TU UBICACIÓN",
+ "juego": "El Nene le falsea a Rosa la ubicación del móvil para que su padre crea que está en la farmacia",
+ "premisa_una_frase": "Rosa quiere que su padre la crea en la farmacia y el Nene le falsea la ubicación del móvil",
+ "giro": "el padre moribundo resulta estar en el bingo",
+ "resumen": "El Nene pone por error a Rosa en el bingo y así descubre que su padre, que decía morirse, está allí",
+ "moraleja": "Falsificó un mapa para engañar a un moribundo que cantaba línea.",
+ "bucle": "Tras el dato del GPS vuelve la pregunta de si tu padre también mira dónde estás",
+ "fuente_sabias": {
+  "dato": "Los satélites GPS solo emiten señales en un sentido y no rastrean nada en tierra",
+  "fuente": "GPS.gov, preguntas frecuentes",
+  "url": "https://www.gps.gov/faq"
+ },
+ "comentario": "¿Quién miente más, la hija o el padre?",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "jambo",
+   "emo": "ironia",
+   "t": "¿Tu padre mira dónde estás?",
+   "p": [
+    "jambo",
+    "rosa"
+   ],
+   "plano": "primerplano"
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "triste",
+   "t": "Mi padre se muere y me manda a la farmacia.",
+   "p": [
+    "rosa",
+    "jambo"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "chulea",
+   "t": "Cinco euros y solo va tu móvil.",
+   "p": [
+    "jambo",
+    "rosa"
+   ],
+   "gesto": [
+    {
+     "quien": "jambo",
+     "que": "ensena_movil"
+    }
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "ironia",
+   "t": "Sí, papá, en la farmacia.",
+   "p": [
+    "rosa",
+    "jambo"
+   ],
+   "gesto": [
+    {
+     "quien": "rosa",
+     "que": "telefono"
+    }
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "grita",
+   "t": "¡Nene, joder, salgo en el bingo!",
+   "p": [
+    "rosa",
+    "jambo"
+   ],
+   "risa": true,
+   "gesto": [
+    {
+     "quien": "rosa",
+     "que": "movil"
+    }
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "seco",
+   "t": "Perdona, es mi sitio favorito.",
+   "p": [
+    "jambo",
+    "rosa"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "rosa",
+   "emo": "sorpresa",
+   "t": "Papá, ¿y tú cómo sabes que no estoy en el bingo?",
+   "p": [
+    "rosa",
+    "jambo"
+   ],
+   "giro": true,
+   "risa": true,
+   "gesto": [
+    {
+     "quien": "rosa",
+     "que": "telefono"
+    }
+   ]
+  },
+  {
+   "e": "moraleja",
+   "h": "neo",
+   "emo": "seco",
+   "t": "Falsificó un mapa para engañar a un moribundo que cantaba línea.",
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "absurdo",
+   "h": "jambo",
+   "emo": "susurra",
+   "t": "¿Sabías que los satélites GPS no te vigilan?",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano"
+  }
+ ]
+}

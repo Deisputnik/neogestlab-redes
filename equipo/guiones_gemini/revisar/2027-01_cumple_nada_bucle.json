@@ -1,0 +1,109 @@
+{
+ "set": "salon3d",
+ "hora": 19,
+ "_bucle": true,
+ "_historia": true,
+ "_guion_v11": true,
+ "generado": "2026-12-31T18:16:44Z",
+ "slug": "cumple_nada_bucle",
+ "protagonista": "felipe",
+ "capitulo": 234,
+ "titulo_capitulo": "El regalo",
+ "titulo_fijo": "CUANDO DICES QUE NO QUIERES NADA",
+ "juego": "Vanesa dice que no quiere nada por su cumpleaños y Felipe le regala un día sin hacer nada",
+ "premisa_una_frase": "Vanesa dice que no quiere nada por su cumpleaños esperando un regalazo y Felipe le da un día sin tareas",
+ "giro": "Vanesa decide cumplir años todos los días",
+ "resumen": "Vanesa se enfada por no tener regalo, descubre que Felipe ha hecho las tareas y decide que sea siempre su cumpleaños",
+ "moraleja": "Regaló un día libre y firmó cadena perpetua de plancha.",
+ "bucle": "Tras el dato de la canción vuelve la pregunta de si dices que no quieres nada",
+ "fuente_sabias": {
+  "dato": "Hasta 2016 Warner cobraba derechos en Estados Unidos por usar la canción Cumpleaños feliz en grabaciones y películas",
+  "fuente": "ClickOnDetroit, resolución del juez sobre Happy Birthday",
+  "url": "https://www.clickondetroit.com/news/2016/06/28/happy-birthday-song-becomes-public-domain-judge-rules"
+ },
+ "comentario": "¿Qué dices tú cuando no quieres nada?",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "jambo",
+   "emo": "ironia",
+   "t": "¿Tú dices «no quiero nada» esperando un regalazo?",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano"
+  },
+  {
+   "e": "gag",
+   "h": "novia",
+   "emo": "seco",
+   "t": "Felipe, por mi cumple no quiero nada. ¿Entendido?",
+   "p": [
+    "novia",
+    "felipe"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "chulea",
+   "t": "Entendido: justo eso te he preparado.",
+   "p": [
+    "felipe",
+    "novia"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "novia",
+   "emo": "grita",
+   "t": "Felipe, ¿ni un detalle? Pues me pongo a planchar.",
+   "p": [
+    "novia",
+    "felipe"
+   ],
+   "risa": true
+  },
+  {
+   "e": "gag",
+   "h": "felipe",
+   "emo": "triste",
+   "t": "Perdona, tampoco: hoy no haces nada. Ya he planchado yo.",
+   "p": [
+    "felipe",
+    "novia"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "novia",
+   "emo": "chulea",
+   "t": "Felipe, qué bonito. Desde hoy cumplo años a diario.",
+   "p": [
+    "novia",
+    "felipe"
+   ],
+   "giro": true,
+   "risa": true
+  },
+  {
+   "e": "moraleja",
+   "h": "neo",
+   "emo": "seco",
+   "t": "Regaló un día libre y firmó cadena perpetua de plancha.",
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "absurdo",
+   "h": "jambo",
+   "emo": "susurra",
+   "t": "¿Sabías que hasta 2016 usar «Cumpleaños feliz» en una película costaba dinero?",
+   "p": [
+    "jambo"
+   ],
+   "plano": "primerplano"
+  }
+ ]
+}
