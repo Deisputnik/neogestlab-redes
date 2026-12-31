@@ -3004,3 +3004,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 
 2026-12-31 UTC · Retención (A/B pausa) · B sana en 7 renders; medidas A n=0 / B n=0; sin curvas por falta de secretos YOUTUBE_* (ver equipo/ab_retencion_2026-12-25.md) · necesito: reponer YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN
 2026-12-31 11:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2026-12-31 11:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (27 al día, 0 sin render todavía) · nada
