@@ -2,6 +2,22 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 31/12/2026 19:37 UTC
+
+### CUANDO HACES UN CURSO DE HIPNOSIS
+Personajes: el Nene, Padre de Rosa (más Neo y el Nene en el cierre) · `hipnosis_reloj`
+
+el Nene: ¿Tú te dejarías hipnotizar por este?  
+Padre de Rosa: Curso de hipnosis por internet. A la de tres, olvidas dónde vivo.  
+el Nene: Más despacio, que así no me duermo.  
+Padre de Rosa: Uno… dos… qué sueño me entra a mí…  
+el Nene: Y tres. Dormido. Ahora, nene, me invitas a desayunar.  
+Padre de Rosa: Sí, nene. Pasa. Y hoy no pagas nada.  
+Neo: Compró un curso para echarlo y lo invitó a desayunar.  
+el Nene: ¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?  
+
+Fuente del «¿Sabías que?»: Merriam-Webster, «hypnosis» — https://www.merriam-webster.com/dictionary/hypnosis
+
 ## Tanda del 31/12/2026 19:32 UTC
 
 ### CUANDO VIENEN A COBRAR Y NO ESTÁS
