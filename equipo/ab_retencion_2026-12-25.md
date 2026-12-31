@@ -11,3 +11,8 @@
 **Apagar.** `equipo/control/ab_pausa.json` → `"activo": false` (todos vuelven a A desde el siguiente render).
 
 **Revertir.** Revertir el commit de la PR `ab-retencion-2026-12-25`. Si gana B, decidir aparte si pasa a ser el comportamiento fijo.
+
+## Seguimiento 31/12/2026
+- **Salud de B: correcta.** 7 episodios B renderizados con voz real (687, 693, 695, 698, 699, 700, 706; hueco medido 0,2 s): `control_audio.json` aprobado y sin bloqueos, la primera frase aparece íntegra en la transcripción de Whisper, y Calidad los aprueba (93-96). Ninguno rechazado por el audio del arranque; la prueba no frena renders. Interruptor: `activo: true`.
+- **Medidas: A n=0, B n=0** (mínimo 8 por variante). Solo hay 2 piezas de la prueba publicadas (681 = A, 685 = B); las otras 11 siguen en `cola/`.
+- **Bloqueo para medir:** `datos/retencion.json` usa la foto de YouTube Studio del 19/12 (anterior al inicio de la prueba) porque faltan los secretos `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` y `YOUTUBE_REFRESH_TOKEN`. Sin ellos ninguna pieza A/B tendrá curva y la prueba no puede decidirse. Hace falta que el dueño los reponga, o una foto nueva de YouTube Studio con las piezas publicadas.
