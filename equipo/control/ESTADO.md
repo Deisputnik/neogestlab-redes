@@ -1,18 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 02:20 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-31 02:23 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 18.2 | R2 |
-| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 90.2 | R2 |
-| 691_jambo_foto_con_filtro | sin_nota | Calidad | 114.2 | R2 |
-| 700_jambo_baja_del_telefono | sin_nota | Calidad | 138.2 | R2 |
-| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 162.2 | R2 |
-| 695_jambo_dejado_en_visto | sin_nota | Calidad | 210.2 | R2 |
+| 705_jambo_curso_de_hipnosis | sin_nota | Calidad | 18.1 | R2 |
+| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 42.1 | R2 |
+| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 114.1 | R2 |
+| 691_jambo_foto_con_filtro | sin_nota | Calidad | 138.1 | R2 |
+| 700_jambo_baja_del_telefono | sin_nota | Calidad | 162.1 | R2 |
+| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 186.1 | R2 |
+| 695_jambo_dejado_en_visto | sin_nota | Calidad | 210.1 | R2 |
+| 706_jambo_no_quiero_nada | sin_nota | Calidad | 234.1 | R2 |
 
 ## Acciones de esta pasada
-- 2026-12-31T02:20:42Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta

@@ -1,20 +1,10 @@
 {
- "hora_utc": "2026-12-31 02:20 UTC",
+ "hora_utc": "2026-12-31 02:23 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2026-12-31T02:20:42Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 13 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 16 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -118,12 +108,21 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "686_jambo_salir_del_grupo_familiar",
+   "pieza": "705_jambo_curso_de_hipnosis",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.2,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 18.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "686_jambo_salir_del_grupo_familiar",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 42.1,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -131,7 +130,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 90.2,
+   "horas_para_salir": 114.1,
    "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -140,7 +139,7 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 114.2,
+   "horas_para_salir": 138.1,
    "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
@@ -149,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 138.2,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "horas_para_salir": 162.1,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -158,8 +157,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 162.2,
-   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "horas_para_salir": 186.1,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -167,26 +166,35 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 210.2,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 210.1,
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "706_jambo_no_quiero_nada",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 234.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
  "piezas": {
-  "paradas": 6,
+  "paradas": 8,
   "por_tipo": {
-   "sin_nota": 6
+   "sin_nota": 8
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 13
+  "aprobadas": 14
  },
  "cola": {
-  "neo_futuros": 5,
+  "neo_futuros": 3,
   "guiones_pendientes": 0,
   "montadas": []
  },
