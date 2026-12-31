@@ -1,10 +1,10 @@
 # Lo ya probado y lo ya demostrado
-Lo escribe `herramientas/entrenador.py` cada día. Última: 30/12/2026.
+Lo escribe `herramientas/entrenador.py` cada día. Última: 31/12/2026.
 Las pruebas son de 6 vídeos: su resultado es una pista, no una demostración. «Confirmado» exige 8 o más vídeos y superar la prueba de azar.
 
 ## Neogest Lab · formatos
-- Confirmado (2026-12-30): Formato «Promo de app»: 0,46 veces las visitas del resto (23 vídeos frente a 174).
-- Confirmado (2026-12-30): Formato «Recorte del Jambo»: 1,3 veces las visitas del resto (69 vídeos frente a 128).
+- Confirmado (2026-12-31): Formato «Promo de app»: 0,45 veces las visitas del resto (24 vídeos frente a 173).
+- Confirmado (2026-12-31): Formato «Recorte del Jambo»: 1,4 veces las visitas del resto (69 vídeos frente a 128).
 
 ## El Jambo
 - Confirmado (2026-12-30): Duración «>60 s»: 0,74 veces las visitas del resto (41 vídeos frente a 48).

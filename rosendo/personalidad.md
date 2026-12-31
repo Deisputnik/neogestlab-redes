@@ -25,10 +25,10 @@ Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · r
 ## Qué dicen las métricas (léelo antes de escribir)
 Castellano e inglés tienen públicos distintos: cada guion usa solo su apartado.
 ### Guiones en castellano
-Base: 66 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 78 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
 PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 1 de 6.
-LOS QUE MÁS: «Tira ya esos cables: Diógenes tiró hasta el vaso. Diógenes v» (5,4×) · «El edredón te está ganando (y a Marco Aurelio también). Suen» (5,1×) · «Tu memoria está en el móvil (Platón lo vio venir). La escrit» (2,9×)
+LOS QUE MÁS: «Tira ya esos cables: Diógenes tiró hasta el vaso. Diógenes v» (5,4×) · «El edredón te está ganando (y a Marco Aurelio también). Suen» (5,0×) · «Tu memoria está en el móvil (Platón lo vio venir). La escrit» (2,9×)
 LOS QUE MENOS: «Te están robando la tarde: aviso de Séneca. Guardamos nuestr» (0,12×) · «¿A que no aguantas cinco minutos sin móvil? Toda la desgraci» (0,12×) · «Saludas y ni caso: lo que respondió Sócrates. Saludas y no t» (0,12×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
 - acierto: Arrancar interpelando al espectador con un problema físico cotidiano y concreto, como la mudanza del sofá en el vídeo de los contactos.
@@ -39,14 +39,11 @@ AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
 - idea: Probar aperturas que detengan en seco una acción cotidiana impulsiva mediante una orden directa, imitando el patrón del vídeo de la nota de voz.
 - idea: Introducir la filosofía moral partiendo de dilemas de conveniencia material entre amigos, replicando la estructura del guion de los contactos y el sofá.
 ### Guiones en inglés
-Base: 21 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 24 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
-PISTAS (sin demostrar; úsalas para desempatar):
-- menos: Duración «36-50 s»: 0,40 veces las visitas del resto (14 vídeos frente a 7).
-- más: Duración «≤35 s»: 2,5 veces las visitas del resto (7 vídeos frente a 14).
 PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 0 de 6.
-LOS QUE MÁS: «800 contacts and nobody to carry your couch» (8,0×) · «Kant vs. the star ratings» (5,0×) · «Don't send that voice note yet» (4,0×)
-LOS QUE MENOS: «Zhuangzi and the butterfly who wasn't sure» (0,29×) · «The guy who tells you his whole life in the checkout line» (0,29×) · «Why you love watching other people's drama» (0,40×)
+LOS QUE MÁS: «800 contacts and nobody to carry your couch» (8,0×) · «Plutarch and the friend who agrees with everything you say» (8,0×) · «Nobody complains about their good sense (Descartes)» (6,0×)
+LOS QUE MENOS: «That bar isn't what it used to be (and Heraclitus knows why)» (0,20×) · «Zhuangzi and the butterfly who wasn't sure» (0,20×) · «Few people saw your story? Confucius has a better question» (0,40×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
 - acierto: Arrancar con una imagen cotidiana hiperconcreta, como en el vídeo del sofá y los contactos, conecta al instante con el espectador.
 - acierto: Usar una orden directa en el primer segundo, como en el vídeo del audio de WhatsApp, frena el avance y da claridad.

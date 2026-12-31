@@ -1,14 +1,13 @@
 # Fórmula · El Jambo
-Lo escribe `herramientas/entrenador.py` cada día. Última: 30/12/2026.
+Lo escribe `herramientas/entrenador.py` cada día. Última: 31/12/2026.
 
-Base: 89 vídeos de los últimos 30 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 87 vídeos de los últimos 30 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
-EVITA (demostrado):
-- Duración «>60 s»: 0,74 veces las visitas del resto (41 vídeos frente a 48).
 PISTAS (sin demostrar; úsalas para desempatar):
-- más: Tema «casa»: 1,4 veces las visitas del resto (13 vídeos frente a 73).
-- más: Duración «36-50 s»: 1,6 veces las visitas del resto (6 vídeos frente a 83).
-LOS QUE MÁS: «Cuando te escribe un hijo que no tienes» (8,0×) · «Cuando hay un tío en tu bañera 🏠 #Shorts» (3,3×) · «Cuando llevas trece días probando lo que ibas a devolver» (3,3×)
+- menos: Duración «>60 s»: 0,76 veces las visitas del resto (41 vídeos frente a 46).
+- más: Tema «casa»: 1,5 veces las visitas del resto (12 vídeos frente a 72).
+- más: Duración «36-50 s»: 1,5 veces las visitas del resto (6 vídeos frente a 81).
+LOS QUE MÁS: «Cuando te escribe un hijo que no tienes» (8,0×) · «Cuando llevas trece días probando lo que ibas a devolver» (3,3×) · «Cuando tu jefa ficha las horas a su favor 💼 #Shorts» (3,2×)
 LOS QUE MENOS: «Cuando llega el sms falso del paquete 🛒 #Shorts» (0,30×) · «Cuando dices que sí a todo por teléfono» (0,32×) · «Cuando intentas devolver ropa usada el día trece» (0,33×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
 - acierto: Iniciar con una premisa absurda que se entiende a la primera, como ocurre en el gancho del vídeo del hijo que no tienes.
