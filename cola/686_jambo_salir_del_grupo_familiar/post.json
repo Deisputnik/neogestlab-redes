@@ -43,7 +43,7 @@
   },
   "capitulo": 223,
   "titulo_capitulo": "El grupo de la familia",
-  "renderizado": false,
+  "renderizado": "2026-12-31T02:06:18+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
@@ -56,6 +56,8 @@
   "voz_neo": "elevenlabs",
   "ab_pausa": "A",
   "ab_hueco_s": 0.9,
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/686_jambo_salir_del_grupo_familiar.mp4",
-  "_duracion_s": 43.8
+  "_duracion_s": 43.8,
+  "_master_ciclo": "2026-12-31T02:05:12+00:00: LUFS -14.7 / pico -2.6 -> -14.0 / -2.0",
+  "asset": "686_jambo_salir_del_grupo_familiar.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/686_jambo_salir_del_grupo_familiar.mp4"
 }
