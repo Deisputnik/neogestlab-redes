@@ -2993,3 +2993,5 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2026-12-31 · Dibujo (orden del dueño) · activado el dibujo pulido «B» con decorados dibujados; los capítulos de la cola se vuelven a dibujar con las mismas voces (render_dibujo.yml) · marcha atrás en serie_jambo.md §8 · nada del dueño
 2026-12-31 07:10 UTC · Salud diaria · 2 avisos en rojo · ver equipo/salud_diaria.md
 2026-12-31 07:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
+
+2026-12-31 07:47 UTC · Guionista Claude · cap. 237 «CUANDO TU BAÑERA SIGUE OCUPADA (parte 2)» DESCARTADO tras 2 vueltas (crítico: 82 → 78 → 80/120; SE ENTIENDE y REMATE <15; remate aconseja a Felipe en vez de dar el giro, el mecanismo "finge dormir" no se ve en pantalla). Nada guardado; la próxima pasada reintenta el 237 · nada del dueño
