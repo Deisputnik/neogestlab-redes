@@ -164,6 +164,11 @@ jobs:
         continue-on-error: true
         run: python3 herramientas/archivo_voces.py subir /tmp/neogest-render/eleven-cache
 
+      - name: Archivar las voces de teléfono e invitados de cada capítulo (para poder volver a dibujarlo)
+        if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
+        continue-on-error: true
+        run: python3 herramientas/archivo_voces.py piezas /tmp/listos
+
       - name: Guardar la caché de ElevenLabs (también si algo falla después, porque ya está pagada)
         if: ${{ !cancelled() && steps.hay.outputs.n != '0' }}
         uses: actions/cache/save@v4

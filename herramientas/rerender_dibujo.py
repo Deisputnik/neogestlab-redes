@@ -16,6 +16,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("GITHUB_REPOSITORY", "Deisputnik/neogestlab-redes")
 MAX_S = 45.0
 PARECIDO_MIN = 0.97   # el audio nuevo tiene que ser el mismo que el anterior
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import archivo_voces as AV
 
 
 def leer(p, defecto=None):
@@ -59,7 +61,12 @@ def parecido(a, b):
 
 
 def voces_anteriores(pid, voces, cache):
-    """Copia las voces del artefacto «listos» MÁS RECIENTE que traiga el capítulo (incluye teléfono e invitados). True si lo encontró."""
+    """Voces del render anterior: primero el archivo PERMANENTE (release «voces-piezas»: teléfono e invitados) y, si no está, el artefacto «listos»
+    más reciente que traiga el capítulo (dura 2 días), que de paso se archiva. La caché de ElevenLabs ya viene de «voces-eleven»."""
+    if AV.bajar_pieza(pid, voces):
+        return True
+    if os.environ.get("SIN_ARTEFACTOS") == "1":   # para comprobar que dentro de meses se podrá volver a dibujar
+        return False
     r = subprocess.run(["gh", "api", f"repos/{REPO}/actions/artifacts?name=listos&per_page=100"], capture_output=True, text=True)
     if r.returncode:
         print("aviso: no se pueden listar los artefactos:", r.stderr[-300:]); return False
@@ -79,6 +86,7 @@ def voces_anteriores(pid, voces, cache):
                     with open(os.path.join(destino, partes[2]), "wb") as o:
                         o.write(f.read(n))
         print(f"voces del render anterior: artefacto {a['id']} del {a['created_at']}")
+        AV.guardar_pieza(pid, voces)
         return True
     return False
 
@@ -155,7 +163,7 @@ def _render(pid, salida, subir, res):
     os.makedirs(voces, exist_ok=True); os.makedirs(cache, exist_ok=True)
     correr([sys.executable, "herramientas/archivo_voces.py", "bajar", cache])
     if not voces_anteriores(pid, voces, cache):
-        res["motivos"].append("aviso: sin artefacto de voces del render anterior")
+        res["motivos"].append("aviso: sin voces de teléfono/invitados del render anterior (si el capítulo las lleva, se queda el vídeo que había)")
 
     trabajo = tempfile.mkdtemp(prefix=f"dib_{pid}_")
     t = time.time()

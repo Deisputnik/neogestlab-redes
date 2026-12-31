@@ -9,6 +9,7 @@ on:
       piezas: { description: "Carpetas de cola/ separadas por espacios", required: true }
       dibujo: { description: "Versión del dibujo", required: false, default: "pulido" }
       subir: { description: "1 = subir a las releases los que pasen todo", required: false, default: "0" }
+      sin_artefactos: { description: "1 = usar solo los archivos permanentes de voces", required: false, default: "" }
 
 permissions: { contents: write, actions: read }
 
@@ -40,6 +41,7 @@ jobs:
       ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}   # solo listar voces (gratis): el script fuerza ELEVEN_SOLO_CACHE
       ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
       ELEVEN_SOLO_CACHE: "1"
+      SIN_ARTEFACTOS: ${{ inputs.sin_artefactos }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
