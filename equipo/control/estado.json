@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-31 00:29 UTC",
+ "hora_utc": "2026-12-31 00:33 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-31T00:29:24Z",
+   "hora": "2026-12-31T00:33:45Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
@@ -13,18 +13,22 @@
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:29:24Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-31T00:33:45Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
-    "694_jambo_vater_de_la_basura"
+    "688_sabias_que_pildoras_de_tomate",
+    "689_jambo_taper_con_suscripcion",
+    "690_jambo_gimnasio_por_turnos",
+    "691_jambo_foto_con_filtro",
+    "692_jambo_baja_del_telefono"
    ],
-   "resultado": "montado"
+   "resultado": "error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta"
   }
  ],
  "notas": [
   "R6 DESCARTADO 2026-12-31_c229_curso_de_hipnosis.json: el padre de Rosa tiene 6 réplicas (máx 4): la serie no gira en torno a él ni a Rosa (salvo en el capítulo que protagoniza)",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 16 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 16 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -102,7 +106,7 @@
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:29:24Z",
+   "hora": "2026-12-31T00:33:45Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
@@ -111,13 +115,17 @@
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:29:24Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-31T00:33:45Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
-    "694_jambo_vater_de_la_basura"
+    "688_sabias_que_pildoras_de_tomate",
+    "689_jambo_taper_con_suscripcion",
+    "690_jambo_gimnasio_por_turnos",
+    "691_jambo_foto_con_filtro",
+    "692_jambo_baja_del_telefono"
    ],
-   "resultado": "montado"
+   "resultado": "error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta"
   }
  ],
  "sin_solucion_auto": [],
@@ -128,7 +136,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.0,
+   "horas_para_salir": 19.9,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -137,16 +145,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 34.0,
+   "horas_para_salir": 33.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
+  },
+  {
+   "pieza": "687_jambo_padre_sigue_tu_ubicacion",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 43.9,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "689_jambo_taper_con_suscripcion",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 68.0,
+   "horas_para_salir": 67.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -155,7 +172,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.0,
+   "horas_para_salir": 91.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -164,7 +181,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 116.0,
+   "horas_para_salir": 115.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -173,7 +190,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 140.0,
+   "horas_para_salir": 139.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -182,16 +199,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 164.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "694_jambo_vater_de_la_basura",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 188.0,
+   "horas_para_salir": 163.9,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
@@ -200,7 +208,8 @@
   "paradas": 8,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 7
+   "sin_nota": 1,
+   "sin_render": 6
   },
   "con_accion_auto": 7,
   "sin_solucion_auto": 0
@@ -208,14 +217,13 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 8
+  "aprobadas": 9
  },
  "cola": {
-  "neo_futuros": 7,
-  "guiones_pendientes": 5,
+  "neo_futuros": 5,
+  "guiones_pendientes": 6,
   "montadas": [
-   "693_jambo_escondido_tras_la_puerta",
-   "694_jambo_vater_de_la_basura"
+   "693_jambo_escondido_tras_la_puerta"
   ]
  },
  "expiradas": [
@@ -544,7 +552,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
-  "R7:render_episodios.yml": "2026-12-30T02:28:41Z",
+  "R7:render_episodios.yml": "2026-12-31T00:33:45Z",
   "R8:guionista_gemini.yml": "2026-12-31T00:12:50Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-30T11:46:16Z",
