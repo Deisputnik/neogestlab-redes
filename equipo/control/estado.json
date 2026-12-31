@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-31 00:14 UTC",
+ "hora_utc": "2026-12-31 00:15 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -108,7 +108,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.3,
+   "horas_para_salir": 20.2,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -117,7 +117,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.3,
+   "horas_para_salir": 44.2,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }

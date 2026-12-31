@@ -1,11 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:14 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:15 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.3 | ninguna |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.3 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.2 | ninguna |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.2 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
