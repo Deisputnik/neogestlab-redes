@@ -3011,3 +3011,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 
 2026-12-31 13:15 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-31 13:42 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
 2026-12-31 13:45 UTC · Crítico de El Jambo (guionista Claude) · cap. 237 «El tío de la bañera (parte 2)» 90/120 PASA · nada del dueño
+2026-12-31 14:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
