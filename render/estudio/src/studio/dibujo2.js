@@ -418,12 +418,6 @@ function nariz(ctx, u, c) {
   [-1, 1].forEach((s) => ovalo(ctx, s * 1.9 * u * gorda, -53.3 * u, 0.85 * u, 0.45 * u, "rgba(80,25,25,0.75)", 0, s * 0.3));   // orificios
   ovalo(ctx, -0.7 * u, -55.8 * u, 0.9 * u, 0.7 * u, "rgba(255,255,255,0.45)", 0);
 }
-// El bigote va con cualquier boca (31/12/2026: con la boca de sorpresa, en «o», el Nene salía sin bigote).
-function bigote(ctx, u, my) {
-    ctx.beginPath(); ctx.moveTo(-10.2 * u, my - 0.6 * u); ctx.quadraticCurveTo(-5.5 * u, my - 6.6 * u, 0, my - 4.2 * u); ctx.quadraticCurveTo(5.5 * u, my - 6.6 * u, 10.2 * u, my - 0.6 * u);
-    ctx.quadraticCurveTo(5 * u, my - 2.8 * u, 0, my - 2.2 * u); ctx.quadraticCurveTo(-5 * u, my - 2.8 * u, -10.2 * u, my - 0.6 * u); pintar(ctx, "#2a1c14", 0.7 * u);
-    [-1, 1].forEach((k) => [2, 4, 6, 8].forEach((x) => linea(ctx, "rgba(255,255,255,0.22)", 0.35 * u, [k * x * 0.7 * u, my - 4.2 * u, k * (x + 1.2) * u, my - 2.4 * u])));
-}
 function boca(ctx, u, c, st) {
   const { expr } = st, f = st.forma, my = -47.6 * u, open = f.open;
   const labio = c.labios || (c.lashes ? tono(c.skin, -0.28) : tono(c.skin, -0.22)), ancho = (c.lashes ? 0.95 : 1.03);
@@ -451,7 +445,7 @@ function boca(ctx, u, c, st) {
     let dl = { feliz: -2.4, enfadado: 1.7, triste: 2.4, cansado: 0.8 }[expr] ?? -0.8, dr = dl;   // altura de las comisuras
     if (expr === "chulo") { dl = 0.8; dr = -2.6; }
     const w = (press ? 5.6 : 6.4) * u * ancho;
-    if (expr === "sorprendido" && !press) { ovalo(ctx, 0, my + 0.5 * u, 3.2 * u, 3.8 * u, labio, 0.65 * u); ovalo(ctx, 0, my + 0.6 * u, 1.9 * u, 2.6 * u, "#4a0f1c", 0.4 * u); if (c.mustache) bigote(ctx, u, my); ctx.restore(); return; }
+    if (expr === "sorprendido" && !press) { ovalo(ctx, 0, my + 0.5 * u, 3.2 * u, 3.8 * u, labio, 0.65 * u); ovalo(ctx, 0, my + 0.6 * u, 1.9 * u, 2.6 * u, "#4a0f1c", 0.4 * u); ctx.restore(); return; }
     const grueso = press ? 0.6 : 1, yl = my + dl * u, yr = my + dr * u;
     const medio = (yl + yr) / 2 * 0.25 + my * 0.75 - (dl + dr) * 0.2 * u;
     ctx.beginPath(); ctx.moveTo(-w, yl); ctx.bezierCurveTo(-w * 0.55, medio - 2.4 * u * grueso, -w * 0.2, medio - 2.2 * u * grueso, 0, medio - 1.2 * u * grueso); ctx.bezierCurveTo(w * 0.2, medio - 2.2 * u * grueso, w * 0.55, medio - 2.4 * u * grueso, w, yr); ctx.quadraticCurveTo(0, medio + 0.9 * u, -w, yl); ctx.closePath(); pintar(ctx, labio, 0.4 * u);
@@ -461,7 +455,11 @@ function boca(ctx, u, c, st) {
     linea(ctx, "rgba(95,35,30,0.7)", 0.5 * u, [w + 0.4 * u, yr - 1.1 * u, w + 0.2 * u, yr, w + 0.5 * u, yr + 0.9 * u]);
     ovalo(ctx, 0, medio + 2.3 * u * grueso, 2 * u, 0.55 * u, "rgba(255,255,255,0.32)", 0);
   }
-  if (c.mustache) bigote(ctx, u, my);
+  if (c.mustache) {
+    ctx.beginPath(); ctx.moveTo(-10.2 * u, my - 0.6 * u); ctx.quadraticCurveTo(-5.5 * u, my - 6.6 * u, 0, my - 4.2 * u); ctx.quadraticCurveTo(5.5 * u, my - 6.6 * u, 10.2 * u, my - 0.6 * u);
+    ctx.quadraticCurveTo(5 * u, my - 2.8 * u, 0, my - 2.2 * u); ctx.quadraticCurveTo(-5 * u, my - 2.8 * u, -10.2 * u, my - 0.6 * u); pintar(ctx, "#2a1c14", 0.7 * u);
+    [-1, 1].forEach((k) => [2, 4, 6, 8].forEach((x) => linea(ctx, "rgba(255,255,255,0.22)", 0.35 * u, [k * x * 0.7 * u, my - 4.2 * u, k * (x + 1.2) * u, my - 2.4 * u])));
+  }
   ctx.restore();
 }
 
