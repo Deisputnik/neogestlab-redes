@@ -3,10 +3,12 @@
 Orden del dueño (30/12/2026): «sobre todo la coherencia en las historias». Archivo CORTO. Lo que ha pasado en los últimos capítulos
 no se apunta a mano: lo saca `herramientas/coherencia.py` de `cola/` y `publicados/` cada vez que se escribe.
 
+Estructura (31/12): gancho de tú, historia de 2, moraleja de Neo, «¿Sabías que?» y bucle, menos de 45 s. Rotan los personajes: nadie más de 3 días sin salir.
+
 ## Roles (nadie actúa contra el suyo)
-- El Nene (`jambo`): pícaro con labia, parece tonto y va un paso por delante. A Rosa le habla con educación y no sabe mentirle.
-- Rosa: un poco pija, insegura, a las órdenes de su padre; valiente con él al lado. Le gusta el Nene y lo niega.
-- Padre de Rosa: caprichoso, mira el dinero, aparta a Rosa del Nene; le da miedo quedarse solo. Solo él sesea.
+- El Nene (`jambo`): pícaro con labia, parece tonto y va un paso por delante. A Rosa le habla con educación y no sabe mentirle. Con ella hay tonteo sutil, nunca dicho.
+- Rosa: un poco pija, insegura, a las órdenes de su padre; valiente con él al lado. Tonteo sutil con el Nene: solo gestos, y delante de su padre los dos disimulan. No son novios.
+- Padre de Rosa: caprichoso, mira el dinero, aparta a Rosa del Nene sin explicar por qué (lo odia; no es suegro de nadie); le da miedo quedarse solo. Solo él sesea.
 - Felipe: buenísima persona, no sabe decir que no, siempre le toman el pelo, rompe lo que toca. Tiene novia y manda ella.
 - Sindy: dice a la cara lo que nadie se atreve. Amiga de Rosa, con su bolsa de pipas.
 - Concha: vecina mayor, siempre con frío, habla con Ramón (su bolsa de agua), lo deja para la semana que viene.

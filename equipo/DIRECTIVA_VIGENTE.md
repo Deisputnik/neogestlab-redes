@@ -1,7 +1,34 @@
 # DIRECTIVA VIGENTE · redes de Neogest Lab
 Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la contradice, manda esta. Orden: dueño → esta directiva → `equipo/serie_jambo.md` (biblia) → `equipo/roles/*.md` (solo prompts de API). Lo demás son datos, no reglas. Español de España.
 
-## LO QUE MANDA HOY (27/12/2026; si algo de abajo dice otra cosa, está DEROGADO)
+## LO QUE MANDA HOY (31/12/2026; si algo de abajo dice otra cosa, está DEROGADO)
+- **Capítulos nuevos de El Jambo** (`herramientas/bucle45.py`, `equipo/control/estructura.json`): menos de 45 s; gancho al espectador de tú en el segundo 1; historia corta con 2 personajes como máximo; moraleja de Neo (visible, dibujo nuevo); «¿Sabías que?» del Nene, cierto y con fuente; bucle (sin fundido, sin logo de cierre, sin silencio). Sin título en pantalla, sin plano de la casa, sin tarjeta de marca; la marca de agua se queda. TikTok recibe el vídeo entero. 45-72 palabras.
+- **CANON antes que nada** (`herramientas/canon.py`, `equipo/guionista_claude/canon.json`, se mantiene a mano; el crítico juzga el sentido):
+  - Entre el Nene y Rosa hay un TONTEO SUTIL, nunca dicho con palabras.
+  - El padre lo odia y se opone siempre, sin explicar por qué.
+  - Los dos DISIMULAN delante del padre: con él mirando, ni miradas largas, ni piropos, ni detalles; se hacen los indiferentes. El gesto de tonteo solo ocurre cuando el padre no mira, está de espaldas, se ha ido o no se entera.
+  - No son novios, ni pareja; el padre no es suegro. Sin besos ni declaraciones.
+- **Filtro:** canon → tres lecturas a ciegas que cuenten la misma historia → voces distinguibles.
+- **Revisión del dueño:** el texto va a `equipo/guiones_para_revisar.md`; no se graba hasta 6 h después (`equipo/control/revision_guiones.json`); rechazos en `equipo/control/vetos.json` con su motivo. La marca `_retenida` graba y monta sin publicar.
+- **Cadencia HOY:** 1 capítulo nuevo (21:30) + «¿Sabías que?» (11:30) + promos (martes y viernes 13:40). Rehechos exprés apagados.
+- **Cadencia preparada y APAGADA** (`equipo/control/cadencia6.json`; se enciende con `"activo": true` cuando el primer capítulo nuevo haya salido bien): 6 nuevos (09:10, 12:35, 15:00, 17:40, 20:10, 21:30) + «¿Sabías que?» 11:30 + promo 13:40 + hasta 3 rehechos completos (10:20, 16:20, 18:55; lista en `equipo/control/rehacer_lista.json`, criterio en `herramientas/rehacer_lista.py`).
+- **Rotación:** 2 personajes + Neo (el Nene que solo presenta no cuenta); sin pareja repetida el mismo día; nadie más de 3 días sin salir (lo exige el validador).
+
+### Órdenes anteriores sustituidas (y por cuál)
+| Orden anterior | La sustituye (31/12/2026) |
+|---|---|
+| 27/12 formato HISTORIA (65-78 palabras, sin Neo ni «¿Sabías que?») | estructura fija de 45 s con Neo, «¿Sabías que?» y bucle |
+| 22/12 1 nuevo + 4 rehechos al día | 6 nuevos + rehechos completos (preparado, apagado) |
+| 27/12 rehechos exprés de 15-25 s | rehechos completos, reescritos |
+| 22/12 tarjeta y frase de cierre; 23/11 tarjeta de marca de 3 s (en capítulos nuevos) | bucle sin tarjeta; queda la marca de agua |
+| 21/11 y 19/12 título en pantalla (capítulos nuevos) | sin título en pantalla |
+| 27/11 plano de la casa (capítulos nuevos) | sin plano de la casa |
+| 29/11 versión de 25 s para TikTok (capítulos nuevos) | TikTok entero |
+| 30/12 «a Rosa le gusta el Nene», piropos y palabra culta a la vista | tonteo sutil; delante del padre, disimulan |
+
+Las promos, el «¿Sabías que?» propio, Rosendo, Moneybaby y lo ya publicado no cambian. «Nunca Pide tu prueba gratuita» (22/12) sigue vigente.
+
+## HISTÓRICO 27/12/2026 (DEROGADO donde choque con lo de arriba)
 - **Capítulos nuevos de El Jambo: formato HISTORIA** (`herramientas/historia.py`; guiones con `_historia`): una sola historia contada al espectador, 2 personajes (3 como mucho), 9-11 escenas, 65-78 palabras, acaba en un remate que da la vuelta a la primera frase. NO son obligatorios noticia, cifra, moraleja, remate de Neo, «¿Sabías que…?» final, cambios de estancia, casa por fuera, invitados, trama del padre, guiño de Rosa, guiño de país, reparto completo, coletillas ni recuerdo de episodios.
 - El primer segundo habla al espectador de tú, sin saludos ni rótulos que tapen la cara (`equipo/roles/calidad.md`, «Primeros 3 segundos»).
 - **Todo vídeo nuevo dura menos de 45 s** (también «¿Sabías que?»; rehechos solo exprés de 15-25 s).
@@ -315,3 +342,5 @@ Orden del dueño: los guiones de Gemini bajaron de calidad (incoherentes, sin ri
 - 27/12/2026 (orden del dueño): El Jambo se escribe a partir de casos reales de hoy, con humor ácido (nada de humor blanco) y expresiones que usa ahora la gente joven (2 o 3 por capítulo, que se entiendan por el contexto). Ácido contra quien abusa o se aprovecha, no contra quien lo sufre.
 
 - **27/12/2026 · Etiqueta de IA obligatoria (orden del dueño):** todo vídeo, reel, historia o imagen que se publique en cualquier canal va marcado como contenido creado con IA. Por API: Instagram y Facebook `is_ai_generated`, YouTube `containsSyntheticMedia`, TikTok `isAiGenerated` / `video_made_with_ai`. Si se sube a mano, se activa la casilla antes de publicar. **29/12/2026:** vale para todas las cuentas y plataformas, sin excepción (Neogest Lab, Rosendo, Moneybaby y las que se abran). Donde la herramienta no permite marcarlo (Facebook de Rosendo por Buffer), se marca a mano.
+
+- 31/12/2026: estructura de 45 s con bucle, canon de la serie, revisión previa de guiones, rotación y cadencia de 6 al día preparada (apagada).
