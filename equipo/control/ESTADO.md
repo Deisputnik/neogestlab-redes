@@ -1,24 +1,20 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 02:07 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2026-12-31 02:20 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 18.4 | R2 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 42.4 | R2 |
-| 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 66.4 | R2 |
-| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 90.4 | R2 |
-| 691_jambo_foto_con_filtro | sin_nota | Calidad | 114.4 | R2 |
-| 700_jambo_baja_del_telefono | sin_nota | Calidad | 138.4 | R2 |
-| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 162.4 | R2 |
-| 695_jambo_dejado_en_visto | sin_nota | Calidad | 210.4 | R2 |
-| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 186.4 | R4 |
+| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 18.2 | R2 |
+| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 90.2 | R2 |
+| 691_jambo_foto_con_filtro | sin_nota | Calidad | 114.2 | R2 |
+| 700_jambo_baja_del_telefono | sin_nota | Calidad | 138.2 | R2 |
+| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 162.2 | R2 |
+| 695_jambo_dejado_en_visto | sin_nota | Calidad | 210.2 | R2 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-31T02:20:42Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
@@ -28,6 +24,7 @@
 - 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
+- 2026-12-31T02:20:42Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -48,7 +45,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 49 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 11, clave 3: 18
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 78292 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.91 días al ciclo siguiente · caben ≈ 111 capítulos enteros (≈ 8.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 78292 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.9 días al ciclo siguiente · caben ≈ 111 capítulos enteros (≈ 8.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
