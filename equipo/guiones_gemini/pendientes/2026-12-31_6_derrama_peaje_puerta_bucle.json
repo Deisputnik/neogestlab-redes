@@ -1,108 +1,171 @@
 {
- "set": "pasillo3d",
- "hora": 19,
- "_bucle": true,
- "_historia": true,
- "_guion_v11": true,
- "generado": "2026-12-31T19:29:14Z",
- "slug": "derrama_peaje_puerta_bucle",
- "protagonista": "jambo",
- "capitulo": 230,
- "titulo_capitulo": "La puerta",
- "titulo_fijo": "CUANDO VIENEN A COBRAR Y NO ESTÁS",
- "juego": "El Nene cobraba viajes en el ascensor, lo ha roto y se esconde del Inspector para no pagar",
- "premisa_una_frase": "El Nene rompe el ascensor cobrando viajes y finge no estar cuando el Inspector llega a cobrarle la avería",
- "giro": "el Nene cobra por abrir la puerta",
- "resumen": "El Nene se esconde del Inspector y acaba cobrándole por abrirle la puerta",
- "moraleja": "El moroso ha puesto peaje a quien venía a cobrarle.",
- "bucle": "Tras el dato del ascensor vuelve la pregunta de si tú cobrarías por subir vecinos",
- "fuente_sabias": {
-  "dato": "En 1854 Elisha Otis demostró su freno de ascensor subido a la plataforma mientras cortaban la cuerda",
-  "fuente": "ASME, «Elisha Graves Otis»",
-  "url": "https://www.asme.org/topics-resources/content/elisha-graves-otis"
- },
- "comentario": "¿Abres o te haces el muerto?",
- "escenas": [
-  {
-   "e": "gancho",
-   "h": "jambo",
-   "emo": "ironia",
-   "t": "¿Tú cobrarías a tus vecinos por usar el ascensor?",
-   "p": [
-    "jambo"
-   ],
-   "plano": "primerplano"
+  "set": "pasillo3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "generado": "2026-12-31T19:29:14Z",
+  "slug": "derrama_peaje_puerta_bucle",
+  "protagonista": "jambo",
+  "capitulo": 230,
+  "titulo_capitulo": "La puerta",
+  "titulo_fijo": "CUANDO VIENEN A COBRAR Y NO ESTÁS",
+  "juego": "El Nene cobraba viajes en el ascensor, lo ha roto y se esconde del Inspector para no pagar",
+  "premisa_una_frase": "El Nene rompe el ascensor cobrando viajes y finge no estar cuando el Inspector llega a cobrarle la avería",
+  "giro": "el Nene cobra por abrir la puerta",
+  "resumen": "El Nene se esconde del Inspector y acaba cobrándole por abrirle la puerta",
+  "moraleja": "El moroso ha puesto peaje a quien venía a cobrarle.",
+  "bucle": "Tras el dato del ascensor vuelve la pregunta de si tú cobrarías por subir vecinos",
+  "fuente_sabias": {
+    "dato": "En 1854 Elisha Otis demostró su freno de ascensor subido a la plataforma mientras cortaban la cuerda",
+    "fuente": "ASME, «Elisha Graves Otis»",
+    "url": "https://www.asme.org/topics-resources/content/elisha-graves-otis"
   },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "chulea",
-   "t": "Yo sí: cinco euros. ¡Crac! Se cayó el ascensor.",
-   "p": [
-    "jambo"
-   ],
-   "risa": true
-  },
-  {
-   "e": "gag",
-   "h": "inspector",
-   "emo": "seco",
-   "t": "Inspector, caballero: le he visto romperlo. Noventa euros.",
-   "p": [
-    "inspector",
-    "jambo"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "susurra",
-   "t": "No estoy, jefe. Vuelva en primavera.",
-   "p": [
-    "jambo",
-    "inspector"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "inspector",
-   "emo": "seco",
-   "t": "Normativa: abra la puerta y pague.",
-   "p": [
-    "inspector",
-    "jambo"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "chulea",
-   "t": "Claro, jefe. Abrir la puerta: noventa euros.",
-   "p": [
-    "jambo",
-    "inspector"
-   ],
-   "giro": true,
-   "risa": true
-  },
-  {
-   "e": "moraleja",
-   "h": "neo",
-   "emo": "seco",
-   "t": "El moroso ha puesto peaje a quien venía a cobrarle.",
-   "p": [
-    "neo"
-   ]
-  },
-  {
-   "e": "absurdo",
-   "h": "jambo",
-   "emo": "susurra",
-   "t": "¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?",
-   "p": [
-    "jambo"
-   ],
-   "plano": "primerplano"
+  "comentario": "¿Abres o te haces el muerto?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú cobrarías a tus vecinos por usar el ascensor?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Yo sí: cinco euros. ¡Crac! Se cayó el ascensor.",
+      "p": [
+        "jambo"
+      ],
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Inspector, caballero: le he visto romperlo. Noventa euros.",
+      "p": [
+        "inspector",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "No estoy, jefe. Vuelva en primavera.",
+      "p": [
+        "jambo",
+        "inspector"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "inspector",
+      "emo": "seco",
+      "t": "Normativa: abra la puerta y pague.",
+      "p": [
+        "inspector",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Claro, jefe. Abrir la puerta: noventa euros.",
+      "p": [
+        "jambo",
+        "inspector"
+      ],
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "El moroso ha puesto peaje a quien venía a cobrarle.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "59ba1058bcd90d26",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Un niño rompe el ascensor y un inspector intenta cobrarle la multa por los daños. El niño intenta evitar el pago cobrándole al inspector por abrirle la puerta.",
+        "quiere": "El inspector quiere cobrar una multa y el niño quiere evitar pagar.",
+        "impide": "La actitud evasiva y la picaresca del niño.",
+        "acaba": "El niño intenta cobrarle al inspector por abrir la puerta para cerrar el trato.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El niño le da la vuelta a la situación cobrándole al cobrador por el simple hecho de abrir la puerta.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Un niño rompe el ascensor y un inspector intenta cobrarle la multa por los daños. El niño intenta evitar el pago cobrándole al inspector por abrirle la puerta.",
+        "quiere": "El inspector quiere cobrar una multa y el niño quiere evitar pagar.",
+        "impide": "La actitud evasiva y la picaresca del niño.",
+        "acaba": "El niño intenta cobrarle al inspector por abrir la puerta para cerrar el trato.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El niño le da la vuelta a la situación cobrándole al cobrador por el simple hecho de abrir la puerta.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Un niño rompe el ascensor y un inspector intenta cobrarle la multa por los daños. El niño intenta evitar el pago cobrándole al inspector por abrirle la puerta.",
+        "quiere": "El inspector quiere cobrar una multa y el niño quiere evitar pagar.",
+        "impide": "La actitud evasiva y la picaresca del niño.",
+        "acaba": "El niño intenta cobrarle al inspector por abrir la puerta para cerrar el trato.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El niño le da la vuelta a la situación cobrándole al cobrador por el simple hecho de abrir la puerta.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [],
+    "golpe": {
+      "golpe_replica": 6,
+      "golpe": "El niño le da la vuelta a la situación cobrándole al cobrador por el simple hecho de abrir la puerta."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Un niño rompe el ascensor y un inspector intenta cobrarle la multa por los daños. El niño intenta evitar el pago cobrándole al inspector por abrirle la puerta.",
+      "quiere": "El inspector quiere cobrar una multa y el niño quiere evitar pagar.",
+      "impide": "La actitud evasiva y la picaresca del niño.",
+      "acaba": "El niño intenta cobrarle al inspector por abrir la puerta para cerrar el trato."
+    },
+    "fecha": "2026-12-31T19:31:44Z"
   }
- ]
 }

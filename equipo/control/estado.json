@@ -1,23 +1,23 @@
 {
- "hora_utc": "2026-12-31 19:10 UTC",
+ "hora_utc": "2026-12-31 20:10 UTC",
  "modo": "real",
  "semaforo": "VERDE",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2026-12-31T20:10:56Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "5 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
-  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 61 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-31T00:41:59Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "697_jambo_no_quiero_nada"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-31T00:41:59Z",
    "regla": "R6",
@@ -98,6 +98,15 @@
     "aprendizaje diario"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2026-12-31T20:10:56Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "5 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -116,7 +125,7 @@
  },
  "cola": {
   "neo_futuros": 0,
-  "guiones_pendientes": 1,
+  "guiones_pendientes": 5,
   "montadas": []
  },
  "expiradas": [
@@ -446,7 +455,7 @@
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-29T02:19:46Z",
   "R7:render_episodios.yml": "2026-12-31T00:33:45Z",
-  "R8:guionista_gemini.yml": "2026-12-31T11:10:53Z",
+  "R8:guionista_gemini.yml": "2026-12-31T20:10:56Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-31T11:10:53Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",

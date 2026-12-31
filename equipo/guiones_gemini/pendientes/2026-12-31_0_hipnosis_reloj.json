@@ -1,170 +1,233 @@
 {
- "set": "pasillo3d",
- "hora": 19,
- "_bucle": true,
- "_historia": true,
- "_guion_v11": true,
- "generado": "2026-12-31T19:34:08Z",
- "slug": "hipnosis_reloj",
- "protagonista": "jambo",
- "capitulo": 229,
- "titulo_capitulo": "El curso de hipnosis",
- "titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS",
- "juego": "El padre de Rosa quiere quitarse de encima al Nene hipnotizándolo en el rellano con un reloj de bolsillo, y el hipnotizado acaba siendo él",
- "premisa_una_frase": "El padre de Rosa intenta hipnotizar al Nene para echarlo del rellano y acaba obedeciéndole",
- "giro": "el que se duerme es el padre y el Nene le da la orden",
- "resumen": "El padre prueba su curso con el Nene, se hipnotiza solo y el Nene hace que lo invite a desayunar",
- "moraleja": "Compró un curso para echarlo y lo invitó a desayunar.",
- "bucle": "El Nene abre y el Nene cierra en primer plano: tras el dato vuelve a preguntar si te dejarías hipnotizar por este",
- "fuente_sabias": {
-  "dato": "La palabra hipnosis viene de Hypnos, el dios griego del sueño, y es un estado que se parece al sueño pero en el que la persona sigue atendiendo",
-  "fuente": "Merriam-Webster, «hypnosis»",
-  "url": "https://www.merriam-webster.com/dictionary/hypnosis"
- },
- "comentario": "¿Te dejarías hipnotizar?",
- "_retenida": "prueba del montaje nuevo: el dueño quiere ver el vídeo antes de publicarlo (31/12/2026)",
- "escenas": [
-  {
-   "e": "gancho",
-   "h": "jambo",
-   "emo": "ironia",
-   "t": "¿Tú te dejarías hipnotizar por este?",
-   "p": [
-    "jambo",
-    "padre"
-   ],
-   "plano": "primerplano",
-   "gesto": [
-    {
-     "quien": "jambo",
-     "que": "senala"
-    }
-   ]
+  "set": "pasillo3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "generado": "2026-12-31T19:34:08Z",
+  "slug": "hipnosis_reloj",
+  "protagonista": "jambo",
+  "capitulo": 229,
+  "titulo_capitulo": "El curso de hipnosis",
+  "titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS",
+  "juego": "El padre de Rosa quiere quitarse de encima al Nene hipnotizándolo en el rellano con un reloj de bolsillo, y el hipnotizado acaba siendo él",
+  "premisa_una_frase": "El padre de Rosa intenta hipnotizar al Nene para echarlo del rellano y acaba obedeciéndole",
+  "giro": "el que se duerme es el padre y el Nene le da la orden",
+  "resumen": "El padre prueba su curso con el Nene, se hipnotiza solo y el Nene hace que lo invite a desayunar",
+  "moraleja": "Compró un curso para echarlo y lo invitó a desayunar.",
+  "bucle": "El Nene abre y el Nene cierra en primer plano: tras el dato vuelve a preguntar si te dejarías hipnotizar por este",
+  "fuente_sabias": {
+    "dato": "La palabra hipnosis viene de Hypnos, el dios griego del sueño, y es un estado que se parece al sueño pero en el que la persona sigue atendiendo",
+    "fuente": "Merriam-Webster, «hypnosis»",
+    "url": "https://www.merriam-webster.com/dictionary/hypnosis"
   },
-  {
-   "e": "gag",
-   "h": "padre",
-   "emo": "chulea",
-   "t": "Curso de hipnosis por internet. A la de tres, olvidas dónde vivo.",
-   "p": [
-    "padre",
-    "jambo"
-   ],
-   "gesto": [
+  "comentario": "¿Te dejarías hipnotizar?",
+  "_retenida": "prueba del montaje nuevo: el dueño quiere ver el vídeo antes de publicarlo (31/12/2026)",
+  "escenas": [
     {
-     "quien": "padre",
-     "que": "reloj"
-    }
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "seco",
-   "t": "Más despacio, que así no me duermo.",
-   "p": [
-    "jambo",
-    "padre"
-   ],
-   "gesto": [
-    {
-     "quien": "padre",
-     "que": "reloj"
-    }
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "padre",
-   "emo": "cansado",
-   "t": "Uno… dos… qué sueño me entra a mí…",
-   "p": [
-    "padre",
-    "jambo"
-   ],
-   "gesto": [
-    {
-     "quien": "padre",
-     "que": "reloj"
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú te dejarías hipnotizar por este?",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "plano": "primerplano",
+      "gesto": [
+        {
+          "quien": "jambo",
+          "que": "senala"
+        }
+      ]
     },
     {
-     "quien": "padre",
-     "que": "ojos_cerrados"
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "t": "Curso de hipnosis por internet. A la de tres, olvidas dónde vivo.",
+      "p": [
+        "padre",
+        "jambo"
+      ],
+      "gesto": [
+        {
+          "quien": "padre",
+          "que": "reloj"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "Más despacio, que así no me duermo.",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "gesto": [
+        {
+          "quien": "padre",
+          "que": "reloj"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "Uno… dos… qué sueño me entra a mí…",
+      "p": [
+        "padre",
+        "jambo"
+      ],
+      "gesto": [
+        {
+          "quien": "padre",
+          "que": "reloj"
+        },
+        {
+          "quien": "padre",
+          "que": "ojos_cerrados"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "giro": true,
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "jambo",
+          "que": "reloj"
+        },
+        {
+          "quien": "padre",
+          "que": "dormido"
+        },
+        {
+          "quien": "jambo",
+          "que": "reojo",
+          "desde": 0.5
+        },
+        {
+          "quien": "jambo",
+          "que": "mano_al_pelo",
+          "desde": 0.5
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "seco",
+      "t": "Sí, nene. Pasa. Y hoy no pagas nada.",
+      "p": [
+        "padre",
+        "jambo"
+      ],
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "padre",
+          "que": "hipnotizado"
+        },
+        {
+          "quien": "jambo",
+          "que": "reloj"
+        }
+      ]
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Compró un curso para echarlo y lo invitó a desayunar.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?",
+      "p": [
+        "jambo",
+        "padre"
+      ],
+      "plano": "primerplano"
     }
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "susurra",
-   "t": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
-   "p": [
-    "jambo",
-    "padre"
-   ],
-   "giro": true,
-   "risa": true,
-   "gesto": [
-    {
-     "quien": "jambo",
-     "que": "reloj"
+  ],
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "22e2c0c3ddef9305",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "El Padre de Rosa intenta hipnotizar al Nene con un curso de internet, pero termina siendo hipnotizado él mismo. El Nene aprovecha el trance para conseguir un desayuno gratis.",
+        "quiere": "El Padre de Rosa quiere que el Nene se vaya de su casa, pero el Nene quiere que el Padre de Rosa le invite a desayunar.",
+        "impide": "La propia incompetencia del Padre de Rosa al intentar hipnotizar al Nene.",
+        "acaba": "El Padre de Rosa queda hipnotizado y accede a invitar al Nene a desayunar gratis.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El hipnotizador termina siendo la víctima de su propio truco, invirtiendo los roles de poder.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Padre de Rosa intenta hipnotizar al Nene con un curso de internet, pero termina siendo hipnotizado él mismo. El Nene aprovecha el trance para conseguir un desayuno gratis.",
+        "quiere": "El Padre de Rosa quiere que el Nene se vaya de su casa, pero el Nene quiere que el Padre de Rosa le invite a desayunar.",
+        "impide": "La propia incompetencia del Padre de Rosa al intentar hipnotizar al Nene.",
+        "acaba": "El Padre de Rosa queda hipnotizado y accede a invitar al Nene a desayunar gratis.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El hipnotizador termina siendo la víctima de su propio truco, invirtiendo los roles de poder.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Padre de Rosa intenta hipnotizar al Nene con un curso de internet, pero termina siendo hipnotizado él mismo. El Nene aprovecha el trance para conseguir un desayuno gratis.",
+        "quiere": "El Padre de Rosa quiere que el Nene se vaya de su casa, pero el Nene quiere que el Padre de Rosa le invite a desayunar.",
+        "impide": "La propia incompetencia del Padre de Rosa al intentar hipnotizar al Nene.",
+        "acaba": "El Padre de Rosa queda hipnotizado y accede a invitar al Nene a desayunar gratis.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "El hipnotizador termina siendo la víctima de su propio truco, invirtiendo los roles de poder.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [],
+    "golpe": {
+      "golpe_replica": 6,
+      "golpe": "El hipnotizador termina siendo la víctima de su propio truco, invirtiendo los roles de poder."
     },
-    {
-     "quien": "padre",
-     "que": "dormido"
+    "lectura": {
+      "historia_en_dos_frases": "El Padre de Rosa intenta hipnotizar al Nene con un curso de internet, pero termina siendo hipnotizado él mismo. El Nene aprovecha el trance para conseguir un desayuno gratis.",
+      "quiere": "El Padre de Rosa quiere que el Nene se vaya de su casa, pero el Nene quiere que el Padre de Rosa le invite a desayunar.",
+      "impide": "La propia incompetencia del Padre de Rosa al intentar hipnotizar al Nene.",
+      "acaba": "El Padre de Rosa queda hipnotizado y accede a invitar al Nene a desayunar gratis."
     },
-    {
-     "quien": "jambo",
-     "que": "reojo",
-     "desde": 0.5
-    },
-    {
-     "quien": "jambo",
-     "que": "mano_al_pelo",
-     "desde": 0.5
-    }
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "padre",
-   "emo": "seco",
-   "t": "Sí, nene. Pasa. Y hoy no pagas nada.",
-   "p": [
-    "padre",
-    "jambo"
-   ],
-   "risa": true,
-   "gesto": [
-    {
-     "quien": "padre",
-     "que": "hipnotizado"
-    },
-    {
-     "quien": "jambo",
-     "que": "reloj"
-    }
-   ]
-  },
-  {
-   "e": "moraleja",
-   "h": "neo",
-   "emo": "seco",
-   "t": "Compró un curso para echarlo y lo invitó a desayunar.",
-   "p": [
-    "neo"
-   ]
-  },
-  {
-   "e": "absurdo",
-   "h": "jambo",
-   "emo": "susurra",
-   "t": "¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?",
-   "p": [
-    "jambo",
-    "padre"
-   ],
-   "plano": "primerplano"
+    "fecha": "2026-12-31T19:35:51Z"
   }
- ]
 }
