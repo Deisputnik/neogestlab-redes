@@ -1,14 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-30 23:58 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:04 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.5 | ninguna |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.5 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.4 | ninguna |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.4 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-30T23:58:34Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-30T11:10:51Z · R8 · lanzar guionista_gemini.yml · lanzado
