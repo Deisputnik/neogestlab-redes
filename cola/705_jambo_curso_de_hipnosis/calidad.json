@@ -3,28 +3,28 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3s: El Nene aparece en primer plano sin rótulos sobre la cara diciendo '¿Tu suegro hace cursos raros? El mío, de hipnosis.'. Cumple los 6 puntos virales: 1.Frenazo (sí), 2.Pregunta abierta (sí), 3.Se sigue solo (sí), 4.Premio cada pocos segundos (sí), 5.Sin aire muerto (sí), 6.Final que se comparte (sí, a la pareja/cuñado). Diálogo ágil y con buen remate final.",
+  "comentario": "Primeros 3 s: se ve perfectamente la cara del Nene en el salón, sin rótulos que le tapen los ojos. La primera frase habla directamente al espectador de tú ('¿Tu suegro hace cursos raros?'). Historia muy divertida, redonda y auto-contenida con escalada clara: el Nene aprovecha la hipnosis para olvidar su deuda y pone al padre en el dilema entre cobrar o librarse de él. Bloque viral: 1. Frenazo (sí, entra directo en el lío del curso), 2. Pregunta abierta (sí, cómo acabará el chantaje de la hipnosis), 3. Se sigue solo (sí, hilo causal impecable), 4. Premio (sí, gags cada pocos segundos), 5. Sin aire muerto (sí, ritmo continuo), 6. Final que se comparte (sí, para mandar al amigo que siempre saca ventaja de todo). Marca 2026 impecable en esquina y tarjeta final.",
   "risas_detectadas": [
     {
       "frase": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
-      "mecanismo": "literalidad_absurda"
+      "mecanismo": "el que saca tajada del desastre (aprovecha la hipnosis para olvidar la deuda)"
     },
     {
       "frase": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
-      "mecanismo": "dilema_absurdo"
+      "mecanismo": "lógica absurda defendida en serio / dilema extorsivo"
     },
     {
       "frase": "Buen curso. ¿Me presenta a esa hija tan guapa?",
-      "mecanismo": "recuperacion_desfachatez"
+      "mecanismo": "recuperación (callback al gancho demostrando que nunca estuvo hipnotizado)"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca dirigiéndose al espectador de tú ('¿Tu suegro hace cursos raros?'), sin saludos, planteando el conflicto de hipnosis inmediatamente."
+    "por_que": "Arranca en el segundo cero hablando al espectador de tú ('¿Tu suegro hace cursos raros?') sin saludos y planteando el conflicto de la hipnosis."
   },
-  "fecha": "2026-12-31T02:08:54Z",
+  "fecha": "2026-12-31T02:19:08Z",
   "revisor": "Calidad (Gemini respaldo)",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
+    "modelo": "gemini-3.5-flash"
   }
 }

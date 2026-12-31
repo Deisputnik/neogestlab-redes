@@ -3,29 +3,29 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: Rosa aparece en primer plano con cara y ojos despejados; arranca hablando de tú al espectador ('¿Tu padre también mira tu ubicación? Red flag.'). Bloque viral: 1. FRENAZO: Sí, arranca directo con la situación y el título arriba legible. 2. PREGUNTA ABIERTA: Sí, se plantea el lío de la coartada que escala hasta el remate. 3. SE SIGUE SOLO: Sí, causalidad impecable (pide recado -> Nene falsea ubicación -> padre la llama -> coinciden en el bingo -> el padre también tenía truco). 4. PREMIO CADA POCOS SEGUNDOS: Sí, gags y réplicas con sorpresa constante. 5. SIN AIRE MUERTO: Diálogo fluido y sin silencios. 6. FINAL QUE SE COMPARTE: Sí, remate redondo para compartir con familiares o amigos con padres intensos. El único punto mejorable es que el cambio de encuadre en la llamada telefónica resulta algo brusco, pero el ritmo cómico y la técnica son notables.",
+  "comentario": "Primeros 3 segundos: cara de Rosa despejada y libre de rótulos; primera frase directa al espectador («¿Tu padre también mira tu ubicación? Red flag.») sin saludos. Historia redonda en formato HISTORIA: Rosa intenta engañar a su padre con una ubicación falsa para quedarse en casa, pero el Nene la ubica por error en el bingo, donde resulta estar el propio padre fingiendo estar enfermo. Excelente giro doble (el padre está en el bingo y además es cliente del Nene). Audio impecable (-14.4 LUFS, pico -1.36 dB), duración 43.5 s y cierre con logo oficial 2026.",
   "risas_detectadas": [
     {
-      "frase": "¡Joder, Nene, me has puesto en el bingo!",
-      "mecanismo": "lógica absurda defendida en serio"
+      "frase": "¡Joder, Nene, me has puesto en el bingo! · Perdona, es mi ubicación favorita.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
     },
     {
-      "frase": "Porque estoy yo, hija, y no estás.",
+      "frase": "¿Tú no te estabas muriendo, coño? · Porque estoy yo, hija, y no estás.",
       "mecanismo": "verdad que nadie quería oír"
     },
     {
       "frase": "Tranquila, es cliente: su ubicación sigue en la cama.",
-      "mecanismo": "el que saca tajada del desastre"
+      "mecanismo": "el que saca tajada"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú en el segundo cero ('¿Tu padre también mira tu ubicación?') sin saludos y abre un conflicto cotidiano cuya resolución da la vuelta en el remate final."
+    "por_que": "Habla directamente al espectador de tú en el segundo 0 sin saludos («¿Tu padre también mira tu ubicación? Red flag.») y abre el conflicto de la vigilancia que culmina en el bingo."
   },
-  "fecha": "2026-12-31T02:12:21Z",
+  "fecha": "2026-12-31T02:19:47Z",
   "revisor": "Calidad (Gemini respaldo)",
   "render": "2026-12-31T01:07:25+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
+    "modelo": "gemini-3.5-flash"
   }
 }
