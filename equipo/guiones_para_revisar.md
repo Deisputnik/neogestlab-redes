@@ -2,6 +2,236 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:06 UTC · texto 67c9961d36418667
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector le reclama a un hombre noventa euros por un ascensor roto. El hombre se niega a pagar y a abrir la puerta.",
+  "quiere": "El Inspector quiere cobrar noventa euros al Nene.",
+  "impide": "El Nene se niega a pagar y no quiere abrirle la puerta.",
+  "acaba": "El Nene responde con un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "tú vendías viajes hasta que lo rompió",
+   "son noventa euros"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "Cobrarle al inspector por abrirle la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "otra",
+  "diferencia": "El espectador confunde el giro final del autor, cambiando el hecho de que el Nene cobra por abrir la puerta por un dato curioso sobre ascensores."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector intenta cobrarle una deuda a un hombre por un ascensor roto. El hombre se niega a pagar y le exige dinero al inspector por abrirle la puerta.",
+  "quiere": "El inspector quiere cobrar noventa euros y el Nene quiere evitar el pago.",
+  "impide": "La negativa del Nene y su contraoferta de cobrar por abrir la puerta.",
+  "acaba": "El Nene ignora la situación y cuenta un dato curioso sobre el inventor del freno de ascensor.",
+  "se_entiende": false,
+  "replicas_que_no_se_entienden": [
+   4
+  ],
+  "depende_de_algo_no_visto": [
+   "Normativa: usted vendía viajes hasta que lo rompió."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "El deudor le cobra al cobrador por el simple hecho de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "No se entiende la relación previa entre el Nene y el ascensor, ni por qué el inspector le reclama una deuda por 'vender viajes' en un ascensor roto."
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle final sobre el inventor del freno de ascensor que no estaba en la descripción original del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un inspector intenta cobrarle una deuda a un hombre por un ascensor roto. El hombre se niega a pagar y le exige dinero al inspector por abrirle la puerta.",
+  "quiere": "El inspector quiere cobrar noventa euros y el Nene quiere evitar el pago.",
+  "impide": "La negativa del Nene y su contraoferta de cobrar por abrir la puerta.",
+  "acaba": "El Nene ignora la situación y cuenta un dato curioso sobre el inventor del freno de ascensor.",
+  "se_entiende": false,
+  "replicas_que_no_se_entienden": [
+   4
+  ],
+  "depende_de_algo_no_visto": [
+   "Normativa: usted vendía viajes hasta que lo rompió."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "El deudor le cobra al cobrador por el simple hecho de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "No se entiende la relación previa entre el Nene y el ascensor, ni por qué el inspector le reclama una deuda por 'vender viajes' en un ascensor roto."
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle final sobre el inventor del freno de ascensor que no estaba en la descripción original del autor."
+ }
+}
+```
+
+## Controles · `cumple_nada_bucle` · 31/12/2026 19:06 UTC · texto 4104b5c037a121a6
+Resultado: APROBADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Felipe pregunta inocentemente, Vanesa exige imperativa nombrando a su pareja, y el Nene usa la labia y la picardía callejera.  
+
+## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:06 UTC · texto c0ff8d704c9be223
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su esencia: Felipe es el intermediario ingenuo, Concha aporta el dramatismo y la excentricidad de la señora mayor, y Jambo utiliza su jerga de timador callejero con soluciones creativas.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar consejos absurdos, decide poner el contrato a nombre de un objeto inanimado.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio.",
+  "acaba": "Concha pone el contrato a nombre de su bolsa de agua para evitar las llamadas de cobro.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la deuda previa de Concha con la compañía",
+   "la existencia de una bolsa de agua como objeto personal"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera usando un objeto inanimado se puede escapar de las obligaciones de pago de la compañía.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite la participación de Felipe y el intento de hacerse la muerta, resumiendo el proceso como una serie de consejos absurdos."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar consejos absurdos, decide poner el contrato a nombre de un objeto inanimado.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio.",
+  "acaba": "Concha pone el contrato a nombre de su bolsa de agua para evitar las llamadas de cobro.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la deuda previa de Concha con la compañía",
+   "la existencia de una bolsa de agua como objeto personal"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera usando un objeto inanimado se puede escapar de las obligaciones de pago de la compañía.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite la participación de Felipe y el intento de hacerse la muerta, resumiendo el proceso como una serie de consejos absurdos."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar consejos absurdos, decide poner el contrato a nombre de un objeto inanimado.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio.",
+  "acaba": "Concha pone el contrato a nombre de su bolsa de agua para evitar las llamadas de cobro.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la deuda previa de Concha con la compañía",
+   "la existencia de una bolsa de agua como objeto personal"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera usando un objeto inanimado se puede escapar de las obligaciones de pago de la compañía.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador omite la participación de Felipe y el intento de hacerse la muerta, resumiendo el proceso como una serie de consejos absurdos."
+ }
+}
+```
+
+## Controles · `hipnosis_reloj` · 31/12/2026 19:05 UTC · texto c8425b55ca330e70
+Resultado: RECHAZADO  
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta hipnotizar a un niño con un curso de internet, pero termina siendo hipnotizado él mismo. El niño toma el control de la situación y se invita a desayunar a casa del hombre.",
+  "quiere": "El Padre de Rosa quiere hipnotizar al Nene para que olvide dónde vive, pero el Nene quiere manipular al Padre de Rosa para que le invite a desayunar.",
+  "impide": "La propia incompetencia del Padre de Rosa, quien se duerme a sí mismo durante el proceso.",
+  "acaba": "El Nene toma el control, el Padre de Rosa queda en trance y el Nene reflexiona sobre la etimología de la palabra hipnosis.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "Mañana os llevo yo el pan."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El hipnotizador termina siendo la víctima que obedece las órdenes del hipnotizado.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la etimología de la palabra hipnosis que no aparece en la descripción del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta hipnotizar a un niño con un curso de internet, pero termina siendo hipnotizado él mismo. El niño toma el control de la situación y se invita a desayunar a casa del hombre.",
+  "quiere": "El Padre de Rosa quiere hipnotizar al Nene para que olvide dónde vive, pero el Nene quiere manipular al Padre de Rosa para que le invite a desayunar.",
+  "impide": "La propia incompetencia del Padre de Rosa, quien se duerme a sí mismo durante el proceso.",
+  "acaba": "El Nene toma el control, el Padre de Rosa queda en trance y el Nene reflexiona sobre la etimología de la palabra hipnosis.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "Mañana os llevo yo el pan."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El hipnotizador termina siendo la víctima que obedece las órdenes del hipnotizado.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la etimología de la palabra hipnosis que no aparece en la descripción del autor."
+ }
+}
+```
+
 ## Tanda del 31/12/2026 18:43 UTC
 
 > Estado a las 18:58 UTC: de esta tanda solo sigue adelante «táper». «No quiero nada» y «baja del teléfono» pasaron la prueba previa, pero el control del flujo normal los rechazó al volver a leerlos (están en `guiones_gemini/descartados/`). No se graban.
