@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Primeros 3 segundos: El Nene aparece en primer plano con cara limpia y ojos libres, abriendo directamente con '¿Tú también dejas en visto a quien te gusta?' sin saludos. Historia resumida: El Nene ignora a Rosa para hacerse el interesante -> Rosa lo bloquea y él confiesa que le envió 13 mensajes desesperados -> Los mensajes fueron al padre de Rosa, que termina invitándolo a cenar. Cumple los 6 puntos del bloque viral: 1. Frenazo (sí); 2. Pregunta abierta (sí); 3. Se sigue solo (sí); 4. Premio constante (sí); 5. Sin aire muerto (sí); 6. Final para compartir con amigos que van de interesantes y la lían por WhatsApp. Isotipo 2026 correcto en cierre y marca de agua. Audio y sincronización limpios.",
+  "risas_detectadas": [
+    {
+      "frase": "«No puedo vivir sin ti». Trece veces.",
+      "mecanismo": "Literalidad y cifra exacta rompiendo la pose de interesante"
+    },
+    {
+      "frase": "Que él no me deja en visto. Que vaya a cenar.",
+      "mecanismo": "Recuperación y giro irónico con la respuesta del padre"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca en el segundo cero interpelando al espectador de tú ('¿Tú también dejas en visto...?') sin saludos ni rodeos."
+  },
+  "fecha": "2026-12-31T01:38:55Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
