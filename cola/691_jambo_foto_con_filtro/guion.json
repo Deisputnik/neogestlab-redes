@@ -15,14 +15,24 @@
       "e": "gancho",
       "h": "sindy",
       "emo": "ironia",
-      "t": "¿Tú dices «guapísima» a fotos que dan miedo?"
+      "t": "¿Tú dices «guapísima» a fotos que dan miedo?",
+      "v": "¿Tú dices «guapísima» a fotos que dan miedo?",
+      "risa": false,
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "chulea",
       "t": "Tía, dime que salgo divina. Dos horas, literal.",
-      "por_que_hace_gracia": "Pide justo esa mentira."
+      "por_que_hace_gracia": "Pide justo esa mentira.",
+      "v": "Tía, dime que salgo divina. Dos horas, literal.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -30,14 +40,29 @@
       "emo": "seco",
       "t": "Sale divina. Quien sea esa.",
       "por_que_hace_gracia": "Verdad sin anestesia.",
-      "risa": true
+      "risa": true,
+      "v": "Sale divina. Quien sea esa.",
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
+      }
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "enfado",
       "t": "Es un filtro suave, coño.",
-      "por_que_hace_gracia": "Se defiende."
+      "por_que_hace_gracia": "Se defiende.",
+      "v": "Es un filtro suave, coño.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -45,28 +70,53 @@
       "emo": "chulea",
       "t": "Tan suave que te ha borrado la nariz.",
       "por_que_hace_gracia": "Concreta el desastre.",
-      "risa": true
+      "risa": true,
+      "v": "Tan suave que te ha borrado la nariz.",
+      "p": [
+        "sindy"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "ironia",
       "t": "Pues un chico me ha escrito «diosa».",
-      "por_que_hace_gracia": "Cree que ha ganado."
+      "por_que_hace_gracia": "Cree que ha ganado.",
+      "v": "Pues un chico me ha escrito «diosa».",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "seco",
       "t": "A la de la foto. Tú no estás invitada.",
-      "por_que_hace_gracia": "Separa a Rosa de su foto."
+      "por_que_hace_gracia": "Separa a Rosa de su foto.",
+      "v": "A la de la foto. Tú no estás invitada.",
+      "risa": false,
+      "p": [
+        "sindy"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "sorpresa",
       "t": "¡Quiere quedar hoy, joder!",
-      "por_que_hace_gracia": "El filtro se vuelve problema."
+      "por_que_hace_gracia": "El filtro se vuelve problema.",
+      "v": "¡Quiere quedar hoy, joder!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "gag",
@@ -74,14 +124,24 @@
       "emo": "chulea",
       "t": "Soy yo. En la foto voy con traje.",
       "por_que_hace_gracia": "El admirador también se ha retocado.",
-      "giro": true
+      "giro": true,
+      "v": "Soy yo. En la foto voy con traje.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
       "t": "¿Tú? ¡Si parecías un notario, coño!",
-      "por_que_hace_gracia": "Él también usa filtro."
+      "por_que_hace_gracia": "Él también usa filtro.",
+      "v": "¿Tú? ¡Si parecías un notario, coño!",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
     },
     {
       "e": "remate",
@@ -89,7 +149,11 @@
       "emo": "ironia",
       "t": "Id sin miedo: ninguno encontrará al de la foto.",
       "por_que_hace_gracia": "Empate de mentiras.",
-      "risa": true
+      "risa": true,
+      "v": "Id sin miedo: ninguno encontrará al de la foto.",
+      "p": [
+        "sindy"
+      ]
     }
   ],
   "remates_descartados": [
@@ -102,6 +166,19 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-31T00:19:44Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "02e5729a9886abf1",
+    "lectura": {
+      "quien": "Rosa",
+      "quiere": "presumir de su foto con filtro y quedar con el chico que la ha alabado",
+      "impide": "la foto está tan retocada que no parece ella y resulta que el chico es el Nene, que también usó una foto engañosa",
+      "acaba": "descubren que los dos han mentido con su foto y Sindy les dice que vayan a la cita tranquilos porque ninguno va a reconocer al otro"
+    },
+    "fecha": "2026-12-31T00:23:02Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
 }

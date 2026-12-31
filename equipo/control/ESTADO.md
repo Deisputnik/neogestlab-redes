@@ -1,27 +1,34 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:18 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:24 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.2 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 34.2 | R7 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.2 | R4 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 20.1 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 34.1 | R7 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.1 | R4 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 68.1 | R7 |
+| 690_jambo_gimnasio_por_turnos | sin_render | Supervisor | 92.1 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 116.1 | R7 |
+| 692_jambo_baja_del_telefono | sin_render | Supervisor | 140.1 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:18:24Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-30T14:11:06Z · R6 · montar_episodio.py · montado
-- 2026-12-30T14:11:06Z · R6 · montar_episodio.py · montado
-- 2026-12-30T14:11:06Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-30T17:11:01Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-30T20:10:49Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-30T22:10:53Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-30T22:36:19Z · R13 · lanzar render_rehechos.yml · lanzado
 - 2026-12-30T23:58:34Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:12:50Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-31T00:18:24Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -42,7 +49,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 58 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 18, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84975 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.99 días al ciclo siguiente · caben ≈ 121 capítulos enteros (≈ 8.7 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84975 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.98 días al ciclo siguiente · caben ≈ 121 capítulos enteros (≈ 8.7 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

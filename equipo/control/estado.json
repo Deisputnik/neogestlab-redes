@@ -1,60 +1,52 @@
 {
- "hora_utc": "2026-12-31 00:18 UTC",
+ "hora_utc": "2026-12-31 00:24 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-31T00:18:24Z",
+   "hora": "2026-12-31T00:24:04Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "688_sabias_que_pildoras_de_tomate"
+    "689_jambo_taper_con_suscripcion"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "690_jambo_gimnasio_por_turnos"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "691_jambo_foto_con_filtro"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "692_jambo_baja_del_telefono"
    ],
    "resultado": "montado"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-30T14:11:06Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "685_jambo_tio_banera_parte2_no_exigia_nada"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-30T14:11:06Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "686_jambo_salir_del_grupo_familiar"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-30T14:11:06Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-30T17:11:01Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-30T20:10:49Z",
    "regla": "R8",
@@ -108,6 +100,42 @@
     "688_sabias_que_pildoras_de_tomate"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "689_jambo_taper_con_suscripcion"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "690_jambo_gimnasio_por_turnos"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "691_jambo_foto_con_filtro"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:24:04Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "692_jambo_baja_del_telefono"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,7 +146,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.2,
+   "horas_para_salir": 20.1,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -127,7 +155,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 34.2,
+   "horas_para_salir": 34.1,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -136,18 +164,54 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 44.2,
+   "horas_para_salir": 44.1,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
+  },
+  {
+   "pieza": "689_jambo_taper_con_suscripcion",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 68.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "690_jambo_gimnasio_por_turnos",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 92.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "691_jambo_foto_con_filtro",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 116.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "692_jambo_baja_del_telefono",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 140.1,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 7,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 2
+   "sin_render": 6
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 6,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -156,10 +220,13 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 2,
-  "guiones_pendientes": 0,
+  "neo_futuros": 5,
+  "guiones_pendientes": 8,
   "montadas": [
-   "688_sabias_que_pildoras_de_tomate"
+   "689_jambo_taper_con_suscripcion",
+   "690_jambo_gimnasio_por_turnos",
+   "691_jambo_foto_con_filtro",
+   "692_jambo_baja_del_telefono"
   ]
  },
  "expiradas": [

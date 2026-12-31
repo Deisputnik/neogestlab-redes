@@ -1,0 +1,175 @@
+{
+  "slug": "baja_del_telefono",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "conchaqueton",
+  "capitulo": 228,
+  "titulo_capitulo": "La baja imposible",
+  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL TELÉFONO",
+  "juego": "Concha intenta dar de baja el teléfono y la compañía no la suelta ni muerta.",
+  "premisa_una_frase": "Concha quiere darse de baja del teléfono y el Nene la declara fallecida para librarla de la permanencia.",
+  "giro": "La compañía sigue cobrando incluso a los muertos, hasta que Concha resucite.",
+  "resumen": "Concha llama para darse de baja, el Nene la da por muerta y la permanencia sobrevive.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "dolido",
+      "t": "¿Tú has podido dar de baja un teléfono?",
+      "v": "¿Tú has podido dar de baja un teléfono?",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "t": "Quiero la baja, que me cobran hasta el frío.",
+      "por_que_hace_gracia": "Va a por la baja.",
+      "telefono": true,
+      "responde": "Le ofrecemos un descuento.",
+      "responde_voz": "mujer",
+      "v": "Quiero la baja, que me cobran hasta el frío.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡No quiero descuento, coño! ¡Quiero libertad!",
+      "por_que_hace_gracia": "La oferta la enciende.",
+      "v": "¡No quiero descuento, coño! ¡Quiero libertad!",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Páseme a mí, señora. Yo hablo fino.",
+      "por_que_hace_gracia": "El listo toma el mando.",
+      "v": "Páseme a mí, señora. Yo hablo fino.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "La titular ha fallecido. Mis condolencias.",
+      "por_que_hace_gracia": "Solución a lo bestia.",
+      "telefono": true,
+      "responde": "La permanencia sigue vigente, caballero.",
+      "responde_voz": "mujer",
+      "v": "La titular ha fallecido. Mis condolencias.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "t": "¿Ni muerta? ¡Joder, qué gente!",
+      "por_que_hace_gracia": "La compañía gana a la muerte.",
+      "risa": true,
+      "v": "¿Ni muerta? ¡Joder, qué gente!",
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Se la heredo yo. Diez euros el papeleo.",
+      "por_que_hace_gracia": "Negocio con el difunto.",
+      "v": "Se la heredo yo. Diez euros el papeleo.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "auriculares"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Traiga. Oiga, soy la muerta.",
+      "por_que_hace_gracia": "Vuelve ella al aparato.",
+      "telefono": true,
+      "responde": "Entonces puede pagar desde el cielo.",
+      "responde_voz": "mujer",
+      "v": "Traiga. Oiga, soy la muerta.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "chulea",
+      "t": "Perfecto. Pues venga usted a cobrarme allí.",
+      "por_que_hace_gracia": "Les devuelve la jugada.",
+      "giro": true,
+      "v": "Perfecto. Pues venga usted a cobrarme allí.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "conchaqueton",
+      "emo": "chulea",
+      "t": "La baja ya la pago la semana que viene, resucitada.",
+      "por_que_hace_gracia": "Su aplazamiento de siempre.",
+      "risa": true,
+      "v": "La baja ya la pago la semana que viene, resucitada.",
+      "p": [
+        "conchaqueton"
+      ]
+    }
+  ],
+  "remates_descartados": [
+    "Ramón se queda con la línea y con la deuda.",
+    "Me doy de baja de la vida, que es más fácil.",
+    "Póngame la tarifa de difuntos.",
+    "Que pague el muerto, que soy yo."
+  ],
+  "comentario": "Para darme de alta tardé un minuto; para la baja voy por el tercer invierno. ¿Cuál no consigues quitarte?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "14700b15bb81a41f",
+    "lectura": {
+      "quien": "Concha",
+      "quiere": "dar de baja la línea de teléfono",
+      "impide": "las trabas y respuestas absurdas de la compañía telefónica",
+      "acaba": "diciéndole a la compañía que vaya a cobrar al cielo y dejando el problema para la semana que viene"
+    },
+    "fecha": "2026-12-31T00:23:38Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
+}

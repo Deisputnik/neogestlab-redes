@@ -15,28 +15,60 @@
       "e": "gancho",
       "h": "jambo",
       "emo": "chulea",
-      "t": "¿Tú devuelves los táperes? Yo no, joder."
+      "t": "¿Tú devuelves los táperes? Yo no, joder.",
+      "v": "¿Tú devuelves los táperes? Yo no, joder.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "enfado",
       "t": "Nene, llevas un mes con mi táper.",
-      "por_que_hace_gracia": "Reclama lo que él presume de no devolver."
+      "por_que_hace_gracia": "Reclama lo que él presume de no devolver.",
+      "v": "Nene, llevas un mes con mi táper.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flores"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "ironia",
       "t": "No es retraso, señora. Es fidelización.",
-      "por_que_hace_gracia": "Convierte el morro en estrategia."
+      "por_que_hace_gracia": "Convierte el morro en estrategia.",
+      "v": "No es retraso, señora. Es fidelización.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "grita",
       "t": "¡Lo necesito para las croquetas, coño!",
-      "por_que_hace_gracia": "La urgencia sube."
+      "por_que_hace_gracia": "La urgencia sube.",
+      "v": "¡Lo necesito para las croquetas, coño!",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "auriculares"
+      }
     },
     {
       "e": "gag",
@@ -44,21 +76,41 @@
       "emo": "chulea",
       "t": "Plan básico: dos euros al mes y sigue siendo suyo.",
       "por_que_hace_gracia": "Le cobra por lo que ya es de ella.",
-      "risa": true
+      "risa": true,
+      "v": "Plan básico: dos euros al mes y sigue siendo suyo.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "seco",
       "t": "Pues me doy de baja.",
-      "por_que_hace_gracia": "Acepta las reglas del juego."
+      "por_que_hace_gracia": "Acepta las reglas del juego.",
+      "v": "Pues me doy de baja.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "ironia",
       "t": "Para la baja, llame de nueve a nueve y cinco.",
-      "por_que_hace_gracia": "Copia a las compañías."
+      "por_que_hace_gracia": "Copia a las compañías.",
+      "v": "Para la baja, llame de nueve a nueve y cinco.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -66,14 +118,24 @@
       "emo": "chulea",
       "t": "Vale. Hoy he hecho croquetas. Para ti no hay.",
       "por_que_hace_gracia": "Sin táper no hay comida para él.",
-      "giro": true
+      "giro": true,
+      "v": "Vale. Hoy he hecho croquetas. Para ti no hay.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "dolido",
       "t": "Señora, que llevo desde ayer sin cenar.",
-      "por_que_hace_gracia": "El listo se queda sin nada."
+      "por_que_hace_gracia": "El listo se queda sin nada.",
+      "v": "Señora, que llevo desde ayer sin cenar.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
@@ -81,7 +143,11 @@
       "emo": "chulea",
       "t": "Plan básico, nene: dos euros la croqueta.",
       "por_que_hace_gracia": "Le aplica su propia tarifa.",
-      "risa": true
+      "risa": true,
+      "v": "Plan básico, nene: dos euros la croqueta.",
+      "p": [
+        "conchaqueton"
+      ]
     }
   ],
   "remates_descartados": [
@@ -94,6 +160,19 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-31T00:19:44Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "0027723565fadafa",
+    "lectura": {
+      "quien": "el Nene",
+      "quiere": "quedarse el táper de Concha sin devolverlo y sacarle dinero con una falsa suscripción",
+      "impide": "Concha no cede y usa su misma táctica en su contra",
+      "acaba": "Concha le cobra a él dos euros por cada croqueta usando su propio concepto de «plan básico»"
+    },
+    "fecha": "2026-12-31T00:21:04Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
 }

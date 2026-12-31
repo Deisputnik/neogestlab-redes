@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "692_jambo_baja_del_telefono",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL TELÉFONO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "conchaqueton",
+        "v": "¿Tú has podido dar de baja un teléfono?",
+        "t": "¿Tú has podido dar de baja un teléfono?",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Quiero la baja, que me cobran hasta el frío.",
+        "t": "Quiero la baja, que me cobran hasta el frío.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "telefono": true,
+        "responde": "Le ofrecemos un descuento.",
+        "responde_voz": "mujer"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡No quiero descuento, coño! ¡Quiero libertad!",
+        "t": "¡No quiero descuento, coño! ¡Quiero libertad!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Páseme a mí, señora. Yo hablo fino.",
+        "t": "Páseme a mí, señora. Yo hablo fino.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "La titular ha fallecido. Mis condolencias.",
+        "t": "La titular ha fallecido. Mis condolencias.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "telefono": true,
+        "responde": "La permanencia sigue vigente, caballero.",
+        "responde_voz": "mujer"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¿Ni muerta? ¡Joder, qué gente!",
+        "t": "¿Ni muerta? ¡Joder, qué gente!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "sorpresa",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Se la heredo yo. Diez euros el papeleo.",
+        "t": "Se la heredo yo. Diez euros el papeleo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "auriculares"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Traiga. Oiga, soy la muerta.",
+        "t": "Traiga. Oiga, soy la muerta.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "telefono": true,
+        "responde": "Entonces puede pagar desde el cielo.",
+        "responde_voz": "mujer"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Perfecto. Pues venga usted a cobrarme allí.",
+        "t": "Perfecto. Pues venga usted a cobrarme allí.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "giro": true
+      },
+      {
+        "e": "remate",
+        "h": "conchaqueton",
+        "v": "La baja ya la pago la semana que viene, resucitada.",
+        "t": "La baja ya la pago la semana que viene, resucitada.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "chulea",
+        "risa": true
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 228,
+    "titulo_capitulo": "La baja imposible",
+    "sin_casa": true
+  }
+]

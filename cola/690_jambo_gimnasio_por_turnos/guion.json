@@ -15,42 +15,84 @@
       "e": "gancho",
       "h": "jambo",
       "emo": "chulea",
-      "t": "¿Tú también pagas un gimnasio para no ir?"
+      "t": "¿Tú también pagas un gimnasio para no ir?",
+      "v": "¿Tú también pagas un gimnasio para no ir?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "dolido",
       "t": "Treinta al mes, joder.",
-      "por_que_hace_gracia": "Se reconoce en la pregunta."
+      "por_que_hace_gracia": "Se reconoce en la pregunta.",
+      "v": "Treinta al mes, joder.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flores"
+      }
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Voy yo por ti. Diez euros.",
-      "por_que_hace_gracia": "Vende el remedio al dolor."
+      "por_que_hace_gracia": "Vende el remedio al dolor.",
+      "v": "Voy yo por ti. Diez euros.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "ironia",
       "t": "¿Adelgazo? Lo dice Tok Tok.",
-      "por_que_hace_gracia": "Se lo cree todo."
+      "por_que_hace_gracia": "Se lo cree todo.",
+      "v": "¿Adelgazo? Lo dice Tok Tok.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "seco",
       "t": "Muchísimo. Sobre todo de cartera.",
-      "por_que_hace_gracia": "La verdad disfrazada."
+      "por_que_hace_gracia": "La verdad disfrazada.",
+      "v": "Muchísimo. Sobre todo de cartera.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "Me avisan: has estado cuarenta minutos en la ducha.",
-      "por_que_hace_gracia": "Ya se ve qué hace allí."
+      "por_que_hace_gracia": "Ya se ve qué hace allí.",
+      "v": "Me avisan: has estado cuarenta minutos en la ducha.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "auriculares"
+      }
     },
     {
       "e": "gag",
@@ -58,7 +100,11 @@
       "emo": "chulea",
       "t": "Es que sudo muchísimo la ducha.",
       "por_que_hace_gracia": "Excusa sin vergüenza.",
-      "risa": true
+      "risa": true,
+      "v": "Es que sudo muchísimo la ducha.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -66,7 +112,12 @@
       "emo": "enfado",
       "t": "¿Y por qué hoy he entrado cuatro veces, coño?",
       "por_que_hace_gracia": "El negocio es más grande.",
-      "giro": true
+      "giro": true,
+      "v": "¿Y por qué hoy he entrado cuatro veces, coño?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
@@ -74,21 +125,35 @@
       "emo": "susurra",
       "t": "Alquilo tu carné por turnos. Tú eres el fijo.",
       "por_que_hace_gracia": "Destapa el plan.",
-      "risa": true
+      "risa": true,
+      "v": "Alquilo tu carné por turnos. Tú eres el fijo.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "sorpresa",
       "t": "¿Fijo de qué?",
-      "por_que_hace_gracia": "Aún cree que gana."
+      "por_que_hace_gracia": "Aún cree que gana.",
+      "v": "¿Fijo de qué?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "remate",
       "h": "jambo",
       "emo": "chulea",
       "t": "El que paga el gimnasio y no va. Como siempre.",
-      "por_que_hace_gracia": "Vuelve al principio."
+      "por_que_hace_gracia": "Vuelve al principio.",
+      "v": "El que paga el gimnasio y no va. Como siempre.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "remates_descartados": [
@@ -101,6 +166,19 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-31T00:19:44Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "bb6467dd916b929d",
+    "lectura": {
+      "quien": "El Nene",
+      "quiere": "Sacar dinero y aprovechar el carné del gimnasio que Felipe paga sin usar",
+      "impide": "Felipe le cuestiona las extrañas notificaciones que le llegan del gimnasio",
+      "acaba": "El Nene le admite sin ningún pudor que alquila su carné a varias personas y que él es solo el pagador"
+    },
+    "fecha": "2026-12-31T00:22:27Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
 }
