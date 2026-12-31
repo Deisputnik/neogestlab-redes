@@ -52,7 +52,8 @@ import invitados as INV   # 25/12/2026: personajes invitados
 def _dibujo():   # 30/12/2026: interruptor del dibujo definitivo. equipo/control/dibujo.json {"version":"clasico"} vuelve al anterior
     try:
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "equipo", "control", "dibujo.json"), encoding="utf-8") as f:
-            return "clasico" if json.load(f).get("version") == "clasico" else "nuevo"
+            v = json.load(f).get("version")
+            return v if v in ("clasico", "pulido", "animado") else "nuevo"   # pulido/animado: en prueba (31/12/2026)
     except (OSError, ValueError, AttributeError):
         return "nuevo"
 DIBUJO = _dibujo()

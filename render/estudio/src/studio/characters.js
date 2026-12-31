@@ -5,11 +5,14 @@ import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2
 import { PALETTE, RADIO, PISTA } from "./brand.js";
 import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, geometriaPiernas, extremidad } from "./animacion.js";
 import { PROP, humano, piernas, brazoTelefono, brazoRobot } from "./dibujo2.js";
+import { dibujarPro, ESCALA as ESCALA_PRO } from "./dibujo3.js";
 
 const INK = "#161824";
 // 30/12/2026: "nuevo" = dibujo definitivo (dibujo2.js); "clasico" = el anterior (interruptor: equipo/control/dibujo.json). El Laboratorio (c.nuevo) usa el clásico.
 let DIBUJO = "nuevo";
-export function configurarDibujo(v) { DIBUJO = v === "clasico" ? "clasico" : "nuevo"; }
+// 31/12/2026, EN PRUEBA: "pulido" y "animado" (dibujo3.js), solo para muestras; sin pedirlos expresamente no se usan.
+export function configurarDibujo(v) { DIBUJO = ["clasico", "pulido", "animado"].includes(v) ? v : "nuevo"; }
+const esPro = (c) => (DIBUJO === "pulido" || DIBUJO === "animado") && c.kind === "human" && !c.nuevo;
 const esDefinitivo = (c) => DIBUJO === "nuevo" && c.kind === "human" && !c.nuevo;
 
 export const CHARACTERS = {
@@ -902,7 +905,7 @@ const botHover = (c, t, u) => Math.sin(t * 2.2 + (c.shape === "ball" ? 1 : 0)) *
 function drawBot(ctx, c, u, st) {
   const { t, talk } = st;
   const hover = botHover(c, t, u);
-  const brazoBot = (s, sx, sy, A, B, w) => DIBUJO === "nuevo" ? brazoRobot(ctx, u, c, st, s, s * sx * u, sy * u) : drawArm(ctx, u, st, s, s * sx * u, sy * u, { A, B, w, w2: w * 0.9, hand: w * 0.62, upper: c.body2, fore: c.body2, handFill: c.body });
+  const brazoBot = (s, sx, sy, A, B, w) => DIBUJO !== "clasico" ? brazoRobot(ctx, u, c, st, s, s * sx * u, sy * u) : drawArm(ctx, u, st, s, s * sx * u, sy * u, { A, B, w, w2: w * 0.9, hand: w * 0.62, upper: c.body2, fore: c.body2, handFill: c.body });
   ctx.save();
   ctx.translate(0, hover - (talk ? Math.abs(Math.sin(t * 9)) * st.forma.open * 1.5 * u : 0));
   const grad = (y0, y1) => { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, c.body); g.addColorStop(1, c.body2); return g; };
@@ -994,6 +997,12 @@ function drawCharacterBase(ctx, who, o) {
   ctx.translate(o.x, o.y);
   if (o.flip) { ctx.scale(-1, 1); st.lookX = -st.lookX; }
   ctx.lineJoin = "round";
+  if (esPro(c)) {   // muestras: dibujo pulido o animado, con su propio cuerpo, sombra y teléfono
+    const cp = c.scruffy && st.nene >= 1 ? { ...c, shirt: CAMISETA_NENE[st.nene] } : c;
+    dibujarPro(ctx, cp, u * ESCALA_PRO, st, who, DIBUJO);
+    ctx.restore();
+    return;
+  }
   // sombra de contacto en el suelo
   ctx.beginPath(); ctx.ellipse(0, 0, (human ? 24 : 21) * u, 3.6 * u, 0, 0, Math.PI * 2); ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fill();
   // cadera: baja con la postura (cansado/triste), sube y baja al respirar y rebota si está alegre
@@ -1047,7 +1056,8 @@ export function drawReaccion(ctx, who, o) {
   const c = CHARACTERS[who];
   if (!c || c.kind !== "human" || !(o.gota > 0 || o.ira > 0 || o.susto > 0)) return;
   const h = o.h, lado = o.flip ? -1 : 1, t = o.t || 0;
-  const d = esDefinitivo(c), cx = o.x, cy = o.y - h * (d ? 0.81 : 0.755), R = h * (d ? 0.1 : 0.145);      // centro y radio aproximados de la cabeza
+  const anim = DIBUJO === "animado" && esPro(c), d = esDefinitivo(c) || esPro(c);
+  const cx = o.x, cy = o.y - h * (anim ? 0.66 : esPro(c) ? 0.73 : d ? 0.81 : 0.755), R = h * (anim ? 0.14 : d ? 0.095 : 0.145);      // centro y radio aproximados de la cabeza
   ctx.save();
   ctx.lineJoin = "round"; ctx.lineCap = "round";
   if (o.gota > 0) {                                           // gota de sudor: resbala por la sien del lado contrario a la mirada
