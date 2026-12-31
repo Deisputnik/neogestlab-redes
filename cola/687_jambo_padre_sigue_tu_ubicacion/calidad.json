@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Fotogramas 0-3s: cara de Rosa totalmente libre de rótulos. Primera frase habla de tú al espectador. Cumple bloque viral: historia causal perfecta (truco de ubicación -> falla poniéndola en el bingo -> resulta que el padre supuestamente enfermo está allí -> el padre era cliente del mismo truco). Duración 39.6 s, audio impecable y tarjeta de cierre oficial 2026.",
+  "comentario": "Fotogramas 0-3s: cara y ojos de Rosa libres de rótulos. Gancho inicial en primera persona hablando de tú al espectador. Cumple bloque viral e hilo causal del formato HISTORIA (truco de ubicación falsa -> error poniéndola en el bingo -> el padre supuestamente enfermo la descubre allí -> el padre resultaba ser cliente del mismo servicio). Duración 39.6 s, audio -14.8 LUFS / -1.3 dBFS pico, tarjeta de cierre oficial 2026 impecable.",
   "risas_detectadas": [
     {
       "frase": "¡Joder, Nene, me has puesto en el bingo!",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú desde el fotograma 0 sin saludos y plantea la situación de control parental que se resuelve al final."
+    "por_que": "Habla al espectador de tú en la primera frase ('¿Tu padre también mira tu ubicación? Red flag.') sin saludos y plantea el conflicto de la coartada que se resuelve al final."
   },
-  "fecha": "2026-12-31T00:24:55Z",
+  "fecha": "2026-12-31T00:41:30Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T00:27:21+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T00:27:21+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T00:27:21+00:00"
+  }
 }
