@@ -26,10 +26,27 @@ def test_la_novia_de_felipe_es_legal():
 
 
 def test_gesto_con_el_padre_mirando():
-    g = {"quien": "jambo", "que": "mira de reojo y se arregla el pelo", "tonteo": True}
+    g = {"quien": "jambo", "que": "reojo"}
     assert canon.avisos({"escenas": [esc("jambo", "Ya subo.", ["jambo", "padre"], gesto=g)]})
     assert not canon.avisos({"escenas": [esc("jambo", "Ya subo.", ["jambo", "padre"], gesto={**g, "padre_mira": False})]})
 
 
 def test_fichero_de_canon():
     assert "TONTEO SUTIL" in canon.bloque()
+
+
+HIPNOSIS = {"titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS", "escenas": [
+    esc("jambo", "¿Tú te dejarías hipnotizar por este?", ["jambo", "padre"]),
+    esc("padre", "Curso de Papazon, cinco estrellas. A la de tres, olvidas dónde vivo.", ["padre", "jambo"]),
+    esc("jambo", "Y tres. Nene: mañana el pan os lo subo yo.", ["jambo", "padre"],
+        gesto=[{"quien": "padre", "que": "dormido"}, {"quien": "jambo", "que": "reojo"}, {"quien": "jambo", "que": "mano_al_pelo"}]),
+    esc("padre", "Sí, nene. Y te quedas a desayunar.", ["padre", "jambo"], gesto=[{"quien": "padre", "que": "hipnotizado"}])]}
+
+
+def test_hipnotizado_no_es_ceder():
+    assert canon.errores(HIPNOSIS) == [] and canon.avisos(HIPNOSIS) == []
+
+
+def test_el_padre_despierto_no_da_permiso():
+    g = {"escenas": [esc("padre", "Vale, nene, sube a desayunar. Te doy permiso.", ["padre", "jambo"])]}
+    assert "permiso" in " ".join(canon.errores(g))

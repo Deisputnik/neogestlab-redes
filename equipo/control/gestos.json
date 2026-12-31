@@ -1,0 +1,15 @@
+{
+ "_nota": "Lista CERRADA de gestos y objetos que el motor sabe dibujar (dibujo B). En el guion, por réplica: \"gesto\": [{\"quien\": \"padre\", \"que\": \"reloj\", \"desde\": 0.5}]. «desde» = fracción de la réplica en la que empieza. Neo no hace gestos. Lo que no esté aquí no se puede pedir: se rechaza.",
+ "gestos": {
+  "reloj": "reloj de bolsillo con cadena que se balancea en la mano (para pasarlo, lo lleva otro en la réplica siguiente)",
+  "senala": "señala a quien tiene delante",
+  "reojo": "mira de reojo, hacia fuera",
+  "mano_al_pelo": "se pasa la mano por el pelo",
+  "ojos_cerrados": "ojos cerrados",
+  "dormido": "dormido de pie: ojos cerrados, cabeza caída y «zzz»",
+  "hipnotizado": "ojos en espiral y sonrisa boba",
+  "movil": "móvil en la mano",
+  "ensena_movil": "enseña la pantalla del móvil",
+  "telefono": "móvil en la oreja (llamada)"
+ }
+}

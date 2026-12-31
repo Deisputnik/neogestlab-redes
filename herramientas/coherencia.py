@@ -143,6 +143,9 @@ def prompt_voces(ep):
     lineas = []
     for i, e in enumerate(_historia(ep), 1):
         texto = str(e.get("t"))
+        if e.get("h") == "padre":   # lo mismo que se va a oír: el montaje escribe el seseo del padre (montar_episodio.py)
+            import formato_serie as FS
+            texto = FS.sesear(texto)
         for nombre in ("Nene", "Rosa", "Felipe", "Sindy", "Concha", "Ramón", "Vanesa"):   # los nombres dichos en voz alta también se tapan
             texto = re.sub(rf"\b{nombre}\b", "___", texto)
         lineas.append(f"{i}. {letras[e.get('h')]}: {texto}")
@@ -154,6 +157,7 @@ def prompt_voces(ep):
 Estos son los personajes que intervienen (en otro orden):
 {fichas}
 
+El padre y el Nene se llaman «nene» el uno al otro: es una regla de la serie y por sí solo NO hace que suenen igual.
 Adivina quién es cada letra SOLO por cómo habla y piensa. Responde SOLO un objeto JSON:
 {{"letras": {{"A": "clave del personaje", "B": "..."}},
  "suenan_distinto": true/false (¿cada uno tiene su forma de hablar, o podrían intercambiarse las réplicas? Sé exigente),

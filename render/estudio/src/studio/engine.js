@@ -803,6 +803,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT, spec) {
       lookX: look * (1 - R.cam),
       merch: c.merch,
       telefono: c.telefono,   // 30/12/2026: móvil en la oreja durante la llamada
+      gestos: (c.gestos || []).filter((g) => lt >= (g.desde || 0) * dur).map((g) => g.que),   // 31/12/2026: gestos del guion
       ondas: c.ondas,         // habla la persona del otro lado
     });
     drawReaccion(ctx, c.who, { x: cx0, y: cy0, h: chh, flip: c.flip ?? ((c.x ?? 0.5) > 0.5), t: absT, gota: R.gota, ira: R.ira, susto: R.susto });

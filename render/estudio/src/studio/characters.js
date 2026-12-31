@@ -985,6 +985,7 @@ function drawCharacterBase(ctx, who, o) {
     blink: blinkAmount(t, seed),
     lookX: o.lookX ?? 0,
     telefono: !!o.telefono && human,
+    gestos: o.gestos || [],   // 31/12/2026: gestos del guion (equipo/control/gestos.json)
     ondas: !!o.ondas,
     nene: c.scruffy ? nivelNene : 0,
     giro: o.giro || 0,

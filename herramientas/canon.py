@@ -3,7 +3,7 @@
 si el guion se entiende por dentro. Hechos y reglas: equipo/guionista_claude/canon.json (a mano).
 
 errores(ep): rechazan (parentescos, parejas, «jefe» al padre, declaraciones).  avisos(ep): sutileza y gestos de tonteo con el padre mirando.
-Gesto mudo en una escena: "gesto": {"quien": "jambo", "que": "…", "tonteo": true, "padre_mira": false}."""
+Gestos mudos en una escena: "gesto": [{"quien": "jambo", "que": "reojo"}] (lista cerrada: equipo/control/gestos.json)."""
 import json
 import os
 import re
@@ -15,11 +15,11 @@ SIEMPRE = [(r"\b(suegr|yern|cunad|nuera)\w*", "nadie es suegro, yerno ni cuñado
 TRAMA = [(r"\b(novi[oa]s?|noviazgo|pareja|mi chic[oa]|tu chic[oa]|enamorad\w+|boda|casaros|casaos|casarse|casarnos)\b",
           "el Nene y Rosa no son novios ni pareja, y nadie los da por pareja"),
          (r"\b(besos?|besa\w*|te quiero|te amo|vivir sin ti)\b", "sin besos ni declaraciones"),
-         (r"\b(os doy permiso|toda tuya|te la quedas|salir juntos|sois pareja)\b", "el padre nunca aprueba ni cede esa relación")]
+         (r"\b(os doy permiso|te doy permiso|tienes mi permiso|toda tuya|te la quedas|salir juntos|sois pareja)\b", "el padre nunca aprueba ni cede esa relación")]
 ENUNCIA = [r"\b(me|te|le|os|les) gustas?\b", r"\bte gusta(n)?\b", r"\bpor (mi )?rosa\b", r"\b(olvidas?|olvidate de) a (mi )?rosa\b",
            r"\bte acerques\b", r"\bpara (ver|estar con) (a )?(mi )?rosa\b"]
 PIROPO = r"\b(guap[oa]|guapisim[oa]|preciosa|bonita|reina|diosa|sublime)\b"
-GESTO_TONTEO = r"\b(mira|mirada|reojo|guin[ao]|pelo|sonri\w+|sonroj\w+|colorad[oa]|roza|regalo|flor)\b"
+GESTOS_TONTEO = ("reojo", "mano_al_pelo")   # equipo/control/gestos.json
 
 
 def _n(t):
@@ -78,8 +78,11 @@ def avisos(ep):
             a.append(f"sutileza, escena {i}: se dice con palabras la relación o el motivo")
         if delante and e.get("h") in ("jambo", "rosa") and re.search(PIROPO, t):
             a.append(f"sutileza, escena {i}: piropo con el padre delante")
-        g = e.get("gesto")
-        if trama and isinstance(g, dict) and g.get("quien") in ("jambo", "rosa") and (g.get("tonteo") or re.search(GESTO_TONTEO, _n(g.get("que")))):
-            if delante and g.get("padre_mira") is not False:
-                a.append(f"sutileza, escena {i}: gesto de tonteo con el padre delante y sin decir que no mira («padre_mira»: false)")
+        gs = e.get("gesto") if isinstance(e.get("gesto"), list) else [e.get("gesto")]
+        gs = [g for g in gs if isinstance(g, dict)]
+        dormido = any(g.get("quien") == "padre" and g.get("que") in ("dormido", "ojos_cerrados", "hipnotizado") for g in gs)
+        for g in gs:
+            if trama and g.get("quien") in ("jambo", "rosa") and (g.get("tonteo") or g.get("que") in GESTOS_TONTEO):
+                if delante and not dormido and g.get("padre_mira") is not False:
+                    a.append(f"sutileza, escena {i}: gesto de tonteo con el padre delante y despierto")
     return a

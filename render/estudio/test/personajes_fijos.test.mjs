@@ -16,6 +16,7 @@ const actual = {
   "dibujo2.js": huella(readFileSync(new URL("../src/studio/dibujo2.js", import.meta.url), "utf8")),
   // 31/12/2026: Neo pasa al acabado pulido por orden del dueño («dibujado en el nuevo formato»); el resto de personajes no cambia
   // 31/12/2026: dibujo pulido (B), elegido por el dueño («La B me gusta más, es muy profesional»)
+  // 31/12/2026 (noche): se añaden los gestos y objetos del guion (equipo/control/gestos.json). Sin gestos, los 13 personajes salen idénticos (65 dibujos comparados).
   "dibujo3.js": huella(readFileSync(new URL("../src/studio/dibujo3.js", import.meta.url), "utf8")),
   ...Object.fromEntries(PIEZAS.map((n) => [`pieza:${n}`, huella(C[n].toString())])),
   ...Object.fromEntries(DEFINITIVOS.map((n) => [`personaje:${n}`, huella(JSON.stringify(C.CHARACTERS[n] ?? null))])),

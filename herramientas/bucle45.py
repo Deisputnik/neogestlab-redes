@@ -144,10 +144,32 @@ def validar(ep):
     for campo, lo, hi in (("titulo_fijo", 3, 10), ("premisa_una_frase", 8, 35), ("giro", 4, 20), ("titulo_capitulo", 1, 6), ("moraleja", 3, NEO_MAX)):
         if not lo <= _pal(ep.get(campo)) <= hi:
             m.append(f"«{campo}» de {lo}-{hi} palabras")
+    m += validar_gestos(ep)
     import canon
     m += canon.errores(ep)   # 31/12/2026: que no contradiga la serie (equipo/guionista_claude/canon.json)
     if not str(ep.get("titulo_fijo") or "").upper().startswith("CUANDO"):
         m.append("titulo_fijo empieza por «CUANDO» (va en el texto de la publicación, no en el vídeo)")
+    return m
+
+
+def lista_gestos():
+    return (_j(os.path.join(RAIZ, "equipo", "control", "gestos.json"), {}) or {}).get("gestos") or {}
+
+
+def gestos_de(e):
+    g = e.get("gesto")
+    return [] if not g else g if isinstance(g, list) else [g]
+
+
+def validar_gestos(ep):
+    """Un guion solo puede pedir lo que el motor dibuja: si no, promete cosas que luego no salen."""
+    m, lista = [], lista_gestos()
+    for i, e in enumerate(_escenas(ep), 1):
+        for g in gestos_de(e):
+            if not isinstance(g, dict) or g.get("que") not in lista:
+                m.append(f"escena {i}: gesto u objeto «{g.get('que') if isinstance(g, dict) else g}» que el motor no sabe dibujar (lista: {', '.join(lista)})")
+            elif g.get("quien") == "neo" or g.get("quien") not in (e.get("p") or [e.get("h")]):
+                m.append(f"escena {i}: el gesto «{g.get('que')}» es de «{g.get('quien')}», que no está en pantalla o es Neo")
     return m
 
 
@@ -290,7 +312,9 @@ Humor ácido, español de calle de España con algún taco (Neo habla fino). Sin
 
 ## CANON (si lo contradices, fuera)
 {canon.bloque()}
-Un gesto mudo se escribe en su escena: "gesto": {{"quien": "...", "que": "...", "tonteo": true, "padre_mira": false}}.
+Lo que se ve además de la cara (gestos y objetos) SOLO puede salir de esta lista; cualquier otro objeto o acción no se dibuja y el guion se rechaza:
+{chr(10).join("- " + k + ": " + v for k, v in lista_gestos().items())}
+Se escribe en su réplica: "gesto": [{{"quien": "padre", "que": "reloj"}}, {{"quien": "jambo", "que": "reojo", "desde": 0.5}}].
 
 ## 2. ROTACIÓN (orden del dueño: que vayan cambiando los personajes)
 - En esta tanda no se repite pareja ni sale nadie en más de la mitad. No siempre el Nene y Rosa.

@@ -124,6 +124,15 @@ function postura(c, pf, K, st, e, soc) {
     pon([{ izq: "relajada", der: "pelo" }, { izq: "camiseta", der: "camiseta" }, { izq: "juntas", der: "juntas" }][soc.fase]);
   }
   if (c.pipas && !["arriba", "boca"].includes(o.izq)) o.izq = "objeto";
+  // gestos pedidos por el guion (equipo/control/gestos.json); mandan sobre la emoción
+  const gs = new Set(st.gestos || []);
+  if (gs.has("dormido")) pon({ izq: "relajada", der: "relajada", cab: 0.24, hundido: 4.8, pecho: 2, px: base.px * 0.3 });
+  if (gs.has("hipnotizado")) pon({ izq: "relajada", der: "relajada", cab: 0.11, hundido: 1, pecho: 0, px: 0, cad: 0, hom: 0 });
+  if (gs.has("senala")) o.der = "senala";
+  if (gs.has("reloj")) o.der = "reloj";
+  if (gs.has("movil")) o.der = "movil";
+  if (gs.has("ensena_movil")) o.der = "ensena";
+  if (gs.has("mano_al_pelo")) o.izq = "pelo";
   o.resp = resp * 0.5; o.vaiven = vaiven * 0.5;
   return o;
 }
@@ -133,6 +142,9 @@ function postura(c, pf, K, st, e, soc) {
 function destino(tipo, s, S, K, pf, o, st) {
   const L = K.brazoA + K.brazoB, cad = K.cadera, barb = K.barbilla + o.hundido;
   switch (tipo) {
+    case "reloj": return { x: S[0] + s * L * 0.7, y: S[1] + L * 0.22, gesto: "puno", dir: s, ang: s > 0 ? -0.2 : Math.PI + 0.2 };
+    case "movil": return { x: S[0] + s * L * 0.42, y: S[1] + L * 0.42, gesto: "puno", dir: s, ang: s > 0 ? -0.9 : Math.PI + 0.9 };
+    case "ensena": return { x: S[0] + s * L * 0.8, y: S[1] + L * 0.16, gesto: "puno", dir: s, ang: s > 0 ? -0.2 : Math.PI + 0.2 };
     case "objeto": return { x: o.px + s * (pf.caderas * K.ancho + 5), y: cad - 14, gesto: "puno", dir: s, ang: s > 0 ? -0.4 : Math.PI + 0.4 };
     case "cadera": return { x: o.px + s * (pf.caderas * K.ancho + 0.8), y: cad - (K.cartoon ? 4 : 7), gesto: "agarra", dir: s };
     case "bolsillo": return { x: o.px + s * (pf.caderas * K.ancho * 0.52), y: cad + 4.5, gesto: "bolsillo", dir: s };
@@ -158,7 +170,7 @@ const backOut = (k) => 1 + 2.7 * (k - 1) ** 3 + 1.7 * (k - 1) ** 2;
 function brazoCalc(K, pf, o, st, e, soc, s, tipo) {
   const S = [o.px + o.pecho * 0.3 + s * (pf.hombros * K.ancho - 3.2), K.hombro + o.hundido + s * o.hom - o.resp * 0.6 + 4.8];
   let d = destino(tipo, s, S, K, pf, o, st);
-  if (st.talk > 0.02 && s === 1 && !soc && ["relajada", "bolsillo", "cadera"].includes(tipo) && e !== "triste" && e !== "cansado") {
+  if (st.talk > 0.02 && s === 1 && !soc && !st.gestos?.some((g) => g === "dormido" || g === "hipnotizado") && ["relajada", "bolsillo", "cadera"].includes(tipo) && e !== "triste" && e !== "cansado") {
     // gesticula al hablar: gesto amplio (la mano sale del bolsillo), sube y baja sin saltos según cuánto está hablando
     const g = destino(["explica", "senala", "palma"][Math.floor(st.t / 1.5 + st.seed) % 3], s, S, K, pf, o, st), k = clamp(st.talk * 1.15);
     d = { ...(k > 0.45 ? g : d), x: lerp(d.x, g.x, k), y: lerp(d.y, g.y, k - (k > 0.8 ? st.energia * 0.04 : 0)) };
@@ -371,6 +383,9 @@ const CARA = {
   verguenza:   { arriba: 0.36, inc: -0.2, cejas: [[2.6, -0.34, 1]], boca: { sube: 0.6, ondulada: true } },
   nervioso:    { arriba: 0.06, inc: -0.14, cejas: [[5, -0.34, 1.6]], boca: { sube: -2.4, ondulada: true } },
   disimula:    { arriba: 0.34, cejas: [[2.8, -0.04, 2]], boca: { sube: -2.4, lado: true } },
+  dormido:     { dormido: true, cejas: [[3.4, -0.14, 2]], boca: { abre: 0.24, ancho: 0.55, dientes: 0, lengua: 0.3, sube: 0.6 } },
+  ojos_cerrados: { dormido: true, cejas: [[2.4, 0, 1.9]], boca: { sube: -0.9 } },
+  hipnotizado: { espiral: true, ojo: 1.14, cejas: [[5.2, -0.12, 2.6]], boca: { abre: 0.42, ancho: 1.3, dientes: 1, lengua: 0.6, sube: -3.4 } },
 };
 const caraDe = (e, soc) => {
   if (soc?.tipo === "nervioso") return CARA.nervioso;
@@ -386,8 +401,23 @@ function ojosPro(ctx, u, c, K, pf, st, e, soc) {
   if (e === "verguenza" || e === "triste") my = 0.55;
   if (e === "ironia" || e === "cansado") my = -0.4;
   if (e === "seco" || e === "chulo" || (st.mira === 0)) mx *= 0.2;
+  const reojo = st.gestos?.includes("reojo");
+  if (reojo) { mx = -(st.mira || 1); my = 0.1; }   // de reojo: aparta la vista de quien tiene delante (hacia la puerta)
   [-1, 1].forEach((s) => {
     const cx = s * O.x, cy = O.y, k = F.ojo || 1, rx = O.rx * k, ry = O.ry * k;
+    if (F.dormido) {   // párpados caídos: arco hacia abajo y dos pestañas
+      trazo(ctx, u, INK, 1.6, [cx - rx, cy, cx - rx * 0.4, cy + ry * 0.75, cx + rx * 0.4, cy + ry * 0.75, cx + rx, cy]);
+      [-0.45, 0.45].forEach((q) => trazo(ctx, u, INK, 0.7, [cx + rx * q, cy + ry * 0.55, cx + rx * q * 1.25, cy + ry * 1.05]));
+      return;
+    }
+    if (F.espiral) {   // hipnotizado: el ojo en blanco con una espiral que gira
+      const ojo = P((p) => p.ellipse(cx * u, cy * u, rx * u, ry * u, 0, 0, TAU));
+      ctx.fillStyle = "#fffdf7"; ctx.fill(ojo); ctx.strokeStyle = INK; ctx.lineWidth = 0.8 * u; ctx.stroke(ojo);
+      ctx.beginPath();
+      for (let i = 0; i <= 48; i++) { const q = i / 48, a = q * TAU * 2.4 - st.t * 5 * s; const x = (cx + Math.cos(a) * rx * 0.82 * q) * u, y = (cy + Math.sin(a) * ry * 0.82 * q) * u; if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }
+      ctx.lineWidth = 0.95 * u; ctx.stroke();
+      return;
+    }
     if (F.cerrados) {   // ojos de risa: dos arcos
       trazo(ctx, u, INK, 1.5, [cx - rx, cy + 1.6, cx - rx * 0.4, cy - ry * 0.9, cx + rx * 0.4, cy - ry * 0.9, cx + rx, cy + 1.6]);
       trazo(ctx, u, "rgba(120,50,45,0.45)", 0.5, [cx - rx * 0.7, cy + ry * 0.7, cx, cy + ry * 1.1, cx + rx * 0.7, cy + ry * 0.7]);
@@ -397,6 +427,7 @@ function ojosPro(ctx, u, c, K, pf, st, e, soc) {
     if (s > 0 && F.arriba2 != null) arriba = F.arriba2;
     const abajo = F.abajo || 0, inc = F.inc || 0;
     if (nene && !["sorprendido", "miedo", "grito", "nervioso"].includes(e) && soc?.tipo !== "nervioso") arriba = Math.max(arriba, 0.36);
+    if (reojo) arriba = Math.max(arriba, 0.3);
     arriba = lerp(arriba, 1 - abajo, st.blink);
     const ojo = P((p) => p.ellipse(cx * u, cy * u, rx * u, ry * u, 0, 0, TAU));
     ctx.fillStyle = "#fffdf7"; ctx.fill(ojo);
@@ -692,6 +723,35 @@ function pipasPro(ctx, u, br) {
   ctx.restore();
 }
 
+// ---------- reloj de bolsillo, móvil en la mano y «zzz» ----------
+function relojPro(ctx, u, br, st) {
+  const lento = st.gestos.includes("dormido"), a = Math.sin(st.t * (lento ? 1.7 : 3.6)) * (lento ? 0.3 : 0.62), L = 21;
+  const [x, y] = br.H, cx = x + Math.sin(a) * L, cy = y + Math.cos(a) * L;
+  trazo(ctx, u, INK, 1.5, [x, y, cx, cy - 6]); trazo(ctx, u, "#f0c94a", 0.8, [x, y, cx, cy - 6]);
+  for (let i = 1; i < 6; i++) elipse(ctx, lerp(x, cx, i / 6.6) * u, lerp(y, cy - 6, i / 6.6) * u, 0.8 * u, 0.8 * u, "#f0c94a", 0.35);
+  forma(ctx, u, P((p) => p.ellipse(cx * u, cy * u, 6.6 * u, 6.6 * u, 0, 0, TAU)), "#f0c94a", { sombra: 1.3, lw: 0.9 });
+  elipse(ctx, cx * u, cy * u, 4.6 * u, 4.6 * u, "#fffdf7", 0.5);
+  trazo(ctx, u, INK, 0.8, [cx, cy - 3.2, cx, cy, cx + 2.6, cy + 1.2]);
+}
+function movilPro(ctx, u, br, ensena) {
+  const k = ensena ? 1.25 : 1, [x, y] = br.H;
+  ctx.save(); ctx.translate((x + br.s * 1.5) * u, (y - 6 * k) * u); ctx.rotate(br.s * 0.12); ctx.scale(k, k);
+  forma(ctx, u, P((p) => p.roundRect(-5.4 * u, -10 * u, 10.8 * u, 19 * u, 2.4 * u)), "#2a2e39", { sombra: 1.6, lw: 0.9 });
+  forma(ctx, u, P((p) => p.roundRect(-4 * u, -8.2 * u, 8 * u, 15.4 * u, 1.3 * u)), ensena ? "#e8f7e0" : "#46557a", { sombra: 0, lw: 0.35 });
+  if (ensena) [-5, -1.6, 1.8].forEach((py) => trazo(ctx, u, "#2f7d4f", 1.1, [-2.6, py, 2.4, py]));
+  ctx.restore();
+}
+function zzzPro(ctx, u, K, o, st) {
+  ctx.save(); ctx.translate((o.px * 0.55) * u, (K.barbilla + o.hundido - 40) * u); if (st.flip) ctx.scale(-1, 1);
+  for (let i = 0; i < 3; i++) {
+    const q = (st.t * 0.55 + i / 3) % 1, x = 16 + q * 18, y = -q * 26, r = 2.4 + q * 3.2;
+    ctx.globalAlpha = Math.min(1, (1 - q) * 2.2);
+    trazo(ctx, u, INK, 2.6, [x - r, y - r, x + r, y - r, x - r, y + r, x + r, y + r]);
+    trazo(ctx, u, "#ffffff", 1.3, [x - r, y - r, x + r, y - r, x - r, y + r, x + r, y + r]);
+  }
+  ctx.restore();
+}
+
 // ---------- contorno exterior ----------
 const capas = [];
 function capa(i, w, h) {
@@ -750,11 +810,15 @@ export function dibujarPro(ctx, c, u, st, quien, modo) {
     if (delante(lejos) && !lejos.sobre) brazoPro(g, u, c, K, lejos, ropa);
     bolsa(g);
     if (!st.telefono && !cerca.sobre) brazoPro(g, u, c, K, cerca, ropa);
-    cabezaPro(g, u, c, K, pf, o, st, quien, e, soc);
+    const gs = st.gestos || [], cara = ["hipnotizado", "dormido", "ojos_cerrados"].find((x) => gs.includes(x));
+    cabezaPro(g, u, c, K, pf, o, st, quien, cara || e, cara ? null : soc);
     if (lejos.sobre) brazoPro(g, u, c, K, lejos, ropa);
     if (!st.telefono && cerca.sobre) brazoPro(g, u, c, K, cerca, ropa);
     if (st.telefono) telefonoPro(g, u, c, K, pf, o, st, ropa);
+    if (cerca.tipo === "reloj") relojPro(g, u, cerca, st);
+    if (cerca.tipo === "movil" || cerca.tipo === "ensena") movilPro(g, u, cerca, cerca.tipo === "ensena");
   });
+  if (st.gestos?.includes("dormido")) zzzPro(ctx, u, K, o, st);
   if (c.scruffy && st.nene < 1) mosca(ctx, u, K, st);
 }
 

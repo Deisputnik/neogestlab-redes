@@ -47,7 +47,7 @@ HUECO_PROMO = "13:40"                      # promos de app: las programa el Crea
 MIN_ENTRE_PIEZAS = 100
 MARGEN_MIN = 180          # el hueco tiene que quedar a ≥ 3 h: render + Calidad + ciclo
 CARPETAS_NUMERO = ["cola", "publicados", "revision", "errores", "descartados", "retirados"]
-CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast", "giro", "telefono", "responde", "responde_voz")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
+CLAVES_ESCENA = ("e", "h", "v", "t", "p", "a", "emo", "plano", "set", "sello", "risas", "risa", "cabra", "cast", "giro", "telefono", "responde", "responde_voz", "gesto")   # 30/11/2026: «risa» (v7) = golpe marcado por el guion; «risas» solo en guiones antiguos
 URL_SOLICITAR = "https://neogestlab.com/?src={red}"
 CIERRE = "Todo un mundo de apps, hecho para ti"
 AVISO_IA = "Humor negro de ficción; los personajes son inventados. Voz y personajes generados por IA"

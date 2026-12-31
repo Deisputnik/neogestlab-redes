@@ -384,6 +384,11 @@ async def main():
                 for k_, v_ in ((e.get("cast") or {}).get(w) or {}).items():
                     if k_ in ("x", "flip", "scale", "detras", "anim", "expr", "enter"): entry[k_] = v_
                 if w in merch: entry["merch"] = True   # 27/11/2026: camiseta con «NEOGEST LAB» (opcional; el estudio la dibuja solo en humanos)
+                # 31/12/2026: gestos del guion (equipo/control/gestos.json) → render/estudio (dibujo3.js)
+                suyos = [g for g in (e.get("gesto") if isinstance(e.get("gesto"), list) else [e.get("gesto")]) if isinstance(g, dict) and g.get("quien") == w]
+                if suyos:
+                    entry["gestos"] = [{"que": g["que"], **({"desde": g["desde"]} if g.get("desde") else {})} for g in suyos if g["que"] != "telefono"]
+                    if any(g["que"] == "telefono" for g in suyos): entry["telefono"] = True
                 if w not in vistos: entry["intro"] = True; vistos[w] = True
                 cast.append(entry)
             # 30/12/2026: llamada: quien habla (o quien diga «telefono») lleva el móvil en la oreja mientras dura la frase
