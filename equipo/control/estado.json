@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-31 22:57 UTC",
+ "hora_utc": "2026-12-31 22:59 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
@@ -105,18 +104,18 @@
  "atascos": [
   {
    "pieza": "707_jambo_hipnosis_reloj",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -0.0,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "horas_para_salir": -0.1,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
   "paradas": 1,
   "por_tipo": {
-   "sin_nota": 1
+   "sin_render": 1
   },
   "con_accion_auto": 1,
   "sin_solucion_auto": 0
