@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "698_jambo_permiso_para_la_cana",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO NECESITAS PERMISO PARA UNA CAÑA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¿Tú pides permiso para salir? Yo jamás.",
+        "t": "¿Tú pides permiso para salir? Yo jamás.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Pues vente a tomar una caña, campeón.",
+        "t": "Pues vente a tomar una caña, campeón.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "auriculares"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Cari, ¿puedo tomar una caña?",
+        "t": "Cari, ¿puedo tomar una caña?",
+        "p": [
+          "felipe"
+        ],
+        "emo": "susurra",
+        "risa": true,
+        "telefono": true,
+        "responde": "¿Con qué dinero, Felipe?",
+        "responde_voz": "novia"
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Pequeña. Sin espuma. Sin mí, si quieres.",
+        "t": "Pequeña. Sin espuma. Sin mí, si quieres.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Coño, Felipe, ten dignidad!",
+        "t": "¡Coño, Felipe, ten dignidad!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "tutu"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Dice el Nene que tenga dignidad. ¿Puedo?",
+        "t": "Dice el Nene que tenga dignidad. ¿Puedo?",
+        "p": [
+          "felipe"
+        ],
+        "emo": "susurra",
+        "risa": true,
+        "telefono": true,
+        "responde": "No.",
+        "responde_voz": "novia"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Pásamela. Señora, el hombre decide.",
+        "t": "Pásamela. Señora, el hombre decide.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "¡Tú te callas y friegas los vasos!",
+        "t": "¡Tú te callas y friegas los vasos!",
+        "p": [
+          "novia"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "flotador"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Sí, mi vida... Joder, perdón.",
+        "t": "Sí, mi vida... Joder, perdón.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "dolido",
+        "risa": false,
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Te pido disculpas. Se dice así.",
+        "t": "Te pido disculpas. Se dice así.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Te pido disculpas.",
+        "t": "Te pido disculpas.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "felipe",
+        "v": "¿Ves? Aquí nadie sale sin permiso.",
+        "t": "¿Ves? Aquí nadie sale sin permiso.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": true
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 236,
+    "titulo_capitulo": "El hombre libre",
+    "sin_casa": true
+  }
+]

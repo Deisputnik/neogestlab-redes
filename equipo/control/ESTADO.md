@@ -1,33 +1,40 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:33 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-31 00:41 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.9 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.9 | R7 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.9 | R2 |
-| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.9 | R7 |
-| 690_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.9 | R7 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.9 | R7 |
-| 692_jambo_baja_del_telefono | sin_render | Supervisor | 139.9 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.9 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.8 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.8 | R7 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.8 | R2 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.8 | R7 |
+| 690_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.8 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.8 | R7 |
+| 692_jambo_baja_del_telefono | sin_render | Supervisor | 139.8 | R7 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.8 | R7 |
+| 694_jambo_vater_de_la_basura | sin_render | Supervisor | 187.8 | R7 |
+| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.8 | R7 |
+| 696_jambo_visita_con_calefaccion | sin_render | Supervisor | 235.8 | R7 |
+| 697_jambo_no_quiero_nada | sin_render | Supervisor | 259.8 | R7 |
+| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.8 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-30T22:36:19Z · R13 · lanzar render_rehechos.yml · lanzado
-- 2026-12-30T23:58:34Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:12:50Z · R8 · lanzar guionista_gemini.yml · lanzado
-- 2026-12-31T00:18:24Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -48,7 +55,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 58 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 18, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84975 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.98 días al ciclo siguiente · caben ≈ 121 capítulos enteros (≈ 8.7 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84609 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.97 días al ciclo siguiente · caben ≈ 120 capítulos enteros (≈ 8.7 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

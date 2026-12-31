@@ -1,0 +1,189 @@
+{
+  "slug": "dejado_en_visto",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "jambo",
+  "capitulo": 232,
+  "titulo_capitulo": "Hacerse el interesante",
+  "titulo_fijo": "CUANDO TE DEJAN EN VISTO",
+  "juego": "El Nene deja en visto a Rosa para hacerse el interesante y le sale al revés.",
+  "premisa_una_frase": "El Nene ignora a Rosa para hacerse el interesante y luego le manda mensajes de amor desesperados.",
+  "giro": "Los mensajes de amor han ido a parar al padre de Rosa.",
+  "resumen": "El Nene se hace el interesante, se arrepiente y confiesa su amor al número equivocado.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¿Tú también dejas en visto a quien te gusta?",
+      "v": "¿Tú también dejas en visto a quien te gusta?",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "dolido",
+      "t": "Nene, me dejaste en visto. Cinco horas.",
+      "por_que_hace_gracia": "La víctima de la táctica.",
+      "v": "Nene, me dejaste en visto. Cinco horas.",
+      "risa": false,
+      "p": [
+        "rosa",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Estrategia. Un silencio sublime.",
+      "por_que_hace_gracia": "Presume de su plan.",
+      "v": "Estrategia. Un silencio sublime.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "enfado",
+      "t": "Pues te he bloqueado, joder.",
+      "por_que_hace_gracia": "El plan sale mal.",
+      "v": "Pues te he bloqueado, joder.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "t": "¡No puede ser! Si te he escrito luego.",
+      "por_que_hace_gracia": "Se le cae la pose.",
+      "v": "¡No puede ser! Si te he escrito luego.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "¿Ah, sí? ¿Qué me has puesto?",
+      "por_que_hace_gracia": "Quiere oírlo.",
+      "v": "¿Ah, sí? ¿Qué me has puesto?",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "«No puedo vivir sin ti». Trece veces.",
+      "por_que_hace_gracia": "El interesante era un desesperado.",
+      "risa": true,
+      "v": "«No puedo vivir sin ti». Trece veces.",
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "Ese número es el de mi padre.",
+      "por_que_hace_gracia": "La confesión fue a otro.",
+      "giro": true,
+      "v": "Ese número es el de mi padre.",
+      "risa": false,
+      "p": [
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "sorpresa",
+      "t": "Coño... Por eso me ha contestado.",
+      "por_que_hace_gracia": "Aún falta lo peor.",
+      "risa": true,
+      "v": "Coño... Por eso me ha contestado.",
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "susurra",
+      "t": "¿Y qué te ha dicho?",
+      "por_que_hace_gracia": "Miedo a la respuesta.",
+      "v": "¿Y qué te ha dicho?",
+      "risa": false,
+      "p": [
+        "rosa"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "cono_obra"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "dolido",
+      "t": "Que él no me deja en visto. Que vaya a cenar.",
+      "por_que_hace_gracia": "El padre, que teme quedarse solo, sí contesta.",
+      "risa": true,
+      "v": "Que él no me deja en visto. Que vaya a cenar.",
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "remates_descartados": [
+    "Tu padre me ha bloqueado el corazón.",
+    "Ya somos pareja, él y yo.",
+    "Dice que traiga el pan, mi amor.",
+    "He quedado con él el sábado, sublime."
+  ],
+  "comentario": "Yo tardo tres horas en contestar aposta y a los diez minutos ya estoy arrepentido. ¿Tú aguantas el visto?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "bdf99bc308bc4c4f",
+    "golpe": {
+      "golpe_replica": 11,
+      "golpe": "El padre de Rosa le responde a los trece mensajes de «No puedo vivir sin ti» diciéndole que él no le deja en visto y que vaya a cenar."
+    },
+    "lectura": {
+      "quien": "el Nene",
+      "quiere": "justificar su estrategia para ligar con Rosa tras dejarla en visto",
+      "impide": "se ha equivocado de número de teléfono y le ha escrito al padre de Rosa",
+      "acaba": "descubriendo que el padre de Rosa le ha respondido a los mensajes románticos invitándole a cenar"
+    },
+    "fecha": "2026-12-31T00:40:02Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
+}

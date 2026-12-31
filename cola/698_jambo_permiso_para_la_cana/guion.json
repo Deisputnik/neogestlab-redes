@@ -15,14 +15,30 @@
       "e": "gancho",
       "h": "felipe",
       "emo": "chulea",
-      "t": "¿Tú pides permiso para salir? Yo jamás."
+      "t": "¿Tú pides permiso para salir? Yo jamás.",
+      "v": "¿Tú pides permiso para salir? Yo jamás.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Pues vente a tomar una caña, campeón.",
-      "por_que_hace_gracia": "Pone a prueba la frase."
+      "por_que_hace_gracia": "Pone a prueba la frase.",
+      "v": "Pues vente a tomar una caña, campeón.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "auriculares"
+      }
     },
     {
       "e": "gag",
@@ -33,21 +49,41 @@
       "telefono": true,
       "responde": "¿Con qué dinero, Felipe?",
       "responde_voz": "novia",
-      "risa": true
+      "risa": true,
+      "v": "Cari, ¿puedo tomar una caña?",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "dolido",
       "t": "Pequeña. Sin espuma. Sin mí, si quieres.",
-      "por_que_hace_gracia": "Rebaja hasta el ridículo."
+      "por_que_hace_gracia": "Rebaja hasta el ridículo.",
+      "v": "Pequeña. Sin espuma. Sin mí, si quieres.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "enfado",
       "t": "¡Coño, Felipe, ten dignidad!",
-      "por_que_hace_gracia": "El amigo se indigna."
+      "por_que_hace_gracia": "El amigo se indigna.",
+      "v": "¡Coño, Felipe, ten dignidad!",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "tutu"
+      }
     },
     {
       "e": "gag",
@@ -58,21 +94,41 @@
       "telefono": true,
       "responde": "No.",
       "responde_voz": "novia",
-      "risa": true
+      "risa": true,
+      "v": "Dice el Nene que tenga dignidad. ¿Puedo?",
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Pásamela. Señora, el hombre decide.",
-      "por_que_hace_gracia": "Va a defenderlo."
+      "por_que_hace_gracia": "Va a defenderlo.",
+      "v": "Pásamela. Señora, el hombre decide.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "novia",
       "emo": "grita",
       "t": "¡Tú te callas y friegas los vasos!",
-      "por_que_hace_gracia": "Ella aparece y manda."
+      "por_que_hace_gracia": "Ella aparece y manda.",
+      "v": "¡Tú te callas y friegas los vasos!",
+      "risa": false,
+      "p": [
+        "novia"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "flotador"
+      }
     },
     {
       "e": "gag",
@@ -80,21 +136,36 @@
       "emo": "dolido",
       "t": "Sí, mi vida... Joder, perdón.",
       "por_que_hace_gracia": "El valiente se derrumba.",
-      "giro": true
+      "giro": true,
+      "v": "Sí, mi vida... Joder, perdón.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "felipe",
       "emo": "seco",
       "t": "Te pido disculpas. Se dice así.",
-      "por_que_hace_gracia": "Le enseña a obedecer."
+      "por_que_hace_gracia": "Le enseña a obedecer.",
+      "v": "Te pido disculpas. Se dice así.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "susurra",
       "t": "Te pido disculpas.",
-      "por_que_hace_gracia": "Ya es otra marioneta."
+      "por_que_hace_gracia": "Ya es otra marioneta.",
+      "v": "Te pido disculpas.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "remate",
@@ -102,7 +173,11 @@
       "emo": "chulea",
       "t": "¿Ves? Aquí nadie sale sin permiso.",
       "por_que_hace_gracia": "La frase del principio, del revés.",
-      "risa": true
+      "risa": true,
+      "v": "¿Ves? Aquí nadie sale sin permiso.",
+      "p": [
+        "felipe"
+      ]
     }
   ],
   "remates_descartados": [
@@ -115,6 +190,23 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-31T00:19:44Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "74ce3cf1e88f56a9",
+    "golpe": {
+      "golpe_replica": 8,
+      "golpe": "La novia de Felipe ordena al Nene que friegue los vasos, revelando que él también está bajo el mando de ella."
+    },
+    "lectura": {
+      "quien": "Felipe",
+      "quiere": "ir a tomar una caña con el Nene",
+      "impide": "su novia, que le niega el permiso y el dinero",
+      "acaba": "Felipe y el Nene aceptando que ninguno de los dos tiene permiso para salir"
+    },
+    "fecha": "2026-12-31T00:41:59Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
 }
