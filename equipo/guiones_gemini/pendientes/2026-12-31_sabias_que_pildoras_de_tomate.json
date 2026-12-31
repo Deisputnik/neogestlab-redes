@@ -1,0 +1,103 @@
+{
+  "slug": "pildoras_de_tomate",
+  "set": "cocina3d",
+  "hora": 14,
+  "titulo_fijo": "VENDÍAN PÍLDORAS DE TOMATE QUE CURABAN DE TODO",
+  "moraleja": "Quien promete curarlo todo, solo cura su bolsillo.",
+  "titular_post": "¿Sabías que en Estados Unidos vendían píldoras de tomate que prometían curarlo todo?",
+  "resumen": "Neo cuenta que vendían píldoras de tomate curalotodo y Felipe intenta fabricarlas con restos de la basura.",
+  "hecho_id": "pildoras_de_tomate_milagrosas",
+  "pregunta_final": {
+    "jambo": "¿Si echo píldoras de tomate al agua, sale gazpacho instantáneo?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que vendían píldoras de tomate milagrosas?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "El tomate arregla hasta la caldera. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: En mil ochocientos treinta, John Cook Bennett promocionó el tomate y vendieron píldoras curalotodo.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Saqué estos tomates de la basura para hacerme unas.",
+      "p": [
+        "felipe",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Si te tragas eso, el milagro es salir del baño.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Confirmado: esas píldoras de tomate no son milagrosas.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Quien promete curarlo todo, solo cura su bolsillo.",
+      "p": [
+        "neo",
+        "sindy"
+      ],
+      "emo": "normal",
+      "risa": false
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "JSTOR Daily: «Tomatoes as Medicine»",
+    "Atlas Obscura: artículo sobre las píldoras de tomate (atlasobscura.com/articles/tomato-pill)"
+  ],
+  "hecho_dato": "En la década de 1830, el doctor John Cook Bennett promocionaba el tomate como medicina contra la diarrea y la indigestión, y en Estados Unidos acabaron vendiéndose píldoras de tomate que prometían curar de todo.",
+  "fuente": "gemini",
+  "generado": "2026-12-31T00:16:19Z"
+}
