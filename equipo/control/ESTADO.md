@@ -1,12 +1,11 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:41 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-31 00:43 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.8 | ninguna |
 | 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.8 | R7 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.8 | R2 |
 | 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.8 | R7 |
 | 690_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.8 | R7 |
 | 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.8 | R7 |
@@ -19,10 +18,7 @@
 | 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.8 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
