@@ -2991,3 +2991,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2026-12-31 06:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-31 06:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
 
 2026-12-31 · Dibujo (orden del dueño) · activado el dibujo pulido «B» con decorados dibujados; los capítulos de la cola se vuelven a dibujar con las mismas voces (render_dibujo.yml) · marcha atrás en serie_jambo.md §8 · nada del dueño
+2026-12-31 07:10 UTC · Salud diaria · 2 avisos en rojo · ver equipo/salud_diaria.md
