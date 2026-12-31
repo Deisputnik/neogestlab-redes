@@ -2,6 +2,36 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 31/12/2026 19:10 UTC
+
+### CUANDO TE SALES DEL GRUPO FAMILIAR
+Personajes: el Nene, Rosa (más Neo y el Nene en el cierre) · `salir_grupo_familiar_bucle`
+
+el Nene: ¿Tú te sales del grupo familiar a escondidas? Mira esta.  
+Rosa: ¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?  
+el Nene: Que te hackearon. Cuela siempre.  
+Rosa: Mi tía: «¡A mí también!». Y mi primo. ¡Se salen todos!  
+el Nene: ¿Y tu padre?  
+Rosa: Ha creado otro grupo. Él y yo.  
+Neo: Huyó de treinta familiares y acabó a solas con su padre.  
+el Nene: ¿Sabías que en un grupo caben mil personas… y no contesta ninguna?  
+
+Fuente del «¿Sabías que?»: Xataka Android, «Los límites de WhatsApp» — https://www.xatakandroid.com/listas/limites-whatsapp-tamano-maximo-envios-limites-grupos-llamadas-nombres
+
+### CUANDO DICES QUE NO QUIERES NADA
+Personajes: Vanesa, Felipe (más Neo y el Nene en el cierre) · `cumple_nada_bucle`
+
+el Nene: Oye, jefa, ¿tú dices «nada» esperando un regalazo?  
+Vanesa: Felipe, por mi cumple no quiero nada. Y punto.  
+Felipe: Perdona, perdona… Hecho.  
+Vanesa: Felipe, ¿ni un detalle? ¡La plancha, ya!  
+Felipe: Perdona: hoy tú nada. Planché yo.  
+Vanesa: Felipe, a partir de hoy es mi cumple cada día.  
+Neo: Regaló un día libre y firmó cadena perpetua de plancha.  
+el Nene: ¿Sabías que en Estados Unidos, hasta 2016, «Cumpleaños feliz» en el cine se pagaba?  
+
+Fuente del «¿Sabías que?»: ClickOnDetroit, resolución del juez sobre Happy Birthday — https://www.clickondetroit.com/news/2016/06/28/happy-birthday-song-becomes-public-domain-judge-rules
+
 ## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:06 UTC · texto 67c9961d36418667
 Resultado: RECHAZADO  
 
