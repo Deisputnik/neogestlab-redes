@@ -5,7 +5,7 @@
  "acciones": [],
  "notas": [
   "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -109,6 +109,15 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "686_jambo_salir_del_grupo_familiar",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 2,
+   "horas_para_salir": 18.4,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "687_jambo_padre_sigue_tu_ubicacion",
    "tipo": "sin_nota",
    "rol": "Calidad",
@@ -163,6 +172,15 @@
    "regla": "R2"
   },
   {
+   "pieza": "695_jambo_dejado_en_visto",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 210.4,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "705_jambo_curso_de_hipnosis",
    "tipo": "sin_render",
    "rol": "Supervisor",
@@ -173,21 +191,21 @@
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 9,
   "por_tipo": {
-   "sin_nota": 6,
+   "sin_nota": 8,
    "sin_render": 1
   },
-  "con_accion_auto": 7,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 11
+  "aprobadas": 13
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 4,
   "guiones_pendientes": 0,
   "montadas": []
  },

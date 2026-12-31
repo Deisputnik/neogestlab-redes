@@ -1,15 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 02:07 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-31 02:07 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
+| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 18.4 | R2 |
 | 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 42.4 | R2 |
 | 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 66.4 | R2 |
 | 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 90.4 | R2 |
 | 691_jambo_foto_con_filtro | sin_nota | Calidad | 114.4 | R2 |
 | 700_jambo_baja_del_telefono | sin_nota | Calidad | 138.4 | R2 |
 | 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 162.4 | R2 |
+| 695_jambo_dejado_en_visto | sin_nota | Calidad | 210.4 | R2 |
 | 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 186.4 | R4 |
 
 ## Acciones de esta pasada
