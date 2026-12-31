@@ -1,31 +1,31 @@
 {
   "aprobado": true,
-  "nota": 94,
+  "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio en formato HISTORIA. Gancho directo hablando al espectador de tú desde el fotograma 0 ('¿Tú dices «guapísima» a fotos que dan miedo?'), desarrollo muy divertido y orgánico sobre los filtros en redes entre Sindy, Rosa y el Nene que remata con la doble trampa del retoque. Duración exacta de 40.97s (<45s), audio perfectamente equilibrado (-14.27 LUFS, pico -1.8 dBFS) y tarjeta de cierre impecable con el isotipo oficial 2026.",
+  "comentario": "Pieza excelente en formato HISTORIA. El gancho en el segundo cero interpela directamente al espectador sin preámbulos. La historia es coherente, con un solo hilo causal que escala desde la burla de Sindy hasta el giro final donde se descubre que Jambo también usa filtros. El cierre y la marca cumplen estrictamente con la directiva 2026. Análisis viral: 1. FRENAZO: Sí, texto 'CUANDO SU FOTO...' desde el frame 0. 2. PREGUNTA ABIERTA: Sí, la tensión sobre la identidad real se mantiene hasta el final. 3. SE SIGUE SOLO: Sí. 4. PREMIO: Sí, gags cada 4-5 segundos. 5. SIN AIRE MUERTO: Sí. 6. FINAL QUE SE COMPARTE: Sí, para enviárselo a amigos que abusan de los filtros en apps de citas.",
   "risas_detectadas": [
     {
       "frase": "Sale divina. Quien sea esa.",
-      "mecanismo": "verdad que nadie quería oír"
+      "mecanismo": "Verdad que nadie quería oír"
     },
     {
       "frase": "Tan suave que te ha borrado la nariz.",
-      "mecanismo": "literalidad y cifra exacta"
+      "mecanismo": "Literalidad y comparación imposible"
     },
     {
       "frase": "Id sin miedo: ninguno encontrará al de la foto.",
-      "mecanismo": "recuperación"
+      "mecanismo": "Recuperación (callback) y empate de mentiras"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero hablando al espectador de tú ('¿Tú dices «guapísima» a fotos que dan miedo?'), planteando un dilema cómico que se resuelve en la última réplica."
+    "por_que": "La primera frase habla al espectador de tú ('¿Tú dices...') y plantea un conflicto de interés social que solo se resuelve con el remate final."
   },
-  "fecha": "2026-12-31T02:49:46Z",
+  "fecha": "2026-12-31T07:14:11Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T01:20:50+00:00",
+  "render": "2026-12-31T07:13:50+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
+    "modelo": "gemini-3-flash-preview"
   }
 }

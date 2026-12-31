@@ -43,7 +43,7 @@
   },
   "capitulo": 227,
   "titulo_capitulo": "La foto de Rosa",
-  "renderizado": "2026-12-31T01:20:50+00:00",
+  "renderizado": "2026-12-31T07:13:50+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
@@ -51,14 +51,15 @@
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 397 caracteres)",
   "tiktok": {
-    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro_corto.mp4"
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro_B_corto.mp4"
   },
-  "_duracion_s": 41,
+  "_duracion_s": 41.0,
   "voz_neo": "elevenlabs",
   "ab_pausa": "A",
   "ab_hueco_s": 0.89,
-  "asset": "691_jambo_foto_con_filtro.mp4",
-  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro.mp4",
+  "asset": "691_jambo_foto_con_filtro_B.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/691_jambo_foto_con_filtro_B.mp4",
   "cuando_original": "2027-01-04T21:30:00+01:00",
-  "prioridad_padre": true
+  "prioridad_padre": true,
+  "_dibujo": "pulido"
 }

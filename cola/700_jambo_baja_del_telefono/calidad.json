@@ -3,25 +3,25 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Formato HISTORIA cumplido: 2 personajes, 41.8s, historia única y causal. Primeros 3 segundos: Concha en plano medio, sin rótulos tapando la cara, hablando al espectador de tú. Bloque viral: 1.Frenazo (Sí, pregunta directa) 2.Pregunta abierta (Sí, el drama de la baja) 3.Se sigue solo (Sí, de la muerte ficticia al cambio de titular) 4.Premio (Sí, diálogos rápidos y absurdos) 5.Sin aire muerto (Sí) 6.Final compartible (Sí, a víctimas de permanencias). Marca 2026 correcta y cierre del post según directiva.",
+  "comentario": "Fotogramas 0-3s: Concha aparece en plano medio con rostro libre y visible. Primera frase directa al espectador ('¿Tú has conseguido dar de baja un teléfono, hijo?'). Cumple los 6 puntos del bloque viral (frenazo claro, conflicto de tramitación telefónica reconocible y compartido, escalada de absurdo bien encadenada con la bolsa de agua Ramón y remate redondo). Marca 2026 e isotipo correctos en pantalla y cierre. Audio en −14.6 LUFS y pico en −2.1 dBFS.",
   "risas_detectadas": [
     {
       "frase": "A Ramón. Diez euritos el trámite.",
-      "mecanismo": "giro absurdo / desvergüenza"
+      "mecanismo": "lógica absurda defendida en serio"
     },
     {
       "frase": "Por eso. Que lo llamen: ese teléfono no lo coge.",
-      "mecanismo": "lógica absurda defendida en serio"
+      "mecanismo": "literalidad y solución absurda incontestable"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú ('¿Tú has conseguido...?') sin saludos y plantea el conflicto central de inmediato."
+    "por_que": "La primera frase habla al espectador de tú ('¿Tú has conseguido...'), sin saludo previo, planteando una duda que solo se resuelve con la treta final."
   },
-  "fecha": "2026-12-31T02:53:58Z",
+  "fecha": "2026-12-31T07:15:00Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T01:48:13+00:00",
+  "render": "2026-12-31T07:14:37+00:00",
   "respaldo": {
-    "modelo": "gemini-3-flash-preview"
+    "modelo": "gemini-3.6-flash"
   }
 }

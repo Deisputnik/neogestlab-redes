@@ -1,31 +1,31 @@
 {
   "aprobado": true,
-  "nota": 93,
+  "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: El Nene aparece centrado con la cara y ojos completamente visibles bajo el rótulo superior ('CUANDO PAGAS UN GIMNASIO AL QUE NO VAS'). Arranca hablando de tú al espectador ('¿Tú pagas un gimnasio para no ir?').\nHistoria: Felipe paga el gimnasio para no ir y le da 10 euros al Nene para que 'vaya por él'. El Nene subarrienda el carné a terceros, entre ellos a la novia de Felipe, y Felipe acaba teniendo que ir al gimnasio únicamente de mozo para llevarle la bolsa.\nBloque viral:\n1. FRENAZO: Sí, interpelación directa sobre la contradicción universal del gimnasio con título claro desde el fotograma 0.\n2. PREGUNTA ABIERTA: Sí, plantea el absurdo de pagar para no ir, resolviéndose con cómo acaba yendo forzado.\n3. SE SIGUE SOLO: Sí, escalada causal escena tras escena.\n4. PREMIO CADA POCOS SEGUNDOS: Sí, cambios de plano ágiles, gags verbales y la aparición de Vanesa a los 33s.\n5. SIN AIRE MUERTO: Sí, ritmo picado sin saludos ni coletillas de relleno.\n6. FINAL QUE SE COMPARTE: Sí, el remate 'Ya vas al gimnasio. De mula, pero vas' es ideal para enviárselo a quien paga la cuota del gimnasio sin pisarlo.\nTécnica: 44.1 s (<45 s), 1080x1920, LUFS -14.75 y pico -1.24 dBFS dentro de norma. Cierre e insignia con logo 2026 oficial sin 'By Neogest Lab' debajo de la tarjeta. El peor fallo encontrado es un leve artefacto en la interpolación labial en el fotograma 1.0s, pero no compromete la inteligibilidad ni la calidad general.",
+  "comentario": "Primeros 3 segundos: Jambo en primer plano con cara y ojos despejados, sin rótulos tapando el rostro; abre con «¿Tú pagas un gimnasio para no ir?», dirigiéndose directamente al espectador de tú. Comprobación del bloque viral: (1) Frenazo: sí, título grande desde el fotograma 0 y frase directa; (2) Pregunta abierta: sí, plantea qué pasará con la cuota del gimnasio; (3) Se sigue solo: sí, escalada causal perfecta donde el Nene alquila el carné de Felipe por turnos; (4) Premio continuo: sí, gags bien encadenados cada 3-4 s; (5) Sin aire muerto: sí, ritmo fluido sin vacíos; (6) Final compartible: sí, ideal para enviar al típico amigo o familiar que paga la cuota del gimnasio para no ir nunca. Formato HISTORIA impecable y dentro del límite de 45 s.",
   "risas_detectadas": [
-    {
-      "frase": "Muchísimo. Sobre todo de cartera, jefe.",
-      "mecanismo": "verdad que nadie quería oír"
-    },
     {
       "frase": "Alquilo tu carné por turnos. Negocio redondo.",
       "mecanismo": "desvergüenza con nombre de estrategia"
     },
     {
+      "frase": "¡Felipe! Mi turno es a las siete. Trae mi bolsa.",
+      "mecanismo": "giro inesperado y cambio de culpable"
+    },
+    {
       "frase": "Ya vas al gimnasio. De mula, pero vas.",
-      "mecanismo": "literalidad y cifra exacta"
+      "mecanismo": "literalidad y verdad amarga al rematar"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca dirigiéndose al espectador de tú con '¿Tú pagas un gimnasio para no ir?', sin saludos, planteando el conflicto central que se resuelve con el giro final."
+    "por_que": "La primera frase («¿Tú pagas un gimnasio para no ir?») habla directamente al espectador de tú sin saludos y plantea el conflicto inicial."
   },
-  "fecha": "2026-12-31T02:41:28Z",
+  "fecha": "2026-12-31T07:11:59Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T01:11:15+00:00",
+  "render": "2026-12-31T07:11:28+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
+    "modelo": "gemini-3.5-flash"
   }
 }

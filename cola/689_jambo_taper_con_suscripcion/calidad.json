@@ -1,27 +1,27 @@
 {
   "aprobado": true,
-  "nota": 93,
+  "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: plano medio de El Nene en la cocina (decorado fotográfico desenfocado reglamentario), cara y ojos totalmente despejados, título de situación arriba 'CUANDO NO DEVUELVES EL TÁPER' y subtítulos nítidos abajo. Primera frase: '¿Tú devuelves los táperes? Yo no, joder.' (habla al espectador directamente de tú, sin rodeos ni saludos). Bloque viral: 1. FRENAZO: sí (arranca directo con la chulería del táper). 2. PREGUNTA ABIERTA: sí (abre el debate de devolver táperes y cómo acabará el conflicto con Concha). 3. SE SIGUE SOLO: sí (hilo causal perfecto: negarse a devolver el táper -> cobrar suscripción -> Concha contraataca cobrando suscripción por croqueta). 4. PREMIO CADA POCOS SEGUNDOS: sí (alternancia ágil, escalada constante y emojis dinámicos). 5. SIN AIRE MUERTO: sí (ritmo constante, sin silencios ni frases de relleno). 6. FINAL QUE SE COMPARTE: sí (ideal para mandárselo al típico familiar o colega que retiene táperes ajenos). Datos técnicos: 44.9 s (<45 s, estándar HISTORIA), audio a -13.79 LUFS y pico -1.44 dBFS, marca oficial 2026 impecable e insignia correcta. Peor fallo buscado: ligera variación de Whisper entre 'llevas' y 'llegas' en el control de audio, pero no afecta a la comprensión ni altera el sentido cómico.",
+  "comentario": "El vídeo cumple perfectamente con el nuevo formato HISTORIA. El gancho en el segundo cero interpela directamente al espectador ('¿Tú devuelves...?') y establece el conflicto de inmediato. La narrativa es coherente, con una escalada clara donde el Nene intenta monetizar su caradura y Concha le da la vuelta a la tortilla usando su propia lógica. Visualmente correcto con el logo 2026 y el cierre vigente. Puntos virales: 1. Sí (título y pregunta directa); 2. Sí (¿cómo acabará el timo?); 3. Sí (causalidad total); 4. Sí (gags constantes); 5. Sí (sin paja); 6. Sí (para mandárselo al típico amigo que no devuelve táperes).",
   "risas_detectadas": [
     {
       "frase": "Plan básico: dos euros al mes y sigue siendo suyo.",
-      "mecanismo": "desvergüenza con nombre de estrategia"
+      "mecanismo": "Lógica absurda defendida en serio"
     },
     {
       "frase": "Plan básico, nene: dos euros la croqueta.",
-      "mecanismo": "recuperación"
+      "mecanismo": "Recuperación (callback)"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla de tú al espectador directamente ('¿Tú devuelves los táperes? Yo no, joder.') sin saludos e introduce el conflicto de la retención del táper que se resuelve con el giro final."
+    "por_que": "Habla al espectador de tú desde el primer fotograma planteando un dilema cotidiano sin preámbulos."
   },
-  "fecha": "2026-12-31T02:14:26Z",
+  "fecha": "2026-12-31T07:07:48Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T01:10:05+00:00",
+  "render": "2026-12-31T07:07:29+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
+    "modelo": "gemini-3-flash-preview"
   }
 }

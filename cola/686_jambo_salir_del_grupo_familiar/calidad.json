@@ -3,25 +3,25 @@
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: Rosa en plano medio con cara agobiada/sudando, ojos y rostro perfectamente despejados; arranca hablando al espectador de tú con '¿Tú también has salido del grupo familiar a escondidas?'. Bloque viral: 1. Sí (expresión facial y texto claro desde frame 0), 2. Sí (pregunta abierta sobre el desastre de salirse), 3. Sí (encadenamiento causal impecable), 4. Sí (escalada continua de parientes saliéndose), 5. Sí (sin rellenos ni saludos), 6. Sí (compartible con cualquiera que odie los grupos familiares). Duración 43.8 s (<45 s), LUFS -14.21 y pico -1.97 dBFS. Marca y cierre 2026 limpios sin By Neogest Lab. Peor detalle encontrado: leve desajuste fonético de Whisper en 'ha'/'has', pero el audio se entiende nítido y natural.",
+  "comentario": "La pieza cumple perfectamente con el formato HISTORIA y las directrices de retención. El gancho interpela al espectador desde el fotograma 0 y la historia fluye de forma causal hasta un remate irónico que cierra el círculo. Visualmente utiliza el estilo de dibujo pulido y el cierre oficial de 2026 sin elementos prohibidos. Análisis viral: 1. FRENAZO: Sí, título y gancho inmediatos. 2. PREGUNTA ABIERTA: Sí, la resolución del conflicto del aviso de salida. 3. SE SIGUE SOLO: Sí, cada réplica escala la anterior. 4. PREMIO CADA POCOS SEGUNDOS: Sí, gags constantes. 5. SIN AIRE MUERTO: Sí, ritmo ágil. 6. FINAL QUE SE COMPARTE: Sí, a cualquier persona agobiada por grupos familiares de WhatsApp.",
   "risas_detectadas": [
     {
-      "frase": "Ahora sale tu primo. Y Paco. Van doce.",
-      "mecanismo": "escalada"
+      "frase": "Que te hackearon. Ya lo escribí yo. Cuela siempre.",
+      "mecanismo": "Desvergüenza con nombre de estrategia"
     },
     {
       "frase": "Tu padre también. Dice que lo hackearon.",
-      "mecanismo": "recuperación"
+      "mecanismo": "Recuperación (callback)"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla directamente al espectador de tú sin ningún saludo previo y plantea el conflicto universal y vergonzoso del grupo familiar desde el fotograma cero."
+    "por_que": "Habla directamente al espectador de tú, plantea el conflicto del grupo familiar sin saludos y abre una situación que solo se resuelve al final."
   },
-  "fecha": "2026-12-31T02:41:00Z",
+  "fecha": "2026-12-31T07:09:16Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T02:06:18+00:00",
+  "render": "2026-12-31T07:08:51+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
+    "modelo": "gemini-3-flash-preview"
   }
 }

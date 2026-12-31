@@ -1,30 +1,30 @@
 {
   "aprobado": true,
-  "nota": 94,
+  "nota": 93,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: cara de Rosa despejada y libre de rótulos; primera frase directa al espectador («¿Tu padre también mira tu ubicación? Red flag.») sin saludos. Historia redonda en formato HISTORIA: Rosa intenta engañar a su padre con una ubicación falsa para quedarse en casa, pero el Nene la ubica por error en el bingo, donde resulta estar el propio padre fingiendo estar enfermo. Excelente giro doble (el padre está en el bingo y además es cliente del Nene). Audio impecable (-14.4 LUFS, pico -1.36 dB), duración 43.5 s y cierre con logo oficial 2026.",
+  "comentario": "En el segundo 0 se ve a Rosa en primer plano con rostro y ojos despejados y arranca dirigiéndose de tú al espectador con '¿Tu padre también mira tu ubicación? Red flag'. Historia en formato HISTORIA fluida, causal y redonda: Rosa intenta engañar a su padre usando la ubicación falsa del Nene, termina colocada por error en el bingo y descubre que el padre moribundo está allí usando el mismo truco. Evaluación del bloque viral: 1. Frenazo: Sí (sorprende desde t=0 con texto y frase directa). 2. Pregunta abierta: Sí (mantiene la duda sobre cómo saldrá la coartada). 3. Se sigue solo: Sí (cada frase deriva del lío inicial). 4. Premio constante: Sí (intercambio ágil y giros de guion). 5. Sin aire muerto: Sí (diálogos directos sin relleno). 6. Final compartible: Sí (remate irónico ideal para enviar por WhatsApp a la familia o grupo de amigos). Marca e isotipo 2026 limpios en el cierre.",
   "risas_detectadas": [
     {
-      "frase": "¡Joder, Nene, me has puesto en el bingo! · Perdona, es mi ubicación favorita.",
-      "mecanismo": "desvergüenza con nombre de estrategia"
+      "frase": "¡Joder, Nene, me has puesto en el bingo!",
+      "mecanismo": "error absurdo en la coartada"
     },
     {
-      "frase": "¿Tú no te estabas muriendo, coño? · Porque estoy yo, hija, y no estás.",
-      "mecanismo": "verdad que nadie quería oír"
+      "frase": "¿Tú no te estabas muriendo, coño?",
+      "mecanismo": "desenmascaramiento e hipocresía al descubierto"
     },
     {
       "frase": "Tranquila, es cliente: su ubicación sigue en la cama.",
-      "mecanismo": "el que saca tajada"
+      "mecanismo": "desvergüenza con nombre de estrategia / el que saca tajada"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla directamente al espectador de tú en el segundo 0 sin saludos («¿Tu padre también mira tu ubicación? Red flag.») y abre el conflicto de la vigilancia que culmina en el bingo."
+    "por_que": "Rosa se dirige directamente de tú al espectador ('¿Tu padre también mira tu ubicación?') en el segundo cero planteando la situación que abre el episodio."
   },
-  "fecha": "2026-12-31T02:19:47Z",
+  "fecha": "2026-12-31T07:09:28Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T01:07:25+00:00",
+  "render": "2026-12-31T07:09:05+00:00",
   "respaldo": {
     "modelo": "gemini-3.5-flash"
   }

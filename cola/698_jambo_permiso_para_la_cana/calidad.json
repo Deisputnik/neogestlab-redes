@@ -1,30 +1,30 @@
 {
   "aprobado": true,
-  "nota": 95,
+  "nota": 96,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Ejecución impecable del formato HISTORIA. La estructura circular (empezar chuleando de libertad y acabar enseñando a obedecer) funciona perfectamente y mantiene el hilo de principio a fin. El gancho interpela al espectador desde el segundo cero con una pregunta desafiante. Cumple con la duración reducida (< 45 s) y la marca oficial 2026. Puntos virales: 1. Sí (pregunta directa), 2. Sí (¿quién manda?), 3. Sí (escalada de sumisión), 4. Sí (gags constantes), 5. Sí (sin paja), 6. Sí (para mandar a amigos 'sometidos').",
+  "comentario": "Excelente ejecución del formato HISTORIA. El gancho es directo al espectador y plantea el conflicto de inmediato. La historia es causal y el cierre ('Aquí nadie sale sin permiso') da la vuelta perfecta a la premisa inicial. El ritmo es muy bueno, con cambios de plano constantes y humor negro bien medido. Se aprecia el logo oficial 2026 y el cierre cumple estrictamente con la directiva. El aviso de audio sobre la palabra 'no' es menor y no afecta a la comprensión del gag. Puntos virales: 1. Frenazo (Sí), 2. Pregunta abierta (Sí), 3. Se sigue solo (Sí), 4. Premio cada pocos segundos (Sí), 5. Sin aire muerto (Sí), 6. Final que se comparte (Sí, a los 'calzonazos').",
   "risas_detectadas": [
     {
       "frase": "Cari, ¿puedo tomar una caña?",
-      "mecanismo": "lógica absurda defendida en serio"
+      "mecanismo": "desmentido instantáneo"
     },
     {
       "frase": "Dice el Nene que tenga dignidad. ¿Puedo?",
-      "mecanismo": "literalidad"
+      "mecanismo": "lógica absurda / literalidad"
     },
     {
-      "frase": "¿Ves? Aquí nadie sale sin permiso.",
-      "mecanismo": "recuperación"
+      "frase": "Sí, mi vida... Joder, perdón.",
+      "mecanismo": "el valiente se derrumba"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú con una pregunta desafiante ('¿Tú pides permiso...?') que plantea el conflicto de la autoridad doméstica de inmediato."
+    "por_que": "Habla directamente al espectador de tú, sin preámbulos, planteando una superioridad moral que se desmorona durante el vídeo."
   },
-  "fecha": "2026-12-31T03:11:20Z",
+  "fecha": "2026-12-31T07:25:44Z",
   "revisor": "Calidad (Gemini respaldo)",
-  "render": "2026-12-31T02:38:27+00:00",
+  "render": "2026-12-31T07:25:09+00:00",
   "respaldo": {
     "modelo": "gemini-3-flash-preview"
   }
