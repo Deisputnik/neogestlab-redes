@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-31 02:23 UTC",
+ "hora_utc": "2026-12-31 02:36 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 16 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 6 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -112,8 +112,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 2,
-   "horas_para_salir": 18.1,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 17.9,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -121,8 +121,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 42.1,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 41.9,
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -130,8 +130,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 114.1,
-   "motivo": "renderizada hace 1.2 h sin calidad.json vigente",
+   "horas_para_salir": 113.9,
+   "motivo": "renderizada hace 1.4 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -139,8 +139,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 138.1,
-   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
+   "horas_para_salir": 137.9,
+   "motivo": "renderizada hace 1.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -148,8 +148,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 162.1,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 161.9,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -157,8 +157,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 186.1,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "horas_para_salir": 185.9,
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -166,8 +166,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 210.1,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 209.9,
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -175,8 +175,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 234.1,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "horas_para_salir": 233.9,
+   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
    "regla": "R2"
   }
  ],
