@@ -1,34 +1,31 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 s: se ve perfectamente la cara del Nene en el salón, sin rótulos que le tapen los ojos. La primera frase habla directamente al espectador de tú ('¿Tu suegro hace cursos raros?'). Historia muy divertida, redonda y auto-contenida con escalada clara: el Nene aprovecha la hipnosis para olvidar su deuda y pone al padre en el dilema entre cobrar o librarse de él. Bloque viral: 1. Frenazo (sí, entra directo en el lío del curso), 2. Pregunta abierta (sí, cómo acabará el chantaje de la hipnosis), 3. Se sigue solo (sí, hilo causal impecable), 4. Premio (sí, gags cada pocos segundos), 5. Sin aire muerto (sí, ritmo continuo), 6. Final que se comparte (sí, para mandar al amigo que siempre saca ventaja de todo). Marca 2026 impecable en esquina y tarjeta final.",
+  "comentario": "Primeros 3 s: se ve claramente al Nene en el salón sin rótulos que tapen su cara u ojos. Arranca hablando al espectador de tú con la frase '¿Tu suegro hace cursos raros? El mío, de hipnosis'. Cumple perfectamente con el formato HISTORIA (39.6 s, menos de 45 s, sin casillas obsoletas de V1-V7). La historia tiene una coherencia redonda: el padre intenta hipnotizarlo para alejarlo de Rosa, el Nene aprovecha para fingir amnesia de su deuda de 20 euros, le plantea el dilema y remata pidiéndole que le presente a Rosa, revelando que nunca estuvo hipnotizado. Bloque viral: 1. Frenazo (sí, arranca directo con el lío del curso raro), 2. Pregunta abierta (sí, qué pasará con el curso y la deuda), 3. Se sigue solo (sí, hilo causal estricto entre réplicas), 4. Premio (sí, gags constantes y escalada cómica), 5. Sin aire muerto (sí, ritmo ágil y dinámico), 6. Final que se comparte (sí, para enviárselo a quien siempre saca tajada de todo). Marca 2026 e isotipo correctos en pantalla y cierre oficial.",
   "risas_detectadas": [
     {
       "frase": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
-      "mecanismo": "el que saca tajada del desastre (aprovecha la hipnosis para olvidar la deuda)"
+      "mecanismo": "el que saca tajada del desastre"
     },
     {
       "frase": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
-      "mecanismo": "lógica absurda defendida en serio / dilema extorsivo"
+      "mecanismo": "lógica absurda defendida en serio"
     },
     {
       "frase": "Buen curso. ¿Me presenta a esa hija tan guapa?",
-      "mecanismo": "recuperación (callback al gancho demostrando que nunca estuvo hipnotizado)"
+      "mecanismo": "recuperación"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero hablando al espectador de tú ('¿Tu suegro hace cursos raros?') sin saludos y planteando el conflicto de la hipnosis."
+    "por_que": "Habla directamente al espectador de tú ('¿Tu suegro hace cursos raros?') sin saludos y plantea el conflicto del curso de hipnosis que se resuelve en el remate."
   },
-  "fecha": "2026-12-31T02:19:08Z",
+  "fecha": "2026-12-31T02:40:36Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T02:22:19+00:00",
   "respaldo": {
-    "modelo": "gemini-3.5-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T02:22:19+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T02:22:19+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }

@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Pieza excelente en formato HISTORIA. El gancho interpela al espectador desde el segundo cero sin saludos. La historia es coherente, causal y cierra con un giro que da la vuelta a la premisa inicial. Cumple con la duración (<45s) y la marca 2026. Puntos virales: 1. Sí (Rosa agobiada y texto claro), 2. Sí (¿cómo acabará el lío del grupo?), 3. Sí (consecuencia lógica), 4. Sí (reacciones constantes), 5. Sí (ritmo ágil), 6. Sí (a cualquiera con un grupo familiar pesado).",
+  "comentario": "Primeros 3 segundos: Rosa en plano medio con cara agobiada/sudando, ojos y rostro perfectamente despejados; arranca hablando al espectador de tú con '¿Tú también has salido del grupo familiar a escondidas?'. Bloque viral: 1. Sí (expresión facial y texto claro desde frame 0), 2. Sí (pregunta abierta sobre el desastre de salirse), 3. Sí (encadenamiento causal impecable), 4. Sí (escalada continua de parientes saliéndose), 5. Sí (sin rellenos ni saludos), 6. Sí (compartible con cualquiera que odie los grupos familiares). Duración 43.8 s (<45 s), LUFS -14.21 y pico -1.97 dBFS. Marca y cierre 2026 limpios sin By Neogest Lab. Peor detalle encontrado: leve desajuste fonético de Whisper en 'ha'/'has', pero el audio se entiende nítido y natural.",
   "risas_detectadas": [
     {
       "frase": "Ahora sale tu primo. Y Paco. Van doce.",
@@ -16,15 +16,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú, sin saludar, planteando el conflicto del grupo familiar desde el fotograma 0 con un rótulo legible."
+    "por_que": "Habla directamente al espectador de tú sin ningún saludo previo y plantea el conflicto universal y vergonzoso del grupo familiar desde el fotograma cero."
   },
-  "fecha": "2026-12-31T02:03:04Z",
+  "fecha": "2026-12-31T02:41:00Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T02:06:18+00:00",
   "respaldo": {
-    "modelo": "gemini-3-flash-preview"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T02:06:18+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T02:06:18+00:00"
+    "modelo": "gemini-3.7-flash"
+  }
 }
