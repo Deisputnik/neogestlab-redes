@@ -1,16 +1,16 @@
 {
- "hora_utc": "2026-12-31 22:47 UTC",
+ "hora_utc": "2026-12-31 22:53 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-31T22:47:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2026-12-31T22:53:09Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
    "piezas": [
     "707_jambo_hipnosis_reloj"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
@@ -18,15 +18,6 @@
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-31T00:48:14Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "700_jambo_baja_del_telefono"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-31T00:57:34Z",
    "regla": "R6",
@@ -107,6 +98,15 @@
     "707_jambo_hipnosis_reloj"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T22:53:09Z",
+   "regla": "R4",
+   "accion": "lanzar ciclo.yml",
+   "piezas": [
+    "707_jambo_hipnosis_reloj"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -117,9 +117,9 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 1440.0,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "horas_para_salir": 1439.9,
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
@@ -138,9 +138,7 @@
  "cola": {
   "neo_futuros": 1,
   "guiones_pendientes": 4,
-  "montadas": [
-   "707_jambo_hipnosis_reloj"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -467,7 +465,7 @@
  },
  "ultima": {
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
-  "R4:ciclo.yml": "2026-12-29T02:19:46Z",
+  "R4:ciclo.yml": "2026-12-31T22:53:09Z",
   "R7:render_episodios.yml": "2026-12-31T00:33:45Z",
   "R8:guionista_gemini.yml": "2026-12-31T22:11:37Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
