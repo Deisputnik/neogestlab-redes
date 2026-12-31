@@ -1,0 +1,172 @@
+{
+  "slug": "vater_de_la_basura",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "felipe",
+  "capitulo": 231,
+  "titulo_capitulo": "El váter rescatado",
+  "titulo_fijo": "CUANDO TRAES COSAS DE LA BASURA",
+  "juego": "Felipe tiene un váter en el dormitorio y su novia le obliga a deshacerse de él.",
+  "premisa_una_frase": "Felipe trae un váter por si acaso y su novia lo vende al Nene por cien euros.",
+  "giro": "El váter vendido es el suyo, que Felipe había desmontado para arreglarlo.",
+  "resumen": "La novia vende al Nene el váter del dormitorio y resulta ser el de su propia casa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "¿Tú recoges cosas de la basura, por si acaso?",
+      "v": "¿Tú recoges cosas de la basura, por si acaso?",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "grita",
+      "t": "¡Felipe! ¿Qué hace un váter en el dormitorio?",
+      "por_que_hace_gracia": "Se ve el resultado de recoger.",
+      "v": "¡Felipe! ¿Qué hace un váter en el dormitorio?",
+      "risa": false,
+      "p": [
+        "novia"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "corona"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "dolido",
+      "t": "Te pido disculpas. Está casi nuevo.",
+      "por_que_hace_gracia": "Se disculpa y lo defiende.",
+      "v": "Te pido disculpas. Está casi nuevo.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "enfado",
+      "t": "¡Lo sacas ya, coño, que no somos cerdos!",
+      "por_que_hace_gracia": "Ella manda.",
+      "v": "¡Lo sacas ya, coño, que no somos cerdos!",
+      "risa": false,
+      "p": [
+        "novia"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Os doy cinco euros y me lo bajáis.",
+      "por_que_hace_gracia": "Aparece el comprador.",
+      "v": "Os doy cinco euros y me lo bajáis.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "chulea",
+      "t": "Cien. Y tú calla, Felipe.",
+      "por_que_hace_gracia": "Ella negocia mejor.",
+      "risa": true,
+      "v": "Cien. Y tú calla, Felipe.",
+      "p": [
+        "novia"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "Eso. Tú calla, Felipe.",
+      "por_que_hace_gracia": "Repite como suyo lo que ella dice.",
+      "risa": true,
+      "v": "Eso. Tú calla, Felipe.",
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "Cari, es nuestro váter. Lo desmonté para arreglarlo.",
+      "por_que_hace_gracia": "Vendieron lo suyo.",
+      "giro": true,
+      "v": "Cari, es nuestro váter. Lo desmonté para arreglarlo.",
+      "risa": false,
+      "p": [
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "grita",
+      "t": "¿Y yo dónde hago lo mío, coño?",
+      "por_que_hace_gracia": "Consecuencia inmediata.",
+      "v": "¿Y yo dónde hago lo mío, coño?",
+      "risa": false,
+      "p": [
+        "novia"
+      ]
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "En mi casa. Váter de la basura: dos euros.",
+      "por_que_hace_gracia": "Vuelve a cobrarles por lo que era suyo.",
+      "risa": true,
+      "v": "En mi casa. Váter de la basura: dos euros.",
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "remates_descartados": [
+    "Lo vi en Tok Tok: se puede vivir sin váter.",
+    "Cien euros bien ganados y ahora aguanta.",
+    "Felipe, saca un cubo de la basura.",
+    "Os alquilo el vuestro por días."
+  ],
+  "comentario": "Mi casa está llena de cosas que iba a arreglar. ¿Qué has subido tú de la basura «por si acaso»?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "8bd9f8d6cf50655f",
+    "lectura": {
+      "quien": "Felipe",
+      "quiere": "Justificar la presencia del váter y arreglarlo",
+      "impide": "Su novia cree que lo ha recogido de la basura y le exige sacarlo de casa",
+      "acaba": "Se descubre que es el propio váter de su casa y el Nene aprovecha para cobrar a la novia por usar el suyo"
+    },
+    "fecha": "2026-12-31T00:28:29Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:19:44Z"
+}

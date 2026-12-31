@@ -1,0 +1,138 @@
+[
+  {
+    "slug": "694_jambo_vater_de_la_basura",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO TRAES COSAS DE LA BASURA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "felipe",
+        "v": "¿Tú recoges cosas de la basura, por si acaso?",
+        "t": "¿Tú recoges cosas de la basura, por si acaso?",
+        "p": [
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "¡Felipe! ¿Qué hace un váter en el dormitorio?",
+        "t": "¡Felipe! ¿Qué hace un váter en el dormitorio?",
+        "p": [
+          "novia"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Te pido disculpas. Está casi nuevo.",
+        "t": "Te pido disculpas. Está casi nuevo.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "¡Lo sacas ya, coño, que no somos cerdos!",
+        "t": "¡Lo sacas ya, coño, que no somos cerdos!",
+        "p": [
+          "novia"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Os doy cinco euros y me lo bajáis.",
+        "t": "Os doy cinco euros y me lo bajáis.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "Cien. Y tú calla, Felipe.",
+        "t": "Cien. Y tú calla, Felipe.",
+        "p": [
+          "novia"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Eso. Tú calla, Felipe.",
+        "t": "Eso. Tú calla, Felipe.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Cari, es nuestro váter. Lo desmonté para arreglarlo.",
+        "t": "Cari, es nuestro váter. Lo desmonté para arreglarlo.",
+        "p": [
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "¿Y yo dónde hago lo mío, coño?",
+        "t": "¿Y yo dónde hago lo mío, coño?",
+        "p": [
+          "novia"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "En mi casa. Váter de la basura: dos euros.",
+        "t": "En mi casa. Váter de la basura: dos euros.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 231,
+    "titulo_capitulo": "El váter rescatado",
+    "sin_casa": true
+  }
+]

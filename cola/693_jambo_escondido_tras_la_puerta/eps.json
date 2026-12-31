@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "693_jambo_escondido_tras_la_puerta",
+    "set": "pasillo3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO LLAMAN A LA PUERTA Y NO ESTÁS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú también te escondes cuando llaman a la puerta?",
+        "t": "¿Tú también te escondes cuando llaman a la puerta?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Caballero, sé que está. Le oigo masticar.",
+        "t": "Caballero, sé que está. Le oigo masticar.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Soy el contestador. Hable después del eructo.",
+        "t": "Soy el contestador. Hable después del eructo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Derrama del ascensor: noventa euros.",
+        "t": "Derrama del ascensor: noventa euros.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "corona"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "El titular ha fallecido. Pruebe en primavera.",
+        "t": "El titular ha fallecido. Pruebe en primavera.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Pues el difunto tiene deuda, joder.",
+        "t": "Pues el difunto tiene deuda, joder.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¡Ese ascensor está roto desde que nací, coño!",
+        "t": "¡Ese ascensor está roto desde que nací, coño!",
+        "p": [
+          "jambo"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "No. Desde que usted cobra viajes dentro.",
+        "t": "No. Desde que usted cobra viajes dentro.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        },
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Eran excursiones. Con parada en el segundo.",
+        "t": "Eran excursiones. Con parada en el segundo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Noventa euros. Abra.",
+        "t": "Noventa euros. Abra.",
+        "p": [
+          "inspector"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "Claro. Abrir la puerta: noventa euros.",
+        "t": "Claro. Abrir la puerta: noventa euros.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 230,
+    "titulo_capitulo": "No hay nadie",
+    "sin_casa": true
+  }
+]

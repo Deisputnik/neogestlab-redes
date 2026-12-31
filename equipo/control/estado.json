@@ -1,70 +1,34 @@
 {
- "hora_utc": "2026-12-31 00:24 UTC",
+ "hora_utc": "2026-12-31 00:29 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-31T00:24:04Z",
+   "hora": "2026-12-31T00:29:24Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "689_jambo_taper_con_suscripcion"
+    "693_jambo_escondido_tras_la_puerta"
    ],
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:24:04Z",
+   "hora": "2026-12-31T00:29:24Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "690_jambo_gimnasio_por_turnos"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-31T00:24:04Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "691_jambo_foto_con_filtro"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2026-12-31T00:24:04Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "692_jambo_baja_del_telefono"
+    "694_jambo_vater_de_la_basura"
    ],
    "resultado": "montado"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 11 min (mínimo 20))",
+  "R6 DESCARTADO 2026-12-31_c229_curso_de_hipnosis.json: el padre de Rosa tiene 6 réplicas (máx 4): la serie no gira en torno a él ni a Rosa (salvo en el capítulo que protagoniza)",
+  "R7 render_episodios.yml: no se lanza (la última se lanzó hace 16 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-30T20:10:49Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
-  {
-   "hora": "2026-12-30T22:10:53Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2026-12-30T22:36:19Z",
    "regla": "R13",
@@ -136,6 +100,24 @@
     "692_jambo_baja_del_telefono"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:29:24Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "693_jambo_escondido_tras_la_puerta"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:29:24Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "694_jambo_vater_de_la_basura"
+   ],
+   "resultado": "montado"
   }
  ],
  "sin_solucion_auto": [],
@@ -146,7 +128,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 20.1,
+   "horas_para_salir": 20.0,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -155,25 +137,16 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 34.1,
+   "horas_para_salir": 34.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "687_jambo_padre_sigue_tu_ubicacion",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 44.1,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "689_jambo_taper_con_suscripcion",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 68.1,
+   "horas_para_salir": 68.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -182,7 +155,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 92.1,
+   "horas_para_salir": 92.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -191,7 +164,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 116.1,
+   "horas_para_salir": 116.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -200,18 +173,36 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 140.1,
+   "horas_para_salir": 140.0,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "693_jambo_escondido_tras_la_puerta",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 164.0,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "694_jambo_vater_de_la_basura",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 188.0,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 7,
+  "paradas": 8,
   "por_tipo": {
    "rechazada": 1,
-   "sin_render": 6
+   "sin_render": 7
   },
-  "con_accion_auto": 6,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -220,13 +211,11 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 5,
-  "guiones_pendientes": 8,
+  "neo_futuros": 7,
+  "guiones_pendientes": 5,
   "montadas": [
-   "689_jambo_taper_con_suscripcion",
-   "690_jambo_gimnasio_por_turnos",
-   "691_jambo_foto_con_filtro",
-   "692_jambo_baja_del_telefono"
+   "693_jambo_escondido_tras_la_puerta",
+   "694_jambo_vater_de_la_basura"
   ]
  },
  "expiradas": [
