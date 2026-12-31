@@ -846,6 +846,9 @@ def main(argv):
             plan.anadir(nombre, cuando, dem)   # los siguientes del mismo lote ya cuentan con este
         sig = next((x[1].get("titulo_fijo") for x in cargados[k + 1:] if isinstance(x[1], dict) and x[1].get("titulo_fijo")), None)
         avisos = []
+        if bucle:
+            import canon
+            avisos += canon.avisos(g)
         if isinstance(g.get("capitulo"), int) and not sabias:
             usados = capitulos_usados() | cap_reservados
             if g["capitulo"] in usados:

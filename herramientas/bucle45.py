@@ -144,6 +144,8 @@ def validar(ep):
     for campo, lo, hi in (("titulo_fijo", 3, 10), ("premisa_una_frase", 8, 35), ("giro", 4, 20), ("titulo_capitulo", 1, 6), ("moraleja", 3, NEO_MAX)):
         if not lo <= _pal(ep.get(campo)) <= hi:
             m.append(f"«{campo}» de {lo}-{hi} palabras")
+    import canon
+    m += canon.errores(ep)   # 31/12/2026: que no contradiga la serie (equipo/guionista_claude/canon.json)
     if not str(ep.get("titulo_fijo") or "").upper().startswith("CUANDO"):
         m.append("titulo_fijo empieza por «CUANDO» (va en el texto de la publicación, no en el vídeo)")
     return m
@@ -248,6 +250,7 @@ def apuntar_para_revisar(eps):
 
 def encargo(cap0, n):
     """Encargo completo del guionista para n capítulos."""
+    import canon
     import coherencia as CO
     faltan = ausentes()
     hoy = dt.date.today().isoformat()
@@ -267,6 +270,10 @@ e) BUCLE: esa última frase empalma con el gancho (lo natural: el Nene abre y el
    y el gancho la completa). Explícalo en "bucle".
 TOTAL: {PALABRAS_MIN}-{PALABRAS_MAX} palabras. Con dos cierres la historia tiene que ser SIMPLE: no la recortes a trozos, piénsala pequeña.
 Humor ácido, español de calle de España con algún taco (Neo habla fino). Sin marcas, personas reales, sustancias ni colectivos.
+
+## CANON (si lo contradices, fuera)
+{canon.bloque()}
+Un gesto mudo se escribe en su escena: "gesto": {{"quien": "...", "que": "...", "tonteo": true, "padre_mira": false}}.
 
 ## 2. ROTACIÓN (orden del dueño: que vayan cambiando los personajes)
 - En esta tanda no se repite pareja ni sale nadie en más de la mitad. No siempre el Nene y Rosa.

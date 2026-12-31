@@ -1,0 +1,116 @@
+{
+ "slug": "hipnosis_reloj",
+ "set": "pasillo3d",
+ "hora": 19,
+ "protagonista": "jambo",
+ "capitulo": 229,
+ "titulo_capitulo": "El curso de hipnosis",
+ "titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS",
+ "juego": "El padre de Rosa quiere quitarse de encima al Nene hipnotizándolo en el rellano con un reloj de bolsillo, y el hipnotizado acaba siendo él",
+ "premisa_una_frase": "El padre de Rosa intenta hipnotizar al Nene para echarlo del rellano y acaba obedeciéndole",
+ "giro": "el que se duerme es el padre y el Nene le da la orden",
+ "resumen": "El padre prueba su curso con el Nene, se hipnotiza solo y acaba invitándolo a desayunar",
+ "moraleja": "Compró un curso para echarlo del rellano y lo ha invitado a desayunar.",
+ "bucle": "El Nene abre y el Nene cierra en primer plano: tras el dato vuelve a preguntar si te dejarías hipnotizar por este",
+ "fuente_sabias": {
+  "dato": "La palabra hipnosis viene de Hypnos, el dios griego del sueño, y es un estado que se parece al sueño pero en el que la persona sigue atendiendo",
+  "fuente": "Merriam-Webster, «hypnosis»",
+  "url": "https://www.merriam-webster.com/dictionary/hypnosis"
+ },
+ "comentario": "¿Te dejarías hipnotizar?",
+ "_bucle": true,
+ "_retenida": "el dueño quiere ver el vídeo antes de publicarlo (31/12/2026)",
+ "_nota_decorado": "rellano, delante de la puerta del padre; el padre balancea un reloj de bolsillo",
+ "escenas": [
+  {
+   "e": "gancho",
+   "h": "jambo",
+   "emo": "ironia",
+   "t": "¿Tú te dejarías hipnotizar por este?",
+   "p": [
+    "jambo",
+    "padre"
+   ],
+   "plano": "primerplano"
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "chulea",
+   "t": "Curso de Papazon, nene. A la de tres, olvidas dónde vivo.",
+   "p": [
+    "padre",
+    "jambo"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "seco",
+   "t": "Más despacio, nene, que así no me duermo.",
+   "p": [
+    "jambo",
+    "padre"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "cansado",
+   "t": "Uno… dos… qué sueño me está entrando…",
+   "p": [
+    "padre",
+    "jambo"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "susurra",
+   "t": "Y tres. Nene: mañana el pan os lo subo yo.",
+   "p": [
+    "jambo",
+    "padre"
+   ],
+   "giro": true,
+   "risa": true,
+   "gesto": {
+    "quien": "jambo",
+    "que": "mira de reojo a la puerta y se arregla el pelo con la mano, con el padre ya con los ojos cerrados",
+    "tonteo": true,
+    "padre_mira": false
+   }
+  },
+  {
+   "e": "gag",
+   "h": "padre",
+   "emo": "seco",
+   "t": "Sí, nene. Y te quedas a desayunar.",
+   "p": [
+    "padre",
+    "jambo"
+   ],
+   "risa": true
+  },
+  {
+   "e": "moraleja",
+   "h": "neo",
+   "emo": "seco",
+   "t": "Compró un curso para echarlo del rellano y lo ha invitado a desayunar.",
+   "p": [
+    "neo"
+   ]
+  },
+  {
+   "e": "absurdo",
+   "h": "jambo",
+   "emo": "susurra",
+   "t": "¿Sabías que «hipnosis» viene del dios del sueño… y el hipnotizado no duerme?",
+   "p": [
+    "jambo",
+    "padre"
+   ],
+   "plano": "primerplano"
+  }
+ ]
+}

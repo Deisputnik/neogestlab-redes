@@ -1,5 +1,11 @@
 # Reparto de El Jambo que sabe · fichas CORTAS para el guionista (19/12/2026)
 Es lo único que lee el guionista de Claude sobre los personajes. Para cambiar un rol, se cambia AQUÍ y en `equipo/personajes/<nombre>.md` (versión larga). Ficción de humor: sin víctimas reales, sin colectivos, sin sustancias; ternura, nunca burla.
+**CANON · REGLAS DEL DUEÑO 31/12/2026 (mandan sobre cualquier línea de este fichero; lista completa en `canon.json`):**
+- Entre el Nene y Rosa hay un TONTEO SUTIL, nunca dicho con palabras.
+- El padre lo odia y se opone siempre, sin explicar por qué.
+- Los dos DISIMULAN delante del padre: con él mirando, ni miradas largas, ni piropos, ni detalles; se hacen los indiferentes. El gesto de tonteo solo ocurre cuando el padre no mira, está de espaldas, se ha ido o no se entera.
+- No son novios, ni pareja; el padre no es suegro. Sin besos ni declaraciones.
+
 TRAMA DE FONDO: el Nene y Rosa se gustan y el padre se entromete. Solo sale si la historia lo pide. **30/12/2026 (orden del dueño):** a Rosa le empieza a gustar el Nene y le llama «Nene»; él, de vez en cuando (no en cada capítulo; una como mucho), le suelta una palabra culta para impresionarla («sublime», «efímero», «idiosincrasia») sin dejar de ser él; el padre se opone como siempre porque la necesita para los recados. Sin besos ni declaraciones. **Manda el encargo (formato HISTORIA, 27/12/2026):** de estas fichas se usa el carácter y la forma de hablar; NO son obligatorios cupos de réplicas, coletillas, gags, objetos, apariciones, moralejas ni invitados.
 TONO: SITCOM de verdad, gracioso de verdad, con lo cotidiano y la hipocresía; siempre contra la situación y el poder, nunca contra colectivos ni víctimas. El más listo de todos es el que menos lo parece: el Nene.
 

@@ -8,18 +8,18 @@ import calidad_api as CA
 import coherencia as CO
 
 GUION = {
-    "slug": "prueba", "_bucle": True, "_historia": True, "set": "salon3d", "titulo_fijo": "CUANDO TU SUEGRO HACE CURSOS", "titulo_capitulo": "La hipnosis",
-    "premisa_una_frase": "El padre hipnotiza al Nene para que olvide a Rosa pero necesita que suba la compra", "giro": "olvidarla le deja sin quien suba la compra",
-    "moraleja": "Quiso borrar al novio y se quedó sin porteador.", "bucle": "la curiosidad del Nene remite al curso del suegro del arranque",
+    "slug": "prueba", "_bucle": True, "_historia": True, "set": "salon3d", "titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS", "titulo_capitulo": "La hipnosis",
+    "premisa_una_frase": "El padre hipnotiza al Nene para echarlo pero necesita que le suba la compra", "giro": "echarlo le deja sin quien suba la compra",
+    "moraleja": "Quiso borrar al vecino y se quedó sin porteador.", "bucle": "la curiosidad del Nene remite al curso del arranque",
     "fuente_sabias": {"dato": "Braid quiso cambiar el nombre hipnosis por otro", "fuente": "Enciclopedia", "url": "https://example.org/braid"},
     "escenas": [
-        {"e": "gancho", "h": "jambo", "t": "¿Tu suegro hace cursos? Mira el mío.", "plano": "primerplano"},
-        {"e": "gag", "h": "padre", "t": "Hipnosis, chaval. Palmada y olvidas a mi Rosa."},
-        {"e": "gag", "h": "jambo", "t": "¿Qué Rosa, jefe? No me suena de nada."},
+        {"e": "gancho", "h": "jambo", "t": "¿Tú harías un curso así? Mira esto.", "plano": "primerplano"},
+        {"e": "gag", "h": "padre", "t": "Hipnosis, chaval. Palmada y olvidas dónde vivo."},
+        {"e": "gag", "h": "jambo", "t": "¿Dónde vive quién, nene? No me suena."},
         {"e": "gag", "h": "padre", "t": "¡Funciona, cojones! Anda, súbeme la compra.", "risa": True},
         {"e": "gag", "h": "jambo", "t": "¿A un desconocido? Veinte euros el viaje.", "giro": True},
-        {"e": "gag", "h": "padre", "t": "¡Coño! ¡Acuérdate de ella, que pesa la compra!"},
-        {"e": "moraleja", "h": "neo", "t": "Quiso borrar al novio y se quedó sin porteador."},
+        {"e": "gag", "h": "padre", "t": "¡Coño! ¡Acuérdate de mí, que pesa la compra!"},
+        {"e": "moraleja", "h": "neo", "t": "Quiso borrar al vecino y se quedó sin porteador."},
         {"e": "absurdo", "h": "jambo", "t": "¿Sabías que el que puso nombre a la hipnosis se arrepintió?", "plano": "primerplano"},
     ],
 }
@@ -41,7 +41,7 @@ class Estructura(unittest.TestCase):
         self.assertIn("orden de escenas", cambia(lambda g: g["escenas"].pop(-1)))
         self.assertIn("Sabías", cambia(lambda g: g["escenas"][-1].update(t="Suscríbete, anda, que es gratis.")))
         self.assertIn("fuente_sabias", cambia(lambda g: g.pop("fuente_sabias")))
-        self.assertIn("bucle", cambia(lambda g: g["escenas"][0].update(h="rosa", t="¿Tu padre hace cursos? Mira el mío.")))
+        self.assertIn("bucle", cambia(lambda g: g["escenas"][0].update(h="rosa", t="¿Tú harías un curso así? Mira esto.")))
         self.assertIn("menos de 45", cambia(lambda g: [e.update(t=e["t"] + " y además otra cosa más larga todavía") for e in g["escenas"][1:6]]))
         self.assertIn("dos como máximo", cambia(lambda g: g["escenas"][2].update(h="rosa")))
 
