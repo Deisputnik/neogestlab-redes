@@ -2963,3 +2963,4 @@ Puntos clave:
 2026-12-31 00:43 UTC · Guionista Claude (tarea programada) · 7 guardados, 0 rechazados por el validador
 2026-12-31 00:50 UTC · Calidad (API) · evaluadas 1 piezas: 687_jambo_padre_sigue_tu_ubicacion rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.1 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 2026-12-31 00:50 UTC · Calidad (API) · evaluadas 1 piezas: 687_jambo_padre_sigue_tu_ubicacion rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.1 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
+2026-12-31 00:51 UTC · Calidad (API) · evaluadas 1 piezas: 687_jambo_padre_sigue_tu_ubicacion rechazada (75) [respaldo Gemini]: MECÁNICO volumen -15.1 LUFS fuera de −14 ±1 · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
