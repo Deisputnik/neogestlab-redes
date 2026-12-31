@@ -71,3 +71,13 @@ def test_abre_y_cierra_el_nene():
     ep["escenas"][0]["h"] = "rosa"
     ep["escenas"][-1]["t"] = "¿Sabías que no…"
     assert any(x.startswith("bucle: abre el Nene") for x in BU.validar(ep))
+
+
+def test_depende_de_algo_no_visto_no_vale_para_la_vida_diaria():
+    p = CO.prompt_lector_bucle(EP)
+    assert "NO marques lo que cualquier adulto sabe por su vida diaria: que una compañía no da la baja" in p
+
+
+def test_depende_de_algo_no_visto_si_vale_para_nombres_de_la_serie_sin_explicar():
+    p = CO.prompt_lector_bucle(EP)
+    assert "un nombre propio de la serie que nadie explica" in p and "algo que pasó antes, fuera de plano o en otro vídeo" in p

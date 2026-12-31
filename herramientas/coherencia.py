@@ -331,7 +331,7 @@ Responde SOLO un objeto JSON:
  "quiere": "¿quién quiere qué?", "impide": "¿qué se lo impide?", "acaba": "¿cómo acaba?",
  "se_entiende": true/false,
  "replicas_que_no_se_entienden": [números de las que no se entienden sin que el autor te las explique],
- "depende_de_algo_no_visto": ["frase que depende de algo que no se ha visto ni dicho antes (una deuda, un trato, un objeto, una persona)"],
+ "depende_de_algo_no_visto": ["solo frases que dependen de un hecho propio de ESTA historia o de la serie que no has visto: algo que pasó antes, fuera de plano o en otro vídeo, o un nombre propio de la serie que nadie explica (una marca o un personaje inventados). NO marques lo que cualquier adulto sabe por su vida diaria: que una compañía no da la baja, que la familia cotillea en el grupo, que un vecino debe una derrama"],
  "neo_sale_de_la_historia": true/false (¿el comentario de Neo sale de ESTA historia y la cierra?),
  "golpe_replica": número de la réplica con el golpe de gracia (0 si no lo encuentras),
  "golpe": "cuál es la gracia",
