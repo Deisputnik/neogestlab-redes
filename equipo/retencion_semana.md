@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 31/12/2026 11:15 UTC · fuente: YouTube Analytics API · 73 piezas con retención de 303 publicadas (excluidas: 0).
+Generado 31/12/2026 15:00 UTC · fuente: YouTube Analytics API · 73 piezas con retención de 304 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - momento del giro = «15-30 s»: retención a los 3 s 106.3% frente a 112.7% en el resto (-6.4; N=21 vs 24; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -41,15 +41,8 @@ Retención de las promos: promos N=0 frente a resto N=45 (muy poco fiable: hacen
 - VE: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 103.2 con guiño vs 110.1 sin él.
 ## Audiencia por país (% de vistas): México 29.1 · Argentina 12.7 · Colombia 6.7 · Chile 6.1 · EE. UU. 5.8 · Perú 5.5 · Venezuela 5.1 · Ecuador 4.3
 ## Canal: origen del tráfico (API): SHORTS 98.3 % · YT_SEARCH 1.2 % · YT_CHANNEL 0.2 % · ADVERTISING 0.1 %
-## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
-### POR QUÉ
-* **Giro temprano y arranque conciso:** Es posible que colocar el momento del giro en «<15 s» (retención a los 3 s del 117.7% frente al 107.1% en el resto, N=11 vs 34) junto con un gancho de «≤8» palabras (110.6% frente a 106.0%, N=36 vs 9) atrape inmediatamente la atención, mientras que demorar el giro a los «15-30 s» genera más fuga inicial (106.3% frente a 112.7%, N=21 vs 24).
-* **Conexión con el protagonista y temática cotidiana:** Podría ser que las piezas con el protagonista «jambo» (retención a los 3 s del 115.9% frente al 108.4%, N=8 vs 37) y el ámbito «dinero_de_casa» (113.9% frente a 109.7%, N=9 vs 24) generen una empatía inmediata en el espectador al tratar situaciones de barrio muy reconocibles desde el primer segundo.
-* **Ritmo visual mediante cortes:** La hipótesis para la mayor retención en piezas con «≥12» escenas (112.3% a los 3 s frente al 107.5%, N=21 vs 24) es que una mayor frecuencia de cortes evita la monotonía inicial, en comparación con el tramo de «9-11» escenas (107.5% frente a 112.3%, N=24 vs 21).
-* **Paradoja entre enganche inicial y permanencia posterior:** Quizá la formulación de «conflicto_en_marcha» o los ganchos de «9-14» palabras lastren el arranque a los 3 s (107.6% frente a 115.8%, N=20 vs 13; y 106.0% frente a 110.6%, N=9 vs 36, respectivamente), pero logren retener más tiempo a largo plazo al requerir más contexto (segundos vistos de media de 15.0 s vs 9.9 s, N=25 vs 27; y 18.4 s vs 11.9 s, N=9 vs 58).
-* **Guiños internacionales en fase de muestra baja:** Los datos de guiños en México (N=1) y Venezuela (N=1) son **muy poco fiables** al tener N<3. En Argentina (N=3) la muestra sigue siendo pequeña, por lo que las variaciones de retención no permiten inferir una causa clara todavía.
----
-### QUÉ PROBAR ESTA SEMANA
-* **Gancho directo y giro antes del segundo 15:** Redactar la frase inicial con «≤8» palabras (para favorecer la retención a los 3 s del 110.6%, N=36 vs 9) e introducir el primer giro argumental antes del segundo 15 (retención del 117.7%, N=11 vs 34).
-* **Estructura de picado ágil y control de duración:** Ajustar el guion para mantener un ritmo alto con «≥12» escenas (112.3% a los 3 s, N=21 vs 24), evitando extender el Short a duraciones «>60 s» (106.1% a los 3 s, N=16 vs 29).
-* **Combinación de «Jambo» con ganchos explicativos según objetivo:** Si el objetivo prioritario del vídeo es el impacto inmediato (3 s), usar al protagonista «jambo» (115.9% a los 3 s, N=8 vs 37); si se busca maximizar el tiempo total visto de media, probar ganchos de «9-14» palabras (18.4 s frente a 11.9 s en el resto, N=9 vs 58).
+## Por qué y qué probar (sin LLM (HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experien): solo estadística)
+Solo estadística: lo anterior es asociación, no causa.

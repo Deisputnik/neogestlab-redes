@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T11:15:24+00:00",
+ "generado": "2026-12-31T15:00:38+00:00",
  "modo": "YouTube Analytics API",
  "metrica": "ret_3s",
  "fuentes": {
@@ -8,7 +8,7 @@
  },
  "faltan": null,
  "excluidas": 0,
- "nota_llm": "redactado por gemini-3.5-flash con las cifras reales",
+ "nota_llm": "sin LLM (HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experien): solo estadística",
  "reglas": [
   "- momento del giro = «15-30 s»: retención a los 3 s 106.3% frente a 112.7% en el resto (-6.4; N=21 vs 24; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
   "- momento del giro = «<15 s»: retención a los 3 s 117.7% frente a 107.1% en el resto (+10.5; N=11 vs 34; N aceptable; dentro del ruido) → repetirlo.",
