@@ -1,10 +1,10 @@
 {
- "hora_utc": "2026-12-31 03:04 UTC",
+ "hora_utc": "2026-12-31 03:05 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 6 min (mínimo 25))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 7 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -128,7 +128,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 18
+  "aprobadas": 19
  },
  "cola": {
   "neo_futuros": 10,
