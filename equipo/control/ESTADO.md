@@ -1,15 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:57 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:58 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.5 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.5 | R7 |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.5 | R4 |
 | 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.5 | R2 |
-| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.5 | R7 |
-| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.5 | R7 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.5 | R7 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.5 | R4 |
+| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.5 | R4 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.5 | R4 |
 | 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.5 | R7 |
 | 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.5 | R7 |
 | 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.5 | R7 |
@@ -18,8 +18,7 @@
 | 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
@@ -49,10 +48,10 @@
 - 2026-12-22T06:10:43Z · 671_jambo_zona_bajas_emisiones_portal · 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 57 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 20, clave 2: 17, clave 3: 20
+- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 56 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 16, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84308 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.96 días al ciclo siguiente · caben ≈ 120 capítulos enteros (≈ 8.6 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 82142 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.96 días al ciclo siguiente · caben ≈ 117 capítulos enteros (≈ 8.4 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
