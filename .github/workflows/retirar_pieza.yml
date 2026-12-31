@@ -1,0 +1,43 @@
+name: Retirar una pieza de las redes (solo a mano)
+
+# Solo por orden expresa del dueño. Se lanza a mano con el número de la pieza; no tiene horario ni lo lanza nadie más.
+on:
+  workflow_dispatch:
+    inputs:
+      pieza:
+        description: "Número de la pieza publicada (p. ej. 705)"
+        required: true
+        type: string
+      solo_comprobar:
+        description: "No toca nada: solo comprueba si sigue publicada"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  retirar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retirar
+        env:
+          PIEZA: ${{ inputs.pieza }}
+          SOLO: ${{ inputs.solo_comprobar && '--solo-comprobar' || '' }}
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python3 herramientas/retirar_pieza.py "$PIEZA" $SOLO
+      - name: Guardar lo retirado
+        if: always()
+        run: |
+          git config user.name "equipo-redes"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A publicados retirados
+          git diff --cached --quiet && exit 0
+          git commit -m "Pieza retirada de las redes por orden del dueño"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push origin HEAD:main && break; sleep 7; done
