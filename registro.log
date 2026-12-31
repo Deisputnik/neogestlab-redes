@@ -4,14 +4,6 @@
       {
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
-2026-12-29 15:10  comentario con resumen falló (rosendo:3KLm4fcm17M):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
 2026-12-29 16:11  rec597_rn_seguro_muerte_plazos: publicando…
 2026-12-29 16:12  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
 2026-12-29 16:13  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
@@ -591,6 +583,14 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-31 22:51  comentario con resumen falló (rosendo:L44khO1l31k):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2026-12-31 23:09  comentario con resumen falló (rosendo:L44khO1l31k):     "reason": "insufficientPermissions"
       }
     ],
     "status": "PERMISSION_DENIED",
