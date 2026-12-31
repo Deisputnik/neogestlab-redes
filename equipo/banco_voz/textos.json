@@ -1,10 +1,136 @@
 {
-  "_nota": "Textos para el banco de voz (render/banco_voz.mjs). Cada entrada: id único, voz (clave de equipo/voz_gemini.json o un voiceId directo), texto. Solo frases SIN afirmaciones de funciones (las funciones salen de hechos_verificados.json y se añaden aquí ya verificadas por Creador). Ya generadas = las que están en manifest.json. Añadir al final; nunca editar un id ya generado.",
-  "voz_promos": "Martin",
-  "textos": [
-    {"id": "cierre_marca", "voz": "promos", "texto": "Todo un mundo de apps, hecho para ti. Enlace en el perfil."},
-    {"id": "gancho_entregado", "voz": "promos", "texto": "Cuando pone entregado y tú no tienes nada. Esto le pasa a media España."},
-    {"id": "gancho_presupuesto", "voz": "promos", "texto": "¿Te piden un presupuesto y tardas tres días en mandarlo? Así lo pierdes."},
-    {"id": "gancho_fin_de_mes", "voz": "promos", "texto": "Fin de mes, y tú todavía buscando facturas por el móvil."}
-  ]
+ "_nota": "Textos para el banco de voz (render/banco_voz.mjs). Cada entrada: id único, voz (clave de equipo/voz_gemini.json o un voiceId directo), texto. Solo frases SIN afirmaciones de funciones (las funciones salen de hechos_verificados.json y se añaden aquí ya verificadas por Creador). Ya generadas = las que están en manifest.json. Añadir al final; nunca editar un id ya generado.",
+ "voz_promos": "Martin",
+ "textos": [
+  {
+   "id": "cierre_marca",
+   "voz": "promos",
+   "texto": "Todo un mundo de apps, hecho para ti. Enlace en el perfil."
+  },
+  {
+   "id": "gancho_entregado",
+   "voz": "promos",
+   "texto": "Cuando pone entregado y tú no tienes nada. Esto le pasa a media España."
+  },
+  {
+   "id": "gancho_presupuesto",
+   "voz": "promos",
+   "texto": "¿Te piden un presupuesto y tardas tres días en mandarlo? Así lo pierdes."
+  },
+  {
+   "id": "gancho_fin_de_mes",
+   "voz": "promos",
+   "texto": "Fin de mes, y tú todavía buscando facturas por el móvil."
+  },
+  {
+   "id": "app_ojo_al_timo_1",
+   "voz": "promos",
+   "texto": "¿Te llega un mensaje raro y no sabes si es estafa? En Ojo al Timo lo pegas, lo revisa en tu propio aparato y te dice los motivos y qué hacer. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_ojo_al_timo_2",
+   "voz": "promos",
+   "texto": "Antes de pulsar ese enlace, para. Ojo al Timo analiza el texto sin guardarlo y sin abrir el enlace. Y te enseña el cero diecisiete, la línea de ayuda de ciberseguridad. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_gi7d_1",
+   "voz": "promos",
+   "texto": "Haces el presupuesto, pasa a pedido, sale el albarán y después la factura con su IVA. En Gestión Integral 7D va todo seguido, sin copiar nada a mano. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_gi7d_2",
+   "voz": "promos",
+   "texto": "¿Tienes tu catálogo en un Excel, en un PDF o en una foto? Gestión Integral 7D lo importa leyendo los datos con inteligencia artificial. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_gi7d_3",
+   "voz": "promos",
+   "texto": "En Gestión Integral 7D cada factura puede llevar su enlace de pago: con tarjeta, con el TPV de tu banco o por transferencia. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_oficios_1",
+   "voz": "promos",
+   "texto": "Cliente, avería, equipo y fecha prevista: en Neogest Oficios cada orden de trabajo tiene su estado, desde recibido hasta entregado. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_oficios_2",
+   "voz": "promos",
+   "texto": "¿El cliente pregunta si ya está? Neogest Oficios te abre WhatsApp con el mensaje del estado ya escrito. Tú solo pulsas enviar. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_pastillero_1",
+   "voz": "promos",
+   "texto": "¿Te la has tomado o no? Pastillero al Día te enseña la pastilla de ahora, con su nombre y su hora, y un botón grande para marcarla. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_pastillero_2",
+   "voz": "promos",
+   "texto": "Antes de ir al médico, Pastillero al Día te prepara la hoja para la consulta y la lista para la farmacia. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_casa_1",
+   "voz": "promos",
+   "texto": "¿Cuánto te queda de verdad este mes? Casa al Día te lo enseña restando lo que aún tienes pendiente de pagar. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_casa_2",
+   "voz": "promos",
+   "texto": "Los gastos fijos se repiten cada mes. En Casa al Día generas los pagos del mes sin duplicarlos y marcas cada uno cuando lo pagas. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_beats_1",
+   "voz": "promos",
+   "texto": "¿Tienes una canción en la cabeza? Studio Beats PRO te lleva en cuatro pasos: el ritmo, tu voz, la mezcla y la exportación. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_beats_2",
+   "voz": "promos",
+   "texto": "Graba tu voz, pulsa terminar canción y Studio Beats PRO hace la mezcla y el máster. Luego la exportas en el formato que necesites. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_copiloto_1",
+   "voz": "promos",
+   "texto": "Vas conduciendo y tu copiloto te cuenta qué monumento tienes al lado, con acento andaluz. Se llama Copiloto Pro GPS. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_playmo_1",
+   "voz": "promos",
+   "texto": "Sube una foto y conviértela en una figura de juguete personalizada o en un dibujo, con su guía de pintura. PlaymoCustoms. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_sonnasi_1",
+   "voz": "promos",
+   "texto": "Obras, partes de horas y presupuestos que el cliente abre con un enlace. Son Nasi Gestión lo junta todo en el mismo sitio. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_patinete_1",
+   "voz": "promos",
+   "texto": "Patinete al Día tiene la lista de lo que hay que reunir para tu patinete: certificado, registro, etiqueta y seguro. Sin cuentas. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_patinete_2",
+   "voz": "promos",
+   "texto": "Apunta lo que te caduca con su fecha y Patinete al Día te dice cuántos días faltan, ordenado por lo que más urge. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_gestoria_1",
+   "voz": "promos",
+   "texto": "Libros de ingresos y gastos que leen tus tickets, modelos calculados y calendario fiscal. Gestoría 7D lo prepara y tú lo presentas. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_bandeja_1",
+   "voz": "promos",
+   "texto": "Correos, facturas y formularios que llegan sin parar. Neogest Bandeja los clasifica y, cuando duda, te pide permiso antes de actuar. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_secretario_1",
+   "voz": "promos",
+   "texto": "Un asistente para el dueño del negocio, por chat y por voz, que no manda nada sin que tú lo confirmes. Neogest Secretario. Todo un mundo de apps, hecho para ti."
+  },
+  {
+   "id": "app_factura7d_1",
+   "voz": "promos",
+   "texto": "Facturas numeradas sin saltos, con su IVA y su retención, y un botón para comprobar que nadie las ha tocado. Factura 7D. Todo un mundo de apps, hecho para ti."
+  }
+ ]
 }

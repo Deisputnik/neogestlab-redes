@@ -44,6 +44,6 @@
   "_aclaracion_09_12": "Aclaración del dueño 09/12/2026: la clave ELEVENLABS_API_KEY del repo es la de la cuenta darbishf (la que tiene los 40.000 créditos); ajreparcion tiene otra clave con el mismo nombre que NO está en el repo. El conector de ElevenLabs de las sesiones de Claude está en ajreparcion (no en la del repo): no usarlo para saber el saldo del repo; el saldo del repo lo da `node render/eleven_gasto.mjs estado` con la clave del repo."
  },
  "reserva_otros_proyectos": 3000,
- "banco_dias_max": 3,
+ "banco_dias_max": 14,
  "_banco_voz": "09/12/2026 (idea del dueño): el sobrante que se perdería al renovar/caducar una cuenta se gasta en el BANCO DE VOZ (equipo/banco_voz/, render/banco_voz.mjs): textos y diálogos de futuras promos ya locutados, para montar luego en vídeo. Solo gasta en los últimos `banco_dias_max` días del ciclo y tras reservar parrilla + `reserva_otros_proyectos` (créditos para otros proyectos, p. ej. el vídeo del Secretario). Nunca pago por uso."
 }
