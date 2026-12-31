@@ -388,7 +388,7 @@ async def main():
             # (fade de 1.1s en engine.js) llegara a mostrarse. Ahora dura lo que dura el audio + margen.
             sc = {"id": uid(), "duration": dur + 0.35, "transition": "slide" if i else "none", "background": bg, **atrezo, "characters": cast, "voice": voice, "shot": ["auto", "medio", "primerplano", "auto", "general"][i % 5], "texts": []}
             if i >= 1 and e["e"] == "gag" and e["h"] != "neo":
-                sc["overlays"] = [{"id": uid(), "type": "emoji", "text": EMO[i % len(EMO)], "x": 0.82 if xs.get(e["h"], 0.3) < 0.5 else 0.18, "y": 0.32, "start": 0.25, "size": 0.12}]
+                sc["overlays"] = [{"id": uid(), "type": "emoji", "text": EMO[i % len(EMO)], "x": 0.82 if xs.get(e["h"], 0.3) < 0.5 else 0.18, "y": 0.32 if len(cast) == 1 else 0.19, "start": 0.25, "size": 0.12}]
             if neo_eleven: sc["durationAuto"] = True; sc["pad"] = 0.35   # la duración real la fija render.mjs con el audio de ElevenLabs
             if e["e"] == "remate": sc["shot"] = "primerplano"; sc["transition"] = "flash"
             # Campo opcional "plano" por escena (27/11): medio | primerplano | general; "auto", ausente o desconocido = el
