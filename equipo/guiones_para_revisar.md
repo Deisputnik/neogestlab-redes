@@ -2,6 +2,88 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:25 UTC · texto 91cee9bf4456b64e
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su esencia: Felipe es el ingenuo que sigue consejos de redes, Concha es la señora dramática que habla con sus objetos y Jambo es el buscavidas con labia que ofrece soluciones creativas.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica siguiendo los consejos absurdos de Felipe. Tras fracasar al fingir su muerte y poner el contrato a nombre de su gato, un robot le advierte que la deuda persiste.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica, que no le permite cancelar el servicio ni siquiera cambiando la titularidad.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo le advierte que la deuda sigue vigente.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La existencia de una compañía telefónica implacable que no permite bajas."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles no mencionados por el autor, como la advertencia de un robot o la persistencia de la deuda."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica siguiendo los consejos absurdos de Felipe. Tras fracasar al fingir su muerte y poner el contrato a nombre de su gato, un robot le advierte que la deuda persiste.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica, que no le permite cancelar el servicio ni siquiera cambiando la titularidad.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo le advierte que la deuda sigue vigente.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La existencia de una compañía telefónica implacable que no permite bajas."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles no mencionados por el autor, como la advertencia de un robot o la persistencia de la deuda."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica siguiendo los consejos absurdos de Felipe. Tras fracasar al fingir su muerte y poner el contrato a nombre de su gato, un robot le advierte que la deuda persiste.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica, que no le permite cancelar el servicio ni siquiera cambiando la titularidad.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo le advierte que la deuda sigue vigente.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La existencia de una compañía telefónica implacable que no permite bajas."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles no mencionados por el autor, como la advertencia de un robot o la persistencia de la deuda."
+ }
+}
+```
+
 ## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:19 UTC · texto a165674e23c780e6
 Resultado: RECHAZADO  
 
