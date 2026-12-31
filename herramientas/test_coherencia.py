@@ -34,6 +34,14 @@ class TestCoherencia(unittest.TestCase):
         self.assertEqual(len(aviso["avisos"]), 2)
 
     def test_sin_gracia_o_voces_iguales_rechaza(self):
+        import bucle45 as BU
+        with mock.patch.object(BU, "horas_de_espera", return_value=6):   # el dueño lee cada guion: las voces solo avisan
+            v = CO.evaluar(EP, responde(BIEN, voces={**VOCES, "suenan_distinto": False}))
+            self.assertTrue(v["aprobado"])
+            self.assertTrue(any(a.startswith("voces:") for a in v["avisos"]))
+        sin = mock.patch.object(BU, "horas_de_espera", return_value=0)
+        sin.start()
+        self.addCleanup(sin.stop)
         self.assertFalse(CO.evaluar(EP, responde({**BIEN, "golpe_funciona": False}))["aprobado"])
         self.assertFalse(CO.evaluar(EP, responde(BIEN, voces={**VOCES, "suenan_distinto": False}))["aprobado"])
         self.assertFalse(CO.evaluar(EP, responde(BIEN, voces={"letras": {"A": "rosa", "B": "jambo"}, "suenan_distinto": True}))["aprobado"])

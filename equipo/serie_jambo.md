@@ -9,7 +9,8 @@
   - El padre lo odia y se opone siempre, sin explicar por qué.
   - Los dos DISIMULAN delante del padre: con él mirando, ni miradas largas, ni piropos, ni detalles; se hacen los indiferentes. El gesto de tonteo solo ocurre cuando el padre no mira, está de espaldas, se ha ido o no se entera.
   - No son novios, ni pareja; el padre no es suegro. Sin besos ni declaraciones.
-- **Filtro:** canon → tres lecturas a ciegas que cuenten la misma historia → voces distinguibles.
+- **Filtro (decisiones del coordinador, 31/12):** validador → canon (Neo es personaje fijo) → lectura a ciegas, que recibe texto, decorado y gestos (ni título ni notas del autor), temperatura 0, se aprueba con 2 de 3; la lectura que discrepa se copia en `guiones_para_revisar.md`; lo aprobado no se vuelve a leer (huella de texto y gestos, `equipo/control/coherencia_aprobados.json`). Las voces con nombres tapados son AVISO mientras el dueño lea cada guion. Bloquean: validador, canon, lectura y bucle.
+- **Bucle:** abre y cierra el Nene, siempre: primera frase a cámara con pregunta al espectador, última el «¿Sabías que…?». Si solo presenta, no cuenta como uno de los dos personajes.
 - **Revisión del dueño:** el texto va a `equipo/guiones_para_revisar.md`; no se graba hasta 6 h después (`equipo/control/revision_guiones.json`); rechazos en `equipo/control/vetos.json` con su motivo. La marca `_retenida` graba y monta sin publicar.
 - **Cadencia HOY:** 1 capítulo nuevo (21:30) + «¿Sabías que?» (11:30) + promos (martes y viernes 13:40). Rehechos exprés apagados.
 - **Cadencia preparada y APAGADA** (`equipo/control/cadencia6.json`; se enciende con `"activo": true` cuando el primer capítulo nuevo haya salido bien): 6 nuevos (09:10, 12:35, 15:00, 17:40, 20:10, 21:30) + «¿Sabías que?» 11:30 + promo 13:40 + hasta 3 rehechos completos (10:20, 16:20, 18:55; lista en `equipo/control/rehacer_lista.json`, criterio en `herramientas/rehacer_lista.py`).

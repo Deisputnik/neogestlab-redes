@@ -41,7 +41,8 @@ jobs:
         run: |
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
-          git add equipo/coherencia_prueba.md
+          git add equipo/coherencia_prueba.md equipo/guiones_para_revisar.md
+          [ -e equipo/control/coherencia_aprobados.json ] && git add equipo/control/coherencia_aprobados.json
           git commit -m "Coherencia: informe de prueba [skip ci]" || exit 0
           for i in 1 2 3; do git push origin HEAD:main && exit 0; git pull --rebase --autostash origin main; sleep 3; done
           exit 1

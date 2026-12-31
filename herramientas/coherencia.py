@@ -34,6 +34,17 @@ MEMORIA = os.path.join(RAIZ, "equipo", "memoria_jambo.md")
 ATREZOS = {"tio_banera": "un hombre desconocido dormido y roncando dentro de una bañera"}
 NOMBRES = {"jambo": "el Nene", "rosa": "Rosa", "felipe": "Felipe", "sindy": "Sindy", "padre": "Padre de Rosa", "conchaqueton": "Concha",
            "inspector": "Inspector", "neo": "Neo", "novia": "la novia de Felipe"}
+APROBADOS = os.path.join(RAIZ, "equipo", "control", "coherencia_aprobados.json")   # por huella: lo aprobado no se vuelve a leer
+PARA_REVISAR = os.path.join(RAIZ, "equipo", "guiones_para_revisar.md")
+# 31/12/2026: la lectura a ciegas simula a quien VE el vídeo, así que recibe el decorado y los gestos (lista cerrada equipo/control/gestos.json)
+# descritos como se ven, sin notas internas, ni título, ni intención del guionista.
+VISTO = {"reloj": "sostiene un reloj de bolsillo que se balancea colgado de su cadena", "senala": "señala con el dedo a quien tiene delante",
+         "reojo": "mira de reojo hacia un lado", "mano_al_pelo": "se pasa la mano por el pelo", "ojos_cerrados": "cierra los ojos",
+         "dormido": "está dormido de pie, con la cabeza caída y un «zzz»", "hipnotizado": "tiene los ojos en espiral y sonrisa boba",
+         "movil": "tiene un móvil en la mano", "ensena_movil": "enseña la pantalla de su móvil", "telefono": "habla con el móvil en la oreja"}
+DECORADOS = {"salon3d": "un salón con sofá, tele y ventana", "cocina3d": "una cocina con nevera y ventana", "dormitorio3d": "un dormitorio",
+             "bano3d": "un cuarto de baño", "pasillo3d": "un pasillo con una puerta de entrada y una consola", "portal": "el portal de un edificio",
+             "terraza": "una terraza", "bar": "un bar", "calle": "la calle"}
 COLETILLA_FINAL = ("moraleja", "absurdo", "cierre", "pregunta")   # formato antiguo: van detrás del remate y no son parte de la historia
 
 
@@ -59,6 +70,9 @@ def huella(ep):
     llamadas = [(i, e.get("telefono"), e.get("responde"), e.get("responde_voz")) for i, e in enumerate(ep.get("escenas") or []) if isinstance(e, dict) and e.get("telefono")]
     if llamadas:   # sin llamadas la huella es la de siempre
         d.append(llamadas)
+    gestos = [(i, e.get("gesto")) for i, e in enumerate(ep.get("escenas") or []) if isinstance(e, dict) and e.get("gesto")]
+    if gestos:   # sin gestos la huella es la de siempre
+        d.append(gestos)
     return hashlib.sha1(json.dumps(d, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
@@ -175,6 +189,13 @@ def motivos_voces(ep, v):
     return []
 
 
+def voces(ep, v):
+    """(motivos, avisos). Mientras el dueño lea cada guion (revisión activa) las voces solo AVISAN (31/12/2026); sin revisión, bloquean."""
+    import bucle45 as BU
+    m = motivos_voces(ep, v)
+    return ([], m) if BU.horas_de_espera() else (m, [])
+
+
 def prompt_comparar(ep, lectura):
     # «juego» y «resumen» nombran a los personajes: solo con la premisa («el casero…») el comparador no sabía que el casero era el padre de Rosa
     # y rechazaba «La bombilla fundida» aunque el lector la había entendido (30/12/2026). El lector a ciegas no ve nada de esto.
@@ -279,12 +300,24 @@ def avisos_de(lectura):
 
 # 31/12/2026 (orden del dueño tras «curso de hipnosis»: se aprobó con UNA lectura confusa): en la estructura de bucle hacen falta TRES lecturas
 # independientes que cuenten la historia que declara el autor. Cada una ve el vídeo entero (con Neo y el «¿Sabías que?») y nada más.
+def se_ve(e):
+    """Los gestos y objetos de una réplica, tal como se ven."""
+    gs = e.get("gesto") if isinstance(e.get("gesto"), list) else [e.get("gesto")]
+    out = [f"{NOMBRES.get(g.get('quien'), g.get('quien'))} {VISTO[g['que']]}" for g in gs if isinstance(g, dict) and g.get("que") in VISTO]
+    if e.get("telefono"):
+        out.append(f"{NOMBRES.get(e.get('h'), e.get('h'))} {VISTO['telefono']}")
+    return list(dict.fromkeys(out))
+
+
 def texto_bucle(ep):
     lineas = []
     for i, e in enumerate([x for x in ep.get("escenas") or [] if isinstance(x, dict)], 1):
         pantalla = e.get("p") or [e.get("h")]
-        lineas.append(f"{i}. {NOMBRES.get(e.get('h'), e.get('h'))}: {e.get('t')}   [en pantalla: {', '.join(NOMBRES.get(x, x) for x in pantalla)}]")
-    return f"DECORADO (solo el fondo): {ep.get('set')}\n" + "\n".join(lineas)
+        visto = f"   [se ve: {'; '.join(se_ve(e))}]" if se_ve(e) else ""
+        lineas.append(f"{i}. {NOMBRES.get(e.get('h'), e.get('h'))}: {e.get('t')}   [en pantalla: {', '.join(NOMBRES.get(x, x) for x in pantalla)}]{visto}")
+        if e.get("telefono") and e.get("responde"):
+            lineas.append(f"   (se oye por el teléfono a la otra persona: {e['responde']})")
+    return f"DECORADO (solo el fondo): {DECORADOS.get(ep.get('set'), ep.get('set'))}\n" + "\n".join(lineas)
 
 
 def prompt_lector_bucle(ep):
@@ -306,22 +339,34 @@ Responde SOLO un objeto JSON:
  "explicacion": "dónde te pierdes, o «nada»"}}"""
 
 
-def motivos_bucle(lecturas, comparaciones):
+def pegas_lectura(n, l, c):
+    """Motivos de UNA lectura (vacío = entiende la historia del autor)."""
     m = []
-    for n, (l, c) in enumerate(zip(lecturas, comparaciones), 1):
-        if l.get("se_entiende") is not True:
-            m.append(f"lectura {n}: no se entiende: {l.get('explicacion')}")
-        if c.get("grado") not in ("igual", "parecida"):
-            m.append(f"lectura {n}: entiende otra historia: {c.get('diferencia')}")
-        if l.get("replicas_que_no_se_entienden") != []:
-            m.append(f"lectura {n}: réplicas que no se entienden: {l.get('replicas_que_no_se_entienden')}")
-        if l.get("depende_de_algo_no_visto") != []:
-            m.append(f"lectura {n}: depende de algo no visto: {l.get('depende_de_algo_no_visto')}")
-        if l.get("neo_sale_de_la_historia") is not True:
-            m.append(f"lectura {n}: el cierre de Neo no sale de la historia")
+    if l.get("se_entiende") is not True:
+        m.append(f"lectura {n}: no se entiende: {l.get('explicacion')}")
+    if c.get("grado") not in ("igual", "parecida"):
+        m.append(f"lectura {n}: entiende otra historia: {c.get('diferencia')}")
+    if l.get("replicas_que_no_se_entienden") != []:
+        m.append(f"lectura {n}: réplicas que no se entienden: {l.get('replicas_que_no_se_entienden')}")
+    if l.get("depende_de_algo_no_visto") != []:
+        m.append(f"lectura {n}: depende de algo no visto: {l.get('depende_de_algo_no_visto')}")
+    if l.get("neo_sale_de_la_historia") is not True:
+        m.append(f"lectura {n}: el cierre de Neo no sale de la historia")
+    return m
+
+
+def motivos_bucle(lecturas, comparaciones):
+    """31/12/2026: se aprueba con 2 de 3 lecturas que cuenten la misma historia; la que discrepa va a la hoja del dueño (discrepantes)."""
+    pegas = [pegas_lectura(n, l, c) for n, (l, c) in enumerate(zip(lecturas, comparaciones), 1)]
+    m = [x for p in pegas for x in p] if sum(not p for p in pegas) < 2 else []
     if sum(l.get("golpe_funciona") is True for l in lecturas) < 2:
         m.append(f"no hace gracia: {lecturas[0].get('golpe') or 'no se encuentra el golpe'}")
     return m
+
+
+def discrepantes(lecturas, comparaciones):
+    return [{"n": n, "motivos": pegas_lectura(n, l, c), "lectura": l, "comparacion": c}
+            for n, (l, c) in enumerate(zip(lecturas, comparaciones), 1) if pegas_lectura(n, l, c)]
 
 
 def prompt_canon(ep):
@@ -354,12 +399,14 @@ def evaluar_bucle(ep, preguntar=None, sin_canon=False):
                 "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     lecturas, comparaciones = [], []
     for n in range(3):
-        leer = preguntar or _gemini(salto=n, temperatura=0.7)
+        leer = preguntar or _gemini(salto=n, temperatura=0.0)
         lecturas.append(_json_de(leer(prompt_lector_bucle(ep))))
         visto = {**lecturas[-1], "quien": lecturas[-1].get("historia_en_dos_frases")}
         comparaciones.append(_json_de((preguntar or _gemini())(prompt_comparar(ep, visto))))
-    motivos = motivos_bucle(lecturas, comparaciones) + motivos_voces(ep, _json_de((preguntar or _gemini())(prompt_voces(ep))))
-    return {"aprobado": not motivos, "motivos": motivos, "avisos": avisos, "huella": huella(ep), "lecturas": lecturas,
+    motivos_v, avisos_v = voces(ep, _json_de((preguntar or _gemini())(prompt_voces(ep))))
+    motivos = motivos_bucle(lecturas, comparaciones) + motivos_v
+    return {"aprobado": not motivos, "motivos": motivos, "avisos": avisos + [f"voces: {x}" for x in avisos_v], "huella": huella(ep), "lecturas": lecturas,
+            "discrepantes": discrepantes(lecturas, comparaciones), "voces": avisos_v + motivos_v,
             "golpe": {k: lecturas[0].get(k) for k in ("golpe_replica", "golpe")},
             "lectura": {k: lecturas[0].get(k) for k in ("historia_en_dos_frases", "quiere", "impide", "acaba")},
             "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
@@ -395,11 +442,56 @@ def evaluar(ep, preguntar=None):
     preguntar = preguntar or _gemini()
     lectura = _json_de(preguntar(prompt_lector(ep)))
     motivos = motivos_de(lectura, _json_de(preguntar(prompt_comparar(ep, lectura))))
-    motivos += motivos_voces(ep, _json_de(preguntar(prompt_voces(ep))))
-    return {"aprobado": not motivos, "motivos": motivos, "avisos": avisos_de(lectura), "huella": huella(ep),
+    motivos_v, avisos_v = voces(ep, _json_de(preguntar(prompt_voces(ep))))
+    motivos += motivos_v
+    return {"aprobado": not motivos, "motivos": motivos, "avisos": avisos_de(lectura) + [f"voces: {x}" for x in avisos_v], "huella": huella(ep),
             "golpe": {k: lectura.get(k) for k in ("golpe_replica", "golpe")},
             "lectura": {k: lectura.get(k) for k in ("quien", "quiere", "impide", "acaba")},
             "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+
+
+def anotar_para_revisar(ep, v):
+    """Lo que el dueño debe ver: el aviso de voces y, tal cual, la lectura que discrepa."""
+    if not (v.get("discrepantes") or v.get("voces")):
+        return
+    try:
+        with open(PARA_REVISAR, encoding="utf-8") as f:
+            todo = f.read()
+    except OSError:
+        todo = ""
+    cab = "# Guiones para revisar\n\nLo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.\n\n"
+    previo = todo.split("vetos.json`.\n\n", 1)[-1]
+    lineas = [f"## Controles · `{ep.get('slug')}` · {dt.datetime.now(dt.timezone.utc):%d/%m/%Y %H:%M} UTC · texto {v.get('huella')}",
+              f"Resultado: {'APROBADO' if v.get('aprobado') else 'RECHAZADO'}  "]
+    lineas += [f"Voces (aviso): {x}  " for x in v.get("voces") or []]
+    for d in v.get("discrepantes") or []:
+        lineas += ["", f"Lectura {d['n']}, la que discrepa (tal cual):", "```json",
+                   json.dumps({"lectura": d["lectura"], "comparacion": d["comparacion"]}, ensure_ascii=False, indent=1), "```"]
+    os.makedirs(os.path.dirname(PARA_REVISAR), exist_ok=True)
+    with open(PARA_REVISAR, "w", encoding="utf-8") as f:
+        f.write(cab + "\n".join(lineas) + "\n\n" + previo[:60000])
+
+
+def juzgar(ep, preguntar=None):
+    """evaluar() con memoria: un texto ya aprobado (misma huella de texto y gestos) no se vuelve a leer."""
+    memoria = _leer_json(APROBADOS) or {}
+    h = huella(ep)
+    if h in memoria:
+        fallos = []
+        if ep.get("_bucle"):
+            import canon
+            fallos = canon.errores(ep)   # el control por código, gratis, se repite siempre
+        if not fallos:
+            return memoria[h]
+    v = evaluar(ep, preguntar)
+    if v.get("aprobado"):
+        memoria = _leer_json(APROBADOS) or {}
+        memoria[h] = v
+        os.makedirs(os.path.dirname(APROBADOS), exist_ok=True)
+        with open(APROBADOS, "w", encoding="utf-8") as f:
+            json.dump(memoria, f, ensure_ascii=False, indent=1)
+    anotar_para_revisar(ep, v)
+    return v
 
 
 def revisar_pendientes(preguntar=None):
@@ -410,7 +502,7 @@ def revisar_pendientes(preguntar=None):
         if not isinstance(ep, dict) or not ep.get("_historia") or (ep.get("_coherencia") or {}).get("huella") == huella(ep):
             continue
         try:
-            v = evaluar(ep, preguntar)
+            v = juzgar(ep, preguntar)
         except SinVeredicto as e:
             print(f"::warning::coherencia: sin veredicto ({e}); {os.path.basename(ruta)} espera")
             break
@@ -531,7 +623,7 @@ def probar(salida, rutas, preguntar=None, juez=None):
         if isinstance(ep, list):
             ep = ep[0]
         try:
-            v = (juez or evaluar)(ep, preguntar)
+            v = (juez or juzgar)(ep, preguntar)
         except SinVeredicto as e:
             filas.append(f"- {nombre}: SIN VEREDICTO ({e})")
         else:

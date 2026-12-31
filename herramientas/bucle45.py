@@ -122,10 +122,10 @@ def validar(ep):
     f = ep.get("fuente_sabias")
     if not isinstance(f, dict) or not str(f.get("url") or "").startswith("http") or _pal(f.get("dato")) < 5 or not str(f.get("fuente") or "").strip():
         m.append('falta "fuente_sabias": {"dato", "fuente", "url"}: el «¿Sabías que?» es cierto y comprobado, o no hay capítulo')
-    cierra_igual = sabias.get("h") == gancho.get("h")
-    abierta = str(sabias.get("t") or "").rstrip().endswith((":", "…", "..."))
-    if not (cierra_igual or abierta):
-        m.append("bucle: acaba y empieza el mismo personaje (el Nene), o la última frase queda abierta (acaba en «:» o «…») y la completa el gancho")
+    if gancho.get("h") != "jambo" or "?" not in str(gancho.get("t") or ""):
+        m.append("bucle: abre el Nene, a cámara, con una pregunta al espectador")
+    if sabias.get("h") != "jambo":
+        m.append("bucle: cierra el Nene con el «¿Sabías que…?»")
     if _pal(ep.get("bucle")) < 5:
         m.append('falta "bucle": cómo empalma la última frase con la primera')
     total = sum(_pal(e.get("t")) for e in esc)
@@ -305,8 +305,8 @@ b) «gag» (3-5 réplicas, ≤{REPLICA_MAX} palabras): UNA situación, UN deseo,
 c) «moraleja» (h: neo, ≤{NEO_MAX} palabras): crítica con mala leche, sale de lo que ACABA de pasar y la cierra. Ni refrán ni sermón; no dice «moraleja».
 d) «absurdo» (h: jambo, ≤{SABIAS_MAX} palabras): «¿Sabías que…?» al espectador, como gran secreto, del MISMO tema del capítulo. CIERTO: búscalo y apunta
    "fuente_sabias": {{"dato": "...", "fuente": "...", "url": "https://..."}}. Sin fuente comprobada no hay capítulo.
-e) BUCLE: esa última frase empalma con el gancho (lo natural: el Nene abre y el Nene cierra, mismo plano; si abre otro, la última frase acaba en «:» o «…»
-   y el gancho la completa). Explícalo en "bucle".
+e) BUCLE: el Nene ABRE y CIERRA, siempre. Es el presentador: su primera frase va a cámara con una pregunta al espectador y la última es el
+   «¿Sabías que…?». Si solo presenta, no cuenta como uno de los dos personajes de la historia. Explica el empalme en "bucle".
 TOTAL: {PALABRAS_MIN}-{PALABRAS_MAX} palabras. Con dos cierres la historia tiene que ser SIMPLE: no la recortes a trozos, piénsala pequeña.
 Humor ácido, español de calle de España con algún taco (Neo habla fino). Sin marcas, personas reales, sustancias ni colectivos.
 

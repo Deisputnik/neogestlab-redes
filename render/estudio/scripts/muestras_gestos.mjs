@@ -20,11 +20,11 @@ await page.evaluate(() => window.C.configurarDibujo("pulido"));
 mkdirSync(SALIDA, { recursive: true });
 for (const g of GESTOS) {
   const url = await page.evaluate((que) => {
-    const cv = document.getElementById("c"); cv.width = 1200; cv.height = 900;
+    const cv = document.getElementById("c"); cv.width = 1400; cv.height = 900;
     const x = cv.getContext("2d");
-    x.fillStyle = "#f4efe6"; x.fillRect(0, 0, 1200, 900);
+    x.fillStyle = "#f4efe6"; x.fillRect(0, 0, 1400, 900);
     x.fillStyle = "#161824"; x.font = "800 40px sans-serif"; x.fillText(que, 30, 55);
-    ["jambo", "padre", "rosa"].forEach((who, i) => window.C.drawCharacter(x, who, { t: 0.7, seed: i + 1, expr: "neutral", mira: 1, x: 200 + i * 400, y: 870, h: 760, ...(que === "telefono" ? { telefono: true } : { gestos: [que] }) }));
+    ["jambo", "padre", "rosa"].forEach((who, i) => window.C.drawCharacter(x, who, { t: 0.8, seed: i + 1, expr: "neutral", mira: 1, x: 220 + i * 440, y: 870, h: 760, ...(que === "telefono" ? { telefono: true } : { gestos: [que] }) }));
     return cv.toDataURL("image/png");
   }, g);
   writeFileSync(`${SALIDA}/${g}.png`, Buffer.from(url.split(",")[1], "base64"));

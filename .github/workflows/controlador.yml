@@ -76,7 +76,7 @@ jobs:
           git config user.name "expedientes-bot"
           git config user.email "expedientes-bot@users.noreply.github.com"
           # cola/ (montajes de R6 y borrados de R9) y equipo/guiones_gemini/ (guiones procesados o descartados) además del estado y el panel
-          for p in equipo/control docs/index.html equipo/tablon.md cola equipo/guiones_gemini; do
+          for p in equipo/control docs/index.html equipo/tablon.md equipo/guiones_para_revisar.md cola equipo/guiones_gemini; do
             [ -e "$p" ] && git add -A -- "$p"
           done
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi

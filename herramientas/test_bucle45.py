@@ -71,8 +71,11 @@ class Filtro(unittest.TestCase):
         ok = [dict(self.BUENA)] * 3
         igual = [{"grado": "igual"}] * 3
         self.assertEqual(CO.motivos_bucle(ok, igual), [])
-        self.assertTrue(CO.motivos_bucle(ok, igual[:2] + [{"grado": "otra", "diferencia": "otra cosa"}]))
-        self.assertTrue(CO.motivos_bucle(ok[:2] + [{**self.BUENA, "depende_de_algo_no_visto": ["veinte euros"]}], igual))
+        self.assertEqual(CO.motivos_bucle(ok, igual[:2] + [{"grado": "otra", "diferencia": "otra cosa"}]), [])   # 2 de 3 bastan
+        self.assertTrue(CO.motivos_bucle(ok, igual[:1] + [{"grado": "otra", "diferencia": "otra cosa"}] * 2))
+        mala = {**self.BUENA, "depende_de_algo_no_visto": ["veinte euros"]}
+        self.assertEqual(CO.motivos_bucle(ok[:2] + [mala], igual), [])
+        self.assertTrue(CO.motivos_bucle(ok[:1] + [mala] * 2, igual))
 
     def test_calidad_no_aprueba_lo_que_no_se_entiende(self):
         d = CA.politica_entiende({"aprobado": True, "nota": 94, "se_entiende_solo_video": False}, {})
