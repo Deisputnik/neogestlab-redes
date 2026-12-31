@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 94,
+  "aprobado": true,
+  "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: cara del Nene totalmente visible sin rótulos que la tapen, arrancando de tú al espectador con '¿Tú también te escondes cuando llaman a la puerta?'. Historia de hilo único impecable (el Nene intenta escaquearse de la derrama del ascensor y termina cobrando entrada en su propia puerta). Cierre con logo oficial 2026 y tarjeta comercial correcta. Cumple los 6 puntos del bloque viral.",
+  "comentario": "Primeros 3 segundos: cara del Nene totalmente visible sin rótulos que la tapen, arrancando de tú al espectador con '¿Tú también te escondes cuando llaman a la puerta?'. Historia de hilo único impecable (el Nene intenta escaquearse de la derrama del ascensor y termina cobrando entrada en su propia puerta). Cierre con logo oficial 2026 y tarjeta comercial correcta. Cumple los 6 puntos del bloque viral: frenazo inmediato, pregunta abierta sobre el desenlace, ritmo sin aire muerto y un final muy compartible para cualquiera que evite el timbre.",
   "risas_detectadas": [
     {
       "frase": "Soy el contestador. Hable después del eructo.",
@@ -19,20 +19,17 @@
     },
     {
       "frase": "Claro. Abrir la puerta: noventa euros.",
-      "mecanismo": "recuperación y devolucion de jugada con cifra exacta"
+      "mecanismo": "recuperación y devolución de jugada con cifra exacta"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
     "por_que": "Abre en el primer segundo dirigiéndose directamente al espectador de tú ('¿Tú también te escondes cuando llaman a la puerta?'), sin saludos ni preámbulos, planteando una situación cotidiana de tensión que se resuelve al final."
   },
-  "fecha": "2026-12-31T01:18:44Z",
+  "fecha": "2026-12-31T02:54:19Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T01:49:09+00:00",
   "respaldo": {
-    "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T01:49:09+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T01:49:09+00:00"
+    "modelo": "gemini-3-flash-preview"
+  }
 }

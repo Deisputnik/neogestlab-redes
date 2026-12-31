@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente episodio en formato HISTORIA. Gancho directo hablando de tú al espectador desde el segundo 0, historia fluida y divertida entre Sindy, Rosa y el Nene que da la vuelta a la mentira de las fotos en el remate. Duración de 40.9s (<45s), audio equilibrado (-14.27 LUFS, pico -1.8 dB), y cierre limpio con la tarjeta e isotipo oficial 2026.",
+  "comentario": "Excelente episodio en formato HISTORIA. Gancho directo hablando al espectador de tú desde el fotograma 0 ('¿Tú dices «guapísima» a fotos que dan miedo?'), desarrollo muy divertido y orgánico sobre los filtros en redes entre Sindy, Rosa y el Nene que remata con la doble trampa del retoque. Duración exacta de 40.97s (<45s), audio perfectamente equilibrado (-14.27 LUFS, pico -1.8 dBFS) y tarjeta de cierre impecable con el isotipo oficial 2026.",
   "risas_detectadas": [
     {
       "frase": "Sale divina. Quien sea esa.",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Abre en el primer segundo hablando al espectador de tú con '¿Tú dices «guapísima» a fotos que dan miedo?', planteando una situación cotidiana que se resuelve al final."
+    "por_que": "Arranca en el segundo cero hablando al espectador de tú ('¿Tú dices «guapísima» a fotos que dan miedo?'), planteando un dilema cómico que se resuelve en la última réplica."
   },
-  "fecha": "2026-12-31T01:17:56Z",
+  "fecha": "2026-12-31T02:49:46Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T01:20:50+00:00",
   "respaldo": {
     "modelo": "gemini-3.6-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T01:20:50+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T01:20:50+00:00"
+  }
 }
