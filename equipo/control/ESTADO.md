@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 02:36 UTC · semáforo: ÁMBAR · reserva: OK (14 aprobadas)
+Última pasada: 2026-12-31 02:38 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -12,6 +12,7 @@
 | 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 185.9 | R2 |
 | 695_jambo_dejado_en_visto | sin_nota | Calidad | 209.9 | R2 |
 | 706_jambo_no_quiero_nada | sin_nota | Calidad | 233.9 | R2 |
+| 698_jambo_permiso_para_la_cana | sin_nota | Calidad | 281.9 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
