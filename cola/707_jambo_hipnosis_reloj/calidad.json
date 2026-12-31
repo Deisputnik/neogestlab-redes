@@ -1,0 +1,29 @@
+{
+  "aprobado": true,
+  "nota": 95,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Fotogramas 0-3 s: rostros y ojos de los personajes perfectamente despejados, subtítulos en zona inferior. Cumple con la estructura de BUCLE del 31/12/2026: gancho directo de tú en el segundo 1, 2 personajes (el Nene y el Padre de Rosa), intervención de Neo integrada en la escena, cierre con «¿Sabías que…?» a cámara y continuidad limpia para bucle. Audio bien nivelado (-14.5 LUFS, pico -2.1 dBFS).",
+  "se_entiende_solo_video": true,
+  "historia_en_dos_frases": "El padre de Rosa intenta hipnotizar al Nene para librarse de él en el pasillo y termina quedando en trance él mismo. El Nene aprovecha la hipnosis para conseguir un desayuno gratis.",
+  "risas_detectadas": [
+    {
+      "frase": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Sí, nene. Pasa. Y hoy no pagas nada.",
+      "mecanismo": "literalidad y obediencia absurda"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Apela al espectador de tú en el primer segundo mientras señala al personaje y plantea el dilema humorístico."
+  },
+  "fecha": "2026-12-31T23:05:21Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T23:03:31+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.5-flash"
+  }
+}
