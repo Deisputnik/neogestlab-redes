@@ -30,7 +30,7 @@ import invitados as INV
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
-MAX_VOZ_NUEVOS = 72   # 31/12/2026: la voz actuada del Nene habla más despacio; con 78 palabras salían vídeos de 46-50 s (tope 45)
+MAX_VOZ_NUEVOS = 78   # 27/12/2026 (orden del dueño): menos de 45 s (≈ 0,53 s por palabra medidos)
 N_POR_PASADA = 2   # por pasada como mucho; el crítico descarta los flojos
 RESERVA_NUEVOS = 3   # 22/12/2026 tarde (orden del dueño): sale 1 capítulo nuevo al día; se escribe solo hasta tener 3 en reserva
 FUENTE = "claude"
@@ -375,7 +375,7 @@ Formato HISTORIA (orden del dueño 27/12/2026: «los capítulos del Nene son los
 - MODELO DE CADENA (no copies la historia): «¿Tú también dices “ya estoy llegando” desde el sofá?» → se lo dije a Rosa, en gayumbos → me pide la ubicación → me invento un atasco → «¿en tu salón?» → «está fatal el salón» → «abre, estoy en tu puerta» → «¿desde cuándo?» → «desde “ya estoy llegando”, te oigo la tele» → ahora digo la verdad, «estoy en el sofá», y ella: «vale, ya estoy llegando».
 
 ## 2. FORMA
-- 9-11 escenas: gancho, gags y remate. Voz total 65-72 palabras (lo que se oiga por teléfono alarga el vídeo: cuéntalo dentro); réplicas ≤15; gancho ≤14.
+- 9-11 escenas: gancho, gags y remate. Voz total 65-78 palabras (menos de 45 s de audio real; si sale más largo se devuelve: con llamadas de teléfono, ve a la parte baja); réplicas ≤15; gancho ≤14.
 - Español de calle de España, al menos 2 tacos naturales; Neo, si sale, habla fino. Sin insultos a colectivos, sin marcas, personas reales ni sustancias. Si gritan, "emo": "grita".
 - Título: «CUANDO…» + el momento concreto. Se entiende sin haber visto nada antes.
 

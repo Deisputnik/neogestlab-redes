@@ -39,6 +39,18 @@ class TestCoherencia(unittest.TestCase):
         self.assertFalse(CO.evaluar(EP, responde(BIEN, voces={"letras": {"A": "rosa", "B": "jambo"}, "suenan_distinto": True}))["aprobado"])
         self.assertNotIn("jambo:", CO.prompt_voces(EP).split("Estos son")[0])
 
+    def test_el_capitulo_que_pasa_de_45_s_vuelve_al_guionista(self):
+        ahora = CO.dt.datetime(2027, 1, 1, tzinfo=CO.dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as d:
+            for pid, dur, cuando in (("700_jambo_a", 50.3, "2027-01-05T21:30:00+01:00"), ("701_jambo_b", 44.0, "2027-01-06T21:30:00+01:00"),
+                                     ("702_jambo_c", 50.0, "2027-01-01T21:30:00+01:00")):
+                os.makedirs(os.path.join(d, "cola", pid))
+                json.dump({"_duracion_s": dur, "cuando": cuando}, open(os.path.join(d, "cola", pid, "post.json"), "w"))
+                json.dump({**EP, "capitulo": 1, "slug": pid}, open(os.path.join(d, "cola", pid, "guion.json"), "w"))
+            self.assertEqual(CO.devolver_largos(ahora, d), ["700_jambo_a"])
+            self.assertEqual(sorted(os.listdir(os.path.join(d, "cola"))), ["701_jambo_b", "702_jambo_c"])
+            self.assertEqual(len(os.listdir(os.path.join(d, "equipo", "guiones_gemini", "descartados"))), 1)
+
     def test_un_guion_retocado_vuelve_a_pasar(self):
         ep = {**EP, "_coherencia": CO.evaluar(EP, responde(BIEN))}
         self.assertTrue(CO.aprobado(ep))

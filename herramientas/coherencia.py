@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import urllib.request
@@ -310,6 +311,39 @@ def revisar_pendientes(preguntar=None):
     return n
 
 
+# 31/12/2026: la norma del dueño (27/12) es 65-78 palabras Y menos de 45 s. La voz actuada del Nene habla más despacio, así que lo que manda es el
+# audio real: el capítulo que sale a más de 45 s se saca de la cola y su guion vuelve al guionista con el motivo, para que lo recorte.
+MAX_SEGUNDOS = 45.0
+MARGEN_DEVOLUCION_H = 24   # con menos margen no se toca: el hueco se quedaría vacío (Calidad ya lo rechaza y se ve en el panel)
+
+
+def devolver_largos(ahora=None, raiz=None):
+    """Devuelve los ids retirados. Solo capítulos nuevos sin publicar, con duración medida y a más de MARGEN_DEVOLUCION_H de su hora."""
+    raiz = raiz or RAIZ
+    ahora = ahora or dt.datetime.now(dt.timezone.utc)
+    fuera = []
+    for carpeta in sorted(glob.glob(os.path.join(raiz, "cola", "[0-9]*_jambo_*"))):
+        post, g = _leer_json(os.path.join(carpeta, "post.json")), _leer_json(os.path.join(carpeta, "guion.json"))
+        if not isinstance(post, dict) or not isinstance(g, dict) or not g.get("_historia") or post.get("publicado") or post.get("resultados"):
+            continue
+        dur = post.get("_duracion_s")
+        try:
+            falta = dt.datetime.fromisoformat(post["cuando"]) - ahora
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not isinstance(dur, (int, float)) or dur <= MAX_SEGUNDOS or falta < dt.timedelta(hours=MARGEN_DEVOLUCION_H):
+            continue
+        g["_motivo_descarte"] = f"duración: el audio real dio {dur} s (menos de {MAX_SEGUNDOS:.0f}): quita la réplica con menos gracia o acorta frases"
+        destino = os.path.join(raiz, "equipo", "guiones_gemini", "descartados")
+        os.makedirs(destino, exist_ok=True)
+        with open(os.path.join(destino, f"{ahora:%Y-%m-%d}_c{g.get('capitulo')}_{g.get('slug')}_largo.json"), "w", encoding="utf-8") as f:
+            json.dump(g, f, ensure_ascii=False, indent=2)
+        shutil.rmtree(carpeta)
+        fuera.append(os.path.basename(carpeta))
+        print(f"duración: se devuelve {fuera[-1]} ({dur} s)")
+    return fuera
+
+
 def capitulos_recientes(n=8, raiz=None):
     """Lo que ha pasado: los últimos capítulos nuevos (no rehechos) en cola/ y publicados/."""
     caps = {}
@@ -337,7 +371,7 @@ def bloque_memoria():
     fallos = []
     for ruta in sorted(glob.glob(os.path.join(DESCARTADOS, "*.json")), key=os.path.basename)[-40:]:
         g = _leer_json(ruta)
-        if isinstance(g, dict) and str(g.get("_motivo_descarte", "")).startswith("coherencia"):
+        if isinstance(g, dict) and str(g.get("_motivo_descarte", "")).startswith(("coherencia", "duración")):
             fallos.append(f"- «{g.get('titulo_fijo')}»: {g['_motivo_descarte'][:300]}")
     return f"""## 0. MEMORIA DE LA SERIE Y PRUEBA DE COHERENCIA (orden del dueño 30/12/2026; manda sobre lo demás de este encargo)
 Antes de guardar, lee tus réplicas como alguien que no ha visto nada: tiene que poder decir quién quiere qué, qué lo impide y cómo acaba, y
@@ -353,7 +387,7 @@ entregues ni uses nada que no esté; cuéntalo como algo que pasó o que está e
 
 ## Lo que ha pasado (no lo contradigas)
 {hechos or '(nada todavía)'}
-""" + ("\n## Últimos rechazados por incoherentes (no repitas el fallo)\n" + "\n".join(fallos[-3:]) + "\n" if fallos else "")
+""" + ("\n## Últimos devueltos (no repitas el fallo)\n" + "\n".join(fallos[-3:]) + "\n" if fallos else "")
 
 
 def probar(salida, rutas, preguntar=None):
@@ -388,6 +422,7 @@ def probar(salida, rutas, preguntar=None):
 
 def main(argv):
     if argv[:1] == ["pendientes"]:
+        devolver_largos()
         revisar_pendientes()
         return 0
     if argv[:1] == ["probar"] and len(argv) > 2:
