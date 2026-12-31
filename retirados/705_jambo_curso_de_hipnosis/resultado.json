@@ -127,5 +127,53 @@
       "public_profile",
       "read_insights"
     ]
+  },
+  "comprobacion_posterior": {
+    "cuando": "2026-12-31T14:11:02Z",
+    "solo_comprobacion": true,
+    "redes": {
+      "instagram_reel": {
+        "accion": "borrar",
+        "id": "18122388482275015",
+        "antes_existia": false,
+        "retirado": true,
+        "comprobacion": "la red ya no lo devuelve",
+        "detalle": "Instagram HTTP 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '18122388482275015' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://d"
+      },
+      "instagram_historia": {
+        "accion": "borrar",
+        "id": "17915818626670846",
+        "antes_existia": true,
+        "retirado": false,
+        "comprobacion": "SIGUE existiendo",
+        "detalle": "{'id': '17915818626670846'}"
+      },
+      "youtube": {
+        "accion": "poner en privado",
+        "id": "DxqYvIIV_T8",
+        "retirado": true,
+        "comprobacion": "estado en YouTube: private"
+      },
+      "facebook_reel": {
+        "accion": "borrar",
+        "id": "1713547350452098",
+        "antes_existia": false,
+        "retirado": true,
+        "comprobacion": "la red ya no lo devuelve",
+        "detalle": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1713547350452098' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/d"
+      },
+      "facebook_historia": {
+        "accion": "borrar",
+        "id": "1441252204750491",
+        "antes": null,
+        "retirado": true,
+        "comprobacion": "no está en la lista de historias de la página"
+      },
+      "tiktok": {
+        "accion": "nada",
+        "retirado": true,
+        "comprobacion": "no se había mandado a TikTok; la pieza apartada ya no se manda"
+      }
+    }
   }
 }
