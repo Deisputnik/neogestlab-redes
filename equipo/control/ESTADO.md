@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 03:05 UTC · semáforo: ÁMBAR · reserva: OK (19 aprobadas)
+Última pasada: 2026-12-31 03:11 UTC · semáforo: VERDE · reserva: OK (19 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 698_jambo_permiso_para_la_cana | sin_nota | Calidad | 281.4 | R2 |
+| (ninguna) | | | | |
 
 ## Acciones de esta pasada
 - (ninguna)

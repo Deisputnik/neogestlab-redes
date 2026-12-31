@@ -1,10 +1,9 @@
 {
- "hora_utc": "2026-12-31 03:05 UTC",
+ "hora_utc": "2026-12-31 03:11 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
+ "semaforo": "VERDE",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 7 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -106,23 +105,11 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "698_jambo_permiso_para_la_cana",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 281.4,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
-   "regla": "R2"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 1,
-  "por_tipo": {
-   "sin_nota": 1
-  },
-  "con_accion_auto": 1,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -131,7 +118,7 @@
   "aprobadas": 19
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 11,
   "guiones_pendientes": 0,
   "montadas": []
  },
