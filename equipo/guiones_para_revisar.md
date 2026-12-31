@@ -2,6 +2,22 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 31/12/2026 19:32 UTC
+
+### CUANDO VIENEN A COBRAR Y NO ESTÁS
+Personajes: el Nene, el Inspector (más Neo y el Nene en el cierre) · `derrama_peaje_puerta_bucle`
+
+el Nene: ¿Tú cobrarías a tus vecinos por usar el ascensor?  
+el Nene: Yo sí: cinco euros. ¡Crac! Se cayó el ascensor.  
+el Inspector: Inspector, caballero: le he visto romperlo. Noventa euros.  
+el Nene: No estoy, jefe. Vuelva en primavera.  
+el Inspector: Normativa: abra la puerta y pague.  
+el Nene: Claro, jefe. Abrir la puerta: noventa euros.  
+Neo: El moroso ha puesto peaje a quien venía a cobrarle.  
+el Nene: ¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?  
+
+Fuente del «¿Sabías que?»: ASME, «Elisha Graves Otis» — https://www.asme.org/topics-resources/content/elisha-graves-otis
+
 ## Controles · `ubicacion_bingo_bucle` · 31/12/2026 19:31 UTC · texto d248f53d41de8a9c
 Resultado: RECHAZADO  
 
