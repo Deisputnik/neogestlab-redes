@@ -1,5 +1,5 @@
 {
- "hora_utc": "2026-12-31 01:21 UTC",
+ "hora_utc": "2026-12-31 01:22 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -154,13 +154,22 @@
    "regla": "R2"
   },
   {
+   "pieza": "691_jambo_foto_con_filtro",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 115.1,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "700_jambo_baja_del_telefono",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
    "horas_para_salir": 139.1,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "705_jambo_curso_de_hipnosis",
@@ -200,13 +209,13 @@
   }
  ],
  "piezas": {
-  "paradas": 10,
+  "paradas": 11,
   "por_tipo": {
    "rechazada": 1,
-   "sin_nota": 4,
-   "sin_render": 5
+   "sin_nota": 6,
+   "sin_render": 4
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 10,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -215,7 +224,7 @@
   "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 5,
   "guiones_pendientes": 0,
   "montadas": []
  },
