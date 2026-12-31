@@ -53,7 +53,7 @@ jobs:
       - name: Herramientas (ffmpeg, fuentes, Python, motor)
         run: |
           bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
-          pip install -q edge-tts faster-whisper numpy anthropic
+          pip install -q edge-tts faster-whisper "av==13.1.0" numpy anthropic   # av más nueva rompe la transcripción (metadata_errors)
           CH="$(command -v google-chrome)"; echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
           cd render/estudio && npm ci --no-audit --no-fund && npx vite build
       - name: Rhubarb Lip Sync (sincronía de labios)
