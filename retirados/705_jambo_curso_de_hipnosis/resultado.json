@@ -22,5 +22,66 @@
   "historia": {
     "estado": "publicada",
     "media_id": "17915818626670846"
+  },
+  "retirada": {
+    "cuando": "2026-12-31T14:01:20Z",
+    "solo_comprobacion": false,
+    "redes": {
+      "instagram_reel": {
+        "accion": "borrar",
+        "id": "18122388482275015",
+        "antes_existia": true,
+        "pedido_ok": false,
+        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZJx8I2aBgcI-tlm_F9MnlH\"}}",
+        "retirado": false,
+        "comprobacion": "SIGUE existiendo",
+        "detalle": "{'id': '18122388482275015'}"
+      },
+      "instagram_historia": {
+        "accion": "borrar",
+        "id": "17915818626670846",
+        "antes_existia": true,
+        "pedido_ok": false,
+        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHQ9W0ev8Fwb70pccBSJWw-\"}}",
+        "retirado": false,
+        "comprobacion": "SIGUE existiendo",
+        "detalle": "{'id': '17915818626670846'}"
+      },
+      "youtube": {
+        "accion": "poner en privado",
+        "id": "DxqYvIIV_T8",
+        "pedido_ok": true,
+        "respuesta": "privado pedido",
+        "retirado": false,
+        "comprobacion": "estado en YouTube: public"
+      },
+      "facebook_reel": {
+        "accion": "borrar",
+        "id": "1713547350452098",
+        "antes_existia": true,
+        "pedido_ok": true,
+        "respuesta": {
+          "success": true
+        },
+        "retirado": true,
+        "comprobacion": "la red ya no lo devuelve",
+        "detalle": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1713547350452098' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/d"
+      },
+      "facebook_historia": {
+        "accion": "borrar",
+        "id": "1441252204750491",
+        "antes_existia": false,
+        "pedido_ok": false,
+        "respuesta": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '1441252204750491' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\"",
+        "retirado": true,
+        "comprobacion": "la red ya no lo devuelve",
+        "detalle": "Facebook HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (id)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7Az7F2rKLNZUlO8e3LTOKM\"}}"
+      },
+      "tiktok": {
+        "accion": "nada",
+        "retirado": true,
+        "comprobacion": "no se había mandado a TikTok; la pieza apartada ya no se manda"
+      }
+    }
   }
 }
