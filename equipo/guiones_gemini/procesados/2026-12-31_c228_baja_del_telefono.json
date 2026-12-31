@@ -1,0 +1,125 @@
+{
+  "slug": "baja_del_telefono",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "conchaqueton",
+  "capitulo": 228,
+  "titulo_capitulo": "La baja imposible",
+  "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL TELÉFONO",
+  "juego": "Concha intenta dar de baja el teléfono y el Nene la libra poniendo la línea a nombre de otro.",
+  "premisa_una_frase": "Concha quiere darse de baja del teléfono y el Nene la declara muerta para librarla de la permanencia.",
+  "giro": "El nuevo titular es Ramón, la bolsa de agua, que nunca coge el teléfono.",
+  "resumen": "Ni muerta la sueltan, así que el Nene pone la línea a nombre de la bolsa de agua de Concha.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "conchaqueton",
+      "emo": "dolido",
+      "t": "¿Tú has conseguido dar de baja un teléfono, hijo?"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "t": "Quiero la baja, señorita. Me cobran hasta el frío.",
+      "por_que_hace_gracia": "Lo intenta.",
+      "telefono": true,
+      "responde": "Le regalamos tres meses, señora.",
+      "responde_voz": "mujer"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Deme, señora. Apaño fino: usted está muerta.",
+      "por_que_hace_gracia": "El Nene toma el mando."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "La titular ha fallecido. Un trance sublime.",
+      "por_que_hace_gracia": "Habla fino para colarlo.",
+      "telefono": true,
+      "responde": "La permanencia sigue viva, caballero.",
+      "responde_voz": "mujer"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¿Ni muerta me sueltan? ¡Me cago en todo!",
+      "por_que_hace_gracia": "La compañía gana.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Tranquila, jefa. He cambiado el titular.",
+      "por_que_hace_gracia": "Plan B."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "t": "¿A quién le has colocado mi línea, sinvergüenza?",
+      "por_que_hace_gracia": "Teme lo peor."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "A Ramón. Diez euritos el trámite.",
+      "por_que_hace_gracia": "La bolsa de agua es titular.",
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Si Ramón es una bolsa de agua, coño!",
+      "por_que_hace_gracia": "Protesta."
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Por eso. Que lo llamen: ese teléfono no lo coge.",
+      "por_que_hace_gracia": "El moroso perfecto.",
+      "risa": true
+    }
+  ],
+  "remates_descartados": [
+    "Que le embarguen el tapón.",
+    "Ramón ya tiene deudas: es todo un hombre.",
+    "Si le reclaman, que hierva.",
+    "Ramón firma con la gota."
+  ],
+  "comentario": "Para darme de alta tardé un minuto; para la baja voy por el tercer invierno. ¿Cuál no consigues quitarte?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-31T00:43:11Z",
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "fee00c68702c6c7b",
+    "golpe": {
+      "golpe_replica": 10,
+      "golpe": "El Nene le traspasa la titularidad del teléfono a una bolsa de agua para que la compañía nunca pueda hablar con el titular."
+    },
+    "lectura": {
+      "quien": "Concha",
+      "quiere": "Dar de baja su línea de teléfono",
+      "impide": "La compañía telefónica pone pegas y mantiene la permanencia incluso si la titular supuestamente fallece",
+      "acaba": "El Nene le cambia la titularidad de la línea a Ramón, la bolsa de agua caliente de Concha, para que nunca atiendan a la compañía"
+    },
+    "fecha": "2026-12-31T00:46:53Z"
+  },
+  "_montado_como": "700_jambo_baja_del_telefono",
+  "_montado": "2026-12-31T00:48Z"
+}

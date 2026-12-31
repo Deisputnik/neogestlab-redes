@@ -1,28 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:43 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:48 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.8 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.8 | R7 |
-| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.8 | R7 |
-| 690_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.8 | R7 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.8 | R7 |
-| 692_jambo_baja_del_telefono | sin_render | Supervisor | 139.8 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.8 | R7 |
-| 694_jambo_vater_de_la_basura | sin_render | Supervisor | 187.8 | R7 |
-| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.8 | R7 |
-| 696_jambo_visita_con_calefaccion | sin_render | Supervisor | 235.8 | R7 |
-| 697_jambo_no_quiero_nada | sin_render | Supervisor | 259.8 | R7 |
-| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.8 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.7 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.7 | R7 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 43.7 | R7 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.7 | R7 |
+| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.7 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.7 | R7 |
+| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.7 | R7 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.7 | R7 |
+| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.7 | R7 |
+| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.7 | R7 |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
@@ -31,6 +28,8 @@
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h

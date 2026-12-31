@@ -1,0 +1,150 @@
+[
+  {
+    "slug": "700_jambo_baja_del_telefono",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO INTENTAS DAR DE BAJA EL TELÉFONO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "conchaqueton",
+        "v": "¿Tú has conseguido dar de baja un teléfono, hijo?",
+        "t": "¿Tú has conseguido dar de baja un teléfono, hijo?",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "dolido",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Quiero la baja, señorita. Me cobran hasta el frío.",
+        "t": "Quiero la baja, señorita. Me cobran hasta el frío.",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "telefono": true,
+        "responde": "Le regalamos tres meses, señora.",
+        "responde_voz": "mujer"
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Deme, señora. Apaño fino: usted está muerta.",
+        "t": "Deme, señora. Apaño fino: usted está muerta.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "La titular ha fallecido. Un trance sublime.",
+        "t": "La titular ha fallecido. Un trance sublime.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "telefono": true,
+        "responde": "La permanencia sigue viva, caballero.",
+        "responde_voz": "mujer"
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¿Ni muerta me sueltan? ¡Me cago en todo!",
+        "t": "¿Ni muerta me sueltan? ¡Me cago en todo!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Tranquila, jefa. He cambiado el titular.",
+        "t": "Tranquila, jefa. He cambiado el titular.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¿A quién le has colocado mi línea, sinvergüenza?",
+        "t": "¿A quién le has colocado mi línea, sinvergüenza?",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "A Ramón. Diez euritos el trámite.",
+        "t": "A Ramón. Diez euritos el trámite.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Si Ramón es una bolsa de agua, coño!",
+        "t": "¡Si Ramón es una bolsa de agua, coño!",
+        "p": [
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flores"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "Por eso. Que lo llamen: ese teléfono no lo coge.",
+        "t": "Por eso. Que lo llamen: ese teléfono no lo coge.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 228,
+    "titulo_capitulo": "La baja imposible",
+    "sin_casa": true
+  }
+]

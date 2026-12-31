@@ -15,7 +15,12 @@
       "e": "gancho",
       "h": "conchaqueton",
       "emo": "dolido",
-      "t": "¿Tú has conseguido dar de baja un teléfono, hijo?"
+      "t": "¿Tú has conseguido dar de baja un teléfono, hijo?",
+      "v": "¿Tú has conseguido dar de baja un teléfono, hijo?",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
@@ -25,14 +30,30 @@
       "por_que_hace_gracia": "Lo intenta.",
       "telefono": true,
       "responde": "Le regalamos tres meses, señora.",
-      "responde_voz": "mujer"
+      "responde_voz": "mujer",
+      "v": "Quiero la baja, señorita. Me cobran hasta el frío.",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Deme, señora. Apaño fino: usted está muerta.",
-      "por_que_hace_gracia": "El Nene toma el mando."
+      "por_que_hace_gracia": "El Nene toma el mando.",
+      "v": "Deme, señora. Apaño fino: usted está muerta.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "fiesta"
+      }
     },
     {
       "e": "gag",
@@ -42,7 +63,12 @@
       "por_que_hace_gracia": "Habla fino para colarlo.",
       "telefono": true,
       "responde": "La permanencia sigue viva, caballero.",
-      "responde_voz": "mujer"
+      "responde_voz": "mujer",
+      "v": "La titular ha fallecido. Un trance sublime.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
@@ -50,21 +76,41 @@
       "emo": "grita",
       "t": "¿Ni muerta me sueltan? ¡Me cago en todo!",
       "por_que_hace_gracia": "La compañía gana.",
-      "risa": true
+      "risa": true,
+      "v": "¿Ni muerta me sueltan? ¡Me cago en todo!",
+      "p": [
+        "conchaqueton"
+      ]
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "chulea",
       "t": "Tranquila, jefa. He cambiado el titular.",
-      "por_que_hace_gracia": "Plan B."
+      "por_que_hace_gracia": "Plan B.",
+      "v": "Tranquila, jefa. He cambiado el titular.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "sorpresa",
       "t": "¿A quién le has colocado mi línea, sinvergüenza?",
-      "por_que_hace_gracia": "Teme lo peor."
+      "por_que_hace_gracia": "Teme lo peor.",
+      "v": "¿A quién le has colocado mi línea, sinvergüenza?",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "cono_obra"
+      }
     },
     {
       "e": "gag",
@@ -73,14 +119,29 @@
       "t": "A Ramón. Diez euritos el trámite.",
       "por_que_hace_gracia": "La bolsa de agua es titular.",
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "A Ramón. Diez euritos el trámite.",
+      "p": [
+        "jambo"
+      ]
     },
     {
       "e": "gag",
       "h": "conchaqueton",
       "emo": "grita",
       "t": "¡Si Ramón es una bolsa de agua, coño!",
-      "por_que_hace_gracia": "Protesta."
+      "por_que_hace_gracia": "Protesta.",
+      "v": "¡Si Ramón es una bolsa de agua, coño!",
+      "risa": false,
+      "p": [
+        "conchaqueton"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "flores"
+      }
     },
     {
       "e": "remate",
@@ -88,7 +149,11 @@
       "emo": "chulea",
       "t": "Por eso. Que lo llamen: ese teléfono no lo coge.",
       "por_que_hace_gracia": "El moroso perfecto.",
-      "risa": true
+      "risa": true,
+      "v": "Por eso. Que lo llamen: ese teléfono no lo coge.",
+      "p": [
+        "jambo"
+      ]
     }
   ],
   "remates_descartados": [
@@ -101,6 +166,23 @@
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2026-12-31T00:43:11Z"
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "fee00c68702c6c7b",
+    "golpe": {
+      "golpe_replica": 10,
+      "golpe": "El Nene le traspasa la titularidad del teléfono a una bolsa de agua para que la compañía nunca pueda hablar con el titular."
+    },
+    "lectura": {
+      "quien": "Concha",
+      "quiere": "Dar de baja su línea de teléfono",
+      "impide": "La compañía telefónica pone pegas y mantiene la permanencia incluso si la titular supuestamente fallece",
+      "acaba": "El Nene le cambia la titularidad de la línea a Ramón, la bolsa de agua caliente de Concha, para que nunca atiendan a la compañía"
+    },
+    "fecha": "2026-12-31T00:46:53Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:43:11Z"
 }
