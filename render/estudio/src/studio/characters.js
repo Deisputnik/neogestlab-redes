@@ -42,7 +42,7 @@ export const CHARACTERS = {
   anfeta: { label: "El Anfeta (amigo del Nene)", kind: "human", pants: "#232a44", shoes: "#f2f2f2", skin: "#e9b791", shirt: "#e8791f", tie: null, hair: "#b5521c", belly: 0.74, alto: 0.95, chandal: true, cinta: true, tupe: true },
   ruskis: { label: "El Ruskis (amigo del Nene)", kind: "human", pants: "#5a1f33", shoes: "#f2f2f2", skin: "#d3a079", shirt: "#6e2440", tie: null, hair: "#2b2320", belly: 1.28, chandalRuskis: true, mangaLarga: true, franjas: "#e8e4d8", gorraPlana: true, gafasSol: true, rinonera: true },
   nino: { label: "El niño del bloque", kind: "human", pants: "#3f5f8f", shoes: "#c0392b", skin: "#f0c39b", shirt: "#d6b13a", tie: null, hair: "#4a3020", belly: 0.8, alto: 0.7, cabezon: 1.2, gafasRedondas: true, mochila: true, bermudas: true },
-  // La novia de Felipe (30/12/2026, orden del dueño: personaje completo, mandona, ojos rasgados). Nombre PROVISIONAL (cambiar `label` y NOMBRES_COMPLETOS).
+  // La novia de Felipe (30/12/2026, orden del dueño: personaje completo, mandona, ojos rasgados). Nombre «Vanesa Cabó» aprobado por el dueño el 31/12/2026.
   // La gracia es su carácter y la sumisión de Felipe: nunca su origen, ni acento ni tópicos.
   novia: { label: "Vanesa Cabó (novia de Felipe, humana)", kind: "human", pants: "#35507a", shoes: "#f2f2f2", skin: "#eab992", shirt: "#e9e4f2", cazadora: "#2f2a3a", tie: null, hair: "#17131a", belly: 0.84, alto: 0.97, lashes: true, media: true, almendrados: true, labios: "#c2475c" },
   jambo: { label: "Jambo Reseco (chungo, humano)", kind: "human", pants: "#3d4350", shoes: "#1d1d1d", skin: "#c2936d", shirt: "#56564e", tie: null, hair: "#2a2a2a", belly: 0.8, mustache: true, scruffy: true },

@@ -2989,3 +2989,5 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2026-12-31 03:11 UTC · Calidad (API) · evaluadas 1 piezas: 698_jambo_permiso_para_la_cana aprobada (95) [respaldo Gemini]: Ejecución impecable del formato HISTORIA. La estructura circular (empezar chuleando de libertad y acabar enseñando a obedecer) funciona perfectamente y mantiene el hilo de principio a fin. El gancho interpela al espectador desde el segundo cero con una pregunta desafiante. Cumple con la duración red · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
 
 2026-12-31 06:11 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2026-12-31 06:12 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (28 al día, 0 sin render todavía) · nada
+
+2026-12-31 · Dibujo (orden del dueño) · activado el dibujo pulido «B» con decorados dibujados; los capítulos de la cola se vuelven a dibujar con las mismas voces (render_dibujo.yml) · marcha atrás en serie_jambo.md §8 · nada del dueño

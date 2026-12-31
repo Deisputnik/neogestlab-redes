@@ -19,7 +19,7 @@ no se apunta a mano: lo saca `herramientas/coherencia.py` de `cola/` y `publicad
   Orden del dueño 30/12/2026: a Rosa le empieza a gustar y le llama «Nene»; él le cuela de vez en cuando una palabra culta para impresionarla;
   el padre se opone como siempre porque la necesita para que le haga los recados.
 - **Felipe y su novia (orden del dueño 30/12/2026): ella le manda y él es su marioneta; se le va pegando su personalidad, poco a poco.**
-  Solo cuando Felipe sale en la historia; no es un tema obligatorio. Ella (Vanesa Cabó, nombre provisional) ya tiene dibujo y voz: puede salir («novia») o mandar por teléfono.
+  Solo cuando Felipe sale en la historia; no es un tema obligatorio. Ella (Vanesa Cabó) ya tiene dibujo y voz: puede salir («novia») o mandar por teléfono.
   - Capítulos 224-233: repite como suyo algo que dice o le gusta a ella.
   - Capítulos 234-243: además, pide permiso antes de decir que sí.
   - Desde el 244: además, cambia de opinión en cuanto ella habla o aparece. Ya habla como ella.
