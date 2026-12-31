@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 01:46 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-31 01:49 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -10,6 +10,8 @@
 | 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 66.7 | R2 |
 | 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 90.7 | R2 |
 | 691_jambo_foto_con_filtro | sin_nota | Calidad | 114.7 | R2 |
+| 700_jambo_baja_del_telefono | sin_nota | Calidad | 138.7 | R2 |
+| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 162.7 | R2 |
 | 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 186.7 | R4 |
 | 706_jambo_no_quiero_nada | sin_render | Supervisor | 234.7 | R4 |
 | 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 282.7 | R4 |
@@ -48,7 +50,7 @@
 - Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 49 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 11, clave 3: 18
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 78578 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.93 días al ciclo siguiente · caben ≈ 112 capítulos enteros (≈ 8.1 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 78578 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.92 días al ciclo siguiente · caben ≈ 112 capítulos enteros (≈ 8.1 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

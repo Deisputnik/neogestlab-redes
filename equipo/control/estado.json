@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-31 01:46 UTC",
+ "hora_utc": "2026-12-31 01:49 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 17 min (mínimo 25))",
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 20 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
@@ -142,7 +142,7 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 66.7,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -160,7 +160,25 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 114.7,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.5 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "700_jambo_baja_del_telefono",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 138.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "693_jambo_escondido_tras_la_puerta",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 162.7,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -192,21 +210,21 @@
   }
  ],
  "piezas": {
-  "paradas": 9,
+  "paradas": 11,
   "por_tipo": {
-   "sin_nota": 5,
+   "sin_nota": 7,
    "sin_render": 4
   },
-  "con_accion_auto": 9,
+  "con_accion_auto": 11,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 11
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 4,
   "guiones_pendientes": 0,
   "montadas": []
  },
