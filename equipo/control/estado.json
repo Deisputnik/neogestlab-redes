@@ -6,6 +6,7 @@
  "notas": [
   "R2 calidad_api.yml: no se lanza (la última se lanzó hace 17 min (mínimo 25))",
   "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -110,12 +111,12 @@
  "atascos": [
   {
    "pieza": "686_jambo_salir_del_grupo_familiar",
-   "tipo": "rechazada",
-   "rol": "Creador",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
    "urgencia": 2,
    "horas_para_salir": 18.7,
-   "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
-   "regla": "ninguna"
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
   },
   {
    "pieza": "688_sabias_que_pildoras_de_tomate",
@@ -193,11 +194,10 @@
  "piezas": {
   "paradas": 9,
   "por_tipo": {
-   "rechazada": 1,
    "sin_nota": 5,
-   "sin_render": 3
+   "sin_render": 4
   },
-  "con_accion_auto": 8,
+  "con_accion_auto": 9,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

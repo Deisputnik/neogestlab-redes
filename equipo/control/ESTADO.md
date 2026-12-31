@@ -4,7 +4,7 @@
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 18.7 | ninguna |
+| 686_jambo_salir_del_grupo_familiar | sin_render | Supervisor | 18.7 | R7 |
 | 688_sabias_que_pildoras_de_tomate | sin_nota | Calidad | 32.7 | R2 |
 | 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 42.7 | R2 |
 | 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 66.7 | R2 |
