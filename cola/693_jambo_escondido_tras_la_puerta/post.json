@@ -43,19 +43,20 @@
   },
   "capitulo": 230,
   "titulo_capitulo": "No hay nadie",
-  "renderizado": false,
+  "renderizado": "2026-12-31T01:49:09+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/693_jambo_escondido_tras_la_puerta.mp4",
   "tiktok": {
     "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/693_jambo_escondido_tras_la_puerta_corto.mp4"
   },
   "_duracion_s": 43.2,
   "voz_neo": "elevenlabs",
   "ab_pausa": "B",
-  "ab_hueco_s": 0.2
+  "ab_hueco_s": 0.2,
+  "asset": "693_jambo_escondido_tras_la_puerta.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/693_jambo_escondido_tras_la_puerta.mp4"
 }
