@@ -94,8 +94,12 @@ def _limites_guion(guion, es7=None):
     if not any(e.get("e") == "remate" for e in esc):
         f.append("sin remate")
     golpes = sum(1 for e in esc if e.get("e") == "gag")
-    if not gg.MIN_GAGS <= golpes <= gg.MAX_GAGS:
-        f.append(f"{golpes} golpes (límites {gg.MIN_GAGS}-{gg.MAX_GAGS})")
+    lo_g, hi_g = gg.MIN_GAGS, gg.MAX_GAGS
+    if guion.get("_historia"):   # el formato HISTORIA tiene su propio validador (historia.py): gancho + golpes + remate
+        import historia
+        lo_g, hi_g = historia.ESCENAS_MIN - 2, historia.ESCENAS_MAX - 2
+    if not lo_g <= golpes <= hi_g:
+        f.append(f"{golpes} golpes (límites {lo_g}-{hi_g})")
     if guion.get("_guion_v11"):
         # 21/12/2026: el formato sketch v11 sustituye los topes v7-v10 y cuenta con sus propias constantes y su propio contador (sketch_v11.VOZ_MIN/VOZ_MAX);
         # medirlo con el tope v7 daba un fallo falso en 662 (121 palabras con otro contador, 45-65 s dentro de lo permitido).
