@@ -5,7 +5,7 @@ import { drawNewSet, drawNewForeground, NEW_SETS, drawMerchChest } from "./sets2
 import { PALETTE, RADIO, PISTA } from "./brand.js";
 import { parpadeo, formaDeApertura, poseDe, brazo, balanceo, geometriaPiernas, extremidad } from "./animacion.js";
 import { PROP, humano, piernas, brazoTelefono, brazoRobot } from "./dibujo2.js";
-import { dibujarPro, ESCALA as ESCALA_PRO } from "./dibujo3.js";
+import { dibujarPro, ESCALA as ESCALA_PRO, dibujarNeoPro } from "./dibujo3.js";
 
 const INK = "#161824";
 // 30/12/2026: "nuevo" = dibujo definitivo (dibujo2.js); "clasico" = el anterior (interruptor: equipo/control/dibujo.json). El Laboratorio (c.nuevo) usa el clásico.
@@ -1000,6 +1000,15 @@ function drawCharacterBase(ctx, who, o) {
   ctx.translate(o.x, o.y);
   if (o.flip) { ctx.scale(-1, 1); st.lookX = -st.lookX; st.mira = -st.mira; }
   ctx.lineJoin = "round";
+  if (who === "neo" && (DIBUJO === "pulido" || DIBUJO === "animado")) {
+    dibujarNeoPro(ctx, c, u * ESCALA_PRO, st, {
+      cara: (g, cx, cy, w, h) => botFace(g, c, u * ESCALA_PRO, st, cx, cy, w, h),
+      brazo: (g, lado, x, y) => brazoRobot(g, u * ESCALA_PRO, c, st, lado, x, y),
+      flota: botHover(c, t, u * ESCALA_PRO),
+    });
+    ctx.restore();
+    return;
+  }
   if (esPro(c)) {   // muestras: dibujo pulido o animado, con su propio cuerpo, sombra y teléfono
     const cp = c.scruffy && st.nene >= 1 ? { ...c, shirt: CAMISETA_NENE[st.nene] } : c;
     dibujarPro(ctx, cp, u * ESCALA_PRO, st, who, DIBUJO);

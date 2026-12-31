@@ -757,3 +757,32 @@ export function dibujarPro(ctx, c, u, st, quien, modo) {
   });
   if (c.scruffy && st.nene < 1) mosca(ctx, u, K, st);
 }
+
+// ---------- Neo en el mismo acabado que los humanos (31/12/2026: el cierre de Neo vuelve a ser obligatorio) ----------
+// Robot cápsula con colores planos, una sola sombra, líneas interiores finas y el mismo contorno exterior grueso. `cara` pinta la pantalla
+// (botFace de characters.js) y `brazo` el brazo articulado (brazoRobot). Origen en los pies; altura total ≈ 128 unidades.
+export function dibujarNeoPro(ctx, c, u, st, { cara, brazo, flota = 0 }) {
+  LUZ = st.flip ? -1 : 1;
+  elipse(ctx, 0, 0.4 * u, 24 * u, 3.8 * u, "rgba(30,10,40,0.2)");
+  const alto = flota - (st.talk ? Math.abs(Math.sin(st.t * 9)) * st.forma.open * 1.5 : 0) * u;
+  conContorno(ctx, u, (g) => {
+    const caja = (x, y, w, h, r) => P((p) => p.roundRect(x * u, y * u, w * u, h * u, r * u));
+    [-1, 1].forEach((s) => {   // piernas y botas
+      forma(g, u, caja(s * 9 - 3, -34, 6, 30, 3), c.body2, { sombra: 1.2 });
+      elipse(g, s * 9 * u, -19 * u, 3.6 * u, 3.6 * u, c.body);
+      forma(g, u, P((p) => { p.moveTo((s * 9 - 8) * u, 0); p.quadraticCurveTo((s * 9 - 8) * u, -8 * u, s * 9 * u, -8 * u); p.quadraticCurveTo((s * 9 + 8) * u, -8 * u, (s * 9 + 8) * u, 0); p.closePath(); }), c.body, { sombra: 1.4 });
+    });
+    g.save(); g.translate(0, alto);
+    brazo(g, -1, -22 * u, -68 * u);
+    forma(g, u, caja(-23, -108, 46, 78, 22), c.body, { sombra: 6 });
+    forma(g, u, caja(-23, -48, 46, 8, 1), c.body2, { sombra: 6, lw: 0.55 });
+    forma(g, u, caja(-7, -38, 14, 5, 2.5), c.glow, { sombra: 0, lw: 0.55 });
+    trazo(g, u, "rgba(255,255,255,0.4)", 2.4, [-16, -92, -15, -101, -6, -103]);
+    [-1, 1].forEach((s) => forma(g, u, caja(s * 24.5 - 3.5, -92, 7, 17, 3.5), c.body2, { sombra: 1 }));
+    trazo(g, u, INK, 1.6, [0, -108, 0, -119]);
+    forma(g, u, P((p) => p.arc(0, -122 * u, 4.2 * u, 0, TAU)), st.talk > 0.3 ? c.glow : "#ff8fc8", { sombra: 1 });
+    cara(g, 0, -80 * u, 36 * u, 30 * u);
+    brazo(g, 1, 22 * u, -68 * u);
+    g.restore();
+  });
+}
