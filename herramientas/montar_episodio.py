@@ -24,6 +24,7 @@ import sys
 import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bucle45 as BU
 import formato_serie as FS   # noqa: E402  10/12/2026: final nuevo, padre de Rosa, cabra automática y «¿Sabías que?» (una sola definición)
 import telefono as TEL   # noqa: E402  30/12/2026: una llamada sin móvil marcado no se monta
 import coherencia as CO   # noqa: E402  30/12/2026: un guion HISTORIA no se monta sin pasar la prueba del lector a ciegas
@@ -408,6 +409,19 @@ def validar(g, escenas, titulos, slugs, difs):
     return m
 
 
+def validar_bucle(g, escenas, titulos, slugs, difs):
+    m = BU.validar({**g, "escenas": escenas})
+    if norm(str(g.get("titulo_fijo") or "")).strip() in titulos:
+        m.append(f"duplicado: ya hay un episodio con el título «{g.get('titulo_fijo')}»")
+    if slug_base(g.get("slug", "")) in slugs:
+        m.append(f"duplicado: ya existe un episodio «{slug_base(g.get('slug', ''))}»")
+    voz = norm(" ".join(e["v"] for e in escenas))
+    m += [f"palabra que la voz dice mal: «{w}»" for w in difs if re.search(r"(?<![a-z])" + re.escape(w) + r"(?![a-z])", voz)]
+    if g.get("set") not in {"salon3d", "cocina3d", "dormitorio3d", "bano3d", "pasillo3d", "portal", "terraza", "bar", "calle"}:
+        m.append(f"set inválido: {g.get('set')!r}")
+    return m + TEL.validar(escenas)
+
+
 # ---------------------------------------------------------------- textos
 def frase(s):
     s = str(s).strip()
@@ -693,6 +707,9 @@ def construir_eps(g, escenas, nombre):
             ep["titulo_capitulo"] = str(g["titulo_capitulo"]).strip()
     if g.get("formato") == FS.FORMATO_SABIAS_QUE:   # 10/12/2026: la casa justo tras la frase y 0,7 s (gen_episodios.py)
         ep["casa_pos"], ep["casa_dur"] = FS.SABIAS_CASA_POS, FS.SABIAS_CASA_DUR
+    if g.get("_bucle"):
+        ep["bucle"] = True
+        ep.pop("capitulo", None); ep.pop("titulo_capitulo", None)
     if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: formato sketch: sin plano de casa por fuera a mitad (cortaba la historia tras el primer golpe)
         ep["sin_casa"] = True
     if isinstance(g.get("noticia"), dict) and g["noticia"].get("titular"):   # 19/12/2026: rótulo con el titular real al inicio
@@ -775,24 +792,48 @@ def main(argv):
         if g.get("_historia") and not CO.aprobado(g):   # 30/12/2026: sin veredicto espera en pendientes/; no se aprueba por defecto
             print(f"ESPERA {base}: todavía no ha pasado la prueba de coherencia (herramientas/coherencia.py)")
             continue
+        bucle = bool(g.get("_bucle"))   # 31/12/2026: estructura de bucle (herramientas/bucle45.py)
+        if bucle:
+            estado, motivo = BU.puerta(g, ahora)
+            if estado == "espera":
+                print(f"ESPERA {base}: {motivo}")
+                continue
+            if estado == "veto":
+                print(f"DESCARTADO {base}: veto del dueño: {motivo}")
+                mover(f, DESCARTADOS, {"_motivo_descarte": f"veto del dueño: {motivo}", "_descartado": ahora.strftime("%Y-%m-%dT%H:%MZ")}, dry)
+                continue
+        elif (BU.activo() and g.get("formato") != FS.FORMATO_SABIAS_QUE and isinstance(g.get("capitulo"), int)
+              and str(g.get("generado") or "") >= BU.CORTE):
+            motivo = "estructura anterior: desde el 31/12 todo capítulo lleva gancho, Neo, «¿Sabías que?» y bucle (herramientas/bucle45.py)"
+            print(f"DESCARTADO {base}: {motivo}")
+            mover(f, DESCARTADOS, {"_motivo_descarte": motivo, "_descartado": ahora.strftime("%Y-%m-%dT%H:%MZ")}, dry)
+            continue
         g, motivo_final = FS.migrar_final(g)   # 10/12/2026: borrador con el final antiguo de Sindy → final nuevo (o se descarta si la pregunta no cabe)
         sabias = g.get("formato") == FS.FORMATO_SABIAS_QUE
         escenas, prob = preparar(g)
         if motivo_final:
             prob.append(motivo_final)
-        motivos = prob + (validar_sabias_que(g, escenas, titulos, slugs, difs) if sabias else validar(g, escenas, titulos, slugs, difs))
+        if bucle:
+            motivos = prob + validar_bucle(g, escenas, titulos, slugs, difs)
+        else:
+            motivos = prob + (validar_sabias_que(g, escenas, titulos, slugs, difs) if sabias else validar(g, escenas, titulos, slugs, difs))
         if motivos:
             print(f"DESCARTADO {base}: {'; '.join(motivos)}")
             mover(f, DESCARTADOS, {"_motivo_descarte": "; ".join(motivos), "_descartado": ahora.strftime("%Y-%m-%dT%H:%MZ")}, dry)
             continue
         n = siguiente_numero(nombres, reservados)
         nombre = f"{n:03d}_{'sabias_que' if sabias else 'jambo'}_{slug_base(g['slug'])}"[:64].rstrip("_")
-        FS.normalizar_padre(escenas)         # 10/12/2026: padre de Rosa (seseo solo suyo, pareja en plano, Rosa detrás)
-        if g.get("_guion_v11") or g.get("juego"):   # 19/12/2026: en el sketch, quien habla se ve: Rosa sale delante cuando es su réplica
+        if bucle:
+            for e in escenas:   # dos personajes como mucho en plano: solo el seseo del padre
+                if e.get("h") == FS.PADRE:
+                    e["v"], e["t"] = FS.sesear(e["v"]), FS.sesear(e["t"])
+        else:
+            FS.normalizar_padre(escenas)         # 10/12/2026: padre de Rosa (seseo solo suyo, pareja en plano, Rosa detrás)
+        if not bucle and (g.get("_guion_v11") or g.get("juego")):   # 19/12/2026: en el sketch, quien habla se ve: Rosa sale delante cuando es su réplica
             for e in escenas:
                 if isinstance(e, dict) and e.get("h") == "rosa" and isinstance(e.get("cast"), dict):
                     e.pop("cast")
-        FS.cabra_auto(nombre, escenas)       # 10/12/2026: la cabra cruza sola, determinista por id; idempotente (gen_episodios.py repite la llamada)
+        if not bucle: FS.cabra_auto(nombre, escenas)       # 10/12/2026: la cabra cruza sola, determinista por id; idempotente (gen_episodios.py repite la llamada)
         carpeta = os.path.join(COLA, nombre)
         dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
         cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None,
@@ -811,9 +852,11 @@ def main(argv):
         guion = construir_guion(g, escenas)
         post = construir_post_sabias_que(guion, n, cuando, sig) if sabias else construir_post(guion, escenas, n, cuando, sig)
         est = duracion_estimada(guion["escenas"] if (guion.get("pregunta_existencial") or FS.final_de(guion)) else escenas, None)
-        if est > 68:
+        if bucle:
+            post["_bucle"] = True
+        elif est > 68:
             avisos.append(f"duración estimada {est:.0f} s: cerca del tope de 70 s; Calidad la medirá en el render")
-        if not guion.get("recuerdo") and not sabias:
+        if not guion.get("recuerdo") and not sabias and not bucle:
             avisos.append("falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir")
         if avisos:
             post["_avisos_montaje"] = avisos

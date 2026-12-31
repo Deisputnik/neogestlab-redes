@@ -63,7 +63,7 @@ jobs:
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
-        run: COHERENCIA_PLAZO=180 timeout 240 python3 -u herramientas/coherencia.py pendientes
+        run: COHERENCIA_PLAZO=150 timeout 900 python3 -u herramientas/coherencia.py pendientes
 
       - name: Controlador (reglas R1-R9; R6 monta episodios y R9 borra expiradas en cola/ antes del commit)
         run: python3 herramientas/controlador.py

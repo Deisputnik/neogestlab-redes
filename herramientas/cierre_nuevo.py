@@ -19,7 +19,7 @@ CLIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "recursos", "cie
 def necesita_cierre(post, carpeta):
     """¿La pieza de esta carpeta es un episodio largo (o su rehecho completo) al que aún no se le ha puesto el cierre?"""
     post = post or {}
-    if post.get("_cierre_corregido"):
+    if post.get("_cierre_corregido") or post.get("_bucle"):   # 31/12/2026: en bucle no se tapa el final
         return False
     if post.get("rehecho"):
         return post["rehecho"].get("formula") == "golpe_primero"

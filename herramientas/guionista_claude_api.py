@@ -22,6 +22,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guionista_claude as GC
 import sketch_v11 as SK
 
+import bucle45 as BU   # noqa: E402
+
 DESDE = dt.date(2027, 1, 1)
 INTERRUPTOR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "equipo", "control", "GUIONISTA_API_ACTIVO")
 MODELO = os.environ.get("GUIONISTA_MODELO", "claude-sonnet-5-6")
@@ -42,6 +44,8 @@ def encargo():
         print(txt.strip())
         return None
     corte = txt.find("## 8. EL EQUIPO Y CÓMO TERMINAR")
+    if corte < 0 and "ESTRUCTURA FIJA" in txt:   # 31/12/2026: el encargo de bucle no lleva sección 8
+        return txt + "\n" + FINAL
     if corte < 0:
         raise RuntimeError("el encargo ya no tiene la sección 8: hay que revisar guionista_claude_api.encargo")
     return txt[:corte] + FINAL
@@ -76,6 +80,12 @@ def fallos_validador(lote):
     for i, ep in enumerate(lote):
         if not isinstance(ep, dict):
             out[f"#{i}"] = ["no es un objeto JSON"]
+            continue
+        if BU.activo():
+            ep.update(_bucle=True, _historia=True, _guion_v11=True)
+            m = BU.validar(ep)
+            if m:
+                out[ep.get("slug") or f"#{i}"] = m
             continue
         ep["_guion_v9"] = ep["_guion_v11"] = ep["_historia"] = True
         motivos = [*SK.validar(ep), *GC.validar_gancho(ep)]   # las mismas comprobaciones que la tarea programada (30/12/2026)

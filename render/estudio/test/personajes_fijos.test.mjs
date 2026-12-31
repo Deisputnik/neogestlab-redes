@@ -14,6 +14,7 @@ const PIEZAS = ["drawMelenaAtras", "barbaPoblada", "pelosRevueltos", "accAtras",
 
 const actual = {
   "dibujo2.js": huella(readFileSync(new URL("../src/studio/dibujo2.js", import.meta.url), "utf8")),
+  // 31/12/2026: Neo pasa al acabado pulido por orden del dueño («dibujado en el nuevo formato»); el resto de personajes no cambia
   // 31/12/2026: dibujo pulido (B), elegido por el dueño («La B me gusta más, es muy profesional»)
   "dibujo3.js": huella(readFileSync(new URL("../src/studio/dibujo3.js", import.meta.url), "utf8")),
   ...Object.fromEntries(PIEZAS.map((n) => [`pieza:${n}`, huella(C[n].toString())])),

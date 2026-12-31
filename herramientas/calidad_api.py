@@ -100,6 +100,17 @@ def gancho_cero(v):
     return {"cumple": False, "por_que": ""}
 
 
+def politica_entiende(datos, guion):
+    """31/12/2026 (orden del dueño): un capítulo cuya historia no se entiende viendo solo el vídeo no aprueba, saque lo que saque en lo demás.
+    En la estructura de bucle la casilla es obligatoria: sin rellenar tampoco aprueba."""
+    v = datos.get("se_entiende_solo_video")
+    if v is False or (v is not True and isinstance(guion, dict) and guion.get("_bucle")):
+        datos = dict(datos, aprobado=False, nota=min(int(datos.get("nota", 0)), 60))
+        datos["motivos"] = ["NO SE ENTIENDE viendo solo el vídeo" + (": " + str(datos.get("historia_en_dos_frases")) if datos.get("historia_en_dos_frases") else "")] + list(datos.get("motivos") or [])
+        datos.setdefault("como_arreglarlo", "GUIONISTA: reescribir la historia para que se entienda sola")
+    return datos
+
+
 def politica_risa(datos, guion, intentos):
     """Aplica el bloque V8 al veredicto del modelo para un episodio de El Jambo. Devuelve (accion, datos, mensaje), como vg.politica_version:
       "ok"         escribir tal cual (con risas_detectadas y gancho_segundo_cero normalizados);
@@ -416,6 +427,13 @@ HERRAMIENTAS = [
                               "properties": {"frase": {"type": "string"}, "mecanismo": {"type": "string"}},
                               "required": ["frase", "mecanismo"]},
                 },
+                "se_entiende_solo_video": {
+                    "type": "boolean",
+                    "description": ("Capítulos de El Jambo, OBLIGATORIO: viendo SOLO el vídeo (sin texto del post ni guion), ¿se sabe quién quiere qué, qué "
+                                    "se lo impide y cómo acaba, y ninguna frase depende de algo que no se ha visto ni dicho? Si es false la pieza se "
+                                    "rechaza aunque todo lo demás sea perfecto."),
+                },
+                "historia_en_dos_frases": {"type": "string", "description": "Capítulos de El Jambo: la historia que has entendido viendo solo el vídeo."},
                 "gancho_segundo_cero": {
                     "type": "object",
                     "description": ("Episodios de El Jambo (bloque V8): ¿la primera frase (4-7 palabras, en mitad del lío, con dinero, culpa o plazo) "
@@ -499,6 +517,14 @@ def _es_jambo(pid, post):
 def _linea_v8(guion):
     """04/12/2026: si el bloque V8 «Risa y enganche» bloquea (guion v8) o solo baja nota (guion anterior al corte)."""
     gen = vg.fecha_generado(guion)
+    if isinstance(guion, dict) and guion.get("_bucle"):   # 31/12/2026: estructura fija (herramientas/bucle45.py)
+        return ("VERSIÓN DEL GUION: BUCLE (órdenes del dueño del 31/12/2026; mandan sobre todo lo demás). Los bloqueos V1-V7 NO SE APLICAN. ES CORRECTO que "
+                "NO haya rótulo de título al principio, ni casa por fuera, ni tarjeta final de Neogest Lab, ni frase de prueba gratuita, ni barra de progreso, "
+                "ni créditos: no lo cites nunca como fallo. La marca de agua pequeña sí tiene que verse. EXIGE, y si falta algo la nota es ≤ 89: "
+                "(1) en el segundo 1 alguien habla al espectador, de tú; (2) historia corta con 2 personajes como mucho, que se entiende sola; "
+                "(3) comentario final de Neo, visible y dibujado como los demás, que sale de esta historia; (4) el Nene cierra con «¿Sabías que…?» a cámara; "
+                "(5) el último plano empalma con el primero: sin fundido, sin silencio al final ni al principio; (6) menos de 45 s. Lo demás (audio, voces, "
+                "dibujo, subtítulos, que haga gracia) igual de estricto; nota mínima 90. Rellena se_entiende_solo_video e historia_en_dos_frases.\n\n")
     if isinstance(guion, dict) and guion.get("_historia"):   # 27/12/2026: en HISTORIA el gancho es «al espectador, de tú», sin coletillas obligatorias
         return ("RISA Y ENGANCHE (formato HISTORIA): se piden dos risas claras con mecanismo en `risas_detectadas` y `gancho_segundo_cero` = la primera frase "
                 "habla al espectador de tú, sin saludo, y abre algo que solo se contesta en el remate (NO se exigen 4-7 palabras, ni dinero, culpa o plazo, "
@@ -703,6 +729,8 @@ def evaluar_pieza(cliente, sistema, pid, limite_duro=None):
                                                "is_error": True})
                     continue
                 datos["motivos"] = _lista_motivos(datos.get("motivos"))
+                if jambo:
+                    datos = politica_entiende(datos, guion)
                 if jambo:   # 1/12/2026: criterio por versión de guion (herramientas/version_guion.py)
                     accion, datos, aviso = vg.politica_version(datos, guion, faltas, intentos_version)
                     if accion == "reintentar":

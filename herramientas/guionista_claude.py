@@ -27,6 +27,7 @@ import protagonista as PR
 import guino_pais as GP
 import trama_nene as TN
 import invitados as INV
+import bucle45 as BU
 
 RAIZ = G.RAIZ
 DIR = os.path.join(RAIZ, "equipo", "guionista_claude")
@@ -333,6 +334,10 @@ def preparar(n=None, rehacer=None):
     # 22/12/2026 tarde (orden del dueño): 1 nuevo al día y el resto rehechos: el número pedido en la tarea no manda, manda la reserva.
     n = max(min(N_POR_PASADA, RESERVA_NUEVOS - len(listos) - len(esperando), hueco), 1)
     cap0 = G._siguiente_capitulo()
+    if BU.activo():   # 31/12/2026 (orden del dueño): estructura fija con bucle
+        print(BU.encargo(cap0, n) + "\n## 4. TEMAS YA HECHOS (no repitas): " + ", ".join(G._temas_recientes()[-30:])
+              + "\n\n## 5. REPARTO\n" + _leer("reparto.md"))
+        return 0
     if rehacer is None:
         rehacer = False
     cands = candidatos_rehacer(3) if rehacer else []
@@ -416,22 +421,27 @@ def guardar(ruta, solo_comprobar=False):
     if isinstance(lote, dict):
         lote = [lote]
     hoy = datetime.date.today().isoformat()
-    guardados, rechazados = [], []
+    guardados, rechazados, buenos, escritos = [], [], [], []
     for i, ep in enumerate(lote):
         if not isinstance(ep, dict):
             rechazados.append((f"#{i}", ["no es un objeto JSON"]))
             continue
-        ep["_guion_v9"] = True
-        ep["_historia"] = True   # 27/12/2026: una sola historia (herramientas/historia.py)
-        ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
-        motivos = [*SK.validar(ep), *validar_gancho(ep)]   # 27/12/2026 (aprobado por el dueño): sin gag fijo de Felipe; el gancho lo comprueba el código (4d)
-        n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
-        if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
-        n_esc = len(ep.get("escenas") or [])
-        if n_esc > 13: motivos = [*motivos, f"{n_esc} escenas: 13 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
+        if BU.activo():   # 31/12/2026: estructura fija con bucle (herramientas/bucle45.py)
+            ep.update(_bucle=True, _historia=True, _guion_v11=True)
+            motivos = BU.validar(ep) or BU.validar_tanda([*buenos, ep]).get(ep.get("slug"), [])
+        else:
+            ep["_guion_v9"] = True
+            ep["_historia"] = True   # 27/12/2026: una sola historia (herramientas/historia.py)
+            ep["_guion_v11"] = True   # 19/12/2026: formato SKETCH (herramientas/sketch_v11.py) en lugar de las reglas acumuladas v7-v10
+            motivos = [*SK.validar(ep), *validar_gancho(ep)]   # 27/12/2026 (aprobado por el dueño): sin gag fijo de Felipe; el gancho lo comprueba el código (4d)
+            n_voz = sum(SK.G._palabras(x.get("t")) for x in ep.get("escenas") or [] if isinstance(x, dict))
+            if n_voz > MAX_VOZ_NUEVOS: motivos = [*motivos, f"{n_voz} palabras de voz: recorta a {MAX_VOZ_NUEVOS} como mucho (menos de 45 s); quita la réplica que menos gracia tenga"]
+            n_esc = len(ep.get("escenas") or [])
+            if n_esc > 13: motivos = [*motivos, f"{n_esc} escenas: 13 como mucho (los episodios de 12 o más se ven un 23 % menos)"]
         if motivos:
             rechazados.append((ep.get("slug") or f"#{i}", motivos))
             continue
+        buenos.append(ep)
         if solo_comprobar:
             guardados.append(f"(válido, sin guardar) {ep.get('slug')}")
             continue
@@ -443,8 +453,11 @@ def guardar(ruta, solo_comprobar=False):
             json.dump(ep, f, ensure_ascii=False, indent=2)
         G._marcar_pregunta(ep, nombre[:-5])
         G._actualizar_memoria(ep)
+        escritos.append(ep)
         _marcar_parte2(ep.get("parte2_de"))
         guardados.append(nombre)
+    if escritos and BU.activo():
+        BU.apuntar_para_revisar(escritos)   # texto llano para el dueño, lo más nuevo arriba
     for nombre in guardados:
         print(nombre if solo_comprobar else f"GUARDADO: {nombre}")
     for slug, motivos in rechazados:

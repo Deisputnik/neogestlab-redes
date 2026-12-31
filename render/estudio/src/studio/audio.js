@@ -294,14 +294,17 @@ export async function mixProject(spec, { onStatus } = {}) {
     const vol = m.volume ?? 0.22;
     const g = ctx.createGain();
     const duckTo = vol * (m.duck === false ? 1 : (m.duckLevel ?? 0.35));
-    g.gain.setValueAtTime(0.0001, 0);
-    g.gain.linearRampToValueAtTime(vol, 0.6);
+    // 31/12/2026: en bucle (spec.bucle) la música no entra ni sale fundida: el final empalma con el principio
+    g.gain.setValueAtTime(spec.bucle ? vol : 0.0001, 0);
+    if (!spec.bucle) g.gain.linearRampToValueAtTime(vol, 0.6);
     for (const [a, b] of voiceSpans) {
       g.gain.setTargetAtTime(duckTo, Math.max(0, a - 0.15), 0.08);
       g.gain.setTargetAtTime(vol, b + 0.05, 0.25);
     }
-    g.gain.setValueAtTime(vol, Math.max(0, total - 1.6));
-    g.gain.linearRampToValueAtTime(0.0001, total);
+    if (!spec.bucle) {
+      g.gain.setValueAtTime(vol, Math.max(0, total - 1.6));
+      g.gain.linearRampToValueAtTime(0.0001, total);
+    }
     src.connect(g).connect(limiter);
     src.start(0, m.start || 0);
   }

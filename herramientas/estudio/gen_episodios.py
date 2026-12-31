@@ -307,12 +307,14 @@ def creditos(elenco):
 async def main():
     global ELEVEN_CHARS
     for ep in EPS:
-        FS.normalizar_padre(ep["escenas"])   # 10/12/2026: idempotente; montar_episodio.py ya lo aplica al montar (las piezas viejas no tienen padre)
+        bucle = bool(ep.get("bucle"))   # 31/12/2026 (órdenes del dueño): estructura de bucle (herramientas/bucle45.py)
+        if not bucle:
+            FS.normalizar_padre(ep["escenas"])   # 10/12/2026: idempotente; montar_episodio.py ya lo aplica al montar (las piezas viejas no tienen padre)
         if ep.get("sin_casa"):   # 19/12/2026: formato sketch: cuando habla Rosa se la ve (no asoma tapada por el padre)
             for _e in ep["escenas"]:
                 if isinstance(_e, dict) and _e.get("h") == "rosa":
                     _e.pop("cast", None)
-        FS.cabra_auto(ep["slug"], ep["escenas"])   # 10/12/2026: la cabra cruza sola (1-3 veces, determinista por id); idempotente y sin tocar los pilotos, que ya traen la suya
+        if not bucle: FS.cabra_auto(ep["slug"], ep["escenas"])   # 10/12/2026: la cabra cruza sola (1-3 veces, determinista por id); idempotente y sin tocar los pilotos, que ya traen la suya
         n = ep["slug"][:3]; bg = {"type": "set", "set": ep["set"], "hour": ep["hora"], "night": ep["hora"] >= 21}; scenes = []
         # Prenda con marca: uno de cada tres episodios, Felipe lleva la camiseta de «NEOGEST LAB» (publicidad discreta); "merch" en el episodio manda.
         merch = ep["merch"] if isinstance(ep.get("merch"), list) else (["felipe"] if n.isdigit() and int(n) % 3 == 0 else [])
@@ -446,6 +448,24 @@ async def main():
             for sc in _rem:
                 sc.setdefault("texts", []).append({"id": uid(), "text": ep["moraleja"], "style": "badge", "anim": "pop", "start": 0.8, "y": 0.12})
                 sc["duration"] = sc.get("duration", 2) + 0.8
+        if bucle:
+            # 31/12/2026: sin título en pantalla, sin casa, sin tarjeta de cierre, sin barra de progreso ni versión corta. El último plano acaba
+            # con la última palabra (sin cola de risa) y repite el encuadre del primero, para que la repetición no se note.
+            primero, ultimo = scenes[0], scenes[-1]
+            primero["transition"] = "none"; ultimo["transition"] = "none"
+            ultimo["texts"] = [t for t in ultimo.get("texts", []) if t.get("sfx") != "risas"]
+            ultimo["duration"] = round((ultimo.get("voice") or {}).get("duration", ultimo["duration"] - 0.35) + 0.12, 2)
+            if ultimo.get("durationAuto"): ultimo["pad"] = 0.05
+            if [c["who"] for c in ultimo["characters"]] == [c["who"] for c in primero["characters"]]:
+                ultimo["characters"] = [{**c, **{k: a[k] for k in ("x", "flip", "scale") if k in a}} for c, a in zip(ultimo["characters"], primero["characters"])]
+                ultimo["shot"] = primero["shot"]; ultimo["background"] = primero["background"]
+                if primero.get("plano"): ultimo["plano"] = primero["plano"]
+            spec = {"version": 1, "format": "9:16", "fps": 30, "bucle": True, "music": musica_final(n, ep),
+                    "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
+                    "brand": {"watermark": True, "watermarkPos": "right", "progress": False}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": scenes,
+                    "dibujo": DIBUJO, **DECORADOS, "aspecto_nene": ASPECTO_NENE(ep)}
+            json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas (bucle)", f"· ElevenLabs: {ELEVEN_CHARS} caracteres")
+            continue
         titulo = ep.get("titulo_fijo") or ep.get("gancho_casa")   # sin título no se pinta el viejo «Esta casa del barrio tiene truco» (derogado)
         if scenes:
             scenes[0]["transition"] = "none"

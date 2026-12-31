@@ -120,7 +120,7 @@ def cola_reels():
     for d in sorted(glob.glob(os.path.join(RAIZ, "cola", "*", ""))):
         carpeta = d.rstrip("/")
         post = _j(os.path.join(carpeta, "post.json"))
-        if not isinstance(post, dict) or post.get("tipo", "reel") != "reel":
+        if not isinstance(post, dict) or post.get("tipo", "reel") != "reel" or post.get("_retenida"):   # retenida: ni se adelanta ni rellena huecos
             continue
         cuando = _fecha(post.get("cuando"))
         if cuando is None:

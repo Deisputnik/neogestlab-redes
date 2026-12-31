@@ -1718,6 +1718,8 @@ def puede_publicar(carpeta):
         pj = leer_json(os.path.join(carpeta, "post.json"), {}) or {}
         if not (str(pj.get("video_externo") or "").strip() or str(pj.get("_video_externo_usado") or "").strip()):
             return False
+    if (leer_json(os.path.join(carpeta, "post.json"), {}) or {}).get("_retenida"):   # 31/12/2026: esperando a que el dueño la vea
+        return False
     cal = leer_json(os.path.join(carpeta, "calidad.json"))
     if not isinstance(cal, dict):
         return False

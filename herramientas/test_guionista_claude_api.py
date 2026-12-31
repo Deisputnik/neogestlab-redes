@@ -58,7 +58,7 @@ class GuionistaApi(unittest.TestCase):
         c = Cliente(("", "pause_turn"), (js([malo, flojo]), "end_turn"), (js([bueno, flojo]), "end_turn"),
                     (js([nota("a"), nota("b", 10)]), "end_turn"), (js([bueno, flojo]), "end_turn"), (js([nota("a"), nota("b", 10)]), "end_turn"),
                     (js([bueno, flojo]), "end_turn"), (js([nota("a"), nota("b", 10)]), "end_turn"))
-        with mock.patch.object(A, "encargo", return_value="E"), mock.patch.object(A.SK, "validar", side_effect=lambda e: ["mal"] if e.get("mal") else []), mock.patch.object(GC, "validar_gancho", return_value=[]):
+        with mock.patch.object(A.BU, "activo", return_value=False), mock.patch.object(A, "encargo", return_value="E"), mock.patch.object(A.SK, "validar", side_effect=lambda e: ["mal"] if e.get("mal") else []), mock.patch.object(GC, "validar_gancho", return_value=[]):
             ok, fuera = A.escribir(c)
         self.assertEqual([e["slug"] for e in ok], ["a"])
         self.assertIn("crítico", fuera["b"])

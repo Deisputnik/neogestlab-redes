@@ -23,7 +23,7 @@ class GuionistaClaude(unittest.TestCase):
         if txt.startswith("NO HACE FALTA"):
             return
         self.assertLess(len(txt), 31800)   # 27/12/2026: +técnica Rosendo (sección 4d)
-        self.assertIn("PROTAGONISTA", txt)
+        self.assertIn("ROTACIÓN", txt)
 
 
 if __name__ == "__main__":
