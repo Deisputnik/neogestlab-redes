@@ -4,6 +4,8 @@ Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
 ## Tanda del 31/12/2026 18:43 UTC
 
+> Estado a las 18:58 UTC: de esta tanda solo sigue adelante «táper». «No quiero nada» y «baja del teléfono» pasaron la prueba previa, pero el control del flujo normal los rechazó al volver a leerlos (están en `guiones_gemini/descartados/`). No se graban.
+
 ### CUANDO NO DEVUELVES EL TÁPER
 Personajes: el Nene, Concha (más Neo y el Nene en el cierre) · `taper_alquiler_bucle`
 
@@ -47,6 +49,8 @@ el Nene: ¿Sabías que la primera llamada con un móvil fue a un rival?
 Fuente del «¿Sabías que?»: IEEE Spectrum, primera llamada con un móvil — https://spectrum.ieee.org/first-portable-telephone-call-made-40-years-ago-today
 
 ## Tanda del 31/12/2026 18:12 UTC
+
+> Ninguno de estos dos se graba: la hipnosis no pasó la lectura a ciegas; «Salir del grupo familiar» pasó la lectura pero lo rechaza el control de bucle.
 
 ### CUANDO HACES UN CURSO DE HIPNOSIS
 Personajes: el Nene, Padre de Rosa (más Neo y el Nene en el cierre) · `hipnosis_reloj`
