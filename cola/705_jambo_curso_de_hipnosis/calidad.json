@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Primeros 3s: El Nene aparece en primer plano sin rótulos sobre la cara diciendo '¿Tu suegro hace cursos raros? El mío, de hipnosis.'. Cumple los 6 puntos virales: 1.Frenazo (sí), 2.Pregunta abierta (sí), 3.Se sigue solo (sí), 4.Premio cada pocos segundos (sí), 5.Sin aire muerto (sí), 6.Final que se comparte (sí, a la pareja/cuñado). Diálogo ágil y con buen remate final.",
+  "risas_detectadas": [
+    {
+      "frase": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
+      "mecanismo": "literalidad_absurda"
+    },
+    {
+      "frase": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
+      "mecanismo": "dilema_absurdo"
+    },
+    {
+      "frase": "Buen curso. ¿Me presenta a esa hija tan guapa?",
+      "mecanismo": "recuperacion_desfachatez"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Arranca dirigiéndose al espectador de tú ('¿Tu suegro hace cursos raros?'), sin saludos, planteando el conflicto de hipnosis inmediatamente."
+  },
+  "fecha": "2026-12-31T02:08:54Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}

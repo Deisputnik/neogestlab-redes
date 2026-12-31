@@ -1,0 +1,31 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Primeros 3 segundos: Rosa aparece en primer plano con cara y ojos despejados; arranca hablando de tú al espectador ('¿Tu padre también mira tu ubicación? Red flag.'). Bloque viral: 1. FRENAZO: Sí, arranca directo con la situación y el título arriba legible. 2. PREGUNTA ABIERTA: Sí, se plantea el lío de la coartada que escala hasta el remate. 3. SE SIGUE SOLO: Sí, causalidad impecable (pide recado -> Nene falsea ubicación -> padre la llama -> coinciden en el bingo -> el padre también tenía truco). 4. PREMIO CADA POCOS SEGUNDOS: Sí, gags y réplicas con sorpresa constante. 5. SIN AIRE MUERTO: Diálogo fluido y sin silencios. 6. FINAL QUE SE COMPARTE: Sí, remate redondo para compartir con familiares o amigos con padres intensos. El único punto mejorable es que el cambio de encuadre en la llamada telefónica resulta algo brusco, pero el ritmo cómico y la técnica son notables.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder, Nene, me has puesto en el bingo!",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Porque estoy yo, hija, y no estás.",
+      "mecanismo": "verdad que nadie quería oír"
+    },
+    {
+      "frase": "Tranquila, es cliente: su ubicación sigue en la cama.",
+      "mecanismo": "el que saca tajada del desastre"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Habla al espectador de tú en el segundo cero ('¿Tu padre también mira tu ubicación?') sin saludos y abre un conflicto cotidiano cuya resolución da la vuelta en el remate final."
+  },
+  "fecha": "2026-12-31T02:12:21Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T01:07:25+00:00",
+  "respaldo": {
+    "modelo": "gemini-3.7-flash"
+  }
+}
