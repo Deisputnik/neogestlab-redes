@@ -1,0 +1,99 @@
+{
+  "slug": "solo_ensalada",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "rosa",
+  "capitulo": 235,
+  "titulo_capitulo": "Las bravas ajenas",
+  "titulo_fijo": "CUANDO PIDES ENSALADA Y ROBAS PATATAS",
+  "juego": "Rosa pide ensalada, se come las patatas de Sindy y acaba pagando todo.",
+  "premisa_una_frase": "Rosa quiere comer patatas sin culpa pidiendo ensalada y robando las bravas de Sindy.",
+  "giro": "El Nene se ha comido la ensalada y a Rosa le toca pagarla junto con las bravas.",
+  "resumen": "Rosa defiende que las calorías son de quien paga y Sindy le hace pagar toda la cuenta.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "emo": "ironia",
+      "t": "¿Tú pides ensalada y luego robas patatas?"
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "chulea",
+      "t": "Tía, yo solo ensalada. Me estoy cuidando, literal.",
+      "por_que_hace_gracia": "Niega el delito."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "Te has zampado mis bravas, guapa. Con las dos manos.",
+      "por_que_hace_gracia": "La verdad a la cara."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "enfado",
+      "t": "¡No has dejado ni la salsa, coño!",
+      "por_que_hace_gracia": "La prueba."
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "ironia",
+      "t": "O sea, las calorías son de quien paga.",
+      "por_que_hace_gracia": "Su regla."
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "chulea",
+      "t": "Genial, chata. Pues hoy pagas tú.",
+      "por_que_hace_gracia": "La regla se vuelve contra ella.",
+      "giro": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "¡Joder, que yo he pedido ensalada!",
+      "por_que_hace_gracia": "Aún se agarra a la ensalada."
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "seco",
+      "t": "Riquísima, reina. Un aliño sublime.",
+      "por_que_hace_gracia": "La ensalada se la ha comido él.",
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¿Pago una ensalada que se ha comido otro?",
+      "por_que_hace_gracia": "Se hunde."
+    },
+    {
+      "e": "remate",
+      "h": "sindy",
+      "emo": "chulea",
+      "t": "Pagas tú: las patatas te engordan solo a ti.",
+      "por_que_hace_gracia": "Su propia regla la remata.",
+      "risa": true
+    }
+  ],
+  "remates_descartados": [
+    "Tu dieta te sale en veinte euros.",
+    "Lo robado no engorda, lo pagado sí.",
+    "La próxima pide la cuenta light.",
+    "El Nene está a dieta de gorra."
+  ],
+  "comentario": "Yo pido ensalada para tener la conciencia limpia y las manos en el plato de al lado. ¿A quién le robas tú?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2026-12-31T00:43:11Z"
+}
