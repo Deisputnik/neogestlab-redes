@@ -1,0 +1,77 @@
+name: Render · volver a dibujar capítulos de la cola (mismas voces)
+
+# 31/12/2026 (orden del dueño: dibujo «pulido»). Vuelve a dibujar capítulos ya renderizados reutilizando sus voces (0 créditos) con
+# herramientas/rerender_dibujo.py. Solo a mano. NO hace commits ni publica: con subir=1 deja los vídeos aprobados en las releases con
+# nombres nuevos (<id>_B.mp4) y el cambio en cola/ se hace aparte con «rerender_dibujo.py aplicar».
+on:
+  workflow_dispatch:
+    inputs:
+      piezas: { description: "Carpetas de cola/ separadas por espacios", required: true }
+      dibujo: { description: "Versión del dibujo", required: false, default: "pulido" }
+      subir: { description: "1 = subir a las releases los que pasen todo", required: false, default: "0" }
+
+permissions: { contents: write, actions: read }
+
+concurrency: { group: render-dibujo, cancel-in-progress: false }
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - id: p
+        env: { PIEZAS: "${{ inputs.piezas }}" }
+        run: echo "ids=$(python3 -c 'import json,os,re;print(json.dumps([p for p in os.environ["PIEZAS"].split() if re.fullmatch(r"\w+",p)]))')" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 3   # Calidad (Gemini gratis) va por minuto: no lanzar todas a la vez
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DIBUJO: ${{ inputs.dibujo }}
+      ELEVEN_KEY_A: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVEN_KEY_B: ${{ secrets.ELEVENLABS_API_KEY_2 }}   # solo listar voces (gratis): el script fuerza ELEVEN_SOLO_CACHE
+      ELEVEN_KEY_C: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+      ELEVEN_SOLO_CACHE: "1"
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Herramientas (ffmpeg, fuentes, Python, motor)
+        run: |
+          bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
+          pip install -q edge-tts faster-whisper numpy anthropic
+          CH="$(command -v google-chrome)"; echo "CHROME_PATH=$CH" >> "$GITHUB_ENV"; "$CH" --version
+          cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+      - name: Rhubarb Lip Sync (sincronía de labios)
+        continue-on-error: true
+        run: |
+          mkdir -p "$HOME/rhubarb" && cd /tmp
+          curl -fsSL --retry 3 -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q -o rhubarb.zip && cp -r Rhubarb-Lip-Sync-1.14.0-Linux/. "$HOME/rhubarb/"
+          "$HOME/rhubarb/rhubarb" --version && echo "RHUBARB_BIN=$HOME/rhubarb/rhubarb" >> "$GITHUB_ENV"
+      - name: Volver a dibujar, control de audio y Calidad
+        env: { PIEZA: "${{ matrix.id }}", SUBIR: "${{ inputs.subir }}" }
+        run: |
+          if [ "$SUBIR" = 1 ]; then EXTRA=--subir; else EXTRA=; fi
+          python3 herramientas/rerender_dibujo.py render "$PIEZA" /tmp/dibujo $EXTRA
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dibujo-${{ matrix.id }}
+          path: /tmp/dibujo
+          retention-days: 7
+          if-no-files-found: ignore
