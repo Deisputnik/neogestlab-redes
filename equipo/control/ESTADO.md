@@ -1,19 +1,21 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 01:08 UTC · semáforo: ÁMBAR · reserva: OK (11 aprobadas)
+Última pasada: 2026-12-31 01:11 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.4 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_nota | Calidad | 33.4 | R2 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.4 | R2 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.4 | R7 |
-| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.4 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.4 | R7 |
-| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.4 | R7 |
-| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.4 | R7 |
-| 706_jambo_no_quiero_nada | sin_render | Supervisor | 235.4 | R7 |
-| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.4 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.3 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_nota | Calidad | 33.3 | R2 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.3 | R2 |
+| 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 67.3 | R2 |
+| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 91.3 | R2 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.3 | R7 |
+| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.3 | R7 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.3 | R7 |
+| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.3 | R7 |
+| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.3 | R7 |
+| 706_jambo_no_quiero_nada | sin_render | Supervisor | 235.3 | R7 |
+| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.3 | R7 |
 
 ## Acciones de esta pasada
 - (ninguna)
