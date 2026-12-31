@@ -20,7 +20,7 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install --quiet faster-whisper num2words edge-tts numpy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install --quiet faster-whisper num2words edge-tts numpy
       - name: Generar las 3 opciones
         run: python3 herramientas/audicion_nene.py /tmp/audicion
       - name: Subir a la release «audicion-nene»
