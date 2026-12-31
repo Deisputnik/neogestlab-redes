@@ -43,8 +43,8 @@ export function masterizar(entrada, salida, maxMB = 19) {
   }
   // 31/12/2026: con voces más expresivas (susurros y gritos) una sola pasada de loudnorm puede quedarse fuera (687: −15,1 LUFS y Calidad lo rechazó).
   // Se corrige la ganancia del audio ya masterizado (sin tocar el vídeo) hasta quedar a menos de 0,7 LU de −14.
-  for (let i = 0; i < 2 && Math.abs(m.lufs + 14) > 0.7; i++) {
-    execSync(`${ff} -v error -y -i ${salida} -c:v copy -af "volume=${(-14 - m.lufs).toFixed(2)}dB,alimiter=limit=0.794:attack=2:release=40:level=disabled" -c:a aac -b:a 192k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
+  for (let i = 0; i < 2 && (Math.abs(m.lufs + 14) > 0.7 || m.pico > -1.2); i++) {
+    execSync(`${ff} -v error -y -i ${salida} -c:v copy -af "volume=${(-14 - m.lufs).toFixed(2)}dB,alimiter=limit=${[0.708, 0.562][i]}:attack=2:release=40:level=disabled" -c:a aac -b:a 192k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
     renameSync(`${salida}.tmp.mp4`, salida);
     m = { ...medir(ff, salida), MB: m.MB };
   }
