@@ -4,7 +4,7 @@
  "_bucle": true,
  "_historia": true,
  "_guion_v11": true,
- "generado": "2026-12-31T19:10:50Z",
+ "generado": "2026-12-31T19:17:12Z",
  "slug": "derrama_peaje_puerta_bucle",
  "protagonista": "jambo",
  "capitulo": 230,
@@ -27,7 +27,7 @@
    "e": "gancho",
    "h": "jambo",
    "emo": "ironia",
-   "t": "¿Tú cobrarías por subir vecinos en ascensor? Yo sí.",
+   "t": "¿Tú pagarías por subir en ascensor? Mis vecinos sí.",
    "p": [
     "jambo"
    ],
@@ -35,22 +35,11 @@
   },
   {
    "e": "gag",
-   "h": "inspector",
-   "emo": "seco",
-   "t": "Caballero, Inspector: lo ha roto. Noventa euros.",
-   "p": [
-    "inspector",
-    "jambo"
-   ]
-  },
-  {
-   "e": "gag",
    "h": "jambo",
    "emo": "chulea",
-   "t": "No estoy, jefe. Vuelva en primavera.",
+   "t": "Cinco euros el viaje. ¡Adentro! Uy, se rompió.",
    "p": [
-    "jambo",
-    "inspector"
+    "jambo"
    ],
    "risa": true
   },
@@ -58,27 +47,7 @@
    "e": "gag",
    "h": "inspector",
    "emo": "seco",
-   "t": "Normativa: quien cobra los viajes paga la avería.",
-   "p": [
-    "inspector",
-    "jambo"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "grita",
-   "t": "¡Eran excursiones, coño!",
-   "p": [
-    "jambo",
-    "inspector"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "inspector",
-   "emo": "seco",
-   "t": "Abra la puerta y pague.",
+   "t": "Caballero, soy el Inspector: lo ha roto. Noventa euros.",
    "p": [
     "inspector",
     "jambo"
@@ -88,7 +57,27 @@
    "e": "gag",
    "h": "jambo",
    "emo": "susurra",
-   "t": "Claro, jefe. Abrir la puerta son noventa euros.",
+   "t": "No estoy, jefe. Vuelva en primavera.",
+   "p": [
+    "jambo",
+    "inspector"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "inspector",
+   "emo": "seco",
+   "t": "Normativa: abra la puerta y pague.",
+   "p": [
+    "inspector",
+    "jambo"
+   ]
+  },
+  {
+   "e": "gag",
+   "h": "jambo",
+   "emo": "chulea",
+   "t": "Claro, jefe. Abrir la puerta: noventa euros.",
    "p": [
     "jambo",
     "inspector"
