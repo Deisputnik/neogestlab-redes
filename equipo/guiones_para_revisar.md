@@ -2,6 +2,181 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `ubicacion_bingo_bucle` · 31/12/2026 19:31 UTC · texto d248f53d41de8a9c
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta falsificar la ubicación GPS de una mujer mediante una aplicación móvil. El plan falla cuando la mujer descubre que su padre, supuestamente moribundo, aparece en el mismo bingo donde la aplicación la ha situado.",
+  "quiere": "El Nene quiere ganar cinco euros engañando a Rosa con una ubicación falsa.",
+  "impide": "La aplicación del Nene comete un error técnico al situar a Rosa en un bingo donde también está su padre.",
+  "acaba": "El Nene admite el error, Neo comenta la situación y el Nene revela un dato técnico sobre el GPS.",
+  "se_entiende": false,
+  "replicas_que_no_se_entienden": [
+   4,
+   7
+  ],
+  "depende_de_algo_no_visto": [
+   "¿Por qué Rosa necesita fingir que está en la farmacia ante su padre?",
+   "¿Por qué el padre de Rosa está supuestamente moribundo?"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La coincidencia absurda de que el padre, que debería estar muriéndose, está en el mismo bingo donde la aplicación ha enviado a la hija por error.",
+  "golpe_funciona": true,
+  "explicacion": "No se entiende la relación entre los personajes ni la urgencia de la mentira de Rosa, ya que el contexto de por qué ella debe fingir estar en la farmacia ante su padre no se explica."
+ },
+ "comparacion": {
+  "grado": "otra",
+  "diferencia": "El espectador confunde los roles de los personajes, altera la motivación del protagonista y añade elementos externos que no están en la premisa original."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta falsificar la ubicación GPS de una mujer mediante una aplicación móvil. El plan falla cuando la mujer descubre que su padre, supuestamente moribundo, aparece en el mismo bingo donde la aplicación la ha situado.",
+  "quiere": "El Nene quiere ganar cinco euros engañando a Rosa con una ubicación falsa.",
+  "impide": "La aplicación del Nene comete un error técnico al situar a Rosa en un bingo donde también está su padre.",
+  "acaba": "El Nene admite el error, Neo comenta la situación y el Nene revela un dato técnico sobre el GPS.",
+  "se_entiende": false,
+  "replicas_que_no_se_entienden": [
+   4,
+   7
+  ],
+  "depende_de_algo_no_visto": [
+   "¿Por qué Rosa necesita fingir que está en la farmacia ante su padre?",
+   "¿Por qué el padre de Rosa está supuestamente moribundo?"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La coincidencia absurda de que el padre, que debería estar muriéndose, está en el mismo bingo donde la aplicación ha enviado a la hija por error.",
+  "golpe_funciona": true,
+  "explicacion": "No se entiende la relación entre los personajes ni la urgencia de la mentira de Rosa, ya que el contexto de por qué ella debe fingir estar en la farmacia ante su padre no se explica."
+ },
+ "comparacion": {
+  "grado": "otra",
+  "diferencia": "El espectador confunde los roles de los personajes, altera la motivación del protagonista y añade elementos externos que no están en la premisa original."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta falsificar la ubicación GPS de una mujer mediante una aplicación móvil. El plan falla cuando la mujer descubre que su padre, supuestamente moribundo, aparece en el mismo bingo donde la aplicación la ha situado.",
+  "quiere": "El Nene quiere ganar cinco euros engañando a Rosa con una ubicación falsa.",
+  "impide": "La aplicación del Nene comete un error técnico al situar a Rosa en un bingo donde también está su padre.",
+  "acaba": "El Nene admite el error, Neo comenta la situación y el Nene revela un dato técnico sobre el GPS.",
+  "se_entiende": false,
+  "replicas_que_no_se_entienden": [
+   4,
+   7
+  ],
+  "depende_de_algo_no_visto": [
+   "¿Por qué Rosa necesita fingir que está en la farmacia ante su padre?",
+   "¿Por qué el padre de Rosa está supuestamente moribundo?"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La coincidencia absurda de que el padre, que debería estar muriéndose, está en el mismo bingo donde la aplicación ha enviado a la hija por error.",
+  "golpe_funciona": true,
+  "explicacion": "No se entiende la relación entre los personajes ni la urgencia de la mentira de Rosa, ya que el contexto de por qué ella debe fingir estar en la farmacia ante su padre no se explica."
+ },
+ "comparacion": {
+  "grado": "otra",
+  "diferencia": "El espectador confunde los roles de los personajes, altera la motivación del protagonista y añade elementos externos que no están en la premisa original."
+ }
+}
+```
+
+## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:31 UTC · texto 55220febdc9b2272
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su esencia: Felipe busca consejos en redes, Concha dramatiza su situación con su tono particular y Jambo actúa como el mediador astuto y callejero.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica siguiendo consejos absurdos sin éxito. Finalmente decide poner el contrato a nombre de su gato para evitar el pago.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica le exige el pago incluso si ella fallece.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda persiste.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "He llamado: aunque me muera, pago."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la deuda se transfiere al gato, haciendo inútil el intento de engaño.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la persistencia de la deuda que no está en el resumen original y confunde el nombre del gato con Neo."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica siguiendo consejos absurdos sin éxito. Finalmente decide poner el contrato a nombre de su gato para evitar el pago.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica le exige el pago incluso si ella fallece.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda persiste.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "He llamado: aunque me muera, pago."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la deuda se transfiere al gato, haciendo inútil el intento de engaño.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la persistencia de la deuda que no está en el resumen original y confunde el nombre del gato con Neo."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica siguiendo consejos absurdos sin éxito. Finalmente decide poner el contrato a nombre de su gato para evitar el pago.",
+  "quiere": "Concha quiere dar de baja su teléfono.",
+  "impide": "La compañía telefónica le exige el pago incluso si ella fallece.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda persiste.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "He llamado: aunque me muera, pago."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la deuda se transfiere al gato, haciendo inútil el intento de engaño.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la persistencia de la deuda que no está en el resumen original y confunde el nombre del gato con Neo."
+ }
+}
+```
+
 ## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:28 UTC · texto 4e792b2a2e2a7cb9
 Resultado: RECHAZADO  
 
