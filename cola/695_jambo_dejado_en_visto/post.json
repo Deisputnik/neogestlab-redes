@@ -19,7 +19,7 @@
   },
   "musica_atribucion_requerida": true,
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando te dejan en visto\nMándaselo a ese de tu casa que siempre lo lía.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: cuando haces visitas para no gastar calefacción. Sigue @neogestlab para no perdértelo.\n#vidadecasa #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Life of Riley\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
   "cuando": "2027-01-08T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -47,5 +47,15 @@
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_avisos_montaje": [
     "falta «recuerdo» en el guion (episodio anterior dicho en una réplica): no se puede inferir"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 383 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/695_jambo_dejado_en_visto.mp4",
+  "tiktok": {
+    "video_corto": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/695_jambo_dejado_en_visto_corto.mp4"
+  },
+  "_duracion_s": 40.3,
+  "voz_neo": "elevenlabs",
+  "ab_pausa": "B",
+  "ab_hueco_s": 0.2
 }
