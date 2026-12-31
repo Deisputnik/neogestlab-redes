@@ -649,7 +649,7 @@ function mosca(ctx, u, K, st) {
 
 // ---------- teléfono ----------
 function telefonoPro(ctx, u, c, K, pf, o, st, ropa) {
-  const oreja = { x: o.px * 0.55 + o.pecho * 0.5 + (pf.cara.sien + 1.5) * K.cabeza, y: K.barbilla + o.hundido + (-58.5 - pf.cara.menton) * K.cabeza };
+  const oreja = { x: o.px * 0.55 + o.pecho * 0.5 + (pf.cara.sien + 5.6) * K.cabeza, y: K.barbilla + o.hundido + (-58.5 - pf.cara.menton) * K.cabeza };
   const S = [o.px + o.pecho * 0.3 + pf.hombros * K.ancho - 2.2, K.hombro + o.hundido + o.hom + 2.5];
   const H = [oreja.x + 5.5, oreja.y + 11.5], E = [Math.max(S[0] + 9, H[0] + 3), lerp(S[1], H[1], 0.3) + (K.cartoon ? 13 : 18)];
   const br = { s: 1, S, E, H, gesto: "ninguno" };
