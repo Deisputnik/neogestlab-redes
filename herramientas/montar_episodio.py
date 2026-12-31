@@ -40,6 +40,7 @@ UTC = dt.timezone.utc
 # Huecos de salida (hora de Madrid). Parrilla vigente (orden del dueño 10/12/2026, DIRECTIVA §3 y plan.json → parrilla_diaria):
 # 08:30 Jambo · 11:30 ¿Sabías que? · 13:40 promo de app · 16:30 / 19:40 / 21:30 Jambo. Mínimo 100 min entre piezas del mismo canal.
 HUECOS = ["21:30"]   # 22/12/2026 tarde (orden del dueño): 1 capítulo nuevo al día y el resto rehechos (4, herramientas/rehechos.py); 11:30 es del «¿Sabías que?» y 13:40 de la promo; los 5 rehechos van aparte
+RETENIDA_DIAS = 60   # una pieza retenida lleva una hora lejana: ninguna regla de hora la toca mientras espera
 HUECOS_SABIAS_QUE = [FS.HORA_SABIAS_QUE]   # 10/12/2026: el «¿Sabías que?» sale a las 11:30; sin pieza aprobada ese hueco lo ocupa el siguiente Jambo aprobado (relevo.py), nunca al revés
 HUECO_PROMO = "13:40"                      # promos de app: las programa el Creador/promos, no este montaje; se declara aquí para que ningún episodio lo ocupe
 MIN_ENTRE_PIEZAS = 100
@@ -838,7 +839,10 @@ def main(argv):
         dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
         cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None,
                                  HUECOS_SABIAS_QUE if sabias else None)
-        if plan is not None:
+        retenida = bool(g.get("_retenida"))   # marca «retenida»: se graba y se monta, pero ni ocupa hueco ni se publica (ver marcar_retenida)
+        if retenida:
+            cuando = ahora + dt.timedelta(days=RETENIDA_DIAS)
+        elif plan is not None:
             plan.anadir(nombre, cuando, dem)   # los siguientes del mismo lote ya cuentan con este
         sig = next((x[1].get("titulo_fijo") for x in cargados[k + 1:] if isinstance(x[1], dict) and x[1].get("titulo_fijo")), None)
         avisos = []
@@ -852,6 +856,8 @@ def main(argv):
         guion = construir_guion(g, escenas)
         post = construir_post_sabias_que(guion, n, cuando, sig) if sabias else construir_post(guion, escenas, n, cuando, sig)
         est = duracion_estimada(guion["escenas"] if (guion.get("pregunta_existencial") or FS.final_de(guion)) else escenas, None)
+        if retenida:
+            post["_retenida"] = str(g["_retenida"])
         if bucle:
             post["_bucle"] = True
         elif est > 68:
@@ -877,7 +883,8 @@ def main(argv):
                 continue
             mover(f, PROCESADOS, {"_montado_como": nombre, "_montado": ahora.strftime("%Y-%m-%dT%H:%MZ")}, dry)
             print(f"MONTADO {nombre}  cuando={post['cuando']}")
-        ocup.append(cuando)
+        if not retenida:
+            ocup.append(cuando)
         nombres.append(nombre)
         reservados.add(n)
         titulos.add(norm(g["titulo_fijo"]).strip())
