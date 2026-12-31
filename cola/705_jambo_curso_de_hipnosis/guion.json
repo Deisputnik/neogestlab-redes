@@ -1,0 +1,236 @@
+{
+  "slug": "curso_de_hipnosis",
+  "set": "salon3d",
+  "hora": 19,
+  "protagonista": "padre",
+  "capitulo": 229,
+  "titulo_capitulo": "El curso de hipnosis",
+  "titulo_fijo": "CUANDO SU PADRE HACE UN CURSO DE HIPNOSIS",
+  "juego": "El padre de Rosa intenta hipnotizar al Nene para que la olvide y el Nene olvida también su deuda.",
+  "premisa_una_frase": "El padre quiere borrarle al Nene a Rosa con un curso de hipnosis y el Nene se olvida además de lo que le debe.",
+  "giro": "Si el padre quiere recuperar la deuda, el Nene recupera también a Rosa.",
+  "resumen": "El Nene finge estar hipnotizado, da por borrada su deuda y obliga al padre a elegir entre el dinero y Rosa.",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "¿Tu suegro hace cursos raros? El mío, de hipnosis.",
+      "v": "¿Tu suegro hace cursos raros? El mío, de hipnosis.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "susurra",
+      "t": "Mírame, nene. Vas a olvidar a mi Rosa.",
+      "por_que_hace_gracia": "Estrena el curso.",
+      "v": "Mírame, nene. Vas a olvidar a mi Rosa.",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "cansado",
+      "t": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
+      "por_que_hace_gracia": "Olvida de más.",
+      "v": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
+      "risa": false,
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "sorpresa",
+      "t": "¡No, no! La deuda no, coño. Veinte euros.",
+      "por_que_hace_gracia": "Le tocan el dinero.",
+      "v": "¡No, no! La deuda no, coño. Veinte euros.",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Borradísima. Borra usted de maravilla. Sublime.",
+      "por_que_hace_gracia": "Aprovecha.",
+      "risa": true,
+      "v": "Borradísima. Borra usted de maravilla. Sublime.",
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "enfado",
+      "t": "¡Acuérdate de mis veinte euros, sinvergüensa!",
+      "por_que_hace_gracia": "Quiere cobrar.",
+      "v": "¡Acuérdate de mis veinte euros, sinvergüensa!",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
+      "por_que_hace_gracia": "Le pone el dilema.",
+      "giro": true,
+      "v": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
+      "risa": false,
+      "p": [
+        "jambo",
+        "rosa"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "cansado",
+      "t": "Olvídalo todo... Lo barato sale caro, hijo.",
+      "por_que_hace_gracia": "Se rinde.",
+      "v": "Olvídalo todo... Lo barato sale caro, hijo.",
+      "risa": false,
+      "p": [
+        "padre",
+        "rosa"
+      ],
+      "cast": {
+        "padre": {
+          "x": 0.46,
+          "flip": true
+        },
+        "rosa": {
+          "x": 0.73,
+          "flip": true,
+          "scale": 0.94,
+          "detras": true
+        }
+      }
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Hecho, dotor. Olvidado del todo.",
+      "por_que_hace_gracia": "Obedece.",
+      "v": "Hecho, dotor. Olvidado del todo.",
+      "risa": false,
+      "p": [
+        "jambo"
+      ],
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Buen curso. ¿Me presenta a esa hija tan guapa?",
+      "por_que_hace_gracia": "No ha olvidado nada.",
+      "risa": true,
+      "v": "Buen curso. ¿Me presenta a esa hija tan guapa?",
+      "p": [
+        "jambo"
+      ]
+    }
+  ],
+  "remates_descartados": [
+    "Olvidado todo, dotor: hasta su cara.",
+    "¿Veinte euros? ¿Qué es un euro?",
+    "El curso no trae devoluciones.",
+    "Ahora me debe usted la sesión."
+  ],
+  "comentario": "Mi suegro hizo un curso por internet y ahora nos arregla el wifi mirándolo fijamente. ¿Qué curso raro han hecho en tu casa?",
+  "_guion_v9": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "b5bb0063902c42ed",
+    "golpe": {
+      "golpe_replica": 3,
+      "golpe": "El Nene aprovecha la hipnosis para fingir que ha olvidado la deuda de veinte euros que le debe al padre de Rosa."
+    },
+    "lectura": {
+      "quien": "El Padre de Rosa",
+      "quiere": "hipnotizar al Nene para que se olvide de su hija Rosa",
+      "impide": "el Nene finge caer en la hipnosis para fingir que también ha olvidado una deuda de veinte euros",
+      "acaba": "el padre prefiere cancelar la hipnosis para no perder su dinero, pero el Nene mantiene la farsa y le pide que le presente a la hija como si fuera una desconocida"
+    },
+    "fecha": "2026-12-31T00:52:19Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2026-12-31T00:43:11Z"
+}

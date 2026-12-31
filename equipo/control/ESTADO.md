@@ -1,26 +1,25 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:48 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-31 00:53 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.7 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.7 | R7 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 43.7 | R7 |
-| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.7 | R7 |
-| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.7 | R7 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.7 | R7 |
-| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.7 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.7 | R7 |
-| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.7 | R7 |
-| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.7 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.6 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.6 | R7 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 43.6 | R4 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.6 | R7 |
+| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.6 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.6 | R7 |
+| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.6 | R7 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.6 | R7 |
+| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.6 | R7 |
+| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.6 | R7 |
+| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.6 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:53:47Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta
@@ -30,6 +29,7 @@
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:53:47Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -47,10 +47,10 @@
 - 2026-12-22T06:10:43Z · 671_jambo_zona_bajas_emisiones_portal · 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 58 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 20, clave 2: 18, clave 3: 20
+- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 57 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 17, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84609 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.97 días al ciclo siguiente · caben ≈ 120 capítulos enteros (≈ 8.7 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 84308 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.96 días al ciclo siguiente · caben ≈ 120 capítulos enteros (≈ 8.6 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)

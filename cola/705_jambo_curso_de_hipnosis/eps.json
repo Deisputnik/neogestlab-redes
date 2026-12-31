@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "705_jambo_curso_de_hipnosis",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "",
+    "titulo_fijo": "CUANDO SU PADRE HACE UN CURSO DE HIPNOSIS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tu suegro hace cursos raros? El mío, de hipnosis.",
+        "t": "¿Tu suegro hace cursos raros? El mío, de hipnosis.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Mírame, nene. Vas a olvidar a mi Rosa.",
+        "t": "Mírame, nene. Vas a olvidar a mi Rosa.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "susurra",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
+        "t": "Qué sueño, jefe... ¿Qué Rosa? ¿Qué deuda, hostia?",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡No, no! La deuda no, coño. Veinte euros.",
+        "t": "¡No, no! La deuda no, coño. Veinte euros.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "sorpresa",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Borradísima. Borra usted de maravilla. Sublime.",
+        "t": "Borradísima. Borra usted de maravilla. Sublime.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Acuérdate de mis veinte euros, sinvergüensa!",
+        "t": "¡Acuérdate de mis veinte euros, sinvergüensa!",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "enfado",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
+        "t": "Si vuelven los veinte, vuelve Rosa. Usted elige.",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Olvídalo todo... Lo barato sale caro, hijo.",
+        "t": "Olvídalo todo... Lo barato sale caro, hijo.",
+        "p": [
+          "padre",
+          "rosa"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "cast": {
+          "padre": {
+            "x": 0.46,
+            "flip": true
+          },
+          "rosa": {
+            "x": 0.73,
+            "flip": true,
+            "scale": 0.94,
+            "detras": true
+          }
+        }
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Hecho, dotor. Olvidado del todo.",
+        "t": "Hecho, dotor. Olvidado del todo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "capa"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "jambo",
+        "v": "Buen curso. ¿Me presenta a esa hija tan guapa?",
+        "t": "Buen curso. ¿Me presenta a esa hija tan guapa?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true
+      }
+    ],
+    "decorados": "real",
+    "capitulo": 229,
+    "titulo_capitulo": "El curso de hipnosis",
+    "sin_casa": true
+  }
+]
