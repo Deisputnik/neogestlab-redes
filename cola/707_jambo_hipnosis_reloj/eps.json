@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "707_jambo_hipnosis_reloj",
+    "set": "pasillo3d",
+    "hora": 19,
+    "moraleja": "Compró un curso para echarlo y lo invitó a desayunar.",
+    "titulo_fijo": "CUANDO HACES UN CURSO DE HIPNOSIS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú te dejarías hipnotizar por este?",
+        "t": "¿Tú te dejarías hipnotizar por este?",
+        "p": [
+          "jambo",
+          "padre"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "jambo",
+            "que": "senala"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Curso de hipnosis por internet. A la de tres, olvidas dónde vivo.",
+        "t": "Curso de hipnosis por internet. A la de tres, olvidas dónde vivo.",
+        "p": [
+          "padre",
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "padre",
+            "que": "reloj"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Más despacio, que así no me duermo.",
+        "t": "Más despacio, que así no me duermo.",
+        "p": [
+          "jambo",
+          "padre"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "padre",
+            "que": "reloj"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Uno… dos… qué sueño me entra a mí…",
+        "t": "Uno… dos… qué sueño me entra a mí…",
+        "p": [
+          "padre",
+          "jambo"
+        ],
+        "emo": "cansado",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "padre",
+            "que": "reloj"
+          },
+          {
+            "quien": "padre",
+            "que": "ojos_cerrados"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
+        "t": "Y tres. Dormido. Ahora, nene, me invitas a desayunar.",
+        "p": [
+          "jambo",
+          "padre"
+        ],
+        "emo": "susurra",
+        "risa": true,
+        "giro": true,
+        "gesto": [
+          {
+            "quien": "jambo",
+            "que": "reloj"
+          },
+          {
+            "quien": "padre",
+            "que": "dormido"
+          },
+          {
+            "quien": "jambo",
+            "que": "reojo",
+            "desde": 0.5
+          },
+          {
+            "quien": "jambo",
+            "que": "mano_al_pelo",
+            "desde": 0.5
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "Sí, nene. Pasa. Y hoy no pagas nada.",
+        "t": "Sí, nene. Pasa. Y hoy no pagas nada.",
+        "p": [
+          "padre",
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": true,
+        "gesto": [
+          {
+            "quien": "padre",
+            "que": "hipnotizado"
+          },
+          {
+            "quien": "jambo",
+            "que": "reloj"
+          }
+        ]
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Compró un curso para echarlo y lo invitó a desayunar.",
+        "t": "Compró un curso para echarlo y lo invitó a desayunar.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?",
+        "t": "¿Sabías que «hipnosis» viene del dios del sueño… y nadie duerme?",
+        "p": [
+          "jambo",
+          "padre"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]
