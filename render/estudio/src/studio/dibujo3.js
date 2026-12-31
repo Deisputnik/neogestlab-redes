@@ -135,7 +135,7 @@ function destino(tipo, s, S, K, pf, o, st) {
   switch (tipo) {
     case "objeto": return { x: o.px + s * (pf.caderas * K.ancho + 5), y: cad - 14, gesto: "puno", dir: s, ang: s > 0 ? -0.4 : Math.PI + 0.4 };
     case "cadera": return { x: o.px + s * (pf.caderas * K.ancho + 0.8), y: cad - (K.cartoon ? 4 : 7), gesto: "agarra", dir: s };
-    case "bolsillo": return { x: o.px + s * (pf.caderas * K.ancho * 0.72), y: cad + 2.5, gesto: "bolsillo", dir: s };
+    case "bolsillo": return { x: o.px + s * (pf.caderas * K.ancho * 0.52), y: cad + 4.5, gesto: "bolsillo", dir: s };
     case "puno": return { x: o.px + s * (pf.caderas * K.ancho + (K.cartoon ? 4 : 5)), y: cad - (K.cartoon ? 3 : 5), gesto: "puno", dir: s };
     case "arriba": return { x: S[0] + s * L * 0.55, y: S[1] - L * 0.12, gesto: "abierta", dir: s, ang: -Math.PI / 2 + s * 0.3 };
     case "arribita": return { x: S[0] + s * L * 0.55, y: S[1] + L * 0.2, gesto: "abierta", dir: s, ang: -Math.PI / 2 + s * 0.5 };
@@ -202,10 +202,15 @@ function brazoPro(ctx, u, c, K, br, { larga, manga }) {
   const ang = br.ang ?? Math.atan2(br.H[1] - br.E[1], br.H[0] - br.E[0]), k = K.mano * (mujer ? 0.86 : 1);
   if (br.gesto === "relajada") manoRelajada(ctx, u, H[0], H[1], ang, -br.s, c.skin, k, mujer);
   else if (br.gesto === "agarra") manoRelajada(ctx, u, H[0], H[1], br.s > 0 ? 2.25 : 0.9, -br.s, c.skin, k * 0.95, mujer);
-  else if (br.gesto === "bolsillo") {
-    ctx.save(); const sobre = new Path2D(); sobre.moveTo((br.H[0] - 7) * u, (br.H[1] + 1.8) * u); sobre.quadraticCurveTo(H[0], (br.H[1] - 0.2) * u, (br.H[0] + 7) * u, (br.H[1] + 0.6) * u); sobre.lineTo((br.H[0] + 7) * u, (br.H[1] - 30) * u); sobre.lineTo((br.H[0] - 7) * u, (br.H[1] - 30) * u); sobre.closePath(); ctx.clip(sobre);
-    manoRelajada(ctx, u, H[0], H[1] - 2.6 * u, Math.PI / 2 - br.s * 0.12, -br.s, c.skin, k * 0.92, mujer); ctx.restore();
-    trazo(ctx, u, INK, 0.75, [br.H[0] - 4.6, br.H[1] + 1.4, br.H[0], br.H[1] - 0.1, br.H[0] + 4.6, br.H[1] + 0.5]);
+  else if (br.gesto === "bolsillo") {   // la muñeca entra en el pantalón: bulto de la mano, boca del bolsillo y el pulgar fuera
+    const s = br.s, [x, y] = br.H, p = (dx, dy) => [(x + s * dx) * u, (y + dy) * u];
+    // bulto suave de la tela (mismo color, sin contorno cerrado: un contorno entero lo hacía parecer un guante)
+    ctx.fillStyle = c.pants || "#3d4350"; ctx.fill(P((q) => { q.moveTo(...p(-3.6, -0.4)); q.bezierCurveTo(...p(-4.6, 4), ...p(-2.6, 8), ...p(0.4, 7.8)); q.bezierCurveTo(...p(3.4, 7.6), ...p(4.4, 4.6), ...p(3.6, 2)); q.closePath(); }));
+    trazo(ctx, u, "rgba(12,4,28,0.6)", 0.5, [x - s * 2.8, y + 6.6, x + s * 0.4, y + 8.6, x + s * 3.4, y + 5.6]);
+    trazo(ctx, u, "rgba(255,255,255,0.22)", 0.9, [x - s * 2.2, y + 3.4, x, y + 5.2, x + s * 2, y + 4.8]);
+    trazo(ctx, u, INK, 1.2, [x - s * 5, y - 1.8, x - s * 0.4, y + 0.2, x + s * 4.8, y + 3.2]);
+    trazo(ctx, u, "rgba(255,255,255,0.45)", 0.5, [x - s * 4.6, y - 0.3, x - s * 0.4, y + 1.7, x + s * 4.2, y + 4.5]);
+    forma(ctx, u, P((q) => { q.moveTo(...p(-2.6, -1.4)); q.bezierCurveTo(...p(-5.4, -0.8), ...p(-5.8, 4), ...p(-4.2, 4.4)); q.bezierCurveTo(...p(-2.8, 4.4), ...p(-3, 1.6), ...p(-1.2, -0.2)); }), c.skin, { sombra: 0.5, lw: 0.5 });
   } else mano(ctx, u, H[0], H[1], ang, br.gesto, -br.s, c.skin, k * 0.98, mujer);
 }
 
@@ -649,25 +654,29 @@ function mosca(ctx, u, K, st) {
 
 // ---------- teléfono ----------
 function telefonoPro(ctx, u, c, K, pf, o, st, ropa) {
-  const oreja = { x: o.px * 0.55 + o.pecho * 0.5 + (pf.cara.sien + 5.6) * K.cabeza, y: K.barbilla + o.hundido + (-58.5 - pf.cara.menton) * K.cabeza };
+  // Todo se calcula en coordenadas de la CABEZA (oreja en sien, -58.5): el móvil sigue sus giros y nunca se va a la cara.
+  const f = pf.cara, m = { x: o.px * 0.55 + o.pecho * 0.5, y: K.barbilla + o.hundido - o.resp * 0.5 - (st.talk ? Math.abs(Math.sin(st.t * 9)) * st.forma.open * 1.4 : 0) };
+  const giro = o.cab + Math.sin(st.t * 1.3 + st.seed) * 0.018 + st.talk * Math.sin(st.t * 3.3 + st.seed * 2) * (0.02 + 0.035 * st.forma.open) + 0.07;
+  const enCuerpo = (x, y) => [m.x + K.cabeza * (x * Math.cos(giro) - (y - f.menton) * Math.sin(giro)), m.y + K.cabeza * (x * Math.sin(giro) + (y - f.menton) * Math.cos(giro))];
   const S = [o.px + o.pecho * 0.3 + pf.hombros * K.ancho - 2.2, K.hombro + o.hundido + o.hom + 2.5];
-  const H = [oreja.x + 5.5, oreja.y + 11.5], E = [Math.max(S[0] + 9, H[0] + 3), lerp(S[1], H[1], 0.3) + (K.cartoon ? 13 : 18)];
-  const br = { s: 1, S, E, H, gesto: "ninguno" };
+  const H = enCuerpo(f.sien + 7.5, -41), E = [Math.max(S[0] + 9, H[0] + 2), lerp(S[1], H[1], 0.3) + (K.cartoon ? 13 : 18)];
   const px = (p) => [p[0] * u, p[1] * u], g = c.lashes ? 0.84 : 1;
   forma(ctx, u, miembro(px(S), px(E), px(H), 3.9 * u * g, 2.7 * u * g, 1.9 * u * g), ropa.larga ? ropa.manga : c.skin, { sombra: 1.5 });
   if (!ropa.larga) { const M = [lerp(S[0], E[0], 0.6), lerp(S[1], E[1], 0.6)]; forma(ctx, u, miembro(px(S), px([(S[0] + M[0]) / 2, (S[1] + M[1]) / 2]), px(M), 4.5 * u * g, 3.8 * u * g, 3.4 * u * g), ropa.manga, { sombra: 1.7 }); }
-  ctx.save(); ctx.translate((oreja.x + 1.6) * u, (oreja.y + 2.4) * u); ctx.rotate(-0.3); ctx.scale(K.mano, K.mano);
-  forma(ctx, u, P((p) => p.roundRect(-3.6 * u, -8 * u, 7.2 * u, 16 * u, 2 * u)), "#2a2e39", { sombra: 1.6 });
-  forma(ctx, u, P((p) => p.roundRect(-2.5 * u, -6.4 * u, 5 * u, 12 * u, 1 * u)), "#46557a", { sombra: 0, lw: 0.3 });
-  elipse(ctx, 1.2 * u, -4.2 * u, 1.1 * u, 1.1 * u, "#0d0f15");
+  // el móvil: tapa la oreja y parte de la mejilla, con la parte de abajo hacia la boca
+  ctx.save(); colocarCabeza(ctx, u, K, o, st, f); ctx.translate((f.sien + 1.6) * u, -53 * u); ctx.rotate(0.4);
+  forma(ctx, u, P((p) => p.roundRect(-4.8 * u, -11.5 * u, 9.6 * u, 23 * u, 2.6 * u)), "#2a2e39", { sombra: 1.8, lw: 0.9 });
+  forma(ctx, u, P((p) => p.roundRect(-3.4 * u, -9.4 * u, 6.8 * u, 18.2 * u, 1.4 * u)), "#46557a", { sombra: 0, lw: 0.35 });
+  elipse(ctx, 1.4 * u, -6.6 * u, 1.3 * u, 1.3 * u, "#0d0f15");
   ctx.restore();
-  mano(ctx, u, br.H[0] * u, br.H[1] * u, Math.atan2(-9, -5), "agarra", 1, c.skin, K.mano * 0.98, !!c.lashes);
+  mano(ctx, u, H[0] * u, H[1] * u, Math.atan2(-9, -5), "agarra", 1, c.skin, K.mano * 0.95, !!c.lashes);
   if (st.ondas) {
+    const [ox, oy] = enCuerpo(f.sien + 4, -58.5);
     ctx.lineCap = "round";
     for (let i = 0; i < 3; i++) {
       const q = (st.t * 1.8 + i / 3) % 1;
       ctx.globalAlpha = 1 - q * 0.8;
-      ctx.beginPath(); ctx.arc((oreja.x + 6) * u, (oreja.y - 2) * u, (6 + q * 10) * u, -0.85, 0.3); ctx.strokeStyle = INK; ctx.lineWidth = 2.6 * u; ctx.stroke();
+      ctx.beginPath(); ctx.arc((ox + 4) * u, (oy - 2) * u, (6 + q * 10) * u, -0.85, 0.3); ctx.strokeStyle = INK; ctx.lineWidth = 2.6 * u; ctx.stroke();
       ctx.strokeStyle = "#ffffff"; ctx.lineWidth = 1.4 * u; ctx.stroke();
     }
     ctx.globalAlpha = 1;

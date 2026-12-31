@@ -9,9 +9,9 @@ const FUERTES = new Set(["grita", "enfado", "sorpresa", "miedo", "asco", "llora"
 /** Encuadres: zoom de los personajes y dónde queda (fracción del alto) la coronilla. */
 export const ENCUADRES = {
   general: { z: 1, cima: null, subs: 0.925 },
-  dos: { z: 1.4, cima: 0.285, subs: 0.91 },
-  medio: { z: 1.62, cima: 0.235, subs: 0.918 },
-  primerplano: { z: 2.3, cima: 0.225, subs: 0.918 },
+  dos: { z: 1.32, cima: 0.29, subs: 0.91 },
+  medio: { z: 1.42, cima: 0.25, subs: 0.918 },
+  primerplano: { z: 1.8, cima: 0.245, subs: 0.918 },
 };
 export const CIMA_PERSONAJE = 0.87;   // altura de la coronilla sobre los pies, en alturas de personaje (ch)
 

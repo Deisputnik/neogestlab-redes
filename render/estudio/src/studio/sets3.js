@@ -41,6 +41,12 @@ function marco(g, x, y, w, h, madera, dentro) {
 }
 
 const SUELO = 1390;
+/** La marca de la casa, discreta, en un objeto de la estancia. */
+function marca(g, x, y, w, h) {
+  pieza(g, rr(x - w / 2, y - h / 2, w, h, 6), "#15324f", 3);
+  g.textAlign = "center"; g.font = `800 ${Math.round(w / 5.6)}px Montserrat, sans-serif`;
+  g.fillStyle = "#5fe0d2"; g.fillText("NEOGEST", x, y - 1); g.fillStyle = "#fff"; g.fillText("LAB", x, y + w / 5.4);
+}
 function pared(g) {
   rect(g, -20, -20, 1120, SUELO + 20, "#c9b49a");
   for (let x = 10; x < 1080; x += 74) { rect(g, x, 110, 30, SUELO - 110, "rgba(255,246,228,0.17)"); linea(g, [x + 46, 110, x + 46, SUELO], "rgba(110,75,55,0.14)", 3); }
@@ -248,6 +254,8 @@ function dormitorio(g, noche) {
   // póster y marco
   marco(g, 420, 520, 180, 240, "#2e2c36", (x, y, w, h) => { rect(g, x, y, w, h, "#e8734f"); pieza(g, ov(x + w / 2, y + h * 0.34, 38, 38), "#f4c24e", 3); pieza(g, poli([[x, y + h], [x + w * 0.35, y + h * 0.5], [x + w * 0.62, y + h * 0.72], [x + w, y + h * 0.56], [x + w, y + h]]), "#4a3a5c", 3); });
   marco(g, 646, 600, 120, 120, "#b8914a", (x, y, w, h) => { rect(g, x, y, w, h, "#e8dcc2"); pieza(g, ov(x + w / 2, y + h * 0.4, 18, 20), "#e2b08c", 2.5); pieza(g, P((p) => p.ellipse(x + w / 2, y + h, 30, 34, 0, Math.PI, TAU)), "#7a5f8c", 2.5); });
+  // banderín en la puerta del armario
+  marca(g, 882, 700, 110, 74); pieza(g, ov(882, 668, 6, 6), "#c0392b", 2.5);
   planta(g);
 }
 function bano(g, noche) {
@@ -257,6 +265,7 @@ function bano(g, noche) {
   pieza(g, rr(538, 1080, 44, 340, 10), "#f2f3f1", 5); const lv = P((p) => { p.moveTo(440, 1000); p.lineTo(680, 1000); p.quadraticCurveTo(668, 1096, 560, 1096); p.quadraticCurveTo(452, 1096, 440, 1000); }); arrojada(g, lv, 10, 12); pieza(g, lv, "#f7f8f6", 6); linea(g, [560, 996, 560, 950, 596, 946, 598, 972], "#8b929b", 12);
   pieza(g, rr(466, 944, 30, 54, 8), "#4f9a8a", 4); pieza(g, rr(630, 960, 30, 40, 6), "#d9a441", 4); [636, 650].forEach((x, i) => linea(g, [x, 962, x + (i ? 8 : -6), 914], i ? "#c0392b" : "#3f5f7a", 7));
   linea(g, [762, 820, 878, 820], "#8b929b", 12); const t = poli([[776, 824], [866, 824], [872, 1080], [772, 1076]]); arrojada(g, t, 8, 8); pieza(g, t, "#e8854f", 5); [1020, 1040].forEach((y) => linea(g, [776, y, 868, y + 2], "#f6d9b8", 8));
+  marca(g, 821, 915, 76, 52); // bordado de la toalla
   // bañera con cortina
   linea(g, [846, 400, 1100, 400], "#8b929b", 10); const c = P((p) => { p.moveTo(906, 404); p.lineTo(1100, 404); p.lineTo(1100, 1200); p.quadraticCurveTo(1010, 1230, 930, 1196); p.bezierCurveTo(950, 900, 886, 700, 906, 404); }); pieza(g, c, "#7f9fc0", 5); [960, 1010, 1060].forEach((x) => linea(g, [x, 420, x - 8, 800, x + 6, 1200], "rgba(30,50,90,0.35)", 6));
   const b = P((p) => { p.moveTo(790, 1190); p.lineTo(1100, 1190); p.lineTo(1100, 1440); p.lineTo(860, 1440); p.quadraticCurveTo(790, 1400, 790, 1190); }); arrojada(g, b, 14, 10); pieza(g, b, "#f4f5f3", 6); pieza(g, rr(772, 1170, 340, 36, 16), "#fdfefc", 5);
@@ -274,6 +283,7 @@ function pasillo(g, noche) {
   const es = ov(890, 700, 90, 130); arrojada(g, es, 10, 12); pieza(g, es, "#6c4030", 6); pieza(g, ov(890, 700, 68, 108), "#cfe8f2", 4); linea(g, [848, 670, 896, 614], "rgba(255,255,255,0.8)", 10);
   [[790, 1000], [990, 1000]].forEach(([x, y]) => linea(g, [x, y, x, 1420], "#5a3a28", 18)); pieza(g, rr(756, 964, 270, 44, 8), "#8a5a36", 5); pieza(g, rr(776, 1008, 230, 70, 4), "#7a4c30", 4); pieza(g, ov(891, 1042, 9, 9), "#d9b24a", 3);
   pieza(g, P((p) => { p.moveTo(810, 930); p.quadraticCurveTo(850, 978, 896, 930); p.closePath(); }), "#4f7fb0", 4); linea(g, [830, 930, 846, 908, 862, 930], "#d9b24a", 6); pieza(g, rr(940, 880, 40, 82, 10), "#7aa39a", 4); [[952, 830, -0.3], [968, 820, 0.35]].forEach(([x, y, a]) => hoja(g, x, y + 62, a, 76, 20, "#628f5c"));
+  marca(g, 262, 560, 120, 80); // placa sobre el perchero
   detalles(g); if (noche) oscurecer(g);
 }
 function portal(g, noche) {
@@ -307,6 +317,7 @@ function calle(g, noche) {
   pieza(g, rr(-20, 1730, 1120, 34, 2), "#dcd6ca", 4); rect(g, -20, 1764, 1120, 180, "#56545e"); for (let x = 30; x < 1080; x += 190) pieza(g, rr(x, 1840, 100, 16, 3), "#e8e4d8", 0);
   linea(g, [1000, 1470, 1000, 520, 940, 480], "#3a3a46", 18); pieza(g, poli([[900, 470], [960, 462], [950, 500], [912, 506]]), noche ? "#ffe9a8" : "#d9d6cc", 4);
   const c = poli([[-10, 1270], [190, 1270], [172, 1470], [8, 1470]]); arrojada(g, c, 14, 10); pieza(g, c, "#3f7a5a", 6); pieza(g, rr(-18, 1246, 218, 34, 8), "#35684c", 5); [34, 146].forEach((x) => pieza(g, ov(x, 1482, 18, 18), "#2a2630", 4));
+  marca(g, 850, 860, 130, 84); // rótulo en la fachada
   if (noche) oscurecer(g);
 }
 function oscurecer(g) { g.fillStyle = "rgba(20,16,70,0.32)"; g.fillRect(-20, -20, 1120, 1960); }

@@ -830,7 +830,9 @@ function drawStage(ctx, item, lt, W, H, cache, absT, spec) {
     const introAlpha = clamp(lt < 1.3 ? 1 : 1 - (lt - 1.3) / 1.0);
     introChars.forEach((c) => {
       const tx = introChars.length > 1 ? ((c.x ?? 0.5) < 0.5 ? W * 0.27 : W * 0.73) : W * 0.5;
-      drawNombreTag(ctx, tx, H * 0.15, c.who, introAlpha, S);
+      // dibujo pulido: el rótulo va abajo, bajo su personaje y por encima del subtítulo (nunca pisa pelo ni cara)
+      if (PL) drawNombreTag(ctx, clamp(PL.tx + PL.xDe(c) * W * PL.z, W * 0.2, W * 0.8), H * 0.83, c.who, introAlpha, S);
+      else drawNombreTag(ctx, tx, H * 0.15, c.who, introAlpha, S);
     });
   }
 }
