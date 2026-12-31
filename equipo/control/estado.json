@@ -1,11 +1,12 @@
 {
- "hora_utc": "2026-12-31 13:10 UTC",
+ "hora_utc": "2026-12-31 14:05 UTC",
  "modo": "real",
  "semaforo": "VERDE",
  "acciones": [],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 116 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: ya hay 7 rehechos en cola (objetivo 8)"
+  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
  "historial": [
   {
@@ -114,7 +115,7 @@
   "aprobadas": 19
  },
  "cola": {
-  "neo_futuros": 10,
+  "neo_futuros": 0,
   "guiones_pendientes": 0,
   "montadas": []
  },
